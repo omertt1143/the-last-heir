@@ -1,0 +1,93 @@
+# The Last Heir — Codemagic bulut derlemesi (Mac gerekmez).
+# 1) android-apk     : telefona doğrudan kurulabilen deneme APK'sı (hesap gerekmez)
+# 2) android-magaza  : Google Play'e yüklenecek imzalı AAB (Google Play hesabı + Codemagic'te "tlh_keystore")
+# 3) ios-magaza      : App Store / TestFlight (Apple Developer hesabı + Codemagic'te App Store Connect anahtarı)
+workflows:
+  android-apk:
+    name: Android deneme APK
+    instance_type: linux_x2
+    max_build_duration: 60
+    environment:
+      node: 20
+      java: 21
+    scripts:
+      - name: Paketler
+        script: npm install
+      - name: Android projesi
+        script: |
+          npx cap add android
+          npx capacitor-assets generate --android --iconBackgroundColor '#1a0a10' --splashBackgroundColor '#0b0d14'
+          npx cap sync android
+      - name: APK derle
+        script: |
+          cd android
+          ./gradlew assembleDebug
+    artifacts:
+      - android/app/build/outputs/apk/debug/*.apk
+
+  android-magaza:
+    name: Android Google Play (AAB)
+    instance_type: linux_x2
+    max_build_duration: 60
+    environment:
+      node: 20
+      java: 21
+      android_signing:
+        - tlh_keystore
+      vars:
+        PACKAGE_NAME: "com.thelastheir.game"
+    scripts:
+      - name: Paketler
+        script: npm install
+      - name: Android projesi
+        script: |
+          npx cap add android
+          npx capacitor-assets generate --android --iconBackgroundColor '#1a0a10' --splashBackgroundColor '#0b0d14'
+          npx cap sync android
+      - name: Sürüm numarası
+        script: |
+          cd android
+          sed -i "s/versionCode 1/versionCode $BUILD_NUMBER/" app/build.gradle
+      - name: AAB derle (imzalı)
+        script: |
+          cd android
+          ./gradlew bundleRelease
+    artifacts:
+      - android/app/build/outputs/bundle/release/*.aab
+
+  ios-magaza:
+    name: iOS App Store / TestFlight
+    instance_type: mac_mini_m2
+    max_build_duration: 90
+    integrations:
+      app_store_connect: tlh_app_store
+    environment:
+      node: 20
+      xcode: latest
+      cocoapods: default
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.thelastheir.game
+    scripts:
+      - name: Paketler
+        script: npm install
+      - name: iOS projesi
+        script: |
+          npx cap add ios
+          npx capacitor-assets generate --ios --iconBackgroundColor '#1a0a10' --splashBackgroundColor '#0b0d14'
+          npx cap sync ios
+      - name: İmza ayarları
+        script: xcode-project use-profiles
+      - name: Sürüm numarası
+        script: |
+          cd ios/App
+          agvtool new-version -all $BUILD_NUMBER
+      - name: IPA derle
+        script: |
+          xcode-project build-ipa --workspace ios/App/App.xcworkspace --scheme App
+    artifacts:
+      - build/ios/ipa/*.ipa
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true
