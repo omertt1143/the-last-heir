@@ -16779,9 +16779,19 @@ function cepheHTML(){const C=S.cephe,sv=S.savas;hedefDuzelt(C);const e=C.d[C.hed
  <div class="cphedef">🎯 Hedef: <b>${e?TIP[e.t].ik+' '+esc(e.ad):'-'}</b>${e&&e.t==='kalkan'&&!e.kalkan?' · kalkanı kırık':''}${e&&e.dengesiz?' · 💫 dengesiz':''}</div>
  <div class="cpbtn">${B('hizli')}${B('delici')}${B('savur')}${B('savun')}${B('toparlan')}<button class="cpb don" data-cp="don"><b>↩</b>${C.mod==='cete'?'Kaç':'Saflara dön'}<small>${C.mod==='cete'?'ilişki −10':'kazancı koru'}</small></button></div></div>`;}
 /* ---- bağlantılar ---- */
-bagla('meydanDuello',f=>function(){const sv=S.savas;if(!sv||sv.bitti||!sv.kendin||sv.faz!=='sec'||sv.duelTur===sv.tur)return;sv.duelTur=sv.tur;kur();});
+let cpTik=0;
+bagla('meydanDuello',f=>function(){const sv=S.savas;if(Date.now()-cpTik>2000)return;/* yalnız düğmeyle: kendiliğinden açılmaz */
+ if(!sv||sv.bitti||sv.faz!=='sec'||sv.duelTur===sv.tur)return;
+ if(!sv.enerjiAlindi){if(typeof enerji==='function'&&enerji()<20){toast('⚡ Saflara dalmak için 20 enerji gerek; çadırdan yönet.');return;}S.enerji=Math.max(0,(typeof enerji==='function'?enerji():100)-20);sv.enerjiAlindi=true;}
+ sv.kendin=true;sv.okcuBen=false;sv.duelTur=sv.tur;kur();});
+if(typeof document!=='undefined'&&document.body&&document.addEventListener)document.addEventListener('click',ev=>{if(ev.target&&ev.target.closest&&ev.target.closest('[data-a="meydan"]'))cpTik=Date.now();},true);
 bagla('savasTamHTML',f=>function(){if(S.cephe&&S.savas&&!S.savas.bitti){try{return cepheHTML();}catch(e){if(window.console)console.error('cp178',e);S.cephe=null;}}return f.apply(this,arguments);});
-bagla('savasTamHTML',f=>function(){let h=f.apply(this,arguments);try{if(!S.cephe)h=h.replace(/⚔ Saflara dal: karşına çıkanlarla göğüs göğüse<small>[^<]*<\/small>/,'⚔ Saflara dal <small>düşman mangasıyla cephe çatışması</small>');}catch(e){}return h;});
+bagla('savasTamHTML',f=>function(){let h=f.apply(this,arguments);try{const sv=S.savas;if(!S.cephe&&sv&&!sv.bitti){
+  h=h.replace(/<button[^>]*data-a="kendin" data-v="1"[^>]*>[\s\S]*?<\/button>/,'');
+  h=h.replace(/<button class="chip meydanbtn"[\s\S]*?<\/button>/,'');h=h.replace(/<p class="svnot">⚡ Kendin savaşmak[^<]*<\/p>/,'');
+  const son=sv.faz==='sonuc'||(sv.rapor&&!sv.raporAcik);
+  if(!son&&sv.faz==='sec'&&sv.duelTur!==sv.tur&&!sv.okcuBen&&!sv.ogr&&h.indexOf('<div class="svbtn')>=0){const yor=typeof enerji==='function'&&enerji()<20&&!sv.enerjiAlindi;
+   h=h.replace('<div class="svbtn',`<button class="chip meydanbtn" data-a="meydan" ${yor?'disabled':''}>⚔ Saflara dal <small>${yor?'enerjin yetmiyor':'ön safa atıl'+(sv.enerjiAlindi?'':' · 20 enerji')}</small></button><div class="svbtn`);}}}catch(e){}return h;});
 bagla('ekranOyun',f=>function(){if(S&&S.cephe&&S.cephe.mod==='cete'&&!S.duello){try{if(document.body&&document.body.classList)document.body.classList.add('kilit');return cepheHTML();}catch(e){if(window.console)console.error('cp178 ekran',e);S.cephe=null;}}return f.apply(this,arguments);});
 function ceteBaskin(c){const y=S.yeralti||{};let Ce=y.cete&&y.cete[c];try{if(!Ce){y.cete=y.cete||{};const h=hsh('cete85'+c),L=kulIsim(c).h;Ce=y.cete[c]={lider:L[h%L.length],n:7+CITY_EK[c].b*5+(h>>>5)%8,il:0,tefeci:(h>>>9)%2===0,son:-9};}}catch(e){}if(!Ce)return false;let b=2;try{b=CITY_EK[c].b;}catch(e){}
  kur({mod:'cete',c,ad:Ce.lider,gk:1+b*0.08+Math.min(0.4,Ce.n/60),on:['kalkan','mizrak','kalkan'],onAd:['Kapı bekçisi','Bıçaklı kolcu','Demirci kolu'],adlar:{kalkan:'Kapı bekçisi',mizrak:'Bıçaklı kolcu',nisan:'Damdaki tüfekli',komutan:'Sağ kol'}});
