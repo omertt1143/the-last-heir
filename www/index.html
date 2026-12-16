@@ -16657,11 +16657,11 @@ const HAMLE={hizli:{ik:'⚡',ad:'Hızlı',en:8},delici:{ik:'🔨',ad:'Delici',en
 const POS={on:[[55,205],[150,212],[245,205]],arka:[[95,128],[205,128]]};
 const kul=()=>{try{const sv=S.savas;return /korsan|reis/i.test(sv.dusman.ad)?'kor':/haydut|eşkıya|çete|Deli|Kara|Kanlı/i.test(sv.dusman.ad)?'hay':'ord';}catch(e){return 'ord';}};
 function adlar(){const k=kul();return k==='hay'?{kalkan:'Kalkanlı eşkıya',mizrak:'Mızraklı haydut',nisan:'Tüfekli haydut',komutan:'Çete reisi'}:k==='kor'?{kalkan:'Kalkanlı korsan',mizrak:'Kancalı korsan',nisan:'Tüfekli korsan',komutan:'Korsan reisi'}:{kalkan:'Kalkanlı er',mizrak:'Mızrakçı',nisan:'Nişancı',komutan:'Bölükbaşı'};}
-function kur(){const sv=S.savas,A=adlar();const on=R()<0.5?['kalkan','mizrak','kalkan']:['mizrak','kalkan','mizrak'];const arka=['nisan','komutan'];
- const D=[];on.forEach((t,i)=>D.push({t,ad:A[t],sira:1+((i+1)%3)+(t==='mizrak'?1:0),can:TIP[t].can,max:TIP[t].can,row:'on',p:i,kalkan:t==='kalkan'}));
+function kur(o){o=o||{};const A=o.adlar||adlar();const on=o.on||(R()<0.5?['kalkan','mizrak','kalkan']:['mizrak','kalkan','mizrak']);const arka=['nisan','komutan'];
+ const D=[];on.forEach((t,i)=>D.push({t,ad:(o.onAd&&o.onAd[i])||A[t],sira:1+((i+1)%3)+(t==='mizrak'?1:0),can:TIP[t].can,max:TIP[t].can,row:'on',p:i,kalkan:t==='kalkan'}));
  arka.forEach((t,i)=>D.push({t,ad:A[t],sira:t==='nisan'?3:2,can:TIP[t].can,max:TIP[t].can,row:'arka',p:i}));
  const can=cl(Math.round(S.can??100),20,100);
- S.cephe={d:D,can,canMax:100,en:100,mor:cl(Math.round(S.asker&&S.asker.moral||60),40,90),tur:1,hedef:1,olu:0,komOlu:false,fx:null,fxId:0,log:[],bitti:false,baskiMsg:false,ilkOn:3};}
+ S.cephe={mod:o.mod||'savas',c:o.c||null,ad:o.ad||null,gk:o.gk||1,d:D,can,canMax:100,en:100,mor:o.mod==='cete'?60:cl(Math.round(S.asker&&S.asker.moral||60),40,90),tur:1,hedef:1,olu:0,komOlu:false,fx:null,fxId:0,log:[],bitti:false,baskiMsg:false,ilkOn:3};}
 const yasar=C=>C.d.filter(e=>e.can>0);
 const onYasar=C=>C.d.filter(e=>e.can>0&&e.row==='on');
 function hedefOlur(C,e){if(!e||e.can<=0)return false;if(e.row==='on')return true;return onYasar(C).length<C.ilkOn;}
@@ -16699,7 +16699,7 @@ function hamle(k){const C=S.cephe;if(!C||C.bitti)return;hedefDuzelt(C);const e=C
  if(baski){C.mor=cl(C.mor-2,0,100);}
  yasar(C).forEach(x=>{if(x===iptal){x.sira=TIP[x.t].sira;return;}x.sira-=1;if(x.sira>0)return;x.sira=TIP[x.t].sira+(R()<0.25?1:0);
   if(x.t==='komutan'&&x.row==='arka'){M.push(`👑 ${x.ad} adamlarını kamçılıyor: "Sıkı durun!"`);return;}
-  let d=TIP[x.t].vur+(baski&&x.t!=='komutan'?2:0);
+  let d=Math.round(TIP[x.t].vur*(C.gk||1))+(baski&&x.t!=='komutan'?2:0);
   if(x.t==='mizrak'){if(savun){x.dengesiz=true;x.sira+=1;M.push(`🔱 ${x.ad} saplayışı kalkanına kaydı; dengesi bozuldu!`);fx(C,C.d.indexOf(x),'denge','💫 DENGESİ BOZUK');return;}}
   else if(x.t==='komutan'){if(savun){x.dengesiz=true;M.push(`👑 ${x.ad} vuruşunu karşıladın; sendeledi!`);fx(C,C.d.indexOf(x),'denge','💫 DENGESİ BOZUK');return;}}
   else if(x.t==='nisan'){d=Math.round(d*(savun?(typeof kalkanVar==='function'&&kalkanVar()?0.2:0.55):1));M.push(`🏹 ${x.ad} ateş etti!`);}
@@ -16713,13 +16713,17 @@ function hamle(k){const C=S.cephe;if(!C||C.bitti)return;hedefDuzelt(C);const e=C
  if(C.can<=15)return bitir('yarali');
  if(C.mor<=0)return bitir('moral');
  render();}
-function bitir(n){const C=S.cephe;C.bitti=n;const sv=S.savas;let chg=[];
+function bitir(n){const C=S.cephe;C.bitti=n;const sv=C.mod==='savas'?S.savas:null;let chg=[];
+ if(C.mod==='cete'){try{const y=S.yeralti||{};const Ce=y.cete&&y.cete[C.c];const k0=S.can??100;S.can=cl(Math.round(C.can),5,100);
+   if(n==='zafer'){kazan('dovus',10+C.olu*2);kazan('taktik',3);if(Ce)Ce.n=Math.max(5,Ce.n-2);y.kapi={c:C.c,rd:4,hp:Math.min(1,C.can/100+0.15)};chg.push([`☠ ${C.olu} adam düştü`,true]);}
+   else{if(Ce)Ce.il=Math.max(0,Ce.il-(n==='don'?10:15));if(n!=='don')S.para=Math.max(0,S.para-150);S.can=Math.max(5,S.can-(n==='don'?5:15));y.kapi=null;kazan('dovus',4+C.olu);chg.push([`☠ ${C.olu} adam düştü`,C.olu>0]);chg.push([`🏴 Çete ilişkisi −${n==='don'?10:15}`,false]);if(n!=='don')chg.push(['💰 −150 akçe',false]);}
+   if(S.can!==k0)chg.push([`❤ Can ${S.can-k0}`,S.can>=k0]);try{y.heat=Math.min(100,(y.heat||0)+4);}catch(e){}}catch(e){if(window.console)console.error('cp178 cete',e);}C.chg=chg;render();return;}
  try{if(sv){const k=Math.min(C.olu,sv.dusman.sayi);sv.dusman.sayi-=k;sv.benOldurdum=(sv.benOldurdum||0)+k;sv.dmoral=cl(sv.dmoral-3*k-(C.komOlu?20:0),0,100);S.asker.moral=cl(S.asker.moral+k+(C.komOlu?6:0),0,100);
   sv.kayit.push(n==='zafer'?`Saflara daldın; ${k} düşmanı kendi elinle düşürdün${C.komOlu?', komutanları da aralarında':''}.`:`Saflara daldın, ${k} düşman düşürdün ama geri çekilmek zorunda kaldın.`);}
   const k0=S.can??100;S.can=cl(Math.round(C.can),5,100);if(S.can!==k0)chg.push([`❤ Can ${S.can-k0}`,S.can>=k0]);
   kazan('dovus',3+C.olu*2);kazan('taktik',2);chg.unshift([`☠ ${C.olu} düşman`,true]);if(C.komOlu)chg.push(['👑 Komutanları düştü · düşman morali −20',true]);}catch(e){}
  C.chg=chg;render();}
-function kapat(){const sv=S.savas;S.cephe=null;if(sv&&!sv.bitti){sv.faz='sec';try{savasSonKontrol();}catch(e){}}try{kaydet();}catch(e){}render();}
+function kapat(){const C=S.cephe;if(C&&C.mod==='cete'){S.cephe=null;if(C.bitti==='zafer'&&window.__kapi154){try{S.son=null;window.__kapi154.baslat(C.c,4);}catch(e){}}try{kaydet();}catch(e){}render();return;}const sv=S.savas;S.cephe=null;if(sv&&!sv.bitti){sv.faz='sec';try{savasSonKontrol();}catch(e){}}try{kaydet();}catch(e){}render();}
 /* ---- çizim ---- */
 function silu(e,i,C){const sec=i===C.hedef&&!C.bitti,ol=e.can<=0,hd=hedefOlur(C,e),uyar=e.can>0&&e.sira===1&&!(e.t==='komutan'&&e.row==='arka');
  const P=e.row==='on'?POS.on[e.p]:POS.arka[e.p],sc=e.row==='on'?(e.t==='komutan'?1.12:1):0.7;
@@ -16728,16 +16732,16 @@ function silu(e,i,C){const sec=i===C.hedef&&!C.bitti,ol=e.can<=0,hd=hedefOlur(C,
  if(e.t==='kalkan')s+=`<path d="M-4 -86 Q0 -96 4 -86Z" fill="${rim}"/>`+(e.kalkan?`<ellipse cx="-9" cy="-48" rx="15" ry="21" fill="#3a2614" stroke="#b08a4a" stroke-width="2.2"/><circle cx="-9" cy="-48" r="4" fill="#b08a4a"/>`:`<path d="M-20 -60 L-10 -52 L-16 -40 L-6 -34 L-12 -28" stroke="#8a6a3a" stroke-width="3" fill="none"/>`)+`<path d="M10 -62 L22 -40" stroke="#c8ced6" stroke-width="3" stroke-linecap="round"/>`;
  if(e.t==='mizrak')s+=uyar?`<path d="M6 -56 L-14 30" stroke="#8a6a3a" stroke-width="3.2"/><path d="M-14 30 L-19 16 L-8 20Z" fill="#ff6a4a"/><circle cx="-14" cy="28" r="7" fill="#ff6a4a" opacity=".35" class="cpnab"/>`:`<path d="M8 -50 L-10 -130" stroke="#8a6a3a" stroke-width="3.2"/><path d="M-10 -130 L-14 -116 L-5 -118Z" fill="#c8ced6"/>`;
  if(e.t==='nisan')s+=`<path d="M-4 -62 L34 -66" stroke="#5a4030" stroke-width="4" stroke-linecap="round"/><path d="M8 -62 L4 -52" stroke="#2a1a10" stroke-width="3"/><path d="M-8 -86 Q0 -98 10 -86Z" fill="#3a2a1a"/>`+(e.can>0?`<g class="cpnisan"><circle cx="40" cy="-66" r="${4+(3-Math.max(0,e.sira))*3}" fill="none" stroke="#ff5a4a" stroke-width="1.5" opacity="${0.3+(3-Math.max(0,e.sira))*0.22}"/></g>`:'');
- if(e.t==='komutan')s+=`<path d="M0 -88 Q-6 -110 4 -120 Q2 -104 6 -92Z" fill="#f2c75c"/><path d="M-13 -66 Q-24 -30 -18 -4 L-8 -30Z" fill="#5a1010"/><path d="M12 -64 L26 -36" stroke="#e8c25a" stroke-width="3.4" stroke-linecap="round"/>`+(e.row==='arka'?`<path d="M-26 0 V-120" stroke="#2a1a0e" stroke-width="2.4"/><path d="M-26 -120 h26 l-6 8 l6 8 h-26Z" fill="${kul()==='hay'?'#2a2a2a':'#8b1d1d'}"/>`:'');
+ if(e.t==='komutan')s+=`<path d="M0 -88 Q-6 -110 4 -120 Q2 -104 6 -92Z" fill="#f2c75c"/><path d="M-13 -66 Q-24 -30 -18 -4 L-8 -30Z" fill="#5a1010"/><path d="M12 -64 L26 -36" stroke="#e8c25a" stroke-width="3.4" stroke-linecap="round"/>`+(e.row==='arka'?`<path d="M-26 0 V-120" stroke="#2a1a0e" stroke-width="2.4"/><path d="M-26 -120 h26 l-6 8 l6 8 h-26Z" fill="${C.mod==='cete'||kul()==='hay'?'#2a2a2a':'#8b1d1d'}"/>`:'');
  if(e.dengesiz&&e.can>0)s+=`<text x="0" y="-104" text-anchor="middle" font-size="16">💫</text>`;
  const pip=Array.from({length:e.max},(_,j)=>`<rect x="${-e.max*5+j*10}" y="-${e.t==='komutan'?140:116}" width="8" height="5" rx="1.5" fill="${j<e.can?'#e0614f':'#3a2a1a'}" stroke="#000" stroke-width=".6"/>`).join('');
  const sr=e.can>0?(e.t==='komutan'&&e.row==='arka'?`<g transform="translate(18 ${e.t==='komutan'?-150:-128})"><circle r="10" fill="#3a2a10" stroke="#f2c75c"/><text y="4" text-anchor="middle" font-size="11">📯</text></g>`:`<g transform="translate(18 ${e.t==='komutan'?-150:-128})"><circle r="10" fill="${uyar?'#b3261e':'#2a1c10'}" stroke="${uyar?'#ffd0a0':'#c99a3c'}" stroke-width="1.4" class="${uyar?'cpnab':''}"/><text y="4" text-anchor="middle" font-size="${uyar?11:12}" font-weight="bold" fill="#fff">${uyar?'⚠':e.sira}</text></g>`):'';
  const kilit=e.can>0&&!hd?`<text x="0" y="-38" text-anchor="middle" font-size="13" fill="#c9b48a">🔒</text>`:'';
  return `<g class="cpE${ol?' olu':''}${sec?' sec':''}" transform="translate(${P[0]} ${P[1]}) scale(${sc})" data-cp="hedef" data-i="${i}">${sec?`<ellipse cx="0" cy="2" rx="26" ry="7" fill="none" stroke="#f2c75c" stroke-width="2.4" class="cpnab"/>`:''}<ellipse cx="0" cy="2" rx="22" ry="5" fill="#000" opacity=".4"/><g class="cpG" style="animation-delay:-${(i*0.37).toFixed(2)}s">${s}</g>${ol?'':pip+sr+kilit}<rect x="-30" y="-150" width="60" height="160" fill="transparent"/></g>`;}
-function sahne(C){const k=kul();const fxx=C.fx;let pop='';
+function sahne(C){const k=C.mod==='cete'?'hay':kul();const fxx=C.fx;let pop='';
  if(fxx){const e=fxx.i>=0?C.d[fxx.i]:null;const P=e?(e.row==='on'?POS.on[e.p]:POS.arka[e.p]):[150,150];pop=`<g class="cppop ${fxx.t}" data-k="${fxx.id}"><text x="${P[0]}" y="${(fxx.t==='yedi'?190:P[1]-(e&&e.row==='on'?110:90))}" text-anchor="middle">${fxx.txt}</text></g>`+(e&&(fxx.t==='vur'||fxx.t==='kir'||fxx.t==='olu')?`<g class="cpkiv" data-k="${fxx.id}">${[0,1,2,3,4,5].map(j=>`<circle cx="${P[0]}" cy="${P[1]-50}" r="2" fill="#ffd27a" style="--dx:${Math.round(Math.cos(j)*30)}px;--dy:${Math.round(Math.sin(j*1.7)*24)}px"/>`).join('')}</g>`:'');}
  return `<svg viewBox="0 0 300 236" preserveAspectRatio="xMidYMid slice" class="cpsvg"><defs><radialGradient id="cpG1" cx="50%" cy="0%" r="90%"><stop offset="0" stop-color="${k==='kor'?'#3a3a4a':'#5a3a1e'}"/><stop offset="1" stop-color="#0c0806"/></radialGradient><radialGradient id="cpT" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffb04a" stop-opacity=".55"/><stop offset="1" stop-color="#ffb04a" stop-opacity="0"/></radialGradient></defs>
- <rect width="300" height="236" fill="url(#cpG1)"/><path d="M0 120 Q60 100 120 112 T240 104 T300 110 V236 H0Z" fill="#1e140c"/><path d="M0 150 Q80 140 150 150 T300 146 V236 H0Z" fill="#2a1c10"/>
+ <rect width="300" height="236" fill="url(#cpG1)"/>${C.mod==='cete'?`<path d="M0 0 H70 V150 L0 170Z" fill="#1a120c"/><path d="M300 0 H230 V150 L300 170Z" fill="#1a120c"/><path d="M70 40 H230 V150 H70Z" fill="#221710"/><path d="M128 70 H172 V150 H128Z" fill="#0c0806" stroke="#5a3e1e" stroke-width="3"/><path d="M130 72 Q150 56 170 72" fill="none" stroke="#5a3e1e" stroke-width="3"/>${[0,1,2,3].map(j=>`<path d="M${8+j*14} ${30+j*22} h40 M${252-j*14} ${30+j*22} h40" stroke="#2e2016" stroke-width="2"/>`).join('')}<path d="M0 150 L70 150 L230 150 L300 150 V236 H0Z" fill="#2a1e14"/><path d="M0 170 L300 170 M0 196 L300 196 M60 150 L20 236 M150 150 V236 M240 150 L280 236" stroke="#1a120c" stroke-width="1.5"/>`:`<path d="M0 120 Q60 100 120 112 T240 104 T300 110 V236 H0Z" fill="#1e140c"/><path d="M0 150 Q80 140 150 150 T300 146 V236 H0Z" fill="#2a1c10"/>`}
  <circle cx="18" cy="98" r="40" fill="url(#cpT)" class="cpmesale"/><circle cx="282" cy="94" r="40" fill="url(#cpT)" class="cpmesale" style="animation-delay:-.7s"/><path d="M18 120 V96 M282 116 V92" stroke="#2a1a0e" stroke-width="3"/><path d="M14 96 Q18 84 22 96Z M278 92 Q282 80 286 92Z" fill="#ffb04a" class="cpalev"/>
  ${[0,1,2,3].map(j=>`<ellipse cx="${40+j*70}" cy="${118+(j%2)*10}" rx="46" ry="14" fill="#6a5a4a" opacity=".16" class="cpduman" style="animation-delay:-${j*2.3}s"/>`).join('')}
  ${C.d.map((e,i)=>e.row==='arka'?silu(e,i,C):'').join('')}${C.d.map((e,i)=>e.row==='on'?silu(e,i,C):'').join('')}
@@ -16754,21 +16758,30 @@ function ipucu(C,k){const e=C.d[C.hedef];if(!e||e.can<=0)return '';
  if(k==='savur')return 'ön saf geri';if(k==='savun')return '+4 · karşıla';if(k==='toparlan')return '+35 · açık';return '';}
 function cepheHTML(){const C=S.cephe,sv=S.savas;hedefDuzelt(C);const e=C.d[C.hedef];
  const bar=(v,c)=>`<span class="bar"><i style="width:${cl(v,0,100)}%;background:${c}"></i></span>`;
- if(C.bitti){const z=C.bitti==='zafer';return `<div class="duelfs svfs cpfs">${typeof fsArka==='function'?fsArka('savas'):''}<div class="cpson ${z?'z':''}"><h2>${z?'⚔ Saf yarıldı!':C.bitti==='moral'?'Cesaretin kırıldı':'Yaralı geri çekildin'}</h2><p>${z?'Karşındaki manga dağıldı; adamların arkandan haykırarak ilerliyor.':C.bitti==='moral'?'Saflar üstüne yürüdü; adamların seni kendi hattına çekti.':'Kan kaybediyorsun; yoldaşların seni kalkanlarla geri çekti.'}</p>${sahne(C)}<div class="cpchg">${(C.chg||[]).map(([t,iyi])=>`<span class="${iyi?'i':'k'}">${t}</span>`).join('')}</div><button class="go" data-cp="kapat">Savaşa dön</button></div></div>`;}
- const kal=yasar(C).length,top=C.d.length,kom=C.d.find(x=>x.t==='komutan');const gerg=kom&&kom.row==='on'&&kom.can>0;
+ if(C.bitti){const z=C.bitti==='zafer',ct=C.mod==='cete';return `<div class="duelfs svfs cpfs">${typeof fsArka==='function'?fsArka(ct?'arka':'savas'):''}<div class="cpson ${z?'z':''}"><h2>${z?(ct?'🚪 Kapı açıldı!':'⚔ Saf yarıldı!'):C.bitti==='moral'?'Cesaretin kırıldı':C.bitti==='don'?(ct?'Kapıdan kaçtın':'Saflarına döndün'):'Yaralı geri çekildin'}</h2><p>${ct?(z?`Reisin adamları yerde inliyor. ${esc(C.ad||'Reis')} kılıcını çekip avluya çıktı: “Demek sensin…”`:'Adamlar seni sokağa fırlattı; kapı arkandan çarpıldı.'):z?'Karşındaki manga dağıldı; adamların arkandan haykırarak ilerliyor.':C.bitti==='moral'?'Saflar üstüne yürüdü; adamların seni kendi hattına çekti.':C.bitti==='don'?'Bir nefes için saflarının arkasına çekildin.':'Kan kaybediyorsun; yoldaşların seni kalkanlarla geri çekti.'}</p>${sahne(C)}<div class="cpchg">${(C.chg||[]).map(([t,iyi])=>`<span class="${iyi?'i':'k'}">${t}</span>`).join('')}</div><button class="go" data-cp="kapat">${ct?(z?'⚔ Reisle düelloya':'Sokağa dön'):'Savaşa dön'}</button></div></div>`;}
+ const kal=yasar(C).length,top=C.d.length,ct=C.mod==='cete',kom=C.d.find(x=>x.t==='komutan');const gerg=kom&&kom.row==='on'&&kom.can>0;
  const B=k=>{const H=HAMLE[k],yok=(k==='delici'||k==='savur')&&C.en<H.en;return `<button class="cpb ${k}" data-cp="h" data-k="${k}" ${yok?'disabled':''}><b>${H.ik}</b>${H.ad}<small>${yok?'enerji yok':ipucu(C,k)}</small>${H.en?`<em>${H.en}</em>`:''}</button>`;};
- return `<div class="duelfs svfs cpfs${gerg?' gergin':''}${C.yedi&&C.fx&&C.fx.t==='yedi'?' cpsars':''}" data-k="${C.fxId}">${typeof fsArka==='function'?fsArka('savas'):''}
- <div class="cpust"><div class="cpad"><b>⚔ ${esc(sv?sv.dusman.ad:'Düşman')} · ön saf</b><small>${kal}/${top} ayakta · tur ${C.tur}</small></div><div class="cpsira">${siraSerit(C)}</div></div>
+ return `<div class="duelfs svfs cpfs${gerg?' gergin':''}${C.yedi&&C.fx&&C.fx.t==='yedi'?' cpsars':''}" data-k="${C.fxId}">${typeof fsArka==='function'?fsArka(ct?'arka':'savas'):''}
+ <div class="cpust"><div class="cpad"><b>${C.mod==='cete'?'🏴 '+esc(C.ad||'Çete')+' · kapıdakiler':'⚔ '+esc(sv?sv.dusman.ad:'Düşman')+' · ön saf'}</b><small>${kal}/${top} ayakta · tur ${C.tur}</small></div><div class="cpsira">${siraSerit(C)}</div></div>
  <div class="cpniyet">${niyet(C)}</div>
  <div class="cpsahne">${sahne(C)}</div>
  <div class="cplog">${C.log.map(x=>`<p>${esc(x)}</p>`).join('')||'<p>Hedefe dokun, sonra hamleni seç.</p>'}</div>
  <div class="cpbars"><div>❤ ${bar(C.can,C.can<35?'#b3261e':'#5aa05a')}<b>${C.can}</b></div><div>⚡ ${bar(C.en,C.en<22?'#d9a03a':'#5aa0d8')}<b>${C.en}</b></div><div>🔥 ${bar(C.mor,C.mor<25?'#b3261e':'#e0a040')}<b>${C.mor}</b></div></div>
  <div class="cphedef">🎯 Hedef: <b>${e?TIP[e.t].ik+' '+esc(e.ad):'-'}</b>${e&&e.t==='kalkan'&&!e.kalkan?' · kalkanı kırık':''}${e&&e.dengesiz?' · 💫 dengesiz':''}</div>
- <div class="cpbtn">${B('hizli')}${B('delici')}${B('savur')}${B('savun')}${B('toparlan')}<button class="cpb don" data-cp="don"><b>↩</b>Saflara dön<small>kazancı koru</small></button></div></div>`;}
+ <div class="cpbtn">${B('hizli')}${B('delici')}${B('savur')}${B('savun')}${B('toparlan')}<button class="cpb don" data-cp="don"><b>↩</b>${C.mod==='cete'?'Kaç':'Saflara dön'}<small>${C.mod==='cete'?'ilişki −10':'kazancı koru'}</small></button></div></div>`;}
 /* ---- bağlantılar ---- */
 bagla('meydanDuello',f=>function(){const sv=S.savas;if(!sv||sv.bitti||!sv.kendin||sv.faz!=='sec'||sv.duelTur===sv.tur)return;sv.duelTur=sv.tur;kur();});
 bagla('savasTamHTML',f=>function(){if(S.cephe&&S.savas&&!S.savas.bitti){try{return cepheHTML();}catch(e){if(window.console)console.error('cp178',e);S.cephe=null;}}return f.apply(this,arguments);});
 bagla('savasTamHTML',f=>function(){let h=f.apply(this,arguments);try{if(!S.cephe)h=h.replace(/⚔ Saflara dal: karşına çıkanlarla göğüs göğüse<small>[^<]*<\/small>/,'⚔ Saflara dal <small>düşman mangasıyla cephe çatışması</small>');}catch(e){}return h;});
+bagla('ekranOyun',f=>function(){if(S&&S.cephe&&S.cephe.mod==='cete'&&!S.duello){try{if(document.body&&document.body.classList)document.body.classList.add('kilit');return cepheHTML();}catch(e){if(window.console)console.error('cp178 ekran',e);S.cephe=null;}}return f.apply(this,arguments);});
+function ceteBaskin(c){const y=S.yeralti||{};let Ce=y.cete&&y.cete[c];try{if(!Ce){y.cete=y.cete||{};const h=hsh('cete85'+c),L=kulIsim(c).h;Ce=y.cete[c]={lider:L[h%L.length],n:7+CITY_EK[c].b*5+(h>>>5)%8,il:0,tefeci:(h>>>9)%2===0,son:-9};}}catch(e){}if(!Ce)return false;let b=2;try{b=CITY_EK[c].b;}catch(e){}
+ kur({mod:'cete',c,ad:Ce.lider,gk:1+b*0.08+Math.min(0.4,Ce.n/60),on:['kalkan','mizrak','kalkan'],onAd:['Kapı bekçisi','Bıçaklı kolcu','Demirci kolu'],adlar:{kalkan:'Kapı bekçisi',mizrak:'Bıçaklı kolcu',nisan:'Damdaki tüfekli',komutan:'Sağ kol'}});
+ try{y.heat=Math.min(100,(y.heat||0)+6);}catch(e){}S.son=null;render();return true;}
+bagla('krlTik',f=>function(a,b){const d=b&&b.dataset;if(a==='krl'&&d&&d.t==='y85'&&d.k==='meydan'&&window.__kapi154){const c=S.sehir,y=S.yeralti||{};
+  const eks=(y.saygi||0)<40||(S.gun||0)<40||((S.beceri&&S.beceri.dovus)||0)<60;if(y.lider&&y.lider[c]||(S.can??100)<=30||eks||S.aktif||S.duello||S.cephe||(S.yaraliGun&&S.gun<S.yaraliGun))return true;
+  if(ceteBaskin(c))return true;}
+ return f.apply(this,arguments);});
+try{PANEL_EK.push({k:'*',yer:'donustur',f:(k,h)=>{try{if(k==='arka'&&typeof h==='string')h=h.replace(/Önce kapıdaki 4 adamı sırayla yenmen gerek, sonra reisle düello\. Çok zor; canın turlar arasında tam dolmaz\./,'Önce kapıdaki beş adamla cephe çatışmasına girersin (bekçiler, kolcu, damdaki tüfekli, sağ kol); geçersen reisle düello. Çok zor.');}catch(e){}return h;}});}catch(e){}
 if(typeof document!=='undefined'&&document.body&&document.addEventListener)document.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-cp]');if(!b||!S||!S.cephe)return;ev.stopPropagation();ev.preventDefault();const C=S.cephe,k=b.dataset.cp;
  try{if(k==='hedef'){if(C.bitti)return;const i=+b.dataset.i,e=C.d[i];if(!e||e.can<=0)return;if(!hedefOlur(C,e)){toast('Önce ön hattı yar: '+e.ad+' safların arkasında.');return;}C.hedef=i;C.fx=null;C.yedi=null;render();}
  else if(k==='h'){if(b.disabled)return;hamle(b.dataset.k);}
@@ -16813,7 +16826,7 @@ if(typeof document!=='undefined'&&document.head&&document.body){const st=documen
 .meydanbtn{width:100%;margin-top:4px!important;padding:7px 10px!important;min-height:0!important;display:block!important;text-align:center;font-size:15px!important}.meydanbtn small{display:inline!important;font-size:11.5px}
 .ss176:has(.meydanbtn) .svnot{display:none}.ss176:has(.meydanbtn) .svsahne{height:clamp(130px,20vh,160px)!important}
 @media (max-height:700px){.cpsvg{height:clamp(160px,30vh,210px)}.cpb{min-height:48px}.cpb small{display:none}.cpniyet{min-height:0}}`;document.head.appendChild(st);}
-window.__cp178={kur,hamle,bitir,cepheHTML,TIP};
+window.__cp178={kur,hamle,bitir,cepheHTML,TIP,ceteBaskin};
 })();
 
 </script>
