@@ -17049,6 +17049,48 @@ window.__sd180={basla,bitir,sonraki};
 try{PANEL_EK.push({k:'*',yer:'donustur',f:(k,h)=>{try{if(k==='arka'&&typeof h==='string')h=h.replace(/Önce kapıdaki beş adamla cephe çatışmasına girersin[^.]*\.[^.]*\. Çok zor\./,'Önce kapıdaki dört adamla sırayla düello edersin (bekçi, kolcu, demirci kolu, sağ kol); canın taşınır. Geçersen reisle düello. Çok zor.');}catch(e){}return h;}});}catch(e){}
 })();
 
+/* ================= ADIM 181: BOYALI GÖRSELLER — mekânlar, dövüş arka planları, oyuncu figürü =================
+   • Han, saray, pazar, demirci ve köy sahneleri artık resim (kodla çizilmiş sahnelerin yerine).
+   • Düello arka planı: turnuva meydanı, kasaba arenası, arka sokak halkası, köy meydanı.
+   • Oyuncu boydan figürü (karakter oluşturma + envanter): kültüre ve cinsiyete göre; gövdeye zırh giyince zırhlı hali.
+     Yüz ayarları (ten, saç, göz, sakal...) "🔍 Yüz" görünümünde çizimli portrede kalır. */
+(function(){
+if(typeof window==='undefined'||window.__gm181)return;window.__gm181=1;
+const gfn=ad=>{try{return (0,eval)('typeof '+ad+'==="function"?'+ad+':null');}catch(e){return null;}};
+function bagla(ad,fab){const f=gfn(ad);if(!f)return;window.__gmTmp=fab(f);try{(0,eval)(ad+'=window.__gmTmp');}catch(e){}}
+/* ---------- mekân sahneleri ---------- */
+const MEKAN={divan:'kart/mekan/divan.jpg',pazar:'kart/mekan/pazar.jpg',meyhane:'kart/mekan/meyhane.jpg',demirhane:'kart/mekan/demirhane.jpg',koy:'kart/arka/koy.jpg'};
+const POSY={divan:'50% 55%',pazar:'50% 55%',meyhane:'50% 60%',demirhane:'50% 45%',koy:'50% 30%'};
+const ISIK={meyhane:'ates',demirhane:'ates',divan:'mum',pazar:'',koy:''};
+window.MEKAN181=MEKAN;
+bagla('scene',f=>function(k){if(MEKAN[k])return `<div class="asahne s-${k} m181"><img src="${MEKAN[k]}" alt="" class="m181img" style="object-position:${POSY[k]||'50% 50%'}">${ISIK[k]==='ates'?'<i class="m181ates"></i>':ISIK[k]==='mum'?'<i class="m181mum"></i>':''}<i class="m181toz"></i></div>`;return f.apply(this,arguments);});
+/* ---------- dövüş arka planları ---------- */
+function dbg(d){const t=d.tip;if(t==='turnuva')return ['kart/arka/turnuva.jpg',.82];if(t==='arena')return ['kart/arka/arena.jpg',.8];
+ if(t==='sokak'||t==='cetelider'||t==='cetekapi')return ['kart/arka/sokak.jpg',.85];if(t==='ogretici'||t==='ogrreis')return ['kart/arka/koy.jpg',.8];
+ if(t==='saf')return null;return ['kart/arka/koy.jpg',.7];}
+bagla('duelloHTML',f=>function(){let h=f.apply(this,arguments);try{const d=S.duello;if(!d||h.indexOf('sd180bg')>=0)return h;const B=dbg(d);if(!B)return h;
+  h=h.replace(/<div class="duelfs([^"]*)">/,`<div class="duelfs$1 sd180d m181d"><div class="sd180bg m181bg" style="background-image:url(${B[0]});filter:brightness(${B[1]})"></div>`);}catch(e){}return h;});
+/* ---------- oyuncu figürü ---------- */
+const KUL=['osm','kir','saf','mos','leh','alm','fra','ita','ven'];
+function zirhli(){try{const g=S.donanim&&S.donanim.govde;return !!(g&&ZIRHLAR[g]&&(ZIRHLAR[g].z||0)>=12);}catch(e){return false;}}
+function figUrl(zr){const k=(S.civ&&KUL.includes(S.civ.k))?S.civ.k:'osm';const c=S.cins==='kadin'?'k':'e';return `kart/oyuncu/${c}${zr?'z':''}_${k}.webp`;}
+window.oyuncuFigUrl181=figUrl;
+/* oyuncu figürü: katmanlı (yüz+sakal+saç+başlık+kıyafet) resimler gelene kadar çizim kalır */
+if(typeof document!=='undefined'&&document.head&&document.body){const st=document.createElement('style');st.id='gm181css';st.textContent=`
+.asahne.m181{position:relative;overflow:hidden;background:#1a0f08}
+.asahne.m181 .m181img{display:block;width:100%;height:100%;min-height:132px;object-fit:cover;animation:m181kay 26s ease-in-out infinite alternate}
+@keyframes m181kay{from{transform:scale(1.04) translateX(-1.2%)}to{transform:scale(1.09) translateX(1.2%)}}
+.asahne.m181::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.05) 40%,rgba(20,10,4,.55) 100%)}
+.m181ates{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 22% 55%,rgba(255,140,40,.28),transparent 45%);animation:m181fl 1.3s ease-in-out infinite alternate;mix-blend-mode:screen}
+.m181mum{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 20%,rgba(255,200,110,.18),transparent 55%);animation:m181fl 2.2s ease-in-out infinite alternate;mix-blend-mode:screen}
+@keyframes m181fl{from{opacity:.55}to{opacity:1}}
+.m181toz{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(circle,rgba(255,230,180,.5) 1px,transparent 1.5px);background-size:60px 60px;opacity:.25;animation:m181toz 18s linear infinite}
+@keyframes m181toz{to{background-position:60px -120px}}
+.m181d .sd180bg::after{background:radial-gradient(ellipse at 50% 45%,transparent 45%,rgba(0,0,0,.6) 100%)}
+.m181fig{display:block;height:100%;max-height:100%;width:auto;margin:0 auto;object-fit:contain;filter:drop-shadow(0 10px 14px rgba(0,0,0,.7))}
+.mankenkutu:has(.m181manken) .benbas{display:none}.m181manken{display:block;height:clamp(240px,42vh,330px);width:auto;margin:0 auto;object-fit:contain;filter:drop-shadow(0 8px 10px rgba(0,0,0,.6))}`;document.head.appendChild(st);}
+})();
+
 </script>
 <script>
 /* The Last Heir — uygulama kabuğu (Capacitor / ana ekrana eklenen web uygulaması).
