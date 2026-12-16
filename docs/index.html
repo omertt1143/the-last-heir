@@ -18065,6 +18065,96 @@ if(typeof document!=='undefined'&&document.body&&document.addEventListener)docum
 if(typeof document!=='undefined'&&document.head){const st=document.createElement('style');st.id='dz190css';st.textContent=`.duelfs:not(.svfs) .dsonuc .as9s{display:none}`;document.head.appendChild(st);}
 })();
 
+/* ================= ADIM 191: ARKA SOKAK EĞİTİM KARTLARI =================
+   Her yeni işin ekranı ilk açıldığında resimli, kısa bir "nasıl oynanır" kartı çıkar.
+   Sonradan sağ alttaki ❔ ile yeniden açılır. */
+(function(){
+if(typeof window==='undefined'||window.__tk191)return;window.__tk191=1;
+const K={
+ namli:{ad:'Sokağın Namlıları',ik:'🏆',img:'kart/cep/cukur.jpg',m:[
+  ['🥊','Önce bu şehrin <b>mahalle şampiyonunu</b> yen; listeye #20 olarak girersin.'],
+  ['📍','Dövüşçüler şehir şehir dolaşır. Sadece <b>aynı şehirdeysen</b> ve kendinden en çok <b>3 sıra yukarıdakine</b> meydan okuyabilirsin.'],
+  ['⭐','Kazandıkça <b>sokak namı</b> toplarsın; ilk 6 ve Demir Dalan için nam şartı var.'],
+  ['⏳','30 gün dövüşmezsen sıran düşer. Bir numara <b>Sokakların Sultanı</b> olur.']]},
+ cep:{ad:'Yankesicilik',ik:'👛',img:'kart/cep/el_kes.jpg',m:[
+  ['👆','Çarşıda birine dokun: <b>kesesi</b> ve <b>dikkati</b> görünür. Beğendiysen "Bu kese".'],
+  ['🟢','Hâlini oku: <b>yeşil dalgın</b> → adım at. <b>Kırmızı bakıyor</b> → kalabalığa karış.'],
+  ['💭','Alttaki ipucu onun <b>bir sonraki hâlini</b> söyler; ona göre davran.'],
+  ['✂','Dibine girince: dalgınsa <b>ipi kes</b>, emin değilsen <b>süzdür</b>. Yakalanırsan sokak seç, yalan söyle ya da dövüş.']]},
+ ev:{ad:'Ev soyma',ik:'🔓',img:'kart/cep/kilit.jpg',m:[
+  ['🏠','Gece bir ev seç: kilit zorluğu, ganimet, köpek ve uyuyanlar farklı.'],
+  ['🔹','Her pimin derinliğini bul: <b>sığ, orta, derin</b>. Yanlış ses yapar, sert basarsan maymuncuk kırılır. <b>👂 Dinle</b> bir yanlışı eler.'],
+  ['🛏','İçeride her odayı dinle: "düzenli horultu" güvenli, "gıcırdıyor" tehlikeli.'],
+  ['🧰','Ganimet çoğunlukla <b>çalıntı mal</b>: 🧪 Atölyede işle, kara borsada sat. Şafak sökmeden çık!']]},
+ kacak:{ad:'Kaçakçılık',ik:'📦',img:'kart/cep/yol_su.jpg',m:[
+  ['🛣','Yükü şehre sokmak için bir yol seç: ana kapı, su yolu ya da sur gediği.'],
+  ['💂','Her noktada muhafızı oku: <b>esniyorsa</b> gözünden kaçır, <b>parmaklarını ovuşturuyorsa</b> rüşvet ver.'],
+  ['💬','<b>Herkesle laflıyorsa</b> laf at; <b>sandıkları tek tek açtırıyorsa</b> sıra sav, nöbet değişsin.'],
+  ['📦','Yük teslim olunca ücretin ve yatakçının payı gelir. Yakalanırsan kaç ya da teslim ol.']]},
+ sahte:{ad:'Sahte evrak',ik:'📜',img:'kart/mekan/kutuphane.jpg',m:[
+  ['👁','Müşteri asıl belgeyi bir an gösterir: <b>mühür, simge, kenar, mürekkep, imza</b>. Aklında tut.'],
+  ['✒','Kopyayı kendin kur: her satırdan doğru olanı seç.'],
+  ['🔁','İki kez daha bakabilirsin ama her bakış ücreti %10 düşürür.'],
+  ['🤝','5/5 kusursuz iş ek para getirir; kötü kopya aranmanı artırır.']]},
+ barbut:{ad:'Barbut',ik:'🎲',img:'kart/cep/barbut_masa.jpg',m:[
+  ['🎲','Kumarbazla 7 el zar atarsın; büyük atan kazanır.'],
+  ['🤞','<b>Hileli zar</b> neredeyse hep kazandırır, ama sadece kumarbaz <b>dalgınken</b> çıkar.'],
+  ['👀','Gözünü zarlara dikmişse ya da homurdanıyorsa <b>dürüst at</b>; şüphe çubuğuna dikkat.'],
+  ['🚪','Kârdayken kalkmak da bir hamledir. Hilede yakalanırsan kaç ya da dövüş.']]},
+ santaj:{ad:'İz sürme · Şantaj',ik:'🕵',img:'kart/mekan/casus.jpg',m:[
+  ['🚶','Hedefi şehirde 6 durak boyunca izlersin.'],
+  ['👂','Hedef <b>rahatsa</b> yakın takip et (ipucu), <b>tetikteyse</b> uzaktan izle.'],
+  ['🧥','Fark edilme çubuğu dolmak üzereyse bir kez <b>kılık değiştir</b>.'],
+  ['✉','3 ipucuyla sırrı bulursun: <b>sat</b> (güvenli) ya da <b>şantaj</b> yap (çok para, risk).']]},
+ tayfa:{ad:'Sokak yolu ve tayfa',ik:'👥',img:'kart/mekan/meyhane2.jpg',m:[
+  ['🎖','Her iş <b>sokak puanı</b> getirir: Serseri → Yankesici → Kabadayı → Sokak Ağası → Sultan.'],
+  ['🔓','Rütbe yükseldikçe yeni işler ve bilgiler kendiliğinden açılır.'],
+  ['🤝','Kabadayı olunca meyhaneden <b>adam tut</b>; 👛 🔓 📦 ile işe gönder, sonuç birkaç gün sonra gelir.'],
+  ['⚠','Adamlar ganimetten pay ve haftalık ücret alır. Sadakati düşen kaçabilir; yakalanana kefalet öde.']]},
+ hub:{ad:'Gizli işler',ik:'🕶',img:'kart/arka/sokak.jpg',m:[
+  ['🃏','Her kart ayrı bir iş ve kendi küçük oyunu.'],
+  ['🔒','Gri kartlar rütben yükselince açılır.'],
+  ['🚨','Her iş <b>aranmanı</b> artırır; çok yükselirse muhafızlar daha sıkı olur.'],
+  ['🔗','Soygun ve kaçakçılık malları → 🧪 Atölye → 🕶 Kara borsa: birbirini besler.']]},
+ atolye:{ad:'Atölye ve kara borsa',ik:'🧪',img:'kart/mekan/atolye.jpg',m:[
+  ['🧰','Çalıntı mal (gümüş, mücevher, ipek) <b>ham satılmaz</b>.'],
+  ['🧪','Atölyede işle: gümüş → külçe, mücevher → takı, ipek → kaftan. Birkaç gün sürer.'],
+  ['🕶','İşlenen ürünü kara borsada sat; şehir şehir fiyat değişir.'],
+  ['🌍','Venedik gümüşe ve mücevhere, Osmanlı ipeğe iyi para verir.']]}};
+function aktif(){try{
+ if(UI.sz186&&UI.sz186.is)return UI.sz186.is;
+ if(UI.gi188)return UI.gi188.is||'hub';
+ if(UI.sy185)return UI.sy185==='namli'?'namli':'cep';
+ if(UI.sr187)return 'tayfa';
+ if(S.panel==='arka'&&(UI.arkaSek==='atolye'||UI.arkaSek==='kbors'))return 'atolye';}catch(e){}return null;}
+function goster(k){const T=K[k];if(!T)return;let o=document.getElementById('tk191');if(!o){o=document.createElement('div');o.id='tk191';document.body.appendChild(o);}
+ o.innerHTML=`<div class="tk-kart"><div class="tk-res" style="background-image:url(${T.img})"><span>${T.ik}</span></div><div class="tk-ic"><small>Nasıl oynanır</small><b>${T.ad}</b>
+  ${T.m.map(([i,t])=>`<div class="tk-m"><i>${i}</i><span>${t}</span></div>`).join('')}<button class="tk-ok" data-tk="ok">Anladım</button></div></div>`;}
+function kapat(){const o=document.getElementById('tk191');if(o)o.remove();}
+let son=null;
+function bak(){if(typeof S==='undefined'||!S||S.ekran!=='oyun')return;const k=aktif();
+ let q=document.getElementById('tk191q');
+ if(!k){if(q)q.remove();son=null;return;}
+ if(!q){q=document.createElement('button');q.id='tk191q';q.dataset.tk='q';q.textContent='❔';document.body.appendChild(q);}
+ q.dataset.k=k;
+ if(k!==son){son=k;S.tanit=S.tanit||{};const a='x191_'+k;if(S.tanit[a]==null&&!document.getElementById('tk191')){S.tanit[a]=S.gun||0;goster(k);try{kaydet();}catch(e){}}}}
+if(typeof document!=='undefined'&&document.body){setInterval(bak,350);
+ document.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-tk]');if(!b)return;ev.preventDefault();ev.stopPropagation();if(b.dataset.tk==='ok')kapat();else if(b.dataset.tk==='q')goster(b.dataset.k);},true);}
+window.__tk191={goster,K,aktif};
+if(typeof document!=='undefined'&&document.head){const st=document.createElement('style');st.id='tk191css';st.textContent=`
+#tk191{position:fixed;inset:0;z-index:9800;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(0,0,0,.72);animation:tkAc .25s ease-out}
+@keyframes tkAc{from{opacity:0}}
+.tk-kart{width:100%;max-width:400px;max-height:94vh;display:flex;flex-direction:column;border-radius:16px;overflow:hidden;border:2px solid #e0b354;background:#1c120a;color:#f3e6c6;box-shadow:0 10px 40px rgba(0,0,0,.8);animation:syPop .4s ease-out}
+.tk-res{position:relative;height:150px;flex:none;background:center/cover}.tk-res::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,#1c120a)}
+.tk-res span{position:absolute;left:14px;bottom:-4px;z-index:1;font-size:44px;filter:drop-shadow(0 3px 6px #000)}
+.tk-ic{display:flex;flex-direction:column;gap:9px;padding:6px 16px 16px;overflow:auto}
+.tk-ic>small{font-size:11.5px;letter-spacing:2px;text-transform:uppercase;color:#c99a3c}.tk-ic>b{font-size:22px;color:#ffe2a0;margin-top:-6px}
+.tk-m{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;line-height:1.35}.tk-m i{font-style:normal;font-size:20px;width:26px;flex:none;text-align:center}.tk-m b{color:#ffd98a}
+.tk-ok{margin-top:6px;min-height:50px;border-radius:12px;border:1.5px solid #ffd98a;background:linear-gradient(180deg,#c99a3c,#8a6420);color:#1c1008;font-size:17px;font-weight:700}
+#tk191q{position:fixed;right:max(56px,calc(50% - 164px));top:calc(10px + env(safe-area-inset-top));z-index:9650;width:34px;height:34px;padding:0;border-radius:50%;border:1.5px solid #c99a3c;background:rgba(20,12,6,.85);font-size:18px;box-shadow:0 3px 10px rgba(0,0,0,.6)}
+@media (max-height:700px){.tk-res{height:110px}.tk-m{font-size:13.5px}}`;document.head.appendChild(st);}
+})();
+
 </script>
 <script>
 /* The Last Heir — uygulama kabuğu (Capacitor / ana ekrana eklenen web uygulaması).
