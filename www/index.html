@@ -9901,7 +9901,7 @@ let last='';
 const SEL='.win,.tx,.duelfs,.liste,.sec,.panel';
 const _r=render;
 render=function(){
- const y=window.scrollY||document.documentElement.scrollTop||0,s=sig(),same=s===last;
+ const _ap=document.getElementById('app');const y=window.scrollY||document.documentElement.scrollTop||(_ap&&_ap.scrollTop)||0,s=sig(),same=s===last;/* 190: #app kendi kaydığında onun konumu da korunur */
  const inner=[...document.querySelectorAll(SEL)].map(e=>e.scrollTop);
  const h=document.getElementById('app');if(same&&h)h.style.minHeight=h.offsetHeight+'px';
  const r=_r.apply(this,arguments);
@@ -16613,9 +16613,9 @@ if(typeof document!=='undefined'&&document.head&&document.body){const st=documen
 .d177nb{margin-top:4px!important}.d177nb .bar i{transition:width .3s}
 .d177n{margin-left:6px;border-radius:9px;border:1px solid rgba(201,154,60,.6);background:rgba(0,0,0,.35);color:#f3e6c6;font-family:inherit;font-size:12.5px;padding:4px 8px;white-space:nowrap}.d177n small{color:#8fd08f;margin-left:3px}
 .d177not{font-size:12px!important;margin:4px 0 0!important}
-.d177st{position:absolute;left:50%;top:12%;transform:translateX(-50%);z-index:3;background:rgba(242,199,92,.92);color:#3a2008;font-weight:bold;padding:6px 14px;border-radius:20px;font-size:16px;white-space:nowrap;animation:d177nabiz .5s ease-in-out infinite alternate;box-shadow:0 0 18px rgba(242,199,92,.8)}
+.d177st{position:absolute;left:50%;top:2%;pointer-events:none;transform:translateX(-50%);z-index:3;background:rgba(242,199,92,.92);color:#3a2008;font-weight:bold;padding:6px 14px;border-radius:20px;font-size:16px;white-space:nowrap;animation:d177nabiz .5s ease-in-out infinite alternate;box-shadow:0 0 18px rgba(242,199,92,.8)}
 @keyframes d177nabiz{from{transform:translateX(-50%) scale(1)}to{transform:translateX(-50%) scale(1.08)}}
-.d177p{position:absolute;left:50%;top:30%;z-index:4;transform:translate(-50%,-50%);font-size:26px;font-weight:bold;white-space:nowrap;text-shadow:0 2px 6px #000,0 0 14px #000;animation:d177pop .55s ease-out both;pointer-events:none}
+.d177p{position:absolute;left:50%;top:7%;z-index:4;transform:translate(-50%,-50%);font-size:22px;font-weight:bold;white-space:nowrap;text-shadow:0 2px 6px #000,0 0 14px #000;animation:d177pop .55s ease-out both,d177sil .4s 1s ease-in forwards;pointer-events:none}@keyframes d177sil{to{opacity:0;visibility:hidden}}
 .d177p.i{color:#ffe07a}.d177p.d{color:#f2c75c}.d177p.b{color:#b8d0e8}.d177p.y{color:#ff6a5a}.d177p.n{color:#9fe09f}
 @keyframes d177pop{0%{transform:translate(-50%,-50%) scale(.4);opacity:0}40%{transform:translate(-50%,-50%) scale(1.25);opacity:1}100%{transform:translate(-50%,-60%) scale(1);opacity:1}}
 .duelfs.d177s-yedi{animation:d177sars .35s linear}.duelfs.d177s-isabet,.duelfs.d177s-kir{animation:d177sars2 .25s linear}.duelfs.d177s-denge,.duelfs.d177s-blok{animation:d177sars3 .2s linear}
@@ -17083,7 +17083,7 @@ const POSY={divan:'50% 55%',pazar:'50% 55%',meyhane:'50% 60%',demirhane:'50% 45%
 const ISIK={meyhane:'ates',demirhane:'ates',divan:'mum',pazar:'',koy:'',fal:'mum',satranc:'mum',hazine:'ates',yakala:'ates',dogum:'ates',eglence:'mum'};
 /* binaların kendi sahneleri */
 try{BINALAR.forEach(b=>{const m={banka:'sarraf',atolye:'atolye',mulk:'atolye',han:'han',evim:'ev'}[b.k];if(m)b.sahne=m;});}catch(e){}
-window.MEKAN181=MEKAN;
+window.MEKAN181=MEKAN;window.sec181=sec181;
 bagla('scene',f=>function(k){let src=sec181(k);if(src)return `<div class="asahne s-${k} m181"><img src="${src}" alt="" class="m181img" style="object-position:${POSY[k]||'50% 50%'}">${ISIK[k]==='ates'?'<i class="m181ates"></i>':ISIK[k]==='mum'?'<i class="m181mum"></i>':''}<i class="m181toz"></i></div>`;return f.apply(this,arguments);});
 /* ---------- dövüş arka planları ---------- */
 function dbg(d){const t=d.tip;if(t==='turnuva')return ['kart/arka/turnuva.jpg',.82];if(t==='arena'){let b=2;try{b=CITY_EK[S.sehir].b;}catch(e){}return [b>=3?'kart/arka/arena_buyuk.jpg':'kart/arka/arena.jpg',.8];}
@@ -17116,6 +17116,23 @@ if(typeof document!=='undefined'&&document.head&&document.body){const st=documen
  const R={kisla:'kart/mekan/kale_avlu.jpg',revir:'kart/mekan/hekim.jpg',burc:'kart/mekan/kale_avlu.jpg',hazine:'kart/mekan/hazine.jpg'};
  try{const _ag=anaGorunum;anaGorunum=function(){let h=_ag.apply(this,arguments);try{if(typeof h==='string'&&h.indexOf('data-t="kl141"')>=0){const i=h.indexOf('</h3>'),a=h.indexOf('<svg',i),b=h.indexOf('</svg>',a);
   if(i>=0&&a>=0&&b>a&&a-i<200){const p=(S.kale141&&S.kale141.p)||'kisla';h=h.slice(0,a)+`<div class="asahne m181 kale188"><img src="${R[p]||R.kisla}" alt="" class="m181img" style="object-position:50% ${p==='kisla'||p==='burc'?'45%':'50%'}"><i class="m181toz"></i></div>`+h.slice(b+6);}}}catch(e){}return h;};}catch(e){}
+})();
+/* ADIM 189: tam ekran arka planlar (sohbet, tanışma, olay) ve asker kartları resimli */
+(function(){if(typeof window==='undefined'||window.__fs189)return;window.__fs189=1;
+ function gfn2(ad){try{return (0,eval)(ad);}catch(e){return null;}}
+ function bagla2(ad,fab){const f=gfn2(ad);if(typeof f!=='function')return;window.__fsTmp=fab(f);try{(0,eval)(ad+'=window.__fsTmp');}catch(e){}}
+ try{window.MEKAN181.evcal='kart/mekan/kutuphane.jpg';}catch(e){}
+ bagla2('fsArka',f=>function(k){try{const sk={savas:'savas',arena:'arena',koy:'koy',ikna:'koy',cadir:'cadir'}[k]||k;const src=window.sec181&&window.sec181(sk);
+  if(src)return `<div class="fsarka fs-${k}" aria-hidden="true"><div class="fsres" style="position:absolute;inset:0;background:url('${src}') center/cover"></div><div class="fskarart"></div></div>`;}catch(e){}return f.apply(this,arguments);});
+ /* olay sahneleri (gizli işler, cami/hamam etkinlikleri, savaş sonucu kartları) */
+ try{const X=window.__as9;if(X&&X.SAH){const SA=X.SAH;const im=(src,pos)=>`<img class="as9img" src="${src}" alt="" style="object-position:${pos||'50% 50%'}">`;
+  const M={gece:m=>m==='yakala'?'kart/mekan/yakala.jpg':'kart/mekan/gece.jpg',mektup:()=>'kart/sahne_kitaplik.jpg',harem:()=>'kart/mekan/harem.jpg',casus:()=>'kart/mekan/casus.jpg',varis:()=>'kart/mekan/divan.jpg',dogum:()=>'kart/mekan/dogum.jpg',
+   hamam:()=>'kart/mekan/hamam.jpg',cami:k=>k?'kart/mekan/kilise.jpg':'kart/mekan/cami.jpg',kilise:()=>'kart/mekan/kilise.jpg',fal:()=>'kart/mekan/fal.jpg',satranc:()=>'kart/mekan/satranc.jpg',yenilgi:()=>'kart/mekan/sonuc_yenilgi.jpg',zafer:()=>'kart/mekan/sonuc_zafer.jpg',
+   yakala:()=>'kart/mekan/yakala.jpg'};
+  Object.keys(M).forEach(k=>{const eski=SA[k];SA[k]=function(m){try{return im(M[k](m));}catch(e){return eski?eski.apply(this,arguments):'';}};});}}catch(e){}
+ const AF={acemi:'kart/cephe/cp_mizrak.webp',azap:'kart/cephe/cp_kalkan.webp',sekban:'kart/cephe/cp_c_tufekli.webp',yeniceri:'kart/cephe/cp_komutan.webp',okcu:'kart/savas/biz_okcu.webp',kemankes:'kart/savas/biz_okcu.webp',akinci:'kart/savas/biz_suvari.webp',sipahi:'kart/savas/biz_suvari.webp'};
+ bagla2('askerKartSVG',f=>function(t){const src=AF[t];if(src)return `<div class="askersvg ak189" style="background-image:url(${src})"></div>`;return f.apply(this,arguments);});
+ if(document.head){const st=document.createElement('style');st.id='fs189css';st.textContent='.as9img{width:100%;aspect-ratio:2/1;object-fit:cover;display:block}.ss176r .as9img{height:100%;aspect-ratio:auto}.ak189{background:center bottom/contain no-repeat;filter:drop-shadow(0 3px 5px rgba(0,0,0,.6));min-height:90px}';document.head.appendChild(st);}
 })();
 
 /* ===== ADIM 182: şehir panoraması resim (elde olan kültürler); etiketler aynı yerde ===== */
@@ -17295,7 +17312,7 @@ function sonraki(dur,dik){/* dikkat seviyesine göre bir sonraki durum */const r
  if(dur==='doner')return r<0.72?'bakar':'dalgin';
  return r<0.25+dik*0.12?'bakar':'dalgin';}
 function cepYeni(){const c=S.sehir,b=(CITY_EK[c]&&CITY_EK[c].b)||1,n=NL();n.cg=n.cg||{};const tt=n.cg[c]&&n.cg[c].g===gun()?n.cg[c].n:0;
- const hs=HEDEF.slice().sort(()=>R()-0.5).slice(0,3).map(h=>{const k=Object.assign({},h);k.para=Math.round((h.kese[0]+R()*(h.kese[1]-h.kese[0]))*(0.7+b*0.3));k.dik=Math.min(3,h.dik+(tt>=3?1:0));k.seed='cep'+c+h.k+gun();return k;});
+ const hs=HEDEF.slice().sort(()=>R()-0.5).slice(0,5).map(h=>{const k=Object.assign({},h);k.para=Math.round((h.kese[0]+R()*(h.kese[1]-h.kese[0]))*(0.7+b*0.3));k.dik=Math.min(3,h.dik+(tt>=3?1:0));k.seed='cep'+c+h.k+gun();return k;});
  return {faz:'sec',hs,tetik:tt};}
 function cepDurumYeni(C){const h=C.h;C.dur=R()<0.5?'dalgin':'doner';C.nx=sonraki(C.dur,h.dik);C.ip=sec(IPUCU[C.dur][C.nx]||['…']);}
 function cepIlerle(C){C.dur=C.nx;C.nx=sonraki(C.dur,C.h.dik);C.ip=sec(IPUCU[C.dur][C.nx]||['…']);}
@@ -17308,7 +17325,7 @@ function cepHamle(C,k){const h=C.h;
   if(C.supe>=100){C.faz='kac';C.not=`"Hırsız var!" ${h.ad} seni gördü. ${h.yakala}`;C.kac=kacYeni();return;}
   if(C.adim>=3){C.faz='cek';C.not='Dibindesin. Kese kemerinde sallanıyor.';}
   cepIlerle(C);return;}
- if(C.faz==='cek'){const ok={kes:{dalgin:90,doner:48,bakar:8},suz:{dalgin:74,doner:62,bakar:28},carp:{dalgin:58,doner:52,bakar:42}}[k][C.dur]+izB()-h.dik*4-C.supe/8;
+ if(C.faz==='cek'){C.hamle=k;const ok={kes:{dalgin:90,doner:48,bakar:8},suz:{dalgin:74,doner:62,bakar:28},carp:{dalgin:58,doner:52,bakar:42}}[k][C.dur]+izB()-h.dik*4-C.supe/8;
   const pay=k==='suz'?0.6:1;
   if(R()*100<ok){const p=Math.round(h.para*pay);C.kaz=p;S.para+=p;heat(k==='carp'?6:3);try{kazan('izsurme',k==='carp'?6:9);}catch(e){}YR().saygi+=1;
    if(k==='carp'&&R()<0.45){C.faz='kac';C.not=`Keseyi aldın (+${p} akçe) ama ${h.ad} çarpmayı fark etti! Peşinde.`;C.kac=kacYeni();return;}
@@ -17351,19 +17368,29 @@ function ekranNamli(){const n=NL(),s=sira(),c=S.sehir;
  <div class="sy-ben"><span>Sen: <b>${s?'#'+s:'listede yoksun'}</b></span><span class="sy-nam"><i style="width:${Math.min(100,n.nam)}%"></i></span><span>nam <b>${n.nam}</b></span></div>
  ${yerelBt}<div class="sy-liste">${liste}</div>
  <div class="sy-alt">${bh.length?`📍 Burada: ${bh.map(o=>'#'+o.r+' '+esc2(FD[o.id].ad)).join(', ')}`:h?`📰 ${esc2(h.m)}`:'Kendinden en çok 3 sıra yukarıdakine meydan okuyabilirsin. Dövüşçüler şehir şehir dolaşır.'}</div>`;}
+/* ---- çarşı sahnesi: kalabalıkta kişiler, seçilen kişiye adım adım yakınlaşma ---- */
+const CG=window.__cepGorsel=window.__cepGorsel||{};   /* yeni görseller gelince: {bg:1,fig:1,el:1,kacis:1} */
+const POZ5=[[13,60],[32,52],[51,63],[70,53],[88,61]];
+const ZOOM=[1,1.45,2.05,2.7,3.2];
+function carsiBg(){const k=kulOf(S.sehir),dogu=['osm','saf','kir'].indexOf(k)>=0;if(CG.bg)return `kart/cep/carsi_${dogu?'dogu':'bati'}.jpg`;return dogu?'kart/mekan/pazar2.jpg':'kart/mekan/pazar.jpg';}
+function figHTML(x,dur){if(CG.fig){const n={dalgin:0,doner:1,bakar:2}[dur||'dalgin'];return `<i class="cs-fig" style="background-image:url(kart/cep/${x.k}.webp);background-position:${n*50}% 0"></i>`;}
+ return `<i class="cs-mad">${portreHTML(x)}</i><i class="cs-govde"></i>`;}
+function carsi(C){const sel=C.faz==='sec'?C.sel:C.hs.indexOf(C.h);const z=C.faz==='sec'?1:C.faz==='cek'?ZOOM[4]:ZOOM[Math.min(3,1+(C.adim||0))];
+ const P=sel>=0&&sel!=null?POZ5[sel]:[50,55];
+ return `<div class="cs-sahne f-${C.faz}"><div class="cs-ic" style="transform-origin:${P[0]}% ${P[1]}%;transform:scale(${z})"><img class="cs-bg" src="${carsiBg()}" alt="">
+  ${C.hs.map((x,i)=>{const Q=POZ5[i];const on=i===sel;const dur=on&&C.faz!=='sec'?C.dur:'dalgin';
+   return `<button class="cs-kisi${on?' sec':''}${C.faz!=='sec'&&!on?' sis':''} d-${dur}" data-sy="kisi" data-i="${i}" style="left:${Q[0]}%;top:${Q[1]}%" ${C.faz==='sec'?'':'disabled'}>${figHTML(x,dur)}</button>`;}).join('')}
+  </div>${C.faz!=='sec'?`<div class="cs-dikkat d-${C.dur}">${(DUR[C.dur]||DUR.dalgin).ik} ${(DUR[C.dur]||DUR.dalgin).ad}</div><div class="cs-adim">${[0,1,2].map(i=>`<i class="${i<(C.adim||0)?'on':''}">👣</i>`).join('')}<i class="${C.faz==='cek'?'on':''}">👛</i></div>`:''}
+  <div class="cs-supe"><b style="width:${C.supe||0}%"></b></div></div>`;}
 function ekranCep(){const C=UI.cp185;const h=C.h;
- const bar=`<div class="sy-supe"><span>Şüphe</span><i><b style="width:${C.supe||0}%"></b></i></div>`;
- if(C.faz==='sec')return `<div class="sy-ust"><b>👛 Yankesicilik · ${esc2(shAd(S.sehir))} pazarı</b><button class="sy-x" data-sy="kapat">✕</button></div>
-  <p class="sy-not2">Kalabalıkta üç kese gözüne çarptı. Hangisi?${C.tetik>=3?' <b>Bugün pazar tetikte, herkes daha dikkatli.</b>':''}</p>
-  <div class="sy-hedefler">${C.hs.map((x,i)=>`<button class="sy-hedef" data-sy="hedef" data-i="${i}"><div class="sy-por">${portreHTML(x)}</div><span><b>${x.ad}</b><small>Kese ${'💰'.repeat(x.para>110?3:x.para>55?2:1)}</small><small>Dikkat ${'👁'.repeat(x.dik)}</small><small class="y">Yakalarsa: ${x.yakala}</small></span></button>`).join('')}</div>
-  <p class="sy-not2 k">Yaklaşırken dikkatini oku: dalgınken adım at, bakarken kalabalığa karış. İpucu bir sonraki hâlini söyler.</p>`;
- const D=DUR[C.dur]||DUR.dalgin;
- const sahne=`<div class="sy-sahne"><div class="sy-por b ${C.dur}">${portreHTML(h)}</div><div class="sy-dikkat ${C.dur}">${D.ik} ${D.ad}</div>
-  <div class="sy-mesafe">${[0,1,2,3].map(i=>`<i class="${i<(C.adim||0)?'on':''}${i===3?' kese':''}">${i===3?'👛':''}</i>`).join('')}</div></div>`;
- if(C.faz==='yaklas')return `<div class="sy-ust"><b>👛 ${esc2(h.ad)}</b><button class="sy-x" data-sy="vazgec">↩</button></div>${sahne}${bar}
+ if(C.faz==='sec'){const x=C.sel!=null?C.hs[C.sel]:null;
+  return `<div class="sy-ust"><b>👛 ${esc2(shAd(S.sehir))} çarşısı</b><button class="sy-x" data-sy="kapat">✕</button></div>${carsi(C)}
+  ${x?`<div class="cs-kart"><span><b>${x.ad}</b><small>Kese ${'💰'.repeat(x.para>110?3:x.para>55?2:1)} · Dikkat ${'👁'.repeat(x.dik)}</small><small class="y">Yakalarsa: ${x.yakala}</small></span><button class="cs-bu" data-sy="hedef" data-i="${C.sel}">🎯 Bu kese</button></div>`
+   :`<p class="sy-not2">Kalabalığa bak; kesesi şişkin birini seç.${C.tetik>=3?' <b>Bugün çarşı tetikte, herkes daha dikkatli.</b>':''}</p><p class="sy-not2 k">Yaklaşırken dikkatini oku: dalgınken adım at, bakarken kalabalığa karış. İpucu bir sonraki hâlini söyler.</p>`}`;}
+ if(C.faz==='yaklas')return `<div class="sy-ust"><b>👛 ${esc2(h.ad)}</b><button class="sy-x" data-sy="vazgec">↩</button></div>${carsi(C)}
   <div class="sy-ipucu">💭 ${esc2(C.ip)}</div>${C.not?`<div class="sy-olay">${esc2(C.not)}</div>`:''}
   <div class="sy-btn2"><button data-sy="h" data-k="adim">👣 Yaklaş</button><button data-sy="h" data-k="karis">🧍 Kalabalığa karış</button></div>`;
- if(C.faz==='cek')return `<div class="sy-ust"><b>👛 ${esc2(h.ad)}</b><span></span></div>${sahne}${bar}
+ if(C.faz==='cek')return `<div class="sy-ust"><b>👛 ${esc2(h.ad)}</b><span></span></div>${carsi(C)}
   <div class="sy-ipucu">💭 ${esc2(C.ip)}</div><div class="sy-olay">${esc2(C.not||'')}</div>
   <div class="sy-btn3"><button data-sy="h" data-k="kes">✂<b>İpi kes</b><small>Dalgınken kesin</small></button><button data-sy="h" data-k="suz">🤏<b>Süzdür</b><small>Az ama güvenli</small></button><button data-sy="h" data-k="carp">💥<b>Çarp, al</b><small>Her an, ama sezer</small></button></div>`;
  if(C.faz==='kac')return `<div class="sy-ust kirmizi"><b>🚨 Yakalanmak üzeresin!</b><span></span></div>
@@ -17371,7 +17398,7 @@ function ekranCep(){const C=UI.cp185;const h=C.h;
   <div class="sy-sokaklar">${C.kac.s.map((s,i)=>`<button data-sy="h" data-k="${i}"><b>${['⬅ Sol','⬆ Düz','➡ Sağ'][i]}</b><small>${esc2(s.ip)}</small></button>`).join('')}</div>
   ${C.kac.tur?'':`<div class="sy-btn2"><button data-sy="h" data-k="yalan">💬 Yalan söyle</button><button data-sy="h" data-k="dovus">🥊 Dövüş</button></div>`}`;
  if(C.faz==='son')return `<div class="sy-ust"><b>${C.zafer?'👛 Temiz iş':'⛓ Kötü bitti'}</b><span></span></div>
-  <div class="sy-sonuc ${C.zafer?'iyi':'kotu'}"><div class="sy-buyukik">${C.zafer?'💰':'⛓'}</div><p>${esc2(C.not)}</p><small>Aranma ${YR().heat}/100 · Akçe ${fmt(S.para)}</small></div>
+  <div class="sy-sonuc ${C.zafer?'iyi':'kotu'}">${C.zafer&&CG.el&&C.hamle?`<img class="cs-el" src="kart/cep/el_${C.hamle}.jpg" alt="">`:`<div class="sy-buyukik">${C.zafer?'💰':'⛓'}</div>`}<p>${esc2(C.not)}</p><small>Aranma ${YR().heat}/100 · Akçe ${fmt(S.para)}</small></div>
   <div class="sy-btn2"><button data-sy="cepBas">👛 Başka kese</button><button data-sy="kapat">🚪 Arka sokağa dön</button></div>`;
  return '';}
 const ROLP={tuccar:['kervan_tuccari','kervan'],sarhos:['sarhos','sarhos'],haci:['dervis_osm',null],katip:['seyyah_alim',null],yabanci:['sahte_kuyumcu','kuyumcu'],hanim:['dertli_kadin','kadin']};
@@ -17387,6 +17414,7 @@ function tikla(b){const a=b.dataset.sy;
  if(a==='kapat'||a==='vazgec')return kapat();
  if(a==='namli')return ac('namli');
  if(a==='cep'||a==='cepBas'){let e=100;try{e=enerji();}catch(x){}if(e<10&&a==='cep'){toast('Çok yorgunsun; önce dinlen.');return;}try{S.enerji=Math.max(0,e-10);}catch(x){}UI.cp185=cepYeni();const n=NL();n.cg=n.cg||{};const c=S.sehir;if(!n.cg[c]||n.cg[c].g!==gun())n.cg[c]={g:gun(),n:0};n.cg[c].n++;return ac('cep');}
+ if(a==='kisi'){UI.cp185.sel=+b.dataset.i;return ciz();}
  if(a==='hedef'){const C=UI.cp185;C.h=C.hs[+b.dataset.i];C.faz='yaklas';C.adim=0;C.supe=0;C.not='';cepDurumYeni(C);return ciz();}
  if(a==='h'){const C=UI.cp185;cepHamle(C,b.dataset.k);
   if(C.faz==='dovus'){const h=C.h;UI.sy185=null;const o=document.getElementById('sy185');if(o)o.remove();
@@ -17462,6 +17490,27 @@ if(typeof document!=='undefined'&&document.head){const st=document.createElement
 .sy-sonuc{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;padding:14px;border-radius:14px;background:rgba(0,0,0,.5);border:1.5px solid #c99a3c}
 .sy-sonuc.kotu{border-color:#c0503c}.sy-buyukik{font-size:58px;animation:syPop .5s ease-out}.sy-sonuc p{font-size:15px;margin:0}.sy-sonuc small{opacity:.75}
 @keyframes syPop{0%{transform:scale(.3);opacity:0}70%{transform:scale(1.15)}100%{transform:none;opacity:1}}
+.cs-sahne{position:relative;flex:1;min-height:200px;max-height:52vh;border-radius:14px;overflow:hidden;border:1.5px solid #c99a3c;background:#000}
+.cs-ic{position:absolute;inset:0;transition:transform .7s cubic-bezier(.3,.7,.3,1)}
+.cs-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cs-kisi{position:absolute;transform:translate(-50%,-100%);background:none;border:0;padding:0;display:flex;flex-direction:column;align-items:center;transition:opacity .5s,filter .5s;animation:csGez 3.2s ease-in-out infinite alternate}
+.cs-kisi:nth-child(odd){animation-duration:4.1s;animation-delay:-1.3s}
+@keyframes csGez{to{margin-left:10px}}
+.cs-kisi.sis{opacity:.35;filter:blur(1px) grayscale(.6)}.cs-kisi:disabled{opacity:1}.cs-kisi.sis:disabled{opacity:.35}
+.cs-mad{width:52px;height:52px;border-radius:50%;overflow:hidden;border:2.5px solid #e0b354;box-shadow:0 3px 8px rgba(0,0,0,.7);display:block}
+.cs-mad img{width:100%;height:100%;object-fit:cover;display:block}
+.cs-govde{display:block;width:30px;height:30px;margin-top:-6px;border-radius:12px 12px 4px 4px;background:linear-gradient(180deg,#5a3a20,#2a1a0c);box-shadow:0 3px 6px rgba(0,0,0,.6)}
+.cs-kisi.sec .cs-mad{border-color:#fff;box-shadow:0 0 0 3px #e0b354,0 0 18px #ffd98a}
+.cs-kisi.d-doner .cs-mad{border-color:#e8b33c}.cs-kisi.d-bakar .cs-mad{border-color:#e0503c;animation:syBak 1s infinite}
+.cs-fig{display:block;width:64px;aspect-ratio:360/470;background-size:300% 100%;background-repeat:no-repeat;filter:drop-shadow(0 4px 6px rgba(0,0,0,.7))}
+.cs-kisi.sec .cs-fig{filter:drop-shadow(0 0 8px #ffd98a)}
+.cs-dikkat{position:absolute;top:8px;left:50%;transform:translateX(-50%);font-size:15px;font-weight:700;padding:4px 14px;border-radius:20px;background:#2f6b33;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.6)}
+.cs-dikkat.d-doner{background:#8a6514}.cs-dikkat.d-bakar{background:#8a2414}
+.cs-adim{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:6px}.cs-adim i{font-style:normal;width:28px;height:28px;border-radius:50%;background:rgba(0,0,0,.6);border:1.5px solid #8a7a5a;display:flex;align-items:center;justify-content:center;font-size:14px;opacity:.5}.cs-adim i.on{opacity:1;border-color:#ffd98a;background:rgba(120,80,20,.8)}
+.cs-supe{position:absolute;left:0;right:0;bottom:0;height:6px;background:rgba(0,0,0,.5)}.cs-supe b{display:block;height:100%;background:linear-gradient(90deg,#e8b33c,#e0503c);transition:width .35s}
+.cs-kart{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:12px;border:1.5px solid #c99a3c;background:rgba(0,0,0,.55)}.cs-kart span{flex:1;display:flex;flex-direction:column;gap:2px}.cs-kart b{font-size:16px;color:#ffd98a}.cs-kart small{font-size:12.5px}.cs-kart small.y{opacity:.7;font-style:italic}
+.cs-bu{border-radius:12px;border:1.5px solid #ff9b6b;background:#7a1c12;color:#fff;padding:10px 14px;font-size:15px;font-weight:700}
+.cs-el{width:100%;max-height:40vh;object-fit:cover;border-radius:12px;animation:syPop .5s ease-out}
 @media (max-height:700px){.sy-fig.buyuk{width:72px}.sy-sat{min-height:30px;padding:3px 8px;font-size:13px}.sy-por.b{width:38%}.sy-btn2 button,.sy-btn3 button,.sy-sokaklar button{min-height:50px}}`;document.head.appendChild(st);}
 })();
 
@@ -17769,6 +17818,25 @@ if(typeof document!=='undefined'&&document.head){const st=document.createElement
 .sr-al{display:flex;flex-direction:column;align-items:center;border-radius:10px;border:1.5px solid #6fbf73;background:#1f4a22;color:#fff;padding:6px 12px;font-size:15px}.sr-al small{font-size:11px;opacity:.85}.sr-al:disabled{opacity:.4}
 @media (max-height:700px){.sr-ik{font-size:38px}.sr-adam img{width:38px;height:44px}}`;document.head.appendChild(st);}
 window.__sr187.ok=1;window.__sr187x=1;
+})();
+
+/* ================= ADIM 190: KÜÇÜK DÜZELTMELER =================
+   1) Aynı ekranda bir düğmeye basınca (pazarda ürün, miktar, kategori) kaydırma yukarı atmasın.
+   2) Düello bitince tek sonuç: sonuç kartında "Tamam" düello ekranını da kapatır, aynı yazı bir de üstte bildirim olarak çıkmaz. */
+(function(){
+if(typeof window==='undefined'||window.__dz190)return;window.__dz190=1;
+const anahtar=()=>{try{return [S.ekran,S.mod,S.panel,UI.sekme,!!S.duello,!!S.savas,!!S.sohbet,!!S.tanis,!!S.huzur,UI.sy185||'',UI.sz186||''].join('|');}catch(e){return '';}};
+let sonAnahtar=null;
+try{const _r=render;render=function(){let kayit=null;const app=document.getElementById&&document.getElementById('app');
+ try{if(app&&sonAnahtar===anahtar()){kayit=[[-1,app.scrollTop,'#app']];const el=app.getElementsByTagName('*');for(let i=0;i<el.length;i++){if(el[i].scrollTop>0)kayit.push([i,el[i].scrollTop,el[i].className]);}}}catch(e){kayit=null;}
+ const r=_r.apply(this,arguments);
+ try{const k=anahtar();if(kayit&&k===sonAnahtar){const el=app.getElementsByTagName('*');kayit.forEach(([i,t,c])=>{if(i===-1){if(t>0)app.scrollTop=t;return;}let e=el[i];if(!e||e.className!==c){/* yapı biraz değiştiyse aynı sınıflı ilk kaydırılabilir öğe */e=[...el].find(x=>x.className===c&&x.scrollHeight>x.clientHeight+4);}if(e)e.scrollTop=t;});}sonAnahtar=k;}catch(e){}
+ return r;};}catch(e){}
+
+/* 2) düello sonucu: tek ekran */
+if(typeof document!=='undefined'&&document.body&&document.addEventListener)document.addEventListener('click',ev=>{const b=ev.target;if(!b||b.id!=='s134b')return;
+ setTimeout(()=>{try{const d=S.duello;if(d&&d.bitti&&typeof duelloKapat==='function'){const m=d.sonMetin;duelloKapat();if(S.son&&S.son.metin===m)S.son=null;render();}}catch(e){}},30);},true);
+if(typeof document!=='undefined'&&document.head){const st=document.createElement('style');st.id='dz190css';st.textContent=`.duelfs:not(.svfs) .dsonuc .as9s{display:none}`;document.head.appendChild(st);}
 })();
 
 </script>
