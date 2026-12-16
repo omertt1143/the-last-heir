@@ -23,7 +23,7 @@ surum = hashlib.sha1(oyun.encode()).hexdigest()[:10]
 sw = (kok / 'sw_sablon.js').read_text(encoding='utf-8').replace('__SURUM__', surum)
 (kok / 'www' / 'sw.js').write_text(sw, encoding='utf-8')
 import shutil
-for kl,kk in (('por','por'),('kart','kart'),('ses','ses'),('sinema/yayin','sinema')):
+for kl,kk in (('por','por'),('kart','kart'),('ses','ses'),('sinema/yayin','sinema'),('kayit','kayit')):
     k2=kok.parent/kl
     if k2.exists():
         if (kok/'www'/kk).exists(): shutil.rmtree(kok/'www'/kk)
