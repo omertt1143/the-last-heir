@@ -1008,6 +1008,7 @@ function sokYarat(){
   const tip=r<0.5?'kitlik':'bolluk';
   const metin=tip==='kitlik'?`${koy} köyünü haydutlar yağmaladı; ${CITIES[c].ad} pazarına ${MALLAR[g].ad.toLowerCase()} gelmiyor.`:`${koy} köyünde bereketli hasat; ${ekle(CITIES[c].ad,'de')} ${MALLAR[g].ad.toLowerCase()} bollaşıyor.`;
   S.sok.push({c,g,tip,son:S.gun+sure,bas:S.gun,metin});
+  try{window.__sh192&&window.__sh192.etki(c,'refah',tip==='kitlik'?-4:2);}catch(e){}
  }else{const c=rnd(Object.keys(CITIES));const [g,neden]=rnd([['at','sefer hazırlığı'],['demir','sefer hazırlığı'],['kilic','sefer hazırlığı'],['bugday','ordu iaşesi'],['kumas','büyük bir düğün'],['sarap','bayram şenliği'],['kereste','tersane yapımı']]);if(sokBul(c,g))return;
   S.sok.push({c,g,tip:'talep',son:S.gun+sure,bas:S.gun,metin:`${ekle(CITIES[c].ad,'de')} ${neden}: ${MALLAR[g].ad.toLowerCase()} aranıyor, fiyatı yükseliyor.`});}
  const s=S.sok[S.sok.length-1];if(s&&S.ekran==='oyun'&&s.c===S.sehir&&S.mod==='sehir')gunlukYaz('Çarşıda duyuldu: '+s.metin);
@@ -1043,7 +1044,7 @@ function haftalik(){
   for(let i=0;i<ATOLYE_GIRDI;i++){if(S.pazar[a.sehir][T.g]<1)break;alis+=fiyat(a.sehir,T.g);S.pazar[a.sehir][T.g]-=1;n++;}
   const cik=Math.floor(n*ATOLYE_CIKTI/ATOLYE_GIRDI);let satis=0;
   for(let i=0;i<cik;i++){satis+=fiyat(a.sehir,T.c);S.pazar[a.sehir][T.c]+=1;}
-  const sansA=ticSans(),kar=Math.round((satis-alis-ATOLYE_UCRET)*ATOLYE_OLCEK*sansA/(1+0.08*Math.max(0,S.atolyeler.length-1)));a.son={alis:Math.round(alis*ATOLYE_OLCEK),satis:Math.round(satis*ATOLYE_OLCEK),kar,n,cik,gun:S.gun};top+=kar;a.top=(a.top||0)+kar;a.ciro=(a.ciro||0)+a.son.satis;a.girdi=(a.girdi||0)+a.son.alis;a.hafta=(a.hafta||0)+1;
+  const sansA=ticSans()*((typeof window!=='undefined'&&window.__sh192)?window.__sh192.refahCarp(a.sehir):1),kar=Math.round((satis-alis-ATOLYE_UCRET)*ATOLYE_OLCEK*sansA/(1+0.08*Math.max(0,S.atolyeler.length-1)));a.son={alis:Math.round(alis*ATOLYE_OLCEK),satis:Math.round(satis*ATOLYE_OLCEK),kar,n,cik,gun:S.gun};top+=kar;a.top=(a.top||0)+kar;a.ciro=(a.ciro||0)+a.son.satis;a.girdi=(a.girdi||0)+a.son.alis;a.hafta=(a.hafta||0)+1;
   sat.push(`${T.ad} (${CITIES[a.sehir].ad}): ${isaret(kar)}`);});
  if(S.hizmet&&HIZMET[S.hizmet.tur].gelir){const H=HIZMET[S.hizmet.tur];S.para+=H.gelir;S.raporlar.unshift({gun:S.gun,m:`${H.ad}: ${S.hizmet.koy} köyünden ${H.gelir} akçe tımar geliri.`});if(S.gun%14===0)itibarEkle(5*(1));}
  if(S.atolyeler.length){S.para=Math.max(0,S.para+top);S.raporlar.unshift({gun:S.gun,m:'Haftalık atölye raporu: '+sat.join(' · ')});S.raporlar=S.raporlar.slice(0,12);toast('Atölyeler bu hafta: '+isaret(top)+' akçe');}
@@ -17326,7 +17327,7 @@ function sonraki(dur,dik){/* dikkat seviyesine göre bir sonraki durum */const r
  if(dur==='doner')return r<0.72?'bakar':'dalgin';
  return r<0.25+dik*0.12?'bakar':'dalgin';}
 function cepYeni(){const c=S.sehir,b=(CITY_EK[c]&&CITY_EK[c].b)||1,n=NL();n.cg=n.cg||{};const tt=n.cg[c]&&n.cg[c].g===gun()?n.cg[c].n:0;
- const BATI={yabanci:1,floransali:1,koylu:1,ekmekci:1,sarhos:1,hamal:1,cingene:1,kocakari:1};const dogu=['osm','saf','kir'].indexOf(kulOf(c))>=0;const hs=HEDEF.filter(h=>dogu||BATI[h.k]).sort(()=>R()-0.5).slice(0,5).map(h=>{const k=Object.assign({},h);k.para=Math.round((h.kese[0]+R()*(h.kese[1]-h.kese[0]))*(0.7+b*0.3));k.dik=Math.min(3,h.dik+(tt>=3?1:0));k.seed='cep'+c+h.k+gun();return k;});
+ const BATI={yabanci:1,floransali:1,koylu:1,ekmekci:1,sarhos:1,hamal:1,cingene:1,kocakari:1};const dogu=['osm','saf','kir'].indexOf(kulOf(c))>=0;const hs=HEDEF.filter(h=>dogu||BATI[h.k]).sort(()=>R()-0.5).slice(0,5).map(h=>{const k=Object.assign({},h);k.para=Math.round((h.kese[0]+R()*(h.kese[1]-h.kese[0]))*(0.7+b*0.3));const gv=(window.__sh192?window.__sh192.guv(c):55);k.dik=Math.max(1,Math.min(3,h.dik+(tt>=3?1:0)+(gv>=75?1:0)-(gv<30?1:0)));k.seed='cep'+c+h.k+gun();return k;});
  return {faz:'sec',hs,tetik:tt};}
 function cepDurumYeni(C){const h=C.h;C.dur=R()<0.5?'dalgin':'doner';C.nx=sonraki(C.dur,h.dik);C.ip=sec(IPUCU[C.dur][C.nx]||['…']);}
 function cepIlerle(C){C.dur=C.nx;C.nx=sonraki(C.dur,C.h.dik);C.ip=sec(IPUCU[C.dur][C.nx]||['…']);}
@@ -17558,7 +17559,7 @@ const ODA={mutfak:{ad:'Mutfak',ik:'🍲',p:[8,25],r:0},kiler:{ad:'Kiler',ik:'�
  tezgah:{ad:'Tezgâh',ik:'💍',p:[60,150],r:0},kasa:{ad:'Demir kasa',ik:'🔐',p:[180,380],r:1}};
 const DERIN=['sığ','orta','derin'];
 function evYeni(){const r=SR()?SR().rutbe():4;const hs=EVLER.filter(e=>!SR()||r>=SR().EV_R[e.k]).slice().sort(()=>R()-0.5).slice(0,3);return {is:'ev',faz:'sec',hs};}
-function evSec(E,i){const h=E.hs[i];E.h=h;E.faz='kilit';E.pimler=Array.from({length:h.pim},()=>Math.floor(R()*3));E.pi=0;E.elenen=[];E.maymun=3;E.gece=0;E.gurultu=0;E.not='Kapının önündesin. Maymuncuğu kilide soktun.';E.kaz=0;E.gez=[];}
+function evSec(E,i){const h=E.hs[i];E.h=h;E.faz='kilit';E.pimler=Array.from({length:h.pim},()=>Math.floor(R()*3));E.pi=0;E.elenen=[];E.maymun=3;E.gece=0;E.gurultu=Math.max(0,Math.round(((window.__sh192?window.__sh192.guv(S.sehir):55)-60)/2));E.not='Kapının önündesin. Maymuncuğu kilide soktun.';E.kaz=0;E.gez=[];}
 function evKilit(E,k){const d=E.pimler[E.pi];
  if(k==='dinle'){E.gece+=10;const ad=[0,1,2].filter(x=>x!==d&&E.elenen.indexOf(x)<0);if(ad.length&&R()<0.55+bec('zanaat')/1500){const x=sec(ad);E.elenen.push(x);E.not=`Kulağını kilide dayadın: bu pim ${DERIN[x]} değil.`;}else E.not='Bir şey duyamadın; içeriden bir horultu geliyor.';evKontrol(E);return;}
  const x=+k;E.gece+=6;
@@ -17605,7 +17606,7 @@ const MUH={yorgun:{ad:'Yorgun nöbetçi',ip:['Esniyor, mızrağına dayanmış.'
  meraklı:{ad:'Geveze muhafız',ip:['Herkesle laflıyor, memleketini soruyor.','Önceki kervancıyla şakalaşıyor.','Bir türkü mırıldanıyor.'],dogru:'laf'}};
 const MK=Object.keys(MUH);
 function kacYeni(){const r=SR()?SR().rutbe():4;const y=sec(YUK.filter(x=>!SR()||r>=SR().YUK_R[x.k]));const ucret=Math.round((90+R()*80)*y.u*(0.7+bOf()*0.3));return {is:'kacak',faz:'sec',yuk:y,ucret};}
-function kacYolSec(K,i){const Y=YOL[i];K.yol=Y;K.faz='nokta';K.ni=0;K.supe=Y.k==='ana'?0:10;K.noktalar=Array.from({length:Y.n},(_,j)=>({m:sec(MK)}));K.not=`${Y.ik} ${Y.ad}. Yük arabada, üstü saman.`;kacIpucuYap(K);}
+function kacYolSec(K,i){const Y=YOL[i];K.yol=Y;K.faz='nokta';K.ni=0;K.supe=Math.max(0,(Y.k==='ana'?0:10)+Math.round(((window.__sh192?window.__sh192.guv(S.sehir):55)-50)/4));K.noktalar=Array.from({length:Y.n},(_,j)=>({m:sec(MK)}));K.not=`${Y.ik} ${Y.ad}. Yük arabada, üstü saman.`;kacIpucuYap(K);}
 function kacIpucuYap(K){const N=K.noktalar[K.ni];const m=MUH[N.m];const az=bec('izsurme')+bec('hitabet')<220;
  /* az tecrübede ipucu bazen yanıltır */
  const yan=az&&R()<0.25?sec(MK.filter(x=>x!==N.m)):N.m;N.ip=sec(MUH[yan].ip);N.gor=yan;N.poz=0;N.adGor=R()<0.5?MUH[N.m].ad:'Bir muhafız';}
@@ -18064,6 +18065,16 @@ if(typeof document!=='undefined'&&document.body&&document.addEventListener)docum
  setTimeout(()=>{try{const d=S.duello;if(d&&d.bitti&&typeof duelloKapat==='function'){const m=d.sonMetin;duelloKapat();if(S.son&&S.son.metin===m)S.son=null;render();}}catch(e){}},30);},true);
 if(typeof document!=='undefined'&&document.head){const st=document.createElement('style');st.id='dz190css';st.textContent=`.duelfs:not(.svfs) .dsonuc .as9s{display:none}`;document.head.appendChild(st);}
 })();
+/* 3) "Devam et" asla takılmasın: yükleme sırasında bir ekran hata verirse yarım kalan durumlar temizlenip tekrar denenir */
+(function(){if(typeof document==='undefined'||!document.body||window.__dv190)return;window.__dv190=1;
+ document.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-a="devam"]');if(!b)return;
+  let k=null;try{k=yukle();}catch(e){}if(!k)return;ev.preventDefault();ev.stopPropagation();
+  const kur=()=>{S=k;if(!S.intikam){intikamKur();S.parsomen=true;}S.kisiler=S.kisiler||[];S.cocuklar=S.cocuklar||[];S.tarihDone=S.tarihDone||[];kisilerKur();UI.sekme='harita';if(S.duello&&!S.duello.bitti)duelloTur();render();};
+  try{try{SFX.can();}catch(e){}kur();}
+  catch(e1){if(window.console)console.error('devam',e1);
+   try{k=yukle();['duello','savas','sohbet','tanis','huzur','hikayeKart','son','aktif','panel','kusatma','dal'].forEach(x=>{try{delete k[x];}catch(e){}});k.ekran='oyun';kur();try{toast('Kayıt yüklendi; yarım kalan bir sahne kapatıldı.');}catch(e){}}
+   catch(e2){try{alert('Kayıt açılırken hata: '+(e2&&e2.message||e2));}catch(e){}return;}}
+  try{zamanla();}catch(e){}},true);})();
 
 /* ================= ADIM 191: ARKA SOKAK EĞİTİM KARTLARI =================
    Her yeni işin ekranı ilk açıldığında resimli, kısa bir "nasıl oynanır" kartı çıkar.
@@ -18153,6 +18164,94 @@ if(typeof document!=='undefined'&&document.head){const st=document.createElement
 .tk-ok{margin-top:6px;min-height:50px;border-radius:12px;border:1.5px solid #ffd98a;background:linear-gradient(180deg,#c99a3c,#8a6420);color:#1c1008;font-size:17px;font-weight:700}
 #tk191q{position:fixed;right:max(56px,calc(50% - 164px));top:calc(10px + env(safe-area-inset-top));z-index:9650;width:34px;height:34px;padding:0;border-radius:50%;border:1.5px solid #c99a3c;background:rgba(20,12,6,.85);font-size:18px;box-shadow:0 3px 10px rgba(0,0,0,.6)}
 @media (max-height:700px){.tk-res{height:110px}.tk-m{font-size:13.5px}}`;document.head.appendChild(st);}
+})();
+
+/* ================= ADIM 192: ŞEHRİN HALİ — refah · sadakat · güvenlik (Bannerlord gibi) =================
+   💰 Refah: pazar ve atölye kârını, şehrin vergisini belirler. Kıtlık, yağma, kuşatma, el değiştirme düşürür.
+   🤝 Sadakat: halkın efendisine bağlılığı. Düşükse garnizon zayıflar, isyan çıkar. Senin şehrinde "huzur" ile aynıdır.
+   🛡 Güvenlik: muhafız ve devriye. Yüksekse arka sokak işleri zorlaşır; suç arttıkça düşer.
+   Her şehirde bir şerit; dokununca açıklama ve (senin şehrinde) şenlik, devriye, çarşı yatırımı. */
+(function(){
+if(typeof window==='undefined'||window.__sh192)return;
+const cl=(x,a,b)=>Math.max(a,Math.min(b,x));
+const bOf=c=>{try{return CITY_EK[c].b||1;}catch(e){return 1;}};
+const benim=c=>{try{return sahipOf(c)==='oyuncu'&&S.mulk&&S.mulk[c];}catch(e){return false;}};
+const taban=c=>({refah:38+bOf(c)*12,sadakat:58,guvenlik:55+bOf(c)*5});
+function D(){return S.sh192=S.sh192||{s:{},sahip:{},heat:0,son:{}};}
+function H(c){const d=D();let h=d.s[c];if(!h){const t=taban(c),r=((c.charCodeAt(0)*7+c.length*13)%17)-8;h=d.s[c]={refah:cl(t.refah+r,10,95),sadakat:cl(t.sadakat-r/2,10,95),guvenlik:t.guvenlik};}
+ if(benim(c))h.sadakat=S.mulk[c].huzur;return h;}
+function etki(c,k,n){if(!c||!CITIES[c])return;const h=H(c);if(k==='sadakat'&&benim(c)){S.mulk[c].huzur=cl(S.mulk[c].huzur+n,0,100);h.sadakat=S.mulk[c].huzur;return;}h[k]=cl(Math.round(h[k]+n),0,100);}
+const refahCarp=c=>0.7+H(c).refah/170;
+const guv=c=>H(c).guvenlik;
+
+/* ---- etkiler ---- */
+function gfn(ad){try{return (0,eval)(ad);}catch(e){return null;}}
+function bagla(ad,fab){const f=gfn(ad);if(typeof f!=='function')return;window.__shTmp=fab(f);try{(0,eval)(ad+'=window.__shTmp');}catch(e){}}
+bagla('mulkGelir',f=>function(c){return Math.round(f.apply(this,arguments)*refahCarp(c));});
+bagla('sehirGarnizon',f=>function(c){const g=f.apply(this,arguments);try{if(!benim(c))return Math.round(g*(0.72+H(c).sadakat/180));}catch(e){}return g;});
+bagla('fethet',f=>function(c){const r=f.apply(this,arguments);try{etki(c,'refah',-15);etki(c,'guvenlik',-25);}catch(e){}return r;});
+function haftalik(){const d=D();Object.keys(CITIES).forEach(c=>{const h=H(c),t=taban(c);
+  h.refah=cl(h.refah+Math.sign(t.refah-h.refah)*Math.min(2,Math.abs(t.refah-h.refah)),0,100);
+  if(!benim(c))h.sadakat=cl(h.sadakat+Math.sign(t.sadakat-h.sadakat)*Math.min(2,Math.abs(t.sadakat-h.sadakat)),0,100);
+  h.guvenlik=cl(h.guvenlik+Math.sign(t.guvenlik-h.guvenlik)*Math.min(h.guvenlik<35?5:2,Math.abs(t.guvenlik-h.guvenlik)),0,100);
+  /* sadakat refahı izler: yoksul şehir efendisine küser */
+  if(h.refah<30&&!benim(c))h.sadakat=cl(h.sadakat-2,0,100);
+  if(benim(c)&&h.refah<30)S.mulk[c].huzur=cl(S.mulk[c].huzur-1,0,100);
+  /* isyan: yabancı şehirde sadakat dipteyse */
+  if(!benim(c)&&h.sadakat<20&&Math.random()<0.15){h.sadakat=45;h.refah=cl(h.refah-10,0,100);h.guvenlik=cl(h.guvenlik-15,0,100);
+   try{S.garAI=S.garAI||{};S.garAI[c]=Math.round((S.garAI[c]||0)-sehirGarnizon(c)*0.25);}catch(e){}
+   try{akisEkle(`🔥 ${CITIES[c].ad} halkı ${lordAd(c)}'e karşı ayaklandı! Garnizon kırıldı; şehir şimdi zayıf.`,'dunya');}catch(e){}}});}
+function gunluk(){const d=D();
+ /* el değişen şehirler */
+ Object.keys(CITIES).forEach(c=>{let s='';try{s=sahipOf(c);}catch(e){}if(d.sahip[c]&&d.sahip[c]!==s){etki(c,'refah',-12);const h=H(c);if(!benim(c))h.sadakat=30;h.guvenlik=cl(h.guvenlik-20,0,100);}d.sahip[c]=s;});
+ /* oyuncunun bulunduğu şehirde artan aranma = suç = güvenlik düşer */
+ try{const y=(S.yeralti&&S.yeralti.heat)||0;if(y>d.heat&&S.sehir)etki(S.sehir,'guvenlik',-(y-d.heat)*0.6);d.heat=y;}catch(e){}
+ /* kuşatma altındaki şehir */
+ try{if(S.kusatma&&S.kusatma.c)etki(S.kusatma.c,'refah',-1);}catch(e){}
+ if(S.gun%7===0)haftalik();}
+bagla('gunIsle',f=>function(){const r=f.apply(this,arguments);try{if(S&&S.ekran==='oyun')gunluk();}catch(e){}return r;});
+/* dünya haberlerinde kuşatma ve yağma geçen şehir etkilenir */
+bagla('akisEkle',f=>function(m){try{if(typeof m==='string'&&/kuşat|yağma|yaktı|talan/i.test(m)){Object.keys(CITIES).forEach(c=>{if(m.indexOf(CITIES[c].ad)>=0)etki(c,'refah',/yağma|talan|yaktı/i.test(m)?-6:-3);});}}catch(e){}return f.apply(this,arguments);});
+
+/* ---- şerit ve kart ---- */
+const renk=v=>v>=65?'#7ccf8a':v>=35?'#e8c070':'#e8806a';
+const kelime=(k,v)=>({refah:v>=65?'Zengin':v>=35?'Orta halli':'Yoksul',sadakat:v>=65?'Bağlı':v>=35?'Kararsız':'Huzursuz',guvenlik:v>=65?'Sıkı':v>=35?'Normal':'Kanunsuz'})[k];
+function serit(c){const h=H(c);return `<button class="sh-serit" data-sh="ac">${[['refah','💰'],['sadakat','🤝'],['guvenlik','🛡']].map(([k,i])=>`<span><i>${i}</i><b style="color:${renk(h[k])}">${kelime(k,h[k])}</b><em><u style="width:${h[k]}%;background:${renk(h[k])}"></u></em></span>`).join('')}</button>`;}
+const EYL={senlik:{ad:'Şenlik düzenle',ik:'🎉',k:'sadakat',n:10,ek:['refah',-2],f:b=>200*b,not:'Halka yemek, helva, cirit: gönüller kazanılır.'},
+ devriye:{ad:'Devriye artır',ik:'🛡',k:'guvenlik',n:15,f:b=>150*b,not:'Gece bekçileri, mahalle subaşıları.'},
+ yatirim:{ad:'Çarşıya yatırım',ik:'🏗',k:'refah',n:8,f:b=>400*b,not:'Bedesten onarımı, yeni dükkânlar, yol.'},
+ sadaka:{ad:'Fakirlere sadaka',ik:'🤲',k:'refah',n:2,f:b=>50*b,not:'Aşevine bağış; halk ve bey seni anar.'}};
+function kartHTML(c){const h=H(c),b=bOf(c),ben=benim(c),d=D();d.son[c]=d.son[c]||{};
+ const sat=(k,i,ad,acik)=>`<div class="sh-sat"><i>${i}</i><div><b>${ad} <span style="color:${renk(h[k])}">${h[k]} · ${kelime(k,h[k])}</span></b><em><u style="width:${h[k]}%;background:${renk(h[k])}"></u></em><small>${acik}</small></div></div>`;
+ const L=ben?['senlik','devriye','yatirim']:['sadaka'];
+ return `<div class="sh-kart"><div class="sh-ust"><b>🏙 ${CITIES[c].ad} · şehrin hali</b><button class="sy-x" data-sh="kapat">✕</button></div>
+ ${sat('refah','💰','Refah',`Pazar ve atölye kârı ${Math.round((refahCarp(c)-1)*100)>=0?'+':''}${Math.round((refahCarp(c)-1)*100)}%${ben?', vergi de buna bağlı':''}. Kıtlık, yağma ve kuşatma düşürür.`)}
+ ${sat('sadakat','🤝',ben?'Sadakat (huzur)':'Sadakat',ben?'15\'in altına düşerse halk ayaklanır. Vergi, vali ve refah etkiler.':`Efendisine bağlılık. Düşükse garnizon zayıf (${Math.round((0.72+h.sadakat/180-1)*100)}%), 20'nin altında isyan çıkabilir.`)}
+ ${sat('guvenlik','🛡','Güvenlik','Yüksekse muhafızlar sıkı, arka sokak işleri zor. Suç işledikçe düşer.')}
+ <div class="sh-eyl">${L.map(k=>{const E=EYL[k],m=E.f(b),bekle=(d.son[c][k]||-99)+(k==='sadaka'?15:30)-(S.gun||0);return `<button data-sh="e" data-k="${k}" ${S.para>=m&&bekle<=0?'':'disabled'}><span>${E.ik}</span><b>${E.ad}</b><small>${bekle>0?bekle+' gün sonra':m+' akçe'}</small></button>`;}).join('')}</div>
+ <p class="sh-not">${ben?'Bu şehir senin: yatırımların doğrudan geliri ve huzuru etkiler.':'Bu şehir senin değil; ama hali ticaretini ve arka sokak işlerini etkiler.'}</p></div>`;}
+function ac(){let o=document.getElementById('sh192');if(!o){o=document.createElement('div');o.id='sh192';document.body.appendChild(o);}o.innerHTML=kartHTML(S.sehir);}
+function kapat(){const o=document.getElementById('sh192');if(o)o.remove();try{render();}catch(e){}}
+if(typeof document!=='undefined'&&document.body&&document.addEventListener)document.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-sh]');if(!b||b.disabled)return;ev.preventDefault();ev.stopPropagation();
+ const a=b.dataset.sh,c=S.sehir;if(a==='ac')return ac();if(a==='kapat')return kapat();
+ if(a==='e'){const E=EYL[b.dataset.k],m=E.f(bOf(c)),d=D();if(S.para<m)return;S.para-=m;etki(c,E.k,E.n);if(E.ek)etki(c,E.ek[0],E.ek[1]);d.son[c]=d.son[c]||{};d.son[c][b.dataset.k]=S.gun||0;
+  if(b.dataset.k==='sadaka'){try{S.lordIliski[c]=cl((S.lordIliski[c]||0)+2,0,100);S.halkSev=cl((S.halkSev==null?50:S.halkSev)+2,0,100);}catch(e){}}
+  try{toast(`${E.ik} ${E.ad}: ${CITIES[c].ad} ${E.k==='refah'?'refahı':E.k==='sadakat'?'sadakati':'güvenliği'} +${E.n}`);}catch(e){}ac();}},true);
+bagla('render',f=>function(){const r=f.apply(this,arguments);try{const k=document.querySelector('#app .ks-kim');if(k&&S.sehir&&!k.parentNode.querySelector('.sh-serit')){const d=document.createElement('div');d.innerHTML=serit(S.sehir);k.parentNode.insertBefore(d.firstChild,k);}}catch(e){}return r;});
+window.__sh192={H,etki,refahCarp,guv,ac};
+
+if(typeof document!=='undefined'&&document.head){const st=document.createElement('style');st.id='sh192css';st.textContent=`
+.sh-serit{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;width:100%;margin:6px 0 2px;padding:6px 8px;border-radius:10px;border:1px solid rgba(201,154,60,.5);background:rgba(0,0,0,.35);color:#f3e6c6}
+.sh-serit span{display:flex;flex-direction:column;align-items:center;gap:2px}.sh-serit i{font-style:normal;font-size:13px}.sh-serit b{font-size:11.5px}
+.sh-serit em,.sh-sat em{display:block;width:100%;height:4px;border-radius:3px;background:rgba(255,255,255,.12);overflow:hidden}.sh-serit u,.sh-sat u{display:block;height:100%}
+#sh192{position:fixed;inset:0;z-index:9600;display:flex;align-items:center;justify-content:center;padding:14px;background:rgba(0,0,0,.72)}
+.sh-kart{width:100%;max-width:410px;display:flex;flex-direction:column;gap:10px;padding:14px;border-radius:16px;border:2px solid #c99a3c;background:linear-gradient(180deg,#24170c,#140c06);color:#f3e6c6;box-shadow:0 10px 30px rgba(0,0,0,.7)}
+.sh-ust{display:flex;align-items:center;justify-content:space-between;font-size:17px;color:#ffd98a}
+.sh-sat{display:flex;gap:10px}.sh-sat>i{font-style:normal;font-size:24px}.sh-sat>div{flex:1;display:flex;flex-direction:column;gap:3px}.sh-sat b{font-size:14.5px}.sh-sat small{font-size:12px;opacity:.8}.sh-sat em{height:6px}
+.sh-eyl{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:8px}
+.sh-eyl button{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 4px;border-radius:12px;border:1.5px solid #c99a3c;background:linear-gradient(180deg,#4a2a18,#24140b);color:#f6e7c4}.sh-eyl button:disabled{opacity:.4}
+.sh-eyl span{font-size:22px}.sh-eyl b{font-size:13px}.sh-eyl small{font-size:11px;opacity:.8}
+.sh-not{font-size:12px;opacity:.75;margin:0}`;document.head.appendChild(st);}
 })();
 
 </script>
