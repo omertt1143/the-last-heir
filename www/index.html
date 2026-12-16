@@ -16848,6 +16848,66 @@ if(typeof document!=='undefined'&&document.head&&document.body){const st=documen
 window.__cp178={kur,hamle,bitir,cepheHTML,TIP,ceteBaskin};
 })();
 
+/* ================= ADIM 179: BOYALI GÖRSELLER — düello rakibi pozları + savaş meydanı arazileri ve birlik blokları =================
+   Düello: rakibin 7 duruşu (hazır, soldan, sağdan, tepeden, sol kapalı, sağ kapalı, dengesi bozuk) gerçek resim.
+     Osmanlı/İran/Kırım diyarında Pehlivan, arka sokak ve çetede Kabadayı, Avrupa'da paralı asker.
+     Çıplak yumruk dövüşü (sokak) eski çizimle kalır.
+   Savaş: 4 arazinin boyalı manzarası; piyade/okçu/süvari blokları emirlere göre ilerler, çarpışır, ok yağdırır. */
+(function(){
+if(typeof window==='undefined'||window.__gs179)return;window.__gs179=1;
+const gfn=ad=>{try{return (0,eval)('typeof '+ad+'==="function"?'+ad+':null');}catch(e){return null;}};
+function bagla(ad,fab){const f=gfn(ad);if(!f)return;window.__gsTmp=fab(f);try{(0,eval)(ad+'=window.__gsTmp');}catch(e){}}
+/* ---------- DÜELLO ---------- */
+const POZ={sol:2,sag:3,ust:4,gsol:5,gsag:6,acik:7};
+const DOGU=['osm','saf','kir','mem','arap','tatar'];
+function set(d){if(['cetelider','cetekapi','meydan','arka'].includes(d.tip)||d.cete)return 'kabadayi';
+ let k=d.kul;try{if(!k&&S.sehir&&typeof SEHIR_KULTUR==='function')k=SEHIR_KULTUR(S.sehir);}catch(e){}
+ return !k||DOGU.includes(k)?'pehlivan':'parali';}
+bagla('rakipSVG',f=>function(d){const o=f.apply(this,arguments);try{if(!d||d.tip==='sokak')return o;
+  const A=d.faz==='sonuc'?d.anim:null;let h=A?A.h:d.hamle;let n=POZ[h]||1;
+  if(A&&(A.t==='vur'||A.etk==='denge'||A.etk==='kir'))n=7;else if(A&&A.t==='blok'&&HAMLE2[h]&&HAMLE2[h].k==='sal')n=7;
+  const ok=(o.match(/<path class="dok"[^>]*\/>/g)||[]).join('');
+  return `<svg viewBox="0 -44 300 384" preserveAspectRatio="xMidYMid meet"><ellipse cx="150" cy="331" rx="84" ry="11" fill="#000" opacity=".4"/><image href="kart/duel/${set(d)}_${n}.webp" x="0" y="-44" width="300" height="384" preserveAspectRatio="xMidYMid meet" class="dimg"/>${ok}</svg>`;}catch(e){return o;}});
+/* ---------- SAVAŞ MEYDANI ---------- */
+const f2=n=>(+n).toFixed(1);
+function blok(ad,x,y,w,cls,st,oran){const H={biz_piyade:335,biz_okcu:279,biz_suvari:232,dusman_piyade:322,dusman_suvari:199,dusman_okcu:307}[ad]||300;const sc=Math.max(0.72,Math.min(1,0.6+0.4*(oran==null?1:oran)));const ww=w*sc,hh=ww*H/420;
+ return `<g class="${cls||''}" style="${st||''}"><ellipse cx="${f2(x+ww/2)}" cy="${f2(y+hh-3)}" rx="${f2(ww*0.46)}" ry="${f2(hh*0.12)}" fill="#000" opacity=".35"/><image href="kart/savas/${ad}.webp" x="${f2(x+(w-ww)/2)}" y="${f2(y+(w*H/420-hh))}" width="${f2(ww)}" height="${f2(hh)}" class="sbimg"/></g>`;}
+bagla('savasAlaniSVG',f=>function(sv,ciplak){if(!ciplak)return f.apply(this,arguments);try{
+ const A=sv.arazi||'ova',an=sv.anim||'';const oran=orduOran();const kp=sv.komp||'karma';
+ const dOran=Math.max(0,sv.dusman.sayi)/Math.max(1,sv.ilk||sv.dusman.sayi||1);const bOran=Math.min(1,(orduSay()||1)/Math.max(1,sv.biz||orduSay()||1));
+ const pCls=an==='merkez'||an==='yedek'?'ilerle':'',sCls=an==='kanat'?'hucum':'';
+ let g='';
+ /* bizim ordu (solda, sağa bakar) */
+ if(oran.okcu>0.02)g+=blok('biz_okcu',-4,8,94,'','',bOran);
+ g+=blok('biz_piyade',62,30,106,pCls+(an==='kalkan'?' sbtut':''),'',bOran);
+ if(oran.suvari>0.02)g+=blok('biz_suvari',18,84,112,sCls,'',bOran);
+ if(an==='yedek')g+=`<g class="yedekgel">${blok('biz_piyade',-10,50,70,'','',1)}</g>`;
+ if(an==='pusu')g+=`<g class="pusucik">${blok('biz_piyade',200,0,64,'','',1)}</g>`;
+ let dh='';
+ if(kp==='okcu'||kp==='karma')dh+=blok('dusman_okcu',232,6,92,'','',dOran);
+ dh+=blok('dusman_piyade',164,30,104,'','',dOran);
+ if(kp==='suvari'||kp==='karma')dh+=blok('dusman_suvari',196,92,112,'','',dOran);
+ g+=`<g class="${an&&(sv.sonNiyet==='hucum'||sv.sonNiyet==='kanat')?'dsaldir':an==='merkez'?'karsila':''}${an&&sv.son&&sv.son.iyi?' sbvur':''}">${dh}</g>`;
+ /* sancaklar */
+ g+=`<g class="bayrak"><line x1="150" y1="14" x2="150" y2="40" stroke="#2a1a0a" stroke-width="1.2"/><path d="M150 14 h14 l-3.5 3.5 3.5 3.5 h-14z" fill="#b3261e"/></g><g class="bayrak"><line x1="170" y1="14" x2="170" y2="40" stroke="#2a1a0a" stroke-width="1.2"/><path d="M170 14 h-14 l3.5 3.5 -3.5 3.5 h14z" fill="#2a2a2a"/></g>`;
+ /* oklar */
+ if(an&&sv.sonNiyet==='ok'){for(let i=0;i<22;i++){const x0=258+(i%4)*6,y0=40+(i%6)*5,dx=-(150+((i*37)%50)),dy=((i*13)%40)-6;g+=`<line class="ok" x1="-4" y1="0" x2="4" y2="0" transform="translate(${x0} ${y0})" style="--dx:${dx}px;--dy:${dy}px;animation-delay:${(0.3+i*0.045).toFixed(2)}s" stroke="#2a0a06" stroke-width="1.3"/>`;}}
+ if(an==='okcu'||an==='pusu'){for(let i=0;i<26;i++){const x0=40+(i%4)*6,y0=36+(i%6)*5,dx=150+((i*37)%50),dy=((i*13)%40)-4;g+=`<line class="ok" x1="-4" y1="0" x2="4" y2="0" transform="translate(${x0} ${y0})" style="--dx:${dx}px;--dy:${dy}px;animation-delay:${(i*0.045).toFixed(2)}s" stroke="#1a0f08" stroke-width="1.3"/>`;}}
+ if(an)g+=Array.from({length:6},(_,i)=>`<ellipse class="toz" cx="${150+i*9}" cy="${70+i*11}" rx="16" ry="7" fill="#d8c8a0" style="animation-delay:${(0.8+i*0.1).toFixed(2)}s"/>`).join('');
+ if(an==='merkez'||an==='kanat'||an==='yedek'||an==='kalkan')g+=Array.from({length:10},(_,i)=>`<circle class="kv3" cx="${160+(i%3)*7}" cy="${50+i*7}" r="1.7" fill="#ffd27a" style="animation-delay:${(1+i*0.07).toFixed(2)}s"/>`).join('');
+ return `<svg viewBox="0 0 320 150" class="savasalan sb179" preserveAspectRatio="xMidYMid slice"><image href="kart/savas/arazi_${['ova','tepe','orman','gecit'].includes(A)?A:'ova'}.jpg" x="0" y="-15" width="320" height="180" preserveAspectRatio="xMidYMid slice"/><rect width="320" height="150" fill="#1a0e04" opacity=".12"/>${g}<rect width="320" height="150" fill="url(#sb179v)"/><defs><radialGradient id="sb179v" cx="50%" cy="50%" r="75%"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient></defs></svg>`;
+ }catch(e){if(window.console)console.error('gs179',e);return f.apply(this,arguments);}});
+if(typeof document!=='undefined'&&document.head&&document.body){const st=document.createElement('style');st.id='gs179css';st.textContent=`
+.dimg{filter:drop-shadow(0 6px 8px rgba(0,0,0,.6))}
+.dsahne.a-yedi .dimg,.dsahne.a-takas .dimg{animation:gs179vur .4s ease-out}
+.dsahne.a-vur .dimg{animation:gs179sars .45s ease-out}
+@keyframes gs179vur{0%{transform:translateY(0)}30%{transform:translateY(-6px) scale(1.03)}100%{transform:none}}
+@keyframes gs179sars{0%{filter:brightness(2.2) sepia(1) hue-rotate(-30deg) saturate(4)}35%{transform:translateX(8px) rotate(2deg)}100%{transform:none;filter:drop-shadow(0 6px 8px rgba(0,0,0,.6))}}
+.sb179 .sbimg{filter:drop-shadow(0 2px 2px rgba(0,0,0,.7))}
+.sb179 .sbtut{animation:gs179tut .9s ease-in-out}@keyframes gs179tut{30%{transform:translateX(-4px)}60%{transform:translateX(3px)}100%{transform:none}}
+.sb179 .sbvur .sbimg{animation:gs179kir 1.6s ease-out}@keyframes gs179kir{40%{filter:brightness(1.8) sepia(.6) hue-rotate(-20deg)}100%{filter:drop-shadow(0 2px 2px rgba(0,0,0,.7))}}`;document.head.appendChild(st);}
+})();
+
 </script>
 <script>
 /* The Last Heir — uygulama kabuğu (Capacitor / ana ekrana eklenen web uygulaması).
