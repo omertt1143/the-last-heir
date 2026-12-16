@@ -16695,9 +16695,9 @@ function hamle(k){const C=S.cephe;if(!C||C.bitti)return;hedefDuzelt(C);const e=C
  /* ---- düşman sırası ---- */
  const on2=onYasar(C).length,kom=C.d.find(x=>x.t==='komutan'&&x.can>0);
  if(kom&&kom.row==='arka'&&on2<=1){kom.row='on';{const dol=onYasar(C).map(x=>x.p);kom.p=[1,0,2].find(q=>!dol.includes(q));if(kom.p==null)kom.p=1;}kom.sira=2;M.push(`👑 ${kom.ad} öne çıktı! "Bana bırakın!"`);fx(C,C.d.indexOf(kom),'kom','👑 KOMUTAN ÖNE ÇIKTI');}
- let yedi=0;const baski=kom&&kom.row==='arka'&&on2>=2;
+ let yedi=0;const baski=kom&&kom.row==='arka'&&on2>=2;C.akt=[];
  if(baski){C.mor=cl(C.mor-2,0,100);}
- yasar(C).forEach(x=>{if(x===iptal){x.sira=TIP[x.t].sira;return;}x.sira-=1;if(x.sira>0)return;x.sira=TIP[x.t].sira+(R()<0.25?1:0);
+ yasar(C).forEach(x=>{if(x===iptal){x.sira=TIP[x.t].sira;return;}x.sira-=1;if(x.sira>0)return;x.sira=TIP[x.t].sira+(R()<0.25?1:0);if(!(x.t==='komutan'&&x.row==='arka'))C.akt.push(C.d.indexOf(x));
   if(x.t==='komutan'&&x.row==='arka'){M.push(`👑 ${x.ad} adamlarını kamçılıyor: "Sıkı durun!"`);return;}
   let d=Math.round(TIP[x.t].vur*(C.gk||1))+(baski&&x.t!=='komutan'?2:0);
   if(x.t==='mizrak'){if(savun){x.dengesiz=true;x.sira+=1;M.push(`🔱 ${x.ad} saplayışı kalkanına kaydı; dengesi bozuldu!`);fx(C,C.d.indexOf(x),'denge','💫 DENGESİ BOZUK');return;}}
@@ -16707,7 +16707,7 @@ function hamle(k){const C=S.cephe;if(!C||C.bitti)return;hedefDuzelt(C);const e=C
   if(acik)d=Math.round(d*1.25);
   d=Math.max(1,Math.round(d*zr()));yedi+=d;if(x.t!=='nisan')M.push(`${TIP[x.t].ik} ${x.ad} vurdu.`);});
  if(yedi){C.can=Math.max(0,C.can-yedi);C.mor=cl(C.mor-5,0,100);C.yedi={n:yedi,id:C.fxId+1};if(!C.fx||C.fx.t!=='olu')fx(C,-2,'yedi','🩸 −'+yedi);else C.fxId++;}
- C.en=Math.min(100,C.en+6);C.tur++;C.log=M.slice(-3);
+ C.en=Math.min(100,C.en+6);C.tur++;C.log=M.slice(-3);C.aktId=C.fxId;
  hedefDuzelt(C);
  if(!yasar(C).length)return bitir('zafer');
  if(C.can<=15)return bitir('yarali');
@@ -16745,10 +16745,10 @@ function silu(e,i,C){const sec=i===C.hedef&&!C.bitti,ol=e.can<=0,hd=hedefOlur(C,
  const pip=Array.from({length:e.max},(_,j)=>`<rect x="${-e.max*5+j*10}" y="-${FH+16}" width="8" height="5" rx="1.5" fill="${j<e.can?'#e0614f':'#3a2a1a'}" stroke="#000" stroke-width=".6"/>`).join('');
  const sr=e.can>0?(e.t==='komutan'&&e.row==='arka'?`<g transform="translate(22 ${-FH-24})"><circle r="10" fill="#3a2a10" stroke="#f2c75c"/><text y="4" text-anchor="middle" font-size="11">📯</text></g>`:`<g transform="translate(22 ${-FH-24})"><circle r="10" fill="${uyar?'#b3261e':'#2a1c10'}" stroke="${uyar?'#ffd0a0':'#c99a3c'}" stroke-width="1.4" class="${uyar?'cpnab':''}"/><text y="4" text-anchor="middle" font-size="${uyar?11:12}" font-weight="bold" fill="#fff">${uyar?'⚠':e.sira}</text></g>`):'';
  const kilit=e.can>0&&!hd?`<text x="0" y="-50" text-anchor="middle" font-size="13" fill="#c9b48a">🔒</text>`:'';
- const vuruldu=C.fx&&C.fx.i===i&&['vur','kir','olu'].includes(C.fx.t);
- return `<g class="cpE${ol?' olu':''}${sec?' sec':''}${vuruldu?' cpvur':''}" transform="translate(${P[0]} ${P[1]}) scale(${sc})" data-cp="hedef" data-i="${i}">${sec?`<ellipse cx="0" cy="2" rx="26" ry="7" fill="none" stroke="#f2c75c" stroke-width="2.4" class="cpnab"/>`:''}<ellipse cx="0" cy="2" rx="22" ry="5" fill="#000" opacity=".4"/><g class="cpG" style="animation-delay:-${(i*0.37).toFixed(2)}s">${s}</g>${ol?'':pip+sr+kilit}<rect x="-34" y="${-FH-30}" width="68" height="${FH+40}" fill="transparent"/></g>`;}
+ const vuruldu=C.fx&&C.fx.i===i&&['vur','kir','olu'].includes(C.fx.t);const saldirdi=C.akt&&C.aktId===C.fxId&&C.akt.includes(i)&&e.can>0;
+ return `<g class="cpE${ol?' olu':''}${sec?' sec':''}${vuruldu?' cpvur':''}${saldirdi?' cplunge':''}" transform="translate(${P[0]} ${P[1]}) scale(${sc})" data-cp="hedef" data-i="${i}">${sec?`<ellipse cx="0" cy="2" rx="26" ry="7" fill="none" stroke="#f2c75c" stroke-width="2.4" class="cpnab"/>`:''}<ellipse cx="0" cy="2" rx="22" ry="5" fill="#000" opacity=".4"/><g class="cpG" style="animation-delay:-${(i*0.37).toFixed(2)}s">${s}</g>${ol?'':pip+sr+kilit}<rect x="-34" y="${-FH-30}" width="68" height="${FH+40}" fill="transparent"/></g>`;}
 function sahne(C){const k=C.mod==='cete'?'hay':kul();const fxx=C.fx;let pop='';
- if(fxx){const e=fxx.i>=0?C.d[fxx.i]:null;const P=e?(e.row==='on'?POS.on[e.p]:POS.arka[e.p]):[150,150];pop=`<g class="cppop ${fxx.t}" data-k="${fxx.id}"><text x="${P[0]}" y="${(fxx.t==='yedi'?190:P[1]-(e&&e.row==='on'?110:90))}" text-anchor="middle">${fxx.txt}</text></g>`+(e&&(fxx.t==='vur'||fxx.t==='kir'||fxx.t==='olu')?`<g class="cpkiv" data-k="${fxx.id}">${[0,1,2,3,4,5].map(j=>`<circle cx="${P[0]}" cy="${P[1]-50}" r="2" fill="#ffd27a" style="--dx:${Math.round(Math.cos(j)*30)}px;--dy:${Math.round(Math.sin(j*1.7)*24)}px"/>`).join('')}</g>`:'');}
+ if(fxx){const e=fxx.i>=0?C.d[fxx.i]:null;const P=e?(e.row==='on'?POS.on[e.p]:POS.arka[e.p]):[150,150];pop=`<g class="cppop ${fxx.t}" data-k="${fxx.id}"><text x="${P[0]}" y="${(fxx.t==='yedi'?190:P[1]-(e&&e.row==='on'?110:90))}" text-anchor="middle">${fxx.txt}</text></g>`+(e&&(fxx.t==='vur'||fxx.t==='kir'||fxx.t==='olu')?`<path d="M${P[0]-40} ${P[1]-110} Q${P[0]+10} ${P[1]-70} ${P[0]+36} ${P[1]-10}" class="cpiz" pathLength="100"/><g class="cpkiv" data-k="${fxx.id}">${[0,1,2,3,4,5].map(j=>`<circle cx="${P[0]}" cy="${P[1]-50}" r="2" fill="#ffd27a" style="--dx:${Math.round(Math.cos(j)*30)}px;--dy:${Math.round(Math.sin(j*1.7)*24)}px"/>`).join('')}</g>`:'');}
  return `<svg viewBox="0 0 300 236" preserveAspectRatio="xMidYMid slice" class="cpsvg"><defs><radialGradient id="cpG1" cx="50%" cy="0%" r="90%"><stop offset="0" stop-color="${k==='kor'?'#3a3a4a':'#5a3a1e'}"/><stop offset="1" stop-color="#0c0806"/></radialGradient><radialGradient id="cpT" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffb04a" stop-opacity=".55"/><stop offset="1" stop-color="#ffb04a" stop-opacity="0"/></radialGradient></defs>
  <rect width="300" height="236" fill="url(#cpG1)"/><image href="kart/cephe/${C.mod==='cete'?'cp_arka_sokak':'cp_arka_meydan'}.jpg" x="0" y="0" width="300" height="236" preserveAspectRatio="xMidYMid slice"/><rect width="300" height="236" fill="#000" opacity=".18"/>${false&&C.mod==='cete'?`<path d="M0 0 H70 V150 L0 170Z" fill="#1a120c"/><path d="M300 0 H230 V150 L300 170Z" fill="#1a120c"/><path d="M70 40 H230 V150 H70Z" fill="#221710"/><path d="M128 70 H172 V150 H128Z" fill="#0c0806" stroke="#5a3e1e" stroke-width="3"/><path d="M130 72 Q150 56 170 72" fill="none" stroke="#5a3e1e" stroke-width="3"/>${[0,1,2,3].map(j=>`<path d="M${8+j*14} ${30+j*22} h40 M${252-j*14} ${30+j*22} h40" stroke="#2e2016" stroke-width="2"/>`).join('')}<path d="M0 150 L70 150 L230 150 L300 150 V236 H0Z" fill="#2a1e14"/><path d="M0 170 L300 170 M0 196 L300 196 M60 150 L20 236 M150 150 V236 M240 150 L280 236" stroke="#1a120c" stroke-width="1.5"/>`:``}
  <circle cx="${C.mod==='cete'?40:30}" cy="${C.mod==='cete'?80:70}" r="46" fill="url(#cpT)" class="cpmesale"/><circle cx="${C.mod==='cete'?262:270}" cy="${C.mod==='cete'?80:70}" r="46" fill="url(#cpT)" class="cpmesale" style="animation-delay:-.7s"/>
@@ -16832,6 +16832,9 @@ if(typeof document!=='undefined'&&document.head&&document.body){const st=documen
 @keyframes cppop{0%{opacity:0;transform:translateY(8px)}25%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(-14px)}}
 .cpkiv circle{animation:cpkiv .5s ease-out forwards}@keyframes cpkiv{to{transform:translate(var(--dx),var(--dy));opacity:0}}
 .cpsars{animation:d177sars .35s linear}
+.cpE.cplunge .cpG{animation:cpLunge .5s cubic-bezier(.2,.9,.3,1)}@keyframes cpLunge{30%{transform:translateY(8px) scale(1.16)}100%{transform:none}}
+.cpiz{fill:none;stroke:#fff3d0;stroke-width:4;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;filter:drop-shadow(0 0 4px #ffd27a);animation:cpIz .42s ease-out forwards}
+@keyframes cpIz{45%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0;stroke-width:1}}
 .cplog{min-height:30px;font-size:12px;line-height:1.3;color:#e8d6aa}.cplog p{margin:0}
 .cpbars{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;font-size:12px}.cpbars>div{display:flex;align-items:center;gap:3px}.cpbars .bar{flex:1;height:8px}.cpbars b{font-size:11.5px;min-width:22px;text-align:right}
 .cphedef{font-size:12.5px;color:#c9b48a}.cphedef b{color:#f2c75c}
@@ -16864,10 +16867,24 @@ function set(d){if(['cetelider','cetekapi','meydan','arka'].includes(d.tip)||d.c
  let k=d.kul;try{if(!k&&S.sehir&&typeof SEHIR_KULTUR==='function')k=SEHIR_KULTUR(S.sehir);}catch(e){}
  return !k||DOGU.includes(k)?'pehlivan':'parali';}
 bagla('rakipSVG',f=>function(d){const o=f.apply(this,arguments);try{if(!d||d.tip==='sokak')return o;
-  const A=d.faz==='sonuc'?d.anim:null;let h=A?A.h:d.hamle;let n=POZ[h]||1;
-  if(A&&(A.t==='vur'||A.etk==='denge'||A.etk==='kir'))n=7;else if(A&&A.t==='blok'&&HAMLE2[h]&&HAMLE2[h].k==='sal')n=7;
-  const ok=(o.match(/<path class="dok"[^>]*\/>/g)||[]).join('');
-  return `<svg viewBox="0 -44 300 384" preserveAspectRatio="xMidYMid meet"><ellipse cx="150" cy="331" rx="84" ry="11" fill="#000" opacity=".4"/><image href="kart/duel/${set(d)}_${n}.webp" x="0" y="-44" width="300" height="384" preserveAspectRatio="xMidYMid meet" class="dimg"/>${ok}</svg>`;}catch(e){return o;}});
+  const A=d.faz==='sonuc'?d.anim:null;let h=A?A.h:d.hamle;let n=POZ[h]||1;const st=set(d);
+  const ok=(o.match(/<path class="dok"[^>]*\/>/g)||[]).join('');const H=HAMLE2[h]||{};
+  const img=(k,cls)=>`<image href="kart/duel/${st}_${k}.webp" x="0" y="-44" width="300" height="384" preserveAspectRatio="xMidYMid meet" class="dimg ${cls||''}"/>`;
+  const iz=(dd,cls)=>`<path d="${dd}" class="dslash ${cls||''}" pathLength="100"/>`;
+  const ARC={sol:'M10 40 Q120 10 250 230',sag:'M290 40 Q180 10 50 230',ust:'M150 -40 Q185 110 150 300'};
+  let fig='',fx='';
+  if(!A){/* hazırlık: hazır duruştan saldırı duruşuna geçer (omuz, kol kalkar) */
+   if(n!==1){fig=`<g class="dgov">${img(1,'dhaz')}${img(n,'dyuk'+(H.k==='sal'?' dsal':''))}</g>`;}else fig=`<g class="dgov">${img(1,'dnefes')}</g>`;}
+  else{const vur=A.t==='vur'||A.vur>0,biz=A.c==='vsol'||A.c==='vsag';
+   if(H.k==='sal'&&(A.t==='yedi'||A.t==='takas'||A.t==='blok')){/* rakip vurdu: öne atılır, kılıç izi */
+    fig=`<g class="dgov dlunge">${img(POZ[h]||1)}</g>`;fx+=iz(ARC[h]||ARC.sol,A.t==='blok'?'kesik':'');
+    if(A.t==='blok')fx+=`<g class="dclang" transform="translate(${h==='sol'?70:h==='sag'?230:150} ${h==='ust'?40:120})"><circle r="16" fill="#fff3c0"/>${[0,1,2,3,4,5,6,7].map(j=>`<path d="M0 0 L${Math.round(Math.cos(j*0.785)*34)} ${Math.round(Math.sin(j*0.785)*34)}" stroke="#ffd27a" stroke-width="3" stroke-linecap="round"/>`).join('')}</g>`;}
+   if(biz&&(vur||A.t==='blok')){/* senin vuruşun: iz rakibin üstünden geçer, sarsılır */
+    const sol=A.c==='vsol';fig=`<g class="dgov ${vur?(sol?'drec-s':'drec-g'):'dsek'}">${img(vur?7:(POZ[h]||1))}</g>`;
+    fx+=iz(sol?'M-10 70 Q140 120 300 250':'M310 70 Q160 120 0 250',vur?'biz':'biz kesik');
+    if(vur)fx+=`<g class="dkan" transform="translate(150 130)">${[0,1,2,3,4,5].map(j=>`<circle r="3" fill="#a3140c" style="--dx:${Math.round(Math.cos(j*1.1+(sol?0:3))*46)}px;--dy:${Math.round(Math.sin(j*1.3)*30-10)}px"/>`).join('')}</g>`;}
+   if(!fig)fig=`<g class="dgov">${img(n)}</g>`;}
+  return `<svg viewBox="0 -44 300 384" preserveAspectRatio="xMidYMid meet" class="dsvg179"><ellipse cx="150" cy="331" rx="84" ry="11" fill="#000" opacity=".4"/>${fig}${fx}${ok}</svg>`;}catch(e){return o;}});
 /* ---------- SAVAŞ MEYDANI ---------- */
 const f2=n=>(+n).toFixed(1);
 function blok(ad,x,y,w,cls,st,oran){const H={biz_piyade:335,biz_okcu:279,biz_suvari:232,dusman_piyade:322,dusman_suvari:199,dusman_okcu:307}[ad]||300;const sc=Math.max(0.72,Math.min(1,0.6+0.4*(oran==null?1:oran)));const ww=w*sc,hh=ww*H/420;
@@ -16898,9 +16915,29 @@ bagla('savasAlaniSVG',f=>function(sv,ciplak){if(!ciplak)return f.apply(this,argu
  return `<svg viewBox="0 0 320 150" class="savasalan sb179" preserveAspectRatio="xMidYMid slice"><image href="kart/savas/arazi_${['ova','tepe','orman','gecit'].includes(A)?A:'ova'}.jpg" x="0" y="-15" width="320" height="180" preserveAspectRatio="xMidYMid slice"/><rect width="320" height="150" fill="#1a0e04" opacity=".12"/>${g}<rect width="320" height="150" fill="url(#sb179v)"/><defs><radialGradient id="sb179v" cx="50%" cy="50%" r="75%"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient></defs></svg>`;
  }catch(e){if(window.console)console.error('gs179',e);return f.apply(this,arguments);}});
 if(typeof document!=='undefined'&&document.head&&document.body){const st=document.createElement('style');st.id='gs179css';st.textContent=`
+
 .dimg{filter:drop-shadow(0 6px 8px rgba(0,0,0,.6))}
-.dsahne.a-yedi .dimg,.dsahne.a-takas .dimg{animation:gs179vur .4s ease-out}
-.dsahne.a-vur .dimg{animation:gs179sars .45s ease-out}
+.dsvg179 .dgov{transform-box:fill-box;transform-origin:50% 100%}
+.dsvg179 .dnefes{transform-box:fill-box;transform-origin:50% 100%;animation:gsNef 2.2s ease-in-out infinite}
+@keyframes gsNef{50%{transform:scaleY(1.012) translateY(-1px)}}
+.dsvg179 .dhaz{animation:gsHaz .42s ease-in forwards}@keyframes gsHaz{to{opacity:0}}
+.dsvg179 .dyuk{opacity:0;transform-box:fill-box;transform-origin:50% 100%;animation:gsYuk .42s ease-out forwards}
+.dsvg179 .dyuk.dsal{animation:gsYuk .42s ease-out forwards,gsGer 1.4s .42s ease-in-out infinite}
+@keyframes gsYuk{0%{opacity:0;transform:scale(.97) translateY(2px)}100%{opacity:1;transform:none}}
+@keyframes gsGer{50%{transform:scale(1.025) translateY(-2px) rotate(.6deg)}}
+.dsvg179 .dlunge{animation:gsLunge .42s cubic-bezier(.2,.9,.3,1)}
+@keyframes gsLunge{0%{transform:none}30%{transform:translateY(14px) scale(1.2)}100%{transform:none}}
+.dsvg179 .drec-s{animation:gsRecS .5s ease-out}.dsvg179 .drec-g{animation:gsRecG .5s ease-out}
+@keyframes gsRecS{0%{filter:brightness(1.7) sepia(.6) hue-rotate(-25deg) saturate(2.5)}25%{transform:translateX(16px) rotate(5deg) scale(.94)}100%{transform:none}}
+@keyframes gsRecG{0%{filter:brightness(1.7) sepia(.6) hue-rotate(-25deg) saturate(2.5)}25%{transform:translateX(-16px) rotate(-5deg) scale(.94)}100%{transform:none}}
+.dsvg179 .dsek{animation:gsSek .3s ease-out}@keyframes gsSek{40%{transform:translateY(-3px) scale(1.02)}}
+.dslash{fill:none;stroke:#fff;stroke-width:9;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;filter:drop-shadow(0 0 6px #ffe7a0);animation:gsIz .45s ease-out forwards;opacity:.95}
+.dslash.biz{stroke:#ffe0a0;stroke-width:7}
+.dslash.kesik{animation:gsIzK .4s ease-out forwards}
+@keyframes gsIz{0%{stroke-dashoffset:100;opacity:1}45%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0;stroke-width:2}}
+@keyframes gsIzK{0%{stroke-dashoffset:100;opacity:1}50%{stroke-dashoffset:45;opacity:1}100%{stroke-dashoffset:45;opacity:0}}
+.dclang{opacity:0;animation:gsClang .45s .15s ease-out forwards}@keyframes gsClang{0%{opacity:1;transform-box:fill-box}100%{opacity:0}}
+.dkan circle{animation:gsKan .6s ease-out forwards}@keyframes gsKan{to{transform:translate(var(--dx),var(--dy));opacity:0}}
 @keyframes gs179vur{0%{transform:translateY(0)}30%{transform:translateY(-6px) scale(1.03)}100%{transform:none}}
 @keyframes gs179sars{0%{filter:brightness(2.2) sepia(1) hue-rotate(-30deg) saturate(4)}35%{transform:translateX(8px) rotate(2deg)}100%{transform:none;filter:drop-shadow(0 6px 8px rgba(0,0,0,.6))}}
 .sb179 .sbimg{filter:drop-shadow(0 2px 2px rgba(0,0,0,.7))}
