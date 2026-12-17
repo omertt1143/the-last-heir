@@ -208,5 +208,6 @@
 211_harita_niyet.js
 212_harita_canli.js
 213_gorev_dugme.js
+214_kusatma_sahne.js
 202_donem_tazele.js
 999_son.html
