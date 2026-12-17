@@ -23,11 +23,12 @@ surum = hashlib.sha1(oyun.encode()).hexdigest()[:10]
 sw = (kok / 'sw_sablon.js').read_text(encoding='utf-8').replace('__SURUM__', surum)
 (kok / 'www' / 'sw.js').write_text(sw, encoding='utf-8')
 import shutil
-for kl,kk in (('por','por'),('kart','kart'),('ses','ses'),('sinema/yayin','sinema'),('kayit','kayit')):
+for kl,kk in (('por','por'),('kart','kart'),('ses','ses'),('sinema/yayin','sinema')):
     k2=kok.parent/kl
     if k2.exists():
         if (kok/'www'/kk).exists(): shutil.rmtree(kok/'www'/kk)
         shutil.copytree(k2,kok/'www'/kk)
+if (kok/'www'/'kayit').exists(): shutil.rmtree(kok/'www'/'kayit')
 if (kok/'docs').exists(): shutil.rmtree(kok/'docs')
 shutil.copytree(kok/'www', kok/'docs')  # GitHub Pages: iPhone'da Safari'den ana ekrana eklemek için
 print('hazır: www/index.html (+docs/)', len(oyun), 'bayt · sürüm', surum)

@@ -142,7 +142,6 @@
 141_adim_157_inziva_zamani_hizli_ilerlet_1_a.js
 142_adim_157b_siyasi_harita_her_sehir_bir_pa.js
 143_adim_157c_gelir_gider_defteri_karakter_e.js
-144_adim_157d_test_hile_menusu.js
 145_adim_158_zorunlu_sabit_sohbet.js
 146_tarihi_kisiler_ikna_tarzi_on_gorusme.js
 147_hanci_ikna_tarzi.js
@@ -194,7 +193,6 @@
 194_ortak_sefer.js
 195_eskiya_ini.js
 196_duzen.js
-197_hazir_kayit.js
 198_harita_sade.js
 199_yol.js
 200_sehir_sade.js
