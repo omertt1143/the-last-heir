@@ -18290,8 +18290,8 @@ const kisa=x=>String(x).split(' ').slice(-2).join(' ');
 const HUKUMDARMI=c=>/Padişah|Sultan|Şah\b|Kral|Çar\b|Doj|İmparator|Kaiser|Roi|Re\b/i.test(lAd(c));
 const lAd=c=>{try{return lordAd(c);}catch(e){try{return CITY_EK[c].lord;}catch(x){return c;}}};
 function NF(){const n=S.nf193=S.nf193||{n:5,son:gun(),oy:null,ert:0,gec:[],timar:{},yeni:{},sahip:{}};return n;}
-const nufuz=()=>Math.floor(NF().n);
-function nEkle(x,neden){const n=NF();n.n=Math.max(0,n.n+x);if(x>=3&&neden)try{toast(`🎖 Nüfuz +${Math.round(x)} · ${neden}`);}catch(e){}}
+const nufuz=()=>{const n=NF();if(!isFinite(n.n))n.n=5;return Math.floor(n.n);};
+function nEkle(x,neden){const n=NF();if(!isFinite(n.n))n.n=5;if(!isFinite(x))return;n.n=Math.max(0,n.n+x);if(x>=3&&neden)try{toast(`🎖 Nüfuz +${Math.round(x)} · ${neden}`);}catch(e){}}
 function devlet(){try{if(S.hizmet&&S.hizmet.tur!=='parali'&&S.hizmet.lord){const k=sahipOf(S.hizmet.lord);if(k&&k!=='oyuncu')return {tip:'vasal',k};}
  if(typeof mulkler==='function'&&mulkler().length)return {tip:'hukumdar',k:'oyuncu'};}catch(e){}return null;}
 const huy=c=>{try{return window.__lh175.huylar(c);}catch(e){return [];}};
@@ -18389,7 +18389,7 @@ function bagla(ad,fab){const f=gfn(ad);if(typeof f!=='function')return;window.__
 bagla('gunIsle',f=>function(){const r=f.apply(this,arguments);try{if(S&&S.ekran==='oyun')gunluk();}catch(e){}return r;});
 bagla('fethet',f=>function(c){const r=f.apply(this,arguments);try{nEkle(25,'şehir fethi');}catch(e){}return r;});
 bagla('duelloBitir',f=>function(z){const d=S.duello;const r=f.apply(this,arguments);try{if(z&&d&&(d.tip==='turnuva'||d.tip==='arena'))nEkle(d.tip==='turnuva'?2:1);}catch(e){}return r;});
-bagla('render',f=>function(){try{const sv=S.savas;if(sv&&sv.sonuc==='zafer'&&!sv.nf193){sv.nf193=1;nEkle(Math.min(15,4+Math.round((sv.dusman||sv.d||40)/40)),'savaş zaferi');}}catch(e){}return f.apply(this,arguments);});
+bagla('render',f=>function(){try{const sv=S.savas;if(sv&&sv.sonuc==='zafer'&&!sv.nf193){sv.nf193=1;nEkle(Math.min(15,4+Math.round(((sv.ilk||(sv.dusman&&sv.dusman.sayi)||40))/40)),'savaş zaferi');}}catch(e){}return f.apply(this,arguments);});
 
 /* ---- ekran ---- */
 const lordIsim=(o,v)=>o.hukum?({ord:'⚔ Ordu ağaları',tuc:'⚖ Esnaf ve tüccar',ulm:'🕌 Ulema'}[v]):lAd(v);
@@ -19129,8 +19129,8 @@ bagla('savasEmir2',f=>function(k){const sv=S.savas;
 
 /* ---------- 4) EKONOMİ ---------- */
 const ESIK=20000;
-function masraf(p){const x=Math.max(0,p-ESIK);if(!x)return 0;const a=Math.min(x,100000),b=Math.min(Math.max(0,x-100000),900000),c=Math.max(0,x-1000000);
- return Math.round(a*0.004+b*0.012+c*0.03);}
+function masraf(p){const x=Math.max(0,p-ESIK);if(!x)return 0;const a=Math.min(x,100000),b=Math.min(Math.max(0,x-100000),900000),c=Math.min(Math.max(0,x-1000000),4000000),d=Math.max(0,x-5000000);
+ return Math.round(a*0.004+b*0.012+c*0.03+d*0.06);}
 window.__masraf203=masraf;
 bagla('haftalik',f=>function(){const r=f.apply(this,arguments);try{
  const m=masraf(S.para);if(m>0){S.para-=m;S.m203=S.m203||{ay:0,top:0};S.m203.ay+=m;S.m203.top+=m;}
@@ -19332,7 +19332,7 @@ function sayfala(sadeceGoster){try{
  app.querySelectorAll('.pg203h').forEach(e=>e.classList.remove('pg203h'));
  const kapa=()=>{P.hidden=true;document.body.classList.remove('pg203on');};
  if(!S||S.ekran!=='oyun'||(UI.sekme==='harita'&&!S.panel))document.body.classList.remove('pg203s');
- if(!S||S.ekran!=='oyun'||(UI.sekme==='harita'&&(tamModal()||!S.panel))||document.getElementById('sd203')||document.querySelector('#app .duelfs')){kapa();UI.pg203=null;return;}
+ if(!S||S.ekran!=='oyun'||(UI.sekme==='harita'&&(tamModal()||!S.panel))||document.getElementById('sd203')||document.querySelector('#app .duelfs')||document.querySelector('#app .pz205 .pzgrid')){kapa();UI.pg203=null;return;}
  const w=app.querySelector('.win');if(!w){kapa();return;}
  const lim=altSinir()-6;const B=document.body;
  B.classList.remove('pg203s');
@@ -19606,6 +19606,68 @@ yol({id:'h_harabe',w:2,kur:()=>({ad:'Harabe',kim:'Eski bir kale',p:P('haydut','h
   if(tanindi()){nm(1);return {anlat:'Sesini duyanlar dışarı çıktı; namını duymuşlardı. Saygıyla yol verdiler.',soz:'Senin gibi birine bulaşmayız. Buyur, ateşimiz senin.'};}
   return {kavga:{ad:'Harabe eşkıyası',hasar:10,can:80,ek:0}};}});
 
+/* ===== EK HİKÂYELER: kavga şahidi, hazine haritası, komik, acıklı ===== */
+ekle({id:'h_kavga',yer:['pazar','han'],w:3,kur:()=>{const a=ad('e'),b=ad('e');return {ad:a,kim:'Kavga eden',v:{a,b},p:P('delikanli','kv'+a,'kizgin'),
+ anlat:`${a} ile ${b} yumruk yumruğa birbirine girmiş. Etraf toplanmış ama kimse ayırmıyor.`,soz:`Bunu yanına bırakmam ${b}! Herkes duysun ne yaptığını!`,
+ sec:[['🤚 Araya gir, ayır','ayir'],['❓ "Neden kavga ediyorsunuz?"','sor'],['🍿 Kenarda izle','izle']]};},
+ sec:(k,o)=>{const {a,b}=o.v;
+  if(k==='izle'){return {anlat:`${b} yere yıkıldı, ${a} küfrederek uzaklaştı. Kalabalık dağıldı; sebebini kimse söylemedi.`,soz:'(Yerde kırık bir tespih kaldı.)'};}
+  if(k==='ayir'){if(R()<0.35){return {kavga:{ad:a,hasar:7,can:60,ek:0}};}kz('dovus',2);egEkle('sert');}
+  kancaEkle({ik:'🔎',m:`${a} ile ${b} neden kavga etti? Arka sokakta sor`,ip:'Arka sokağa girince biri anlatır.',c:S.sehir,pn:'arka',ev:'h_kavga2',v:{a,b},son:S.gun+40});
+  return {anlat:k==='sor'?'Sorunca ikisi de bir an durdu, sonra birbirini işaret etti. Gerçeği söyleyen yok.':'İkisini ayırdın. İkisi de birbirini suçladı, ikisi de bir şey saklıyor gibi.',soz:`Sor bakalım ona, ${b} ne halt etti!`,chg:[['🪝 Yan görev: kavganın sebebi',true]]};}});
+ekle({id:'h_kavga2',yer:[],w:0,sart:()=>false,kur:()=>{const v=(S.kanca204Akt&&S.kanca204Akt.v)||{a:ad('e'),b:ad('e')};const neden=pick(['at','kiz','borc']);
+ const T={at:`At meselesi: ${v.b} geçen ay ötekinin atını çalıp başka şehirde satmış. ${v.a} de bunu yeni öğrenmiş.`,kiz:`Gönül meselesi: ikisi de aynı kıza sevdalıymış. Kız ${v.b} ile nişanlanınca ${v.a} çıldırmış.`,borc:`Borç meselesi: ${v.a} yıllardır ötekine borçluymuş; ödemek yerine onu hırsızlıkla suçlamış.`};
+ return {ad:'Kahveci',kim:'Arka sokakta',v:Object.assign({neden},v),p:P('tuccar','kh'+S.gun,'notr'),anlat:'Kahveci fincanı önüne koyup sesini alçalttı.',soz:T[neden],
+ sec:[[`⚖ ${v.a} haklı`,'a'],[`⚖ ${v.b} haklı`,'b'],['🤝 İkisini barıştır','baris'],['🤐 Bu iş seni ilgilendirmez','gec']]};},
+ sec:(k,o)=>{const v=o.v;const hakli=v.neden==='at'?'a':v.neden==='borc'?'b':null;
+  if(k==='gec')return uzak('Kahveni içip kalktın.');
+  if(k==='baris'){if(sans(0.35,'hitabet',600)){nm(3);kz('hitabet',4);egEkle('comert');return {anlat:'İkisini aynı sofraya oturttun. Sonunda kucaklaştılar.',soz:'Bu şehirde senin gibi biri lazımmış.',ruh:'mutlu'};}return {anlat:'Barış sofrası yine kavgayla bitti; tabaklar uçuştu.',soz:'(Kahveci başını iki yana salladı.)'};}
+  if(hakli&&k===hakli){nm(3);para(40);egEkle('sert');return {anlat:'Hakkı yerine geldi; haklı olan sana minnetle bir kese verdi.',soz:'Adalet hâlâ varmış!',ruh:'mutlu'};}
+  if(!hakli){nm(1);return {anlat:'Gönül işinde haklı aranmaz. Seçtiğin taraf sevindi, öteki sana düşman oldu.',soz:'(Arkandan bir küfür duydun.)'};}
+  nm(-2);return {anlat:'Yanlış tarafı tuttun; çarşıda alay konusu oldun.',soz:'Haksızı savunan da haksızdır!',ruh:'kizgin'};}});
+ekle({id:'h_harita',yer:['han'],w:3,kur:()=>{const gercek=R()<0.45;return {ad:'Tek gözlü yolcu',kim:'Hanın köşesinde',v:{gercek},p:P('haydut','hh'+S.gun,'notr'),
+ anlat:'Tek gözlü bir yolcu masana yaklaştı, koynundan sararmış bir deri parçası çıkardı.',soz:'Barbaros\'un reislerinden kalma bir define haritası. Bana gerek yok, gözüm görmüyor… 80 akçe.',
+ sec:[['💰 80 akçeye al','al',S.para<80?'paran yok':''],['🔎 Haritayı incele','incele'],['😂 Güldür geç','gec']]};},
+ sec:(k,o)=>{const g=o.v.gercek;
+  if(k==='gec')return uzak('Adam omuz silkip başka masaya geçti.');
+  if(k==='incele'){egEkle('kusku');const bil=(eg().kusku>=3)||sans(0.25,'bilgi',500);if(bil)return {devam:{anlat:g?'Mürekkep eski, deri gerçekten eski. Yer adları doğru. Bu iş olabilir.':'Mürekkep taze; deriyi çay ile eskitmişler. Sahte!',soz:g?'Gördün mü? Halis!':'Ne bakıyorsun öyle?',sec:g?[['💰 80 akçeye al','al',S.para<80?'paran yok':''],['🚶 Yine de geç','gec']]:[['👊 "Sahtekâr!"','ifsa'],['🚶 Geç','gec']]}};
+   return {devam:{anlat:'Haritaya baktın ama bir şey anlamadın; çizgiler, işaretler…',soz:'Vakit nakittir yiğidim.',sec:[['💰 80 akçeye al','al',S.para<80?'paran yok':''],['🚶 Geç','gec']]}};}
+  if(k==='ifsa'){nm(2);para(10);return {anlat:'Bağırınca adam dolandırdığı başkalarının parasını masaya bırakıp kaçtı; 10 akçesi sende kaldı.',soz:'(Hancı kahkahayı bastı.)'};}
+  para(-80);egEkle('hirs');kancaEkle({ik:'🗺',m:'Define haritasındaki yeri bul (yolda)',ip:'Yolculukta harita bir yeri gösterecek.',yol:1,ev:'h_harita2',v:{g},son:S.gun+150});
+  return {anlat:'Deri parçasını koynuna koydun.',soz:'Bol şans. Bulursan beni de hatırla.',chg:[['🪝 Yan görev: define',true]]};}});
+yol({id:'h_harita2',w:40,sart:()=>K().some(k=>k.ev==='h_harita2'),kur:()=>({ad:'Haritadaki yer',kim:'Yol kenarı',p:P('haydut','hy'+S.gun,'notr'),anlat:'Haritadaki üç kayalı tepe tam karşında! Çarpı işaretli yer burası olmalı.',soz:'(Kalbin hızlanıyor.)',
+ sec:[['⛏ Kaz','kaz'],['🚶 Geç','gec']]}),
+ sec:(k)=>{const i=K().findIndex(x=>x.ev==='h_harita2');const g=i>=0?S.kanca204[i].v.g:false;if(i>=0)S.kanca204.splice(i,1);
+  if(k==='gec')return uzak('Haritayı katlayıp yoluna devam ettin.');yor(25);
+  if(g){const m=250+Math.round(R()*350);para(m);nm(2);return {anlat:`Kazma demire çarptı! Paslı bir sandık: içinde ${m} akçelik Venedik dukası.`,soz:'(Tek gözlü yolcu doğru söylemiş!)',chg:[['🗺 Define bulundu',true]]};}
+  return {anlat:'Saatlerce kazdın. Çukurun dibinden bir keçi kafatası ve "Enayi" yazan bir tahta çıktı.',soz:'(Uzaktan bir keçi meledi. Sanki gülüyordu.)'};}});
+ekle({id:'h_keci',yer:['pazar'],w:2,kur:()=>({ad:'Sarıklı tüccar',kim:'Çok öfkeli',p:P('tuccar','kc'+S.gun,'kizgin'),
+ anlat:'Bir keçi tüccarın sarığını kapıp yarısını yemiş. Tüccar keçiyi bırakıp sana dönüyor.',soz:'Bu keçi senin! Seni ona bakarken gördüm! Sarığımın parasını ödeyeceksin!',
+ sec:[['🐐 "Ben keçiye sadece baktım!"','itiraz'],['💰 5 akçe ver, kurtul','ode',S.para<5?'paran yok':''],['🤝 Keçiyi 10 akçeye satın al','al',S.para<10?'paran yok':''],['🏃 Keçiyle birlikte kaç','kac']]}),
+ sec:(k)=>{if(k==='itiraz'){if(sans(0.4,'hitabet',500)){kz('hitabet',3);return {anlat:'Uzun bir tartışmadan sonra kalabalık keçinin aslında tüccarın komşusuna ait olduğunu hatırladı.',soz:'…Komşu mu? O ZAMAN KOMŞU ÖDEYECEK!',ruh:'kizgin'};}para(-5);return {anlat:'Kimse sana inanmadı. Keçi bile.',soz:'Öde bakalım, keçi sahibi!'};}
+  if(k==='ode'){para(-5);return {anlat:'5 akçeyi verdin. Keçi sarığın kalanını da yedi.',soz:'Bu da yetmez ama… neyse.'};}
+  if(k==='al'){para(-10);egEkle('comert');return {anlat:'Keçiyi satın aldın. Tüccar şaşırdı, kalabalık alkışladı. Keçi seni sevmiş gibi.',soz:'Al ama sarık yediğini unutma, bu hayvan tehlikeli!',chg:[['🐐 Bir keçin oldu (kimse nedenini bilmiyor)',true]]};}
+  nm(1);return {anlat:'Keçiyi kucaklayıp koştun. Pazarın yarısı arkanızdan gülerek koştu. Sonra keçi seni bırakıp geri döndü.',soz:'Hırsız! Keçi hırsızı! …Hayır dur, o benim keçim değildi zaten.'};}});
+ekle({id:'h_sair',yer:['han'],w:2,kur:()=>({ad:'Gezgin şair',kim:'Kendinden çok emin',p:P('tuccar','sr'+S.gun,'mutlu'),
+ anlat:'Bir şair masana çıktı, senin şerefine kaside okumaya başladı. Kafiyeler… pek tutmuyor.',soz:'"Ey yiğit, yüzün ay gibi parlar / Kılıcın da… şey… çok güzel kesrer!" Bir akçe olsun efendim?',
+ sec:[['👏 Alkışla, 10 akçe ver','alkis',S.para<10?'paran yok':''],['🧐 Kafiyeyi düzelt','duzelt'],['🍷 Ona da bir kadeh ısmarla','ic',S.para<3?'paran yok':'']]}),
+ sec:(k)=>{if(k==='alkis'){para(-10);nm(1);egEkle('comert');return {anlat:'Şair öyle sevindi ki kasideyi baştan bir daha okudu. Han ahalisi senden nefret etti.',soz:'Adınızı bütün şehirlere duyuracağım! Yanlış telaffuzla ama.'};}
+  if(k==='duzelt'){kz('bilgi',3);return {anlat:'İki dizeyi düzelttin; şair donup kaldı, sonra seni kucakladı.',soz:'Üstadım! Bu kaside artık bizim! Telif yarı yarıya.'};}
+  para(-3);return {anlat:'Bir kadeh sonra şair ağlamaya başladı: aslında kasap olmak istermiş.',soz:'Babam "şair ol" dedi… Ben et kesmek isterdim…',ruh:'notr'};}});
+ekle({id:'h_ana',yer:['han','m_ibadet','pazar'],w:2,kur:()=>{const og=ad('e');return {ad:'Yaşlı kadın',kim:'Yol gözleyen ana',v:{og},p:P('kiz','an'+og,'korkmus'),
+ anlat:`Kapıda yaşlı bir kadın her gelen askere ${og} adında bir delikanlıyı soruyor. Sen o adı tanıyorsun: Geçen seferde düşenlerin listesindeydi.`,soz:`Oğlum ${og}… Uzun boylu, kara kaşlı. Gördün mü onu? Bayrama gelecekti…`,
+ sec:[['💔 Doğruyu söyle','dogru'],['🕯 "Görmedim, ama umut et"','umut'],['🤲 Kesesine para bırak, sessizce git','para',S.para<30?'30 akçe gerek':'']]};},
+ sec:(k,o)=>{const og=o.v.og;
+  if(k==='dogru'){nm(1);return {anlat:'Kadın bir süre hiçbir şey söylemedi. Sonra başörtüsünü düzeltti, elini öptü.',soz:`Allah razı olsun evladım. Bekletmedin beni. ${og}'um şehit… Mezarına bir dua okursun, olur mu?`,ruh:'notr'};}
+  if(k==='umut'){egEkle('comert');return {anlat:'Kadının yüzü aydınlandı. Yürüyüp gittin; içinde bir taş kaldı.',soz:'Gelir değil mi? Gelir… Ben kapıda beklerim.',ruh:'mutlu'};}
+  para(-30);egEkle('comert',2);nm(2);return {anlat:'Kesesine 30 akçe sıkıştırdın, kimse görmeden uzaklaştın.',soz:'(Arkandan bir dua duydun.)'};}});
+yol({id:'h_davulcu',w:2,kur:()=>({ad:'Küçük davulcu',kim:'Yolda yaralı',p:P('delikanli','dv'+S.gun,'korkmus'),
+ anlat:'Bir savaş yerinin kenarında, davulunu bırakmayan on iki yaşında bir çocuk. Bacağı yaralı; ordusu onu geride bırakmış.',soz:'Davulumu bırakırsam ağam kızar… Ama yürüyemiyorum…',
+ sec:[['🩹 Yarasını sar, yanına al','al'],['🏘 En yakın köye götür','koy'],['🪙 Biraz ekmek, biraz para bırak','birak']]}),
+ sec:(k)=>{if(k==='al'){egEkle('comert');nm(2);try{S.asker.moral=Math.min(100,S.asker.moral+6);}catch(e){}return {anlat:'Çocuğu atına aldın. Akşam ateş başında davulunu çaldı; askerlerin yüzü güldü.',soz:'Ben artık senin davulcunum ağam!',chg:[['⚑ Ordunun morali yükseldi',true]]};}
+  if(k==='koy'){yor(15);nm(1);egEkle('comert');return {anlat:'Yolunu uzatıp çocuğu bir köye bıraktın. Yaşlı bir kadın onu bağrına bastı.',soz:'Davulumu sana bırakayım mı? …Yok, bende kalsın. Seni hatırlarım.'};}
+  para(-5);return {anlat:'Eline ekmekle beş akçe bıraktın. Dönüp baktığında davulunu sarılmış, ağlıyordu.',soz:'(Yol boyunca o davulun sesini duyar gibi oldun.)'};}});
+
 /* ================= KANCA TETİKLEYİCİ ================= */
 let son='';
 const _r=render;render=function(){try{if(S&&S.ekran==='oyun'&&S.mod==='sehir'&&!S.olay161&&!S.konusma&&!S.sohbet&&!S.duello&&!S.savas&&!S.hikayeKart&&!S.olum&&!S.aktif){
@@ -19623,6 +19685,78 @@ const css=document.createElement('style');css.textContent=`.eg204{display:flex;g
 const _r2=render;render=function(){const x=_r2.apply(this,arguments);try{if(UI.sekme==='karakter'&&!S.panel){const app=document.getElementById('app');if(!app.querySelector('.eg204')){const e=eg();const d=document.createElement('div');d.className='eg204';
  d.innerHTML=Object.keys(EG).map(k=>`<span><b>${EG[k][0]} ${e[k]||0}</b>${EG[k][1]}</span>`).join('');const at=app.querySelector('.at203c');const h3=app.querySelector('.win h3');
  if(at&&at.parentNode)at.parentNode.insertBefore(d,at.nextSibling);else if(h3)h3.parentNode.insertBefore(d,h3.nextSibling);}}}catch(e){}return x;};
+})();
+
+/* ================= ADIM 205: SADE PAZAR (tek ekran, zıplamasız) =================
+   Üstte tek satır durum · kategori çipleri · mal kartları (2-3 sütun) · sabit yükseklikte al/sat paneli · altta 4 küçük düğme.
+   Eski ayrıntılı pazar "⋯ Ayrıntı" içinde durur (hiçbir sistem silinmedi). */
+(function(){
+if(typeof window==='undefined'||window.__pz205)return;window.__pz205=1;
+const gfn=a=>{try{return (0,eval)('typeof '+a+'==="function"?'+a+':null');}catch(e){return null;}};
+const eski=gfn('pazarHTML');if(!eski)return;
+function kart(c,g,sec){const sa=S.stok[g]||0,a=alis1(c,g),s=satis1(c,g),[bt,bc]=bolluk(c,g);const r=fiyat(c,g)/MALLAR[g].b;const ok=r<0.85?'<i class="pzu1">▼</i>':r>1.15?'<i class="pzd1">▲</i>':'';
+ return `<button class="pzm ${sec?'on':''}" data-a="pzsec" data-g="${g}"><span class="pzi">${ik(g)}</span><b>${MALLAR[g].ad}${ok}</b><small>${a} / ${s}</small>${sa?`<em>${sa}</em>`:''}${bt?`<u class="${bc}">${bt}</u>`:''}</button>`;}
+function panel(c,g){if(!g)return `<div class="pzp bos">Bir mala dokun.</div>`;const mesgul=!!S.aktif,n=UI.miktar||1,sa=S.stok[g]||0;
+ const [ka,ta]=topFiyat(c,g,n,1),[ks,ts]=topFiyat(c,g,Math.min(n,sa),-1);const m=S.maliyet[g]&&S.maliyet[g].a>0?S.maliyet[g].t/S.maliyet[g].a:null;let en=null;try{en=enIyiSatis(g);}catch(e){}
+ return `<div class="pzp"><div class="pzb"><span class="pzi">${ik(g)}</span><div><b>${MALLAR[g].ad}</b><small>Sende ${sa}${m?` · ort. ${Math.round(m)}`:''}${en?` · ${CITIES[en.c].ad} ${en.f}`:''}</small></div></div>
+ <div class="pzn"><button data-a="miktar" data-v="-5">−5</button><button data-a="miktar" data-v="-1">−1</button><b>${n}</b><button data-a="miktar" data-v="1">+1</button><button data-a="miktar" data-v="5">+5</button><button data-a="miktar" data-v="max">Tümü</button></div>
+ <div class="pzab"><button class="pzal" data-a="al" data-t="${g}" data-n="${n}" ${ka>0&&!mesgul?'':'disabled'}>Al ${ka}<small>${fmt(ta)} akçe</small></button><button class="pzsa" data-a="sat" data-t="${g}" data-n="${n}" ${ks>0&&!mesgul?'':'disabled'}>Sat ${ks}<small>${fmt(ts)} akçe${m&&ks?` (${isaret(Math.round(ts-m*ks))})`:''}</small></button></div></div>`;}
+function sade(){const c=S.sehir;try{pazarGor(c);}catch(e){}const kat=UI.pazarKat||'yemek';const e=erzakGun();
+ const L=Object.keys(MALLAR).filter(g=>!MALLAR[g].ozel&&MALLAR[g].kat===kat);
+ if(!UI.malSec||!L.includes(UI.malSec)){UI.malSec=L[0]||null;UI.miktar=1;}
+ const at=window.__at203?window.__at203():null;const kl=(S.kiliclar||[]).length;
+ return `<div class="pz205">
+ <div class="pzdur">💰 ${fmt(S.para)} · 🎒 ${Math.round(yuk())}/${Math.round(kapasite())}${yuk()>kapasite()?' ⚠':''} · 🍞 ${e!==null?e+' gün':yemekToplam()} · <span style="opacity:.7">fiyat al/sat</span></div>
+ <div class="pzkat">${KATLAR.map(([k,a])=>`<button class="${k===kat?'on':''}" data-a="pazarKat" data-k="${k}">${a}</button>`).join('')}</div>
+ <div class="pzgrid ${L.length>9?'dort':L.length>4?'uc':''}">${L.map(g=>kart(c,g,g===UI.malSec)).join('')}</div>
+ ${panel(c,UI.malSec)}
+ <div class="pzalt">${partiSayi()?`<button data-a="erzakAl" ${S.aktif?'disabled':''}>🍞<small>10 gün erzak</small></button>`:''}<button data-pz205="el">📦<small>Elimdekiler</small></button>${at?`<button data-sd203="atpazar">${at.ik}<small>At pazarı</small></button>`:''}<button data-pz205="ayr">⋯<small>${kl?'Silah, giysi':'Ayrıntı'}</small></button></div>
+ </div>`;}
+function elim(){const c=S.sehir;let h='';try{h=elimdekilerHTML(c);}catch(e){}const mesgul=!!S.aktif;
+ const kl=(S.kiliclar||[]).length?`<div class="sec"><h4>⚔ Silahların</h4>${S.kiliclar.map((w,i)=>`<button class="mini" data-a="kilicSat" data-i="${i}" ${mesgul?'disabled':''}>${silahIkon(w.t)} ${silahAd(w)} → ${silahFiyat(c,w)} akçe</button>`).join(' ')}</div>`:'';
+ return `<div class="pz205"><button class="chip pzgeri" data-pz205="ana">‹ Pazar</button>${h||'<p class="note">Satılacak ticaret malın yok.</p>'}${kl}</div>`;}
+window.__pzTmp=function(){try{if(typeof document==='undefined'||!document.body)return eski.apply(this,arguments);
+ if(UI.pz205==='ayr')return `<div class="pz205"><button class="chip pzgeri" data-pz205="ana">‹ Pazar</button></div>`+eski.apply(this,arguments);
+ if(UI.pz205==='el')return elim();return sade();}catch(e){if(window.console)console.error('pz205',e);return eski.apply(this,arguments);}};
+try{(0,eval)('pazarHTML=window.__pzTmp');}catch(e){}
+if(typeof document==='undefined'||!document.body)return;
+document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-pz205],[data-a="pzsec"]');if(!b)return;ev.preventDefault();ev.stopPropagation();
+ if(b.dataset.a==='pzsec'){if(UI.malSec!==b.dataset.g){UI.malSec=b.dataset.g;UI.miktar=1;}render();return;}
+ UI.pz205=b.dataset.pz205==='ana'?null:b.dataset.pz205;render();try{window.scrollTo(0,0);}catch(e){}},true);
+/* paneli terk edince sıfırla */
+const _r=render;render=function(){try{if(S&&S.panel!=='pazar'&&UI.pz205)UI.pz205=null;}catch(e){}const x=_r.apply(this,arguments);return x;};
+const css=document.createElement('style');css.textContent=`
+html body #app .win:has(.pz205 .pzgrid) .asahne,html body #app .win:has(.pz205 .pzgrid) .sfscene{display:none!important}
+.pz205{display:flex;flex-direction:column;gap:7px;padding:6px 8px 4px}
+.pzdur{text-align:center;font-size:13px;color:var(--muted,#c9b48a);background:rgba(0,0,0,.25);border-radius:9px;padding:4px}
+.pzkat{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+.pzkat button{border:1px solid rgba(201,162,39,.35);background:rgba(255,255,255,.04);color:inherit;border-radius:9px;padding:6px 0;font-size:11px;line-height:1.1;min-height:38px}
+.pzkat button.on{background:linear-gradient(180deg,#7a1f22,#4d1214);border-color:var(--accent,#c9a227);color:#f6e7c4;font-weight:700}
+.pzgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:5px}
+.pzgrid.uc{grid-template-columns:repeat(3,1fr)}.pzgrid.dort{grid-template-columns:repeat(4,1fr)}.pzgrid.dort .pzm{min-height:54px;padding:4px 1px}.pzgrid.dort .pzm b{font-size:11px}.pzgrid.dort .pzm u{display:none}
+.pzm{position:relative;display:flex;flex-direction:column;align-items:center;gap:1px;padding:5px 3px;border-radius:10px;border:1px solid rgba(201,162,39,.25);background:rgba(244,228,193,.05);color:inherit;font:inherit;min-height:62px}
+.pzgrid.uc .pzm{min-height:56px;padding:4px 2px}
+.pzm.on{border-color:var(--accent,#c9a227);background:rgba(201,162,39,.16);box-shadow:inset 0 0 0 1px rgba(201,162,39,.5)}
+.pzm .pzi{font-size:19px;line-height:1}.pzm b{font-size:13px;line-height:1.15;text-align:center}.pzm small{font-size:11px;color:var(--accent,#c9a227)}
+.pzm em{position:absolute;top:3px;right:4px;font-style:normal;font-size:11px;background:var(--accent,#c9a227);color:#1a1208;border-radius:7px;padding:0 4px;font-weight:700}
+.pzm u{position:absolute;top:3px;left:4px;text-decoration:none;font-size:11px;opacity:.85}.pzm u.bol{color:var(--green,#7fbf6a)}.pzm u.kit{color:var(--red,#d66)}
+.pzu1{font-style:normal;color:var(--green,#7fbf6a);margin-left:2px}.pzd1{font-style:normal;color:var(--red,#d66);margin-left:2px}
+.pzp{min-height:132px;box-sizing:border-box;border:1px solid rgba(201,162,39,.45);border-radius:12px;background:linear-gradient(180deg,rgba(244,228,193,.08),rgba(0,0,0,.2));padding:7px 8px;display:flex;flex-direction:column;gap:6px}
+.pzp.bos{align-items:center;justify-content:center;font-size:13px;opacity:.7}
+.pzb{display:flex;gap:8px;align-items:center}.pzb .pzi{font-size:28px}.pzb b{display:block;font-size:15px}.pzb small{font-size:11px;opacity:.8}
+.pzn{display:grid;grid-template-columns:1fr 1fr 1.2fr 1fr 1fr 1.4fr;gap:4px;align-items:center}
+.pzn button{min-height:32px;border-radius:8px;border:1px solid rgba(201,162,39,.35);background:rgba(255,255,255,.05);color:inherit;font:inherit;font-size:13px;padding:0}
+.pzn b{text-align:center;font-size:17px}
+.pzab{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.pzab button{min-height:44px;border-radius:10px;font:inherit;font-weight:700;font-size:15px;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1}
+.pzab small{font-weight:400;font-size:11px;opacity:.9}
+.pzal{border:1px solid #e0b354;background:linear-gradient(180deg,#d9a83f,#9c7020);color:#1d1407}
+.pzsa{border:1px solid rgba(201,162,39,.6);background:linear-gradient(180deg,#6b1b1e,#3f0f11);color:#f6e7c4}
+.pzab button[disabled]{opacity:.45}
+.pzalt{display:flex;gap:5px}.pzalt button{flex:1;min-height:44px;border-radius:10px;border:1px solid rgba(201,162,39,.3);background:rgba(255,255,255,.04);color:inherit;font:inherit;font-size:17px;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.05}
+.pzalt small{font-size:11px;opacity:.85}
+.pzgeri{align-self:flex-start;min-height:34px!important;width:auto!important}
+`;document.head.appendChild(css);
 })();
 
 /* ================= ADIM 202: DÖNEM VERİSİ TAZELEME =================
