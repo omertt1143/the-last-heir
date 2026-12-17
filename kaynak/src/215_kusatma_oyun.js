@@ -7,7 +7,7 @@
 (function(){
 if(typeof window==='undefined'||typeof document==='undefined'||!document.body||window.__ko215)return;window.__ko215=1;
 const R=Math.random,cl=(x,a,b)=>Math.max(a,Math.min(b,x)),rr=(a,b)=>a+Math.floor(R()*(b-a+1));
-const IMG={};function img(ad){if(IMG[ad]!==undefined)return IMG[ad];IMG[ad]=null;const i=new Image();i.onload=()=>{IMG[ad]=i;};i.onerror=()=>{IMG[ad]=false;};i.src='kart/kusatma/'+ad;return null;}
+const IMG={};function img(ad){try{const p=window.__kusParca&&window.__kusParca(ad.replace(/\.(png|webp)$/,''));if(p)return p;}catch(e){}if(IMG[ad]!==undefined)return IMG[ad];IMG[ad]=null;const i=new Image();i.onload=()=>{IMG[ad]=i;};i.onerror=()=>{IMG[ad]=false;};i.src='kart/kusatma/'+ad;return null;}
 const MOT=K=>{K.motor214=K.motor214||{};return K.motor214;};
 const muh=()=>{try{return muhEf();}catch(e){return 0;}};
 let G=null,raf=0;

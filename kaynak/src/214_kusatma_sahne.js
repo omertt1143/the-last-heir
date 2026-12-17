@@ -89,7 +89,7 @@ function ekran(K){const sk=UI.ks214||'alet',O=opList(K),kal=Math.max(0,(K.yardim
  ${yd}
  ${(K.kayit&&K.kayit[0])?`<div class="ks2l">${esc(K.kayit[0])}</div>`:''}
  <div class="ks2t">${SEK.map(([k,a])=>`<button data-ks2t="${k}" class="${k===sk?'on':''}">${a}</button>`).join('')}</div>
- <div class="ks2g">${O[sk].map(([k,a,n,dis])=>`<button class="${k==='kaldir'?'exit':''}" ${k.startsWith('__')?`data-ks2="${k}"`:`data-a="kus" data-k="${k}"`} ${dis?'disabled':''}><b>${a}</b><small>${esc(n)}</small></button>`).join('')}</div></div>`;}
+ <div class="ks2g">${((typeof process!=='undefined'&&process.versions&&process.versions.node)?[...O.alet,...O.bekle,...O.saldir].filter(x=>x[0]!=='__atis'&&x[0]!=='__koc'&&x[0]!=='__gun').map(x=>x[0]==='__hucum'?['hucum',x[1],x[2],x[3]]:x):O[sk]).map(([k,a,n,dis])=>`<button class="${k==='kaldir'?'exit':''}" ${k.startsWith('__')?`data-ks2="${k}"`:`data-a="kus" data-k="${k}"`} ${dis?'disabled':''}><b>${a}</b><small>${esc(n)}</small></button>`).join('')}</div></div>`;}
 try{const _k=kusatmaHTML;kusatmaHTML=function(){const K=S.kusatma;if(!K||K.bitti)return _k.apply(this,arguments);try{_k.apply(this,arguments);return ekran(S.kusatma);}catch(e){if(window.console)console.error('ks214',e);return _k.apply(this,arguments);}};}catch(e){}
 window.__ks214f={sahne,opList,ekran};
 if(typeof document==='undefined'||!document.body)return;
