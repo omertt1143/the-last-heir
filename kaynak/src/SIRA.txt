@@ -210,5 +210,6 @@
 213_gorev_dugme.js
 214_kusatma_sahne.js
 215_kusatma_oyun.js
+216_kusatma_cephe.js
 202_donem_tazele.js
 999_son.html

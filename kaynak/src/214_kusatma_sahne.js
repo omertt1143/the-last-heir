@@ -86,7 +86,7 @@ function ekran(K){const sk=UI.ks214||'alet',O=opList(K),kal=Math.max(0,(K.yardim
  const kalErz=Math.max(0,K.yemek||0),mx=26+((()=>{try{return CITY_EK[K.sehir].b;}catch(e){return 3;}})())*3;
  return `<div class="win ks214"><h3>❖ Kuşatma · ${esc(K.ad)} · ${K.gun||0}. gün</h3><div class="ks2sahne">${sahne(K)}
  <div class="ks2st">${st('🧱','Sur',Math.round(K.sur),K.sur,'#c9b48a')}${st('🛡','Savunan',K.garnizon,(K.garnizon/(K.ilk||1))*100,'#d0553a')}${st('💪','Moral',Math.round(K.moral),K.moral,'#e8c25a')}${st('🍞','Erzak',(kes||K.gun>5)?kalErz+'g':'?',kalErz/mx*100,'#c9a24a')}${st('⛺','Kamp',Math.round(100-(K.hast||0)),100-(K.hast||0),'#6fd18a')}</div></div>
- ${yd}<div class="ks2o">Ordun <b>${orduSay()}</b> · moral ${Math.round(S.asker.moral)} · erzak ${(()=>{try{return erzakGun()||0;}catch(e){return 0;}})()} gün</div>
+ ${yd}
  ${(K.kayit&&K.kayit[0])?`<div class="ks2l">${esc(K.kayit[0])}</div>`:''}
  <div class="ks2t">${SEK.map(([k,a])=>`<button data-ks2t="${k}" class="${k===sk?'on':''}">${a}</button>`).join('')}</div>
  <div class="ks2g">${O[sk].map(([k,a,n,dis])=>`<button class="${k==='kaldir'?'exit':''}" ${k.startsWith('__')?`data-ks2="${k}"`:`data-a="kus" data-k="${k}"`} ${dis?'disabled':''}><b>${a}</b><small>${esc(n)}</small></button>`).join('')}</div></div>`;}
@@ -131,7 +131,7 @@ const css=document.createElement('style');css.textContent=`
 .ks214{padding-bottom:6px}.ks214>h3{margin-bottom:4px}
 .ks2sahne{position:relative;border-radius:12px;overflow:hidden;border:1px solid rgba(224,179,84,.5);margin:0 0 6px}
 .ks214s{display:block;width:100%;height:auto;aspect-ratio:400/230}
-.ks2st{position:absolute;left:0;right:0;top:0;display:grid;grid-template-columns:repeat(5,1fr);gap:3px;padding:4px;background:linear-gradient(180deg,rgba(10,6,3,.78),rgba(10,6,3,0))}
+.ks2st{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;padding:4px 4px 3px;background:rgba(10,6,3,.85);border-top:1px solid rgba(224,179,84,.35)}
 .ks2c{text-align:center;color:#f3e2b8;line-height:1.05}.ks2c i{font-style:normal;font-size:12px}.ks2c b{display:block;font-size:14px}.ks2c small{font-size:9.5px;opacity:.8}
 .ks2b{display:block;height:3px;border-radius:2px;background:rgba(255,255,255,.15);margin:2px 3px}.ks2b u{display:block;height:100%;border-radius:2px;text-decoration:none}
 .ks2u{font-size:12.5px;padding:4px 8px;border-radius:8px;background:rgba(255,255,255,.05);margin:0 0 4px}.ks2u.kirmizi{background:rgba(179,38,30,.25);color:#ffb4a0;font-weight:700}
