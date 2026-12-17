@@ -34,7 +34,7 @@ document.addEventListener('click',ev=>{try{if(!S||S.ekran!=='oyun'||S.mod!=='dun
  const sv=ev.target.closest&&ev.target.closest('.harkap svg');if(!sv)return;if(ev.target.closest('[data-c],[data-y],[data-a],button'))return;
  const x=ev.clientX,y=ev.clientY;let best=null,bd=1e9;
  sv.querySelectorAll('[data-c],[data-y]').forEach(e=>{const r=e.getBoundingClientRect();if(!r.width&&!r.height)return;const cx=r.left+r.width/2,cy=r.top+r.height/2,d=(cx-x)**2+(cy-y)**2;if(d<bd){bd=d;best=e;}});
- if(best&&bd<70*70){ev.stopPropagation();ev.preventDefault();best.dispatchEvent(new MouseEvent('click',{bubbles:true,cancelable:true,clientX:x,clientY:y}));}}catch(e){}},true);
+ if(best&&bd<38*38){ev.stopPropagation();ev.preventDefault();best.dispatchEvent(new MouseEvent('click',{bubbles:true,cancelable:true,clientX:x,clientY:y}));}}catch(e){}},true);
 /* ---------- yolculuk sınıfı ---------- */
 const _r=render;render=function(){const x=_r.apply(this,arguments);try{document.body.classList.toggle('harYol',!!(S&&S.aktif&&S.aktif.tur==='yol'));}catch(e){}return x;};
 })();
