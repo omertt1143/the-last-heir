@@ -204,5 +204,6 @@
 207_bannerlord_ek.js
 208_bannerlord2.js
 209_ilk_hedef.js
+210_sirlar.js
 202_donem_tazele.js
 999_son.html

@@ -17,7 +17,8 @@ function uygula(){try{
  const var_=new Set([...w.querySelectorAll('.sehirtiles [data-b]')].map(b=>b.dataset.b));const v=k=>!var_.size||var_.has(k);
  let L=ANA.filter(x=>v(x[0]));for(const y of YEDEK){if(L.length>=5)break;if(v(y[0])&&!L.some(z=>z[0]===y[0]))L.push(y);}L=L.slice(0,5);
  const h=`<div class="sh200">${L.map(([k,i,ad,alt,img])=>`<button class="sh200b" data-b="${k}" style="background-image:linear-gradient(180deg,rgba(10,6,3,.05) 25%,rgba(10,6,3,.88)),url(${img})"><i>${i}</i><b>${ad}</b><small>${alt}</small></button>`).join('')}
-  <button class="sh200b sh200x" data-sh200="diger"><i>➕</i><b>Diğer</b><small>tüccar, demirci, atölye, sarraf, mülk…</small></button></div>`;
+</div>${(()=>{const K=[...w.querySelectorAll('.sehirtiles [data-b]')].filter(e=>!L.some(z=>z[0]===e.dataset.b));if(!K.length)return '';
+  return `<div class="sh200k">${K.map(e=>{const ik=(e.querySelector('i,.ik,span')||{}).textContent||'';const ad=(e.querySelector('b,strong')||{}).textContent||e.dataset.b;return `<button data-b="${e.dataset.b}"><i>${ik.trim().slice(0,2)}</i><span>${ad.trim().replace(/[<>&"]/g,'')}</span></button>`;}).join('')}</div>`;})()}`;
  sm.style.display='none';sm.insertAdjacentHTML('beforebegin',h);
  const sv=w.querySelector(':scope > svg');if(sv){sv.setAttribute('preserveAspectRatio','xMidYMid slice');sv.classList.add('sh200sv');}}catch(e){}
  try{document.body.classList.toggle('sh200on',!!document.querySelector('#app .win .sh200'));}catch(e){}}
@@ -34,6 +35,6 @@ const st=document.createElement('style');st.textContent=`
 .sh200b:active{transform:scale(.98)}
 body.sh200on #app .win>svg.sh200sv{height:118px!important;width:100%}
 .ks-semt .sh200g{grid-column:1/-1!important;min-height:38px!important;height:38px!important;padding:4px 12px!important;justify-content:flex-start!important;width:auto!important}
-.sh200x{background:linear-gradient(160deg,#3a2614,#1c120a)}.sh200x i{position:static;margin-bottom:auto}`;document.head.appendChild(st);
+.sh200:has(+.sh200k) .sh200b{height:clamp(62px,8.6vh,88px)}.sh200:has(+.sh200k) .sh200b i{width:25px;height:25px;font-size:14px;top:5px;left:6px}.sh200k{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:2px 0 6px}.sh200k button{display:flex;align-items:center;gap:6px;min-height:38px;padding:3px 8px;border-radius:10px;border:1px solid rgba(224,179,84,.45);background:linear-gradient(160deg,#3a2614,#1c120a);color:#f6e7c4;font:inherit;font-size:13px;font-weight:700;text-align:left;overflow:hidden}.sh200k i{font-style:normal;font-size:16px}.sh200k span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}`;document.head.appendChild(st);
 window.__ss200={uygula};
 })();
