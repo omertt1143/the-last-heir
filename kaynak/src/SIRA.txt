@@ -193,6 +193,7 @@
 194_ortak_sefer.js
 195_eskiya_ini.js
 196_duzen.js
+197b_hepsi_acik.js
 198_harita_sade.js
 199_yol.js
 200_sehir_sade.js

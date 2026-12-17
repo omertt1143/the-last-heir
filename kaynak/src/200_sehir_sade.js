@@ -15,10 +15,10 @@ function uygula(){try{
   if(UI.sh200d&&!UI.semt&&!sm.querySelector('.sh200g')){sm.insertAdjacentHTML('afterbegin','<button class="ks-geri sh200g" data-sh200="ana">‹ Şehir</button>');}return;}
  if(w.querySelector('.sh200'))return;
  const var_=new Set([...w.querySelectorAll('.sehirtiles [data-b]')].map(b=>b.dataset.b));const v=k=>!var_.size||var_.has(k);
- let L=ANA.filter(x=>v(x[0]));for(const y of YEDEK){if(L.length>=5)break;if(v(y[0])&&!L.some(z=>z[0]===y[0]))L.push(y);}L=L.slice(0,5);
+ let L=ANA.slice(0,5);/* ana yapılar her zaman görünür (kilit yok) */
  const h=`<div class="sh200">${L.map(([k,i,ad,alt,img])=>`<button class="sh200b" data-b="${k}" style="background-image:linear-gradient(180deg,rgba(10,6,3,.05) 25%,rgba(10,6,3,.88)),url(${img})"><i>${i}</i><b>${ad}</b><small>${alt}</small></button>`).join('')}
-</div>${(()=>{const K=[...w.querySelectorAll('.sehirtiles [data-b]')].filter(e=>!L.some(z=>z[0]===e.dataset.b));if(!K.length)return '';
-  return `<div class="sh200k">${K.map(e=>{const ik=(e.querySelector('i,.ik,span')||{}).textContent||'';const ad=(e.querySelector('b,strong')||{}).textContent||e.dataset.b;return `<button data-b="${e.dataset.b}"><i>${ik.trim().slice(0,2)}</i><span>${ad.trim().replace(/[<>&"]/g,'')}</span></button>`;}).join('')}</div>`;})()}`;
+</div>${(()=>{const K=[...w.querySelectorAll('.sehirtiles [data-b],.sehirtiles [data-a="dunyayaCik"]')].filter(e=>!L.some(z=>z[0]===e.dataset.b));const hb=K.find(e=>e.dataset.a==='dunyayaCik');
+  return `<div class="sh200k">${hb?'':'<button data-a="dunyayaCik"><i>🗺</i><span>Harita</span></button>'}${K.map(e=>{const ik=(e.querySelector('i,.ik,span')||{}).textContent||'';const ad=(e.querySelector('b,strong')||{}).textContent||e.dataset.b;return `<button ${e.dataset.b?`data-b="${e.dataset.b}"`:`data-a="${e.dataset.a}"`}><i>${ik.trim().slice(0,2)}</i><span>${ad.trim().replace(/[<>&"]/g,'')}</span></button>`;}).join('')}</div>`;})()}`;
  sm.style.display='none';sm.insertAdjacentHTML('beforebegin',h);
  const sv=w.querySelector(':scope > svg');if(sv){sv.setAttribute('preserveAspectRatio','xMidYMid slice');sv.classList.add('sh200sv');}}catch(e){}
  try{document.body.classList.toggle('sh200on',!!document.querySelector('#app .win .sh200'));}catch(e){}}

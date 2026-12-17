@@ -3209,6 +3209,7 @@ const HIKAYE=[
  {n:22,hedef:'Dünyanın yarısına hükmet: 22 şehir.',kart:['Son rüya. Yaşlı adam gülümsüyor.','“Gördüğün rüya gerçek oldu. Artık ben senim, sen de ben.”','Uyandığında saray sessizdi. Pencereden bakınca bütün dünya ayaklarının altındaydı.'],odul:{itibar:2000,para:10000},son:true}];
 function hikayeHedef(){const I=S.intikam;if(I&&!I.bitti)return null;const a=S.hikaye||0;return HIKAYE[a]||null;}
 function hikayeKontrol(){if(!S||!S.intikam||!S.intikam.bitti)return;S.hikaye=S.hikaye||0;
+ if(!S.hikayeAcildi&&S.intikam.iptal){S.hikayeAcildi=true;return;}
  if(!S.hikayeAcildi){S.hikayeAcildi=true;S.hikayeKart={baslik:'Rüya · Yolun ikinci yarısı',satir:HIKAYE[0].kart,dugme:'Uyan'};return;}
  const H=HIKAYE[S.hikaye];if(!H)return;const L=mulkler();
  const ok=H.cap?L.some(c=>CITY_EK[c].b>=3):H.n===3?L.length>=3&&!!S.devlet:L.length>=H.n;
@@ -18683,6 +18684,23 @@ html body .giris.g2.kt .g2btn.yeni:not(.bas) .g2m{gap:2px!important}
   im.onerror=()=>{CEP.delete(u);setTimeout(()=>{try{if(S&&S.duello)render();}catch(e){}},700);};im.src=u;return false;}
  setInterval(()=>{try{if(typeof S==='undefined'||!S||!S.duello)return;document.querySelectorAll('.duelfs image').forEach(e=>{const u=e.getAttribute('href')||e.getAttribute('xlink:href');if(u&&/kart\/duel\//.test(u))tut(u);});}catch(e){}},400);})();
 
+/* ================= ADIM 197b: HER ŞEY BAŞTAN AÇIK =================
+   Hazır kayıtlar kaldırılınca bu kısım da yanlışlıkla gitmişti; geri geldi: hikâye zinciri, kademeli açılma ve öğretici yok. */
+(function(){
+if(typeof window==='undefined'||window.__ha197b)return;window.__ha197b=1;
+/* Bannerlord gibi: her şey baştan açık, kademeli açılan hikâye zinciri yok (Ayarlar › Özellikler'den geri alınabilir) */
+/* Kullanıcı isteği: kademeli açılma, hikâye zinciri ve başlangıç öğreticisi TAMAMEN kalktı; oyunun başından her şey açık. */
+try{if(typeof CFG!=='undefined'){if(CFG.hepsiAcik!==true||!CFG.bl197){CFG.hepsiAcik=true;CFG.bl197=1;cfgKaydet();}}}catch(e){}
+function zincirTemizle(){try{if(typeof S==='undefined'||!S||S.ekran!=='oyun')return;let deg=false;
+ if(S.zincir){const zk=S.hikayeKart&&S.hikayeKart.zk;S.zincir=null;if(zk)S.hikayeKart=null;deg=true;}
+ if(S.ogretici&&!S.duello&&!S.ikna&&!S.savas){S.ogretici=null;deg=true;}
+ if(S.acik&&typeof KILIT!=='undefined'){try{KILIT.forEach(K=>{if(S.acik[K.id]==null){S.acik[K.id]=S.gun||0;deg=true;}});}catch(e){}}
+ if(deg){try{kaydet();}catch(e){}}}catch(e){}}
+try{const _rz=render;render=function(){zincirTemizle();try{if(typeof CFG!=='undefined')CFG.hepsiAcik=true;}catch(e){}return _rz.apply(this,arguments);};}catch(e){}
+if(document.body&&document.addEventListener)document.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-a="hepsiAcik"]');if(b){ev.stopImmediatePropagation();ev.preventDefault();}},true);
+if(document.head){const s2=document.createElement('style');s2.textContent='.seg:has([data-a="hepsiAcik"]),label:has(+ .seg [data-a="hepsiAcik"]){display:none!important}';document.head.appendChild(s2);}
+})();
+
 /* ================= ADIM 198: SADE HARİTA =================
    Kullanıcı isteği: haritada bir şehre (ya da yere) dokunmadıkça hiçbir alt pencere yok; en üstte yalnız 🔍.
    · Şehir/yer seçilince alt kart açılır: yalnız yola çık, şehre gir, kuşat gibi işler. Renk açıklaması, uzun yazı,
@@ -18882,10 +18900,10 @@ function uygula(){try{
   if(UI.sh200d&&!UI.semt&&!sm.querySelector('.sh200g')){sm.insertAdjacentHTML('afterbegin','<button class="ks-geri sh200g" data-sh200="ana">‹ Şehir</button>');}return;}
  if(w.querySelector('.sh200'))return;
  const var_=new Set([...w.querySelectorAll('.sehirtiles [data-b]')].map(b=>b.dataset.b));const v=k=>!var_.size||var_.has(k);
- let L=ANA.filter(x=>v(x[0]));for(const y of YEDEK){if(L.length>=5)break;if(v(y[0])&&!L.some(z=>z[0]===y[0]))L.push(y);}L=L.slice(0,5);
+ let L=ANA.slice(0,5);/* ana yapılar her zaman görünür (kilit yok) */
  const h=`<div class="sh200">${L.map(([k,i,ad,alt,img])=>`<button class="sh200b" data-b="${k}" style="background-image:linear-gradient(180deg,rgba(10,6,3,.05) 25%,rgba(10,6,3,.88)),url(${img})"><i>${i}</i><b>${ad}</b><small>${alt}</small></button>`).join('')}
-</div>${(()=>{const K=[...w.querySelectorAll('.sehirtiles [data-b]')].filter(e=>!L.some(z=>z[0]===e.dataset.b));if(!K.length)return '';
-  return `<div class="sh200k">${K.map(e=>{const ik=(e.querySelector('i,.ik,span')||{}).textContent||'';const ad=(e.querySelector('b,strong')||{}).textContent||e.dataset.b;return `<button data-b="${e.dataset.b}"><i>${ik.trim().slice(0,2)}</i><span>${ad.trim().replace(/[<>&"]/g,'')}</span></button>`;}).join('')}</div>`;})()}`;
+</div>${(()=>{const K=[...w.querySelectorAll('.sehirtiles [data-b],.sehirtiles [data-a="dunyayaCik"]')].filter(e=>!L.some(z=>z[0]===e.dataset.b));const hb=K.find(e=>e.dataset.a==='dunyayaCik');
+  return `<div class="sh200k">${hb?'':'<button data-a="dunyayaCik"><i>🗺</i><span>Harita</span></button>'}${K.map(e=>{const ik=(e.querySelector('i,.ik,span')||{}).textContent||'';const ad=(e.querySelector('b,strong')||{}).textContent||e.dataset.b;return `<button ${e.dataset.b?`data-b="${e.dataset.b}"`:`data-a="${e.dataset.a}"`}><i>${ik.trim().slice(0,2)}</i><span>${ad.trim().replace(/[<>&"]/g,'')}</span></button>`;}).join('')}</div>`;})()}`;
  sm.style.display='none';sm.insertAdjacentHTML('beforebegin',h);
  const sv=w.querySelector(':scope > svg');if(sv){sv.setAttribute('preserveAspectRatio','xMidYMid slice');sv.classList.add('sh200sv');}}catch(e){}
  try{document.body.classList.toggle('sh200on',!!document.querySelector('#app .win .sh200'));}catch(e){}}

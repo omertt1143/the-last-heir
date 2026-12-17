@@ -125,6 +125,7 @@ const HIKAYE=[
  {n:22,hedef:'Dünyanın yarısına hükmet: 22 şehir.',kart:['Son rüya. Yaşlı adam gülümsüyor.','“Gördüğün rüya gerçek oldu. Artık ben senim, sen de ben.”','Uyandığında saray sessizdi. Pencereden bakınca bütün dünya ayaklarının altındaydı.'],odul:{itibar:2000,para:10000},son:true}];
 function hikayeHedef(){const I=S.intikam;if(I&&!I.bitti)return null;const a=S.hikaye||0;return HIKAYE[a]||null;}
 function hikayeKontrol(){if(!S||!S.intikam||!S.intikam.bitti)return;S.hikaye=S.hikaye||0;
+ if(!S.hikayeAcildi&&S.intikam.iptal){S.hikayeAcildi=true;return;}
  if(!S.hikayeAcildi){S.hikayeAcildi=true;S.hikayeKart={baslik:'Rüya · Yolun ikinci yarısı',satir:HIKAYE[0].kart,dugme:'Uyan'};return;}
  const H=HIKAYE[S.hikaye];if(!H)return;const L=mulkler();
  const ok=H.cap?L.some(c=>CITY_EK[c].b>=3):H.n===3?L.length>=3&&!!S.devlet:L.length>=H.n;
