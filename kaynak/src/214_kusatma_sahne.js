@@ -74,7 +74,7 @@ function efekt(K,W,H,sur){let s='';const ates=sur<60?[[134,100]]:[];if(sur<35)at
 function opList(K){const e=(()=>{try{return erzakGun();}catch(x){return 0;}})(),M=MOT(K),atisOk=(M.mancinik||M.top||M.koc)&&K.atis214!==K.gun;
  const sizOk=(S.beceri.izsurme||0)>=200||(S.yoldas||[]).some(y=>y.uzm==='izsurme');
  return {alet:[['koc','🪵 Koçbaşı',`6 kereste, 2 demir · 2 gün${M.koc?' · kuruldu':''}`],['mancinik','🏗 Mancınık',`12 kereste, 4 demir · müh. 100 (${muh()})${M.mancinik?' · kuruldu':''}`],['top','💣 Balyemez top',`10 demir, 4 kömür · müh. 300${M.top?' · döküldü':''}`],
-   ['__atis','🎯 Atış yap',atisOk?'mini oyun · 3 atış, bugün hazır':(M.mancinik||M.top||M.koc)?'bugün atıldı · yarın tekrar':'önce bir alet kur',!atisOk]],
+   ['__atis','🎯 Nişan al, at',(M.mancinik||M.top)?(K.atis214!==K.gun?'açı + güç + rüzgâr · 3 atış':'bugün atıldı · yarın'):'önce mancınık ya da top',!((M.mancinik||M.top)&&K.atis214!==K.gun)],['__koc','🪵 Koçbaşıyla saldır',M.koc?(K.koc215!==K.gun?'ilerle · dur · vur — kapıyı kır':'bugün denendi · yarın'):'önce koçbaşı kur',!(M.koc&&K.koc215!==K.gun)]],
   bekle:[['__gun','⏳ 1 gün bekle','kale aç kalır, sen erzak yersin'],['abluka','⛺ Sıkı abluka',`5 gün · ${e||0} günlük erzağın var`],['tahkim','🛡 Kampı tahkim et',K.tahkim?'yapıldı':'150 akçe',K.tahkim],['kesif','🔭 İzci gönder','50 akçe · yardım ordusunu öğren'],
    ...(K.yardimDurum==='yolda'?[['karsila','⚔ Yardım ordusunu karşıla','arazide meydan savaşı']]:[])],
   saldir:[['__hucum','🪜 Hücum et',`merdiven mini oyunu · sur ×${(1+K.sur/55).toFixed(1)} kayıp`],['siz','🌙 Gece sız',K.sizdi?'denendi':`iz sürme 200 (${sizOk?'var':'yok'})`,K.sizdi],['rusvet','💰 Rüşvet',K.rusvet?'denendi':`${fk((K.garnizon||0)*12)} akçe · hitabet 120`,K.rusvet],['teslim','🏳 Teslim çağrısı','savunan ¼ altı ya da moral 25 altı'],['kaldir','↩ Kuşatmayı kaldır','şehre dön']]};}
@@ -125,7 +125,7 @@ function bitir(){const K=S.kusatma,G=MG;ov(null);if(!K)return;let m='';
  try{yap(()=>{const r=kusEylem('hucum');return (on+(eski!==K.sur?` (sur ${Math.round(eski)} → ${Math.round(K.sur)})`:'')+(r?' '+r:''));});}catch(e){render();}}
 document.addEventListener('click',ev=>{const t=ev.target.closest&&ev.target.closest('[data-ks2t],[data-ks2],[data-mg]');if(!t)return;ev.preventDefault();ev.stopPropagation();
  if(t.dataset.ks2t){UI.ks214=t.dataset.ks2t;render();return;}
- const a=t.dataset.ks2;if(a==='__atis')return atisBaslat();if(a==='__hucum')return hucumBaslat();if(a==='__gun'){try{yap(()=>{kusGun(1);return 'Bir gün bekledin. '+((S.kusatma&&S.kusatma.kayit&&S.kusatma.kayit[0])||'');});}catch(e){}return;}
+ const a=t.dataset.ks2;if(a==='__atis')return (window.__nisan215?window.__nisan215():atisBaslat());if(a==='__koc')return window.__koc215&&window.__koc215();if(a==='__hucum')return hucumBaslat();if(a==='__gun'){try{yap(()=>{kusGun(1);return 'Bir gün bekledin. '+((S.kusatma&&S.kusatma.kayit&&S.kusatma.kayit[0])||'');});}catch(e){}return;}
  const g=t.dataset.mg;if(g==='at')return vur();if(g==='vazgec'){ov(null);return;}},true);
 const css=document.createElement('style');css.textContent=`
 .ks214{padding-bottom:6px}.ks214>h3{margin-bottom:4px}
