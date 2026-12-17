@@ -4606,7 +4606,7 @@ for(const k in KITAPLAR)KITAPLAR[k].f=Math.round(KITAPLAR[k].f*2.2);
 function sahafKitaplari(c){const kul=SEHIR_KULTUR(c),d=Math.floor(S.gun/75);return Object.keys(KITAPLAR).filter(k=>KITAPLAR[k].kul.includes(kul)&&hsh(c+k+d)%100<(KITAPLAR[k].f>=700?14:24)).slice(0,2);}
 function kitapNot(K){return Object.entries(K.b).map(([k,v])=>`${SKAD(k)} +${v}`).join(', ');}
 function sahafHTML(){const c=S.sehir,mesgul=!!S.aktif;S.kitaplar=S.kitaplar||[];S.okunan=S.okunan||[];const L=sahafKitaplari(c);
- const satir=k=>{const K=KITAPLAR[k],var_=S.kitaplar.includes(k),ok=S.okunan.includes(k);return `<div class="kitap"><span class="kik">${K.ik}</span><span><b>${K.ad}</b><small>${K.yazar} · ${kitapNot(K)} · ${K.gun} günde okunur</small></span>${ok?'<span class="tag">okundu</span>':var_?`<button class="mini" data-a="kitapOku" data-k="${k}" ${mesgul?'disabled':''}>📖 Oku</button>`:`<button class="mini" data-a="kitapAl" data-k="${k}" ${S.para>=K.f&&!mesgul?'':'disabled'}>${K.f} akçe</button>`}</div>`;};
+ const satir=k=>{const K=KITAPLAR[k],var_=S.kitaplar.includes(k),ok=S.okunan.includes(k);if(!K)return "";return `<div class="kitap"><span class="kik">${K.ik}</span><span><b>${K.ad}</b><small>${K.yazar} · ${kitapNot(K)} · ${K.gun} günde okunur</small></span>${ok?'<span class="tag">okundu</span>':var_?`<button class="mini" data-a="kitapOku" data-k="${k}" ${mesgul?'disabled':''}>📖 Oku</button>`:`<button class="mini" data-a="kitapAl" data-k="${k}" ${S.para>=K.f&&!mesgul?'':'disabled'}>${K.f} akçe</button>`}</div>`;};
  const benim=S.kitaplar.filter(k=>!S.okunan.includes(k)&&!L.includes(k));
  return `<div class="tx"><p>Sahafın tozlu raflarında elyazması kitaplar. Taktik, siyaset ve hitabet ancak okuyarak ya da bir ustadan ders alarak öğrenilir; savaş meydanı ancak bildiğini pekiştirir.</p></div><div class="sec">${L.length?L.map(satir).join(''):'<p class="note">Sahafın rafları bu sefer boş. Değerli yazma eserler çok nadir bulunur; bir ay sonra ya da başka şehirde dene. Âlimler ve hükümdarlar bazen kitap hediye eder.</p>'}</div>${benim.length?`<div class="sec"><h4>📚 Okunmamış kitapların</h4>${benim.map(satir).join('')}</div>`:''}`;}
 function kitapBitir(k){const K=KITAPLAR[k];S.okunan=S.okunan||[];if(!S.okunan.includes(k))S.okunan.push(k);for(const b in K.b)beceriArt(b,K.b[b]);enerjiYenile(30);return `${K.yazar}, ${K.ad} kitabını bitirdin: ${kitapNot(K)}.`;}
@@ -19083,6 +19083,13 @@ html body #app .win .ak201yok.ak201yok,html body.panelkomp #app .win .ak201yok.a
 .ak201g span{margin-left:auto;opacity:.85;font-size:13px}`;document.head.appendChild(st);
 window.__as201={uygula,KAPI};
 })();
+
+/* ================= ADIM 202: DÖNEM VERİSİ TAZELEME =================
+   Hata: 1550 dönem paketi, modüllerin yarısı yüklenmişken (ADIM 117) anlık kopya alıyordu. Dönem seçilince (her yeni oyunda)
+   bu eski kopya geri yazılıyor, sonradan eklenen içerik (🏠 Evin yapısı, yeni kitaplar, yeni yapı/eşya listeleri) siliniyordu:
+   "Evin" lord salonunu açıyor, sahafta bilinmeyen kitap yüzünden ekran çöküyordu. Çözüm: bütün modüller yüklendikten sonra kopyayı yeniden al.
+   Bu dosya derleme sırasında hep EN SONA yakın kalmalı. */
+(function(){try{const D=window.DONEM;if(D&&D.al&&D.veriAl&&D.al('d1550')){D.al('d1550').veri=D.veriAl();}}catch(e){if(window.console)console.error('donem tazele',e);}})();
 
 </script>
 <script>
