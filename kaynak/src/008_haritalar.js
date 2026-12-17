@@ -1,0 +1,2 @@
+/* ================= HARİTALAR ================= */
+(function(){const kop={budin:'belgrad',venedik:'selanik',zara:'selanik',kandiye:'izmir',viyana:'edirne',prag:'belgrad',nurnberg:'konya',moskova:'ankara',novgorod:'edirne',smolensk:'bursa',bahcesaray:'bursa',orkapi:'konya',tebriz:'halep',kazvin:'konya',isfahan:'halep'};for(const c in kop)SEHIR_YERLESIM[c]=JSON.parse(JSON.stringify(SEHIR_YERLESIM[kop[c]]));})();

@@ -1,0 +1,3 @@
+/* ================= ARAZİ VE DÜZEN ================= */
+const ARAZI={ova:{ad:'Açık ova',ik:'🌾',not:'Süvari için ideal: kanat saldırısı +%25.'},tepe:{ad:'Tepelik',ik:'⛰',not:'Okçular yukarıdan ok yağdırır: okçu emri +%30.'},orman:{ad:'Ormanlık',ik:'🌲',not:'Süvari zorlanır (−%30); ilk turda pusu kurulabilir.'},gecit:{ad:'Dar geçit',ik:'🏞',not:'Piyade duvarı geçilmez: merkez +%25, kayıpların az.'}};
+const DUZEN={hilal:{ad:'Hilal düzeni',not:'Kanatlar önde: kanat saldırısı +%20.'},kalkan:{ad:'Kalkan duvarı',not:'Piyade önde: kayıpların %25 az, saldırın %10 zayıf.'},yay:{ad:'Okçular yüksekte',not:'Okçu emri +%25.'}};

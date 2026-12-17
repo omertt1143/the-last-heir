@@ -1,0 +1,17 @@
+/* ================= HANCIYLA KONUŞMA ================= */
+function hanciAc(){const c=S.sehir,[,hc]=HANLAR[c];S.hanciGun[c]=S.gun;S.hanciKonus={c,sorulan:[],keyif:false,ruh:'notr',satir:[{kim:'o',m:`"Hoş geldin yolcu! Ocak sıcak, çorba hazır. Ne istersin, ne sorarsın?"`}]};}
+function hanciKonu(k){const H=S.hanciKonus,c=H.c,E=CITY_EK[c];if(H.sorulan.includes(k))return;H.sorulan.push(k);kazan('hitabet',3);let sen,o,ruh='notr';
+ let ucuz=null,pah=null;for(const g in MALLAR){if(MALLAR[g].ozel)continue;const r=fiyat(c,g)/MALLAR[g].b;if(!ucuz||r<ucuz.r)ucuz={g,r};if(!pah||r>pah.r)pah={g,r};}
+ if(k==='haber'){sen='Çarşıda ne var ne yok?';const sk=S.sok.find(x=>x.c===c);o=`"Bu aralar ${MALLAR[ucuz.g].ad.toLowerCase()} su gibi, ama ${MALLAR[pah.g].ad.toLowerCase()} arasan bulamazsın.${sk?' Duydun mu? '+sk.metin:''}${H.keyif?` Sana bir sır: ${KOYLER[c][0][1]} köyünden yarın yeni mal gelecekmiş.`:''}"`;}
+ else if(k==='lord'){sen=`${E.unvan} ${E.lord} nasıl biridir?`;const il=S.lordIliski[c]||0;o=il>=30?`"Senden iyi söz ettiğini duydum. Kapısı sana açık."`:`"Kimsesizlere kapı açmaz; ama güzel bir hediye, hele bir kolye, gönlünü yumuşatır.${H.keyif?' Kâtibine on beş akçe sıkıştır, gerisi kolay.':''}"`;}
+ else if(k==='dedikodu'){sen='Başka şehirlerden ne haber?';let m=dedikoduUret();if(H.keyif){const d=S.dedikodu[0];if(d)d.guvenilir=true;}o=`"Bir kervancı anlattı: ${m}"${H.keyif?' Kadehini kaldırdı: "Bu doğrudur, ben derim."':''}`;}
+ else if(k==='intikam'){sen=S.intikam&&S.intikam.asama===0?'Kollarında kızıl akrep dövmesi olan adamları duydun mu?':`${CETE.ad} çetesi hâlâ orada mı?`;ruh='kizgin';
+  if(S.intikam.asama===0){const ip=intikamIpucu(c);o=ip?ip.trim():`"Ben bildiğimi anlattım evlat. Başka şehirlerin hancılarına sor."`;}else o=`"${CETE.reis} ve adamları hâlâ ${CITIES[S.intikam.yol[0]].ad} ile ${CITIES[S.intikam.yol[1]].ad} arasındaki yolda. Allah yardımcın olsun."`;}
+ else if(k==='is'){sen='İş arayan var mı?';const n=isListesi(c).length;o=n?`"Var tabii! ${n} kişi adam arıyor. Aşağıda yazdım, bir bak."`:`"Bu hafta kimse bir şey istemedi. Haftaya gel."`;}
+ else if(k==='ismarla'){if(S.para<3)return;S.para-=3;H.keyif=true;ruh='mutlu';sen='Hancı, kendine de bir şerbet doldur, benden!';o=`"Eksik olma yiğidim!" Gülümsedi, sesini alçalttı: "Sen iyi adamsın. Ne sorarsan doğrusunu söylerim."`;}
+ H.ruh=ruh;H.satir.push({kim:'sen',m:sen},{kim:'o',m:o});}
+function hanciKonusHTML(){const H=S.hanciKonus,c=H.c,[hn,hc]=HANLAR[c];const son=H.satir[H.satir.length-1];
+ const konular=[['haber','🧺 Çarşıdan haber sor'],['lord','🏛 Lordu sor'],['dedikodu','🗣 Başka şehirlerden haber'],...(S.intikam&&!S.intikam.bitti?[['intikam','🗡 Kızıl akrepli adamları sor']]:[]),['is','📜 İş arayan var mı?'],...(H.keyif?[]:[['ismarla','🍵 Hancıya şerbet ısmarla · 3 akçe']])];
+ const gecmis=H.satir.slice(0,-1).slice(-4).map(x=>`<p class="note">${x.kim==='sen'?'<b>Sen:</b> ':`<b>${hc}:</b> `}${x.m}</p>`).join('');
+ return `<div class="win"><h3>❖ ${hn} · Hancı ${hc}</h3>${scene('meyhane')}${diyalogHTML(portre({tip:'hanci',kul:SEHIR_KULTUR(c),seed:c+'hanci',ruh:H.ruh,konusuyor:true,uid:H.satir.length}),'Hancı '+hc,hn,son.m,'o')}
+ <div class="tx">${gecmis}</div><div class="chips">${konular.map(([k,a])=>`<button class="chip" data-a="hanciKonu" data-k="${k}" ${H.sorulan.includes(k)||(k==='ismarla'&&S.para<3)?'disabled':''}>${a}</button>`).join('')}<button class="chip exit" data-a="hanciKapat">👋 Hoşça kal de</button></div></div>`;}

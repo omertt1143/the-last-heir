@@ -1,0 +1,73 @@
+/* ===== Adım 32: haritayı yüz ölçümüne göre dağıt — kuzeye ve doğuya yeni şehirler ===== */
+(function(){const Y={
+ kazan:['Kazan',49.12,55.79,'mos',2,'Aleksandr Gorbatıy','Voyvoda',"İdil kıyısında Tatar hanlığının eski başkenti; 1552'de Moskova aldı. Kürk, bal ve balık.",[['kurk','Kama ormanları'],['bugday','Arsk'],['balik','İdil kıyısı']],'nehir','#2f6a4a',['Tatar Kervansarayı','Rinat']],
+ nijni:['Nijni Novgorod',44.0,56.33,'mos',1,'İvan Şeremetev','Voyvoda','Oka ile İdil\'in birleştiği yerde kale ve panayır şehri.',[['kereste','İdil ormanları'],['bugday','Gorodets'],['balik','Oka']],'nehir','#3f6a4a',['Panayır Hanı','Savva']],
+ yaroslavl:['Yaroslavl',39.87,57.63,'mos',1,'Mihail Morozov','Knez','İdil kıyısında kiliseler ve deri işçileri şehri.',[['yun','Rostov'],['kereste','Kotorosl'],['deri','İdil boyu']],'nehir','#2f6a4a',['Yam Hanı','Fedot']],
+ pskov:['Pskov',28.33,57.82,'mos',1,'Vasili Şuyski','Voyvoda','Livonya sınırında taş surlu kale şehri; keten ve balık.',[['arpa','Peipus kıyısı'],['balik','Peipus gölü'],['yun','İzborsk']],'kale','#3f5a4a',['Sınır Hanı','Kuzma']],
+ ryazan:['Ryazan',39.74,54.63,'mos',1,'Pyotr Pronski','Voyvoda','Oka kıyısında, Tatar akınlarına karşı nöbet tutan şehir.',[['bugday','Oka ovası'],['deri','Pronsk'],['at','Bozkır sınırı']],'ova','#3f6a4a',['Oka Hanı','Gavrila']],
+ vologda:['Vologda',39.89,59.22,'mos',1,'Afanasi Nagoy','Voyvoda','Kuzeyin kürk ve tuz yolu; Beyaz Deniz ticaretinin kapısı.',[['kurk','Kuzey ormanları'],['kereste','Sukhona'],['tuz','Totma tuzlası']],'nehir','#2f5a5a',['Kuzey Hanı','Yermolay']],
+ hacitarhan:['Hacıtarhan',48.03,46.35,'kir',2,'Yamgurçi','Han','İdil deltasında Astrahan hanlığının başkenti; Hazar ticaretinin kapısı.',[['balik','İdil deltası'],['tuz','Baskunçak'],['at','Nogay obaları']],'nehir','#6a5a8a',['Hazar Kervansarayı','Bekbulat']],
+ saraycik:['Saraycık',51.6,47.5,'kir',1,'İsmail Mirza','Nogay beyi','Yayık kıyısında Nogay Ordası\'nın merkezi; at ve yün.',[['at','Yayık bozkırı'],['yun','Emba'],['deri','Nogay obaları']],'ova','#6a5a8a',['Bozkır Hanı','Tokay']],
+ azak:['Azak',39.42,47.1,'osm',1,'Mehmed Bey','Dizdar','Don ağzında Osmanlı kalesi; balık, tuz ve bozkır ticareti.',[['balik','Don ağzı'],['tuz','Azak tuzlası'],['bugday','Kuban']],'liman','#5a6a8a',['Don Hanı','Hüseyin']],
+ wilno:['Vilnius',25.28,54.69,'leh',2,'Mikołaj Radziwiłł Czarny','Voyvoda','Litvanya Büyük Dükalığı\'nın başkenti; kereste, kürk ve bal.',[['kereste','Litvanya ormanları'],['bugday','Trakai'],['kurk','Białowieża']],'tepe','#3a6a5a',['Karczma Wileńska','Jonas']],
+ kiev:['Kiev',30.52,50.45,'leh',1,'Fryderyk Prónski','Voyvoda','Dinyeper kıyısında eski Rus başkenti; Tatar akınlarıyla harap ama yeniden doğuyor.',[['bugday','Dinyeper kıyısı'],['arpa','Polesya'],['at','Kazak bozkırı']],'tepe','#d4a84b',['Podil Hanı','Taras']],
+ minsk:['Minsk',27.56,53.9,'leh',1,'Jan Hlebowicz','Voyvoda','Litvanya\'nın doğu yolunda ticaret kasabası.',[['kereste','Pripyat ormanları'],['deri','Svislaç'],['bugday','Minsk ovası']],'ova','#3a6a5a',['Karczma Mińska','Ales']],
+ danzig:['Danzig',18.65,54.35,'leh',2,'Jan Kostka','Kaştelan','Vistül ağzında Lehistan\'ın Baltık limanı; buğday buradan bütün Avrupa\'ya gider.',[['bugday','Vistül deltası'],['balik','Hel'],['kereste','Kaszuby']],'liman','#8a3a2a',['Artushof','Hans']],
+ poznan:['Poznan',16.93,52.41,'leh',1,'Andrzej Górka','Starosta','Büyük Polonya\'nın panayır şehri; yün ve deri.',[['bugday','Wielkopolska'],['yun','Gniezno'],['deri','Warta']],'nehir','#6a3a3a',['Karczma Poznańska','Wojciech']],
+ konigsberg:['Königsberg',20.5,54.71,'alm',1,'Albrecht','Prusya dükü','Prusya Dükalığı\'nın başkenti; Lehistan\'a bağlı Protestan şehir, kehribar kıyısı.',[['balik','Frisches Haff'],['bugday','Samland'],['kereste','Prusya ormanı']],'liman','#4a3a34',['Gasthof zum Bernstein','Kaspar']],
+ riga:['Riga',24.1,56.95,'alm',1,'Wilhelm von Fürstenberg','Livonya üstadı','Daugava ağzında Hansa limanı; keten, kereste ve kürk.',[['kereste','Daugava ormanları'],['kurk','Livonya'],['balik','Riga körfezi']],'liman','#4a3a34',['Schwarzhäupterhaus','Dietrich']],
+ erdebil:['Erdebil',48.3,38.25,'saf',1,'Şahkulu Halife','Türbedar','Safevi tarikatının ocağı; Şeyh Safi türbesi ve ipek.',[['ipek','Talış'],['bugday','Erdebil ovası'],['yun','Sebalan']],'dag','#2f8ab0',['Şeyh Safi Kervansarayı','Mürteza']],
+ hemedan:['Hemedan',48.51,34.8,'saf',1,'Mehmed Han Türkmen','Beylerbeyi','Elvend dağının eteğinde eski Ekbatana; deri ve üzüm.',[['deri','Elvend'],['bugday','Hemedan ovası'],['uzum','Esedabad']],'dag','#2f8ab0',['Elvend Kervansarayı','Gulam']],
+ resht:['Reşt',49.58,37.28,'saf',1,'Han Ahmed Gilani','Gilan hanı','Hazar kıyısında yağmurlu Gilan; ipekböceği diyarı.',[['ipek','Gilan'],['balik','Hazar kıyısı'],['zeytin','Rudbar']],'ova','#2f8ab0',['Gilan Kervansarayı','Kâzım']]};
+ Object.keys(Y).forEach(k=>{const [ad,lon,lat,kul,b,lord,unvan,not,koy,tip,kubbe,han]=Y[k];CITIES[k]={ad,lon,lat,x:HX(lon),y:HY(lat)};CITY_EK[k]={kul,b,lord,unvan,not};KOYLER[k]=koy;SEHIR_GORUNUM[k]={tip,kubbe,yer:not.split(';')[0]};HANLAR[k]=han;SEHIR_YERLESIM[k]=JSON.parse(JSON.stringify(SEHIR_YERLESIM.konya));});
+ Object.assign(SEHIR_URETIM,{kazan:[['kurk',3]],danzig:[['bira',5],['kumas',3]],riga:[['kurk',2]],hacitarhan:[['hali',1],['kumas',3]],erdebil:[['hali',2]],resht:[['kumas',5]]});
+ ROADS.push(['moskova','yaroslavl'],['yaroslavl','vologda'],['moskova','nijni'],['nijni','kazan'],['kazan','saraycik'],['saraycik','hacitarhan'],['hacitarhan','azak'],['azak','kefe'],['azak','bahcesaray'],['moskova','ryazan'],['ryazan','azak'],['novgorod','pskov'],['pskov','riga'],['riga','wilno'],['wilno','konigsberg'],['konigsberg','danzig'],['danzig','varsova'],['danzig','poznan'],['poznan','varsova'],['poznan','krakow'],['wilno','minsk'],['minsk','smolensk'],['kiev','minsk'],['kiev','lviv'],['kiev','orkapi'],['wilno','varsova'],['erdebil','tebriz'],['erdebil','resht'],['resht','kazvin'],['hemedan','kazvin'],['hemedan','bagdat'],['hemedan','isfahan'],['vologda','novgorod']);})();
+(function etiketYerlestir(){const fs=5.6,cw=fs*0.56,ks=Object.keys(CITIES).sort((a,b)=>CITY_EK[b].b-CITY_EK[a].b);
+ const kutu=[];Object.keys(CITIES).forEach(k=>{const c=CITIES[k],r=2.4+CITY_EK[k].b*0.55+1;kutu.push([c.x-r,c.y-r,c.x+r,c.y+r]);});
+ const ust=(A,B)=>Math.max(0,Math.min(A[2],B[2])-Math.max(A[0],B[0]))*Math.max(0,Math.min(A[3],B[3])-Math.max(A[1],B[1]));
+ const ADAY=[[5,2,'start'],[-5,2,'end'],[0,-5,'middle'],[0,8.2,'middle'],[4,-3.5,'start'],[-4,-3.5,'end'],[4,7,'start'],[-4,7,'end']];
+ ks.forEach(k=>{const c=CITIES[k],w=c.ad.length*cw+1;let en=null;
+  ADAY.forEach(([dx,dy,an],i)=>{const x0=an==='start'?c.x+dx:an==='end'?c.x+dx-w:c.x+dx-w/2,B=[x0,c.y+dy-fs*0.8,x0+w,c.y+dy+fs*0.2];
+   let sk=i*0.4;kutu.forEach(K=>sk+=ust(B,K)*3);if(B[0]<4||B[2]>316||B[1]<20&&B[0]<72||B[3]>186)sk+=200;
+   if(!en||sk<en.sk)en={sk,dx,dy,an,B};});
+  LBLPOS[k]=[en.dx,en.dy,en.an];kutu.push(en.B);});})();
+function sehirZemin(k){
+ const g=SEHIR_GORUNUM[k];
+ const merl=y=>Array.from({length:15},(_,i)=>`<rect x='${12+i*20}' y='${y}' width='9' height='8' fill='#9a8a62' stroke='#4a3a22' stroke-width='.8'/>`).join('');
+ const kule=[[12,12],[308,12],[12,158],[308,158]].map(([x,y])=>`<circle cx='${x}' cy='${y}' r='9' fill='url(#wg)' stroke='#4a3a22'/><path d='M${x-9} ${y} L${x} ${y-16} L${x+9} ${y} Z' fill='#7a2e2e' stroke='#3a1a1a' stroke-width='.8'/>`).join('');
+ const agac=[[270,38],[168,142],[205,134],[96,62]].map(([x,y])=>`<ellipse cx='${x+3}' cy='${y+9}' rx='9' ry='3' fill='#000' opacity='.22'/><circle cx='${x}' cy='${y}' r='7' fill='#2f6a2a'/><circle cx='${x-2}' cy='${y-2}' r='3.5' fill='#6fae4f'/>`).join('');
+ const dis=g.tip==='dag'?`<path d='M0 40 L60 4 L110 30 L170 -4 L240 28 L320 2 V0 H0Z' fill='#5f7d5a'/>`:'';
+ const ic={
+  'haliç':`<path d='M150 170 C150 140 170 120 168 90 C166 70 184 60 196 50 L206 52 C196 66 186 84 188 102 C190 128 176 146 180 170 Z' fill='#4a8fb8' stroke='#2b6a8f' stroke-width='1'/>`,
+  nehir:`<path d='M14 72 C90 60 110 112 170 98 S260 70 306 90' fill='none' stroke='#4a8fb8' stroke-width='9' stroke-linecap='round'/><path d='M14 72 C90 60 110 112 170 98 S260 70 306 90' fill='none' stroke='#9ad0ef' stroke-width='2' opacity='.7'/>`,
+  liman:`<path d='M14 112 Q60 104 92 126 T150 124 V156 H14 Z' fill='#4a8fb8'/><path d='M40 128 L54 128 L50 134 L42 134 Z' fill='#4a3a22'/><path d='M46 128 V116 L56 126 Z' fill='#f5efe2' stroke='#4a3a22' stroke-width='.6'/>`,
+  tepe:`<ellipse cx='120' cy='18' rx='130' ry='14' fill='#9aa86a' opacity='.7'/><path d='M200 170 C190 140 240 124 306 128' fill='none' stroke='#4a8fb8' stroke-width='9'/>`,
+  korfez:`<path d='M300 14 H250 C268 40 262 70 270 100 C276 128 258 146 262 170 H306 Z' fill='#4a8fb8'/>`,
+  kale:`<ellipse cx='160' cy='40' rx='130' ry='34' fill='#b89c64' opacity='.55'/>`,
+  ova:`<path d='M14 92 H306 M14 128 H306' stroke='#8fae5e' stroke-width='10' opacity='.45'/>`
+ }[g.tip]||'';
+ return `<defs><radialGradient id='pg' cx='50%' cy='40%' r='75%'><stop offset='0' stop-color='#f3e6c2'/><stop offset='1' stop-color='#c9a766'/></radialGradient><linearGradient id='wg' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#c4b28a'/><stop offset='1' stop-color='#7d6a48'/></linearGradient><pattern id='dots' width='6' height='6' patternUnits='userSpaceOnUse'><circle cx='3' cy='3' r='.7' fill='#8a6d3b' opacity='.35'/></pattern></defs><rect width='320' height='170' fill='url(#pg)'/><rect width='320' height='170' fill='url(#dots)'/>${dis}<rect x='12' y='14' width='296' height='142' fill='#d8c08f' stroke='#5a4422' stroke-width='1.5'/>${ic}<path d='M14 60 H306 M14 118 H306 M110 16 V156 M214 16 V156' stroke='#c9ad74' stroke-width='5' opacity='.55'/><rect x='12' y='14' width='296' height='8' fill='url(#wg)'/><rect x='12' y='150' width='296' height='8' fill='url(#wg)'/><rect x='12' y='14' width='8' height='144' fill='url(#wg)'/><rect x='300' y='14' width='8' height='144' fill='url(#wg)'/>${merl(6)}${merl(158)}${kule}${agac}`;
+}
+function binaSvg(k){
+ const P=SEHIR_YERLESIM[k],kubbe=SEHIR_GORUNUM[k].kubbe,kul0=SEHIR_KULTUR(k),kul={ita:'ven',fra:'alm',leh:'alm'}[kul0]||kul0;const cati={osm:null,saf:null,kir:null,ven:'#b5502e',alm:'#4a3a34',mos:'#6a5a3a'}[kul];
+ const F={han:['#e8d2a8','#7a4a2a'],lord:['#efe3c4',kubbe],tuccar:['#ead7b2','#8a3d22'],pazar:['#e6dccb','#2f5f54'],demirci:['#cfc9bd','#4a4a52'],atolye:['#ead7b2','#3f6a4a'],kapi:['#d9cfbd','#6a2e2e']};
+ const AD={han:'Han',lord:'Lord',tuccar:'Tüccar',pazar:'Pazar',demirci:'Demirci',atolye:'Atölye',kapi:'Kapı'};
+ return Object.keys(P).map(b=>{
+  const [x,y,w,h]=P[b],[wall,roof]=F[b],cx=x+w/2;let ek='',cat='';
+  if(b==='lord'&&kul==='ven'){cat=`<path d='M${x-2} ${y+14} H${x+w+2} V${y+8} H${x-2}Z' fill='#b5502e'/>${[0,1,2,3,4].map(i=>`<path d='M${x+6+i*(w-12)/4-3} ${y+h} V${y+22} a3 3 0 0 1 6 0 V${y+h}' fill='#1a1208'/>`).join('')}<rect x='${x+w+2}' y='${y-22}' width='9' height='${h+22}' fill='#d8b48a' stroke='#5a4422'/><path d='M${x+w+1} ${y-22} l5.5 -10 l5.5 10z' fill='#2f6a4a'/>`;}
+  else if(b==='lord'&&kul==='alm'){cat=`<path d='M${x-4} ${y+14} L${cx} ${y-18} L${x+w+4} ${y+14} Z' fill='#4a3a34'/><rect x='${x-8}' y='${y-14}' width='10' height='${h+14}' fill='#c9bfa8' stroke='#5a4422'/><path d='M${x-10} ${y-14} l7 -14 l7 14z' fill='#4a3a34'/>${[0,1,2].map(i=>`<path d='M${x+8+i*24} ${y+14} V${y+h}' stroke='#5a3418' stroke-width='1.5'/>`).join('')}<path d='M${x} ${y+24} H${x+w}' stroke='#5a3418' stroke-width='1.5'/>`;}
+  else if(b==='lord'&&kul==='mos'){cat=[0,1,2].map(i=>{const ox=x+w*(0.2+i*0.3),r=i===1?9:6;return `<rect x='${ox-r/2}' y='${y-4-r}' width='${r}' height='${r+16}' fill='#efe3c4'/><path d='M${ox-r} ${y-4-r} Q${ox-r} ${y-14-r*2} ${ox} ${y-20-r*2} Q${ox+r} ${y-14-r*2} ${ox+r} ${y-4-r} Z' fill='${i===1?'#d4a84b':kubbe}'/><path d='M${ox} ${y-20-r*2} v-5 M${ox-2} ${y-23-r*2} h4' stroke='#d4a84b'/>`;}).join('');}
+  else if(b==='lord'&&kul==='saf'){cat=`<circle cx='${cx}' cy='${y+2}' r='${Math.round(w/4.5)}' fill='${kubbe}' stroke='#f2d27a' stroke-width='1.2'/>${[0,1,2,3,4,5].map(i=>`<path d='M${cx-w/4.5+i*w/13.5} ${y-4} q2 4 4 0' fill='none' stroke='#f2f0e0' stroke-width='.6'/>`).join('')}<path d='M${cx-9} ${y+h} V${y+18} Q${cx} ${y+4} ${cx+9} ${y+18} V${y+h}' fill='#1f6a8a' stroke='#f2d27a'/>`;}
+  else if(b==='lord'){cat=`<circle cx='${cx}' cy='${y+2}' r='${Math.round(w/5)}' fill='${kubbe}' stroke='#f2c75c' stroke-width='1.5'/><rect x='${x-5}' y='${y-10}' width='5' height='${h+10}' fill='#e8dcc0' stroke='#6a5a3a' stroke-width='.6'/><rect x='${x+w}' y='${y-10}' width='5' height='${h+10}' fill='#e8dcc0' stroke='#6a5a3a' stroke-width='.6'/>`;}
+  else cat=`<path d='M${x-4} ${y+14} L${cx} ${y-(kul==='alm'?8:kul==='mos'?4:0)} L${x+w+4} ${y+14} Z' fill='${cati||roof}' stroke='#2a1d0e' stroke-width='.8'/>${kul==='alm'?`<path d='M${x+w/3} ${y+14} V${y+h} M${x+2*w/3} ${y+14} V${y+h} M${x} ${y+22} H${x+w}' stroke='#5a3418' stroke-width='1.2'/>`:''}`;
+  if(b==='tuccar')ek=[0,1,2,3,4,5,6].map(i=>`<rect x='${x+i*10.3}' y='${y+14}' width='5.5' height='7' fill='${i%2?'#f5efe2':'#b3261e'}'/>`).join('');
+  if(b==='pazar')ek=`<path d='M${x+10} ${y+h} V${y+20} Q${x+22} ${y+8} ${x+34} ${y+20} V${y+h}' fill='#1a1208'/><path d='M${x+w-34} ${y+h} V${y+20} Q${x+w-22} ${y+8} ${x+w-10} ${y+20} V${y+h}' fill='#1a1208'/>`;
+  if(b==='demirci')ek=`<rect x='${x+w-16}' y='${y-16}' width='7' height='22' fill='#3a3a3a'/><circle cx='${x+w-12}' cy='${y-20}' r='4' fill='#d0d0d0' opacity='.6'/><circle cx='${x+w-7}' cy='${y-30}' r='5' fill='#e4e4e4' opacity='.4'/>`;
+  if(b==='atolye')ek=[0,1,2,3,4,5].map(i=>`<rect x='${x+i*12}' y='${y+14}' width='6' height='6' fill='${i%2?'#e8dcc0':'#3f6a4a'}'/>`).join('')+`<circle cx='${x+w-10}' cy='${y+h-6}' r='4' fill='#6a4a2a'/>`;
+  if(b==='kapi'){cat=`<path d='M${x-3} ${y+8} L${cx} ${y-6} L${x+w+3} ${y+8} Z' fill='#6a2e2e'/>`;ek=`<path d='M${cx-9} ${y+h} V${y+14} Q${cx} ${y+4} ${cx+9} ${y+14} V${y+h}' fill='#2a1d0e'/>`;}
+  const dor=b==='kapi'?'':`<rect x='${cx-5}' y='${y+h-12}' width='10' height='12' fill='#1a1208'/>`;
+  const sahip=b==='atolye'&&S.atolyeler.some(a=>a.sehir===k)?`<circle cx='${x+w-4}' cy='${y+14}' r='4' fill='#f2c75c' stroke='#2a1d0e'/>`:'';
+  return `<g class='bld' data-b='${b}'><ellipse cx='${cx}' cy='${y+h+2}' rx='${w/2+4}' ry='4' fill='#000' opacity='.25'/><rect x='${x}' y='${y+12}' width='${w}' height='${h-12}' fill='${wall}' stroke='#5a4422' stroke-width='1'/>${cat}${ek}${dor}${sahip}<text class='blbl' x='${cx}' y='${y+h+11}'>${AD[b]}</text></g>`;
+ }).join('');
+}
+function dunyaZemin(){const k=Object.keys(CITIES).map(sahipOf).join(',')+'|'+ayNo();if(ZEMIN_C.k!==k)ZEMIN_C={k,s:dunyaZeminCiz()};return ZEMIN_C.s;}
