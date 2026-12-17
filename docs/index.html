@@ -5436,12 +5436,13 @@ document.addEventListener('keydown',e=>{if(e.key==='Enter'&&S&&S.ekran==='kimlik
  const stepBar=(n)=>`<div class="steps">${[0,1,2,3,4].map(i=>`<span class="${i<=n?'on':''}"></span>`).join('')}</div>`;
  function uKart(u,a){const yy=a!=null?yasU(u,a):yasUX(u);if(yy<0)return '';return `<div class="uk"><div class="up">${por(u,a)}</div><b>${esc(u.ad)}</b><span class="note">${rolAd[u.rol].replace('Baban','Baba').replace('Annen','Anne').replace('Kardeşin','Kardeş').replace('Dedenin','Dede')} · ${yy}</span><small>${esc(u.meslek)}</small></div>`;}
  window.ekranKoken=function(){const sec=S.koken,K=kokenOf(sec);
-  const lst=KOKEN.map(x=>{const on=sec===x.k,bonus=Object.entries(x.beceri).map(([s,v])=>SKAD(s)+' +'+v).join(' · ');return `<button class="chip ${on?'on':''}" data-a="koken" data-k="${x.k}">${x.ik} ${x.ad}<small>${x.tanim}</small></button>`;}).join('');
+  const YOLU={esnaf:'⚖ Kervan yolu · ticaret, atölye',tuccar:'⚖ Kervan yolu · ticaret, kervan',asker:'⚔ Kılıç yolu · arena, asker, haydut',alim:'🏛 Saray yolu · lord, divan',dusmus:'🏛 Saray yolu · lord, tımar',oksuz:'🕯 Sokak yolu · arka sokak, çete'};
+  const lst=KOKEN.filter(x=>YOLU[x.k]).map(x=>{const on=sec===x.k;return `<button class="chip kd200 ${on?'on':''}" data-a="koken" data-k="${x.k}">${x.ik} ${x.ad}<em>${YOLU[x.k]}</em><small>${x.tanim}</small></button>`;}).join('');
   let det='';
   if(K){if(!S.soy||S.soy.koken!==K.k||S.soy.civ170!==((S.civ&&S.civ.k)||'osm')+'|'+(S.dogum||''))soyKur();const U=S.soy.uyeler,para=K.oksuz?340:220+K.para;
    det=`<div class="sec koden"><h4>${K.ik} ${K.ad}</h4>${K.oksuz?`<p class="note">Yanında kimse yok. Ama bir söz verdin: ailenin katillerini bulacaksın. Oyunda intikam görevi bu yüzden açılır.</p>`:`<p class="note">${esc(S.ad)}, ${ekle(CITIES[S.dogum].ad,'da')} doğdun. Ailen şu an hayatta ve seni bekliyor.</p><div class="ukizg">${U.map(u=>uKart(u,15)).join('')}</div>`}
    <p class="note"><b>Etkisi:</b> başlangıç parası ${para} akçe · ${Object.entries(K.beceri).map(([s,v])=>SKAD(s)+' +'+v).join(' · ')}${K.gelir?` · ailenden ayda yaklaşık ${K.gelir*3} akçe destek`:''}.</p></div>`;}
-  return `${stepBar(1)}<div class="win"><h3>❖ Ailen</h3><div class="tx"><p>Hangi evde büyüdün? Çocukluğun ve ailen, başlangıcını ve oyundaki yakınlarını belirler.</p></div><div class="chips">${lst}</div>${det}
+  return `${stepBar(1)}<div class="win"><h3>❖ Kaderini belirle</h3><div class="tx"><p>Hangi evde büyüdün? Doğduğun aile <b>yolunu</b> belirler: oyunun başında görevlerin ona göre gelir.</p></div><div class="chips">${lst}</div>${det}
   <div class="sec"><div class="err" id="hata"></div><button class="go" data-a="kokenIleri">İleri → çocukluğun</button><button class="link" data-a="kokenGeri">← Geri</button></div></div>`;};
  const _ec=ekranCocuk;ekranCocuk=function(){const a=ASAMALAR[S.asama];if(!a||!S.koken)return _ec.apply(this,arguments);
   const U=(S.soy&&S.soy.uyeler)||[],son=(S.hayat||[]).slice(-1)[0],nokta=ASAMALAR.map((x,i)=>`<span class="ydot ${i<S.asama?'bit':i===S.asama?'on':''}">${x.yas}</span>`).join('<i></i>');
@@ -6415,7 +6416,7 @@ html[data-fx="d"] .g2ha,html[data-fx="d"] .g2btn.devam,html[data-fx="d"] .g2btn.
  const _r=render;render=function(){try{if(S&&S.ekran==='kimlik'&&!S.medOk)S.ekran='medeniyet';}catch(e){}return _r.apply(this,arguments);};
  if(document.body)document.addEventListener('click',ev=>{try{const b=ev.target&&ev.target.closest?ev.target.closest('[data-a]'):null;if(!b||!S)return;const a=b.dataset.a,dur=()=>{ev.stopImmediatePropagation();ev.preventDefault();};
   if(a==='medIleri'){dur();if(!S.civ){const e=document.getElementById('hata');if(e)e.textContent='Bir medeniyet seç.';return;}if(!S.dogum||!CITIES[S.dogum])S.dogum=CIV_EK[S.civ.k].sehirler[0];S.medOk=true;S.ekran='kimlik';render();window.scrollTo(0,0);return;}
-  if(a==='medGeri'){dur();if(window.DONEM){S.donemOk=false;S.ekran='donem';render();window.scrollTo(0,0);return;}S.ekran='baslangic';UI.girisSek='ana';render();window.scrollTo(0,0);return;}
+  if(a==='medGeri'){dur();if(window.DONEM&&!(window.DONEM.liste&&window.DONEM.liste().length===1)){S.donemOk=false;S.ekran='donem';render();window.scrollTo(0,0);return;}S.ekran='baslangic';UI.girisSek='ana';render();window.scrollTo(0,0);return;}
   if(a==='medDegis'){dur();const ad=document.getElementById('ad');if(ad)S.ad=ad.value;S.medOk=false;S.ekran='medeniyet';render();window.scrollTo(0,0);return;}
   if(a==='kimlikIleri'&&S.ekran==='medeniyet'){dur();if(!S.ad){hata('Önce bir ad yaz.');return;}if(!S.civ){hata('Bir medeniyet seç.');return;}S.medOk=true;S.ekran='koken';render();window.scrollTo(0,0);return;}
  }catch(e){}},true);
@@ -10109,7 +10110,8 @@ D.ekranDonem=ekranDonem;
 const _r=render;
 render=function(){
  try{
-  if(S&&coklu()&&!S.donemOk&&(S.ekran==='kimlik'||S.ekran==='medeniyet')){S.ekran='donem';}
+  if(S&&coklu()&&!S.donemOk&&(S.ekran==='kimlik'||S.ekran==='medeniyet')){let L=[];try{L=D.liste();}catch(e){}
+   if(L.length===1){const id=L[0].id;try{D.uygula(id);S.donem=id;S.yil0=D.al(id).meta.yil;}catch(e){}S.donemOk=true;}else S.ekran='donem';}
   if(S&&S.ekran==='donem'){const a=document.getElementById('app');if(a){a.innerHTML=ekranDonem();window.scrollTo(0,0);return;}}
  }catch(e){}
  return _r.apply(this,arguments);};
@@ -10117,7 +10119,7 @@ function tikla(a,b){
  try{
   if(a==='donemSec'){const id=b&&b.dataset&&b.dataset.i;if(id&&D.al(id)&&D.al(id).meta.id===id){D.uygula(id);S.donem=id;S.yil0=D.al(id).meta.yil;S.donemOk=true;S.civ=null;S.dogum=null;S.medOk=false;S.ekran='kimlik';render();window.scrollTo(0,0);}return true;}
   if(a==='donemGeri'){S.ekran='baslangic';S.donemOk=false;render();return true;}
-  if(a==='medGeri'&&coklu()){S.donemOk=false;S.ekran='donem';render();return true;}
+  if(a==='medGeri'&&coklu()){let L=[];try{L=D.liste();}catch(e){}if(L.length===1)return false;S.donemOk=false;S.ekran='donem';render();return true;}
  }catch(e){}
  return false;}
 if(typeof window.addEventListener==='function'&&typeof document.addEventListener==='function')document.addEventListener('click',function(ev){const t=ev.target&&ev.target.closest?ev.target.closest('[data-a]'):null;if(!t)return;if(tikla(t.dataset.a,t)){ev.stopImmediatePropagation();ev.preventDefault();}},true);
@@ -18981,6 +18983,8 @@ if(typeof document!=='undefined'&&document.body&&document.addEventListener){
 .yl-kk summary{font-size:13px;margin-top:6px;color:#d9b866}`;document.head.appendChild(st);}
 window.__yl199={YOL,yolSec,baslat,kontrol,adimObj};
 })();
+/* köken seçimi: her ailenin yolu düğmede */
+(function(){if(typeof document==='undefined'||!document.head)return;const st=document.createElement('style');st.textContent='.chip.kd200 em{display:block;font-style:normal;font-size:13px;color:#e8c25a;margin:2px 0 1px;font-weight:700}.chip.kd200.on em{color:#5a2408}';document.head.appendChild(st);})();
 
 /* ================= ADIM 200: SADE ŞEHİR — 6 BÜYÜK KAPI =================
    Kullanıcı isteği (sadeleştirme 1. madde): şehre girince semt → yapı → panel diye 3 dokunuş yerine
