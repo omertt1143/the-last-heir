@@ -1591,7 +1591,7 @@ function bitir(){const a=S.aktif;S.aktif=null;let m='';
  else if(a.tur==='kilic'){const t=a.silah||'kilic',w={t,q:silahKalite(t,a.maden),m:a.maden||undefined};S.yeniSilah=w;kazan('zanaat',20+Math.round(SILAHLAR[t].zor/20));m=`${SILAHLAR[t].gun} gün örsün başındaydın. ${silahAd(w)} hazır. Bu şehirde ≈${silahFiyat(S.sehir,w)} akçe eder.`;}
  else if(a.tur==='calis'){const u=gundelik();S.para+=u;kazan('zanaat',5);m=`Bir gün boyunca bir ustanın yanında ter döktün ve ${u} akçe kazandın.`;}
  else if(a.tur==='oku'){m=kitapBitir(a.kitap);}
- else if(a.tur==='dinlen'){S.say=S.say||{};S.say.dinlen=(S.say.dinlen||0)+1;enerjiYenile(75);S.can=Math.min(100,(S.can??100)+25);m=`Handa bir gün dinlendin. Çarşıdaki fiyatlar biraz değişti.`;if(!S.ruyaGoruldu){S.ruyaGoruldu=true;S.ruya={asama:0};m='Han odasında gözlerin kapandı; derin, tuhaf bir uykuya daldın…';}else if(Math.random()<0.06&&(S.gun-(S.ruyaGun||-99))>=10){S.ruyaGun=S.gun;S.ruya={tip:rastgeleRuya()};m='Gece yine bir rüya gördün…';}if(S.asker.sayi)S.asker.moral=clamp(S.asker.moral+2,0,100);}
+ else if(a.tur==='dinlen'){S.say=S.say||{};S.say.dinlen=(S.say.dinlen||0)+1;enerjiYenile(75);S.can=Math.min(100,(S.can??100)+25);m=`Handa bir gün dinlendin. Çarşıdaki fiyatlar biraz değişti.`;if(!S.ruyaGoruldu&&(S.itibar||0)>=60){S.ruyaGoruldu=true;S.ruya={asama:0};m='Han odasında gözlerin kapandı; derin, tuhaf bir uykuya daldın…';}else if(S.ruyaGoruldu&&Math.random()<0.06&&(S.gun-(S.ruyaGun||-99))>=10){S.ruyaGun=S.gun;S.ruya={tip:rastgeleRuya()};m='Gece yine bir rüya gördün…';}if(S.asker.sayi)S.asker.moral=clamp(S.asker.moral+2,0,100);}
  S.son={metin:m,chg:fark(a.prev)};kaydet();render();
 }
 function karsilasma(){
@@ -5131,7 +5131,7 @@ document.addEventListener('click',ev=>{
  if(a==='anaMenu'){kaydet();clearInterval(TICK);$('#ov').hidden=true;S={...S,ekran:'baslangic'};S=fresh();S.ekran='baslangic';render();return;}
  if(a==='sifirla'){if(!UI.silOnay){UI.silOnay=true;menuAc();return;}UI.silOnay=false;sil();clearInterval(TICK);$('#ov').hidden=true;S=fresh();S.ekran='baslangic';render();return;}
  if(a==='yeni'){let yd=null;try{yd=window.__eskiYedekle&&window.__eskiYedekle();}catch(e){}S=fresh();S.zorluk=CFG.zorluk||'normal';S.ekran='kimlik';render();if(yd)setTimeout(()=>{try{toast(yd.yuva?`💾 ${yd.ad} adlı eski oyunun ${yd.yuva}. kayıt yuvasında duruyor; Kayıtlar bölümünden yükleyebilirsin.`:`💾 Kayıt yuvaları dolu; ${yd.ad} adlı eski oyun «önceki oyun» olarak saklandı.`);}catch(e){}},300);return;}
- if(a==='devam'){const k=yukle();if(!k)return;S=k;if(!S.intikam){intikamKur();S.parsomen=true;}S.kisiler=S.kisiler||[];S.cocuklar=S.cocuklar||[];S.tarihDone=S.tarihDone||[];kisilerKur();UI.sekme='harita';if(S.duello&&!S.duello.bitti)duelloTur();render();zamanla();return;}
+ if(a==='devam'){const k=yukle();if(!k)return;S=k;if(!S.intikam){intikamKur();S.parsomen=false;}S.kisiler=S.kisiler||[];S.cocuklar=S.cocuklar||[];S.tarihDone=S.tarihDone||[];kisilerKur();UI.sekme='harita';if(S.duello&&!S.duello.bitti)duelloTur();render();zamanla();return;}
  if(a==='gor'){gorunum();S.gorunum[b.dataset.k]=b.dataset.v;const y=window.scrollY;render();window.scrollTo(0,y);return;}
  if(a==='gorRast'){gorRast();const y=window.scrollY;render();window.scrollTo(0,y);return;}
  if(a==='cins'){S.cins=b.dataset.v;const y=window.scrollY;render();window.scrollTo(0,y);return;}
@@ -5141,7 +5141,7 @@ document.addEventListener('click',ev=>{
  if(a==='secim'){const s=ASAMALAR[S.asama].s[+b.dataset.i];for(const k in s.e)beceriArt(k,s.e[k]);S.asama++;if(S.asama>=ASAMALAR.length)S.ekran='hikaye';render();window.scrollTo(0,0);return;}
  if(a==='yer'){S.mekan=b.dataset.y==='han'?S.civ.han:S.civ.merkez;S.ekran='ozet';render();return;}
  if(a==='geriHikaye'){S.ekran='hikaye';render();return;}
- if(a==='basla'){const bon=bonusHarita();for(const k in bon)beceriArt(k,bon[k]);S.askerCarpan=CIV_EK[S.civ.k].askerCarpan;S.acik={};S.sehir=S.dogum;S.mod='sehir';S.para=340;S.donanim.silah={t:'sopa',q:25};S.husumet=0;S.gun=0;pazarKur();kisilerKur();intikamKur();S.parsomen=true;S.ekran='oyun';UI.sekme='harita';
+ if(a==='basla'){const bon=bonusHarita();for(const k in bon)beceriArt(k,bon[k]);S.askerCarpan=CIV_EK[S.civ.k].askerCarpan;S.acik={};S.sehir=S.dogum;S.mod='sehir';S.para=340;S.donanim.silah={t:'sopa',q:25};S.husumet=0;S.gun=0;pazarKur();kisilerKur();intikamKur();S.parsomen=false;S.ogrGoruldu=true;try{gunlukYaz('İntikam yemini ettin.');}catch(e){}S.ekran='oyun';UI.sekme='harita';
   S.son={metin:`${ekle(CITIES[S.sehir].ad,'dasın')}, ${S.mekan.toLowerCase()} önünde. Cebinde ${S.para} akçe var ve günde ${GECIM} akçe geçimin gidiyor. Para kazanmak için atölyede gündelik çalışabilir, pazarda ucuz alıp başka şehirde pahalı satabilir ya da arenada şansını deneyebilirsin.`,chg:[]};
   gunlukYaz('Yeni hayat: '+CITIES[S.sehir].ad);kaydet();render();window.scrollTo(0,0);return;}
  if(!S||S.ekran!=='oyun')return;
@@ -18070,7 +18070,7 @@ if(typeof document!=='undefined'&&document.head){const st=document.createElement
 (function(){if(typeof document==='undefined'||!document.body||window.__dv190)return;window.__dv190=1;
  document.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-a="devam"]');if(!b)return;
   let k=null;try{k=yukle();}catch(e){}if(!k)return;ev.preventDefault();ev.stopPropagation();
-  const kur=()=>{S=k;if(!S.intikam){intikamKur();S.parsomen=true;}S.kisiler=S.kisiler||[];S.cocuklar=S.cocuklar||[];S.tarihDone=S.tarihDone||[];kisilerKur();UI.sekme='harita';if(S.duello&&!S.duello.bitti)duelloTur();render();};
+  const kur=()=>{S=k;if(!S.intikam){intikamKur();S.parsomen=false;}S.kisiler=S.kisiler||[];S.cocuklar=S.cocuklar||[];S.tarihDone=S.tarihDone||[];kisilerKur();UI.sekme='harita';if(S.duello&&!S.duello.bitti)duelloTur();render();};
   try{try{SFX.can();}catch(e){}kur();}
   catch(e1){if(window.console)console.error('devam',e1);
    try{k=yukle();['duello','savas','sohbet','tanis','huzur','hikayeKart','son','aktif','panel','kusatma','dal'].forEach(x=>{try{delete k[x];}catch(e){}});k.ekran='oyun';kur();try{toast('Kayıt yüklendi; yarım kalan bir sahne kapatıldı.');}catch(e){}}
@@ -18085,72 +18085,38 @@ if(typeof document!=='undefined'&&document.head){const st=document.createElement
 (function(){
 if(typeof window==='undefined'||window.__tk191)return;window.__tk191=1;
 const K={
- namli:{ad:'Sokağın Namlıları',ik:'🏆',img:'kart/cep/cukur.jpg',m:[
-  ['🥊','Önce bu şehrin <b>mahalle şampiyonunu</b> yen; listeye #20 olarak girersin.'],
-  ['📍','Dövüşçüler şehir şehir dolaşır. Sadece <b>aynı şehirdeysen</b> ve kendinden en çok <b>3 sıra yukarıdakine</b> meydan okuyabilirsin.'],
-  ['⭐','Kazandıkça <b>sokak namı</b> toplarsın; ilk 6 ve Demir Dalan için nam şartı var.'],
-  ['⏳','30 gün dövüşmezsen sıran düşer. Bir numara <b>Sokakların Sultanı</b> olur.']]},
- cep:{ad:'Yankesicilik',ik:'👛',img:'kart/cep/el_kes.jpg',m:[
-  ['👆','Çarşıda birine dokun: <b>kesesi</b> ve <b>dikkati</b> görünür. Beğendiysen "Bu kese".'],
-  ['🟢','Hâlini oku: <b>yeşil dalgın</b> → adım at. <b>Kırmızı bakıyor</b> → kalabalığa karış.'],
-  ['💭','Alttaki ipucu onun <b>bir sonraki hâlini</b> söyler; ona göre davran.'],
-  ['✂','Dibine girince: dalgınsa <b>ipi kes</b>, emin değilsen <b>süzdür</b>. Yakalanırsan sokak seç, yalan söyle ya da dövüş.']]},
- ev:{ad:'Ev soyma',ik:'🔓',img:'kart/cep/kilit.jpg',m:[
-  ['🏠','Gece bir ev seç: kilit zorluğu, ganimet, köpek ve uyuyanlar farklı.'],
-  ['🔹','Her pimin derinliğini bul: <b>sığ, orta, derin</b>. Yanlış ses yapar, sert basarsan maymuncuk kırılır. <b>👂 Dinle</b> bir yanlışı eler.'],
-  ['🛏','İçeride her odayı dinle: "düzenli horultu" güvenli, "gıcırdıyor" tehlikeli.'],
-  ['🧰','Ganimet çoğunlukla <b>çalıntı mal</b>: 🧪 Atölyede işle, kara borsada sat. Şafak sökmeden çık!']]},
- kacak:{ad:'Kaçakçılık',ik:'📦',img:'kart/cep/yol_su.jpg',m:[
-  ['🛣','Yükü şehre sokmak için bir yol seç: ana kapı, su yolu ya da sur gediği.'],
-  ['💂','Her noktada muhafızı oku: <b>esniyorsa</b> gözünden kaçır, <b>parmaklarını ovuşturuyorsa</b> rüşvet ver.'],
-  ['💬','<b>Herkesle laflıyorsa</b> laf at; <b>sandıkları tek tek açtırıyorsa</b> sıra sav, nöbet değişsin.'],
-  ['📦','Yük teslim olunca ücretin ve yatakçının payı gelir. Yakalanırsan kaç ya da teslim ol.']]},
- sahte:{ad:'Sahte evrak',ik:'📜',img:'kart/mekan/kutuphane.jpg',m:[
-  ['👁','Müşteri asıl belgeyi bir an gösterir: <b>mühür, simge, kenar, mürekkep, imza</b>. Aklında tut.'],
-  ['✒','Kopyayı kendin kur: her satırdan doğru olanı seç.'],
-  ['🔁','İki kez daha bakabilirsin ama her bakış ücreti %10 düşürür.'],
-  ['🤝','5/5 kusursuz iş ek para getirir; kötü kopya aranmanı artırır.']]},
- barbut:{ad:'Barbut',ik:'🎲',img:'kart/cep/barbut_masa.jpg',m:[
-  ['🎲','Kumarbazla 7 el zar atarsın; büyük atan kazanır.'],
-  ['🤞','<b>Hileli zar</b> neredeyse hep kazandırır, ama sadece kumarbaz <b>dalgınken</b> çıkar.'],
-  ['👀','Gözünü zarlara dikmişse ya da homurdanıyorsa <b>dürüst at</b>; şüphe çubuğuna dikkat.'],
-  ['🚪','Kârdayken kalkmak da bir hamledir. Hilede yakalanırsan kaç ya da dövüş.']]},
- santaj:{ad:'İz sürme · Şantaj',ik:'🕵',img:'kart/mekan/casus.jpg',m:[
-  ['🚶','Hedefi şehirde 6 durak boyunca izlersin.'],
-  ['👂','Hedef <b>rahatsa</b> yakın takip et (ipucu), <b>tetikteyse</b> uzaktan izle.'],
-  ['🧥','Fark edilme çubuğu dolmak üzereyse bir kez <b>kılık değiştir</b>.'],
-  ['✉','3 ipucuyla sırrı bulursun: <b>sat</b> (güvenli) ya da <b>şantaj</b> yap (çok para, risk).']]},
- tayfa:{ad:'Sokak yolu ve tayfa',ik:'👥',img:'kart/mekan/meyhane2.jpg',m:[
-  ['🎖','Her iş <b>sokak puanı</b> getirir: Serseri → Yankesici → Kabadayı → Sokak Ağası → Sultan.'],
-  ['🔓','Rütbe yükseldikçe yeni işler ve bilgiler kendiliğinden açılır.'],
-  ['🤝','Kabadayı olunca meyhaneden <b>adam tut</b>; 👛 🔓 📦 ile işe gönder, sonuç birkaç gün sonra gelir.'],
-  ['⚠','Adamlar ganimetten pay ve haftalık ücret alır. Sadakati düşen kaçabilir; yakalanana kefalet öde.']]},
- hub:{ad:'Gizli işler',ik:'🕶',img:'kart/arka/sokak.jpg',m:[
-  ['🃏','Her kart ayrı bir iş ve kendi küçük oyunu.'],
-  ['🔒','Gri kartlar rütben yükselince açılır.'],
-  ['🚨','Her iş <b>aranmanı</b> artırır; çok yükselirse muhafızlar daha sıkı olur.'],
-  ['🔗','Soygun ve kaçakçılık malları → 🧪 Atölye → 🕶 Kara borsa: birbirini besler.']]},
- divan:{ad:'Divan ve nüfuz',ik:'🏛',img:'kart/mekan/divan.jpg',m:[
-  ['🎖','<b>Nüfuz</b>; savaş zaferi, fetih, turnuva ve hizmetle birikir.'],
-  ['🗳','Divan birkaç haftada bir oylar: savaş, barış, yasa, yeni alınan şehrin <b>tımarı</b>. Her beyin huyu oyunu belirler.'],
-  ['🤝','Önce tarafını seç. Karşıdaki ya da kararsız beyi 🎖 nüfuzla iknaya çalış; hitabet ve ilişki şansı artırır.'],
-  ['⚖','Kazanan tarafta olursan nüfuz gelir; karşı oy verdiğin beyler biraz küser. Tımarı kazanırsan haftalık gelir alırsın.']]},
- duello:{ad:'Rakibin duruşunu oku',ik:'⚔',ozel:1},
- in:{ad:'Eşkıya ini',ik:'🏕',img:'kart/savas/arazi_orman.jpg',m:[
-  ['🏕','Haritadaki <b>eşkıya inleri</b> çevreye çete salar; durdukça yakındaki şehrin güvenliği ve refahı düşer.'],
-  ['🌙','<b>Gece baskını:</b> nöbetçilerle teke tek dövüşürsün, sonunda reis çıkar. Yanına aldığın her 4 asker bir nöbetçiyi susturur.'],
-  ['⚔','İstersen <b>ordunla</b> meydan savaşı da açabilirsin.'],
-  ['💰','İn düşerse yağma, esirler (acemi asker), itibar ve şehrin güvenliği senin. İn 50 gün boş kalır.']]},
- sefer:{ad:'Ortak sefer',ik:'🚩',img:'kart/mekan/ordugah.jpg',m:[
-  ['🚩','Savaştaki devletin beyleri bir şehirde <b>ordu toplar</b>; diğer beyler katılır, sonra düşman şehrine yürür.'],
-  ['📜','Bir beyin hizmetindeysen ulak gelir. <b>Katılırım</b> de ve toplanma şehrine git.'],
-  ['🥁','Ordu yola çıkınca <b>Orduyla yürü</b>. Surların önünde hücumu sen açarsın; senin savaşın kuşatmanın sonucunu belirler.'],
-  ['🏰','Şehir düşerse ganimet, nüfuz ve beyin gönlü senin. Divanda tımar oylaması açılır. Kendi kuşatmanda müttefiklerini 🎖 nüfuzla yardıma çağırabilirsin.']]},
- atolye:{ad:'Atölye ve kara borsa',ik:'🧪',img:'kart/mekan/atolye.jpg',m:[
-  ['🧰','Çalıntı mal (gümüş, mücevher, ipek) <b>ham satılmaz</b>.'],
-  ['🧪','Atölyede işle: gümüş → külçe, mücevher → takı, ipek → kaftan. Birkaç gün sürer.'],
-  ['🕶','İşlenen ürünü kara borsada sat; şehir şehir fiyat değişir.'],
-  ['🌍','Venedik gümüşe ve mücevhere, Osmanlı ipeğe iyi para verir.']]}};
+ /* ---- şehir yapıları ---- */
+ pazar:{ad:'Pazar',ik:'⚖',img:'kart/mekan/pazar.jpg',m:[['🟢','<b>Ucuz</b> olanı al'],['🔴','<b>Pahalı</b> şehirde sat'],['🗡','Silah tezgâhı da burada']]},
+ arena:{ad:'Arena',ik:'🏟',img:'kart/arka/arena.jpg',m:[['⚔','<b>Dövüş:</b> akçe ve nam'],['🪖','<b>Asker al:</b> ordun büyür'],['🏆','<b>Turnuva:</b> üç tur, büyük ödül']]},
+ han:{ad:'Han',ik:'🏚',img:'kart/mekan/han.jpg',m:[['🛏','<b>Kal:</b> can ve enerji dolar'],['🗣','<b>Hancı:</b> haber ve iş'],['🧑‍🤝‍🧑','<b>Yoldaş</b> burada bulunur']]},
+ tuccar:{ad:'Tüccar',ik:'🧳',img:'kart/mekan/pazar2.jpg',m:[['👘','<b>Terzi:</b> iyi giyin, saygı gör'],['🐪','<b>Kervan:</b> senin yerine ticaret'],['📚','<b>Sahaf:</b> kitap, kalıcı beceri']]},
+ demirci:{ad:'Demirci',ik:'⚒',img:'kart/mekan/demirhane.jpg',m:[['🗡','<b>Silah</b> dövdür'],['🛡','<b>Zırh</b> al'],['🔨','Zanaatin artınca kalite artar']]},
+ lord:{ad:'Lordun salonu',ik:'🏛',img:'kart/mekan/divan.jpg',m:[['🙇','<b>Huzur:</b> konuş, gönlünü kazan'],['🎁','<b>Hediye:</b> ilişki artar'],['📜','<b>Hizmet:</b> maaş, tımar, ordu']]},
+ banka:{ad:'Sarraf',ik:'🏦',img:'kart/mekan/sarraf.jpg',m:[['💰','<b>Yatır:</b> faiz kazan'],['📝','<b>Borç al:</b> zamanında öde'],['⚠','Ödemeyene sarraf peşine düşer']]},
+ mulk:{ad:'Mülk',ik:'🏡',img:'kart/mekan/hazine.jpg',m:[['🌾','<b>Çiftlik, maden, han</b> al'],['📈','Her hafta gelir'],['⏳','Kendini ~10 haftada öder']]},
+ atolye0:{ad:'Atölye',ik:'🏗',img:'kart/mekan/atolye.jpg',m:[['🏗','<b>Kur</b>, kendi üretsin'],['💵','Her hafta satar'],['🌾','Hammadde yakınsa kâr artar']]},
+ kervan:{ad:'Kervan',ik:'🐪',img:'kart/mekan/pazar2.jpg',m:[['🧑‍💼','<b>Kervanbaşı</b> tut'],['🛡','<b>Muhafız</b> koy, yağma azalır'],['💵','Kâr kendiliğinden gelir']]},
+ sahaf:{ad:'Sahaf',ik:'📚',img:'kart/mekan/kutuphane.jpg',m:[['📖','<b>Kitap al</b>, oku'],['⭐','Beceri kalıcı artar'],['🔎','Kitap nadir; görünce al']]},
+ mekan:{ad:'Mekân',ik:'🕌',img:'kart/mekan/hamam.jpg',m:[['♨','<b>Hamam:</b> can dolar'],['🙏','<b>İbadet:</b> ordu morali'],['🧑‍🤝‍🧑','Kişilerle tanış']]},
+ harita:{ad:'Dünya haritası',ik:'🗺',img:'kart/mekan/ordugah.jpg',m:[['👆','<b>Şehre dokun</b>, yola çık'],['🍞','<b>Erzak</b> al, yolda tükenmesin'],['🏴','Haydutları kovala, yağmala']]},
+ arka:{ad:'Arka sokaklar',ik:'🕶',img:'kart/arka/sokak.jpg',m:[['🥊','<b>Yasak dövüş:</b> saygı kazan'],['🕶','<b>Gizli işler:</b> kese, soygun, kaçak'],['🔥','Dikkat: <b>aranma</b> artar']]},
+ /* ---- arka sokak işleri ---- */
+ namli:{ad:'Sokağın Namlıları',ik:'🏆',img:'kart/cep/cukur.jpg',m:[['🥊','Önce <b>mahalle şampiyonunu</b> yen'],['📍','Aynı şehirde, <b>3 sıra üstüne</b> meydan oku'],['👑','Bir numara: <b>Demir Dalan</b>']]},
+ cep:{ad:'Yankesicilik',ik:'👛',img:'kart/cep/el_kes.jpg',m:[['👀','<b>Dalgın</b> birini seç'],['🚶','Yavaşça <b>yaklaş</b>'],['✂','Bakmadığı an <b>kes</b>']]},
+ ev:{ad:'Ev soygunu',ik:'🏠',img:'kart/cep/kilit.jpg',m:[['🔒','<b>Kilidi</b> aç'],['🤫','Sessiz ol, <b>gürültü</b> uyandırır'],['🎒','Malı <b>atölyede</b> işle, kara borsada sat']]},
+ kacak:{ad:'Kaçakçılık',ik:'📦',img:'kart/cep/yol_ana.jpg',m:[['🧍','<b>Muhafıza</b> bak'],['💰','Rüşvet ya da başka yol'],['🚚','Yükü <b>teslim et</b>']]},
+ sahte:{ad:'Sahte evrak',ik:'📜',img:'kart/mekan/kutuphane.jpg',m:[['🔍','Asıl belgeye <b>bak</b>'],['✒','Aynısını <b>seç</b>'],['💰','İyi kopya iyi para']]},
+ barbut:{ad:'Barbut',ik:'🎲',img:'kart/cep/barbut_masa.jpg',m:[['🎲','Zar at, <b>yüksek</b> kazanır'],['👀','Karşı taraf <b>dalgınken</b> hile yap'],['⚠','Yakalanırsan dayak']]},
+ santaj:{ad:'İz sürme · şantaj',ik:'🕵',img:'kart/mekan/casus.jpg',m:[['👣','Adamı <b>izle</b>'],['🧩','<b>3 ipucu</b> topla'],['💰','Sırrı <b>sat</b> ya da şantaj yap']]},
+ tayfa:{ad:'Tayfa',ik:'👥',img:'kart/arka/sokak.jpg',m:[['🤝','<b>Adam</b> tut'],['🗺','<b>İşe</b> gönder'],['💵','Haftalık pay öde']]},
+ hub:{ad:'Gizli işler',ik:'🕶',img:'kart/arka/sokak.jpg',m:[['🃏','Bir <b>iş</b> seç'],['⭐','Rütben arttıkça <b>yeni işler</b>'],['🔥','Her iş <b>aranma</b> getirir']]},
+ atolye:{ad:'Atölye · kara borsa',ik:'⚒',img:'kart/mekan/atolye.jpg',m:[['🎒','Çalıntı mal <b>ham satılmaz</b>'],['⚒','Atölyede <b>işle</b>'],['🕶','<b>Kara borsada</b> sat']]},
+ /* ---- devlet ve savaş ---- */
+ divan:{ad:'Divan',ik:'🏛',img:'kart/mekan/divan.jpg',m:[['🗳','Lordlar <b>oy</b> verir'],['🎖','<b>Nüfuzla</b> ikna et'],['🏰','Tımar ve savaş burada karar']]},
+ sefer:{ad:'Ortak sefer',ik:'🚩',img:'kart/mekan/ordugah.jpg',m:[['📜','Ulak gelir: <b>katıl</b>'],['🥁','Orduyla <b>yürü</b>'],['🏰','Hücumu sen aç, ganimet al']]},
+ in:{ad:'Eşkıya ini',ik:'🏕',img:'kart/savas/arazi_orman.jpg',m:[['🌙','<b>Gece baskını:</b> nöbetçileri yen'],['👑','Sonda <b>reis</b> çıkar'],['💰','Yağma ve esirler senin']]},
+ duello:{ad:'Rakibin duruşunu oku',ik:'⚔',ozel:1}};
+
 function aktif(){try{
  if(document.querySelector('#nf193 .nf-liste'))return 'divan';
  if(document.querySelector('#sf194'))return 'sefer';
@@ -18160,7 +18126,13 @@ function aktif(){try{
  if(UI.gi188)return UI.gi188.is||'hub';
  if(UI.sy185)return UI.sy185==='namli'?'namli':'cep';
  if(UI.sr187)return 'tayfa';
- if(S.panel==='arka'&&(UI.arkaSek==='atolye'||UI.arkaSek==='kbors'))return 'atolye';}catch(e){}return null;}
+ if(S.panel==='arka'&&(UI.arkaSek==='atolye'||UI.arkaSek==='kbors'))return 'atolye';
+ if(S.ekran!=='oyun'||S.hikayeKart||S.sohbet||S.konusma||S.enc||S.yerOlay||S.savas||S.duello||S.kusatma)return null;
+ if(S.mod==='dunya'&&!S.panel&&!(S.aktif&&!S.aktif.durdu))return 'harita';
+ const p=S.panel||'';if(!p)return null;
+ if(p==='tuccar'){const t=UI.tucSek;return (t==='kervan'||t==='sahaf')?t:'tuccar';}
+ if(p.startsWith('m_'))return 'mekan';if(p==='atolye')return 'atolye0';
+ return ({pazar:1,arena:1,han:1,demirci:1,lord:1,banka:1,mulk:1,arka:1,kervan:1})[p]?p:null;}catch(e){}return null;}
 function durusHTML(){const st=(S.duello&&S.duello.set179)||'kabadayi';
  const P=[[2,'⟵ Soldan savuruyor','🛡 Sol blok'],[3,'Sağdan savuruyor ⟶','🛡 Sağ blok'],[4,'⬇ Tepeden indiriyor','⬇ Eğil'],[5,'Solunu kapattı','⚔ Sağ vuruş'],[6,'Sağını kapattı','⚔ Sol vuruş'],[7,'Dengesi bozuk','⚔ Hemen vur']];
  return `<div class="tk-kart dr195"><div class="tk-ic"><small>Nasıl oynanır · tur durdu</small><b>⚔ Rakibin duruşunu oku</b>
@@ -18194,7 +18166,11 @@ if(typeof document!=='undefined'&&document.head){const st=document.createElement
 .tk-m{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.35}.tk-m i{font-style:normal;font-size:19px;width:26px;flex:none;text-align:center}.tk-m b{color:#ffd98a}
 .tk-ok{margin-top:6px;min-height:50px;border-radius:12px;border:1.5px solid #ffd98a;background:linear-gradient(180deg,#c99a3c,#8a6420);color:#1c1008;font-size:17px;font-weight:700}
 #tk191q{position:fixed;right:max(56px,calc(50% - 164px));top:calc(10px + env(safe-area-inset-top));z-index:9650;width:34px;height:34px;padding:0;border-radius:50%;border:1.5px solid #c99a3c;background:rgba(20,12,6,.85);font-size:19px;box-shadow:0 3px 10px rgba(0,0,0,.6)}
-@media (max-height:700px){.tk-res{height:110px}.tk-m{font-size:13px}}`;document.head.appendChild(st);}
+/* 199: resim önde, kısa satırlar */
+.tk-res{height:min(34vh,230px)!important}.tk-ic{gap:8px!important;padding:4px 14px 14px!important}
+.tk-m{align-items:center!important;gap:12px!important;font-size:17px!important;line-height:1.25!important;background:rgba(255,255,255,.045);border:1px solid rgba(224,179,84,.25);border-radius:12px;padding:9px 12px}
+.tk-m i{font-size:28px!important;width:34px!important}
+@media (max-height:700px){.tk-res{height:120px!important}.tk-m{font-size:15px!important;padding:7px 10px}}`;document.head.appendChild(st);}
 })();
 
 /* düello sırasında eğitim kartı açıkken tur süresi işlemesin */
