@@ -118,6 +118,7 @@ window.__kurtar203=kurtar;
 
 /* ---------- 7) GÖREVLER LİSTESİ ---------- */
 function gorevler(){const L=[];
+ try{const g=window.__ih209g&&window.__ih209g();if(g)L.push(g);}catch(e){}
  try{const Yl=window.__yl199;const A=Yl&&Yl.adimObj();if(A){const y=S.yol199;const T=Yl.YOL[y.k];L.push({ik:T.ik,b:`Yol · ${y.adim+1}/${T.A.length}`,m:A.m,ip:A.ip,btn:'<button class="chip" data-sd203="yolgit">Git ›</button>'});}}catch(e){}
  try{const R=REHBER.find(r=>(S.rehber||{})[r.id]==null);if(R)L.push({ik:'📌',b:'Rehber',m:R.m,ip:R.ip});}catch(e){}
  try{const I=S.intikam;if(I&&!I.bitti)L.push({ik:'🗡',b:'İntikam',m:CETE.ad+' çetesini bul',ip:'Hancılara intikamı sor; izi sür.'});}catch(e){}

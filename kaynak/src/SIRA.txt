@@ -205,5 +205,8 @@
 208_bannerlord2.js
 209_ilk_hedef.js
 210_sirlar.js
+211_harita_niyet.js
+212_harita_canli.js
+213_gorev_dugme.js
 202_donem_tazele.js
 999_son.html

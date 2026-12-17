@@ -21,6 +21,7 @@ function ilerle(){const X=I();while(X.a<ADIM.length&&ADIM[X.a].ok(X)){X.a++;if(X
  try{toast(X.a<ADIM.length?'🎯 Aferin! Sıradaki hedef: '+ADIM[X.a].m:'🎯 İlk hedefler bitti. Dünya artık senin.');}catch(e){}}
  return X.a<ADIM.length?ADIM[X.a]:null;}
 window.__ih209f={ilerle,ADIM,aktif:()=>S&&S.ih209&&S.ih209.a<ADIM.length};
+window.__ih209g=function(){try{const A=ilerle();if(!A)return null;const X=I();return {ik:'🎯',b:`İlk hedef · ${X.a+1}/${ADIM.length}`,m:A.i+' '+A.m,ip:A.ip};}catch(e){return null;}};
 bagla('hedefSeritHTML',f=>function(){try{const A=ilerle();if(A){const X=I();
  return `<div class="hedefserit ih209"><b>🎯 İlk hedef ${X.a+1}/${ADIM.length}</b> ${A.i} ${A.m}<small>${A.ip}</small></div>`;}}catch(e){}return f.apply(this,arguments);});
 /* ilk günlerde rastgele kartları ertele */
