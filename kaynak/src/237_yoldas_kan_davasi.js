@@ -46,7 +46,7 @@ function nemEkle(ad,sebep,guc){const L=S.nem238=S.nem238||[];if(L.filter(n=>n.du
 function aylik(){for(const n of (S.nem238||[]))if(n.durum==='aktif')n.guc=Math.round(n.guc*1.08+3);}
 function pusu(){for(const n of (S.nem238||[])){if(n.durum!=='aktif')continue;
  const a=S.aktif;if(a&&a.tur==='yol'&&!S.savas&&!S.kov218&&S.gun-n.gun>20&&R()<.07){n.gun=S.gun;try{savasBaslat({ad:`${n.ad} (kan davası)`,sayi:n.guc});if(S.savas){S.savas.nem238=n.id;(S.savas.kayit=S.savas.kayit||[]).push(`🩸 ${n.ad} yolunu kesti: "${n.sebep}! Bugün hesabı kapatacağız!"`);}}catch(e){}break;}}}
-try{const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{if(S.gun%7===1)haftalik();if(S.gun%10===4)aylik();pusu();}catch(e){}return r;};}catch(e){}
+try{const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{if(window.__ogr240&&window.__ogr240())return r;if(S.gun%7===1)haftalik();if(S.gun%10===4)aylik();pusu();}catch(e){}return r;};}catch(e){}
 window.__nem238g=function(){const L=[];try{(S.nem238||[]).filter(n=>n.durum==='aktif').forEach(n=>L.push({ik:'🩸',b:'Kan davası · güç '+n.guc,m:n.ad,ip:n.sebep}));}catch(e){}return L;};
 window.__yk237f={mz,haftalik,aylik,pusu,nemEkle,K,anah};
 if(typeof document==='undefined'||!document.body)return;

@@ -15,7 +15,7 @@ const ordu=()=>{try{return Math.floor(orduSay());}catch(e){return 0;}};
 const stokTop=()=>{try{return Object.entries(S.stok||{}).filter(([k])=>!!(typeof MALLAR!=='undefined'&&MALLAR[k])).reduce((a,[,v])=>a+(+v||0),0);}catch(e){return 0;}};
 const sr=()=>S.sr187||{sp:0,r:0,adam:[]};
 const lordMax=()=>{try{return Math.max(0,...Object.values(S.lordIliski||{}));}catch(e){return 0;}};
-const kupa=()=>(S.kupalar||[]).length+Object.keys(S.turnuvaKatil||{}).length;
+const kupa=()=>(S.kupalar||[]).length+Object.keys(S.turnuvaKatil||{}).length+Object.keys((S.gt239&&S.gt239.gun)||{}).length;
 const git=(o)=>()=>{try{S.olay161=null;S.hikayeKart=null;if(o.dunya){S.mod='dunya';S.panel=null;UI.sekme='harita';}else{if(S.mod==='dunya'&&!S.aktif){S.mod='sehir';}UI.sekme=o.sekme||'harita';S.panel=o.panel||null;}
  if(o.ui)Object.assign(UI,o.ui);render();}catch(e){}};
 /* baz: adım başlarken anlık değerler */
@@ -78,7 +78,7 @@ function tamamKart(){const y=Y(),T=YOL[y.k],s=y.son,A=adimObj();
  <div class="yl-od">${s.o.para?`<span>🪙 +${s.o.para} akçe</span>`:''}${s.o.itibar?`<span>⭐ +${s.o.itibar} itibar</span>`:''}</div>
  ${A?`<div class="yl-ilk">Sıradaki: <b>${esc2(A.m)}</b><em>${esc2(A.ip)}</em></div>`:`<div class="yl-ilk"><b>Yolu tamamladın!</b><em>Artık dünya senin; dilediğin gibi oyna.</em></div>`}
  <div class="yl-b">${A?`<button data-yl="git">➜ Görevin yerine git</button><button class="ikinci" data-yl="kapat">Sonra</button>`:`<button data-yl="kapat">Tamam</button>`}</div>`);}
-const mesgul=()=>!document.body||S.duello||S.savas||S.dal||S.sohbet||S.konusma||S.hikayeKart||S.olum||S.dugun||S.parsomen||S.enc||S.yerOlay||(S.aktif&&!S.aktif.durdu)||document.querySelector('#sy185,#sz186,#sr187,#gi188,#tk191,#sh192,#nf193,#sf194,#in195s,#hs198,#pk171,#nm170,#sinema');
+const mesgul=()=>!document.body||S.duello||S.savas||S.dal||S.sohbet||S.konusma||S.hikayeKart||S.olum||S.dugun||S.parsomen||S.enc||S.yerOlay||(S.aktif&&!S.aktif.durdu)||[...document.querySelectorAll('#sy185,#sz186,#sr187,#gi188,#tk191,#sh192,#nf193,#sf194,#in195s,#hs198,#pk171,#nm170,#sinema')].some(e=>getComputedStyle(e).display!=='none'&&getComputedStyle(e).visibility!=='hidden');
 function kartBak(){try{if(typeof S==='undefined'||!S||S.ekran!=='oyun'||document.getElementById('yl199'))return;const y=Y();if(!y)return;if(mesgul())return;
  if(!y.giris){y.giris=1;try{kaydet();}catch(e){}girisKart();return;}
  if(y.son){tamamKart();y.son=null;try{kaydet();}catch(e){}}}catch(e){}}

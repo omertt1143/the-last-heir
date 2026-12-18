@@ -18768,7 +18768,7 @@ const ordu=()=>{try{return Math.floor(orduSay());}catch(e){return 0;}};
 const stokTop=()=>{try{return Object.entries(S.stok||{}).filter(([k])=>!!(typeof MALLAR!=='undefined'&&MALLAR[k])).reduce((a,[,v])=>a+(+v||0),0);}catch(e){return 0;}};
 const sr=()=>S.sr187||{sp:0,r:0,adam:[]};
 const lordMax=()=>{try{return Math.max(0,...Object.values(S.lordIliski||{}));}catch(e){return 0;}};
-const kupa=()=>(S.kupalar||[]).length+Object.keys(S.turnuvaKatil||{}).length;
+const kupa=()=>(S.kupalar||[]).length+Object.keys(S.turnuvaKatil||{}).length+Object.keys((S.gt239&&S.gt239.gun)||{}).length;
 const git=(o)=>()=>{try{S.olay161=null;S.hikayeKart=null;if(o.dunya){S.mod='dunya';S.panel=null;UI.sekme='harita';}else{if(S.mod==='dunya'&&!S.aktif){S.mod='sehir';}UI.sekme=o.sekme||'harita';S.panel=o.panel||null;}
  if(o.ui)Object.assign(UI,o.ui);render();}catch(e){}};
 /* baz: adım başlarken anlık değerler */
@@ -18831,7 +18831,7 @@ function tamamKart(){const y=Y(),T=YOL[y.k],s=y.son,A=adimObj();
  <div class="yl-od">${s.o.para?`<span>🪙 +${s.o.para} akçe</span>`:''}${s.o.itibar?`<span>⭐ +${s.o.itibar} itibar</span>`:''}</div>
  ${A?`<div class="yl-ilk">Sıradaki: <b>${esc2(A.m)}</b><em>${esc2(A.ip)}</em></div>`:`<div class="yl-ilk"><b>Yolu tamamladın!</b><em>Artık dünya senin; dilediğin gibi oyna.</em></div>`}
  <div class="yl-b">${A?`<button data-yl="git">➜ Görevin yerine git</button><button class="ikinci" data-yl="kapat">Sonra</button>`:`<button data-yl="kapat">Tamam</button>`}</div>`);}
-const mesgul=()=>!document.body||S.duello||S.savas||S.dal||S.sohbet||S.konusma||S.hikayeKart||S.olum||S.dugun||S.parsomen||S.enc||S.yerOlay||(S.aktif&&!S.aktif.durdu)||document.querySelector('#sy185,#sz186,#sr187,#gi188,#tk191,#sh192,#nf193,#sf194,#in195s,#hs198,#pk171,#nm170,#sinema');
+const mesgul=()=>!document.body||S.duello||S.savas||S.dal||S.sohbet||S.konusma||S.hikayeKart||S.olum||S.dugun||S.parsomen||S.enc||S.yerOlay||(S.aktif&&!S.aktif.durdu)||[...document.querySelectorAll('#sy185,#sz186,#sr187,#gi188,#tk191,#sh192,#nf193,#sf194,#in195s,#hs198,#pk171,#nm170,#sinema')].some(e=>getComputedStyle(e).display!=='none'&&getComputedStyle(e).visibility!=='hidden');
 function kartBak(){try{if(typeof S==='undefined'||!S||S.ekran!=='oyun'||document.getElementById('yl199'))return;const y=Y();if(!y)return;if(mesgul())return;
  if(!y.giris){y.giris=1;try{kaydet();}catch(e){}girisKart();return;}
  if(y.son){tamamKart();y.son=null;try{kaydet();}catch(e){}}}catch(e){}}
@@ -19207,7 +19207,7 @@ const PASIF=['bl208','nm170','pk171','tk191','yl199','nf193','sf194','lh175ov','
 const AKTIF=['sd203','bl207','gi188','sr187','sy185','sz186','sh192','hs198'];
 let sonTik=0;document.addEventListener('pointerdown',()=>{sonTik=Date.now();},true);document.addEventListener('click',()=>{sonTik=Date.now();},true);
 const gorunur=e=>{if(!e||!e.isConnected||e.hidden)return false;const s=getComputedStyle(e);return s.display!=='none'&&s.visibility!=='hidden'&&+s.opacity>0.05;};
-const appModal=()=>{try{return !!(S&&S.ekran==='oyun'&&(S.olum||S.konusma||S.sohbet||S.duello||S.savas||S.hikayeKart||S.enc||S.mola||S.yerOlay||S.dugun||S.tanis||S.hanciKonus||S.ruya||S.kusatma||S.esirSecim||S.olay161||S.son||S.huzur&&S.huzur.c===S.sehir));}catch(e){return false;}};
+const appModal=()=>{try{return !!(S&&S.ekran==='oyun'&&(S.olum||S.konusma||S.sohbet||S.duello||S.savas||S.hikayeKart||S.enc||S.mola||S.yerOlay||S.dugun||S.tanis||S.hanciKonus||S.ruya||S.kusatma||S.esirSecim||S.olay161||S.huzur&&S.huzur.c===S.sehir));}catch(e){return false;}};
 const tamModal=()=>{try{return !!(S.olum||S.konusma||S.sohbet||S.duello||S.savas||S.hikayeKart||S.enc||S.dugun||S.tanis||S.hanciKonus||S.ruya||S.kusatma||S.esirSecim||S.parsomen||S.yeniSilah||(S.huzur&&S.huzur.c===S.sehir));}catch(e){return false;}};
 let kuyruk=[];
 function siraKontrol(){try{
@@ -22006,7 +22006,12 @@ function sekmeDugme(panel,ad,sekRe,dugRe,dugAd){const r=binaya(panel,ad);if(r)re
 const Y=()=>S.yol199;
 const ZN={kervan:2,kilic:2,sokak:2,saray:1};
 function zorunlu(){const y=Y();if(!y||y.bitti||!S.rp229z||S.rp229serbest)return false;if(y.adim>=(ZN[y.k]||2)){S.rp229serbest=1;try{S.son={metin:'🎓 Öğretici bitti! Artık serbestsin: dilediğin yere git, dilediğini yap. 📋 Görevler yolunu göstermeye devam edecek.',chg:[]};kaydet();setTimeout(()=>{try{render();}catch(e){}},50);}catch(e){}return false;}return true;}
-function hedef(){const y=Y();if(!y||y.bitti||S.rp229off)return [null];if(y.son){if(S.panel)return [geri(),'✅ Görev tamam! Geri dön'];return [null];}const k=y.k,a=y.adim,B=y.baz||{};
+function hedef(){const y=Y();if(!y||y.bitti||S.rp229off)return [null];{const sy=document.getElementById('sy185'),C=UI.cp185;if(sy&&UI.sy185==='cep'&&C){const q=x=>{const e=sy.querySelector(x);return e&&!e.disabled&&vis(e)?e:null;};
+ if(C.faz==='sec'){const h=q('[data-sy="hedef"]');if(h)return [h,'Bu keseyi seç'];const k=q('[data-sy="kisi"]');if(k)return [k,'Kesesi şişkin birine dokun'];}
+ if(C.faz==='yaklas'){if(C.dur==='dalgin'){const e=q('[data-k="adim"]');if(e)return [e,'Dalgın! Yaklaş'];}const e=q('[data-k="karis"]');if(e)return [e,'Etrafına bakıyor: kalabalığa karış'];}
+ if(C.faz==='cek'){const e=q(C.dur==='dalgin'?'[data-k="kes"]':'[data-k="suz"]');if(e)return [e,C.dur==='dalgin'?'Dalgın: ipi kes!':'Tetikte: süzdür, az ama güvenli'];}
+ if(C.faz==='kac'){const e=q('[data-sy="h"]');if(e)return [e,'Kaç! Bir sokağa dal'];}
+ if(C.faz==='son'){const e=q('[data-sy="kapat"]');if(e)return [e,'Arka sokağa dön'];}}}if(S.huzur&&S.panel==='lord'){const H=S.huzur;if(H.cevap){const kb=$('#app [data-a="huzurKapat"]');if(kb&&vis(kb))return [kb,'Huzurdan çekil'];}else{const xi=(H.sec||[]).findIndex(z=>z.d);const cb=xi>=0&&$(`#app [data-a="huzurCevap"][data-i="${xi}"]`);if(cb&&vis(cb))return [cb,'İpucu: lordun derdine uygun söz bu'];}}if(y.son){if(S.panel)return [geri(),'✅ Görev tamam! Geri dön'];return [null];}const k=y.k,a=y.adim,B=y.baz||{};if(S.enc&&!(k==='kilic'&&a===3)){const sira=(k==='kilic'||k==='sokak')?['reis','savas','kac','ode']:['ode','kac','reis','savas'];let eb=null;for(const q of sira){const e=$(`#app [data-a="encSec"][data-k="${q}"]:not([disabled])`);if(e&&vis(e)){eb=e;break;}}if(eb)return [eb,{ode:'Haracı ver, yoluna devam et',kac:'Geri çekil, yoluna bak',reis:'Reisi teke tek dövüşe çağır',savas:'Savaşa gir'}[eb.dataset.k]];}if(UI.erzakUyari){const eb=$('#app [data-a="erzakYol"]');if(eb&&vis(eb))return [eb,'Erzakın yok! Önce yol erzağı al'];}
  if(k==='kervan'){
   if(a===0)return pazarAl();
   if(a===1){if(S.sehir===B.sehir){if(S.panel==='pazar'||sehirde()||S.panel)return cik();return yolculuk(komsu);}if(haritada()&&!S.aktif){const g=$('.harsheet [data-a="sehreDon"]');return [g||$(`#app text.lbl[data-c="${S.sehir}"]`),'Şehre gir'];}return pazarSat();}
@@ -22020,17 +22025,18 @@ function hedef(){const y=Y();if(!y||y.bitti||S.rp229off)return [null];if(y.son){
   if(a===0)return sekmeDugme('arena','Arenaya gir',/^\s*🥊?\s*Dövüş\s*$/,/Dövüş dersi/,'Dövüş dersi al');
   if(a===1)return sekmeDugme('arena','Arenaya gir',/^\s*🥊?\s*Dövüş\s*$/,/pehlivan|ödül \d+ akçe/i,'Bir rakip seç');
   if(a===2)return sekmeDugme('arena','Arenaya gir',/Asker al/,/^\s*\+5\s*$/,'Asker al: +5');
-  if(a===3){if(S.aktif)return [null];if(!haritada())return cik();let e=null,yk='';try{const P=S.poz218||CITIES[S.sehir];const L=Object.keys(YER).filter(i=>YER[i]&&YER[i].tur==='cete'&&!YER[i].olu).sort((a,b)=>Math.hypot(YER[a].x-P.x,YER[a].y-P.y)-Math.hypot(YER[b].x-P.x,YER[b].y-P.y));const id=L[0];e=id&&$(`#app [data-y="${id}"]`);yk=id&&YER[id].c&&CITIES[YER[id].c]?CITIES[YER[id].c].ad:'';}catch(x){}const y=$('.harsheet [data-a="yolaCik"]');if(y&&vis(y))return [y,'Yola çık, çeteye saldır'];return [e,'🏴 Haydut çetesine dokun',yk?`🏴 En yakın haydut çetesi ${yk} yakınında: haritayı oraya kaydır, 🏴 işaretine dokun`:null];}
-  if(a===4)return sekmeDugme('arena','Arenaya gir',/Turnuva/,/Katıl|turnuvaya/i,'Turnuvaya katıl');
-  if(a===5)return sekmeDugme('lord','Lorda git',null,/Hizmet/,'Hizmet: sancağına katıl');}
+  if(a===3){if(S.enc){const eb=$('#app [data-a="encSec"][data-k="reis"]:not([disabled])')||$('#app [data-a="encSec"][data-k="savas"]:not([disabled])');if(eb&&vis(eb))return [eb,eb.dataset.k==='reis'?'Reisi teke tek dövüşe çağır':'Savaşa gir'];}if(S.yerOlay){const sb=$('#app [data-a="yerSec"][data-k="saldir"]:not([disabled])');if(sb&&vis(sb))return [sb,'Saldır! Haydutlara dal'];}if(S.aktif)return [null];if(!haritada())return cik();let e=null,yk='';try{if(!Object.keys(YER).some(i=>YER[i]&&YER[i].tur==='cete'&&!YER[i].olu)&&typeof ceteYeni==='function'){const C=ceteYeni(S.sehir,true);if(C){S.ceteler=S.ceteler||[];S.ceteler.push(C);try{ceteSenkron();}catch(x){}setTimeout(()=>{try{render();}catch(x){}},30);}}const P=S.poz218||CITIES[S.sehir];const L=Object.keys(YER).filter(i=>YER[i]&&YER[i].tur==='cete'&&!YER[i].olu).sort((a,b)=>Math.hypot(YER[a].x-P.x,YER[a].y-P.y)-Math.hypot(YER[b].x-P.x,YER[b].y-P.y));const id=L[0];e=id&&$(`#app [data-y="${id}"]`);yk=id&&YER[id].c&&CITIES[YER[id].c]?CITIES[YER[id].c].ad:'';}catch(x){}const y=$('.harsheet [data-a="yolaCik"]');if(y&&vis(y))return [y,'Yola çık, çeteye saldır'];return [e,'🏴 Haydut çetesine dokun',yk?`🏴 En yakın haydut çetesi ${yk} yakınında: haritayı oraya kaydır, 🏴 işaretine dokun`:null];}
+  if(a===4){const r=binaya('arena','Arenaya gir');if(r)return r;const tr=$('#app [data-gt239="tur"]:not([disabled])')||$('#app [data-gt239="ac"][data-t="tek"]:not([disabled])');if(tr&&vis(tr))return [tr,tr.dataset.gt239==='tur'?'Sıradaki tur: dövüşe çık':'Günlük turnuva: Teke tek'];const sk=yaz(/Turnuva/);if(sk)return [sk,'Turnuva sekmesine dokun'];return [null];}
+  if(a===5){const r=sekmeDugme('lord','Lorda git',null,/sancağına katıl/i,'Paralı asker ol: sancağına katıl');if(r&&r[0])return r;return sekmeDugme('lord','Lorda git',null,/Hizmet/,'Hizmet sekmesine dokun');}}
  if(k==='saray'){
-  if(a===0||a===2)return sekmeDugme('lord','Lordun salonuna gir',null,/Konuş|Kâtibe bahşiş|Huzura çık/,'Lordla konuş');
-  if(a===1||a===4)return sekmeDugme('lord','Lordun salonuna gir',null,/Hediye|Kâtibe bahşiş|Huzura çık/,'Gönlünü kazan');
+  const yedek=r=>{const bitik=S.rp229lg===S.gun;if(r&&r[0]&&!r[0].disabled&&!(bitik&&S.panel!=='lord'))return r;if(S.panel==='lord')S.rp229lg=S.gun;if(!sehirde()&&!S.panel)return r||[null];if(S.panel&&S.panel!=='han')return [geri(),'Lord bugün başka iş görmez; geri dön'];const d=$('#app [data-a="dinlen"]:not([disabled])');if(S.panel==='han'&&d&&vis(d))return [d,'Bir gece dinlen, yarın yine huzura çık'];return [bina('han'),'Hana git, bir gece kal'];};
+  if(a===0||a===2)return yedek(sekmeDugme('lord','Lordun salonuna gir',null,/Konuş|Kâtibe bahşiş|Huzura çık/,'Lordla konuş'));
+  if(a===1||a===4)return yedek(sekmeDugme('lord','Lordun salonuna gir',null,/Konuş|Kâtibe bahşiş|Huzura çık/,'Gönlünü kazan: huzura çık, doğru sözü söyle'));
   if(a===3||a===5)return sekmeDugme('lord','Lordun salonuna gir',null,/Hizmet/,'Hizmete gir');}
  if(k==='sokak'){
   if(a===0)return binaya('arka','Arka sokaklara gir')||[null];
-  if(a===1||a===3){const gi=document.getElementById('gi188');if(gi){const y=gi.querySelector('[data-sy="cep"]');if(y)return [y,'Yankesicilik: kese kes'];}if(window.__tk238f&&window.__tk238f.yorgun())return sekmeDugme('han','Yorgunsun: hana git',null,/dinlen/i,'Bir gece kal, dinlen');const r=sekmeDugme('arka','Arka sokaklara gir',null,/Yankesici|Kese|Cep/i,'Yankesicilik: kese kes');if(r&&r[0])return r;return sekmeDugme('arka','Arka sokaklara gir',null,/^\s*🕶?\s*Gizli işler\s*›?\s*$/,'Gizli işler');}
-  if(a===2||a===5)return sekmeDugme('arka','Arka sokaklara gir',null,/Dövüş|Gizli işler/,'Dövüş ya da gizli iş');
+  if(a===1||a===2||a===3){const gi=document.getElementById('gi188');if(gi){const y=gi.querySelector('[data-sy="cep"]');if(y)return [y,'Yankesicilik: kese kes'];}if(window.__tk238f&&window.__tk238f.yorgun())return sekmeDugme('han','Yorgunsun: hana git',null,/dinlen/i,'Bir gece kal, dinlen');const r=sekmeDugme('arka','Arka sokaklara gir',null,/Yankesici|Kese|Cep/i,'Yankesicilik: kese kes');if(r&&r[0])return r;return sekmeDugme('arka','Arka sokaklara gir',null,/^\s*🕶?\s*Gizli işler\s*›?\s*$/,'Gizli işler');}
+  if(a===5)return sekmeDugme('arka','Arka sokaklara gir',null,/Dövüş|Gizli işler/,'Dövüş ya da gizli iş');
   if(a===4)return sekmeDugme('arka','Arka sokaklara gir',null,/Tayfa/,'Tayfana adam al');}
  return [null];}
 /* engel: üstte bir pencere varsa gösterme */
@@ -22277,8 +22283,8 @@ if(typeof document==='undefined'||!document.body)return;
 const _r=render;render=function(){const x=_r.apply(this,arguments);try{if(!S||S.ekran!=='oyun')return x;
  const pd=document.querySelector('#app .pzdur');if(pd&&S.panel==='pazar'&&!pd.querySelector('.gm234')){const o=oran(S.sehir);const k=sahipOf(S.sehir);const iz=(G().izin[k]||0)>S.gun;
   pd.insertAdjacentHTML('beforeend',` <span class="gm234" style="opacity:.8">· 🛃 ${o>0?`gümrük %${Math.round(o*100)}`:iz?'izin var':'gümrük yok'}</span>`);}
- if(S.panel==='lord'&&!document.querySelector('#app [data-gm234]')){const k=sahipOf(S.sehir);if(!benimDevlet(k)){const w=document.querySelector('#app .win');const h=w&&w.querySelector('h3');const iz=(G().izin[k]||0)>S.gun;
-  if(h)h.insertAdjacentHTML('afterend',iz?`<p class="note" data-gm234="1">📜 ${KA(k)} geçiş iznin var: ${G().izin[k]-S.gun} gün</p>`:`<button class="chip" data-gm234="al" style="margin:4px 0">📜 Geçiş izni al (90 gün gümrüksüz ticaret)</button>`);}}
+ if(S.panel==='lord'&&!document.querySelector('#app [data-gm234]')&&!(window.__ogr240&&window.__ogr240())&&!S.huzur){const k=sahipOf(S.sehir);if(!benimDevlet(k)){const w=document.querySelector('#app .win');const h=w&&w.querySelector('h3');const iz=(G().izin[k]||0)>S.gun;
+  if(h)h.insertAdjacentHTML('afterend',iz?`<p class="note" data-gm234="1">📜 ${KA(k)} geçiş iznin var: ${G().izin[k]-S.gun} gün</p>`:`<button class="chip" data-gm234="al" style="margin:4px 0;min-height:32px;padding:4px 10px;font-size:13px;width:auto">📜 Geçiş izni · 90 gün gümrüksüz</button>`);}}
 }catch(e){}return x;};
 document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-gm234="al"]');if(!b)return;ev.preventDefault();ev.stopPropagation();S.son={metin:izinAl(S.sehir),chg:[]};try{kaydet();}catch(e){}render();},true);
 })();
@@ -22402,7 +22408,7 @@ function nemEkle(ad,sebep,guc){const L=S.nem238=S.nem238||[];if(L.filter(n=>n.du
 function aylik(){for(const n of (S.nem238||[]))if(n.durum==='aktif')n.guc=Math.round(n.guc*1.08+3);}
 function pusu(){for(const n of (S.nem238||[])){if(n.durum!=='aktif')continue;
  const a=S.aktif;if(a&&a.tur==='yol'&&!S.savas&&!S.kov218&&S.gun-n.gun>20&&R()<.07){n.gun=S.gun;try{savasBaslat({ad:`${n.ad} (kan davası)`,sayi:n.guc});if(S.savas){S.savas.nem238=n.id;(S.savas.kayit=S.savas.kayit||[]).push(`🩸 ${n.ad} yolunu kesti: "${n.sebep}! Bugün hesabı kapatacağız!"`);}}catch(e){}break;}}}
-try{const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{if(S.gun%7===1)haftalik();if(S.gun%10===4)aylik();pusu();}catch(e){}return r;};}catch(e){}
+try{const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{if(window.__ogr240&&window.__ogr240())return r;if(S.gun%7===1)haftalik();if(S.gun%10===4)aylik();pusu();}catch(e){}return r;};}catch(e){}
 window.__nem238g=function(){const L=[];try{(S.nem238||[]).filter(n=>n.durum==='aktif').forEach(n=>L.push({ik:'🩸',b:'Kan davası · güç '+n.guc,m:n.ad,ip:n.sebep}));}catch(e){}return L;};
 window.__yk237f={mz,haftalik,aylik,pusu,nemEkle,K,anah};
 if(typeof document==='undefined'||!document.body)return;
@@ -22547,7 +22553,7 @@ function sonuc(z,d){const T=d.t239,A=S.gt239a;
 try{const _db=duelloBitir;duelloBitir=function(z){const d=S.duello;if(d&&d.tip==='trn239'&&d.t239){const p=snap();d.bitti=true;d.zafer=z;d.sonMetin=sonuc(z,d);d.chg=fark(p);return;}return _db.apply(this,arguments);};}catch(e){}
 /* ---------- birinciye meydan okuyanlar ---------- */
 let MO=null;
-function meydanOkuyan(){const g=G();if(g.p!==1||MO||S.savas||S.duello||g.dg===S.gun||R()>.08)return;g.dg=S.gun;const r=2+Math.floor(R()*3);
+function meydanOkuyan(){if(window.__ogr240&&window.__ogr240())return;const g=G();if(g.p!==1||MO||S.savas||S.duello||g.dg===S.gun||R()>.08)return;g.dg=S.gun;const r=2+Math.floor(R()*3);
  if(node()){basla(r,'savun');if(S.duello){try{duelloBitir(R()<.5);duelloKapat();}catch(e){S.duello=null;}}return;}MO={r};}
 try{const _g=gunIsle;gunIsle=function(){const x=_g.apply(this,arguments);try{if(S&&S.ekran==='oyun'&&S.gt239)meydanOkuyan();}catch(e){}return x;};}catch(e){}
 window.__gt239f={G,nm,hedefR,trnAc,trnTur,melHamle,namliOku,basla,sonuc,meydanOkuyan,NAMR,mo:()=>MO,moSet:v=>{MO=v;}};
@@ -22595,6 +22601,41 @@ document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.clos
  const M=MO;MO=null;const o=document.getElementById('mo239');if(o)o.remove();if(!M)return;
  if(b.dataset.mo239==='evet'){basla(M.r,'savun');render();}
  else{const x=nm(M.r);basaAl(M.r);S.son={metin:`Meydan okumayı reddettin. ${x.ad} birinciliği aldı; sen #2'sin.`,chg:[]};try{kaydet();}catch(e){}render();}},true);
+})();
+
+/* ================= ADIM 240: ÖĞRETİCİ SÜRESİNCE KOLAY OYUN =================
+   Kullanıcı isteği: zorunlu öğretici bitene kadar oyun yeni başlayana kolay olsun, bittikten sonra normal ayarlar.
+   Yalnızca YENİ oyunlarda (S.rp229z) çalışır; süren kayıtlara dokunmaz.
+   · Yorulma yok: enerji hep dolu.
+   · Bütün dövüşler (turnuva, sokak, haydut reisi, düello) yumuşak: rakip az vurur, çabuk pes eder, ölüm yok.
+   · Al-sat: alırken ucuz, satarken pahalı; zarar etmez.
+   · Ordu savaşlarında askerin %50 güçlü.
+   · Krizler, kan davası, meydan okuyanlar, kavga kartları öğretici boyunca çıkmaz. */
+(function(){
+if(typeof window==='undefined'||window.__ok240)return;window.__ok240=1;
+const ogr=()=>{try{return !!(S&&S.ekran==='oyun'&&S.rp229z&&!S.rp229serbest);}catch(e){return false;}};
+window.__ogr240=ogr;
+/* enerji */
+try{const _e=enerjiHarca;enerjiHarca=function(){if(ogr()){S.enerji=100;return true;}return _e.apply(this,arguments);};}catch(e){}
+try{const _e=enerji;enerji=function(){if(ogr())S.enerji=100;return _e.apply(this,arguments);};}catch(e){}
+/* dövüş */
+try{const _d=duelloBaslat;duelloBaslat=function(o){const r=_d.apply(this,arguments);try{const d=S.duello;if(d&&ogr()&&!/^(ogretici|ogrreis)$/.test(d.tip||'')&&!d.kolay240){d.kolay240=1;
+ if(typeof d.hasar==='number')d.hasar=Math.max(3,Math.round(d.hasar*.5));if(typeof d.ek==='number')d.ek=0;
+ if(d.kalan!=null&&!d.kolay229){d.kalan=d.gerek=Math.max(2,Math.round(d.kalan*.6));}
+ if(d.sure)d.sure=Math.max(d.sure,4.2);(d.kayit=d.kayit||[]).push('🔰 Öğretici: rakipler sana karşı yumuşak.');}}catch(e){}return r;};}catch(e){}
+/* ölüm yok: yenilgide can 30'un altına düşmez */
+try{const _db=duelloBitir;duelloBitir=function(z){const r=_db.apply(this,arguments);try{if(ogr()&&(S.can??100)<30)S.can=30;if(ogr()&&S.olum)S.olum=null;}catch(e){}return r;};}catch(e){}
+/* al-sat: alırken %15 indirim, satarken en az %20 kâr */
+try{const _a=al;al=function(g,n){if(!ogr())return _a.apply(this,arguments);const p0=S.para;let r=_a.apply(this,arguments);try{const har=p0-S.para;if(har>0){const ger=Math.round(har*.15);S.para+=ger;const m=S.maliyet&&S.maliyet[g];if(m)m.t=Math.max(0,m.t-ger);if(typeof r==='string')r+=` 🔰 Acemi indirimi −${ger}.`;}}catch(e){}return r;};}catch(e){}
+try{const _s=sat;sat=function(g,n){if(!ogr())return _s.apply(this,arguments);const p0=S.para,m=S.maliyet&&S.maliyet[g],ort=m&&m.a>0?m.t/m.a:0,st0=(S.stok||{})[g]||0;let r=_s.apply(this,arguments);
+ try{const adet=st0-((S.stok||{})[g]||0),gel=S.para-p0,min=Math.round(ort*adet*1.2);if(adet>0&&ort>0&&gel<min){S.para+=min-gel;if(typeof r==='string')r+=` 🔰 Acemi tüccar desteği: +${min-gel} akçe, zarar etmedin.`;}}catch(e){}return r;};}catch(e){}
+/* ordu */
+try{const _g=orduGucHam;orduGucHam=function(){const v=_g.apply(this,arguments);return ogr()&&S.savas?v*1.5:v;};}catch(e){}
+/* kesintiler */
+try{const k=window.__kriz226;if(k){const w=function(){if(ogr())return;return k.apply(this,arguments);};Object.assign(w,k);window.__kriz226=w;}}catch(e){}
+try{const _g=gunIsle;gunIsle=function(){const x=_g.apply(this,arguments);try{if(ogr()){S.enerji=100;S.kr226=null;S.olay161=null;if(S.cog222)S.cog222.kapali={};}}catch(e){}return x;};}catch(e){}
+if(typeof document!=='undefined'&&document.head){const st=document.createElement('style');st.textContent='#app .win:has(> .sec.huzur) > .sahne{display:none!important}';document.head.appendChild(st);}
+try{const _r=render;render=function(){try{if(ogr()&&S.olay161)S.olay161=null;}catch(e){}return _r.apply(this,arguments);};}catch(e){}
 })();
 
 /* ================= ADIM 202: DÖNEM VERİSİ TAZELEME =================

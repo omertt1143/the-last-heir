@@ -79,7 +79,7 @@ function sonuc(z,d){const T=d.t239,A=S.gt239a;
 try{const _db=duelloBitir;duelloBitir=function(z){const d=S.duello;if(d&&d.tip==='trn239'&&d.t239){const p=snap();d.bitti=true;d.zafer=z;d.sonMetin=sonuc(z,d);d.chg=fark(p);return;}return _db.apply(this,arguments);};}catch(e){}
 /* ---------- birinciye meydan okuyanlar ---------- */
 let MO=null;
-function meydanOkuyan(){const g=G();if(g.p!==1||MO||S.savas||S.duello||g.dg===S.gun||R()>.08)return;g.dg=S.gun;const r=2+Math.floor(R()*3);
+function meydanOkuyan(){if(window.__ogr240&&window.__ogr240())return;const g=G();if(g.p!==1||MO||S.savas||S.duello||g.dg===S.gun||R()>.08)return;g.dg=S.gun;const r=2+Math.floor(R()*3);
  if(node()){basla(r,'savun');if(S.duello){try{duelloBitir(R()<.5);duelloKapat();}catch(e){S.duello=null;}}return;}MO={r};}
 try{const _g=gunIsle;gunIsle=function(){const x=_g.apply(this,arguments);try{if(S&&S.ekran==='oyun'&&S.gt239)meydanOkuyan();}catch(e){}return x;};}catch(e){}
 window.__gt239f={G,nm,hedefR,trnAc,trnTur,melHamle,namliOku,basla,sonuc,meydanOkuyan,NAMR,mo:()=>MO,moSet:v=>{MO=v;}};

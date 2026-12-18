@@ -223,7 +223,7 @@ const PASIF=['bl208','nm170','pk171','tk191','yl199','nf193','sf194','lh175ov','
 const AKTIF=['sd203','bl207','gi188','sr187','sy185','sz186','sh192','hs198'];
 let sonTik=0;document.addEventListener('pointerdown',()=>{sonTik=Date.now();},true);document.addEventListener('click',()=>{sonTik=Date.now();},true);
 const gorunur=e=>{if(!e||!e.isConnected||e.hidden)return false;const s=getComputedStyle(e);return s.display!=='none'&&s.visibility!=='hidden'&&+s.opacity>0.05;};
-const appModal=()=>{try{return !!(S&&S.ekran==='oyun'&&(S.olum||S.konusma||S.sohbet||S.duello||S.savas||S.hikayeKart||S.enc||S.mola||S.yerOlay||S.dugun||S.tanis||S.hanciKonus||S.ruya||S.kusatma||S.esirSecim||S.olay161||S.son||S.huzur&&S.huzur.c===S.sehir));}catch(e){return false;}};
+const appModal=()=>{try{return !!(S&&S.ekran==='oyun'&&(S.olum||S.konusma||S.sohbet||S.duello||S.savas||S.hikayeKart||S.enc||S.mola||S.yerOlay||S.dugun||S.tanis||S.hanciKonus||S.ruya||S.kusatma||S.esirSecim||S.olay161||S.huzur&&S.huzur.c===S.sehir));}catch(e){return false;}};
 const tamModal=()=>{try{return !!(S.olum||S.konusma||S.sohbet||S.duello||S.savas||S.hikayeKart||S.enc||S.dugun||S.tanis||S.hanciKonus||S.ruya||S.kusatma||S.esirSecim||S.parsomen||S.yeniSilah||(S.huzur&&S.huzur.c===S.sehir));}catch(e){return false;}};
 let kuyruk=[];
 function siraKontrol(){try{
