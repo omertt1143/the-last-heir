@@ -42,6 +42,10 @@ try{const _k=window.ekranKoken;if(typeof _k==='function'){window.ekranKoken=func
 const css=document.createElement('style');css.textContent=`
 
 .sd228a{grid-column:1/-1;padding:8px 10px;border-radius:10px;border:1px dashed rgba(224,179,84,.45);font-size:12.5px;opacity:.85;line-height:1.35}
+
+.sd228t{position:absolute;z-index:6;display:flex;justify-content:center;flex-wrap:nowrap;gap:3px;padding:0 5px;box-sizing:border-box;pointer-events:none}
+.sd228t button{pointer-events:auto;flex:1 1 auto;min-width:0;justify-content:center;overflow:hidden;display:flex;align-items:center;gap:1px;height:24px;padding:0 2px;border-radius:7px;border:1px solid rgba(242,230,200,.35);background:rgba(26,18,10,.72);color:#f2e6c8;font:inherit;font-size:10.5px;font-weight:700;white-space:nowrap;backdrop-filter:blur(2px)}.sd228t button span{overflow:hidden;text-overflow:ellipsis}
+body.sd228 #app svg.sh200sv g.etiket{display:none}
 #sd228p{position:fixed;inset:0;z-index:99990;background:#0b0806;display:flex;align-items:center;justify-content:center;color:#e8c25a;font-size:16px}
 #sd228p div{display:flex;flex-direction:column;align-items:center;gap:10px}#sd228p b{font-size:44px;animation:sd228d 1.2s ease-in-out infinite}@keyframes sd228d{50%{opacity:.35;transform:scale(.9)}}
 .sd228k{display:flex;flex-direction:column;gap:6px;margin:4px 0 10px;padding:8px 10px;border-radius:11px;border:1px solid rgba(224,179,84,.4);background:rgba(255,255,255,.04);font-size:14px}
@@ -50,17 +54,20 @@ body.sd228 #app .ks-kim .ks-kis{display:none!important}
 body.sd228 #app .ks-kim>p{margin:2px 0!important;font-size:12px;justify-content:flex-end!important}body.sd228 #app .ks-kim>p>span{display:none!important}
 body.sd228 #app .sh-serit{margin:2px 0 4px!important;padding:3px 6px!important;font-size:11px!important;min-height:0!important}
 body.sd228 #app .sh-serit *{font-size:11px!important}
-body.sd228 #app .sh200k{display:grid!important;grid-template-columns:repeat(7,1fr)!important;gap:4px!important}
+body.sd228 #app .sh200k{display:none!important}
 body.sd228 #app .sh200k button{flex-direction:column!important;justify-content:center!important;gap:1px!important;min-height:46px!important;padding:3px 1px!important;text-align:center!important}
 body.sd228 #app .sh200k i{font-size:17px!important}body.sd228 #app .sh200k span{font-size:9.5px!important;font-weight:700;max-width:100%}
 body.sd228 #app .sh200k [data-a="dunyayaCik"]{order:-1;border-color:#e8c25a!important;background:linear-gradient(160deg,#5a3c14,#2a1a08)!important}
-body.sd228 #app .sh200:has(+.sh200k) .sh200b{height:clamp(86px,15vh,130px)!important}body.sd228 #app .sh200:has(+.sh200k) .sh200b b{font-size:16px!important}body.sd228 #app .sh200:has(+.sh200k) .sh200b small{font-size:11px!important}
+body.sd228 #app .sh200 .sh200b{height:clamp(86px,15vh,130px)!important}body.sd228 #app .sh200 .sh200b b{font-size:16px!important}body.sd228 #app .sh200 .sh200b small{font-size:11px!important}
 body.sd228.sh200on #app .win:has(.sh200k)>svg.sh200sv{height:clamp(130px,24vh,200px)!important}
 body.sd228bos #app .o173h,body.sd228bos #app .o173r,body.sd228yol #app .w207d{display:none!important}`;document.head.appendChild(css);
 const _r=render;render=function(){const x=_r.apply(this,arguments);try{const B=document.body;B.classList.add('sd228');
  let bos=false,yol=false;try{bos=orduSay()===0&&!(S.yoldas||[]).length;yol=!(S.yoldas||[]).length;}catch(e){}B.classList.toggle('sd228bos',bos);B.classList.toggle('sd228yol',yol);
  if(yol){document.querySelectorAll('#app button').forEach(b=>{if(/Yoldaşı devriyeye gönder/.test(b.textContent||''))b.classList.add('w207d');});}
  try{const A=[...document.querySelectorAll('#app [data-a="atolyeAc"]')];if(A.length&&S.para<ATOLYE_BEDEL*.5&&!document.querySelector('#app .sd228a')){A.forEach(b=>b.style.display='none');const p=A[0].parentNode;if(p)p.insertAdjacentHTML('beforeend',`<div class="sd228a">🔒 ${A.length} çeşit atölye açılabilir · her biri ${fmt(ATOLYE_BEDEL)} akçe (sende ${fmt(S.para)}). Önce gündelik çalış, ticaretle sermaye biriktir.</div>`);}}catch(e){}
- const k=document.querySelector('#app .sh200k');if(k&&k.children.length>7){k.style.gridTemplateColumns='repeat('+Math.min(8,k.children.length)+',1fr)';}
+ try{const sv=document.querySelector('#app .win svg.sh200sv');const w=sv&&sv.parentNode;if(sv&&w){const K=[...w.querySelectorAll('.sh200k [data-b]')].map(b=>[b.dataset.b,(b.querySelector('i')||{}).textContent||'',(b.querySelector('span')||{}).textContent||b.dataset.b]);
+  let t=w.querySelector('.sd228t');if(!t&&K.length){if(getComputedStyle(w).position==='static')w.style.position='relative';t=document.createElement('div');t.className='sd228t';t.innerHTML=K.map(([k,i,a])=>`<button data-b="${k}">${i}<span>${esc(a.replace('Ulu Cami','Cami'))}</span></button>`).join('');w.appendChild(t);}
+  if(t){const a=sv.getBoundingClientRect(),b=w.getBoundingClientRect();t.style.top=(a.bottom-b.top-30)+'px';t.style.left=(a.left-b.left)+'px';t.style.width=a.width+'px';}}}catch(e){}
+ const g=document.querySelector('#app .sh200');if(g&&!g.querySelector('[data-sd228c]')){g.insertAdjacentHTML('beforeend',`<button class="sh200b" data-a="dunyayaCik" data-sd228c="1" style="background-image:linear-gradient(180deg,rgba(10,6,3,.05) 25%,rgba(10,6,3,.88)),url(kart/mekan/sehir_kapisi.jpg)"><i>🗺</i><b>Şehirden çık</b><small>haritaya, yola</small></button>`);}
 }catch(e){}return x;};
 })();
