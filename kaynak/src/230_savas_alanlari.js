@@ -24,7 +24,7 @@ function isle(h){try{const sv=S&&S.savas;if(!sv||sv.kusatma||sv.kus||/^kusatma/.
  /* savaş ekranı arka planı */
  h=h.replace(/<image href="kart\/savas\/arazi_[a-z0-9]+\.jpg" x="0" y="-15" width="320" height="180" preserveAspectRatio="xMidYMid slice"\/>/,kesit(k,0,-15,320,180));
  /* konuşlandırma zemini */
- if(h.indexOf('class="kn2s"')>=0){h=h.replace(/(<svg class="kn2s" viewBox="0 0 360 250">)<rect width="360" height="250" fill="[^"]*"\/>/,'$1'+kesit(k,0,0,360,250)+'<rect width="360" height="250" fill="rgba(10,6,2,.28)"/>');
+ if(h.indexOf('class="kn2s"')>=0){h=h.replace(/(<svg class="kn2s" viewBox="0 0 360 250">)<rect width="360" height="250" fill="[^"]*"\/>/,'$1');
   h=h.replace(/<circle cx="[\d.]+" cy="[\d.]+" r="[\d.]+" fill="#2f4a22" opacity="\.9"\/>/g,'').replace(/<ellipse cx="180" cy="23[60]" rx="\d+" ry="\d+" fill="#(8f8656|a39a66)"\/>/g,'').replace(/<path d="M0 120 L120 130 L130 250 L0 250Z M360 120 L240 130 L230 250 L360 250Z" fill="#5a5240"\/>/,'');}
  }catch(e){}return h;}
 try{const _a=savasAlaniSVG;savasAlaniSVG=function(){return isle(_a.apply(this,arguments));};}catch(e){}
