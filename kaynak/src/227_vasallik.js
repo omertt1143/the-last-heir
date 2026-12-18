@@ -95,7 +95,20 @@ function haftalik(){if(!S.hizmet)return;const v=V();pEkle(vasal()?2:1);
   if(!v.emir&&S.gun-(v.sonEmir||0)>=18&&!node()&&!KART&&R()<.6){const e=emirUret();if(e)KART={t:'emir',e};}
   if(!v.ks&&R()<.22)ksBaslat();}}
 try{const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{gunluk();if(S.gun%7===4)haftalik();}catch(e){}return r;};}catch(e){}
-window.__vs227f={kart:()=>KART,dusmanlar,sinirSehri,devlet,RUT,rutbe,puan,pEkle,emirUret,emirKabul,emirRet,ksBaslat,ksBitir,savunma,kir,gir,yolla,V};
+function ekOy(){const r=rutbe();return r>=3?2:r>=2?1:0;}
+function ayril(yol){const l=efendi(),k=devlet();if(!l||!k)return '';const n=(()=>{try{return S.nf193&&S.nf193.timar||{};}catch(e){return {};}})();
+ if(yol==='baris'){if(il(l)<80)return `${LA(l)} seni bırakmak istemiyor (ilişki 80 gerekir).`;
+  let c=Object.keys(n).find(x=>sahipOf(x)===k&&x!==l)||sehirlerOf(k).filter(x=>x!==l&&!/Padişah|Sultan|Kral|Çar|Şah|Doj/.test(LA(x))).sort((a,b)=>((CITY_EK[a]||{}).b||2)-((CITY_EK[b]||{}).b||2))[0];
+  if(!c)return 'Sana verilecek bir sancak kalmamış.';S.sahip=S.sahip||{};S.sahip[c]='oyuncu';S.mulk=S.mulk||{};S.mulk[c]={garnizon:90+((CITY_EK[c]||{}).b||2)*30,vergi:'orta',huzur:70,vali:null,alinan:S.gun};S.lordIliski[c]=100;
+  S.hizmet=null;try{const D=diplo(k);D.d='baris';D.il=Math.min(100,(D.il||0)+15);D.ittifak=true;}catch(e){}try{itibarEkle(200);lordUygula();}catch(e){}
+  try{akisEkle(`👑 ${E(LA(l),'in')} rızasıyla ${CA(c)} artık bağımsız bir beyliğin merkezi.`,'oyuncu');}catch(e){}
+  return `${LA(l)} seni kucakladı: "Sancağını kendin taşı artık." ${CA(c)} senin; efendinle dost ve müttefik kaldın. 3 şehre ulaşınca kendi devletini kurabilirsin.`;}
+ /* isyan */
+ S.hizmet=null;let gelen=[];try{const D=diplo(k);D.d='savas';D.bas=S.gun;D.skor=0;D.il=-60;}catch(e){}ilEkle(l,-60);
+ for(const c of sehirlerOf(k)){if(c===l||/Padişah|Sultan|Kral|Çar|Şah|Doj/.test(LA(c)))continue;if(il(c)>=50&&R()<.5){try{if(window.__sy220f)window.__sy220f.devredil(c,'isyana katıldı');else{S.sahip[c]='oyuncu';}gelen.push(CA(c));}catch(e){}}}
+ try{akisEkle(`⚔ ${S.ad} ${E(KA(k),'e')} karşı isyan bayrağı açtı!`,'oyuncu');}catch(e){}
+ return `İsyan bayrağını açtın! ${KA(k)} artık düşmanın.${gelen.length?` Sana katılan beyler: ${gelen.join(', ')}.`:' Hiçbir bey henüz sana katılmadı.'}`;}
+window.__vs227f={ekOy,ayril,kart:()=>KART,dusmanlar,sinirSehri,devlet,RUT,rutbe,puan,pEkle,emirUret,emirKabul,emirRet,ksBaslat,ksBitir,savunma,kir,gir,yolla,V};
 window.__vs227g=function(){const L=[];try{const v=S.vs227;if(!v)return L;if(v.emir){const e=v.emir;L.push({ik:'📜',b:`Efendinin emri${e.son?' · '+Math.max(0,e.son-S.gun)+' gün':''}`,m:emirMetin(e),ip:LA(efendi())+' bekliyor.'});}
  if(v.ks&&vasal()){const q=v.ks;L.push({ik:'🏰',b:`Kuşatma · hücuma ${Math.max(0,q.bit-S.gun)} gün`,m:`${CA(q.c)} kuşatma altında (${KA(q.k)})`,ip:q.ic?'İçerdesin: son hücumda surlarda olacaksın.':'Git: kuşatmayı kır ya da hattı yarıp içeri gir.'});}}catch(e){}return L;};
 if(typeof document==='undefined'||!document.body)return;
@@ -127,7 +140,7 @@ const _r=render;render=function(){const x=_r.apply(this,arguments);try{if(!S||S.
  if(app&&S.panel==='lord'&&S.hizmet&&S.hizmet.lord===S.sehir&&!app.querySelector('.vs2d')){const w=app.querySelector('.win');const h=w&&w.querySelector('h3');if(h){const r=rutbe(),p=puan(),N=RUT[r+1];
   const e=V().emir;const bar=N?Math.min(100,p/N.p*100):100;
   h.insertAdjacentHTML('afterend',`<div class="vs2d"><b>${RUT[r].ik} ${vasal()?RUT[r].ad:'Paralı asker'}</b> · hizmet ${p}${N&&vasal()?` / ${N.p}`:''}<span class="bar"><u style="width:${bar}%"></u></span>${vasal()?(N?`<small>Sıradaki: ${N.ik} ${N.ad} — ${N.p} puan ve ilişki ${N.il} (sende ${il(S.sehir)})</small>`:'<small>En yüksek rütbedesin.</small>'):'<small>Sadakat yemini edince (tımar) rütbe yolu açılır.</small>'}
-  ${e?`<small>📜 Emir: ${emirMetin(e)}${e.son?' · '+Math.max(0,e.son-S.gun)+' gün':''}</small>`:vasal()&&S.gun-(V().sonEmir||0)>=7?'<button data-vs="iste">📜 Efendiden emir iste</button>':''}</div>`);}}
+  ${vasal()&&ekOy()?`<small>🗳 Divanda oyun ${1+ekOy()} sayılır.</small>`:''}${vasal()&&r>=3?`<button data-vs="ayr_baris">🤝 Barışla ayrıl: kendi sancağını iste (ilişki 80)</button><button data-vs="ayr_isyan" style="background:#5a160e;border-color:#e0604a">⚔ İsyan bayrağı aç</button>`:''}${e?`<small>📜 Emir: ${emirMetin(e)}${e.son?' · '+Math.max(0,e.son-S.gun)+' gün':''}</small>`:vasal()&&S.gun-(V().sonEmir||0)>=7?'<button data-vs="iste">📜 Efendiden emir iste</button>':''}</div>`);}}
  /* kuşatılmış dost şehirde */
  const q=v&&v.ks;if(app&&q&&S.sehir===q.c&&S.mod==='sehir'&&!S.panel&&!S.aktif&&!S.savas&&!app.querySelector('.vs2k')){const w=app.querySelector('.win');if(w){
   w.insertAdjacentHTML('afterbegin',`<div class="vs2k">🏰 <b>${CA(q.c)}</b> kuşatma altında · ${KA(q.k)} ~${q.guc} kişi · hücuma ${Math.max(0,q.bit-S.gun)} gün${q.ic?' · 🛡 içerdesin':''}<div class="r"><button data-vs="kir">⚔ Kuşatmayı kır</button>${q.ic?'':'<button data-vs="gir">🏃 Hattı yarıp gir</button>'}</div></div>`);}}
@@ -138,6 +151,7 @@ const _r=render;render=function(){const x=_r.apply(this,arguments);try{if(!S||S.
 document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-vs]');if(!b)return;ev.preventDefault();ev.stopPropagation();const a=b.dataset.vs;let m=null;
  if(a==='iste'){const e=emirUret();if(e){KART={t:'emir',e};}render();return;}
  if(a==='kir'){kir();return;}
+ if(a==='ayr_baris'||a==='ayr_isyan'){m=ayril(a==='ayr_baris'?'baris':'isyan');S.panel=null;if(m)S.son={metin:m,chg:[]};try{kaydet();}catch(e){}render();return;}
  if(a==='gir'){m=gir();}
  else{const K=KART;KART=null;ov(null);if(!K){render();return;}
   if(a==='kabul')m=emirKabul(K.e);else if(a==='ret')m=emirRet(K.e);

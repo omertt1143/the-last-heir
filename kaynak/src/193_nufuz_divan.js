@@ -77,7 +77,7 @@ function ikna(o,i,yon){const V=o.oy[i];if(!V||o.ikna[V.v])return;const n=NF();
 /* ---- sonuç ---- */
 function kapat(o,secim){const n=NF();let ev=0,ha=0,sayac={};
  o.oy.forEach(V=>{if(o.tip==='timar')sayac[V.aday]=(sayac[V.aday]||0)+1;else if(V.e>0.15)ev++;else if(V.e<-0.15)ha++;});
- const benim=o.hukum?2:1;let gecti,kazanan;
+ const benim=o.hukum?2:1+((()=>{try{return window.__vs227f?window.__vs227f.ekOy():0;}catch(e){return 0;}})());let gecti,kazanan;
  if(o.tip==='timar'){sayac.BEN=(sayac.BEN||0)+benim;kazanan=Object.keys(sayac).sort((a,b)=>sayac[b]-sayac[a])[0];}
  else{if(secim==='evet')ev+=benim;else if(secim==='hayir')ha+=benim;gecti=ev>ha;}
  let m='';

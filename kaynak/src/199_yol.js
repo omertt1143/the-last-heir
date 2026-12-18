@@ -60,7 +60,7 @@ let sonArena=null;
 function kontrol(){if(typeof S==='undefined'||!S||S.ekran!=='oyun')return;
  if(S.yol199===undefined){const yeni=(S.itibar||0)<60&&!S._hazir;if(yeni)baslat(yolSec(),false);else S.yol199=null;}
  const y=Y();if(!y||y.bitti)return;y.ev=y.ev||{arena:0};
- try{const top=(S.arenaLog||[])[0];if(top&&top!==sonArena){if(sonArena!==null&&/yendin|kazandın|zafer/i.test(top)&&!/seni yendi|seni yere/i.test(top))y.ev.arena=(y.ev.arena||0)+1;sonArena=top;}else if(sonArena===null)sonArena=top||'';}catch(e){}
+ try{const top=(S.arenaLog||[])[0];if(top&&top!==sonArena){if(sonArena!==null&&/yendin|kazandın|zafer|yere serildi|ödül aldın|pes etti/i.test(top)&&!/seni yendi|seni yere/i.test(top))y.ev.arena=(y.ev.arena||0)+1;sonArena=top;}else if(sonArena===null)sonArena=top||'';}catch(e){}
  if(S.duello||S.savas||S.dal||y.son)return;
  const A=adimObj();if(!A)return;let ok=false;try{ok=A.ok(y.baz||BAZ());}catch(e){}
  if(ok){S.para=(S.para||0)+(A.o.para||0);try{itibarEkle(A.o.itibar||0);}catch(e){S.itibar=(S.itibar||0)+(A.o.itibar||0);}

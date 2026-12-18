@@ -227,5 +227,6 @@
 229_rehber_parmak.js
 230_savas_alanlari.js
 231_tam_ekran_alan.js
+232_ek_gorseller.js
 202_donem_tazele.js
 999_son.html

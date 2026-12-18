@@ -13,7 +13,7 @@ const DS={'🛡':['dusman_piyade',322],'🐎':['dusman_suvari',199],'🏹':['dus
 function kusatmaMi(sv){return !!(sv.kusatma||sv.kus||/^kusatma/.test(sv.bg179||'')||sv.svn219||sv.ks227);}
 function bgHTML(sv){if(kusatmaMi(sv)){const b=/kusatma2/.test(sv.bg179||'')?'arazi_kusatma2':'arazi_kusatma';return `<svg class="te231" viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice"><image href="kart/savas/${b}.jpg" width="640" height="400" preserveAspectRatio="xMidYMid slice"/></svg>`;}
  const F=window.__sa230f;if(!F)return '';const k=F.sec(sv);const cx=(k%4)*480,cy=Math.floor(k/4)*320;
- return `<svg class="te231" viewBox="${cx} ${cy} 480 320" preserveAspectRatio="xMidYMid slice"><image href="kart/savas/alanlar.webp" width="1920" height="1600"/></svg>`;}
+ return `<svg class="te231" viewBox="${cx} ${cy} 480 320" preserveAspectRatio="xMidYMid slice"><image href="kart/savas/alanlar.webp" width="1920" height="2560"/></svg>`;}
 const NS='http://www.w3.org/2000/svg';
 function img(svg,ad,h0,x,y,w){const hh=w*h0/420;const e=document.createElementNS(NS,'image');e.setAttribute('href',`kart/savas/${ad}.webp`);e.setAttribute('x',x);e.setAttribute('y',y-hh);e.setAttribute('width',w);e.setAttribute('height',hh);e.setAttribute('class','te2s');svg.appendChild(e);return e;}
 function figurler(){const sv=S.savas;const svg=document.querySelector('#app svg.kn2s');if(!svg||svg.dataset.te===JSON.stringify(sv.diz217||{}))return;svg.dataset.te=JSON.stringify(sv.diz217||{});
@@ -42,7 +42,7 @@ svg.te231{position:fixed!important;inset:0!important;left:0!important;top:0!impo
 .ss176.te231on .svsahne{border-color:transparent!important;background:transparent!important;box-shadow:none!important;outline:none!important}
 .ss176.te231on .svsahne::before,.ss176.te231on .svsahne::after{display:none!important}
 .ss176.te231on .sb179>svg:first-of-type{opacity:0!important}
-.ss176.te231on .sb179>rect{opacity:0!important}
+.ss176.te231on .sb179>rect{opacity:0!important}.ss176.te231on .sb179>image:first-of-type{opacity:0!important}
 .ss176.te231on [class*="ss176"]:not(.sb179):not(button){background-color:rgba(14,9,4,.55)}
 image.te2s{filter:drop-shadow(0 2px 2px rgba(0,0,0,.6))}`;document.head.appendChild(css);
 const _r=render;render=function(){const x=_r.apply(this,arguments);try{const sv=S&&S.savas;

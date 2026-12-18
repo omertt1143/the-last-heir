@@ -18,7 +18,7 @@ function sec(sv){if(sv.al230!=null)return sv.al230;const A=sv.arazi||'ova',R=Mat
  else if(A==='ova'&&(()=>{try{return LIMANLI(yer);}catch(e){return false;}})()&&R()<.4)k=2;
  else{const L=VAR[A]||VAR.ova;k=L[Math.floor(R()*L.length)];}
  sv.al230=k;return k;}
-function kesit(k,x,y,w,h,ek){const cx=(k%4)*W,cy=Math.floor(k/4)*H;return `<svg x="${x}" y="${y}" width="${w}" height="${h}" viewBox="${cx} ${cy} ${W} ${H}" preserveAspectRatio="xMidYMid slice"${ek||''}><image href="${AT}" width="${W*4}" height="${H*5}"/></svg>`;}
+function kesit(k,x,y,w,h,ek){const cx=(k%4)*W,cy=Math.floor(k/4)*H;return `<svg x="${x}" y="${y}" width="${w}" height="${h}" viewBox="${cx} ${cy} ${W} ${H}" preserveAspectRatio="xMidYMid slice"${ek||''}><image href="${AT}" width="${W*4}" height="${H*8}"/></svg>`;}
 window.__sa230f={sec,kesit};
 function isle(h){try{const sv=S&&S.savas;if(!sv||sv.kusatma||sv.kus||/^kusatma/.test(sv.bg179||'')||sv.svn219)return h;const k=sec(sv);
  /* savaş ekranı arka planı */
