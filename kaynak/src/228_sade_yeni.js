@@ -60,6 +60,11 @@ body.sd228 #app .sh200k i{font-size:17px!important}body.sd228 #app .sh200k span{
 body.sd228 #app .sh200k [data-a="dunyayaCik"]{order:-1;border-color:#e8c25a!important;background:linear-gradient(160deg,#5a3c14,#2a1a08)!important}
 body.sd228 #app .sh200 .sh200b{height:clamp(86px,15vh,130px)!important}body.sd228 #app .sh200 .sh200b b{font-size:16px!important}body.sd228 #app .sh200 .sh200b small{font-size:11px!important}
 body.sd228.sh200on #app .win:has(.sh200k)>svg.sh200sv{height:clamp(130px,24vh,200px)!important}
+#tk191q{display:none!important}
+body.sd228 #app .chip.exit[data-a="panelKapat"]{display:none!important}
+body.sd228 #app [data-pz205="ayr"].sd228x,body.sd228 #app [data-k="inz"][data-t="han159"],body.sd228 #app .sd228x{display:none!important}
+body.sd228 #app [data-a="mekanSec"][data-k="vaaz"],body.sd228 #app [data-a="mekanSec"][data-k="x_soylenti"],body.sd228 #app [data-a="mekanSec"][data-k="x_tovbe"],body.sd228 #app [data-a="mekanSec"][data-k="x_dervis"]{display:none!important}
+.sd228z{grid-column:1/-1;font-size:11.5px;opacity:.75;padding:4px 2px}
 body.sd228bos #app .o173h,body.sd228bos #app .o173r,body.sd228yol #app .w207d{display:none!important}`;document.head.appendChild(css);
 const _r=render;render=function(){const x=_r.apply(this,arguments);try{const B=document.body;B.classList.add('sd228');
  let bos=false,yol=false;try{bos=orduSay()===0&&!(S.yoldas||[]).length;yol=!(S.yoldas||[]).length;}catch(e){}B.classList.toggle('sd228bos',bos);B.classList.toggle('sd228yol',yol);
@@ -68,6 +73,11 @@ const _r=render;render=function(){const x=_r.apply(this,arguments);try{const B=d
  try{const sv=document.querySelector('#app .win svg.sh200sv');const w=sv&&sv.parentNode;if(sv&&w){const K=[...w.querySelectorAll('.sh200k [data-b]')].map(b=>[b.dataset.b,(b.querySelector('i')||{}).textContent||'',(b.querySelector('span')||{}).textContent||b.dataset.b]);
   let t=w.querySelector('.sd228t');if(!t&&K.length){if(getComputedStyle(w).position==='static')w.style.position='relative';t=document.createElement('div');t.className='sd228t';t.innerHTML=K.map(([k,i,a])=>`<button data-b="${k}">${i}<span>${esc(a.replace('Ulu Cami','Cami'))}</span></button>`).join('');w.appendChild(t);}
   if(t){const a=sv.getBoundingClientRect(),b=w.getBoundingClientRect();t.style.top=(a.bottom-b.top-30)+'px';t.style.left=(a.left-b.left)+'px';t.style.width=a.width+'px';}}}catch(e){}
+ try{const ay=document.querySelector('#app [data-pz205="ayr"]');if(ay&&/Ayrıntı/.test(ay.textContent))ay.classList.add('sd228x');
+  document.querySelectorAll('#app [data-t="han159"][data-k="oda"]').forEach(b=>{if(/Oda kirala/.test(b.textContent))b.classList.add('sd228x');});
+  if(S.panel==='demirci'){const lim=Math.max(1200,(S.para||0)*4);const L=[...document.querySelectorAll('#app .win button')].filter(b=>!b.closest('.seg')&&!/ders/i.test(b.textContent)&&!b.classList.contains('sd228x'));let gz=0,ana=null;
+   L.forEach(b=>{const m=(b.textContent||'').replace(/\./g,'').match(/(\d{3,6})\s*akçe/);if(m&&+m[1]>lim){b.classList.add('sd228x');gz++;ana=b.parentNode;}});
+   if(gz&&ana&&!ana.querySelector('.sd228z'))ana.insertAdjacentHTML('beforeend',`<div class="sd228z">+${gz} pahalı parça gizli · paran arttıkça burada görünür</div>`);}}catch(e){}
  const g=document.querySelector('#app .sh200');if(g&&!g.querySelector('[data-sd228c]')){g.insertAdjacentHTML('beforeend',`<button class="sh200b" data-a="dunyayaCik" data-sd228c="1" style="background-image:linear-gradient(180deg,rgba(10,6,3,.05) 25%,rgba(10,6,3,.88)),url(kart/mekan/sehir_kapisi.jpg)"><i>🗺</i><b>Şehirden çık</b><small>haritaya, yola</small></button>`);}
 }catch(e){}return x;};
 })();
