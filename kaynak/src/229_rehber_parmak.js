@@ -54,7 +54,7 @@ function hedef(){const y=Y();if(!y||y.bitti||S.rp229off)return [null];if(y.son){
   if(a===3||a===5)return sekmeDugme('lord','Lordun salonuna gir',null,/Hizmet/,'Hizmete gir');}
  if(k==='sokak'){
   if(a===0)return binaya('arka','Arka sokaklara gir')||[null];
-  if(a===1||a===3){const gi=document.getElementById('gi188');if(gi){const y=gi.querySelector('[data-sy="cep"]');if(y)return [y,'Yankesicilik: kese kes'];}const r=sekmeDugme('arka','Arka sokaklara gir',null,/Yankesici|Kese|Cep/i,'Yankesicilik: kese kes');if(r&&r[0])return r;return sekmeDugme('arka','Arka sokaklara gir',null,/^\s*🕶?\s*Gizli işler\s*›?\s*$/,'Gizli işler');}
+  if(a===1||a===3){const gi=document.getElementById('gi188');if(gi){const y=gi.querySelector('[data-sy="cep"]');if(y)return [y,'Yankesicilik: kese kes'];}if(window.__tk238f&&window.__tk238f.yorgun())return sekmeDugme('han','Yorgunsun: hana git',null,/dinlen/i,'Bir gece kal, dinlen');const r=sekmeDugme('arka','Arka sokaklara gir',null,/Yankesici|Kese|Cep/i,'Yankesicilik: kese kes');if(r&&r[0])return r;return sekmeDugme('arka','Arka sokaklara gir',null,/^\s*🕶?\s*Gizli işler\s*›?\s*$/,'Gizli işler');}
   if(a===2||a===5)return sekmeDugme('arka','Arka sokaklara gir',null,/Dövüş|Gizli işler/,'Dövüş ya da gizli iş');
   if(a===4)return sekmeDugme('arka','Arka sokaklara gir',null,/Tayfa/,'Tayfana adam al');}
  return [null];}
