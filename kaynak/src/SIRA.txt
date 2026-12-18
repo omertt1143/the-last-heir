@@ -228,5 +228,8 @@
 230_savas_alanlari.js
 231_tam_ekran_alan.js
 232_ek_gorseller.js
+233_pusu.js
+234_gumruk.js
+235_istihbarat.js
 202_donem_tazele.js
 999_son.html
