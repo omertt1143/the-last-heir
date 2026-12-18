@@ -215,5 +215,6 @@
 217_konuslandirma.js
 218_serbest_dolasma.js
 219_sehir_savunma.js
+220_siyaset_iltica.js
 202_donem_tazele.js
 999_son.html
