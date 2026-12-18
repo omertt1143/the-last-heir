@@ -40,7 +40,7 @@ function gunluk(){const n=N();
   if(!K.length){n.isyan[c]=Math.max(0,(n.isyan[c]||0)-2);continue;}
   const narh=K.some(s=>(n.narh[c+'|'+s.g]||0)>S.gun);n.isyan[c]=cl((n.isyan[c]||0)+(narh?1.2:3.5),0,100);
   for(const s of K){const k=c+'|'+s.g;if(n.soruldu[k]&&S.gun-n.soruldu[k]<30)continue;if(!KART){if(node()){narhKoy(c,s.g);}else KART={t:'narh',c,g:s.g};}break;}
-  if(n.isyan[c]>=70&&!KART){if(node())isyanSec(c,'ambar');else KART={t:'isyan',c};}}
+  if(n.isyan[c]>=70&&!KART){if(node())isyanSec(c,'ambar');else if(!(window.__kriz226&&window.__kriz226('isyan',{c})))KART={t:'isyan',c};}}
  const c=S.sehir;if(c&&!S.aktif){const K=kitlik(c);for(const s of K){if((S.stok[s.g]||0)>=50&&S.gun-(n.stok[c]||-99)>20&&!KART){n.stok[c]=S.gun;if(node())break;KART={t:'stok',c,g:s.g};break;}}}}
 function haftalik(){const n=N();
  const c=S.sehir;if(c){const K=kitlik(c);for(const s of K){if((S.stok[s.g]||0)>=50&&(n.muh[c]||0)<S.gun&&R()<.25){const kay=Math.round(S.stok[s.g]*(.3+R()*.3));S.stok[s.g]-=kay;try{gunlukYaz(`🔥 Aç kalabalık ambarını bastı: ${kay} ${MA(s.g)} gitti.`);toast(`🔥 Ambarın basıldı: −${kay} ${MA(s.g)}`);}catch(e){}break;}}}

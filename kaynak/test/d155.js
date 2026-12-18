@@ -33,7 +33,7 @@ T(/data-k="guc"/.test((G.UI.krlSek='ozet',G.krallikHTML())),'sekme çubuğunda g
 // vali
 S.sehir='bursa';S.panel='saray';let y=G.yonetimHTML('bursa');T(/Vali ara/.test(y),'vali ara butonu');
 const pa=S.para;click({a:'krl',t:'v155',k:'ara',c:'bursa'});T(S.para===pa-300&&S.mulk.bursa.ara155>S.gun,'vali arama başladı');
-for(let i=0;i<8;i++){S.hikayeKart=null;G.gunIsle();}
+for(let i=0;i<8;i++){S.hikayeKart=null;for(const c in S.mulk)if(S.mulk[c])S.mulk[c].kusat=null;G.gunIsle();}
 T(!!S.mulk.bursa.aday155,'aday geldi');
 click({a:'krl',t:'v155',k:'ata',c:'bursa'});T(!!S.mulk.bursa.vali,'vali atandı');
 S.mulk.bursa.huzur=20;S.mulk.bursa.garnizon=10;for(let i=0;i<70;i++){S.hikayeKart=null;S.kusatma=null;if(S.mulk.bursa)S.mulk.bursa.kusat=null;G.gunIsle();}

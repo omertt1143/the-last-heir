@@ -20,7 +20,7 @@ const hekimY=()=>(S.yoldas||[]).some(y=>y.uzm==='hekimlik'||y.rol173==='hekim');
 const node=()=>typeof process!=='undefined'&&process.versions&&process.versions.node;
 function risk(p){if(hekim()>300)p*=.5;if(hekimY())p*=.7;return p;}
 function yaraAl(sebep){const bos=Object.keys(T).filter(k=>!var_(k));if(!bos.length)return;const t=bos[Math.floor(R()*bos.length)];
- if(node()){ekle(t);return;}S.yk224={t,sebep};}
+ if(node()){ekle(t);return;}if(window.__kriz226&&window.__kriz226('yara',{t}))return;S.yk224={t,sebep};}
 function ekle(t){const y=Y();if(var_(t))return;y.l.push({t,gun:S.gun});if(t==='yuz')S.korku=(S.korku||0)+5;try{gunlukYaz(`${T[t].ik} Kalıcı yara: ${T[t].ad} (${T[t].not}).`);}catch(e){}}
 function travma(n){const y=Y();y.tr=cl(y.tr+n,0,100);}
 /* ---------- tetikleyiciler ---------- */
@@ -34,7 +34,8 @@ try{const _gn=gunNokta;gunNokta=function(){let g=_gn.apply(this,arguments);try{i
 try{const _sbs=savasBaslat;savasBaslat=function(){const r=_sbs.apply(this,arguments);try{if(S.yara224&&S.yara224.tr>=50&&S.asker){S.asker.moral=cl(S.asker.moral-5,0,100);if(S.savas&&S.savas.kayit)S.savas.kayit.push('😰 Eski savaşların sesleri kulağında; elin titriyor.');}}catch(e){}return r;};}catch(e){}
 try{const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{const y=S.yara224;if(y&&y.tr>0){const ev=S.ev2&&S.ev2.c===S.sehir&&!S.aktif;y.tr=cl(y.tr-(ev?3:0.7),0,100);
  if(y.tr>=50&&R()<.08){S.enerji=Math.max(0,(S.enerji??100)-15);try{gunlukYaz('😰 Gece kâbusla uyandın; savaş meydanı gözünün önünden gitmiyor.');}catch(e){}}}}catch(e){}return r;};}catch(e){}
-window.__yr224f={T,ekle,yaraAl,travma,Y};
+function tedavi(t){try{kazan('hekimlik',8);}catch(e){}if(R()*100<Math.round(cl(.2+hekim()/1500+(hekimY()?.2:0),.1,.8)*100))return '⚕ Cerrahın elleri titremedi; yara temiz kapandı. Şanslısın.';ekle(t);travma(10);return `Tedavi tutmadı. ${T[t].ik} ${T[t].ad} artık senin bir parçan.`;}
+window.__yr224f={T,ekle,yaraAl,travma,Y,tedavi,OLAY,sansY:()=>Math.round(cl(.2+hekim()/1500+(hekimY()?.2:0),.1,.8)*100)};
 /* ---------- karakter ekranında rozetler ---------- */
 try{const _kh=karakterHTML;karakterHTML=function(){let h=_kh.apply(this,arguments);try{const y=S.yara224;if(y&&(y.l.length||y.tr>=25)){
  const r=y.l.map(x=>`<span class="yr2r" data-yr224="${x.t}">${T[x.t].ik} ${T[x.t].ad}</span>`).join('')+(y.tr>=25?`<span class="yr2r" data-yr224="tr">😰 Travma ${Math.round(y.tr)}</span>`:'');
