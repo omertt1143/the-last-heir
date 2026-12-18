@@ -15,7 +15,7 @@ window.__sade228=function(L){const b=x=>String(x.b||'');const yol=L.some(x=>/^Yo
  return L.filter(x=>{const t=b(x);if(yol&&/^(İlk hedef|Rehber)/.test(t))return false;if(ilk&&/^Rehber/.test(t))return false;if(n<1&&/^Rüya/.test(t))return false;return true;});};
 if(typeof document==='undefined'||!document.body)return;
 /* ---------- 1) hızlı karakter ---------- */
-const hizli=()=>!(S&&S.ayr228);
+const hizli=()=>false;/* kullanıcı isteği: karakter ve çocukluk ekranları geri geldi */
 function bekleTikla(adim,sinir){let n=0;const f=()=>{n++;if(n>sinir||!S){perde(false);return;}const r=adim();if(r==='bitti'){perde(false);return;}setTimeout(f,r==='bekle'?140:60);};setTimeout(f,30);}
 function perde(ac){let o=document.getElementById('sd228p');if(!ac){if(o)o.remove();return;}if(!o){o=document.createElement('div');o.id='sd228p';o.innerHTML='<div><b>⚜</b><span>Çocukluğun geçiyor…</span></div>';document.body.appendChild(o);}}
 const gor=sel=>[...document.querySelectorAll(sel)].filter(e=>e.offsetParent!==null&&!e.disabled);

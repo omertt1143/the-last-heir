@@ -112,7 +112,7 @@ function videoBaslat(){
  const baslik=()=>{if(son||bitti)return;son=true;ov.querySelector('#vBas').classList.add('on');if(VKAYIT){setTimeout(sonlandir,(VSURE-VBAS+4)*1000);return;}try{window.__ses95&&window.__ses95.tekCal&&window.__ses95.tekCal('davul');}catch(e){}let k=false;const kap=()=>{if(k)return;k=true;setTimeout(sonlandir,1400);};setTimeout(()=>oku(VSON,kap),900);setTimeout(kap,9000);};
  const tik=()=>{if(bitti)return;const t=v.currentTime||0;VYZ.forEach((y,i)=>{const e=ov.querySelector('#vy'+i);const a=t>=y.s&&t<y.e;if(a!==e.classList.contains('on'))e.classList.toggle('on',a);if(a&&y.k!=='ad'&&!okunan[i]){okunan[i]=1;oku(y.t);}});
   if(t>=VBAS)baslik();rf=requestAnimationFrame(tik);};
- const geri=()=>{if(bitti||yedek)return;yedek=true;bitti=true;cancelAnimationFrame(rf);ov.remove();const s=document.getElementById('sinemaCss');if(s)s.remove();run=false;window.__snVidYok=1;try{baslat();}catch(e){}};
+ const geri=()=>{if(bitti||yedek)return;yedek=true;bitti=true;cancelAnimationFrame(rf);ov.remove();const s=document.getElementById('sinemaCss');if(s)s.remove();run=false;window.__snVidYok=1;window.__snTekrar=1;try{baslat();}catch(e){}};
  v.addEventListener('ended',()=>{baslik();setTimeout(sonlandir,1200);});v.addEventListener('error',geri);
  const oyna=()=>{try{v.muted=(typeof CFG!=='undefined'&&CFG&&CFG.ses===false);const p=v.play();if(p&&p.catch)p.catch(()=>{const b=ov.querySelector('#vOyna');b.style.display='flex';b.onclick=()=>{b.style.display='none';v.play().catch(()=>{v.muted=true;v.play().catch(geri);});};});}catch(e){geri();}};
  ov.querySelector('#snAtla').onclick=sonlandir;
@@ -121,8 +121,8 @@ function videoBaslat(){
  setTimeout(()=>{if(!bitti&&v.readyState===0&&!v.error)ov.querySelector('#vOyna').style.display='flex';},6000);
  setTimeout(()=>{if(!bitti&&v.readyState<2&&(v.currentTime||0)<0.1)geri();},14000);
  return true;}
-function baslat(){if(run||!gercek()||!S||S.ekran!=='oyun'||!S.parsomen||S.gun!==0||S.sinemaGoruldu||(typeof CFG!=='undefined'&&CFG&&CFG.sinema===false))return;
- if(izlendi()&&!window.__snZorla){S.sinemaGoruldu=true;return;}window.__snZorla=0;izle();
+function baslat(){if(run||!gercek()||!S||S.ekran!=='oyun'||S.gun!==0||(S.sinemaGoruldu&&!window.__snTekrar)||(typeof CFG!=='undefined'&&CFG&&CFG.sinema===false))return;
+ S.sinemaGoruldu=true;window.__snTekrar=0;window.__snZorla=0;izle();
  if(!window.__snVidYok&&videoBaslat())return;
  run=true;const st=document.createElement('style');st.id='sinemaCss';st.textContent=CSS;document.head.appendChild(st);
  const ov=document.createElement('div');ov.id='sinema';ov.innerHTML=`<div class="snk" id="sk0"></div><div class="snk" id="sk1"></div><div class="snrays"></div><div class="sngrain"></div><div class="snvig"></div><div class="snflash" id="snFl"></div><div class="snbar snu"></div><div class="snbar snd"></div><div class="snalt" id="snAlt"></div><button class="snatla" id="snAtla">Atla ⏭</button>`;

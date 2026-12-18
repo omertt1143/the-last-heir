@@ -114,7 +114,7 @@ function cepHamle(C,k){const h=C.h;
   cepIlerle(C);return;}
  if(C.faz==='cek'){C.hamle=k;const ok={kes:{dalgin:90,doner:48,bakar:8},suz:{dalgin:74,doner:62,bakar:28},carp:{dalgin:58,doner:52,bakar:42}}[k][C.dur]+izB()-h.dik*4-C.supe/8;
   const pay=k==='suz'?0.6:1;
-  if(R()*100<ok){const p=Math.round(h.para*pay);C.kaz=p;S.para+=p;if(h.taki&&k!=='suz'&&R()<h.taki){try{const y=S.yeralti;y.kacak=y.kacak||{};y.kacak.mucevher=(y.kacak.mucevher||0)+1;C.taki=1;}catch(e){}}heat(k==='carp'?6:3);try{kazan('izsurme',k==='carp'?6:9);}catch(e){}YR().saygi+=1;
+  if(R()*100<ok){const p=Math.round(h.para*pay);C.kaz=p;S.para+=p;SRP(k==='carp'?3:5);if(h.taki&&k!=='suz'&&R()<h.taki){try{const y=S.yeralti;y.kacak=y.kacak||{};y.kacak.mucevher=(y.kacak.mucevher||0)+1;C.taki=1;}catch(e){}}heat(k==='carp'?6:3);try{kazan('izsurme',k==='carp'?6:9);}catch(e){}YR().saygi+=1;
    if(k==='carp'&&R()<0.45){C.faz='kac';C.not=`Keseyi aldın (+${p} akçe) ama ${h.ad} çarpmayı fark etti! Peşinde.`;C.kac=kacYeni();return;}
    C.faz='son';C.zafer=1;C.not=(C.taki?'Kesenin içinde bir de yüzük var! 💎 Çalıntı mücevher deponda (atölyede işle). ':'')+(k==='kes'?`İpi tek hamlede kestin; kese avucunda. +${p} akçe.`:k==='suz'?`Parmakların cebin içinden geçti; birkaç sikke süzdün. +${p} akçe.`:`Omuz omuza çarptın, özür dileyip uzaklaştın. +${p} akçe.`);return;}
   C.faz='kac';C.not=`Elin keseye değdi ama ${h.ad} bileğini yakaladı! ${h.yakala}`;C.kac=kacYeni();return;}
