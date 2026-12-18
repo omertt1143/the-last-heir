@@ -234,5 +234,6 @@
 236_kusatma_sabotaj.js
 237_yoldas_kan_davasi.js
 238_takilma_duzelt.js
+239_gunluk_turnuva.js
 202_donem_tazele.js
 999_son.html
