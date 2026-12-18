@@ -1,5 +1,5 @@
 /* Çevrimdışı önbellek: oyun bir kez açılınca internetsiz çalışır. */
-const AD = 'tlh-3b8f2d0feb';
+const AD = 'tlh-9867198a37';
 const DOSYALAR = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-180.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(AD).then(c => c.addAll(DOSYALAR))); self.skipWaiting(); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(L => Promise.all(L.filter(k => k !== AD).map(k => caches.delete(k))))); self.clients.claim(); });

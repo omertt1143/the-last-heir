@@ -208,7 +208,7 @@ function pazarGiysiHTML(){const c=S.sehir,mesgul=!!S.aktif;const z=S.canta.map((
 function donanimHTML(){const sl=['bas','govde','kol','bacak','silah','kafa','kiyafet','alt','ayak'];
  const satir=sl.map(s=>{const g=giyiliBilgi(s);return `<tr><td class="note">${SLOTAD[s]}</td><td>${g?g.ad:'—'}</td></tr>`;}).join('');
  return `<h4>🛡 Üzerindekiler · zırh ${zirh()} · görünüş ${kiyHit()} · kişisel güç ${kisiselGuc()}</h4><table>${satir}</table><button class="mini" data-a="sekme" data-v="envanter">🎒 Envanterde giyin, çıkar</button>`;}
-function gocEt23(k){k.donanim.kafa=k.donanim.kafa===undefined?null:k.donanim.kafa;if(!k.donanim.alt)k.donanim.alt='salvar';if(!k.donanim.ayak)k.donanim.ayak='carik';
+function gocEt23(k){k.yoldas=k.yoldas||[];k.asker=k.asker||{sayi:0,moral:70};k.stok=k.stok||{};k.sok=k.sok||[];k.donanim.kafa=k.donanim.kafa===undefined?null:k.donanim.kafa;if(!k.donanim.alt)k.donanim.alt='salvar';if(!k.donanim.ayak)k.donanim.ayak='carik';
  k.kiyafetler=k.kiyafetler||['entari'];['entari','salvar','carik'].forEach(x=>{if(!k.kiyafetler.includes(x))k.kiyafetler.push(x);});
  (k.kisiler||[]).forEach(p=>{if(p.tur==='tuccar'&&SEHIR_KULTUR(p.sehir)!=='osm'&&VEREN_TUCCAR.some(v=>(p.kim||'').startsWith(v)))p.kim=ekle(rnd(kulIsim(p.sehir).t),'in')+' '+(p.cins==='k'?'kızı':'oğlu');});
  return k;}
