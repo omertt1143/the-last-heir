@@ -231,5 +231,7 @@
 233_pusu.js
 234_gumruk.js
 235_istihbarat.js
+236_kusatma_sabotaj.js
+237_yoldas_kan_davasi.js
 202_donem_tazele.js
 999_son.html

@@ -79,7 +79,7 @@ function opList(K){const e=(()=>{try{return erzakGun();}catch(x){return 0;}})(),
    ...(K.yardimDurum==='yolda'?[['karsila','⚔ Yardım ordusunu karşıla','arazide meydan savaşı']]:[])],
   saldir:[['__hucum','🪜 Hücum et',`merdiven mini oyunu · sur ×${(1+K.sur/55).toFixed(1)} kayıp`],['siz','🌙 Gece sız',K.sizdi?'denendi':`iz sürme 200 (${sizOk?'var':'yok'})`,K.sizdi],['rusvet','💰 Rüşvet',K.rusvet?'denendi':`${fk((K.garnizon||0)*12)} akçe · hitabet 120`,K.rusvet],['teslim','🏳 Teslim çağrısı','savunan ¼ altı ya da moral 25 altı'],['kaldir','↩ Kuşatmayı kaldır','şehre dön']]};}
 const SEK=[['alet','⚒ Aletler'],['bekle','⏳ Bekle'],['saldir','⚔ Saldır']];
-function ekran(K){const sk=UI.ks214||'alet',O=opList(K),kal=Math.max(0,(K.yardimGun||0)-(K.gun||0));
+function ekran(K){const sk=UI.ks214||'alet',O=(window.__opEk214?window.__opEk214(opList(K),K):opList(K)),kal=Math.max(0,(K.yardimGun||0)-(K.gun||0));
  const kes=(K.kesif||(S.beceri.izsurme||0)>=100);
  const yd=K.yardimDurum==='yolda'?`<div class="ks2u kirmizi">📯 Yardım ordusu yolda${kes?` · ≈${K.yardimSayi} kişi · ${kal} gün`:''}</div>`:K.dalga>=2?'':`<div class="ks2u">📯 Yardım ordusu ${kes?`≈${K.yardimSayi} kişi · ${kal} gün sonra yola çıkar`:'bilinmiyor'}</div>`;
  const st=(ik,ad,v,yz,c)=>`<div class="ks2c"><i>${ik}</i><b>${v}</b><span class="ks2b"><u style="width:${cl(yz,0,100)}%;background:${c}"></u></span><small>${ad}</small></div>`;
