@@ -218,5 +218,6 @@
 220_siyaset_iltica.js
 221_soylenti.js
 222_mevsim_yol.js
+223_panik.js
 202_donem_tazele.js
 999_son.html
