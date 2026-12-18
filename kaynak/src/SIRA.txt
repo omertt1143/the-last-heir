@@ -219,5 +219,6 @@
 221_soylenti.js
 222_mevsim_yol.js
 223_panik.js
+224_sakatlik.js
 202_donem_tazele.js
 999_son.html
