@@ -1,0 +1,92 @@
+/* ================= ADIM 229: REHBER PARMAĞI (yeni başlayan için resimli yol gösterme) =================
+   Yolun (kökene göre görev zinciri) şu anki adımı için ekranda neye dokunacağını gösterir:
+   dokunulacak düğmenin etrafında parlayan halka + 👆 parmak + kısa bir balon ("Pazara gir", "Al'a bas"...).
+   Ekran değiştikçe parmak bir sonraki dokunuşa geçer: şehir → bina → sekme → düğme; harita → şehir → yola çık.
+   Balondaki ✕ ile kapatılır (Karakter › Senin yolun'dan ya da yeni oyunda yeniden açılır).
+   Başka bir pencere (kart, konuşma, savaş) açıkken görünmez. */
+(function(){
+if(typeof window==='undefined'||window.__rp229)return;window.__rp229=1;
+if(typeof document==='undefined'||!document.body)return;
+const $=s=>document.querySelector(s);
+const vis=e=>{if(!e)return false;const r=e.getBoundingClientRect();return r.width>4&&r.height>4&&r.bottom>0&&r.top<innerHeight&&r.right>0&&r.left<innerWidth;};
+const yaz=(re,kap)=>{const L=[...document.querySelectorAll((kap||'#app')+' button')].filter(b=>vis(b)&&!b.disabled&&re.test((b.textContent||'').replace(/\s+/g,' ')));return L[0]||null;};
+const sehirde=()=>S.mod==='sehir'&&!S.panel&&!S.aktif;
+const haritada=()=>S.mod==='dunya';
+const bina=b=>$(`#app .sh200 [data-b="${b}"]`)||$(`#app .sd228t [data-b="${b}"]`);
+const geri=()=>$('#app .win h3 .geri')||$('#app [data-a="panelKapat"]');
+function cik(){if(S.panel)return [geri(),'Geri dön'];if(sehirde())return [$('#app [data-sd228c]')||$('#app [data-a="dunyayaCik"]'),'Şehirden çık'];return [null];}
+function binaya(b,ad){if(S.panel===b)return null;if(S.panel)return [geri(),'Geri dön, sonra '+ad];if(haritada()&&!S.aktif)return [$(`#app text.lbl[data-c="${S.sehir}"]`)||$('.harsheet [data-a="sehreDon"]'),'Şehre gir'];if(sehirde())return [bina(b),ad];return [null];}
+function komsu(){try{const c=S.sehir,L=(komsular(c)||[]).filter(x=>CITIES[x]);if(L.length)return L.sort((a,b)=>Math.hypot(CITIES[a].x-CITIES[c].x,CITIES[a].y-CITIES[c].y)-Math.hypot(CITIES[b].x-CITIES[c].x,CITIES[b].y-CITIES[c].y))[0];}catch(e){}return null;}
+function yolculuk(hedefSec){/* haritada bir şehre git */
+ if(S.aktif)return [null];if(!haritada())return cik();
+ const y=$('.harsheet [data-a="yolaCik"]');if(y&&vis(y))return [y,'Yola çık'];
+ const c=hedefSec();if(c){const t=$(`#app text.lbl[data-c="${c}"]`)||$(`#app g.tb211[data-c="${c}"]`);if(t)return [t,`${CITIES[c].ad} şehrine dokun`];}return [null];}
+function enKar(){try{const c=S.sehir,K=(komsular(c)||[]).filter(x=>CITIES[x]);let en=null;for(const g in MALLAR){if(MALLAR[g].ozel||!(S.pazar[c]&&S.pazar[c][g]>0))continue;const a=alis1(c,g);if(a>(S.para||0)*.4)continue;for(const d of K){const k=satis1(d,g)-a;if(!en||k>en.k)en={g,c:d,k};}}return en&&en.k>0?en:null;}catch(e){return null;}}
+function satYeri(g){try{const c=S.sehir,K=(komsular(c)||[]).filter(x=>CITIES[x]);return K.sort((a,b)=>satis1(b,g)-satis1(a,g))[0]||null;}catch(e){return komsu();}}
+function pazarAl(ucuz){const r=binaya('pazar','Pazara gir');if(r)return r;if(ucuz){const E=enKar();if(E){const kart=$(`#app [data-a="pzsec"][data-g="${E.g}"]`);if(kart&&!kart.classList.contains('on'))return [kart,`Bunu al: ${CITIES[E.c].ad}'da tanesi ~${E.k} akçe kârlı`];if(!kart){const tab=$(`#app .pzkat [data-k="${MALLAR[E.g].kat}"]`);if(tab)return [tab,`Kârlı mal burada: ${MALLAR[E.g].ad}`];}}else{const L=[...document.querySelectorAll('#app [data-a="pzsec"]')];const bol=L.find(b=>/Bol/.test(b.textContent));if(bol&&!bol.classList.contains('on'))return [bol,'Bol (ucuz) mala dokun'];}}const al=$('#app [data-a="al"]:not([disabled])');if(ucuz&&al&&vis(al)&&(+al.dataset.n||1)<5&&(()=>{try{return alis1(S.sehir,al.dataset.t)*((+al.dataset.n||1)+5)<=(S.para||0)*.7;}catch(e){return false;}})()){const p5=yaz(/^\s*\+5\s*$/);if(p5)return [p5,'Miktarı artır: +5'];}if(al&&vis(al))return [al,'Al\'a bas'];const g=$('#app [data-a="pzsec"]');return [g,'Bir mala dokun'];}
+function pazarSat(karli){const r=binaya('pazar','Pazara gir, malını sat');if(r)return r;const sat=$('#app [data-a="sat"]:not([disabled])');if(sat&&vis(sat)){if(karli&&/\(−\d+\)/.test(sat.textContent)){S.rp229zarar=S.sehir;return [geri(),'Burada zararına! Başka şehre götür'];}return [sat,'Sat\'a bas'];}
+ let g=null;try{const L=[...document.querySelectorAll('#app [data-a="pzsec"]')];g=L.find(b=>(S.stok[b.dataset.g]||0)>0&&!b.classList.contains('on'));}catch(e){}if(g)return [g,'Aldığın mala dokun'];
+ const k=[...document.querySelectorAll('#app .pzkat button,#app [data-pz205]')].find(b=>vis(b));return [k,'Malının sekmesini bul'];}
+function sekmeDugme(panel,ad,sekRe,dugRe,dugAd){const r=binaya(panel,ad);if(r)return r;const d=dugRe&&yaz(dugRe);if(d)return [d,dugAd];const s=sekRe&&yaz(sekRe);if(s)return [s,'Bu sekmeye dokun'];return [null];}
+const Y=()=>S.yol199;
+function hedef(){const y=Y();if(!y||y.bitti||S.rp229off)return [null];const k=y.k,a=y.adim,B=y.baz||{};
+ if(k==='kervan'){
+  if(a===0)return pazarAl();
+  if(a===1){if(S.sehir===B.sehir){if(S.panel==='pazar'||sehirde()||S.panel)return cik();return yolculuk(komsu);}if(haritada()&&!S.aktif){const g=$('.harsheet [data-a="sehreDon"]');return [g||$(`#app text.lbl[data-c="${S.sehir}"]`),'Şehre gir'];}return pazarSat();}
+  if(a===2||a===5){const elde=Object.entries(S.stok||{}).some(([g,v])=>v>0&&!!MALLAR[g]&&(S.rp229al||{})[g]);
+   if(!elde)return pazarAl(true);
+   if(S.rp229alc===S.sehir||S.rp229zarar===S.sehir){if(S.panel||sehirde())return cik();const g0=Object.keys(S.rp229al||{}).find(g=>S.stok[g]>0);return yolculuk(()=>g0?satYeri(g0):komsu());}
+   if(haritada()&&!S.aktif){const g=$('.harsheet [data-a="sehreDon"]');return [g||$(`#app text.lbl[data-c="${S.sehir}"]`),'Şehre gir'];}return pazarSat(true);}
+  if(a===3)return sekmeDugme('atolye','Atölyeye gir',null,/Atölye|atölye|dükkânı|tezgâhı|ocağı/,'Bir atölye aç');
+  if(a===4)return sekmeDugme('tuccar','Tüccara gir',/Kervanlar/,/kervan kur/i,'Kervanını kur');}
+ if(k==='kilic'){
+  if(a===0)return sekmeDugme('arena','Arenaya gir',/^\s*🥊?\s*Dövüş\s*$/,/Dövüş dersi/,'Dövüş dersi al');
+  if(a===1)return sekmeDugme('arena','Arenaya gir',/^\s*🥊?\s*Dövüş\s*$/,/pehlivan|ödül \d+ akçe/i,'Bir rakip seç');
+  if(a===2)return sekmeDugme('arena','Arenaya gir',/Asker al/,/^\s*\+5\s*$/,'Asker al: +5');
+  if(a===3){if(S.aktif)return [null];if(!haritada())return cik();let e=null;try{const id=Object.keys(YER).find(i=>YER[i]&&YER[i].tur==='cete');e=id&&$(`#app [data-y="${id}"]`);}catch(x){}const y=$('.harsheet [data-a="yolaCik"]');if(y&&vis(y))return [y,'Yola çık, çeteye saldır'];return [e,'🏴 Haydut çetesine dokun'];}
+  if(a===4)return sekmeDugme('arena','Arenaya gir',/Turnuva/,/Katıl|turnuvaya/i,'Turnuvaya katıl');
+  if(a===5)return sekmeDugme('lord','Lorda git',null,/Hizmet/,'Hizmet: sancağına katıl');}
+ if(k==='saray'){
+  if(a===0||a===2)return sekmeDugme('lord','Lordun salonuna gir',null,/Konuş|Kâtibe bahşiş|Huzura çık/,'Lordla konuş');
+  if(a===1||a===4)return sekmeDugme('lord','Lordun salonuna gir',null,/Hediye|Kâtibe bahşiş|Huzura çık/,'Gönlünü kazan');
+  if(a===3||a===5)return sekmeDugme('lord','Lordun salonuna gir',null,/Hizmet/,'Hizmete gir');}
+ if(k==='sokak'){
+  if(a===0)return binaya('arka','Arka sokaklara gir')||[null];
+  if(a===1||a===3){const gi=document.getElementById('gi188');if(gi){const y=gi.querySelector('[data-sy="cep"]');if(y)return [y,'Yankesicilik: kese kes'];}const r=sekmeDugme('arka','Arka sokaklara gir',null,/Yankesici|Kese|Cep/i,'Yankesicilik: kese kes');if(r&&r[0])return r;return sekmeDugme('arka','Arka sokaklara gir',null,/^\s*🕶?\s*Gizli işler\s*›?\s*$/,'Gizli işler');}
+  if(a===2||a===5)return sekmeDugme('arka','Arka sokaklara gir',null,/Dövüş|Gizli işler/,'Dövüş ya da gizli iş');
+  if(a===4)return sekmeDugme('arka','Arka sokaklara gir',null,/Tayfa/,'Tayfana adam al');}
+ return [null];}
+/* engel: üstte bir pencere varsa gösterme */
+const ENGEL='#yl199,#bl208,#sr210,#nr225,#kr226,#vs227,#sy220,#yr224,#cg222,#bl221,#tk191,#sh192,#sd228p,.sd203p,#kv218';
+function duelloIp(){try{const d=S.duello;if(!d||d.bitti||d.faz!=='sec'||(S.rp229d||0)>=3)return null;const H=HAMLE2[d.hamle];if(!H)return null;const k=H.dogru||H.acik||(H.k==='acik'?'vsag':null);if(!k)return null;const b=document.querySelector(`[data-a="duello"][data-k="${k}"]`);if(!b||b.disabled)return null;
+ const ad={bsol:'Soldan geliyor: Sol blok',bsag:'Sağdan geliyor: Sağ blok',egil:'Tepeden iniyor: Eğil'}[k]||(H.k==='kor'?`Kapalı tarafa değil, ${k==='vsag'?'sağdan':'soldan'} vur`:'Açık verdi: VUR!');return [b,ad];}catch(e){return null;}}
+function engel(){if(!S||S.ekran!=='oyun'||S.son||S.konusma||S.savas||S.duello||S.hikayeKart||S.enc||S.olay161||S.kusatma||S.esirSecim||S.yerOlay)return true;return !!document.querySelector(ENGEL);}
+let el=null;
+function ciz(){let o=document.getElementById('rp229');let t=null,yazi='';try{const dI=!document.querySelector('#tk191')&&duelloIp();if(dI){t=dI[0];yazi=dI[1];}else if(!engel()){const r=hedef();t=r&&r[0];yazi=r&&r[1]||'';}}catch(e){t=null;}
+ if(!t||!vis(t)){if(o)o.style.display='none';return;}
+ const R=t.getBoundingClientRect();const cx=R.left+R.width/2,cy=R.top+R.height/2;
+ const ust=document.elementFromPoint(Math.min(innerWidth-1,Math.max(0,cx)),Math.min(innerHeight-1,Math.max(0,cy)));if(!(t instanceof SVGElement)&&ust&&!(t.contains(ust)||ust.contains(t)||ust===t)&&!ust.closest('#rp229')){if(o)o.style.display='none';return;}
+ if(!o){o=document.createElement('div');o.id='rp229';o.innerHTML='<div class="h"></div><div class="p">👆</div><div class="b"><span></span><button data-rp229="x">✕</button></div>';document.body.appendChild(o);}
+ o.style.display='block';const pad=4,h=o.querySelector('.h'),p=o.querySelector('.p'),b=o.querySelector('.b');
+ h.style.cssText=`left:${R.left-pad}px;top:${R.top-pad}px;width:${R.width+pad*2}px;height:${R.height+pad*2}px`;
+ const asagi=cy<innerHeight*.55;p.style.left=(cx-14)+'px';p.style.top=(asagi?R.bottom+2:R.top-40)+'px';p.classList.toggle('ters',!asagi);
+ b.querySelector('span').textContent=yazi;const bw=Math.min(240,innerWidth-20);let bl=Math.max(10,Math.min(innerWidth-bw-10,cx-bw/2));
+ b.style.cssText=`left:${bl}px;width:${bw}px;top:${asagi?R.bottom+40:R.top-82}px`;}
+const css=document.createElement('style');css.textContent=`
+#rp229{position:fixed;inset:0;pointer-events:none;z-index:9700}
+#rp229 .h{position:fixed;border-radius:12px;border:3px solid #ffd54a;box-shadow:0 0 0 3px rgba(255,213,74,.25),0 0 18px 4px rgba(255,200,60,.65);animation:rp2n 1.1s ease-in-out infinite}
+@keyframes rp2n{50%{box-shadow:0 0 0 7px rgba(255,213,74,.12),0 0 26px 8px rgba(255,200,60,.85)}}
+#rp229 .p{position:fixed;font-size:30px;filter:drop-shadow(0 2px 3px #000);animation:rp2p .9s ease-in-out infinite}#rp229 .p.ters{transform:rotate(180deg)}
+@keyframes rp2p{50%{translate:0 -7px}}
+#rp229 .b{position:fixed;display:flex;align-items:center;gap:6px;padding:6px 6px 6px 12px;border-radius:12px;background:#fff6dc;color:#2a1a08;font-weight:800;font-size:14px;box-shadow:0 4px 14px rgba(0,0,0,.6);border:2px solid #e8b84a}
+#rp229 .b span{flex:1}#rp229 .b button{pointer-events:auto;width:26px;height:26px;border-radius:50%;border:none;background:rgba(0,0,0,.12);color:#2a1a08;font-weight:900;font-size:13px;padding:0}`;document.head.appendChild(css);
+const _r=render;render=function(){const x=_r.apply(this,arguments);try{setTimeout(ciz,60);}catch(e){}return x;};
+setInterval(()=>{try{ciz();}catch(e){}},600);
+addEventListener('resize',()=>{try{ciz();}catch(e){}});
+document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-rp229]');if(!b)return;ev.preventDefault();ev.stopPropagation();if(b.dataset.rp229==='ac'){S.rp229off=0;try{kaydet();}catch(e){}render();return;}S.rp229off=1;try{kaydet();}catch(e){}ciz();try{toast('Rehber parmağı kapandı. Karakter › Senin yolun\'dan açabilirsin.');}catch(e){}},true);
+try{const _kh=karakterHTML;karakterHTML=function(){let h=_kh.apply(this,arguments);try{if(S.rp229off&&S.yol199&&!S.yol199.bitti)h=h.replace('</h3>','</h3><button class="chip" data-rp229="ac" style="margin:4px 0">👆 Rehber parmağını yeniden aç</button>');}catch(e){}return h;};}catch(e){}
+document.addEventListener('click',ev=>{try{const b=ev.target.closest&&ev.target.closest('[data-a="al"],[data-a="sat"]');if(!b||!S)return;const g=b.dataset.t;if(!g)return;
+ if(b.dataset.a==='al'){S.rp229al=S.rp229al||{};S.rp229al[g]=1;S.rp229alc=S.sehir;}else{setTimeout(()=>{try{if(!(S.stok[g]>0)&&S.rp229al)delete S.rp229al[g];}catch(e){}},0);}}catch(e){}},true);
+try{const _db=duelloBitir;duelloBitir=function(){const r=_db.apply(this,arguments);try{S.rp229d=(S.rp229d||0)+1;}catch(e){}return r;};}catch(e){}
+window.__rp229f={hedef,ciz,duelloIp};
+})();

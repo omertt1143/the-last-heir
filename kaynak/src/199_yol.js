@@ -12,7 +12,7 @@ if(typeof window==='undefined'||window.__yl199)return;window.__yl199=1;
 const esc2=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const say=k=>((S.say||{})[k]||0);
 const ordu=()=>{try{return Math.floor(orduSay());}catch(e){return 0;}};
-const stokTop=()=>{try{return Object.entries(S.stok||{}).filter(([k])=>!(typeof YEMEKLER!=='undefined'&&YEMEKLER.includes(k))).reduce((a,[,v])=>a+(+v||0),0);}catch(e){return 0;}};
+const stokTop=()=>{try{return Object.entries(S.stok||{}).filter(([k])=>!!(typeof MALLAR!=='undefined'&&MALLAR[k])).reduce((a,[,v])=>a+(+v||0),0);}catch(e){return 0;}};
 const sr=()=>S.sr187||{sp:0,r:0,adam:[]};
 const lordMax=()=>{try{return Math.max(0,...Object.values(S.lordIliski||{}));}catch(e){return 0;}};
 const kupa=()=>(S.kupalar||[]).length+Object.keys(S.turnuvaKatil||{}).length;
