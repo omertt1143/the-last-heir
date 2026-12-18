@@ -127,6 +127,7 @@ function gorevler(){const L=[];
  try{(window.__kanca204?window.__kanca204():[]).forEach(x=>L.push(x));}catch(e){}
  try{(window.__ipucu206?window.__ipucu206():[]).forEach(x=>L.push(x));}catch(e){}
  try{(window.__sir210?window.__sir210():[]).forEach(x=>L.push(x));}catch(e){}
+ try{(window.__vs227g?window.__vs227g():[]).forEach(x=>L.push(x));}catch(e){}
  try{const n=window.__gl159?window.__gl159.okunmamis():0;if(n)L.push({ik:'✉',b:'Ulak',m:`${n} okunmamış mektup`,btn:'<button class="chip" data-sd203="mektup">Oku ›</button>'});}catch(e){}
  return L;}
 window.__gorev203=gorevler;
