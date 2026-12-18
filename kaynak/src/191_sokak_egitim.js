@@ -70,7 +70,7 @@ function bak(){if(typeof S==='undefined'||!S||S.ekran!=='oyun')return;const k=ak
  if(!k){if(q)q.remove();son=null;return;}
  if(!q){q=document.createElement('button');q.id='tk191q';q.dataset.tk='q';q.textContent='❔';document.body.appendChild(q);}
  q.dataset.k=k;
- if(k!==son){son=k;S.tanit=S.tanit||{};const a='x191_'+k;if(S.tanit[a]==null&&!document.getElementById('tk191')){S.tanit[a]=S.gun||0;goster(k);try{kaydet();}catch(e){}}}}
+ if(k!==son){son=k;S.tanit=S.tanit||{};const a='x191_'+k;if(S.tanit[a]==null){S.tanit[a]=S.gun||0;}}}
 if(typeof document!=='undefined'&&document.body){setInterval(bak,350);
  document.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-tk]');if(!b)return;ev.preventDefault();ev.stopPropagation();if(b.dataset.tk==='ok')kapat();else if(b.dataset.tk==='q')goster(b.dataset.k);},true);}
 window.__tk191={goster,K,aktif};
@@ -84,7 +84,7 @@ if(typeof document!=='undefined'&&document.head){const st=document.createElement
 .tk-ic>small{font-size:11.5px;letter-spacing:2px;text-transform:uppercase;color:#c99a3c}.tk-ic>b{font-size:22px;color:#ffe2a0;margin-top:-6px}
 .tk-m{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;line-height:1.35}.tk-m i{font-style:normal;font-size:20px;width:26px;flex:none;text-align:center}.tk-m b{color:#ffd98a}
 .tk-ok{margin-top:6px;min-height:50px;border-radius:12px;border:1.5px solid #ffd98a;background:linear-gradient(180deg,#c99a3c,#8a6420);color:#1c1008;font-size:17px;font-weight:700}
-#tk191q{position:fixed;right:max(56px,calc(50% - 164px));top:calc(10px + env(safe-area-inset-top));z-index:9650;width:34px;height:34px;padding:0;border-radius:50%;border:1.5px solid #c99a3c;background:rgba(20,12,6,.85);font-size:18px;box-shadow:0 3px 10px rgba(0,0,0,.6)}
+#tk191q{position:fixed;right:max(10px,calc(50% - 197px));top:auto;bottom:calc(74px + env(safe-area-inset-bottom));z-index:9650;width:34px;height:34px;padding:0;border-radius:50%;border:1.5px solid #c99a3c;background:rgba(20,12,6,.85);font-size:18px;box-shadow:0 3px 10px rgba(0,0,0,.6)}
 /* 199: resim önde, kısa satırlar */
 .tk-res{height:min(34vh,230px)!important}.tk-ic{gap:8px!important;padding:4px 14px 14px!important}
 .tk-m{align-items:center!important;gap:12px!important;font-size:16px!important;line-height:1.25!important;background:rgba(255,255,255,.045);border:1px solid rgba(224,179,84,.25);border-radius:12px;padding:9px 12px}

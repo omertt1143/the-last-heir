@@ -223,5 +223,6 @@
 225_narh.js
 226_kriz.js
 227_vasallik.js
+228_sade_yeni.js
 202_donem_tazele.js
 999_son.html
