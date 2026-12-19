@@ -18000,7 +18000,23 @@ if(typeof document!=='undefined'&&document.head){const st=document.createElement
 /* 3) "Devam et" asla takılmasın: yükleme sırasında bir ekran hata verirse yarım kalan durumlar temizlenip tekrar denenir */
 (function(){if(typeof document==='undefined'||!document.body||window.__dv190)return;window.__dv190=1;
  document.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-a="devam"]');if(!b)return;
-  let k=null;try{k=yukle();}catch(e){}if(!k)return;ev.preventDefault();ev.stopPropagation();
+  let k=null,yh=null;try{k=yukle();}catch(e){yh=(e&&e.message)||String(e);}
+  if(!k){ev.preventDefault();ev.stopPropagation();
+   /* kayıt duruyor ama yükleyici reddetti: yarım kalan sahneleri atıp bir daha dene, olmazsa sebebini söyle */
+   let ham=null,nd='';try{ham=localStorage.getItem(KAYIT);}catch(e){}if(!ham){try{ham=localStorage.getItem(YEDEK);if(ham)nd=' (yedekten)';}catch(e){}}
+   let o=null,bz='';try{o=ham?JSON.parse(ham):null;}catch(e){bz=': '+((e&&e.message)||'');}
+   if(o&&o.ad){const yedekHam=ham;try{o.ekran='oyun';['duello','savas','sohbet','tanis','huzur','hikayeKart','son','aktif','panel','kusatma','dal','konusma','olay161','enc'].forEach(x=>{try{delete o[x];}catch(e){}});localStorage.setItem(KAYIT,JSON.stringify(o));k=yukle();}catch(e){}
+    if(!k){try{localStorage.setItem(KAYIT,yedekHam);}catch(e){}}}
+   if(!k){let n='kayıt bulunamadı';
+    if(ham&&!o)n='kayıt okunamadı'+bz;
+    else if(o&&o.v!==SURUM)n='kayıt sürümü '+o.v+', oyun sürümü '+SURUM;
+    else if(o&&!o.ad)n='kayıtta karakter yok (ekran: '+o.ekran+')';
+    else if(o)n='kayıt açılmıyor (ekran: '+o.ekran+', '+o.gun+'. gün)';
+    if(yh)n+=' · hata: '+yh;
+    try{alert('Devam edilemedi · '+n+nd+'\nKayıtlar ekranından eski bir kaydı açmayı dene.');}catch(e){}
+    try{if(window.console)console.error('devam-tani',n,yh);}catch(e){}return;}
+   try{if(window.console)console.warn('devam: kayıt zorlayarak açıldı');}catch(e){}}
+  ev.preventDefault();ev.stopPropagation();
   const kur=()=>{S=k;if(!S.intikam){intikamKur();S.parsomen=false;}S.kisiler=S.kisiler||[];S.cocuklar=S.cocuklar||[];S.tarihDone=S.tarihDone||[];kisilerKur();UI.sekme='harita';if(S.duello&&!S.duello.bitti)duelloTur();render();};
   try{try{SFX.can();}catch(e){}kur();}
   catch(e1){if(window.console)console.error('devam',e1);
