@@ -928,7 +928,7 @@ const iaseEk=()=>Math.floor(((S&&S.beceri&&S.beceri.iase)||0)/25)+((typeof windo
 const cap=()=>NAM[nam()].cap+(S.hizmet&&HIZMET[S.hizmet.tur].capEk||0)+iaseEk();
 function beceriArt(k,n){S.beceri[k]=clamp(Math.round((S.beceri[k]||0)+n),0,1000);}
 /* Yaptıkça gelişir: ilk puanlar hızlı, sonra yavaşlar */
-function kazan(k,taban){const s=S.beceri[k]||0;const n=Math.max(1,Math.round(taban*Math.max(0.08,1-s/500)));beceriArt(k,n);return n;}
+function kazan(k,taban){const s=S.beceri[k]||0;const d=k==='dovus'?Math.max(0.2,1-s/750):Math.max(0.08,1-s/500);const n=Math.max(1,Math.round(taban*d));beceriArt(k,n);return n;}
 function egitimFiyat(s){return Math.round(50*(1+s/500));}
 function kapasite(){return 25+5*partiSayi()+Object.keys(MALLAR).reduce((a,g)=>a+(MALLAR[g].kap||0)*(S.stok[g]||0),0);}
 function yukCarpani(){const y=yuk(),k=kapasite();return y<=k?1:Math.min(2,1+(y-k)/k);}
@@ -17667,7 +17667,7 @@ function bagla(ad,fab){const f=gfn(ad);if(typeof f!=='function')return;window.__
 
 const RT=[
  {ad:'Serseri',ik:'🧢',p:0,acar:'Yankesicilik, mahalle şampiyonu'},
- {ad:'Yankesici',ik:'👛',p:40,acar:'Ev soyma (küçük evler), kaçakçılık (şarap, tütün, kitap)'},
+ {ad:'Yankesici',ik:'👛',p:18,acar:'Ev soyma (küçük evler), kaçakçılık (şarap, tütün, kitap)'},
  {ad:'Kabadayı',ik:'🗡',p:130,acar:'Kendi tayfan (3 adam), tüccar konağı, kuyumcu, barut ve ipek'},
  {ad:'Sokak Ağası',ik:'🎩',p:320,acar:'Tayfa 6 adam, kadının konağı, haftalık haraç'},
  {ad:'Sokakların Sultanı',ik:'👑',p:650,acar:'Tayfa 10 adam; her şehirde adın korkuyla anılır'}];
@@ -17851,11 +17851,12 @@ function sahteHamle(X,k,b){
 const KUMAR=[{ad:'Tavlacı Rıza',ik:'🧔'},{ad:'Kör Nuri',ik:'👴'},{ad:'Gemici Petro',ik:'🧑‍✈️'},{ad:'Zarcı Haşmet',ik:'🎩'}];
 const BK={dikkat:['Gözünü zarlarından ayırmıyor.','Elini senin elinin üstüne koydu: "Yavaş at."','Zarları her seferinde avucunda tartıyor.'],dalgin:['Kadehini doldurmaya döndü.','Arkadaki kızla şakalaşıyor.','Kazandığı paraları sayıyor, başı önde.'],kuskulu:['"Bu gece şansın fazla yaver gidiyor" diye homurdandı.','Kaşları çatık, bir senin yüzüne bir zarlara bakıyor.']};
 const ZAR=['⚀','⚁','⚂','⚃','⚄','⚅'];
-function barbutYeni(){const K=sec(KUMAR);return {is:'barbut',faz:'oyun',K,tur:0,kese:0,supe:0,hal:'dalgin',ip:sec(BK.dalgin),son:null,bahis:20+bOf()*10};}
+function barbutYeni(){const K=sec(KUMAR);return {is:'barbut',faz:'oyun',K,tur:0,kese:0,supe:0,hal:'dalgin',ip:sec(BK.dalgin),son:null,bahis:20+bOf()*10,kat:1};}
 function barbutHal(X){const r=R();X.hal=X.supe>=45&&r<0.6?'kuskulu':r<0.42?'dikkat':'dalgin';X.ip=sec(BK[X.hal]);}
 function barbutHamle(X,k){
+ if(k==='bahis'){X.kat=X.kat===1?2:X.kat===2?4:1;X.not=`Bahsi ${Math.round(X.bahis*X.kat)} akçeye çektin.`;return;}
  if(k==='kalk'){X.faz='son';X.zafer=X.kese>0?1:0;X.not=X.kese>=0?`Masadan kalktın. Kâr: ${X.kese>=0?'+':''}${X.kese} akçe.`:`Masadan kalktın. Zarar: ${X.kese} akçe.`;if(X.kese>0){kz('hitabet',4);puan(4);}return;}
- const b=X.bahis;if(S.para<b){X.not='Bahse yetecek akçen yok.';return;}
+ const b=Math.round(X.bahis*(X.kat||1));if(S.para<b){X.not=`Bahis ${b} akçe, kesende o kadar yok.`;return;}
  const hile=k==='hile';
  if(hile){const yak=X.hal==='dikkat'?0.55:X.hal==='kuskulu'?0.75:0.03;X.supe=Math.min(100,X.supe+(X.hal==='dalgin'?6:20));
   if(R()<yak-bec('izsurme')/3000){X.faz='yakalandi';X.not=`${X.K.ad} elini yakaladı: avucunda ikinci bir zar! "Hileci!" Meyhane ayağa kalktı.`;return;}}
@@ -17875,7 +17876,8 @@ function barbutHTML(X){const zar=a=>a?a.map(n=>ZAR[n-1]).join(''):'⚅⚅';
   <div class="gi-masa"><div class="gi-kumar"><span class="gi-kik ${X.hal}">${X.K.ik}</span><small>${esc2(X.K.ad)}</small><b class="gi-zar ${X.son?'at':''}">${zar(X.son&&X.son.z2)}</b></div>
    <div class="gi-vs">VS</div><div class="gi-kumar"><span class="gi-kik">🫵</span><small>Sen</small><b class="gi-zar ${X.son?'at':''}">${zar(X.son&&X.son.z1)}</b></div></div>
   <div class="sy-supe"><span>Şüphe</span><i><b style="width:${X.supe}%"></b></i></div>
-  <div class="sy-ipucu">💭 ${esc2(X.ip)}</div><div class="sy-olay">${esc2(X.not||`Bahis ${X.bahis} akçe. Kese: ${X.kese>=0?'+':''}${X.kese}`)}</div>
+  <div class="sy-ipucu">💭 ${esc2(X.ip)}</div>
+  <div class="sy-olay"><button class="chip" data-gi="bb" data-k="bahis">🎯 Bahis ${Math.round(X.bahis*(X.kat||1))} akçe ▾</button> · Kese <b class="${X.kese<0?'k':''}">${X.kese>=0?'+':''}${X.kese}</b> · ${esc2(X.not||'Zarını at ya da dalgınken hile yap.')}</div>
   <div class="sy-btn3"><button data-gi="bb" data-k="durust">🎲<b>Dürüst at</b><small>yarı yarıya</small></button><button data-gi="bb" data-k="hile">🤞<b>Hileli zar</b><small>dalgınken</small></button><button data-gi="bb" data-k="kalk">🚪<b>Kalk</b><small>kârı al</small></button></div>`;
  if(X.faz==='yakalandi')return `<div class="sy-ust kirmizi"><b>🚨 Hileci!</b><span></span></div><div class="sy-olay k">${esc2(X.not)}</div>
   <div class="sy-btn2"><button data-gi="bs" data-k="kac">🏃 Kapıya koş</button><button data-gi="bs" data-k="dovus">🥊 Dövüş</button></div>`;
@@ -18079,9 +18081,10 @@ const K={
  duello:{ad:'Rakibin duruşunu oku',ik:'⚔',ozel:1}};
 
 function aktif(){try{
- if(document.querySelector('#nf193 .nf-liste'))return 'divan';
- if(document.querySelector('#sf194'))return 'sefer';
- if(document.querySelector('.in195 .in-bil'))return 'in';
+ const gor=el=>!!(el&&(el.offsetParent!==null||el.getClientRects().length));
+ if(gor(document.querySelector('#nf193 .nf-liste')))return 'divan';
+ if(gor(document.querySelector('#sf194')))return 'sefer';
+ if(gor(document.querySelector('.in195 .in-bil')))return 'in';
  if(S.duello&&!S.duello.bitti&&S.duello.faz==='sec'&&document.querySelector('.duelfs'))return 'duello';
  if(UI.sz186&&UI.sz186.is)return UI.sz186.is;
  if(UI.gi188)return UI.gi188.is||'hub';
@@ -18112,7 +18115,7 @@ function bak(){if(typeof S==='undefined'||!S||S.ekran!=='oyun')return;const k=ak
  if(!k){if(q)q.remove();son=null;return;}
  if(!q){q=document.createElement('button');q.id='tk191q';q.dataset.tk='q';q.textContent='❔';document.body.appendChild(q);}
  q.dataset.k=k;
- if(k!==son){son=k;S.tanit=S.tanit||{};const a='x191_'+k;if(S.tanit[a]==null){S.tanit[a]=S.gun||0;}}}
+ if(k!==son){son=k;S.tanit=S.tanit||{};const a='x191_'+k;if(S.tanit[a]==null){S.tanit[a]=S.gun||0;if(!S.ogretici&&!document.getElementById('tk191')){try{goster(k);}catch(e){}}}}}
 if(typeof document!=='undefined'&&document.body){setInterval(bak,350);
  document.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-tk]');if(!b)return;ev.preventDefault();ev.stopPropagation();if(b.dataset.tk==='ok')kapat();else if(b.dataset.tk==='q')goster(b.dataset.k);},true);}
 window.__tk191={goster,K,aktif};
@@ -22600,7 +22603,7 @@ html body #app .win .gt239 button small{display:block!important;font-weight:600;
 #mo239 button{display:block;width:100%;min-height:46px;margin-top:7px;border-radius:11px;border:1px solid rgba(201,162,39,.5);background:rgba(255,255,255,.06);color:inherit;font:inherit;font-weight:800;font-size:15px}#mo239 button.a{background:linear-gradient(160deg,#8a1f1f,#3e0a0a)}#mo239 button small{display:block;font-weight:600;font-size:11px;opacity:.75}`;document.head.appendChild(css);
 function namliKutu(){const g=G(),c=S.sehir;if(g.p===1)return `<div class="nd">👑 Dünya sıralamasında birincisin. Meydan okuyanlar zaman zaman karşına çıkar.</div>`;
  const r=hedefR(),x=nm(r),ben=g.p>N?'listede değilsin':'#'+g.p;
- if(x.c!==c)return `<div class="nd">🌍 Dünya sıralaması: sen <b>${ben}</b>. Sıradaki <b>#${r} ${x.ad}</b> — ${ekle(CAD(x.c),'de')}.</div><button data-a="turnuvaHedef" data-c="${x.c}">📍 ${CAD(x.c)} haritada hedefle</button>`;
+ if(x.c!==c)return `<button data-a="turnuvaHedef" data-c="${x.c}">📍 Sıradaki: #${r} ${x.ad} · ${CAD(x.c)}<small>sen ${ben} · haritada hedefle</small></button>`;
  const ok=g.tk[c],bugun=g.ng===S.gun;
  return `<div class="nd">🌍 Dünya sıralaması: sen <b>${ben}</b>. <b>#${r} ${x.ad}</b> burada!</div><button class="k" data-gt239="namli" ${!ok||bugun||S.aktif?'disabled':''}>🔥 Meydan oku: #${r} ${x.ad}<small>${!ok?'🔒 önce bu şehirde bir turnuva kazan':bugun?'bugün dövüştün · yarın':'kazanırsan nam +'+NAMR(r)+(r<=12?' · ⚠ temiz olmayabilir':'')}</small></button>`;}
 function html(yer){const g=G(),c=S.sehir,A=S.gt239a,f=6*B(c),mes=!!S.aktif;

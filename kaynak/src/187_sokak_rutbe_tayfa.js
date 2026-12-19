@@ -19,7 +19,7 @@ function bagla(ad,fab){const f=gfn(ad);if(typeof f!=='function')return;window.__
 
 const RT=[
  {ad:'Serseri',ik:'🧢',p:0,acar:'Yankesicilik, mahalle şampiyonu'},
- {ad:'Yankesici',ik:'👛',p:40,acar:'Ev soyma (küçük evler), kaçakçılık (şarap, tütün, kitap)'},
+ {ad:'Yankesici',ik:'👛',p:18,acar:'Ev soyma (küçük evler), kaçakçılık (şarap, tütün, kitap)'},
  {ad:'Kabadayı',ik:'🗡',p:130,acar:'Kendi tayfan (3 adam), tüccar konağı, kuyumcu, barut ve ipek'},
  {ad:'Sokak Ağası',ik:'🎩',p:320,acar:'Tayfa 6 adam, kadının konağı, haftalık haraç'},
  {ad:'Sokakların Sultanı',ik:'👑',p:650,acar:'Tayfa 10 adam; her şehirde adın korkuyla anılır'}];

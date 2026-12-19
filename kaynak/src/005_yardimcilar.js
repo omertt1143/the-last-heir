@@ -7,7 +7,7 @@ const iaseEk=()=>Math.floor(((S&&S.beceri&&S.beceri.iase)||0)/25)+((typeof windo
 const cap=()=>NAM[nam()].cap+(S.hizmet&&HIZMET[S.hizmet.tur].capEk||0)+iaseEk();
 function beceriArt(k,n){S.beceri[k]=clamp(Math.round((S.beceri[k]||0)+n),0,1000);}
 /* Yaptıkça gelişir: ilk puanlar hızlı, sonra yavaşlar */
-function kazan(k,taban){const s=S.beceri[k]||0;const n=Math.max(1,Math.round(taban*Math.max(0.08,1-s/500)));beceriArt(k,n);return n;}
+function kazan(k,taban){const s=S.beceri[k]||0;const d=k==='dovus'?Math.max(0.2,1-s/750):Math.max(0.08,1-s/500);const n=Math.max(1,Math.round(taban*d));beceriArt(k,n);return n;}
 function egitimFiyat(s){return Math.round(50*(1+s/500));}
 function kapasite(){return 25+5*partiSayi()+Object.keys(MALLAR).reduce((a,g)=>a+(MALLAR[g].kap||0)*(S.stok[g]||0),0);}
 function yukCarpani(){const y=yuk(),k=kapasite();return y<=k?1:Math.min(2,1+(y-k)/k);}

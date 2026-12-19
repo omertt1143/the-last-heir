@@ -1,0 +1,37 @@
+THE LAST HEIR — YENİ GÖRSEL İSTEĞİ (yakalanma ve kaçış)
+=======================================================
+Oyunun arka sokak bölümünde yakalanma ve kaçış anları şu an yazıyla geçiyor.
+Aşağıdaki 4 görseli üretirsen ekranlara yerleştiririm.
+
+ÖNEMLİ — dosya sınırı
+Artifact sürümü 512/512 dosyayla dolu. Yeni dosya eklenemiyor.
+İki yol var:
+  a) Dört görseli TEK bir şerit (atlas) olarak yolla: 4 kare yan yana, tek dosya.
+     Ad: kart/cep/kacis4.jpg · ölçü 2048x512 (her kare 512x512)
+     Bu durumda 511+1 = 512 olur, mevcut kullanılmayan bir dosyayı sileriz.
+  b) Sadece siteye (github.io) koyalım, artifact'ta yazı kalsın.
+Hangisini istersin, söyle; (a) daha iyi.
+
+ORTAK ÜSLUP (hepsinde aynı)
+  16. yüzyıl Osmanlı şehri, gece. Elle boyanmış yağlı boya görünümü, Bannerlord
+  tarzı stilize — fotogerçekçi değil. Sıcak kehribar fener ışığı, soğuk mavi gölge.
+  Yüz yok ya da yüz seçilmiyor (oyuncu kendini koyabilsin). Yazı, logo, imza yok.
+  Kare (1:1), kenarlara doğru hafif karartma.
+
+1) GÜVENLİ SOKAK  (kare 1)
+   Dar, karanlık bir geçit. Kedi kaçışıyor, iplerde çamaşır, uçta aralık bir kapı
+   ve içeriden sızan ince bir ışık. Kimse yok. Umut verici ama tekinsiz.
+
+2) ÇIKMAZ SOKAK  (kare 2)
+   Aynı dar sokak ama sonunda yüksek taş duvar. Önünde devrilmiş sandıklar,
+   odun istifi, kırık küfe. Çıkış yok hissi. Duvarda tebeşirle çizilmiş işaretler.
+
+3) MUHAFIZ  (kare 3)
+   Sokağın ağzında fener tutan bir muhafız silueti; elinde değnek, arkadan ışık,
+   yüzü gölgede. Yerde uzayan uzun gölge. Düdük sesi hissi.
+
+4) NEZARET  (kare 4)
+   Taş zeminli küçük bir zindan/nezarethane. Demir parmaklık, duvarda halka,
+   tek kandil, samanlık. Kapının altından sızan ışık. İnsan yok.
+
+Yollarken: tek dosya olarak at (zip değil), adı kacis4.jpg olsun.

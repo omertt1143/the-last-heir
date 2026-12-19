@@ -72,11 +72,12 @@ function sahteHamle(X,k,b){
 const KUMAR=[{ad:'Tavlacı Rıza',ik:'🧔'},{ad:'Kör Nuri',ik:'👴'},{ad:'Gemici Petro',ik:'🧑‍✈️'},{ad:'Zarcı Haşmet',ik:'🎩'}];
 const BK={dikkat:['Gözünü zarlarından ayırmıyor.','Elini senin elinin üstüne koydu: "Yavaş at."','Zarları her seferinde avucunda tartıyor.'],dalgin:['Kadehini doldurmaya döndü.','Arkadaki kızla şakalaşıyor.','Kazandığı paraları sayıyor, başı önde.'],kuskulu:['"Bu gece şansın fazla yaver gidiyor" diye homurdandı.','Kaşları çatık, bir senin yüzüne bir zarlara bakıyor.']};
 const ZAR=['⚀','⚁','⚂','⚃','⚄','⚅'];
-function barbutYeni(){const K=sec(KUMAR);return {is:'barbut',faz:'oyun',K,tur:0,kese:0,supe:0,hal:'dalgin',ip:sec(BK.dalgin),son:null,bahis:20+bOf()*10};}
+function barbutYeni(){const K=sec(KUMAR);return {is:'barbut',faz:'oyun',K,tur:0,kese:0,supe:0,hal:'dalgin',ip:sec(BK.dalgin),son:null,bahis:20+bOf()*10,kat:1};}
 function barbutHal(X){const r=R();X.hal=X.supe>=45&&r<0.6?'kuskulu':r<0.42?'dikkat':'dalgin';X.ip=sec(BK[X.hal]);}
 function barbutHamle(X,k){
+ if(k==='bahis'){X.kat=X.kat===1?2:X.kat===2?4:1;X.not=`Bahsi ${Math.round(X.bahis*X.kat)} akçeye çektin.`;return;}
  if(k==='kalk'){X.faz='son';X.zafer=X.kese>0?1:0;X.not=X.kese>=0?`Masadan kalktın. Kâr: ${X.kese>=0?'+':''}${X.kese} akçe.`:`Masadan kalktın. Zarar: ${X.kese} akçe.`;if(X.kese>0){kz('hitabet',4);puan(4);}return;}
- const b=X.bahis;if(S.para<b){X.not='Bahse yetecek akçen yok.';return;}
+ const b=Math.round(X.bahis*(X.kat||1));if(S.para<b){X.not=`Bahis ${b} akçe, kesende o kadar yok.`;return;}
  const hile=k==='hile';
  if(hile){const yak=X.hal==='dikkat'?0.55:X.hal==='kuskulu'?0.75:0.03;X.supe=Math.min(100,X.supe+(X.hal==='dalgin'?6:20));
   if(R()<yak-bec('izsurme')/3000){X.faz='yakalandi';X.not=`${X.K.ad} elini yakaladı: avucunda ikinci bir zar! "Hileci!" Meyhane ayağa kalktı.`;return;}}
@@ -96,7 +97,8 @@ function barbutHTML(X){const zar=a=>a?a.map(n=>ZAR[n-1]).join(''):'⚅⚅';
   <div class="gi-masa"><div class="gi-kumar"><span class="gi-kik ${X.hal}">${X.K.ik}</span><small>${esc2(X.K.ad)}</small><b class="gi-zar ${X.son?'at':''}">${zar(X.son&&X.son.z2)}</b></div>
    <div class="gi-vs">VS</div><div class="gi-kumar"><span class="gi-kik">🫵</span><small>Sen</small><b class="gi-zar ${X.son?'at':''}">${zar(X.son&&X.son.z1)}</b></div></div>
   <div class="sy-supe"><span>Şüphe</span><i><b style="width:${X.supe}%"></b></i></div>
-  <div class="sy-ipucu">💭 ${esc2(X.ip)}</div><div class="sy-olay">${esc2(X.not||`Bahis ${X.bahis} akçe. Kese: ${X.kese>=0?'+':''}${X.kese}`)}</div>
+  <div class="sy-ipucu">💭 ${esc2(X.ip)}</div>
+  <div class="sy-olay"><button class="chip" data-gi="bb" data-k="bahis">🎯 Bahis ${Math.round(X.bahis*(X.kat||1))} akçe ▾</button> · Kese <b class="${X.kese<0?'k':''}">${X.kese>=0?'+':''}${X.kese}</b> · ${esc2(X.not||'Zarını at ya da dalgınken hile yap.')}</div>
   <div class="sy-btn3"><button data-gi="bb" data-k="durust">🎲<b>Dürüst at</b><small>yarı yarıya</small></button><button data-gi="bb" data-k="hile">🤞<b>Hileli zar</b><small>dalgınken</small></button><button data-gi="bb" data-k="kalk">🚪<b>Kalk</b><small>kârı al</small></button></div>`;
  if(X.faz==='yakalandi')return `<div class="sy-ust kirmizi"><b>🚨 Hileci!</b><span></span></div><div class="sy-olay k">${esc2(X.not)}</div>
   <div class="sy-btn2"><button data-gi="bs" data-k="kac">🏃 Kapıya koş</button><button data-gi="bs" data-k="dovus">🥊 Dövüş</button></div>`;

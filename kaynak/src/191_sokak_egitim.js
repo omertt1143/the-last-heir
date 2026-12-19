@@ -37,9 +37,10 @@ const K={
  duello:{ad:'Rakibin duruşunu oku',ik:'⚔',ozel:1}};
 
 function aktif(){try{
- if(document.querySelector('#nf193 .nf-liste'))return 'divan';
- if(document.querySelector('#sf194'))return 'sefer';
- if(document.querySelector('.in195 .in-bil'))return 'in';
+ const gor=el=>!!(el&&(el.offsetParent!==null||el.getClientRects().length));
+ if(gor(document.querySelector('#nf193 .nf-liste')))return 'divan';
+ if(gor(document.querySelector('#sf194')))return 'sefer';
+ if(gor(document.querySelector('.in195 .in-bil')))return 'in';
  if(S.duello&&!S.duello.bitti&&S.duello.faz==='sec'&&document.querySelector('.duelfs'))return 'duello';
  if(UI.sz186&&UI.sz186.is)return UI.sz186.is;
  if(UI.gi188)return UI.gi188.is||'hub';
@@ -70,7 +71,7 @@ function bak(){if(typeof S==='undefined'||!S||S.ekran!=='oyun')return;const k=ak
  if(!k){if(q)q.remove();son=null;return;}
  if(!q){q=document.createElement('button');q.id='tk191q';q.dataset.tk='q';q.textContent='❔';document.body.appendChild(q);}
  q.dataset.k=k;
- if(k!==son){son=k;S.tanit=S.tanit||{};const a='x191_'+k;if(S.tanit[a]==null){S.tanit[a]=S.gun||0;}}}
+ if(k!==son){son=k;S.tanit=S.tanit||{};const a='x191_'+k;if(S.tanit[a]==null){S.tanit[a]=S.gun||0;if(!S.ogretici&&!document.getElementById('tk191')){try{goster(k);}catch(e){}}}}}
 if(typeof document!=='undefined'&&document.body){setInterval(bak,350);
  document.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-tk]');if(!b)return;ev.preventDefault();ev.stopPropagation();if(b.dataset.tk==='ok')kapat();else if(b.dataset.tk==='q')goster(b.dataset.k);},true);}
 window.__tk191={goster,K,aktif};

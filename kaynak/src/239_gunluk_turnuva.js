@@ -96,7 +96,7 @@ html body #app .win .gt239 button small{display:block!important;font-weight:600;
 #mo239 button{display:block;width:100%;min-height:46px;margin-top:7px;border-radius:11px;border:1px solid rgba(201,162,39,.5);background:rgba(255,255,255,.06);color:inherit;font:inherit;font-weight:800;font-size:15px}#mo239 button.a{background:linear-gradient(160deg,#8a1f1f,#3e0a0a)}#mo239 button small{display:block;font-weight:600;font-size:11.5px;opacity:.75}`;document.head.appendChild(css);
 function namliKutu(){const g=G(),c=S.sehir;if(g.p===1)return `<div class="nd">👑 Dünya sıralamasında birincisin. Meydan okuyanlar zaman zaman karşına çıkar.</div>`;
  const r=hedefR(),x=nm(r),ben=g.p>N?'listede değilsin':'#'+g.p;
- if(x.c!==c)return `<div class="nd">🌍 Dünya sıralaması: sen <b>${ben}</b>. Sıradaki <b>#${r} ${x.ad}</b> — ${ekle(CAD(x.c),'de')}.</div><button data-a="turnuvaHedef" data-c="${x.c}">📍 ${CAD(x.c)} haritada hedefle</button>`;
+ if(x.c!==c)return `<button data-a="turnuvaHedef" data-c="${x.c}">📍 Sıradaki: #${r} ${x.ad} · ${CAD(x.c)}<small>sen ${ben} · haritada hedefle</small></button>`;
  const ok=g.tk[c],bugun=g.ng===S.gun;
  return `<div class="nd">🌍 Dünya sıralaması: sen <b>${ben}</b>. <b>#${r} ${x.ad}</b> burada!</div><button class="k" data-gt239="namli" ${!ok||bugun||S.aktif?'disabled':''}>🔥 Meydan oku: #${r} ${x.ad}<small>${!ok?'🔒 önce bu şehirde bir turnuva kazan':bugun?'bugün dövüştün · yarın':'kazanırsan nam +'+NAMR(r)+(r<=12?' · ⚠ temiz olmayabilir':'')}</small></button>`;}
 function html(yer){const g=G(),c=S.sehir,A=S.gt239a,f=6*B(c),mes=!!S.aktif;
