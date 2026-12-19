@@ -39,7 +39,7 @@ function gunluk(){const d=D();
  /* oyuncunun bulunduğu şehirde artan aranma = suç = güvenlik düşer */
  try{const y=(S.yeralti&&S.yeralti.heat)||0;if(y>d.heat&&S.sehir)etki(S.sehir,'guvenlik',-(y-d.heat)*0.6);d.heat=y;}catch(e){}
  /* kuşatma altındaki şehir */
- try{if(S.kusatma&&S.kusatma.c)etki(S.kusatma.c,'refah',-1);}catch(e){}
+ try{if(S.kusatma&&S.kusatma.sehir)etki(S.kusatma.sehir,'refah',-1);}catch(e){}
  if(S.gun%7===0)haftalik();}
 bagla('gunIsle',f=>function(){const r=f.apply(this,arguments);try{if(S&&S.ekran==='oyun')gunluk();}catch(e){}return r;});
 /* dünya haberlerinde kuşatma ve yağma geçen şehir etkilenir */

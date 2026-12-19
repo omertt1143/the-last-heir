@@ -15,7 +15,7 @@ const KILIT=[
  {id:'kervan',i:'🐪',ad:'Kervanlar',kosul:'1000 akçe biriktir ya da 40 gün geçir',k:()=>S.para>=1000||S.gun>=40||S.beceri.ticaret>=100,
   s:['Tüccar › 🐪 Kervanlar: bir kervanbaşı tut; iki şehir arasında senin yerine ticaret yapsın.','Muhafız koyarsan haydut riski azalır.','Kervanlar haftalık kâr getirir ama yağmalanabilir.'],git:{sehirSek:'carsi',panel:'tuccar',tucSek:'kervan'}},
  {id:'emlak',i:'🏡',ad:'Mülk ve vakıf',kosul:'1800 akçe biriktir ya da 60 gün geçir',k:()=>S.para>=1800||S.gun>=60,
-  s:['🏡 Mülk sekmesi: çiftlik, maden ocağı, liman payı, han ve at çiftliği satın al.','Çiftliği ilkbaharda ek, sonbaharda hasadı ambardan sat. Kâhya tutarsan ekimi o yapar.','Vakıf kurup halkın gönlünü kazan. Savaşmadan zenginleşmenin yolu bu: servet zaferi 150.000 akçe.'],git:{sehirSek:'mulk'}},
+  s:['🏡 Mülk sekmesi: çiftlik, maden ocağı, liman payı, han ve at çiftliği satın al.','Çiftliği ilkbaharda ek, sonbaharda hasadı ambardan sat. Kâhya tutarsan ekimi o yapar.','Vakıf kurup halkın gönlünü kazan. Savaşmadan zenginleşmenin yolu bu: servet zaferi normalde 600.000 akçe (zorluğa göre değişir).'],git:{sehirSek:'mulk'}},
  {id:'sarraf',i:'💰',ad:'Sarraf ve iltizam',kosul:()=>`3000 akçe biriktir ya da Nam: ${NAM[2].ad} ol`,k:()=>S.para>=3000||nam()>=2,
   s:['🏛 Saray sekmesinde lorda faizle borç verebilirsin (lordla ilişki 10 gerekir).','Osmanlı, Safevi ve Kırım şehirlerinde bir yılın vergisini peşin alıp (iltizam) topladıkça kazanırsın.','Büyük servet ve güçlü dostlarla vezirliğe giden siyaset yolu da buradan başlar.'],git:{sehirSek:'saray'}},
  {id:'fetih',i:'🏰',ad:'Kuşatma ve fetih',kosul:()=>`Nam: ${NAM[2].ad} ol ya da 40 askere ulaş`,k:()=>nam()>=2||orduSay()>=40,

@@ -5,13 +5,13 @@
    · 🔥 Sabotaj (1 gün, 3 günde bir): gece adam yollarsın. İz sürme ve sokak rütben şansı artırır.
      Tutarsa ya erzak deposu yanar (garnizon −%15, moral −15) ya da kapı zayıflar (surlar −20).
    · ☠ Kuyu zehirle (bir kez): garnizon −%40, moral −30 ama şehrin halkı da ölür: refah −40,
-     nam −80, korku +15, bütün lordlar −5. Kara bir leke olarak günlüğe yazılır. */
+     korku +15, bütün lordlar −5. Kara bir leke olarak günlüğe yazılır. */
 (function(){
 if(typeof window==='undefined'||window.__ks236)return;window.__ks236=1;
 const R=Math.random,cl=(x,a,b)=>Math.max(a,Math.min(b,x));
 const muh=()=>{try{return muhEf();}catch(e){return (S.beceri&&S.beceri.muhendis)||0;}};
 window.__opEk214=function(L,K){try{const lg=Math.round(K.lagim236||0);const sb=K.sab236!=null&&S.gun-K.sab236<3;
- (L.bekle=L.bekle||[]).push(['lagim236','⛏ Lağım kaz',`2 gün · tünel %${lg} · müh. ${muh()}`],['sabotaj236','🔥 Gece sabotajı',sb?'adamların dinleniyor':'erzak deposu ya da kapı',sb],['zehir236','☠ Kuyuyu zehirle',K.zehir236?'yapıldı':'halk da ölür · nam −80',!!K.zehir236]);}catch(e){}return L;};
+ (L.bekle=L.bekle||[]).push(['lagim236','⛏ Lağım kaz',`2 gün · tünel %${lg} · müh. ${muh()}`],['sabotaj236','🔥 Gece sabotajı',sb?'adamların dinleniyor':'erzak deposu ya da kapı',sb],['zehir236','☠ Kuyuyu zehirle',K.zehir236?'yapıldı':'halk da ölür · korku +15 · lordlar −5',!!K.zehir236]);}catch(e){}return L;};
 try{const _k=kusEylem;kusEylem=function(k){const K=S.kusatma;if(!K)return _k.apply(this,arguments);
  if(k==='lagim236'){kusGun(2);const art=Math.round(22+muh()/25+R()*8);K.lagim236=(K.lagim236||0)+art;let m=`İki gün toprak kazdın; tünel %${Math.min(100,Math.round(K.lagim236))}.`;
   if(R()<cl(.15-muh()/4000,.04,.15)){const n=Math.max(1,Math.round(orduSay()*.04));try{askerKayip(n);}catch(e){}K.lagim236=Math.max(0,K.lagim236-25);m=`Tünel çöktü! ${n} kazıcı toprağın altında kaldı.`;}

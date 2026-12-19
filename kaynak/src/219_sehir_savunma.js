@@ -22,7 +22,7 @@ try{const _kc=krlKusatCoz;krlKusatCoz=function(c,iptal){const q=Q(c);
 /* gün işlemi: bekleyen hücum varsa krlGun her gün çağırmaya çalışır; sorun değil */
 function is(c,k){const q=Q(c),M=S.mulk[c];if(!q)return null;if(q.is219===S.gun&&k!=='bekle')return 'Bugün zaten bir iş yaptın. ⏳ Bekle ile günü geçir.';
  let m='';
- if(k==='onar'){if((S.stok.kereste||0)>=8){S.stok.kereste-=8;}else if(S.para>=150){S.para-=150;}else return '8 kereste ya da 150 akçe gerek.';if((q.onar219||0)>=4)return 'Surlar daha fazla tahkim edilemez.';q.onar219=(q.onar219||0)+1;q.ek+=.08;m='Taş ve harçla gedikleri kapattın; savunma +%8.';try{kazan('muhendis',6);}catch(e){}}
+ if(k==='onar'){if((q.onar219||0)>=4)return 'Surlar daha fazla tahkim edilemez.';if((S.stok.kereste||0)>=8){S.stok.kereste-=8;}else if(S.para>=150){S.para-=150;}else return '8 kereste ya da 150 akçe gerek.';q.onar219=(q.onar219||0)+1;q.ek+=.08;m='Taş ve harçla gedikleri kapattın; savunma +%8.';try{kazan('muhendis',6);}catch(e){}}
  else if(k==='ok'){const d=Math.round(q.t*(.03+cl(((S.beceri.taktik||0)+(S.beceri.dovus||0))/6000,0,.05)));q.t=Math.max(10,q.t-d);m=`Burçlardan ok yağdırdın; düşman ordugâhında ≈${d} kişilik güç eridi.`;try{kazan('taktik',4);}catch(e){}}
  else if(k==='baskin'){const n=Math.max(20,Math.round(q.t*.22/3));try{savasBaslat({ad:KA(q.k)+' öncüleri (gece baskını)',sayi:n});if(S.savas)S.savas.svn219=c;}catch(e){}q.is219=S.gun;return null;}
  else if(k==='bekle'){try{gunIsle();}catch(e){}return 'Bir gün surlarda bekledin.'+(Q(c)?` Hücuma ${Math.max(0,Q(c).bit-S.gun)} gün.`:'');}
@@ -70,7 +70,7 @@ function gonder(sr){if(!G||!G.dalga)return;const now=performance.now();if(G.cd&&
 function yag(){if(!G||!G.yag||!G.dalga)return;const d=G.dalga.find(x=>!x.tut);if(d){d.tut=true;d.yag=true;G.yag=0;G.yazi='🔥 Kızgın yağ döküldü!';}}
 function adimG(dt){if(!G||!G.dalga)return;let bitti=true;G.dalga.forEach(d=>{if(d.son)return;if(d.tut){d.geri=(d.geri||0)+dt;d.p=Math.max(0,d.p-dt*.3);if(d.geri>.9)d.son='durdu';else bitti=false;return;}d.p+=d.hiz*dt;if(d.p>=1){d.son='girdi';}else bitti=false;});
  if(bitti){const ok=G.dalga.filter(d=>d.son==='durdu').length,top=G.dalga.length;G.ok+=ok;G.log.push(`${ok}/${top}`);if(G.no>=3)return hucumBitir();G.dalga=null;G.yazi=ok===top?'Dalga püskürtüldü!':'Bir kanatta surlara tırmandılar!';setTimeout(()=>{if(G)yeniDalga();},900);}}
-function hucumBitir(){const c=G.c,q=Q(c),top=5;const oran=G.ok/top;G=null;cancelAnimationFrame(raf);
+function hucumBitir(){const c=G.c,q=Q(c),top=4;const oran=G.ok/top;G=null;cancelAnimationFrame(raf);
  if(q){q.ek+=(oran-.5)*.6;q.oyun219=1;q.bekle219=0;}S.svn219=null;try{krlKusatCoz(c);}catch(e){}
  S.son={metin:`Surlarda ${Math.round(oran*5)}/5 saldırıyı karşıladın. `+(S.mulk[c]&&S.mulk[c].kusat?'':((S.mulk[c]?`${CA(c)} hâlâ senin.`:`${CA(c)} düştü.`))),chg:[]};try{kaydet();}catch(e){}render();}
 function hucumHTML(){return `<div class="k"><h3>⚔ Düşman hücumda!</h3><canvas class="sv2c" id="sv2h" width="720" height="480"></canvas><div class="sv2y" id="sv2y"></div>

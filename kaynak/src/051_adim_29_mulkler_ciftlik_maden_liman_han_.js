@@ -20,7 +20,7 @@ function emlakGun(){const L=S.emlak||[];if(!L.length)return;const d=(S.gun+75)%3
  L.forEach(e=>{const c=e.sehir;if(e.tur==='ciftlik'){
    if(!e.ekildi&&e.kahya&&d>=59&&d<151){const t=Math.round(emlakTohum(e));if(S.para>=t){S.para-=t;e.ekildi=true;rap.push(`${CITIES[c].ad} çiftliğini kâhyan ekti (${t} akçe tohum)`);}}
    if(d===243&&e.ekildi){const n=Math.round(18000*e.lvl*(1+S.beceri.zanaat/2000)/MALLAR[e.urun].b);depoEkle(e,e.urun,n);e.ekildi=false;rap.push(`${CITIES[c].ad} çiftliğinde hasat: ${n} ${MALLAR[e.urun].ad.toLowerCase()} ambara girdi`);toast(`🌾 Hasat: ${n} ${MALLAR[e.urun].ad.toLowerCase()}`);}}
-  else if(hafta&&e.tur==='maden'){const n=Math.round((6+e.lvl*5)*10*(1+S.beceri.zanaat/1000)),u=100*e.lvl;S.para-=u;gelir-=u;depoEkle(e,e.urun,n);}
+  else if(hafta&&e.tur==='maden'){const n=Math.round((6+e.lvl*5)*10*(1+S.beceri.zanaat/1000)),u=Math.min(Math.max(0,S.para),100*e.lvl);S.para-=u;gelir-=u;depoEkle(e,e.urun,n);}
   else if(hafta&&e.tur==='liman'){const g=Math.round(emlakBedel('liman',c)*0.1*e.lvl*(1+S.beceri.ticaret/1000)*ticSans());S.para+=g;gelir+=g;e.top+=g;}
   else if(hafta&&e.tur==='han'){const g=Math.round(emlakBedel('han',c)*0.1*e.lvl*ticSans());S.para+=g;gelir+=g;e.top+=g;}
   else if(ay&&e.tur==='hara'){depoEkle(e,'binek',e.lvl*5);depoEkle(e,'at',e.lvl*5);rap.push(`${CITIES[c].ad} harasında ${e.lvl*5} tay büyüdü`);}});

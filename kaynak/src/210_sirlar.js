@@ -106,7 +106,7 @@ const OLUM={id:'olum',ik:'🔎',ad:'Hâkimin ölümü',
    son:(k)=>{const v=ST().olum.v,c=v.ev;
     if(k===v.suc){nam(300);lordIl(c,20);S.para+=500;try{akisEkle(`${CA(c)}'de yirmi yıllık bir cinayet çözüldü.`);}catch(e){}
      return {m:`${SUC[k]} önce inkâr etti, sonra dizlerinin üstüne çöktü. Yirmi yıllık sır çözüldü. Hâkimin kızı ağlayarak elini öptü ve babasının 500 akçelik kesesini sana verdi. ${CA(c)} lordu sana minnettar (ilişki +20, nam +300).`,ileri:1};}
-    nam(-40);lordIl(c,-10);return {m:`${SUC[k]} suçsuzluğunu kanıtladı. Asıl suçlu ${SUC[v.suc]} idi; telaşından kendini ele verdi, ama itibarın zedelendi (nam −40, lord ilişkisi −10). Hâkimin kızı yine de teşekkür etti: “En azından gerçeği öğrendim.”`,ileri:1};}}
+    nam(-40);lordIl(c,-10);return {m:`${SUC[k]} suçsuzluğunu kanıtladı. Asıl suçlu ${SUC[v.suc]} idi; telaşından kendini ele verdi, ama hâkimin gözünde küçük düştün (lord ilişkisi −10). Hâkimin kızı yine de teşekkür etti: “En azından gerçeği öğrendim.”`,ileri:1};}}
  ]};
 
 /* =================== 3) BATIK KADIRGANIN HAZİNESİ =================== */

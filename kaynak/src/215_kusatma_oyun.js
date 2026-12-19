@@ -90,7 +90,7 @@ function adimK(dt){const K=S.kusatma;G.t+=dt;const vardi=G.mes>=100;
    G.dalga=null;G.sonraki=1.6+R()*2.2-(G.mes/100)*.6;}}
  G.ok=G.ok.filter(o=>{o.t-=dt;o.y+=o.vy*dt;return o.t>0;});G.parca=G.parca.filter(p=>{p.t-=dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=150*dt;return p.t>0;});
  const u=document.getElementById('ko3u');if(u){u.textContent=G.dalga?(G.dalga.tip==='yag'?'🔥 KIZGIN YAĞ GELİYOR! DUR!':'🏹 OK YAĞMURU GELİYOR! DUR!'):(G.log||(vardi?'Kapıdasın! İbre tepede iken VUR.':'İLERLE, okçular hedef alınca DUR.'));u.className='ko3u'+(G.dalga?' uyar':'');}
- const v=document.getElementById('ko3v');if(v)v.disabled=!vardi;
+ const v=document.getElementById('ko3v');if(v)v.disabled=!vardi||G.mod==='dur';
  const mm=document.getElementById('ko3m');if(mm)mm.textContent=Math.ceil(G.mur*G.can/100)+'/'+G.mur;const kk=document.getElementById('ko3k');if(kk)kk.textContent=Math.round(G.kapi)+'%';
  if(G.can<=0&&!G.bitti)bitirK(false);if(G.kapi<=0&&!G.bitti)bitirK(true);}
 function vurK(){if(!G||G.tur!=='koc'||G.mes<100||G.mod==='dur')return;const s=Math.sin(G.salla);/* tepe: s≈1 */const iyi=s>.82,orta=s>.4;const d=iyi?rr(11,16):orta?rr(5,8):2;G.kapi=Math.max(0,G.kapi-d);

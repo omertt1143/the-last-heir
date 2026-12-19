@@ -102,7 +102,7 @@ if(typeof document!=='undefined'&&document.body&&document.addEventListener){
   if(a==='git'){kartKapat();const A=adimObj();if(A)A.go();return;}
   if(a==='kapat'){kartKapat();return;}
   if(a==='sec'){baslat(b.dataset.k,false);try{kaydet();}catch(e){}render();return;}
-  if(a==='birak'){S.yol199=null;try{kaydet();}catch(e){}render();return;}},true);
+  if(a==='birak'){S.yol199=null;S.rp229serbest=1;try{kaydet();}catch(e){}render();return;}},true);
  const st=document.createElement('style');st.textContent=`
 #yl199{position:fixed;inset:0;z-index:9640;display:flex;align-items:center;justify-content:center;background:rgba(8,5,3,.8);padding:14px}
 #yl199 .yl-k{width:100%;max-width:400px;max-height:92vh;overflow:hidden;background:linear-gradient(#2c1d10,#160e07);border:1.5px solid #c9a24a;border-radius:16px;padding:0 0 12px;display:flex;flex-direction:column;gap:6px;color:#f1e2c0;box-shadow:0 10px 30px rgba(0,0,0,.6)}

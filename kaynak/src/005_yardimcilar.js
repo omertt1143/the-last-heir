@@ -1,5 +1,5 @@
 /* ================= YARDIMCILAR ================= */
-function tarih(){const y=S.yil0+Math.floor(S.gun/365),m=['İlkbahar','Yaz','Sonbahar','Kış'][Math.floor((S.gun%365)/91.25)%4];return y+' '+m;}
+function tarih(){const y=S.yil0+Math.floor(S.gun/365);let m=null;try{m={ilkbahar:'İlkbahar',yaz:'Yaz',sonbahar:'Sonbahar',kis:'Kış'}[mevsim()];}catch(e){}return y+' '+(m||['İlkbahar','Yaz','Sonbahar','Kış'][Math.floor((S.gun%365)/91.25)%4]);}
 /* İtibar büyük bir ölçektir (Efsane = 10.000); kazanç namın yükseldikçe zorlaşır */
 const namBolen=()=>1+0.3*nam();
 function nam(){let t=0;NAM.forEach((x,i)=>{if(S.itibar>=x.i)t=i});return t;}

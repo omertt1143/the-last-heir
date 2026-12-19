@@ -131,7 +131,7 @@ function satir(o,V,i){const ad=lordIsim(o,V.v),alt=o.hukum?`gönül ${Math.round
 function ekran(){const n=NF(),o=n.oy;if(!o)return '';
  const say=()=>{let ev=0,ha=0;o.oy.forEach(V=>{if(V.e>0.15)ev++;else if(V.e<-0.15)ha++;});return [ev,ha];};
  let alt;
- if(o.tip==='timar'){const s={};o.oy.forEach(V=>s[V.aday]=(s[V.aday]||0)+1);s.BEN=(s.BEN||0)+1;
+ if(o.tip==='timar'){const s={};o.oy.forEach(V=>s[V.aday]=(s[V.aday]||0)+1);s.BEN=(s.BEN||0)+1+((()=>{try{return window.__vs227f?window.__vs227f.ekOy():0;}catch(e){return 0;}})());
   alt=`<div class="nf-say">${o.aday.map(a=>`<span>${a==='BEN'?'Sen':esc2(kisa(lAd(a)))}: <b>${s[a]||0}</b></span>`).join('')}</div>
   <p class="nf-ip">Kendine oy veriyorsun. Kararsız beyleri 🎖 nüfuzla kendi tarafına çekebilirsin.</p>
   <div class="sy-btn2"><button data-nf="sonuc" data-s="ben">🏛 Oylamayı kapat</button><button data-nf="sonra">⏳ Sonra</button></div>`;}

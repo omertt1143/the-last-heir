@@ -53,6 +53,6 @@ Oyunda bir şey değişince Claude `python3 hazirla.py` ile `www/` ve `docs/` kl
 ## Bilmen gerekenler
 
 - **Kayıtlar telefonda** tutulur. claude.ai'deki bulut kaydı uygulamada yoktur. Yedek için oyundaki **Ayarlar › Kaydı dışa aktar (kod)** kullanılabilir.
-- **Hile menüsü (🛠)** şu an açık. Mağazaya göndermeden önce kapatılmalı.
+- **Hile menüsü ve hazır kayıtlar kaldırıldı** (17 Aralık 2026). İlgili modüller `SIRA.txt` dışında tutulur, derlemeye girmez.
 - **Mağaza için ayrıca gerekecekler:** gizlilik politikası sayfası, ekran görüntüleri (6,7" iPhone ve Android telefon), kısa ve uzun açıklama, yaş derecelendirmesi anketi. Oyunda kan, kumar (bahis) ve yasak ilişki temaları var; Apple ve Google bunları sorar, büyük ihtimalle 12+ / 16+ çıkar.
 - **Paket kimliği** (`com.thelastheir.game`) mağazaya ilk yüklemeden sonra değiştirilemez. Kendine ait bir alan adın varsa (ör. `com.senadin.thelastheir`) şimdiden söyle, değiştirelim.

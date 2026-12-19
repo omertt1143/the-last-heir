@@ -30,7 +30,7 @@ const para=n=>{S.para=Math.max(0,(S.para||0)+n);};
 const ara=n=>{S.yeralti=S.yeralti||{};S.yeralti.heat=Math.max(0,Math.min(100,(S.yeralti.heat||0)+n));};
 const yor=n=>{try{S.enerji=Math.max(0,Math.min(100,enerji()-n));}catch(e){}};
 const lordIl=(c,n)=>{S.lordIliski=S.lordIliski||{};S.lordIliski[c]=Math.max(-100,Math.min(100,(S.lordIliski[c]||0)+n));};
-const nm=n=>{try{if(n>0)itibarEkle(n);else S.itibar=Math.max(0,S.itibar+n);}catch(e){}};
+const nm=n=>{try{if(n>0)itibarEkle(n);}catch(e){}};
 const kz=(k,n)=>{try{kazan(k,n);}catch(e){}};
 const sans=(p,bec,bol)=>R()<Math.min(0.92,p+((S.beceri&&S.beceri[bec])||0)/(bol||900));
 const komsu=()=>{try{const L=komsular(S.sehir).filter(c=>CITIES[c]);if(L.length)return pick(L);}catch(e){}const cs=Object.keys(CITIES).filter(c=>c!==S.sehir);return pick(cs);};

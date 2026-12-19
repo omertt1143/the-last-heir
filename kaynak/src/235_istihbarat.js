@@ -4,7 +4,7 @@
      (muhbir gider, o şehrin lordu küser).
    · Sahte sancak: yolculukta ⏸ düğmelerinin yanında "🏳". 7 gün başka bir devletin sancağını taşırsın:
      peşine düşen düşman orduları seni çoğu zaman kendi adamları sanıp geçer (İz sürmesi yüksek beyler fark
-     edebilir; fark edilirse nam −20). */
+     edebilir; fark edilirse hile duyulur). */
 (function(){
 if(typeof window==='undefined'||window.__is235)return;window.__is235=1;
 const R=Math.random;const CA=c=>{try{return CITIES[c].ad;}catch(e){return c;}};const KA=k=>{try{return KUL_AD[k]||k;}catch(e){return k;}};
@@ -18,7 +18,7 @@ function haftalik(){const M=I().m;for(const c of Object.keys(M)){if(S.para>=15){
 try{const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{if(S.gun%7===6)haftalik();
  const s=I().s;if(s&&S.gun>s.bit)I().s=null;
  if(S.kov218&&I().s){const iz=.25+R()*.1;if(R()>iz){const K=S.kov218;S.kov218=null;const a=S.aktif;if(a){a.durdu=false;try{zamanla();}catch(e){}}try{toast(`🏳 ${K.ad} sahte sancağına aldandı, yanından geçip gitti.`);}catch(e){}}
-  else{try{itibarEkle(-20);}catch(e){}I().s=null;try{gunlukYaz('🏳 Sahte sancağın fark edildi! Hile namına leke sürdü (nam −20).');}catch(e){}}}}catch(e){}return r;};}catch(e){}
+  else{try{itibarEkle(-20);}catch(e){}I().s=null;try{gunlukYaz('🏳 Sahte sancağın fark edildi! Hilen diğer sancaklara duyuldu.');}catch(e){}}}}catch(e){}return r;};}catch(e){}
 window.__is235f={I,haftalik};
 if(typeof document==='undefined'||!document.body)return;
 const _r=render;render=function(){const x=_r.apply(this,arguments);try{if(!S||S.ekran!=='oyun')return x;
