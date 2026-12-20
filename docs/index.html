@@ -22704,19 +22704,19 @@ function frame(r,c){const k=r+':'+c;if(fr.has(k))return fr.get(k);if(!ok)return 
 /* vuruş parlaması: karenin beyaz silueti (önbellekli) */
 function frameAk(r,c){const k='ak'+r+':'+c;if(fr.has(k))return fr.get(k);const f=frame(r,c);if(!f)return null;const cv=document.createElement('canvas');cv.width=cv.height=CELL;const g=cv.getContext('2d');if(!g)return null;g.drawImage(f,0,0);g.globalCompositeOperation='source-atop';g.fillStyle='#fff';g.fillRect(0,0,CELL,CELL);g.globalCompositeOperation='source-over';fr.set(k,cv);return cv;}
 function dizi(n,dost){const U=[];const cav=Math.max(2,Math.round(n*.2)),ok2=Math.max(2,Math.round(n*.25)),pi=Math.max(3,n-cav-ok2);
- const y0=dost?H*.64:H*.12,dy=dost?1:-1;const sira=7;
+ const y0=dost?H*.64:H*.2,dy=dost?1:-1;const sira=7;
  for(let i=0;i<pi;i++){const r=Math.floor(i/sira),c=i%sira,cnt=Math.min(sira,pi-r*sira);U.push({rol:'p',x:W/2+(c-(cnt-1)/2)*30,y:y0+(dost?r*26:r*26)+dy*0,ph:Math.random()*6,at:0,hf:0});}
- for(let i=0;i<ok2;i++){U.push({rol:'o',x:W/2+(i-(ok2-1)/2)*34,y:dost?H*.64+3*26+10:H*.12-2,ph:Math.random()*6,at:0,hf:0});}
- for(let i=0;i<cav;i++){const sol=i%2===0;U.push({rol:'s',x:sol?30+(i>>1)*28:W-30-(i>>1)*28,y:dost?H*.72:H*.2,ph:Math.random()*6,at:0,hf:0});}
+ for(let i=0;i<ok2;i++){U.push({rol:'o',x:W/2+(i-(ok2-1)/2)*30,y:dost?H*.64+3*26+10:H*.08,ph:Math.random()*6,at:0,hf:0});}
+ for(let i=0;i<cav;i++){const sol=i%2===0;U.push({rol:'s',x:sol?22:W-22,y:(dost?H*.6:H*.1)+(i>>1)*30,ph:Math.random()*6,at:0,hf:0});}
  return U;}
 function kur(c,nA,nB){const A=Math.max(8,Math.min(34,Math.round(nA/8))),B=Math.max(8,Math.min(34,Math.round(nB/8)));c.__bv={nA:A,nB:B,d:dizi(A,true),e:dizi(B,false),ok:[],fx:[],sn:0,last:0,dvo:[{x:0,y:0},{x:0,y:0}]};}
 
 function lay(V,dz,dt){const D=V.d,P=D.filter(u=>u.rol==='p'),O=D.filter(u=>u.rol==='o'),C=D.filter(u=>u.rol==='s');
  const set=(u,x,y,dv)=>{u.tx=x;u.ty=y;u.dv=dv||0;};
- if(dz==='okcu'){O.forEach((u,i)=>set(u,30+(i+.5)*(W-60)/O.length,H*.6+(i%2)*14));P.forEach((u,i)=>set(u,W/2+((i%8)-3.5)*30,H*.74+Math.floor(i/8)*24));C.forEach((u,i)=>set(u,i%2?W-28:28,H*.84-(i>>1)*26));}
+ if(dz==='okcu'){O.forEach((u,i)=>set(u,30+(i+.5)*(W-60)/O.length,H*.6+(i%2)*14));P.forEach((u,i)=>set(u,W/2+((i%8)-3.5)*30,H*.74+Math.floor(i/8)*24));C.forEach((u,i)=>set(u,i%2?W-22:22,H*.84-(i>>1)*30));}
  else if(dz==='kanat'){const n=P.length+O.length;P.concat(O).forEach((u,i)=>{const a=(i/(Math.max(1,n-1))-.5)*2.3,R=118+(i%2)*26;set(u,W/2+Math.sin(a)*R*1.35,H*.97-Math.cos(a)*R*.62);});C.forEach((u,i)=>set(u,i%2?W-26:26,H*.6-(i>>1)*-26));}
- else if(dz==='merkez'){const hp=(arr,k,cx,y)=>arr.forEach((u,i)=>set(u,cx+((i%4)-1.5)*30,y+Math.floor(i/4)*26,k));const h=Math.ceil(P.length/2),ho=Math.ceil(O.length/2);hp(P.slice(0,h),0,W*.27,H*.64);hp(P.slice(h),1,W*.73,H*.64);hp(O.slice(0,ho),0,W*.27,H*.84);hp(O.slice(ho),1,W*.73,H*.84);C.forEach((u,i)=>set(u,i%2?W-24:24,H*.7,i%2));}
- else{P.forEach((u,i)=>set(u,W/2+((i%7)-(Math.min(7,P.length-Math.floor(i/7)*7)-1)/2)*30,H*.64+Math.floor(i/7)*26));O.forEach((u,i)=>set(u,W/2+(i-(O.length-1)/2)*34,H*.64+Math.ceil(P.length/7)*26+8));C.forEach((u,i)=>set(u,i%2?W-30-(i>>1)*28:30+(i>>1)*28,H*.72));}
+ else if(dz==='merkez'){const hp=(arr,k,cx,y)=>arr.forEach((u,i)=>set(u,cx+((i%4)-1.5)*30,y+Math.floor(i/4)*26,k));const h=Math.ceil(P.length/2),ho=Math.ceil(O.length/2);hp(P.slice(0,h),0,W*.27,H*.64);hp(P.slice(h),1,W*.73,H*.64);hp(O.slice(0,ho),0,W*.27,H*.84);hp(O.slice(ho),1,W*.73,H*.84);C.forEach((u,i)=>set(u,i%2?W-22:22,H*.6+(i>>1)*30,i%2));}
+ else{P.forEach((u,i)=>set(u,W/2+((i%7)-(Math.min(7,P.length-Math.floor(i/7)*7)-1)/2)*30,H*.64+Math.floor(i/7)*26));O.forEach((u,i)=>set(u,W/2+(i-(O.length-1)/2)*30,H*.64+Math.ceil(P.length/7)*26+8));C.forEach((u,i)=>set(u,i%2?W-22:22,H*.6+(i>>1)*30));}
  D.forEach(u=>{if(u.tx==null)return;const o=V.dvo[u.dv||0]||{x:0,y:0},tx=Math.max(14,Math.min(W-14,u.tx+o.x)),ty=Math.max(H*.52+12,Math.min(H-14,u.ty+o.y));const dx=tx-u.x,dy=ty-u.y,d=Math.hypot(dx,dy);u.mv=d>3;u.yon=u.mv?dx:0;const k=Math.min(1,dt*4);u.x+=dx*k;u.y+=dy*k;});}
 function cizBirim(g,u,dost,t){let r,col;if(dost){r=u.rol==='p'?0:u.rol==='o'?1:2;col=u.at>0?(u.rol==='o'?1:2):(u.mv?(u.rol==='o'?0:1):(u.rol==='o'?3:0));}else{r=3;col=u.rol==='p'?(u.at>0?1:0):u.rol==='o'?2:3;}
  const f=frame(r,col),sz=u.rol==='s'?40:30,bob=Math.sin(t*3+u.ph)*1.2;
@@ -22727,7 +22727,7 @@ function cizBirim(g,u,dost,t){let r,col;if(dost){r=u.rol==='p'?0:u.rol==='o'?1:2
  if(f){g.save();g.translate(u.x,u.y+bob);g.rotate(u.ang);g.drawImage(f,-sz/2,-sz/2,sz,sz);if(u.hf>0){const a=frameAk(r,col);if(a){g.globalAlpha=Math.min(1,u.hf)*.65;g.drawImage(a,-sz/2,-sz/2,sz,sz);}}g.restore();}
  else{g.fillStyle=u.hf>0?'#fff':(dost?'#1f5fa8':'#b83227');g.beginPath();g.arc(u.x,u.y+bob,u.rol==='s'?8:6,0,6.3);g.fill();}}
 
-function ciz(c,t){const g=c.getContext('2d');if(!g)return;let sv,A=0,B=0;try{sv=S.savas;A=S.asker.sayi;B=sv.dusman.sayi;}catch(e){return;}
+function ciz(c,t){const g=c.getContext('2d');if(!g)return;const RR=c.width/W||1;g.setTransform(RR,0,0,RR,0,0);let sv,A=0,B=0;try{sv=S.savas;A=S.asker.sayi;B=sv.dusman.sayi;}catch(e){return;}
  if(!c.__bv||Math.abs(c.__bv.nA-Math.max(8,Math.min(34,Math.round(A/8))))>1||Math.abs(c.__bv.nB-Math.max(8,Math.min(34,Math.round(B/8))))>1)kur(c,A,B);
  const V=c.__bv,dz=window.__bvDz||'kalkan',dt=window.__bvPause?0:Math.min(.05,V.last?t-V.last:.016);if(!V.dvo)V.dvo=[{x:0,y:0},{x:0,y:0}];V.last=t;const sars=!!(c.parentElement&&/sars/.test(c.parentElement.className));
  /* zemin */
@@ -22763,7 +22763,7 @@ window.addEventListener('pointerdown',e=>{try{const c=e.target&&e.target.closest
 window.addEventListener('pointermove',e=>{try{if(!drag)return;const [x,y]=pt(e,drag.c),o=drag.c.__bv.dvo[drag.dv];o.x=Math.max(-150,Math.min(150,o.x+x-drag.lx));o.y=Math.max(-90,Math.min(70,o.y+y-drag.ly));drag.lx=x;drag.ly=y;}catch(x){}},true);
 window.addEventListener('pointerup',()=>{drag=null;},true);
 window.__bvDraw=ciz;
-window.bvCanvas=function(sv){return '<canvas class="bvc" width="'+W+'" height="'+H+'" style="width:100%;height:auto;display:block;border-radius:8px"></canvas>';};
+window.bvCanvas=function(sv){const R=Math.min(2,Math.max(1,window.devicePixelRatio||1));return '<canvas class="bvc" width="'+Math.round(W*R)+'" height="'+Math.round(H*R)+'" style="width:100%;height:auto;display:block;border-radius:8px"></canvas>';};
 function dongu(ms){try{document.querySelectorAll('canvas.bvc').forEach(c=>ciz(c,ms/1000));}catch(e){}requestAnimationFrame(dongu);}requestAnimationFrame(dongu);
 }catch(e){}})();
 </script>
