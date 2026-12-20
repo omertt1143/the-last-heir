@@ -22877,7 +22877,7 @@ function dongu(ms){try{document.querySelectorAll('canvas.bvc').forEach(c=>ciz(c,
 (function(){
 if(typeof window==='undefined'||typeof document==='undefined'||!document.head||!document.createElement||window.__yh240)return;window.__yh240=1;
 const cl=(v,a,b)=>Math.max(a,Math.min(b,v));
-const harita=()=>{try{return S&&S.ekran==='oyun'&&S.mod==='dunya'&&!!document.querySelector('#app .harkap svg');}catch(e){return false;}};
+const harita=()=>{try{return S&&S.ekran==='oyun'&&S.mod==='dunya'&&!(S.savas||S.enc||S.yerOlay||S.konusma||S.sohbet||S.duello||S.kusatma||S.hikayeKart||S.tanis||S.dugun||S.mola||S.ruya||S.parsomen||S.esirSecim||S.kov218||S.olum||(S.aktif&&S.aktif.durdu))&&!!document.querySelector('#app .harkap svg');}catch(e){return false;}};
 /* ---------- 1) köy ve kaleler haritadan kalktı ---------- */
 try{koylerSVG=function(){return '';};}catch(e){}
 const KALE_IK={hisar:'🏰',derbent:'🛡',konak:'🐎'};
@@ -22904,7 +22904,7 @@ document.head.appendChild(st);
 function bosNokta(ev){const sv=ev.target&&ev.target.closest&&ev.target.closest('.harkap svg');if(!sv)return null;if(ev.target.closest('[data-c],[data-y],[data-a],[data-np],button'))return null;
  const pt=sv.createSVGPoint();pt.x=ev.clientX;pt.y=ev.clientY;const m=sv.getScreenCTM();if(!m)return null;return pt.matrixTransform(m.inverse());}
 document.addEventListener('click',ev=>{try{if(!S||S.ekran!=='oyun'||S.mod!=='dunya'||S.enc||S.savas||S.yerOlay)return;const F=window.__sd218;if(!F)return;
- if(S.aktif&&S.aktif.tur==='yol'&&!S.aktif.durdu){const p=bosNokta(ev);if(!p)return;if(ev.defaultPrevented)return;F.dur();F.noktayaGit(p.x,p.y);ev.stopPropagation();return;}
+ if(S.aktif&&S.aktif.tur==='yol'&&!S.aktif.durdu){const p=bosNokta(ev);if(!p)return;if(ev.defaultPrevented)return;try{if(typeof denizde==='function'&&denizde(p.x,p.y)){toast('🌊 Denizin ortasına ordugâh kurulmaz.');return;}}catch(e){}F.dur();F.noktayaGit(p.x,p.y);ev.stopPropagation();return;}
  if(!S.aktif&&UI.nokta218){const N=UI.nokta218;const pop=document.getElementById('sd218p');if(pop)pop.remove();F.noktayaGit(N.x,N.y);}}catch(e){}},false);
 /* ---------- 3) dolaşan haydutlar: oyun mantığı ---------- */
 const uzak=(x,y)=>{for(const k in CITIES){const C=CITIES[k];if(Math.hypot(C.x-x,C.y-y)<9.5)return false;}return true;};
@@ -22939,7 +22939,7 @@ function gemiCizC(x,y,s,yon,t){g.save();g.translate(x,y);g.scale(s*(yon<0?-1:1),
  g.fillStyle='#c0281e';g.beginPath();g.moveTo(-.1,-3);g.lineTo(.8,-2.8+Math.sin(t*5)*.15);g.lineTo(-.1,-2.6);g.fill();
  g.strokeStyle='rgba(230,245,255,.45)';g.lineWidth=.12;g.beginPath();g.moveTo(-2.4,.85);g.lineTo(-3.4-Math.sin(t*3)*.3,1);g.stroke();g.restore();}
 function kare(ms){requestAnimationFrame(kare);const t=ms/1000;if(document.hidden)return;
- if(!harita()){if(cv&&cv.style.display!=='none'){g&&g.clearRect(0,0,cv.width,cv.height);cv.style.display='none';}izler=[];return;}
+ if(!harita()){document.body.classList.remove('yh240m');if(cv&&cv.style.display!=='none'){g&&g.clearRect(0,0,cv.width,cv.height);cv.style.display='none';}izler=[];return;}
  if(ms-son<30)return;const dt=Math.min(.1,(ms-son)/1000);son=ms;tuval();if(cv.style.display==='none')cv.style.display='';boyut();if(!g)return;
  g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,cv.width,cv.height);
  if(document.body.classList.contains('lowfx')&&document.body.classList.contains('harHareket'))return;
@@ -22989,7 +22989,7 @@ function ciz(g,t,dt,r,R){const kx=r.width/320,ky=r.height/190,sx=x=>r.left+x*kx,
  /* zerreler */
  if(ZER){g.fillStyle='#ffe9a8';ZER.forEach(z=>{const p=(t/z.dur)%1,f=Math.sin(p*Math.PI);const X=sx(z.x+z.dx*f),Y=sy(z.y+z.dy*f);if(X<-5||X>innerWidth+5||Y<-5||Y>innerHeight+5)return;g.beginPath();g.arc(X,Y,Math.max(.6,z.r*kx),0,6.283);g.fill();});}
  /* oyuncu */
- mkHazirla();if(!MK||MK.ok<1)return;
+ mkHazirla();if(!MK||MK.ok<1)return;if(!document.body.classList.contains('yh240m'))document.body.classList.add('yh240m');
  let P,yol=false,sol=false,gemi=false;const a=S.aktif;
  try{if(a&&a.tur==='yol'){const T=yolXY(a);if(!D)D={x:T.x,y:T.y};const f=1-Math.exp(-dt*1000/110);D.x+=(T.x-D.x)*f;D.y+=(T.y-D.y)*f;P=D;yol=!a.durdu;const B=hedefXY(a),A=a.fromXY||CITIES[a.from];sol=B.x<A.x;gemi=!!(a.deniz&&denizde(T.x,T.y));
    g.lineCap='round';g.strokeStyle='#f2c75c';g.lineWidth=Math.max(1.5,1.1*kx*.5);g.beginPath();g.moveTo(sx(A.x),sy(A.y));g.lineTo(sx(D.x),sy(D.y));g.stroke();
