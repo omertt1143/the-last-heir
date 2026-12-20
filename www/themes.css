@@ -1,0 +1,21 @@
+/* themes.css */
+:root {
+  --bg: #18130e;
+  --fg: #f4ead5;
+  --accent: #d4a359;
+}
+
+:root[data-skin="yumusak"] { --bg: #231d19; --fg: #efe6dc; --accent: #c99e7a; }
+:root[data-skin="parsomen"] { --bg: #2b2115; --fg: #f5e8c7; --accent: #d6a449; }
+:root[data-skin="lale"] { --bg: #241218; --fg: #fce8ee; --accent: #e06d8c; }
+:root[data-skin="venedik"] { --bg: #131c24; --fg: #e7f0f7; --accent: #c5a059; }
+:root[data-skin="gece"] { --bg: #0b0e17; --fg: #dce5ff; --accent: #6c8cff; }
+:root[data-skin="cini"] { --bg: #0e2229; --fg: #e3f6f5; --accent: #38a3a5; }
+:root[data-skin="bozkir"] { --bg: #231e13; --fg: #efe7d1; --accent: #b88b4a; }
+
+:root[data-az="1"] *,
+:root[data-az="1"] *::before,
+:root[data-az="1"] *::after {
+  animation: none !important;
+  transition: none !important;
+}
