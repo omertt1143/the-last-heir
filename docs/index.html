@@ -17266,6 +17266,21 @@ function cepYeni(){const c=S.sehir,b=(CITY_EK[c]&&CITY_EK[c].b)||1,n=NL();n.cg=n
 function cepDurumYeni(C){const h=C.h;C.dur=R()<0.5?'dalgin':'doner';C.nx=sonraki(C.dur,h.dik);C.ip=sec(IPUCU[C.dur][C.nx]||['…']);}
 function cepIlerle(C){C.dur=C.nx;C.nx=sonraki(C.dur,C.h.dik);C.ip=sec(IPUCU[C.dur][C.nx]||['…']);}
 const izB=()=>Math.min(25,(S.beceri.izsurme||0)/40);
+/* ganimet kimden çaldığına göre: tüccardan para ve ticaret pusulası, askerden mühür ya da gizli emir, kâtipten resmî mühür,
+   hocadan yasak kitap; yoksuldan çalmak mahallede adını kötüye çıkarır (halkın gönlü düşer, nam değişmez) */
+const GAN={tuccar:{pus:.35},yabanci:{pus:.3},floransali:{pus:.3},bezirgan:{pus:.3},sarhos:{muhur:.22,mektup:.28},katip:{muhur:.4,mektup:.2},efendi:{muhur:.3,mektup:.3},muderris:{kitap:.4},
+ haci:{yoksul:2},dervis:{yoksul:3},kocakari:{yoksul:3},ekmekci:{yoksul:2},koylu:{yoksul:2},hamal:{yoksul:1}};
+function ganIpucu(x){const G=GAN[x.k]||{};const L=[];if(G.pus)L.push('📜 pusula');if(G.muhur)L.push('🔏 mühür');if(G.mektup)L.push('✉ mektup');if(G.kitap)L.push('📕 kitap');if(x.taki)L.push('💍 takı');if(G.yoksul)L.push('🥖 yoksul');return L.join(' · ');}
+function esya(){const y=S.yeralti=S.yeralti||{};y.esya=y.esya||{};return y.esya;}
+function pusula(){try{let best=null;for(const c in CITIES){if(c===S.sehir||!S.pazar||!S.pazar[c])continue;for(const g in S.pazar[c]){if(!MALLAR[g])continue;const f=fiyat(c,g),o=f/MALLAR[g].b,sk=(f-MALLAR[g].b);if(o>=1.15&&(!best||sk>best.sk))best={c,g,f,o,sk};}}
+  if(!best)return '';const m=`📜 Kesenin içinden bir tüccar pusulası çıktı: ${ekle(shAd(best.c),'de')} ${MALLAR[best.g].ad.toLowerCase()} pahalı (≈${Math.round(best.f)} akçe).`;try{gunlukYaz(m);}catch(e){}return m;}catch(e){return '';}}
+function ganimet(h,k){const G=GAN[h.k]||{},L=[];const E=esya();
+ if(G.pus&&R()<G.pus){const m=pusula();if(m)L.push(m);}
+ if(G.muhur&&k!=='suz'&&R()<G.muhur){E.muhur=(E.muhur||0)+1;L.push('🔏 Kesenin yanında bir mühür vardı. Sahte evrakta işine yarar.');}
+ if(G.mektup&&k!=='suz'&&R()<G.mektup){E.mektup=(E.mektup||0)+1;L.push('✉ Mühürlü bir mektup! Biri bir sırrı saklıyor; iz sürmede seni doğru kişiye götürür.');}
+ if(G.kitap&&k!=='suz'&&R()<G.kitap){try{const y=S.yeralti;y.kacak=y.kacak||{};y.kacak.kitap=(y.kacak.kitap||0)+1;L.push('📕 Heybesinden yasak bir kitap çıktı (kaçak deponda).');}catch(e){}}
+ if(G.yoksul){try{halkGonulEkle(S.sehir,-G.yoksul);}catch(e){}L.push('🥖 Yoksulun kesesini kestin; mahallede adın kötüye çıkıyor (halkın gönlü −'+G.yoksul+').');}
+ return L.join(' ');}
 function cepHamle(C,k){const h=C.h;
  if(C.faz==='yaklas'){
   if(k==='adim'){const art={dalgin:6,doner:28,bakar:50}[C.dur]-izB()/4;C.supe=Math.min(100,C.supe+Math.max(2,Math.round(art*(0.8+h.dik*0.15))));C.adim++;
@@ -17276,9 +17291,9 @@ function cepHamle(C,k){const h=C.h;
   cepIlerle(C);return;}
  if(C.faz==='cek'){C.hamle=k;let ok={kes:{dalgin:90,doner:48,bakar:8},suz:{dalgin:74,doner:62,bakar:28},carp:{dalgin:58,doner:52,bakar:42}}[k][C.dur]+izB()-h.dik*4-C.supe/8;if(C.tm!=null){ok=Math.max(5,Math.min(97,ok*0.4+C.tm*62+(C.tm>0.9?8:0)));C.tm=null;}
   const pay=k==='suz'?0.6:1;
-  if(R()*100<ok){const p=Math.round(h.para*pay);C.kaz=p;S.para+=p;SRP(k==='carp'?3:5);if(h.taki&&k!=='suz'&&R()<h.taki){try{const y=S.yeralti;y.kacak=y.kacak||{};y.kacak.mucevher=(y.kacak.mucevher||0)+1;C.taki=1;}catch(e){}}heat(k==='carp'?6:3);try{kazan('izsurme',k==='carp'?6:9);}catch(e){}YR().saygi+=1;
-   if(k==='carp'&&R()<0.45){C.faz='kac';C.not=`Keseyi aldın (+${p} akçe) ama ${h.ad} çarpmayı fark etti! Peşinde.`;C.kac=kacYeni();return;}
-   C.faz='son';C.zafer=1;C.not=(C.taki?'Kesenin içinde bir de yüzük var! 💎 Çalıntı mücevher deponda (atölyede işle). ':'')+(k==='kes'?`İpi tek hamlede kestin; kese avucunda. +${p} akçe.`:k==='suz'?`Parmakların cebin içinden geçti; birkaç sikke süzdün. +${p} akçe.`:`Omuz omuza çarptın, özür dileyip uzaklaştın. +${p} akçe.`);return;}
+  if(R()*100<ok){const p=Math.round(h.para*pay);C.kaz=p;S.para+=p;SRP(k==='carp'?3:5);if(h.taki&&k!=='suz'&&R()<h.taki){try{const y=S.yeralti;y.kacak=y.kacak||{};y.kacak.mucevher=(y.kacak.mucevher||0)+1;C.taki=1;}catch(e){}}heat(k==='carp'?6:3);C.gan=ganimet(h,k);try{kazan('izsurme',k==='carp'?6:9);}catch(e){}YR().saygi+=1;
+   if(k==='carp'&&R()<0.45){C.faz='kac';C.not=`Keseyi aldın (+${p} akçe) ama ${h.ad} çarpmayı fark etti! Peşinde.`+(C.gan?' '+C.gan:'');C.kac=kacYeni();return;}
+   C.faz='son';C.zafer=1;C.not=(C.gan?C.gan+' ':'')+(C.taki?'Kesenin içinde bir de yüzük var! 💎 Çalıntı mücevher deponda (atölyede işle). ':'')+(k==='kes'?`İpi tek hamlede kestin; kese avucunda. +${p} akçe.`:k==='suz'?`Parmakların cebin içinden geçti; birkaç sikke süzdün. +${p} akçe.`:`Omuz omuza çarptın, özür dileyip uzaklaştın. +${p} akçe.`);return;}
   C.faz='kac';C.not=`Elin keseye değdi ama ${h.ad} bileğini yakaladı! ${h.yakala}`;C.kac=kacYeni();return;}
  if(C.faz==='kac'){
   if(k==='yalan'){const ok=35+(S.beceri.hitabet||0)/25-h.dik*6+(h.k==='haci'?25:0);
@@ -17334,7 +17349,7 @@ function carsi(C){const sel=C.faz==='sec'?C.sel:C.hs.indexOf(C.h);const z=C.faz=
 function ekranCep(){const C=UI.cp185;const h=C.h;
  if(C.faz==='sec'){const x=C.sel!=null?C.hs[C.sel]:null;
   return `<div class="sy-ust"><b>👛 ${esc2(shAd(S.sehir))} çarşısı</b><button class="sy-x" data-sy="kapat">✕</button></div>${carsi(C)}
-  ${x?`<div class="cs-kart"><span><b>${x.ad}</b><small>Kese ${'💰'.repeat(x.para>110?3:x.para>55?2:1)} · Dikkat ${'👁'.repeat(x.dik)}</small><small class="y">Yakalarsa: ${x.yakala}</small></span><button class="cs-bu" data-sy="hedef" data-i="${C.sel}">🎯 Bu kese</button></div>`
+  ${x?`<div class="cs-kart"><span><b>${x.ad}</b><small>Kese ${'💰'.repeat(x.para>110?3:x.para>55?2:1)} · Dikkat ${'👁'.repeat(x.dik)}</small>${ganIpucu(x)?`<small>Olabilir: ${ganIpucu(x)}</small>`:''}<small class="y">Yakalarsa: ${x.yakala}</small></span><button class="cs-bu" data-sy="hedef" data-i="${C.sel}">🎯 Bu kese</button></div>`
    :`<p class="sy-not2">Kalabalığa bak; kesesi şişkin birini seç.${C.tetik>=3?' <b>Bugün çarşı tetikte, herkes daha dikkatli.</b>':''}</p><p class="sy-not2 k">Yaklaşırken dikkatini oku: dalgınken adım at, bakarken kalabalığa karış. İpucu bir sonraki hâlini söyler.</p>`}`;}
  if(C.faz==='yaklas')return `<div class="sy-ust"><b>👛 ${esc2(h.ad)}</b><button class="sy-x" data-sy="vazgec">↩</button></div>${carsi(C)}
   <div class="sy-ipucu">💭 ${esc2(C.ip)}</div>${C.not?`<div class="sy-olay">${esc2(C.not)}</div>`:''}
@@ -17816,34 +17831,35 @@ const ISLER=[
  {k:'santaj',ad:'İz sürme · şantaj',ik:'🕵',r:2,img:'kart/mekan/casus.jpg',not:'Hedefi izle, sırrını bul',btn:'data-gi="santaj"'}];
 function hubHTML(){const r=rutbe();
  return `<div class="sy-ust"><b>🕶 Gizli işler · ${esc2(shAd(S.sehir))}</b><button class="sy-x" data-gi="kapat">✕</button></div>
- <p class="sy-not2 k">Rütben: <b>${RAD[r]}</b> · Aranma ${Math.round(YR().heat)}/100. Her iş sokak puanı getirir.</p>
+ <p class="sy-not2 k">Rütben: <b>${RAD[r]}</b> · Aranma ${Math.round(YR().heat)}/100. Her iş sokak puanı getirir.${(()=>{const E=esyaG(),L=[];if(E.muhur)L.push('🔏 mühür ×'+E.muhur);if(E.mektup)L.push('✉ gizli mektup ×'+E.mektup);return L.length?' Elinde: '+L.join(', ')+'.':'';})()}</p>
  <div class="gi-izgara">${ISLER.map(I=>{const kilit=r<I.r;return `<button class="gi-kart${kilit?' kilit':''}" ${kilit?'data-gi="kilit" data-r="'+I.r+'"':I.btn} style="background-image:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.85)),url(${I.img})"><span class="gi-ik">${kilit?'🔒':I.ik}</span><b>${I.ad}</b><small>${kilit?RAD[I.r]+' olunca':I.not}</small></button>`;}).join('')}</div>`;}
 
 /* ================= 📜 SAHTE EVRAK ================= */
 const OZ=[{k:'sekil',ad:'Mühür',v:['◯','◇','⬡']},{k:'simge',ad:'Simge',v:['☾','✦','⚜','♜']},{k:'kenar',ad:'Kenar',v:['düz','tırtıklı','çift halka']},{k:'murekkep',ad:'Mürekkep',v:['siyah','lacivert','kızıl']},{k:'imza',ad:'İmza',v:['tuğralı','kıvrık','düz']}];
 const MRK={siyah:'#1a1410',lacivert:'#1d2f6b',kızıl:'#8a1f14'};
 const EVRAK=[{ad:'Yol izni',p:[70,120]},{ad:'Gümrük tezkeresi',p:[110,180]},{ad:'Tapu senedi',p:[160,260]},{ad:'Kadı hücceti',p:[200,320]},{ad:'Ferman sureti',p:[300,480]}];
-function sahteYeni(){const r=rutbe();const E=sec(EVRAK.slice(0,2+r));const asil={};OZ.forEach(o=>asil[o.k]=sec(o.v));return {is:'sahte',faz:'bak',E,asil,sec:{},bakis:0,ucret:Math.round((E.p[0]+R()*(E.p[1]-E.p[0]))*(0.7+bOf()*0.3))};}
+function esyaG(){const y=YR();y.esya=y.esya||{};return y.esya;}
+function sahteYeni(){const r=rutbe();const E=sec(EVRAK.slice(0,2+r));const asil={};OZ.forEach(o=>asil[o.k]=sec(o.v));return {is:'sahte',faz:'bak',E,asil,sec:{},bakis:0,muhur:(esyaG().muhur||0)>0?1:0,ucret:Math.round((E.p[0]+R()*(E.p[1]-E.p[0]))*(0.7+bOf()*0.3))};}
 function muhur(o,buyuk){const m=MRK[o.murekkep]||'#1a1410';const kn=o.kenar==='tırtıklı'?'gi-tirtik':o.kenar==='çift halka'?'gi-cift':'';
  return `<div class="gi-muhur ${kn}${buyuk?' b':''}" style="--m:${m}"><span class="gi-sek">${o.sekil||'?'}</span><span class="gi-sim">${o.simge||'?'}</span></div><div class="gi-imza" style="color:${m}">${o.imza==='tuğralı'?'﷽':o.imza==='kıvrık'?'∿ʃ∿':o.imza==='düz'?'—✍—':'…'}</div>`;}
 function sahteHTML(X){
  if(X.faz==='bak')return `<div class="sy-ust"><b>📜 ${X.E.ad}</b><button class="sy-x" data-gi="kapat">✕</button></div>
-  <p class="sy-not2">Müşteri asıl belgeyi bir an gösteriyor. İyi bak: mühür, simge, kenar, mürekkep, imza. Sonra belge cebine girecek.</p>
+  <p class="sy-not2">Müşteri asıl belgeyi bir an gösteriyor. İyi bak: mühür, simge, kenar, mürekkep, imza. Sonra belge cebine girecek.</p>${X.muhur?'<p class="sy-not2 k">🔏 Çaldığın gerçek mühür elinde: bir bakış bedava, ücret +%15. İş bitince mühür gider.</p>':''}
   <div class="gi-belge">${muhur(X.asil,1)}<small>${X.E.ad} · asıl</small></div>
   <div class="sy-btn2"><button data-gi="sh" data-k="basla">✒ Kalemi al</button><span></span></div>`;
  if(X.faz==='yap'){const eksik=OZ.filter(o=>!X.sec[o.k]).length;
-  return `<div class="sy-ust"><b>📜 Kopya · ${X.E.ad}</b><span class="gi-bakis">👁 ${2-X.bakis}</span></div>
+  return `<div class="sy-ust"><b>📜 Kopya · ${X.E.ad}</b><span class="gi-bakis">👁 ${2+(X.muhur||0)-X.bakis}</span></div>
   <div class="gi-belge kopya">${muhur(X.sec,1)}<small>senin kopyan</small></div>
   <div class="gi-secim">${OZ.map(o=>`<div class="gi-sat"><span>${o.ad}</span>${o.v.map(v=>`<button class="${X.sec[o.k]===v?'on':''}" data-gi="sh" data-k="sec" data-o="${o.k}" data-v="${v}">${o.k==='murekkep'?`<i class="gi-renk" style="background:${MRK[v]}"></i>`:''}${v}</button>`).join('')}</div>`).join('')}</div>
-  <div class="sy-btn2"><button data-gi="sh" data-k="bak" ${X.bakis>=2?'disabled':''}>👁 Bir daha bak<small>ücret −10%</small></button><button data-gi="sh" data-k="teslim" ${eksik?'disabled':''}>🤝 Teslim et</button></div>`;}
+  <div class="sy-btn2"><button data-gi="sh" data-k="bak" ${X.bakis>=2+(X.muhur||0)?'disabled':''}>👁 Bir daha bak<small>${X.muhur&&X.bakis<1?'🔏 mühürle bedava':'ücret −10%'}</small></button><button data-gi="sh" data-k="teslim" ${eksik?'disabled':''}>🤝 Teslim et</button></div>`;}
  if(X.faz==='goz')return `<div class="sy-ust"><b>📜 Asıl belge</b><span></span></div><div class="gi-belge">${muhur(X.asil,1)}<small>bir an daha…</small></div><div class="sy-btn2"><button data-gi="sh" data-k="geri">✒ Kopyaya dön</button><span></span></div>`;
  return sonHTML(X,'sahte');}
 function sahteHamle(X,k,b){
  if(k==='basla'){X.faz='yap';return;}
  if(k==='sec'){X.sec[b.dataset.o]=b.dataset.v;return;}
- if(k==='bak'&&X.bakis<2){X.bakis++;X.faz='goz';return;}
+ if(k==='bak'&&X.bakis<2+(X.muhur||0)){X.bakis++;X.faz='goz';return;}
  if(k==='geri'){X.faz='yap';return;}
- if(k==='teslim'){const dogru=OZ.filter(o=>X.sec[o.k]===X.asil[o.k]).length;const pay=Math.round(X.ucret*(dogru/5)*(1-X.bakis*0.1)*(dogru===5?1.15:1));
+ if(k==='teslim'){const dogru=OZ.filter(o=>X.sec[o.k]===X.asil[o.k]).length;let pay=Math.round(X.ucret*(dogru/5)*(1-Math.max(0,X.bakis-(X.muhur||0))*0.1)*(dogru===5?1.15:1));if(X.muhur){const E=esyaG();E.muhur=Math.max(0,(E.muhur||0)-1);pay=Math.round(pay*1.15);}
   X.dogru=dogru;X.faz='son';
   if(dogru>=4){S.para+=pay;X.zafer=1;heat(dogru===5?2:4);kz('bilgi',6);puan(dogru===5?10:6);X.not=`${dogru}/5 doğru. Müşteri belgeyi mumun ışığında çevirdi, memnun: +${pay} akçe.${dogru===5?' Kusursuz iş; adın kalpazanlar arasında anılacak.':''}`;}
   else if(dogru>=2){const y=Math.round(pay*0.5);S.para+=y;X.zafer=0;heat(8);X.not=`${dogru}/5 doğru. Müşteri kaşlarını çattı; yarı fiyat verdi (+${y}). Bu belge bir gün ele verebilir, aranma arttı.`;}
@@ -17889,7 +17905,7 @@ function barbutHTML(X){const zar=a=>a?a.map(n=>ZAR[n-1]).join(''):'⚅⚅';
 const HEDEFS=[{ad:'Kadı efendi',sir:'gece yarısı rüşvet keseleri alıyor',p:[260,420]},{ad:'Zengin tüccar',sir:'kaçak mal sakladığı bir mahzeni var',p:[200,340]},{ad:'Subaşı',sir:'çetelerle ortak iş yapıyor',p:[220,380]},{ad:'Lordun kâhyası',sir:'hazineden para çalıyor',p:[300,520]}];
 const DURAK=[{ad:'Çarşı',img:'kart/mekan/pazar2.jpg'},{ad:'Hamam',img:'kart/mekan/hamam.jpg'},{ad:'Meyhane',img:'kart/mekan/meyhane2.jpg'},{ad:'Cami avlusu',img:'kart/mekan/cami.jpg'},{ad:'Liman',img:'kart/mekan/liman.jpg'},{ad:'Arka sokak',img:'kart/mekan/casus.jpg'}];
 const IT={rahat:['Acele ediyor, hiç arkasına bakmıyor.','Biriyle hararetle konuşuyor.','Bir dükkâna girdi, kapıyı kapattı.'],tetik:['Durdu; vitrin camından arkasını süzüyor.','Bir köşede ayakkabısını bağlar gibi yaptı.','Adımlarını yavaşlattı, kulak kabartıyor.']};
-function santajYeni(){const H=sec(HEDEFS);const yol=DURAK.slice().sort(()=>R()-0.5).slice(0,6);return {is:'santaj',faz:'iz',H,yol,d:0,ipucu:0,supe:0,kilik:1,hal:'rahat',ip:sec(IT.rahat),not:''};}
+function santajYeni(){const H=sec(HEDEFS);const yol=DURAK.slice().sort(()=>R()-0.5).slice(0,6);const E=esyaG(),mk=(E.mektup||0)>0;if(mk)E.mektup--;return {is:'santaj',faz:'iz',H,yol,d:0,ipucu:mk?1:0,mektup:mk?1:0,supe:0,kilik:1,hal:'rahat',ip:sec(IT.rahat),not:mk?`✉ Çaldığın mektup ${H.ad} adına yazılmış; bir ipucu baştan elinde.`:''};}
 function izHal(X){X.hal=R()<0.45+X.supe/200?'tetik':'rahat';X.ip=sec(IT[X.hal]);}
 function izHamle(X,k){
  if(k==='kilik'&&X.kilik){X.kilik=0;X.supe=Math.round(X.supe/2);X.not='Bir hamal yeleği giydin, sırtına çuval aldın. Seni tanımaz artık.';izHal(X);return;}
@@ -17901,7 +17917,7 @@ function izHamle(X,k){
  izHal(X);}
 function sirHamle(X,k){const P=Math.round((X.H.p[0]+R()*(X.H.p[1]-X.H.p[0]))*(0.7+bOf()*0.3));X.faz='son';X.zafer=1;
  if(k==='sat'){S.para+=Math.round(P*0.6);heat(2);puan(10);kz('izsurme',8);X.not=`Bilgiyi rakiplerine sattın: +${Math.round(P*0.6)} akçe. Temiz iş.`;}
- else{if(R()<0.75){S.para+=P;heat(6);puan(14);kz('hitabet',8);X.not=`Gece kapısına bir pusula bıraktın. Ertesi sabah kese geldi: +${P} akçe. ${X.H.ad} artık sana borçlu… ve senden nefret ediyor.`;}
+ else{if(R()<(X.mektup?0.88:0.75)){S.para+=P;heat(6);puan(14);kz('hitabet',8);X.not=`Gece kapısına bir pusula bıraktın. Ertesi sabah kese geldi: +${P} akçe. ${X.H.ad} artık sana borçlu… ve senden nefret ediyor.`;}
   else{X.zafer=0;heat(16);S.can=Math.max(5,(S.can??100)-15);X.not=`${X.H.ad} pazarlığa gelmedi; adamlarını gönderdi. Sokakta pusuya düştün (can −15, aranma +16).`;}}}
 function santajHTML(X){
  if(X.faz==='iz'){const D=X.yol[X.d];return `<div class="sy-ust"><b>🕵 ${esc2(X.H.ad)}</b><button class="sy-x" data-gi="kapat">↩</button></div>
