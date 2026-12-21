@@ -87,7 +87,7 @@ function gfn(ad){try{return (0,eval)(ad);}catch(e){return null;}}
 function bagla(ad,fab){const f=gfn(ad);if(typeof f!=='function')return;window.__ylTmp=fab(f);try{(0,eval)(ad+'=window.__ylTmp');}catch(e){}}
 bagla('aktifHedef',f=>function(){try{const A=adimObj();if(A){const y=Y();return {i:YOL[y.k].ik,m:`Yolun ${y.adim+1}/${YOL[y.k].A.length}: ${A.m}`,ip:A.ip,yol:1};}}catch(e){}return f.apply(this,arguments);});
 bagla('hedefSeritHTML',f=>function(){let h=f.apply(this,arguments);try{if(adimObj()&&h)h=h.replace('class="hedefserit" data-a="sekme" data-v="defter"','class="hedefserit yl199s'+((S.itibar||0)<60?' yl-on':'')+'" data-yl="git"');}catch(e){}return h;});
-bagla('render',f=>function(){try{kontrol();}catch(e){}const r=f.apply(this,arguments);try{karakterKart();}catch(e){}return r;});
+bagla('render',f=>function(){try{kontrol();}catch(e){}const r=f.apply(this,arguments);try{karakterKart();}catch(e){}try{setTimeout(kartBak,40);}catch(e){}return r;});
 bagla('gunIsle',f=>function(){const r=f.apply(this,arguments);try{kontrol();}catch(e){}return r;});
 /* ---- karakter sekmesi kartı ---- */
 function karakterKart(){if(typeof UI==='undefined'||UI.sekme!=='karakter'||S.panel)return;const w=document.querySelector('#app .win');if(!w||w.querySelector('.yl-kk'))return;const y=Y();
@@ -97,7 +97,7 @@ function karakterKart(){if(typeof UI==='undefined'||UI.sekme!=='karakter'||S.pan
   <details><summary>Yolu değiştir</summary><div class="yl-sec">${Object.keys(YOL).filter(k=>k!==y.k).map(k=>`<button data-yl="sec" data-k="${k}">${YOL[k].ik} ${YOL[k].ad}</button>`).join('')}<button data-yl="birak">Yolsuz, serbest oyna</button></div></details></div>`;}
  const h3=w.querySelector('h3');if(h3)h3.insertAdjacentHTML('afterend',h);}
 if(typeof document!=='undefined'&&document.body&&document.addEventListener){
- setInterval(kartBak,900);
+ setInterval(kartBak,300);
  document.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-yl]');if(!b)return;ev.preventDefault();ev.stopImmediatePropagation();const a=b.dataset.yl;
   if(a==='git'){kartKapat();const A=adimObj();if(A)A.go();return;}
   if(a==='kapat'){kartKapat();return;}
