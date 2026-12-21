@@ -863,11 +863,11 @@ TARIH.push(
 
 /* ---------- 5. hikâye: intikamdan sonra rüyanın yolu ---------- */
 const HIKAYE=[
- {n:1,hedef:'İlk şehrini fethet (nam Saygın ve 50+ asker gerekir; dünya haritasında şehir kapısından “kuşat”).',kart:['Yine o yaşlı adam. Bu kez ayakta, elinde bir harita.','“Yeminin yerine geldi. Ama kan davası bir yol değil, bir kapıydı.”','“Bir şehir al. Surlarına sancağını dik. Halkına adalet dağıt. Dünya bir şehirle başlar.”'],odul:{itibar:100,para:300}},
- {n:3,hedef:'Üç şehre sahip ol ve kendi devletini ilan et.',kart:['Yaşlı adam bir şehrin surlarında duruyor; rüzgâr sancağı dalgalandırıyor.','“Bir şehir bir beyliktir. Üç şehir bir devlet.”','“Adını koy. Tarih adsız olanları yazmaz.”'],odul:{itibar:200,para:600}},
- {cap:true,hedef:'Bir başkenti (büyük şehir) fethet.',kart:['Rüyada bir taht salonu. Taht boş.','“Başkenti olmayan devlet gölgedir. Bir başkent al; gölge tahta dönüşsün.”'],odul:{itibar:400,para:1200}},
- {n:12,hedef:'On iki şehre hükmet; Sultan ol.',kart:['Yaşlı adam yorgun, ama gözleri parlıyor.','“Şimdi sana sultan diyorlar. Unutma: taht yükseldikçe gölgesi uzar.”'],odul:{itibar:800,para:3000}},
- {n:22,hedef:'Dünyanın yarısına hükmet: 22 şehir.',kart:['Son rüya. Yaşlı adam gülümsüyor.','“Gördüğün rüya gerçek oldu. Artık ben senim, sen de ben.”','Uyandığında saray sessizdi. Pencereden bakınca bütün dünya ayaklarının altındaydı.'],odul:{itibar:2000,para:10000},son:true}];
+ {n:1,hedef:'İlk şehrini fethet (nam Saygın ve 50+ asker gerekir; dünya haritasında şehir kapısından “kuşat”).',kart:['Yine o yaşlı adam. Bu kez ayakta, elinde bir harita.','“Yeminin yerine geldi. Ama kan davası bir yol değil, bir kapıydı.”','“İlteriş Kağan’la yola çıktığımızda yedi yüz kişiydik. Bir il, bir avuç yiğitle başlar. Sen de bir şehir al; surlarına sancağını dik, halkına adalet dağıt.”'],odul:{itibar:100,para:300}},
+ {n:3,hedef:'Üç şehre sahip ol ve kendi devletini ilan et.',kart:['Yaşlı adam bir şehrin surlarında duruyor; rüzgâr sancağı dalgalandırıyor.','“Benim çağımda Türk budunu Tabgaç’a bağlıydı; ilini yitirmişti. Biz o ili yeniden kurduk.”','“Bir şehir bir beyliktir. Üç şehir bir devlet. Adını koy; tarih adsız olanları yazmaz.”'],odul:{itibar:200,para:600}},
+ {cap:true,hedef:'Bir başkenti (büyük şehir) fethet.',kart:['Rüyada ormanlı dağlar; uzakta bir obanın ateşleri yanıyor.','“Bizim ilimizin başı Ötüken’di. Başkenti olmayan devlet gölgedir.”','“Bir başkent al; gölge tahta dönüşsün.”'],odul:{itibar:400,para:1200}},
+ {n:12,hedef:'On iki şehre hükmet; Sultan ol.',kart:['Yaşlı adam yorgun, ama gözleri parlıyor.','“Şimdi sana sultan diyorlar. Ben de ömrümce kağanların yanında durdum; tahtı ayakta tutan, yanındaki akıldır.”','“Unutma: taht yükseldikçe gölgesi uzar.”'],odul:{itibar:800,para:3000}},
+ {n:22,hedef:'Dünyanın yarısına hükmet: 22 şehir.',kart:['Son rüya. Yaşlı adam gülümsüyor.','“Gördüğün rüya gerçek oldu. Sekiz yüz yıl sonra kanım yine bir ili ayakta tutuyor.”','Uyandığında saray sessizdi. Pencereden bakınca bütün dünya ayaklarının altındaydı.'],odul:{itibar:2000,para:10000},son:true}];
 function hikayeHedef(){const I=S.intikam;if(I&&!I.bitti)return null;const a=S.hikaye||0;return HIKAYE[a]||null;}
 function hikayeKontrol(){if(!S||!S.intikam||!S.intikam.bitti)return;S.hikaye=S.hikaye||0;
  if(!S.hikayeAcildi&&S.intikam.iptal){S.hikayeAcildi=true;return;}

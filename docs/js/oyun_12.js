@@ -843,11 +843,11 @@ const _hkh=hikayeKartHTML;hikayeKartHTML=function(){const K=S.hikayeKart;if(!K||
  const k=K.kisi||{};let por='';try{por=k.rol==='Hancı'?portre({tip:'hanci',kul:SEHIR_KULTUR(S.sehir),seed:S.sehir+'hanci',ruh:'notr',konusuyor:true,uid:'zk'}):portre({tip:k.tip||'tuccar',kul:S.civ?S.civ.k:'osm',seed:'z149-'+(k.ad||''),yas:k.yas||45,ruh:'notr',konusuyor:true,uid:'zk'});}catch(e){}
  const sat=(K.satir||[]).map((t,i)=>`<div class="hksatir" style="animation-delay:${(0.2+i*1.1).toFixed(1)}s"><p>${t}</p></div>`).join('');
  return `<div class="win"><h3>❖ ${K.baslik}</h3><div class="hksohbet"><div class="hkpor">${por}<div class="dad">${esc(k.ad||'')}<small>${esc(k.rol||'')}</small></div></div><div class="hkbalonlar">${sat}</div></div>${K.hedef?`<div class="tx"><p class="note">🧭 Sıradaki: ${K.hedef}</p></div>`:''}<div class="chips"><button class="go" data-a="hikayeKapat">${K.dugme||'Tamam'}</button></div></div>`;};
-/* Rüyalar (yaşlı adam, Külhan Bey) yalnız handa uyuyunca gelir */
+/* Rüyalar (yaşlı adam, Tonyukuk) yalnız handa uyuyunca gelir */
 const uyudu=()=>S.uyku149Gun!=null&&S.gun-S.uyku149Gun<=1;
 function uykuTakip(){if(!S||S.ekran!=='oyun')return;const dn=(S.say&&S.say.dinlen)||0;if(S.dn149==null)S.dn149=dn;if(dn>S.dn149){S.dn149=dn;S.uyku149Gun=S.gun;}}
 if(typeof hikayeKontrol==='function'){const _hk=hikayeKontrol;hikayeKontrol=function(){if(!uyudu())return;return _hk.apply(this,arguments);};}
-/* Külhan Bey’in teklifi: handa uyumadıysa geri al, sonra tekrar denenir */
+/* Tonyukuk’un teklifi: handa uyumadıysa geri al, sonra tekrar denenir */
 const _gi=gunIsle;gunIsle=function(){try{uykuTakip();}catch(e){}const r=_gi.apply(this,arguments);try{uykuTakip();if(S&&S.hikayeKart&&S.hikayeKart.varis==='teklif'&&!uyudu()){S.hikayeKart=null;S.varis=undefined;}}catch(e){}return r;};
 const _r=render;render=function(){try{uykuTakip();zBasla();zGoc154();zKontrol();}catch(e){if(window.console)console.error('z149',e);}return _r.apply(this,arguments);};
 window.__z149={ZINCIR,zAc,zBasla,zKontrol};
