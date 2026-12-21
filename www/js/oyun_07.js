@@ -310,7 +310,7 @@
    ic=`<label>Yazı boyutu</label><div class="seg">${['A−','A','A+','A++'].map((x,i)=>`<button class="${CFG.fs===i?'on':''}" data-a="fs" data-i="${i}">${x}</button>`).join('')}</div>
    <label>Tema</label><div class="temagrid">${TEMALAR.map(([k,ad,bg,ac],i)=>`<button class="tema ${CFG.sk===i?'on':''}" data-a="sk" data-i="${i}" style="background:${bg};color:${ac};border-color:${CFG.sk===i?ac:'transparent'}"><i style="background:${ac}"></i>${ad}</button>`).join('')}</div>
    <label>Efekt kalitesi</label>${seg2('fxSet','',CFG.fx||'y',[['y','✨ Yüksek'],['o','Dengeli'],['d','🔋 Düşük']])}
-   <label>Harita çizimi</label>${seg2('hbSet','',CFG.hb===false?'0':'1',[['1','⚡ Hızlı'],['0','Klasik']])}
+   <label>Harita çizimi</label>${seg2('hbSet','',(CFG.hb===true&&CFG.hbv===2)?'1':'0',[['1','⚡ Hızlı'],['0','Klasik']])}
    <label>Hareket</label><div class="seg"><button class="${CFG.az?'':'on'}" data-a="azSet" data-v="0">Animasyonlar açık</button><button class="${CFG.az?'on':''}" data-a="azSet" data-v="1">Azalt (pil dostu)</button></div>
    <label>Okunabilirlik</label>${seg2('konSet','',CFG.kon?'1':'0',[['0','Normal'],['1','◐ Yüksek kontrast']])}
    <label>Ekran</label>${seg2('uyanSet','',CFG.uyan?'1':'0',[['0','Kendiliğinden kapansın'],['1','☀ Açık kalsın']])}
@@ -360,7 +360,7 @@
   if(a==='sesDene'){dur();try{SFX[b.dataset.k]&&SFX[b.dataset.k]();}catch(e){}return;}
   if(a==='titSet'){dur();CFG.tit=b.dataset.v==='1';cfgKaydet();if(CFG.tit)titre(30);yenile();return;}
   if(a==='fxSet'){dur();CFG.fx=b.dataset.v;cfgKaydet();ayarla();yenile();return;}
-  if(a==='hbSet'){dur();CFG.hb=b.dataset.v!=='0';cfgKaydet();yenile();return;}
+  if(a==='hbSet'){dur();CFG.hb=b.dataset.v==='1';CFG.hbv=2;cfgKaydet();yenile();return;}
   if(a==='konSet'){dur();CFG.kon=b.dataset.v==='1';cfgKaydet();ayarla();yenile();return;}
   if(a==='uyanSet'){dur();CFG.uyan=b.dataset.v==='1';cfgKaydet();uyan();yenile();return;}
   if(a==='bulutSet'){dur();CFG.bulut=b.dataset.v==='1';cfgKaydet();if(CFG.bulut&&S&&S.ekran==='oyun')bulutYaz(true);if(CFG.bulut)senkron(true);yenile();return;}

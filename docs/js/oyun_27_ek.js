@@ -327,7 +327,7 @@ if(typeof document==='undefined'||window.__hb285||!window.__cam242)return;window
 const K=9.6,TX=3,TY=2,W=320,H=190;
 const st=document.createElement('style');st.textContent='.harkap.hb285on svg #harS{opacity:0!important}.harkap>canvas.hb285{position:absolute;left:0;top:0;transform-origin:0 0;pointer-events:none;will-change:transform;max-width:none}#hl285{position:fixed;left:0;top:0;pointer-events:none;will-change:transform;transform-origin:0 0}';document.head.appendChild(st);
 let baked=null,baking=0,curSv=null,curSig='',sigDirty=true,lastMove=0,lastTf='',lastWH='',lblKey='',lc=null,lg=null,mo=null;
-const acik=()=>{try{return CFG.hb!==false;}catch(e){return true;}};
+const acik=()=>{try{return CFG.hb===true&&CFG.hbv===2;}catch(e){return false;}};
 const kapBul=()=>document.querySelector('#app .harwin .harkap');
 const lvOf=kp=>{const m=/\blv(\d)\b/.exec(kp.className);return m?+m[1]:1;};
 function hash(s){let h=2166136261;for(let i=0;i<s.length;i+=3){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return (h>>>0).toString(36)+s.length;}
@@ -413,7 +413,7 @@ if(r0){window.__rTmp285b=function(){const x=r0.apply(this,arguments);try{const k
 window.__hb285info=()=>baked?{ms:baked.ms,labs:baked.lab.map(t=>t.s+'@'+Math.round(t.fs)).slice(0,300).join(','),lab:baked.lab.length,sig:baked.sig,lv:baked.lv}:null;
 }catch(e){}})();
 ;(function __tc290(){try{if(typeof document==='undefined'||window.__tc290)return;window.__tc290=1;const st=document.createElement('style');st.textContent='#app .win .m285b~.sec p.bs-kis{display:none!important}';document.head.appendChild(st);}catch(e){}})();
-;(function __bl290(){try{if(typeof document==='undefined'||window.__bl290)return;window.__bl290=1;
+;(function __bl290(){try{if(typeof document==='undefined'||window.__bl290)return;window.__bl290=1;return;
 const st=document.createElement('style');st.textContent='#bl290{position:fixed;left:0;top:0;width:100vw;height:100vh;overflow:hidden;pointer-events:none}#bl290 i{position:absolute;left:0;top:-10%;width:300%;height:120%;background-repeat:repeat-x;background-size:33.333% 100%;opacity:.16;will-change:transform;animation:bl290 150s linear infinite}@keyframes bl290{from{transform:translate3d(0,0,0)}to{transform:translate3d(-33.333%,0,0)}}body.harHareket #bl290 i{animation-play-state:paused}';document.head.appendChild(st);
 let el=null,url='';
 function resim(){if(url)return url;const c=document.createElement('canvas');c.width=1024;c.height=512;const g=c.getContext('2d');g.filter='blur(34px)';g.fillStyle='#0a1018';
