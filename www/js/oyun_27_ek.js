@@ -183,3 +183,19 @@ document.head.appendChild(st);
 
 ;(function __hf284(){try{if(typeof document==='undefined'||window.__hf284)return;window.__hf284=1;
 const st=document.createElement('style');st.textContent='.harkap.lv1 .anit,.harkap.lv2 .anit,.harkap.lv3 .anit{display:none!important}';document.head.appendChild(st);}catch(e){}})();
+
+/* ===== ADIM 284: şehir menüsü sadeleşti (küçük düğmeler kalktı, Mülkler düğmesi), alt mekânlar ana mekâna taşındı ===== */
+;(function __sh284(){try{if(typeof document==='undefined'||window.__sh284)return;window.__sh284=1;
+const st=document.createElement('style');st.textContent='.sh200k,.sh200p,body.sd228 #app .win .sh200k{display:none!important}body.sh200on #app .win .sh200 .sh200b[data-sd228c]{grid-column:1/-1!important;height:46px!important;max-height:46px!important;min-height:0!important;padding:4px 12px!important;flex-direction:row!important;align-items:center!important;gap:10px}#app .sh200 .sh200b[data-sd228c] small{display:none}#app .sh200 .sh200b[data-sd228c] i{position:static!important;width:28px;height:28px;font-size:17px}#app .sh200 .sh200b[data-sd228c] b{font-size:15px}.p284{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 10px 6px}.p284 button{padding:9px 4px;border-radius:12px;border:1.5px solid rgba(224,179,84,.6);background:rgba(30,18,8,.85);color:#f2dfae;font:inherit;font-size:13px;display:flex;flex-direction:column;align-items:center;gap:2px}.p284 button i{font-style:normal;font-size:20px}.p284 button:active{transform:scale(.97)}';document.head.appendChild(st);
+const gfn=ad=>{try{return (0,eval)('typeof '+ad+'==="function"?'+ad+':null');}catch(e){return null;}};
+const f0=gfn('render');
+if(f0){window.__rTmp284=function(){const r=f0.apply(this,arguments);try{const g=document.querySelector('#app .sh200');
+ if(g&&!g.querySelector('[data-b="mulk"]')){const cik=g.querySelector('[data-sd228c]');
+  const h='<button class="sh200b" data-b="mulk" style="background-image:linear-gradient(180deg,rgba(10,6,3,.05) 25%,rgba(10,6,3,.88)),url(kart/mekan/hazine.jpg)"><i>🏠</i><b>Mülkler</b><small>ev, banka</small></button>';
+  if(cik)cik.insertAdjacentHTML('beforebegin',h);else g.insertAdjacentHTML('beforeend',h);}}catch(e){}return r;};
+ try{(0,eval)('render=window.__rTmp284');}catch(e){}}
+const B=(k,i,ad)=>`<button data-b="${k}"><i>${i}</i>${ad}</button>`;
+const EKP={pazar:'<div class="p284">'+B('tuccar','🧳','Tüccar')+B('demirci','⚒','Demirci')+B('atolye','🏗','Atölye')+'</div>',mulk:'<div class="p284">'+B('banka','🏦','Banka')+'</div>',lord:'<div class="p284">'+B('m_ibadet','🕌','Ulu Cami')+'</div>'};
+const pi=gfn('panelIcerik');
+if(pi){window.__pTmp284=function(k){const h=pi.apply(this,arguments);try{if(typeof h==='string'&&EKP[k]&&h.indexOf('p284')<0)return h+EKP[k];}catch(e){}return h;};try{(0,eval)('panelIcerik=window.__pTmp284');}catch(e){}}
+}catch(e){}})();
