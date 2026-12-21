@@ -50,7 +50,7 @@ try{const _cg=ceteGun;ceteGun=function(){const r=_cg.apply(this,arguments);try{c
 let cv=null,g=null,R=1,son=0,izler=[],sonIz=0;const goz={};
 function tuval(){const hw=document.querySelector('#app .harwin');if(cv){if(hw){if(cv.parentNode!==hw)hw.insertBefore(cv,hw.querySelector('.harsheet'));}else if(!cv.isConnected)document.body.appendChild(cv);return cv;}cv=document.createElement('canvas');cv.id='yh240';(hw||document.body).insertBefore(cv,hw?hw.querySelector('.harsheet'):null);boyut();g=cv.getContext('2d');return cv;}
 window.__yh240t=()=>{if(cv)tuval();};
-function boyut(){if(!cv)return;R=Math.min(2,Math.max(1,window.devicePixelRatio||1));const w=Math.round(innerWidth*R),h=Math.round(innerHeight*R);if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h;}}
+function boyut(){if(!cv)return;R=Math.min(1.5,Math.max(1,window.devicePixelRatio||1));const w=Math.round(innerWidth*R),h=Math.round(innerHeight*R);if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h;}}
 window.addEventListener('resize',boyut);
 function gemiler(){try{return (typeof DENIZ_YOL!=='undefined'?DENIZ_YOL:[]).map(k=>k.split('|')).filter(([a,b])=>CITIES[a]&&CITIES[b]);}catch(e){return [];}}
 let GEM=null;
@@ -73,7 +73,7 @@ function gemiCizC(x,y,s,yon,t){g.save();g.translate(x,y);g.scale(s*(yon<0?-1:1),
  g.strokeStyle='rgba(230,245,255,.45)';g.lineWidth=.12;g.beginPath();g.moveTo(-2.4,.85);g.lineTo(-3.4-Math.sin(t*3)*.3,1);g.stroke();g.restore();}
 function kare(ms){requestAnimationFrame(kare);const t=ms/1000;if(document.hidden)return;
  if(!harita()){document.body.classList.remove('yh240m');if(cv&&cv.style.display!=='none'){g&&g.clearRect(0,0,cv.width,cv.height);cv.style.display='none';}izler=[];return;}
- try{window.__cam242&&window.__cam242.uygula();}catch(e){}if(ms-son<8)return;const dt=Math.min(.1,(ms-son)/1000);son=ms;tuval();if(cv.style.display==='none')cv.style.display='';boyut();if(!g)return;
+ try{window.__cam242&&window.__cam242.uygula();}catch(e){}if(ms-son<(document.body.classList.contains('harHareket')?8:33))return;const dt=Math.min(.1,(ms-son)/1000);son=ms;tuval();if(cv.style.display==='none')cv.style.display='';boyut();if(!g)return;
  g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,cv.width,cv.height);
  if(document.body.classList.contains('lowfx')&&document.body.classList.contains('harHareket'))return;
  const sv=document.querySelector('#app .harkap svg');if(!sv)return;const r=sv.getBoundingClientRect();if(!r.width)return;

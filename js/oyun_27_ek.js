@@ -180,3 +180,6 @@ const st=document.createElement('style');st.textContent=
 '.d283sey.sonuk{opacity:.7;filter:saturate(.7)}';
 document.head.appendChild(st);
 })();
+
+;(function __hf284(){try{if(typeof document==='undefined'||window.__hf284)return;window.__hf284=1;
+const st=document.createElement('style');st.textContent='.harkap.lv1 .anit,.harkap.lv2 .anit,.harkap.lv3 .anit{display:none!important}';document.head.appendChild(st);}catch(e){}})();
