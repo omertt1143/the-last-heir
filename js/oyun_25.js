@@ -182,7 +182,7 @@ function uygula(){if(!hazirla())return null;if(kirli||sonSkala!==C.s){kis();
  const simdi=performance.now(),akan=hareketli>simdi||(S&&S.aktif&&S.aktif.tur==='yol'&&!S.aktif.durdu);
  /* hareket boyunca tek GPU katmanı; durunca bir kez keskin çizim */
  if(akan){if(!willSkala){sv.style.willChange='transform';willSkala=C.s;}durgun=0;}
- else if(willSkala){if(!durgun)durgun=simdi;else if(simdi-durgun>220){sv.style.willChange='';willSkala=0;zEsit();yaziOlcek();}}
+ else if(willSkala){if(!durgun)durgun=simdi;else if(simdi-durgun>220){zEsit();yaziOlcek();if(Math.abs(C.s/willSkala-1)>0.2){sv.style.willChange='';willSkala=0;}durgun=simdi+1e9;}}
  return rect();}
 /* parmak hareketleri: Ömer'in dosyasındaki gibi */
 const P=new Map();let dX=0,dY=0,dT=0,oynadi=false,mX=0,mY=0,pD=0,bastir=0,vx=0,vy=0,sonMs=0;

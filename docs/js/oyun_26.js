@@ -259,7 +259,7 @@ function savasCiz(c,t){const sv=S&&S.savas;if(!sv)return;const {w,h,R}=boyut(c);
  g.fillStyle='rgba(60,40,20,.85)';g.strokeStyle='#d9b45a';g.lineWidth=2;g.beginPath();g.rect(bx,by,tw,sz*1.4);g.fill();g.stroke();g.fillStyle='#f6ecd0';g.fillText(txt,w/2,by+sz*.98);
  g.fillStyle='#4a8cf0';g.beginPath();g.arc(bx+16,by+sz*.7,5,0,6.3);g.fill();}
 window.bvCanvas=function(sv){return '<canvas class="tv243c" data-mod="savas"></canvas>';};
-(function dongu(ms){requestAnimationFrame(dongu);if(document.hidden)return;try{const t=ms/1000;document.querySelectorAll('canvas.tv243c').forEach(c=>{if(c.dataset.mod==='konus')konusCiz(c,t);else savasCiz(c,t);});}catch(e){if(!dongu.e){dongu.e=1;if(window.console)console.error('tv243',e);}}})(0);
+(function dongu(ms){requestAnimationFrame(dongu);if(document.hidden)return;try{const t=ms/1000;const L=document.getElementsByClassName('tv243c');for(let i=0;i<L.length;i++){const c=L[i];if(c.dataset.mod==='konus')konusCiz(c,t);else savasCiz(c,t);}}catch(e){if(!dongu.e){dongu.e=1;if(window.console)console.error('tv243',e);}}})(0);
 
 /* savaş ekranı düzeni: alan tam ekran; üstte ince bilgi şeridi, altta yalnız SALDIR / GERİ ÇEKİL / DURAKLAT.
    Tek tuşlu diziliş düğmeleri yok: Saldır, çizdiğin şekilden tanınan dizilişle yapılır. Askerlere seslenme kartı ortada ayrı pencere. */

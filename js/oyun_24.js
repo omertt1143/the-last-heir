@@ -141,6 +141,6 @@ window.addEventListener('pointermove',e=>{try{if(!drag)return;const [x,y]=pt(e,d
 window.addEventListener('pointerup',()=>{drag=null;},true);
 window.__bvDraw=ciz;
 window.bvCanvas=function(sv){const R=Math.min(2,Math.max(1,window.devicePixelRatio||1));return '<canvas class="bvc" width="'+Math.round(W*R)+'" height="'+Math.round(H*R)+'" style="width:100%;height:auto;display:block;border-radius:8px"></canvas>';};
-function dongu(ms){try{document.querySelectorAll('canvas.bvc').forEach(c=>ciz(c,ms/1000));}catch(e){}requestAnimationFrame(dongu);}requestAnimationFrame(dongu);
+function dongu(ms){try{const L=document.getElementsByClassName('bvc');for(let i=0;i<L.length;i++)ciz(L[i],ms/1000);}catch(e){}requestAnimationFrame(dongu);}requestAnimationFrame(dongu);
 }catch(e){}})();
 
