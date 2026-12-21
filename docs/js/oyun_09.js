@@ -216,7 +216,7 @@ function baglan(a){if(a._g||a._bk)return;a._bk=1;try{const u=new URL(a.src,locat
 function al(k){if(A[k])return A[k];try{const a=new Audio(DOSYA[k]);a.loop=true;a.preload='auto';a._v=0;a.volume=0;A[k]=a;return a;}catch(e){return null;}}
 /* yumuşak geçiş: her parçanın bir "f" (0..1) seviyesi var; tek bir zamanlayıcı onu hedefe doğru süreyle kaydırır.
    Nihai ses = f × ana ses ayarı × döngü başı/sonu yumuşatması */
-const GIR={savas:1.2,savas2:1.2},CIK={savas:1.0,savas2:1.0},GIRV=2.8,CIKV=2.4,DONGU=3;
+const GIR={savas:1.2,savas2:1.2,savas3:1.2,savas4:1.2,duello:.9},CIK={savas:1.0,savas2:1.0,savas3:1.0,savas4:1.0,duello:1.0},GIRV=2.8,CIKV=2.4,DONGU=3;
 function tik(){try{const dt=.05;Object.keys(A).forEach(k=>{const a=A[k];if(a._f==null)a._f=0;const h=a._h||0;
   if(a._f<h){a._f=Math.min(h,a._f+dt/(GIR[k]||GIRV));}else if(a._f>h){a._f=Math.max(h,a._f-dt/(CIK[k]||CIKV));}
   let m=1;const d=a.duration;if(d&&isFinite(d)&&d>DONGU*3){const t=a.currentTime;m=Math.max(0,Math.min(1,t/DONGU,(d-t)/DONGU));m=.35+.65*m;}
@@ -263,6 +263,7 @@ function esitle(){if(!gercek())return;
  const menu=!(S&&S.ekran==='oyun'),savas=!!(S&&S.ekran==='oyun'&&((S.savas&&!S.savas.bitti&&!S.savas.sonuc)||(S.duello&&!S.duello.bitti)));
  const sin=!!document.getElementById('sinema'),oyun=!menu&&!sin&&!S.parsomen;
  let k=null;if(savas||(!menu&&S.kusatma))k=muzSavas();else if(menu)k='menu';else if(S.dugun)k=muzDugun();else if(oyun)k=(S.aktif||S.mod==='dunya')?muzYol():muzSehir();
+ if(window.__muzSec){try{k=window.__muzSec(k,{menu:menu,savas:savas,oyun:oyun,sin:sin});}catch(e){}}
  if(k!=='yol'&&k!=='yol2')onceYol=false;if(k!=='savas'&&k!=='savas2')onceSav=false;
  if(!menu)tekKontrol(savas||!!S.kusatma);
  if(k){if(acik!==k||!A[k]||A[k].paused||A[k]._h!==1)ac(k);}else hepsiniKapa();}
