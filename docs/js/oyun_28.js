@@ -11,7 +11,7 @@
 if(typeof window==='undefined'||window.__muz246||typeof document==='undefined'||!document.body)return;
 const M=window.__ses95;if(!M||!M.DOSYA||!M.TEK)return;window.__muz246=1;
 const Y='ses/muzik/';
-const YENI={duello:'duello',okuma:'okuma',savas3:'savas3'};/* yeni parça: dosyayı ses/muzik/ altına koy, buraya bir satır ekle */
+const YENI={duello:'duello',okuma:'okuma',savas3:'savas3',savas4:'savas4',yol3:'yol3'};/* yeni parça: dosyayı ses/muzik/ altına koy, buraya bir satır ekle */
 const bozuk={};
 Object.keys(YENI).forEach(k=>{M.DOSYA[k]=Y+YENI[k]+'.mp3';});
 /* dosyası açılmayan parça bir daha seçilmez */
