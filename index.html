@@ -22917,7 +22917,8 @@ try{const _cg=ceteGun;ceteGun=function(){const r=_cg.apply(this,arguments);try{c
   ceteSenkron();}catch(e){}return r;};}catch(e){}
 /* ---------- 4-5) canlı katman: tek tuval, tek döngü ---------- */
 let cv=null,g=null,R=1,son=0,izler=[],sonIz=0;const goz={};
-function tuval(){if(cv&&cv.isConnected)return cv;cv=document.createElement('canvas');cv.id='yh240';document.body.appendChild(cv);boyut();g=cv.getContext('2d');return cv;}
+function tuval(){const hw=document.querySelector('#app .harwin');if(cv){if(hw){if(cv.parentNode!==hw)hw.insertBefore(cv,hw.querySelector('.harsheet'));}else if(!cv.isConnected)document.body.appendChild(cv);return cv;}cv=document.createElement('canvas');cv.id='yh240';(hw||document.body).insertBefore(cv,hw?hw.querySelector('.harsheet'):null);boyut();g=cv.getContext('2d');return cv;}
+window.__yh240t=()=>{if(cv)tuval();};
 function boyut(){if(!cv)return;R=Math.min(2,Math.max(1,window.devicePixelRatio||1));const w=Math.round(innerWidth*R),h=Math.round(innerHeight*R);if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h;}}
 window.addEventListener('resize',boyut);
 function gemiler(){try{return (typeof DENIZ_YOL!=='undefined'?DENIZ_YOL:[]).map(k=>k.split('|')).filter(([a,b])=>CITIES[a]&&CITIES[b]);}catch(e){return [];}}
@@ -22941,7 +22942,7 @@ function gemiCizC(x,y,s,yon,t){g.save();g.translate(x,y);g.scale(s*(yon<0?-1:1),
  g.strokeStyle='rgba(230,245,255,.45)';g.lineWidth=.12;g.beginPath();g.moveTo(-2.4,.85);g.lineTo(-3.4-Math.sin(t*3)*.3,1);g.stroke();g.restore();}
 function kare(ms){requestAnimationFrame(kare);const t=ms/1000;if(document.hidden)return;
  if(!harita()){document.body.classList.remove('yh240m');if(cv&&cv.style.display!=='none'){g&&g.clearRect(0,0,cv.width,cv.height);cv.style.display='none';}izler=[];return;}
- if(ms-son<30)return;const dt=Math.min(.1,(ms-son)/1000);son=ms;tuval();if(cv.style.display==='none')cv.style.display='';boyut();if(!g)return;
+ try{window.__cam242&&window.__cam242.uygula();}catch(e){}if(ms-son<8)return;const dt=Math.min(.1,(ms-son)/1000);son=ms;tuval();if(cv.style.display==='none')cv.style.display='';boyut();if(!g)return;
  g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,cv.width,cv.height);
  if(document.body.classList.contains('lowfx')&&document.body.classList.contains('harHareket'))return;
  const sv=document.querySelector('#app .harkap svg');if(!sv)return;const r=sv.getBoundingClientRect();if(!r.width)return;
@@ -23003,6 +23004,95 @@ function ciz(g,t,dt,r,R){const kx=r.width/320,ky=r.height/190,sx=x=>r.left+x*kx,
 window.__yh241b={sok,ciz,mk:()=>MK};
 try{const _r=render;render=function(){const x=_r.apply(this,arguments);try{if(S&&S.mod==='dunya')sok();}catch(e){}return x;};}catch(e){}
 })();
+/* ================= ADIM 242: KAMERA HARİTA (Ömer'in harita dosyasındaki yöntem) =================
+   Kaydırma ve yakınlaştırma artık sayfayı kaydırmıyor, haritayı da yeniden çizmiyor: yalnız bir
+   kamera (merkez + ölçek) değişiyor. Parmak hareketleri tuvalde yakalanıyor (Ömer'in dosyasındaki gibi
+   pointer olayları, iki parmakla yakınlaştırma, tekerlek), harita SVG'si tek bir GPU dönüşümüyle
+   kayıyor, canlı katman (haydut, gemi, işaret, bulut) aynı karede aynı kamerayla çiziliyor.
+   Eski kodun kaydırma okuyan/yazan yerleri (kameraTakip, yolculuk takibi, getBoundingClientRect)
+   kameraya bağlandı, böylece onlar da yeniden çizim yapmadan çalışıyor. Dokunuş, alttaki SVG
+   öğesine tıklama olarak iletiliyor; şehir, yer, haydut ve boş yere dokunup gitme aynı kalıyor. */
+(function(){
+if(typeof document==='undefined'||!document.head||!document.createElement||window.__cam242)return;
+const C={x:160,y:95,s:0};let W=0,H=0,KL=0,KT=0,BASE=1,sv=null,kp=null,kirli=true,zR=1,sonSkala=0,willSkala=0,durgun=0;
+const kap=()=>document.querySelector('#app .harwin .harkap');
+const smin=()=>Math.max(W/320,H/190);const smax=()=>smin()*3;
+function kis(){const a=smin(),b=smax();if(!(C.s>=a))C.s=a;if(C.s>b)C.s=b;
+ const hw=W/2/C.s,hh=H/2/C.s;C.x=hw*2>=320?160:Math.max(hw,Math.min(320-hw,C.x));C.y=hh*2>=190?95:Math.max(hh,Math.min(190-hh,C.y));}
+function zEsit(){if(W)UI.harZoom=Math.round(C.s*320/W*100)/100;}
+function olc(){if(!kp)return;const r=kp.getBoundingClientRect();W=r.width||innerWidth;H=r.height||innerHeight;KL=r.left;KT=r.top;BASE=smin();}
+function rect(){const tx=KL+W/2-C.x*C.s,ty=KT+H/2-C.y*C.s,w=320*C.s,h=190*C.s;return {left:tx,top:ty,x:tx,y:ty,width:w,height:h,right:tx+w,bottom:ty+h,toJSON(){return this;}};}
+/* kapsayıcının kaydırma özellikleri artık kamerayı okur/yazar */
+function baglaKap(k){if(k.__c242)return;k.__c242=1;
+ const tanim=(ad,get,set)=>{try{Object.defineProperty(k,ad,{configurable:true,get,set:set||(()=>{})});}catch(e){}};
+ tanim('scrollWidth',()=>320*C.s);tanim('scrollHeight',()=>190*C.s);
+ tanim('scrollLeft',()=>C.x*C.s-W/2,v=>{if(!isFinite(v)||!C.s)return;C.x=(v+W/2)/C.s;kis();kirli=true;});
+ tanim('scrollTop',()=>C.y*C.s-H/2,v=>{if(!isFinite(v)||!C.s)return;C.y=(v+H/2)/C.s;kis();kirli=true;});
+ k.scrollTo=function(a,b){if(a&&typeof a==='object'){if(a.left!=null)k.scrollLeft=a.left;if(a.top!=null)k.scrollTop=a.top;}else{k.scrollLeft=a;k.scrollTop=b;}};
+ k.scrollBy=function(a,b){if(a&&typeof a==='object'){k.scrollLeft+=a.left||0;k.scrollTop+=a.top||0;}else{k.scrollLeft+=a||0;k.scrollTop+=b||0;}};}
+/* yeni çizilen SVG'yi kameraya bağla */
+function ctm(){const r=rect(),a=C.s;if(typeof DOMMatrix==='function')return new DOMMatrix([a,0,0,a,r.left,r.top]);return {a,b:0,c:0,d:a,e:r.left,f:r.top,inverse(){return {a:1/a,b:0,c:0,d:1/a,e:-r.left/a,f:-r.top/a};}};}
+function baglaSvg(s){sv=s;s.getBoundingClientRect=rect;s.getScreenCTM=ctm;s.style.width=(320*BASE).toFixed(1)+'px';s.style.height=(190*BASE).toFixed(1)+'px';
+ s.style.position='absolute';s.style.left='0';s.style.top='0';s.style.margin='0';s.style.transformOrigin='0 0';s.style.maxWidth='none';
+ zR=UI.harZoom||zR;s.querySelectorAll('text').forEach(t=>{const f=parseFloat(t.style.fontSize);if(f)t.dataset.f242=f;});sonSkala=0;willSkala=0;kirli=true;}
+const LV=z=>z>=5.5?4:z>=3?3:z>=2?2:1;
+function yaziOlcek(){if(!sv)return;const z=UI.harZoom||1;if(Math.abs(z-zR)/zR<0.08)return;const f=Math.pow(zR/z,0.8);
+ sv.querySelectorAll('text[data-f242]').forEach(t=>{t.style.fontSize=(+t.dataset.f242*f).toFixed(2)+'px';});
+ if(kp){const l=LV(z);for(let i=1;i<=4;i++)kp.classList.toggle('lv'+i,i===l);}}
+function hazirla(){const k=kap();if(!k){kp=null;sv=null;return false;}
+ if(k!==kp){kp=k;baglaKap(k);olc();if(!C.s){C.s=Math.max(smin(),(UI.harZoom||1)*W/320);}}
+ const s=k.querySelector('svg');if(!s)return false;
+ if(s!==sv){olc();const zs=(UI.harZoom||1)*W/320;if(Math.abs(zs-C.s)/C.s>0.02)C.s=zs;kis();baglaSvg(s);}
+ return true;}
+let hareketli=0;
+function uygula(){if(!hazirla())return null;if(kirli||sonSkala!==C.s){kis();
+  const sc=C.s/BASE,tx=W/2-C.x*C.s,ty=H/2-C.y*C.s;sv.style.transform=`translate3d(${tx.toFixed(2)}px,${ty.toFixed(2)}px,0) scale(${sc.toFixed(4)})`;
+  sonSkala=C.s;kirli=false;}
+ const simdi=performance.now(),akan=hareketli>simdi||(S&&S.aktif&&S.aktif.tur==='yol'&&!S.aktif.durdu);
+ /* hareket boyunca tek GPU katmanı; durunca bir kez keskin çizim */
+ if(akan){if(!willSkala){sv.style.willChange='transform';willSkala=C.s;}durgun=0;}
+ else if(willSkala){if(!durgun)durgun=simdi;else if(simdi-durgun>220){sv.style.willChange='';willSkala=0;zEsit();yaziOlcek();}}
+ return rect();}
+/* parmak hareketleri: Ömer'in dosyasındaki gibi */
+const P=new Map();let dX=0,dY=0,dT=0,oynadi=false,mX=0,mY=0,pD=0,bastir=0,vx=0,vy=0,sonMs=0;
+const ekran2dunya=(x,y)=>({x:(x-KL-W/2)/C.s+C.x,y:(y-KT-H/2)/C.s+C.y});
+function hiz(){hareketli=performance.now()+260;document.body.classList.add('harHareket');clearTimeout(hiz.t);hiz.t=setTimeout(()=>{document.body.classList.remove('harHareket');},900);}
+function yakinlas(f,cx,cy){const b=ekran2dunya(cx,cy);C.s=Math.max(smin(),Math.min(smax(),C.s*f));C.x=b.x-(cx-KL-W/2)/C.s;C.y=b.y-(cy-KT-H/2)/C.s;kis();kirli=true;zEsit();}
+function ilet(x,y){const cv=document.getElementById('yh240');if(!cv)return;cv.style.pointerEvents='none';let el=null;try{el=document.elementFromPoint(x,y);}catch(e){}cv.style.pointerEvents='';
+ if(!el||el===cv)return;try{el.dispatchEvent(new MouseEvent('click',{bubbles:true,cancelable:true,view:window,clientX:x,clientY:y,screenX:x,screenY:y}));}catch(e){}}
+const tuvalMi=e=>e.target&&e.target.id==='yh240';
+const hedefMi=e=>tuvalMi(e)||!!(e.target&&e.target.closest&&e.target.closest('#app .harwin .harkap'));
+document.addEventListener('pointerdown',e=>{if(e.button>0||!hedefMi(e)||!hazirla())return;try{e.target.setPointerCapture(e.pointerId);}catch(x){}
+ P.set(e.pointerId,{x:e.clientX,y:e.clientY});if(P.size===1){dX=e.clientX;dY=e.clientY;dT=performance.now();oynadi=false;mX=dX;mY=dY;}
+ vx=vy=0;if(P.size===2){const a=[...P.values()];mX=(a[0].x+a[1].x)/2;mY=(a[0].y+a[1].y)/2;pD=Math.max(10,Math.hypot(a[0].x-a[1].x,a[0].y-a[1].y));oynadi=true;}},true);
+document.addEventListener('pointermove',e=>{if(!P.has(e.pointerId)||!kp)return;P.set(e.pointerId,{x:e.clientX,y:e.clientY});const now=performance.now();
+ if(P.size>=2){const a=[...P.values()],x=(a[0].x+a[1].x)/2,y=(a[0].y+a[1].y)/2,d=Math.max(10,Math.hypot(a[0].x-a[1].x,a[0].y-a[1].y));
+  yakinlas(d/pD,x,y);C.x-=(x-mX)/C.s;C.y-=(y-mY)/C.s;kis();mX=x;mY=y;pD=d;oynadi=true;hiz();return;}
+ const dx=e.clientX-mX,dy=e.clientY-mY;if(Math.hypot(e.clientX-dX,e.clientY-dY)>10)oynadi=true;if(!oynadi)return;
+ C.x-=dx/C.s;C.y-=dy/C.s;kis();kirli=true;const dt=Math.max(1,now-(sonMs||now-16));vx=vx*.6+(-dx/C.s/dt)*.4;vy=vy*.6+(-dy/C.s/dt)*.4;sonMs=now;mX=e.clientX;mY=e.clientY;hiz();},true);
+function birak(e){if(!P.has(e.pointerId))return;const dokun=P.size===1&&!oynadi&&Math.hypot(e.clientX-dX,e.clientY-dY)<=10&&performance.now()-dT<500;
+ P.delete(e.pointerId);if(P.size===1){const r=[...P.values()][0];mX=r.x;mY=r.y;}
+ if(P.size===0&&oynadi){bastir=performance.now();if(performance.now()-sonMs<80&&Math.hypot(vx,vy)>0.02)kay();}
+ if(dokun&&e.type==='pointerup'&&tuvalMi(e))ilet(e.clientX,e.clientY);}
+document.addEventListener('pointerup',birak,true);document.addEventListener('pointercancel',birak,true);
+/* bırakınca hafif kayma */
+function kay(){let son=performance.now();const f=t=>{const dt=Math.min(40,t-son);son=t;if(P.size)return;vx*=Math.pow(.92,dt/16);vy*=Math.pow(.92,dt/16);
+ if(Math.hypot(vx,vy)<0.004)return;C.x+=vx*dt;C.y+=vy*dt;kis();kirli=true;hareketli=performance.now()+260;requestAnimationFrame(f);};requestAnimationFrame(f);}
+addEventListener('click',e=>{if(e.isTrusted&&performance.now()-bastir<350&&hedefMi(e)){e.stopImmediatePropagation();e.preventDefault();return;}if(tuvalMi(e))e.stopImmediatePropagation();},true);
+document.addEventListener('wheel',e=>{if(!hedefMi(e)||!hazirla())return;e.preventDefault();yakinlas(e.deltaY<0?1.14:0.87,e.clientX,e.clientY);hiz();},{passive:false,capture:true});
+addEventListener('resize',()=>{if(kp){olc();sv=null;}kirli=true;});
+/* her çizimden hemen sonra yeni SVG'yi kameraya bağla (ekranda kaymasın) */
+try{const _r=render;render=function(){const x=_r.apply(this,arguments);try{if(kap())uygula();}catch(e){}return x;};}catch(e){}
+try{const _r2=render;render=function(){const x=_r2.apply(this,arguments);try{document.body.classList.toggle('sd218kVar',!!document.getElementById('sd218k'));if(window.__yh240t&&kap())window.__yh240t();}catch(e){}return x;};}catch(e){}
+window.__cam242={uygula,C,rect,ekran2dunya,yakinlas};
+(function dongu(){requestAnimationFrame(dongu);try{if(!document.hidden&&kp&&kirli)uygula();else if(kp&&willSkala)uygula();}catch(e){}})();
+const st=document.createElement('style');st.textContent=`body.harTam .harwin .harkap{overflow:hidden!important;overflow:clip!important;touch-action:none;display:block!important}
+body.harTam .harwin .harkap svg{flex:none}
+body.sd218kVar .harsheet,body.sd218kVar #sd218h{display:none!important}
+body.yh240m.harTam canvas#yh240{pointer-events:auto!important;touch-action:none;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}`;
+document.head.appendChild(st);
+})();
+
 </script>
 <script>
 /* The Last Heir — uygulama kabuğu (Capacitor / ana ekrana eklenen web uygulaması).
