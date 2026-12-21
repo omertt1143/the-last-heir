@@ -31,4 +31,5 @@ for kl,kk in (('por','por'),('kart','kart'),('ses','ses'),('sinema/yayin','sinem
 if (kok/'www'/'kayit').exists(): shutil.rmtree(kok/'www'/'kayit')
 if (kok/'docs').exists(): shutil.rmtree(kok/'docs')
 shutil.copytree(kok/'www', kok/'docs')  # GitHub Pages: iPhone'da Safari'den ana ekrana eklemek için
+if (kok/'tanitim').exists(): shutil.copytree(kok/'tanitim', kok/'docs'/'tanitim')  # tanıtım sayfası (yalnız GitHub Pages)
 print('hazır: www/index.html (+docs/)', len(oyun), 'bayt · sürüm', surum)
