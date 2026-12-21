@@ -4663,7 +4663,7 @@ function huzurHTML(){const H=S.huzur,c=S.sehir;if(!H||H.c!==c)return '';const sy
  let sec=H.sec.map((x,i)=>({...x,i}));if(sy>=60&&!H.cevap){const y=sec.find(x=>!x.d);sec=sec.filter(x=>x!==y);}
  const ipucu=!H.cevap&&(sy>=150||bil);
  return `<div class="sec huzur">${diyalogHTML(portre({tip:'lord',kul:SEHIR_KULTUR(c),seed:c+'lord',ruh:H.cevap?(H.cevap.d?'mutlu':'kizgin'):'notr',konusuyor:true,uid:'hz'}),CITY_EK[c].lord,CITY_EK[c].unvan,H.cevap?esc(H.cevap.tepki):H.soru,'o')}
- ${H.cevap?`<div class="chips"><button class="go" data-a="huzurKapat">Huzurdan çekil</button></div>`:`<p class="note">${bil?'💡 Halkın durumunu biliyorsun; doğru cevap belli.':'⚠ Şehrin derdini bilmiyorsun. Önce pazara, hancıya ya da tüccara uğrasaydın emin olurdun; yanlış söz ilişkini bozar.'}${sy>=60?' · Siyaset becerin bir yanlışı eledi.':''}</p><div class="chips">${sec.map(x=>`<button class="chip ${ipucu&&x.d?'ipucu':''}" data-a="huzurCevap" data-i="${x.i}">💬 ${esc(x.m)}</button>`).join('')}</div>`}</div>`;}
+ ${H.cevap?`<div class="chips"><button class="go" data-a="huzurKapat">Huzurdan çekil</button></div>`:`<p class="note">${bil?'💡 Halkın durumunu biliyorsun; doğru cevap belli.':'⚠ Şehrin derdini bilmiyorsun. Önce pazara, hancıya ya da tüccara uğrasaydın emin olurdun; yanlış söz ilişkini bozar.'}${sy>=60?' · Siyaset becerin bir yanlışı eledi.':''}</p>${(!bil&&!H.tahmin)?`<div class="chips"><button class="chip" data-a="huzurKapat">🍺 Önce hancıya, pazara uğrayıp öğreneyim<small>huzurdan çekil</small></button><button class="chip" data-hzt="${c}">🤞 Bilmeden tahmin et<small>yanlışsa ilişki bozulur</small></button></div>`:`<div class="chips">${sec.map(x=>`<button class="chip ${ipucu&&x.d?'ipucu':''}" data-a="huzurCevap" data-i="${x.i}">💬 ${esc(x.m)}</button>`).join('')}</div>`}`}</div>`;}
 function huzurCevap(i){const H=S.huzur,c=S.sehir;const x=H.sec[i];if(!x||H.cevap)return;S.kabulGun[c]=S.gun;
  if(x.d){const n=6+Math.round(kiyHit()/4);S.lordIliski[c]=clamp((S.lordIliski[c]||0)+n,0,100);kazan('siyaset',12);itibarEkle(3);H.cevap={d:true,tepki:`"Doğru söylüyorsun. Gözün kulağın açık, bu iyi." (İlişki +${n})`};}
  else{S.lordIliski[c]=clamp((S.lordIliski[c]||0)-4,0,100);kazan('siyaset',3);H.cevap={d:false,tepki:'"Halkın derdini bilmeyen bana nasıl yol gösterecek? Boş laflarla vaktimi alma." (İlişki −4)'};}}
@@ -19235,7 +19235,7 @@ function gorevler(){const L=[];
  try{const R=REHBER.find(r=>(S.rehber||{})[r.id]==null);if(R)L.push({ik:'📌',b:'Rehber',m:R.m,ip:R.ip});}catch(e){}
  try{const I=S.intikam;if(I&&!I.bitti)L.push({ik:'🗡',b:'İntikam',m:CETE.ad+' çetesini bul',ip:'Hancılara intikamı sor; izi sür.'});}catch(e){}
  try{const H=S.ruyaGoruldu?hikayeHedef():null;if(H)L.push({ik:'🌙',b:'Rüya · hikâye',m:H.hedef});}catch(e){}
- try{(S.gorevler||[]).forEach(g=>{const kal=g.son-S.gun;L.push({ik:'📜',b:`İş · ${kal} gün`,m:(g.metin||'').replace(/<[^>]+>/g,''),ip:g.veren?('Veren: '+g.veren+(g.sehir&&CITIES[g.sehir]?' · '+CITIES[g.sehir].ad:'')):''});});}catch(e){}
+ try{(S.gorevler||[]).forEach(g=>{const kal=g.son-S.gun;L.push({ik:'📜',b:`İş · ${kal} gün`,m:(g.metin||'').replace(/<[^>]+>/g,''),ip:g.veren?('Veren: '+g.veren+(g.sehir&&CITIES[g.sehir]?' · '+CITIES[g.sehir].ad:'')):''  ,btn:(g.sehir&&CITIES[g.sehir])?`<button class="chip" data-sd203="sehirgit" data-c="${g.sehir}">🗺 Haritada</button>`:''});});}catch(e){}
  try{(window.__kanca204?window.__kanca204():[]).forEach(x=>L.push(x));}catch(e){}
  try{(window.__ipucu206?window.__ipucu206():[]).forEach(x=>L.push(x));}catch(e){}
  try{(window.__sir210?window.__sir210():[]).forEach(x=>L.push(x));}catch(e){}
@@ -23446,6 +23446,31 @@ document.addEventListener('click',ev=>{try{const b=ev.target&&ev.target.closest&
  const e=s=>String(s).replace(/[<>&]/g,'');
  p.innerHTML='<div class="hbk"><h4>📚 Eski kayıtlar</h4>'+(A.length?A.map(x=>'<p><i>'+e(x.i||'📜')+'</i>'+e(x.m)+'</p>').join(''):'<p>Henüz kayıt yok.</p>')+'<button class="hbt">Kapat</button></div>';document.body.appendChild(p);p.querySelector('.hbt').onclick=()=>p.remove();}catch(e){}},true);
 }catch(e){}})();
+
+
+/* ===== GRUP D: görevden haritada şehri göster ===== */
+(function(){try{if(typeof document==='undefined'||window.__grd0)return;window.__grd0=1;
+window.addEventListener('click',ev=>{try{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-sd203="sehirgit"]');if(!b)return;ev.preventDefault();ev.stopImmediatePropagation();
+ const c=b.dataset.c;if(!c||!CITIES[c])return;const o=document.getElementById('sd203');if(o)o.remove();
+ window.__gSeh={c,t:Date.now()};
+ if(S.mod!=='dunya'){const d=document.querySelector('[data-a="dunyayaCik"]');if(d)d.click();}
+ else{try{render();}catch(e){}}
+ try{toast('🗺 '+CITIES[c].ad+' haritada işaretlendi');}catch(e){}}catch(e){}},true);
+setInterval(()=>{try{const G=window.__gSeh;if(!G)return;if(Date.now()-G.t>15000){window.__gSeh=null;const r=document.getElementById('gsr');if(r)r.remove();return;}
+ const g=document.getElementById('harS');if(!g)return;const C=CITIES[G.c];if(!C)return;
+ let r=document.getElementById('gsr');if(!r||r.parentNode!==g){if(r)r.remove();r=document.createElementNS('http://www.w3.org/2000/svg','g');r.id='gsr';r.setAttribute('pointer-events','none');
+  r.innerHTML='<circle cx="'+C.x+'" cy="'+C.y+'" r="8" fill="none" stroke="#f2c75c" stroke-width="1.6"><animate attributeName="r" values="5;13;5" dur="1.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.2;1" dur="1.4s" repeatCount="indefinite"/></circle><text x="'+C.x+'" y="'+(C.y-12)+'" text-anchor="middle" font-size="8" fill="#f2c75c" stroke="#000" stroke-width=".4">📍 '+C.ad+'</text>';g.appendChild(r);}
+ const l=g.querySelector('text.lbl[data-c="'+G.c+'"]');if(l)l.style.display='';}catch(e){}},500);
+}catch(e){}})();
+
+
+
+
+/* ===== GRUP E: siyasette han bilgisi şartı ===== */
+(function(){try{if(typeof document==='undefined'||window.__gre0)return;window.__gre0=1;
+window.addEventListener('click',ev=>{try{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-hzt]');if(!b)return;ev.preventDefault();ev.stopImmediatePropagation();if(S.huzur)S.huzur.tahmin=1;render();}catch(e){}},true);
+}catch(e){}})();
+
 
 </script>
 <script>
