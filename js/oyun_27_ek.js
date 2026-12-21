@@ -274,3 +274,20 @@ document.addEventListener('click',function(ev){try{const b=ev.target.closest&&ev
  UI.m286[k]=+v;render();}catch(e){}},true);
 }catch(e){}})();
 ;(function __bz287(){try{if(typeof document==='undefined'||window.__bz287)return;window.__bz287=1;const st=document.createElement('style');st.textContent='#harFab,.harhud #harFab,body.harHareket .harhud button#harFab{display:none!important}';document.head.appendChild(st);}catch(e){}})();
+;(function __mn288(){try{if(typeof document==='undefined'||window.__mn288)return;window.__mn288=1;
+const gfn=ad=>{try{return (0,eval)('typeof '+ad+'==="function"?'+ad+':null');}catch(e){return null;}};
+const M={tuccar:{s:'[data-a="tucSek"]',alt:{terzi:'kıyafet, başlık',kervan:'mal, yolculuk',sahaf:'kitap, bilgi',haber:'söylenti'}},demirci:{s:'[data-a="demSek"]',alt:{silah:'silah dövme',zirh:'zırh, kalkan'}}};
+UI.m288=UI.m288||{};
+const pi=gfn('panelIcerik');
+if(pi){const prev=window.__pTmp284||pi;const w=function(k){const h=prev.apply(this,arguments);try{if(!M[k]||typeof h!=='string')return h;
+ const tp=document.createElement('template');tp.innerHTML=h;
+ const bs=[...tp.content.querySelectorAll(M[k].s)];if(!bs.length)return h;
+ if(UI.m288[k]==='sec'){const sg=bs[0].closest('.seg');if(sg)sg.remove();return '<button class="m285b" data-m288="back">‹ Menü</button>'+tp.innerHTML;}
+ return '<div class="m285g">'+bs.map(b=>{const tx=b.innerText.trim().split(/\s+/);const ic=tx.shift();const at=[...b.attributes].filter(a=>a.name.startsWith('data-')).map(a=>a.name+'="'+a.value+'"').join(' ');return '<button '+at+' data-m288="act"><i>'+ic+'</i><b>'+tx.join(' ')+'</b><small>'+(M[k].alt[b.dataset.k]||'')+'</small></button>';}).join('')+'</div>';}catch(e){return h;}};
+ window.__pTmp284=w;try{(0,eval)('panelIcerik=window.__pTmp284');}catch(e){}}
+const r0=gfn('render');
+if(r0){window.__rTmp288=function(){try{for(const k in M)if(S.panel!==k)UI.m288[k]=null;}catch(e){}return r0.apply(this,arguments);};
+ try{(0,eval)('render=window.__rTmp288');}catch(e){}}
+document.addEventListener('click',function(ev){try{const b=ev.target.closest&&ev.target.closest('[data-m288]');if(!b||!M[S.panel])return;const k=S.panel;
+ if(b.dataset.m288==='back'){UI.m288[k]=null;ev.stopPropagation();ev.preventDefault();render();}else{UI.m288[k]='sec';setTimeout(()=>{try{if(UI.m288[k]==='sec'&&!document.querySelector('.m285b'))render();}catch(e){}},30);}}catch(e){}},true);
+}catch(e){}})();
