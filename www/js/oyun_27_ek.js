@@ -7,4 +7,11 @@ setInterval(()=>{try{const L=document.querySelector('.sy-sokaklar');if(!L){son=n
  if(L!==son){son=L;t0=performance.now();const h=document.createElement('div');h.innerHTML='<div class="kc-sure"><i style="width:100%"></i></div><div class="kc-yz">Peşindekiler yaklaşıyor, çabuk seç!</div>';L.parentNode.insertBefore(h,L);}
  const sure=Math.min(8000,4500+(((S.beceri&&S.beceri.izsurme)||0)*6));const g=performance.now()-t0;const bar=L.parentNode.querySelector('.kc-sure i');if(bar)bar.style.width=Math.max(0,100-g/sure*100)+'%';
  if(g>=sure){const B=[...L.querySelectorAll('[data-sy="h"]')].filter(b=>!b.disabled);if(B.length){const b=B[Math.floor(Math.random()*B.length)];son=null;b.click();}}}catch(e){}},200);
+
+/* evden kaçış: ev halkı uyanınca karar vermek için kısa süre var */
+let son2=null,u0=0;
+setInterval(()=>{try{const b0=document.querySelector('[data-sz="evkac"]');if(!b0){son2=null;return;}const P=b0.parentNode;
+ if(P!==son2){son2=P;u0=performance.now();const h=document.createElement('div');h.innerHTML='<div class="kc-sure"><i style="width:100%"></i></div><div class="kc-yz">Ayak sesleri yaklaşıyor, çabuk karar ver!</div>';P.parentNode.insertBefore(h,P);}
+ const sure=Math.min(8000,5000+(((S.beceri&&S.beceri.izsurme)||0)*6));const g=performance.now()-u0;const bar=P.parentNode.querySelector('.kc-sure i');if(bar)bar.style.width=Math.max(0,100-g/sure*100)+'%';
+ if(g>=sure){const B=[...P.querySelectorAll('[data-sz="evkac"]')].filter(b=>!b.disabled);if(B.length){son2=null;B[Math.floor(Math.random()*B.length)].click();}}}catch(e){}},200);
 }catch(e){}})();
