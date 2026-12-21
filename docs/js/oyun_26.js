@@ -337,7 +337,7 @@ body.tv243acik #nav,body.tv243acik #topbar{visibility:hidden}
 .harsheet .go{min-height:0!important;padding:8px 10px!important;font-size:14px!important;line-height:1.25!important;margin:4px 0!important}
 .harsheet .chip{min-height:34px!important;padding:5px 9px!important;font-size:13px!important;margin:3px 0!important}
 .harsheet .chip small{font-size:11px!important}
-.harsheet .cv240l{display:flex!important;overflow-x:auto;gap:5px;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+.harsheet .cv240l{display:flex!important;flex-wrap:wrap;overflow-x:visible;gap:5px;-webkit-overflow-scrolling:touch;padding-bottom:2px}
 .harsheet .cv240l .chip{flex:none;white-space:nowrap;padding:5px 9px!important;min-height:30px!important}
 .harsheet .cv240l .chip small{display:none!important}
 .harsheet .cv240>small{margin-bottom:2px!important}
