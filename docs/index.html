@@ -3135,6 +3135,8 @@ function lordUygula(){if(!S)return;Object.keys(CITY_EK).forEach(c=>{const O=ORIJ
  else{CITY_EK[c].lord=(S.lordAd&&S.lordAd[c])||O.lord;CITY_EK[c].unvan=(S.unvanAd&&S.unvanAd[c])||O.unvan;}});}
 function sehirGarnizon(c){const b=CITY_EK[c].b;return Math.round(0.6*Z().dusman*(90+b*90+(b>=3?80:0))*(1+Math.min(1,yilNow()-(S.yil0||1550))/40))+((S.garAI&&S.garAI[c])||0);}
 function kusatmaSartHTML(c){if(sahipOf(c)==='oyuncu'||!acik('fetih'))return '';const n=nam(),ord=orduSay(),efendi=S.hizmet&&sahipOf(S.hizmet.lord)===sahipOf(c);
+ /* Ömer: ordu kurmadan ya da o ülkeyle savaşa girmeden kuşatma düğmesi hiç görünmesin */
+ {let sv=false;try{sv=typeof savasta==='function'&&savasta(sahipOf(c));}catch(e){}if(!sv&&(n<2||ord<50))return '';}
  const engel=n<2?`Nam ${NAM[2].ad} gerek.`:ord<50?'En az 50 askerin olmalı.':efendi?'Hizmetindeki lordun ülkesine savaş açamazsın; önce hizmetten ayrıl.':'';
  return `<button class="chip savasac" data-a="sehirKusat" ${engel||S.aktif?'disabled':''}>🏰 ${ekle(CITIES[c].ad,'yi')} kuşat<small>${engel||`≈${sehirGarnizon(c)} savunan. Kazanırsan şehir senin olur; ${KUL_AD[sahipOf(c)]} seninle düşman olur.`}</small></button>`;}
 function sehirKusatBas(){const c=S.sehir,G=sehirGarnizon(c);if(sahipOf(c)==='oyuncu'||nam()<2||orduSay()<50)return null;
@@ -23305,10 +23307,16 @@ function duzenle(){const f=document.querySelector('.svfs.tv243fs');if(!f||f.__d2
  const sb=[...gz.querySelectorAll('button')].filter(b=>b.dataset.a!=='emir2'&&!b.dataset.bv&&!b.closest('.svust,.fsarka,.pn2st'));if(sb.length){const d=document.createElement('div');d.className='tvhx';sb.forEach(b=>d.appendChild(b));alt.insertBefore(d,alt.firstChild);}
  const dl=document.createElement('div');dl.className='tvhd';dl.innerHTML='Diziliş: <b>'+(ken?ken.ad:TA[dz])+'</b>'+(ken?' (çizdiğin)':' · 📖 taktikleri çizerek kurarsın');alt.insertBefore(dl,alt.firstChild);
  f.appendChild(ust);f.appendChild(alt);f.appendChild(gz);}
-try{const _r3=render;render=function(){const x=_r3.apply(this,arguments);try{duzenle();}catch(e){if(window.console)console.error('tv243d',e);}return x;};}catch(e){}
+/* telefonda (Claude uygulamasının içindeki görünümde) 100vh güvenilmez: yükseklik pencereden ölçülür, savaş ve konuşlandırma
+   ekranı sayfanın kendi kapsayıcısından çıkarılıp gövdeye taşınır, böylece hiçbir üst öğe onu küçültemez */
+function boyH(){try{const H=Math.round((window.visualViewport&&visualViewport.height)||window.innerHeight||document.documentElement.clientHeight||700),W=Math.round((window.visualViewport&&visualViewport.width)||window.innerWidth||390);document.documentElement.style.setProperty('--tvH',H+'px');document.documentElement.style.setProperty('--tvW',W+'px');}catch(e){}}
+boyH();addEventListener('resize',boyH);try{if(window.visualViewport){visualViewport.addEventListener('resize',boyH);visualViewport.addEventListener('scroll',boyH);}}catch(e){}addEventListener('orientationchange',()=>setTimeout(boyH,250));
+function tasi(){const yeni=[...document.querySelectorAll('#app .svfs.tv243fs,#app .svfs.tv243d')];document.querySelectorAll('body>.svfs.tv243fs,body>.svfs.tv243d').forEach(e=>{if(!yeni.includes(e))e.remove();});
+ if(yeni.length){boyH();yeni.forEach(e=>document.body.appendChild(e));document.body.classList.add('tv243acik');}else document.body.classList.remove('tv243acik');}
+try{const _r3=render;render=function(){const x=_r3.apply(this,arguments);try{duzenle();}catch(e){if(window.console)console.error('tv243d',e);}try{tasi();}catch(e){}return x;};}catch(e){}
 window.__tv243f={yay,taktik,guncelle,oneri,bizimBirlik,dusmanBirlik,konusCiz,savasCiz};
 const cs=document.createElement('style');cs.textContent=`
-.tv243d{position:fixed!important;inset:0!important;z-index:9000;display:flex;flex-direction:column;background:#1a140c;padding:calc(env(safe-area-inset-top,0px) + 4px) 6px calc(env(safe-area-inset-bottom,0px) + 6px);gap:4px;margin:0!important;max-width:none!important;border-radius:0!important}
+.tv243d{position:fixed!important;left:0!important;top:0!important;right:auto!important;bottom:auto!important;width:var(--tvW,100vw)!important;height:var(--tvH,100vh)!important;box-sizing:border-box;transform:none!important;animation:none!important;z-index:9000;display:flex;flex-direction:column;background:#1a140c;padding:calc(env(safe-area-inset-top,0px) + 4px) 6px calc(env(safe-area-inset-bottom,0px) + 6px);gap:4px;margin:0!important;max-width:none!important;border-radius:0!important}
 .tvust{display:flex;align-items:center;gap:8px;color:#f3e2b8}.tvust b{font-size:18px;flex:1}.tvust span{font-size:13px;opacity:.85}.tvust button{border:1px solid #c9a24a;background:rgba(201,162,74,.15);color:#f3e2b8;border-radius:9px;padding:6px 9px;font:inherit;font-size:13px;font-weight:700}
 .tvnot{font-size:12px;color:#ffd8c8;background:rgba(140,30,20,.28);border-radius:8px;padding:3px 8px}.tvnot em{opacity:.7}
 .tvalan{position:relative;flex:1;min-height:0;border-radius:10px;overflow:hidden;border:1px solid rgba(224,179,84,.5)}
@@ -23325,26 +23333,41 @@ const cs=document.createElement('style');cs.textContent=`
 .tvkitap{position:absolute;inset:0;background:rgba(10,6,2,.78);display:flex;align-items:center;justify-content:center;padding:14px;z-index:3}
 .tvki{background:#2a1d10;border:1px solid #c9a24a;border-radius:14px;padding:12px 14px;color:#f3e2b8;max-height:90%;overflow:auto;font-size:14px;line-height:1.4}.tvki h3{margin:0 0 6px}.tvki p{margin:6px 0}
 .tvki button{width:100%;min-height:44px;margin-top:8px;border-radius:10px;border:1px solid #c9a24a;background:linear-gradient(160deg,#c9a227,#8a6a14);color:#1a1006;font:inherit;font-weight:900}
-.svfs.tv243fs{position:fixed!important;inset:0!important;z-index:9000;display:block!important;margin:0!important;max-width:none!important;border-radius:0!important;padding:0!important;background:#1a140c;overflow:hidden!important;height:100%!important}
-.svfs.tv243fs>.svsahne{position:fixed!important;inset:0!important;margin:0!important;z-index:0;border-radius:0!important;animation:none}
+.svfs.tv243fs{position:fixed!important;left:0!important;top:0!important;right:auto!important;bottom:auto!important;width:var(--tvW,100vw)!important;height:var(--tvH,100vh)!important;z-index:9000;display:block!important;margin:0!important;max-width:none!important;border-radius:0!important;padding:0!important;background:#1a140c;overflow:hidden!important;transform:none!important;animation:none!important}
+.svfs.tv243fs>.svsahne{position:absolute!important;inset:0!important;margin:0!important;z-index:0;border-radius:0!important;animation:none}
 .svfs.tv243fs>.svsahne canvas.tv243c{width:100%!important;height:100%!important;display:block;border-radius:0}
 .svfs.tv243fs>.svsahne .dsayi{display:none}
 .svfs.tv243fs .tvhg{display:none!important}
-.tvhu{position:fixed;left:6px;right:6px;top:calc(env(safe-area-inset-top,0px) + 44px);z-index:2;display:flex;flex-direction:column;gap:3px;pointer-events:none}
-.tvhu>*{background:rgba(26,18,10,.7)!important;border:0!important;border-radius:9px!important;margin:0!important;padding:2px 8px!important;font-size:12px!important;line-height:1.3!important;color:#f3e2b8;min-height:0!important;box-shadow:none!important}
-.tvhu .svniyet{display:flex;align-items:center;gap:6px}.tvhu .svniyet *{font-size:12px!important}.tvhu .svni{font-size:15px!important}
+.tvhu{position:absolute;left:6px;right:6px;top:calc(env(safe-area-inset-top,0px) + 40px);z-index:2;display:flex;flex-direction:column;gap:3px;pointer-events:none}
+.tvhu>*{white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;max-height:22px;background:rgba(26,18,10,.7)!important;border:0!important;border-radius:9px!important;margin:0!important;padding:2px 8px!important;font-size:12px!important;line-height:1.3!important;color:#f3e2b8;min-height:0!important;box-shadow:none!important}
+.tvhu .svniyet{display:flex;align-items:center;gap:6px}.tvhu .svniyet br{display:none}.tvhu .svniyet>*{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tvhu .svalt{display:flex!important;justify-content:space-between}.tvhu .svniyet *{font-size:12px!important}.tvhu .svni{font-size:15px!important}
 .tvhu .kn2st{display:flex!important;justify-content:space-between}
 .tvhu .dmesaj{font-weight:700;text-align:center}
 .tva,.tvha{}
-.tvha{position:fixed;left:0;right:0;bottom:0;z-index:2;padding:6px 8px calc(env(safe-area-inset-bottom,0px) + 8px);background:linear-gradient(rgba(20,14,8,0),rgba(20,14,8,.85) 30%);display:flex;flex-direction:column;gap:4px}
+.tvha{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:6px 8px calc(env(safe-area-inset-bottom,0px) + 8px);background:linear-gradient(rgba(20,14,8,0),rgba(20,14,8,.85) 30%);display:flex;flex-direction:column;gap:4px}
 .tvha .bvact{margin:0!important}
 .tvha .bvact button{padding:11px 4px!important}
 .tvha .bvmsg{min-height:0!important;margin:0}
 .tvhd{font-size:12px;color:#f3e2b8;text-align:center;text-shadow:0 1px 2px #000}.tvhd b{color:#ffd75a}
 .tvhx{display:flex;justify-content:center}.tvhx button{border-radius:9px;border:1px solid #c9a24a;background:rgba(26,18,10,.75);color:#f3e2b8;padding:5px 10px;font:inherit;font-size:12px}
 .tvha>div:not(.bvact):not(.bvmsg):not(.tvhd):not(.tvhx){background:rgba(26,18,10,.75);border-radius:9px;padding:3px 6px;font-size:12px;max-height:22vh;overflow:auto}
-.svfs.tv243fs .srov{position:fixed!important;inset:0!important;z-index:5!important;display:flex!important;align-items:center;justify-content:center;background:rgba(8,5,2,.6)!important;padding:12px!important;margin:0!important}
+.tvha .seg,.tvha .svkendin{display:flex!important;gap:5px;margin:0!important}.tvha .seg button,.tvha .svkendin button{flex:1;min-height:34px!important;padding:3px 4px!important;font-size:12px!important;line-height:1.2!important}.tvha .seg button small,.tvha .svkendin button small{display:none}
+.tvha button.chip,.tvha .chip{min-height:34px!important;padding:4px 8px!important;font-size:12px!important;margin:0!important}
+.tvhx{flex-wrap:wrap;gap:5px}
+body.tv243acik #nav,body.tv243acik #topbar{visibility:hidden}
+.svfs.tv243fs .srov{position:absolute!important;inset:0!important;z-index:5!important;display:flex!important;align-items:center;justify-content:center;background:rgba(8,5,2,.6)!important;padding:12px!important;margin:0!important}
 .svfs.tv243fs .srov .srkart{max-height:88vh;overflow:auto;margin:0!important;width:100%;max-width:440px}
+/* harita alt paneli: haritayı kapatmasın */
+.harsheet{max-height:min(40vh,calc(var(--tvH,100vh)*.4))!important}
+.harsheet .harhandle{padding:5px 10px 3px!important;min-height:22px!important;font-size:12px!important}
+.harsheet .go{min-height:0!important;padding:8px 10px!important;font-size:14px!important;line-height:1.25!important;margin:4px 0!important}
+.harsheet .chip{min-height:34px!important;padding:5px 9px!important;font-size:13px!important;margin:3px 0!important}
+.harsheet .chip small{font-size:11px!important}
+.harsheet .cv240l{display:flex!important;overflow-x:auto;gap:5px;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+.harsheet .cv240l .chip{flex:none;white-space:nowrap;padding:5px 9px!important;min-height:30px!important}
+.harsheet .cv240l .chip small{display:none!important}
+.harsheet .cv240>small{margin-bottom:2px!important}
+.harsheet .uyari{font-size:12px!important;padding:5px 8px!important;margin:4px 0!important}
 .dsonuc canvas.tv243c{width:100%;height:36vh;display:block;border-radius:8px}`;
 document.head.appendChild(cs);
 })();
