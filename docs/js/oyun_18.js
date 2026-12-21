@@ -580,7 +580,7 @@ const KUL=['osm','saf','kir','mos','ven','ita','alm','fra','leh'];
 const tut=window.__oyTut=[],gor=new Set(),kuy=[];let akan=0;
 function ekle(a,on){a.forEach(u=>{if(!u||gor.has(u))return;gor.add(u);on?kuy.unshift(u):kuy.push(u);});pompa();}
 function pompa(){while(akan<3&&kuy.length){const u=kuy.shift();akan++;const im=new Image();im.decoding='async';
- const bit=()=>{akan--;setTimeout(pompa,30);};im.onload=()=>{tut.push(im);try{im.decode&&im.decode().catch(()=>{});}catch(e){}bit();};im.onerror=bit;im.src=u;}}
+ const bit=()=>{akan--;setTimeout(pompa,30);};im.onload=()=>{bit();};/* bellekte tutma: tarayıcı önbelleği yeter; çözülmüş resimleri saklamak telefonu yavaşlatıyordu */im.onerror=bit;im.src=u;}}
 function kulPor(k){if(KUL.indexOf(k)<0)return[];return ['cocuk_erkek','cocuk_kiz','genc_erkek','genc_kadin','hukumdar','lord','tuccar','yasli_erkek','yasli_kadin'].map(t=>'por/'+k+'_'+t+'.jpg');}
 let faz=0,sonKul='';
 function bak(){try{if(typeof S==='undefined'||!S)return;
