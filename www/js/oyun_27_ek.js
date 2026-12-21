@@ -291,3 +291,34 @@ if(r0){window.__rTmp288=function(){try{for(const k in M)if(S.panel!==k)UI.m288[k
 document.addEventListener('click',function(ev){try{const b=ev.target.closest&&ev.target.closest('[data-m288]');if(!b||!M[S.panel])return;const k=S.panel;
  if(b.dataset.m288==='back'){UI.m288[k]=null;ev.stopPropagation();ev.preventDefault();render();}else{UI.m288[k]='sec';setTimeout(()=>{try{if(UI.m288[k]==='sec'&&!document.querySelector('.m285b'))render();}catch(e){}},30);}}catch(e){}},true);
 }catch(e){}})();
+;(function __kr289(){try{if(typeof document==='undefined'||window.__kr289)return;window.__kr289=1;
+const gfn=ad=>{try{return (0,eval)('typeof '+ad+'==="function"?'+ad+':null');}catch(e){return null;}};
+const IK={Beceriler:'🎓'};const st=document.createElement('style');st.textContent='.m289g{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:10px 10px 6px}.m289g button{padding:10px 4px;border-radius:12px;border:1.5px solid rgba(224,179,84,.65);background:linear-gradient(160deg,rgba(60,38,14,.92),rgba(24,14,6,.95));color:#f2dfae;font:inherit;display:flex;flex-direction:column;align-items:center;gap:2px}.m289g button i{font-style:normal;font-size:22px}.m289g button b{font-size:13px}.kr289m .yl-kk,.kr289s .yl-kk,.kr289s .at203c,.kr289s .eg204,.kr289y .at203c,.kr289y .eg204{display:none!important}.kr289m .win>.sec>p.note,.kr289m .win>.sec>h4{display:none}.kr289m .win>.sec{padding-top:2px;padding-bottom:2px}.kr289m .at203c{display:none!important}.k289w{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px}.k289w>*{min-width:0}.k289w>h4,.k289w>p,.k289w>table,.k289w>button{grid-column:1/-1}';document.head.appendChild(st);
+UI.kr289=null;
+const f=gfn('karakterHTML');
+if(f){window.__kTmp289=function(){const h=f.apply(this,arguments);try{if(typeof h!=='string')return h;
+ const tp=document.createElement('template');tp.innerHTML=h;const win=tp.content.querySelector('.win');if(!win)return h;
+ const sec=[...win.children].find(c=>c.classList.contains('sec')&&c.querySelectorAll('h4').length>2);if(!sec)return h;
+ const gr=[];let cur=null,lead=[];
+ [...sec.children].slice(3).forEach(e=>{if(e.tagName==='H4'){cur={h:e,els:lead.concat([e])};lead=[];gr.push(cur);}else if(cur)cur.els.push(e);else lead.push(e);});
+ const ek=[...win.children].find(c=>c.classList.contains('win'));const yk=[...win.children].find(c=>c.classList.contains('yl-kk'));
+ const all=gr.map(g=>({t:g.h.textContent.trim(),els:g.els}));
+ if(ek){all.push({t:(ek.querySelector('h3')||{textContent:'📚 Düzenler'}).textContent.trim(),els:[ek],ek:1});}
+ const nm=all.map(g=>{const p=g.t.split(/\s+/);let ic=/^[A-Za-zÇĞİÖŞÜçğıöşü]/.test(p[0])?(IK[p[0]]||'📜'):p.shift();if(/^[A-Za-zÇĞİÖŞÜçğıöşü]/.test(ic)){ic=IK[p[0]]||'📜';}
+  return {ic:ic,t:p.join(' ').split(/[·(]/)[0].trim()};});
+ const i=UI.kr289;
+ if(i==='yol')return '<div class="win"><h3>❖ Karakter</h3><button class="m285b" data-kr289="back">‹ Karakter</button></div>';
+ if(i!=null&&all[i]){const g=all[i];g.els.forEach(e=>e.classList&&e.classList.remove('pg203h'));
+  const box=document.createElement('div');box.className='sec'+(g.els.filter(e=>e.classList&&e.classList.contains('sk')).length>=6?' k289w':'');g.els.forEach(e=>box.appendChild(e));
+  return '<div class="win"><h3>❖ Karakter</h3><button class="m285b" data-kr289="back">‹ Karakter</button>'+box.outerHTML+'</div>';}
+ gr.forEach(g=>g.els.forEach(e=>e.remove()));if(ek)ek.remove();if(yk)yk.remove();
+ const grid='<div class="m289g"><button data-kr289="yol"><i>🧭</i><b>Yol ve görev</b></button>'+all.map((g,k)=>'<button data-kr289="'+k+'"><i>'+nm[k].ic+'</i><b>'+nm[k].t+'</b></button>').join('')+'</div>';
+ sec.insertAdjacentHTML('afterend',grid);
+ return tp.innerHTML;}catch(e){return h;}};
+ try{(0,eval)('karakterHTML=window.__kTmp289');}catch(e){}}
+const r0=gfn('render');
+if(r0){window.__rTmp289=function(){try{if(UI.sekme!=='karakter')UI.kr289=null;const c=document.body.classList;c.toggle('kr289m',UI.sekme==='karakter'&&UI.kr289==null);c.toggle('kr289y',UI.sekme==='karakter'&&UI.kr289==='yol');c.toggle('kr289s',UI.sekme==='karakter'&&UI.kr289!=null&&UI.kr289!=='yol');}catch(e){}return r0.apply(this,arguments);};
+ try{(0,eval)('render=window.__rTmp289');}catch(e){}}
+document.addEventListener('click',function(ev){try{const b=ev.target.closest&&ev.target.closest('[data-kr289]');if(!b)return;ev.stopPropagation();ev.preventDefault();
+ const v=b.dataset.kr289;UI.kr289=v==='back'?null:v==='yol'?'yol':+v;render();}catch(e){}},true);
+}catch(e){}})();
