@@ -19992,7 +19992,7 @@ const css=document.createElement('style');css.textContent=`
 .bl207b{margin-top:6px}`;document.head.appendChild(css);
 function ov(h){let o=document.getElementById('bl207');if(!h){if(o)o.remove();return;}if(!o){o=document.createElement('div');o.id='bl207';document.body.appendChild(o);}o.innerHTML=h;}
 /* ordu kartına "saldır" (yalnız savaştaysan) */
-function savasta(k){try{const D=diplo(k);return D&&D.d==='savas';}catch(e){return false;}}
+function savasta(k){try{const D=diplo(k);return D&&D.d==='savas';}catch(e){return false;}}window.savasta=savasta;
 function orduSaldir(id){const D=S.npc169;const p=D&&D.or.find(x=>x.id===id);if(!p)return;if(asker()<20){S.son={metin:'Bir orduya saldırmak için en az 20 askerin olmalı.',chg:[]};render();return;}
  savasBaslat({ad:(p.lord?p.lord+' · ':'')+(KUL_AD[p.kul]||'Düşman')+' ordusu',sayi:p.sayi});if(S.savas)S.savas.bl207o={or:id,lord:p.lord,kul:p.kul};render();}
 window.__bl207o=orduSaldir;
