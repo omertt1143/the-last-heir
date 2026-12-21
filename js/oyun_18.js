@@ -355,8 +355,10 @@ function bitir(neden){const D=S.dal,sv=S.savas;S.dal=null;clearTimeout(ZT);bekle
    setTimeout(()=>{try{S.son=null;window.__kapi154&&window.__kapi154.baslat(D.c,4);render();}catch(e){}},50);return;}
   if(Ce)Ce.il=Math.max(0,Ce.il-(neden==='cekil'?10:15));if(neden!=='cekil')S.para=Math.max(0,S.para-150);y.kapi=null;
   S.son={metin:neden==='cekil'?`Kapıdan geri çekildin; ${D.olu} adam düşürmüştün. Çete bunu unutmayacak.`:`Adamlar seni sokağa fırlattı; kapı arkandan çarpıldı. ${D.olu} kişiyi yere serdin ama reise ulaşamadın. −150 akçe.`,chg:p?fark(p):[],_ks:true};try{kaydet();}catch(e){}render();return;}
- try{if(sv){const k=Math.min(D.olu,sv.dusman.sayi);sv.dusman.sayi-=k;sv.benOldurdum=(sv.benOldurdum||0)+k;sv.dmoral=cl(sv.dmoral-3*k-(D.komOlu?20:0),0,100);S.asker.moral=cl(S.asker.moral+k+(D.komOlu?6:0),0,100);
+ try{if(sv){const k=Math.min(D.olu,sv.dusman.sayi);sv.dusman.sayi-=k;sv.benOldurdum=(sv.benOldurdum||0)+k;{/* manganın etkisi ordunun büyüklüğüne göre: 40 kişiye kadar tam, kalabalıkta az; her yeni dalışta azalır */
+  const f=cl(Math.sqrt(40/Math.max(1,sv.ilk||sv.dusman.sayi)),0.2,1)/(1+(sv.dalis||0));if(k)sv.dalis=(sv.dalis||0)+1;const m0=sv.dmoral;sv.dmoral=cl(sv.dmoral-(3*k+(D.komOlu?20:0))*f,0,100);D.mDus=Math.round(m0-sv.dmoral);}S.asker.moral=cl(S.asker.moral+k+(D.komOlu?6:0),0,100);
   m=neden==='hepsi'?`Saflara daldın ve mangayı tek tek yere serdin: ${k} düşman${D.komOlu?', komutanları da aralarında':''}. Arkandan adamların haykırarak ilerliyor.`:neden==='yenildi'?`Saflara daldın; ${k} düşman düşürdün ama ağır yara alınca yoldaşların seni geri çekti.`:`Saflara daldın, ${k} düşman düşürdün ve saflarına geri çekildin.`;
+  if(D.mDus>0)m+=` Düşman morali −${D.mDus}.`;
   sv.kayit.push(m);}
   S.can=cl(Math.round(D.can*100),5,100);kazan('dovus',3+D.olu*3);}catch(e){}
  S.duello=null;if(sv&&!sv.bitti){sv.faz='sec';try{savasSonKontrol();}catch(e){}}

@@ -634,11 +634,13 @@ const ESIK=20000;
 function masraf(p){const x=Math.max(0,p-ESIK);if(!x)return 0;const a=Math.min(x,100000),b=Math.min(Math.max(0,x-100000),900000),c=Math.min(Math.max(0,x-1000000),4000000),d=Math.max(0,x-5000000);
  return Math.round(a*0.004+b*0.012+c*0.03+d*0.06);}
 window.__masraf203=masraf;
+const mevTop=()=>Object.values((S.banka&&S.banka.mev)||{}).reduce((a,h)=>a+((h&&+h.t)||0),0);
 bagla('haftalik',f=>function(){const r=f.apply(this,arguments);try{
- const m=masraf(S.para);if(m>0){S.para-=m;S.m203=S.m203||{ay:0,top:0};S.m203.ay+=m;S.m203.top+=m;}
+ const m=masraf(S.para+mevTop());if(m>0){const p=Math.min(Math.max(0,S.para),m);S.para-=p;let kal=m-p;/* kese yetmezse kalanı en dolu hesaptan */
+  if(kal>0)Object.values(S.banka.mev).sort((a,b)=>b.t-a.t).forEach(h=>{const x=Math.min(kal,h.t);h.t-=x;kal-=x;});S.m203=S.m203||{ay:0,top:0};S.m203.ay+=m;S.m203.top+=m;}
  const A=atBilgi();if(A.bakim){const b=Math.min(S.para,A.bakim);S.para-=b;}
  if(A.nam&&S.sehir&&S.lordIliski){const c=S.sehir;const v=S.lordIliski[c]||0;if(v<30)S.lordIliski[c]=Math.min(30,v+A.nam*0.5);}
- if(S.gun%28===0&&S.m203&&S.m203.ay>0){gunlukYaz(`🏦 Hazine masrafı: bu ay ${fm(S.m203.ay)} akçe (kâhyalar, muhafızlar, rüşvet ve bahşiş). Kasada ${fm(ESIK)} akçe üstü para masraf getirir.`);S.m203.ay=0;}
+ if(S.gun%28===0&&S.m203&&S.m203.ay>0){gunlukYaz(`🏦 Hazine masrafı: bu ay ${fm(S.m203.ay)} akçe (kâhyalar, muhafızlar, rüşvet ve bahşiş). Kasada ve bankada toplam ${fm(ESIK)} akçe üstü para masraf getirir.`);S.m203.ay=0;}
 }catch(e){}return r;});
 bagla('emlakGun',f=>function(){const p0=S.para;const r=f.apply(this,arguments);try{const n=(S.emlak||[]).length,d=S.para-p0;
  if(d>0&&n>4){const k=1/(1+0.12*(n-4));S.para=p0+Math.round(d*k);}}catch(e){}return r;});

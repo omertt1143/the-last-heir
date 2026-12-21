@@ -752,7 +752,7 @@ function barisir(a,b){K()[anah(a,b)]=-20;}
 try{const _sb=savasBitir;savasBitir=function(s){const sv=S.savas;const r=_sb.apply(this,arguments);try{if(s==='zafer'){const k=K();for(const [a,b] of ciftler()){const x=anah(a,b);k[x]=cl((k[x]||0)+4,-100,100);}}
  /* kan davası savaşı sonucu */
  if(sv&&sv.nem238){const N=(S.nem238||[]).find(n=>n.id===sv.nem238);if(N){if(s==='zafer'){N.durum='bitti';try{akisEkle(`🩸 ${N.ad} ile kan davan kapandı: yere serildi.`,'oyuncu');}catch(e){}if(R()<.3)nemEkle(N.ad.split(' ')[0]+' oğlu','babasını öldürdün',Math.round(N.guc*.8));}
-  else{N.guc=Math.round(N.guc*1.25);try{window.__yr224f&&window.__yr224f.travma(8);}catch(e){}}}}
+  else{N.guc=Math.max(N.guc,Math.min(nemTavan(),Math.round(N.guc*1.25)));try{window.__yr224f&&window.__yr224f.travma(8);}catch(e){}}}}
  /* çete reisi akrabası */
  if(sv&&s==='zafer'&&(sv.cete233||/çetesi/.test((sv.dusman&&sv.dusman.ad)||''))&&R()<.12){const ad=((sv.dusman&&sv.dusman.ad)||'Haydut').replace(/ çetesi.*/,'');nemEkle(ad+"'in kardeşi",'çetesini dağıttın',Math.round(25+R()*30));}
 }catch(e){}return r;};}catch(e){}
@@ -761,10 +761,12 @@ try{const _g=orduGucHam;orduGucHam=function(){let v=_g.apply(this,arguments);try
 /* ---------- kan davası ---------- */
 function nemEkle(ad,sebep,guc){const L=S.nem238=S.nem238||[];if(L.filter(n=>n.durum!=='bitti').length>=5)return;const n={id:'n'+S.gun+Math.floor(R()*999),ad,sebep,guc:Math.max(15,guc||30),gun:S.gun,durum:'aktif'};L.push(n);
  try{akisEkle(`🩸 ${ad} intikam yemini etti: "${sebep}." Bir gün karşına çıkacak.`,'oyuncu');}catch(e){}}
-function aylik(){for(const n of (S.nem238||[]))if(n.durum==='aktif')n.guc=Math.round(n.guc*1.08+3);}
+/* ayda bir güçlenir; üst sınırı senin ordunla orantılı (eski kayıtlarda aşırı büyümüş olan bir kez indirilir) */
+const nemTavan=()=>Math.max(60,Math.round(orduSay()*0.9));
+function aylik(){const t=nemTavan();for(const n of (S.nem238||[]))if(n.durum==='aktif'){if(!n.tv){n.tv=1;n.guc=Math.min(n.guc,t);}if(n.guc<t)n.guc=Math.min(t,Math.round(n.guc*1.08+3));}}
 function pusu(){for(const n of (S.nem238||[])){if(n.durum!=='aktif')continue;
  const a=S.aktif;if(a&&a.tur==='yol'&&!S.savas&&!S.kov218&&S.gun-n.gun>20&&R()<.07){n.gun=S.gun;try{savasBaslat({ad:`${n.ad} (kan davası)`,sayi:n.guc});if(S.savas){S.savas.nem238=n.id;(S.savas.kayit=S.savas.kayit||[]).push(`🩸 ${n.ad} yolunu kesti: "${n.sebep}! Bugün hesabı kapatacağız!"`);}}catch(e){}break;}}}
-try{const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{if(window.__ogr240&&window.__ogr240())return r;if(S.gun%7===1)haftalik();if(S.gun%10===4)aylik();pusu();}catch(e){}return r;};}catch(e){}
+try{const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{if(window.__ogr240&&window.__ogr240())return r;if(S.gun%7===1)haftalik();if(S.gun%30===4)aylik();pusu();}catch(e){}return r;};}catch(e){}
 window.__nem238g=function(){const L=[];try{(S.nem238||[]).filter(n=>n.durum==='aktif').forEach(n=>L.push({ik:'🩸',b:'Kan davası · güç '+n.guc,m:n.ad,ip:n.sebep}));}catch(e){}return L;};
 window.__yk237f={mz,haftalik,aylik,pusu,nemEkle,K,anah};
 if(typeof document==='undefined'||!document.body)return;
