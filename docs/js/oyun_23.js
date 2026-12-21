@@ -68,7 +68,7 @@ const css=document.createElement('style');css.textContent=`#kr226{position:fixed
 function ov(h){let o=document.getElementById('kr226');if(!h){if(o)o.remove();return;}if(!o){o=document.createElement('div');o.id='kr226';document.body.appendChild(o);}o.innerHTML=h;}
 let SON=0,ID=null;
 function ciz(){const K=S.kr226,D=KR[K.tip];if(!D){S.kr226=null;return;}const L=D.sec(K.v);const kap=CFGK();
- ov(`<div class="k">${kap?'':`<div class="t"><u style="width:${(K.kalan/K.toplam*100).toFixed(1)}%"></u></div>`}<h3>${D.baslik(K.v)}</h3><p>${D.metin(K.v)}</p><div class="b">${L.map((x,i)=>`<button data-kr="${i}">${x[0]}<small>${x[1]}</small></button>`).join('')}</div>
+ ov(`<div class="k kt-${K.tip}">${kap?'':`<div class="t"><u style="width:${(K.kalan/K.toplam*100).toFixed(1)}%"></u></div>`}<h3>${D.baslik(K.v)}</h3><p>${D.metin(K.v)}</p><div class="b">${L.map((x,i)=>`<button data-kr="${i}">${x[0]}<small>${x[1]}</small></button>`).join('')}</div>
  <div class="s"><span>${kap?'⏸ Süresiz':`⏳ <b class="kr2n">${Math.ceil(K.kalan)}</b> sn`}</span><button data-kr="ayar">${kap?'⏱ Süreyi aç':'⏸ Süresiz yap'}</button></div></div>`);}
 function tik(){const K=S&&S.kr226;if(!K){clearInterval(ID);ID=null;return;}if(CFGK()||document.hidden)return;const now=Date.now();const dt=SON?(now-SON)/1000:0;SON=now;K.kalan=Math.max(0,K.kalan-dt);
  const u=document.querySelector('#kr226 .t u'),n=document.querySelector('#kr226 .kr2n');if(u)u.style.width=(K.kalan/K.toplam*100).toFixed(1)+'%';if(n)n.textContent=Math.ceil(K.kalan);

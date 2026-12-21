@@ -15,3 +15,15 @@ setInterval(()=>{try{const b0=document.querySelector('[data-sz="evkac"]');if(!b0
  const sure=Math.min(8000,5000+(((S.beceri&&S.beceri.izsurme)||0)*6));const g=performance.now()-u0;const bar=P.parentNode.querySelector('.kc-sure i');if(bar)bar.style.width=Math.max(0,100-g/sure*100)+'%';
  if(g>=sure){const B=[...P.querySelectorAll('[data-sz="evkac"]')].filter(b=>!b.disabled);if(B.length){son2=null;B[Math.floor(Math.random()*B.length)].click();}}}catch(e){}},200);
 }catch(e){}})();
+
+/* ===== EK 27b: görsel bağları ===== */
+(function(){try{if(window.__ek27b)return;window.__ek27b=1;const U=['acemi','azap','okcu','akinci','yeniceri','kemankes','sipahi'];
+let c='.terfiler .mini[data-u],.o173p[data-u]{background-repeat:no-repeat;background-size:44px 44px;background-position:6px 50%;padding-left:56px!important;text-align:left}';
+U.forEach(u=>{c+='.terfiler .mini[data-u="'+u+'"],.o173p[data-u="'+u+'"]{background-image:url(kart/terfi/'+u+'.webp)}';});
+c+='[data-sh200="mulk"] i{font-size:0!important;background:url(kart/ikon/mulk.webp) center/cover no-repeat,rgba(20,12,6,.75)}';
+c+='.sy-sonuc .sy-buyukik{font-size:0;width:120px;height:120px;margin:0 auto 4px;border-radius:12px;border:2px solid #6b4a1f;background:url(kart/cep/kacis4.jpg) no-repeat;background-size:480px 120px}';
+c+='.sy-sonuc.iyi .sy-buyukik{background-position:0 0}.sy-sonuc.kotu .sy-buyukik{background-position:-360px 0}';
+c+='.sy-olay.k::before{content:"";display:block;width:120px;height:120px;margin:0 auto 6px;border-radius:12px;border:2px solid #6b4a1f;background:url(kart/cep/kacis4.jpg) -240px 0/480px 120px no-repeat}';
+c+='#kr226 .k::before{content:"";display:block;height:92px;margin:0 0 8px;border-radius:10px;background:url(kart/ikon/kriz.webp) center/cover no-repeat;border:1px solid rgba(224,96,58,.5)}';
+c+='#kr226 .k.kt-veba::before{background-image:url(kart/ikon/liman.webp)}#kr226 .k.kt-yara::before{background-image:url(kart/ikon/yara.webp);background-color:#fff}';
+const s=document.createElement('style');s.textContent=c;document.head.appendChild(s);}catch(e){}})();
