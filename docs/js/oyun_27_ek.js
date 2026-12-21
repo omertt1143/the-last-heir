@@ -199,3 +199,22 @@ const EKP={pazar:'<div class="p284">'+B('tuccar','🧳','Tüccar')+B('demirci','
 const pi=gfn('panelIcerik');
 if(pi){window.__pTmp284=function(k){const h=pi.apply(this,arguments);try{if(typeof h==='string'&&EKP[k]&&h.indexOf('p284')<0)return h+EKP[k];}catch(e){}return h;};try{(0,eval)('panelIcerik=window.__pTmp284');}catch(e){}}
 }catch(e){}})();
+
+/* ===== ADIM 284b: Arena sekme şeridi yerine düğme menüsü ===== */
+;(function __ar284(){try{if(typeof document==='undefined'||window.__ar284)return;window.__ar284=1;
+const st=document.createElement('style');st.textContent='.arenasek,body #app .win .arenasek.seg,body.sd228 #app .win .arenasek{display:none!important}.a284g{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 10px}.a284g button{padding:14px 6px;border-radius:14px;border:1.5px solid rgba(224,179,84,.65);background:linear-gradient(160deg,rgba(60,38,14,.92),rgba(24,14,6,.95));color:#f2dfae;font:inherit;display:flex;flex-direction:column;align-items:center;gap:4px}.a284g button i{font-style:normal;font-size:26px}.a284g button b{font-size:16px}.a284g button small{font-size:11px;opacity:.75}.a284g button:active{transform:scale(.97)}.a284b{display:inline-flex;align-items:center;gap:6px;margin:8px 10px 2px;padding:6px 12px;border-radius:12px;border:1.5px solid rgba(224,179,84,.6);background:rgba(30,18,8,.85);color:#f2dfae;font:inherit;font-size:13px}';document.head.appendChild(st);
+const gfn=ad=>{try{return (0,eval)('typeof '+ad+'==="function"?'+ad+':null');}catch(e){return null;}};
+const menuMu=()=>UI.arenaAna284!==false&&!(UI.arenaSek==='turnuva'&&S.turnuva&&!S.turnuva.bitti&&UI.arenaAna284==null&&window.__arGir284);
+const pi=gfn('panelIcerik');
+if(pi){const prev=window.__pTmp284||pi;const w=function(k){const h=prev.apply(this,arguments);try{if(k!=='arena'||typeof h!=='string')return h;
+ if(UI.arenaAna284!==false){const t=(typeof turnuvaBurada==='function'&&turnuvaBurada(S.sehir))?' •':'';
+  return '<div class="a284g"><button data-a="arenaGit284" data-k="turnuva"><i>🏆</i><b>Turnuva'+t+'</b><small>şöhret, ödül</small></button><button data-a="arenaGit284" data-k="asker"><i>🧑</i><b>Asker al</b><small>sancağa yazdır</small></button><button data-a="arenaGit284" data-k="egitim"><i>🎖</i><b>Eğitim</b><small>talim, ders</small></button><button data-a="arenaGit284" data-k="dovus"><i>🥊</i><b>Dövüş</b><small>arena maçı</small></button></div>';}
+ return '<button class="a284b" data-a="arenaAna284">‹ Arena menüsü</button>'+h;}catch(e){return h;}};
+ window.__pTmp284=w;try{(0,eval)('panelIcerik=window.__pTmp284');}catch(e){}}
+const r0=gfn('render');
+if(r0){const prevR=r0;window.__rTmp284b=function(){try{if(S.panel!=='arena')UI.arenaAna284=null;
+  else if(UI.arenaAna284==null&&UI.arenaSek==='turnuva'&&S.turnuva&&!S.turnuva.bitti&&window.__arDon284)UI.arenaAna284=false;}catch(e){}return prevR.apply(this,arguments);};
+ try{(0,eval)('render=window.__rTmp284b');}catch(e){}}
+document.addEventListener('click',function(ev){try{const b=ev.target.closest&&ev.target.closest('[data-a="arenaGit284"],[data-a="arenaAna284"]');if(!b)return;ev.stopPropagation();ev.preventDefault();
+ if(b.dataset.a==='arenaGit284'){UI.arenaSek=b.dataset.k;UI.arenaAna284=false;}else{UI.arenaAna284=true;}render();}catch(e){}},true);
+}catch(e){}})();
