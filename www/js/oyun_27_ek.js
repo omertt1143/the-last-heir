@@ -124,7 +124,7 @@ function bagla(ad,fab){const f=gfn(ad);if(!f)return;window.__dtTmp283=fab(f);try
 const hs=s=>{let h=7;s=String(s||'');for(let i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))>>>0;return h;};
 const IK='kart/duel/ik/',FX='kart/duel/fx/';
 const im=(n,c)=>`<img class="${c||'d283i'}" src="${IK}${n}.webp" alt="">`;
-const SIL={kilic:'kilic',yatagan:'kilic',pala:'pala',mizrak:'mizrak',gurz:'gurz',balta:'balta',cifte:'cifte'};
+const SIL={kilic:'kilic',yatagan:'yatagan',yay:'yay',pala:'pala',mizrak:'mizrak',gurz:'gurz',balta:'balta',cifte:'cifte'};
 const TIP={'Sabırlı':'sabir','Saldırgan':'saldir','Sinsi':'sinsi'};
 let yuk=0;
 function onyukle(){if(yuk)return;yuk=1;['vurus','blok','kan','yildiz'].forEach(k=>{const i=new Image();i.src=FX+k+'.webp';});}
