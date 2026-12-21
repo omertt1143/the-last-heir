@@ -100,6 +100,7 @@ if(ESKI.length===5){HIKAYE.length=0;HIKAYE.push(ESKI[0],YENI.aile,ESKI[1],YENI.s
 const ESKI_MAP=[0,2,4,6,8];
 function tasima(){if(!S||S.hikaye==null||S.hk206)return;S.hk206=1;if(S.hikaye>0&&S.hikaye<ESKI_MAP.length)S.hikaye=ESKI_MAP[S.hikaye];else if(S.hikaye>=5)S.hikaye=9;}
 bagla('hikayeKontrol',f=>function(){try{tasima();if(!S||!S.intikam||!S.intikam.bitti||!S.hikayeAcildi)return f.apply(this,arguments);
+ if(!(S.uyku149Gun!=null&&S.gun-S.uyku149Gun<=1))return;
  const H=HIKAYE[S.hikaye||0];if(!H)return;const ok=H.kos?H.kos():(H.alt&&H.alt());
  if(ok){S.para+=H.odul.para;try{itibarEkle(H.odul.itibar);}catch(e){}S.hikaye++;const N=HIKAYE[S.hikaye];gunlukYaz('🎯 Rüyanın hedefi tamamlandı: '+H.hedef);
   S.hikayeKart={baslik:H.son?'Rüya gerçek oldu':'Rüya',satir:(N?N.kart:H.kart),odul:`Ödül: ${H.odul.para} akçe, itibar +${H.odul.itibar}.`,dugme:H.son?'Hükmetmeye devam et':'Uyan',son:!!H.son};return;}

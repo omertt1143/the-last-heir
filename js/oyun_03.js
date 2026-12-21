@@ -147,16 +147,22 @@ function bitir(){const a=S.aktif;S.aktif=null;let m='';
  else if(a.tur==='kilic'){const t=a.silah||'kilic',w={t,q:silahKalite(t,a.maden),m:a.maden||undefined};S.yeniSilah=w;kazan('zanaat',20+Math.round(SILAHLAR[t].zor/20));m=`${SILAHLAR[t].gun} gün örsün başındaydın. ${silahAd(w)} hazır. Bu şehirde ≈${silahFiyat(S.sehir,w)} akçe eder.`;}
  else if(a.tur==='calis'){const u=gundelik();S.para+=u;kazan('zanaat',5);m=`Bir gün boyunca bir ustanın yanında ter döktün ve ${u} akçe kazandın.`;}
  else if(a.tur==='oku'){m=kitapBitir(a.kitap);}
- else if(a.tur==='dinlen'){S.say=S.say||{};S.say.dinlen=(S.say.dinlen||0)+1;enerjiYenile(75);S.can=Math.min(100,(S.can??100)+25);m=`Handa bir gün dinlendin. Çarşıdaki fiyatlar biraz değişti.`;if(!S.ruyaGoruldu&&(S.itibar||0)>=60){S.ruyaGoruldu=true;S.ruya={asama:0};m='Han odasında gözlerin kapandı; derin, tuhaf bir uykuya daldın…';}else if(S.ruyaGoruldu&&Math.random()<0.04&&(S.gun-(S.ruyaGun||-99))>=30){S.ruyaGun=S.gun;S.ruya={tip:rastgeleRuya()};m='Gece yine bir rüya gördün…';}if(S.asker.sayi)S.asker.moral=clamp(S.asker.moral+2,0,100);}
+ else if(a.tur==='dinlen'){enerjiYenile(75);S.can=Math.min(100,(S.can??100)+25);m=`Handa bir gün dinlendin. Çarşıdaki fiyatlar biraz değişti.`;{const rm=uykuSonu('Han odasında');if(rm)m=rm;}if(S.asker.sayi)S.asker.moral=clamp(S.asker.moral+2,0,100);}
  S.son={metin:m,chg:fark(a.prev)};kaydet();render();
 }
+/* handa ya da evde uyuyup uyanınca: rüya ve rüya hikâyesinin adımı burada ilerler */
+function uykuSonu(yer){S.say=S.say||{};S.say.dinlen=(S.say.dinlen||0)+1;S.dn149=S.say.dinlen;S.uyku149Gun=S.gun;let m='';
+ if(!S.ruyaGoruldu&&(S.itibar||0)>=60){S.ruyaGoruldu=true;S.ruya={asama:0};m=yer+' gözlerin kapandı; derin, tuhaf bir uykuya daldın…';}
+ else{if(!S.hikayeKart)try{hikayeKontrol();}catch(e){if(window.console)console.error('uykuSonu',e);}
+  if(!S.hikayeKart&&S.ruyaGoruldu&&Math.random()<0.04&&(S.gun-(S.ruyaGun||-99))>=30){S.ruyaGun=S.gun;S.ruya={tip:rastgeleRuya()};m='Gece yine bir rüya gördün…';}}
+ return m;}
 function karsilasma(){
  S.misillemeSavas=false;
  if(!(S.aktif&&S.aktif.deniz)&&(S.husumet||0)>=8&&Math.random()<Math.min(0.4,S.husumet/220)){const ord=orduSay(),ad=rnd(haydutAdlar());S.misillemeSavas=true;S.enc={tip:'haydut',ad:ad+' ve dostları',sayi:Math.max(8,Math.round(ord*0.7)+Math.round(S.husumet/4)),metin:`Öldürdüğün adamların dostları yolunu kesti: "Kanları yerde kalmayacak!" ${ad} intikam için pusu kurmuş.`};return true;}
- if(S.aktif&&S.aktif.deniz){if(Math.random()<0.15){const ord=orduSay();S.enc={tip:'haydut',ad:rnd(['Cezayirli korsan reisi','Maltız korsan','Uskok korsan reisi','Kara Hasan Reis']),sayi:Math.max(10,Math.round(ord*0.6)+8),metin:'Ufukta kara yelkenler! Korsan kadırgası gemine yanaşıyor; kancalar atıldı, güvertede kılıçlar çekildi.'};return true;}return false;}
- if(intikamYolda()){const ord=orduSay();S.enc={tip:'haydut',ad:CETE.reis,sayi:Math.max(25,Math.round(ord*0.9)+10),intikam:true,metin:`Kollarında kızıl akrep dövmeleri... ${CETE.ad} çetesi! Önlerinde, ailenin katili ${CETE.reis} sırıtıyor: "Bir yetim daha mı? Ananın yanına sen de gidersin."`};izKazan();return true;}
- const gq=S.gorevler.find(x=>x.tur==='haydut'&&x.yol.includes(S.aktif.from)&&x.yol.includes(S.aktif.to));
- if(gq){const ad=rnd(haydutAdlar());S.enc={tip:'haydut',ad,sayi:gq.sayi,metin:`Aradığın çete bu! ${ad} ve ${gq.sayi} adamı yolu kesmiş.`};izKazan();return true;}
+ const gq=S.gorevler.find(x=>x.tur==='haydut'&&x.yol.includes(S.aktif.from)&&x.yol.includes(S.aktif.to));const dnz=!!(S.aktif&&S.aktif.deniz);
+ if(dnz&&!intikamYolda()&&!gq){if(Math.random()<0.15){const ord=orduSay();S.enc={tip:'haydut',ad:rnd(['Cezayirli korsan reisi','Maltız korsan','Uskok korsan reisi','Kara Hasan Reis']),sayi:Math.max(10,Math.round(ord*0.6)+8),metin:'Ufukta kara yelkenler! Korsan kadırgası gemine yanaşıyor; kancalar atıldı, güvertede kılıçlar çekildi.'};return true;}return false;}
+ if(intikamYolda()){const ord=orduSay();S.enc={tip:'haydut',ad:CETE.reis,sayi:Math.max(25,Math.round(ord*0.9)+10),intikam:true,metin:`${dnz?'Bir kadırga gemine yanaşıp kanca attı. ':''}Kollarında kızıl akrep dövmeleri... ${CETE.ad} çetesi! Önlerinde, ailenin katili ${CETE.reis} sırıtıyor: "Bir yetim daha mı? Ananın yanına sen de gidersin."`};izKazan();return true;}
+ if(gq){const ad=rnd(haydutAdlar());S.enc={tip:'haydut',ad,sayi:gq.sayi,metin:`Aradığın çete bu! ${ad} ve ${gq.sayi} adamı ${dnz?'kadırgalarıyla gemine yanaştı':'yolu kesmiş'}.`};izKazan();return true;}
  const korkutur=nam()>=2&&S.asker.sayi>=25;const ord=orduSay();
  const olas=(korkutur?0.14:(S.yoldas.some(y=>y.uzm==='izsurme')?0.13:0.2))+(yolHaydutlu(S.aktif.from,S.aktif.to)?0.1:0);
  if(Math.random()>=olas)return false;
