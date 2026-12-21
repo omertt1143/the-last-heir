@@ -101,7 +101,7 @@ try{window.__pTmp281=function(){const o=f.apply(this,arguments);try{const m=Stri
 })();
 ;(function __poz282(){
 if(typeof window==='undefined'||window.__poz282||typeof rakipSVG!=='function')return;window.__poz282=1;
-const HAVE={kabadayi:[8,9],yeniceri:[8,9],korsan:[8,9],bicakci:[8,9],pehlivan:[9],eskrim:[9],arap:[9],dervis:[9],bedevi:[9]};const yuk={};const tut=[];
+const HAVE={kabadayi:[8,9],yeniceri:[8,9],korsan:[8,9],bicakci:[8,9],pehlivan:[8,9],eskrim:[8,9],arap:[8,9],dervis:[8,9],bedevi:[8,9],kizilbas:[8],landsk:[8],moskof:[8],parali:[8],tatar:[8],tatarok:[8],yumruk:[8],yumruk2:[8]};const yuk={};const tut=[];
 const f=rakipSVG;
 try{window.__pTmp282=function(d){let o=f.apply(this,arguments);try{const m=String(o).match(/kart\/duel\/([a-z0-9]+)_\d\.webp/);
  if(m&&d){const st=m[1],H=HAVE[st]||[];d.set280=st;
@@ -148,10 +148,19 @@ bagla('duelloHTML',f=>function(){let h=f.apply(this,arguments);try{const d=S.due
  const t=d.tip;
  if(h.indexOf('sd180bg')>=0){
   const v=hs(S.sehir);let yeni=null;
+  let kis=false;try{kis=mevsim()==='kis';}catch(e){}
+  const col=S.sehir==='halep';
   if(t==='arena')yeni=['','arena_kalabalik','cati_meydan'][v%3];
   else if(t==='turnuva')yeni=['','turnuva_loca'][v%2];
-  else if(t==='cetelider'||t==='cetekapi')yeni='gece_baskin';
-  else if(t==='kale'||t==='kusatma')yeni='kale_duel';
+  else if(t==='cetelider'||t==='cetekapi')yeni=['gece_baskin','gece_kale'][v%2];
+  else if(t==='kale'||t==='kusatma')yeni=['kale_duel','kale_top'][v%2];
+  else if(t==='reis')yeni='tersane';
+  else if(t==='lordmey')yeni='avlu';
+  else if(t==='varis')yeni='harabe';
+  else if(t==='kavga')yeni='han';
+  else if(t==='meydan')yeni='carsi';
+  else if(t==='sokak')yeni=col?'col':kis?'kar':['','carsi','han'][v%3];
+  else if(t!=='ogretici'&&t!=='ogrreis')yeni=col?'col':kis?'kar':['','orman'][v%2];
   if(yeni)h=h.replace(/url\(kart\/arka\/[a-z_]+\.jpg\)/,`url(kart/arka/${yeni}.jpg)`);
   if(t==='arena'||t==='turnuva'||t==='meydan'){const kotu=d.bitti?!d.zafer:(d.canMax&&d.can/d.canMax<.4);
    h=h.replace(/(<div class="sd180bg[^>]*><\/div>)/,`$1<div class="d283sey ${kotu?'sonuk':''}" style="background-image:url(kart/arka/${kotu?'sey_sonuk':'sey_coskulu'}.jpg)"></div>`);}}
