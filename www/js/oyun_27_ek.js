@@ -99,3 +99,19 @@ const gor={},tut=window.__poz281t=[];
 const f=rakipSVG;
 try{window.__pTmp281=function(){const o=f.apply(this,arguments);try{const m=String(o).match(/kart\/duel\/([a-z0-9]+)_\d\.webp/);if(m&&!gor[m[1]]){gor[m[1]]=1;for(let k=1;k<=7;k++){const im=new Image();im.decoding='async';im.onload=()=>{tut.push(im);};im.src='kart/duel/'+m[1]+'_'+k+'.webp';}}}catch(e){}return o;};(0,eval)('rakipSVG=window.__pTmp281');}catch(e){}
 })();
+;(function __poz282(){
+if(typeof window==='undefined'||window.__poz282||typeof rakipSVG!=='function')return;window.__poz282=1;
+const HAVE={kabadayi:[8,9],yeniceri:[8,9],korsan:[8],bicakci:[8]};const yuk={};const tut=[];
+const f=rakipSVG;
+try{window.__pTmp282=function(d){let o=f.apply(this,arguments);try{const m=String(o).match(/kart\/duel\/([a-z0-9]+)_\d\.webp/);
+ if(m&&d){const st=m[1],H=HAVE[st]||[];d.set280=st;
+  if(H.length&&!yuk[st]){yuk[st]=1;H.forEach(k=>{const im=new Image();im.decoding='async';im.onload=()=>tut.push(im);im.src='kart/duel/'+st+'_'+k+'.webp';});}
+  const A=d.faz==='sonuc'?d.anim:null;let k=0;
+  if(d.bitti&&d.zafer&&H.indexOf(8)>=0)k=8;
+  else if(!d.bitti&&!A&&d.hamle==='acik'&&d.kalan!=null&&d.kalan<=2&&H.indexOf(9)>=0)k=9;
+  if(k)o=String(o).replace(/kart\/duel\/([a-z0-9]+)_\d\.webp/g,'kart/duel/$1_'+k+'.webp');}}catch(e){}return o;};(0,eval)('rakipSVG=window.__pTmp282');}catch(e){}
+const KR=d=>d&&d.bitti&&d.zafer&&!['ogretici','ogrreis','turnuva','arena','meydan','saf'].includes(d.tip);
+try{new MutationObserver(ms=>{ms.forEach(m=>m.addedNodes.forEach(n=>{if(!n||n.id!=='s134')return;setTimeout(()=>{try{const d=S&&S.duello;const kr=n.querySelector('.d280kr');if(!kr||!KR(d))return;const H=HAVE[d.set280]||[];if(H.indexOf(8)>=0&&!kr.querySelector('.d282f')){const im=document.createElement('img');im.className='d282f';im.src='kart/duel/'+d.set280+'_8.webp';im.alt='';kr.insertBefore(im,kr.firstChild);}}catch(e){}},0);}));}).observe(document.body,{childList:true});}catch(e){}
+document.addEventListener('click',e=>{const b=e.target&&e.target.closest&&e.target.closest('[data-d280]');if(!b)return;const k=b.getAttribute('data-d280');if(!/^(af|esir|oldur)$/.test(k))return;const ov=document.getElementById('s134');const ic=ov&&ov.querySelector('.s134i');if(ic){ic.innerHTML='<img class="d282k" src="kart/duel/karar_'+k+'.jpg" alt="">';}},true);
+const st=document.createElement('style');st.textContent='.d282f{display:block;margin:0 auto 4px;max-height:110px;width:auto}.d282k{width:100%;border-radius:12px;display:block}.s134i:has(.d282k){font-size:0;margin-bottom:6px}';document.head.appendChild(st);
+})();
