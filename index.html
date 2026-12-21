@@ -17199,8 +17199,8 @@ function NL(){const n=S.nl185=S.nl185||{};
  if(!n.L){n.L=F0.map(f=>f[0]);n.F={};F0.forEach(([id,,,sh],i)=>n.F[id]={sh,g:Math.max(2,40-i*2+Math.floor(R()*5)),y:Math.floor(R()*6)+i%4});n.nam=0;n.haber=[];n.yerel={};n.son=gun();n.ay=gun();n.g=0;n.y=0;}
  return n;}
 const sira=()=>{const i=NL().L.indexOf('BEN');return i<0||i>=20?0:i+1;};
-const namGerek=r=>r<=1?80:r<=3?55:r<=6?30:0;
-const rakipGuc=r=>21-r;   /* 1..20 */
+const namGerek=r=>r<=1?180:r<=3?120:r<=6?70:30;
+const rakipGuc=r=>21-r+(r<=3?(4-r)*2:0);   /* 1..20 */
 function yerel(c){const n=NL();let l=n.yerel[c];if(!l||gun()-l.t>30&&l.yenik){const k=kulOf(c);l=n.yerel[c]={ad:sec(LAK)+' '+sec(AD[k]||AD.osm),st:sec(Object.keys(STIL)),t:gun(),yenik:0};}return l;}
 function haber(m){const n=NL();n.haber.unshift({g:gun(),m});n.haber=n.haber.slice(0,6);}
 function burada(){const n=NL(),c=S.sehir;return n.L.slice(0,20).map((id,i)=>({id,r:i+1})).filter(o=>o.id!=='BEN'&&n.F[o.id].sh===c);}
@@ -23371,6 +23371,76 @@ body.tv243acik #nav,body.tv243acik #topbar{visibility:hidden}
 .dsonuc canvas.tv243c{width:100%;height:36vh;display:block;border-radius:8px}`;
 document.head.appendChild(cs);
 })();
+
+
+/* ===== GRUP A: şehir menüsü resim dışı, öğretici bir kez, Han İşverenler ===== */
+(function(){try{
+const st=document.createElement('style');st.textContent=`
+body.sd228 #app .sd228t{display:none!important}
+body.sd228 #app .win .sh200k{display:grid!important;grid-template-columns:repeat(4,1fr);gap:6px;margin:6px 0}
+body.sd228 #app .win .sh200k button{min-height:50px!important}
+body.sd228 #app .win .sh200p{border-top:1px dashed rgba(224,179,84,.4);padding-top:6px}`;
+document.head.appendChild(st);
+/* öğretici/hedef şeridi: her metin yalnız bir kez, ilk görüşten 75 sn */
+const g=a=>{try{return (0,eval)('typeof '+a+'==="function"?'+a+':null');}catch(e){return null;}};
+const f=g('hedefSeritHTML');
+if(f){window.__hsB=function(){let h='';try{h=f.apply(this,arguments)||'';}catch(e){return '';}
+ if(!h||typeof S==='undefined'||!S)return h;
+ const k=h.replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim().slice(0,90);if(!k)return h;
+ S.seritT=S.seritT||{};const n=Date.now();if(!S.seritT[k])S.seritT[k]=n;
+ if(n-S.seritT[k]>75000)return '';return h;};
+ try{(0,eval)('hedefSeritHTML=window.__hsB');}catch(e){}}
+/* Han: İşverenler düğmesi */
+const hf=g('hanHTML');
+if(hf){window.__hhB=function(){let h=hf.apply(this,arguments);try{if(typeof UI!=='undefined'&&!UI.hanSek&&typeof h==='string'&&h.indexOf('class="chips hanhub"')>=0&&h.indexOf('data-iv="1"')<0){
+ h=h.replace('<div class="chips hanhub">','<div class="chips hanhub"><button class="chip" data-iv="1" data-a="krl" data-t="han159" data-k="kisi">💼 İşverenler<small>iş ver, görev al</small></button>');}}catch(e){}return h;};
+ try{(0,eval)('hanHTML=window.__hhB');}catch(e){}}
+}catch(e){}})();
+
+/* ===== ARKA SOKAK v2: beceriye dayalı yeni mekanikler (kilit refleksi, nöbetçi bakışı) ===== */
+(function(){try{if(typeof document==='undefined'||window.__amg0)return;window.__amg0=1;
+const st=document.createElement('style');st.textContent='#amg{position:fixed;inset:0;z-index:410;background:rgba(0,0,0,.86);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:18px;color:#f3e2b8;text-align:center;touch-action:manipulation}#amg h3{margin:0;font-size:22px}#amg p{margin:0;font-size:14px;opacity:.9;max-width:340px}#amg .ab{position:relative;width:min(88vw,360px);height:38px;border:2px solid #c9a227;border-radius:19px;background:#2a1a0c;overflow:hidden}#amg .az{position:absolute;top:0;bottom:0;background:rgba(80,200,90,.55)}#amg .am{position:absolute;top:-2px;width:6px;bottom:-2px;background:#fff;box-shadow:0 0 8px #fff}#amg .ag{font-size:84px;line-height:1;transition:filter .15s}#amg .ag.bak{filter:drop-shadow(0 0 18px #e33)}#amg .ag.yok{filter:drop-shadow(0 0 18px #3c5);opacity:.75}#amg .al{font-weight:800;font-size:17px;min-height:22px}#amg .as{width:min(88vw,360px);height:8px;border-radius:4px;background:#2a1a0c;overflow:hidden}#amg .as i{display:block;height:100%;background:#c9a227}#amg button{padding:15px 40px;font-size:21px;border-radius:12px;border:2px solid #c9a227;background:#c9a227;color:#2b1a08;font-weight:800}';document.head.appendChild(st);
+let gec=0,acik=0;
+const bitir=(o,msg,cb)=>{o.querySelector('.al').textContent=msg;setTimeout(()=>{o.remove();acik=0;cb();},700);};
+function pin(baslik,ipucu,w,hiz,cb){acik=1;const c=.2+Math.random()*.6;const o=document.createElement('div');o.id='amg';
+ o.innerHTML=`<h3>${baslik}</h3><p>${ipucu}</p><div class="ab"><div class="az" style="left:${(c-w/2)*100}%;width:${w*100}%"></div><div class="am"></div></div><button>TIK</button><div class="al"></div>`;
+ document.body.appendChild(o);const m=o.querySelector('.am');const t0=performance.now();let p=0,bit=0;
+ (function fr(t){if(bit)return;const u=((t-t0)/hiz)%2;p=u<1?u:2-u;m.style.left='calc('+(p*100)+'% - 3px)';requestAnimationFrame(fr);})(t0);
+ const son=()=>{if(bit)return;bit=1;const d=Math.abs(p-c),ok=d<=w/2,q=ok?.7+.3*(1-d/(w/2)):0;bitir(o,ok?(q>.9?'Tık! Mükemmel.':'Tık. Pim oturdu.'):'Kaydı…',()=>cb(q));};
+ o.querySelector('button').addEventListener('click',son);o.addEventListener('pointerdown',e=>{if(e.target.tagName!=='BUTTON')son();});}
+function bakis(baslik,ipucu,yesil,cb){acik=1;const o=document.createElement('div');o.id='amg';
+ o.innerHTML=`<h3>${baslik}</h3><p>${ipucu}</p><div class="ag bak">👁</div><div class="as"><i style="width:100%"></i></div><button>GEÇ!</button><div class="al">Bakıyor… bekle</div>`;
+ document.body.appendChild(o);const g=o.querySelector('.ag'),L=o.querySelector('.al'),B=o.querySelector('.as i');
+ let yok=false,bit=0,ts=performance.now(),kal=0,faz0=performance.now(),sure=700+Math.random()*500;const LIM=7000;
+ function sonra(q,msg){if(bit)return;bit=1;bitir(o,msg,()=>cb(q));}
+ (function dongu(t){if(bit)return;const gec_=t-ts;B.style.width=Math.max(0,100-gec_/LIM*100)+'%';
+  if(gec_>=LIM){sonra(0,'Vakit doldu…');return;}
+  if(t-faz0>=sure){yok=!yok;faz0=t;sure=yok?yesil*(.8+Math.random()*.5):600+Math.random()*700;g.className='ag '+(yok?'yok':'bak');g.textContent=yok?'🙈':'👁';L.textContent=yok?'Başını çevirdi — ŞİMDİ!':'Bakıyor… bekle';}
+  requestAnimationFrame(dongu);})(ts);
+ const tik=()=>{if(bit)return;if(yok){const kalan=Math.max(0,1-(performance.now()-faz0)/(yesil*1.1));sonra(.6+.4*kalan,'Sıvıştın!');}else sonra(0,'Gördü!');};
+ o.querySelector('button').addEventListener('click',tik);o.addEventListener('pointerdown',e=>{if(e.target.tagName!=='BUTTON')tik();});}
+const gec2=(b)=>{gec=1;try{b.click();}catch(e){}gec=0;};
+window.addEventListener('click',ev=>{try{if(gec||acik)return;const b=ev.target&&ev.target.closest&&ev.target.closest('[data-sz],[data-gi]');if(!b||b.disabled)return;
+ const z=b.dataset.sz,g=b.dataset.gi;
+ /* 2) KAÇAKÇILIK: nöbetçinin bakışı */
+ if(z==='kh'&&b.dataset.k==='gizle'){const K=UI.sz186;if(!K||K.faz!=='nokta')return;ev.stopImmediatePropagation();ev.preventDefault();
+  bakis('🙈 Yükü gizle','Muhafız bakarken bekle. Başını çevirince GEÇ! de. Erken davranırsan yakalanırsın.',Math.max(450,900-((S.beceri&&S.beceri.izsurme)||0)*-3),q=>{
+   const N=K.noktalar&&K.noktalar[K.ni];if(q>0){K.supe=0;if(q>.8&&N)N.m='yorgun';}else{K.supe=(K.supe||0)+18;}gec2(b);});return;}
+}catch(e){window.__amgErr=String(e&&e.stack||e).slice(0,240);}},true);
+}catch(e){}})();
+
+/* ===== GRUP C: sahte evrak süreli bakış, kütüphanede eski kayıtlar ===== */
+(function(){try{if(typeof document==='undefined'||window.__grc0)return;window.__grc0=1;
+const st=document.createElement('style');st.textContent='.sev-sure{margin:6px 0;height:8px;border-radius:4px;background:#2a1a0c;overflow:hidden}.sev-sure i{display:block;height:100%;background:#c9a227;transition:width .2s linear}.sev-yz{text-align:center;font-weight:800;color:#e8c25a;font-size:13px}.ekayit{width:100%;margin:8px 0;padding:12px;border-radius:12px;border:1.5px solid rgba(224,179,84,.7);background:rgba(40,26,12,.8);color:#f3e2b8;font:inherit;font-weight:700}';document.head.appendChild(st);
+let kz=null;
+/* kütüphane / ev paneli: eski haber kayıtları */
+const g=a=>{try{return (0,eval)('typeof '+a+'==="function"?'+a+':null');}catch(e){return null;}};
+try{const o=PANEL_YAP.evim;if(o){PANEL_YAP.evim=function(){let h=o.apply(this,arguments);try{if(typeof h==='string'&&h.indexOf('data-ekayit')<0)h+='<button class="ekayit" data-ekayit="1">📚 Eski kayıtlar (haberler)</button>';}catch(e){}return h;};}}catch(e){}
+document.addEventListener('click',ev=>{try{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-ekayit]');if(!b)return;ev.preventDefault();ev.stopPropagation();
+ const A=(S.haberArsiv||[]).slice(-40).reverse();let p=document.getElementById('hb212p');if(p)p.remove();p=document.createElement('div');p.id='hb212p';
+ const e=s=>String(s).replace(/[<>&]/g,'');
+ p.innerHTML='<div class="hbk"><h4>📚 Eski kayıtlar</h4>'+(A.length?A.map(x=>'<p><i>'+e(x.i||'📜')+'</i>'+e(x.m)+'</p>').join(''):'<p>Henüz kayıt yok.</p>')+'<button class="hbt">Kapat</button></div>';document.body.appendChild(p);p.querySelector('.hbt').onclick=()=>p.remove();}catch(e){}},true);
+}catch(e){}})();
 
 </script>
 <script>
