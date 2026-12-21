@@ -80,7 +80,7 @@ function arayuz(){try{
  const N=UI.nokta218;if(harita()&&!yol&&N){const A=S.poz218||CITIES[S.sehir];const g=Math.max(1,Math.round(gunNokta(A,N)));const gd=Math.ceil(g*gunlukGider());const c=enYakin(N.x,N.y);
   el('sd218k',`<b>📍 Buraya git</b><p>${CA(c)} yakınları · ${g} gün · ≈${gd} akçe. Varınca orada ⛺ ordugâh kurarsın.</p><div class="bb"><button data-sd="git" class="ana">🚶 Yola çık</button><button data-sd="iptal">✕</button></div>`);}
  else if(harita()&&!yol&&S.poz218&&!S.hedef&&!S.hedefYer){const c=enYakin(S.poz218.x,S.poz218.y);
-  el('sd218k',`<b>⛺ Ordugâhtasın</b><p>${CA(c)} yakınlarında. Haritada bir şehre, yere ya da boş bir noktaya dokun.</p><div class="bb"><button data-sd="bekle">⏳ 1 gün bekle</button><button data-sd="sehir" class="ana">🏙 ${CA(c)}'e git</button></div>`);}
+  el('sd218k',`<b>⛺ Ordugâhtasın</b><p>${CA(c)} yakınlarında. Haritada bir şehre, yere ya da boş bir noktaya dokun.</p><div class="bb"><button data-sd="bekle">⏳ 1 gün bekle</button><button data-sd="sehir" class="ana">🏙 ${ekTR(CA(c),'ye')} git</button></div>`);}
  else el('sd218k',null);
  if(!(harita()&&!yol&&N))el('sd218p',null);
  /* kovalamaca kartı */

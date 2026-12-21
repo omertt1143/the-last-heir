@@ -90,7 +90,7 @@ function islem(d){const c=S.sehir,y=YR(),B=BK(),k=d.k;
  if(k==='sek'){UI.arkaSek=d.v;return null;}
  if(k==='mevYatir'||k==='mevYatirHepsi'){const n=k==='mevYatir'?+d.n:Math.floor(S.para/2/100)*100;if(!(n>0)||S.para<n)return null;S.para-=n;const m=B.mev[c]=B.mev[c]||{t:0,sahip:sahipOf(c),faiz:0};m.sahip=sahipOf(c);m.t+=n;return `🏦 ${fmt(n)} akçe ${CITIES[c].ad} sarrafının sandığına yattı. Defter mühürlendi.`;}
  if(k==='mevCek'){const m=B.mev[c];if(!m||!(m.t>0))return null;const t=Math.round(m.t);S.para+=t;delete B.mev[c];kazan('ticaret',4);return `📤 ${fmt(t)} akçeyi (faiz dahil) geri aldın.`;}
- if(k==='bankaAc'){const f=bankaBedel(c);if(B.bank[c]||S.para<f||nam()<2)return null;S.para-=f;B.bank[c]={sahip:sahipOf(c),halk:Math.round(1500*bn(c)),bas:gun(),muhafiz:false};itibarEkle(60);kazan('ticaret',20);return `🏦 ${CITIES[c].ad}'da kendi bankanı açtın! Halk paralarını sana emanet etmeye başladı.`;}
+ if(k==='bankaAc'){const f=bankaBedel(c);if(B.bank[c]||S.para<f||nam()<2)return null;S.para-=f;B.bank[c]={sahip:sahipOf(c),halk:Math.round(1500*bn(c)),bas:gun(),muhafiz:false};itibarEkle(60);kazan('ticaret',20);return `🏦 ${ekTR(CITIES[c].ad,'de')} kendi bankanı açtın! Halk paralarını sana emanet etmeye başladı.`;}
  if(k==='bankaMuh'){const k2=B.bank[c];if(!k2||k2.muhafiz||S.para<800*bn(c))return null;S.para-=800*bn(c);k2.muhafiz=true;return '🛡 Bankanın kapısına muhafızlar dikildi.';}
  if(k==='bankaBuyut'){const k2=B.bank[c];const sv=k2?(k2.sv||0):0,mal=Math.round(4000*bn(c)*Math.pow(1.4,sv));if(!k2||sv>=10||S.para<mal)return null;if(!k2.h0)k2.h0=k2.halk;S.para-=mal;k2.sv=sv+1;k2.halk=Math.round(k2.halk+k2.h0*0.25);return '➕ Banka şubesi büyüdü (seviye '+k2.sv+'); halk mevduatı arttı.';}
  if(k==='dovus'){const T=[['Çırak',50,150,10,1,0],['Usta',200,620,14,2,30],['Kanlı çukur',800,3200,19,3,80]][+d.n];if(!T||S.para<T[1]||y.saygi<T[5]||(S.can??100)<=25)return null;S.para-=T[1];heatEkle(4);const L=kulIsim(c).h,ad=rnd(L)+' ('+T[0]+')';
@@ -101,7 +101,7 @@ function islem(d){const c=S.sehir,y=YR(),B=BK(),k=d.k;
  if(k==='ksat'){const g=d.g,K=KACAK[g];if(!K||!(y.kacak[g]>0))return null;const f=Math.round(kfiyat(c,g)*0.9*(y.lider[c]?1.1:1));
   if(Math.random()<yakalanma(c)){const z=80+bn(c)*40;y.kacak[g]--;S.para=Math.max(0,S.para-z);heatEkle(15);return `🚨 Alıcı muhbirmiş! ${K.ad} müsadere edildi, ${z} akçe ceza.`;}
   y.kacak[g]--;S.para+=f;heatEkle(3);y.saygi++;const ort=y.maliyet&&y.maliyet[g]?y.maliyet[g]:0;kazan('ticaret',3);return `${K.ik} ${K.ad} sattın: +${f} akçe${ort?` (kâr ${isaret(f-Math.round(ort))})`:''}.`;}
- if(k==='atKur'){if(y.atolye[c]||S.para<atBedel(c)||y.saygi<10)return null;S.para-=atBedel(c);y.atolye[c]={sahip:sahipOf(c),is:null};heatEkle(4);return `🔨 ${CITIES[c].ad}'da gizli bir mahzene tezgâh kurdun. Artık ham kaçak malı işleyebilirsin.`;}
+ if(k==='atKur'){if(y.atolye[c]||S.para<atBedel(c)||y.saygi<10)return null;S.para-=atBedel(c);y.atolye[c]={sahip:sahipOf(c),is:null};heatEkle(4);return `🔨 ${ekTR(CITIES[c].ad,'de')} gizli bir mahzene tezgâh kurdun. Artık ham kaçak malı işleyebilirsin.`;}
  if(k==='uret'){const A=y.atolye[c],R=RECETE[d.g];if(!A||A.is||!R||S.para<R.para||urunSay()+R.adet>URUN_CAP)return null;if(!Object.keys(R.gir).every(g=>(y.kacak[g]||0)>=R.gir[g]))return null;Object.keys(R.gir).forEach(g=>{y.kacak[g]-=R.gir[g];});S.para-=R.para;A.is={r:d.g,bit:gun()+R.gun,adet:R.adet,top:R.gun};heatEkle(2);kazan('ticaret',2);return `${R.ik} ${R.ad} partisi tezgâha sürüldü; ${R.gun} gün sonra ${R.adet} adet hazır.`;}
  if(k==='rusvet'){const g=d.g;if(!KACAK[g]||!(y.kacak[g]>0))return null;y.kacak[g]--;heatEkle(-8);return `🎁 ${KACAK[g].ad} subaşının kapısına bırakıldı; aranman düştü (${Math.round(y.heat)}/100).`;}
  if(k==='kbSat'){const r=d.g,R=RECETE[r];if(!R||!(y.urun[r]>0))return null;let n=d.n==='h'?y.urun[r]:1;n=Math.min(n,y.urun[r]);let top=0;for(let i=0;i<n;i++){top+=Math.round(kbfiyat(c,r)*(y.lider[c]?1.1:1));y.kbs[c+'|'+r]=(y.kbs[c+'|'+r]||0)+1;}
@@ -115,7 +115,7 @@ function islem(d){const c=S.sehir,y=YR(),B=BK(),k=d.k;
  if(k==='meydan'){const C=cete(c);if(y.lider[c]||(S.can??100)<=30||meydanEksik(c))return null;heatEkle(6);duelloBaslat({tip:'cetelider',ad:C.lider,hasar:18+bn(c)*2,sure:2.6,ek:Math.max(0,3+Math.floor(C.n/12)-(y.bilgi.zehir?1:0)),cete:c});return undefined;}
  if(k==='ceteBuyut'){const C=cete(c);if(!y.lider[c]||S.para<300)return null;S.para-=300;C.n+=4;return `➕ Çeteye dört yeni adam katıldı (${C.n}).`;}
  if(k==='soygun'){const C=cete(c);if(!y.lider[c]||C.n<8||gun()-(C.sg||-99)<10||gun()-(y.sgSon||-99)<3)return null;C.sg=gun();y.sgSon=gun();const sh=clamp(0.45+C.n/80+(y.bilgi.barutk?0.05:0)+(y.bilgi.kilit?0.05:0)-y.heat/300,0.2,0.9);heatEkle(20);
-  if(Math.random()<sh){const g=Math.round((150+Math.random()*250)*bn(c)*(1+C.n/80));S.para+=g;y.saygi+=3;return `🌙 ${CITIES[c].ad}'ın zengin depolarından biri soyuldu: +${fmt(g)} akçe!`;}
+  if(Math.random()<sh){const g=Math.round((150+Math.random()*250)*bn(c)*(1+C.n/80));S.para+=g;y.saygi+=3;return `🌙 ${ekTR(CITIES[c].ad,'in')} zengin depolarından biri soyuldu: +${fmt(g)} akçe!`;}
   const z=Math.min(C.n-4,2+Math.floor(Math.random()*3));C.n=Math.max(5,C.n-z);return `🚨 Baskın ters gitti; nöbetçiler tuttu. ${z} adam yitirdin.`;}
  if(k==='borcAl'){const C=cete(c);if(y.tefeci||!C.tefeci||y.lider[c]||!(+d.n>0))return null;const n=+d.n;S.para+=n;y.tefeci={ana:n,faiz:Math.round(n*0.25),vade:gun()+30,sehir:c,gecik:0};return `💸 Tefeci ${n} akçeyi saydı: "Otuz gün sonra ${fmt(n+Math.round(n*0.25))}. Unutursan biz hatırlatırız."`;}
  if(k==='borcOde'){const t=y.tefeci;if(!t||S.para<t.ana+t.faiz)return null;S.para-=t.ana+t.faiz;y.tefeci=null;y.saygi+=2;return '💰 Tefecinin borcunu kapattın. Adamları geri çekildi.';}
@@ -124,7 +124,7 @@ function islem(d){const c=S.sehir,y=YR(),B=BK(),k=d.k;
 function dSonuc(z,d){const y=YR();
  if(d.tip==='sokak'){if(z){S.para+=d.odul;y.saygi+=d.sg;heatEkle(5);kazan('dovus',14);return `🥊 ${d.ad} yere serildi! Bahisçiler seni omuzladı: +${fmt(d.odul)} akçe, saygı +${d.sg}.`;}S.can=Math.max(5,(S.can??100)-15);kazan('dovus',6);return `🥊 ${d.ad} seni yere serdi. Giriş ücreti gitti, can −15.`;}
  if(d.tip==='cetelider'){const C=cete(d.cete);if(z){y.lider[d.cete]=true;C.il=100;y.saygi+=25;heatEkle(15);itibarEkle(30);kazan('dovus',22);let ek='';if(liderSay()>=7&&!y.kart){y.kart=1;S.hikayeKart={baslik:'Yeraltı Kralı',satir:['Yedi şehrin arka sokaklarında adın fısıltıyla anılıyor.','Subaşılar sana değil, sen onlara selam bekletiyorsun.'],odul:'Haraç ve tefeci gelirin artık bir devlet hazinesi gibi.',dugme:'Devam et'};}
-   return `🏴 ${d.ad} toza düştü. Adamları sana bağlılık yemini etti: artık ${CITIES[d.cete].ad}'ın yeraltı reisi sensin!${ek}`;}
+   return `🏴 ${d.ad} toza düştü. Adamları sana bağlılık yemini etti: artık ${ekTR(CITIES[d.cete].ad,'in')} yeraltı reisi sensin!${ek}`;}
   C.il=Math.max(0,C.il-20);S.para=Math.max(0,S.para-150);S.can=Math.max(5,(S.can??100)-20);return `⚔ ${d.ad} seni ezdi; cebin boşaltıldı (−150 akçe), can −20.`;}
  return null;}
 const _db=duelloBitir;
@@ -146,7 +146,7 @@ function yeraltiGun(){const y=YR();
  if(y.heat>=90&&Math.random()<0.05){const z=Math.min(S.para,Math.round(100+S.para*0.12));S.para-=z;Object.keys(y.kacak).forEach(g=>y.kacak[g]=0);y.heat=40;let ek='';const L=Object.keys(y.lider).filter(c=>y.lider[c]);if(L.length&&Math.random()<0.35){const c=rnd(L);y.lider[c]=false;ek=` ${CITIES[c].ad} çetesinin başı yakalandı; mahalle elinden gitti.`;}
   const m=`🚨 Subaşı büyük bir baskın düzenledi! Kaçak yükün müsadere, ${fmt(z)} akçe ceza.${ek}`;gunlukYaz(m);S.raporlar.unshift({gun:gun(),m});toast(m);}
  /* evlilik torunları */
- (S.evlilik85||[]).forEach(e=>{if((e.torun||0)<2&&gun()-e.gun>=420+(e.torun||0)*500&&Math.random()<0.02){e.torun=(e.torun||0)+1;const cins=Math.random()<0.5?'k':'e',havuz=(typeof ADLAR!=='undefined'&&ADLAR[cins]&&(ADLAR[cins].osm||ADLAR[cins][Object.keys(ADLAR[cins])[0]]))||['Yavuz','Aslı'];const ad=rnd(havuz.filter(a=>!(S.cocuklar||[]).some(c=>c.ad===a)))||rnd(havuz);S.cocuklar=S.cocuklar||[];if(!S.cocuklar.some(c=>c.ad===ad)){S.cocuklar.push({ad,cins,dogum:gun(),torun:true});const m=`👶 ${e.ad}'ın ${e.aile} ailesinden evliliği meyve verdi: torunun ${ad} doğdu.`;gunlukYaz(m);toast(m);}}});}
+ (S.evlilik85||[]).forEach(e=>{if((e.torun||0)<2&&gun()-e.gun>=420+(e.torun||0)*500&&Math.random()<0.02){e.torun=(e.torun||0)+1;const cins=Math.random()<0.5?'k':'e',havuz=(typeof ADLAR!=='undefined'&&ADLAR[cins]&&(ADLAR[cins].osm||ADLAR[cins][Object.keys(ADLAR[cins])[0]]))||['Yavuz','Aslı'];const ad=rnd(havuz.filter(a=>!(S.cocuklar||[]).some(c=>c.ad===a)))||rnd(havuz);S.cocuklar=S.cocuklar||[];if(!S.cocuklar.some(c=>c.ad===ad)){S.cocuklar.push({ad,cins,dogum:gun(),torun:true});const m=`👶 ${ekTR(e.ad,'in')} ${e.aile} ailesinden evliliği meyve verdi: torunun ${ad} doğdu.`;gunlukYaz(m);toast(m);}}});}
 const _gi=gunIsle;gunIsle=function(){const r=_gi.apply(this,arguments);try{if(S&&S.ekran==='oyun'){bankaGun();yeraltiGun();}}catch(e){if(window.console)console.error('a85',e);}return r;};
 /* yüklü yolculuk: kapıda gümrük baskını */
 const _bt=bitir;bitir=function(){const a=S.aktif,yol=a&&a.tur==='yol';const r=_bt.apply(this,arguments);try{if(yol&&S.sehir&&kacakSay()>0){const y=YR(),c=S.sehir;if(!y.lider[c]&&Math.random()<yakalanma(c)*1.6){const z=Math.round(kacakSay()*0.6);let k=z;Object.keys(y.kacak).forEach(g=>{const t=Math.min(y.kacak[g],k);y.kacak[g]-=t;k-=t;});heatEkle(12);const ceza=Math.min(S.para,100+bn(c)*40);S.para-=ceza;const m=`🚨 ${CITIES[c].ad} kapısında gümrükçüler yükünü yokladı: ${z} parça kaçak mal müsadere, ${ceza} akçe ceza.`;gunlukYaz(m);S.son={metin:m,chg:[]};toast(m);}}}catch(e){}return r;};
@@ -161,7 +161,7 @@ function evlen(d){const c=S.sehir,i=(S.cocuklar||[]).findIndex(x=>x.ad===d.ad);c
  else if(d.g==='tuccar'){const k=700+Math.floor(Math.random()*1100);S.para+=k;kazan('ticaret',8);ek=`Gelin ailesi ${fmt(k)} akçe çeyiz gönderdi.`;}
  else{const C=cete(c);C.il=clamp(C.il+35,0,100);YR().saygi+=6;heatEkle(-12);ek='Mahalle çetesiyle kan bağı kuruldu; sokaklar sana daha güvenli.';}
  S.evlilik85=S.evlilik85||[];S.evlilik85.push({ad:x.ad,gun:gun(),aile:A[1].toLowerCase(),sehir:c,torun:0});
- return `💍 ${x.ad} ${CITIES[c].ad}'da ${A[1].toLowerCase()}yle evlendi. ${ek} Torun müjdesi yıllar içinde gelebilir.`;}
+ return `💍 ${x.ad} ${ekTR(CITIES[c].ad,'de')} ${A[1].toLowerCase()}yle evlendi. ${ek} Torun müjdesi yıllar içinde gelebilir.`;}
 /* ---------------- ARAYÜZE BAĞLA ---------------- */
 BINALAR.push({k:'arka',ad:'Arka sokaklar',i:'🕳',sahne:'meyhane'},{k:'banka',ad:'Banka · Sarraf',i:'🏦',sahne:'divan'});
 const _pi=panelIcerik;

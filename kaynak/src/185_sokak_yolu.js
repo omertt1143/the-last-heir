@@ -48,14 +48,14 @@ function dovusBaslat(o){/* o: {ad,st,r(0=yerel)} */
 function sonuc185(z,d){const n=NL();n.son=gun();let m='';
  if(d.namli185==='yerel'){const l=yerel(S.sehir);
   if(z){l.yenik=1;n.nam+=5;SRP(10);n.g++;YR().saygi+=2;heat(3);try{kazan('dovus',12);}catch(e){}
-   const once=sira();if(!once){n.L=n.L.filter(x=>x!=='BEN');n.L.splice(19,0,'BEN');haber(`${shAd(S.sehir)}'ın mahalle şampiyonu ${l.ad} yere serildi. Yeni bir isim listeye girdi: #20 ${S.ad}.`);}
+   const once=sira();if(!once){n.L=n.L.filter(x=>x!=='BEN');n.L.splice(19,0,'BEN');haber(`${ekTR(shAd(S.sehir),'in')} mahalle şampiyonu ${l.ad} yere serildi. Yeni bir isim listeye girdi: #20 ${S.ad}.`);}
    m=`🥊 ${l.ad} yere serildi! Bahisçiler omzunda taşıdı: +${fmt(d.odul)} akçe, sokak namı +5.`+(once?'':`\n🏆 Artık Namlılar listesindesin: #20. Şimdi bir üsttekilere meydan okuyabilirsin.`);}
   else{n.y++;m=`🥊 ${l.ad} seni yere serdi. Can −15. Mahalle güldü; biraz toparlanıp yeniden dene.`;}
   return m;}
  const F=n.F[d.namli185],id=d.namli185,i=n.L.indexOf(id),ad=FD[id].ad;
  if(z){F.y++;n.g++;SRP(15+Math.round((21-(i+1))*1.5));const ns=3+Math.round((21-(i+1))/3);n.nam+=ns;YR().saygi+=3;heat(4);try{kazan('dovus',16);}catch(e){}
   n.L=n.L.filter(x=>x!=='BEN');n.L.splice(i,0,'BEN');const yeni=sira();
-  haber(`${shAd(S.sehir)}'da ${S.ad}, ${ad}'i yere serdi. Artık #${yeni}.`);
+  haber(`${ekTR(shAd(S.sehir),'de')} ${S.ad}, ${ekTR(ad,'yi')} yere serdi. Artık #${yeni}.`);
   m=`🏆 ${ad} toza düştü! Bahisçiler çıldırdı: +${fmt(d.odul)} akçe, sokak namı +${ns}.\nArtık Namlılar listesinde #${yeni}'sın.`;
   if(yeni===1){n.unvan=1;m+=`\n👑 Sokakların Sultanı sensin. Her şehrin arka sokağında adın fısıltıyla anılıyor.`;try{S.hikayeKart={baslik:'Sokakların Sultanı',satir:['Demir yumruklar, kanlı bıçaklar, hepsi önünde eğildi.','Bundan sonra seni yenen, senin yerini alacak.'],odul:'Namlılar listesinin bir numarası sensin.',dugme:'Devam et'};}catch(e){}}}
  else{F.g++;n.y++;n.nam=Math.max(0,n.nam-2);
@@ -64,9 +64,9 @@ function sonuc185(z,d){const n=NL();n.son=gun();let m='';
  return m;}
 /* günlük: NPC maçları, gezinme, unutulma */
 function gunNL(){const n=NL();
- if(gun()%7===0){const i=1+Math.floor(R()*18),a=n.L[i],b=n.L[i+1];if(a&&b&&a!=='BEN'&&b!=='BEN'&&R()<0.4){n.L[i]=b;n.L[i+1]=a;n.F[b].g++;n.F[a].y++;haber(`${shAd(n.F[a].sh)}'da ${FD[b].ad}, ${FD[a].ad}'i devirdi; artık #${i+1}.`);}
+ if(gun()%7===0){const i=1+Math.floor(R()*18),a=n.L[i],b=n.L[i+1];if(a&&b&&a!=='BEN'&&b!=='BEN'&&R()<0.4){n.L[i]=b;n.L[i+1]=a;n.F[b].g++;n.F[a].y++;haber(`${ekTR(shAd(n.F[a].sh),'de')} ${FD[b].ad}, ${ekTR(FD[a].ad,'yi')} devirdi; artık #${i+1}.`);}
   else if(a&&b&&a!=='BEN'&&b!=='BEN'){n.F[a].g++;n.F[b].y++;}}
- if(gun()%30===0){const ks=Object.keys(CITIES);n.L.slice(5,20).forEach(id=>{if(id!=='BEN'&&R()<0.3){const c=sec(ks);n.F[id].sh=c;haber(`${FD[id].ad} ${shAd(c)}'a geçti.`);}});}
+ if(gun()%30===0){const ks=Object.keys(CITIES);n.L.slice(5,20).forEach(id=>{if(id!=='BEN'&&R()<0.3){const c=sec(ks);n.F[id].sh=c;haber(`${FD[id].ad} ${ekTR(shAd(c),'ye')} geçti.`);}});}
  const s=sira();if(s&&gun()-n.son>30&&s<20){n.L.splice(s-1,1);n.L.splice(s,0,'BEN');n.son=gun()-20;haber(`Sokak unutkandır: ${S.ad} uzun süredir dövüşmedi, #${s+1}'e düştü.`);}}
 
 /* ---------------- YANKESİCİLİK ---------------- */

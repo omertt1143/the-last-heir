@@ -50,10 +50,10 @@ ekle({id:'h_sahte',yer:['pazar'],w:3,kur:()=>{const a=ad('e');return {ad:a,kim:'
  sec:[['📢 Halkın önünde ifşa et','ifsa'],['🤫 Sus payı iste','sus'],['💰 Ucuza kapat, başka şehirde sat','al',S.para<60?'60 akçe gerek':''],['🚶 Uzak dur','uzak']]};},
  sec:(k,o)=>{const a=o.v.a;
   if(k==='uzak')return uzak();
-  if(k==='ifsa'){egEkle('sert');nm(3);kz('hitabet',3);try{halkGonulEkle&&halkGonulEkle(S.sehir,2);}catch(e){}return {anlat:`Bağırdın; kalabalık toplandı. Kumaşı yırtınca içinden pamuk çıktı. Muhtesip ${a}'ı alıp götürdü.`,soz:'Bunu ödeyeceksin! Bu çarşıda bir daha yüzünü görmeyeyim!',ruh:'kizgin',chg:[['👥 Halk sana güveniyor',true]]};}
+  if(k==='ifsa'){egEkle('sert');nm(3);kz('hitabet',3);try{halkGonulEkle&&halkGonulEkle(S.sehir,2);}catch(e){}return {anlat:`Bağırdın; kalabalık toplandı. Kumaşı yırtınca içinden pamuk çıktı. Muhtesip ${ekTR(a,'yi')} alıp götürdü.`,soz:'Bunu ödeyeceksin! Bu çarşıda bir daha yüzünü görmeyeyim!',ruh:'kizgin',chg:[['👥 Halk sana güveniyor',true]]};}
   if(k==='sus'){egEkle('hirs');const m=Math.round((25+R()*30)*(1+egB('hirs')));para(m);ara(4);return {anlat:`${a} etrafına bakındı, keseni doldurdu.`,soz:'Al şunu, ağzını kapalı tut. Biz aynı yolun yolcusuyuz.',ruh:'korkmus'};}
   if(k==='al'){egEkle('hirs');para(-60);const c=komsu();kancaEkle({ik:'🧵',m:`Sahte kumaşı ${sehirAd(c)} pazarında sat`,ip:'Pazara girince alıcı çıkar.',c,pn:'pazar',ev:'h_sahte2',son:S.gun+60});
-   return {anlat:'Topu 60 akçeye kaptın. Şimdi bunu bilmeyen birine satmak lazım.',soz:`Hayırlı olsun! ${sehirAd(c)}'de böyle mala bayılırlar.`,chg:[[`🪝 Yan görev: ${sehirAd(c)} pazarı`,true]]};}
+   return {anlat:'Topu 60 akçeye kaptın. Şimdi bunu bilmeyen birine satmak lazım.',soz:`Hayırlı olsun! ${ekTR(sehirAd(c),'de')} böyle mala bayılırlar.`,chg:[[`🪝 Yan görev: ${sehirAd(c)} pazarı`,true]]};}
  }});
 ekle({id:'h_sahte2',yer:[],w:0,sart:()=>false,kur:()=>({ad:'Telaşlı alıcı',kim:'Pazarda',p:P('tuccar','al'+S.gun,'mutlu'),
  anlat:'Bir konağın kâhyası kumaşına gözünü dikti. Hanımının düğün sandığı için "Bursa ipeği" arıyormuş.',soz:'Bu gerçek Bursa ipeği mi? Ödeyeceğim paraya değsin!',

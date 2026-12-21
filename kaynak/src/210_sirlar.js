@@ -75,7 +75,7 @@ const OLUM={id:'olum',ik:'🔎',ad:'Hâkimin ölümü',
    b:'📜 Divan kayıtları',m:()=>`Divan kâtibi tozlu bir defteri açıyor. Ölüm kaydı kısa: “Atından düştü.” Ama bir alt satırda başka bir not var: atın ertesi sabah ahırda sapasağlam bulunduğu… ve seyis Ali'nin aynı hafta şehirden ayrıldığı.`,
    s:()=>[['📝 Not al','tamam']],
    pre:st=>{st.v.b=sehirSec(st.v.ev,1,4);},
-   son:()=>({m:`Seyis Ali'nin izini sürmen gerek. Duyduğuna göre ${CA(ST().olum.v.b)}'de bir handa çalışıyor.`,ileri:1,hedef:ST().olum.v.b})},
+   son:()=>({m:`Seyis Ali'nin izini sürmen gerek. Duyduğuna göre ${ekTR(CA(ST().olum.v.b),'de')} bir handa çalışıyor.`,ileri:1,hedef:ST().olum.v.b})},
   {p:'han',sabit:1,bekle:3,ipucu:'Eski seyis Ali',
    b:'🐎 Eski seyis',m:()=>{const v=ST().olum.v;return v.suc==='seyis'
     ?`Yaşlı seyis seni görünce yüzü kül gibi oluyor. “O gece Efendi'yi hiç görmedim!” diyor… ama az sonra atı kendi eliyle eyerlediğini anlatıyor. Söyledikleri birbirini tutmuyor. Sofrada kâtip Yusuf'la tüccar Hasan'ın olduğunu da ekliyor.`
@@ -91,7 +91,7 @@ const OLUM={id:'olum',ik:'🔎',ad:'Hâkimin ölümü',
     return `Sarraf, akçe karşılığında eski defterleri açıyor. ${T[v.suc]} Ötekilerin hesaplarında olağan dışı bir şey yok.`;},
    s:()=>[[`💰 Defterler için 60 akçe öde`,'para',S.para<60],['🗣 Sarrafı ikna et (ticaret)','dil']],
    son:(k)=>{if(k==='para')S.para-=60;else if(R()>sans('ticaret')){S.para=Math.max(0,S.para-100);}else{try{kazan('ticaret',6);}catch(e){}}
-    return {m:`Bir iz daha kaldı: hâkimi öldüren zehir. ${CA(ST().olum.v.ev)}'in arka sokaklarındaki yaşlı aktar o zehri kime sattığını hatırlayabilir.`,ileri:1,hedef:ST().olum.v.ev};}},
+    return {m:`Bir iz daha kaldı: hâkimi öldüren zehir. ${ekTR(CA(ST().olum.v.ev),'in')} arka sokaklarındaki yaşlı aktar o zehri kime sattığını hatırlayabilir.`,ileri:1,hedef:ST().olum.v.ev};}},
   {p:'arka',sabit:1,ev:1,bekle:2,ipucu:'Zehri satan yaşlı aktar',
    b:'🌿 Yaşlı aktar',m:()=>{const v=ST().olum.v;const T={
     katip:'parmakları mürekkep lekeliydi, kaftanının yeninde kalem yarığı vardı',
@@ -104,7 +104,7 @@ const OLUM={id:'olum',ik:'🔎',ad:'Hâkimin ölümü',
    b:'⚖ Huzurda',m:()=>`Lordun huzurunda hâkimin kızı da var. Bütün gözler sende. Kayıtlar, seyisin anlattıkları, sarrafın defteri, aktarın sözleri… Hâkimi kim öldürdü?`,
    s:()=>[['✒ Kâtip Yusuf','katip'],['💍 Tüccar Hasan','tuccar'],['🐎 Seyis Ali','seyis']],
    son:(k)=>{const v=ST().olum.v,c=v.ev;
-    if(k===v.suc){nam(300);lordIl(c,20);S.para+=500;try{akisEkle(`${CA(c)}'de yirmi yıllık bir cinayet çözüldü.`);}catch(e){}
+    if(k===v.suc){nam(300);lordIl(c,20);S.para+=500;try{akisEkle(`${ekTR(CA(c),'de')} yirmi yıllık bir cinayet çözüldü.`);}catch(e){}
      return {m:`${SUC[k]} önce inkâr etti, sonra dizlerinin üstüne çöktü. Yirmi yıllık sır çözüldü. Hâkimin kızı ağlayarak elini öptü ve babasının 500 akçelik kesesini sana verdi. ${CA(c)} lordu sana minnettar (ilişki +20, nam +300).`,ileri:1};}
     nam(-40);lordIl(c,-10);return {m:`${SUC[k]} suçsuzluğunu kanıtladı. Asıl suçlu ${SUC[v.suc]} idi; telaşından kendini ele verdi, ama hâkimin gözünde küçük düştün (lord ilişkisi −10). Hâkimin kızı yine de teşekkür etti: “En azından gerçeği öğrendim.”`,ileri:1};}}
  ]};
@@ -168,7 +168,7 @@ function sec(s,giris,k){const st0=ST()[s.id];
  if(giris){if(k==='hayir'){ST()[s.id]={a:-1,gun:S.gun,v:{}};return 'İçinden “boş ver” diyorsun. Belki başka bir gün…';}
   if(s.giris.para){if(S.para<s.giris.para)return null;S.para-=s.giris.para;}
   const st={a:0,c:null,gun:S.gun,v:{}};ST()[s.id]=st;if(s.kur)s.kur(st);if(s.id==='hazine')st.hedef=st.v.c1;hedefKur(s,st);
-  yaz(`${s.ik} Yeni bir sır: ${s.ad}`);return `${s.ik} Yeni bir sır: “${s.ad}”. İlk iz ${CA(st.c)}'de, ${(MEK[s.adim[0].p]||s.adim[0].p).toLowerCase()} tarafında. Görevler listende yazıyor; acele yok, yolun düştüğünde uğra.`;}
+  yaz(`${s.ik} Yeni bir sır: ${s.ad}`);return `${s.ik} Yeni bir sır: “${s.ad}”. İlk iz ${ekTR(CA(st.c),'de')}, ${(MEK[s.adim[0].p]||s.adim[0].p).toLowerCase()} tarafında. Görevler listende yazıyor; acele yok, yolun düştüğünde uğra.`;}
  const A=s.adim[st0.a];const r=A.son(k,st0.v)||{m:''};
  if(r.ileri){st0.a++;if(r.hedef)st0.hedef=r.hedef;if(st0.a>=s.adim.length){st0.bitti=1;S.sr210son=S.gun;yaz(`${s.ik} Sır çözüldü: ${s.ad}`);return r.m+`\n\n✅ “${s.ad}” tamamlandı.`;}hedefKur(s,st0);
   const B=s.adim[st0.a];return r.m+`\n\n➡ Sıradaki iz: ${CA(st0.c)} · ${MEK[B.p]||B.p}`;}

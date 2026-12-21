@@ -32,7 +32,7 @@ function haftalik(){const d=D();Object.keys(CITIES).forEach(c=>{const h=H(c),t=t
   /* isyan: yabancı şehirde sadakat dipteyse */
   if(!benim(c)&&h.sadakat<20&&Math.random()<0.15){h.sadakat=45;h.refah=cl(h.refah-10,0,100);h.guvenlik=cl(h.guvenlik-15,0,100);
    try{S.garAI=S.garAI||{};S.garAI[c]=Math.round((S.garAI[c]||0)-sehirGarnizon(c)*0.25);}catch(e){}
-   try{akisEkle(`🔥 ${CITIES[c].ad} halkı ${lordAd(c)}'e karşı ayaklandı! Garnizon kırıldı; şehir şimdi zayıf.`,'dunya');}catch(e){}}});}
+   try{akisEkle(`🔥 ${CITIES[c].ad} halkı ${ekTR(lordAd(c),'ye')} karşı ayaklandı! Garnizon kırıldı; şehir şimdi zayıf.`,'dunya');}catch(e){}}});}
 function gunluk(){const d=D();
  /* el değişen şehirler */
  Object.keys(CITIES).forEach(c=>{let s='';try{s=sahipOf(c);}catch(e){}if(d.sahip[c]&&d.sahip[c]!==s){etki(c,'refah',-12);const h=H(c);if(!benim(c))h.sadakat=30;h.guvenlik=cl(h.guvenlik-20,0,100);}d.sahip[c]=s;});

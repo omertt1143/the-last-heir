@@ -9,10 +9,10 @@ const krlYp=(c,k)=>((S.mulk[c]||{}).yapi||{})[k]||0;
  mulkGelir=function(c){return Math.round(g(c)*(1+.1*krlYp(c,'pazar')));};
  mulkSavunma=function(c){const M=S.mulk[c];return Math.round(s(c)*(1+.18*krlYp(c,'sur'))*(M&&M.zayif&&S.gun<M.zayif?.9:1));};})();
 const KRL_OLAY=[
- {k:'yangin',w:3,f:(c,M)=>{const d=krlYp(c,'imaret')?4:8;M.huzur=clamp(M.huzur-d,0,100);return `🔥 ${CITIES[c].ad}'da çarşıda yangın çıktı; huzur −${d}.`;}},
- {k:'bereket',w:3,f:(c,M)=>{S.para+=80;return `🌾 ${CITIES[c].ad}'da bereketli bir hasat oldu; hazineye 80 akçe girdi.`;}},
- {k:'kervan',w:2,f:(c,M)=>{const p=60+krlYp(c,'pazar')*40;S.para+=p;return `🐪 ${CITIES[c].ad}'a zengin bir kervan uğradı; gümrükten ${p} akçe aldın.`;}},
- {k:'veba',w:1,f:(c,M)=>{M.garnizon=Math.max(10,Math.round(M.garnizon*.9));M.huzur=clamp(M.huzur-3,0,100);return `☠ ${CITIES[c].ad}'da hastalık yayıldı; garnizondan erler öldü, huzur −3.`;}},
+ {k:'yangin',w:3,f:(c,M)=>{const d=krlYp(c,'imaret')?4:8;M.huzur=clamp(M.huzur-d,0,100);return `🔥 ${ekTR(CITIES[c].ad,'de')} çarşıda yangın çıktı; huzur −${d}.`;}},
+ {k:'bereket',w:3,f:(c,M)=>{S.para+=80;return `🌾 ${ekTR(CITIES[c].ad,'de')} bereketli bir hasat oldu; hazineye 80 akçe girdi.`;}},
+ {k:'kervan',w:2,f:(c,M)=>{const p=60+krlYp(c,'pazar')*40;S.para+=p;return `🐪 ${ekTR(CITIES[c].ad,'ye')} zengin bir kervan uğradı; gümrükten ${p} akçe aldın.`;}},
+ {k:'veba',w:1,f:(c,M)=>{M.garnizon=Math.max(10,Math.round(M.garnizon*.9));M.huzur=clamp(M.huzur-3,0,100);return `☠ ${ekTR(CITIES[c].ad,'de')} hastalık yayıldı; garnizondan erler öldü, huzur −3.`;}},
  {k:'sur',w:3,f:(c,M)=>{if(krlYp(c,'sur')>=2)return null;M.zayif=S.gun+30;M.olay={t:'sur',gun:S.gun};return `🧱 ${CITIES[c].ad} surunda bir burç çatladı! Onarmazsan 30 gün savunma −%10.`;}}];
 function krlOlay(L){L.forEach(c=>{const M=S.mulk[c];if(Math.random()>.07)return;const H=[];KRL_OLAY.forEach(o=>{for(let i=0;i<o.w;i++)H.push(o);});const o=rnd(H),m=o.f(c,M);if(m){krlHaber(m);toast(m.slice(0,60));}});}
 (function(){const g=krlGun;krlGun=function(){g.apply(this,arguments);if(!S||!mulkler().length)return;mulkler().forEach(c=>{const M=S.mulk[c];if(M.insaat&&S.gun>=M.insaat.bit){M.yapi=M.yapi||{};const k=M.insaat.k;M.yapi[k]=(M.yapi[k]||0)+1;M.insaat=null;const m=`🏗 ${CITIES[c].ad}: ${KRL_YAPI[k].ad} ${M.yapi[k]}. seviyeye çıktı.`;krlHaber(m);toast(m);}
@@ -39,7 +39,7 @@ krlOzet=function(){const K=krl(),L=mulkler(),mes=mesruiyet(),sev=v=>v<25?'kötü
   if(x==='sehir'){UI.krlSehir=k;render();window.scrollTo(0,0);return true;}
   if(x==='kral'){UI.krlKral=k;render();window.scrollTo(0,0);return true;}
   if(x==='geri'){UI.krlSehir=null;UI.krlKral=null;render();window.scrollTo(0,0);return true;}
-  if(x==='yapi'){const M=S.mulk[i],Y=KRL_YAPI[k];if(M&&!M.insaat){const lv=krlYp(i,k);if(lv<Y.c.length&&S.para>=Y.c[lv]){S.para-=Y.c[lv];M.insaat={k,bit:S.gun+Y.g[lv],bas:S.gun};kaydet();toast(`🏗 ${CITIES[i].ad}'da ${Y.ad} inşaatı başladı.`);}}render();return true;}
+  if(x==='yapi'){const M=S.mulk[i],Y=KRL_YAPI[k];if(M&&!M.insaat){const lv=krlYp(i,k);if(lv<Y.c.length&&S.para>=Y.c[lv]){S.para-=Y.c[lv];M.insaat={k,bit:S.gun+Y.g[lv],bas:S.gun};kaydet();toast(`🏗 ${ekTR(CITIES[i].ad,'de')} ${Y.ad} inşaatı başladı.`);}}render();return true;}
   if(x==='onar'){const M=S.mulk[i];if(M&&S.para>=120){S.para-=120;M.zayif=0;M.olay=null;kaydet();toast('🔨 Sur onarıldı.');}render();return true;}}
  return t(a,b);};})();
 (function(){const kh=krallikHTML;krallikHTML=function(){if(UI.krlSehir&&S.mulk[UI.krlSehir]&&(UI.krlSek||'ozet')==='ozet'){return `<div class="win"><h3>❖ Krallığım</h3><div class="seg">${[['ozet','👑','Özet'],['divan','🏛','Divan'],['dis','🌍','Diplomasi'],['hanedan','👪','Hanedan']].map(([k,i,a])=>`<button class="${k==='ozet'?'on':''}" data-a="krlSek" data-k="${k}">${i} ${a}</button>`).join('')}</div>${krlSehirHTML(UI.krlSehir)}</div>`;}return kh();};})();

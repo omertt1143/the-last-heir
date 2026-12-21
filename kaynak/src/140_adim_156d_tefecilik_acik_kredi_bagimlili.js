@@ -45,7 +45,7 @@ function ay(){const T=TF();const f=FAIZ[zk()]||0.025;try{mektup();}catch(e){}
   if(b>=0.5)S.lordIliski[c]=Math.min(80,(S.lordIliski[c]||0)+1);
   if(b>=1.3&&!T.kac[c]&&rnd1()<0.25){const kd=komsuDevlet(c);if(kd){T.kac[c]={bit:S.gun+20,k:kd};haber(`⚠ ${CITY_EK[c].lord} borç altında eziliyor; ${KUL_AD[kd]} himayesine sığınmayı düşünüyor. 20 gün içinde haczetmezsen ${CITIES[c].ad} onlara geçer, alacağın batar.`);}}});
  Object.keys(T.kac).forEach(c=>{const K=T.kac[c];if(S.gun<K.bit)return;delete T.kac[c];const k=T.kr[c];if(!k||sahipOf(c)==='oyuncu')return;
-  const kd=K.k;S.sahip=S.sahip||{};S.sahip[c]=kd;delete T.kr[c];haber(`🏃 ${CITY_EK[c].lord}, ${CITIES[c].ad}'ı ${KUL_AD[kd]}'a bağladı; ${fk(k.borc)} akçelik alacağın battı.`);});
+  const kd=K.k;S.sahip=S.sahip||{};S.sahip[c]=kd;delete T.kr[c];haber(`🏃 ${CITY_EK[c].lord}, ${ekTR(CITIES[c].ad,'yi')} ${ekTR(KUL_AD[kd],'ye')} bağladı; ${fk(k.borc)} akçelik alacağın battı.`);});
  if(T.soh>0)T.soh=Math.max(0,T.soh-0.6);
  if(T.soh>=5){Object.keys(CITIES).forEach(c=>{if(sahipOf(c)!=='oyuncu')S.lordIliski[c]=Math.max(0,(S.lordIliski[c]||0)-1);});}
  if(T.soh>=3){try{const K=krl();K.fak.ulm=Math.max(0,K.fak.ulm-1);}catch(e){}}

@@ -671,13 +671,13 @@ mulkGun=function(){
    else if(S.gun>=z.esik&&S.gun>=z.sonE){const adaylar=RIV.filter(r=>z.rak[r.id].du==='yok');
     if(adaylar.length){const r=adaylar[Math.floor(Math.random()*adaylar.length)];z.stat.elci++;z.bek={r:r.id,gel:S.gun,bit:S.gun+15};z.sonE=S.gun+45;z.esik=0;
      haber(`📨 ${r.ad} (${r.tur}) bir elçi yolladı. Cevabı için 15 günün var; arka sokaklardan elçiyi dinle.`);
-     try{S.hikayeKart={varis:'bilgi',baslik:'Elçi · '+r.ad,satir:[`Gece yarısı kapına kapalı bir fayton durdu. İçinden ${r.ad}'ın adamı indi.`,`“Adın ${CITY_EK[r.c]?CITIES[r.c].ad:r.c} sokaklarına kadar ulaştı. Efendim seninle konuşmak istiyor.”`,'Arka sokaklar panelinde elçinin teklifini göreceksin. Acele etme, ama çok da bekleme.'],dugme:'Elçiyi dinle'};}catch(e){}}}}
+     try{S.hikayeKart={varis:'bilgi',baslik:'Elçi · '+r.ad,satir:[`Gece yarısı kapına kapalı bir fayton durdu. İçinden ${ekTR(r.ad,'in')} adamı indi.`,`“Adın ${CITY_EK[r.c]?CITIES[r.c].ad:r.c} sokaklarına kadar ulaştı. Efendim seninle konuşmak istiyor.”`,'Arka sokaklar panelinde elçinin teklifini göreceksin. Acele etme, ama çok da bekleme.'],dugme:'Elçiyi dinle'};}catch(e){}}}}
   // elçiye cevap verilmediyse
   if(z.bek&&S.gun>=z.bek.bit){const r=RIV.find(x=>x.id===z.bek.r),R=z.rak[z.bek.r];z.stat.cevapsiz++;R.du='dusman';R.il=-30;z.bek=null;haber(`📨 ${r.ad} elçisine cevap alamadı; bunu hakaret saydı. Artık seni düşman biliyor.`);}
   // düşman baronların baskınları
   if(S.gun%30===10)RIV.forEach(r=>{const R=z.rak[r.id];if(R.du==='dusman'&&L.length){const c=L[Math.floor(Math.random()*L.length)],C=y.cete[c]||{n:10};R.sal++;
-    if(C.n>=18+R.sal*2){z.stat.puskur++;y.saygi+=5;R.il=Math.min(50,R.il+15);if(Math.random()<.4){R.du='baris';R.sal=0;haber(`🛡 ${r.ad}'ın adamları ${CITIES[c].ad}'da püskürtüldü; baron barış istedi.`);}else haber(`🛡 ${r.ad}'ın adamları ${CITIES[c].ad}'a saldırdı; çeten püskürttü (saygı +5).`);}
-    else{z.stat.basildi++;if(y.cete[c])y.cete[c].n=Math.max(3,Math.round(C.n*.75));const ceza=Math.min(S.para,300);S.para-=ceza;y.heat=cl(y.heat+8,0,100);haber(`💥 ${r.ad}'ın adamları ${CITIES[c].ad}'da çeteni bastı: adamların azaldı, ${ceza} akçe gitti.`);}}});
+    if(C.n>=18+R.sal*2){z.stat.puskur++;y.saygi+=5;R.il=Math.min(50,R.il+15);if(Math.random()<.4){R.du='baris';R.sal=0;haber(`🛡 ${ekTR(r.ad,'in')} adamları ${ekTR(CITIES[c].ad,'de')} püskürtüldü; baron barış istedi.`);}else haber(`🛡 ${ekTR(r.ad,'in')} adamları ${ekTR(CITIES[c].ad,'ye')} saldırdı; çeten püskürttü (saygı +5).`);}
+    else{z.stat.basildi++;if(y.cete[c])y.cete[c].n=Math.max(3,Math.round(C.n*.75));const ceza=Math.min(S.para,300);S.para-=ceza;y.heat=cl(y.heat+8,0,100);haber(`💥 ${ekTR(r.ad,'in')} adamları ${ekTR(CITIES[c].ad,'de')} çeteni bastı: adamların azaldı, ${ceza} akçe gitti.`);}}});
  }catch(e){console.error('mg155y',e);}
  return _mg.apply(this,arguments);};
 
@@ -686,8 +686,8 @@ mesruiyet=function(){const r=_mes.apply(this,arguments);if(!r)return r;let ek=0;
 const _fe=fethet;
 fethet=function(c){const r=_fe.apply(this,arguments);
  try{const y=Y(),M=S.mulk&&S.mulk[c],C=y.cete[c];if(M){
-  if(y.lider[c]&&C){const k=Math.round(C.n*0.5);M.garnizon+=k;M.huzur=cl(M.huzur+10,0,100);haber(`🕯 ${CITIES[c].ad}'ın çetesi senin adamların; kapıları açtılar. Garnizon +${k}, huzur +10.`);}
-  else if(C&&C.n>=12){M.huzur=cl(M.huzur-10,0,100);y.heat=cl(y.heat+5,0,100);haber(`🕯 ${CITIES[c].ad}'ın çeteleri yeni sahibe karşı: huzur −10, aranma +5. Çete liderini devirmeden şehir rahat etmez.`);}}}catch(e){console.error('f155',e);}
+  if(y.lider[c]&&C){const k=Math.round(C.n*0.5);M.garnizon+=k;M.huzur=cl(M.huzur+10,0,100);haber(`🕯 ${ekTR(CITIES[c].ad,'in')} çetesi senin adamların; kapıları açtılar. Garnizon +${k}, huzur +10.`);}
+  else if(C&&C.n>=12){M.huzur=cl(M.huzur-10,0,100);y.heat=cl(y.heat+5,0,100);haber(`🕯 ${ekTR(CITIES[c].ad,'in')} çeteleri yeni sahibe karşı: huzur −10, aranma +5. Çete liderini devirmeden şehir rahat etmez.`);}}}catch(e){console.error('f155',e);}
  return r;};
 /* ---------- 4) arka sokak paneli: durum + elçi ---------- */
 function durumHTML(){const z=Z(),y=Y(),L=led(),n=L.length,mes=!!S.aktif;
@@ -722,7 +722,7 @@ krlTik=function(a,b){const d=b&&b.dataset;
   else if(z.bek&&['ittifak','haracver','ret'].indexOf(d.k)>=0){const r=RIV.find(x=>x.id===z.bek.r),R=z.rak[r.id];
    if(d.k==='ittifak'&&S.para>=600){S.para-=600;R.du='dost';R.il=40;m=`${r.ad} ile ortaklık kurdun; adamları sokaklarda sana yol veriyor. Haftada 50 akçe pay gelecek.`;ch=fark(p).concat([['🤝 Ortaklık',true]]);}
    else if(d.k==='haracver'&&S.para>=300){S.para-=300;R.du='baris';R.il=10;m=`${r.ad} hatır parasını kabul etti; şimdilik barış var.`;ch=fark(p);}
-   else if(d.k==='ret'){R.du='dusman';R.il=-40;m=`${r.ad}'ın elçisi kapıdan çevrildi. Baron bunu unutmayacak; adamları ayda bir gelecek.`;ch=[['⚔ Düşman edindin',false]];}
+   else if(d.k==='ret'){R.du='dusman';R.il=-40;m=`${ekTR(r.ad,'in')} elçisi kapıdan çevrildi. Baron bunu unutmayacak; adamları ayda bir gelecek.`;ch=[['⚔ Düşman edindin',false]];}
    if(m)z.bek=null;}
   if(m){sonKart(m,ch);try{kaydet();}catch(e){}render();}return true;}
  return _kt.apply(this,arguments);};

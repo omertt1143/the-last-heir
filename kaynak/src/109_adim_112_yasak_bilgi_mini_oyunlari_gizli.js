@@ -124,7 +124,7 @@ function gKirli(A,o,cb){
  const yeni=()=>{opp=rr(0,2);const dogru=Math.random()<(0.72-(o.d||0)*0.06);tell=dogru?opp:(opp+rr(1,2))%3;ac.textContent=`Rakip ${IPUC[tell]}…`;kilit=false;yaz();};
  HAM.forEach((a,i)=>dugme(satir,['🏖','🤕','🦵'][i]+'\n'+a,()=>{if(kilit||bitti)return;kilit=true;
   let t;if(i===opp)t=`İkiniz de ${HAM[i]} seçtiniz; yeniden.`;
-  else if(yen(i,opp)){ben++;t=`${HAM[i]} → ${HAM[opp]} yendi! Adam yere düştü.`;}else{o2++;kayip++;t=`${HAM[opp]}, ${HAM[i]}'i yendi. Yumruğu yedin.`;}
+  else if(yen(i,opp)){ben++;t=`${HAM[i]} → ${HAM[opp]} yendi! Adam yere düştü.`;}else{o2++;kayip++;t=`${HAM[opp]}, ${ekTR(HAM[i],'yi')} yendi. Yumruğu yedin.`;}
   ac.textContent=t;yaz();
   if(ben>=2||o2>=2){bitti=true;const w=ben>=2;zamanla(()=>sonuc(A,w?(kayip===0?2:1):0,w?(kayip===0?'Hiç vurulmadan yere serdin; kalabalık alkışlıyor.':'Bir yumruk yedin ama adam yerde.'):'Kenara çöktün; parayı aldılar.',cb),900);}
   else zamanla(yeni,1000);},'',true));

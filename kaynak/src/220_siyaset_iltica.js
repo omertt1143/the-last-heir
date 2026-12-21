@@ -23,9 +23,9 @@ function sans(c,kese){const k=sahipOf(c);let D={};try{D=diplo(k);}catch(e){}cons
  return cl(p,0,.85);}
 function devredil(c,neden){const eski=sahipOf(c);let b=2;try{b=CITY_EK[c].b||2;}catch(e){}S.sahip=S.sahip||{};S.mulk=S.mulk||{};
  S.sahip[c]='oyuncu';S.mulk[c]={garnizon:60+b*35,vergi:'orta',huzur:65,vali:null,alinan:S.gun,eski,eskiLord:(CITY_EK[c]||{}).lord,iltica:1};S.lordIliski[c]=100;
- if(S.hizmet&&S.hizmet.lord===c)S.hizmet=null;try{const D=diplo(eski);D.il=Math.max(-100,D.il-25);if(D.d!=='savas'&&R()<.5){D.d='savas';D.bas=S.gun;D.skor=0;haber(`⚔ ${KA(eski)}, ${LA(c)}'nin ihanetine öfkelendi ve sana savaş açtı!`);}}catch(e){}
+ if(S.hizmet&&S.hizmet.lord===c)S.hizmet=null;try{const D=diplo(eski);D.il=Math.max(-100,D.il-25);if(D.d!=='savas'&&R()<.5){D.d='savas';D.bas=S.gun;D.skor=0;haber(`⚔ ${KA(eski)}, ${ekTR(LA(c),'in')} ihanetine öfkelendi ve sana savaş açtı!`);}}catch(e){}
  try{itibarEkle(60+b*30);}catch(e){}try{lordUygula();}catch(e){}
- haber(`👑 ${LA(c)}, ${CA(c)} ile birlikte ${KA(eski)}'den ayrılıp ${(S.devlet&&S.devlet.ad)||S.ad} sancağına katıldı${neden?' ('+neden+')':''}.`);}
+ haber(`👑 ${LA(c)}, ${CA(c)} ile birlikte ${ekTR(KA(eski),'den')} ayrılıp ${(S.devlet&&S.devlet.ad)||S.ad} sancağına katıldı${neden?' ('+neden+')':''}.`);}
 /* ---------- haftalık siyaset ---------- */
 function haftalik(){
  /* AI krallıklar arası saf değiştirme */
@@ -33,7 +33,7 @@ function haftalik(){
   if(!savas.length&&K.length>1){const a=K[Math.floor(R()*K.length)],b=K.filter(x=>x!==a)[Math.floor(R()*(K.length-1))];savas.push([a,b]);}
   const [a,b]=savas[Math.floor(R()*savas.length)];const La=Object.keys(CITIES).filter(c=>sahipOf(c)===a&&!HUKUMDAR(c));const Lb=Object.keys(CITIES).filter(c=>sahipOf(c)===b);
   if(La.length>=3&&Lb.length){const sinir=La.map(c=>[c,Math.min(...Lb.map(d=>Math.hypot(CITIES[c].x-CITIES[d].x,CITIES[c].y-CITIES[d].y)))]).sort((x,y)=>x[1]-y[1])[0];
-   if(sinir&&sinir[1]<25){const c=sinir[0];S.sahip=S.sahip||{};S.sahip[c]=b;haber(`🔀 ${LA(c)}, ${CA(c)} ile ${KA(a)}'dan koptu ve ${KA(b)}'ya bağlılık yemini etti.`);}}}}catch(e){}
+   if(sinir&&sinir[1]<25){const c=sinir[0];S.sahip=S.sahip||{};S.sahip[c]=b;haber(`🔀 ${LA(c)}, ${CA(c)} ile ${ekTR(KA(a),'den')} koptu ve ${ekTR(KA(b),'ye')} bağlılık yemini etti.`);}}}}catch(e){}
  /* iltica teklifleri (oyuncunun devleti varken) */
  try{if(S.devlet&&!S.ilt220){const L=Object.keys(CITIES).filter(c=>{const k=sahipOf(c);return k!=='oyuncu'&&il(c)>=50&&!HUKUMDAR(c);});
   for(const c of L){if(S.gun-((S.ilt220son||{})[c]||-999)<120)continue;if(R()<sans(c,0)*.25){S.ilt220={c};S.ilt220son=S.ilt220son||{};S.ilt220son[c]=S.gun;break;}}}}catch(e){}
@@ -58,7 +58,7 @@ const css=document.createElement('style');css.textContent=`
 function ov(h){let o=document.getElementById('sy220');if(!h){if(o)o.remove();return;}if(!o){o=document.createElement('div');o.id='sy220';document.body.appendChild(o);}if(o.innerHTML!==h)o.innerHTML=h;}
 let PANEL=null;
 function teklifHTML(c){const s0=Math.round(sans(c,0)*100),s1=Math.round(sans(c,1000)*100),s3=Math.round(sans(c,3000)*100);
- return `<div class="k"><h3>👑 ${LA(c)}'yi sancağına çağır</h3><p>${CA(c)} şehriyle birlikte ${KA(sahipOf(c))}'den ayrılıp ${S.devlet.ad} sancağına geçmesini istiyorsun. Gönlünü ne çelecek?</p><div class="b">
+ return `<div class="k"><h3>👑 ${ekTR(LA(c),'yi')} sancağına çağır</h3><p>${CA(c)} şehriyle birlikte ${ekTR(KA(sahipOf(c)),'den')} ayrılıp ${S.devlet.ad} sancağına geçmesini istiyorsun. Gönlünü ne çelecek?</p><div class="b">
  <button data-sy="0">🗣 Sadece sözle<small>şans ≈%${s0}</small></button><button data-sy="1000" ${S.para<1000?'disabled':''}>💰 1.000 akçe hediye<small>şans ≈%${s1}</small></button><button data-sy="3000" ${S.para<3000?'disabled':''}>💰 3.000 akçe ve tımar sözü<small>şans ≈%${s3}</small></button><button data-sy="vazgec">Vazgeç</button></div></div>`;}
 function ilticaHTML(c){return `<div class="k"><h3>📜 Gizli bir mektup</h3><p>${CA(c)} beyi ${LA(c)} yazıyor: “${KA(sahipOf(c))} bizi kendi kaderimize bıraktı. ${S.devlet.ad} sancağı altında yer verirsen, şehrimle birlikte sana katılırım.”</p><div class="b"><button data-syi="kabul">🤝 Kabul et<small>${CA(c)} senin olur · ${KA(sahipOf(c))} öfkelenir</small></button><button data-syi="ret">✋ Reddet<small>ilişki −5</small></button></div></div>`;}
 document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-sy],[data-syi],[data-sy2]');if(!b)return;ev.preventDefault();ev.stopPropagation();

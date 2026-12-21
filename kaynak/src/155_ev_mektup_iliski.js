@@ -16,7 +16,7 @@ function gocEt(){try{if(S&&S.es&&!S.ev2){const k=S.kisiler.find(x=>x.id===S.es);
 
 /* ---------- EV: mülk ekranında ---------- */
 function evHTML(c){const e=EV(),dis=S.aktif?'disabled':'';let h='<div class="sec evsec"><h4>🏠 Evin</h4>';
- if(!e){const L=EVS[0];h+=`<p class="note">Bir evin yok. Evlenmek için bir şehirde evin olmalı; çocuklar için de oda gerekir.</p><div class="chips"><button class="chip" data-a="krl" data-t="ev159" data-k="kira" ${dis||S.para<KIRA_G*7?'disabled':''}>🔑 Ev kirala<small>günlük ${KIRA_G} akçe · ${KIRA_ODA} oda · evlenmeye yeter</small></button><button class="chip" data-a="krl" data-t="ev159" data-k="al" ${dis||S.para<L.f?'disabled':''}>🏠 ${esc(CITIES[c].ad)}'da ${L.ad} al<small>${fm(L.f)} akçe · ${L.oda} oda</small></button></div>`;return h+'</div>';}
+ if(!e){const L=EVS[0];h+=`<p class="note">Bir evin yok. Evlenmek için bir şehirde evin olmalı; çocuklar için de oda gerekir.</p><div class="chips"><button class="chip" data-a="krl" data-t="ev159" data-k="kira" ${dis||S.para<KIRA_G*7?'disabled':''}>🔑 Ev kirala<small>günlük ${KIRA_G} akçe · ${KIRA_ODA} oda · evlenmeye yeter</small></button><button class="chip" data-a="krl" data-t="ev159" data-k="al" ${dis||S.para<L.f?'disabled':''}>🏠 ${ekTR(esc(CITIES[c].ad),'de')} ${L.ad} al<small>${fm(L.f)} akçe · ${L.oda} oda</small></button></div>`;return h+'</div>';}
  const E=EVS[e.sv];
  if(e.c!==c&&e.kira){h+=`<p class="note">Kiraladığın ev <b>${esc(CITIES[e.c].ad)}</b>'da (günlük ${KIRA_G} akçe). Ailen orada yaşıyor.</p><div class="chips"><button class="chip" data-a="krl" data-t="ev159" data-k="tasin" ${dis||(e.tadilat?'disabled':'')}>🔑 Buraya taşın, burada kirala<small>günlük ${KIRA_G} akçe</small></button></div>`;return h+'</div>';}
  if(e.c!==c){h+=`<p class="note">Evin <b>${esc(CITIES[e.c].ad)}</b>'da: ${E.ad}, ${e.oda} oda${e.harem?' + haremlik':''}. Ailen orada yaşıyor.</p><div class="chips"><button class="chip" data-a="krl" data-t="ev159" data-k="tasin" ${dis||S.para<EVS[e.sv].f*0.6?'disabled':''}>🚚 Buraya taşın<small>eski ev satılır (yarı fiyat) · burada aynı ev ${fm(EVS[e.sv].f*0.6)} akçe fark</small></button></div>`;return h+'</div>';}
@@ -32,19 +32,19 @@ function evHTML(c){const e=EV(),dis=S.aktif?'disabled':'';let h='<div class="sec
  return h+'</div></div>';}
 PANEL_EK.push({k:'mulk',yer:'bas',f:()=>UI.mulkSek==='vakif'?'':evHTML(S.sehir)});
 {const _kt=krlTik;krlTik=function(a,b){if(a==='krl'&&b&&b.dataset&&b.dataset.t==='ev159'){const k=b.dataset.k,c=S.sehir,e=EV(),p=snap();let m=null;
-  if(k==='kira'&&!e&&S.para>=KIRA_G*7){S.ev2={c,sv:0,oda:KIRA_ODA,harem:false,kira:true,gecik:0};m=`${CITIES[c].ad}'da küçük bir ev kiraladın (günlük ${KIRA_G} akçe). Artık bir yuvan var; evlenebilir, aile kurabilirsin.`;}
+  if(k==='kira'&&!e&&S.para>=KIRA_G*7){S.ev2={c,sv:0,oda:KIRA_ODA,harem:false,kira:true,gecik:0};m=`${ekTR(CITIES[c].ad,'de')} küçük bir ev kiraladın (günlük ${KIRA_G} akçe). Artık bir yuvan var; evlenebilir, aile kurabilirsin.`;}
   else if(k==='satinal'&&e&&e.kira&&e.c===c&&S.para>=EVS[0].f){S.para-=EVS[0].f;e.kira=false;e.gecik=0;e.sv=0;e.oda=Math.max(e.oda,EVS[0].oda);m=`Ev sahibiyle anlaştın: kiraladığın ev artık senin. Tapusu sandığında.`;itibarEkle(5);}
   else if(k==='birak'&&e&&e.kira&&!S.es){S.ev2=null;m='Kiraladığın evi boşalttın.';}
   else if(e&&e.kira&&['oda','buyut','harem','calisma'].includes(k)){toast('🔑 Kiralık evde tadilat yapılmaz; önce evi satın al.');}
-  else if(k==='al'&&!e&&S.para>=EVS[0].f){S.para-=EVS[0].f;S.ev2={c,sv:0,oda:EVS[0].oda,harem:false};m=`${CITIES[c].ad}'da bir ev aldın. Artık burada yaşıyorsun; evlenebilir, aile kurabilirsin.`;}
+  else if(k==='al'&&!e&&S.para>=EVS[0].f){S.para-=EVS[0].f;S.ev2={c,sv:0,oda:EVS[0].oda,harem:false};m=`${ekTR(CITIES[c].ad,'de')} bir ev aldın. Artık burada yaşıyorsun; evlenebilir, aile kurabilirsin.`;}
   else if(e&&e.tadilat&&['oda','buyut','harem','calisma'].includes(k)){toast('🔨 Evde zaten tadilat var.');}
   else if(k==='oda'&&e&&e.c===c&&e.oda<odaMaks()){const f=1200*(e.sv+1);if(S.para>=f){S.para-=f;e.tadilat={k:'oda',bit:S.gun+5,bas:S.gun};m=`Ustalar işe koyuldu: yeni oda 5 gün içinde hazır olacak.`;}}
   else if(k==='buyut'&&e&&e.c===c&&EVS[e.sv+1]&&S.para>=EVS[e.sv+1].f){S.para-=EVS[e.sv+1].f;const g=8+e.sv*5;e.tadilat={k:'buyut',bit:S.gun+g,bas:S.gun};m=`Büyük tadilat başladı: ev ${g} gün içinde ${EVS[e.sv+1].ad}na dönüşecek. O zamana kadar eski hâliyle kullanılıyor.`;}
   else if(k==='harem'&&e&&e.c===c&&!e.harem&&e.sv>=2&&nam()>=2&&S.para>=HAREMLIK_F){S.para-=HAREMLIK_F;e.tadilat={k:'harem',bit:S.gun+15,bas:S.gun};m='Haremlik bölümünün inşası başladı; 15 gün sürecek.';}
   else if(k==='calisma'&&e&&e.c===c&&!e.calisma&&e.sv>=1&&S.para>=CALISMA_F){S.para-=CALISMA_F;e.tadilat={k:'calisma',bit:S.gun+7,bas:S.gun};m='Çalışma odası için marangozlar geldi: raflar, yazı masası, sandık… 7 gün sürecek.';}
   else if(k==='tasin'&&e&&e.c!==c&&e.tadilat){toast('🔨 Tadilat bitmeden taşınamazsın.');}
-  else if(k==='tasin'&&e&&e.c!==c&&e.kira){const es=S.es&&S.kisiler.find(x=>x.id===S.es);e.c=c;e.gecik=0;if(es)es.sehir=c;m=`Eski evi bırakıp ${CITIES[c].ad}'da yeni bir ev kiraladın.`;}
-  else if(k==='tasin'&&e&&e.c!==c){const f=Math.round(EVS[e.sv].f*0.6);if(S.para>=f){S.para-=f;const es=S.es&&S.kisiler.find(x=>x.id===S.es);e.c=c;if(es)es.sehir=c;m=`Ailenle birlikte ${CITIES[c].ad}'a taşındın.`;}}
+  else if(k==='tasin'&&e&&e.c!==c&&e.kira){const es=S.es&&S.kisiler.find(x=>x.id===S.es);e.c=c;e.gecik=0;if(es)es.sehir=c;m=`Eski evi bırakıp ${ekTR(CITIES[c].ad,'de')} yeni bir ev kiraladın.`;}
+  else if(k==='tasin'&&e&&e.c!==c){const f=Math.round(EVS[e.sv].f*0.6);if(S.para>=f){S.para-=f;const es=S.es&&S.kisiler.find(x=>x.id===S.es);e.c=c;if(es)es.sehir=c;m=`Ailenle birlikte ${ekTR(CITIES[c].ad,'ye')} taşındın.`;}}
   if(m){S.son={metin:m,chg:fark(p)};kaydet();}render();return true;}
  if(a==='krl'&&b&&b.dataset&&b.dataset.t==='evd159'){const n=+b.dataset.n||1;if(S.aktif||!EV()||EV().c!==S.sehir)return true;isBaslat({tur:'evdinlen',gun:n,sure:1.1*n});return true;}
  return _kt.apply(this,arguments);};}

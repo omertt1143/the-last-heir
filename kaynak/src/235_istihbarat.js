@@ -27,7 +27,7 @@ const _r=render;render=function(){const x=_r.apply(this,arguments);try{if(!S||S.
  const h=document.getElementById('sd218h');if(h&&!h.querySelector('[data-is235]')){const s=I().s;h.insertAdjacentHTML('beforeend',`<button data-is235="sancak" class="${s?'on':''}" title="Sahte sancak">🏳</button>`);}
 }catch(e){}return x;};
 document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-is235]');if(!b||!b.dataset.is235||b.dataset.is235==='1')return;ev.preventDefault();ev.stopPropagation();const a=b.dataset.is235;
- if(a==='tut'){if(S.para<15){try{toast('15 akçen yok');}catch(e){}return;}S.para-=15;I().m[S.sehir]=S.gun;S.son={metin:`🕵 Hancının yeğeni artık senin gözün kulağın: ${CA(S.sehir)}'den ve ${KA(sahipOf(S.sehir))} topraklarından gelen haberler kesinleşecek.`,chg:[]};}
+ if(a==='tut'){if(S.para<15){try{toast('15 akçen yok');}catch(e){}return;}S.para-=15;I().m[S.sehir]=S.gun;S.son={metin:`🕵 Hancının yeğeni artık senin gözün kulağın: ${ekTR(CA(S.sehir),'den')} ve ${KA(sahipOf(S.sehir))} topraklarından gelen haberler kesinleşecek.`,chg:[]};}
  else if(a==='birak'){delete I().m[S.sehir];}
  else if(a==='sancak'){if(I().s){I().s=null;try{toast('🏳 Kendi sancağını geri astın');}catch(e){}}else{I().s={bit:S.gun+7};try{toast('🏳 Yabancı sancak 7 gün: peşine düşenler seni kendinden sanabilir');}catch(e){}}}
  try{kaydet();}catch(e){}render();},true);

@@ -42,7 +42,7 @@ try{const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{if(
  if(S.gun%7!==0)return r;
  Object.keys(k).forEach(c=>{const v=k[c];if(v<35)return;
   if(own(c)){const M=S.mulk[c];
-   if(v>=70&&Math.random()<.35){M.huzur=cl(M.huzur-12,0,100);M.garnizon=Math.max(10,Math.round(M.garnizon*.9));k[c]=cl(v-25,0,100);const m=`🔥 ${CITIES[c].ad}'da korkudan bıkan halk ayaklandı! Huzur −12, garnizondan asker firar etti; mahalle bir süre sessiz kalacak.`;gunlukYaz(m);S.raporlar.unshift({gun:S.gun,m});toast(m.slice(0,70));}
+   if(v>=70&&Math.random()<.35){M.huzur=cl(M.huzur-12,0,100);M.garnizon=Math.max(10,Math.round(M.garnizon*.9));k[c]=cl(v-25,0,100);const m=`🔥 ${ekTR(CITIES[c].ad,'de')} korkudan bıkan halk ayaklandı! Huzur −12, garnizondan asker firar etti; mahalle bir süre sessiz kalacak.`;gunlukYaz(m);S.raporlar.unshift({gun:S.gun,m});toast(m.slice(0,70));}
    else if(Math.random()<.4){M.huzur=cl(M.huzur-4,0,100);const m=`🚪 ${CITIES[c].ad} esnafı kepenk indirdi: "Kendi hükümdarımızdan korkuyoruz." Huzur −4.`;gunlukYaz(m);S.raporlar.unshift({gun:S.gun,m});toast(m.slice(0,70));}}
   else if(S.sehir===c&&Math.random()<.25&&!S.aktif&&!S.savas&&!S.duello){S.can=Math.max(5,(S.can??100)-15);k[c]=cl(v-10,0,100);const m=`🗡 ${CITIES[c].ad} sokaklarında bir gece yolun kesildi: mahallenin intikamı! Can −15.`;gunlukYaz(m);S.raporlar.unshift({gun:S.gun,m});toast(m.slice(0,70));}
   else if(!own(c)&&v>=50){const L=S.lordIliski||(S.lordIliski={});L[c]=cl((L[c]||0)-2,0,100);}});

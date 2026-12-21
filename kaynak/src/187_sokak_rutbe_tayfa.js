@@ -49,17 +49,17 @@ function adayUret(c){const k=kulOf(c);const top=5+Math.floor(R()*3);const a=[1,1
 function adaylar(){const s=ST();if(!s.aday.length||s.adayGun!==Math.floor(gun()/7)||s.adaySh!==S.sehir){s.aday=[adayUret(S.sehir),adayUret(S.sehir)];s.adayGun=Math.floor(gun()/7);s.adaySh=S.sehir;}return s.aday;}
 const ISLER={cep:{ad:'Yankesicilik',ik:'👛',gun:1,sk:'el',p:[25,80],r:0},ev:{ad:'Ev soyma',ik:'🔓',gun:2,sk:'kilit',p:[70,220],r:1},kacak:{ad:'Kaçakçılık',ik:'📦',gun:3,sk:'kol',p:[110,280],r:1}};
 function gonder(id,is){const s=ST(),m=s.adam.find(x=>x.id===id),I=ISLER[is];if(!m||m.durum!=='bos'||rutbe()<I.r)return;
- m.durum='is';m.is={t:is,bit:gun()+I.gun,sh:S.sehir};try{toast(`${I.ik} ${m.ad} ${shAd(S.sehir)}'da işe çıktı (${I.gun} gün).`);}catch(e){}}
+ m.durum='is';m.is={t:is,bit:gun()+I.gun,sh:S.sehir};try{toast(`${I.ik} ${m.ad} ${ekTR(shAd(S.sehir),'de')} işe çıktı (${I.gun} gün).`);}catch(e){}}
 function isSonuc(m){const s=ST(),I=ISLER[m.is.t],sh=m.is.sh,sk=m[I.sk];const y=YR();
  const p=Math.max(8,Math.min(92,30+sk*12+m.g*1.5-y.heat/3-(m.is.t==='ev'?5:0)));const r=R()*100;let msg;
  if(r<p){const brut=Math.round((I.p[0]+R()*(I.p[1]-I.p[0]))*(0.7+bOf(sh)*0.3)*(1+sk*0.08));
   if(m.sad<30&&R()<0.35){s.adam=s.adam.filter(x=>x!==m);msg=`🐍 ${m.ad} ${shAd(sh)}'daki ${I.ad.toLowerCase()} işinden ${brut} akçeyle döndü... sana değil. Ganimetle sırra kadem bastı.`;}
   else if(m.is.t==='ev'){const pay=Math.round(brut*0.3),net=Math.round((brut-pay)*0.35);S.para+=net;const g=sec(['gumus','gumus','mucevher','kumas']),n=1+(sk>=3?1:0);try{const y=YR();y.kacak=y.kacak||{};y.kacak[g]=(y.kacak[g]||0)+n;}catch(e){}const K=(window.__y85&&window.__y85.KACAK[g])||{ik:'📦',ad:g};m.g++;m.sad=Math.min(100,m.sad+4);if(R()<0.25&&m[I.sk]<5)m[I.sk]++;heat(2);puan(1);
-   msg=`🔓 ${m.ad} ${shAd(sh)}'da bir ev soydu: ${K.ik} ${K.ad} ×${n} ve ${net} akçe getirdi (atölyede işle).`;m.durum='bos';m.is=null;}
+   msg=`🔓 ${m.ad} ${ekTR(shAd(sh),'de')} bir ev soydu: ${K.ik} ${K.ad} ×${n} ve ${net} akçe getirdi (atölyede işle).`;m.durum='bos';m.is=null;}
   else{const pay=Math.round(brut*0.3),net=brut-pay;S.para+=net;m.g++;m.sad=Math.min(100,m.sad+4);if(R()<0.25&&m[I.sk]<5)m[I.sk]++;heat(2);puan(1);
-   msg=`${I.ik} ${m.ad} ${shAd(sh)}'dan döndü: ${brut} akçe, payı ${pay}, sana ${net}.`;m.durum='bos';m.is=null;}}
- else if(r<p+(100-p)*0.55){m.durum='bos';m.is=null;m.sad=Math.max(0,m.sad-3);msg=`${I.ik} ${m.ad} ${shAd(sh)}'da eli boş döndü; iş kokmuş, vazgeçmiş.`;}
- else{m.durum='zindan';m.zb=gun()+10;m.is=null;m.sad=Math.max(0,m.sad-8);heat(4);msg=`⛓ ${m.ad} ${shAd(sh)}'da yakalandı, zindanda. Kefaletini ödemezsen 10 gün yatacak.`;}
+   msg=`${I.ik} ${m.ad} ${ekTR(shAd(sh),'den')} döndü: ${brut} akçe, payı ${pay}, sana ${net}.`;m.durum='bos';m.is=null;}}
+ else if(r<p+(100-p)*0.55){m.durum='bos';m.is=null;m.sad=Math.max(0,m.sad-3);msg=`${I.ik} ${m.ad} ${ekTR(shAd(sh),'de')} eli boş döndü; iş kokmuş, vazgeçmiş.`;}
+ else{m.durum='zindan';m.zb=gun()+10;m.is=null;m.sad=Math.max(0,m.sad-8);heat(4);msg=`⛓ ${m.ad} ${ekTR(shAd(sh),'de')} yakalandı, zindanda. Kefaletini ödemezsen 10 gün yatacak.`;}
  try{S.raporlar.unshift({gun:gun(),m:msg});}catch(e){}try{gunlukYaz(msg);}catch(e){}try{toast(msg);}catch(e){}}
 function gunSR(){const s=ST();
  s.adam.slice().forEach(m=>{if(m.durum==='is'&&m.is&&gun()>=m.is.bit)isSonuc(m);else if(m.durum==='zindan'&&gun()>=m.zb){m.durum='bos';m.sad=Math.max(0,m.sad-10);try{toast(`🔓 ${m.ad} zindandan çıktı; sana biraz küs.`);}catch(e){}}});
@@ -81,7 +81,7 @@ function ekran(){const s=ST(),r=rutbe(),T=RT[r],N=RT[r+1];const kap=kapasite();
   ${RT.map((t,i)=>`<div class="sr-sat${i<=r?' on':''}"><b>${t.ik} ${t.ad}</b><small>${t.p} puan · ${t.acar}</small></div>`).join('')}</div>`;return h;}
  h+=`<div class="sr-baslik"><span>Tayfan ${s.adam.length}/${kap}</span><button class="sr-bul" data-sr="bul" ${s.adam.length<kap?'':'disabled'}>➕ Adam bul</button></div><div class="sr-liste">`;
  if(!s.adam.length)h+=`<p class="sy-not2 k">Henüz adamın yok. Meyhanede iş arayanlara bak.</p>`;
- s.adam.forEach(m=>{const d=m.durum==='is'?`${ISLER[m.is.t].ik} ${esc2(shAd(m.is.sh))}'da · ${Math.max(0,m.is.bit-gun())} gün`:m.durum==='zindan'?`⛓ zindanda · ${Math.max(0,m.zb-gun())} gün`:'boşta';
+ s.adam.forEach(m=>{const d=m.durum==='is'?`${ISLER[m.is.t].ik} ${ekTR(esc2(shAd(m.is.sh)),'de')} · ${Math.max(0,m.is.bit-gun())} gün`:m.durum==='zindan'?`⛓ zindanda · ${Math.max(0,m.zb-gun())} gün`:'boşta';
   const bt=m.durum==='bos'?Object.keys(ISLER).map(k=>`<button class="sr-gn" data-sr="gonder" data-id="${m.id}" data-is="${k}" ${rutbe()>=ISLER[k].r?'':'disabled'}>${ISLER[k].ik}</button>`).join(''):m.durum==='zindan'?`<button class="sr-gn k" data-sr="kefalet" data-id="${m.id}" ${S.para>=120?'':'disabled'}>💰120</button>`:'';
   h+=`<div class="sr-adam"><img src="${porAdam(m)}" alt=""><span><b>${esc2(m.ad)}</b><small>👛${m.el} 🔓${m.kilit} 💪${m.kol} · sadakat ${m.sad}${m.g?' · '+m.g+' iş':''}</small><small class="d">${d}</small></span><span class="sr-bt">${bt}</span></div>`;});
  h+=`</div><div class="sy-alt">${r>=3?'🎩 Haftalık haraç kesesi her yedinci gün gelir. ':''}Adam göndermek için 👛 🔓 📦 düğmesine bas; sonucu birkaç gün sonra haber olarak gelir.</div>`;return h;}

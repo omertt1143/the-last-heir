@@ -60,7 +60,7 @@ const mesgul=()=>!!(S.savas||S.duello||S.olum||S.konusma||S.hikayeKart||S.esirSe
 function ov(h){let o=document.getElementById('ki237');if(!h){if(o)o.remove();return;}if(!o){o=document.createElement('div');o.id='ki237';document.body.appendChild(o);}if(o.innerHTML!==h)o.innerHTML=h;}
 const _r=render;render=function(){const x=_r.apply(this,arguments);try{if(!S||S.ekran!=='oyun')return x;
  if(KART&&!mesgul()){const a=bul(KART.a),b=bul(KART.b);if(!a||!b){KART=null;ov(null);}else ov(`<div class="k"><h3>💢 Ordugâhta kavga</h3><p>${a.ad} (${mz(a)}) ile ${b.ad} (${mz(b)}) yine birbirine girdi. Askerler etraflarında toplandı; senden bir söz bekliyorlar.</p><div class="b">
- <button data-ki="a">🤝 ${a.ad}'in tarafını tut<small>${b.ad} kırılır</small></button><button data-ki="b">🤝 ${b.ad}'in tarafını tut<small>${a.ad} kırılır</small></button><button data-ki="baris">🕊 İkisini barıştır<small>Hitabet şansı · tutmazsa daha da kötüleşir</small></button></div></div>`);}
+ <button data-ki="a">🤝 ${ekTR(a.ad,'in')} tarafını tut<small>${b.ad} kırılır</small></button><button data-ki="b">🤝 ${ekTR(b.ad,'in')} tarafını tut<small>${a.ad} kırılır</small></button><button data-ki="baris">🕊 İkisini barıştır<small>Hitabet şansı · tutmazsa daha da kötüleşir</small></button></div></div>`);}
  else if(!KART)ov(null);
  if(UI.sekme==='ordu'&&!document.querySelector('#app .yk237')&&(S.yoldas||[]).length>1){const k=K();const L=ciftler().map(([a,b])=>[a,b,k[anah(a,b)]||0]).filter(z=>Math.abs(z[2])>=30).sort((p,q)=>Math.abs(q[2])-Math.abs(p[2])).slice(0,3);
   const w=document.querySelector('#app .win');if(w&&L.length)w.insertAdjacentHTML('beforeend',`<p class="yk237">${L.map(([a,b,v])=>`${v>0?'❤':'⚡'} ${a.ad}–${b.ad}`).join(' · ')}</p>`);}

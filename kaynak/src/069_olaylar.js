@@ -191,7 +191,7 @@ document.addEventListener('click',ev=>{
  if(a==='bahsis'){yap(()=>{if(S.para<BAHSIS)return null;S.para-=BAHSIS;S.kabulIzin[S.sehir]=S.gun;return 'Kâtip akçeleri avucunda tarttı, gülümsedi: "Bugün efendimin keyfi yerinde."';});return;}
  if(a==='hizmet'){yap(()=>hizmetAl(b.dataset.k));return;}
  if(a==='hizmetBirak'){yap(()=>hizmetBirak());return;}
- if(a==='hayir'){yap(()=>{const c=S.sehir,n=nam(),f=400*(n+1)*(n+1);S.hayirGun=S.hayirGun||{};if(S.para<f||(S.hayirGun[c]!=null&&S.gun-S.hayirGun[c]<30))return null;S.para-=f;S.hayirGun[c]=S.gun;const it=80*(n+1);ITIBAR_SERBEST=true;itibarEkle(it);ITIBAR_SERBEST=false;S.lordIliski[c]=clamp((S.lordIliski[c]||0)+6,0,100);kazan('siyaset',6);return `${CITIES[c].ad}'de aşevi ve çeşme yaptırdın (${f} akçe). Halk seni dualarla anıyor: nam +${it}, ilişki +6.`;});return;}
+ if(a==='hayir'){yap(()=>{const c=S.sehir,n=nam(),f=400*(n+1)*(n+1);S.hayirGun=S.hayirGun||{};if(S.para<f||(S.hayirGun[c]!=null&&S.gun-S.hayirGun[c]<30))return null;S.para-=f;S.hayirGun[c]=S.gun;const it=80*(n+1);ITIBAR_SERBEST=true;itibarEkle(it);ITIBAR_SERBEST=false;S.lordIliski[c]=clamp((S.lordIliski[c]||0)+6,0,100);kazan('siyaset',6);return `${ekTR(CITIES[c].ad,'de')} aşevi ve çeşme yaptırdın (${f} akçe). Halk seni dualarla anıyor: nam +${it}, ilişki +6.`;});return;}
  if(a==='sarSek'){UI.sarSek=b.dataset.k;render();return;}
  if(a==='kabul'){yap(()=>{huzurAc();return null;});return;}
  if(a==='arena'){yap(()=>arenaDovus(+b.dataset.i,b.dataset.s));return;}
