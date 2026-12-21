@@ -75,3 +75,11 @@ mkdir -p /tmp/sim196                       # yoksa sim kayıtları sessizce yaz�
 - Artifact 512/512 dosya ile dolu. Yeni görsel eklenemez; mevcut atlaslara (`kart/`, `savas/`, `alanlar.webp`) girer.
 - Artifact'taki `index.html`, `kaynak/tg.html` ile birebir aynıdır; küçük düzeltmeler `edit_version` ile yamanır.
 - Yayın sırası: `derle.py` → testler → `hazirla.py` → commit + push → artifact yaması.
+
+## Dosya yapısı (güncel)
+
+Oyun kodu artık parçalı: `index.html` yalnızca `<script src="js/oyun_NN.js">` etiketlerini yükler;
+kod `js/oyun_01.js … oyun_26.js` içindedir (aynısı `docs/js/` ve `www/js/` altında). Düzeltme yaparken ilgili
+parçayı düzenle ve **aynı değişikliği üç kopyaya da uygula** (kök, www, docs). `hazirla.py` ve `kaynak/src`
+eski tek dosyalı düzene aittir, canlı oyunu üretmez; kullanma.
+Parçalar sıralıdır ve birbirinin işlevlerini kullanır; sırayı ve etiketleri değiştirme.
