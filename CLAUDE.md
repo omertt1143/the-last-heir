@@ -5,9 +5,8 @@ Telefon için tek dosyalık, Bannerlord esinli, açık uçlu metin RPG'si (döne
 
 ## Çalışma usulü
 
-**Ana iş artık çevrimiçi mod.** Hikâye modu olduğu gibi kalır ve yalnızca hata düzeltmesi alır.
-Ortak oyun kuralları (savaş, düello, ticaret, kervan, turnuva) sunucuda da çalışabilsin diye ekran kodundan ayrılacak.
-Hikâye modu için yeni bir şey istenirse önce "bu yeni özellik, hata değil" diye uyar, sonra bekle.
+**Özellik ekleme durdu. Bundan sonra yalnızca hata düzeltme.**
+Yeni bir şey istenirse önce "bu yeni özellik, hata değil" diye uyar, sonra bekle.
 
 ## Komutlar
 
@@ -63,7 +62,7 @@ mkdir -p /tmp/sim196                       # yoksa sim kayıtları sessizce yaz�
 - Hile menüsü ve hazır kayıtlar yok. `197_hazir_kayit.js` ve hile modülü `SIRA.txt` dışıdır; geri eklenmez.
 - Zar yok: sonucu beceri belirler.
 - Nam azalmaz; kötü işler korku, lord ilişkisi ve halkın gönlü üzerinden karşılık bulur.
-- Hikâye modu çevrimdışı oynanabilir kalır: harici yazı tipi veya CDN yok. Ağ isteği yalnızca çevrimiçi modda ve bulut kaydında yapılır.
+- Oyun tamamen çevrimdışı çalışır: harici yazı tipi, CDN veya ağ isteği yok.
 - Öğretici yalnızca yeni oyunda çıkar ve sürdüğü sürece oyun kolaydır.
 
 ## Tuzaklar
