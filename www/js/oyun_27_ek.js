@@ -273,3 +273,4 @@ document.addEventListener('click',function(ev){try{const b=ev.target.closest&&ev
  if(v==='back'){UI.m286[k]=null;render();return;}
  UI.m286[k]=+v;render();}catch(e){}},true);
 }catch(e){}})();
+;(function __bz287(){try{if(typeof document==='undefined'||window.__bz287)return;window.__bz287=1;const st=document.createElement('style');st.textContent='#harFab,.harhud #harFab,body.harHareket .harhud button#harFab{display:none!important}';document.head.appendChild(st);}catch(e){}})();
