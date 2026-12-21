@@ -410,3 +410,4 @@ const r0=(0,eval)('typeof render==="function"?render:null');
 if(r0){window.__rTmp285b=function(){const x=r0.apply(this,arguments);try{const kp=kapBul();if(kp&&baked){const sv=kp.querySelector('svg');if(sv)baglan(kp,sv);}}catch(e){}return x;};try{(0,eval)('render=window.__rTmp285b');}catch(e){}}
 window.__hb285info=()=>baked?{ms:baked.ms,labs:baked.lab.map(t=>t.s+'@'+Math.round(t.fs)).slice(0,300).join(','),lab:baked.lab.length,sig:baked.sig,lv:baked.lv}:null;
 }catch(e){}})();
+;(function __tc290(){try{if(typeof document==='undefined'||window.__tc290)return;window.__tc290=1;const st=document.createElement('style');st.textContent='#app .win .m285b~.sec p.bs-kis{display:none!important}';document.head.appendChild(st);}catch(e){}})();
