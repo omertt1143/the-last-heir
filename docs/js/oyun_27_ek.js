@@ -101,7 +101,7 @@ try{window.__pTmp281=function(){const o=f.apply(this,arguments);try{const m=Stri
 })();
 ;(function __poz282(){
 if(typeof window==='undefined'||window.__poz282||typeof rakipSVG!=='function')return;window.__poz282=1;
-const HAVE={kabadayi:[8,9],yeniceri:[8,9],korsan:[8],bicakci:[8]};const yuk={};const tut=[];
+const HAVE={kabadayi:[8,9],yeniceri:[8,9],korsan:[8,9],bicakci:[8,9],pehlivan:[9],eskrim:[9],arap:[9],dervis:[9],bedevi:[9]};const yuk={};const tut=[];
 const f=rakipSVG;
 try{window.__pTmp282=function(d){let o=f.apply(this,arguments);try{const m=String(o).match(/kart\/duel\/([a-z0-9]+)_\d\.webp/);
  if(m&&d){const st=m[1],H=HAVE[st]||[];d.set280=st;
