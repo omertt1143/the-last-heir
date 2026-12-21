@@ -427,3 +427,6 @@ function tick(){try{const v=gor();if(!v){if(el)el.style.display='none';return;}
  el.style.display='';}catch(e){if(window.console)0;}}
 setInterval(tick,700);
 }catch(e){}})();
+
+;(function __hz291(){try{if(typeof document==='undefined'||window.__hz291)return;window.__hz291=1;
+const st=document.createElement('style');st.textContent='.harkap svg .tb211{transform-box:fill-box;transform-origin:50% 50%;transform:scale(.8)}body.harHareket .harkap svg #harS .city>*:nth-child(n+3){display:none}body.harTam #hs198b,#hs198b{display:none!important}';document.head.appendChild(st);}catch(e){}})();
