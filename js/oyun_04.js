@@ -1121,6 +1121,8 @@ const ZORLUK={kolay:{ad:'Kolay',i:'🌱',itibar:1.5,dusman:0.8,marj:0.7,risk:0.6
 const Z=()=>ZORLUK[(S&&S.zorluk)||'normal']||ZORLUK.normal;
 /* ---- iltizam: bir şehrin bir yıllık vergisini peşin satın al ---- */
 const iltizamBedel=c=>Math.round(CITY_EK[c].b*1400*(1+Math.max(0,yilNow()-(S.yil0||1550))/60));
+/* iltizamGun() ile aynı oran; kuraklık/isyan (≈%5,5) ve tahsildar kaçağı (bedelin ≈%18'i) düşülmüş */
+const iltizamBeklenen=f=>Math.round(f*(1.5*(0.98+S.beceri.siyaset/900+S.beceri.ticaret/2500)/Z().risk**0.25*0.945-0.18));
 function iltizamUygun(c){return ['osm','saf','kir'].includes(sahipOf(c))&&sahipOf(c)!=='oyuncu';}
 function iltizamAl(c){S.iltizam=S.iltizam||[];if(!iltizamUygun(c)||S.iltizam.some(x=>x.sehir===c)||nam()<1)return null;const f=iltizamBedel(c);if(S.para<f)return null;
  S.para-=f;S.iltizam.push({sehir:c,bedel:f,bas:S.gun,top:0,sahip:sahipOf(c)});kazan('siyaset',10);gunlukYaz(`${CITIES[c].ad} iltizamını ${f} akçeye aldın.`);
@@ -1141,7 +1143,7 @@ function alacakGun(){const L=S.alacak||[];for(let i=L.length-1;i>=0;i--){const A
  else{const g=Math.round(A.ana*0.5);S.para+=g;const m=`💸 ${A.lord} artık ${CITIES[A.sehir].ad} lordu değil; mirasçılar borcun ancak yarısını (${g} akçe) ödedi.`;gunlukYaz(m);S.raporlar.unshift({gun:S.gun,m});}}}
 function sarrafChipHTML(c){if(sahipOf(c)==='oyuncu')return '';const mesgul=!!S.aktif,il=S.lordIliski[c]||0,var_=(S.alacak||[]).find(a=>a.sehir===c);
  let h=var_?`<p class="note">💰 ${var_.lord} sana ${var_.ana+var_.faiz} akçe borçlu; vade ${var_.vade-S.gun} gün sonra.</p>`:[500,1500,4000].map(n=>`<button class="chip" data-a="borcVer" data-n="${n}" ${S.para>=n&&il>=10&&!mesgul?'':'disabled'}>💰 Lorda ${n} akçe borç ver<small>${il<10?'Lord seni tanımıyor (ilişki 10 gerek).':`90 gün sonra %${Math.round(faizOrani()*100)} faizle döner; ilişki +6. Lord ölür ya da şehir düşerse yarısı döner.`}</small></button>`).join('');
- if(iltizamUygun(c)){const I=(S.iltizam||[]).find(x=>x.sehir===c),f=iltizamBedel(c);h+=I?`<p class="note">📜 İltizam sende: ${364-(S.gun-I.bas)} gün kaldı, şimdiye dek ${I.top}/${I.bedel} akçe toplandı.</p>`:`<button class="chip" data-a="iltizam" ${S.para>=f&&nam()>=1&&!mesgul?'':'disabled'}>📜 Şehrin iltizamını al · ${f} akçe<small>Bir yıllık vergiyi peşin alırsın, mültezimler her hafta toplar. Siyaset ve ticaret becerin kârı belirler (şu an beklenen ≈${Math.round(f*(0.98+S.beceri.siyaset/900+S.beceri.ticaret/2500))}). Veba ya da şehir el değiştirirse zarar edersin.${nam()<1?' Nam Tanınan gerek.':''}</small></button>`;}
+ if(iltizamUygun(c)){const I=(S.iltizam||[]).find(x=>x.sehir===c),f=iltizamBedel(c);h+=I?`<p class="note">📜 İltizam sende: ${364-(S.gun-I.bas)} gün kaldı, şimdiye dek ${I.top}/${I.bedel} akçe toplandı.</p>`:`<button class="chip" data-a="iltizam" ${S.para>=f&&nam()>=1&&!mesgul?'':'disabled'}>📜 Şehrin iltizamını al · ${f} akçe<small>Bir yıllık vergiyi peşin alırsın, mültezimler her hafta toplar. Siyaset ve ticaret becerin kârı belirler (krizler dahil yıllık ortalama ≈${iltizamBeklenen(f)}). Veba ya da şehir el değiştirirse zarar edersin.${nam()<1?' Nam Tanınan gerek.':''}</small></button>`;}
  return h;}
 /* ---- vakıf eserleri ---- */
 const VAKIF={cesme:{ad:'Çeşme',b:300,it:20,h:2},kopru:{ad:'Köprü',b:900,it:60,h:3},medrese:{ad:'Medrese',b:2000,it:140,h:4},imaret:{ad:'İmaret (aşevi)',b:2500,it:180,h:6},cami:{ad:'Cami / kilise',b:5000,it:400,h:8},
@@ -1170,7 +1172,7 @@ function zaferYollariHTML(){const z=S.zaferler||{},n=mulkler().length,sv=servet(
  return `<h4>🏆 Zafer yolları</h4><p class="note">Oyunu üç yoldan kazanabilirsin; biri yeter, istersen hepsini dene.</p>
  ${statSatir('⚔ Fetih: 22 şehir',n,22,'#b3261e')}${z.fetih?'<p class="note">✅ Kazanıldı</p>':''}
  ${statSatir('💰 Servet: '+fmt(ZS())+' akçe',sv,ZS(),'#e8c25a')}${z.servet?'<p class="note">✅ Kazanıldı</p>':`<p class="note">Servetin: para + mülkler + kervanlar + atölyeler + vakıflar + alacaklar + şehirler ≈ ${fmt(sv)} akçe.</p>`}
- <div class="sk"><span>🏛 Siyaset: başvezirlik</span><span class="bar"><i style="width:${Math.min(100,S.beceri.siyaset/5)}%;background:#6a8ad0"></i></span><b>${z.siyaset?'✓':S.beceri.siyaset}</b></div><p class="note">${z.siyaset?'✅ Kazanıldı':`Bir büyük devletin hizmetine (tımar ya da vasallık) gir; başkentindeki lord salonunda aday ol. Şartlar: siyaset 500, nam Şanlı, lordla ilişki 80, 3 vakıf eseri.`}</p>`;}
+ <div class="sk"><span>🏛 Siyaset: başvezirlik</span><span class="bar"><i style="width:${Math.min(100,S.beceri.siyaset/5)}%;background:#6a8ad0"></i></span><b>${z.siyaset?'✓':S.beceri.siyaset}</b></div><p class="note">${z.siyaset?'✅ Kazanıldı':`Bir büyük devletin hizmetine (tımar ya da vasallık) gir; o devletin büyük bir şehrinde bankaya uğrayıp aday ol. Şartlar: siyaset 500, nam Şanlı, lordla ilişki 80, 3 vakıf eseri.`}</p>`;}
 
 /* ================= ADIM 31: GİRİŞ EKRANI, AYARLAR, TEMALAR ================= */
 const TEMALAR=[['','Siyah-Altın','#070605','#d4a84b'],['yumusak','Yumuşak','#1a1b1e','#d9b56a'],['parsomen','Parşömen','#f4ecd8','#8a6a1f'],['lale','Lale Devri','#0f1a14','#d84a5a'],['venedik','Venedik Kızılı','#1c0a0c','#e8c25a'],['gece','Gece Mavisi','#0a1020','#7ab4ec'],['cini','İznik Çinisi','#f2f6f8','#1f7a9a'],['bozkir','Bozkır','#1e1810','#c88a4a']];

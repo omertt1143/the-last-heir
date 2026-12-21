@@ -552,7 +552,7 @@ const parcaSay=()=>Object.keys(SITE).filter(x=>V().parca&&V().parca[x]).length;
 const guc=()=>Math.round(orduSay()+mulkler().length*30+mulkler().reduce((a,c)=>a+(S.mulk[c]?S.mulk[c].garnizon:0),0)*0.5);
 const gucK=k=>krlSehirSay(k)*45;
 function ilerle(){const s=V();if(!s||!s.kabul||s.bitti)return;
- if(s.asama===1&&kalanK().length===0){s.asama=2;gunlukYaz('🗝 Altı hükümdarın anlattıkları birleşti: kılıcın üç parçası Paris, Novgorod ve İsfahan’da.');
+ if(s.asama===1&&kalanK().length===0){s.asama=2;gunlukYaz('🗝 Hükümdarların anlattıkları birleşti: kılıcın üç parçası Paris, Novgorod ve İsfahan’da.');
   S.hikayeKart={varis:'bilgi',baslik:'Rüya · Üç parça',satir:['Tonyukuk bu kez bir harita üstünde duruyor; parmağı üç noktayı gösteriyor.','“Batıda Paris, kuzeyde Novgorod, doğuda İsfahan. Üç nöbetçi, üç parça.”','“Hepsini toplarsan kılıç yeniden bir olur. O gün haritada hakkını isteyebilirsin.”'],dugme:'Uyan'};}
  if(s.asama===2&&parcaSay()===3){s.asama=3;gunlukYaz('⚔ Kılıcın üç parçası toplandı. Büyük bir demirhanede birleştir.');
   S.hikayeKart={varis:'bilgi',baslik:'Rüya · Üç parça bir oldu',satir:['Tonyukuk, kırık kılıcın başında duruyor; eli titriyor.','“Taşıma şunu yazdırmıştım: İnce olanı delmek kolaydır; ince olan kalınlaşırsa delmek zordur. Üç parça bir olunca kolay kırılmaz.”','“Parçalar çağırıyor. Şimdi demirhaneye git, onları birleştir.”','“Kılıç bir kez bütün olunca, adım yeniden anılır.”'],dugme:'Uyan'};}}
@@ -563,7 +563,7 @@ function teklif(){S.varis={asama:0,kabul:false,bilgi:{},parca:{},teklifGun:S.gun
 const TEKLIF0={baslik:'Rüya · Kanın sırrı',satir:['Yaşlı adam bu kez bozkırda, dikili bir taşın yanında duruyor. Taşın yüzü, senin okuyamadığın eski harflerle dolu.','“Çocuk, intikam yalnız ilk kapıydı. Ben Bilge Tonyukuk’um. Ötüken’de, Göktürk ilinde, İlteriş’ten Bilge Kağan’a dek kağanlara yol gösterdim.”','“Bu taşa ömrümü kendi sözlerimle yazdırdım; ama senin çağında o harfleri okuyan kalmadı. Aramızda sekiz yüz yıl var. Soyumuz dağıldı, adımız unutuldu; ama sen hayattasın. Sen benim son varisimsin.”','“Kılıcım üçe bölünüp dünyanın üç ucuna saklandı. Birleştirirsen haritada hakkını isteyebilirsin. İstemezsen kendi yolunda yürü; seni zorlamam.”']};
 function kabulEt(){const s=V();if(!s||s.kabul||s.bitti)return null;s.kabul=true;s.asama=1;s.kabulGun=S.gun;itibarEkle(20);
  gunlukYaz('🗝 Rüyadaki adamın Göktürk veziri Bilge Tonyukuk olduğunu, senin onun bilinmeyen uzak torunu olduğunu öğrendin. Varisliğin peşine düşmeye karar verdin.');
- return '🗝 Varisliği kabul ettin. Altı hükümdarın divanında Tonyukuk’u sor; ipuçlarını birleştir.';}
+ return `🗝 Varisliği kabul ettin. Ayaktaki ${kalanK().length} hükümdarın her birinin divanında Tonyukuk’u sor; ipuçlarını birleştir.`;}
 /* -------- tile ve panel -------- */
 function tileBilgi(){const s=V();if(!s||!s.kabul||s.bitti)return null;const c=S.sehir;
  if(s.asama===1){const k=kuller().find(x=>seatOf(x)===c&&!ogrendi(x));return k?{ad:'Tonyukuk’un izi',alt:hukumdar(k)+' ile konuş'}:null;}
