@@ -11,7 +11,6 @@ Bu klasör oyunu **iPhone ve Android uygulamasına** çeviren hazır projedir (C
 | `resources/` | Uygulama ikonu (1024 px) ve açılış ekranı (2732 px) |
 | `capacitor.config.json` | Uygulama adı ve kimliği: **The Last Heir · com.thelastheir.game** |
 | `codemagic.yaml` | Bulut derleme tarifleri: Android APK, Google Play AAB, iOS TestFlight |
-| `uygulama_kabugu.js` | Uygulamaya özel davranışlar: Android geri tuşu, arka plana geçince kayıt, durum çubuğu |
 
 ## Adım 1 — Kod deposu (ücretsiz, telefondan yapılabilir)
 
@@ -48,7 +47,7 @@ Bu klasör oyunu **iPhone ve Android uygulamasına** çeviren hazır projedir (C
 
 ## Güncelleme nasıl olur?
 
-Oyunda bir şey değişince Claude `python3 hazirla.py` ile `www/` ve `docs/` klasörlerini yeniler ve depoya yükler. Sen Codemagic'te yeniden derlersin. iPhone'daki ana ekran sürümü kendiliğinden güncellenir.
+Oyunda bir şey değişince Claude aynı değişikliği `www/` ve `docs/` klasörlerine uygular ve depoya yükler. Sen Codemagic'te yeniden derlersin. iPhone'daki ana ekran sürümü kendiliğinden güncellenir.
 
 ## Bilmen gerekenler
 

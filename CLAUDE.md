@@ -1,50 +1,23 @@
 # The Last Heir — Claude için proje notları
 
-Telefon için tek dosyalık, Bannerlord esinli, açık uçlu metin RPG'si (dönem: 1550'ler).
-Çıktı tek bir HTML dosyasıdır: `kaynak/tg.html` (~3.76 MB).
+Telefon için Bannerlord esinli, açık uçlu metin RPG'si (dönem: 1550'ler).
+Oyun `docs/` (GitHub Pages) ve `www/` (telefon uygulaması) klasörlerindeki `index.html` + `js/oyun_NN.js` parçalarıdır.
 
 ## Çalışma usulü
 
 **Özellik ekleme durdu. Bundan sonra yalnızca hata düzeltme.**
 Yeni bir şey istenirse önce "bu yeni özellik, hata değil" diye uyar, sonra bekle.
 
-## Komutlar
+## Kontrol
 
-```bash
-python3 kaynak/src/derle.py        # kaynak/src/*.js → kaynak/tg.html  (SIRA.txt sırasıyla)
-bash test/hepsi.sh                 # 12 birim testi + sweep + bekçi (önce kendi derler)
-python3 hazirla.py                 # tg.html → www/ + docs/ (uygulama kabuğu + sw sürümü)
-```
-
-Testler `/home/claude` altında `src/`, `test/` ve `tg.html` bekler (yollar `hepsi.sh` içinde sabit).
-Depoda bunlar `kaynak/src`, `kaynak/test`, `kaynak/tg.html` olduğu için önce bağ kur:
-
-```bash
-ln -sfn "$PWD/kaynak/src" /home/claude/src
-ln -sfn "$PWD/kaynak/test" /home/claude/test
-cp kaynak/tg.html /home/claude/tg.html
-mkdir -p /tmp/sim196                       # yoksa sim kayıtları sessizce yazılmaz
-```
-
-`hazirla.py` oyunu `<depo>/../tg.html` adresinde arar: çalıştırmadan önce
-`cp kaynak/tg.html /home/claude/tg.html` gerekir. Kendisi `docs/`'u silip `www/`'dan yeniden üretir.
-
-## Her değişiklikten sonra çalıştırılacak testler
-
-| Test | Beklenen |
-|---|---|
-| `bash test/hepsi.sh` | 12/12 ✓ |
-| `python3 test/bekci.py /home/claude/tg.html 414 794` | 95 ekran · 0 hata |
-| `python3 test/bekci.py /home/claude/tg.html 414 736` | 95 ekran · 0 hata |
-| `python3 test/eski_kayit.py` | 0 sorunlu |
-| `node test/sim196.js <0-9> 30` | `nan {}`, `hata {}`, `cerr {}` |
-| `python3 test/konusma_tara.py` | tarama temiz |
+Eski derleme araçları (`kaynak/`, `derle.py`, `hazirla.py`, testler) 21 Aralık 2026'da kaldırıldı.
+Her değişiklikten sonra en az: her parça için `node --check`, `docs/` ile `www/` kopyalarının aynı olduğunu
+karşılaştır, canlıda telefon boyunda (500 px) yeni oyun aç ve değişen ekranı dene.
 
 ## Mimari
 
-- `kaynak/src/NNN_ad.js` — numaralı modüller, sırası `kaynak/src/SIRA.txt`. Derleyici bunları birleştirir.
+- Kod `js/oyun_NN.js` parçalarındadır; `index.html` bunları sırayla yükler.
 - **Sonraki modüller öncekileri bilerek ezer** (monkey-patch). Bu mimarinin kendisidir, hata değil.
-- Yeni modül: `209`'dan sonra, `202_donem_tazele`'den önce. `202` sonda kalır.
 - Kayıt defterleri: `SEHIR_EK` (şehir düğmeleri), `PANEL_YAP` / `PANEL_EK` / `PANEL_ON` (mekân içerikleri).
 - **Motor / dönem ayrımı:** çekirdek sistemler (savaş, kuşatma, şehir, düello) dönem içeriğinden ayrıdır;
   dönem verisi `window.DONEM` paketlerinde (`d1550`). Yeni dönem eklenebilsin diye bu ayrım bozulmamalı.
@@ -67,19 +40,18 @@ mkdir -p /tmp/sim196                       # yoksa sim kayıtları sessizce yaz�
 
 ## Tuzaklar
 
-- `derle.py` bütün `font-size:Npx` değerlerini 7 basamaklı tek ölçeğe oturtur (8.5–31 px arası).
-  Yeni kodda hangi boy yazılırsa yazılsın en yakın basamağa iner.
-- Node testleri (`sim196`, `dgn`, `d34`…) `setTimeout`'u boşa alır. Düello fazlarını zamanlayıcı ilerlettiği için
-  bu testlerde düello ilerlemez ve `takil: duello` görünür — **bot kısıtı, oyun hatası değil.**
-  Düelloyu gerçekten sınamak için Playwright ile gerçek tarayıcıda oyna.
-- Artifact 512/512 dosya ile dolu. Yeni görsel eklenemez; mevcut atlaslara (`kart/`, `savas/`, `alanlar.webp`) girer.
-- Artifact'taki `index.html`, `kaynak/tg.html` ile birebir aynıdır; küçük düzeltmeler `edit_version` ile yamanır.
-- Yayın sırası: `derle.py` → testler → `hazirla.py` → commit + push → artifact yaması.
+- Node ile yapılan bot testleri `setTimeout`'u boşa alır; düello orada ilerlemez — **bot kısıtı, oyun hatası değil.**
+  Düelloyu gerçekten sınamak için gerçek tarayıcıda oyna.
 
 ## Dosya yapısı (güncel)
 
-Oyun kodu artık parçalı: `index.html` yalnızca `<script src="js/oyun_NN.js">` etiketlerini yükler;
-kod `js/oyun_01.js … oyun_26.js` içindedir (aynısı `docs/js/` ve `www/js/` altında). Düzeltme yaparken ilgili
-parçayı düzenle ve **aynı değişikliği üç kopyaya da uygula** (kök, www, docs). `hazirla.py` ve `kaynak/src`
-eski tek dosyalı düzene aittir, canlı oyunu üretmez; kullanma.
+Oyun kodu parçalı: `index.html` yalnızca `<script src="js/oyun_NN.js">` etiketlerini yükler.
+İki kopya vardır: `docs/` (GitHub Pages, canlı site) ve `www/` (telefon uygulaması). Düzeltme yaparken ilgili
+parçayı düzenle ve **aynı değişikliği iki kopyaya da uygula** (docs, www). Kod değişince `docs/sw.js` ve
+`www/sw.js` içindeki `AD` sürümünü değiştir, yoksa telefonlardaki önbellek eski kodu açar.
 Parçalar sıralıdır ve birbirinin işlevlerini kullanır; sırayı ve etiketleri değiştirme.
+
+Tanıtım sayfası: asıl kopya `tanitim/`, yayındaki kopya `docs/tanitim/`. Tanıtım değişince
+`rm -rf docs/tanitim && cp -r tanitim docs/tanitim` ile eşitle.
+
+Bulut kaydı (yalnız claude.ai içinde çalışan) kaldırıldı; kayıtlar cihazda ve elle yuvalarda durur.
