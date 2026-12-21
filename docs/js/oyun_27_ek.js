@@ -218,3 +218,32 @@ if(r0){const prevR=r0;window.__rTmp284b=function(){try{if(S.panel!=='arena')UI.a
 document.addEventListener('click',function(ev){try{const b=ev.target.closest&&ev.target.closest('[data-a="arenaGit284"],[data-a="arenaAna284"]');if(!b)return;ev.stopPropagation();ev.preventDefault();
  if(b.dataset.a==='arenaGit284'){UI.arenaSek=b.dataset.k;UI.arenaAna284=false;}else{UI.arenaAna284=true;}render();}catch(e){}},true);
 }catch(e){}})();
+;(function __mn285(){try{if(typeof document==='undefined'||window.__mn285)return;window.__mn285=1;
+const st=document.createElement('style');st.textContent='.m285g{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 10px}.m285g button{padding:14px 6px;border-radius:14px;border:1.5px solid rgba(224,179,84,.65);background:linear-gradient(160deg,rgba(60,38,14,.92),rgba(24,14,6,.95));color:#f2dfae;font:inherit;display:flex;flex-direction:column;align-items:center;gap:4px}.m285g button i{font-style:normal;font-size:26px}.m285g button b{font-size:16px}.m285g button small{font-size:11px;opacity:.75}.m285g button:active{transform:scale(.97)}.m285b{display:inline-flex;align-items:center;gap:6px;margin:8px 10px 2px;padding:6px 12px;border-radius:12px;border:1.5px solid rgba(224,179,84,.6);background:rgba(30,18,8,.85);color:#f2dfae;font:inherit;font-size:13px}';document.head.appendChild(st);
+const gfn=ad=>{try{return (0,eval)('typeof '+ad+'==="function"?'+ad+':null');}catch(e){return null;}};
+// t: [simge, başlık, alt yazı, öznitelikler, mod] mod: go=bölüm aç, act=bölüm aç + eylemi çalıştır, pass=yalnız eylem
+const M={
+ pazar:[['🛒','Al / Sat','yemek, ham, mamul','data-m285="go"'],['🧳','Tüccar','kıyafet, zırh','data-b="tuccar" data-m285="pass"'],['⚒','Demirci','silah, zırh dövme','data-b="demirci" data-m285="pass"'],['🏗','Atölye','üretim','data-b="atolye" data-m285="pass"'],['🐴','At pazarı','at, katır','data-sd203="atpazar" data-m285="act"'],['📦','Elimdekiler','sat, bak','data-pz205="el" data-m285="act"']],
+ han:[['💼','İşverenler','iş, görev','data-iv="1" data-a="krl" data-t="han159" data-k="kisi" data-m285="act"'],['🗣','Hancı','sohbet','data-a="hanci" data-m285="act"'],['🛏','Dinlen','bir gece kal','data-a="dinlen" data-m285="pass"'],['👥','Kişiler','han halkı','data-a="krl" data-t="han159" data-k="kisi" data-m285="act"'],['🕵','Muhbir','haftalık 15 akçe','data-is235="tut" data-m285="act"']],
+ lord:[['🤝','Konuş','lordla görüş','data-sd203="konus" data-m285="act"'],['🎁','Hediye','gönül kazan','data-sd203="hediyeac" data-m285="act"'],['⚔','Hizmet','sancak, görev','data-sd203="hizmet" data-m285="act"'],['👥','Kişiler','saray halkı','data-a="krl" data-t="lord159" data-k="kisi" data-m285="act"'],['🕌','Ulu Cami','dua, vakıf','data-b="m_ibadet" data-m285="pass"']]};
+const KEEP={lord:'.lr203'};
+UI.m285=UI.m285||{};
+const pi=gfn('panelIcerik');
+if(pi){const prev=window.__pTmp284||pi;const w=function(k){const h=prev.apply(this,arguments);try{if(!M[k]||typeof h!=='string')return h;
+ const tp=document.createElement('template');tp.innerHTML=h;
+ tp.content.querySelectorAll('.p284').forEach(e=>e.remove());
+ if(UI.m285[k]==='sec')return '<button class="m285b" data-m285="back">‹ Menü</button>'+tp.innerHTML;
+ const keep=KEEP[k]&&tp.content.querySelector(KEEP[k]);
+ return (keep?keep.outerHTML:'')+'<div class="m285g">'+M[k].map(t=>'<button '+t[3]+'><i>'+t[0]+'</i><b>'+t[1]+'</b><small>'+t[2]+'</small></button>').join('')+'</div>';}catch(e){return h;}};
+ window.__pTmp284=w;try{(0,eval)('panelIcerik=window.__pTmp284');}catch(e){}}
+const r0=gfn('render');
+if(r0){window.__rTmp285=function(){try{for(const k in M)if(S.panel!==k)UI.m285[k]=null;}catch(e){}return r0.apply(this,arguments);};
+ try{(0,eval)('render=window.__rTmp285');}catch(e){}}
+document.addEventListener('click',function(ev){try{const b=ev.target.closest&&ev.target.closest('[data-m285]');if(!b||!M[S.panel])return;const m=b.dataset.m285,k=S.panel;
+ if(m==='back'){UI.m285[k]=null;ev.stopPropagation();ev.preventDefault();render();}
+ else if(m==='go'){UI.m285[k]='sec';ev.stopPropagation();ev.preventDefault();render();}
+ else if(m==='act'){UI.m285[k]='sec';ev.stopPropagation();ev.preventDefault();
+  const sel=[...b.attributes].filter(a=>a.name.startsWith('data-')&&a.name!=='data-m285').map(a=>'['+a.name+'="'+a.value+'"]').join('');
+  render();const t=[...document.querySelectorAll('#app .win '+sel)].find(e=>!e.closest('.m285g'));if(t)t.click();}
+ }catch(e){}},true);
+}catch(e){}})();
