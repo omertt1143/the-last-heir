@@ -335,7 +335,9 @@ function sigOf(sv){const hs=sv.querySelector('#harS');if(!hs)return '';return ha
 function izle(sv){try{if(mo)mo.disconnect();mo=new MutationObserver(l=>{for(const m of l){const t=m.target;if(t&&t.tagName&&(t.tagName==='text'||t.tagName==='tspan'||(t.closest&&t.closest('text'))))continue;if(m.type==='attributes'&&m.attributeName==='style'&&t.tagName==='svg')continue;sigDirty=true;return;}});mo.observe(sv,{subtree:true,childList:true,attributes:true});}catch(e){}}
 function ekran(){if(lc)return;lc=document.createElement('canvas');lc.id='hl285';const y=document.getElementById('yh240');if(y&&y.parentNode){y.parentNode.insertBefore(lc,y);try{lc.style.zIndex=getComputedStyle(y).zIndex;}catch(e){}}else document.body.appendChild(lc);lg=lc.getContext('2d');}
 function baglan(kp,sv){if(!acik())return false;if(!baked||sv.getAttribute('viewBox')!=='0 0 320 190'||!sv.querySelector('#harS'))return false;
- const c=baked.cv;if(c.parentNode!==kp){kp.insertBefore(c,sv);}kp.classList.add('hb285on');if(sv!==curSv){curSv=sv;sigDirty=true;izle(sv);lastTf='';lastWH='';lblKey='';}return true;}
+ const c=baked.cv;if(c.parentNode!==kp){kp.insertBefore(c,sv);}if(sv!==curSv){curSv=sv;sigDirty=true;izle(sv);lastTf='';lastWH='';lblKey='';}
+ if(!sv.style.transform||!sv.style.width){kp.classList.remove('hb285on');lastTf='';lastWH='';return false;}
+ esle(sv);kp.classList.add('hb285on');return true;}
 function kapat(){if(lc)lc.style.display='none';}
 function esle(sv){const tf=sv.style.transform,wh=sv.style.width+'|'+sv.style.height,c=baked.cv;if(tf!==lastTf){c.style.transform=tf;lastTf=tf;}if(wh!==lastWH){c.style.width=sv.style.width;c.style.height=sv.style.height;lastWH=wh;}}
 let dr=null,lastDraw=0;const MG=100;
@@ -411,3 +413,17 @@ if(r0){window.__rTmp285b=function(){const x=r0.apply(this,arguments);try{const k
 window.__hb285info=()=>baked?{ms:baked.ms,labs:baked.lab.map(t=>t.s+'@'+Math.round(t.fs)).slice(0,300).join(','),lab:baked.lab.length,sig:baked.sig,lv:baked.lv}:null;
 }catch(e){}})();
 ;(function __tc290(){try{if(typeof document==='undefined'||window.__tc290)return;window.__tc290=1;const st=document.createElement('style');st.textContent='#app .win .m285b~.sec p.bs-kis{display:none!important}';document.head.appendChild(st);}catch(e){}})();
+;(function __bl290(){try{if(typeof document==='undefined'||window.__bl290)return;window.__bl290=1;
+const st=document.createElement('style');st.textContent='#bl290{position:fixed;left:0;top:0;width:100vw;height:100vh;overflow:hidden;pointer-events:none}#bl290 i{position:absolute;left:0;top:-10%;width:300%;height:120%;background-repeat:repeat-x;background-size:33.333% 100%;opacity:.16;will-change:transform;animation:bl290 150s linear infinite}@keyframes bl290{from{transform:translate3d(0,0,0)}to{transform:translate3d(-33.333%,0,0)}}body.harHareket #bl290 i{animation-play-state:paused}';document.head.appendChild(st);
+let el=null,url='';
+function resim(){if(url)return url;const c=document.createElement('canvas');c.width=1024;c.height=512;const g=c.getContext('2d');g.filter='blur(34px)';g.fillStyle='#0a1018';
+ const B=[[120,150,170,60],[360,330,210,70],[560,120,150,50],[760,380,190,66],[920,210,120,48],[40,400,130,48]];
+ B.forEach(([x,y,w,h])=>{[[0,0,1],[.5,.3,.7],[-.4,-.2,.6]].forEach(([dx,dy,k])=>{[0,1024,-1024].forEach(o=>{g.beginPath();g.ellipse(x+dx*w+o,y+dy*h,w*k,h*k,0,0,6.283);g.fill();});});});
+ try{url=c.toDataURL('image/webp',.7);}catch(e){url='';}return url;}
+function gor(){try{const kp=document.querySelector('#app .harwin .harkap');if(!kp){return false;}
+ const az=(typeof CFG!=='undefined'&&(CFG.az||CFG.fx==='d'));return !az;}catch(e){return false;}}
+function tick(){try{const v=gor();if(!v){if(el)el.style.display='none';return;}
+ if(!el||!el.isConnected){const e0=document.createElement('div');e0.id='bl290';const i=document.createElement('i');e0.appendChild(i);const y=document.getElementById('hl285')||document.getElementById('yh240');if(!y||!y.parentNode)return;y.parentNode.insertBefore(e0,y);el=e0;try{el.style.zIndex=getComputedStyle(y).zIndex;}catch(e){}const u=resim();if(u)i.style.backgroundImage='url('+u+')';}
+ el.style.display='';}catch(e){if(window.console)0;}}
+setInterval(tick,700);
+}catch(e){}})();
