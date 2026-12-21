@@ -1,5 +1,5 @@
 /* Çevrimdışı önbellek: oyun bir kez açılınca internetsiz çalışır. */
-const AD = 'tlh-tonyukuk0924';
+const AD = 'tlh-0c1b9db6b0';
 const DOSYALAR = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-180.png', './js/oyun_01.js', './js/oyun_02.js', './js/oyun_03.js', './js/oyun_04.js', './js/oyun_05.js', './js/oyun_06.js', './js/oyun_07.js', './js/oyun_08.js', './js/oyun_09.js', './js/oyun_10.js', './js/oyun_11.js', './js/oyun_12.js', './js/oyun_13.js', './js/oyun_14.js', './js/oyun_15.js', './js/oyun_16.js', './js/oyun_17.js', './js/oyun_18.js', './js/oyun_19.js', './js/oyun_20.js', './js/oyun_21.js', './js/oyun_22.js', './js/oyun_23.js', './js/oyun_24.js', './js/oyun_25.js', './js/oyun_26.js', './js/oyun_27.js', './js/oyun_27_ek.js'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(AD).then(c => c.addAll(DOSYALAR))); self.skipWaiting(); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(L => Promise.all(L.filter(k => k !== AD).map(k => caches.delete(k))))); self.clients.claim(); });
