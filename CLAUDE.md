@@ -71,6 +71,7 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
   `oyun_43_savas_akil.js` (düşman komutanı), `oyun_44_savas.js` (motor, ekran, oyuna bağlantı). Ödül ve sonuç yine `savasBitir`'den geçer; kayıp her dalga sonunda `kayipIsle()` ile işlenir ve kaydedilir.
   Sahaya sığan asker `SIGAR`'da (açık harita 500, dar geçit 150). Fazlası dalga olur ya da bir figür birkaç asker sayılır. Telefon yetişemezse `KADEME` artar, figür azalır.
   Denge `savasOku()`'da: birlik gücü (`ASKERLER.guc`), moral, taktik, erzak. Haydut ve 20 kişiden küçük düşman plansız saldırır, ordular komutanlıdır.
+  Yedek kuvvet (taktik 50; ordunun dörtte biri, girince %35 güçlü) ve vassal desteği (100+ düşman) sağdaki sütundadır; düğme yalnız kullanılabilirken görünür.
   Eski emirli savaş (`oyun_05`…`oyun_26`) yalnız WebGL açılmazsa ve node testlerinde çalışır. Tarayıcıda sınamak için: `window.__canliSavas`.
 - Bir düğmede ekranı yalnız bir kez çiz. Yalnız düğme bulmak için gereken ara çizimde `window.__hafifCiz()` kullan (ekran ölçümü yapmaz).
 - `duelloCevap` içindeki bütün `render()` çağrıları hamle sonunda tek çizime iner (`window.__bekCiz`).
