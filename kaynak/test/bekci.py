@@ -116,7 +116,7 @@ with sync_playwright() as p:
     pg.evaluate("()=>{S.sohbet=null}")
     r=ac("S.tanis={id:SAHISLAR[0].id};UI.sekme='harita';S.panel=null;","tanis")
     # yeni ekranlar (arka sokak alt ekranları, düello, in, şehir hâli, divan)
-    def kapat_ov():pg.evaluate("()=>{UI.sy185=null;UI.sz186=null;UI.sr187=null;UI.gi188=null;S.duello=null;S.dal=null;S.yerOlay=null;S.mola=null;S.enc=null;S.aktif=null;window.__in195son=null;document.querySelectorAll('#sy185,#sz186,#sr187,#gi188,#tk191,#sh192,#nf193,#sf194,#in195s').forEach(e=>e.remove());}")
+    def kapat_ov():pg.evaluate("()=>{UI.sy185=null;UI.sz186=null;UI.sr187=null;UI.gi188=null;S.duello=null;S.dal=null;S.yerOlay=null;S.mola=null;S.enc=null;S.esirSecim=null;S.aktif=null;window.__in195son=null;document.querySelectorAll('#sy185,#sz186,#sr187,#gi188,#tk191,#sh192,#nf193,#sf194,#in195s').forEach(e=>e.remove());}")
     for kod,tg in [("S.panel='arka';UI.sy185='namli';","arka>namli"),("S.panel='arka';UI.sy185='cep';","arka>cep"),("S.panel='arka';UI.sr187='tayfa';","arka>tayfa"),("S.panel='arka';UI.gi188={is:'hub'};","arka>gizli"),
                    ("S.panel=null;duelloBaslat({ad:'Kabadayı Ali',ek:0});","duello"),
                    ("S.panel=null;const Y=Object.values(YER).find(y=>y.tur==='kamp');S.aktif={tur:'yol',from:S.sehir,to:Y.c,yer:Y.id,p:1,gecen:0,durdu:true,yerVardi:true,sure:5,prev:snap()};S.mod='dunya';S.yerOlay={id:Y.id,cevap:null};","in"),
@@ -124,6 +124,7 @@ with sync_playwright() as p:
                    ("S.panel=null;const Y=Object.values(YER).find(y=>y.kale==='hisar'&&y.elit);S.aktif={tur:'yol',from:S.sehir,to:Y.c,yer:Y.id,p:1,gecen:0,durdu:true,yerVardi:true,gun:5,sure:5,prev:snap()};S.mod='dunya';S.yerOlay={id:Y.id,cevap:null};","yer>hisar"),
                    ("S.panel=null;const Y=Object.values(YER).find(y=>y.tur==='kacak');S.aktif={tur:'yol',from:S.sehir,to:Y.c,yer:Y.id,p:1,gecen:0,durdu:true,yerVardi:true,gun:5,sure:5,prev:snap()};S.mod='dunya';S.yerOlay={id:Y.id,cevap:null};","yer>kacak"),
                    ("S.panel=null;const Y=Object.values(YER).find(y=>y.tur==='maden');S.aktif={tur:'yol',from:S.sehir,to:Y.c,yer:Y.id,p:1,gecen:0,durdu:true,yerVardi:true,gun:5,sure:5,prev:snap()};S.mod='dunya';S.yerOlay={id:Y.id,cevap:null};","yer>maden"),
+                   ("S.panel=null;S.aktif={tur:'yol',from:S.sehir,to:'edirne',p:.3,gecen:1,durdu:true,gun:5,sure:5,prev:snap()};S.mod='dunya';S.esirSecim={esir:8,kaynak:'Eşkıya Yusuf'};","yol>esir"),
                    ("S.panel=null;S.ordu={acemi:30};orduSay();S.asker.sayi=30;S.aktif={tur:'yol',from:S.sehir,to:'edirne',p:.3,gecen:1,durdu:true,gun:5,sure:5,prev:snap()};S.mod='dunya';S.enc={tip:'haydut',ad:'Eşkıya Yusuf',sayi:13,gece:1,metin:'🌙 Gece pususu! Karanlıkta oklar vızıldadı; Eşkıya Yusuf ve 13 adamı yolun iki yanından çıktı. \u0022Kesen bizimdir!\u0022'};","yol>pusu"),
                    ("S.panel=null;S.aktif={tur:'yol',from:S.sehir,to:'edirne',p:.5,gecen:2,durdu:true,gun:5,sure:5,prev:snap()};S.mod='dunya';S.mola={c:'edirne',tip:'Kervansaray',ad:'Kervansaray'};","yol>mola"),
                    ("S.panel=null;","sehirhali"),("S.panel=null;","divan")]:

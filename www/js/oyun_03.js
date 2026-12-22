@@ -208,7 +208,7 @@ function esirHTML(){const es=S.esirSecim;
  return `<div class="win"><h3>❖ Esirler</h3><div class="tx"><p>${es.esir} esir aldın (${esc(es.kaynak)} çetesinden). Ne yapacaksın?</p></div><div class="chips">
  <button class="chip" data-a="esir" data-k="fidye">💰 Fidye için sat · ${es.esir*8} akçe</button>
  <button class="chip" data-a="esir" data-k="isci">🪵 Kerestede çalıştır · +${es.esir} kereste</button>
- <button class="chip" data-a="esir" data-k="serbest">🕊 Serbest bırak · itibar +3</button>
+ <button class="chip" data-a="esir" data-k="serbest">🕊 Serbest bırak · nam artar, halk sever</button>
  <button class="chip" data-a="esir" data-k="idam">☠ İdam et · moral +5, korku +12, lord ilişkisi −5</button></div></div>`;}
 function esirSec(k){const n=S.esirSecim.esir;let m;
  if(k==='fidye'){S.para+=n*8;m=`${n} esiri fidye karşılığı sattın.`;}
