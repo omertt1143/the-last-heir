@@ -279,9 +279,9 @@ function ekran(a0,z,m,baslik){if(!guvenli)return;
  let ov=document.getElementById('s134');if(ov&&ov.parentNode)ov.parentNode.removeChild(ov);
  ov=document.createElement('div');ov.id='s134';
  ov.innerHTML=`<div class="s134c ${z?'ok':'bad'}"><div class="s134i">${z?'🏆':'💥'}</div><h3>${esc(baslik)}</h3><p>${esc(m)}</p><div class="s134g">${rows||'<div class="s134r"><span>Değişim yok</span><b>—</b></div>'}</div><button id="s134b">Tamam</button></div>`;
- document.body.appendChild(ov);ov.addEventListener('click',e=>{if(e.target.id==='s134b'||e.target===ov){ov.parentNode&&ov.parentNode.removeChild(ov);}});}
+ document.body.appendChild(ov);ov.addEventListener('click',e=>{if(e.target===ov){/* dışarı dokunmak Tamam gibi; karar bekleyen (Tamam gizli) pencere kapanmaz */const tb=ov.querySelector('#s134b');if(tb&&tb.style.display!=='none')tb.click();return;}if(e.target.id==='s134b'){ov.parentNode&&ov.parentNode.removeChild(ov);}});}
 try{const _db=duelloBitir;duelloBitir=function(z){const a0={para:S.para,can:S.can??100,it:S.itibar,ko:S.korku||0};const r=_db.apply(this,arguments);
- try{const d=S.duello;if(d&&d.sonMetin&&d.tip!=='ogretici'&&d.tip!=='ogrreis'){let t=z?'Zafer!':'Yenildin';if(d.tip==='turnuva'){t=!z?'Turnuvadan elendin':(S.turnuva&&S.turnuva.bitti?'Şampiyonsun!':'Tur geçtin!');}else if(d.tip==='arena')t=z?'Arena zaferi':'Arenada yenildin';
+ try{const d=S.duello;if(d&&d.sonMetin&&d.tip!=='ogretici'&&d.tip!=='ogrreis'){if(d.giris)a0.para+=d.giris;/* arena giriş ücreti dövüş başında alındı: sonuçta görünsün */let t=z?'Zafer!':'Yenildin';if(d.tip==='turnuva'){t=!z?'Turnuvadan elendin':(S.turnuva&&S.turnuva.bitti?'Şampiyonsun!':'Tur geçtin!');}else if(d.tip==='arena')t=z?'Arena zaferi':'Arenada yenildin';
   setTimeout(()=>ekran(a0,z,d.sonMetin,t),350);}}catch(e){}return r;};}catch(e){}
 /* ---------- 3) harem dairesi ---------- */
 const A9=()=>(window.__as9&&window.__as9.A9)?window.__as9.A9():null;
