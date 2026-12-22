@@ -672,7 +672,7 @@ try{const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{if(
 window.__is235f={I,haftalik};
 if(typeof document==='undefined'||!document.body)return;
 const _r=render;render=function(){const x=_r.apply(this,arguments);try{if(!S||S.ekran!=='oyun')return x;
- if(S.panel==='han'&&!document.querySelector('#app [data-is235]')&&!S.ruya&&!S.hikayeKart&&!S.konusma&&!S.sohbet&&!S.tanis&&!S.duello&&!S.savas&&!S.kusatma&&!S.dugun&&!S.olum){const w=document.querySelector('#app .win');const ch=w&&(w.querySelector('.chips')||w.querySelector('h3'));const var_=I().m[S.sehir];
+ if(S.panel==='han'&&!UI.hanSek&&!document.querySelector('#app [data-is235]')&&!S.ruya&&!S.hikayeKart&&!S.konusma&&!S.sohbet&&!S.tanis&&!S.duello&&!S.savas&&!S.kusatma&&!S.dugun&&!S.olum){const w=document.querySelector('#app .win');const ch=w&&(w.querySelector('.chips')||w.querySelector('h3'));const var_=I().m[S.sehir];
   if(ch)ch.insertAdjacentHTML('afterend',var_?`<p class="note" data-is235="1">🕵 Bu şehirde muhbirin var (haftalık 15 akçe) · <button class="chip" data-is235="birak">Bırak</button></p>`:`<button class="chip" data-is235="tut" style="margin:4px 0">🕵 Muhbir tut · haftalık 15 akçe (haberler kesinleşir)</button>`);}
  const h=document.getElementById('sd218h');if(h&&!h.querySelector('[data-is235]')){const s=I().s;h.insertAdjacentHTML('beforeend',`<button data-is235="sancak" class="${s?'on':''}" title="Sahte sancak">🏳</button>`);}
 }catch(e){}return x;};

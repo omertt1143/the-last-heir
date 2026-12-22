@@ -807,9 +807,9 @@ function bilgi(g){let h='';const gs=g.tur==='mektup'?(()=>{try{return gunSayisi(
  else h=esc(g.metin||'');return h;}
 function kart(g){const r=risk(g),bit=S.gun+g.sure,dolu=(S.gorevler||[]).length>=MAX_GOREV,mesgul=!!S.aktif;
  const tur={mal:'📦 Mal getirme',mektup:'✉ Mektup taşıma',haydut:'🗡 Çete dağıtma',kale:'🏰 Kale kuşatma'}[g.tur]||'📜 İş';
- return `<div class="tx" style="border:1px solid #c9a24a;border-radius:10px;padding:10px;margin:8px 0;background:rgba(40,28,14,.35)"><p><b>${tur}</b> · veren: ${esc(g.veren)}</p><p>${bilgi(g)}</p>
+ return `<div class="tx i154k" style="border:1px solid #c9a24a;border-radius:10px;padding:10px;margin:8px 10px;background:rgba(40,28,14,.35)"><p><b>${tur}</b> · veren: ${esc(g.veren)}</p><p>${bilgi(g)}</p>
  <div class="detay"><div class="satir"><span>💰 Ödül</span><b>${g.odul} akçe</b></div><div class="satir"><span>⭐ İtibar</span><b>+${g.itibar}</b></div><div class="satir"><span>⏳ Süre</span><b>${g.sure} gün (gün ${bit}’e kadar)</b></div><div class="satir"><span>⚠ Tehlike</span><b style="color:${r[1]}">${r[0]}</b></div></div>
- <p class="note">${r[2]} Aynı anda en çok ${MAX_GOREV} iş taşıyabilirsin (şu an ${(S.gorevler||[]).length}).</p>
+ <p class="note">${r[2]} Üstündeki iş: ${(S.gorevler||[]).length}/${MAX_GOREV}.</p>
  <div class="row2"><button class="go" data-a="krl" data-t="i154" data-k="al" data-n="${g.id}" ${dolu||mesgul?'disabled':''}>✅ İşi kabul et</button><button class="alt" style="margin-top:0" data-a="krl" data-t="i154" data-k="kapa">Vazgeç</button></div></div>`;}
 const _pi=panelIcerik;PANEL_EK.push({k:'*',yer:'donustur',f:(k,h)=>{
  try{if(k==='han'&&typeof h==='string'){

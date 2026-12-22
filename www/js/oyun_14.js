@@ -560,7 +560,7 @@ function uygula(){try{
   if(S.panel==='pazar'||!S.ekran||S.ekran!=='oyun')return;
   {const h3=app.querySelector('.win h3');if(h3&&/Tanıtım/i.test(h3.textContent))return;}
   const mk=e=>e.setAttribute('data-uzun','1');
-  app.querySelectorAll('.win p.note,.win p.muted,.win .tx p,.win .tx,.win .sec>p').forEach(e=>{const t=(e.textContent||'').trim();if(t.length>90&&!e.querySelector('button,[data-a],[data-b],b.up,b.dn,.bar'))mk(e);});
+  app.querySelectorAll('.win p.note,.win p.muted,.win .tx p,.win .tx,.win .sec>p').forEach(e=>{const t=(e.textContent||'').trim();if(t.length>90&&!e.closest('.i154k')&&!e.querySelector('button,[data-a],[data-b],b.up,b.dn,.bar'))mk(e);});
   app.querySelectorAll('.win button small,.win .chip small').forEach(e=>{if((e.textContent||'').trim().length>28)mk(e);});
   app.querySelectorAll('.win .tavsiye,.win .kuloz,.win .detaybtn').forEach(mk);
   if(S.panel)app.querySelectorAll('.win [data-a="dunyayaCik"],.win>.loc').forEach(mk);
@@ -625,12 +625,12 @@ hanHTML=function(){
   if(sek==='kisi')return geri+kis.map(e=>e.outerHTML).join('');
   if(sek==='inz')return geri+inz.map(e=>e.outerHTML).join('');
   const n=(S.gorevler||[]).length;
-  return `<div class="chips hanhub">${ust?ust.innerHTML:''}<button class="chip" data-a="krl" data-t="han159" data-k="kisi">👥 Kişiler<small>iş verenler, tanışanlar, askerler, yoldaşlar · görev ${n}</small></button><button class="chip" data-a="krl" data-t="han159" data-k="inz">🧘 İnziva<small>zamanı ilerlet</small></button></div>${tx?tx.outerHTML:''}`;
+  return `<div class="chips hanhub">${ust?ust.innerHTML:''}<button class="chip" data-alt="tanis" data-a="krl" data-t="han159" data-k="kisi">👥 Kişiler<small>iş verenler, tanışanlar, askerler, yoldaşlar · görev ${n}</small></button><button class="chip" data-a="krl" data-t="han159" data-k="inz">🧘 İnziva<small>zamanı ilerlet</small></button></div>${tx?tx.outerHTML:''}`;
  }catch(e){return full;}
 };
 
 const _kt=krlTik;krlTik=function(a,b){
- if(a==='krl'&&b&&b.dataset&&b.dataset.t==='han159'){const k=b.dataset.k;UI.hanSek=k==='geri'?null:k;render();try{window.scrollTo(0,0);}catch(e){}return true;}
+ if(a==='krl'&&b&&b.dataset&&b.dataset.t==='han159'){const k=b.dataset.k;UI.hanSek=k==='geri'?null:k;if(k==='kisi'){UI.hanAlt=b.dataset.alt||(b.dataset.iv?'is':'tanis');UI.isSec=null;UI.pg203=null;}render();try{window.scrollTo(0,0);}catch(e){}return true;}
  return _kt.apply(this,arguments);};
 try{const c=document.createElement('style');c.textContent='.hanhub{display:grid!important;grid-template-columns:1fr 1fr;gap:6px}.hanhub .chip{min-width:0}';document.head.appendChild(c);}catch(e){}
 })();

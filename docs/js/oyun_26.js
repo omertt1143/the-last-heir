@@ -375,7 +375,20 @@ if(f){window.__hsB=function(){let h='';try{h=f.apply(this,arguments)||'';}catch(
 /* Han: İşverenler düğmesi */
 const hf=g('hanHTML');
 if(hf){window.__hhB=function(){let h=hf.apply(this,arguments);try{if(typeof UI!=='undefined'&&!UI.hanSek&&typeof h==='string'&&h.indexOf('class="chips hanhub"')>=0&&h.indexOf('data-iv="1"')<0){
- h=h.replace('<div class="chips hanhub">','<div class="chips hanhub"><button class="chip" data-iv="1" data-a="krl" data-t="han159" data-k="kisi">💼 İşverenler<small>iş ver, görev al</small></button>');}}catch(e){}return h;};
+ h=h.replace('<div class="chips hanhub">','<div class="chips hanhub"><button class="chip" data-iv="1" data-a="krl" data-t="han159" data-k="kisi">💼 İşverenler<small>iş ver, görev al</small></button>');}
+ if(typeof UI!=='undefined'&&UI.hanSek==='kisi'&&typeof h==='string')h=hanAyir(h);}catch(e){}return h;};
+ /* alt sayfa: işverenler ayrı; kişiler üç sekme (tanış, asker, yoldaş). Her biri tek ekrana sığar, başlık listesinden kopmaz */
+ const SK=[['tanis','💬','Tanış'],['asker','⚔','Paralı asker'],['yoldas','🤝','Yoldaş']];
+ var hanAyir=function(h){const d=document.createElement('div');d.innerHTML=h;const G={};let g=null;
+  [...d.children].forEach(e=>{if(e.querySelector('[data-t="han159"][data-k="geri"]'))return;const h4=e.matches('.sec')&&e.querySelector(':scope>h4');
+   if(h4){const t=h4.textContent;g=/İş veren/i.test(t)?'is':/Paralı/i.test(t)?'asker':/Yoldaş/i.test(t)?'yoldas':'tanis';if(g!=='tanis')h4.remove();if(g!=='tanis'&&![...e.children].some(x=>!x.matches('p.note')))return;}
+   else if(e.querySelector('[data-t="oz133"]'))g='tanis';
+   if(e.matches('.chips')&&e.querySelector('[data-a="panelKapat"]'))return;
+   if(g)(G[g]=G[g]||[]).push(e.outerHTML);});
+  if(!G.is&&!G.asker&&!G.yoldas)return h;const s=UI.hanAlt||'tanis',ic=x=>(G[x]||['<p class="note">Bugün handa böyle biri yok.</p>']).join('');
+  if(s==='is'){let v=false;try{v=!!UI.isSec&&isListesi(S.sehir).some(x=>x.id===UI.isSec);}catch(e){}/* başlık yazısı ilan kartının (i154) aradığı metin: değiştirme */return '<h4 class="hanbas">📜 İş verenler</h4>'+(v?'<div class="chips"></div>':ic('is'));}
+  return '<div class="hansek3">'+SK.map(([k,i,a])=>`<button class="${s===k?'on':''}" data-a="krl" data-t="han159" data-k="kisi" data-alt="${k}"><i>${i}</i>${a}</button>`).join('')+'</div>'+ic(s);};
+ try{const st=document.createElement('style');st.textContent='html body #app .win>.hanbas~.chips,html body #app .win>.hansek3~.chips,html body #app .win>.lordalt~.chips{padding-left:10px!important;padding-right:10px!important;box-sizing:border-box}#app .win>.m285b~.lordalt>button{display:none!important}#app .win>.hanbas+.chips:empty{display:none!important}#app .win .hanbas{margin:8px 14px 4px;font-size:17px;color:#e8c25a}#app .win .hansek3{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:8px 10px}#app .win .hansek3 button{min-height:52px;border-radius:12px;border:1.5px solid rgba(224,179,84,.55);background:rgba(30,18,8,.85);color:#f2dfae;font:inherit;font-size:14px;font-weight:700;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px}#app .win .hansek3 button i{font-style:normal;font-size:18px}#app .win .hansek3 button.on{background:linear-gradient(160deg,#c9a227,#8a6a14);color:#1a1006;border-color:#ffe08a}';document.head.appendChild(st);}catch(e){}
  try{(0,eval)('hanHTML=window.__hhB');}catch(e){}}
 }catch(e){}})();
 

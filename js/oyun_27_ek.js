@@ -226,7 +226,7 @@ const gfn=ad=>{try{return (0,eval)('typeof '+ad+'==="function"?'+ad+':null');}ca
 // t: [simge, başlık, alt yazı, öznitelikler, mod] mod: go=bölüm aç, act=bölüm aç + eylemi çalıştır, pass=yalnız eylem
 const M={
  pazar:[['🛒','Al / Sat','yemek, ham, mamul','data-m285="go"'],['🧳','Tüccar','kıyafet, zırh','data-b="tuccar" data-m285="pass"'],['⚒','Demirci','silah, zırh dövme','data-b="demirci" data-m285="pass"'],['🏗','Atölye','üretim','data-b="atolye" data-m285="pass"'],['🐴','At pazarı','at, katır','data-sd203="atpazar" data-m285="act"'],['📦','Elimdekiler','sat, bak','data-pz205="el" data-m285="act"']],
- han:[['💼','İşverenler','iş, görev','data-iv="1" data-a="krl" data-t="han159" data-k="kisi" data-m285="act"'],['🗣','Hancı','sohbet','data-a="hanci" data-m285="act"'],['🛏','Dinlen','bir gece kal','data-a="dinlen" data-m285="pass"'],['👥','Kişiler','han halkı','data-a="krl" data-t="han159" data-k="kisi" data-m285="act"'],['🕵','Muhbir','haftalık 15 akçe','data-is235="tut" data-m285="act"']],
+ han:[['💼','İşverenler','iş, görev','data-iv="1" data-a="krl" data-t="han159" data-k="kisi" data-m285="act"'],['🗣','Hancı','sohbet','data-a="hanci" data-m285="act"'],['🛏','Dinlen','bir gece kal','data-a="dinlen" data-m285="pass"'],['👥','Kişiler','han halkı','data-alt="tanis" data-a="krl" data-t="han159" data-k="kisi" data-m285="act"'],['🕵','Muhbir','haftalık 15 akçe','data-is235="tut" data-m285="act"']],
  lord:[['🤝','Konuş','lordla görüş','data-sd203="konus" data-m285="act"'],['🎁','Hediye','gönül kazan','data-sd203="hediyeac" data-m285="act"'],['⚔','Hizmet','sancak, görev','data-sd203="hizmet" data-m285="act"'],['👥','Kişiler','saray halkı','data-a="krl" data-t="lord159" data-k="kisi" data-m285="act"'],['🕌','Ulu Cami','dua, vakıf','data-b="m_ibadet" data-m285="pass"']]};
 const KEEP={lord:'.lr203'};
 UI.m285=UI.m285||{};
@@ -246,9 +246,9 @@ window.__cizSay=0;
 function hafifCiz(){window.__hafif=1;try{render();}finally{window.__hafif=0;}}
 window.__hafifCiz=hafifCiz;
 window.addEventListener('click',function(ev){try{const b=ev.target.closest&&ev.target.closest('[data-m285]');if(!b||!M[S.panel])return;const m=b.dataset.m285,k=S.panel;
- if(m==='back'){UI.m285[k]=null;ev.stopPropagation();ev.preventDefault();render();}
+ if(m==='back'){UI.m285[k]=null;if(k==='han')UI.hanSek=null;else if(k==='lord')UI.lordSek=null;ev.stopPropagation();ev.preventDefault();render();}
  else if(m==='go'){UI.m285[k]='sec';ev.stopPropagation();ev.preventDefault();render();}
- else if(m==='act'){UI.m285[k]='sec';ev.stopImmediatePropagation();ev.preventDefault();
+ else if(m==='act'){UI.m285[k]='sec';if(k==='han')UI.hanSek=null;ev.stopImmediatePropagation();ev.preventDefault();
   const sel=[...b.attributes].filter(a=>a.name.startsWith('data-')&&a.name!=='data-m285').map(a=>'['+a.name+'="'+a.value+'"]').join('');
   const bul=()=>[...document.querySelectorAll('#app .win '+sel)].find(e=>!e.closest('.m285g'));
   hafifCiz();const t=bul();if(!t||t.disabled){render();return;}const n0=window.__cizSay;t.click();if(window.__cizSay===n0)render();}
