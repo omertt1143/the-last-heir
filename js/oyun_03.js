@@ -83,7 +83,7 @@ function arenaDovus(i,tarz){const r=ARENA[i];
  S.arenaLog.unshift(m);S.arenaLog=S.arenaLog.slice(0,6);return m;}
 /* ================= DÜNYA HARİTASI ================= */
 function encHTML(){const e=S.enc;let ops;
- if(e.tip==='haydut'){const need=40+e.sayi*2,dov=e.sayi*3,har=Math.max(10,Math.round(S.para*0.1));
+ if(e.tip==='haydut'){const need=40+e.sayi*2,dov=e.sayi*3,har=Math.min(S.para,Math.max(5,Math.min(60,Math.round(S.para*0.08))));
   ops=[['konus',`🗣 Konuşarak çöz`,`Savaş tek çözüm değil: ruh hâlini oku, doğru sözü seç. Hitabetin ${S.beceri.hitabet}${S.beceri.hitabet<80?' (80 olunca ruh hâlini görürsün)':''}.`],
    ...(S.asker.sayi?[['savas',`⛺ Çadırı kur, savaş düzenine geç`,`Ordun ${Math.floor(S.asker.sayi)} kişi, karşında ${e.sayi} haydut. Araziyi gör, düzen seç, emir ver.`]]:[]),['reis',`🗡 Reisini teke tek dövüşe çağır`,`Süreli düello: ${vurusGerek(Math.floor(e.sayi/12))} darbe gerek. Kazanırsan çete dağılır; kaybedersen soyulursun.`],
    ['ode',`💰 Harçlık ver · ${har} akçe`,'Kayıp az, yol açılır.']];
