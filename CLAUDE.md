@@ -36,8 +36,8 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 ## Değişmez kurallar
 
 - Oyuncu kendi çıkmadıkça hiçbir olay onu başka yere götürmez.
-- Tek ekran: hiçbir yerde kaydırma yok, uzun içerik `‹ 1/3 ›` sayfalanır. Yanlamasına kayan menü/sekme yok.
-  Yalnızca Pazar dikey kayabilir.
+- Tek ekran: hiçbir yerde kaydırma da ikinci sayfa (`‹ 1/3 ›`) da yok. Sığmayan pencereyi `tekYap()` (`oyun_20`) sığdırır:
+  resim kalkar → seçili öğeye odaklanır → sıkışır → bölümler adlı sekme olur → biraz küçülür. Yanlamasına kayan menü/sekme yok.
 - Aynı anda tek pencere açık olur.
 - Üst çubukta sadece akçe, nam, ordu, erzak.
 - 736 px'te bile taşma olmaz (bekçi 736 ve 794'te sınanır).

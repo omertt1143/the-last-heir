@@ -770,6 +770,16 @@ html body #app .pg203h.pg203h.pg203h:not(#z1):not(#z2):not(#z3),html body #app .
 #pg203 button{min-width:44px;min-height:34px;border:0;background:none;color:var(--accent,#c9a227);font-size:22px;font-weight:700}
 #pg203 b{font-size:15px;min-width:44px;text-align:center}
 #pg203[hidden],body:has(#sd203) #pg203{display:none!important}
+html body #app .win .sk291h.sk291h.sk291h{display:none!important}
+html body #app .win.tek0 .asahne.asahne,html body #app .win.tek0 .sfscene.sfscene{display:block!important;height:74px!important;min-height:0!important;max-height:74px!important;overflow:hidden!important}html body #app .win.tek0 .asahne.asahne>*,html body #app .win.tek0 .sfscene.sfscene>*{height:100%!important;max-height:74px!important;object-fit:cover}html body #app .win.tek0>svg{height:110px!important;min-height:0!important}
+html body #app .win.tek1 .asahne.asahne,html body #app .win.tek1 .sfscene.sfscene{display:none!important}html body #app .win.tek1>svg{height:84px!important;min-height:0!important}
+html body #app .win.tek2 .chips.tilegrid{gap:5px!important}html body #app .win.tek2 .chips.tilegrid.k2,html body #app .win.tek2 .chips.tilegrid{grid-template-columns:repeat(3,1fr)!important}html body #app .win.tek2 .chips.tilegrid>.chip{min-height:52px!important;padding:5px 4px!important;grid-column:auto!important}html body #app .win.tek2 .chips.tilegrid>.chip .ti{width:26px!important;height:26px!important;font-size:15px!important}
+html body #app .win.teko:has(>.win)>*:not(.win):not(h3):not(.m285b),html body #app .win.teko .mlist:has(>.mal.on~.detay)>.mal:not(.on),html body #app .win.teko:has(.mlist>.mal.on~.detay)>.chips,html body #app .win.teko:has(.mlist>.mal.on~.detay) .sec>p.note,html body #app .win.teko:has(.edetay) .at203c,html body #app .win.teko:has(.edetay) .sec>p.note,html body #app .win.teko .detay .mapt,html body #app .win.teky:not(.hikk)>.tx,html body #app .win.hikk:has(>.tx)>.gt239,html body #app .win.teky>.loc,html body #app .win.teky .detaybtn,html body #app .win.tekk [data-uzun]{display:none!important}
+html body #app .win.teko .mal.on~.detay,html body #app .win.teko .edetay{display:grid!important;grid-template-columns:1fr 1fr;gap:3px 16px!important}html body #app .win.teko .mal.on~.detay>:not(.sk):not(.st),html body #app .win.teko .edetay>:not(.sk):not(.st){grid-column:1/-1;margin-top:3px!important;margin-bottom:3px!important}html body #app .win.teko .detay .sk .bar,html body #app .win.teko .edetay .sk .bar{display:none!important}html body #app .win.teko .detay .sk,html body #app .win.teko .edetay .sk{display:flex!important;justify-content:space-between;gap:6px;margin:0!important;white-space:nowrap}html body #app .win.teko .detay .sk>*,html body #app .win.teko .edetay .sk>*{width:auto!important;font-size:13px!important}
+html body #app .win .tekgeri{align-self:center;justify-self:end;min-height:36px;padding:4px 14px;border-radius:9px;border:1px solid rgba(214,168,79,.55);background:rgba(20,12,6,.6);color:#f0d9a0;font:inherit;font-size:14px}html body #app .win.teko .envust{zoom:.76}html body #app .win.teko .ysilah{zoom:.85}
+html body #app .win.hikk.tek2>.tx{line-height:1.32!important;font-size:15px!important}html body #app .win.hikk.tek2>.tx *{line-height:1.32!important;font-size:15px!important;margin-top:3px!important;margin-bottom:3px!important}
+html body #app .win.tek2 .sec{margin-top:2px!important;margin-bottom:2px!important;padding-top:4px!important;padding-bottom:4px!important}html body #app .win.tek2 h4{margin:4px 0!important}html body #app .win.tek2 p.note:not(.acik),html body #app .win.tek2 p.muted{margin:2px 0!important;line-height:1.3!important;font-size:13px!important}
+#app .win .sk291{display:grid;grid-template-columns:repeat(var(--n,3),1fr);gap:6px;margin:6px 10px}#app .win .sk291 button{min-height:40px;border-radius:11px;border:1.5px solid rgba(224,179,84,.55);background:rgba(30,18,8,.85);color:#f2dfae;font:inherit;font-size:13px;font-weight:700;line-height:1.15;padding:3px 5px}#app .win .sk291 button.on{background:linear-gradient(160deg,#c9a227,#8a6a14);color:#1a1006;border-color:#ffe08a}
 html body.pg203s #app .win .asahne,html body.pg203s #app .win .sfscene{display:block!important;height:74px!important;min-height:0!important;max-height:74px!important;overflow:hidden!important}
 html body.pg203s #app .win .asahne>*,html body.pg203s #app .win .sfscene>*{height:100%!important;max-height:74px!important;object-fit:cover}
 .at203c{margin:0 0 8px}
@@ -831,17 +841,50 @@ let pager=null;
 function pagerEl(){if(!pager){pager=document.createElement('div');pager.id='pg203';pager.hidden=true;pager.innerHTML='<button data-sd203="pg" data-d="-1" aria-label="Önceki">‹</button><b></b><button data-sd203="pg" data-d="1" aria-label="Sonraki">›</button>';document.body.appendChild(pager);}return pager;}
 function anahtar(){return [S.ekran,UI.sekme,S.panel,S.mod,UI.krlSek,UI.lordSek,UI.hanSek,UI.evSek,UI.ak201,UI.sh200d,UI.ksek,UI.karSek,UI.ansik,UI.defSek].join('|');}
 const nav=()=>document.getElementById('nav');
-const altSinir=()=>{const n=nav();return n&&getComputedStyle(n).display!=='none'?n.getBoundingClientRect().top:innerHeight;};
+const altSinir=()=>{const n=nav();let t=n&&getComputedStyle(n).display!=='none'?n.getBoundingClientRect().top:innerHeight;const u=document.querySelector('#sure .in');if(u){const r=u.getBoundingClientRect();if(r.height&&r.top>innerHeight/2)t=Math.min(t,r.top);}return t;};
+window.__tek291={yap:(w,l)=>tekYap(w,l),sifir:w=>tekSifir(w)};
+/* ===== TEK SAYFA: sığmayan ekran ‹1/2› diye bölünmez. Sırayla: süs resmi kalkar → sıkışır → biraz küçülür → bölümler adlı sekme olur. ===== */
+const TK=['tek0','tek1','tek2','tekz','teks','teko','teky','tekk'];
+/* odak: bir öğe seçiliyken yalnız onun ayrıntısı kalır, liste gizlenir */
+function tekOdak(w){return [...w.children].some(c=>c.classList.contains('win'))||!!w.querySelector('.mlist>.mal.on+.detay')||!!w.querySelector('.edetay');}
+function tekGeri(w){const m=w.querySelector('.mlist>.mal.on');if(!m||!w.querySelector('.mlist>.mal.on+.detay')||w.querySelector('.tekgeri'))return;const b=document.createElement('button');b.className='tekgeri';b.textContent='‹ Bütün liste';b.onclick=ev=>{ev.stopPropagation();w.__tek=null;m.click();};m.after(b);}
+function tekSifir(w){TK.forEach(c=>w.classList.remove(c));w.style.removeProperty('zoom');w.querySelectorAll('.sk291h').forEach(e=>e.classList.remove('sk291h'));w.querySelectorAll('.sk291,.sk291n,.tekgeri').forEach(e=>e.remove());}
+function tekGrup(w){const ust=[],G=[],kap=[];let g=null;const ad=h=>{const c=h.cloneNode(true);c.querySelectorAll('em,small,.bs-ok').forEach(x=>x.remove());return (c.textContent||'').trim().split(/ · | \(/)[0].slice(0,22);};
+ const yur=e=>{[...e.children].forEach(c=>{if(c.matches('h3,script,style,.asahne,.sfscene,.sk291'))return;
+  if(S.ekran!=='oyun'&&c.matches('button.go,button.link,button.mini,.err')){ust.push(c);return;}
+  if(c.tagName==='H4'){g={ad:ad(c),el:[],h:c};G.push(g);g.el.push(c);return;}
+  const h4=!c.matches('button,.chip,svg,table,.m285g')&&c.querySelector('h4');
+  if(h4){if(c.matches('.gt239')||h4.parentElement!==c&&c.matches('.chips')){g={ad:ad(h4),el:[c]};G.push(g);return;}kap.push(c);yur(c);return;}
+  (g?g.el:ust).push(c);});};yur(w);return {ust,G:G.filter(x=>x.el.some(e=>e!==x.h&&e.getBoundingClientRect().height>0)),kap};}
+function tekYap(w,lim){const sig=()=>w.getBoundingClientRect().bottom<=lim+2;const z=v=>{if(v===1)w.style.removeProperty('zoom');else w.style.setProperty('zoom',v,'important');};
+ const merdiven=L=>{for(const v of L){z(v);if(sig())return true;}return false;};
+ w.classList.add('tek0');if(sig())return true;w.classList.remove('tek0');w.classList.add('tek1');if(sig())return true;if(tekOdak(w)){w.classList.add('teko');tekGeri(w);if(sig())return true;}w.classList.add('tek2');if(sig())return true;if(merdiven([.95,.9]))return true;z(1);w.classList.add('teky');if(sig())return true;if(merdiven([.95,.9]))return true;z(1);w.classList.remove('tek2','teky');
+ w.classList.remove('bs-on');w.querySelectorAll('.bs-kat').forEach(e=>e.classList.remove('bs-kat'));
+ const T=tekGrup(w);
+ if(T.G.length>1){const k=anahtar();UI.sek291=UI.sek291||{};let i=UI.sek291[k]||0;if(i>=T.G.length)i=0;
+  const bar=document.createElement('div');bar.className='sk291';bar.style.setProperty('--n',T.G.length===4?2:Math.min(3,T.G.length));bar.innerHTML=T.G.map((g,j)=>`<button data-sk291="${j}" class="${j===i?'on':''}"></button>`).join('');[...bar.children].forEach((b,j)=>{b.textContent=T.G[j].ad;});
+  const son=T.ust.filter(e=>e.parentElement===w).pop();if(son)son.after(bar);else{const h3=w.querySelector(':scope>h3');if(h3)h3.after(bar);else w.prepend(bar);}
+  T.G.forEach((g,j)=>g.el.forEach(e=>e.classList.toggle('sk291h',j!==i||e===g.h)));
+  T.kap.slice().reverse().forEach(c=>{if(![...c.children].some(x=>!x.classList.contains('sk291h')))c.classList.add('sk291h');});
+  if(sig())return true;w.classList.add('tek2');if(sig())return true;
+  /* yalnız yazıdan oluşan uzun günlükler: sığan kadarı */
+  const g=T.G[i],N=g.el.filter(e=>e!==g.h);if(N.length>6&&N.every(e=>e.matches('p'))){let n=0;while(N.length&&!sig()){N.pop().classList.add('sk291h');n++;}if(sig())return true;}}
+ w.classList.add('tek2','teky');if(merdiven([1,.94,.88,.82]))return true;z(1);w.classList.add('tekk');if(merdiven([1,.94,.88,.82,.76,.7,.65]))return true;return false;}
+document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-sk291]');if(!b)return;ev.preventDefault();ev.stopPropagation();UI.sek291=UI.sek291||{};UI.sek291[anahtar()]=+b.dataset.sk291;const w=b.closest('.win');if(w)w.__tek=null;sayfala(true);},true);
 function sayfala(sadeceGoster){try{
  const app=document.getElementById('app');const P=pagerEl();
  app.querySelectorAll('.pg203h').forEach(e=>e.classList.remove('pg203h'));
  const kapa=()=>{P.hidden=true;document.body.classList.remove('pg203on');};
  if(!S||S.ekran!=='oyun'||(UI.sekme==='harita'&&!S.panel))document.body.classList.remove('pg203s');
- if(!S||S.ekran!=='oyun'||(UI.sekme==='harita'&&(tamModal()||!S.panel))||document.getElementById('sd203')||document.querySelector('#app .duelfs')||document.querySelector('#app .pz205 .pzgrid')){kapa();UI.pg203=null;return;}
- const w=app.querySelector('.win');if(!w){kapa();return;}
+ if(!S||S.ekran!=='oyun'||(UI.sekme==='harita'&&(!(app.querySelector('.win>.sec.huzur')||S.hikayeKart&&app.querySelector('.win>.tx'))&&(tamModal()||!S.panel)))||document.getElementById('sd203')||document.querySelector('#app .duelfs')){kapa();UI.pg203=null;return;}
+ if(document.querySelector('#app .pz205 .pzgrid')){kapa();UI.pg203=null;const w=app.querySelector('.win'),l=altSinir()-4;if(w){w.style.removeProperty('zoom');for(const v of [.95,.9,.85,.8]){if(w.getBoundingClientRect().bottom<=l)break;w.style.setProperty('zoom',v,'important');}}return;}
+ const w=app.querySelector('.win');if(!w){kapa();return;}w.classList.toggle('hikk',!!S.hikayeKart);
  const lim=altSinir()-6;const B=document.body;
+ const im=Math.round(lim)+'|'+innerWidth+'|'+w.textContent.length+'|'+w.querySelectorAll('*').length;if(w.__tek===im&&w.getBoundingClientRect().bottom<=lim+2){kapa();return;}tekSifir(w);
  B.classList.remove('pg203s');
  if(w.getBoundingClientRect().bottom<=lim+2){kapa();UI.pg203=null;return;}
+ if(tekYap(w,lim)){kapa();UI.pg203=null;w.__tek=Math.round(lim)+'|'+innerWidth+'|'+w.textContent.length+'|'+w.querySelectorAll('*').length;return;}
+ tekSifir(w);try{(window.__tekYok=window.__tekYok||{})[anahtar()]=1;}catch(e){}
  B.classList.add('pg203s');
  if(w.getBoundingClientRect().bottom<=lim+2){kapa();UI.pg203=null;return;}
  const pgH=46,top0=w.getBoundingClientRect().top;

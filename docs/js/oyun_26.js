@@ -312,8 +312,8 @@ const cs=document.createElement('style');cs.textContent=`
 .tvb{display:grid;grid-template-columns:.8fr 1fr 1.5fr;gap:5px}.tvb button{min-height:46px;border-radius:11px;font:inherit;font-weight:900;font-size:14px;border:1px solid rgba(224,179,84,.5);background:rgba(255,255,255,.06);color:#f3e2b8}
 .tvb .ana{border:2px solid #f0d37a;background:linear-gradient(160deg,#b3261e,#6a120c);color:#fff;font-size:16px}
 .tve{font-size:11px;color:#d8cdb0;text-align:center;min-height:13px}
-.tvkitap{position:absolute;inset:0;background:rgba(10,6,2,.78);display:flex;align-items:center;justify-content:center;padding:14px;z-index:3}
-.tvki{background:#2a1d10;border:1px solid #c9a24a;border-radius:14px;padding:12px 14px;color:#f3e2b8;max-height:90%;overflow:auto;font-size:14px;line-height:1.4}.tvki h3{margin:0 0 6px}.tvki p{margin:6px 0}
+.tvkitap{position:fixed;inset:0;background:rgba(10,6,2,.78);display:flex;align-items:center;justify-content:center;padding:14px;z-index:3}
+.tvki{background:#2a1d10;border:1px solid #c9a24a;border-radius:14px;padding:12px 14px;color:#f3e2b8;max-height:100%;overflow:auto;font-size:13px;line-height:1.32}.tvki h3{margin:0 0 6px}.tvki p{margin:4px 0}@media(max-height:760px){.tvki{font-size:12.5px;line-height:1.26;padding:9px 12px}.tvkitap{padding:8px 14px}.tvki h3{margin:0 0 2px!important;font-size:15px!important}.tvki p{margin:3px 0!important}.tvkitap{padding:4px 12px!important}.tvki button{min-height:36px!important;margin-top:3px!important}}
 .tvki button{width:100%;min-height:44px;margin-top:8px;border-radius:10px;border:1px solid #c9a24a;background:linear-gradient(160deg,#c9a227,#8a6a14);color:#1a1006;font:inherit;font-weight:900}
 .svfs.tv243fs{position:fixed!important;left:0!important;top:0!important;right:auto!important;bottom:auto!important;width:var(--tvW,100vw)!important;height:var(--tvH,100vh)!important;z-index:9000;display:block!important;margin:0!important;max-width:none!important;border-radius:0!important;padding:0!important;background:#1a140c;overflow:hidden!important;transform:none!important;animation:none!important}
 .svfs.tv243fs>.svsahne{position:absolute!important;inset:0!important;height:auto!important;margin:0!important;z-index:0;border-radius:0!important;animation:none}
@@ -350,7 +350,7 @@ body.tv243acik #nav,body.tv243acik #topbar{visibility:hidden}
 .harsheet .cv240l .chip small{display:none!important}
 .harsheet .cv240>small{margin-bottom:2px!important}
 .harsheet .uyari{font-size:12px!important;padding:5px 8px!important;margin:4px 0!important}
-.dsonuc canvas.tv243c{width:100%;height:36vh;display:block;border-radius:8px}`;
+.dsonuc canvas.tv243c{width:100%;height:36vh;display:block;border-radius:8px}@media(max-height:700px){html body .dsonuc{zoom:.94}}`;
 document.head.appendChild(cs);
 })();
 
