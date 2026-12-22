@@ -62,3 +62,6 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - `duelloCevap` içindeki bütün `render()` çağrıları hamle sonunda tek çizime iner (`window.__bekCiz`).
 - render sarmalarında ölçüm (`offsetHeight`, `getBoundingClientRect`, `scrollTop`) her çizimde pahalıdır; değişmediyse ölçme.
 - Harita ekranı `oyun_29_*` (WebGL) parçalarındadır.
+- Düello ekranı `oyun_31_duello.js` (WebGL): yalnız çizer, kural içermez. Düello sürerken `render()` sayfayı kurmaz, "değişti" işareti bırakır.
+  WebGL yoksa eski `duelloHTML` zinciri yedek olarak çalışır; arka plan ve kıyafet seçimi de oradan okunur, silme.
+- `kart/duel/*_2` (soldan) ve `*_3` (sağdan) 720×470'tir; öteki duruşlar 360×470. `_8` ve `_9` dövüşçüye benzemediği için kullanılmaz.

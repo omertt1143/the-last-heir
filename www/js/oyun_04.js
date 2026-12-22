@@ -1255,7 +1255,7 @@ function duelloCevap(c){const d=S.duello;if(!d||d.bitti||d.faz!=='sec')return;cl
  d.kayit.unshift(m+(yedi?` (−${yedi} can)`:'')+(vur?` (${vur} darbe)`:''));d.kayit=d.kayit.slice(0,8);
  render();
  DUEL_A=setTimeout(()=>{const x=S&&S.duello;if(!x||x.bitti)return;
-  if(x.kalan<=0)duelloBitir(true);else if(x.can<=0)duelloBitir(false);else duelloTur();render();},['ogretici','ogrreis'].includes(S.duello.tip)?2200:1700);}
+  if(x.kalan<=0)duelloBitir(true);else if(x.can<=0)duelloBitir(false);else duelloTur();render();},['ogretici','ogrreis'].includes(S.duello.tip)?2200:1200);}
 function duelloTeslim(){const d=S.duello;if(!d||d.bitti)return;clearTimeout(DUEL_T2);clearTimeout(DUEL_A);d.kayit.unshift('Kılıcını yere bıraktın.');duelloBitir(false);kaydet();render();}
 if(document.addEventListener)document.addEventListener('visibilitychange',()=>{if(!S||!S.duello||S.duello.bitti)return;if(document.hidden)clearTimeout(DUEL_T2);else if(S.duello.faz==='sec'){duelloSaat();render();}else if(S.duello.faz==='sonuc'){duelloTur();render();}});
 
