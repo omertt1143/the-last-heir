@@ -392,14 +392,14 @@ function kaleHavuz(Y){S.kaleHavuz=S.kaleHavuz||{};const T=KALE_TUR[Y.kale],kul=S
 function kaleBirim(Y,t){return Math.max(3,Math.round(birimUcret(t)*0.85));}
 koyHavuz=kaleHavuz;
 koyHTML=function(){const O=S.yerOlay,Y=YER[O.id],c=Y.c,kul=SEHIR_KULTUR(c),T=KALE_TUR[Y.kale],H=kaleHavuz(Y),bos=cap()-orduSay(),M=MALLAR[Y.g];
- const f=Math.ceil(alis1(c,Y.g)*0.6),geri=gunNokta(Y,CITIES[c]);let el='';
- if(Y.elit&&Y.kale==='hisar'){const E=ASKERLER[ELIT[Y.elit][0][0]],eu=E.pesin,en=H.e;el=`<div class="sec elitsec"><h4>🌟 Seçkin ocak</h4><p class="note">Bu hisar ${ekle(CITIES[c].ad,'in')} seçkin askerlerini yetiştirir. Günde 2 aday çıkar (en çok 6 birikir). Pahalıdırlar ama iki üç acemiye bedeldirler: ${ELIT[Y.elit].map(x=>x[1]).join(' → ')}.</p>
-  <table><tr><td>${E.ik} <b>${E.ad}</b><br><span class="note">${SINIFAD[E.sinif]} · güç ${E.guc} · günde ${E.ucret} akçe</span></td><td class="r note">${en} aday<br>${eu} akçe</td><td class="r"><button class="mini" data-a="yerSec" data-k="elit1" ${en>0&&bos>0&&S.para>=eu?'':'disabled'}>1</button><button class="mini" data-a="yerSec" data-k="elit2" ${en>1&&bos>1&&S.para>=eu*2?'':'disabled'}>2</button></td></tr></table></div>`;}
- const satir=Object.keys(H.p).map(t=>{const A=ASKERLER[t],n=Math.floor(H.p[t]),u=kaleBirim(Y,t),ok=n>0&&bos>0&&S.para>=u;return `<tr><td>${A.ik} ${A.ad}<br><span class="note">${SINIFAD[A.sinif]} · güç ${A.guc} · günde ${A.ucret} akçe</span></td><td class="r note">${n} kişi<br>${u} akçe</td><td class="r"><button class="mini" data-a="yerSec" data-k="tp|${t}|1" ${ok?'':'disabled'}>1</button><button class="mini" data-a="yerSec" data-k="tp|${t}|5" ${ok?'':'disabled'}>5</button><button class="mini" data-a="yerSec" data-k="tp|${t}|99" ${ok?'':'disabled'}>Hepsi</button></td></tr>`;}).join('');
+ const f=Math.ceil(alis1(c,Y.g)*0.6),geri=gunNokta(Y,CITIES[c]);
+ /* her asker türü bir kutu: resim, sayı ve fiyat, altında alma düğmeleri */
+ const kutu=(t,n,u,L,sec)=>{const A=ASKERLER[t];return `<div class="ybx${sec?' sec52':''}">${askerKartSVG(t)}<div class="yb"><b>${sec?'🌟 ':''}${A.ad}</b><small>${SINIFAD[A.sinif]} · güç ${A.guc} · günde ${A.ucret} akçe</small><em>${n} ${sec?'aday':'kişi'} · ${u} akçe</em></div><div class="yd">${L.map(([k,ad,ok])=>`<button class="mini" data-a="yerSec" data-k="${k}" ${ok?'':'disabled'}>${ad}</button>`).join('')}</div></div>`;};
+ let kt=Object.keys(H.p).map(t=>{const n=Math.floor(H.p[t]),u=kaleBirim(Y,t),ok=n>0&&bos>0&&S.para>=u;return kutu(t,n,u,[['tp|'+t+'|1','1',ok],['tp|'+t+'|5','5',ok],['tp|'+t+'|99','Hepsi',ok]]);}).join('');
+ if(Y.elit&&Y.kale==='hisar'){const t=ELIT[Y.elit][0][0],eu=ASKERLER[t].pesin,en=H.e;kt+=kutu(t,en,eu,[['elit1','1',en>0&&bos>0&&S.para>=eu],['elit2','2',en>1&&bos>1&&S.para>=eu*2]],true);}
  const gk=(S.koyYardim||{})[Y.id]!=null&&S.gun-(S.koyYardim||{})[Y.id]<14;
- return `<div class="win"><h3>${T.ik} ${Y.ad}</h3><div class="loc">📍 ${CITIES[c].ad} çevresi · ${T.ad}${T.mal?' · '+M.ad.toLowerCase()+' geçer':''}</div>${scene('kapi')}
- <div class="tx"><p>${T.hik}</p></div>${sonHTML()}
- <div class="sec"><h4>🛡 ${T.baslik}</h4><p class="note">${T.not} Hazır ${Object.keys(H.p).reduce((a,t)=>a+Math.floor(H.p[t]),0)} kişi var; havuz birkaç günde dolar, lordla ilişkin arttıkça kale daha çok asker verir. Ordunda ${bos} yer var.</p><table>${satir}</table></div>${el}
+ return `<div class="win yer52"><h3>${T.ik} ${Y.ad}</h3><div class="loc">📍 ${CITIES[c].ad} çevresi · ${T.ad}</div>${scene('kapi')}
+ ${sonHTML()}<div class="sec"><h4>🛡 ${T.baslik}</h4><p class="note">Ordunda ${Math.max(0,bos)} kişilik yer var. Asker birkaç günde yenilenir.</p><div class="ybg">${kt}</div></div>
  <div class="chips">${T.mal?`<button class="chip" data-a="yerSec" data-k="mal" ${S.para>=f*5?'':'disabled'}>${ik(Y.g)} 5 ${M.ad.toLowerCase()} al · ${f*5} akçe<small>Kervan harcından, şehirden %40 ucuz.</small></button>`:''}
  <button class="chip" data-a="yerSec" data-k="yardim" ${gk?'disabled':''}>${T.gorev.ad} · 1 gün<small>${T.gorev.not} İki haftada bir.</small></button>
  <button class="chip exit" data-a="yerSec" data-k="devam">🧭 Yola devam · ${ekle(CITIES[c].ad,'ye')} ${geri} gün</button></div></div>`;};
@@ -435,6 +435,10 @@ SILAHLAR.sopa={ad:'Tahta kılıç',girdi:{kereste:1},zor:0,gun:1,b:6,s:[10,4,28,
  .tilegrid .chip small{display:none;font-size:11px;color:var(--muted);line-height:1.2}body.detay .tilegrid .chip small{display:block}
  .tilegrid .chip.exit{grid-column:1/-1;flex-direction:row;min-height:0;padding:10px;gap:8px}.tilegrid .chip.exit .ti{font-size:19px}
  .seg.segtile{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px}.seg.segtile button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:8px 2px;min-height:62px;font-size:13px;line-height:1.15;text-align:center}.seg.segtile .ti{font-size:22px;line-height:1.1}.seg.segtile b{font-weight:600}
+ .ybg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}.ybx{display:flex;flex-direction:column;align-items:center;gap:5px;padding:8px 6px;border:1px solid var(--accent);border-radius:12px;background:rgba(0,0,0,.18);text-align:center;min-width:0}
+ .ybx .ask34,.ybx>svg{height:74px;width:auto;flex:none;margin:0}.ybx .yb{display:flex;flex-direction:column;gap:1px;flex:1}.ybx b{font-size:15px;line-height:1.2}.ybx small{font-size:12px;line-height:1.25;color:var(--muted)}.ybx em{font-style:normal;font-size:13px;color:var(--accent)}
+ .ybx .yd{display:flex;gap:5px;width:100%}.ybx .yd .mini{flex:1 1 0;min-width:0;margin:0;padding:7px 2px;min-height:36px;text-align:center}
+ .ybx:last-child:nth-child(odd){grid-column:1/-1;flex-direction:row;text-align:left}.ybx:last-child:nth-child(odd) .yd{width:112px;flex:none}
  .detaybtn{grid-column:1/-1;background:none;border:0;color:var(--muted);font-size:13px;padding:2px;text-align:center}`;
  if(st){st.textContent=css;document.head.appendChild(st);}
  window.tileDonustur=function(){try{const app=document.getElementById('app');if(!app||!app.querySelectorAll)return;

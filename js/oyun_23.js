@@ -550,7 +550,7 @@ const css=document.createElement('style');css.textContent=`#eg232d{position:fixe
 #eg232d svg{width:100%;height:100%;display:block}#eg232d b{position:absolute;left:10px;bottom:8px;color:#fff3d8;font-size:15px;text-shadow:0 1px 4px #000}`;document.head.appendChild(css);
 let SEC=null;
 const _r=render;render=function(){const x=_r.apply(this,arguments);try{let d=document.getElementById('eg232d');const a=S&&S.aktif;let deniz=false;
- if(a&&a.tur==='yol'&&S.mod==='dunya'&&!S.savas){try{const p=yolXY(a);deniz=!!(p&&denizde(p.x,p.y));}catch(e){}}
+ if(a&&a.tur==='yol'&&S.mod==='dunya'&&!S.savas&&!S.yerOlay&&!S.mola){try{const p=yolXY(a);deniz=!!(p&&denizde(p.x,p.y));}catch(e){}}
  if(!deniz){if(d)d.remove();SEC=null;return x;}
  if(SEC==null){let kis=false;try{kis=mevsim()==='kis';}catch(e){}const L=kis?[20,21,22,23,26]:[24,25,22,21];SEC=L[Math.floor(Math.random()*L.length)];}
  if(!d){d=document.createElement('div');d.id='eg232d';d.innerHTML=kes(SEC)+'<b>⛵ Denizdesin</b>';document.body.appendChild(d);}

@@ -278,7 +278,7 @@ const YG=()=>{S.yg208=S.yg208||{};return S.yg208;};
 const yanik=id=>YG()[id]!=null&&S.gun<YG()[id];
 bagla('koyHTML',f=>function(){let h=f.apply(this,arguments);try{const Y=YER[S.yerOlay.id];if(sahipOf(Y.c)==='oyuncu')return h;
  if(yanik(Y.id)){h=h.replace('<div class="sec">',`<p class="note" style="color:#e07a5f">🔥 Bu köy yağmalandı. ${YG()[Y.id]-S.gun} gün daha üretim yok, asker çıkmıyor.</p><div class="sec">`);
-  h=h.replace(/data-k="(topla[^"]*|mal|elit[^"]*)"/g,'data-k="$1" disabled');return h;}
+  h=h.replace(/data-k="(topla[^"]*|tp\|[^"]*|mal|elit[^"]*)"/g,'data-k="$1" disabled');return h;}
  const a=Math.floor((S.asker&&S.asker.sayi)||0);h=h.replace('<button class="chip exit"',`<button class="chip" data-a="yerSec" data-k="yagma" ${a<15?'disabled':''}>🔥 Köyü yağmala<small>${a<15?'en az 15 asker':'mal ve akçe · lord, halk ve köylüler unutmaz'}</small></button><button class="chip exit"`);}catch(e){}return h;});
 bagla('koySec',f=>function(k){if(k!=='yagma')return f.apply(this,arguments);const O=S.yerOlay,Y=YER[O.id],c=Y.c;if(yanik(Y.id))return null;
  const a=Math.floor((S.asker&&S.asker.sayi)||0);if(a<15)return null;const g=Y.g,n=10+Math.floor(a/6),p=40+Math.floor(a*2);

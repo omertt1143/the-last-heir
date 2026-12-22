@@ -20,7 +20,7 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 | Test | Beklenen |
 |---|---|
 | `node --check` (değişen parçalar) | hatasız |
-| `python3 kaynak/test/bekci.py /home/claude/tg.html 414 794` ve `414 736` | 74 ekran · 0 hata |
+| `python3 kaynak/test/bekci.py /home/claude/tg.html 414 794` ve `414 736` | 79 ekran · 0 hata |
 | `python3 kaynak/test/eski_kayit.py` | 0 sorunlu |
 | `node kaynak/test/sim196.js <0-9> 30` | `nan {}`, `hata {}`, `cerr {}` |
 
