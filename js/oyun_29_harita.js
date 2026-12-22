@@ -561,7 +561,7 @@ function kur(){
     if(S.enc||S.savas||S.yerOlay)return;
     var F=window.__sd218;
     if(S.aktif){
-      if(S.aktif.tur==='yol'&&!S.aktif.durdu&&F){
+      if(S.aktif.tur==='yol'&&(!S.aktif.durdu||S.aktif.bekle218)&&F){
         if(denizMi(wx,wy)){try{toast('🌊 Denizin ortasına ordugâh kurulmaz.');}catch(e){}return;}
         try{F.dur();F.noktayaGit(wx,wy);}catch(e){}}
       return;}

@@ -393,6 +393,8 @@ function kaydet(){if(!S)return;S._z=Date.now();let j=null;try{j=JSON.stringify(S
  try{localStorage.setItem(KAYIT,j);}catch(e){try{localStorage.removeItem(YEDEK);localStorage.setItem(KAYIT,j);}catch(e2){}}
  try{if(S.ekran==='oyun'&&(S._yedekGun==null||S.gun-S._yedekGun>=10)){/* 162: yeni karakter ilk 30 günde başka birinin yedeğini ezmesin */let ez=true;if(S.gun<30){try{const e=JSON.parse(localStorage.getItem(YEDEK)||'null');if(e&&e.ekran==='oyun'&&e.ad!==S.ad&&e.gun>S.gun)ez=false;}catch(x){}}if(ez){S._yedekGun=S.gun;localStorage.setItem(YEDEK,j);}}}catch(e){}
  bulutYaz(false);}
+/* şehre girince ve şehirden çıkınca: cihaza ve buluta beklemeden kayıt */
+function sehirKaydi(){try{kaydet();bulutYaz(true);}catch(e){}}
 function bulutDurumHTML(){const d=BULUT.durum;return d==='kayitli'?'☁ Bulut kaydı açık · son kayıt '+new Date(BULUT.sonZ).toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit'}):d==='hazir'?'☁ Bulut kaydı hazır':d==='dolu'?'☁ Bulut kaydı dolu':d==='hata'?'☁ Bulut kaydına şu an ulaşılamıyor; cihazına kaydediliyor':d==='yok'?'Bulut kaydı bu görünümde yok; cihazına kaydediliyor':'☁ Bulut kaydı aranıyor…';}
 if(typeof document!=='undefined'&&document.addEventListener){document.addEventListener('visibilitychange',()=>{if(document.hidden&&S&&S.ekran==='oyun'){try{localStorage.setItem(KAYIT,JSON.stringify(S));}catch(e){}bulutYaz(true);}});
  if(typeof window!=='undefined'&&window.addEventListener)window.addEventListener('pagehide',()=>{if(S&&S.ekran==='oyun'){try{localStorage.setItem(KAYIT,JSON.stringify(S));}catch(e){}bulutYaz(true);}});

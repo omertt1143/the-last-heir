@@ -287,7 +287,7 @@ bagla('koySec',f=>function(k){if(k!=='yagma')return f.apply(this,arguments);cons
  try{const k2=sahipOf(c);if(k2&&k2!=='oyuncu'){const D=diplo(k2);D.il=Math.max(-100,D.il-15);}}catch(e){}
  try{halkGonulEkle&&halkGonulEkle(c,-6);}catch(e){}try{S.pazar[c][g]=Math.round((S.pazar[c][g]||0)*.4);}catch(e){}
  try{const H=koyHavuz(Y);H.n=0;H.e=0;}catch(e){}try{S.asker.moral=Math.min(100,S.asker.moral+4);}catch(e){}
- S.yerOlay=null;if(S.aktif)S.aktif.durdu=false;try{gunlukYaz(`🔥 ${Y.ad} köyünü yağmaladın.`);}catch(e){}
+ S.yerOlay=null;if(S.aktif){if(window.__sd218&&typeof document!=='undefined'&&document.body)window.__sd218.dur(`⛺ ${Y.ad} yakınında ordugâh kurdun.`);else S.aktif.durdu=false;}try{gunlukYaz(`🔥 ${Y.ad} köyünü yağmaladın.`);}catch(e){}
  return `Köy alevler içinde kaldı. ${n} ${MALLAR[g]?MALLAR[g].ad.toLowerCase():'mal'} ve ${p} akçe topladın. ${CITIES[c].ad} lordu ve halkı bunu unutmayacak; ${CITIES[c].ad} pazarında ${MALLAR[g]?MALLAR[g].ad.toLowerCase():'mal'} kıtlığı başladı.`;});
 
 /* ---------- 3) YOLDAŞ İSTEKLERİ ---------- */

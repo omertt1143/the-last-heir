@@ -214,7 +214,7 @@ bagla('render',f=>function(){const r=f.apply(this,arguments);try{const R=window.
 if(typeof document!=='undefined'&&document.body&&document.addEventListener)document.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-in195]');if(!b||b.disabled)return;ev.preventDefault();ev.stopPropagation();
  const k=b.dataset.in195;
  if(k==='baskin')return baskin(b.dataset.id);
- if(k==='tamam'){window.__in195son=null;const el=document.getElementById('in195s');if(el)el.remove();try{if(S.aktif){S.aktif.durdu=false;zamanla();}}catch(e){}try{render();}catch(e){}}},true);
+ if(k==='tamam'){window.__in195son=null;const el=document.getElementById('in195s');if(el)el.remove();try{if(S.aktif){if(window.__sd218&&S.aktif.tur==='yol'){window.__sd218.dur('⛺ Eşkıya ininin önünde ordugâh kurdun.');kaydet();}else{S.aktif.durdu=false;zamanla();}}}catch(e){}try{render();}catch(e){}}},true);
 window.__in195={IN,bilgi,aktifMi,inler,haftalik,baskin,temizle,nobetSay};
 if(typeof document!=='undefined'&&document.head){const st=document.createElement('style');st.textContent=`
 .in195 .in-res{height:19vh;border-radius:12px;background-size:cover,cover,cover;background-position:center;display:flex;flex-direction:column;justify-content:flex-end;padding:10px 12px;margin-bottom:6px}
@@ -509,7 +509,7 @@ function uygula(){try{
 </div>${(()=>{const K00=[...w.querySelectorAll('.sehirtiles [data-b],.sehirtiles [data-a="dunyayaCik"]')].filter(e=>!L.some(z=>z[0]===e.dataset.b));const PR=e=>/atölye|atolye|sarraf|banka|mülk|mulk|emlak|tapu/i.test(((e.querySelector('b,strong')||{}).textContent||'')+' '+(e.dataset.b||''));const KP=K00.filter(PR),K=K00.filter(e=>!PR(e));const mp=e=>{const ik=(e.querySelector('i,.ik,span')||{}).textContent||'';const ad=(e.querySelector('b,strong')||{}).textContent||e.dataset.b;return `<button ${e.dataset.b?`data-b="${e.dataset.b}"`:`data-a="${e.dataset.a}"`}><i>${ik.trim().slice(0,2)}</i><span>${ad.trim().replace(/[<>&"]/g,'')}</span></button>`;};const hb=K.find(e=>e.dataset.a==='dunyayaCik');
   return `<div class="sh200k">${hb?'':'<button data-a="dunyayaCik"><i>🗺</i><span>Harita</span></button>'}${[...K,...(KP.length?[null]:[])].map(e=>e?mp(e):'<button data-sh200="mulk"><i>🏠</i><span>Mülk'+(UI.sh200m?' ▴':' ▾')+'</span></button>').join('')}</div>${UI.sh200m&&KP.length?'<div class="sh200k sh200p">'+KP.map(mp).join('')+'</div>':''}`;})()}`;
  sm.style.display='none';sm.insertAdjacentHTML('beforebegin',h);
- const sv=w.querySelector(':scope > svg');if(sv){sv.setAttribute('preserveAspectRatio','xMidYMid slice');sv.classList.add('sh200sv');}}catch(e){}
+ const sv=w.querySelector(':scope > svg');if(sv){sv.setAttribute('preserveAspectRatio','xMidYMid slice');if(sv.querySelector('image.sp182'))sv.setAttribute('viewBox','0 58 360 157');sv.classList.add('sh200sv');}}catch(e){}
  try{document.body.classList.toggle('sh200on',!!document.querySelector('#app .win .sh200'));}catch(e){}}
 try{const _r=render;render=function(){const r=_r.apply(this,arguments);uygula();return r;};}catch(e){}
 document.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-sh200]');if(b){ev.preventDefault();ev.stopImmediatePropagation();

@@ -339,7 +339,7 @@ document.addEventListener('click',ev=>{
  if(a==='encSec'){yap(()=>encSec(b.dataset.k));zamanla();return;}
  if(a==='emir'){yap(()=>{savasEmir(+b.dataset.i);return null;});return;}
  if(a==='emir2'){clearTimeout(SAV_T);yap(()=>{savasEmir2(b.dataset.k);return null;});SAV_T=setTimeout(()=>{if(S.savas&&!S.savas.bitti&&S.savas.faz==='sonuc'){S.savas.faz='sec';render();}},1900);return;}
- if(a==='savasKapat'){yap(()=>{const sv=S.savas;if(sv.yarali){for(let i=0;i<4;i++)gunIsle();S.yaraliGun=S.gun+4;gunlukYaz('Yaralandın; dört gün hekim başında yattın.');}if(!S.esirSecim){S.savas=null;if(S.aktif)S.aktif.durdu=false;}else S.savas=null;return sv.sonuc==='zafer'?`${sv.dusman.ad} çetesini dağıttın.`:sv.sonuc==='yenilgi'?'Yenildin; yola kalanlarla devam ediyorsun.':sv.sonuc==='bozgun'?'Bozguna uğradın; dağılan askerlerini toplayıp yola devam ediyorsun.':'Geri çekildin.';});zamanla();return;}
+ if(a==='savasKapat'){yap(()=>{const sv=S.savas;if(sv.yarali){for(let i=0;i<4;i++)gunIsle();S.yaraliGun=S.gun+4;gunlukYaz('Yaralandın; dört gün hekim başında yattın.');}if(!S.esirSecim){S.savas=null;if(S.aktif)S.aktif.durdu=false;}else S.savas=null;return sv.sonuc==='zafer'?`${sv.dusman.ad} çetesini dağıttın.`:sv.sonuc==='yenilgi'?'Yenildin; kalanlarla yolun ortasındasın.':sv.sonuc==='bozgun'?'Bozguna uğradın; dağılan askerlerini yeniden topladın.':'Geri çekildin.';});zamanla();return;}
  if(a==='esir'){yap(()=>esirSec(b.dataset.k));zamanla();return;}
  if(a==='dugunKapat'){S.son={metin:S.dugun.m,chg:[]};S.dugun=null;kaydet();render();return;}
  if(a==='envSlot'){UI.envSlot=UI.envSlot===b.dataset.s?null:b.dataset.s;UI.envSec=null;render();return;}
@@ -433,7 +433,7 @@ document.addEventListener('click',ev=>{
  if(a==='tanisKapat'){if(!window.zsKapat('tanis'))return;S.tanis=null;S.son=null;kaydet();render();return;}
  if(S.aktif&&a!=='sehreDon')return; /* uzun iş sürerken başka eylem yok */
  if(a==='panelKapat'){S.panel=null;S.son=null;kaydet();render();return;}
- if(a==='dunyayaCik'){S.mod='dunya';S.panel=null;S.son=null;kaydet();render();window.scrollTo(0,0);return;}
+ if(a==='dunyayaCik'){S.mod='dunya';S.panel=null;S.son=null;sehirKaydi();render();window.scrollTo(0,0);return;}
  if(a==='sehreDon'){if(S.aktif)return;S.mod='sehir';S.hedef=null;S.son=null;kaydet();render();return;}
  if(a==='yolaCik'){yolaBasla(false);return;}
  if(a==='kitapAl'){yap(()=>{const K=KITAPLAR[b.dataset.k];S.kitaplar=S.kitaplar||[];if(!K||S.para<K.f||S.kitaplar.includes(b.dataset.k))return null;S.para-=K.f;S.kitaplar.push(b.dataset.k);return `${K.ik} ${K.ad} kitabını satın aldın (${K.f} akçe). Okuyunca ${kitapNot(K)}.`;});return;}

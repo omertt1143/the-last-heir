@@ -328,14 +328,22 @@ function noktayaGit(x,y){try{if(denizde(x,y)){tst('🌊 Denizin ortasına ordug�
  if((UI.harZoom||1)<2){UI.harZoom=2;UI.harOto=true;}isBaslat(o);}
 try{const _b=bitir;bitir=function(){const a=S.aktif;if(a&&a.tur==='yol'&&a.nokta){S.aktif=null;S.poz218={x:a.nokta.x,y:a.nokta.y};S.mod='dunya';S.hedef=null;S.say=S.say||{};S.say.yol=(S.say.yol||0)+1;
   try{kazan('binicilik',Math.ceil(a.gun/2)*3);}catch(e){}yazG(`⛺ ${CA(enYakin(a.nokta.x,a.nokta.y))} yakınlarında ordugâh kurdun.`);tst('⛺ Ordugâh kuruldu');try{kaydet();}catch(e){}render();return;}
- return _b.apply(this,arguments);};}catch(e){}
-function dur(){const a=S.aktif;if(!a||a.tur!=='yol')return false;let P;try{P=yolXY(a);}catch(e){return false;}S.aktif=null;try{zamanla();}catch(e){}
- S.poz218={x:P.x,y:P.y};S.mod='dunya';S.hedef=null;S.hedefYer=null;yazG(`⛺ Yolu yarıda bıraktın; ${CA(enYakin(P.x,P.y))} yakınlarında ordugâh kurdun.`);return true;}
+ const r=_b.apply(this,arguments);try{if(a&&a.tur==='yol'&&S.mod==='sehir'&&!S.aktif)sehirKaydi();}catch(e){}return r;};}catch(e){}
+function dur(msj){const a=S.aktif;if(!a||a.tur!=='yol')return false;let P;try{P=yolXY(a);}catch(e){return false;}S.aktif=null;try{zamanla();}catch(e){}
+ S.poz218={x:P.x,y:P.y};S.mod='dunya';S.hedef=null;S.hedefYer=null;yazG(msj||`⛺ Yolu yarıda bıraktın; ${CA(enYakin(P.x,P.y))} yakınlarında ordugâh kurdun.`);return true;}
 /* oyuncu işareti ordugâhta */
 try{const _oi=oyuncuIsaret;oyuncuIsaret=function(c){const P=S&&S.poz218;if(!P)return _oi.apply(this,arguments);
  return `<g class="oyuncu durgun" transform="translate(${P.x.toFixed(2)} ${P.y.toFixed(2)}) scale(.9)">${birlikSVG({from:S.sehir,to:S.sehir,p:0}).replace('id="birlik"','')}<path d="M-2.6 1.6 L-1.2 -1 L.2 1.6z" fill="#e2d3ac" stroke="#5a4628" stroke-width=".2"/></g>`;};}catch(e){}
 try{const _d=dunyaHTML;dunyaHTML=function(){let h=_d.apply(this,arguments);try{const P=S.poz218;if(P&&!S.aktif){const C=CITIES[S.sehir];h=h.replace(`<circle class="here" cx="${C.x}" cy="${C.y}"`,`<circle class="here" cx="${P.x.toFixed(2)}" cy="${P.y.toFixed(2)}"`);}}catch(e){}return h;};}catch(e){}
-window.__sd218={noktayaGit,dur,enYakin};
+/* savaş ya da yoldaki teke tek bitince oyuncu kendiliğinden şehre sürüklenmez: yolda durur, ne yapacağını kendi seçer.
+   Vardığı yerde (in, köy) dövüştüyse orada ordugâhta kalır. */
+const DOMV=()=>typeof document!=='undefined'&&!!document.body;
+function dovusSonu(){const a=S&&S.aktif;if(!a||a.tur!=='yol'||!a.dovus9||S.ekran!=='oyun')return;if(S.savas||S.duello||S.esirSecim||S.enc||S.ikna||S.kov218||S.olum||S.yerOlay||S.dal||window.__in195son)return;
+ a.dovus9=0;S.kovSavas218=0;if(a.yer&&(a.p||0)>=1){dur('⛺ Dövüşten sonra olduğun yerde ordugâh kurdun.');try{kaydet();}catch(e){}return;}
+ a.durdu=true;a.bekle218=true;a.kart9=1;try{kaydet();}catch(e){}}
+if(DOMV()){try{const _sb=savasBaslat;savasBaslat=function(){const r=_sb.apply(this,arguments);if(S.aktif&&S.aktif.tur==='yol')S.aktif.dovus9=1;return r;};}catch(e){}
+ try{const _db=duelloBaslat;duelloBaslat=function(){const r=_db.apply(this,arguments);if(S.aktif&&S.aktif.tur==='yol'&&S.duello)S.aktif.dovus9=1;return r;};}catch(e){}}
+window.__sd218={noktayaGit,dur,enYakin,dovusSonu};
 /* ---------- kovalamaca ---------- */
 function kovKontrol(){const a=S.aktif;if(!a||a.tur!=='yol'||a.durdu||S.savas||S.enc||S.kov218||S.esir207)return;const D=S.npc169;if(!D||!D.or)return;let P;try{P=yolXY(a);}catch(e){return;}
  D.gor218=D.gor218||{};
@@ -382,6 +390,8 @@ function arayuz(){try{
   el('sd218k',`<b>📍 Buraya git</b><p>${CA(c)} yakınları · ${g} gün · ≈${gd} akçe. Varınca orada ⛺ ordugâh kurarsın.</p><div class="bb"><button data-sd="git" class="ana">🚶 Yola çık</button><button data-sd="iptal">✕</button></div>`);}
  else if(harita()&&!yol&&S.poz218&&!S.hedef&&!S.hedefYer){const c=enYakin(S.poz218.x,S.poz218.y);
   el('sd218k',`<b>⛺ Ordugâhtasın</b><p>${CA(c)} yakınlarında. Haritada bir şehre, yere ya da boş bir noktaya dokun.</p><div class="bb"><button data-sd="bekle">⏳ 1 gün bekle</button><button data-sd="sehir" class="ana">🏙 ${ekTR(CA(c),'ye')} git</button></div>`);}
+ else if(harita()&&yol&&S.aktif.kart9&&S.aktif.bekle218&&!S.enc&&!S.kov218){const a=S.aktif;let P=null;try{P=yolXY(a);}catch(e){}let su=false;try{su=denizde(P.x,P.y);}catch(e){}const vr=a.nokta?'':(a.yer&&YER[a.yer]?YER[a.yer].ad:CA(a.to));
+  el('sd218k',`<b>⚔ Dövüş bitti</b><p>${P?CA(enYakin(P.x,P.y))+' yakınlarında, yoldasın. ':''}Yola devam et, burada kal ya da haritada başka bir yere dokun.</p><div class="bb">${su?'':'<button data-sd="kamp">⛺ Burada kal</button>'}<button data-sd="dur" class="ana">▶ ${vr?vr+': devam':'Yola devam'}</button></div>`);}
  else el('sd218k',null);
  if(!(harita()&&!yol&&N))el('sd218p',null);
  /* kovalamaca kartı */
@@ -391,11 +401,11 @@ function arayuz(){try{
  /* ordugâhtayken şehir ekranına ışınlanma olmasın */
  if(S&&S.poz218&&S.mod==='sehir'&&!S.aktif){S.mod='dunya';S.panel=null;S.hedef=S.sehir;tst('⛺ Önce şehre gitmelisin.');}
 }catch(e){if(window.console)console.error('sd218',e);}}
-const _r=render;render=function(){const x=_r.apply(this,arguments);arayuz();return x;};
+const _r=render;render=function(){try{dovusSonu();}catch(e){}const x=_r.apply(this,arguments);arayuz();return x;};
 document.addEventListener('click',ev=>{
  const b=ev.target.closest&&ev.target.closest('[data-sd],[data-kv]');
  if(b){ev.preventDefault();ev.stopPropagation();const k=b.dataset.sd,v=b.dataset.kv;if(v)return kovSec(v);const a=S.aktif;
-  if(k==='dur'&&a){if(a.bekle218){a.bekle218=false;a.durdu=false;}else{a.bekle218=true;a.durdu=true;}try{zamanla();}catch(e){}render();return;}
+  if(k==='dur'&&a){if(a.bekle218){a.bekle218=false;a.durdu=false;a.kart9=0;}else{a.bekle218=true;a.durdu=true;}try{zamanla();}catch(e){}render();return;}
   if(k==='hiz'){UI.hiz=(UI.hiz||1)>1?1:3;render();return;}
   if(k==='kamp'){if(dur()){try{kaydet();}catch(e){}render();}return;}
   if(k==='git'&&UI.nokta218){const N=UI.nokta218;el('sd218p',null);noktayaGit(N.x,N.y);return;}
