@@ -996,46 +996,9 @@ bagla('duelloCevap',f=>function(c){const d=S.duello;if(!aktif(d)||d.faz!=='sec')
  }catch(e){if(window.console)console.error('dt177',e);}
  return r;});
 /* ---- ekran ---- */
-function btnAl(h,k){const m=h.match(new RegExp(`<button[^>]*data-k="${k}"[^>]*>[\\s\\S]*?<\\/button>`));return m?m[0]:'';}
-bagla('duelloHTML',f=>function(){let h=f.apply(this,arguments);try{const d=S.duello;if(!aktif(d))return h;hazir(d);
- const A=d.faz==='sonuc'?d.anim:null,H=HAMLE2[d.hamle]||{},t=tip(),bitkin=d.nefes<=0,np=Math.round(d.nefes/d.nefesMax*100);
- const dis=A?'disabled':'';
- const tg=`<button class="d177t ${t}" data-dt177="tip" ${dis}><b>${t==='agir'?'🔨':'⚡'}</b>${t==='agir'?'Ağır':'Hızlı'}<small>${t==='agir'?'−28 nefes · 2× hasar':'−10 nefes · kombo'}</small><i>⇄</i></button>`;
- const nf=`<button class="d177n" data-a="duello" data-k="nefes" ${dis}>😮‍💨 Nefeslen<small>+40</small></button>`;
- const dbt=`<div class="dbtn d177b">${btnAl(h,'bsol')}${btnAl(h,'egil')}${btnAl(h,'bsag')}${btnAl(h,'vsol')}${tg}${btnAl(h,'vsag')}</div>`;
- h=h.replace(/<div class="dbtn">[\s\S]*?<\/div>/,dbt);
- const nb=`<div class="dcan d177nb"><span>💨</span><span class="bar"><i style="width:${np}%;background:${bitkin?'#b3261e':np<35?'#d9a03a':'#5aa0d8'}"></i></span><b>${Math.round(d.nefes)}</b>${nf}</div>`;
- h=h.replace(/(<div class="dcan">[\s\S]*?<\/div>)/,'$1'+nb);
- h=h.replace(/<p class="dnot">Sol\/sağ:[\s\S]*?<\/p>/,`<p class="dnot d177not">${bitkin?'😵 <b>Bitkinsin!</b> Ağır vuruş yok, darbelerin zayıf. Nefeslen.':'Duruşunu oku → doğru savun → 💫 dengesi bozulunca vur. ⚡ seri, 🔨 gard kırar.'}${d.kombo?` · ⚡ kombo ${d.kombo}/3`:''}</p>`);
- if(!A&&d.karsi&&d.hamle==='acik')h=h.replace(/(<div class="dsahne[^"]*"[^>]*>)/,'$1<span class="d177st">💫 DENGESİ BOZUK — VUR!</span>');
- if(A&&A.etk){const L={isabet:['💥 İSABET','i'],denge:['💫 DENGESİ BOZULDU','d'],kir:['🔨 GARD KIRILDI','d'],blok:['🛡 BLOKLANDI','b'],yedi:['🩸 YEDİN','y'],nefes:['😮‍💨 NEFES','n']}[A.etk];
-  if(L)h=h.replace(/(<div class="dsahne[^"]*"[^>]*>)/,`$1<span class="d177p ${L[1]}" data-k="${A.id}">${L[0]}</span>`);
-  h=h.replace('<div class="duelfs">',`<div class="duelfs d177s-${A.etk}">`);}
- }catch(e){if(window.console)console.error('dt177 html',e);}return h;});
 if(typeof document!=='undefined'&&document.body&&document.addEventListener)document.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-dt177]');if(!b)return;ev.stopPropagation();ev.preventDefault();if(b.disabled)return;
  UI.dv177=tip()==='agir'?'hafif':'agir';const d=S.duello;if(d&&d.nefes<BEDEL.agir&&UI.dv177==='agir'){UI.dv177='hafif';try{toast('😮‍💨 Ağır vuruş için nefesin yetmiyor.');}catch(e){}}
  try{const tg=document.querySelector('.d177t');if(tg&&tg.parentNode){render();}}catch(e){}},true);
-if(typeof document!=='undefined'&&document.head&&document.body){const st=document.createElement('style');st.id='dt177css';st.textContent=`
-.d177b{display:grid!important;grid-template-columns:1fr 1fr 1fr!important;gap:7px!important}
-.d177b>button,.d177b>button.vur{grid-column:auto!important;min-height:58px}
-.d177t{display:flex!important;flex-direction:column;align-items:center;justify-content:center;border-radius:12px;border:1.5px solid #c99a3c;background:linear-gradient(180deg,#3a2a1a,#1e140c);color:#f3e6c6;font-family:inherit;font-size:15px;line-height:1.1;position:relative;padding:4px 2px}
-.d177t b{display:block;font-size:22px}.d177t small{display:block;font-size:11px;color:#c9b48a;margin-top:2px}.d177t i{position:absolute;top:3px;right:6px;font-style:normal;font-size:13px;color:#f2c75c}
-.d177t.agir{background:linear-gradient(180deg,#5a2a10,#2a1206);border-color:#f2a040;box-shadow:0 0 10px rgba(242,160,64,.4)}
-.d177nb{margin-top:4px!important}.d177nb .bar i{transition:width .3s}
-.d177n{margin-left:6px;border-radius:9px;border:1px solid rgba(201,154,60,.6);background:rgba(0,0,0,.35);color:#f3e6c6;font-family:inherit;font-size:13px;padding:4px 8px;white-space:nowrap}.d177n small{color:#8fd08f;margin-left:3px}
-.d177not{font-size:13px!important;margin:4px 0 0!important}
-.d177st{position:absolute;left:50%;top:2%;pointer-events:none;transform:translateX(-50%);z-index:3;background:rgba(242,199,92,.92);color:#3a2008;font-weight:bold;padding:6px 14px;border-radius:20px;font-size:17px;white-space:nowrap;animation:d177nabiz .5s ease-in-out infinite alternate;box-shadow:0 0 18px rgba(242,199,92,.8)}
-@keyframes d177nabiz{from{transform:translateX(-50%) scale(1)}to{transform:translateX(-50%) scale(1.08)}}
-.d177p{position:absolute;left:50%;top:7%;z-index:4;transform:translate(-50%,-50%);font-size:22px;font-weight:bold;white-space:nowrap;text-shadow:0 2px 6px #000,0 0 14px #000;animation:d177pop .55s ease-out both,d177sil .4s 1s ease-in forwards;pointer-events:none}@keyframes d177sil{to{opacity:0;visibility:hidden}}
-.d177p.i{color:#ffe07a}.d177p.d{color:#f2c75c}.d177p.b{color:#b8d0e8}.d177p.y{color:#ff6a5a}.d177p.n{color:#9fe09f}
-@keyframes d177pop{0%{transform:translate(-50%,-50%) scale(.4);opacity:0}40%{transform:translate(-50%,-50%) scale(1.25);opacity:1}100%{transform:translate(-50%,-60%) scale(1);opacity:1}}
-.duelfs.d177s-yedi{animation:d177sars .35s linear}.duelfs.d177s-isabet,.duelfs.d177s-kir{animation:d177sars2 .25s linear}.duelfs.d177s-denge,.duelfs.d177s-blok{animation:d177sars3 .2s linear}
-.duelfs.d177s-yedi::after{content:'';position:fixed;inset:0;background:rgba(200,20,10,.28);pointer-events:none;animation:d177flas .4s ease-out forwards;z-index:9}
-@keyframes d177flas{from{opacity:1}to{opacity:0}}
-@keyframes d177sars{0%,100%{transform:translate(0,0)}20%{transform:translate(-9px,4px)}40%{transform:translate(8px,-5px)}60%{transform:translate(-6px,3px)}80%{transform:translate(4px,-2px)}}
-@keyframes d177sars2{0%,100%{transform:translate(0,0)}33%{transform:translate(5px,-3px)}66%{transform:translate(-4px,2px)}}
-@keyframes d177sars3{0%,100%{transform:translate(0,0)}50%{transform:translate(0,3px)}}
-@media (max-height:700px){.d177b button{min-height:50px!important}.d177t b{font-size:19px}}`;document.head.appendChild(st);}
 window.__dt177={BEDEL,tip};
 })();
 

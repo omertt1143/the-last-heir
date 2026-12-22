@@ -38,8 +38,7 @@ yayGuc=function(){const L=[S.donanim&&S.donanim.silah,S.donanim&&S.donanim.sirt,
  if(a==='kusan'){yap(()=>{const i=+b.dataset.i,w=S.kiliclar[i];if(!w)return null;S.kiliclar.splice(i,1);const yer=silahYerles(w);return yer==='sirt'?`${silahAd(w)} sırtına astın.`:`${silahAd(w)} kuşandın.`;});return true;}
  if(a==='silahKusanYeni'&&S.yeniSilah){const w=S.yeniSilah;S.yeniSilah=null;const yer=silahYerles(w);S.son={metin:silahAd(w)+(yer==='sirt'?' sırtına astın.':' kuşandın.'),chg:[]};kaydet();render();return true;}
  return _kt.apply(this,arguments);};}
-try{const st=document.createElement('style');st.textContent='.ysilah{display:flex;flex-wrap:wrap;gap:6px;align-items:flex-start}.ysilah>.yuva{flex:0 0 auto;min-width:70px}.ysilah>p{flex:1 1 100%}.dblok{display:block;text-align:center;font-size:11px;opacity:.85;margin:2px 0}';document.head.appendChild(st);}catch(e){}
-{const _dh=duelloHTML;duelloHTML=function(){let h=_dh.apply(this,arguments);try{const d=S.duello;if(d&&!d.bitti&&!['ogretici','ogrreis'].includes(d.tip)){const kv=kalkanVar(),K=kalkan();h=h.replace('<div class="dbtn"',`<span class="dblok">${kv?'🛡 '+esc(K.ad):'✋ Kalkansız'} · bloğun tutar %${Math.round(blokTutar(d)*100)} · rakip bloklar %${Math.round(rakipBlok(d)*100)}</span><div class="dbtn"`);}}catch(e){}return h;};}
+try{const st=document.createElement('style');st.textContent='.ysilah{display:flex;flex-wrap:wrap;gap:6px;align-items:flex-start}.ysilah>.yuva{flex:0 0 auto;min-width:70px}.ysilah>p{flex:1 1 100%}';document.head.appendChild(st);}catch(e){}
 
 /* ================= ADIM 159u: KONUŞMA SAHNESİ — bir konuşma sonucu artık köşede yazı olarak değil, tam ekran sohbet olarak gelir ================= */
 (function(){

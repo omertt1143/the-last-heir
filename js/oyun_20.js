@@ -282,11 +282,6 @@ html body .giris.g2.kt .g2btn.yeni:not(.bas){min-height:56px!important;height:au
 html body .giris.g2.kt .g2btn.yeni:not(.bas) .g2m{gap:2px!important}
 `;document.head.appendChild(st);})();
 /* ---- düello resmi: iPhone büyük resimleri bellekten atabiliyor; düello başlarken rakibin resim şeridi çözülüp elde tutulur ---- */
-(function(){if(typeof document==='undefined'||!document.body)return;const CEP=new Map(),HATA={};
- function tut(u){if(HATA[u]>2)return false;if(CEP.has(u)){const im=CEP.get(u);CEP.delete(u);CEP.set(u,im);return im.ok;}const im=new Image();im.ok=false;CEP.set(u,im);while(CEP.size>3){CEP.delete(CEP.keys().next().value);}
-  im.onload=()=>{const bitir=()=>{im.ok=true;try{if(S&&S.duello)render();}catch(e){}};if(im.decode)im.decode().then(bitir,bitir);else bitir();};
-  im.onerror=()=>{HATA[u]=(HATA[u]||0)+1;setTimeout(()=>{CEP.delete(u);},900*HATA[u]);};im.src=u;return false;}
- setInterval(()=>{try{if(typeof S==='undefined'||!S||!S.duello)return;document.querySelectorAll('.duelfs image').forEach(e=>{const u=e.getAttribute('href')||e.getAttribute('xlink:href');if(u&&/kart\/duel\//.test(u))tut(u);});}catch(e){}},400);})();
 
 /* ================= ADIM 197b: HER ŞEY BAŞTAN AÇIK =================
    Hazır kayıtlar kaldırılınca bu kısım da yanlışlıkla gitmişti; geri geldi: hikâye zinciri, kademeli açılma ve öğretici yok. */

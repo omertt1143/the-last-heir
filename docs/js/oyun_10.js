@@ -803,7 +803,7 @@ const gn=()=>S.gun||0;
 /* ---------- performans: dövüş ekranında arka plan animasyonlarını durdur ---------- */
 if(document.head&&document.createElement){const st=document.createElement('style');st.id='dv113css';
  st.textContent=`.duelfs .fsarka,.duelfs .fsarka *{animation:none!important}.duelfs .fsres{inset:0;transform:none!important;will-change:auto}.duelfs .fsov{display:none!important}
-.duelfs .fsarka svg *{filter:none!important}.duelfs svg .dok{animation-duration:.5s!important}
+.duelfs .fsarka svg *{filter:none!important}
 .savasfs .fsarka,.savasfs .fsarka *{animation:none!important}.savasfs .fsres{inset:0;transform:none!important}
 svg.savasalan .bayrak path,svg.savasalan .kahraman path:last-child{animation:none!important}`;
  document.head.appendChild(st);}
@@ -817,34 +817,7 @@ const ARC=[
  {k:'asker',ad:'Eski asker',hs:1.15,su:-.2,kal:0,sx:1.04,sy:1.02},
  {k:'kulhan',ad:'Külhanbeyi',hs:1.05,su:-.1,kal:0,sx:1,sy:1}];
 const arcOf=d=>d&&d.arc!=null?ARC[d.arc%ARC.length]:ARC[tohum('arc'+(d&&d.ad))%ARC.length];
-function yamaTen(svg){const m=svg.match(/<circle cx="150" cy="100" r="30" fill="(#[0-9a-fA-F]{6})"/);return m?m[1]:'#d8a983';}
-function gorselUygula(d,svg){
- if(!d||d.tip==='ogretici'||d.tip==='ogrreis')return svg;
- const A=arcOf(d),ten=yamaTen(svg),sag=d.tip==='sokak';
- const hr=Math.max(0,Math.min(1,1-d.kalan/Math.max(1,d.gerek)));
- let govde='',bas='';
- if(A.k==='kasap')govde=`<path d="M124 150 L176 150 L180 242 L120 242Z" fill="#e9e2d2"/><path d="M130 190 l8 6 M158 210 l9 4 M140 224 l7 -3" stroke="#a01a14" stroke-width="3" stroke-linecap="round"/><path d="M124 150 Q150 142 176 150" stroke="#b8ab90" stroke-width="3" fill="none"/>`;
- else if(A.k==='gemici')govde=`<path d="M114 140 Q150 128 186 140 L176 240 L124 240Z" fill="#e6e2d6"/>${[152,168,184,200,216,232].map(y=>`<path d="M${118-(y-152)*0.05} ${y} H${182+(y-152)*0.05}" stroke="#2a5a9a" stroke-width="6"/>`).join('')}`;
- else if(A.k==='asker')govde=`<circle cx="112" cy="142" r="11" fill="#8a929c" stroke="#4a5058" stroke-width="2"/><circle cx="188" cy="142" r="11" fill="#8a929c" stroke="#4a5058" stroke-width="2"/><path d="M122 144 L178 144" stroke="#5a3a1a" stroke-width="5"/>`;
- else if(A.k==='pehlivan'&&sag)govde=`<ellipse cx="136" cy="156" rx="12" ry="5" fill="#fff" opacity=".18"/><ellipse cx="166" cy="190" rx="9" ry="4" fill="#fff" opacity=".14"/>`;
- else if(A.k==='kulhan')govde=`<path d="M146 136 L150 200 L154 136Z" fill="#7a1a1a" opacity=".6"/><path d="M118 156 q8 6 14 0 M168 170 q8 6 14 0" stroke="#1a3a5a" stroke-width="2.6" fill="none"/>`;
- if(A.k==='pehlivan')bas+=`<path d="M134 116 Q150 120 166 116 L172 124 Q150 130 128 124Z" fill="#1a1008"/><ellipse cx="150" cy="82" rx="14" ry="3" fill="#fff" opacity=".22"/>`;
- if(A.k==='kasap')bas+=`<path d="M128 112 Q150 134 172 112 Q166 134 150 138 Q134 134 128 112Z" fill="#2a1a10" opacity=".35"/>`;
- if(A.k==='gemici')bas+=`<path d="M121 84 Q150 68 179 84 L179 92 Q150 78 121 92Z" fill="#2a5a9a"/><path d="M178 86 l14 6 l-12 4Z" fill="#2a5a9a"/><circle cx="188" cy="104" r="3" fill="#d4a84b"/>`;
- if(A.k==='hirsiz')bas+=`<path d="M112 112 Q104 40 150 36 Q196 40 188 112 L178 98 Q180 68 150 66 Q120 68 122 98Z" fill="#1c1c26"/><path d="M122 98 Q150 90 178 98 L176 106 Q150 98 124 106Z" fill="#1c1c26" opacity=".75"/>`;
- if(A.k==='asker')bas+=`<path d="M130 88 L148 118" stroke="#a01a14" stroke-width="3" stroke-linecap="round"/><path d="M128 100 L136 98" stroke="#e8d8c0" stroke-width="2" opacity=".6"/>`;
- if(A.k==='kulhan')bas+=`<circle cx="161" cy="101" r="8" fill="#14100c"/><path d="M121 88 L180 106" stroke="#14100c" stroke-width="2"/><path d="M164 112 l8 4 M164 117 l8 3" stroke="#1a3a5a" stroke-width="2"/><circle cx="121" cy="108" r="3" fill="#d4a84b"/>`;
- if(!sag){ /* kılıç rakiplerde morarma/kan: yumruk rakibinin kendi yarası var */
-  const y=(a,b)=>hr>a?`opacity="${Math.min(.85,(hr-a)/(b-a)*.85+.15).toFixed(2)}"`:'opacity="0"';
-  bas+=`<ellipse cx="163" cy="100" rx="11" ry="9" fill="#5a2a6a" ${y(.2,.6)}/><ellipse cx="163" cy="101" rx="8" ry="6" fill="#2a1030" ${y(.55,.9)}/><ellipse cx="136" cy="112" rx="9" ry="7" fill="#3a3a7a" ${y(.3,.8)}/><path d="M148 104 Q146 116 149 122" stroke="#b01810" stroke-width="3" fill="none" stroke-linecap="round" ${y(.35,.5)}/><path d="M130 90 L142 88" stroke="#b01810" stroke-width="3" stroke-linecap="round" ${y(.65,.85)}/>`;
-  if(hr>.5)govde+=`<path d="M132 176 l10 4 M168 160 l-8 6" stroke="#a01a14" stroke-width="2.6" stroke-linecap="round" opacity="${hr>.7?.85:.5}"/>`;}
- const mG=sag?'<path d="M122 230H178" stroke="#4a3418" stroke-width="2"/>':'<path d="M150 134 L150 210" stroke="#000" stroke-opacity=".2" stroke-width="3"/>';
- if(govde&&svg.indexOf(mG)>=0)svg=svg.replace(mG,mG+govde);
- const i0=svg.indexOf('<svg'),i1=svg.indexOf('>',i0)+1,i2=svg.lastIndexOf('</svg>');
- if(i0<0||i2<0)return svg;
- return svg.slice(0,i1)+`<g transform="translate(150 330) scale(${A.sx} ${A.sy}) translate(-150 -330)">`+svg.slice(i1,i2)+bas+`</g></svg>`;}
 
-const _rs=rakipSVG;rakipSVG=function(d){let s=_rs.apply(this,arguments);try{s=gorselUygula(d,s);}catch(e){if(window.console)console.error('dv113 gorsel',e);}return s;};
 
 /* ---------- zorluk: zırh/silah hasarı sıfırlamasın; rakip güçlenir ---------- */
 const _db=duelloBaslat;duelloBaslat=function(o){const r=_db.apply(this,arguments);
@@ -853,9 +826,6 @@ const _db=duelloBaslat;duelloBaslat=function(o){const r=_db.apply(this,arguments
   if(d.tip==='sokak'){if(d.arc==null)d.arc=Math.floor(Math.random()*ARC.length);const B=ARC[d.arc];d.ad=B.ad+' '+d.ad;d.hasar=Math.round(d.hasar*B.hs);d.sure=Math.max(2.4,Math.round((d.sure+B.su)*10)/10);d.kalan+=B.kal;d.gerek+=B.kal;}
   const g=1+Math.min(.9,zirh()/70+(S.beceri.dovus||0)/800);d.hasar=Math.round((d.hasar||10)*g*1.3);d.sure=Math.max(2,Math.round(d.sure*0.9*10)/10);if(['sokak','arena','cetelider'].indexOf(d.tip)>=0){d.kalan+=1;d.gerek+=1;}
  }}catch(e){if(window.console)console.error('dv113 baslat',e);}return r;};
-const _dh=duelloHTML;duelloHTML=function(){let h=_dh.apply(this,arguments);try{const d=S.duello;if(d&&!d.bitti){const k=1-d.can/Math.max(1,d.canMax);
-  const t=k>.85?'Gözün şişti, ayakta zor duruyorsun.':k>.65?'Dudağın patladı, ağzında kan tadı var.':k>.4?'Gözünün altı morarmaya başladı.':'';
-  if(t)h=h.replace('<p class="dnot">',`<p class="dnot" style="color:#e8a090">🩸 ${t}</p><p class="dnot">`);}}catch(e){}return h;};
 
 /* ---------- ARKA SOKAK TURNUVASI (3 tur) ---------- */
 const TT=[
@@ -907,6 +877,6 @@ const _kt=krlTik;krlTik=function(a,b){
 const _pi=panelIcerik;PANEL_EK.push({k:'*',yer:'donustur',f:(k,h)=>{
  try{if(k==='arena'&&UI.arenaSek==='dovus')h+=antHTML();
  if(k==='arka'&&(UI.arkaSek||'dovus')==='dovus'){const i0=h.indexOf('<div class="sec"><h4>🥊 Yasak dövüşler</h4>');if(i0>=0){const i1=h.indexOf('</div></div>',h.indexOf('<div class="chips">',i0));if(i1>=0)h=h.slice(0,i0)+turHTML()+h.slice(i1+12);}}}catch(e){if(window.console)console.error('dv113 panel',e);}return h;}});
-window.__dv113={ARC,TT,turBasla,gorselUygula};
+window.__dv113={ARC,TT,turBasla};
 })();
 

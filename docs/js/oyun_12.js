@@ -611,7 +611,6 @@ if(document.head&&document.createElement){const st=document.createElement('style
 .kg-ch{transform-box:fill-box;transform-origin:50% 100%;animation:kgc .5s ease-in-out infinite alternate}@keyframes kgc{from{transform:rotate(-9deg)}to{transform:rotate(9deg)}}
 .sf-m{animation:sfm 2.6s ease-in-out infinite alternate}@keyframes sfm{from{opacity:.75}to{opacity:1}}
 .sf-fl{transform-box:fill-box;transform-origin:50% 100%;animation:sff .45s ease-in-out infinite alternate}@keyframes sff{from{transform:scaleY(.86) skewX(-3deg)}to{transform:scaleY(1.08) skewX(3deg)}}
-.dsahne:not([class*="a-"]) svg{transform-origin:50% 92%;animation:dnef 1.8s ease-in-out infinite alternate}@keyframes dnef{from{transform:translateY(0) rotate(-.8deg)}to{transform:translateY(-4px) rotate(.8deg)}}
 .sfscene{border:1px solid #3a2a18;border-radius:10px;overflow:hidden;margin:6px 0}.sfscene svg{width:100%;display:block}
 @media (prefers-reduced-motion:reduce){.kg-f *,.kg-hit,.kg-ch,.sf-fl{animation:none!important}}`;
  document.head.appendChild(st);}
@@ -733,9 +732,6 @@ duelloBaslat=function(o){const r=_db.apply(this,arguments);
    const f=0.6+0.4*Math.min(1,e/60);
    if(f<1){d.can=Math.max(20,Math.round(d.can*f));d.canMax=d.can;d.sure=Math.max(1.8,Math.round(d.sure*(0.8+0.2*f)*10)/10);d.yorgunNot=e<20?'Bitkin düşmüşsün; ayakta zor duruyorsun.':'Yorgunsun; darbeler daha ağır, süre daha kısa.';}}
  }catch(e){if(window.console)console.error('y148',e);}return r;};
-const _dh=duelloHTML;
-duelloHTML=function(){let h=_dh.apply(this,arguments);
- try{const d=S.duello;if(d&&!d.bitti&&d.yorgunNot)h=h.replace('<p class="dnot">',`<p class="dnot" style="color:#e8c070">😮‍💨 ${esc(d.yorgunNot)} (enerji ${Math.round(E())})</p><p class="dnot">`);}catch(e){}return h;};
 const _pi=panelIcerik;
 PANEL_EK.push({k:'*',yer:'donustur',f:(k,h)=>{
  try{if((k==='arka'||k==='arena')&&typeof h==='string'){const e=Math.round(E());

@@ -494,14 +494,6 @@ function oran(){const b=(S.beceri&&S.beceri.dovus)||0;return cl(0.10+0.80*Math.m
 function ipucuVar(d){if(!d)return false;if(d.tip==='ogretici')return true;
  let s=0;const k='ok'+(d.ad||'')+'|'+(d.tur||0)+'|'+(d.hamle||'');for(let i=0;i<k.length;i++){s=(Math.imul(s,31)+k.charCodeAt(i))>>>0;}
  s=Math.imul(s^(s>>>15),2246822519)>>>0;s=(s^(s>>>13))>>>0;return (s%1000)/1000<oran();}
-const _dh=duelloHTML;duelloHTML=function(){let h=_dh.apply(this,arguments);
- try{const d=S.duello;if(!d||d.bitti||d.faz!=='sec')return h;const H=HAMLE2[d.hamle];if(!H||H.k!=='sal')return h;
-  if(ipucuVar(d))return h;
-  h=h.replace(/<path class="dok"[^>]*\/>/g,'');
-  const m=H.m.replace(/[\s\S]*/,'⚔ Saldırıyor — duruşuna bak!');
-  h=h.replace(H.m.replace(/&/g,'&amp;'),m);
-  h=h.replace(/(<span class="dipucu">)[^<]*(<\/span>)/,'$1Kılıcın yönüne bak!$2');
- }catch(e){if(window.console)console.error('ok153',e);}return h;};
 window.__ok153={oran,ipucuVar};
 })();
 

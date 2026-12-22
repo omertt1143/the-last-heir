@@ -163,7 +163,6 @@ function ticaretTavsiye(){const c=S.sehir,out=[];const kap=Math.max(5,kapasite()
  /* düello sesleri */
  const _dc2=duelloCevap;duelloCevap=function(c){const r=_dc2.apply(this,arguments);try{const d=S&&S.duello,a=d&&d.anim,cx=ctx();if(a&&cx){const o=cx.createGain();o.gain.value=.5;o.connect(cx.destination);if(a.t==='blok'||a.t==='takas')clang(cx,o,.18);else if(a.t==='vur'){clang(cx,o,.14);thud(cx,o,.2,220);}else if(a.t==='yedi')thud(cx,o,.28,150);setTimeout(()=>{try{o.disconnect();}catch(e){}},900);}}catch(e){}return r;};
 })();
-function fsDuel(d){return d.tip==='ogretici'?'koy':d.tip==='turnuva'||d.tip==='arena'?'kapi':'savas';}
 function fsArka(k){const sk={savas:'savas',arena:'kapi',koy:'koy',ikna:'koy',cadir:'cadir'}[k]||k;
  return `<div class="fsarka fs-${k}" aria-hidden="true"><div class="fsres">${_sceneAsil(sk)}</div>${ANIM_OV[sk]?`<div class="fsov">${ANIM_OV[sk]}</div>`:''}<div class="fskarart"></div></div>`;}
 /* ---- karakter görünümü ---- */

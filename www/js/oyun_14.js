@@ -29,7 +29,6 @@ const _dt156=duelloTur;duelloTur=function(){clearTimeout(FK156);const r=_dt156.a
   if(fk>0&&Math.random()<p){const L=['sol','sag','ust'].filter(x=>x!==d.hamle),to=L[Math.floor(Math.random()*L.length)],t=d.tur;
    FK156=setTimeout(()=>{const x=S&&S.duello;if(!x||x.bitti||x.tur!==t||x.faz!=='sec')return;x.hamle=to;x.fake156=1;render();},Math.round(d.sure*1000*0.42));}}catch(e){}
  return r;};
-const _dh156=duelloHTML;duelloHTML=function(){let h=_dh156.apply(this,arguments);try{const d=S.duello;if(d&&d.fake156&&d.faz==='sec')h=h.replace('<div class="dmesaj tel sal">','<div class="dmesaj tel sal">🎭 ALDATTI! ');}catch(e){}return h;};
 /* ---- 3) bahis ---- */
 /* (oranlar ana dosyada düşürüldü) */
 /* ---- 4) devlet adı + sancak ---- */

@@ -735,39 +735,6 @@ const KRL_ANIT={
  const kb=krlKusatBasla;krlKusatBasla=function(k,c){kb.apply(this,arguments);const M=S.mulk[c];if(M&&M.kusat&&M.anit&&M.anit.kale&&!M.kusat.kaleEk){M.kusat.bit+=2;M.kusat.kaleEk=1;}};
  const t=krlTik;krlTik=function(a,b){if(a==='krl'&&b.dataset.t==='anit'){const k=b.dataset.k,i=b.dataset.i,M=S.mulk[i],A=KRL_ANIT[k];if(M&&A&&!M.anInsaat&&!(M.anit&&M.anit[k])&&S.para>=A.c){S.para-=A.c;M.anInsaat={k,bit:S.gun+A.g};kaydet();toast(`🏗 ${ekTR(CITIES[i].ad,'de')} ${A.ad} inşaatı başladı.`);}render();return true;}return t(a,b);};})();
 
-/* ===== Adım 66: insan siluetli rakip (eklemli kollar, gölge, nefes, kol savurma) ===== */
-(function(){
- const shade=(hex,f)=>{const n=parseInt(hex.slice(1),16);let r=(n>>16)&255,g=(n>>8)&255,b=n&255;const m=f<0?0:255,t=Math.abs(f);r=Math.round(r+(m-r)*t);g=Math.round(g+(m-g)*t);b=Math.round(b+(m-b)*t);return '#'+((1<<24)+(r<<16)+(g<<8)+b).toString(16).slice(1);};
- const POZ={ // [Lüst,Lalt,Rüst,Ralt, kılıç tarafı, kalkan tarafı]
-  sol:[140,20,-14,-22,'L',null], sag:[14,22,-140,-20,'R',null], ust:[150,54,-150,-54,'R',null],
-  gsol:[8,160,-50,-100,'R','L'], gsag:[50,100,-8,-160,'L','R'], acik:[12,18,-20,-26,'R',null]};
- rakipSVG=function(d){
-  const h=d.faz==='sonuc'&&d.anim?d.anim.h:d.hamle;const r=tohum('rakip'+d.ad);
-  const ten=['#e0b48c','#c99a72','#b07f58','#d8a983'][(r>>>0)%4],elb=['#a83a2e','#3a6a9a','#5a7a32','#7a4a8a','#9a6a2a'][(r>>>3)%5],sakal=['#2a1a10','#4a3020','#1a1a1a'][(r>>>5)%3];
-  const kul=d.kul||(d.tip==='arena'?(S.sehir?SEHIR_KULTUR(S.sehir):'osm'):'osm');
-  const P=POZ[h]||POZ.acik,ok=P[0],tk=ph=>ph;
-  const koyu=shade(elb,-.35),acik=shade(elb,.25),tenK=shade(ten,-.25),pan=['#5a4636','#46505a','#4e3a2c'][(r>>>7)%3];
-  const E='#1a1008',alt='#d9ad4a';
-  const kilic=`<path d="M-3.6 50L-3 100Q0 110 7 113Q4 100 3.6 50Z" fill="#e4eaef" stroke="#4c545c" stroke-width="1.4"/><path d="M0 52V104" stroke="#fff" stroke-width="1.3" opacity=".8"/><rect x="-9" y="46" width="18" height="4.5" rx="2" fill="${alt}" stroke="#6a4a10" stroke-width="1"/><rect x="-2.6" y="37" width="5.2" height="11" rx="2" fill="#5a3a1e" stroke="${E}" stroke-width="1"/><circle cx="0" cy="36" r="3.2" fill="${alt}" stroke="#6a4a10"/>`;
-  const kalkan=`<g transform="translate(0 20)"><circle r="43" fill="#6a4a28" stroke="${E}" stroke-width="2.5"/><circle r="40" fill="#8a6434" stroke="${alt}" stroke-width="5"/><circle r="26" fill="none" stroke="#4a3018" stroke-width="3"/><circle r="26" fill="none" stroke="${alt}" stroke-width=".8" stroke-dasharray="3 4"/><circle r="11" fill="${alt}" stroke="#6a4a10" stroke-width="1.5"/><circle r="4" fill="#f6d98a"/><path d="M-30-28Q-6-40 20-34" stroke="#fff" stroke-opacity=".25" stroke-width="4" fill="none" stroke-linecap="round"/></g>`;
-  const kol=(x,a,b,silah,kal)=>`<g transform="translate(${x} 142)"><g class="ua" style="--a:${a}deg"><line x1="0" y1="0" x2="0" y2="44" stroke="${E}" stroke-width="22" stroke-linecap="round"/><line x1="0" y1="0" x2="0" y2="44" stroke="${elb}" stroke-width="19" stroke-linecap="round"/><line x1="-5" y1="2" x2="-5" y2="40" stroke="${acik}" stroke-opacity=".5" stroke-width="4" stroke-linecap="round"/><g transform="translate(0 44)"><g class="fa" style="--b:${b}deg"><line x1="0" y1="0" x2="0" y2="30" stroke="${E}" stroke-width="18" stroke-linecap="round"/><line x1="0" y1="0" x2="0" y2="30" stroke="${shade(elb,-.1)}" stroke-width="15" stroke-linecap="round"/><rect x="-8.5" y="27" width="17" height="5" rx="2" fill="${alt}" stroke="#6a4a10" stroke-width=".8"/>${silah?kilic:''}<circle cx="0" cy="38" r="8.5" fill="${ten}" stroke="${E}" stroke-width="1.6"/><path d="M-4 35Q0 33 4 35" stroke="${tenK}" stroke-width="1.5" fill="none"/>${kal?kalkan:''}</g></g></g></g>`;
-  const basl=(kul==='osm'||kul==='saf')?`<path d="M121 80Q122 44 150 40Q178 44 179 80Q180 90 150 88Q120 90 121 80Z" fill="#efe7d3" stroke="#8a7c5c" stroke-width="2"/><path d="M123 78Q150 62 177 78M125 70Q150 54 175 70M129 60Q150 48 171 60" stroke="#b8aa88" stroke-width="2.4" fill="none"/><path d="M123 84Q150 94 177 84" stroke="#9a8c6c" stroke-width="3" fill="none"/><circle cx="150" cy="46" r="5" fill="${elb}" stroke="${E}"/>`
-   :(kul==='mos'||kul==='kir')?`<path d="M121 82Q122 46 150 42Q178 46 179 82Z" fill="#6a4426" stroke="${E}" stroke-width="2"/><rect x="118" y="74" width="64" height="15" rx="7" fill="#3a2614" stroke="${E}" stroke-width="2"/><path d="M122 80h56" stroke="#5a4028" stroke-width="2" stroke-dasharray="3 3"/>`
-   :`<path d="M120 88Q120 46 150 42Q180 46 180 88L172 90Q150 80 128 90Z" fill="#a8b0b8" stroke="#4c545c" stroke-width="2.2"/><path d="M150 42V88" stroke="#4c545c" stroke-width="3"/><path d="M128 66Q150 54 172 66" stroke="#fff" stroke-opacity=".5" stroke-width="3" fill="none"/><rect x="146" y="86" width="8" height="18" rx="2" fill="#8a929a" stroke="#4c545c"/>`;
-  const kiz=h==='acik'?0:1;
-  const yuz=`<g class="rhead" transform="rotate(${h==='acik'?8:0} 150 104)"><rect x="141" y="118" width="18" height="18" fill="${tenK}"/><ellipse cx="124.5" cy="102" rx="4" ry="6.5" fill="${ten}" stroke="${E}" stroke-width="1.5"/><ellipse cx="175.5" cy="102" rx="4" ry="6.5" fill="${ten}" stroke="${E}" stroke-width="1.5"/><path d="M126 94Q126 70 150 70Q174 70 174 94Q174 128 150 134Q126 128 126 94Z" fill="${ten}" stroke="${E}" stroke-width="2"/><path d="M126 104Q128 126 150 134" fill="none" stroke="#000" stroke-opacity=".18" stroke-width="7"/>
-   <path d="M132 ${kiz?90:92}L146 ${kiz?95:92}M168 ${kiz?90:92}L154 ${kiz?95:92}" stroke="${E}" stroke-width="3.4" stroke-linecap="round"/><ellipse cx="139" cy="100" rx="5.2" ry="3.6" fill="#fff" stroke="${E}" stroke-width="1"/><ellipse cx="161" cy="100" rx="5.2" ry="3.6" fill="#fff" stroke="${E}" stroke-width="1"/><circle cx="140" cy="100.5" r="2.6" fill="#2a1608"/><circle cx="160" cy="100.5" r="2.6" fill="#2a1608"/><circle cx="141" cy="99.5" r=".9" fill="#fff"/><circle cx="161" cy="99.5" r=".9" fill="#fff"/>
-   <path d="M150 100Q146 112 150 114Q154 113 152 111" stroke="${tenK}" stroke-width="2" fill="none" stroke-linecap="round"/>
-   <path d="M134 118Q150 109 166 118Q164 134 150 138Q136 134 134 118Z" fill="${sakal}"/><path d="M140 117Q150 112 160 117Q150 121 140 117Z" fill="${sakal}" stroke="${E}" stroke-width=".6"/>${h==='acik'?'<path d="M144 124Q150 130 156 124" stroke="#5a1a10" stroke-width="3" fill="none" stroke-linecap="round"/>':'<path d="M145 124Q150 126 155 124" stroke="#e8c0a0" stroke-width="2" fill="none" stroke-linecap="round" opacity=".7"/>'}${basl}</g>`;
-  const govde=`<path d="M112 138Q150 124 188 138L180 214L120 214Z" fill="${elb}" stroke="${E}" stroke-width="2.2"/><path d="M112 138Q150 124 188 138L180 214L120 214Z" fill="url(#rgS)"/><path d="M150 132L150 214" stroke="#000" stroke-opacity=".28" stroke-width="2.5"/><path d="M134 130L150 152L166 130" fill="#efe7d3" stroke="${E}" stroke-width="1.6"/><path d="M118 140Q124 176 124 210M182 140Q176 176 176 210" stroke="${acik}" stroke-opacity=".35" stroke-width="3" fill="none"/>`;
-  const etek=`<path d="M120 206L180 206L194 268L106 268Z" fill="${koyu}" stroke="${E}" stroke-width="2.2"/><path d="M120 206L180 206L194 268L106 268Z" fill="url(#rgS)"/><path d="M150 206V268M132 210L126 266M168 210L174 266" stroke="#000" stroke-opacity=".28" stroke-width="2"/><path d="M107 262L193 262" stroke="${alt}" stroke-width="3.5" opacity=".85"/>`;
-  const kusak=`<path d="M119 204Q150 214 181 204L182 220Q150 230 118 220Z" fill="${alt}" stroke="#6a4a10" stroke-width="2"/><path d="M119 204Q150 214 181 204" stroke="#fff" stroke-opacity=".4" stroke-width="2" fill="none"/><path d="M146 216L140 244L148 240L152 246L156 218Z" fill="${shade(alt,-.25)}" stroke="#6a4a10" stroke-width="1.2"/>`;
-  const bacak=`<g class="rleg"><path d="M126 262L118 322L140 322L150 266Z" fill="${pan}" stroke="${E}" stroke-width="2"/><path d="M174 262L182 322L160 322L150 266Z" fill="${pan}" stroke="${E}" stroke-width="2"/><path d="M126 262L118 322L140 322L150 266Z M174 262L182 322L160 322L150 266Z" fill="url(#rgS)"/><path d="M114 312Q112 330 124 332L146 332Q144 318 142 312Z" fill="#2a1a10" stroke="${E}" stroke-width="2"/><path d="M186 312Q188 330 176 332L154 332Q156 318 158 312Z" fill="#2a1a10" stroke="${E}" stroke-width="2"/><path d="M118 320h24M158 320h24" stroke="${alt}" stroke-width="2" opacity=".7"/></g>`;
-  const [aL,bL,aR,bR,sw,kl]=P,sL=sw==='L',sR=sw==='R';
-  const ok2=HAMLE2[h]&&HAMLE2[h].k==='sal'?(h==='sol'?`<path class="dok" d="M60 160 L10 160 M10 160 L30 142 M10 160 L30 178" stroke="#ff5a4a" stroke-width="8" stroke-linecap="round"/>`:h==='sag'?`<path class="dok" d="M240 160 L290 160 M290 160 L270 142 M290 160 L270 178" stroke="#ff5a4a" stroke-width="8" stroke-linecap="round"/>`:`<path class="dok" d="M150 -30 L150 10 M150 10 L132 -8 M150 10 L168 -8" stroke="#ff5a4a" stroke-width="8" stroke-linecap="round"/>`):'';
-  return `<svg viewBox="0 -44 300 384" preserveAspectRatio="xMidYMid meet"><defs><linearGradient id="rgS" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></linearGradient></defs><ellipse cx="150" cy="332" rx="86" ry="11" fill="#000" opacity=".4"/><g class="rbody">${bacak}${etek}${govde}${kusak}${kol(114,aL,bL,sL,kl==='L')}${yuz}${kol(186,aR,bR,sR,kl==='R')}</g>${ok2}</svg>`;};
-})();
-
 const DENIZ_ORAN={};function denizOran(A,B){const key=A.x.toFixed(1)+','+A.y.toFixed(1)+'|'+B.x.toFixed(1)+','+B.y.toFixed(1);if(DENIZ_ORAN[key]!=null)return DENIZ_ORAN[key];return DENIZ_ORAN[key]=denizOran0(A,B);}
 function denizOran0(A,B){let n=0;for(let i=1;i<24;i++){const t=i/24;if(denizde(A.x+(B.x-A.x)*t,A.y+(B.y-A.y)*t))n++;}return n/23;}
 function yolBilgi(hedef){const yer=YER[hedef]&&!CITIES[hedef]?YER[hedef]:null,B=yer||CITIES[hedef],A=CITIES[S.sehir];let g=gunNokta(A,B);const deniz=denizOran(A,B)>=0.25;if(deniz)g=Math.max(1,Math.round(g*0.75));
@@ -1259,40 +1226,7 @@ function duelloCevap(c){const d=S.duello;if(!d||d.bitti||d.faz!=='sec')return;cl
 function duelloTeslim(){const d=S.duello;if(!d||d.bitti)return;clearTimeout(DUEL_T2);clearTimeout(DUEL_A);d.kayit.unshift('Kılıcını yere bıraktın.');duelloBitir(false);kaydet();render();}
 if(document.addEventListener)document.addEventListener('visibilitychange',()=>{if(!S||!S.duello||S.duello.bitti)return;if(document.hidden)clearTimeout(DUEL_T2);else if(S.duello.faz==='sec'){duelloSaat();render();}else if(S.duello.faz==='sonuc'){duelloTur();render();}});
 
-function rakipSVG(d){const h=d.faz==='sonuc'&&d.anim?d.anim.h:d.hamle;const r=tohum('rakip'+d.ad);
- const ten=['#e0b48c','#c99a72','#b07f58','#d8a983'][(r>>>0)%4],elb=['#a83a2e','#3a6a9a','#5a7a32','#7a4a8a','#9a6a2a'][(r>>>3)%5],sakal=['#2a1a10','#4a3020','#1a1a1a'][(r>>>5)%3];
- const kul=d.kul||(d.tip==='arena'?(S.sehir?SEHIR_KULTUR(S.sehir):'osm'):'osm');
- const basl=(kul==='osm'||kul==='saf')?`<path d="M118 82 Q150 40 182 82 Q186 94 150 92 Q114 94 118 82Z" fill="#ece4d0" stroke="#b8ab90" stroke-width="2"/><path d="M124 76 Q150 60 176 76" stroke="#c9bc9c" stroke-width="3" fill="none"/><circle cx="150" cy="58" r="5" fill="${elb}"/>`
-  :(kul==='mos'||kul==='kir')?`<path d="M116 86 Q118 50 150 48 Q182 50 184 86Z" fill="#5a3a22"/><rect x="114" y="80" width="72" height="12" rx="6" fill="#3a2614"/>`
-  :`<path d="M116 88 Q116 50 150 46 Q184 50 184 88 L176 90 Q150 80 124 90Z" fill="#9aa2aa" stroke="#5a6068" stroke-width="2"/><line x1="150" y1="46" x2="150" y2="88" stroke="#5a6068" stroke-width="3"/>`;
- const kilic=(x1,y1,x2,y2)=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#d8dde2" stroke-width="7" stroke-linecap="round"/><line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".7"/>`;
- const kol=(sx,sy,hx,hy)=>`<path d="M${sx} ${sy} Q${(sx+hx)/2+(hx<150?-10:10)} ${(sy+hy)/2} ${hx} ${hy}" stroke="${elb}" stroke-width="20" stroke-linecap="round" fill="none"/><circle cx="${hx}" cy="${hy}" r="10" fill="${ten}"/>`;
- const kalkan=(x)=>`<g><circle cx="${x}" cy="170" r="46" fill="#7a5a32" stroke="#c9a24a" stroke-width="6"/><circle cx="${x}" cy="170" r="12" fill="#c9a24a"/><circle cx="${x}" cy="170" r="30" fill="none" stroke="#5a3e1e" stroke-width="3"/></g>`;
- const _P=(DONEM.al().dovus.poz.rakip[h]||DONEM.al().dovus.poz.rakip.acik)({kilic,kol,kalkan});let kollar=_P.kollar||'',on=_P.on||'',arka=_P.arka||'',bas=_P.bas||0;
- const yuz=`<g transform="translate(0 ${bas}) rotate(${h==='acik'?8:0} 150 100)"><circle cx="150" cy="100" r="30" fill="${ten}"/><path d="M128 92 L142 96 M172 92 L158 96" stroke="#1a1008" stroke-width="3.5" stroke-linecap="round"/><circle cx="139" cy="101" r="3" fill="#1a1008"/><circle cx="161" cy="101" r="3" fill="#1a1008"/><path d="M134 116 Q150 108 166 116 Q160 132 150 134 Q140 132 134 116Z" fill="${sakal}"/>${h==='acik'?'<path d="M144 120 Q150 126 156 120" stroke="#5a1a10" stroke-width="3" fill="none"/><text x="196" y="80" font-size="22" fill="#cfe0f0">💨</text>':''}${basl}</g>`;
- const ok=HAMLE2[h]&&HAMLE2[h].k==='sal'?(h==='sol'?`<path class="dok" d="M60 160 L10 160 M10 160 L30 142 M10 160 L30 178" stroke="#ff5a4a" stroke-width="8" stroke-linecap="round"/>`:h==='sag'?`<path class="dok" d="M240 160 L290 160 M290 160 L270 142 M290 160 L270 178" stroke="#ff5a4a" stroke-width="8" stroke-linecap="round"/>`:`<path class="dok" d="M150 -30 L150 10 M150 10 L132 -8 M150 10 L168 -8" stroke="#ff5a4a" stroke-width="8" stroke-linecap="round"/>`):'';
- return `<svg viewBox="0 -44 300 384" preserveAspectRatio="xMidYMid meet"><ellipse cx="150" cy="330" rx="90" ry="12" fill="#000" opacity=".35"/>${arka}
- <path d="M126 236 L112 326 L134 326 L148 244 M174 236 L188 326 L166 326 L152 244" fill="#6a5040" stroke="#1a1008" stroke-width="2"/><path d="M108 318 h30 v12 h-34Z M162 318 h30 l4 12 h-34Z" fill="#2a1a10"/><rect x="140" y="124" width="20" height="14" fill="${ten}"/>
- <path d="M112 134 Q150 122 188 134 L176 242 L124 242Z" fill="${elb}"/><path d="M124 210 L176 210 L177 222 L123 222Z" fill="#c9a24a"/><path d="M150 134 L150 210" stroke="#000" stroke-opacity=".2" stroke-width="3"/>
- ${kollar}${yuz}${on}${ok}</svg>`;}
 
-function duelloHTML(){const d=S.duello;
- if(d.bitti)return `<div class="duelfs">${fsArka(fsDuel(d))}<div class="dsonuc ${d.zafer?'z':'y'}"><h2>${d.zafer?'⚔ Zafer!':'Yenilgi'}</h2><p class="dalt">${esc(d.ad)}</p>${scene('savas')}<p>${esc(d.sonMetin)}</p><div class="log">${d.kayit.slice(0,5).map(x=>`<p>${esc(x)}</p>`).join('')}</div><button class="go" data-a="duelloKapat">Devam et</button></div></div>`;
- const H=HAMLE2[d.hamle]||HAMLE2.sol,A=d.faz==='sonuc'?d.anim:null;
- const seg=Array.from({length:d.gerek},(_,i)=>`<i class="${i<d.kalan?'on':''}"></i>`).join('');
- const cp=d.can/d.canMax;
- const kalanSn=d.faz==='sec'&&d.basla?Math.max(0.3,d.sure-(Date.now()-d.basla)/1000):d.sure;
- const ust=A?`<div class="dmesaj ${A.t}">${esc(A.m)}</div>`:`<div class="dmesaj tel ${H.k}">${esc(H.m)}</div>`;
- const ipucu=A?'':H.k==='sal'?(H.dogru==='egil'?'Eğil!':'Doğru tarafı blokla!'):H.k==='kor'?'Açık tarafa vur!':'Şimdi vur!';
- return `<div class="duelfs">${fsArka(fsDuel(d))}
- <div class="dust"><div class="dad2">${esc(d.ad)}${d.silahsiz?' <small class="uyari">✊ silahsız</small>':''}${d.zirhsiz?' <small class="uyari">zırhsız</small>':''}</div><div class="dseg">${seg}</div><button class="dteslim" data-a="duelloTeslim">🏳 Teslim</button></div>
- ${ust}
- <div class="dsaat">${d.faz==='sec'?`<i style="animation-duration:${kalanSn}s" data-t="${d.tur}"></i>`:''}</div>
- <div class="dsahne ${A?'a-'+A.t:''}" data-k="${A?A.id:''}">${rakipSVG(d)}${A&&A.vur?`<b class="dsayi vur">−${A.vur} darbe</b>`:''}${A&&A.yedi?`<b class="dsayi yedi">−${A.yedi}</b>`:''}${A&&A.t==='blok'?'<b class="dkivilcim">✦</b>':''}${!A?`<span class="dipucu">${ipucu}</span>`:''}</div>
- <div class="dcan"><span>${esc(S.ad)}</span><span class="bar"><i style="width:${cp*100}%;background:${cp<0.35?'var(--red)':'var(--green)'}"></i></span><b>${d.can}</b></div>
- <div class="dbtn">${DUEL_BTN.map(([k,i,a])=>`<button class="${k[0]==='v'?'vur':'blk'} ${A&&A.c===k?'sec':''} ${!A&&d.tip==='ogretici'&&duelDogru(H,k)?'ipucu':''}" data-a="duello" data-k="${k}" ${A?'disabled':''}><b>${i}</b>${a}</button>`).join('')}</div>
- <p class="dnot">Sol/sağ: ekranda gördüğün taraf. Saldırıyı doğru bloklarsan dengesi bozulur, ardından vur. Kalkanla kapattığı tarafa değil, öbür tarafa vur.</p>
- </div>`;}
 
 /* ================= ADIM 35: KADEMELİ AÇILAN ÖZELLİKLER, ÖĞRETİCİ, İKNA MİNİ OYUNU ================= */
 const KILIT=[
@@ -1487,7 +1421,6 @@ function duelloKapat(){const d=S.duello;clearTimeout(DUEL_T2);clearTimeout(DUEL_
  if(d.tip==='ogretici'||d.tip==='ogrreis'){if(S.ogretici){S.ogretici.sonuc=d.sonMetin;if(d.tip==='ogretici')ogrIleri();}kaydet();render();window.scrollTo(0,0);return;}
  S.son={metin:d.sonMetin,chg:d.chg||[]};if(d.tip==='turnuva'){S.mod='sehir';S.panel='arena';UI.arenaSek='turnuva';}if(d.tip==='reis'&&S.aktif){S.aktif.durdu=false;}kaydet();render();zamanla();window.scrollTo(0,0);}
 
-function duelDogru(H,k){return H.k==='sal'?H.dogru===k:H.k==='kor'?H.acik===k:k[0]==='v';}
 const KILIT_SEK={carsi:['tuccar','demirci','atolye','kervan'],saray:['saray','sarraf'],mekan:['mekan']};
 function kilitIpucuHTML(sek){if(typeof CFG!=='undefined'&&CFG.hepsiAcik)return '';const K=(KILIT_SEK[sek]||[]).map(id=>KILIT.find(x=>x.id===id)).find(K=>K&&!acik(K.id));
  return K?`<div class="chip kilitli" aria-disabled="true">🔒 ${K.ad}<small>${kilitKosul(K)}</small></div>`:'';}
