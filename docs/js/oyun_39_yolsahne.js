@@ -14,6 +14,7 @@ function kisi(f,i,n){var on=i===n-1,s='left:'+f[1]+'%;height:'+f[2]+'%;z-index:'
 function sahne(o){return '<div class="hy-s ys'+(o.gece?' gece':'')+'" style="--f:url('+o.fon+')"><div class="hy-f"'+(o.yer?' style="background-position:50% '+o.yer+'%"':'')+'></div>'+(o.k||[]).map(function(f,i){return kisi(f,i,o.k.length);}).join('')+
   (o.soz?'<div class="hy-b">“'+kac(o.soz)+'”</div>':'')+(o.ad?'<div class="hy-ad"><b>'+kac(o.ad)+'</b>'+(o.alt?'<small>'+kac(o.alt)+'</small>':'')+'</div>':'')+'</div>';}
 function cete(ad){var r='kabadayi';try{r=window.__dl30.kiyafet({ad:ad,tip:'reis'})||r;}catch(e){}return [['duel/bicakci_1',20,58],['duel/korsan_1',80,58,0,-1],['duel/'+r+'_1',50,86]];}
+window.__ys39f={sahne:sahne,kul:kul,kac:kac};
 /* eski html → parçalar */
 function coz(h){var t=document.createElement('template');t.innerHTML=h;var w=t.content.querySelector('.win');if(!w)return null;var B=[].slice.call(w.querySelectorAll('.chips button')),tx=w.querySelector('.tx p'),h3=w.querySelector('h3'),bil=w.querySelector('.in-bil');
   var son=[].slice.call(w.children).filter(function(e){return !e.matches('h3,.loc,.asahne,.sfscene,svg,.tx,.chips,.in-res,.in-bil,.in-not,.dlg,[class*="diy"],[class*="kon"]');}).map(function(e){return e.outerHTML;}).join('');
