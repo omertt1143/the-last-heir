@@ -23,11 +23,12 @@ body.harTam .harwin .harkap{overflow:hidden!important;overflow:clip!important;to
 body.harTam .harkap svg{display:none!important}
 body.harTam .harhud{top:calc(env(safe-area-inset-top,0px) + 128px)!important;bottom:auto!important;flex-direction:column!important;right:8px}
 /* sade harita kartı */
+body.harTam .harsheet .hn211,body.harTam .harsheet .cv240,body.harTam .harsheet #yolPanel{display:none!important}
 body.harTam .harsheet{padding:4px 10px 8px!important;overflow:hidden!important}
 body.harTam .harsheet .hs198k{width:26px!important;height:26px!important;min-width:0!important;min-height:0!important;font-size:12px!important;top:6px!important;right:6px!important}
 body.harTam .harsheet .hn211t{display:none!important}
 body.harTam .harsheet .hn211{margin:0!important;padding:0!important}
-body.harTam .harsheet .chips{gap:0!important;margin:0!important}
+body.harTam .harsheet .chips{gap:0!important;margin:0!important;padding:2px 0 0!important}
 body.harTam .harsheet .harhandle{padding:2px 36px 4px 10px!important;min-height:0!important;font-size:12px!important}
 body.harTam .harsheet .hn211g{display:flex!important;flex-wrap:wrap!important;gap:4px!important;margin:2px 0 6px!important}
 body.harTam .harsheet .hn211c{font-size:12px!important;padding:2px 8px!important;min-height:24px!important;border-radius:12px!important;margin:0!important;box-shadow:none!important}
@@ -38,7 +39,7 @@ body.harTam .harsheet .cv240>small{margin:0 4px 0 0!important;font-size:11px!imp
 body.harTam .harsheet .cv240l{display:flex!important;flex-wrap:wrap!important;gap:4px!important}
 body.harTam .harsheet .cv240l .chip{width:auto!important;flex:none!important;display:inline-flex!important;font-size:12px!important;padding:2px 8px!important;min-height:24px!important;border-radius:12px!important;margin:0!important;box-shadow:none!important;background:transparent!important}
 body.harTam .harsheet .cv240l .chip small{display:none!important}
-body.harTam .harsheet .chip.exit{border:0!important;background:transparent!important;box-shadow:none!important;min-height:22px!important;padding:2px 0!important;margin:0!important;font-size:12px!important;opacity:.75;text-align:center;width:100%}
+body.harTam .harsheet .chip.exit{height:auto!important;line-height:1.2!important;border:0!important;background:transparent!important;box-shadow:none!important;min-height:0!important;padding:6px 0 0!important;margin:0!important;font-size:12px!important;opacity:.75;text-align:center;width:100%}
 body.sd218kVar .harsheet,body.sd218kVar #sd218h{display:none!important}`;
 document.head.appendChild(st);
 try{const _r2=render;render=function(){const x=_r2.apply(this,arguments);try{document.body.classList.toggle('sd218kVar',!!document.getElementById('sd218k'));}catch(e){}return x;};}catch(e){}
