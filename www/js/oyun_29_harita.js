@@ -426,7 +426,7 @@ function kur(){
     Object.keys(birimler).forEach(function(id){if(!seen[id]){var u=birimler[id];u.spr.destroy({children:true});hareketli.splice(hareketli.indexOf(u),1);delete birimler[id];}});}
 
   /* ---------- kuşlar ---------- */
-  var kuslar=[];for(var i=0;i<26;i++){var ks=new P.Sprite(kusT[0]);ks.anchor.set(.5);kusKat.addChild(ks);var rr=rng(i*977+13);
+  var kuslar=[];for(var i=0;i<7;i++){var ks=new P.Sprite(kusT[0]);ks.anchor.set(.5);kusKat.addChild(ks);var rr=rng(i*977+13);
     kuslar.push({spr:ks,x:rr()*WW,y:rr()*WH,vx:(rr()<.5?-1:1)*(2.2+rr()*2),vy:(rr()-.5)*1.2,ph:rr()*6});}
 
   /* ---------- parçacıklar ---------- */
@@ -464,7 +464,7 @@ function kur(){
     sehirler.forEach(function(c){c.spr.scale.set(c.px*kucuk*k/c.tw);});
     kamplar.forEach(function(c){c.spr.scale.set(c.px*kucuk*k*.7/c.tw);});
     yerler.forEach(function(y){y.spr.scale.set(y.px*kucuk*k/y.tw);y.spr.visible=y.koy?z>=7:z>=4.6;});
-    hareketli.forEach(function(h){var f=h.px*Math.max(.85,Math.min(1.25,z/4))*k/h.tw,sg=h.spr.scale.x<0?-1:1;h.spr.scale.set(f*sg,f);});
+    hareketli.forEach(function(h){var f=h.px*.8*Math.max(.85,Math.min(1.25,z/4))*k/h.tw,sg=h.spr.scale.x<0?-1:1;h.spr.scale.set(f*sg,f);});
     oyS=64*Math.max(.9,Math.min(1.3,z/4))*k/atT[0].width;oy.scale.set(oyS*(oy.scale.x<0?-1:1),oyS);
     oyHalo.scale.set(58*k/oyHaloT.width*Math.max(.9,Math.min(1.2,z/4)));
     pin.scale.set(34*k/pinT.height);
@@ -487,8 +487,8 @@ function kur(){
       rem-=(L-t);if(on)g.lineTo(bx,by);else g.moveTo(bx,by);}}
   var roadZ=-1;
   function roadCiz(){var z=cam.z;if(roadZ>0&&Math.abs(z/roadZ-1)<.04)return;roadZ=z;yolG.clear();
-    kenar.forEach(function(k){if(k.deniz){yolG.lineStyle(1.3/z,0xd8ecf6,.32);kesik(yolG,k.pts,3/z,7/z);}else{yolG.lineStyle(1.9/z,0x2a1b0c,.25);kesik(yolG,k.pts,8/z,6/z);}});
-    kenar.forEach(function(k){if(!k.deniz){yolG.lineStyle(1.3/z,0xf6ecc4,.62);kesik(yolG,k.pts,8/z,6/z);}});}
+    kenar.forEach(function(k){if(k.deniz){yolG.lineStyle(1.3/z,0xd8ecf6,.16);kesik(yolG,k.pts,3/z,7/z);}else{yolG.lineStyle(1.9/z,0x2a1b0c,.12);kesik(yolG,k.pts,8/z,6/z);}});
+    kenar.forEach(function(k){if(!k.deniz){yolG.lineStyle(1.3/z,0xf6ecc4,.34);kesik(yolG,k.pts,8/z,6/z);}});}
   function rotaCiz(){
     rotaG.clear();if(!rotaOnizleme)return;var p=rotaOnizleme,w=3.2/cam.z;
     rotaG.lineStyle(w*2,0x1a120a,.5);rotaG.moveTo(p[0][0],p[0][1]);for(var i=1;i<p.length;i++)rotaG.lineTo(p[i][0],p[i][1]);
