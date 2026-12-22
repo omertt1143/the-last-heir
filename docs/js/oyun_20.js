@@ -779,6 +779,7 @@ html body #app .win.teko .mal.on~.detay,html body #app .win.teko .edetay{display
 html body #app .win .tekgeri{align-self:center;justify-self:end;min-height:36px;padding:4px 14px;border-radius:9px;border:1px solid rgba(214,168,79,.55);background:rgba(20,12,6,.6);color:#f0d9a0;font:inherit;font-size:14px}html body #app .win.teko .envust{zoom:.76}html body #app .win.teko .ysilah{zoom:.85}
 html body #app .win.hikk.tek2>.tx{line-height:1.32!important;font-size:15px!important}html body #app .win.hikk.tek2>.tx *{line-height:1.32!important;font-size:15px!important;margin-top:3px!important;margin-bottom:3px!important}
 html body #app .win.tek2 .sec{margin-top:2px!important;margin-bottom:2px!important;padding-top:4px!important;padding-bottom:4px!important}html body #app .win.tek2 h4{margin:4px 0!important}html body #app .win.tek2 p.note:not(.acik),html body #app .win.tek2 p.muted{margin:2px 0!important;line-height:1.3!important;font-size:13px!important}
+#app .win .sk291.gr9,#app .smb{display:flex!important;align-items:center;gap:12px;margin:6px 10px}#app .win .sk291.gr9 b,#app .smb b{color:#f0d48a;font-size:16px}#app .win .sk291.gr9 button,#app .smb button{flex:none;min-width:84px;padding:4px 14px;min-height:38px;border-radius:11px;border:1.5px solid rgba(224,179,84,.55);background:rgba(30,18,8,.85);color:#f2dfae;font:inherit;font-size:14px;font-weight:700}#app .win .sk291.mn9{grid-template-columns:1fr 1fr!important;gap:10px}#app .win .sk291.mn9 button{min-height:76px;font-size:16px}#app .win .sk291.al9{grid-template-columns:1fr!important}#app .win .sk291.al9 button{min-height:46px;font-size:15px}
 #app .win .sk291{display:grid;grid-template-columns:repeat(var(--n,3),1fr);gap:6px;margin:6px 10px}#app .win .sk291 button{min-height:40px;border-radius:11px;border:1.5px solid rgba(224,179,84,.55);background:rgba(30,18,8,.85);color:#f2dfae;font:inherit;font-size:13px;font-weight:700;line-height:1.15;padding:3px 5px}#app .win .sk291 button.on{background:linear-gradient(160deg,#c9a227,#8a6a14);color:#1a1006;border-color:#ffe08a}
 html body.pg203s #app .win .asahne,html body.pg203s #app .win .sfscene{display:block!important;height:74px!important;min-height:0!important;max-height:74px!important;overflow:hidden!important}
 html body.pg203s #app .win .asahne>*,html body.pg203s #app .win .sfscene>*{height:100%!important;max-height:74px!important;object-fit:cover}
@@ -849,7 +850,7 @@ const TK=['tek0','tek1','tek2','tekz','teks','teko','teky','tekk'];
 function tekOdak(w){return [...w.children].some(c=>c.classList.contains('win'))||!!w.querySelector('.mlist>.mal.on+.detay')||!!w.querySelector('.edetay');}
 function tekGeri(w){const m=w.querySelector('.mlist>.mal.on');if(!m||!w.querySelector('.mlist>.mal.on+.detay')||w.querySelector('.tekgeri'))return;const b=document.createElement('button');b.className='tekgeri';b.textContent='‹ Bütün liste';b.onclick=ev=>{ev.stopPropagation();w.__tek=null;m.click();};m.after(b);}
 function tekSifir(w){TK.forEach(c=>w.classList.remove(c));w.style.removeProperty('zoom');w.querySelectorAll('.sk291h').forEach(e=>e.classList.remove('sk291h'));w.querySelectorAll('.sk291,.sk291n,.tekgeri').forEach(e=>e.remove());}
-function tekGrup(w){const ust=[],G=[],kap=[];let g=null;const ad=h=>{const c=h.cloneNode(true);c.querySelectorAll('em,small,.bs-ok').forEach(x=>x.remove());return (c.textContent||'').trim().split(/ · | \(/)[0].slice(0,22);};
+function tekGrup(w){const ust=[],G=[],kap=[];let g=null;const ad=h=>{const c=h.cloneNode(true);c.querySelectorAll('em,small,.bs-ok').forEach(x=>x.remove());return (c.textContent||'').trim().split(/ · | \(/)[0].slice(0,30);};
  const yur=e=>{[...e.children].forEach(c=>{if(c.matches('h3,script,style,.asahne,.sfscene,.sk291'))return;
   if(S.ekran!=='oyun'&&c.matches('button.go,button.link,button.mini,.err')){ust.push(c);return;}
   if(c.tagName==='H4'){g={ad:ad(c),el:[],h:c};G.push(g);g.el.push(c);return;}
@@ -861,17 +862,34 @@ function tekYap(w,lim){const sig=()=>w.getBoundingClientRect().bottom<=lim+2;con
  w.classList.add('tek0');if(sig())return true;w.classList.remove('tek0');w.classList.add('tek1');if(sig())return true;if(tekOdak(w)){w.classList.add('teko');tekGeri(w);if(sig())return true;}w.classList.add('tek2');if(sig())return true;if(merdiven([.95,.9]))return true;z(1);w.classList.add('teky');if(sig())return true;if(merdiven([.95,.9]))return true;z(1);w.classList.remove('tek2','teky');
  w.classList.remove('bs-on');w.querySelectorAll('.bs-kat').forEach(e=>e.classList.remove('bs-kat'));
  const T=tekGrup(w);
- if(T.G.length>1){const k=anahtar();UI.sek291=UI.sek291||{};let i=UI.sek291[k]||0;if(i>=T.G.length)i=0;
-  const bar=document.createElement('div');bar.className='sk291';bar.style.setProperty('--n',T.G.length===4?2:Math.min(3,T.G.length));bar.innerHTML=T.G.map((g,j)=>`<button data-sk291="${j}" class="${j===i?'on':''}"></button>`).join('');[...bar.children].forEach((b,j)=>{b.textContent=T.G[j].ad;});
+ if(T.G.length>1){const k=anahtar();UI.sek291=UI.sek291||{};const cok=T.G.length>2;let i=UI.sek291[k];if(i==null||i>=T.G.length)i=cok?-1:0;const ana=cok?-1:0;
+  const bar=document.createElement('div');bar.className='sk291';bar.style.setProperty('--n',T.G.length===4?2:Math.min(3,T.G.length));bar.classList.add(i!==ana?'gr9':cok?'mn9':'al9');if(i!==ana){bar.innerHTML=`<button data-sk291="${ana}">‹ Geri</button><b></b>`;bar.lastChild.textContent=T.G[i].ad;}else{T.G.forEach((g,j)=>{if(j===i)return;const b=document.createElement('button');b.dataset.sk291=j;b.textContent=(/^gelecek ay/i.test(g.ad)?'📅 Gelecek ayın turnuvaları':g.ad)+(cok?'':' ›');bar.append(b);});}
   const son=T.ust.filter(e=>e.parentElement===w).pop();if(son)son.after(bar);else{const h3=w.querySelector(':scope>h3');if(h3)h3.after(bar);else w.prepend(bar);}
+  if(i===0&&!cok)w.append(bar);
   T.G.forEach((g,j)=>g.el.forEach(e=>e.classList.toggle('sk291h',j!==i||e===g.h)));
   T.kap.slice().reverse().forEach(c=>{if(![...c.children].some(x=>!x.classList.contains('sk291h')))c.classList.add('sk291h');});
   if(sig())return true;w.classList.add('tek2');if(sig())return true;
   /* yalnız yazıdan oluşan uzun günlükler: sığan kadarı */
-  const g=T.G[i],N=g.el.filter(e=>e!==g.h);if(N.length>6&&N.every(e=>e.matches('p'))){let n=0;while(N.length&&!sig()){N.pop().classList.add('sk291h');n++;}if(sig())return true;}}
+  const g=T.G[i]||{el:[]},N=g.el.filter(e=>e!==g.h);if(N.length>6&&N.every(e=>e.matches('p'))){let n=0;while(N.length&&!sig()){N.pop().classList.add('sk291h');n++;}if(sig())return true;}}
  w.classList.add('tek2','teky');if(merdiven([1,.94,.88,.82]))return true;z(1);w.classList.add('tekk');if(merdiven([1,.94,.88,.82,.76,.7,.65,.6,.55]))return true;return false;}
 document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-sk291]');if(!b)return;ev.preventDefault();ev.stopPropagation();UI.sek291=UI.sek291||{};UI.sek291[anahtar()]=+b.dataset.sk291;const w=b.closest('.win');if(w)w.__tek=null;sayfala(true);},true);
+/* oyunun kendi sekme çubukları: 2 seçenek → içerik + düğme; 3 ve fazlası → düğmeli menü, içeride yalnız ‹ Geri */
+const SMQ='.hansek3,.pzkat,.dukslot,.segtile:has(>[data-a="silahKat"]),.segtile.wrap:has(>[data-a="krl"])';
+function sekmeBar(w){const yer=[S.sehir,S.panel,UI.sekme].join('|');if(UI.smy!==yer){UI.smy=yer;UI.smk=null;UI.sma=0;}
+ const bar=[...w.querySelectorAll(SMQ)].find(e=>!e.closest('.detay')&&!e.closest('.g292')&&(e.classList.contains('smx')||e.offsetParent));if(!bar||bar.classList.contains('smx'))return;
+ const B=[...bar.children].filter(b=>b.matches('button')&&b.getBoundingClientRect().height>0);if(B.length<2)return;
+ const k=bar.className.split(' ')[0]+B.map(b=>JSON.stringify(b.dataset)).join();if(UI.smk!==k){UI.smk=k;UI.sma=0;}
+ const on=B.find(b=>b.classList.contains('on'))||B[0],cok=B.length>2;bar.classList.add('smx');
+ const ad=b=>b.innerText.replace(/\s+/g,' ').trim();
+ if(cok?UI.sma:on!==B[0]){const g=document.createElement('div');g.className='smb';g.innerHTML='<button data-smg="1">‹ Geri</button><b></b>';g.lastChild.textContent=ad(on);if(!cok)g.firstChild.onclick=ev=>{ev.stopPropagation();B[0].click();};bar.after(g);bar.classList.add('smyok');w.classList.add('smic');return;}
+ if(!cok){bar.classList.add('smalt');on.classList.add('smyok');w.append(bar);return;}
+ bar.classList.add('smmenu');let e=bar;while(e&&e!==w){for(let n=e.nextElementSibling;n;n=n.nextElementSibling)n.classList.add('smyok');e=e.parentElement;}}
+window.addEventListener('click',ev=>{const t=ev.target;if(!t||!t.closest)return;if(t.closest('.m285b,[data-ak201],[data-m285]')){UI.sma=0;return;}
+ const g=t.closest('[data-smg]');if(g&&!g.onclick){ev.preventDefault();ev.stopImmediatePropagation();UI.sma=0;render();return;}
+ const b=t.closest('.smmenu>button');if(b){UI.sma=1;if(b.classList.contains('on')){ev.preventDefault();ev.stopImmediatePropagation();render();}}},true);
+{const st=document.createElement('style');st.textContent='#app .win .smyok.smyok.smyok{display:none!important}html body #app .win .smx.smmenu.smmenu{display:grid!important;grid-auto-flow:row!important;grid-template-columns:1fr 1fr!important;grid-auto-columns:unset!important;gap:10px!important;margin:12px 10px!important}html body #app .win .smx.smmenu.smmenu>button{min-height:88px!important;font-size:16px!important;font-weight:700;border-radius:14px!important;border:1.5px solid rgba(224,179,84,.65)!important;background:linear-gradient(160deg,rgba(60,38,14,.92),rgba(24,14,6,.95))!important;color:#f2dfae!important;flex-direction:column!important;display:flex!important;align-items:center;justify-content:center;gap:5px!important}html body #app .win .smx.smmenu.smmenu>button .ti{font-size:26px!important}html body #app .win .smx.smmenu.smmenu>button b{font-size:16px!important}html body #app .win .smx.smmenu>button:not(.smg).ak201yok{display:none!important}html body #app .win .smx.smalt{display:grid!important;grid-template-columns:1fr!important;grid-auto-flow:row!important;margin:6px 10px!important}html body #app .win.smic>.m285b,html body #app .win.smic .ak201g{display:none!important}';document.head.appendChild(st);}
 function sayfala(sadeceGoster){try{
+ if(S){const k0=anahtar();if(UI.sekson!==k0){UI.sekson=k0;UI.sek291={};}if(S.ekran==='oyun'){const w0=document.querySelector('#app .win');if(w0)sekmeBar(w0);}}
  const app=document.getElementById('app');const P=pagerEl();
  app.querySelectorAll('.pg203h').forEach(e=>e.classList.remove('pg203h'));
  const kapa=()=>{P.hidden=true;document.body.classList.remove('pg203on');};

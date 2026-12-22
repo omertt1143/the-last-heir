@@ -37,7 +37,8 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 
 - Oyuncu kendi çıkmadıkça hiçbir olay onu başka yere götürmez.
 - Tek ekran: hiçbir yerde kaydırma da ikinci sayfa (`‹ 1/3 ›`) da yok. Sığmayan pencereyi `tekYap()` (`oyun_20`) sığdırır:
-  resim kalkar → seçili öğeye odaklanır → sıkışır → bölümler adlı sekme olur → biraz küçülür. Yanlamasına kayan menü/sekme yok.
+  resim kalkar → seçili öğeye odaklanır → sıkışır → bölümlere ayrılır → biraz küçülür.
+- Sekme çubuğu yok: 2 bölüm → içerik + düğme, 3 ve fazlası → düğmeli menü; içeride yalnız `‹ Geri` (`sekmeBar()`, `oyun_20`).
 - Aynı anda tek pencere açık olur.
 - Üst çubukta sadece akçe, nam, ordu, erzak.
 - 736 px'te bile taşma olmaz (bekçi 736 ve 794'te sınanır).
