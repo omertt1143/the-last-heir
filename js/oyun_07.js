@@ -245,11 +245,11 @@
  /* ---------- yuva depolama ---------- */
  const yuvaOku=i=>{try{const r=localStorage.getItem(SLK+i);return r?JSON.parse(r):null;}catch(e){return null;}};
  async function yuvaIcerik(rec){const j=rec.gz?await bulutAc(rec.gz):rec.ham;return JSON.parse(j);}
- function yuvaRef(i){return BULUT&&BULUT.db&&SL.uid?BULUT.db.doc('data/users/'+SL.uid+'/slot'+i):null;}
+ function yuvaRef(i){return null;}
  async function yuvaYaz(i){if(!S||S.ekran!=='oyun')return false;S._z=Date.now();const j=JSON.stringify(S);const gz=await bulutSikistir(j);const rec={v:SURUM,z:S._z,m:meta(S)};if(gz)rec.gz=gz;else rec.ham=j;
   try{localStorage.setItem(SLK+i,JSON.stringify(rec));}catch(e){return false;}
   buluttaYaz(i,rec);return true;}
- async function buluttaYaz(i,rec){try{if(CFG.bulut===false)return;const r=yuvaRef(i);if(!r)return;if(!rec.gz&&(rec.ham||'').length>240000)return;await r.set(rec);SL.bulut[i]=rec.z;yenileKayit();}catch(e){SL.durum='hata';}}
+ function buluttaYaz(){}
  /* 162: yeni hayata başlarken eski oyun kaybolmasın: otomatik kaydı boş bir yuvaya (yoksa önceki oyuna) yedekle */
  window.__eskiYedekle=function(){try{const j=localStorage.getItem(KAYIT);if(!j)return null;const k=JSON.parse(j);if(!k||k.ekran!=='oyun'||!(k.gun>0))return null;
   for(let i=0;i<SAY;i++){const r=yuvaOku(i);if(r&&r.m&&k._z&&r.m.z===k._z)return {yuva:i+1,ad:k.ad,zaten:true};}
@@ -259,17 +259,8 @@
  async function yuvaAc(i){const rec=yuvaOku(i);if(!rec)return false;let k;try{k=await yuvaIcerik(rec);}catch(e){return false;}if(!k||k.ekran!=='oyun')return false;
   if(S&&S.ekran==='oyun'){try{localStorage.setItem(ONCEKI,JSON.stringify(S));}catch(e){}}
   return kayitYukleObj(k);}
- async function senkron(sessiz){if(SL.sync||!BULUT.hazir||!BULUT.db||CFG.bulut===false)return;SL.sync=true;
-  try{if(!SL.uid){const us=await window.claude.use('user');SL.uid=await us.id();}
-   for(let i=1;i<=SAY;i++){const r=yuvaRef(i);if(!r)continue;let c=null;try{const sn=await r.get();c=sn&&sn.exists?sn.data():null;}catch(e){continue;}
-    const l=yuvaOku(i);
-    if(c&&c.v===SURUM&&(!l||c.z>l.z)){try{localStorage.setItem(SLK+i,JSON.stringify(c));}catch(e){}SL.bulut[i]=c.z;}
-    else if(l&&(!c||l.z>c.z)){try{await r.set(l);SL.bulut[i]=l.z;}catch(e){}}
-    else if(c)SL.bulut[i]=c.z;}
-   SL.durum='tamam';}catch(e){SL.durum='hata';}
-  SL.sync=false;if(!sessiz)try{toast('☁ Kayıtlar eşitlendi');}catch(e){}yenileKayit();}
+ function senkron(){}
  function yenileKayit(){try{if(S&&S.ekran==='baslangic'&&UI.girisSek==='kayit')render();else if($('#ov')&&!$('#ov').hidden&&$('#ovt').textContent==='Kayıtlar')kayitMenuAc();}catch(e){}}
- let dene=0;const bekle=()=>{if(BULUT&&BULUT.hazir){senkron(true);return;}if(++dene<40)setTimeout(bekle,700);};setTimeout(bekle,1200);
  /* ---------- kayıt paneli ---------- */
  function kartHTML(o){/* o:{ad,m,tip:'oto'|'yuva',i,bulut,z,oyunda} */
   const m=o.m;
@@ -284,7 +275,7 @@
   return `<div class="kslot${m?'':' bos'}${o.tip==='oto'?' oto':''}"><div class="kpor">${por}</div><div class="kbilgi">${bil}</div><div class="keylem">${ey}</div></div>`;}
  function otoMeta(){try{const k=yukle();return k?meta(k):null;}catch(e){return null;}}
  window.kayitlarHTML=function(oyunda){const om=otoMeta(),y=yedekBilgi();
-  let h=`<div class="kp"><div class="kbul"><span>${bulutDurumHTML()}</span><button class="kb2 kucuk" data-a="slotSenk">${SL.sync?'…':'↻ Eşitle'}</button></div>
+  let h=`<div class="kp"><div class="kbul"><span>${bulutDurumHTML()}</span></div>
   <h4>⟳ Otomatik kayıt</h4>${kartHTML({tip:'oto',m:om,bulut:BULUT.durum==='kayitli'||BULUT.sonZ>0,oyunda})}
   ${y&&om&&y.gun!==om.gun?`<button class="kb2 yedek" data-a="yedekYukle">♻ Otomatik yedeğe dön · ${y.gun}. gün (${E(y.ad||'')})</button>`:''}
   <h4>💾 Elle kayıtlar</h4>`;
@@ -292,7 +283,7 @@
   let onc=null;try{onc=localStorage.getItem(ONCEKI);}catch(e){}
   if(onc&&oyunda)h+=`<button class="kb2 yedek" data-a="slotGeri">↩ Son yüklemeden önceki oyuna dön</button>`;
   h+=`<h4>📦 Kod ile taşı</h4><div class="kkod"><button class="kb2" data-a="kayitDisa">📤 Mevcut oyunu kodla dışa aktar</button><button class="kb2" data-a="girisKod2">📥 Kod yükle</button></div>${UI.girisKod?`<textarea id="kayitGir" class="kodalan" placeholder="TG1:..."></textarea><button class="go" data-a="kayitIceYukle">Yükle</button>`:''}
-  <p class="note">Otomatik kayıt oyun boyunca kendiliğinden güncellenir. Elle kayıtlar ayrı yuvalara yazılır; hepsi hesabına bağlı bulutta da saklanır, başka cihazdan devam edebilirsin.</p></div>`;
+  <p class="note">Otomatik kayıt oyun boyunca kendiliğinden güncellenir. Elle kayıtlar ayrı yuvalara yazılır. Kayıtlar bu cihazda durur; başka cihaza kodla taşıyabilirsin.</p></div>`;
   return h;};
  window.kayitMenuAc=function(){const o=$('#ov');$('#ovt').textContent='Kayıtlar';$('#ovc').innerHTML=kayitlarHTML(!!(S&&S.ekran==='oyun'));o.hidden=false;};
  /* ---------- ayarlar ---------- */
@@ -317,7 +308,6 @@
   else{
    ic=`<label>Zorluk${oyunda?' (bu oyun)':' (yeni oyunlar için)'}</label><div class="zorgrid">${Object.keys(ZORLUK).map(k=>{const on=oyunda?(S.zorluk||'normal')===k:(CFG.zorluk||'normal')===k;return `<button class="chip ${on?'on':''}" data-a="zorlukSet" data-k="${k}">${ZORLUK[k].i} ${ZORLUK[k].ad}<small>${ZORLUK[k].m}</small></button>`;}).join('')}</div>
    <label>Özellikler</label><div class="seg"><button class="${CFG.hepsiAcik?'':'on'}" data-a="hepsiAcik" data-v="0">Kademeli açılsın (önerilen)</button><button class="${CFG.hepsiAcik?'on':''}" data-a="hepsiAcik" data-v="1">Hepsi baştan açık</button></div>
-   <label>Bulut yedeği</label>${seg2('bulutSet','',CFG.bulut===false?'0':'1',[['1','☁ Açık'],['0','Kapalı']])}<p class="note">${bulutDurumHTML()}</p>
    <label>Kayıtlar</label><button class="alt" data-a="${S&&S.ekran==='oyun'?'kayitAc':'girisSek'}" data-k="kayit">💾 Kayıtları aç</button>`;}
   return tab+`<div class="ayaric">${ic}</div>`;};
  /* ---------- görüntü ayarları ---------- */
@@ -327,7 +317,7 @@
  /* ---------- açılış ekranı ---------- */
  const _eb=ekranBaslangic;
  const sabit=sk=>{UI.girisSek=sk;let h='';try{h=_eb();}catch(e){}return h;};
- function nasilIcerik(sk){const old=UI.girisSek;let h=sabit(sk);UI.girisSek=old;const m=h.match(/<div class="nasil">[\s\S]*?<\/div>/);return (m?m[0]:'').replace('oyun kendiliğinden kaydeder ve 10 günde bir yedek alır; ☰ menüsünden kodla başka cihaza taşırsın.','oyun kendiliğinden kaydeder ve bulutuna yedekler; ☰ › Kayıtlar’dan 5 elle yuva kullanabilirsin.').replace('Kayıtlar yalnız bu cihazın tarayıcısında durur; önemli ilerlemeyi kodla yedekle.','Kayıtların hesabına bağlı bulutta da yedeklenir; başka cihazdan devam edebilirsin.');}
+ function nasilIcerik(sk){const old=UI.girisSek;let h=sabit(sk);UI.girisSek=old;const m=h.match(/<div class="nasil">[\s\S]*?<\/div>/);return (m?m[0]:'').replace('oyun kendiliğinden kaydeder ve 10 günde bir yedek alır; ☰ menüsünden kodla başka cihaza taşırsın.','oyun kendiliğinden kaydeder ve 10 günde bir yedek alır; ☰ › Kayıtlar’dan 5 elle yuva kullanabilirsin.');}
  const tugra=`<svg class="g2tug" viewBox="0 0 90 90"><defs><radialGradient id="tgR" cx=".5" cy=".4" r=".7"><stop offset="0" stop-color="#4a1a22"/><stop offset="1" stop-color="#14080a"/></radialGradient><linearGradient id="tgG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0b0"/><stop offset=".5" stop-color="#d9a441"/><stop offset="1" stop-color="#7a5414"/></linearGradient></defs>
   <circle cx="45" cy="45" r="42" fill="url(#tgR)" stroke="url(#tgG)" stroke-width="2.6"/><circle cx="45" cy="45" r="37" fill="none" stroke="#d9a441" stroke-opacity=".5" stroke-dasharray="1.6 2.4"/>
   ${Array.from({length:12},(_,i)=>{const a=i/12*Math.PI*2;return `<circle cx="${(45+Math.cos(a)*39.5).toFixed(1)}" cy="${(45+Math.sin(a)*39.5).toFixed(1)}" r="1.1" fill="#f2c75c"/>`}).join('')}
@@ -362,9 +352,7 @@
   if(a==='hbSet'){dur();CFG.hb=b.dataset.v==='1';CFG.hbv=2;cfgKaydet();yenile();return;}
   if(a==='konSet'){dur();CFG.kon=b.dataset.v==='1';cfgKaydet();ayarla();yenile();return;}
   if(a==='uyanSet'){dur();CFG.uyan=b.dataset.v==='1';cfgKaydet();uyan();yenile();return;}
-  if(a==='bulutSet'){dur();CFG.bulut=b.dataset.v==='1';cfgKaydet();if(CFG.bulut&&S&&S.ekran==='oyun')bulutYaz(true);if(CFG.bulut)senkron(true);yenile();return;}
   if(a==='kayitAc'){dur();kayitMenuAc();return;}
-  if(a==='slotSenk'){dur();if(!BULUT.hazir){toast('Bulut bu görünümde kullanılamıyor');return;}senkron(false);yenile();return;}
   if(a==='otoYukle'){dur();if(S&&S.ekran==='oyun'){try{localStorage.setItem(ONCEKI,JSON.stringify(S));}catch(e){}}const k=yukle();if(k){const j=JSON.parse(JSON.stringify(k));if(S&&S.ekran==='oyun')kayitYukleObj(j);else{const d=document.querySelector('[data-a="devam"]');S=k;if(!S.intikam){intikamKur();S.parsomen=true;}S.kisiler=S.kisiler||[];S.cocuklar=S.cocuklar||[];S.tarihDone=S.tarihDone||[];kisilerKur();UI.sekme='harita';$('#ov').hidden=true;render();zamanla();}}return;}
   if(a==='slotKaydet'){dur();const i=+b.dataset.i,var_=yuvaOku(i);if(var_&&UI.slotOnay!==i){UI.slotOnay=i;yenile();setTimeout(()=>{if(UI.slotOnay===i){UI.slotOnay=null;yenile();}},3500);return;}UI.slotOnay=null;kaydet();yuvaYaz(i).then(ok=>{toast(ok?'💾 Yuva '+i+' kaydedildi':'Kaydedilemedi (depolama dolu olabilir)');try{SFX.coin();}catch(e){}yenile();});return;}
   if(a==='slotYukle'){dur();const i=+b.dataset.i;yuvaAc(i).then(ok=>{if(!ok)toast('Yuva okunamadı');});return;}
