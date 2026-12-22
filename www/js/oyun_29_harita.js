@@ -676,6 +676,24 @@ function kur(){
   function zoomDugme(yon){var z=cam.z*(yon>0?1.6:1/1.6);var cx=(W/2-cam.x)/cam.z,cy=(H/2-cam.y)/cam.z;uc(cx,cy,Math.max(cam.zmin,Math.min(cam.zmax,z)),.35);}
   function orta(){takip=false;var a=aktifVar();uc(oyuncu.x,oyuncu.y+(a?0:(H*.12)/Math.max(cam.z,4)),Math.max(cam.z,a?4.5:3.8),.6);if(a)setTimeout(function(){takip=true;},650);}
   boyut();uygula();
+  /* ---------- gece (oyun_37): karartma üstüne şehir, kamp ve oyuncu ışıkları ---------- */
+  var geceV=0,geceG=new P.Sprite(P.Texture.WHITE);geceG.visible=false;app.stage.addChild(geceG);
+  var isikKat=new P.Container();isikKat.visible=false;app.stage.addChild(isikKat);var isiklar=[];
+  function isik(i){var s=isiklar[i];if(!s){s=new P.Sprite(puffT);s.anchor.set(.5);s.blendMode=P.BLEND_MODES.ADD;isikKat.addChild(s);isiklar[i]=s;}s.visible=true;return s;}
+  var gKamp=new P.Sprite(kampT);gKamp.anchor.set(.5);gKamp.visible=false;ustKat.addChild(gKamp);
+  function geceCiz(dt){
+    var g=window.__gece37?window.__gece37():null,h=g?g.k:0;geceV+=(h-geceV)*Math.min(1,dt*4);if(Math.abs(h-geceV)<.004)geceV=h;
+    var v=geceV;gKamp.visible=!!(g&&g.kamp);if(gKamp.visible){gKamp.position.set(oyuncu.x+30/cam.z,oyuncu.y);gKamp.scale.set(44/cam.z/kampT.width);}
+    geceG.visible=isikKat.visible=v>.01;if(v<=.01)return;
+    var u=Math.min(1,v*1.3),kr=function(a,b){return Math.round(a+(b-a)*u);};   /* akşam kızılı → gece mavisi */
+    geceG.tint=(kr(0xa8,0x08)<<16)|(kr(0x48,0x12)<<8)|kr(0x18,0x36);geceG.alpha=.6*v;geceG.width=W;geceG.height=H;
+    isikKat.position.set(cam.x,cam.y);isikKat.scale.set(cam.z);
+    var n=0,k=1/cam.z/64,s,i,o;
+    for(i=0;i<sehirler.length;i++){o=sehirler[i];if(!ekranda(o.x,o.y,60))continue;s=isik(n++);s.position.set(o.x,o.y);s.tint=0xffb85a;s.scale.set((o.big?104:74)*k);s.alpha=v*(.42+(efekt?.05*Math.sin(zaman*5+o.ph):0));}
+    for(i=0;i<kamplar.length;i++){o=kamplar[i];if(!ekranda(o.x,o.y,40))continue;s=isik(n++);s.position.set(o.x,o.y);s.tint=0xff7a2a;s.scale.set(44*k);s.alpha=v*(.42+(efekt?.08*Math.sin(zaman*9+(o.ph||0)):0));}
+    s=isik(n++);s.position.set(oyuncu.x+(gKamp.visible?15/cam.z:0),oyuncu.y);s.tint=0xffcf86;s.scale.set((gKamp.visible?170:120)*k);s.alpha=v*(gKamp.visible?.34:.22);
+    for(;n<isiklar.length;n++)isiklar[n].visible=false;}
+  app.ticker.add(function(){geceCiz(Math.min(.05,app.ticker.elapsedMS/1000));});
   var API={app:app,cam:cam,oyuncu:oyuncu,sehirler:sehirler,birimler:birimler,yerS:yerS,kamplar:kamplar,boyut:boyut,senk:senk,ilkKonum:ilkKonum,zoomDugme:zoomDugme,orta:orta,
     baslat:function(){app.start();},durdur:function(){app.stop();},sahip:function(){sahipSenk(true);},planRota:planRota,dokun:dokun,
     yolDurum:function(){return{p:oyuncu.T?oyuncu.T.d/oyuncu.T.rota.L:null,gemi:oyuncu.gemi,gecis:!!oyuncu.gecis,x:oyuncu.x,y:oyuncu.y};}};
