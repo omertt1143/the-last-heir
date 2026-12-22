@@ -773,7 +773,7 @@ function videoBaslat(){
  const v0=document.createElement('video');if(!v0.canPlayType||!v0.canPlayType('video/mp4'))return false;
  run=true;const st=document.createElement('style');st.id='sinemaCss';st.textContent=VCSS;document.head.appendChild(st);
  const ov=document.createElement('div');ov.id='sinema';ov.className='snvid';
- ov.innerHTML=`<video id="snVid" playsinline webkit-playsinline preload="auto" src="sinema/acilis.mp4"></video>${VYZ.map((y,i)=>`<div class="vyz vk-${y.k}" id="vy${i}"></div>`).join('')}<div class="vbas" id="vBas"><img src="kart/logo_tac.png" alt="The Last Heir" style="width:76%;max-width:360px;filter:drop-shadow(0 0 24px rgba(255,180,90,.35))"></div><div class="voyna" id="vOyna"><button>▶ Başlat</button></div><button class="snatla" id="snAtla">Geç ⏭</button><button class="snses" id="snAnl" style="top:14px">🗣 Anlatıcı</button>`;
+ ov.innerHTML=`<video id="snVid" playsinline webkit-playsinline preload="auto" src="sinema/acilis.mp4"></video>${VYZ.map((y,i)=>`<div class="vyz vk-${y.k}" id="vy${i}"></div>`).join('')}<div class="vbas" id="vBas"><img src="kart/logo_agac.png" alt="The Last Heir" style="width:52%;max-width:240px;filter:drop-shadow(0 0 24px rgba(255,180,90,.35))"></div><div class="voyna" id="vOyna"><button>▶ Başlat</button></div><button class="snatla" id="snAtla">Geç ⏭</button><button class="snses" id="snAnl" style="top:14px">🗣 Anlatıcı</button>`;
  document.body.appendChild(ov);
  const v=ov.querySelector('#snVid');let bitti=false,rf=0,son=false,yedek=false;
  /* anlatıcı: cihazın Türkçe sesi */

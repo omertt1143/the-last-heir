@@ -67,4 +67,6 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
   Kıyafet (`kiyafet`), arka plan (`fonSec`) ve bekleyen manga (`mangaSec`) seçimi de oradadır. Eski SVG düello ekranı silindi; `duelloHTML` artık yalnız bu modülde tanımlı.
   Bağlam kaybolursa tuval yeniden kurulur; WebGL hiç açılmazsa resimsiz sade düello (`sadeHTML`) çalışır.
 - Krallık görünümleri `js/oyun_32_krallik.js` (yalnız görünüm, kural içermez; en sonda yüklenir). Tek tema vardır: şehirde şehrin, yolda oyuncunun krallığı; Ayarlar'da tema seçici yoktur.
+  Öteki modüllerdeki elle yazılmış eski kahve/kızıl/altın CSS renkleri aynı dosyadaki renk çevirici (`boya`) ile krallığın rengine döner; can/tehlike kırmızısına ve parşömene dokunmaz.
+  Düello (`oyun_31`) renklerini `window.__krallik.simdi()`'den alır.
 - `kart/duel/*_2` (soldan) ve `*_3` (sağdan) 720×470'tir; öteki duruşlar 360×470. `_8` ve `_9` dövüşçüye benzemediği için kullanılmaz.

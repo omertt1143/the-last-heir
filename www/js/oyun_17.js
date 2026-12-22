@@ -53,7 +53,7 @@ try{const st=document.createElement?document.createElement('style'):null;if(st&&
 /* ================= ADIM 165: KRALİYET TEMASI — yeni taç logosu, giriş ekranı, kırmızı-altın süslü düğmeler ================= */
 (function(){
 if(typeof window==='undefined'||window.__kt165)return;window.__kt165=1;
-const LOGO='kart/logo_tac.png',ARKA='kart/giris_arka.jpg';
+const LOGO='kart/logo_agac.png',ARKA='kart/giris_arka.jpg';
 const CSS=`
 /* ---------- ortak süslü düğme: altın çerçeve + koyu kırmızı gövde + kesik uçlar ---------- */
 .kt-sus,#sonkart .k button,button.go:not(.g2btn):not(.sade){position:relative;isolation:isolate;border:0!important;background:linear-gradient(180deg,#f3d48a,#b8862e 50%,#7a5418)!important;color:#f8e9c4!important;
@@ -74,9 +74,9 @@ button.go:disabled{filter:grayscale(.7) brightness(.7)}
 .giris.g2.kt>*{position:relative;z-index:1}
 .kt-hero{position:relative;text-align:center;padding:calc(14px + env(safe-area-inset-top)) 12px 2px}
 .kt-hero .g2ust{position:absolute;right:10px;top:calc(10px + env(safe-area-inset-top))}
-.kt-logo{display:block;margin:6px auto 0;width:min(78vw,330px);height:auto;filter:drop-shadow(0 6px 14px rgba(0,0,0,.75));animation:ktl 6s ease-in-out infinite}
+.kt-logo{display:block;margin:6px auto 0;width:min(54vw,226px);height:auto;filter:drop-shadow(0 6px 14px rgba(0,0,0,.75));animation:ktl 6s ease-in-out infinite}
 @keyframes ktl{50%{filter:drop-shadow(0 6px 18px rgba(255,180,90,.35)) drop-shadow(0 6px 14px rgba(0,0,0,.75))}}
-.giris.g2.kt.ic .kt-logo{width:min(46vw,190px)}
+.giris.g2.kt.ic .kt-logo{width:min(30vw,124px)}
 .kt-slogan{margin:4px 0 0;color:#e8cf95;font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:15px;letter-spacing:.4px;text-shadow:0 1px 3px #000}
 .kt-slogan::after{content:'';display:block;width:120px;height:1px;margin:7px auto 0;background:linear-gradient(90deg,transparent,#c99a3c,transparent)}
 .giris.g2.kt .g2menu{padding:8px 18px 6px;gap:8px;margin-top:10px!important}
@@ -94,7 +94,7 @@ button.go:disabled{filter:grayscale(.7) brightness(.7)}
 .giris.g2.kt .g2dip{position:relative;z-index:1}
 .giris.g2.kt .g2panel{border-color:#c99a3c;background:linear-gradient(#26120f,#140a08)}
 .giris.g2.kt .g2pb{background:linear-gradient(#8e1e2c,#5a0f18)}
-@media (max-height:740px){.kt-logo{width:min(66vw,270px)}.giris.g2.kt .g2btn{min-height:42px}.giris.g2.kt .g2btn.devam{min-height:62px}.giris.g2.kt .g2menu{gap:7px}}
+@media (max-height:740px){.kt-logo{width:min(46vw,184px)}.giris.g2.kt .g2btn{min-height:42px}.giris.g2.kt .g2btn.devam{min-height:62px}.giris.g2.kt .g2menu{gap:7px}}
 `;
 if(document.head){const st=document.createElement('style');st.id='kt165';st.textContent=CSS;document.head.appendChild(st);}
 /* giriş ekranı: eski çizim sahneyi ve amblemi kaldır, yerine taç logosu */
