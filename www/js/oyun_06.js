@@ -404,7 +404,7 @@ document.addEventListener('click',ev=>{
  if(a==='kvAta'){yap(()=>kvYoldasAta(b.dataset.id,b.dataset.ad));return;}
  if(a==='kvCagir'){yap(()=>kvYoldasCagir(b.dataset.id));return;}
  if(a==='kayitDisa'){const k=kayitKodu();$('#ovc').innerHTML=`<label>Kayıt kodun (${Math.round(k.length/1024)} KB)</label><textarea id="kayitKod" readonly style="width:100%;height:160px;font-size:11px">${k}</textarea><button class="go" data-a="kayitKopyala">📋 Kopyala</button><p class="note">Bu kodu not defterine ya da kendine mesaj olarak sakla. Başka cihazda ☰ › Kayıt kodu yükle ile devam edersin.</p>`;return;}
- if(a==='kayitKopyala'){const t=document.getElementById('kayitKod');try{navigator.clipboard.writeText(t.value);toast('Kopyalandı ✓');}catch(e){t.select();document.execCommand&&document.execCommand('copy');toast('Kopyalandı');}return;}
+ if(a==='kayitKopyala'){const t=document.getElementById('kayitKod');const elle=()=>{let ok=false;try{t.focus();t.select();ok=document.execCommand('copy');}catch(e){}toast(ok?'Kopyalandı ✓':'Kod seçildi; basılı tutup Kopyala de');};try{navigator.clipboard.writeText(t.value).then(()=>toast('Kopyalandı ✓'),elle);}catch(e){elle();}return;}
  if(a==='kayitIce'){$('#ovc').innerHTML=`<label>Kayıt kodunu yapıştır</label><textarea id="kayitGir" style="width:100%;height:160px;font-size:11px" placeholder="TG1:..."></textarea><button class="go" data-a="kayitIceYukle">📥 Yükle</button><p class="note">Şu anki oyunun bu kayıtla değişir.</p>`;return;}
 
  if(a==='sehirSek'){UI.sehirSek=b.dataset.k;render();return;}

@@ -9,7 +9,7 @@ const R=Math.random,pick=a=>a[Math.floor(R()*a.length)];
 /* canlı oyun parçalı: index.html'deki sırayla js/oyun_*.js okunur (TG verilirse eski tek dosya düzeni) */
 const fs=require('fs'),KOK=process.env.KOK||__dirname+'/../..';const js=process.env.TG?fs.readFileSync(process.env.TG,'utf8').split('<script>')[1].split('</script>')[0]
  :[...fs.readFileSync(KOK+'/index.html','utf8').matchAll(/<script[^>]*src="(js\/[^"?]+)/g)].map(m=>fs.readFileSync(KOK+'/'+m[1],'utf8'));
-const els={};function el(id){return els[id]||(els[id]={id,innerHTML:'',textContent:'',hidden:false,style:{width:'',setProperty(){}},setAttribute(){},classList:{add(){},remove(){},toggle(){},contains(){return false}},value:''});}
+const els={};function el(id){return els[id]||(els[id]={id,innerHTML:'',textContent:'',hidden:false,style:{width:'',setProperty(){}},setAttribute(){},appendChild(x){return x},removeChild(x){return x},remove(){},parentNode:{removeChild(){},insertBefore(){}},classList:{add(){},remove(){},toggle(){},contains(){return false}},value:''});}
 /* bütün dinleyiciler sırayla çağrılır: önce yakalama (capture), sonra kabarma; stopPropagation zinciri keser */
 const DIN={};const handlers={click(ev){let dur=false;const e=Object.assign({},ev,{stopPropagation(){dur=true;},stopImmediatePropagation(){dur=true;}});const L=DIN.click||[];for(const yk of [true,false])for(const x of L){if(x.yk!==yk)continue;x.f(e);if(dur)return;}}};
 function esles(d,sel){return sel.split(',').some(p=>{p=p.trim().replace(/^button(?=\[)/,'');if(!p||p.replace(/\[data-[a-z0-9]+(="[^"]*")?\]/g,''))return false;return [...p.matchAll(/\[data-([a-z0-9]+)(?:="([^"]*)")?\]/g)].every(m=>d[m[1]]!=null&&(m[2]==null||String(d[m[1]])===m[2]));});}

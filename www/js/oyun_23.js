@@ -424,7 +424,7 @@ const css=document.createElement('style');css.textContent=`
 #rp229.zr .h{outline:9999px solid rgba(0,0,0,.58)}#rp229.zr .b button{display:none}
 #rp229 .b.sall{animation:rp2s .4s}@keyframes rp2s{25%{translate:-8px 0}75%{translate:8px 0}}
 #rp229 .b span{flex:1}#rp229 .b button{pointer-events:auto;width:26px;height:26px;border-radius:50%;border:none;background:rgba(0,0,0,.12);color:#2a1a08;font-weight:900;font-size:13px;padding:0}`;document.head.appendChild(css);
-const _r=render;render=function(){const x=_r.apply(this,arguments);try{if(S&&S.ekran==='oyun'&&S.rp229z==null){S.rp229z=(S.gun||0)<=2&&S.yol199&&!S.yol199.bitti&&(S.yol199.adim||0)===0?1:0;}setTimeout(ciz,60);}catch(e){}return x;};
+const _r=render;render=function(){const x=_r.apply(this,arguments);try{if(S&&S.ekran==='oyun'&&S.rp229z==null){S.rp229z=(S.gun||0)<=2&&S.yol199&&!S.yol199.bitti&&(S.yol199.adim||0)===0?1:0;}clearTimeout(ciz._t);ciz._t=setTimeout(ciz,60);}catch(e){}return x;};
 setInterval(()=>{try{ciz();}catch(e){}},600);
 addEventListener('resize',()=>{try{ciz();}catch(e){}});
 document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-rp229]');if(!b)return;ev.preventDefault();ev.stopPropagation();if(b.dataset.rp229==='ac'){S.rp229off=0;try{kaydet();}catch(e){}render();return;}S.rp229off=1;try{kaydet();}catch(e){}ciz();try{toast('Rehber parmağı kapandı. Karakter › Senin yolun\'dan açabilirsin.');}catch(e){}},true);
@@ -677,7 +677,7 @@ const _r=render;render=function(){const x=_r.apply(this,arguments);try{if(!S||S.
  const h=document.getElementById('sd218h');if(h&&!h.querySelector('[data-is235]')){const s=I().s;h.insertAdjacentHTML('beforeend',`<button data-is235="sancak" class="${s?'on':''}" title="Sahte sancak">🏳</button>`);}
 }catch(e){}return x;};
 document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-is235]');if(!b||!b.dataset.is235||b.dataset.is235==='1')return;ev.preventDefault();ev.stopPropagation();const a=b.dataset.is235;
- if(a==='tut'){if(S.para<15){try{toast('15 akçen yok');}catch(e){}return;}S.para-=15;I().m[S.sehir]=S.gun;S.son={metin:`🕵 Hancının yeğeni artık senin gözün kulağın: ${ekTR(CA(S.sehir),'den')} ve ${KA(sahipOf(S.sehir))} topraklarından gelen haberler kesinleşecek.`,chg:[]};}
+ if(a==='tut'){if(I().m[S.sehir]!=null)return;if(S.para<15){try{toast('15 akçen yok');}catch(e){}return;}S.para-=15;I().m[S.sehir]=S.gun;S.son={metin:`🕵 Hancının yeğeni artık senin gözün kulağın: ${ekTR(CA(S.sehir),'den')} ve ${KA(sahipOf(S.sehir))} topraklarından gelen haberler kesinleşecek.`,chg:[]};}
  else if(a==='birak'){delete I().m[S.sehir];}
  else if(a==='sancak'){if(I().s){I().s=null;try{toast('🏳 Kendi sancağını geri astın');}catch(e){}}else{I().s={bit:S.gun+7};try{toast('🏳 Yabancı sancak 7 gün: peşine düşenler seni kendinden sanabilir');}catch(e){}}}
  try{kaydet();}catch(e){}render();},true);

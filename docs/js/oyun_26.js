@@ -100,9 +100,16 @@ function zemin(A,w,h,R){WH243.w=w;WH243.h=h;const an=azOk?araziNo(A):-1;const ke
  /* orta çizgi */g.strokeStyle='rgba(60,50,30,.45)';g.setLineDash([10,8]);g.lineWidth=2;g.beginPath();g.moveTo(0,h*.3);g.lineTo(w,h*.3);g.stroke();g.setLineDash([]);
  /* kenar gölgesi */const v=g.createRadialGradient(w/2,h/2,Math.min(w,h)*.4,w/2,h/2,Math.max(w,h)*.75);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(40,30,10,.35)');g.fillStyle=v;g.fillRect(0,0,w,h);
  ZC[key]=c;return c;}
+/* asker karesi gölgesiyle birlikte bir kez hazırlanır; her karede yalnız kopyalanır */
+const HZ=new Map();
+function hazirKare(ad,r,c,S2,atli,R){
+ const k=ad+r+c+'|'+S2.toFixed(1)+'|'+R;let o=HZ.get(k);if(o)return o;if(HZ.size>420)HZ.clear();
+ const px=Math.ceil(S2*R)+2,cv=document.createElement('canvas');cv.width=px;cv.height=px;const q=cv.getContext('2d');if(!q)return null;q.setTransform(R,0,0,R,0,0);
+ q.fillStyle='rgba(0,0,0,.28)';q.beginPath();q.ellipse(S2/2,S2*.92,S2*(atli?.3:.2),S2*.07,0,0,6.3);q.fill();if(!kare(q,ad,r,c,S2/2,S2*.62,S2))return null;HZ.set(k,cv);return cv;}
+let CR=1;
 function asker(g,u,x,y,sz,dost,t,hf){if(spOk){const ad=sayfa(dost,u.rol);if(ad){let r=0,c=Math.floor(t*2+(u.ph||0))%4;if(u.ol>0){r=3;c=Math.min(3,Math.floor(u.ol*5));}else if(u.at>0||u.vur>0){r=2;c=Math.floor(t*8+(u.ph||0))%4;}else if(u.mv){r=1;c=Math.floor(t*7+(u.ph||0))%4;}if(ad==='d_k'&&r>1)r=r===3?1:0;
- const S2=sz*(u.rol==='s'||u.rol==='k'?3.6:2.9);g.fillStyle='rgba(0,0,0,.28)';g.beginPath();g.ellipse(x,y+S2*.3,S2*(u.rol==='s'||u.rol==='k'?.3:.2),S2*.07,0,0,6.3);g.fill();
- kare(g,ad,r,c,x,y,S2);if(hf>0){g.save();g.globalCompositeOperation='lighter';g.globalAlpha=Math.min(1,hf)*.5;kare(g,ad,r,c,x,y,S2);g.restore();}return;}}
+ const atli=u.rol==='s'||u.rol==='k',S2=sz*(atli?3.6:2.9);const hz=hazirKare(ad,r,c,S2,atli,CR);if(hz)g.drawImage(hz,Math.round((x-S2/2)*CR)/CR,Math.round((y-S2*.62)*CR)/CR,hz.width/CR,hz.height/CR);
+ else kare(g,ad,r,c,x,y,S2);if(hf>0){g.save();g.globalCompositeOperation='lighter';g.globalAlpha=Math.min(1,hf)*.5;kare(g,ad,r,c,x,y,S2);g.restore();}return;}}
  const yon=dost?-1:1,bob=Math.sin(t*3+(u.ph||0))*sz*.04;y+=bob;const ana=dost?'#2f62b0':'#a8342b',koyu=dost?'#1b3f7a':'#6e1d16',kalkan=dost?'#d9b45a':'#7a2a22',kask=dost?'#f3efe2':'#6b6b70';
  g.fillStyle='rgba(0,0,0,.25)';g.beginPath();g.ellipse(x+sz*.12,y+sz*.32,sz*(u.rol==='s'?.55:.36),sz*.16,0,0,6.3);g.fill();
  if(u.rol==='s'||u.rol==='k'&&dost){g.fillStyle=dost?'#7a4a26':'#5a3a22';g.beginPath();g.ellipse(x,y,sz*.24,sz*.55,0,0,6.3);g.fill();g.fillStyle='#3a2414';g.beginPath();g.arc(x,y+yon*sz*.52,sz*.14,0,6.3);g.fill();}
@@ -209,8 +216,9 @@ document.addEventListener('click',e=>{const f=document.querySelector('.tv243fs')
  if(b.dataset.pf){dizUygula(ps.grup,b.dataset.pf);try{render();}catch(x){}return;}
  if(b.dataset.pb){bolUygula(ps.grup,+b.dataset.pb);return;}},true);
 /* ---------- çizim döngüsü ---------- */
-function boyut(c){const R=Math.min(2,Math.max(1,window.devicePixelRatio||1)),w=c.clientWidth||c.parentElement&&c.parentElement.clientWidth||360,h=c.clientHeight||c.parentElement&&c.parentElement.clientHeight||520;
- if(c.width!==Math.round(w*R)||c.height!==Math.round(h*R)){c.width=Math.round(w*R);c.height=Math.round(h*R);}return {w,h,R};}
+let YAVAS=0,yvN=0,yvT=0;/* saniyede 40 kareye ulaşamayan telefonda savaş tuvali biraz düşük çözünürlükte çizilir */
+function boyut(c){const R=Math.min(YAVAS?1.25:2,Math.max(1,window.devicePixelRatio||1)),w=c.clientWidth||c.parentElement&&c.parentElement.clientWidth||360,h=c.clientHeight||c.parentElement&&c.parentElement.clientHeight||520;
+ if(c.width!==Math.round(w*R)||c.height!==Math.round(h*R)){c.width=Math.round(w*R);c.height=Math.round(h*R);}CR=R;return {w,h,R};}
 function konusCiz(c,t){const sv=S&&S.savas;if(!sv)return;const {w,h,R}=boyut(c);const g=c.getContext('2d');if(!g)return;g.setTransform(R,0,0,R,0,0);
  const z=zemin(sv.arazi||'ova',w,h,R);if(z){g.drawImage(z,0,0,w,h);engelCiz(g,w,h);}const sz=Math.max(10,Math.min(w,h)*.045);
  /* bizim yarı vurgusu */g.fillStyle='rgba(40,90,180,.08)';g.fillRect(0,h*.3,w,h*.7);g.save();g.font='bold 12px sans-serif';g.textAlign='center';g.lineWidth=3;g.strokeStyle='rgba(20,14,8,.85)';g.fillStyle='#ffe2a0';g.strokeText('▼ düşman buradan gelir',w/2,h*.285);g.fillText('▼ düşman buradan gelir',w/2,h*.285);g.restore();
@@ -259,7 +267,7 @@ function savasCiz(c,t){const sv=S&&S.savas;if(!sv)return;const {w,h,R}=boyut(c);
  g.fillStyle='rgba(60,40,20,.85)';g.strokeStyle='#d9b45a';g.lineWidth=2;g.beginPath();g.rect(bx,by,tw,sz*1.4);g.fill();g.stroke();g.fillStyle='#f6ecd0';g.fillText(txt,w/2,by+sz*.98);
  g.fillStyle='#4a8cf0';g.beginPath();g.arc(bx+16,by+sz*.7,5,0,6.3);g.fill();}
 window.bvCanvas=function(sv){return '<canvas class="tv243c" data-mod="savas"></canvas>';};
-(function dongu(ms){requestAnimationFrame(dongu);if(document.hidden)return;try{const t=ms/1000;const L=document.getElementsByClassName('tv243c');for(let i=0;i<L.length;i++){const c=L[i];if(c.dataset.mod==='konus')konusCiz(c,t);else savasCiz(c,t);}}catch(e){if(!dongu.e){dongu.e=1;if(window.console)console.error('tv243',e);}}})(0);
+(function dongu(ms){requestAnimationFrame(dongu);if(document.hidden)return;try{const t=ms/1000;const L=document.getElementsByClassName('tv243c');for(let i=0;i<L.length;i++){const c=L[i];if(c.dataset.mod==='konus')konusCiz(c,t);else savasCiz(c,t);}if(!L.length){yvN=0;}else if(!YAVAS){if(!yvN)yvT=ms;yvN++;if(ms-yvT>=2500){if(yvN*1000/(ms-yvT)<40)YAVAS=1;yvN=0;}}}catch(e){if(!dongu.e){dongu.e=1;if(window.console)console.error('tv243',e);}}})(0);
 
 /* savaş ekranı düzeni: alan tam ekran; üstte ince bilgi şeridi, altta yalnız SALDIR / GERİ ÇEKİL / DURAKLAT.
    Tek tuşlu diziliş düğmeleri yok: Saldır, çizdiğin şekilden tanınan dizilişle yapılır. Askerlere seslenme kartı ortada ayrı pencere. */

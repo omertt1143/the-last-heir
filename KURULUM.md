@@ -48,11 +48,11 @@ Bu klasör oyunu **iPhone ve Android uygulamasına** çeviren hazır projedir (C
 
 ## Güncelleme nasıl olur?
 
-Oyunda bir şey değişince Claude `python3 hazirla.py` ile `www/` ve `docs/` klasörlerini yeniler ve depoya yükler. Sen Codemagic'te yeniden derlersin. iPhone'daki ana ekran sürümü kendiliğinden güncellenir.
+Oyunda bir şey değişince Claude `python3 kaynak/yayin.py` ile `www/` ve `docs/` klasörlerini yeniler ve depoya yükler. Sen Codemagic'te yeniden derlersin. iPhone'daki ana ekran sürümü kendiliğinden güncellenir.
 
 ## Bilmen gerekenler
 
 - **Kayıtlar telefonda** tutulur. claude.ai'deki bulut kaydı uygulamada yoktur. Yedek için oyundaki **Ayarlar › Kaydı dışa aktar (kod)** kullanılabilir.
-- **Hile menüsü ve hazır kayıtlar kaldırıldı** (17 Aralık 2026). İlgili modüller `SIRA.txt` dışında tutulur, derlemeye girmez.
+- **Hile menüsü ve hazır kayıtlar kaldırıldı** (17 Aralık 2026).
 - **Mağaza için ayrıca gerekecekler:** gizlilik politikası sayfası, ekran görüntüleri (6,7" iPhone ve Android telefon), kısa ve uzun açıklama, yaş derecelendirmesi anketi. Oyunda kan, kumar (bahis) ve yasak ilişki temaları var; Apple ve Google bunları sorar, büyük ihtimalle 12+ / 16+ çıkar.
 - **Paket kimliği** (`com.thelastheir.game`) mağazaya ilk yüklemeden sonra değiştirilemez. Kendine ait bir alan adın varsa (ör. `com.senadin.thelastheir`) şimdiden söyle, değiştirelim.

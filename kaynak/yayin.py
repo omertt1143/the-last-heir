@@ -1,0 +1,23 @@
+#!/usr/bin/env python3
+"""js/ içindeki değişikliği docs/ ve www/ kopyalarına taşır, önbellek sürümünü yeniler, testler için tek dosyalık kopya üretir.
+Kullanım: python3 kaynak/yayin.py   (hiçbir klasörü silmez)"""
+import re, hashlib, pathlib, shutil
+kok = pathlib.Path(__file__).resolve().parent.parent
+html = (kok/'index.html').read_text(encoding='utf-8')
+L = re.findall(r'<script[^>]*src="(js/[^"?]+)', html)
+for k in ('docs', 'www'):
+    for f in L: shutil.copy2(kok/f, kok/k/f)
+o = hashlib.sha256(html.encode())
+for f in L: o.update((kok/f).read_bytes())
+surum = o.hexdigest()[:10]
+for k in ('docs', 'www'):
+    p = kok/k/'sw.js'; s = p.read_text(encoding='utf-8')
+    eksik = [f for f in L if './'+f not in s]
+    assert not eksik, f'{k}/sw.js listesinde yok: {eksik}'
+    s, n = re.subn(r"const AD = 'tlh-[0-9a-f]+'", f"const AD = 'tlh-{surum}'", s); assert n == 1
+    p.write_text(s, encoding='utf-8')
+son = [m.end() for m in re.finditer(r'<script[^>]*src="js/[^"]+"[^>]*></script>', html)][-1]
+kod = ''.join('<script>' + (kok/f).read_text(encoding='utf-8').replace('</script', '<\\/script') + '</script>\n' for f in L)
+tek = re.sub(r'<script[^>]*src="js/[^"]+"[^>]*></script>', '', html[:son]) + kod + html[son:]
+(kok.parent/'tg.html').write_text(tek, encoding='utf-8')
+print('sürüm', surum, '·', len(L), 'parça · test kopyası', kok.parent/'tg.html')

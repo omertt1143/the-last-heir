@@ -598,11 +598,11 @@ if(typeof document!=='undefined'&&document.head){const st=document.createElement
 (function(){
 if(typeof window==='undefined'||window.__dz190)return;window.__dz190=1;
 const anahtar=()=>{try{return [S.ekran,S.mod,S.panel,UI.sekme,!!S.duello,!!S.savas,!!S.sohbet,!!S.tanis,!!S.huzur,UI.sy185||'',UI.sz186||''].join('|');}catch(e){return '';}};
-let sonAnahtar=null;
+let sonAnahtar=null;const KAY=new Set();try{document.addEventListener('scroll',e=>{const t=e.target;if(t&&t.nodeType===1)KAY.add(t);},true);}catch(e){}
 try{const _r=render;render=function(){let kayit=null;const app=document.getElementById&&document.getElementById('app');
- try{if(app&&sonAnahtar===anahtar()){kayit=[[-1,app.scrollTop,'#app']];const el=app.getElementsByTagName('*');for(let i=0;i<el.length;i++){const e0=el[i];if(e0 instanceof SVGElement||(e0.classList&&e0.classList.contains('harkap')))continue;if(e0.scrollTop>0)kayit.push([i,e0.scrollTop,e0.className]);}}}catch(e){kayit=null;}
+ try{if(app&&sonAnahtar===anahtar()){kayit=[];let el=null;KAY.forEach(e0=>{if(!e0.isConnected){KAY.delete(e0);return;}if(e0===app){kayit.push([-1,app.scrollTop,'#app']);return;}if(!app.contains(e0)||e0 instanceof SVGElement||e0.classList.contains('harkap')||!(e0.scrollTop>0))return;el=el||app.getElementsByTagName('*');kayit.push([Array.prototype.indexOf.call(el,e0),e0.scrollTop,e0.className]);});}}catch(e){kayit=null;}
  const r=_r.apply(this,arguments);
- try{const k=anahtar();if(kayit&&k===sonAnahtar){const el=app.getElementsByTagName('*');kayit.forEach(([i,t,c])=>{if(i===-1){if(t>0)app.scrollTop=t;return;}let e=el[i];if(!e||e.className!==c){/* yapı biraz değiştiyse aynı sınıflı ilk kaydırılabilir öğe */e=Array.prototype.find.call(el,x=>!(x instanceof SVGElement)&&x.className===c&&x.scrollHeight>x.clientHeight+4);}if(e)e.scrollTop=t;});}sonAnahtar=k;}catch(e){}
+ try{const k=anahtar();if(kayit&&kayit.length&&k===sonAnahtar){const el=app.getElementsByTagName('*');kayit.forEach(([i,t,c])=>{if(i===-1){if(t>0)app.scrollTop=t;return;}let e=el[i];if(!e||e.className!==c){/* yapı biraz değiştiyse aynı sınıflı ilk kaydırılabilir öğe */e=Array.prototype.find.call(el,x=>!(x instanceof SVGElement)&&x.className===c&&x.scrollHeight>x.clientHeight+4);}if(e){e.scrollTop=t;KAY.add(e);}});}sonAnahtar=k;}catch(e){}
  return r;};}catch(e){}
 
 /* 2) düello sonucu: tek ekran */

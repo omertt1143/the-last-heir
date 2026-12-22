@@ -27,7 +27,7 @@ function savaslar(){const L=[];try{Object.keys(S.sv193||{}).forEach(x=>{if(S.sv1
  try{DUSMANLAR.forEach(([a,b])=>{if(!L.some(p=>p[0]===a&&p[1]===b))L.push([a,b]);});}catch(e){}return L;}
 function seferKur(zorK){const D=SF();const ciftler=savaslar().filter(([a,b])=>(!zorK||a===zorK)&&D.L.every(s=>s.k!==a||s.durum==='bitti'));
  for(let i=0;i<10&&ciftler.length;i++){const [k,x]=sec(ciftler);const bizim=Object.keys(CITIES).filter(c=>sah(c)===k),onlar=Object.keys(CITIES).filter(c=>sah(c)===x&&!(S.mulk&&S.mulk[c]));
-  if(bizim.length<2||!onlar.length)continue;
+  if(bizim.length<2||onlar.length<3)continue; /* dünya motorundaki gibi: 2 şehre inen devlete sefer açılmaz */
   let best=null;onlar.forEach(h=>{bizim.forEach(t=>{const d=dist(t,h);if(d<=48&&(!best||d<best.d))best={t,h,d};});});if(!best)continue;
   const kom=best.t;const katilan=bizim.filter(c=>c!==kom).sort((a,b)=>dist(a,kom)-dist(b,kom)).slice(0,3+Math.floor(rn()*3));
   const s={id:'sf'+(++D.say),k,x,kom,top:kom,hedef:best.h,katilan,gelen:[],durum:'toplaniyor',bas:gun(),yola:gun()+6+Math.floor(rn()*4),guc:180+Math.floor(rn()*120)};
@@ -42,12 +42,12 @@ function gunluk(){const D=SF();
   if(s.durum==='toplaniyor'){const bekleyen=s.katilan.filter(c=>s.gelen.indexOf(c)<0&&sah(c)===s.k);if(bekleyen.length&&rn()<0.45)s.gelen.push(sec(bekleyen));
    if(gun()>=s.yola){s.durum='yuruyor';try{akisEkle(`🥁 ${kAd(s.k)} ordusu (${seferGuc(s)} kişi, ${s.gelen.length+1} bey) ${E(shAd(s.top),'den')} ${E(shAd(s.hedef),'ye')} yürüyor!`,'savas');}catch(e){}
     if(D.ben===s.id&&S.sehir===s.top&&!S.aktif){s.cagri='yuru';}}}
-  else if(s.durum==='yuruyor'){if(sah(s.hedef)!==s.x){s.durum='bitti';s.sonuc='dagildi';return;}
+  else if(s.durum==='yuruyor'){if(sah(s.hedef)!==s.x||(D.ben!==s.id&&Object.keys(CITIES).filter(c=>sah(c)===s.x).length<3)){s.durum='bitti';s.sonuc='dagildi';return;}
    if(gun()>=s.var){if(D.ben===s.id&&!s.benVar&&gun()<s.var+4)return; /* katıldıysan seni biraz bekler */
     if(D.ben===s.id&&s.benVar)return; /* hücum sende */
     coz(s,0);}}});
  D.L=D.L.filter(s=>s.durum!=='bitti'||gun()-s.bas<60);}
-function coz(s,benGuc){const D=SF();const g=garn(s.hedef)*1.25,a=seferGuc(s)+benGuc;const p=cl(0.15+0.7*(a/(a+g)),0.1,0.92);const z=rn()<p;
+function coz(s,benGuc){const D=SF();const g=garn(s.hedef)*1.25,a=seferGuc(s)+benGuc;/* büyüyen devletin seferi yavaşlar; oyuncu ordudaysa dokunulmaz */const nk=Object.keys(CITIES).filter(c=>sah(c)===s.k).length;const p=cl(0.15+0.7*(a/(a+g)),0.1,0.92)*(benGuc?1:cl(1.4-2.8*nk/47,0.15,1));const z=rn()<p;
  s.durum='bitti';s.sonuc=z?'zafer':'yenilgi';
  if(z){try{window.__dn156.aktar(s.k,s.x,s.hedef);}catch(e){try{S.sahip[s.hedef]=s.k;lordUygula();}catch(x){}}try{window.__sh192&&window.__sh192.etki(s.hedef,'refah',-8);}catch(e){}}
  else try{akisEkle(`🛡 ${shAd(s.hedef)} surları ${kAd(s.k)} ordusuna dayandı; kuşatma dağıldı.`,'savas');}catch(e){}
@@ -282,10 +282,10 @@ html body .giris.g2.kt .g2btn.yeni:not(.bas){min-height:56px!important;height:au
 html body .giris.g2.kt .g2btn.yeni:not(.bas) .g2m{gap:2px!important}
 `;document.head.appendChild(st);})();
 /* ---- düello resmi: iPhone büyük resimleri bellekten atabiliyor; düello başlarken rakibin resim şeridi çözülüp elde tutulur ---- */
-(function(){if(typeof document==='undefined'||!document.body)return;const CEP=new Map();
- function tut(u){if(CEP.has(u)){const im=CEP.get(u);CEP.delete(u);CEP.set(u,im);return im.ok;}const im=new Image();im.ok=false;CEP.set(u,im);while(CEP.size>3){CEP.delete(CEP.keys().next().value);}
+(function(){if(typeof document==='undefined'||!document.body)return;const CEP=new Map(),HATA={};
+ function tut(u){if(HATA[u]>2)return false;if(CEP.has(u)){const im=CEP.get(u);CEP.delete(u);CEP.set(u,im);return im.ok;}const im=new Image();im.ok=false;CEP.set(u,im);while(CEP.size>3){CEP.delete(CEP.keys().next().value);}
   im.onload=()=>{const bitir=()=>{im.ok=true;try{if(S&&S.duello)render();}catch(e){}};if(im.decode)im.decode().then(bitir,bitir);else bitir();};
-  im.onerror=()=>{CEP.delete(u);setTimeout(()=>{try{if(S&&S.duello)render();}catch(e){}},700);};im.src=u;return false;}
+  im.onerror=()=>{HATA[u]=(HATA[u]||0)+1;setTimeout(()=>{CEP.delete(u);},900*HATA[u]);};im.src=u;return false;}
  setInterval(()=>{try{if(typeof S==='undefined'||!S||!S.duello)return;document.querySelectorAll('.duelfs image').forEach(e=>{const u=e.getAttribute('href')||e.getAttribute('xlink:href');if(u&&/kart\/duel\//.test(u))tut(u);});}catch(e){}},400);})();
 
 /* ================= ADIM 197b: HER ŞEY BAŞTAN AÇIK =================
@@ -569,7 +569,7 @@ function uygula(){try{
 }catch(e){}}
 try{const _r=render;render=function(){const r=_r.apply(this,arguments);uygula();return r;};}catch(e){}
 document.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-ak201]');if(!b)return;ev.preventDefault();ev.stopImmediatePropagation();
- UI.ak201=b.dataset.ak201||null;try{render();}catch(e){}},true);
+ UI.ak201=b.dataset.ak201||null;{const K=KAPI[UI.ak201];if(K&&K.sek.length&&!K.sek.includes(UI.arkaSek||'dovus')){UI.arkaSek=K.sek[0];UI.arkaAnim=1;}}try{render();}catch(e){}},true);
 /* arka sokaktan çıkınca bir dahaki girişte ana kapılar */
 try{const _r2=render;let son=null;render=function(){try{if(son==='arka'&&S.panel!=='arka')UI.ak201=null;son=S.panel;}catch(e){}return _r2.apply(this,arguments);};}catch(e){}
 const st=document.createElement('style');st.textContent=`
@@ -802,7 +802,7 @@ document.addEventListener('click',function(ev){const b=ev.target.closest&&ev.tar
  if(a==='hediye'){const m=hediyeVer(+b.dataset.p,+b.dataset.v);kapat();sonuc(m);return;}
  if(a==='hediyeac'){ac(hediyeHTML());return;}
  if(a==='hediyeek'){kapat();UI.lordSek='hediye';render();return;}
- if(a==='konus'){UI.lordSek='huzur';render();setTimeout(()=>{const k=document.querySelector('#app [data-a="kabul"]:not([disabled])');if(k)k.click();},30);return;}
+ if(a==='konus'){UI.lordSek='huzur';if(window.__hafifCiz)window.__hafifCiz();else render();const k=document.querySelector('#app [data-a="kabul"]:not([disabled])');const n0=window.__cizSay;if(k)k.click();if(!k||window.__cizSay===n0)render();return;}
  if(a==='hizmet'){UI.lordSek='hizmet';render();return;}
  if(a==='kurtar'){const p=typeof snap==='function'?snap():null;const m=kurtar(b.dataset.k);if(m){S.son={metin:m,chg:p&&typeof fark==='function'?fark(p):[]};}try{kaydet();}catch(e){}render();try{zamanla();}catch(e){}return;}
  if(a==='pg'){const P=UI.pg203;if(P){P.i=Math.max(0,Math.min(P.n-1,P.i+(+b.dataset.d)));sayfala(true);try{window.scrollTo(0,0);}catch(e){}}return;}
@@ -889,9 +889,9 @@ function sonra(){try{if(!S||S.ekran!=='oyun')return;
  if((UI.sekme==='envanter'||(UI.sekme==='karakter'&&!S.panel))&&!app.querySelector('.at203c')){const s=app.querySelector('.win .sec')||app.querySelector('.win');if(s){const d=document.createElement('div');d.className='at203c';d.innerHTML=atKart();d.dataset.sd203='atpazar';d.style.cursor='pointer';
   if(UI.sekme==='envanter')s.insertBefore(d,s.firstChild);else{const h3=app.querySelector('.win h3');if(h3&&h3.nextSibling)h3.parentNode.insertBefore(d,h3.nextSibling);}}}
 }catch(e){if(window.console)console.error('sd203 sonra',e);}}
-const _r=render;render=function(){
+let ZT=[];const _r=render;render=function(){
  sekmeDuzelt();
- const x=_r.apply(this,arguments);sonra();siraKontrol();sayfala();setTimeout(()=>{sayfala();siraKontrol();},90);setTimeout(sayfala,260);setTimeout(sayfala,600);return x;};
+ const x=_r.apply(this,arguments);sonra();if(window.__hafif)return x;siraKontrol();sayfala();ZT.forEach(clearTimeout);ZT=[setTimeout(()=>{sayfala();siraKontrol();},90),setTimeout(sayfala,260),setTimeout(sayfala,600)];return x;};
 window.addEventListener('resize',()=>setTimeout(sayfala,100));
 document.addEventListener('click',ev=>{if(ev.target.closest&&ev.target.closest('#pg203'))return;setTimeout(sayfala,160);setTimeout(sayfala,420);});
 document.addEventListener('toggle',()=>setTimeout(sayfala,30),true);
