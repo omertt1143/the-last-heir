@@ -77,6 +77,9 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
   Abluka ekranı `oyun_47_abluka.js` (`window.__ab43`); oradaki işlerin mini oyunları `oyun_46_isler.js` (`window.__gv42.ISLER`: her biri `kur/adim/ciz/bas/surukle/birak/uygula`).
   Her işin oynanışı ayrıdır, aynısını ikinci işte kullanma: kuyu gizlenme · sabotaj ateşli ok · sızma sur tırmanışı · rüşvet terazi · lağım kazı · yol pususu birlik yönetme · teslim konuşma · izci dürbün. Seçilen birliğin kalitesi (`Q`) işi kolaylaştırır.
   Kamp ve hücum sahası `oyun_45_kusatma.js` (WebGL, `window.__kf41f`); kural yine `kusEylem`/`kusGun`/`kusZafer`'dedir. Resimler `kart/kusatma/`, kale ölçüleri `oyun_22` içindeki `KAL`.
+  Hücumda sahadaki figürler ordunun bir kısmıdır (`SAHA`); düşen ve içeri girenin yerine takviye gelir. Kapı/gedik açılınca birlikler `yolAcildi()` ile oraya akar; `b.yedek` geride kalır ve baskını karşılar.
+  Eski kuşatma ekranı ve mini oyunları (ADIM 214/215/216/219B/236) silindi, geri eklenmez. `oyun_11` kuralları tutar; oradaki düz `kusatmaHTML` listesi yalnız test botu içindir. `oyun_22` ADIM 216 yalnız kalenin durumu ve ölçüleridir.
+  Kuşatmadan açılan her savaş, nedenini yazan kartla başlar (`brif()`, `oyun_44`).
   Sur ya da kapı aşılınca şehir içi savaş canlı savaş ekranında açılır (`sv.ic41`; haritalar `ic_*`, `oyun_41_savas_harita` sonunda; zemin `kart/mekan/avlu_*.webp`). Sonuç `icSonuc()` ile kuşatmaya döner.
 - Ses etkileri `oyun_27`'de çözülmüş WebAudio tamponundan çalar. `<audio>.cloneNode()` kullanma: iPhone'da kareyi 4 FPS'e düşürüyordu.
 - Bir düğmede ekranı yalnız bir kez çiz. Yalnız düğme bulmak için gereken ara çizimde `window.__hafifCiz()` kullan (ekran ölçümü yapmaz).

@@ -189,7 +189,7 @@ function duvarDegis(){const E=EMIR.p,g=grup('p');if(!g.length)return;E.duvar=!E.
    Yedek: dizilirken ordunun dörtte biri saha dışında bekler; bir kez, dinç ve %35 daha güçlü girer.
    Destek: 100 ve üstü düşmanda vassallar çağrılır, uzaklıklarına göre savaş içinde yetişir ve orduda kalır (oyun_12'nin vassal kuralları). */
 let YDK=[],destek=null;
-const yedekVar=()=>AYAR.taktik>=50;
+const yedekVar=()=>AYAR.taktik>=50||!!(acikSv&&(acikSv.kus||acikSv.ic41));/* kuşatma savaşlarında yedek herkese açık */
 function yedekAyir(){if(faz!=='konus'||acikSv&&acikSv.yedek)return;if(YDK.length){B.push(...YDK);YDK=[];}else{for(const r of ['p','o','s']){const g=grup(r),n=Math.floor(g.length/4);for(const u of g.slice(g.length-n))YDK.push(u);}B=B.filter(u=>!YDK.includes(u));}
  for(const r of ['p','o','s'])yerlestir(r,true);sb=-1;if(AYAR.akil)AKIL.kur(B,D,H);arayuz();}
 /* yeni gelenler kenardan girer, kendi birliğinin yanına yürür ve onun emrine uyar */
@@ -351,8 +351,11 @@ function cekil(){const sv=acikSv;if(!sv||sv.bitti)return kapat();kayipIsle();sv.
 const uygun=()=>{try{const sv=S&&S.ekran==='oyun'&&S.savas;return !!(sv&&!sv.bitti&&sv.dusman&&sv.dusman.sayi>0&&!S.duello&&!S.ikna&&!S.esirSecim&&!window.__eskiSavas&&!Z.gl.isContextLost()&&orduSay()>0);}catch(e){return false;}};
 function tema(){let T=null;try{T=window.__krallik.simdi();}catch(e){}if(!T)return;const y=KOK.style;y.setProperty('--g',T.g);y.setProperty('--p',T.p1);y.setProperty('--m',T.m);y.setProperty('--mk',T.mk);y.setProperty('--y',T.y);y.setProperty('--s',T.s);y.setProperty('--f',T.f||'Georgia');}
 function kapat(){kapali=true;acikSv=null;KOK.remove();document.body.classList.remove('cs41');}
+/* kuşatmadan gelen savaş kendiliğinden açılır: neden açıldığını bir kez söyle */
+function brif(sv){if(!sv.kus&&!sv.ic41||sv.brf)return;sv.brf=1;const n=gercekD(),b=gercekTop(),i=!!sv.ic41,p=$('panel');p.hidden=false;
+ p.innerHTML=`<div class="cs_kutu"><h2>${i?'Şehre girdin':'Yardım ordusu geldi'}</h2><p>${i?'Surları aştın. Kalan savunanlar meydanda toplandı. Yenersen şehir senin olur, yenilirsen surların dışına çekilirsin.':'Kuşatmayı kırmak için dışarıdan bir ordu geldi. Yenersen kuşatma kaldığı yerden sürer, yenilirsen kuşatma bozulur.'}</p><dl style="grid-template-columns:1fr 1fr"><div><dt>Senin ordun</dt><dd>${b}</dd></div><div><dt>${i?'Savunan':'Gelen ordu'}</dt><dd>${n}</dd></div></dl><p style="margin-top:12px">"Yedek ayır" ile bir kısmını geride tutabilirsin.</p><button class="ana" data-cse="kapat">Askerini diz</button></div>`;}
 function esle(){if(!uygun()){if(acikSv)kapat();return;}if(acikSv===S.savas)return;
- acikSv=S.savas;AYAR=savasOku(acikSv);kapali=false;tema();document.body.appendChild(KOK);document.body.classList.add('cs41');panelKapat();$('yazi').className='';$('yazi').textContent='';sb=sd=-1;baslat();on=0;ft=0;biriken=0;sirada=0;if(!calisiyor){calisiyor=true;requestAnimationFrame(dongu);}}
+ acikSv=S.savas;AYAR=savasOku(acikSv);kapali=false;tema();document.body.appendChild(KOK);document.body.classList.add('cs41');panelKapat();$('yazi').className='';$('yazi').textContent='';sb=sd=-1;baslat();brif(acikSv);on=0;ft=0;biriken=0;sirada=0;if(!calisiyor){calisiyor=true;requestAnimationFrame(dongu);}}
 /* savaş sürerken alttaki eski ekran hiç kurulmaz */
 const BOS='<div class="duelfs svcanli" style="background:none"><p style="opacity:0">Savaş alanında çarpışma sürüyor</p></div>';
 const _t=savasTamHTML;savasTamHTML=function(){return uygun()?BOS:_t.apply(this,arguments);};

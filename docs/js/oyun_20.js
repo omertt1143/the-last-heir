@@ -122,8 +122,8 @@ bagla('dunyaHTML',f=>function(){let h=f.apply(this,arguments);try{const D=SF();l
 try{PANEL_EK.push({k:'*',yer:'donustur',f:(k,h)=>{if(k!=='lord')return h;try{const D=SF(),vk=vasalDev();const L=D.L.filter(s=>s.durum!=='bitti'&&(s.k===vk||D.ben===s.id));if(!L.length)return h;
  const s=L[0],ben=D.ben===s.id;const st=`<div class="sf-serit">🚩 <b>${kAd(s.k)} seferi</b> · ${s.durum==='toplaniyor'?`${esc2(E(shAd(s.top),'de'))} toplanıyor (${Math.max(0,s.yola-gun())} gün)`:`${esc2(E(shAd(s.hedef),'ye'))} yürüyor`} · ${seferGuc(s)} asker${ben?' · <i>sen de varsın</i>':s.durum==='toplaniyor'?` <button data-sf="katil" data-id="${s.id}">⚔ Katıl</button>`:''}</div>`;
  const i=h.indexOf('<div class="tx">');return i>=0?h.slice(0,i)+st+h.slice(i):st+h;}catch(e){return h;}}});}catch(e){}
-bagla('kusatmaHTML',f=>function(){let h=f.apply(this,arguments);try{const K=S.kusatma;if(K&&!K.bitti&&K.sehir&&!K.yardim194&&yardimci().length){const n=nf();const ok=n&&n.nufuz()>=20;
- h=h.replace('</h3>',`</h3><div class="sf-serit">🚩 Müttefiklerin var: ${yardimci().map(kAd).join(', ')}. <button data-sf="yardim" ${ok?'':'disabled'}>Yardım çağır · 🎖20</button></div>`);}}catch(e){}return h;});
+/* müttefik yardımı: düğmesi kuşatmanın "Kamp işleri" penceresindedir (oyun_45) */
+window.__mutYardim={var:()=>{const K=S.kusatma;return !!(K&&!K.bitti&&K.sehir&&!K.yardim194&&yardimci().length);},yeter:()=>{const n=nf();return !!(n&&n.nufuz()>=20);},ad:()=>yardimci().map(kAd).join(', '),cagir:yardimCagir};
 window.__sf194={SF,seferKur,gunluk,katil,coz,hucumBaslat,seferGuc};
 if(typeof document!=='undefined'&&document.head){const st=document.createElement('style');st.id='sf194css';st.textContent=`
 #sf194{position:fixed;inset:0;z-index:9650;display:flex;justify-content:center;align-items:center;background:rgba(8,5,3,.78)}

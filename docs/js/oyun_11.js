@@ -6,7 +6,7 @@ const bOf=K=>{try{return K.sehir?CITY_EK[K.sehir].b:3;}catch(e){return 3;}};
 function kInit(K){if(K.v114)return K;K.v114=1;
  K.garnizon=Math.round(K.garnizon*1.4);K.ilk=K.garnizon;
  K.yemek=26+bOf(K)*3;K.ablukaGun=0;K.hast=0;K.tahkim=false;K.kesif=false;K.dalga=0;
- K.yardimDurum='yok';K.yardimGun=rr(7,12);K.yardimSayi=Math.max(50,Math.round((K.ilk*0.5+orduSay()*0.5)*Z().dusman));K.tetik=null;K.sur=Math.max(K.sur,100);
+ K.yardimDurum='yok';K.yardimGun=rr(7,12);K.yardimSayi=Math.max(50,Math.round((K.ilk*0.35+orduSay()*0.35)*Z().dusman));K.tetik=null;K.sur=Math.max(K.sur,100);
  return K;}
 const kesifVar=()=>S.beceri.izsurme>=100||S.yoldas.some(y=>y.uzm==='izsurme');
 function ekM(K,m){K.kayit.unshift(m);K.kayit=K.kayit.slice(0,8);}
@@ -28,7 +28,7 @@ function yardimSavas(K,avantaj){K.tetik=null;K.yardimDurum='savas';
  savasBaslat({ad:'Yardım ordusu',sayi:K.yardimSayi/Z().dusman,kus:true});const sv=S.savas;if(sv){sv.kus=true;if(K.tahkim||avantaj){S.asker.moral=clamp(S.asker.moral+8,0,100);sv.dmoral=clamp(sv.dmoral-10,0,100);sv.kayit.push(avantaj?'Önceden yola çıkıp karşıladın; arazi avantajı sende.':'Tahkim edilmiş kampın moralini yükseltti.');}}}
 function yardimSonuc(s){const K=S.kusatma;if(!K)return;
  if(s==='zafer'){K.yardimDurum='yok';K.dalga++;K.moral=clamp(K.moral-30,5,100);K.garnizon=Math.max(1,Math.round(K.garnizon*0.9));
-  if(K.dalga<2){K.yardimGun=K.gun+rr(12,17);K.yardimSayi=Math.round(K.yardimSayi*1.15);ekM(K,'Yardım ordusu dağıldı! Ama kaleden gelen haberciler ikinci bir ordunun toplandığını söylüyor.');}
+  if(K.dalga<2){K.yardimGun=K.gun+rr(12,17);K.yardimSayi=Math.round(K.yardimSayi*0.85);ekM(K,'Yardım ordusu dağıldı! Ama kaleden gelen haberciler ikinci bir ordunun toplandığını söylüyor.');}
   else ekM(K,'Yardım ordusu dağıldı. Kaleye yardım edecek kimse kalmadı!');}
  else{K.bitti=true;K.zafer=false;K.sonMetin=s==='cekildi'?'Yardım ordusunu dağıtamadın; surlarla onların arasında kalmamak için çekildin. Kuşatma bozuldu, kalan ordun seninle.':'Yardım ordusu seni surlarla kendi arasında sıkıştırdı; kuşatma bozuldu, ordun dağıldı.';itibarEkle(-8);}}
 const _sb=savasBitir;savasBitir=function(s){const sv=S.savas,once=sv&&sv.bitti;const r=_sb.apply(this,arguments);try{if(sv&&sv.kus&&!once)yardimSonuc(s);}catch(e){if(window.console)console.error('ks114 sb',e);}return r;};
@@ -74,30 +74,9 @@ kusEylem=function(k){const K=kInit(S.kusatma);if(K.bitti)return null;let m;
 /* ---- ekran ---- */
 kusatmaHTML=function(){const K=kInit(S.kusatma);
  if(K.bitti)return `<div class="win"><h3>❖ ${K.zafer?'Kale düştü!':'Kuşatma başarısız'}</h3>${scene('savas')}<div class="tx"><p>${esc(/* ayrıntı sonuç kartında yazdı; burada ilk üç cümle yeter, düğme ekranda kalsın */(String(K.sonMetin||'').match(/[^.!?]+(?:\.\d+[^.!?]*)*[.!?]+/g)||[K.sonMetin]).slice(0,3).join(''))}</p><div class="log">${K.kayit.slice(0,2).map(x=>`<p>${esc(x)}</p>`).join('')}</div></div><div class="chips"><button class="go" data-a="kusKapat">Devam et</button></div></div>`;
- const e=erzakGun();const kes=kesifVar()||K.kesif,kal=Math.max(0,K.yardimGun-K.gun);
- const yd=K.yardimDurum==='yolda'?`<p class="note" style="color:#e8886a">📯 <b>YARDIM ORDUSU YOLDA!</b> ${kes?`≈${K.yardimSayi} kişi, ~${kal} gün sonra burada.`:'Ne zaman geleceği belli değil.'} Önce kaleyi al ya da onları karşıla.</p>`:K.dalga>=2?'<p class="note">Yardım ordusu kalmadı; kale yalnız.</p>':`<p class="note">📯 Yardım ordusu: ${kes?`≈${K.yardimSayi} kişi, ~${kal} gün sonra yola çıkar.`:'bilinmiyor — büyük bir şehir yardımsız bırakılmaz. Uzun oyalanırsan gelirler.'}</p>`;
- const sizOk=S.beceri.izsurme>=200||S.yoldas.some(y=>y.uzm==='izsurme');
- const op=[['hucum','🪜 Hücum et',`İki dalga. Sur sağlam olduğunda kayıp çok büyük (şu an ×${(1+K.sur/55).toFixed(1)}). Önce surları zayıflat.`],
-  ['koc','🪵 Koçbaşı · 2 gün',`6 kereste, 2 demir. Surlar −%30. Sende ${S.stok.kereste||0} kereste, ${S.stok.demir||0} demir.`],
-  ['mancinik','🏗 Mancınık · 3-5 gün',`12 kereste, 4 demir. Mühendislik 100 (şu an ${muhEf()}). Surlar −%40…60.`],
-  ['top','💣 Balyemez top · 4-6 gün',`10 demir, 4 kömür. Mühendislik 300 (şu an ${muhEf()}). Surlar −%70.`],
-  ['abluka','⛺ Sıkı abluka · 5 gün',`6 günlük erzak gerek (sende ${e||0}). Kalenin erzakını iki kat hızlı yer; ama yardım ordusu zamanla gelir.`],
-  ['tahkim','🛡 Kampı tahkim et',K.tahkim?'Yapıldı.':'150 akçe. Gece çıkışı ve salgın zararı azalır; yardım ordusuna karşı moral +.'],
-  ['kesif','🔭 İzci gönder · 1 gün','50 akçe. Yardım ordusunun gücünü ve varış gününü öğrenirsin.'],
-  ...(K.yardimDurum==='yolda'?[['karsila','⚔ Yardım ordusunu karşıla','Beklemeden arazide meydan savaşı. Önceden gidersen arazi avantajı sende.']]:[]),
-  ['siz','🌙 Gece gizlice sız',K.sizdi?'Bir kez denendi.':`İz sürme 200 ya da iz sürücü yoldaş (${sizOk?'var':'yok'}). Başarırsan surlar çok zayıflar.`],
-  ['rusvet','💰 Nöbetçilere rüşvet',K.rusvet?'Bir kez denendi.':`${fmt(K.garnizon*12)} akçe, hitabet 120.`],
-  ['teslim','🏳 Teslim ol çağrısı','Savunan ordunun dörtte birinden azsa ya da morali 25\'in altındaysa teslim olur.'],
-  ['kaldir','↩ Kuşatmayı kaldır','Şehre dönersin.']];
- return `<div class="win"><h3>❖ Kuşatma · ${esc(K.ad)}</h3>${scene('savas')}<div class="sec">
- <div class="sk"><span>Surlar</span><span class="bar"><i style="width:${K.sur}%;background:var(--muted)"></i></span><b>${Math.round(K.sur)}</b></div>
- <div class="sk"><span>Savunan</span><span class="bar"><i style="width:${Math.min(100,K.garnizon/K.ilk*100)}%;background:var(--red)"></i></span><b>${K.garnizon}</b></div>
- <div class="sk"><span>Moralleri</span><span class="bar"><i style="width:${K.moral}%"></i></span><b>${Math.round(K.moral)}</b></div>
- <div class="sk"><span>Kale erzakı</span><span class="bar"><i style="width:${Math.min(100,Math.max(0,K.yemek)/(26+bOf(K)*3)*100)}%;background:#c9a24a"></i></span><b>${kes||K.gun>5?Math.max(0,K.yemek)+' gün':'?'}</b></div>
- <div class="sk"><span>Kamp sağlığı</span><span class="bar"><i style="width:${Math.max(0,100-K.hast)}%;background:#6fd18a"></i></span><b>${Math.round(Math.max(0,100-K.hast))}</b></div>
- <p class="note">Senin ordun ${orduSay()} kişi (güç ≈${Math.round(orduGucHam())}), moral ${Math.round(S.asker.moral)}, erzak ${e||0} gün · kuşatmanın ${K.gun}. günü.</p>${yd}</div>
- ${sonHTML()}<div class="chips">${op.map(([k,a,n])=>`<button class="chip ${k==='kaldir'?'exit':''} ${k==='karsila'?'savasac':''}" data-a="kus" data-k="${k}" ${(k==='siz'&&K.sizdi)||(k==='rusvet'&&K.rusvet)||(k==='tahkim'&&K.tahkim)?'disabled':''}>${a}<small>${n}</small></button>`).join('')}</div>
- <div class="tx"><div class="log">${K.kayit.slice(0,5).map(x=>`<p>${esc(x)}</p>`).join('')}</div></div></div>`;};
+/* oyuncu bunu görmez: ekran oyun_45/47'dedir. Tarayıcısız test botu işleri bu düz listeden seçer */
+ const op=['hucum','koc','mancinik','top','abluka','tahkim','kesif',...(K.yardimDurum==='yolda'?['karsila']:[]),'siz','rusvet','teslim','kaldir'];
+ return `<div class="win"><h3>❖ Kuşatma · ${esc(K.ad)}</h3>${sonHTML()}<div class="chips">${op.map(k=>`<button class="chip" data-a="kus" data-k="${k}" ${(k==='siz'&&K.sizdi)||(k==='rusvet'&&K.rusvet)||(k==='tahkim'&&K.tahkim)?'disabled':''}>${k}</button>`).join('')}</div></div>`;};
 
 /* ---------------- MEYDAN SAVAŞI: zorlaştırma ---------------- */
 const _sbas=savasBaslat;savasBaslat=function(d){const r=_sbas.apply(this,arguments);
