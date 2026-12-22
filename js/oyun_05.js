@@ -336,10 +336,6 @@ Object.assign(SAHNE2,{
   return s;}
 });
 
-let ZEMIN_URL=null;
-function zeminURL(){if(ZEMIN_URL)return ZEMIN_URL;if(typeof ZEMIN_RAS_VERI==='undefined')return '';
- try{if(typeof atob==='function'&&typeof Blob!=='undefined'&&typeof URL!=='undefined'&&URL.createObjectURL&&typeof document!=='undefined'&&document.createElement){const v=ZEMIN_RAS_VERI,i=v.indexOf(','),mime=v.slice(5,v.indexOf(';')),b=atob(v.slice(i+1)),u=new Uint8Array(b.length);for(let k=0;k<b.length;k++)u[k]=b.charCodeAt(k);ZEMIN_URL=URL.createObjectURL(new Blob([u],{type:mime}));return ZEMIN_URL;}}catch(e){}
- ZEMIN_URL=ZEMIN_RAS_VERI;return ZEMIN_URL;}
 function girisSvg(){const f=n=>(+n).toFixed(1);
  const minare=(x,by,h,c)=>`<path d="M${x-1.3} ${by} V${by-h} H${x+1.3} V${by}Z" fill="${c}"/><path d="M${x-2} ${by-h*0.62} H${x+2} V${by-h*0.6} H${x-2}Z M${x-1.9} ${by-h*0.85} H${x+1.9} V${by-h*0.83} H${x-1.9}Z" fill="${c}"/><path d="M${x-1.4} ${by-h} Q${x-.6} ${by-h-5} ${x} ${by-h-9} Q${x+.6} ${by-h-5} ${x+1.4} ${by-h}Z" fill="${c}"/>`;
  const kubbe=(x,by,r,c)=>`<path d="M${x-r} ${by} Q${x-r} ${by-r*1.05} ${x} ${by-r*1.1} Q${x+r} ${by-r*1.05} ${x+r} ${by}Z" fill="${c}"/><path d="M${x} ${by-r*1.1} V${by-r*1.1-4}" stroke="${c}" stroke-width=".8"/>`;

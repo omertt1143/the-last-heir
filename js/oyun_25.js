@@ -21,6 +21,7 @@ const st=document.createElement('style');st.textContent=`
 .cv240l .chip small{display:block;opacity:.75;font-size:11px}.cv240l .chip.on{outline:2px solid var(--accent)}
 body.harTam .harwin .harkap{overflow:hidden!important;overflow:clip!important;touch-action:none;display:block!important}
 body.harTam .harkap svg{display:none!important}
+body.harTam .harhud{top:calc(env(safe-area-inset-top,0px) + 128px)!important;bottom:auto!important;flex-direction:column!important;right:8px}
 body.sd218kVar .harsheet,body.sd218kVar #sd218h{display:none!important}`;
 document.head.appendChild(st);
 try{const _r2=render;render=function(){const x=_r2.apply(this,arguments);try{document.body.classList.toggle('sd218kVar',!!document.getElementById('sd218k'));}catch(e){}return x;};}catch(e){}

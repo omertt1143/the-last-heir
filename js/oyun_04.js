@@ -767,7 +767,6 @@ const KRL_ANIT={
   return `<svg viewBox="0 -44 300 384" preserveAspectRatio="xMidYMid meet"><defs><linearGradient id="rgS" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></linearGradient></defs><ellipse cx="150" cy="332" rx="86" ry="11" fill="#000" opacity=".4"/><g class="rbody">${bacak}${etek}${govde}${kusak}${kol(114,aL,bL,sL,kl==='L')}${yuz}${kol(186,aR,bR,sR,kl==='R')}</g>${ok2}</svg>`;};
 })();
 
-let ZEMIN_C={k:null,s:''};
 const DENIZ_ORAN={};function denizOran(A,B){const key=A.x.toFixed(1)+','+A.y.toFixed(1)+'|'+B.x.toFixed(1)+','+B.y.toFixed(1);if(DENIZ_ORAN[key]!=null)return DENIZ_ORAN[key];return DENIZ_ORAN[key]=denizOran0(A,B);}
 function denizOran0(A,B){let n=0;for(let i=1;i<24;i++){const t=i/24;if(denizde(A.x+(B.x-A.x)*t,A.y+(B.y-A.y)*t))n++;}return n/23;}
 function yolBilgi(hedef){const yer=YER[hedef]&&!CITIES[hedef]?YER[hedef]:null,B=yer||CITIES[hedef],A=CITIES[S.sehir];let g=gunNokta(A,B);const deniz=denizOran(A,B)>=0.25;if(deniz)g=Math.max(1,Math.round(g*0.75));
@@ -1493,61 +1492,6 @@ function kilitIpucuHTML(sek){if(typeof CFG!=='undefined'&&CFG.hepsiAcik)return '
  return K?`<div class="chip kilitli" aria-disabled="true">🔒 ${K.ad}<small>${kilitKosul(K)}</small></div>`:'';}
 
 function binaKilit(b){return b==='mulk'?'emlak':b==='tuccar'?'tuccar':b==='demirci'?'demirci':b&&b.startsWith('m_')?'mekan':null;}
-/* ---- yeni harita zemini: boyalı kabartma resmi + vektör ayrıntılar ---- */
-function dunyaZeminCiz(){
- const pt=([lo,la])=>[HX(lo),HY(la)];const f=n=>n.toFixed(1);
- const yumusak=(p,kapali)=>{const q=p.map(pt);const m=(a,b)=>[(a[0]+b[0])/2,(a[1]+b[1])/2];
-  if(kapali){let d='M'+m(q[q.length-1],q[0]).map(f).join(' ');for(let i=0;i<q.length;i++){const n=q[(i+1)%q.length],o=m(q[i],n);d+=' Q'+f(q[i][0])+' '+f(q[i][1])+' '+f(o[0])+' '+f(o[1]);}return d+' Z';}
-  let d='M'+q[0].map(f).join(' ');for(let i=1;i<q.length-1;i++){const o=m(q[i],q[i+1]);d+=' Q'+f(q[i][0])+' '+f(q[i][1])+' '+f(o[0])+' '+f(o[1]);}const s=q[q.length-1];return d+' L'+f(s[0])+' '+f(s[1]);};
- const ras=zeminURL();
- const defs=`<defs>
- ${haritaSimgeDefs()}
- <radialGradient id="dz_vin" cx=".5" cy=".5" r=".72"><stop offset=".62" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#140a02" stop-opacity=".5"/></radialGradient>
- <linearGradient id="dz_isik" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff4d6" stop-opacity=".16"/><stop offset=".5" stop-color="#fff4d6" stop-opacity="0"/><stop offset="1" stop-color="#3a1e00" stop-opacity=".12"/></linearGradient>
- ${Object.keys(KUL_RENK).concat(['oyuncu']).map(k=>{const r=KUL_RENK[k]||'#f2c75c';return `<radialGradient id="dz_k_${k}"><stop offset="0" stop-color="${r}" stop-opacity=".26"/><stop offset=".6" stop-color="${r}" stop-opacity=".12"/><stop offset="1" stop-color="${r}" stop-opacity="0"/></radialGradient>`;}).join('')}
- </defs>`;
- const dz=DUNYA_DENIZ.map(d=>yumusak(d.pts,true));
- let s=defs+`<rect width="${HAR_W}" height="${HAR_H}" fill="#93a06a"/>`+dz.map(d=>`<path d="${d}" fill="#24587a"/>`).join('');
- if(ras)s+=`<image class="zras" href="${ras}" x="0" y="0" width="${HAR_W}" height="${HAR_H}" preserveAspectRatio="none"/>`;
- else s+=DUNYA_GOL.map(p=>`<path d="${yumusak(p,true)}" fill="#2f6a88"/>`).join('');
- s+=`<rect width="${HAR_W}" height="${HAR_H}" fill="url(#dz_isik)"/>`;
- s+=mevsimKatman();
- /* medeniyet etki alanları: hafif renk */
- s+=parselKatman(dz,DUNYA_ADA.map(p=>yumusak(p,true)));
- /* kıyı çizgisi: koyu ince hat + açık dalga çizgisi */
- s+=`<g fill="none" stroke-linejoin="round">${dz.map(d=>`<path d="${d}" stroke="#16384e" stroke-width=".38" opacity=".55"/><path d="${d}" stroke="#cfe6ee" stroke-width=".18" opacity=".35" transform="translate(.35 .35)"/>`).join('')}${DUNYA_ADA.map(p=>`<path d="${yumusak(p,true)}" stroke="#16384e" stroke-width=".3" opacity=".5"/>`).join('')}</g>`;
- /* koordinat ağı: çok hafif */
- let ag='';for(let lo=10;lo<=50;lo+=10)ag+=`<path d="M${f(HX(lo))} 0 V${HAR_H}"/>`;for(let la=35;la<=60;la+=5)ag+=`<path d="M0 ${f(HY(la))} H${HAR_W}"/>`;
- s+=`<g stroke="#fff3d0" stroke-width=".18" opacity=".18">${ag}</g>`;
- /* nehirler: koyu kenar + parlak su */
- const nh=NEHIRLER.map((p,i)=>[yumusak(p,false),i<14?0.75:0.5]);
- s+=`<g fill="none" stroke-linecap="round" stroke-linejoin="round">${nh.map(([d,w])=>`<path d="${d}" stroke="#1d4560" stroke-width="${w+0.35}" opacity=".55"/>`).join('')}${nh.map(([d,w])=>`<path d="${d}" stroke="#5f9ec0" stroke-width="${w}"/>`).join('')}${nh.map(([d,w])=>`<path d="${d}" stroke="#bfe2f0" stroke-width="${w*0.3}" opacity=".55"/>`).join('')}</g>`;
- /* bölge ve deniz adları */
- s+=DUNYA_YAZI.map(([t,lo,la,tur,fs,rot])=>{const x=f(HX(lo)),y=f(HY(la));const deniz=tur[0]==='d';
-  return `<text x="${x}" y="${y}" text-anchor="middle" font-size="${fs}" font-style="italic" font-family="Cinzel,Georgia,serif" letter-spacing="${deniz?1.4:1}" fill="${deniz?'#d6ecf6':'#2e1c08'}" opacity="${deniz?.8:.62}" paint-order="stroke" stroke="${deniz?'#0f2e44':'#f2e6c4'}" stroke-width="${deniz?.5:.45}" stroke-opacity="${deniz?.5:.55}"${rot?` transform="rotate(${rot} ${x} ${y})"`:''}>${t}</text>`;}).join('');
- /* pusula gülü */
- const px=22,py=166,yon=a=>`<path d="M0 -11 Q1.4 -3 0 0 Q-1.4 -3 0 -11Z" fill="#8a1f1f" transform="rotate(${a})"/><path d="M0 -11 Q1.4 -3 0 0Z" fill="#c94a3a" transform="rotate(${a})"/>`;
- s+=`<g transform="translate(${px} ${py})" opacity=".92"><circle r="9.5" fill="#f2e6c4" opacity=".55" stroke="#5a4422" stroke-width=".45"/><circle r="7" fill="none" stroke="#5a4422" stroke-width=".25"/>
-  ${[45,135,225,315].map(a=>`<path d="M0 -7 Q.9 -2 0 0 Q-.9 -2 0 -7Z" fill="#5a4422" transform="rotate(${a})"/>`).join('')}${[0,90,180,270].map(yon).join('')}<circle r="1.2" fill="#c9a24a" stroke="#3a2610" stroke-width=".25"/>
-  <text y="-12.4" text-anchor="middle" font-size="4" font-family="Cinzel,Georgia,serif" fill="#2a1a08" font-weight="bold" paint-order="stroke" stroke="#f2e6c4" stroke-width=".6">K</text></g>`;
- const gb=5.8*5;s+=`<g transform="translate(40 182)"><rect width="${gb}" height="1.8" rx=".9" fill="#f2e6c4" stroke="#3a2610" stroke-width=".35"/><rect width="${gb/2}" height="1.8" rx=".9" fill="#3a2610"/><text x="${gb+3}" y="1.9" font-size="3.6" font-family="Georgia,serif" font-style="italic" fill="#f2e6c4" paint-order="stroke" stroke="#2a1a08" stroke-width=".7">≈ 5 gün yol</text></g>`;
- /* başlık kartuşu: kıvrımlı tomar */
- s+=`<g transform="translate(5 4)"><path d="M3 0 H63 Q66 0 66 3 V12 Q66 15 63 15 H3 Q0 15 0 12 V3 Q0 0 3 0Z" fill="#f2e6c4" opacity=".92" stroke="#5a4422" stroke-width=".55"/><path d="M5 1.8 H61 Q64.2 1.8 64.2 5 V10 Q64.2 13.2 61 13.2 H5 Q1.8 13.2 1.8 10 V5 Q1.8 1.8 5 1.8Z" fill="none" stroke="#a8823a" stroke-width=".35"/>
-  <text x="33" y="7.3" text-anchor="middle" font-size="4.8" font-family="Cinzel,Georgia,serif" fill="#3a2610" font-weight="bold">Memâlik-i Âlem</text><text x="33" y="11.6" text-anchor="middle" font-size="3.1" font-family="Georgia,serif" font-style="italic" fill="#5a4422">Dünya ülkeleri · H. 957 / M. 1550</text></g>`;
- s+=`<rect width="${HAR_W}" height="${HAR_H}" fill="url(#dz_vin)"/><rect x=".8" y=".8" width="${HAR_W-1.6}" height="${HAR_H-1.6}" rx="1.5" fill="none" stroke="#c9a24a" stroke-width="1.4"/><rect x="2.5" y="2.5" width="${HAR_W-5}" height="${HAR_H-5}" rx="1" fill="none" stroke="#2a1a08" stroke-width=".45"/>`;
- return s;}
-/* mevsimler: kar örtüsü yukarıdan iner, renkler değişir */
-function mevsimKatman(){const a=ayNo();
- let s='<defs><linearGradient id="mvkar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6f9fc" stop-opacity=".88"/><stop offset=".55" stop-color="#eef3f8" stop-opacity=".72"/><stop offset=".85" stop-color="#e8eef4" stop-opacity=".35"/><stop offset="1" stop-color="#e8eef4" stop-opacity="0"/></linearGradient>'+
- ['#6aa84a','#c8762a','#d8b050','#f2f6fa'].map((r,i)=>`<radialGradient id="mvr${i}"><stop offset="0" stop-color="${r}" stop-opacity="1"/><stop offset=".7" stop-color="${r}" stop-opacity=".4"/><stop offset="1" stop-color="${r}" stop-opacity="0"/></radialGradient>`).join('')+'</defs>';
- const kar=[46,47,52,58,64,64,64,64,64,63,54,48][a];
- if(kar<62){const h=HY(kar);s+=`<path d="M0 0 H${HAR_W} V${(h-3).toFixed(1)} ${Array.from({length:17},(_,i)=>{const x=HAR_W-(i+1)*HAR_W/17;return `Q${(x+HAR_W/34).toFixed(1)} ${(h+((i*37)%7)-1).toFixed(1)} ${x.toFixed(1)} ${(h-2+((i*53)%5)).toFixed(1)}`;}).join(' ')} Z" fill="url(#mvkar)"/>`;}
- const E=(lo,la,rx,ry,i,op)=>`<ellipse cx="${HX(lo).toFixed(1)}" cy="${HY(la).toFixed(1)}" rx="${rx}" ry="${ry}" fill="url(#mvr${i})" opacity="${op}"/>`;
- if(a<=1||a===11)s+=E(36,39.5,70,22,3,.4)+E(46,38,40,18,3,.36)+E(24,43,30,14,3,.28);
- if(a>=2&&a<=4)s+=E(30,40,90,30,0,.26)+E(20,44,60,24,0,.24)+E(10,46,50,24,0,.2)+E(48,36,40,18,0,.18);
- if(a>=5&&a<=7)s+=E(36,35,110,26,2,.26)+E(16,39,70,20,2,.2);
- if(a>=8&&a<=10)s+=E(14,50,90,34,1,.34)+E(30,52,60,26,1,.28)+E(40,55,50,22,1,.24)+E(30,40,50,18,2,.18);
- return s;}
 
 /* ---- harita simgeleri: kuş bakışı şehirler, köyler, ordular, özel yerler ---- */
 const F2=n=>(+n).toFixed(2);

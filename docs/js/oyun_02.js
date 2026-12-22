@@ -687,7 +687,6 @@ function binaSvg(k){
   return `<g class='bld' data-b='${b}'><ellipse cx='${cx}' cy='${y+h+2}' rx='${w/2+4}' ry='4' fill='#000' opacity='.25'/><rect x='${x}' y='${y+12}' width='${w}' height='${h-12}' fill='${wall}' stroke='#5a4422' stroke-width='1'/>${cat}${ek}${dor}${sahip}<text class='blbl' x='${cx}' y='${y+h+11}'>${AD[b]}</text></g>`;
  }).join('');
 }
-function dunyaZemin(){const k=Object.keys(CITIES).map(sahipOf).join(',')+'|'+ayNo();if(ZEMIN_C.k!==k)ZEMIN_C={k,s:dunyaZeminCiz()};return ZEMIN_C.s;}
 /* ================= GİRİŞ VE KARAKTER ================= */
 function adimlar(n){return `<div class="steps">${[0,1,2,3,4].map(i=>`<span class="${i<=n?'on':''}"></span>`).join('')}</div>`;}
 function bonusHarita(){const o={};if(!S.civ)return o;const e=CIV_EK[S.civ.k];Object.entries(e.beceri).forEach(([k,v])=>o[k]=(o[k]||0)+v);Object.entries((HOME_EK[S.dogum]||{beceri:{}}).beceri).forEach(([k,v])=>o[k]=(o[k]||0)+v);return o;}
