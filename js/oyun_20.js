@@ -826,7 +826,10 @@ function siraKontrol(){try{
  const all=PASIF.concat(AKTIF).map(id=>document.getElementById(id)).filter(Boolean);
  all.forEach(e=>{if(!e.isConnected)kuyruk=kuyruk.filter(x=>x!==e);});
  const acikA=AKTIF.map(id=>document.getElementById(id)).filter(e=>e&&!e.classList.contains('q203')&&gorunur(e));
- const pas=PASIF.map(id=>document.getElementById(id)).filter(Boolean);
+ /* düellonun "duruşu oku" kartı düellonun kendisidir: kuyruğa girmez, düello sürerken hemen görünür; düello bitince kalmaz */
+ const dk=document.getElementById('tk191');const dkDuel=!!(dk&&dk.querySelector('.dr195'));
+ if(dkDuel){if(S&&S.duello&&!S.duello.bitti){dk.classList.remove('q203');kuyruk=kuyruk.filter(x=>x!==dk);}else{kuyruk=kuyruk.filter(x=>x!==dk);dk.remove();}}
+ const pas=PASIF.map(id=>document.getElementById(id)).filter(e=>e&&!(dkDuel&&e===dk));
  const mod=appModal();
  let goster=null;
  if(!acikA.length&&!mod){goster=pas.find(e=>!e.classList.contains('q203')&&gorunur(e))||null;
@@ -872,7 +875,7 @@ function tekYap(w,lim){const sig=()=>w.getBoundingClientRect().bottom<=lim+2;con
   /* yalnız yazıdan oluşan uzun günlükler: sığan kadarı */
   const g=T.G[i]||{el:[]},N=g.el.filter(e=>e!==g.h);if(N.length>6&&N.every(e=>e.matches('p'))){let n=0;while(N.length&&!sig()){N.pop().classList.add('sk291h');n++;}if(sig())return true;}}
  w.classList.add('tek2','teky');if(merdiven([1,.94,.88,.82]))return true;z(1);w.classList.add('tekk');if(merdiven([1,.94,.88,.82,.76,.7,.65,.6,.55]))return true;return false;}
-document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-sk291]');if(!b)return;ev.preventDefault();ev.stopPropagation();UI.sek291=UI.sek291||{};UI.sek291[anahtar()]=+b.dataset.sk291;const w=b.closest('.win');if(w)w.__tek=null;sayfala(true);},true);
+document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-sk291]');if(!b)return;ev.preventDefault();ev.stopPropagation();UI.sek291=UI.sek291||{};UI.sek291[anahtar()]=+b.dataset.sk291;const w=b.closest('.win');if(w)w.__tek=null;if(S&&S.ekran!=='oyun'){render();return;}/* oluşturma ekranlarında bölümleri sayfala değil, yeniden çizim açar */sayfala(true);},true);
 /* oyunun kendi sekme çubukları: 2 seçenek → içerik + düğme; 3 ve fazlası → düğmeli menü, içeride yalnız ‹ Geri */
 const SMQ='.hansek3,.pzkat,.dukslot,.segtile:has(>[data-a="silahKat"]),.segtile.wrap:has(>[data-a="krl"])';
 function sekmeBar(w){const yer=[S.sehir,S.panel,UI.sekme].join('|');if(UI.smy!==yer){UI.smy=yer;UI.smk=null;UI.sma=0;}

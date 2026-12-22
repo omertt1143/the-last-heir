@@ -355,7 +355,7 @@ document.addEventListener('click',ev=>{
  if(a==='hanciKapat'){if(!window.zsKapat('hanci'))return;S.hanciKonus=null;kaydet();render();return;}
  if(a==='ruyaSor'){S.ruya={asama:1};kaydet();render();return;}
  if(a==='ruyaUyan'){S.ruya=null;S.son={metin:'Ter içinde uyandın. Han sessiz, ocak sönmüş. Ama içinde yeni bir ateş var: yalnız intikam değil, bütün dünyayı avucuna almak. Yaşlı adamın sesi hâlâ kulağında.',chg:[]};gunlukYaz('Handa bir rüya gördün: ileride olacağın kişi seni dünyanın hâkimi olacağına müjdeledi.');kaydet();render();return;}
- if(a==='arenaGir'){arenaAdla();const i=+b.dataset.i,r=ARENA[i];if(S.yaraliGun&&S.gun<S.yaraliGun){S.son={metin:'Yaraların daha iyileşmedi; arena hekimi seni geri çevirdi.',chg:[]};render();return;}if(S.itibar<r.itibar||S.para<5)return;if(!enerjiHarca('duello'))return;S.para-=5;duelloBaslat({tip:'arena',ad:r.ad,hasar:[12,24,40][i],sure:[4,3.2,2.5][i],ek:[0,2,4][i],odul:r.odul,nm:r.nm});kaydet();render();window.scrollTo(0,0);return;}
+ if(a==='arenaGir'){arenaAdla();const i=+b.dataset.i,r=ARENA[i];if(S.yaraliGun&&S.gun<S.yaraliGun){S.son={metin:'Yaraların daha iyileşmedi; arena hekimi seni geri çevirdi.',chg:[]};render();return;}if(S.itibar<r.itibar||S.para<5)return;if(!enerjiHarca('duello'))return;S.para-=5;duelloBaslat({tip:'arena',ad:r.ad,hasar:[12,24,40][i],sure:[4,3.2,2.5][i],ek:[0,2,4][i],odul:r.odul,nm:r.nm,giris:5});kaydet();render();window.scrollTo(0,0);return;}
  if(a==='duello'){duelloCevap(b.dataset.k);return;}
  if(a==='duelloKapat'){duelloKapat();return;}
  if(a==='duelloTeslim'){duelloTeslim();return;}
@@ -558,7 +558,9 @@ document.addEventListener('keydown',e=>{if(e.key==='Enter'&&S&&S.ekran==='kimlik
  const yasU=(u,a)=>Math.floor(u.yas0+((a!=null?a-15:(S.gun||0)/365)));
  const yasUX=(u)=>Math.floor(u.yas0+(S.ekran==='oyun'?(S.gun||0)/365:0));
  const pg=u=>{const g=S.gorunum||{},aa=yasUX(u);const kad=u.cins==='k';return {tip:kad?(aa>=45?'dul':'kiz'):(aa>=62?'hanci':'delikanli'),kul:S.civ?S.civ.k:'osm',seed:'soy-'+S.ad+u.id,ten:g.ten,sac:u.rol==='dede'||aa>=55?undefined:(u.rol==='kardes'?g.sac:undefined),goz:u.rol==='kardes'?g.goz:undefined,yas:aa,uid:'sy'+u.id,ruh:'notr',sakal:undefined};};
- const por=(u,a)=>{try{const o=pg(u);if(a!=null)o.yas=yasU(u,a);return portre(o);}catch(e){return '';}};
+ const por=(u,a)=>{try{const o=pg(u);if(a!=null)o.yas=yasU(u,a);if(o.yas<14&&window.__cocukImg){const c=window.__cocukImg({yas:o.yas,kul:o.kul,cins:u.cins,seed:o.seed});if(c)return c;}return portre(o);}catch(e){return '';}};
+ /* küçük kardeşin mesleği yaşına göre: bebek / çocuk, büyüyünce asıl işi */
+ const isU=(u,y)=>y<4?'bebek':y<12?'çocuk':u.meslek;
  const uAd=(r)=>{const L=(S.soy&&S.soy.uyeler)||[];const u=L.find(x=>x.rol===r);return u?u.ad:null;};
  /* ---- çocukluk aşamaları ---- */
  function asamaKur(){const k=S.koken,K=kokenOf(k),U=(S.soy&&S.soy.uyeler)||[],b=uAd('baba')||'komşun',a=uAd('anne')||'komşun',k1=uAd('kardes')||'komşunun oğlu';const T=s=>s.replace(/\{(baba|anne)\}'n[ıi]n/g,(m,x)=>{const n=uAd(x);return n?window.ekTR(n,'in'):'komşunun';}).replace(/\{baba\}/g,b).replace(/\{anne\}/g,a).replace(/\{k1\}/g,k1);
@@ -619,8 +621,9 @@ document.addEventListener('keydown',e=>{if(e.key==='Enter'&&S&&S.ekran==='kimlik
   S.hayat=S.hayat||[];S.hayat.push({yas:a.yas,m:s.m});
   S.asama++;if(S.asama>=ASAMALAR.length)S.ekran='hikaye';render();window.scrollTo(0,0);}
  /* ---- ekranlar ---- */
- const stepBar=(n)=>`<div class="steps">${[0,1,2,3,4].map(i=>`<span class="${i<=n?'on':''}"></span>`).join('')}</div>`;
- function uKart(u,a){const yy=a!=null?yasU(u,a):yasUX(u);if(yy<0)return '';return `<div class="uk"><div class="up">${por(u,a)}</div><b>${esc(u.ad)}</b><span class="note">${rolAd[u.rol].replace('Baban','Baba').replace('Annen','Anne').replace('Kardeşin','Kardeş').replace('Dedenin',u.cins==='k'?'Nine':'Dede')} · ${yy}</span><small>${esc(u.meslek)}</small></div>`;}
+ /* adım çubuğu öteki oluşturma ekranlarıyla aynı: 6 adım (medeniyet, karakter, aile, çocukluk, hikâye, hazır) */
+ const stepBar=(n)=>`<div class="steps">${[0,1,2,3,4,5].map(i=>`<span class="${i<=n+1?'on':''}"></span>`).join('')}</div>`;
+ function uKart(u,a){const yy=a!=null?yasU(u,a):yasUX(u);if(yy<0)return '';return `<div class="uk"><div class="up">${por(u,a)}</div><b>${esc(u.ad)}</b><span class="note">${rolAd[u.rol].replace('Baban','Baba').replace('Annen','Anne').replace('Kardeşin','Kardeş').replace('Dedenin',u.cins==='k'?'Nine':'Dede')} · ${yy}</span><small>${esc(isU(u,yy))}</small></div>`;}
  window.ekranKoken=function(){const sec=S.koken,K=kokenOf(sec);
   const YOLU={esnaf:'⚖ Kervan yolu · ticaret, atölye',tuccar:'⚖ Kervan yolu · ticaret, kervan',asker:'⚔ Kılıç yolu · arena, asker, haydut',alim:'🏛 Saray yolu · lord, divan',dusmus:'🏛 Saray yolu · lord, tımar',oksuz:'🕯 Sokak yolu · arka sokak, çete'};
   const lst=KOKEN.filter(x=>YOLU[x.k]).map(x=>{const on=sec===x.k;return `<button class="chip kd200 ${on?'on':''}" data-a="koken" data-k="${x.k}">${x.ik} ${x.ad}<em>${YOLU[x.k]}</em><small>${x.tanim}</small></button>`;}).join('');
@@ -641,7 +644,10 @@ document.addEventListener('keydown',e=>{if(e.key==='Enter'&&S&&S.ekran==='kimlik
   return `${stepBar(3)}<div class="win"><h3>❖ Hikâyen</h3>${scene('kapi')}<div class="tx"><p>${esc(S.ad)}, ${ekle(sh,'da')} doğdun. ${esc(b.ad)} ${esc(b.meslek)}, ${esc(a.ad)} ${esc(a.meslek)}.${n?` ${n} kardeşinle birlikte büyüdün.`:' Evin tek çocuğuydun.'} Bugün on beş yaşındasın ve ilk kez kendi yolunu seçiyorsun. Cebinde ${para} akçe var; ailen her zaman ${ekle(sh,'da')} seni bekleyecek.</p><p class="muted">İlk adımını nerede atacaksın?</p></div>
   <div class="chips"><button class="chip" data-a="yer" data-y="han">🏚 ${c.han} · ${sh}<small>Ucuz, kalabalık; kervancılar ve tüccarlar burada konuşur.</small></button>
   <button class="chip" data-a="yer" data-y="merkez">🏛 ${c.merkez} · ${sh}<small>Şehrin kalbi; pazar ve lordun salonu birkaç adım ötede.</small></button></div></div>`;};
- const _eo=ekranOzet;ekranOzet=function(){let h=_eo.apply(this,arguments);try{const K=kokenOf(S.koken||'oksuz');const U=(S.soy&&S.soy.uyeler)||[];
+ const _eo=ekranOzet;ekranOzet=function(){/* ailenin beceri katkısı (oyuna başlarken eklenir) özette de görünsün */
+  let h,kb={};try{const K0=kokenOf(S.koken||'oksuz');if(K0&&!K0.oksuz&&!(S.soy&&S.soy.basladi))kb=K0.beceri||{};}catch(e){}
+  for(const k in kb)S.beceri[k]=(S.beceri[k]||0)+kb[k];try{h=_eo.apply(this,arguments);}finally{for(const k in kb)S.beceri[k]-=kb[k];}
+  try{const K=kokenOf(S.koken||'oksuz');const U=(S.soy&&S.soy.uyeler)||[];
   const ek=`<div class="sec"><h4>${K.ik} ${K.ad}</h4>${U.length?`<div class="ukizg">${U.map(u=>uKart(u,15)).join('')}</div>`:'<p class="note">Ailen yok; yalnızsın.</p>'}<h4>Hayat çizgin</h4><div class="hayat">${(S.hayat||[]).map(x=>`<div><b>${x.yas}</b><span>${esc(x.m)}</span></div>`).join('')}</div></div>`;
   h=h.replace('<div class="sec"><h4>Başlangıç becerileri</h4>',ek+'<div class="sec"><h4>Başlangıç becerileri</h4>').replace('Para: 400 akçe',`Para: ${K.oksuz?340:220+K.para} akçe`);}catch(e){}return h;};
  /* eylemler (oluşturma ekranları): yakalama aşamasında */
@@ -682,7 +688,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Enter'&&S&&S.ekran==='kimlik
   if(!U.length)h+=`<p class="note">Ailen yok; yalnızsın. Bir gün kendi ailen olacak.</p>`;
   else{h+=`<p class="note">Ev: ${CITIES[S.soy.ev].ad}${S.sehir===S.soy.ev?' · şu an evdesin':''}</p>`;
    if(S.soy.olay){const o=OLAY.find(x=>x.k===S.soy.olay.k),u=U.find(x=>x.id===S.soy.olay.u);if(o&&u)h+=`<div class="soyolay"><b>📜 Ailenden haber</b><p>${esc(o.m(u))}</p><div class="chips">${o.s.map((s,i)=>`<button class="chip" data-a="soy" data-t="olay" data-i="${i}">${s[0]}</button>`).join('')}</div></div>`;}
-   h+=`<div class="soyliste">${U.map(u=>{const y=yasUX(u);const kd=u.hayatta?'':' olu';return `<div class="soyu${kd}"><div class="up">${por(u)}</div><div class="ub"><b>${esc(u.ad)}</b> <span class="note">${rolAd[u.rol].replace('Baban','Baba').replace('Annen','Anne').replace('Kardeşin','Kardeş').replace('Dedenin',u.cins==='k'?'Nine':'Dede')} · ${y} yaşında${u.hayatta?'':' · vefat etti'}</span><br><span class="note">${esc(u.meslek)}</span>${u.hayatta?`<div class="sk"><span>Sağlık</span>${bar(u.saglik,u.saglik<40?'#e05a4a':'')}<b>${Math.round(u.saglik)}</b></div><div class="sk"><span>Bağ</span>${bar(u.iliski,'#d9a441')}<b>${Math.round(u.iliski)}</b></div>
+   h+=`<div class="soyliste">${U.map(u=>{const y=yasUX(u);const kd=u.hayatta?'':' olu';return `<div class="soyu${kd}"><div class="up">${por(u)}</div><div class="ub"><b>${esc(u.ad)}</b> <span class="note">${rolAd[u.rol].replace('Baban','Baba').replace('Annen','Anne').replace('Kardeşin','Kardeş').replace('Dedenin',u.cins==='k'?'Nine':'Dede')} · ${y} yaşında${u.hayatta?'':' · vefat etti'}</span><br><span class="note">${esc(isU(u,y))}</span>${u.hayatta?`<div class="sk"><span>Sağlık</span>${bar(u.saglik,u.saglik<40?'#e05a4a':'')}<b>${Math.round(u.saglik)}</b></div><div class="sk"><span>Bağ</span>${bar(u.iliski,'#d9a441')}<b>${Math.round(u.iliski)}</b></div>
    <div class="soybtn"><button class="mini" data-a="soy" data-t="mektup" data-i="${u.id}" ${S.gun-u.mek<10?'disabled':''}>✉ Mektup${S.gun-u.mek<10?' ('+(10-(S.gun-u.mek))+' gün)':''}</button><button class="mini" data-a="soy" data-t="para" data-i="${u.id}">💰 50 akçe</button>${S.sehir===S.soy.ev?`<button class="mini" data-a="soy" data-t="ziyaret" data-i="${u.id}" ${S.gun-(u.zyr||-99)<5?'disabled':''}>🏠 Ziyaret</button>`:''}</div>`:''}</div></div>`;}).join('')}</div>`;}
   const hy=(S.hayat||[]);if(hy.length)h+=`<details class="hayatd"><summary>Hayat çizgin</summary><div class="hayat">${hy.map(x=>`<div><b>${x.yas}</b><span>${esc(x.m)}</span></div>`).join('')}${(S.soy.gecmis||[]).map(x=>`<div><b>${Math.floor(x.gun/365)+15}</b><span>${esc(x.m)}</span></div>`).join('')}</div></details>`;
   return h;}catch(e){return '';}}
