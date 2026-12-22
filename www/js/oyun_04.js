@@ -105,7 +105,7 @@ function yerSec(k){const O=S.yerOlay,Y=YER[O.id],a=S.aktif;if(!O||!a)return null
  if(k==='calis'){gunIsle();S.para+=10;kazan('zanaat',6);return bitti('Bütün gün kazma salladın, cevher taşıdın. Akşam 10 akçe ve nasırlı ellerle döndün.');}
  return null;}
 function kampGanimet(){const a=S.aktif;if(!a||!a.kampSaldiri)return '';const Y=YER[a.kampSaldiri];a.kampSaldiri=null;if(!Y)return '';if(Y.tur==='cete'){const para=Y.sayi*4;S.para+=para;ceteSil(Y.id);return ` Çete dağıldı; geride bıraktıkları ${para} akçelik yağma senin oldu.`;}S.yerGun=S.yerGun||{};S.yerGun[Y.id]=S.gun;
- const para=Y.sayi*6,g=rnd(['kumas','ipek','kolye','sarap','deri']);S.para+=para;S.stok[g]=(S.stok[g]||0)+2;itibarEkle(Math.max(3,Math.round(Y.sayi*0.8/namBolen())));
+ const para=Y.sayi*6,g=rnd(['kumas','ipek','kolye','sarap','deri']);S.para+=para;S.stok[g]=(S.stok[g]||0)+2;itibarEkle(5);/* savaşın namı savasBitir'de verildi */
  S.lordIliski[Y.c]=clamp((S.lordIliski[Y.c]||0)+5,0,100);return ` Kampı yaktın! Çadırlardan ${para} akçe ve 2 ${MALLAR[g].ad.toLowerCase()} çıktı; ${ekle(CITY_EK[Y.c].lord,'in')} gözünde değerin arttı.`;}
 /* açlık ve can */
 function aclikGun(){S.can=Math.max(0,(S.can??100)-8);let m='Erzak bitti; açlık çekiyorsunuz.';
@@ -1418,7 +1418,7 @@ function duelloBitir(z){const d=S.duello,p=snap();d.bitti=true;d.zafer=z;let m;
  else if(d.tip==='ogrreis'){if(z){kazan('dovus',12);itibarEkle(5);S.say=S.say||{};S.say.haydut=(S.say.haydut||0)+1;m=`${d.ad} toza düştü; adamları dağılıp kaçtı.`;}else{kazan('dovus',6);m=`${d.ad} seni yere serdi; ama köylüler yetişince haydutlar kaçtı.`;}}
  else if(d.tip==='turnuva'){m=turnuvaSonuc(z);}
  else if(d.tip==='arena'){if(z){S.para+=d.odul;itibarEkle(d.nm);kazan('dovus',16);m=`${d.ad} yere serildi! ${d.odul} akçe ödül aldın.`;}else{kazan('dovus',8);m=`${d.ad} seni yendi. Ders aldın, giriş ücreti gitti.`;}S.arenaLog.unshift(m);S.arenaLog=S.arenaLog.slice(0,6);}
- else{if(z){kazan('dovus',18);itibarEkle(Math.max(2,Math.round(d.sayi*0.6/namBolen())));m=`Reis ${d.ad} toza düştü; adamları dağılıp kaçtı.`+hayduttanZafer();}else{const k=Math.max(5,Math.round(S.para*0.15));S.para=Math.max(0,S.para-k);kazan('dovus',6);m=`Reise yenildin. Seni soyup bıraktılar: ${k} akçe gitti.`;}}
+ else{if(z){kazan('dovus',18);itibarEkle(Math.max(2,Math.round(zaferNam(d.sayi)/namBolen())));m=`Reis ${d.ad} toza düştü; adamları dağılıp kaçtı.`+hayduttanZafer();}else{const k=Math.max(5,Math.round(S.para*0.15));S.para=Math.max(0,S.para-k);kazan('dovus',6);m=`Reise yenildin. Seni soyup bıraktılar: ${k} akçe gitti.`;}}
  d.sonMetin=m;d.chg=fark(p);}
 function duelloKapat(){const d=S.duello;clearTimeout(DUEL_T2);clearTimeout(DUEL_A);S.duello=null;
  if(d.tip==='ogretici'||d.tip==='ogrreis'){if(S.ogretici){S.ogretici.sonuc=d.sonMetin;if(d.tip==='ogretici')ogrIleri();}kaydet();render();window.scrollTo(0,0);return;}

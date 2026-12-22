@@ -183,7 +183,7 @@ function encSec(k){const e=S.enc;let m;
   if(k==='konus_eski'){const need=40+e.sayi*2;if(S.beceri.hitabet>=need){itibarEkle(5*(1));kazan('hitabet',10);m=`Sözlerin ${ekTR(e.ad,'yi')} yumuşattı; yol açıldı.`;}else{const k2=Math.min(S.para,5);S.para-=k2;kazan('hitabet',4);m=`Konuşma tutmadı. Seni itip kakıp ${k2} akçeni aldılar.`;}}
   else if(k==='savas'){S.enc=null;savasBaslat({ad:e.ad,sayi:e.sayi});return null;}
   else if(k==='reis'){S.enc=null;duelloBaslat({tip:'reis',ad:e.ad,sayi:e.sayi,hasar:16+Math.round(e.sayi/3),sure:3.5,ek:Math.floor(e.sayi/12)});return null;}
-  else if(k==='tek'){if(kisiselGuc()>=e.sayi*3){kazan('dovus',14);itibarEkle(Math.max(1,Math.round(e.sayi*0.6/namBolen())));m=`Kılıcını çektin; ilk ikisi düşünce ötekiler dağıldı.`+hayduttanZafer();}else{const k2=Math.max(5,Math.round(S.para*0.15));S.para=Math.max(0,S.para-k2);kazan('dovus',6);m=`Tek başına baş edemedin. Dövülüp soyuldun: ${k2} akçe gitti.`;}}
+  else if(k==='tek'){if(kisiselGuc()>=e.sayi*3){kazan('dovus',14);itibarEkle(Math.max(1,Math.round(zaferNam(e.sayi)/namBolen())));m=`Kılıcını çektin; ilk ikisi düşünce ötekiler dağıldı.`+hayduttanZafer();}else{const k2=Math.max(5,Math.round(S.para*0.15));S.para=Math.max(0,S.para-k2);kazan('dovus',6);m=`Tek başına baş edemedin. Dövülüp soyuldun: ${k2} akçe gitti.`;}}
   else if(k==='kac'){gunIsle();m=`${CETE.reis} arkandan kahkaha attı. Daha güçlü dönmeye yemin ederek yoluna devam ettin.`;}
   else{const h=Math.min(S.para,Math.max(5,Math.min(60,Math.round(S.para*0.08))));S.para=Math.max(0,S.para-h);m=`${h} akçe harçlık verdin; haydutlar yol verdi.`;}
  }else{
@@ -197,8 +197,10 @@ function encSec(k){const e=S.enc;let m;
 }
 
 /* ================= ÇADIRDAN MUHAREBE ================= */
+/* zaferin namı: ilk 60 kişi az, sonrası çok sayar; küçük haydut çeteleriyle nam atlanmaz */
+function zaferNam(n){return 0.3*Math.min(n,60)+0.6*Math.max(0,n-60);}
 function savasBitir(s){const sv=S.savas;sv.bitti=true;sv.sonuc=s;
- if(s==='zafer'){const gm=hayduttanZafer();if(gm)sv.kayit.push(gm.trim());const esir=Math.floor(sv.ilk*0.2);sv.esir=esir;sv.ganimet=sv.ilk*3;S.para+=sv.ganimet;sv.itibar=Math.max(2,Math.round(sv.ilk*0.6*clamp(sv.ilk/Math.max(1,sv.biz||1),0.2,1.5)/namBolen()));itibarEkle(sv.itibar);kazan('taktik',3);S.asker.moral=clamp(S.asker.moral+5,0,100);for(const t in S.ordu)S.tecrube[t]=(S.tecrube[t]||0)+Math.round(S.ordu[t]*Math.min(6,2+sv.ilk/10));sv.kayit.push('Askerlerin tecrübe kazandı; Ordu sekmesinden terfi ettirebilirsin.');if(esir)S.esirSecim={esir,kaynak:sv.dusman.ad};gunlukYaz(`${sv.dusman.ad} çetesini yendin.`);}
+ if(s==='zafer'){const gm=hayduttanZafer();if(gm)sv.kayit.push(gm.trim());const esir=Math.floor(sv.ilk*0.2);sv.esir=esir;sv.ganimet=sv.ilk*3;S.para+=sv.ganimet;sv.itibar=Math.max(2,Math.round(zaferNam(sv.ilk)*clamp(sv.ilk/Math.max(1,sv.biz||1),0.2,1.5)/namBolen()));itibarEkle(sv.itibar);kazan('taktik',3);S.asker.moral=clamp(S.asker.moral+5,0,100);for(const t in S.ordu)S.tecrube[t]=(S.tecrube[t]||0)+Math.round(S.ordu[t]*Math.min(6,2+sv.ilk/10));sv.kayit.push('Askerlerin tecrübe kazandı; Ordu sekmesinden terfi ettirebilirsin.');if(esir)S.esirSecim={esir,kaynak:sv.dusman.ad};gunlukYaz(`${sv.dusman.ad} çetesini yendin.`);}
  else if(s==='bozgun'){const k=askerKayipSv(Math.round(S.asker.sayi*0.35));const p=Math.round(S.para*0.1);S.para-=p;itibarEkle(-4);sv.kayit.push(`Ordun bozguna uğradı: ${k} asker kaçtı, ${p} akçe yağmalandı.`);gunlukYaz(sv.kus?'Yardım ordusu karşısında bozguna uğradın.':'Haydutlar karşısında bozguna uğradın.');}
  else if(s==='yenilgi'){itibarEkle(-8);const k=Math.round(S.para*0.2);S.para-=k;sv.kayit.push(`Ordun dağıldı; ${k} akçe yağmalandı.`);S.ordu={};orduSay();gunlukYaz(sv.kus?'Yardım ordusuna yenildin; kuşatma bozuldu.':'Haydutlara yenildin.');}
 }
