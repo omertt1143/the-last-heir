@@ -67,6 +67,11 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - Yol kesen haydut ekranı `oyun_38_haydut.js` (yalnız görünüm; seçenekleri eski `encHTML`'den okur). Reisin kılığı düellodakiyle aynıdır (`__dl30.kiyafet`).
 - Yol üstü yerlerin sahneleri `oyun_39_yolsahne.js`: eski `yerHTML`/`molaHTML`/`encHTML` çıktısındaki yazı ve düğmeleri okuyup dizer. Yeni seçenek eski ekrana eklenince kendiliğinden görünür.
 - Şehir içi sahneler `oyun_40_salon.js`: lordun salonu ve huzuru, handaki iş verenler, sarraf. `.diyalog` kutusunu oda sahnesine çevirir; düğmelerin `data-*` nitelikleri değişmez.
+- Meydan savaşı canlıdır (`S.savas`): `oyun_41_savas_harita.js` (7 büyük harita, engel kareleri; resimler `kart/savas/hrt_*.webp`), `oyun_42_savas_cizici.js` (WebGL),
+  `oyun_43_savas_akil.js` (düşman komutanı), `oyun_44_savas.js` (motor, ekran, oyuna bağlantı). Ödül ve sonuç yine `savasBitir`'den geçer; kayıp her dalga sonunda `kayipIsle()` ile işlenir ve kaydedilir.
+  Sahaya sığan asker `SIGAR`'da (açık harita 500, dar geçit 150). Fazlası dalga olur ya da bir figür birkaç asker sayılır. Telefon yetişemezse `KADEME` artar, figür azalır.
+  Denge `savasOku()`'da: birlik gücü (`ASKERLER.guc`), moral, taktik, erzak. Haydut ve 20 kişiden küçük düşman plansız saldırır, ordular komutanlıdır.
+  Eski emirli savaş (`oyun_05`…`oyun_26`) yalnız WebGL açılmazsa ve node testlerinde çalışır. Tarayıcıda sınamak için: `window.__canliSavas`.
 - Bir düğmede ekranı yalnız bir kez çiz. Yalnız düğme bulmak için gereken ara çizimde `window.__hafifCiz()` kullan (ekran ölçümü yapmaz).
 - `duelloCevap` içindeki bütün `render()` çağrıları hamle sonunda tek çizime iner (`window.__bekCiz`).
 - render sarmalarında ölçüm (`offsetHeight`, `getBoundingClientRect`, `scrollTop`) her çizimde pahalıdır; değişmediyse ölçme.
