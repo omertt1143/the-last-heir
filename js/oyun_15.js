@@ -132,7 +132,7 @@ for(let i=SEHIR_EK.length-1;i>=0;i--){try{if(/data-a="as9"/.test(SEHIR_EK[i]('is
 
 /* ---------- LORDUN SALONU: hanımlar burada, kiminle ne yaptığın belli ---------- */
 const EAD={tanis:'selamlaştınız',mektup:'mektup',hediye:'hediye',bulus:'gece buluşması',kes:'ayrıldınız'};
-PANEL_EK.push({k:'lord',yer:'son',f:()=>{const A=A9();if(!A||!window.__as9.hedefler)return '';let L=[];try{L=window.__as9.hedefler(S.sehir)||[];}catch(e){}if(!L.length)return '';
+PANEL_EK.push({k:'lord',yer:'son',f:()=>{const A=A9();if(!A||!window.__as9.hedefler)return '';let L=[];try{L=window.__as9.hedefler(S.sehir)||[];if(!window.__y152.hanimAcik(S.sehir))L=L.filter(t=>A.sv[t.key]&&A.sv[t.key].tanis);}catch(e){}if(!L.length)return '';
  return `<div class="chips">${L.map(t=>{const s=A.sv[t.key];const ad=s&&s.tanis?s.ad:'Bir hanım';const dur=!s||!s.tanis?'henüz tanışmadınız':`❤ ${s.gonul}${s.risk?' · risk %'+s.risk:''}${s.sonE?' · son: '+EAD[s.sonE.e]+', '+gunOnce(s.sonE.g):''}`;return `<button class="chip" data-a="as9" data-k="sev" data-key="${t.key}">🌹 ${esc(ad)}<small>${esc(t.kim)} · ${dur}</small></button>`;}).join('')}</div>`;}});
 /* evlenilebilir kişilerin düğmesi: adı, gönül, son görüşme */
 {const _kh=kisilerHTML;kisilerHTML=function(){let h=_kh.apply(this,arguments);try{h=h.replace(/(<button class="chip" data-a="sohbetAc" data-id="([^"]+)"[^>]*>)([\s\S]*?)<\/button>/g,(m,ac,id,ic)=>{const k=S.kisiler.find(x=>x.id===id);if(!k||!k.tanis)return m;const sm=ic.match(/<small>[\s\S]*<\/small>/);const ek=`❤ ${k.gonul}${k.son!=null&&k.son>0?' · son: '+gunOnce(k.son):''}`;return `${ac}💬 ${esc(k.ad)} · ${esc(k.kim)}<small>${ek}${sm&&/zaten|gerek/.test(sm[0])?' · '+sm[0].replace(/<\/?small>/g,''):''}</small></button>`;});}catch(e){}return h;};}

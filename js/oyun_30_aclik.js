@@ -1,5 +1,5 @@
 /* ADIM 30: Yolda açlık / parasızlık kaybı sağ üstte küçük küçük görünür.
-   Oyun mantığı değişmedi (aclikGun, gunIsle aynen çalışır); yalnız her günün kaybı ekranda gösterilir. */
+   Kural burada değildir (aclikGun oyun_04, parasızlık gunIsle oyun_02); yalnız her günün kaybı ekranda gösterilir. */
 (function(){
 if(typeof window==='undefined'||typeof document==='undefined'||window.__ac30)return;window.__ac30=1;
 var st=document.createElement('style');
@@ -15,7 +15,7 @@ try{var _g=gunIsle;gunIsle=function(){
   var o={ask:S.asker&&S.asker.sayi||0,can:S.can==null?100:S.can,yol:(S.yoldas||[]).length};acBayrak=false;
   var r=_g.apply(this,arguments);
   try{if(S.ekran==='oyun'){var ask=(S.asker&&S.asker.sayi||0),can=S.can==null?100:S.can,yol=(S.yoldas||[]).length;
-    var neden=acBayrak?'🍞':(S.para<=0?'💰':'');
+    var neden=acBayrak?'🍞':(S.para<=0||S.parasizGun===S.gun?'💰':'');
     if(neden){
       if(ask<o.ask)goster(neden+' −'+(o.ask-ask)+' asker');
       else if(yol<o.yol)goster(neden+' yoldaş ayrıldı');

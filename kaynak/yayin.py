@@ -16,6 +16,9 @@ for k in ('docs', 'www'):
     assert not eksik, f'{k}/sw.js listesinde yok: {eksik}'
     s, n = re.subn(r"const AD = 'tlh-[0-9a-f]+'", f"const AD = 'tlh-{surum}'", s); assert n == 1
     p.write_text(s, encoding='utf-8')
+for k in ('docs', 'www'):
+    eksik = [f for f in L if f'src="{f}' not in (kok/k/'index.html').read_text(encoding='utf-8')]
+    assert not eksik, f'{k}/index.html içinde yok: {eksik}'
 son = [m.end() for m in re.finditer(r'<script[^>]*src="js/[^"]+"[^>]*></script>', html)][-1]
 kod = ''.join('<script>' + (kok/f).read_text(encoding='utf-8').replace('</script', '<\\/script') + '</script>\n' for f in L)
 tek = re.sub(r'<script[^>]*src="js/[^"]+"[^>]*></script>', '', html[:son]) + kod + html[son:]

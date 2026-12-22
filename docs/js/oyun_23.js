@@ -643,7 +643,7 @@ const _r=render;render=function(){const x=_r.apply(this,arguments);try{if(!S||S.
  const pd=document.querySelector('#app .pzdur');if(pd&&S.panel==='pazar'&&!pd.querySelector('.gm234')){const o=oran(S.sehir);const k=sahipOf(S.sehir);const iz=(G().izin[k]||0)>S.gun;
   pd.insertAdjacentHTML('beforeend',` <span class="gm234" style="opacity:.8">· 🛃 ${o>0?`gümrük %${Math.round(o*100)}`:iz?'izin var':'gümrük yok'}</span>`);}
  if(S.panel==='lord'&&!document.querySelector('#app [data-gm234]')&&!(window.__ogr240&&window.__ogr240())&&!S.huzur){const k=sahipOf(S.sehir);if(!benimDevlet(k)){const w=document.querySelector('#app .win');const h=w&&w.querySelector('h3');const iz=(G().izin[k]||0)>S.gun;
-  if(h)h.insertAdjacentHTML('afterend',iz?`<p class="note" data-gm234="1">📜 ${KA(k)} geçiş iznin var: ${G().izin[k]-S.gun} gün</p>`:`<button class="chip" data-gm234="al" style="margin:4px 0;min-height:32px;padding:4px 10px;font-size:13px;width:auto">📜 Geçiş izni · 90 gün gümrüksüz</button>`);}}
+  if(h&&!UI.yasak)h.insertAdjacentHTML('afterend',iz?`<p class="note" data-gm234="1">📜 ${KA(k)} geçiş iznin var: ${G().izin[k]-S.gun} gün</p>`:`<button class="chip" data-gm234="al" style="margin:4px 0;min-height:32px;padding:4px 10px;font-size:13px;width:auto">📜 Geçiş izni · 90 gün gümrüksüz</button>`);}}
 }catch(e){}return x;};
 document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-gm234="al"]');if(!b)return;ev.preventDefault();ev.stopPropagation();S.son={metin:izinAl(S.sehir),chg:[]};try{kaydet();}catch(e){}render();},true);
 })();

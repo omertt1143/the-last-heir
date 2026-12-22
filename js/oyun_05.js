@@ -539,7 +539,7 @@ function ceteGun(){if(!S||S.ekran!=='oyun')return;S.ceteler=S.ceteler||[];const 
  if(!S.ceteIlk){S.ceteIlk=true;for(let i=0;i<3;i++){const C=ceteYeni(S.sehir,true);if(C)S.ceteler.push(C);}}
  S.ceteler=S.ceteler.filter(C=>hedefte(C.id)||(!C.olu&&S.gun-C.dog<C.omur));
  S.ceteler.forEach(C=>{if(hedefte(C.id))return;if(Math.random()<0.25){const a=Math.random()*6.283,nx=clamp(C.x+Math.cos(a)*1.2,8,312),ny=clamp(C.y+Math.sin(a)*1.2,22,184);if(!(typeof denizde==='function'&&denizde(nx,ny))){C.x=+nx.toFixed(2);C.y=+ny.toFixed(2);}}if(Math.random()<0.03&&C.sayi<60)C.sayi+=1+Math.floor(Math.random()*3);});
- while(S.ceteler.filter(C=>!C.olu).length<18){const kucukYakin=S.ceteler.filter(C=>!C.olu&&C.sayi<=12&&Math.hypot(C.x-CITIES[S.sehir].x,C.y-CITIES[S.sehir].y)<16).length<2;const C=ceteYeni(kucukYakin?S.sehir:null,kucukYakin);if(!C)break;S.ceteler.push(C);}
+ while(S.ceteler.filter(C=>!C.olu).length<65){const kucukYakin=S.ceteler.filter(C=>!C.olu&&C.sayi<=12&&Math.hypot(C.x-CITIES[S.sehir].x,C.y-CITIES[S.sehir].y)<16).length<2;const C=ceteYeni(kucukYakin?S.sehir:null,kucukYakin);if(!C)break;S.ceteler.push(C);}
  ceteSenkron();}
 function ceteSil(id){(S.ceteler||[]).forEach(C=>{if(C.id===id)C.olu=true;});if(S.hedefYer===id)S.hedefYer=null;ceteSenkron();}
 function ceteGoster(C){const kesif=S.beceri.izsurme>=100||S.yoldas.some(y=>y.uzm==='izsurme');return kesif?String(C.sayi):'~'+Math.max(5,Math.round(C.sayi/5)*5);}

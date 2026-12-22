@@ -482,17 +482,22 @@ function sokYarat(){
   S.sok.push({c,g,tip:'talep',son:S.gun+sure,bas:S.gun,metin:`${ekle(CITIES[c].ad,'de')} ${neden}: ${MALLAR[g].ad.toLowerCase()} aranıyor, fiyatı yükseliyor.`});}
  const s=S.sok[S.sok.length-1];if(s&&S.ekran==='oyun'&&s.c===S.sehir&&S.mod==='sehir')gunlukYaz('Çarşıda duyuldu: '+s.metin);
 }
+/* haritadayken parasızlık can ve asker götürür; şehirde ve öğretici sürerken götürmez */
+function yoldaDarlik(){return S.mod==='dunya'&&!(S.rp229z&&!S.rp229serbest);}
 /* Bir gün geçer: pazar, geçim, ordu ücreti ve erzak */
 function gunIsle(){if(S)enerjiYenile(12);akisGun();kervanGun();mulkGun();dunyaGun();yasGun();yoldasGun();emlakGun();iltizamGun();alacakGun();vakifGun();zaferKontrol();if((S.can??100)<100)S.can=Math.min(100,(S.can??100)+2);
  S.gun++;pazarGun();
  /* geçim */
  const esH=S.es&&S.kisiler.find(x=>x.id===S.es);const bedava=esH&&esH.tur==='han'&&esH.sehir===S.sehir&&S.mod==='sehir'&&!S.aktif;
- if(bedava){S.acGun=0;}else if(S.para>=GECIM){S.para-=GECIM;S.acGun=0;}else{S.para=0;S.acGun++;}
+ if(bedava){S.acGun=0;}else if(S.para>=GECIM){S.para-=GECIM;S.acGun=0;}else{S.para=0;S.acGun++;
+  /* yolda beş parasız: ikinci günden sonra can düşer (20'nin altına inmez) */
+  if(yoldaDarlik()&&S.acGun>=2&&(S.can??100)>20){S.can=Math.max(20,(S.can??100)-6);S.parasizGun=S.gun;}}
  /* ordu ve yoldaş ücreti (günlük) */
  const ucret=orduUcret()+S.yoldas.reduce((a,y)=>a+y.ucret,0);
  S.ucretKesir+=ucret;const ode=Math.floor(S.ucretKesir);
  if(ode>0){if(S.para>=ode){S.para-=ode;S.ucretKesir-=ode;}
-  else{S.ucretKesir=0;if(S.asker.sayi){S.asker.moral=clamp(S.asker.moral-6,0,100);gunlukYaz('Ücretler ödenemedi; askerler homurdanıyor.');}
+  else{S.ucretKesir=0;if(S.asker.sayi){S.asker.moral=clamp(S.asker.moral-6,0,100);gunlukYaz('Ücretler ödenemedi; askerler homurdanıyor.');
+    if(yoldaDarlik()){const k=Math.max(1,Math.ceil(S.asker.sayi*0.04));askerKayip(k);S.parasizGun=S.gun;gunlukYaz(`💰 Ücretini alamayan ${k} asker yolda seni bıraktı.`);}}
    if(S.yoldas.length){const y=S.yoldas.pop();gunlukYaz(y.ad+' maaşını alamadığı için ayrıldı.');toast(y.ad+' ayrıldı: maaş ödenmedi');}}}
  /* erzak: 1 çuval buğday 20 adam-gün */
  const p=partiSayi();

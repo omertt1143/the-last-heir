@@ -441,7 +441,9 @@ function sansHesap(e,kt,p){if(e.ozel)return {bas:0,kri:0,fel:0};const hit=(S.bec
 const baglilik=s=>s>100?'Sarayın kalbi · ulaşılmaz':s>=85?'Lorda çok sadık':s>=60?'Sadık':s>=35?'Mesafeli':'Küskün';
 const hediyeVar=()=>Object.keys(MALLAR).some(x=>MALLAR[x].kat==='hediye'&&(S.stok[x]||0)>0);
 function kalan(e){const g=YS().son[e.id];return g==null?0:Math.max(0,3-(S.gun-g));}
-function girisHTML(c){if(S.cins==='kadin'||!sahibi(c))return '';const L=esler(c);if(!L.length)return '';const ys=YS();const kap=ys.yasak[c]&&ys.yasak[c]>S.gun;
+/* saray hanımları: önce Saygın olmalı ve lordun güvenini (ilişki 40) kazanmalısın */
+const hanimAcik=c=>nam()>=2&&((S.lordIliski||{})[c]||0)>=40;
+function girisHTML(c){if(S.cins==='kadin'||!sahibi(c)||!hanimAcik(c))return '';const L=esler(c);if(!L.length)return '';const ys=YS();const kap=ys.yasak[c]&&ys.yasak[c]>S.gun;
  return `<div class="sec"><h4>🌙 Saray hanımları (gizli)</h4></div><p class="note">${esc(sahibi(c))}’ın sarayında ${L.length} hanım var. Her birinin lorda bağlılığı farklı; sadık olanı ikna etmek çok zor, küskün olanı daha kolay. Yakalanırsan bedeli ağırdır.</p><div class="chips"><button class="chip" data-a="krl" data-t="y152" data-k="ac" ${S.aktif||kap?'disabled':''}>🌙 Gizli görüşme ayarla<small>${kap?'Saraya girişin '+(ys.yasak[c]-S.gun)+' gün yasak':'Şans ve becerine bağlı; kritik başarı mümkün'}</small></button></div>`;}
 function yasakHTML(){const U=UI.yasak,c=U.c,L=esler(c),ys=YS();const kul=KUL(c);if(U.i!=null&&!L[U.i]){U.i=null;U.sonuc=null;}/* 161: liste değiştiyse eski seçim boşa düşmesin */
  let h=`<div class="win"><h3>🌙 Saray hanımları · ${esc(CITIES[c].ad)}</h3><div class="tx"><p class="muted">${esc(sahibi(c))}’ın sarayında hanımlara gizlice yaklaşmak büyük risktir. Şansın; hitabetin ve izsürme becerinle artar, hanımın lorda bağlılığıyla azalır.</p></div>`;
@@ -474,6 +476,8 @@ function dene(kt,pid){const U=UI.yasak;if(!U||U.i==null)return;const c=U.c,L=esl
  const chg=fark(p);if(t==='fel'){}S.son={metin:m,chg};U.sonuc={t,m,roll:r};kaydet();render();}
 const _pi=panelIcerik;PANEL_EK.push({k:'*',yer:'donustur',f:(k,h)=>{try{if(k==='lord'&&UI.yasak&&UI.yasak.c===S.sehir)return yasakHTML();}catch(e){if(window.console)console.error('y152',e);UI.yasak=null;}
  try{if(k==='lord'&&!UI.yasak){const sk=UI.sarSek||'huzur';const gir=nam()>=1||(S.kabulIzin&&S.kabulIzin[S.sehir]===S.gun);if(sk==='huzur'&&gir)h+=girisHTML(S.sehir);}}catch(e){if(window.console)console.error('y152g',e);}return h;}});
+/* kendi penceresi: salonun içine ikinci pencere olarak girmez */
+const _ph=panelHTML;panelHTML=function(){try{if(UI.yasak&&(S.panel!=='lord'||UI.yasak.c!==S.sehir))UI.yasak=null;if(UI.yasak)return yasakHTML();}catch(e){UI.yasak=null;}return _ph.apply(this,arguments);};
 const _k=krlTik;krlTik=function(a,b){if(a==='krl'&&b&&b.dataset&&b.dataset.t==='y152'){const d=b.dataset;
   if(d.k==='ac'){if(!S.aktif&&sahibi(S.sehir))UI.yasak={c:S.sehir,i:null,sonuc:null};render();return true;}
   if(d.k==='sec'){if(UI.yasak){UI.yasak.i=+d.n;UI.yasak.sonuc=null;}render();return true;}
@@ -482,7 +486,7 @@ const _k=krlTik;krlTik=function(a,b){if(a==='krl'&&b&&b.dataset&&b.dataset.t==='
   if(d.k==='kapat'){UI.yasak=null;render();return true;}
   return true;}
  return _k.apply(this,arguments);};
-window.__y152={esler,sansHesap,KISA,dene,yasakHTML};
+window.__y152={hanimAcik,esler,sansHesap,KISA,dene,yasakHTML};
 })();
 
 /* ================= ADIM 153: BLOK OKLARI BECERİYE BAĞLI (yeni başlayana nadiren, usta olunca sık) ================= */
