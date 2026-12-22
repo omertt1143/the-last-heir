@@ -469,7 +469,7 @@ function bak(){try{if(typeof S==='undefined'||!S)return;
  const basladi=S.mekan&&S.sehir!=null&&!S.yaratim;
  if(basladi&&faz<2){faz=2;setTimeout(()=>{ekle(OYUN);ekle(['kart/sehir/'+((S.civ&&S.civ.k)||'osm')+'.jpg']);ekle(SAVAS);ekle(['por/haydut_haydut.jpg','por/haydut_reis.jpg']);setTimeout(()=>ekle(ROL),4000);},800);}
  let k='';try{k=typeof SEHIR_KULTUR==='function'&&S.sehir!=null?SEHIR_KULTUR(S.sehir):(S.civ&&S.civ.k);}catch(e){}
- if(k&&k!==sonKul){sonKul=k;ekle(kulPor(k),true);ekle(['kart/sehir/'+k+'.jpg'],true);}
+ if(k&&k!==sonKul){sonKul=k;ekle(kulPor(k),true);ekle(['kart/sehir/'+k+'.jpg'],true);if(window.__yuz34)ekle(window.__yuz34.on(k).concat(['kart/asker/ask.webp']));}
 }catch(e){}}
 setTimeout(()=>{ekle(ILK,true);faz=1;},300);
 setInterval(bak,2500);
