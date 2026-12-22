@@ -91,25 +91,28 @@ function stubYol(ax,ay,bx,by){if(Math.hypot(bx-ax,by-ay)<.4||netMi(ax,ay,bx,by,f
   Rota.prototype.at=function(d){d=Math.max(0,Math.min(this.L,d));var i=1;while(i<this.c.length-1&&this.c[i]<d)i++;var a=this.p[i-1],b=this.p[i]||a,s=this.c[i]-this.c[i-1]||1,t=(d-this.c[i-1])/s;
     return{x:a[0]+(b[0]-a[0])*t,y:a[1]+(b[1]-a[1])*t,ang:Math.atan2(b[1]-a[1],b[0]-a[0]),sea:this.s?!!this.s[i-1]:false};};
 /* ---------- rota planı (oyunun düz çizgisi yerine pürüzsüz kara yolu) ---------- */
-function planRota(ox,oyy,tx,ty,hedefN,denizTercih){
-  var sN=enYakinDugum(ox,oyy),eN=hedefN!=null?{i:hedefN,d:Math.hypot(dugum[hedefN][0]-tx,dugum[hedefN][1]-ty)}:enYakinDugum(tx,ty);
+function yakinDugumler(x,y,k){var L=[];for(var i=0;i<dugum.length;i++)L.push({i:i,d:Math.hypot(dugum[i][0]-x,dugum[i][1]-y)});L.sort(function(a,b){return a.d-b.d;});return L.slice(0,k);}
+function planRota(ox,oyy,tx,ty,hedefN,denizTercih,serbest){
+  var sAd=serbest?yakinDugumler(ox,oyy,4):[enYakinDugum(ox,oyy)],eN=hedefN!=null?{i:hedefN,d:Math.hypot(dugum[hedefN][0]-tx,dugum[hedefN][1]-ty)}:enYakinDugum(tx,ty);
   var ad=[],yp=null,dn=false;
+  sAd.forEach(function(sN){var yp=null,dn=false;
   if(denizTercih){yp=yol(sN.i,eN.i,true);dn=!!(yp&&yp.sea.some(function(v){return v;}));if(!yp){yp=yol(sN.i,eN.i,false);dn=false;}}
   else{yp=yol(sN.i,eN.i,false);if(!yp){yp=yol(sN.i,eN.i,true);dn=!!yp;}}
   if(yp){var y0=yp[0],y1=yp[yp.length-1],Sb=stubYol(ox,oyy,y0[0],y0[1]),E=stubYol(y1[0],y1[1],tx,ty),pts=Sb.slice(),sea=[],i;
     for(i=1;i<Sb.length;i++)sea.push(false);
     for(i=1;i<yp.length;i++)pts.push(yp[i]);sea=sea.concat(yp.sea);
     for(i=1;i<E.length;i++){pts.push(E[i]);sea.push(false);}
-    ad.push({pts:pts,sea:sea,L:uzun(pts),cost:uzun(yp)+(uzun(Sb)+uzun(E))*1.6,gemi:dn});}
+    ad.push({pts:pts,sea:sea,L:uzun(pts),cost:uzun(yp)+(uzun(Sb)+uzun(E))*1.6,gemi:dn,yp:yp});}});
+  yp=ad.length?ad[0].yp:null;
   var d=Math.hypot(tx-ox,ty-oyy);
   if(!denizTercih&&!denizMi(tx,ty)&&d>.3&&(!yp||d<18)){var lp=landPath(ox,oyy,tx,ty);if(lp){var ls=[];for(var li=1;li<lp.length;li++)ls.push(false);ad.push({pts:lp,sea:ls,L:uzun(lp),cost:uzun(lp)*1.6,gemi:false});}}
   if(!ad.length)return null;ad.sort(function(a,b){return a.cost-b.cost;});return ad[0];}
 var RC=(typeof WeakMap!=='undefined')?new WeakMap():null;
-function aktifRota(a){var r=RC&&RC.get(a);if(r)return r;
+function aktifRota(a){var r=RC&&RC.get(a);if(r&&r.fx===!!a.fromXY)return r;
   var A=a.fromXY||CITIES[a.from],B=hedefXY(a),hn=(!a.nokta&&!a.yer&&sehir[a.to])?sehir[a.to].n:null,pl=null;
-  try{pl=planRota(A.x,A.y,B.x,B.y,hn,!!a.deniz);}catch(e){}
+  try{pl=planRota(A.x,A.y,B.x,B.y,hn,!!a.deniz,!!a.fromXY);}catch(e){}
   r=pl?new Rota(pl.pts,pl.sea):new Rota([[A.x,A.y],[B.x,B.y]],[!!a.deniz]);
-  if(RC)RC.set(a,r);return r;}
+  r.fx=!!a.fromXY;if(RC)RC.set(a,r);return r;}
 function oyuncuKonum(){var P0=null;try{P0=S.poz218||CITIES[S.sehir];}catch(e){}return P0||{x:160,y:95};}
 var dugum=[],kenar=[],komsu=[],sehir={},sehirler=[],egriS={d:0,f:0},grafHazir=false;
 function grafKur(){if(grafHazir)return;gridKur();grafHazir=true;
@@ -557,7 +560,9 @@ function kur(){
     kamplar.forEach(function(k){if(k.id)dene(Math.hypot(k.x-wx,k.y-wy)*z*.9,28,'y',k.id);});
     if(z>=4.6)yerler.forEach(function(k){if(k.koy&&z<7)return;dene(Math.hypot(k.x-wx,k.y-wy)*z*.9,k.koy?24:28,'y',k.id);});
     var A=S&&S.ekran==='oyun'&&S.mod==='dunya';if(!A)return;
-    if(en){proxyTik(en.tip==='c'?'data-c':en.tip==='y'?'data-y':'data-np',en.id);return;}
+    if(en){proxyTik(en.tip==='c'?'data-c':en.tip==='y'?'data-y':'data-np',en.id);
+      if(en.tip!=='np'&&!S.aktif&&!S.enc&&!S.savas&&!S.yerOlay&&(S.hedefYer||(S.hedef&&(S.hedef!==S.sehir||S.poz218)))){try{yolaBasla(false);}catch(e){}}
+      return;}
     if(S.enc||S.savas||S.yerOlay)return;
     var F=window.__sd218;
     if(S.aktif){
@@ -581,7 +586,7 @@ function kur(){
     if(!h){if(planKey||hedefKey){planKey='';hedefKey='';rotaOnizleme=null;rotaCiz();}halka.visible=false;pin.visible=false;return;}
     var key=h.key+'|'+P0.x.toFixed(1)+','+P0.y.toFixed(1);
     if(h.nok){pin.visible=true;halka.visible=false;pin.position.set(h.x,h.y);}else{halka.visible=true;pin.visible=false;halka.position.set(h.x,h.y);}
-    if(key!==planKey){planKey=key;var pl=null;try{pl=planRota(P0.x,P0.y,h.x,h.y,h.n,false);}catch(e){}rotaOnizleme=pl?pl.pts:null;rotaCiz();}
+    if(key!==planKey){planKey=key;var pl=null;try{pl=planRota(P0.x,P0.y,h.x,h.y,h.n,false,!!S.poz218);}catch(e){}rotaOnizleme=pl?pl.pts:null;rotaCiz();}
     if(h.key!==hedefKey){hedefKey=h.key;if(!ilk){var zz=Math.max(cam.z,3.6);uc(h.x,h.y+(H*.2)/zz,zz,.7);}}}
   /* ---------- senkron: oyun durumundan görünümü güncelle ---------- */
   function senk(ilk){

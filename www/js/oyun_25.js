@@ -23,7 +23,7 @@ body.harTam .harwin .harkap{overflow:hidden!important;overflow:clip!important;to
 body.harTam .harkap svg{display:none!important}
 body.harTam .harhud{top:calc(env(safe-area-inset-top,0px) + 128px)!important;bottom:auto!important;flex-direction:column!important;right:8px}
 /* sade harita kartı */
-body.harTam .harsheet .hn211,body.harTam .harsheet .cv240,body.harTam .harsheet #yolPanel{display:none!important}
+body.harTam .harsheet button.go[data-a="yolaCik"],body.harTam .harsheet .hn211,body.harTam .harsheet .cv240,body.harTam .harsheet #yolPanel{display:none!important}
 body.harTam .harsheet{padding:4px 10px 8px!important;overflow:hidden!important}
 body.harTam .harsheet .hs198k{width:26px!important;height:26px!important;min-width:0!important;min-height:0!important;font-size:12px!important;top:6px!important;right:6px!important}
 body.harTam .harsheet .hn211t{display:none!important}
