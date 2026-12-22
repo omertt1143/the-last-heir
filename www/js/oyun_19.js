@@ -512,7 +512,7 @@ function sirHamle(X,k){const P=Math.round((X.H.p[0]+R()*(X.H.p[1]-X.H.p[0]))*(0.
   else{X.zafer=0;heat(16);S.can=Math.max(5,(S.can??100)-15);X.not=`${X.H.ad} pazarlığa gelmedi; adamlarını gönderdi. Sokakta pusuya düştün (can −15, aranma +16).`;}}}
 function santajHTML(X){
  if(X.faz==='iz'){const D=X.yol[X.d];return `<div class="sy-ust"><b>🕵 ${esc2(X.H.ad)}</b><button class="sy-x" data-gi="kapat">↩</button></div>
-  ${(izBasla(),'')}<div class="gi-durak" style="background-image:url(${D.img})"><span class="gi-dad">📍 ${D.ad}</span><span class="gi-dzaman"><i></i></span><span class="gi-hal ${X.hal}">${X.hal==='rahat'?'🚶 Rahat':'👀 Tetikte'}</span>
+  ${(izBasla(),'')}<div class="gi-durak" style="background-image:url(${(window.__krallik&&__krallik.yer||String)(D.img)})"><span class="gi-dad">📍 ${D.ad}</span><span class="gi-dzaman"><i></i></span><span class="gi-hal ${X.hal}">${X.hal==='rahat'?'🚶 Rahat':'👀 Tetikte'}</span>
    <div class="gi-yol">${X.yol.map((y,i)=>`<i class="${i<X.d?'on':i===X.d?'su':''}"></i>`).join('')}</div><div class="gi-ipc">${'🔎'.repeat(X.ipucu)}${'·'.repeat(3-X.ipucu)}</div></div>
   <div class="sy-supe"><span>Fark edilme</span><i><b style="width:${Math.min(100,X.supe)}%"></b></i></div>
   <div class="sy-ipucu">💭 ${esc2(X.ip)}</div><div class="sy-olay">${esc2(X.not||'Sırrını öğrenmek için yakınına girmelisin; ama tetikteyken değil.')}</div>
@@ -529,7 +529,7 @@ function sonHTML(X,is){return `<div class="sy-ust"><b>${X.zafer?'✅ İş tamam'
 function ekran(){const X=UI.gi188;if(!X||X.is==='hub')return hubHTML();if(X.is==='sahte')return sahteHTML(X);if(X.is==='barbut')return barbutHTML(X);if(X.is==='santaj')return santajHTML(X);return hubHTML();}
 function ac(X){UI.gi188=X||{is:'hub'};let o=document.getElementById('gi188');if(!o){o=document.createElement('div');o.id='gi188';document.body.appendChild(o);}ciz();}
 function ciz(){const o=document.getElementById('gi188');if(!o)return;const X=UI.gi188||{is:'hub'};const bg={sahte:'kart/mekan/kutuphane.jpg',barbut:'kart/cep/barbut_masa.jpg',santaj:'kart/mekan/casus.jpg'}[X.is]||'kart/arka/sokak.jpg';
- o.style.backgroundImage=`url(${X.faz==='yakalandi'?'kart/mekan/yakala.jpg':bg})`;o.innerHTML=`<div class="sy-ic">${ekran()}</div>`;}
+ o.style.backgroundImage=`url(${X.faz==='yakalandi'?'kart/mekan/yakala.jpg':(window.__krallik&&__krallik.dik||String)(bg)})`;o.innerHTML=`<div class="sy-ic">${ekran()}</div>`;}
 function kapat(){UI.gi188=null;const o=document.getElementById('gi188');if(o)o.remove();try{render();}catch(e){}}
 window.__gi188={ac,kapat,sahteYeni,sahteHamle,barbutYeni,barbutHamle,santajYeni,izHamle,sirHamle,OZ};
 const EN={sahte:10,barbut:8,santaj:14};
@@ -717,7 +717,7 @@ function durusHTML(){const st=(S.duello&&S.duello.set179)||'kabadayi';
  <button class="tk-ok" data-tk="ok">Anladım, devam</button></div></div>`;}
 function goster(k){const T=K[k];if(!T)return;let o=document.getElementById('tk191');if(!o){o=document.createElement('div');o.id='tk191';document.body.appendChild(o);}
  if(T.ozel){o.innerHTML=durusHTML();return;}
- o.innerHTML=`<div class="tk-kart"><div class="tk-res" style="background-image:url(${T.img})"><span>${T.ik}</span></div><div class="tk-ic"><small>Nasıl oynanır</small><b>${T.ad}</b>
+ o.innerHTML=`<div class="tk-kart"><div class="tk-res" style="background-image:url(${(window.__krallik&&__krallik.yer||String)(T.img)})"><span>${T.ik}</span></div><div class="tk-ic"><small>Nasıl oynanır</small><b>${T.ad}</b>
   ${T.m.map(([i,t])=>`<div class="tk-m"><i>${i}</i><span>${t}</span></div>`).join('')}<button class="tk-ok" data-tk="ok">Anladım</button></div></div>`;}
 function kapat(){const o=document.getElementById('tk191');if(o)o.remove();try{if(S.duello&&!S.duello.bitti&&S.duello.faz==='sec'&&typeof duelloSaat==='function'){duelloSaat();render();}}catch(e){}}
 let son=null;

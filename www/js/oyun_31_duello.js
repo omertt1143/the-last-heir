@@ -34,6 +34,10 @@ function fonSec(d){const t=d.tip,A=k=>`kart/arka/${k}.jpg`;
  if(t==='saf'&&S.dal){let u='kart/savas/arazi_ova.jpg';try{u=window.__sd180.bgUrl();}catch(e){}return [u,.55,false];}
  const v=hs(S.sehir),col=S.sehir==='halep';let kis=false,b=2;try{kis=mevsim()==='kis';}catch(e){}try{b=CITY_EK[S.sehir].b;}catch(e){}
  const sey=t==='arena'||t==='turnuva'||t==='meydan';
+ /* şehirdeyken krallığın kendi arenası ve sokağı */
+ const K=window.__krallik,yer=k=>{const u=A(k),y=K&&K.dik?K.dik(u):u;return y!==u?y:null;};
+ if(t==='arena'&&yer('arena'))return [yer('arena'),.78,sey];
+ if(t==='sokak'&&!col&&!kis&&yer('sokak'))return [yer('sokak'),1,sey];
  if(t==='arena')return [A([b>=3?'arena_buyuk':'arena','arena_kalabalik','cati_meydan'][v%3]),.8,sey];
  if(t==='turnuva')return [A(['turnuva','turnuva_loca'][v%2]),.82,sey];
  if(t==='cetelider'||t==='cetekapi')return [A(['gece_baskin','gece_kale'][v%2]),.85,sey];
@@ -360,7 +364,7 @@ function kur(){
    if(d.faz==='sonuc')sonAnim=d.tur;/* yarım kalan kayıt: biten hamleyi yeniden oynatma */
    sahneOku(d);
    /* önceki rakibin resimlerini bırak, yenisini hazırla */
-   for(const u of [...RES.keys()])if((/kart\/duel\/[a-z0-9]+_\d/.test(u)&&u.indexOf('kart/duel/'+SH.set+'_')<0)||(/kart\/arka\//.test(u)&&u!==SH.fon&&!/sey_/.test(u))){if(fon.__u===u){fon.texture=P.Texture.EMPTY;fon.__u=null;}at(u);}
+   for(const u of [...RES.keys()])if((/kart\/duel\/[a-z0-9]+_\d/.test(u)&&u.indexOf('kart/duel/'+SH.set+'_')<0)||(/kart\/(arka|yer)\//.test(u)&&u!==SH.fon&&!/sey_/.test(u))){if(fon.__u===u){fon.texture=P.Texture.EMPTY;fon.__u=null;}at(u);}
    yukle('kart/duel/ik/dugme.webp',()=>{W=0;yerlestir();kirli=true;});W=0;yerlestir();
    if(fon.__u!==SH.fon){fon.texture=P.Texture.EMPTY;const u=SH.fon;yukle(u,t=>{if(SH.fon!==u)return;fon.texture=t;fon.__u=u;fonYer();});}
    const p=cl(Math.round(SH.par*255),60,255);fon.tint=(p<<16)|(p<<8)|p;arkaKirli=true;V.fk=V.ft=0;V.ilk=0;
