@@ -65,6 +65,7 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - Haritadaki şehir menüsü (Pazar · Asker al · Şehre gir) `oyun_36_sehirmenu.js`; öğretici sürerken çıkmaz, buradan açılan yer kapanınca haritaya dönülür.
 - Yolda gece ve gündüz `oyun_37_gece.js` (kural: kamp / gece yürüyüşü / pusu, `S.aktif` üstünde); karartma ve ışıkları `oyun_29_harita` çizer (`geceCiz`). Öğreticide sorulmaz, kamp kurulur.
 - Yol kesen haydut ekranı `oyun_38_haydut.js` (yalnız görünüm; seçenekleri eski `encHTML`'den okur). Reisin kılığı düellodakiyle aynıdır (`__dl30.kiyafet`).
+- Yol üstü yerlerin sahneleri `oyun_39_yolsahne.js`: eski `yerHTML`/`molaHTML`/`encHTML` çıktısındaki yazı ve düğmeleri okuyup dizer. Yeni seçenek eski ekrana eklenince kendiliğinden görünür.
 - Bir düğmede ekranı yalnız bir kez çiz. Yalnız düğme bulmak için gereken ara çizimde `window.__hafifCiz()` kullan (ekran ölçümü yapmaz).
 - `duelloCevap` içindeki bütün `render()` çağrıları hamle sonunda tek çizime iner (`window.__bekCiz`).
 - render sarmalarında ölçüm (`offsetHeight`, `getBoundingClientRect`, `scrollTop`) her çizimde pahalıdır; değişmediyse ölçme.
