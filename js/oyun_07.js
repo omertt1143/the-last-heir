@@ -308,7 +308,6 @@
    <p class="note">Müzik menüde, şehirde, yolda ve savaşta çalar. “Müzik” ve “Genel ses” kaydırıcıları anında etki eder. Telefonun sessiz modu açıksa ses gelmeyebilir.</p>`;}
   else if(sk==='gor'){
    ic=`<label>Yazı boyutu</label><div class="seg">${['A−','A','A+','A++'].map((x,i)=>`<button class="${CFG.fs===i?'on':''}" data-a="fs" data-i="${i}">${x}</button>`).join('')}</div>
-   <label>Tema</label><div class="temagrid">${TEMALAR.map(([k,ad,bg,ac],i)=>`<button class="tema ${CFG.sk===i?'on':''}" data-a="sk" data-i="${i}" style="background:${bg};color:${ac};border-color:${CFG.sk===i?ac:'transparent'}"><i style="background:${ac}"></i>${ad}</button>`).join('')}</div>
    <label>Efekt kalitesi</label>${seg2('fxSet','',CFG.fx||'y',[['y','✨ Yüksek'],['o','Dengeli'],['d','🔋 Düşük']])}
    <label>Harita çizimi</label>${seg2('hbSet','',(CFG.hb===true&&CFG.hbv===2)?'1':'0',[['1','⚡ Hızlı'],['0','Klasik']])}
    <label>Hareket</label><div class="seg"><button class="${CFG.az?'':'on'}" data-a="azSet" data-v="0">Animasyonlar açık</button><button class="${CFG.az?'on':''}" data-a="azSet" data-v="1">Azalt (pil dostu)</button></div>
