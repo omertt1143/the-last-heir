@@ -105,11 +105,19 @@ const YOL='ses/efekt/';
 const TAB={boru:['boru',.4],davul:['../davul',.45],kilic:['kilic',.38],kilicCek:['kilic_cek',.38],kalkan:['kalkan',.42],hasar:['hasar',.32],coin:['para',.32],can:['can',.32],zafer:['zafer',.45],yenilgi:['yenilgi',.42],cekic:['cekic',.32],sizma:['sizma',.32],sayfa:['sayfa',.28],ok:['ok',.42],at:['at',.38],top:['top',.5],mancinik:['mancinik',.42],koc:['koc',.45],ruzgar:['ruzgar',.22],hata:['hata',.28]};
 const kapali=()=>{try{return typeof CFG!=='undefined'&&CFG&&CFG.ses===false;}catch(e){return false;}};
 const vol=()=>{try{return window.sesVol?Math.max(0,Math.min(1,window.sesVol('vSfx'))):1;}catch(e){return 1;}};
-const havuz={},son={},bozuk={};
-function cal(ad,v){if(kapali()||bozuk[ad])return;const t=Date.now();if(t-(son[ad]||0)<120)return;son[ad]=t;
- try{let a=havuz[ad];if(!a){a=havuz[ad]=new Audio(YOL+ad+'.mp3');a.preload='auto';a.onerror=()=>{bozuk[ad]=1;};}
-  const b=(a.paused||a.ended)?a:a.cloneNode();b.volume=Math.max(0,Math.min(1,v*vol()));try{b.currentTime=0;}catch(e){}
-  const p=b.play();if(p&&p.catch)p.catch(()=>{});}catch(e){}}
+/* Hız: eskiden her çalışta <audio> kopyalanıyordu; iPhone her kopyada dosyayı baştan açtığı için savaşta kare hızı çöküyordu.
+   Şimdi her dosya bir kez çözülür, bellekten çalınır. Çözülemezse (dosyadan açılan sürüm) ses başına tek <audio> kullanılır, kopya yok. */
+const havuz={},son={},bozuk={},TMP={},ARA={ok:260,kilic:300,kalkan:260};let ac=null,dosyadan=false,acikSes=0;
+function uyan(){try{if(kapali())return;if(!ac){const C=window.AudioContext||window.webkitAudioContext;if(!C){dosyadan=true;return;}ac=window.__ef245ac||(window.__ef245ac=new C());}if(ac.state!=='running'&&ac.resume){const p=ac.resume();if(p&&p.catch)p.catch(()=>{});}}catch(e){dosyadan=true;}}
+['pointerdown','touchend','click'].forEach(o=>document.addEventListener(o,uyan,{passive:true,capture:true}));
+function coz(ad){if(TMP[ad]!==undefined)return;TMP[ad]=null;try{fetch(YOL+ad+'.mp3').then(r=>{if(!r.ok)throw 0;return r.arrayBuffer();}).then(b=>new Promise((t,h)=>{const p=ac.decodeAudioData(b,t,h);if(p&&p.catch)p.catch(h);})).then(b=>{TMP[ad]=b;}).catch(()=>{TMP[ad]=false;});}catch(e){TMP[ad]=false;}}
+function dosyaCal(ad,v){let a=havuz[ad];if(!a){a=havuz[ad]=new Audio(YOL+ad+'.mp3');a.preload='auto';a.onerror=()=>{bozuk[ad]=1;};}if(!a.paused&&!a.ended)return;a.volume=v;const p=a.play();if(p&&p.catch)p.catch(()=>{});}
+function cal(ad,v){if(kapali()||bozuk[ad])return;const t=Date.now();if(t-(son[ad]||0)<(ARA[ad]||120))return;v=Math.max(0,Math.min(1,v*vol()));if(!v)return;
+ try{if(!ac&&!dosyadan)return;if(!dosyadan&&TMP[ad]!==false){coz(ad);const b=TMP[ad];if(!b||ac.state!=='running'||acikSes>=6)return;son[ad]=t;window.__tikCal=1;let s;try{s=ac.createBufferSource();}finally{window.__tikCal=0;}
+   const g=ac.createGain();g.gain.value=v;s.buffer=b;s.connect(g);g.connect(ac.destination);acikSes++;s.onended=()=>{acikSes--;try{s.disconnect();g.disconnect();}catch(e){}};s.start();return;}
+  if(t-(son._d||0)<350)return;son._d=son[ad]=t;dosyaCal(ad,v);}catch(e){}}
+/* savaş sesleri ilk dokunuştan sonra boş anda sırayla hazırlanır */
+document.addEventListener('pointerdown',()=>setTimeout(()=>{if(ac)['ok','kilic','kalkan','koc','mancinik','top','hasar','boru','kalabalik_hucum','kalabalik_zafer'].forEach((a,i)=>setTimeout(()=>coz(a),i*150));},400),{once:true,passive:true});
 Object.keys(TAB).forEach(k=>{const [ad,v]=TAB[k];SFX[k]=function(g){cal(ad,v*((k==='kilic'&&typeof g==='number')?Math.max(.3,Math.min(1,g)):1));};});
 SFX.kalabalik=function(tip){cal(tip==='zafer'?'kalabalik_zafer':'kalabalik_hucum',tip==='zafer'?.38:.42);};
 /* görev tamamlandı ezgisi: ses/efekt/gorev.mp3; dosya yoksa kısa bir Web Audio ezgisi çalar */

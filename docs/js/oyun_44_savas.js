@@ -18,7 +18,7 @@ const cl=(x,a,b)=>x<a?a:x>b?b:x,uzak=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y),R=Math.r
 
 /* ================= AYARLAR: dengeyi buradan değiştir ================= */
 /* sahaya sığan asker: açık haritada 500'e 500, dar haritada daha az. Fazla düşman dalga olur, fazla dost figür başına çoğalır */
-const SIGAR={ova:500,tepe:400,kar:450,col:500,kopru:220,orman:160,gecit:150},HIZ=[1,.5,.25];
+const SIGAR={ova:500,tepe:400,kar:450,col:500,kopru:220,orman:160,gecit:150,ic_avr:170,ic_dog:180,ic_ita:180,ic_lib:180,ic_osm:180,ic_rus:170},HIZ=[1,.5,.25];
 let KADEME=0,DALGA_SINIR=250,FIGUR=250,ELLE=false;try{KADEME=cl(+localStorage.getItem('tlh_sv_kademe')||0,0,2);}catch(e){}
 const TIP={
  p:{ad:'Piyade',can:100,vur:20,cd:.95,hiz:52,menzil:32,ara:27,boy:66,tut:150},
@@ -65,11 +65,11 @@ function asker(rol,dost,x,y){const T=TIP[rol],p=serbest(x,y),g=dost?AYAR.guc[rol
 const grup=r=>B.filter(u=>r==='all'||u.rol===r);
 function bolustur(n,a,b){const p=Math.round(n*a),o=Math.round(n*b);return [p,o,n-p-o];}
 function baslat(){AK=AYAR.harita;const M=HARITALAR[AK];adaKapat(M);AYNA=AYAR.ayna;
- H={w:M.w,h:M.h,g:AYNA?M.g.map(r=>r.split('').reverse().join('')):M.g,dy:AK==='kopru'?.17:.3,cz:AK==='kopru'?.56:.5};G=H.g;yon0=null;AKIL.sifirla();zeminYukle();B=[];D=[];OK=[];FX=[];OLU=[];NO=0;sure=0;dalga=1;kalan=AYAR.nD;dalgaN=Math.ceil(AYAR.nD/DALGA_SINIR);
+ H={w:M.w,h:M.h,g:AYNA?M.g.map(r=>r.split('').reverse().join('')):M.g,dy:M.dy||(AK==='kopru'?.17:.3),cz:M.cz||(AK==='kopru'?.56:.5)};G=H.g;yon0=null;AKIL.sifirla();zeminYukle();B=[];D=[];OK=[];FX=[];OLU=[];NO=0;sure=0;dalga=1;kalan=AYAR.nD;dalgaN=Math.ceil(AYAR.nD/DALGA_SINIR);
  olu={p:0,o:0,s:0,k:0};YDK=[];destek=null;komutanDustu=false;bitisT=0;const {p,o,s}=AYAR.nB;istat={olen:0,kirilan:0,nB:p+o+s};
  for(const k in TIP)EMIR[k]={mod:'tut',duvar:false,L:[]};
  const ekle=(r,n)=>{for(let i=0;i<n;i++)B.push(asker(r,true,H.w/2,H.h*.7));};ekle('p',p);ekle('o',o);ekle('s',s);ekle('k',1);
- onerilen();dusmanKur();faz='konus';sec=p?'p':o?'o':s?'s':'k';bol=null;dur=false;hizX=1;kamera0();arayuz();ipucu();}
+ onerilen();dusmanKur();faz='konus';sec=p?'p':o?'o':s?'s':'k';bol=null;dur=false;hizX=1;arayuz();/* alt panelin yüksekliği belli olunca kamera kurulur; yoksa ordu panelin altında kalıyordu */kamera0();ipucu();}
 function onerilen(){const w=H.w,h=H.h,x=w/2,np=grup('p').length,no=grup('o').length,ns=grup('s').length,g=Math.min(w*.31,Math.max(110,np*27/4)),pr=Math.ceil(np/(2*g/DUVAR.ara+1)),og=Math.min(w*.31,Math.max(g*.8,no*29/8)),or=Math.ceil(no/(2*og/29+1)),y=h*(H.cz+(pr+or>7?.05:pr+or>4?.1:.16)),oy=y+Math.max(95,pr*DUVAR.ara+48);
  const sw=Math.min(w/2-g-60,Math.max(100,ns*40/8));EMIR.p.L=[[{x:x-g,y},{x:x+g,y}]];EMIR.o.L=[[{x:x-og,y:oy},{x:x+og,y:oy}]];EMIR.s.L=[[{x:x-g-50-sw,y:y+20},{x:x-g-50,y:y+20}],[{x:x+g+50,y:y+20},{x:x+g+50+sw,y:y+20}]];EMIR.k.L=[[{x,y:Math.min(h-40,oy+Math.max(80,or*29+30))}]];
  for(const r in EMIR){EMIR[r].mod='tut';EMIR[r].duvar=r==='p';yerlestir(r,true);}}
@@ -216,7 +216,8 @@ function ses(k,v,ara){if(window.__sessiz||!window.SFX)return;const t=performance
 /* ================= ÇİZİM ================= */
 const c=$('alan'),mk=$('kucuk'),mg=mk.getContext('2d'),Z=window.Cizici(c);if(!Z)return;
 const SP=new Image();if(window.__tvIMG&&window.__tvIMG.b)SP.src=window.__tvIMG.b;const ZM={};let ZR=null;
-function zeminYukle(){const k=AK;if(!ZM[k]){ZM[k]=new Image();ZM[k].src='kart/savas/hrt_'+k+'.webp';}ZR=ZM[k];kucukZ=null;}
+function zeminYukle(){const k=AK;if(!ZM[k]){ZM[k]=new Image();ZM[k].src=HARITALAR[k].res||'kart/savas/hrt_'+k+'.webp';}ZR=ZM[k];kucukZ=null;/* kale içi harita dikeydir: küçük harita da dikey olur */const ic=!!HARITALAR[k].res;if(ic!==mkIc){mkIc=ic;mk.width=ic?126:mk0[0];mk.height=ic?224:mk0[1];mk.style.width=ic?'74px':'';mk.style.height=ic?'131px':'';$('fps').style.marginTop=ic?'32px':'';}}
+let mkIc=false;const mk0=[mk.width,mk.height];
 let ATL=null,kucukZ=null;const hazir=i=>i&&i.complete&&i.naturalWidth;
 const SH={d_p:0,d_o:1,d_s:2,d_k:3,e_p:4,e_o:5,e_s:6,h_p:7,r_p:8,f_p:9,v_o:10,fx:11};
 const TERS={d_k:1,e_s:1};/* bu sayfalar sağa bakar; ötekiler sola ya da öne */
@@ -324,7 +325,8 @@ const SINIF={piyade:'p',okcu:'o',suvari:'s'};let acikSv=null;
 const HAYDUT=/haydut|eşkıya|eskiya|çete|kaçak|korsan|soyguncu|yağmacı|kiralık|adamları/;
 function gorunus(ad){const g={p:'e_p',o:'e_o',s:'e_s'};if(HAYDUT.test(ad))g.p='h_p';if(/rus|mosk|kazak|strelets/.test(ad))g.p='r_p';if(/safevi|kızılbaş|acem|şah|iran/.test(ad))g.p='f_p';if(/venedik|ceneviz|ital|frank|frans|alman|macar|habsburg|şövalye|leh|avusturya/.test(ad))g.o='v_o';return g;}
 /* arazi + mevsim + yer → harita (seçim savaşa yazılır: oyun kapanıp açılınca değişmez) */
-function haritaSec(sv){if(sv.hrt41&&HARITALAR[sv.hrt41])return;let k=-1;try{k=window.__sa230f.sec(sv);}catch(e){}const A=sv.arazi||'ova';
+function haritaSec(sv){if(sv.hrt41&&HARITALAR[sv.hrt41])return;
+ /* kuşatmanın 2. aşaması (sv.ic41, oyun_45) kale avlusunda geçer */if(sv.ic41){let a='avr';try{a=window.__kc216f.geo(S.kusatma).ad;}catch(e){}sv.hrt41=HARITALAR['ic_'+a]?'ic_'+a:'ic_avr';sv.ayna41=0;return;}let k=-1;try{k=window.__sa230f.sec(sv);}catch(e){}const A=sv.arazi||'ova';
  sv.hrt41=[0,6,7].includes(k)?'kar':k===1?'col':k===4||k===5?'kopru':A==='tepe'?'tepe':A==='orman'?'orman':A==='gecit'?'gecit':R()<.3?'kopru':'ova';sv.ayna41=R()<.5?1:0;}
 /* ordunun gerçek gücü figürlere yansır: birlik cinsi, moral, taktik, erzak */
 function savasOku(sv){haritaSec(sv);if(!ELLE)DALGA_SINIR=FIGUR=Math.round(SIGAR[sv.hrt41]*HIZ[KADEME]);const ger={p:0,o:0,s:0},gt={p:0,o:0,s:0};for(const t in S.ordu){const a=ASKERLER[t],r=a&&SINIF[a.sinif];if(!r)continue;ger[r]+=S.ordu[t];gt[r]+=S.ordu[t]*a.guc;}
@@ -333,7 +335,7 @@ function savasOku(sv){haritaSec(sv);if(!ELLE)DALGA_SINIR=FIGUR=Math.round(SIGAR[
  let erz=1;try{erz=(erzakGun()||0)>0?1:.85;}catch(e){}const g=orduGucHam()/ham*(.5+S.asker.moral/200)/.85*(1+(S.beceri.taktik||0)/1000)*erz*(1+Math.min(.15,(S.yoldas||[]).length*4/ham));
  const guc={};for(const r in ger)guc[r]=ger[r]?(q=>cl(Math.pow(q,q>1.3?1.22:.95),.3,7))(gt[r]/ger[r]*g)/* az ama seçkin asker kalabalığa karşı tutunabilsin */:1;let zr=0;try{zr=zirh();}catch(e){}guc.k=cl((1+zr/190)*(1+(S.beceri.dovus||0)/700),1,3.5);
  const gerD0=sv.gerD0=Math.max(sv.gerD0||0,gerD);const ad=String(sv.dusman.ad||'Düşman'),k=ad.toLocaleLowerCase('tr'),hy=HAYDUT.test(k);
- return {ad,gor:gorunus(k),haydut:hy,harita:sv.hrt41,ayna:!!sv.ayna41,akil:sv.ogr||hy||gerD<20?0:1,oran:{kalkanli:[.6,.2],suvari:[.35,.2],okcu:[.35,.45]}[sv.komp]||[.47,.28],
+ return {ad,gor:gorunus(k),haydut:hy,harita:sv.hrt41,ayna:!!sv.ayna41,akil:sv.ogr||hy||gerD<20?0:1,oran:sv.ic41?[.62,.38]:{kalkanli:[.6,.2],suvari:[.35,.2],okcu:[.35,.45]}[sv.komp]||[.47,.28],
   per,gerD0,taktik:S.beceri.taktik||0,nB,ger,topB,nD:Math.max(1,Math.round(gerD/per)),gerD,guc,dguc:sv.ogr?.4:(hy?.9:1.06)*(.5+(sv.dmoral==null?65:sv.dmoral)/200)/.85,islenen:{p:0,o:0,s:0},olen:0,ist0:sv.ist&&sv.ist.canli?{d:sv.ist.d,b:sv.ist.b}:{d:0,b:0}};}
 /* düşen figürler gerçek kayba döner; hekimlik bir kısmını kurtarır. Her dalga sonunda işlenir ve kaydedilir */
 function kayipIsle(){const sv=acikSv;if(!sv)return;let hk=0;try{hk=(S.beceri.hekimlik||0)+(typeof yoldasEf==='function'?yoldasEf('hekimlik'):0);}catch(e){}let kurt=0,top=0;

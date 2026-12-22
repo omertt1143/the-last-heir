@@ -612,7 +612,7 @@ html[data-kon="1"]{--muted:#e8dcc0;--line:#c9a24a}html[data-kon="1"] body{font-w
     next=bar(c,next,V,K,B,barSay-1,kapan);}};
   adim();M.tm=setInterval(adim,900);}
  function dur(hizli){try{if(!M.on&&!M.mg)return;const c=_AC,mg=M.mg,nodes=M.nodes;M.on=false;M.id++;clearInterval(M.tm);M.tm=null;M.k=null;if(c&&mg){try{mg.gain.cancelScheduledValues(c.currentTime);mg.gain.setTargetAtTime(.0001,c.currentTime,hizli?.15:.7);}catch(e){}setTimeout(()=>{nodes.forEach(n=>{try{if(n.stop)n.stop();}catch(e){}});try{mg.disconnect();}catch(e){}},hizli?900:3800);}M.nodes=[];M.mg=null;M.snd=null;}catch(e){}}
- function bas(anahtar){try{const c=_AC;if(!c||c.state!=='running')return;
+ function bas(anahtar){/* kodla üretilen müzik kapalı (oyun_01): yankı ve düğüm zinciri sessizce çalışıp telefonu yoruyordu */if(!window.__uretSes)return;try{const c=_AC;if(!c||c.state!=='running')return;
   if(M.on)dur(true);
   const mg=c.createGain();mg.gain.setValueAtTime(.0001,c.currentTime);mg.gain.exponentialRampToValueAtTime(vol(),c.currentTime+(anahtar==='savas'?1.2:3.5));
   const cp=c.createDynamicsCompressor();cp.threshold.value=-18;cp.ratio.value=4;mg.connect(cp).connect(c.destination);

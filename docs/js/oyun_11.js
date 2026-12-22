@@ -33,6 +33,7 @@ function yardimSonuc(s){const K=S.kusatma;if(!K)return;
  else{K.bitti=true;K.zafer=false;K.sonMetin=s==='cekildi'?'Yardım ordusunu dağıtamadın; surlarla onların arasında kalmamak için çekildin. Kuşatma bozuldu, kalan ordun seninle.':'Yardım ordusu seni surlarla kendi arasında sıkıştırdı; kuşatma bozuldu, ordun dağıldı.';itibarEkle(-8);}}
 const _sb=savasBitir;savasBitir=function(s){const sv=S.savas,once=sv&&sv.bitti;const r=_sb.apply(this,arguments);try{if(sv&&sv.kus&&!once)yardimSonuc(s);}catch(e){if(window.console)console.error('ks114 sb',e);}return r;};
 
+window.__ks114f={yardimSavas};
 /* ---- hücum ---- */
 kusHucum=function(){const K=kInit(S.kusatma),o=orduOran();let msg=[];
  for(let w=0;w<2&&K.garnizon>0&&orduSay()>0;w++){
@@ -72,7 +73,7 @@ kusEylem=function(k){const K=kInit(S.kusatma);if(K.bitti)return null;let m;
 
 /* ---- ekran ---- */
 kusatmaHTML=function(){const K=kInit(S.kusatma);
- if(K.bitti)return `<div class="win"><h3>❖ ${K.zafer?'Kale düştü!':'Kuşatma başarısız'}</h3>${scene('savas')}<div class="tx"><p>${esc(K.sonMetin)}</p><div class="log">${K.kayit.slice(0,5).map(x=>`<p>${esc(x)}</p>`).join('')}</div></div><div class="chips"><button class="go" data-a="kusKapat">Devam et</button></div></div>`;
+ if(K.bitti)return `<div class="win"><h3>❖ ${K.zafer?'Kale düştü!':'Kuşatma başarısız'}</h3>${scene('savas')}<div class="tx"><p>${esc(/* ayrıntı sonuç kartında yazdı; burada ilk üç cümle yeter, düğme ekranda kalsın */(String(K.sonMetin||'').match(/[^.!?]+(?:\.\d+[^.!?]*)*[.!?]+/g)||[K.sonMetin]).slice(0,3).join(''))}</p><div class="log">${K.kayit.slice(0,2).map(x=>`<p>${esc(x)}</p>`).join('')}</div></div><div class="chips"><button class="go" data-a="kusKapat">Devam et</button></div></div>`;
  const e=erzakGun();const kes=kesifVar()||K.kesif,kal=Math.max(0,K.yardimGun-K.gun);
  const yd=K.yardimDurum==='yolda'?`<p class="note" style="color:#e8886a">📯 <b>YARDIM ORDUSU YOLDA!</b> ${kes?`≈${K.yardimSayi} kişi, ~${kal} gün sonra burada.`:'Ne zaman geleceği belli değil.'} Önce kaleyi al ya da onları karşıla.</p>`:K.dalga>=2?'<p class="note">Yardım ordusu kalmadı; kale yalnız.</p>':`<p class="note">📯 Yardım ordusu: ${kes?`≈${K.yardimSayi} kişi, ~${kal} gün sonra yola çıkar.`:'bilinmiyor — büyük bir şehir yardımsız bırakılmaz. Uzun oyalanırsan gelirler.'}</p>`;
  const sizOk=S.beceri.izsurme>=200||S.yoldas.some(y=>y.uzm==='izsurme');

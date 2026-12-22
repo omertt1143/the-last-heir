@@ -72,7 +72,7 @@ window.addEventListener('click',e=>{try{const b=e.target&&e.target.closest&&e.ta
  if(k==='dz'){window.__bvDz=b.dataset.k;f.querySelectorAll('.bvtab button').forEach(x=>x.classList.toggle('on',x===b));const m=f.querySelector('.bvmsg');if(m)m.textContent='';}
  else if(k==='duraklat'){window.__bvPause=window.__bvPause?0:1;b.textContent=window.__bvPause?'▶ DEVAM':'⏸ DURAKLAT';}
  else if(k==='cek'){const x=f.querySelector('[data-a="emir2"][data-k="cek"]');if(x)x.click();}
- else if(k==='saldir'){const x=f.querySelector('[data-a="emir2"][data-k="'+(window.__bvDz||'kalkan')+'"]');if(x&&!x.disabled)x.click();else{const m=f.querySelector('.bvmsg');if(m)m.textContent='🔒 Bu dizilim için taktik becerin yetmiyor; başka dizilim seç.';}}
+ else if(k==='saldir'){const x=f.querySelector('[data-a="emir2"][data-k="'+(window.__bvDz||'kalkan')+'"]');if(x&&!x.disabled)x.click();else if(x){const m=f.querySelector('.bvmsg');if(m)m.textContent='🔒 Bu dizilim için taktik becerin yetmiyor; başka dizilim seç.';}}
 }catch(x){}},true);
 }catch(e){}})();
 

@@ -145,7 +145,7 @@ function ticaretTavsiye(){const c=S.sehir,out=[];const kap=Math.max(5,kapasite()
  window.ambSet=function(k){try{if(k===A.k)return;stop();if(!k)return;const c=ctx();if(!c)return;const o=c.createGain();o.gain.value=0;o.connect(c.destination);o.gain.setTargetAtTime(Math.max(.0002,.55*(window.sesVol?window.sesVol('vAmb'):1)*({pazar:1.0,arena:.8,demir:2.4,saray:.45,kapi:.35}[k]||1)),c.currentTime,.4);A.out=o;A.k=k;SC[k]&&SC[k](c,o);}catch(e){}};
  window.ambK=()=>A.k;
  window.ambVol=function(){try{if(A.out&&A.k)A.out.gain.setTargetAtTime(Math.max(.0002,.55*window.sesVol('vAmb')*({pazar:1.0,arena:.8,demir:2.4,saray:.45,kapi:.35}[A.k]||1)),_AC.currentTime,.1);}catch(e){}};
- window.ambKur=function(){try{if(!S||S.ekran!=='oyun'||(CFG&&(CFG.ses===false||CFG.amb===0))){window.ambSet(null);return;}
+ /* kodla üretilen ortam sesi kapalı (oyun_01); boşuna ses düğümü kurmasın */window.ambKur=function(){try{if(!window.__uretSes||!S||S.ekran!=='oyun'||(CFG&&(CFG.ses===false||CFG.amb===0))){window.ambSet(null);return;}
   if(S.duello){window.ambSet(S.duello.tip==='turnuva'||S.duello.tip==='arena'?'arena':null);return;}
   if(S.savas||S.ikna||S.kusatma){window.ambSet(null);return;}
   if(S.mod==='sehir'){const p=S.panel;window.ambSet(!p?'sehir':{han:'han',pazar:'pazar',tuccar:'pazar',arena:'arena',demirci:'demir',lord:'saray',kapi:'kapi'}[p]||'sehir');return;}

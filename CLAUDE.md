@@ -73,6 +73,12 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
   Denge `savasOku()`'da: birlik gücü (`ASKERLER.guc`), moral, taktik, erzak. Haydut ve 20 kişiden küçük düşman plansız saldırır, ordular komutanlıdır.
   Yedek kuvvet (taktik 50; ordunun dörtte biri, girince %35 güçlü) ve vassal desteği (100+ düşman) sağdaki sütundadır; düğme yalnız kullanılabilirken görünür.
   Eski emirli savaş (`oyun_05`…`oyun_26`) yalnız WebGL açılmazsa ve node testlerinde çalışır. Tarayıcıda sınamak için: `window.__canliSavas`.
+- Kuşatma iki aşamalıdır, `S.kusatma.asama43`: `abluka` → `kamp`. Gün geçmiş ya da aleti olan eski kuşatmalar `kamp`tan açılır.
+  Abluka ekranı `oyun_47_abluka.js` (`window.__ab43`); oradaki işlerin mini oyunları `oyun_46_isler.js` (`window.__gv42.ISLER`: her biri `kur/adim/ciz/bas/surukle/birak/uygula`).
+  Her işin oynanışı ayrıdır, aynısını ikinci işte kullanma: kuyu gizlenme · sabotaj ateşli ok · sızma sur tırmanışı · rüşvet terazi · lağım kazı · yol pususu birlik yönetme · teslim konuşma · izci dürbün. Seçilen birliğin kalitesi (`Q`) işi kolaylaştırır.
+  Kamp ve hücum sahası `oyun_45_kusatma.js` (WebGL, `window.__kf41f`); kural yine `kusEylem`/`kusGun`/`kusZafer`'dedir. Resimler `kart/kusatma/`, kale ölçüleri `oyun_22` içindeki `KAL`.
+  Sur ya da kapı aşılınca şehir içi savaş canlı savaş ekranında açılır (`sv.ic41`; haritalar `ic_*`, `oyun_41_savas_harita` sonunda; zemin `kart/mekan/avlu_*.webp`). Sonuç `icSonuc()` ile kuşatmaya döner.
+- Ses etkileri `oyun_27`'de çözülmüş WebAudio tamponundan çalar. `<audio>.cloneNode()` kullanma: iPhone'da kareyi 4 FPS'e düşürüyordu.
 - Bir düğmede ekranı yalnız bir kez çiz. Yalnız düğme bulmak için gereken ara çizimde `window.__hafifCiz()` kullan (ekran ölçümü yapmaz).
 - `duelloCevap` içindeki bütün `render()` çağrıları hamle sonunda tek çizime iner (`window.__bekCiz`).
 - render sarmalarında ölçüm (`offsetHeight`, `getBoundingClientRect`, `scrollTop`) her çizimde pahalıdır; değişmediyse ölçme.
