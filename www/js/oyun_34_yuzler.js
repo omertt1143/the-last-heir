@@ -1,5 +1,5 @@
 /* The Last Heir — YÜZLER VE ASKERLER: aynı krallıkta herkes aynı yüzü taşımasın; asker kartları ve ordugâh görevleri resimli.
-   Yalnız görünüm, kural içermez. Kişinin yüzü adından seçilir, hep aynı kalır. Portreler por/x_*.jpg, askerler kart/asker/ask.webp (12×4). */
+   Yalnız görünüm, kural içermez. Kişinin yüzü adından seçilir, hep aynı kalır. Portreler por/x_*.jpg, askerler kart/asker/ask.webp (16×4). */
 (function(){
 if(typeof window==='undefined'||window.__yuz34)return;
 const w=s=>s.split(' ').filter(Boolean).map(x=>'x_'+x);
@@ -14,14 +14,15 @@ const H={
  cocuk_erkek:{osm:'O33',ita:'Q32',ven:'Q32',fra:'Q32',alm:'N23',leh:'N23'}};
 /* sonradan eklenen yüzler: yeni paket hep buraya yazılır (eski kayıtlardaki tanıdıklar H'den seçilmiş yüzünü korur) */
 const EK={
- genc_erkek:{saf:'W01 W02',kir:'W20 W30'},
+ genc_erkek:{saf:'W01 W02',kir:'W20 W30',ven:'U32 U33',ita:'U32 U33',alm:'U32 U33',fra:'U32 U33',leh:'U33',mos:'U11'},
  lord:{saf:'W00 W12 W13',kir:'W30 W33'},
- tuccar:{saf:'W03',kir:'W22'},
- yasli_erkek:{saf:'W10 W11 W13',kir:'W23'},
+ tuccar:{saf:'W03',kir:'W22',ven:'U00 U03 U10 U31',ita:'U00 U03 U10 U31',alm:'U00 U03 U10 U31',fra:'U00 U03 U10 U31',leh:'U10 U31',mos:'U21'},
+ yasli_erkek:{saf:'W10 W11 W13',kir:'W23',ven:'U30 U02 U00',ita:'U30 U02 U00',alm:'U30 U02 U00',fra:'U30 U02 U00',leh:'U30',mos:'U20 U21'},
  cocuk_erkek:{osm:'Y00 Y01',saf:'Y02 Y03',kir:'Y00 Y11',mos:'Y10 Y11',leh:'Y10 Y12 Y13',ven:'Y12 Y13',ita:'Y12 Y13',alm:'Y12 Y13',fra:'Y12 Y13'},
  cocuk_kiz:{osm:'Y20 Y21',saf:'Y22 Y23',kir:'Y20 Y31',mos:'Y30 Y31',leh:'Y30 Y32 Y33',ven:'Y32 Y33',ita:'Y32 Y33',alm:'Y32 Y33',fra:'Y32 Y33'}};
-const EKR={kir_asker:'W33 W21',saf_asker:'W12 W01',kir_koylu:'W31',kir_kervan:'W22',saf_kervan:'W03'};
-const EKK={demircilik_ustasi:{kir:'W32',saf:'W32'},seyyah_alim:{saf:'W10 W02'},koy_bilgesi:{saf:'W11',kir:'W23'}};
+const EKR={kir_asker:'W33 W21',saf_asker:'W12 W01',kir_koylu:'W31',kir_kervan:'W22',saf_kervan:'W03',
+ liman_iscisi:'U02 U11',bati_koylu:'U12 U13 U23',mos_koylu:'U12 U21',koylu:'U23',orman_korucusu:'U12',korsan_kaptani:'V20 V21',yankesici:'V03',bati_yankesici:'V30 V31 V23',mos_yankesici:'V12 V23',kabadayi:'V01 V32',bati_kabadayi:'V32 V33 V10',mos_kabadayi:'V33',sarhos:'V03',bati_sarhos:'V31 U33',yarali_asker:'U30',sahte_kuyumcu:'V22',bati_kuyumcu:'V22 V31',bati_ulak:'U33',bati_pehlivan:'V33 U01',bati_kervan:'V13 U31',mos_kervan:'U21'};
+const EKK={demircilik_ustasi:{kir:'W32',saf:'W32'},seyyah_alim:{saf:'W10 W02'},koy_bilgesi:{saf:'W11',kir:'W23'},gezgin_ozan:{ven:'U32',ita:'U32',alm:'U32',fra:'U32',leh:'U32'}};
 const R={demircilik_ustasi:'N22 Q23',kesis_bati:'Q30 Q13',dervis_osm:'O20',korsan_kaptani:'O13',orman_korucusu:'N32',liman_iscisi:'N30',bati_koylu:'N30',mos_koylu:'N32',bati_asker:'Q12',mos_asker:'N10',kir_asker:'N11',yarali_asker:'O03',kervan_tuccari:'O32',mos_kervan:'N32',mos_kabadayi:'N03',kir_kabadayi:'N03',bati_yankesici:'N20',mos_yankesici:'N20',dertli_kadin:'K01 K10 K23',bati_kadin:'K22 K32 K33 K12',mos_kadin:'K00 K20 K30',kir_kadin:'K20 K31',saf_kadin:'K21'};
 const DOGU={osm:1,saf:1,kir:1};
 const RK={seyyah_alim:['O11 O21','N31 Q33 Q13'],gece_bekcisi:['O23','Q12 Q02'],kesis_bati:{mos:'N12 Q30',ita:'Q11 Q30 Q13'}};
@@ -29,7 +30,9 @@ const RK={seyyah_alim:['O11 O21','N31 Q33 Q13'],gece_bekcisi:['O23','Q12 Q02'],k
 const TEN=['1_acik_ten','2_esmer_ten','3_koyu_ten'];
 const hs=s=>{let h=2166136261;s=String(s);for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}h^=h>>>13;h=Math.imul(h,0x5bd1e995);return (h^h>>>15)>>>0;};
 const cul=()=>{try{return SEHIR_KULTUR((S.aktif&&(S.aktif.to||S.aktif.from))||S.sehir);}catch(e){return 'osm';}};
-function havuz(k,o){const L=havuz0(k,o),m=/^(\w{3})_(.+)$/.exec(k);let e='';if(m&&EK[m[2]])e=EK[m[2]][m[1]]||'';if(k.indexOf('rol_')===0){const r=k.slice(4),q=EKK[r]&&EKK[r][(o&&o.kul)||cul()];if(q)return w(q);e=EKR[r]||'';}if(m&&e&&m[2].indexOf('cocuk_')===0)return w(e+' '+((H[m[2]]||{})[m[1]]||''));return e?(L||[k]).concat(w(e)):L;}
+/* haydutlar: doğuda sarıklı, batıda geniş kenarlı şapkalı */
+const HAY={d:'V00 V01 V02 V03',b:'V10 V11 V12 V13'};
+function havuz(k,o){if(/^(rol_)?haydut_/.test(k)){const d=/_(saf|kir)$/.test(k)||(/_(haydut|reis)$/.test(k)&&DOGU[(o&&o.kul)||cul()]);return w(HAY[d?'d':'b']).concat(d||k.indexOf('rol_')?[]:[k]);}const L=havuz0(k,o),m=/^(\w{3})_(.+)$/.exec(k);let e='';if(m&&EK[m[2]])e=EK[m[2]][m[1]]||'';if(k.indexOf('rol_')===0){const r=k.slice(4),q=EKK[r]&&EKK[r][(o&&o.kul)||cul()];if(q)return w(q);e=EKR[r]||'';}if(m&&e&&m[2].indexOf('cocuk_')===0)return w(e+' '+((H[m[2]]||{})[m[1]]||''));return e?(L||[k]).concat(w(e)):L;}
 function havuz0(k,o){let m=/^(osm|saf|kir|mos|ven|ita|alm|fra|leh)_(.+)$/.exec(k);
  if(m&&H[m[2]]){let L=[k].concat(w(H[m[2]][m[1]]||''));if(m[2]==='genc_kadin'||m[2]==='genc_erkek')L=L.concat(TEN.map(t=>'oyuncu_'+m[1]+'_'+(m[2]==='genc_kadin'?'kadin':'erkek')+'_'+t));
   if(o&&o.tip==='hanci'&&!DOGU[m[1]])return ['x_N21',k];return L;}
@@ -46,10 +49,10 @@ try{const p=portre;portre=function(o){return cevir(p.apply(this,arguments),o);};
 if(window.__cocukImg){const c=window.__cocukImg;window.__cocukImg=function(o){return cevir(c.apply(this,arguments),o);};}
 /* ---- askerler ---- */
 const A={ /* acemi azap okcu akinci yeniceri kemankes sipahi */
- osm:'B31 B00 B01 A23 - A20 A33',ven:'A00 B13 A01 A23 A03 C01 A02',ita:'A00 C13 A01 A02 A12 A10 B03',alm:'B20 C00 C11 B30 C13 A10 C02',fra:'A00 C20 C21 C30 C33 C31 C22',mos:'B20 B00 B01 A22 B10 A20 A23',leh:'B20 B31 B01 A30 B10 A20 B12',kir:'A20 B00 A21 A22 A32 A21 A33',saf:'B31 B00 A20 A22 B10 A21 A13'};
-const TUR=['acemi','azap','okcu','akinci','yeniceri','kemankes','sipahi'],AK={sekban:'B13',e_ist1:'A32',e_ist2:'A20',e_ist3:'B00',e_ven1:'A23',e_ven2:'A02',e_via1:'C00',e_via2:'C10',e_via3:'C03',e_mos1:'B10',e_mos2:'B10',e_saf1:'A13',e_saf2:'A33',e_kir1:'A22',e_kir2:'A33',e_fra1:'C20',e_fra2:'C33',e_leh1:'B02',e_leh2:'B12',e_ita1:'A00',e_ita2:'A12'};
+ osm:'D30 B00 B01 A23 D31 A20 A33',ven:'A00 B13 A01 A23 A03 C01 A02',ita:'A00 D20 D21 A02 D22 A10 B03',alm:'B20 C00 C11 B30 C13 A10 C02',fra:'A00 C20 C21 C30 C33 C31 C22',mos:'B20 B00 B01 A22 B10 A20 A23',leh:'B20 B31 B01 A30 B10 A20 B12',kir:'A20 D10 D11 A22 D12 A21 A33',saf:'B31 D00 D01 A22 D02 A21 A13'};
+const TUR=['acemi','azap','okcu','akinci','yeniceri','kemankes','sipahi'],AK={sekban:'B13',e_ist1:'A32',e_ist2:'A20',e_ist3:'B00',e_ven1:'A23',e_ven2:'A02',e_via1:'C00',e_via2:'C10',e_via3:'C03',e_mos1:'B10',e_mos2:'B10',e_saf1:'D02',e_saf2:'D03',e_kir1:'D12',e_kir2:'D13',e_fra1:'C20',e_fra2:'C33',e_leh1:'B02',e_leh2:'B12',e_ita1:'D22',e_ita2:'D23'};
 Object.keys(A).forEach(k=>A[k].split(' ').forEach((v,i)=>{if(v!=='-')AK[k==='osm'?TUR[i]:TUR[i]+'_'+k]=v;}));
-function bg(c){const x='ABC'.indexOf(c[0])*4+(+c[2]),y=+c[1];return `background-image:url(kart/asker/ask.webp);background-size:1200% 400%;background-position:${(x/11*100).toFixed(3)}% ${(y/3*100).toFixed(3)}%`;}
+function bg(c){const x='ABCD'.indexOf(c[0])*4+(+c[2]),y=+c[1];return `background-image:url(kart/asker/ask.webp);background-size:1600% 400%;background-position:${(x/15*100).toFixed(3)}% ${(y/3*100).toFixed(3)}%`;}
 try{const f=askerKartSVG;askerKartSVG=function(t){return AK[t]?`<div class="ask34" style="${bg(AK[t])}"></div>`:f.apply(this,arguments);};}catch(e){}
 const GOREV={izci:'B30',hekim:'B23',levazim:'B32',muhendis:'B33'};
 try{const f=orduHTML;orduHTML=function(){let h=f.apply(this,arguments);try{h=h.replace(/(<button class="o173t[^>]*data-r="(\w+)"[^>]*>)<span class="ik">[^<]*<\/span>/g,(m,a,r)=>GOREV[r]?`${a}<span class="ik ik34" style="${bg(GOREV[r])}"></span>`:m);

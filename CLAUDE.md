@@ -61,7 +61,7 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 
 - Karakterin yüzü/bedeni `oyun_33_yuz.js`: seçimler `S.yz`, parçalar `kart/yz/*.webp` atlaslarında, yerleri aynı dosyadaki `HARITA`'da (taban 493×1219).
   Yaratma ekranı, envanter mankeni ve `oyuncuPortre` aynı çizimi kullanır. Eski `S.kk` kayıtları `goc()` ile çevrilir. Saç/sakal gridir, renk çizimde verilir.
-- Kişilerin yüz çeşitliliği ve asker resimleri `oyun_34_yuzler.js`: yüz, kişinin adından seçilir ve değişmez; portreler `por/x_*.jpg`, askerler `kart/asker/ask.webp` (12×4).
+- Kişilerin yüz çeşitliliği ve asker resimleri `oyun_34_yuzler.js`: yüz, kişinin adından seçilir ve değişmez; portreler `por/x_*.jpg`, askerler `kart/asker/ask.webp` (16×4).
 - Bir düğmede ekranı yalnız bir kez çiz. Yalnız düğme bulmak için gereken ara çizimde `window.__hafifCiz()` kullan (ekran ölçümü yapmaz).
 - `duelloCevap` içindeki bütün `render()` çağrıları hamle sonunda tek çizime iner (`window.__bekCiz`).
 - render sarmalarında ölçüm (`offsetHeight`, `getBoundingClientRect`, `scrollTop`) her çizimde pahalıdır; değişmediyse ölçme.
@@ -74,3 +74,6 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
   Açılış ekranı, ayarlar, kayıtlar ve ☰ menüsü `js/oyun_35_giris.js`'tedir; renk ve süslemeyi oyun_32'nin `--k-*` değişkenlerinden alır, düğmelerin işi oyun_06/07'dedir (oradaki eski `ekranBaslangic`, `ayarlarHTML`, `kayitlarHTML` görünümü artık kullanılmaz).
   Düello (`oyun_31`) renklerini `window.__krallik.simdi()`'den alır.
 - `kart/duel/*_2` (soldan) ve `*_3` (sağdan) 720×470'tir; öteki duruşlar 360×470. `_8` ve `_9` dövüşçüye benzemediği için kullanılmaz.
+- Boydan giysiler `xc_eRC` / `xc_kRC` (`kiy7`–`kiy11`): `ELY`'de kol ağzı yeri vardır, eller oradan çıkar; `_o` parçası yakanın önüdür ve boynun üstüne çizilir.
+  Şapkalar `shRC` (`bas3`), kadın saçları `h_kRC` (`sac3`); `_a` parçası başın arkasına çizilir. Yeni 4×4 resim paketini kesen betikler `kaynak/gorsel/` içindedir (çalışma klasörü `/tmp/up`).
+- Sonradan gelen yüzler `oyun_34`'te yalnız `EK`/`EKR`/`EKK`/`HAY` listelerine eklenir; tanınan kişilerin yüzü `S.yuz35`'te kayıtlıdır, değişmez.
