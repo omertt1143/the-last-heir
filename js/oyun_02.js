@@ -406,6 +406,9 @@ function silahQ(){return silahGucu(S.donanim.silah);}
 function kisiselGuc(){return Math.round((S.beceri.dovus+zirh()*4+silahQ())*(0.5+(S.can??100)/200));}
 function yemekToplam(){return YEMEKLER.reduce((a,g)=>a+(S.stok[g]||0),0);}
 function yemekCesit(){return YEMEKLER.filter(g=>(S.stok[g]||0)>0).length;}
+/* sofra çeşidi → moral sınırı ve günlük artış; geniş hâli oyun_51_pazar.js'te */
+function moralTavani(){const n=yemekCesit();return n>=3?85:n===2?75:70;}
+function moralArtis(){return 1;}
 function orduSay(){S.asker.sayi=Object.values(S.ordu).reduce((a,n)=>a+n,0);return S.asker.sayi;}
 function askerEkle(t,n){S.ordu[t]=(S.ordu[t]||0)+n;orduSay();}
 function askerKayip(n){n=Math.min(n,orduSay());for(let i=0;i<n;i++){const top=S.asker.sayi;let r=Math.random()*top;for(const t in S.ordu){r-=S.ordu[t];if(r<0){S.ordu[t]--;if(!S.ordu[t])delete S.ordu[t];break;}}orduSay();}return n;}
@@ -504,7 +507,7 @@ function gunIsle(){if(S)enerjiYenile(12);akisGun();kervanGun();mulkGun();dunyaGu
  if(p){S.erzakKesir+=p/ADAM_GUN_CUVAL;let ac=false;
   while(S.erzakKesir>=1){const g=YEMEKLER.filter(x=>(S.stok[x]||0)>0).sort((x,y)=>S.stok[y]-S.stok[x])[0];if(g){S.stok[g]--;S.erzakKesir--;}else{ac=true;S.erzakKesir=0;break;}}
   if(ac){if(S.asker.sayi)S.asker.moral=clamp(S.asker.moral-5,0,100);aclikGun();}
-  else if(S.asker.sayi){const tavan=yemekCesit()>=3?85:yemekCesit()===2?75:70;if(S.asker.moral<tavan)S.asker.moral++;}
+  else if(S.asker.sayi){const tavan=moralTavani();if(S.asker.moral<tavan)S.asker.moral=Math.min(tavan,S.asker.moral+moralArtis());}
   if(S.asker.sayi&&S.asker.moral<25){const kac=Math.max(1,Math.ceil(S.asker.sayi*0.1*(1-Math.min(0.6,(S.korku||0)/150))));askerKayip(kac);gunlukYaz(kac+' asker gece kaçtı (moral düşük); adın lekelendi.');toast(kac+' asker kaçtı');}}
  gorevSure();cocukGun();tarihGun();
  if(S.hizmet&&S.hizmet.tur==='parali'){S.hizmetKesir+=6+0.8*S.asker.sayi;const o=Math.floor(S.hizmetKesir);S.para+=o;S.hizmetKesir-=o;

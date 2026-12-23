@@ -1,0 +1,96 @@
+/* ================= PAZAR: ÇEŞİTLİ MALLAR, YENİ EKRAN, SOFRA ÇEŞİDİ VE MORAL =================
+   • 21 yeni mal (MALLAR sonuna eklenir). Üreten şehirler krallığa göre seçilir (URET); üretim miktarı bütün şehirlerin tüketimine denk hesaplanır.
+     Eski kayıtta yeni malların stoğu yoktur, tamamla() doldurur.
+   • Pazar ekranı: resimli giriş (6 bölüm) → bölümün malları + al/sat. Al, sat, miktar, erzak düğmelerinin işi eskisi gibidir (oyun_02/03/21).
+   • Sofra çeşidi: ordunu en az bir gün doyuracak kadar (SOFRA adam başı) olan her yiyecek bir çeşittir. Çeşit arttıkça moral sınırı yükselir ve moral hızlı artar.
+     Kural sofraCesit()/moralTavani(); günlük artış oyun_02 günlük işleminde. */
+(function(){
+'use strict';
+if(typeof window==='undefined'||window.__pz51)return;window.__pz51=1;
+const Y={
+ peksimet:{ad:'Peksimet',b:5,t:1.5,br:'çuval',kat:'yemek',w:1},pirinc:{ad:'Pirinç',b:9,t:1.2,br:'çuval',kat:'yemek',w:1},nohut:{ad:'Nohut',b:5,t:1.1,br:'çuval',kat:'yemek',w:1},sogan:{ad:'Soğan',b:4,t:1.2,br:'çuval',kat:'yemek',w:1},
+ peynir:{ad:'Peynir',b:11,t:.8,br:'tulum',kat:'yemek',w:1},incir:{ad:'Kuru incir',b:8,t:.7,br:'küfe',kat:'yemek',w:1},bal:{ad:'Bal',b:16,t:.5,br:'küp',kat:'yemek',w:1},pastirma:{ad:'Pastırma',b:18,t:.6,br:'kangal',kat:'yemek',w:1},
+ pamuk:{ad:'Pamuk',b:9,t:.7,br:'balya',kat:'ham',w:1},bakir:{ad:'Bakır',b:22,t:.4,br:'külçe',kat:'ham',w:1},
+ sabun:{ad:'Sabun',b:14,t:.4,br:'sandık',kat:'mamul',w:1},mum:{ad:'Balmumu mumu',b:18,t:.35,br:'deste',kat:'mamul',w:1},comlek:{ad:'Çömlek',b:9,t:.5,br:'sepet',kat:'mamul',w:1},halat:{ad:'Halat',b:12,t:.4,br:'kangal',kat:'mamul',w:1},
+ nal:{ad:'Nal ve çivi',b:24,t:.3,br:'sandık',kat:'mamul',w:1},bez:{ad:'Keten bezi',b:20,t:.4,br:'top',kat:'mamul',w:1},
+ baharat:{ad:'Baharat',b:75,t:.15,br:'kese',kat:'hediye',w:1},kahve:{ad:'Kahve',b:55,t:.15,br:'çuval',kat:'hediye',w:1},kehribar:{ad:'Kehribar',b:130,t:.04,br:'kese',kat:'hediye',w:0},
+ deve:{ad:'Deve',b:220,t:.05,br:'baş',kat:'hayvan',w:0,kap:65},okuz:{ad:'Öküz',b:70,t:.06,br:'baş',kat:'hayvan',w:0,kap:22}};
+const IK={peksimet:'🥖',pirinc:'🍚',nohut:'🫘',sogan:'🧅',peynir:'🧀',incir:'🌰',bal:'🍯',pastirma:'🥩',pamuk:'☁️',bakir:'🟤',sabun:'🧼',mum:'🕯️',comlek:'⚱️',halat:'🪢',nal:'🔨',bez:'🪡',baharat:'🌶️',kahve:'☕',kehribar:'🔶',deve:'🐪',okuz:'🐃'};
+/* hangi krallıkların şehirlerinde çıkar; listedeki üç şehirden biri üretir */
+const URET={peksimet:['osm','ven','ita','fra','alm','mos'],pirinc:['saf','osm','ita'],nohut:['osm','saf','fra'],sogan:['osm','leh','mos','alm'],peynir:['ita','alm','fra','kir','leh'],incir:['osm','ven','ita'],bal:['mos','leh','kir'],pastirma:['osm','kir','leh'],
+ pamuk:['osm','saf'],bakir:['osm','alm','leh'],sabun:['osm','ita','fra'],mum:['leh','mos','ven'],comlek:['osm','ita','saf','fra'],halat:['ven','leh','fra'],nal:['alm','leh','mos','osm'],bez:['fra','alm','leh'],
+ baharat:['osm','ven','saf'],kahve:['osm','saf'],kehribar:['leh','mos'],deve:['osm','saf','kir'],okuz:['leh','mos','fra','alm']};
+/* dönem paketi (oyun_11) yeni oyunda MALLAR ve SEHIR_URETIM'i baştan doldurur: uretimKur() eksikse yeniden ekler */
+function malEkle(){let d=false;for(const g in Y){if(!MALLAR[g]){MALLAR[g]=Y[g];d=true;}IKON[g]=IK[g];if(Y[g].kat==='yemek'&&!YEMEKLER.includes(g))YEMEKLER.push(g);}return d;}
+malEkle();
+const EKLE={kagit:['ita','ven','alm','fra'],havyar:['mos','kir','leh'],demir:['alm','leh','osm'],komur:['alm','leh','fra'],celik:['alm','osm','saf'],dimisk:['osm','saf'],boynuz:['kir','osm','leh'],katir:['osm','ita','fra'],binek:['osm','kir','saf'],cam:['ven','ita','alm'],hali:['saf','osm'],saat:['alm','fra','ita'],kurk:['mos','leh'],bira:['alm','leh','fra']};
+const hs=s=>{let h=7;for(let i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))>>>0;return h;};
+let uretK='';function uretimKur(){const C=Object.keys(CITIES).filter(c=>CITY_EK[c]),k=C.length+'';const d=malEkle(),im=Object.values(SEHIR_URETIM).some(L=>L.some(x=>x[2]));if(uretK===k&&!d&&im)return;uretK=k;const top=C.reduce((a,c)=>a+CITY_EK[c].b,0);
+ C.forEach(c=>{const L=SEHIR_URETIM[c];if(L)SEHIR_URETIM[c]=L.filter(x=>!x[2]);});
+ for(const g in Y){
+  let L=C.filter(c=>URET[g].includes(CITY_EK[c].kul)).sort((a,b)=>hs(a+g)-hs(b+g));L=L.slice(0,Math.max(4,Math.ceil(L.length/3)));if(!L.length)continue;
+  const f=(MALLAR[g].kat==='mamul'?.62:1.08)*top/L.length;L.forEach(c=>{(SEHIR_URETIM[c]=SEHIR_URETIM[c]||[]).push([g,Math.round(f*10)/10,1]);});}
+ /* eskiden beri tüketimi üretiminden çok olan mallar (kâğıt, havyar, demir, çelik, bira…) zamanla bütün şehirlerde bitiyordu: açık, üreten şehirlere bölünür */
+ for(const g in MALLAR){const M=MALLAR[g];if(Y[g]===M||M.ozel)continue;const u=c=>uretimi0(c,g)/M.t,ac=.92*top-C.reduce((a,c)=>a+u(c),0);if(ac<=0)continue;
+  let L=C.filter(c=>u(c)>CITY_EK[c].b*.5+1);if(L.length<6)L=L.concat(C.filter(c=>!L.includes(c)&&(!EKLE[g]||EKLE[g].includes(CITY_EK[c].kul))).sort((a,b)=>hs(a+g)-hs(b+g)).slice(0,6-L.length));
+  L.forEach(c=>{(SEHIR_URETIM[c]=SEHIR_URETIM[c]||[]).push([g,Math.round(ac/L.length*10)/10,1]);});}
+ for(const o of [_UR,_HD,_PT])for(const x in o)delete o[x];}
+function tamamla(s){if(!s||!s.pazar)return;const c0=Object.keys(s.pazar)[0];if(!c0||Object.keys(Y).every(g=>typeof s.pazar[c0][g]==='number'))return;
+ for(const c in s.pazar)if(CITY_EK[c])for(const g in Y)if(typeof s.pazar[c][g]!=='number'||!isFinite(s.pazar[c][g]))s.pazar[c][g]=hedef(c,g)*(uretimi(c,g)>0?1.6:.75)*(.85+Math.random()*.3);}
+const _pk=pazarKur;pazarKur=function(){uretimKur();return _pk.apply(this,arguments);};
+const _yk=yukle;yukle=function(){const r=_yk.apply(this,arguments);try{uretimKur();tamamla(r);}catch(e){if(window.console)console.error('pz51',e);}return r;};
+/* ---- sofra çeşidi ---- */
+const kisi=()=>Math.max(1,Math.ceil((partiSayi()||0)/20));
+const sofra=()=>YEMEKLER.filter(g=>(S.stok[g]||0)>=kisi()).length;
+yemekCesit=sofra;
+moralTavani=n=>{n=n==null?sofra():n;return n>=10?100:n>=8?97:n>=6?94:n===5?91:n===4?88:n===3?85:n===2?75:70;};
+moralArtis=()=>{const n=sofra();return n>=8?3:n>=5?2:1;};
+/* karışık erzak: her seferinde elde en az olan ucuz yiyecekten alır */
+erzakSec=(c)=>YEMEKLER.filter(x=>S.pazar[c][x]>=1).sort((x,y)=>{const a=(S.stok[x]||0)<kisi()&&alis1(c,x)<=20?0:1,b=(S.stok[y]||0)<kisi()&&alis1(c,y)<=20?0:1;return a-b||alis1(c,x)-alis1(c,y);})[0];
+if(typeof document==='undefined'||!document.body)return;
+/* ---- ekran ---- */
+const E=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const BL=[['yemek','Yiyecek','oda_mutfak.jpg','62% 60%'],['ham','Ham madde','oda_kiler.jpg','30% 70%'],['mamul','Mamul','oda_dukkan.jpg','10% 80%'],['hediye','Hediyelik','oda_sandik.jpg','20% 70%'],['hayvan','Hayvan',0,'50% 75%'],['el','Elimdekiler','yuk_teslim.jpg','20% 70%']];
+const resim=()=>{const k=(S.pazar&&CITY_EK[S.sehir]&&CITY_EK[S.sehir].kul)||'osm';return `kart/yer/pazar_${/^(osm|ven|alm|mos|kir|saf|ita|fra|leh)$/.test(k)?k:'osm'}.jpg`;};
+const durum=()=>{const e=erzakGun();return `<div class="p5d"><span>💰 <b>${fmt(S.para)}</b></span><span${yuk()>kapasite()?' class="u"':''}>🎒 <b>${Math.round(yuk())}/${Math.round(kapasite())}</b></span><span>🍞 <b>${e!==null?e+' gün':yemekToplam()}</b></span><span>🍲 <b>${sofra()} çeşit</b></span></div>`;};
+const bul=(c,ucuz)=>Object.keys(MALLAR).filter(g=>!MALLAR[g].ozel&&S.pazar[c][g]>=2).map(g=>[g,fiyat(c,g)/MALLAR[g].b]).filter(x=>ucuz?x[1]<.85:x[1]>1.15).sort((a,b)=>ucuz?a[1]-b[1]:b[1]-a[1]).slice(0,3);
+function giris(){const c=S.sehir,u=bul(c,1),p=bul(c,0),at=window.__at203?window.__at203():null;let say=0;for(const g in S.stok)if(S.stok[g]>0&&MALLAR[g]&&!MALLAR[g].ozel)say++;
+ return `<div class="pz51"><div class="p5r" style="background-image:url(${resim()})">${durum()}</div>
+ <div class="p5f">${u.length?`<div class="y">▼ Ucuz: ${u.map(x=>ik(x[0])+' '+MALLAR[x[0]].ad).join(', ')}</div>`:''}${p.length?`<div class="k">▲ Pahalı: ${p.map(x=>ik(x[0])+' '+MALLAR[x[0]].ad).join(', ')}</div>`:''}</div>
+ <div class="p5g">${BL.map(([k,a,r,y])=>`<button data-pz51="${k}"><i style="background-image:url(${r?'kart/cep/'+r:'kart/arka/koy.jpg'});background-position:${y}">${k==='hayvan'?'<u>🐎🐪</u>':''}</i><b>${a}</b><small>${k==='el'?(say?say+' çeşit mal':'boş'):Object.keys(MALLAR).filter(g=>!MALLAR[g].ozel&&MALLAR[g].kat===k).length+' mal'}</small></button>`).join('')}</div>
+ <div class="p5a"><button data-b="tuccar">🧳<small>Tüccar</small></button><button data-b="demirci">⚒<small>Demirci</small></button><button data-b="atolye">🏗<small>Atölye</small></button>${at?`<button data-sd203="atpazar">🐴<small>Binek</small></button>`:''}${window.__cm30f?'<button data-a="pd30ac">📒<small>Defter</small></button>':''}</div></div>`;}
+function kart(c,g,sec){const sa=S.stok[g]||0,r=fiyat(c,g)/MALLAR[g].b;return `<button class="p5m${sec?' on':''}${S.pazar[c][g]<1&&!sa?' yok':''}" data-a="pzsec" data-g="${g}"><i>${ik(g)}</i><b>${MALLAR[g].ad}</b><small class="${r<.85?'y':r>1.15?'k':''}">${r<.85?'▼':r>1.15?'▲':''}${alis1(c,g)}</small>${sa?`<em>${sa}</em>`:''}</button>`;}
+function detay(c,g){const mes=!!S.aktif,n=UI.miktar||1,sa=S.stok[g]||0,[ka,ta]=topFiyat(c,g,n,1),[ks,ts]=topFiyat(c,g,Math.min(n,sa),-1),m=S.maliyet[g]&&S.maliyet[g].a>0?S.maliyet[g].t/S.maliyet[g].a:null;let en=null;try{en=enIyiSatis(g);}catch(e){}const M=MALLAR[g];
+ const not=[`pazarda ${Math.floor(S.pazar[c][g])} ${M.br}`,M.kap?`+${M.kap} yük taşır`:'',sa?`sende ${sa}${m?` (ort. ${Math.round(m)})`:''}`:'',en?`${CITIES[en.c].ad} ${en.f} veriyor`:''].filter(Boolean).slice(0,3).join(' · ');
+ return `<div class="p5p"><div class="p5b"><i>${ik(g)}</i><div><b>${M.ad}</b><small>${not}</small></div></div>
+ <div class="p5n"><button data-a="miktar" data-v="-5">−5</button><button data-a="miktar" data-v="-1">−1</button><b>${n}</b><button data-a="miktar" data-v="1">+1</button><button data-a="miktar" data-v="5">+5</button><button data-a="miktar" data-v="max">Tümü</button></div>
+ <div class="p5s"><button class="al" data-a="al" data-t="${g}" data-n="${n}" ${ka>0&&!mes?'':'disabled'}>Al ${ka}<small>${fmt(ta)} akçe</small></button><button class="sa" data-a="sat" data-t="${g}" data-n="${n}" ${ks>0&&!mes?'':'disabled'}>Sat ${ks}<small>${fmt(ts)} akçe${m&&ks?` (${isaret(Math.round(ts-m*ks))})`:''}</small></button></div></div>`;}
+/* çeşit → moral satırı ve karışık erzak düğmesi */
+function sofraSatir(){const n=sofra(),t=moralTavani(n),so=[2,3,4,5,6,8,10].find(x=>x>n);return `<div class="p5c"><div><b>🍲 ${n} çeşit · moral sınırı ${t}</b><small>${so?`${so} çeşitte ${moralTavani(so)} olur · her çeşitten en az ${kisi()}`:'Sofra tam, asker mutlu'}</small></div>${partiSayi()?`<button data-a="erzakAl" ${S.aktif?'disabled':''}>Karışık erzak<small>10 günlük</small></button>`:''}</div>`;}
+function bolum(k){const c=S.sehir;const L=k==='el'?Object.keys(MALLAR).filter(g=>!MALLAR[g].ozel&&(S.stok[g]||0)>0).sort((a,b)=>S.stok[b]*satis1(c,b)-S.stok[a]*satis1(c,a)):Object.keys(MALLAR).filter(g=>!MALLAR[g].ozel&&MALLAR[g].kat===k);
+ const T=k==='el'?L.slice(0,16):L;if(!T.includes(UI.malSec)){UI.malSec=T[0]||null;UI.miktar=1;}const kl=k==='el'?(S.kiliclar||[]):[];
+ return `<div class="pz51 ic"><button class="m285b" data-pz51="">‹ Pazar</button>${durum()}${k==='yemek'?sofraSatir():''}<div class="p5l">${T.map(g=>kart(c,g,g===UI.malSec)).join('')||'<p class="note">Satılacak malın yok. Ucuz mal alıp başka şehirde sat.</p>'}</div>
+ ${L.length>T.length?`<p class="note">ve ${L.length-T.length} çeşit daha; öteki bölümlerde görürsün.</p>`:''}${kl.length?`<div class="p5k">${kl.slice(0,3).map((w,i)=>`<button data-a="kilicSat" data-i="${i}" ${S.aktif?'disabled':''}>${silahIkon(w.t)} ${silahAd(w)} sat · ${silahFiyat(c,w)}</button>`).join('')}</div>`:''}${UI.malSec?detay(c,UI.malSec):''}</div>`;}
+const _pi=panelIcerik;panelIcerik=function(k){if(k!=='pazar'||!S||!S.pazar||!S.pazar[S.sehir])return _pi.apply(this,arguments);
+ try{pazarGor(S.sehir);if(UI.pd30ac&&window.__cm30f)/* pazar defteri (çevrim içi, oyun_30) */return `<div class="pz51 ic">${window.__cm30f.pazarDefterHTML()}</div>`;return UI.pz51?bolum(UI.pz51):giris();}catch(e){if(window.console)console.error('pz51',e);return _pi.apply(this,arguments);}};
+const _r=render;render=function(){try{uretimKur();tamamla(S);if(S&&S.panel!=='pazar')UI.pz51=null;}catch(e){}return _r.apply(this,arguments);};
+document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-pz51]');if(!b||!S||S.panel!=='pazar')return;ev.preventDefault();ev.stopImmediatePropagation();UI.pz51=b.dataset.pz51||null;UI.malSec=null;if(UI.pz51&&UI.pz51!=='el')UI.pazarKat=UI.pz51;render();},true);
+const css=document.createElement('style');css.textContent=`
+html body #app .win:has(.pz51) .asahne,html body #app .win:has(.pz51) .sfscene,html body #app .win:has(.pz51) .loc{display:none!important}
+html body #app .win:has(.pz51) .chip[data-sd203],html body #app .win:has(.pz51) .chips:has(>.chip[data-sd203]:only-child),html body #app .win:has(.pz51.ic) .chips:has([data-s36]),html body #app .win:has(.pz51.ic) .chip.exit{display:none!important}
+.pz51{display:flex;flex-direction:column;gap:8px;padding:8px 10px 6px;color:var(--fg)}.pz51 button{font:inherit;color:inherit;margin:0}
+.p5r{height:112px;border-radius:12px;background-size:cover;background-position:50% 62%;border:1px solid var(--accent);display:flex;align-items:flex-end;overflow:hidden}
+.p5d{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-around;width:100%;padding:6px 4px;font-size:13px;background:rgba(6,10,22,.72);color:#f4e8cc}.pz51.ic .p5d{border-radius:9px;background:rgba(0,0,0,.28);box-sizing:border-box}.p5d .u b{color:#ff9a86}
+.p5f{font-size:12.5px;line-height:1.45;text-align:center}.p5f>div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pz51 .y{color:#8fe08a}.pz51 .k{color:#ffa08c}
+.p5g{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.p5g button{padding:0 0 6px;border:1.5px solid var(--accent);border-radius:12px;background:var(--card);overflow:hidden;display:flex;flex-direction:column;align-items:center;min-width:0}.p5g i{display:flex;align-items:center;justify-content:center;width:100%;height:62px;background-size:cover;margin-bottom:4px;font-style:normal}.p5g u{text-decoration:none;font-size:26px;text-shadow:0 2px 5px #000}.p5g b{font-size:15px;line-height:1.2}.p5g small{font-size:11.5px;color:var(--muted)}.p5g button:active,.p5m:active{filter:brightness(1.25)}
+.p5a{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px}.p5a button{min-height:46px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:18px;line-height:1.1;display:flex;flex-direction:column;align-items:center;justify-content:center}.p5a small{font-size:12px}
+.p5c{display:flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:5px 8px;background:rgba(0,0,0,.2)}.p5c>div{flex:1;min-width:0}.p5c b{display:block;font-size:13.5px}.p5c small{display:block;font-size:11.5px;color:var(--muted);line-height:1.25}.p5c button{min-height:42px;padding:3px 10px;border-radius:9px;border:1px solid var(--accent);background:var(--card);font-weight:700;font-size:13px}.p5c button small{font-weight:400}
+.p5l{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}.p5l .note{grid-column:1/-1}.p5m{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-width:0;min-height:68px;padding:4px 2px;border:1px solid var(--line);border-radius:10px;background:var(--card)}.p5m i{font-style:normal;font-size:23px;line-height:1.1}.p5m b{font-size:11.5px;font-weight:600;line-height:1.1;text-align:center;max-width:100%}.p5m small{font-size:12.5px;font-weight:700;color:var(--accent)}.p5m em{position:absolute;top:2px;right:3px;font:700 11px/16px system-ui;background:var(--accent);color:#1a1208;border-radius:8px;padding:0 5px}.p5m.on{border-color:var(--accent);box-shadow:inset 0 0 0 1.5px var(--accent);background:rgba(212,168,75,.18)}.p5m.yok{opacity:.5}
+.p5p{border:1px solid var(--accent);border-radius:12px;background:var(--card);padding:7px 9px;display:flex;flex-direction:column;gap:6px}.p5b{display:flex;gap:9px;align-items:center}.p5b i{font-style:normal;font-size:30px;line-height:1}.p5b b{display:block;font-size:16px}.p5b small{font-size:12px;color:var(--muted)}
+.p5n{display:grid;grid-template-columns:1fr 1fr 1.1fr 1fr 1fr 1.4fr;gap:4px;align-items:center}.p5n button{min-height:36px;padding:0;border-radius:8px;border:1px solid var(--line);background:rgba(255,255,255,.06);font-size:14px}.p5n b{text-align:center;font-size:18px}
+.p5s{display:grid;grid-template-columns:1fr 1fr;gap:7px}.p5s button{min-height:46px;border-radius:10px;font-weight:700;font-size:16px;line-height:1.1;display:flex;flex-direction:column;align-items:center;justify-content:center}.p5s small{font-weight:400;font-size:12px}.p5s .al{border:1px solid #e0b354;background:linear-gradient(180deg,#d9a83f,#9c7020);color:#1d1407}.p5s .sa{border:1px solid var(--accent);background:rgba(255,255,255,.08)}.p5s [disabled]{opacity:.45}
+.p5k{display:grid;gap:5px}.p5k button{min-height:36px;border-radius:9px;border:1px solid var(--line);background:var(--card);font-size:13px}
+.pz51 .pd30 .seg .on,.pz51 .pd30 .seg .on *,.pz51 .pd30 .mini{color:#fff!important}
+@media(max-height:700px){.p5r{height:76px}.p5g i{height:44px}.p5m{min-height:58px}.p5m i{font-size:19px}.pz51{gap:6px}}`;document.head.appendChild(css);
+window.__pz51f={Y,URET,uretimKur,tamamla,sofra,moralTavani};
+})();
