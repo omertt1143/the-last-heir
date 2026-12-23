@@ -137,7 +137,7 @@ function kervanSoy(id){const D=S.npc169;const p=D&&D.kv.find(x=>x.id===id);if(!p
  kulSehir(p.kul).forEach(c=>{S.lordIliski=S.lordIliski||{};S.lordIliski[c]=Math.max(-100,(S.lordIliski[c]||0)-6);});
  S.yeralti=S.yeralti||{};S.yeralti.heat=Math.min(100,(S.yeralti.heat||0)+15);
  try{gunlukYaz(`🗡 ${KUL_AD[p.kul]||''} kervanına saldırdın. Bu, o ülkenin lordlarında unutulmayacak.`);}catch(e){}
- savasBaslat({ad:`${KUL_AD[p.kul]||'Yabancı'} kervan muhafızları`,sayi:Math.max(8,Math.round(p.sayi*1.3))});
+ savasBaslat({ad:`${KUL_AD[p.kul]||'Yabancı'} kervan muhafızları`,sayi:p.sayi});
  if(S.savas)S.savas.bl207={kv:id,yuk:p.yuk,sayi:p.sayi};render();}
 bagla('savasBitir',f=>function(s){const sv=S.savas;const r=f.apply(this,arguments);try{
  if(sv&&sv.bl207){const K=sv.bl207;const D=S.npc169;

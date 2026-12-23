@@ -1081,7 +1081,7 @@ function gemiAl(){const c=S.sehir;if(!emlakBurada(c,'liman')||S.para<15000||nam(
 
 /* ================= ADIM 30: İLTİZAM, SARRAFLIK, VAKIF, ZAFER YOLLARI, ZORLUK ================= */
 /* ---- zorluk ---- */
-const ZORLUK={kolay:{ad:'Kolay',i:'🌱',itibar:1.5,dusman:0.8,marj:0.7,risk:0.6,m:'İtibar hızlı gelir, düşmanlar zayıf, pazar dostça.'},normal:{ad:'Normal',i:'⚖',itibar:1,dusman:1,marj:1,risk:1,m:'Tasarlandığı gibi.'},zor:{ad:'Zor',i:'🔥',itibar:0.75,dusman:1.2,marj:1.25,risk:1.4,m:'İtibar yavaş, düşmanlar kalabalık, tüccarlar açgözlü.'},efsane:{ad:'Efsane',i:'💀',itibar:0.55,dusman:1.4,marj:1.5,risk:1.8,m:'Gerçek bir 16. yüzyıl: acımasız ve yavaş.'}};
+const ZORLUK={kolay:{ad:'Kolay',i:'🌱',itibar:1.5,dusman:0.8,marj:0.7,risk:0.6,m:'İtibar hızlı gelir, düşmanlar zayıf, pazar dostça.'},normal:{ad:'Normal',i:'⚖',itibar:1,dusman:1,marj:1,risk:1,m:'Tasarlandığı gibi.'},zor:{ad:'Zor',i:'🔥',itibar:0.75,dusman:1.2,marj:1.25,risk:1.4,m:'İtibar yavaş, düşmanlar güçlü, tüccarlar açgözlü.'},efsane:{ad:'Efsane',i:'💀',itibar:0.55,dusman:1.4,marj:1.5,risk:1.8,m:'Gerçek bir 16. yüzyıl: acımasız ve yavaş.'}};
 const Z=()=>ZORLUK[(S&&S.zorluk)||'normal']||ZORLUK.normal;
 /* ---- iltizam: bir şehrin bir yıllık vergisini peşin satın al ---- */
 const iltizamBedel=c=>Math.round(CITY_EK[c].b*1400*(1+Math.max(0,yilNow()-(S.yil0||1550))/60));

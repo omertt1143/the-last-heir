@@ -254,7 +254,7 @@ body.harPoz .harsheet [data-a="sehreDon"],body.harPoz .harsheet [data-a="sehirKu
 #kv218 .k{width:100%;max-width:420px;background:#241a10;border:1px solid #c0281e;border-radius:14px;padding:14px;color:#f3e2b8;text-align:center}
 #kv218 h3{margin:0 0 6px;font-size:19px;color:#ffb4a0}#kv218 p{font-size:15px;margin:4px 0 12px}#kv218 .b{display:flex;flex-direction:column;gap:7px}
 #kv218 .b button{min-height:48px;border-radius:11px;border:1px solid rgba(224,179,84,.5);background:rgba(255,255,255,.05);color:inherit;font:inherit;font-weight:800;font-size:15px}#kv218 .b button small{display:block;font-weight:600;font-size:11px;opacity:.75}`;document.head.appendChild(css);
-function harita(){return S&&S.ekran==='oyun'&&S.mod==='dunya'&&(UI.sekme||'harita')==='harita'&&!S.panel&&!S.savas&&!S.duello&&!S.kusatma&&!S.yerOlay&&!S.mola&&!S.esirSecim&&!S.esir207;}
+function harita(){return S&&S.ekran==='oyun'&&S.mod==='dunya'&&(UI.sekme||'harita')==='harita'&&!S.panel&&!S.savas&&!S.duello&&!S.kusatma&&!S.yerOlay&&!S.mola&&!S.esirSecim&&!S.esir207&&!S.ikna&&!S.konusma&&!S.sohbet&&!S.hikayeKart&&!S.ruya&&!S.olum&&!S.dugun&&!S.parsomen;}
 function el(id,h){let o=document.getElementById(id);if(h==null){if(o)o.remove();return null;}if(!o){o=document.createElement('div');o.id=id;document.body.appendChild(o);}if(o.innerHTML!==h)o.innerHTML=h;return o;}
 function arayuz(){try{
  const yol=S&&S.aktif&&S.aktif.tur==='yol';if(yol&&S.aktif.bekle218&&!S.aktif.durdu)S.aktif.bekle218=false;document.body.classList.toggle('harPoz',!!(S&&S.poz218)&&harita());

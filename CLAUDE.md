@@ -45,6 +45,7 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - Eski kayıtlar her zaman açılır.
 - Hile menüsü ve hazır kayıtlar yok; geri eklenmez.
 - Zar yok: sonucu beceri belirler.
+- Düşman, ekranda yazan sayıda gelir. Zorluk savaşta sayıyı değil düşmanın gücünü değiştirir (`S.savas.zg`).
 - Nam azalmaz; kötü işler korku, lord ilişkisi ve halkın gönlü üzerinden karşılık bulur.
 - Oyun tamamen çevrimdışı çalışır: harici yazı tipi, CDN veya ağ isteği yok.
 - Öğretici yalnızca yeni oyunda çıkar ve sürdüğü sürece oyun kolaydır.

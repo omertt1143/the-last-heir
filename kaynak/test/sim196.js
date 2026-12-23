@@ -73,7 +73,7 @@ function isYuru(){const S=G.S;let g=0;while(S.aktif&&!S.aktif.durdu&&g++<4000){t
  if(S.aktif&&!S.aktif.durdu&&g>=4000){st.takil['aktif:'+S.aktif.tur]=(st.takil['aktif:'+S.aktif.tur]||0)+1;S.aktif=null;}}
 /* modal içinde: görünen düğmelerden seç (kaçış düğmelerini son çare) */
 function modalAdim(md){cizer();const L=dugmeler().filter(b=>!b.dis);if(!L.length)return false;
- let C=L;if(md==='konusma')C=L.filter(b=>b.d.t==='ks159')||L;
+ let C=L;if(md==='konusma'){const v=L.filter(b=>b.d.t==='ks159');C=v.length?v:L;}/* konuşmanın önünde savaş açık olabilir */
  if(md==='olum'){const v=L.filter(b=>/vâris|varis|devam|seç/i.test(b.txt+JSON.stringify(b.d)));C=v.length?v:L;}
  const ileri=C.filter(b=>!KAC.test(b.txt));tikla(pick(ileri.length&&R()<.85?ileri:C));return true;}
 /* serbest dolaşım: bir bina aç, içinde arketipe göre düğmeye bas */

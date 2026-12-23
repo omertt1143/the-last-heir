@@ -394,8 +394,9 @@ const EMIR2=[
 const KARSI={kalkan:{hucum:[1.9,0.35],ok:[0.6,0.5],kanat:[0.7,1.35],siper:[0.35,0.3]},okcu:{hucum:[1.1,1],ok:[1,0.9],kanat:[0.7,1.25],siper:[1.75,0.6]},kanat:{hucum:[0.8,1.2],ok:[1.9,0.6],kanat:[1.1,1],siper:[1.1,0.9]},merkez:{hucum:[1,1.3],ok:[1.25,0.9],kanat:[1.8,0.7],siper:[0.65,1.4]}};
 const DOGRU_KARSI={hucum:'kalkan',ok:'kanat',kanat:'merkez',siper:'okcu'};
 let SAV_T=null;
-function savasBaslat(d){const n=Math.round(d.sayi*Z().dusman);
- S.savas={arazi:rnd(Object.keys(ARAZI)),duzen:'serbest',yedek:false,biz:orduSay(),dusman:{ad:d.ad,sayi:n},ilk:n,tur:0,max:5,kayit:[],bitti:false,sonuc:null,dmoral:55+Math.floor(Math.random()*20),faz:'sec',niyetSay:{}};
+/* düşman, ekranda yazan sayıda gelir; zorluk sayıyı değil gücü (zg) değiştirir. Kuşatmada garnizon zorluğu zaten içerir */
+function savasBaslat(d){const n=Math.max(1,Math.round(d.sayi));
+ S.savas={zg:d.kus?1:Z().dusman,arazi:rnd(Object.keys(ARAZI)),duzen:'serbest',yedek:false,biz:orduSay(),dusman:{ad:d.ad,sayi:n},ilk:n,tur:0,max:5,kayit:[],bitti:false,sonuc:null,dmoral:55+Math.floor(Math.random()*20),faz:'sec',niyetSay:{}};
  savasNiyet();}
 function savasNiyetDogruluk(){return Math.min(0.95,0.62+S.beceri.taktik/1000*0.6+(S.beceri.izsurme>=100||S.yoldas.some(y=>y.uzm==='izsurme')?0.1:0)+(S.savas&&S.savas.ogr?1:0));}
 function savasNiyet(){const sv=S.savas;const w={hucum:3,kanat:2,ok:1.6,siper:1.1};

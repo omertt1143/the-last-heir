@@ -25,7 +25,7 @@ function gunOlay(K){
  if(ac){K.yardimDurum='yolda';ekM(K,`📯 Gözcüler haber verdi: bir yardım ordusu (≈${kesifVar()||K.kesif?K.yardimSayi:'bilinmiyor'}) kaleye doğru yola çıkmış! Zaman daralıyor.`);}
  if(K.yardimDurum==='yolda'&&K.gun>=K.yardimGun){K.tetik='yardim';}}
 function yardimSavas(K,avantaj){K.tetik=null;K.yardimDurum='savas';
- savasBaslat({ad:'Yardım ordusu',sayi:K.yardimSayi/Z().dusman,kus:true});const sv=S.savas;if(sv){sv.kus=true;if(K.tahkim||avantaj){S.asker.moral=clamp(S.asker.moral+8,0,100);sv.dmoral=clamp(sv.dmoral-10,0,100);sv.kayit.push(avantaj?'Önceden yola çıkıp karşıladın; arazi avantajı sende.':'Tahkim edilmiş kampın moralini yükseltti.');}}}
+ savasBaslat({ad:'Yardım ordusu',sayi:K.yardimSayi,kus:true});const sv=S.savas;if(sv){sv.kus=true;if(K.tahkim||avantaj){S.asker.moral=clamp(S.asker.moral+8,0,100);sv.dmoral=clamp(sv.dmoral-10,0,100);sv.kayit.push(avantaj?'Önceden yola çıkıp karşıladın; arazi avantajı sende.':'Tahkim edilmiş kampın moralini yükseltti.');}}}
 function yardimSonuc(s){const K=S.kusatma;if(!K)return;
  if(s==='zafer'){K.yardimDurum='yok';K.dalga++;K.moral=clamp(K.moral-30,5,100);K.garnizon=Math.max(1,Math.round(K.garnizon*0.9));
   if(K.dalga<2){K.yardimGun=K.gun+rr(12,17);K.yardimSayi=Math.round(K.yardimSayi*0.85);ekM(K,'Yardım ordusu dağıldı! Ama kaleden gelen haberciler ikinci bir ordunun toplandığını söylüyor.');}
@@ -73,14 +73,14 @@ kusEylem=function(k){const K=kInit(S.kusatma);if(K.bitti)return null;let m;
 
 /* ---- ekran ---- */
 kusatmaHTML=function(){const K=kInit(S.kusatma);
- if(K.bitti)return `<div class="win"><h3>❖ ${K.zafer?'Kale düştü!':'Kuşatma başarısız'}</h3>${scene('savas')}<div class="tx"><p>${esc(/* ayrıntı sonuç kartında yazdı; burada ilk üç cümle yeter, düğme ekranda kalsın */(String(K.sonMetin||'').match(/[^.!?]+(?:\.\d+[^.!?]*)*[.!?]+/g)||[K.sonMetin]).slice(0,3).join(''))}</p><div class="log">${K.kayit.slice(0,2).map(x=>`<p>${esc(x)}</p>`).join('')}</div></div><div class="chips"><button class="go" data-a="kusKapat">Devam et</button></div></div>`;
+ if(K.bitti)return `<div class="win"><h3>❖ ${K.zafer?'Kale düştü!':'Kuşatma başarısız'}</h3>${scene('savas')}<div class="tx"><p>${esc(/* ayrıntı sonuç kartında yazdı; burada ilk üç cümle yeter, düğme ekranda kalsın */(String(K.sonMetin||'').match(/[^.!?]+(?:\.\d+[^.!?]*)*[.!?]+/g)||[K.sonMetin]).slice(0,3).join(''))}</p><div class="log">${K.kayit.filter(x=>{const m=String(K.sonMetin||'');return !m.includes(x)&&!(m&&x.includes(m));/* sonuç yazısı ikinci kez çıkmasın */}).slice(0,2).map(x=>`<p>${esc(x)}</p>`).join('')}</div></div><div class="chips"><button class="go" data-a="kusKapat">Devam et</button></div></div>`;
 /* oyuncu bunu görmez: ekran oyun_45/47'dedir. Tarayıcısız test botu işleri bu düz listeden seçer */
  const op=['hucum','koc','mancinik','top','abluka','tahkim','kesif',...(K.yardimDurum==='yolda'?['karsila']:[]),'siz','rusvet','teslim','kaldir'];
  return `<div class="win"><h3>❖ Kuşatma · ${esc(K.ad)}</h3>${sonHTML()}<div class="chips">${op.map(k=>`<button class="chip" data-a="kus" data-k="${k}" ${(k==='siz'&&K.sizdi)||(k==='rusvet'&&K.rusvet)||(k==='tahkim'&&K.tahkim)?'disabled':''}>${k}</button>`).join('')}</div></div>`;};
 
 /* ---------------- MEYDAN SAVAŞI: zorlaştırma ---------------- */
 const _sbas=savasBaslat;savasBaslat=function(d){const r=_sbas.apply(this,arguments);
- try{const sv=S.savas;if(sv&&!sv.ogr&&!sv.d114){sv.d114=1;const k=(sv.kus||(d&&d.kus))?1:1.35;/* yardım ordusu ekranda yazan sayıda gelir */sv.dusman.sayi=Math.round(sv.dusman.sayi*k);sv.ilk=sv.dusman.sayi;sv.dmoral=clamp(sv.dmoral+10,0,100);sv.max=Math.max(sv.max,6);}}catch(e){}return r;};
+ try{const sv=S.savas;if(sv&&!sv.ogr&&!sv.d114){sv.d114=1;sv.dmoral=clamp(sv.dmoral+10,0,100);sv.max=Math.max(sv.max,6);}}catch(e){}return r;};
 const _se=savasEmir2;savasEmir2=function(k){const sv=S.savas;const once=sv&&!sv.bitti?sv.tur:null;const r=_se.apply(this,arguments);
  try{if(sv&&!sv.ogr&&sv.d114&&!sv.bitti&&once!==null&&sv.tur>once&&k!=='cek'){
    const F=sv.f||1,ek=Math.round(sv.dusman.sayi*0.10*F*(1-Math.min(.4,S.beceri.taktik/1500))*(1-Math.min(.15,zirh()/250)));
