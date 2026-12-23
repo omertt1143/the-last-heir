@@ -82,6 +82,11 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
   Eski kuşatma ekranı ve mini oyunları (ADIM 214/215/216/219B/236) silindi, geri eklenmez. `oyun_11` kuralları tutar; oradaki düz `kusatmaHTML` listesi yalnız test botu içindir. `oyun_22` ADIM 216 yalnız kalenin durumu ve ölçüleridir.
   Kuşatmadan açılan her savaş, nedenini yazan kartla başlar (`brif()`, `oyun_44`).
   Sur ya da kapı aşılınca şehir içi savaş canlı savaş ekranında açılır (`sv.ic41`; haritalar `ic_*`, `oyun_41_savas_harita` sonunda; zemin `kart/mekan/avlu_*.webp`). Sonuç `icSonuc()` ile kuşatmaya döner.
+- Şehir savunması: kendi şehrin (`S.mulk[c].kusat`) ya da içine girdiğin dost şehir (`S.vs227.ks`, `ic`) kuşatılınca savunmayı oyuncu yönetir. `oyun_48_savunma_kural.js` kurallar (DOM yok, tohumlu, 1/30 sn adım, bütün komutlar `emir()`'den geçer; çevrimiçi maç için böyle, bozma),
+  `oyun_49_savunma_olay.js` abluka oyunları, `oyun_50_savunma.js` ekran ve oyuna bağlantı (`window.__sv50`). Akış: 3 gece (tek olay → iki olay birden → sıra oyuncuda) → top savaşı ve hücum → surlar aşılırsa şehir içi savaş.
+  Her gece `gunIsle()` ile bir gün geçer. Hâli `kusat.sv50` içinde kayıtlıdır; çıkıp girince kaldığı geceden sürer. Figür sayısı en çok ~100'e 300'dür, `K.per` bir figürün kaç asker olduğudur; ekranda hep gerçek sayı yazar.
+  Son gün oyuncu şehirdeyse `krlKusatCoz` sonucu bu savaşa bırakır (`son50`); şehirde değilse, WebGL yoksa ya da node testinde eskisi gibi kendiliğinden sonuçlanır. Resimler `kart/kusatma/sv_*.webp`.
+  Eski "surlara çık" ekranı (ADIM 219, `S.svn219`) silindi, geri eklenmez.
 - Ses etkileri `oyun_27`'de çözülmüş WebAudio tamponundan çalar. `<audio>.cloneNode()` kullanma: iPhone'da kareyi 4 FPS'e düşürüyordu.
 - Bir düğmede ekranı yalnız bir kez çiz. Yalnız düğme bulmak için gereken ara çizimde `window.__hafifCiz()` kullan (ekran ölçümü yapmaz).
 - `duelloCevap` içindeki bütün `render()` çağrıları hamle sonunda tek çizime iner (`window.__bekCiz`).

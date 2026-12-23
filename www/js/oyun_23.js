@@ -156,7 +156,7 @@ function ksGun(){const q=V().ks;if(!q)return;if(sahipOf(q.c)!==devlet()&&devlet(
  if(S.gun<q.bit)return;
  if(q.ic&&S.sehir===q.c&&!S.aktif&&!node()&&!S.savas){sonHucum(q);return;}
  const s=savunma(q),ok=R()<cl(s/(s+q.guc),.08,.92);const m=ksBitir(ok);if(m&&(q.ic||q.yardim))S.son={metin:m,chg:[]};}
-function sonHucum(q){try{savasBaslat({ad:`${KA(q.k)} hücum kolları`,sayi:Math.max(30,Math.round(q.guc*.55-q.yardim*.6))});if(S.savas){S.savas.ks227={c:q.c,t:'son'};S.savas.arazi='gecit';S.savas.kayit&&S.savas.kayit.push('🧱 Surlardasın: dar burçlar savunana yarar.');}}catch(e){const m=ksBitir(R()<.5);S.son={metin:m,chg:[]};}}
+function sonHucum(q){/* savunma ekranı varsa son hücum orada oynanır (oyun_50) */if(window.__sv50&&window.__sv50.dostSon(q))return;try{savasBaslat({ad:`${KA(q.k)} hücum kolları`,sayi:Math.max(30,Math.round(q.guc*.55-q.yardim*.6))});if(S.savas){S.savas.ks227={c:q.c,t:'son'};S.savas.arazi='gecit';S.savas.kayit&&S.savas.kayit.push('🧱 Surlardasın: dar burçlar savunana yarar.');}}catch(e){const m=ksBitir(R()<.5);S.son={metin:m,chg:[]};}}
 function kir(){const q=V().ks;if(!q||S.sehir!==q.c)return null;try{savasBaslat({ad:`${KA(q.k)} kuşatma ordusu`,sayi:Math.max(30,q.guc)});if(S.savas)S.savas.ks227={c:q.c,t:'kir'};}catch(e){return null;}render();return true;}
 function gir(){const q=V().ks;if(!q||S.sehir!==q.c||q.ic)return null;const n=orduSay();const k=n?(()=>{try{return askerKayip(Math.max(1,Math.round(n*(.05+R()*.06))));}catch(e){return 0;}})():0;q.ic=true;pEkle(10);
  return `Gece karanlığında kuşatma hattını yardın${k?`; ${k} asker düştü`:''}. Kapılar ardından kapandı: artık ${CA(q.c)} savunucularındansın. Son hücum ${Math.max(0,q.bit-S.gun)} gün sonra.`;}
@@ -199,12 +199,12 @@ const css=document.createElement('style');css.textContent=`
 .vs2d{margin:6px 0;padding:8px 10px;border-radius:11px;background:rgba(201,162,39,.1);border:1px solid rgba(201,162,39,.45);font-size:13px}
 .vs2d b{font-size:15px}.vs2d .bar{display:block;height:7px;border-radius:4px;background:rgba(255,255,255,.12);overflow:hidden;margin:5px 0}.vs2d .bar u{display:block;height:100%;background:linear-gradient(90deg,#c9a227,#ffe08a)}
 .vs2d small{display:block;opacity:.8}.vs2d button{margin-top:6px;min-height:38px;width:100%;border-radius:9px;border:1px solid #e8c25a;background:#4a3210;color:#ffe6a8;font:inherit;font-weight:800}
-.vs2k{display:block;margin:0 0 6px;padding:8px;border-radius:11px;border:1.5px solid #e0604a;background:linear-gradient(160deg,#5a160e,#2a0a06);color:#fff;font-size:13px;text-align:center}
+.vs2y{position:relative;height:0;margin:0!important;z-index:3}.vs2y .vs2k{position:absolute;left:10px;right:10px;bottom:12px;margin:0}.vs2k{display:block;margin:0 0 6px;padding:8px;border-radius:11px;border:1.5px solid #e0604a;background:linear-gradient(160deg,#5a160e,#2a0a06);color:#fff;font-size:13px;text-align:center}
 .vs2k .r{display:flex;gap:6px;margin-top:6px}.vs2k button{flex:1;min-height:42px;border-radius:9px;border:1px solid rgba(255,180,150,.6);background:rgba(255,255,255,.08);color:#fff;font:inherit;font-weight:800;font-size:13px}
 #vs227{position:fixed;inset:0;z-index:9743;background:rgba(8,5,2,.8);display:flex;align-items:center;justify-content:center;padding:14px}
 #vs227 .k{width:100%;max-width:420px;background:#241a10;border:1px solid #c9a227;border-radius:14px;padding:14px;color:#f3e2b8;text-align:center}#vs227 h3{margin:0 0 6px;font-size:19px}#vs227 p{font-size:15px;line-height:1.45;margin:6px 0 12px}
 #vs227 .b{display:flex;flex-direction:column;gap:7px}#vs227 .b button{min-height:48px;border-radius:11px;border:1px solid rgba(201,162,39,.5);background:rgba(255,255,255,.05);color:inherit;font:inherit;font-weight:800;font-size:15px}#vs227 .b button small{display:block;font-weight:600;font-size:11px;opacity:.75}#vs227 .b button:disabled{opacity:.4}`;document.head.appendChild(css);
-const mesgul=()=>!!(S.savas||S.duello||S.olum||S.konusma||S.hikayeKart||S.esirSecim||S.kusatma||S.kov218||S.son||S.yk224||S.svn219||S.kr226||document.getElementById('bl208')||document.getElementById('sy220')||document.getElementById('nr225'));
+const mesgul=()=>!!(S.savas||S.duello||S.olum||S.konusma||S.hikayeKart||S.esirSecim||S.kusatma||S.kov218||S.son||S.yk224||(window.__sv50&&window.__sv50.acik)||S.kr226||document.getElementById('bl208')||document.getElementById('sy220')||document.getElementById('nr225'));
 function ov(h){let o=document.getElementById('vs227');if(!h){if(o)o.remove();return;}if(!o){o=document.createElement('div');o.id='vs227';document.body.appendChild(o);}if(o.innerHTML!==h)o.innerHTML=h;}
 /* emri yerine getirecek asker ya da akçe yok mu */
 const yetmez=e=>e.t==='asker'?orduSay()<e.n:e.t==='akce'?S.para<e.n:false;
@@ -226,8 +226,8 @@ const _r=render;render=function(){const x=_r.apply(this,arguments);try{if(!S||S.
   h.insertAdjacentHTML('afterend',`<div class="vs2d"><b>${RUT[r].ik} ${vasal()?RUT[r].ad:'Paralı asker'}</b> · hizmet ${p}${N&&vasal()?` / ${N.p}`:''}<span class="bar"><u style="width:${bar}%"></u></span>${vasal()?(N?`<small>Sıradaki: ${N.ik} ${N.ad} — ${N.p} puan ve ilişki ${N.il} (sende ${il(S.sehir)})</small>`:'<small>En yüksek rütbedesin.</small>'):'<small>Sadakat yemini edince (tımar) rütbe yolu açılır.</small>'}
   ${vasal()&&ekOy()?`<small>🗳 Divanda oyun ${1+ekOy()} sayılır.</small>`:''}${vasal()&&r>=3?`<button data-vs="ayr_baris">🤝 Barışla ayrıl: kendi sancağını iste (ilişki 80)</button><button data-vs="ayr_isyan" style="background:#5a160e;border-color:#e0604a">⚔ İsyan bayrağı aç</button>`:''}${e?`<small>📜 Emir: ${emirMetin(e)}${e.son?' · '+Math.max(0,e.son-S.gun)+' gün':''}</small>`:vasal()&&S.gun-(V().sonEmir||0)>=7?'<button data-vs="iste">📜 Efendiden emir iste</button>':''}</div>`);}}
  /* kuşatılmış dost şehirde */
- const q=v&&v.ks;if(app&&q&&S.sehir===q.c&&S.mod==='sehir'&&!S.panel&&!S.aktif&&!S.savas&&!app.querySelector('.vs2k')){const w=app.querySelector('.win');if(w){
-  w.insertAdjacentHTML('afterbegin',`<div class="vs2k">🏰 <b>${CA(q.c)}</b> kuşatma altında · ${KA(q.k)} ~${q.guc} kişi · hücuma ${Math.max(0,q.bit-S.gun)} gün${q.ic?' · 🛡 içerdesin':''}<div class="r"><button data-vs="kir">⚔ Kuşatmayı kır</button>${q.ic?'':'<button data-vs="gir">🏃 Hattı yarıp gir</button>'}</div></div>`);}}
+ const q=v&&v.ks;if(app&&q&&S.sehir===q.c&&S.mod==='sehir'&&!S.panel&&!S.aktif&&!S.savas&&!app.querySelector('.vs2k')){const w=app.querySelector('.win');if(w){const rs=[...w.children].find(e=>e.tagName==='svg'||e.tagName==='IMG');/* şehir adı üstüne binmesin diye resmin altında durur */
+  (rs||w).insertAdjacentHTML(rs?'afterend':'afterbegin',`<div class="vs2y"><div class="vs2k">🏰 <b>${CA(q.c)}</b> kuşatma altında · ${KA(q.k)} ~${q.guc} kişi · hücuma ${Math.max(0,q.bit-S.gun)} gün${q.ic?' · 🛡 içerdesin':''}<div class="r"><button data-vs="kir">⚔ Kuşatmayı kır</button>${q.ic?'':'<button data-vs="gir">🏃 Hattı yarıp gir</button>'}</div></div></div>`);}}
  /* haritada kuşatma işareti */
  const sv=document.querySelector('.harkap svg');if(sv){let g=sv.querySelector('g.vs2m');if(q&&CITIES[q.c]){const C=CITIES[q.c];const hh=`<circle cx="${C.x}" cy="${C.y}" r="4.2" fill="none" stroke="#ff4a2a" stroke-width=".9" stroke-dasharray="1.6 1"/><text x="${C.x+4}" y="${C.y-3}" font-size="4">🏰</text>`;
   if(!g){g=document.createElementNS('http://www.w3.org/2000/svg','g');g.setAttribute('class','vs2m');g.setAttribute('pointer-events','none');}if(g.dataset.h!==hh){g.innerHTML=hh;g.dataset.h=hh;}if(sv.lastChild!==g)sv.appendChild(g);}else if(g)g.remove();}
@@ -467,7 +467,7 @@ function sec(sv){if(sv.al230!=null)return sv.al230;const A=sv.arazi||'ova',R=Mat
  sv.al230=k;return k;}
 function kesit(k,x,y,w,h,ek){const cx=(k%4)*W,cy=Math.floor(k/4)*H;return `<svg x="${x}" y="${y}" width="${w}" height="${h}" viewBox="${cx} ${cy} ${W} ${H}" preserveAspectRatio="xMidYMid slice"${ek||''}><image href="${AT}" width="${W*4}" height="${H*8}"/></svg>`;}
 window.__sa230f={sec,kesit};
-function isle(h){try{const sv=S&&S.savas;if(!sv||sv.kusatma||sv.kus||/^kusatma/.test(sv.bg179||'')||sv.svn219)return h;const k=sec(sv);
+function isle(h){try{const sv=S&&S.savas;if(!sv||sv.kusatma||sv.kus||/^kusatma/.test(sv.bg179||''))return h;const k=sec(sv);
  /* savaş ekranı arka planı */
  h=h.replace(/<image href="kart\/savas\/arazi_[a-z0-9]+\.jpg" x="0" y="-15" width="320" height="180" preserveAspectRatio="xMidYMid slice"\/>/,kesit(k,0,-15,320,180));
  /* konuşlandırma zemini */
@@ -491,7 +491,7 @@ if(typeof window==='undefined'||window.__te231)return;window.__te231=1;
 if(typeof document==='undefined'||!document.body)return;
 const SP={piyade:['biz_piyade',335],okcu:['biz_okcu',279],suvari:['biz_suvari',232]};
 const DS={'🛡':['dusman_piyade',322],'🐎':['dusman_suvari',199],'🏹':['dusman_okcu',307]};
-function kusatmaMi(sv){return !!(sv.kusatma||sv.kus||/^kusatma/.test(sv.bg179||'')||sv.svn219||sv.ks227);}
+function kusatmaMi(sv){return !!(sv.kusatma||sv.kus||/^kusatma/.test(sv.bg179||'')||sv.ks227);}
 function bgHTML(sv){if(kusatmaMi(sv)){const b=/kusatma2/.test(sv.bg179||'')?'arazi_kusatma2':'arazi_kusatma';return `<svg class="te231" viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice"><image href="kart/savas/${b}.jpg" width="640" height="400" preserveAspectRatio="xMidYMid slice"/></svg>`;}
  const F=window.__sa230f;if(!F)return '';const k=F.sec(sv);const cx=(k%4)*480,cy=Math.floor(k/4)*320;
  return `<svg class="te231" viewBox="${cx} ${cy} 480 320" preserveAspectRatio="xMidYMid slice"><image href="kart/savas/alanlar.webp" width="1920" height="2560"/></svg>`;}
