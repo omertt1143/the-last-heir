@@ -614,7 +614,8 @@ function kur(){
       if(!T||T.a!==a){var r=aktifRota(a);T=oyuncu.T={a:a,rota:r,d:Math.max(0,Math.min(1,a.p||0))*r.L};oyuncu.gemi=false;
         rotaOnizleme=r.p;rotaCiz();halka.visible=false;pin.visible=false;planKey='';hedefKey='';
         var q0=r.at(T.d);if(T.d<.5){oyuncu.x=q0.x;oyuncu.y=q0.y;}
-        takip=true;if(cam.z<4.5)uc(q0.x,q0.y,4.5,.5);takip=true;}
+        /* hedefe başlayan uçuş (hedefSenk) iptal: kamera hedefe kayıp geri sıçramasın, oyuncuya yumuşakça dönsün */
+        var z1=Math.max(cam.z,4.5);uc(oyuncu.x,oyuncu.y+H*.1/z1,z1,.5);}
       var tgt=Math.max(0,Math.min(1,a.p||0))*T.rota.L,gap=tgt-T.d;
       T.d+=gap*Math.min(1,dt*6);if(Math.abs(tgt-T.d)<.004)T.d=tgt;
       var q=T.rota.at(T.d);

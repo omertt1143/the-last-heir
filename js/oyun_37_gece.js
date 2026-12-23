@@ -9,7 +9,14 @@ if(typeof window==='undefined'||typeof document==='undefined'||!document.body||w
 var AKSAM=.62,kis=function(v,a,b){return Math.max(a,Math.min(b,v));};
 var yolda=function(){var a=S&&S.ekran==='oyun'&&S.aktif;return a&&a.tur==='yol'?a:null;};
 var ogretici=function(){return !!(S.rp229z&&!S.rp229serbest);};
-function an(a){var t=kis(a.p||0,0,1)*a.gun,i=Math.floor(t);return {i:i,f:t-i,son:i>=a.gun-1};}
+/* Yoldayken başka yere dokununca yeni yolculuk başlar; vakit sabaha dönmesin diye günün geçen kısmı (f0) ve gecenin hâli yeni yolculuğa geçer. */
+var iz=null;
+function devral(a){if(iz&&iz.a!==a&&a.f0==null){a.f0=0;var o=iz;
+    if(!(a.p>0)&&o.p<.97&&o.gun===S.gun&&(S.donem||0)===o.d){a.f0=o.f;if(o.a.gece&&!a.gece)a.gece=o.a.gece;
+      if(o.a.geceI===o.i){a.geceI=0;a.uyku=o.a.uyku||0;a.pusu=o.a.pusu||0;if(o.a.kampI===o.i)a.kampI=0;}}}}
+function an(a){devral(a);var f0=a.f0||0,t=kis(a.p||0,0,1)*a.gun+f0,i=Math.floor(t+1e-9),f=Math.max(0,t-i);
+  iz={a:a,i:i,f:f,p:a.p||0,gun:S.gun,d:S.donem||0};return {i:i,f:f,son:i>=sonGun(a)};}
+function sonGun(a){return Math.ceil(a.gun+(a.f0||0)-1e-9)-1;}
 window.__gece37=function(){var a=null;try{a=yolda();}catch(e){}if(!a)return {k:0,kamp:0};var z=an(a);if(z.son)return {k:0,kamp:0};
   if(a.uyku>0)return {k:1,kamp:1};if(a.kampI===z.i)return {k:0,kamp:0};
   return {k:z.f<.45?0:z.f<AKSAM?(z.f-.45)/(AKSAM-.45):z.f<.9?1:(1-z.f)/.1,kamp:0};};
@@ -51,7 +58,7 @@ document.head.appendChild(st);
 function el(id,h){var o=document.getElementById(id);if(h==null){if(o)o.remove();return;}if(!o){o=document.createElement('div');o.id=id;document.body.appendChild(o);}if(o.__h!==h){o.__h=h;o.innerHTML=h;}}
 var acikMi=function(a){return !!(a&&S.mod==='dunya'&&(UI.sekme||'harita')==='harita'&&!S.panel&&!S.enc&&!S.savas&&!S.duello&&!S.kov218&&!S.yerOlay&&!S.mola&&!S.hikayeKart);};
 function ciz(){try{var a=yolda(),g=acikMi(a),s=!!(g&&a.geceSor);document.body.classList.toggle('gc37v',s);
-  var kalan=s?a.gun-1-an(a).i:0;
+  var kalan=s?sonGun(a)-an(a).i:0;
   el('gc37',s?'<h4>🌙 Gece çöktü</h4><p>Yolda '+(kalan>1?kalan+' gece var. Seçimin bu yolculuk boyunca sürer.':'tek gece var.')+'</p><div class="l"><button data-gc37="kamp"><i>⛺</i><b>Kamp kur</b><small>Güvenli · can +4, moral artar</small></button><button data-gc37="yuru"><i>🚶</i><b>Gece de yürü</b><small>Pusu tehlikesi %'+Math.round(tehlike(a)*100)+(kalan>=3?' · yol '+Math.floor(kalan/3)+' gün kısalır':'')+'</small></button></div>':null);
   el('gc37p',g&&a.uyku>0?'⛺ Kamp kuruldu, sabah bekleniyor…':null);
   var b=document.getElementById('atmoBtn');if(b){var n=window.__gece37().k;var ik=n>.5?'🌙':n>0?'🌆':'☀️';if(b.textContent!==ik)b.textContent=ik;}

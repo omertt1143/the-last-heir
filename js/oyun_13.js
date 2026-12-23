@@ -30,7 +30,8 @@ const vis=()=>!!document.querySelector('#app .harwin');
 function anim(dur){try{document.querySelectorAll('.harkap svg').forEach(s=>{try{dur?s.pauseAnimations():s.unpauseAnimations();}catch(e){}});}catch(e){}}
 const gezi=()=>!!(S&&S.aktif&&S.aktif.tur==='yol'&&!S.aktif.durdu);
 let hTimer=null;
-function hareket(){const b=document.body;if(!b.classList.contains('harHareket')){b.classList.add('harHareket');anim(true);}
+/* yeni WebGL haritada (#glm) kaydırma yoktur: çizim .harkap'ı yenileyince gelen 'scroll' olayı çubukları her dokunuşta 0,9 sn gizliyordu */
+function hareket(){if(document.getElementById('glm'))return;const b=document.body;if(!b.classList.contains('harHareket')){b.classList.add('harHareket');anim(true);}
  clearTimeout(hTimer);hTimer=setTimeout(()=>{b.classList.remove('harHareket');if(!gezi())anim(false);},900);}
 /* ---------- arayüz yapısı: harita + alttan kart ---------- */
 const _d=dunyaHTML;
@@ -65,7 +66,7 @@ const _kt=kameraTakip;kameraTakip=function(){window.__autoScroll=performance.now
 /* ---------- iki parmakla yakınlaştırma: yalnız GPU dönüşümü, bırakınca bir kez çiz ---------- */
 let PS=null;const dist=e=>Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);
 const mid=e=>({x:(e.touches[0].clientX+e.touches[1].clientX)/2,y:(e.touches[0].clientY+e.touches[1].clientY)/2});
-window.addEventListener('touchstart',e=>{try{if(e.touches.length!==2||!vis()||(S.aktif&&S.aktif.tur==='yol'&&!S.aktif.durdu))return;const k=e.target.closest&&e.target.closest('.harkap');if(!k)return;
+window.addEventListener('touchstart',e=>{try{if(e.touches.length!==2||document.getElementById('glm')||!vis()||(S.aktif&&S.aktif.tur==='yol'&&!S.aktif.durdu))return;const k=e.target.closest&&e.target.closest('.harkap');if(!k)return;
  const sv=k.querySelector('svg');if(!sv)return;e.stopPropagation();const m=mid(e),r=sv.getBoundingClientRect();
  PS={k,sv,z0:UI.harZoom||1,d0:dist(e),m0:m,m:m,r0:r,ox:m.x-r.left,oy:m.y-r.top,s:1};sv.style.transformOrigin=PS.ox+'px '+PS.oy+'px';sv.style.willChange='transform';hareket();}catch(x){PS=null;}},{capture:true,passive:true});
 window.addEventListener('touchmove',e=>{try{if(!PS)return;if(e.touches.length!==2)return;e.preventDefault();e.stopPropagation();
