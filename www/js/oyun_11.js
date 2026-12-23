@@ -154,7 +154,7 @@ D.kaydet({
  get devletler(){return g('KUL_AD');},get unvanlar(){return window.__KRAL_UNVAN;},
  get nam(){return g('NAM');},get mallar(){return g('MALLAR');},
  get mekan(){return g('KUL_MEKAN');},get mekanOzel(){return g('MEKAN_OZEL');},
- get hikaye(){return g('HIKAYE');},get ruya(){return g('RUYA');},get ruyalar(){return g('RUYALAR');},get gorev(){return window.__g1550;},get sinema(){return window.__sn90&&window.__sn90.SC;},
+ get hikaye(){return g('HIKAYE');},get ruya(){return g('RUYA');},get ruyalar(){return g('RUYALAR');},get gorev(){return window.__g1550;},
  get dovus(){return {hamle:g('HAMLE2'),tus:g('DUEL_BTN'),poz:POZ};}
 });
 window.DONEM=D;
