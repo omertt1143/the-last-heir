@@ -66,6 +66,7 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - Pazar `oyun_51_pazar.js`: resimli giriş (`[data-pz51]` bölümler), mallar, al/sat; 21 ek mal (`Y`, `IK`, `URET`), üretim dengesi (`uretimKur`), sofra çeşidi → moral sınırı (`moralTavani`). Dönem paketi MALLAR'ı baştan doldurur, `malEkle()` yeniden ekler. Öğretici parmağı bu düğmeleri `oyun_23` `pazarAl/pazarSat`'ta arar.
   Aynı dosya çevrimiçi oyunda da vardır; değişiklik ikisine de yapılır. Yeni js parçası `index.html`, `docs/` ve `www/` içindeki `index.html` + `sw.js` listelerine elle eklenir.
 - Haritadaki şehir menüsü (Pazar · Asker al · Şehre gir) `oyun_36_sehirmenu.js`; öğretici sürerken çıkmaz, buradan açılan yer kapanınca haritaya dönülür.
+- Haritadaki haydutlar `oyun_29_harita`: çete yürüyen gruptur (`ceteKoy`, sayıya göre 3 boy), kamp çadırlıdır (`kampYap`), haydutlu yolda kurukafalı direk vardır (`pusuKoy`). Yalnız görünüm; kural `S.ceteler`/`YER`'dedir. Çevrimiçi oyunda da aynısı vardır.
 - Yolda gece ve gündüz `oyun_37_gece.js` (kural: kamp / gece yürüyüşü / pusu, `S.aktif` üstünde); karartma ve ışıkları `oyun_29_harita` çizer (`geceCiz`). Öğreticide sorulmaz, kamp kurulur.
 - Yol kesen haydut ekranı `oyun_38_haydut.js` (yalnız görünüm; seçenekleri eski `encHTML`'den okur). Reisin kılığı düellodakiyle aynıdır (`__dl30.kiyafet`).
 - Yol üstü yerlerin sahneleri `oyun_39_yolsahne.js`: eski `yerHTML`/`molaHTML`/`encHTML` çıktısındaki yazı ve düğmeleri okuyup dizer. Yeni seçenek eski ekrana eklenince kendiliğinden görünür.

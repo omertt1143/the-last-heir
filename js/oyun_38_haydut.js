@@ -52,4 +52,7 @@ st.textContent='#app .win.hy38{padding-bottom:10px}.hy-s{position:relative;heigh
 '@keyframes hyf{to{transform:scale(1.05)}}@keyframes hya{from{opacity:0;margin-bottom:-14px}}@keyframes hyr{from{opacity:0;transform:translateX(-50%) scale(.82)}}@keyframes hym{to{opacity:.7;transform:scale(1.12)}}'+
 'body.lowfx .hy-s *{animation:none!important}@media (prefers-reduced-motion:reduce){.hy-s *{animation:none!important}}';
 document.head.appendChild(st);
+/* yol kesme ve savaş resimleri oyun açılınca sırayla indirilir; yoksa ilk karşılaşmada arka plan bir iki saniye karanlık kalıyordu */
+try{var ONY=['kart/arka/orman.jpg','kart/savas/arazi_orman.jpg','kart/arka/harabe.jpg','kart/arka/kar.jpg','kart/arka/col.jpg','kart/duel/kabadayi_1.webp','kart/duel/bedevi_1.webp','kart/duel/eskrim_1.webp','kart/duel/bicakci_1.webp'].concat(['ova','orman','kopru','gecit','tepe','kar','col'].map(function(x){return 'kart/savas/hrt_'+x+'.webp';})),onT=0,onR=render;
+render=function(){var r=onR.apply(this,arguments);if(!onT&&typeof Image!=='undefined'&&S&&S.ekran==='oyun'&&S.mod==='dunya'&&window.__glHarita){onT=1;setTimeout(function sira(){var u=ONY.shift();if(!u)return;var i=new Image();i.onload=i.onerror=function(){setTimeout(sira,60);};i.src=u;},2500);}return r;};}catch(e){}
 })();
