@@ -412,7 +412,7 @@ function goster(m){kapat();const txt=String(m.metin||'').trim();if(!txt)return;
  const b=document.createElement('div');b.id='sonkart';b.innerHTML=`<div class="k"><div class="bs">❖ Sonuç</div><div class="ik">${ik}</div><div class="t">${par}</div>${(m.chg&&m.chg.length)?`<div class="c">${m.chg.map(([t,u])=>`<span class="${u?'up':'dn'}">${escH(t)}</span>`).join('')}</div>`:''}<button type="button">Tamam</button></div>`;
  b.querySelector('button').addEventListener('click',e=>{e.stopPropagation();kapat();});b.addEventListener('click',e=>{if(e.target===b)kapat();});
  document.body.appendChild(b);requestAnimationFrame(()=>b.classList.add('on'));}
-const _r=render;render=function(){const r=_r.apply(this,arguments);try{if(S&&S.konusma)kapat();if(ilk&&S&&S.ekran==='oyun'){ilk=false;gos=S.son;}if(S&&S.ekran==='oyun'&&!S.konusma&&S.son&&S.son!==gos){gos=S.son;
+const _r=render;render=function(){try{if(window.__sonSus&&S&&S.son&&S.son.metin===window.__sonSus)S.son=null;}catch(e){}const r=_r.apply(this,arguments);try{if(S&&S.konusma)kapat();if(ilk&&S&&S.ekran==='oyun'){ilk=false;gos=S.son;}if(S&&S.ekran==='oyun'&&!S.konusma&&S.son&&S.son!==gos){gos=S.son;
   const _t=String(S.son.metin||'').replace(/<[^>]+>/g,'').trim();
   const _onem=/evlen|düğün|öldü|ölüm|vefat|savaş|kuşatma|yenil|zafer|şampiyon|turnuvayı kazan|ihanet|yakalan|zindan|esir|yaralan|intikam|doğdu|bebek|terfi|vasal|fetih|ele geçir|ferman|sürgün|idam|kral|taht|miras|yemin|söylüyordu|anlattı|haber|duydun|dedikodu|fısıld|rivayet|konuşuyor|diyorlar|söylüyor|anlatıyor/i.test(_t);
   if(S.panel==='pazar'||(_t.length<=160&&!_onem)){toast(_t.length>130?_t.slice(0,128)+'…':_t);}else goster(S.son);}

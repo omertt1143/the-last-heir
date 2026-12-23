@@ -282,7 +282,7 @@ function ekran(a0,z,m,baslik){if(!guvenli)return;
  document.body.appendChild(ov);ov.addEventListener('click',e=>{if(e.target===ov){/* dışarı dokunmak Tamam gibi; karar bekleyen (Tamam gizli) pencere kapanmaz */const tb=ov.querySelector('#s134b');if(tb&&tb.style.display!=='none')tb.click();return;}if(e.target.id==='s134b'){ov.parentNode&&ov.parentNode.removeChild(ov);}});}
 try{const _db=duelloBitir;duelloBitir=function(z){const a0={para:S.para,can:S.can??100,it:S.itibar,ko:S.korku||0};const r=_db.apply(this,arguments);
  try{const d=S.duello;if(d&&d.sonMetin&&d.tip!=='ogretici'&&d.tip!=='ogrreis'){if(d.giris)a0.para+=d.giris;/* arena giriş ücreti dövüş başında alındı: sonuçta görünsün */let t=z?'Zafer!':'Yenildin';if(d.tip==='turnuva'){t=!z?'Turnuvadan elendin':(S.turnuva&&S.turnuva.bitti?'Şampiyonsun!':'Tur geçtin!');}else if(d.tip==='arena')t=z?'Arena zaferi':'Arenada yenildin';
-  setTimeout(()=>ekran(a0,z,d.sonMetin,t),350);}}catch(e){}return r;};}catch(e){}
+  d.s134=Date.now();setTimeout(()=>ekran(a0,z,d.sonMetin,t),350);}}catch(e){}return r;};}catch(e){}
 /* ---------- 3) harem dairesi ---------- */
 const A9=()=>(window.__as9&&window.__as9.A9)?window.__as9.A9():null;
 const HR=()=>{S.harem142=S.harem142||{lv:0,aga:false};return S.harem142;};

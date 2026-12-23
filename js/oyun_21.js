@@ -565,9 +565,9 @@ function sec(s,giris,k){const st0=ST()[s.id];
  if(giris){if(k==='hayir'){ST()[s.id]={a:-1,gun:S.gun,v:{}};return 'İçinden “boş ver” diyorsun. Belki başka bir gün…';}
   if(s.giris.para){if(S.para<s.giris.para)return null;S.para-=s.giris.para;}
   const st={a:0,c:null,gun:S.gun,v:{}};ST()[s.id]=st;if(s.kur)s.kur(st);if(s.id==='hazine')st.hedef=st.v.c1;hedefKur(s,st);
-  yaz(`${s.ik} Yeni bir sır: ${s.ad}`);return `${s.ik} Yeni bir sır: “${s.ad}”. İlk iz ${ekTR(CA(st.c),'de')}, ${(MEK[s.adim[0].p]||s.adim[0].p).toLowerCase()} tarafında. Görevler listende yazıyor; acele yok, yolun düştüğünde uğra.`;}
+  yaz(`${s.ik} Yeni bir sır: ${s.ad}`);/* tırnak yok: tırnaklı söz konuşma sanılıp cümleden koparılıyordu */return `${s.ik} Yeni bir sır: ${s.ad}. İlk iz ${ekTR(CA(st.c),'de')}, ${(MEK[s.adim[0].p]||s.adim[0].p).toLowerCase()} tarafında. Görevler listende yazıyor; acele yok, yolun düştüğünde uğra.`;}
  const A=s.adim[st0.a];const r=A.son(k,st0.v)||{m:''};
- if(r.ileri){st0.a++;if(r.hedef)st0.hedef=r.hedef;if(st0.a>=s.adim.length){st0.bitti=1;S.sr210son=S.gun;yaz(`${s.ik} Sır çözüldü: ${s.ad}`);return r.m+`\n\n✅ “${s.ad}” tamamlandı.`;}hedefKur(s,st0);
+ if(r.ileri){st0.a++;if(r.hedef)st0.hedef=r.hedef;if(st0.a>=s.adim.length){st0.bitti=1;S.sr210son=S.gun;yaz(`${s.ik} Sır çözüldü: ${s.ad}`);return r.m+`\n\n✅ Sır tamamlandı: ${s.ad}.`;}hedefKur(s,st0);
   const B=s.adim[st0.a];return r.m+`\n\n➡ Sıradaki iz: ${CA(st0.c)} · ${MEK[B.p]||B.p}`;}
  st0.gun=S.gun;return r.m;}
 window.__sir210f={SIRLAR,ST,bekleyen,sec,hedefKur,mesafe};

@@ -45,7 +45,10 @@ function sahne(mod){
 /* ilk rüya ve rastgele rüyaların kendi çizimine katman */
 function katman(tonyukuk){return `<path class="tyaurp" d="M-40 30q60-20 120 0t120 0t120 0v12q-60 12-120 0t-120 0t-120 0z" fill="#7ab4ec" opacity=".18"/>${tonyukuk?tas(238,64):''}`;}
 const btnHTML=()=>genelSessiz()?'':`<button type="button" class="tyses" aria-label="Rüya sesleri">${kapali()?'🔇':'🔊'}</button>`;
-function isaretle(h,k,ek){if(!k||typeof h!=='string')return h;let i=h.indexOf('<div class="win ruya"');if(i<0)return h;
+let bas={k:null,t:0};
+/* aynı rüya yeniden çizilirse yazılar baştan başlamasın: geçen süre gecikmeden düşülür */
+function surdur(h,k){const id=k+'|'+(S&&S.gun),n=Date.now();if(bas.k!==id||!document.querySelector('.win.ruya')){bas={k:id,t:n};return h;}const g=(n-bas.t)/1000;return h.replace(/animation-delay:(\d*\.?\d+)s("[^>]*data-a=|">)/g,(m,d,s)=>`animation-delay:${(d-g).toFixed(2)}s${s}`);}
+function isaretle(h,k,ek){if(!k||typeof h!=='string')return h;h=surdur(h,k);let i=h.indexOf('<div class="win ruya"');if(i<0)return h;
  h=h.slice(0,i)+`<div class="win ruya" data-rs="${k}"`+h.slice(i+'<div class="win ruya"'.length);
  const j=h.indexOf('</h3>',i);if(j<0)return h;return h.slice(0,j)+btnHTML()+'</h3>'+(ek||'')+h.slice(j+5);}
 /* ---------- sarmalayıcılar ---------- */

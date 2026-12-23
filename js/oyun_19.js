@@ -607,7 +607,7 @@ try{const _r=render;render=function(){let kayit=null;const app=document.getEleme
 
 /* 2) düello sonucu: tek ekran */
 if(typeof document!=='undefined'&&document.body&&document.addEventListener)document.addEventListener('click',ev=>{const b=ev.target;if(!b||b.id!=='s134b')return;
- setTimeout(()=>{try{const d=S.duello;if(d&&d.bitti&&typeof duelloKapat==='function'){const m=d.sonMetin;duelloKapat();if(S.son&&S.son.metin===m)S.son=null;render();}}catch(e){}},30);},true);
+ setTimeout(()=>{try{const d=S.duello;if(d&&d.bitti&&typeof duelloKapat==='function'){const m=d.sonMetin;window.__sonSus=m;/* pencerede okundu: sonuç kartı ve bildirim yinelemesin */try{duelloKapat();}finally{window.__sonSus=null;}if(S.son&&S.son.metin===m)S.son=null;render();}}catch(e){}},30);},true);
 if(typeof document!=='undefined'&&document.head){const st=document.createElement('style');st.id='dz190css';st.textContent=`.duelfs:not(.svfs) .dsonuc .as9s{display:none}body:has(#s134) #app .duelfs{visibility:hidden}`;document.head.appendChild(st);}
 })();
 /* 3) "Devam et" asla takılmasın: yükleme sırasında bir ekran hata verirse yarım kalan durumlar temizlenip tekrar denenir.

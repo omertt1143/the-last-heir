@@ -309,7 +309,7 @@ function hucumBitir(){const h=H1,k=K;if(!h)return;H1=null;EL=null;CK=null;uc=[];
  yap(()=>{const kayip=olen>0?askerKayipSv(olen):0,vur=k0-k.garnizon;k.kayit.unshift(`Hücum: ${vur} savunan düştü, sen ${kayip} asker kaybettin.`);k.kayit=k.kayit.slice(0,8);
   kazan('taktik',3);S.asker.moral=cl(S.asker.moral-6,0,100);if(k.garnizon<=0)return kusZafer();kusGun(1);if(S.kusatma!==k||k.bitti)return k.sonMetin||null;if(k.garnizon<=0)return kusZafer();
   if(orduSay()<=0){k.kayit.unshift('Ordun surların dibinde eridi.');return kusBitir(false);}
-  k.moral=cl(k.moral-6,5,100);return (`Hücum püskürtüldü. ${vur} savunan düştü, ${kayip} asker kaybettin. Kalede ${k.garnizon} savunan kaldı.`)+yardim(k);});if(S.kusatma===k&&!k.bitti)diz();}
+  k.moral=cl(k.moral-6,5,100);return (`Hücum püskürtüldü. ${vur} savunan düştü, ${kayip} asker kaybettin. Kalede ${k.garnizon} savunan kaldı.`)+yardim(k);});if(K&&S.kusatma===k&&!k.bitti)diz();/* yardım ordusu savaşı açtıysa kuşatma sahası kapanmıştır */}
 /* ---------- 2. AŞAMA: kale içinde savaş ekranı ---------- */
 try{if(typeof ARAZI==='object'&&!ARAZI.kaleici)Object.defineProperty(ARAZI,'kaleici',{value:Object.assign({},ARAZI.ova,{ad:'Kale içi',i:'🏰'}),enumerable:false});}catch(e){}
 function iceGir(k,h,olen){if(olen>0)askerKayipSv(olen);k.garnizon=Math.max(10,Math.round(h.G+k.ilk*.1));/* şehirden silahlanan milis */k.moral=cl(k.moral-8,5,100);k.kayit.unshift('Surlar aşıldı, savaş kale içine taşındı.');k.kayit=k.kayit.slice(0,8);

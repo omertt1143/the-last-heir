@@ -320,8 +320,10 @@ document.addEventListener('click',ev=>{
  if(a==='devam'){const k=yukle();if(!k)return;S=k;if(!S.intikam){intikamKur();S.parsomen=false;}S.kisiler=S.kisiler||[];S.cocuklar=S.cocuklar||[];S.tarihDone=S.tarihDone||[];kisilerKur();UI.sekme='harita';if(S.duello&&!S.duello.bitti)duelloTur();render();zamanla();return;}
  if(a==='gor'){gorunum();S.gorunum[b.dataset.k]=b.dataset.v;const y=window.scrollY;render();window.scrollTo(0,y);return;}
  if(a==='gorRast'){gorRast();const y=window.scrollY;render();window.scrollTo(0,y);return;}
- if(a==='cins'){S.cins=b.dataset.v;const y=window.scrollY;render();window.scrollTo(0,y);return;}
- if(a==='civ'){const c=CIVS[+b.dataset.i];S.civ=c;if(!CIV_EK[c.k].sehirler.includes(S.dogum))S.dogum=CIV_EK[c.k].sehirler[0];render();return;}
+ /* zarla gelen ad cinsiyete ve krallığa uymalı; oyuncunun yazdığı ada dokunma */
+ const adZarla=()=>{if(!UI.adZar||S.ad!==UI.adZar)return;const L=(S.cins==='kadin'?ADLAR.k:ADLAR.e)[S.civ?S.civ.k:'osm']||ADLAR.e.osm;if(!L.includes(S.ad))S.ad=UI.adZar=L[Math.floor(Math.random()*L.length)];};
+ if(a==='cins'){S.cins=b.dataset.v;adZarla();const y=window.scrollY;render();window.scrollTo(0,y);return;}
+ if(a==='civ'){const c=CIVS[+b.dataset.i];S.civ=c;if(!CIV_EK[c.k].sehirler.includes(S.dogum))S.dogum=CIV_EK[c.k].sehirler[0];adZarla();render();return;}
  if(a==='dogum'){S.dogum=b.dataset.k;render();return;}
  if(a==='kimlikIleri'){if(!S.ad){hata('Önce bir ad yaz.');return;}if(!S.civ){hata('Bir medeniyet seç.');return;}S.ekran='cocuk';S.asama=0;render();window.scrollTo(0,0);return;}
  if(a==='secim'){const s=ASAMALAR[S.asama].s[+b.dataset.i];for(const k in s.e)beceriArt(k,s.e[k]);S.asama++;if(S.asama>=ASAMALAR.length)S.ekran='hikaye';render();window.scrollTo(0,0);return;}
@@ -657,7 +659,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Enter'&&S&&S.ekran==='kimlik
   if(a==='kokenGeri'){ev.stopImmediatePropagation();S.ekran='kimlik';render();window.scrollTo(0,0);return;}
   if(a==='kokenIleri'){ev.stopImmediatePropagation();if(!S.koken){const e=document.getElementById('hata');if(e)e.textContent='Bir köken seç.';return;}if(!S.soy||S.soy.koken!==S.koken)soyKur();const A=asamaKur();ASAMALAR.length=0;A.forEach(x=>ASAMALAR.push(x));S.asama=0;S.hayat=[];S.ekran='cocuk';render();window.scrollTo(0,0);return;}
   if(a==='ksecim'){ev.stopImmediatePropagation();ksecim(+b.dataset.i);return;}
-  if(a==='rastAd'){ev.stopImmediatePropagation();const civ=S.civ?S.civ.k:'osm',L=(S.cins==='kadin'?ADLAR.k:ADLAR.e)[civ]||ADLAR.e.osm;S.ad=L[Math.floor(Math.random()*L.length)];render();return;}
+  if(a==='rastAd'){ev.stopImmediatePropagation();const civ=S.civ?S.civ.k:'osm',L=(S.cins==='kadin'?ADLAR.k:ADLAR.e)[civ]||ADLAR.e.osm;S.ad=UI.adZar=L[Math.floor(Math.random()*L.length)];render();return;}
  }catch(e){}},true);
  /* oyuna başlarken: köken parası, becerisi, intikam */
  const _ik=intikamKur;intikamKur=function(){const r=_ik.apply(this,arguments);try{if(S.soy&&!S.soy.basladi){S.soy.basladi=true;const K=kokenOf(S.koken||'oksuz');if(!K.oksuz){S.para=220+K.para;for(const k in K.beceri)beceriArt(k,K.beceri[k]);S.intikam={asama:9,sorulan:[],yol:null,bitti:true,iptal:true};S.soy.ev=S.dogum;}}}catch(e){}return r;};

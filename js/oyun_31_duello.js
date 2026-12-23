@@ -248,7 +248,7 @@ function kur(){
  /* ---- durumu oku: yalnız "kirli" iken ---- */
  function oku(){const d=mevcut();if(!d||d!==D)return;
   const sec=d.faz==='sec'&&!d.bitti,A=d.faz==='sonuc'?d.anim:null,HM=HAMLE2[d.hamle]||HAMLE2.sol;
-  if(d.bitti){hud.visible=false;sonuc.visible=true;okS.visible=vurB.visible=false;FX.yildiz.visible=false;pozSira=[d.zafer?7:1];pozTm=0;sonucCiz(d);DUG.forEach(([k])=>{B[k].hidden=k!=='kapat';});return;}
+  if(d.bitti){hud.visible=false;sonuc.visible=!(d.s134&&Date.now()-d.s134<2000);/* sonuç penceresi (oyun_12) gelecekse aynı yazı burada da çıkmasın */okS.visible=vurB.visible=false;FX.yildiz.visible=false;pozSira=[d.zafer?7:1];pozTm=0;sonucCiz(d);DUG.forEach(([k])=>{B[k].hidden=k!=='kapat';});return;}
   hud.visible=true;sonuc.visible=false;B.kapat.hidden=true;
   if(sec&&(d.tur!==sonTur||d.hamle!==sonHamle)){const yeni=d.tur!==sonTur;sonTur=d.tur;sonHamle=d.hamle;secT=0;olay=null;let n=POZ[d.hamle]||1;pozSira=yeni?[1,n]:[n];pozTm=0;basili=null;if(yeni){saatBek=true;[etiket,sayiV,sayiY].forEach(q=>{q.visible=false;});}}
   if(A&&sonAnim!==d.tur){sonAnim=d.tur;pozSira=[];oynat(d);}
