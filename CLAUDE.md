@@ -173,7 +173,7 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - Test: `python3 kaynak/test/usta.py [en boy]`.
 
 ## Yoldaş sohbetleri, yeni zincirler, ana hikâye ekleri (Ömer, 24 Aralık)
-- **Yoldaşlar** (parayla tutulanlar; özel dört yoldaş `oyun_72_yoldas.js`'tedir, `y.ozel`) `oyun_73_yoldas.js` (`window.__yl73`, durum `S.yl73`): uzmanlığa göre altı kişilik (`KIM`), işe alma konuşması (`al`), bağla açılan dört bölüm, küslük, savaş sonrası sözler; görülen metin bir daha çıkmaz. Aynı uzmanlıktan ikinci kişiye `ORTAK` sohbetler kalır. Dört yoldaşın sırrı zincir başlatır (`zincir`).
+- **Yoldaşlar** (parayla tutulanlar; özel dört yoldaş `oyun_72_yoldas.js`'tedir, `y.ozel`) `oyun_73_yoldas.js` (`window.__yl73`, durum `S.yl73`): uzmanlığa göre altı kişilik (`KIM`), işe alma konuşması (`al`), bağla açılan dört bölüm, küslük, savaş sonrası sözler; görülen metin bir daha çıkmaz. Aynı uzmanlıktan sonraki kişiler kendi adlarına yazılmış üç bölümlük hikâyeyi yaşar (`OZ`, metin `oyun_73_soz_yoldas.js`, bölümler `h1`–`h3`; `{1:x|y}` önceki cevabı hatırlar), aralarda `ORTAK` sohbetler. `KUL_ISIM`'e yeni yoldaş adı eklenince hikâyesi de yazılır. Test: `python3 kaynak/test/yoldas_oz.py [en boy]`. Dört yoldaşın sırrı zincir başlatır (`zincir`).
 - **Zincirler 5** `oyun_74_zincir5.js`: tepe, kuskanat, kopru, salgin (yoldaş sırları), sahte, mezar, sandik. `ana:1` olan hikâye üç yan hikâye sınırına sayılmaz; `yl:1` yoldaşın yüzünü getirir; `kos(v)` şart sağlanana kadar düğümü bekletir.
 - **Ana hikâye** `oyun_75_soy.js`: ninni (14. gün), öteki varis ve Kara Kâtip (varislik kabul edilince, bölümler `S.varis.asama`'yı bekler), miras (ilandan sonra). `oyun_08`'deki ana görevin kuralı değişmedi.
 - Test: `python3 kaynak/test/yoldas.py [en boy]`.
