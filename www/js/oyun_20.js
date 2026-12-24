@@ -371,6 +371,10 @@ const kupa=()=>(S.kupalar||[]).length+Object.keys(S.turnuvaKatil||{}).length+Obj
 const git=(o)=>()=>{try{S.olay161=null;S.hikayeKart=null;if(o.dunya){S.mod='dunya';S.panel=null;UI.sekme='harita';}else if(S.mod==='dunya'&&(S.aktif||S.poz218)&&o.panel){/* yoldayken şehir mekânı açılmaz */S.panel=null;UI.sekme='harita';try{toast('Yoldasın. Önce bir şehre var, görev seni orada bekler.');}catch(e){}}
  else{if(S.mod==='dunya'&&!S.aktif){S.mod='sehir';}UI.sekme=o.sekme||'harita';S.panel=o.panel||null;}
  if(o.ui)Object.assign(UI,o.ui);render();}catch(e){}};
+/* görev kartındaki durum satırları: [tamam mı, yazı] */
+const iler=(ad,v,h)=>{v=Math.max(0,Math.floor(v||0));return [v>=h,`${ad} ${Math.min(v,h).toLocaleString('tr-TR')}/${h.toLocaleString('tr-TR')}`];};
+const timarSart=()=>{const T=HIZMET.timar,c=S.hizmet&&S.hizmet.lord,L=S.lordIliski||{},b=c||Object.keys(L).filter(x=>CITY_EK[x]&&CITY_EK[x].lord).sort((x,z)=>(L[z]||0)-(L[x]||0))[0],n=nam();
+ return [[n>=T.nam,`Nam ${NAM[T.nam].ad}${n>=T.nam?'':' (sende '+NAM[n].ad+')'}`],iler(b?`${CITY_EK[b].lord} ile ilişki`:'Lordla ilişki',b?L[b]:0,T.iliski)];};
 /* baz: adım başlarken anlık değerler */
 const BAZ=()=>({arena:(S.yol199&&S.yol199.ev.arena)||0,haydut:say('haydut'),sat:say('sat'),sehir:S.sehir,stok:stokTop(),sp:sr().sp||0,dovus:(S.beceri||{}).dovus||0,
  kupa:kupa(),atolye:(S.atolyeler||[]).length,kervan:(S.kervanlar||[]).length,kabul:Object.keys(S.kabulGun||{}).length,soz:((S.beceri||{}).siyaset||0)+((S.beceri||{}).hitabet||0)});
@@ -378,31 +382,31 @@ const YOL={
  sokak:{ik:'🕯',ad:'Sokak yolu',giris:'Sokakta büyüdün. Kimse sana bir şey vermedi; ne aldıysan kendin aldın. Bu şehrin arka sokakları seni tanır, sen de onları. Önce bir kese kes, adını duyur; sonra sokaklara hükmet.',
   A:[{m:'Arka sokaklara git',ip:'Şehir › Han ve sokaklar › Arka sokaklar',ok:B=>S.panel==='arka',go:git({panel:'arka'}),o:{para:20,itibar:5}},
      {m:'Çarşıda ilk keseni kap',ip:'Arka sokaklar › Gizli işler › Kese kapma: basılı tut, altın bantta bırak',ok:B=>(sr().sp||0)>B.sp,go:git({panel:'arka',ui:{ak201:'is'}}),o:{para:30,itibar:10}},
-     {m:'Sokakta 6 puan daha topla',ip:'Gizli işler ve yasak dövüş puan verir',ok:B=>(sr().sp||0)>=B.sp+6,go:git({panel:'arka'}),o:{para:40,itibar:12}},
-     {m:'Yankesici rütbesine yüksel',ip:'Sokak puanı 40 olunca rütbe gelir',ok:B=>(sr().r||0)>=1||(sr().sp||0)>=40,go:git({panel:'arka'}),o:{para:60,itibar:15}},
+     {m:'Sokakta 6 puan daha topla',ip:'Gizli işler ve yasak dövüş puan verir',st:B=>[iler('Puan',(sr().sp||0)-B.sp,6)],ok:B=>(sr().sp||0)>=B.sp+6,go:git({panel:'arka'}),o:{para:40,itibar:12}},
+     {m:'Yankesici rütbesine yüksel',ip:'Sokak puanı 18 olunca rütbe gelir',st:()=>[iler('Sokak puanı',sr().sp,18)],ok:B=>(sr().r||0)>=1||(sr().sp||0)>=18,go:git({panel:'arka'}),o:{para:60,itibar:15}},
      {m:'Tayfana ilk adamı al',ip:'Arka sokaklar › 👥 Tayfa',ok:B=>(sr().adam||[]).length>=1,go:git({panel:'arka',ui:{sr187:'tayfa'}}),o:{para:80,itibar:15}},
-     {m:'Kabadayı rütbesine yüksel',ip:'Sokak puanı 130',ok:B=>(sr().r||0)>=2||(sr().sp||0)>=130,go:git({panel:'arka'}),o:{para:150,itibar:25}}]},
+     {m:'Kabadayı rütbesine yüksel',ip:'Sokak puanı 130',st:()=>[iler('Sokak puanı',sr().sp,130)],ok:B=>(sr().r||0)>=2||(sr().sp||0)>=130,go:git({panel:'arka'}),o:{para:150,itibar:25}}]},
  kilic:{ik:'⚔',ad:'Kılıç yolu',giris:'Avluda talim sesiyle büyüdün. Kılıç senin dilin. Önce arenada adını duyur, sonra adam topla ve yolları kesen haydutları kovala. Bir lord seni fark edene kadar durma.',
   A:[{m:'Arenada dövüş dersi al ya da dövüş',ip:'Dış mahalle › Arena',ok:B=>((S.beceri||{}).dovus||0)>=B.dovus+5,go:git({panel:'arena'}),o:{para:20,itibar:5}},
      {m:'Arenada bir rakibi yen',ip:'Arena › Dövüş: rakibin hamlesini oku',ok:B=>(S.yol199.ev.arena||0)>B.arena,go:git({panel:'arena'}),o:{para:40,itibar:10}},
-     {m:'10 asker topla',ip:'Arena › Asker al (ya da köylerden)',ok:B=>ordu()>=10,go:git({panel:'arena'}),o:{para:60,itibar:10}},
+     {m:'10 asker topla',ip:'Arena › Asker al (ya da köylerden)',st:()=>[iler('Asker',ordu(),10)],ok:B=>ordu()>=10,go:git({panel:'arena'}),o:{para:60,itibar:10}},
      {m:'Haritada bir haydut çetesini yen',ip:'Harita › 🏴 işaretine dokun, git, saldır',ok:B=>say('haydut')>B.haydut,go:git({dunya:1}),o:{para:80,itibar:15}},
      {m:'Bir turnuvaya katıl',ip:'Arena › Turnuva',ok:B=>kupa()>B.kupa,go:git({panel:'arena'}),o:{para:60,itibar:12}},
      {m:'Bir lordun hizmetine gir',ip:'Saray › Lordun salonu › Hizmet ve asker',ok:B=>!!S.hizmet,go:git({panel:'lord'}),o:{para:120,itibar:20}}]},
  kervan:{ik:'⚖',ad:'Kervan yolu',giris:'Evde terazi, defter ve yabancı diller vardı. Sen akçenin dilini bilirsin: ucuz al, pahalı sat. Önce bir mal al, başka şehirde kârla sat; sonra atölyeler, kervanlar.',
   A:[{m:'Pazardan bir mal al',ip:'Çarşı › Pazar › bir mala dokun › Al',ok:B=>stokTop()>B.stok,go:git({panel:'pazar'}),o:{para:20,itibar:5}},
      {m:'Malı başka bir şehirde sat',ip:'Haritadan başka şehre git, Pazar › Sat',ok:B=>say('sat')>B.sat&&S.sehir!==B.sehir,go:git({dunya:1}),o:{para:40,itibar:10}},
-     {m:'500 akçe biriktir',ip:'Ucuz aldığını pahalı sat',ok:B=>(S.para||0)>=500,go:git({panel:'pazar'}),o:{para:0,itibar:12}},
+     {m:'500 akçe biriktir',ip:'Ucuz aldığını pahalı sat',st:()=>[iler('Akçe',S.para,500)],ok:B=>(S.para||0)>=500,go:git({panel:'pazar'}),o:{para:0,itibar:12}},
      {m:'Bir atölye aç',ip:'Çarşı › Atölye / dükkân',ok:B=>(S.atolyeler||[]).length>B.atolye,go:git({panel:'atolye'}),o:{para:80,itibar:15}},
      {m:'İlk kervanını yola çıkar',ip:'Çarşı › Tüccar › 🐪 Kervanlar',ok:B=>(S.kervanlar||[]).length>B.kervan,go:git({panel:'tuccar',ui:{tucSek:'kervan'}}),o:{para:100,itibar:15}},
-     {m:'3.000 akçe biriktir',ip:'Atölye ve kervan geliri birikir',ok:B=>(S.para||0)>=3000,go:git({panel:'pazar'}),o:{para:0,itibar:25}}]},
+     {m:'3.000 akçe biriktir',ip:'Atölye ve kervan geliri birikir',st:()=>[iler('Akçe',S.para,3000)],ok:B=>(S.para||0)>=3000,go:git({panel:'pazar'}),o:{para:0,itibar:25}}]},
  saray:{ik:'🏛',ad:'Saray yolu',giris:'Eski bir adın, tanıdık kapıların var; ama cebin boş. Saray dili senin dilin. Önce lordun huzuruna çık, gönlünü kazan, hizmetine gir; sonra kendi tımarını al.',
   A:[{m:'Lordun huzuruna çık',ip:'Saray › Lordun salonu › Huzur',ok:B=>Object.keys(S.kabulGun||{}).length>B.kabul||S.panel==='lord'&&!!S.huzur,go:git({panel:'lord'}),o:{para:20,itibar:5}},
-     {m:'Bir lordla ilişkini 15\'e çıkar',ip:'Huzurda sohbet, methiye, hediye. Bugün konuştuysan yarın yeniden dene; hediye ve han sohbeti de puan kazandırır',ok:B=>lordMax()>=15,go:git({panel:'lord'}),o:{para:40,itibar:10}},
-     {m:'Siyaset ve hitabetini 10 puan artır',ip:'Huzur konuşmaları, han sohbetleri, kitaplar',ok:B=>(((S.beceri||{}).siyaset||0)+((S.beceri||{}).hitabet||0))>=B.soz+10,go:git({panel:'lord'}),o:{para:40,itibar:12}},
+     {m:'Bir lordla ilişkini 15\'e çıkar',ip:'Huzurda sohbet, methiye, hediye. Bugün konuştuysan yarın yeniden dene; hediye ve han sohbeti de puan kazandırır',st:()=>[iler('İlişki',lordMax(),15)],ok:B=>lordMax()>=15,go:git({panel:'lord'}),o:{para:40,itibar:10}},
+     {m:'Siyaset ve hitabetini 10 puan artır',ip:'Huzur konuşmaları, han sohbetleri, kitaplar',st:B=>[iler('Puan',((S.beceri||{}).siyaset||0)+((S.beceri||{}).hitabet||0)-B.soz,10)],ok:B=>(((S.beceri||{}).siyaset||0)+((S.beceri||{}).hitabet||0))>=B.soz+10,go:git({panel:'lord'}),o:{para:40,itibar:12}},
      {m:'Bir lordun hizmetine gir',ip:'Lordun salonu › Hizmet ve asker',ok:B=>!!S.hizmet,go:git({panel:'lord'}),o:{para:80,itibar:15}},
-     {m:'Bir lordla ilişkini 40\'a çıkar',ip:'Hizmet et, görev yap, hediye ver',ok:B=>lordMax()>=40,go:git({panel:'lord'}),o:{para:100,itibar:15}},
-     {m:'Tımar al',ip:'Lordun salonu › Hizmet › Tımar (nam ve ilişki gerekir)',ok:B=>!!(S.hizmet&&/timar|zeamet/.test(S.hizmet.tur)),go:git({panel:'lord'}),o:{para:150,itibar:25}}]}};
+     {m:'Bir lordla ilişkini 40\'a çıkar',ip:'Hizmet et, görev yap, hediye ver',st:()=>[iler('İlişki',lordMax(),40)],ok:B=>lordMax()>=40,go:git({panel:'lord'}),o:{para:100,itibar:15}},
+     {m:'Tımar al',ip:'Lordun salonu › Hizmet › Tımar',st:timarSart,ok:B=>!!(S.hizmet&&/timar|zeamet/.test(S.hizmet.tur)),go:git({panel:'lord'}),o:{para:150,itibar:25}}]}};
 function yolSec(){const k=S.koken||'';if(k==='oksuz')return 'sokak';if(k==='asker')return 'kilic';if(k==='tuccar'||k==='esnaf')return 'kervan';if(k==='dusmus'||k==='alim')return 'saray';
  const b=S.beceri||{};const p={kilic:(b.dovus||0)+(b.binicilik||0)/2+(b.taktik||0),kervan:(b.ticaret||0)+(b.zanaat||0)/2,saray:(b.siyaset||0)+(b.hitabet||0),sokak:(b.izsurme||0)};
  if(k==='koylu')p.kilic+=6;return Object.keys(p).sort((a,c)=>p[c]-p[a])[0];}
@@ -478,7 +482,7 @@ if(typeof document!=='undefined'&&document.body&&document.addEventListener){
 .yl-kk>b{font-size:15px;color:#f6e3b0}.yl-ad p{margin:3px 0;font-size:13px;opacity:.7}.yl-ad p.ok{opacity:.55;text-decoration:line-through}.yl-ad p.su{opacity:1;color:#ffd98a;font-weight:700}
 .yl-sec{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}.yl-sec button{min-height:40px;border-radius:10px;border:1px solid rgba(232,194,90,.6);background:rgba(0,0,0,.3);color:#f1e2c0;font-size:13px}
 .yl-kk summary{font-size:13px;margin-top:6px;color:#d9b866}`;document.head.appendChild(st);}
-window.__yl199={YOL,yolSec,baslat,kontrol,adimObj};
+window.__yl199={YOL,yolSec,baslat,kontrol,adimObj,git,iler,BAZ};
 })();
 /* köken seçimi: her ailenin yolu düğmede */
 (function(){if(typeof document==='undefined'||!document.head)return;const st=document.createElement('style');st.textContent='.chip.kd200 em{display:block;font-style:normal;font-size:13px;color:#e8c25a;margin:2px 0 1px;font-weight:700}.chip.kd200.on em{color:#5a2408}';document.head.appendChild(st);})();
@@ -705,10 +709,10 @@ window.__kurtar203=kurtar;
 /* ---------- 7) GÖREVLER LİSTESİ ---------- */
 function gorevler(){const L=[];
  try{const g=window.__ih209g&&window.__ih209g();if(g)L.push(g);}catch(e){}
- try{const Yl=window.__yl199;const A=Yl&&Yl.adimObj();if(A){const y=S.yol199;const T=Yl.YOL[y.k];L.push({ik:T.ik,b:`Yol · ${y.adim+1}/${T.A.length}`,m:A.m,ip:A.ip,btn:'<button class="chip" data-sd203="yolgit">Git ›</button>'});}}catch(e){}
+ try{const Yl=window.__yl199;const A=Yl&&Yl.adimObj();if(A){const y=S.yol199;const T=Yl.YOL[y.k];L.push({ik:T.ik,b:`Yol · ${y.adim+1===T.A.length?`${y.adim+1}. adım (son)`:`${y.adim+1}. adım / ${T.A.length}`}`,m:A.m,ip:A.ip,st:A.st?A.st(y.baz||Yl.BAZ()):null,btn:'<button class="chip" data-sd203="yolgit">Git ›</button>'});}}catch(e){}
  try{const R=REHBER.find(r=>(S.rehber||{})[r.id]==null);if(R)L.push({ik:'📌',b:'Rehber',m:R.m,ip:R.ip});}catch(e){}
  try{const I=S.intikam;if(I&&!I.bitti)L.push({ik:'🗡',b:'İntikam',m:CETE.ad+' çetesini bul',ip:'Hancılara intikamı sor; izi sür.'});}catch(e){}
- try{const H=S.ruyaGoruldu?hikayeHedef():null;if(H)L.push({ik:'🌙',b:'Rüya · hikâye',m:H.hedef});}catch(e){}
+ try{const H=S.ruyaGoruldu?hikayeHedef():null;if(H){const d=window.__ruyaDurum?window.__ruyaDurum(H):null;L.push(Object.assign({ik:'🌙',b:'Rüya · hikâye',m:H.hedef},d||{}));}}catch(e){}
  try{(S.gorevler||[]).forEach(g=>{const kal=g.son-S.gun;L.push({ik:'📜',b:`İş · ${kal} gün`,m:(g.metin||'').replace(/<[^>]+>/g,''),ip:g.veren?('Veren: '+g.veren+(g.sehir&&CITIES[g.sehir]?' · '+CITIES[g.sehir].ad:'')):''  ,btn:(g.sehir&&CITIES[g.sehir])?`<button class="chip" data-sd203="sehirgit" data-c="${g.sehir}">🗺 Haritada</button>`:''});});}catch(e){}
  try{(window.__kanca204?window.__kanca204():[]).forEach(x=>L.push(x));}catch(e){}
  try{(window.__ipucu206?window.__ipucu206():[]).forEach(x=>L.push(x));}catch(e){}
@@ -719,8 +723,11 @@ function gorevler(){const L=[];
  try{if(window.__sade228)return window.__sade228(L);}catch(e){}
  return L;}
 window.__gorev203=gorevler;
-function gorevHTML(){const L=gorevler();
- return `<div class="sd203p"><h3>📋 Görevler</h3>${L.length?`<div class="gv203l">${L.map(g=>`<div class="gv203"><span class="gv203i">${g.ik}</span><div><small>${esc(g.b)}</small><b>${esc(g.m)}</b>${g.ip?`<em>${esc(g.ip)}</em>`:''}</div>${g.btn||''}</div>`).join('')}</div>`:'<p class="sd203n">Şu an bekleyen bir görev yok. Şehirde iş ara ya da yola çık.</p>'}<button class="go sd203x" data-sd203="kapat">Kapat</button></div>`;}
+/* g.st: şartlar, g.ya: aynı hedefe giden öteki yollar, g.ipucu: öneri (altta ayrı durur, rozette sayılmaz) */
+const durumHTML=(D,bas)=>D&&D.length?`<div class="gv203d">${bas?`<span class="gv203y">${bas}</span>`:''}${D.map(([ok,t])=>`<span class="gv203s${ok?' ok':''}">${ok?'✓ ':''}${esc(t)}</span>`).join('')}</div>`:'';
+function gorevHTML(){const H=gorevler(),L=H.filter(g=>!g.ipucu),P=H.filter(g=>g.ipucu);
+ const k=g=>`<div class="gv203${g.ipucu?' ip':''}"><span class="gv203i">${g.ik}</span><div>${g.ipucu?'':`<small>${esc(g.b)}</small>`}<b>${esc(g.m)}</b>${g.ip?`<em>${esc(g.ip)}</em>`:''}${durumHTML(g.st)}${durumHTML(g.ya,'ya da')}</div>${g.btn||''}</div>`;
+ return `<div class="sd203p"><h3>📋 Görevler</h3>${L.length||P.length?`<div class="gv203l">${L.map(k).join('')}${P.length?`<h4 class="gv203h">İpuçları</h4>${P.map(k).join('')}`:''}</div>`:'<p class="sd203n">Şu an bekleyen bir görev yok. Şehirde iş ara ya da yola çık.</p>'}<button class="go sd203x" data-sd203="kapat">Kapat</button></div>`;}
 bagla('hedefSeritHTML',f=>function(){let h=f.apply(this,arguments);try{const n=gorevler().length;if(!h&&!n)return h;
  if(!h){h=`<div class="hedefserit">📋 <b>Görevler</b></div>`;}
  h=h.replace(/<div class="hedefserit([^"]*)"[^>]*>/,`<div class="hedefserit$1" data-sd203="gorev">`).replace(/<\/div>$/,`${n>1?`<i class="gv203n">${n}</i>`:''}</div>`);}catch(e){}return h;});
@@ -759,6 +766,9 @@ html body .q203.q203.q203,html body [id].q203.q203{display:none!important}
 .gv203l{display:flex;flex-direction:column;gap:6px}
 .gv203{display:flex;gap:8px;align-items:center;background:rgba(255,255,255,.05);border-radius:10px;padding:7px 8px}
 .gv203>div{flex:1;min-width:0}.gv203 small{display:block;font-size:11px;color:var(--accent,#c9a227)}.gv203 b{display:block;font-size:15px;line-height:1.25}.gv203 em{display:block;font-style:normal;font-size:13px;opacity:.75}
+.gv203d{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px;align-items:center}.gv203s{font-size:12px;line-height:1.3;padding:2px 7px;border-radius:7px;background:rgba(0,0,0,.28)}.gv203s.ok{color:#a9d98a}.gv203y{font-size:12px;opacity:.75}
+.sd203p.sik{padding:8px 10px}.sd203p.sik h3{margin-bottom:4px}.sik .gv203l{gap:4px}.sik .gv203{padding:4px 8px}.sik .gv203 b{font-size:14px}.sik .gv203 em{font-size:12px;line-height:1.3}.sik .gv203d{margin-top:2px;gap:3px}.sik .sd203x{min-height:40px!important;margin-top:5px!important}.sik2 .gv203:has(.gv203d) em{display:none}
+.gv203h{margin:4px 2px 0;font-size:13px;font-weight:400;opacity:.8}.gv203.ip{background:none;border:1px solid rgba(255,255,255,.1);padding:5px 8px}.gv203.ip b{font-size:13px;font-weight:400}.gv203.ip em{font-size:12px}.gv203.ip .gv203i{font-size:18px}
 .gv203i{font-size:22px}.sd203p .gv203 .chip{flex:none!important;width:auto!important;min-width:0!important;margin:0!important;min-height:34px;padding:4px 10px!important;display:inline-flex!important}
 .gv203n{font-style:normal;background:var(--accent,#c9a227);color:#000;border-radius:9px;padding:0 6px;margin-left:6px;font-size:13px;font-weight:700}
 .lr203{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:6px 0}
@@ -796,13 +806,18 @@ html body #app .win:has([data-k="at203kac"]) .asahne{display:none!important}
 `;document.head.appendChild(css);
 let ov=null;
 function ac(html){kapat();ov=document.createElement('div');ov.id='sd203';ov.innerHTML=html;document.body.appendChild(ov);siraKontrol();}
+/* tek ekran: sığmazsa önce sıkışır, sonra ipuçları alttan eksilir, sonra şartı yazan kartın tarifi kalkar */
+function gorevSig(){const p=ov&&ov.querySelector('.sd203p');if(!p)return;const tas=()=>p.scrollHeight>p.clientHeight+1;if(!tas())return;p.classList.add('sik');
+ const I=[...p.querySelectorAll('.gv203.ip')];while(tas()&&I.length){I.pop().remove();if(!I.length){const h=p.querySelector('.gv203h');if(h)h.remove();}}
+ if(tas())p.classList.add('sik2');}
 function kapat(){const o=document.getElementById('sd203');if(o)o.remove();ov=null;}
 function sonuc(m){if(m){S.son={metin:m,chg:[]};}try{kaydet();}catch(e){}render();}
 document.addEventListener('click',function(ev){const b=ev.target.closest&&ev.target.closest('[data-sd203]');if(!b||b.disabled)return;ev.preventDefault();ev.stopPropagation();
  const a=b.dataset.sd203;
  if(a==='kapat'){kapat();render();return;}
- if(a==='gorev'){ac(gorevHTML());return;}
+ if(a==='gorev'){ac(gorevHTML());gorevSig();return;}
  if(a==='yolgit'){kapat();try{const A=window.__yl199.adimObj();if(A)A.go();}catch(e){}render();return;}
+ if(a==='ipgit'){const g=gorevler().find(x=>x.git&&x.k===b.dataset.k);kapat();if(g)g.git();else render();return;}
  if(a==='mektup'){kapat();UI.sekme='defter';render();return;}
  if(a==='atpazar'){ac(atPazarHTML());return;}
  if(a==='atal'){const m=atAl(b.dataset.k);kapat();sonuc(m);return;}

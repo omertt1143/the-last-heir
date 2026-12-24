@@ -106,13 +106,22 @@ bagla('hikayeKontrol',f=>function(){try{tasima();if(!S||!S.intikam||!S.intikam.b
   S.hikayeKart={baslik:H.son?'Rüya gerçek oldu':'Rüya',satir:(N?N.kart:H.kart),odul:`Ödül: ${H.odul.para} akçe, itibar +${H.odul.itibar}.`,dugme:H.son?'Hükmetmeye devam et':'Uyan',son:!!H.son};return;}
  if(H.kos)return;}catch(e){if(window.console)console.error('hu206',e);}return f.apply(this,arguments);});
 /* ---- ipuçları (Görevler listesinde, en çok 2) ---- */
+const yol=(k,o)=>({k,git:()=>window.__yl199.git(o)(),btn:`<button class="chip" data-sd203="ipgit" data-k="${k}">Git ›</button>`});
 function ipuclari(){const L=[];try{
- if(!evli()&&(S.itibar||0)>=60)L.push({ik:'💍',b:'İpucu',m:'Ev al ve evlen: aile, harem ve çocuklar açılır.',ip:'Han › Kişiler ya da tanıştığın biriyle gönül ilişkisi.'});
- if((S.asker&&S.asker.sayi||0)>=30)L.push({ik:'🚩',b:'İpucu',m:'Savaş çıkınca beyler ortak sefer toplar; katılabilirsin.',ip:'Haritada ordu toplanan şehre git.'});
- if((S.para||0)>=3000)L.push({ik:'🏦',b:'İpucu',m:'Bankada “Tefecilik” bölümünden lordlara faizle borç ver.',ip:'Şehir › Banka › Tefecilik.'});
- const A=window.__at203?window.__at203():null;if(A&&A.k==='yabu'&&(S.para||0)>=450)L.push({ik:'🐎',b:'İpucu',m:'İyi bir at yolu kısaltır, haydutlardan kaçırır.',ip:'Pazar › At pazarı.'});
- if(!(S.kervanlar||[]).length&&(S.para||0)>=1500)L.push({ik:'🐪',b:'İpucu',m:'Kervan kur: mallar sen yokken de taşınır.',ip:'Şehir › Tüccar › Kervanlar.'});
+ if(!evli()&&(S.itibar||0)>=60)L.push({ik:'💍',...yol('evlen',{panel:'han',ui:{hanSek:'kisi'}}),b:'İpucu',ipucu:1,m:'Ev al ve evlen: aile, harem ve çocuklar açılır.',ip:'Han › Kişiler ya da tanıştığın biriyle gönül ilişkisi.'});
+ if((S.asker&&S.asker.sayi||0)>=30)L.push({ik:'🚩',b:'İpucu',ipucu:1,m:'Savaş çıkınca beyler ortak sefer toplar; katılabilirsin.',ip:'Haritada ordu toplanan şehre git.'});
+ if((S.para||0)>=3000)L.push({ik:'🏦',...yol('faiz',{panel:'banka'}),b:'İpucu',ipucu:1,m:'Bankada “Tefecilik” bölümünden lordlara faizle borç ver.',ip:'Şehir › Banka › Tefecilik.'});
+ const A=window.__at203?window.__at203():null;if(A&&A.k==='yabu'&&(S.para||0)>=450)L.push({ik:'🐎',...yol('at',{panel:'pazar'}),b:'İpucu',ipucu:1,m:'İyi bir at yolu kısaltır, haydutlardan kaçırır.',ip:'Pazar › At pazarı.'});
+ if(!(S.kervanlar||[]).length&&(S.para||0)>=1500)L.push({ik:'🐪',...yol('kervan',{panel:'tuccar',ui:{tucSek:'kervan'}}),b:'İpucu',ipucu:1,m:'Kervan kur: mallar sen yokken de taşınır.',ip:'Şehir › Tüccar › Kervanlar.'});
 }catch(e){}const g=Math.floor((S.gun||0)/7);return L.length>2?[L[g%L.length],L[(g+1)%L.length]]:L;}
+/* ---- rüya hedefinin kısa adı, şartları ve öteki yolları (Görevler kartı) ---- */
+window.__ruyaDurum=function(H){try{const i=HIKAYE.indexOf(H),I=window.__yl199.iler,sehir=mulkler().length,sr=window.__sr187,RT=sr&&sr.RT||[],r=rutbe();
+ const rt=n=>[r>=n,(RT[n]?RT[n].ad:n+'.')+' rütbesi'],lord=n=>I('Lordla ilişki',enIyiLord(),n),srv=n=>I('Servet',sv(),n),sh=n=>I('Şehir',sehir,n);
+ const D=[{ip:'Haritada bir şehrin kapısından “Kuşat”.',st:[[nam()>=2,'Nam '+NAM[2].ad],I('Asker',orduSay(),50)],ya:[srv(20000),rt(3),lord(60)]},
+  {st:[[evli(),'Evlen'],[cocuk(),'Çocuk']]},{st:[sh(3),[!!S.devlet,'Devlet ilanı']],ya:[srv(60000),rt(4)]},{st:[lord(70)]},
+  {m:'Bir başkenti fethet',ip:'Büyük şehirler başkenttir.',ya:[lord(90)]},{st:[srv(150000)]},{st:[sh(12)]},{st:[I('İtibar',S.itibar,5000)]},{st:[sh(22)]}][i];
+ if(!D)return null;const tamam=H.kos?H.kos():!!(H.alt&&H.alt());
+ return Object.assign({m:H.hedef.replace(/ \(.*$/,'').replace(/\.$/,'')},D,tamam?{ip:'Şart tamam: bir gece uyu, rüya gerisini söyler.'}:{});}catch(e){return null;}};
 window.__ipucu206=ipuclari;
 })();
 
@@ -552,7 +561,7 @@ function aktif(){return SIRLAR.filter(s=>{const st=ST()[s.id];return st&&!st.bit
 
 /* ---------- Görevler listesi ---------- */
 window.__sir210=function(){const L=[];try{aktif().forEach(s=>{const st=ST()[s.id],A=s.adim[st.a];if(!A)return;const kal=Math.max(0,(A.bekle||0)-(S.gun-st.gun));
- L.push({ik:s.ik,b:`Sır · ${s.ad} · ${st.a+1}/${s.adim.length}`,m:`${CA(st.c)} · ${MEK[A.p]||A.p}`,ip:A.ipucu+(kal?` (${kal} gün sonra)`:'')});});}catch(e){}return L;};
+ L.push({ik:s.ik,b:`Sır · ${s.ad} · ${st.a+1}/${s.adim.length}`,m:`${CA(st.c)} · ${MEK[A.p]||A.p}`,ip:A.ipucu+(kal?` (${kal} gün sonra)`:''),btn:CITIES[st.c]&&st.c!==S.sehir?`<button class="chip" data-sd203="sehirgit" data-c="${st.c}">🗺 Haritada</button>`:''});});}catch(e){}return L;};
 
 /* ---------- tetik ---------- */
 function bekleyen(){if(!S||S.ekran!=='oyun'||S.mod!=='sehir')return null;const PN=S.panel||((UI.sekme||'harita')==='harita'?'kapi':'');if(!PN)return null;
@@ -709,7 +718,7 @@ const st=document.createElement('style');st.textContent=`
 #gd213{position:relative;width:38px;height:38px;border-radius:10px;border:1px solid rgba(224,179,84,.6);background:rgba(20,13,6,.75);color:#f3e2b8;font-size:19px;display:inline-flex;align-items:center;justify-content:center;margin-right:6px;padding:0}
 #gd213 i{position:absolute;top:-5px;right:-5px;min-width:17px;height:17px;border-radius:9px;background:#b3261e;color:#fff;font-style:normal;font-size:11px;font-weight:800;line-height:17px;padding:0 4px}`;document.head.appendChild(st);
 function uygula(){try{if(!S||S.ekran!=='oyun')return;const tbb=document.querySelector('#topbar .tbb');if(!tbb)return;
- const n=(window.__gorev203?window.__gorev203():[]).length;let b=document.getElementById('gd213');
+ const n=(window.__gorev203?window.__gorev203():[]).filter(g=>!g.ipucu).length;let b=document.getElementById('gd213');
  if(!b){b=document.createElement('button');b.id='gd213';b.dataset.sd203='gorev';b.setAttribute('aria-label','Görevler');tbb.insertBefore(b,tbb.firstChild);}
  const h=`📋${n?`<i>${n}</i>`:''}`;if(b.innerHTML!==h)b.innerHTML=h;}catch(e){}}
 const _r=render;render=function(){const x=_r.apply(this,arguments);uygula();return x;};

@@ -350,9 +350,10 @@ window.zorSohbet=aktif;
 window.zsIzin=function(a,b){if(!aktif())return true;if(a==='krl'&&b&&b.dataset&&b.dataset.t!=='zs158'&&!(S.sohbet||S.tanis||S.hanciKonus))return true;return !!ZS_IZIN[a];};
 /* sohbet çıkışı serbest mi? */
 function sohbetBitti(){const s=S.sohbet;return !s||s.faz==='son'||!!s.sonuc||s.tur==null;}
+/* tanışma sohbetinden her an çıkılır (Ömer, 25 Aralık); tanisBitti yalnız "tamamlandı" yazısı içindir */
 function tanisBitti(){const T=S.tanis;if(!T)return true;if(T.secildi==null){const P=SAHISLAR.find(x=>x.id===T.id);return !P.sec.some(C=>(!C.m2||S.para>=C.m2)&&(!C.need||Object.keys(C.need).every(g=>(S.stok[g]||0)>=C.need[g])));}return (T.devam||0)>=(T.hedef||2);}
 function hanciBitti(){return true;}
-window.zsKapat=function(t){let ok=t==='sohbet'?sohbetBitti():t==='tanis'?tanisBitti():hanciBitti();
+window.zsKapat=function(t){let ok=t==='sohbet'?sohbetBitti():t==='tanis'?true:hanciBitti();
  if(!ok){try{toast('💬 Sohbet bitmeden ayrılamazsın; biraz daha konuş.');}catch(e){}return false;}
   return true;};
 /* ---- kişi sohbeti: ikna menüsü tarzı, tam ekran, hitabet+şans ---- */
@@ -417,7 +418,7 @@ function tdCevap(P,k){const d={sehir:`"Çarşıda herkes kendi derdinde, evlat. 
 const _tH=tanisHTML;tanisHTML=function(){const T=S.tanis;const tam=_tH.apply(this,arguments);if(!T||T.secildi==null)return tam;
  const bit=tanisBitti();const re=/<div class="chips">([\s\S]*)<\/div><\/div>$/;
  let ch;if(bit)ch='<button class="chip exit" data-a="tanisKapat">🚪 Veda et</button>';
- else{T.sor=T.sor||[];ch=TD.filter(x=>!T.sor.includes(x[1])).map(x=>`<button class="chip" data-a="krl" data-t="zs158" data-k="tdevam" data-n="${x[1]}">💬 ${x[0]}</button>`).join('');}
+ else{T.sor=T.sor||[];ch=TD.filter(x=>!T.sor.includes(x[1])).map(x=>`<button class="chip" data-a="krl" data-t="zs158" data-k="tdevam" data-n="${x[1]}">💬 ${x[0]}</button>`).join('')+'<button class="chip exit" data-a="tanisKapat">🚪 Veda et</button>';}
  const pr=`<p class="note" style="text-align:center">💬 Sohbet ${1+Math.min(T.devam||0,T.hedef||2)}/${1+(T.hedef||2)}${bit?' · tamamlandı':''}</p>`;
  let ek='';if(T.ek&&T.ek.length)ek=T.ek.map(x=>`<p class="note"><b>Sen:</b> ${x[0]}</p><p class="note"><b>${esc(SAHISLAR.find(y=>y.id===T.id).ad)}:</b> ${x[1]}</p>`).join('');
  return tam.replace(re,()=>ek+pr+'<div class="chips">'+ch+'</div></div>');};
@@ -461,8 +462,8 @@ function tIknaHTML(T){const P=SAHISLAR.find(x=>x.id===T.id);const por=portre(Obj
  <div class="iksahne"><div class="ikpor ${S2?'k-'+S2.kat:''}">${por}</div>
  ${S2?`<div class="ikbalon sen">Sen: “${esc(S2.soz)}”</div><div class="ikbalon o ${S2.kat}">“${esc(S2.tepki)}”</div>${S2.not?`<p class="dnot">${esc(S2.not)}</p>`:''}`:`<div class="ikbalon o">${tur1(T,P)}</div>`}
  <div class="ikhal">${gor?`${H.i} <b>${H.ad}</b> görünüyor`:'❔ Ne düşündüğünü kestiremiyorsun <small>(hitabet 60 olunca görünür)</small>'}</div></div>
- ${S2?`<button class="go ikdevam" data-a="krl" data-t="zs158" data-k="tdv">▶ Devam</button>`:`<div class="ikbtn">${YOL2.map(([n,i,a])=>`<button data-a="krl" data-t="zs158" data-k="tsc" data-n="${n}" ${n==='hediye'&&!hl.length?'disabled':''}><b>${i}</b>${a}</button>`).join('')}</div>`}
- <p class="dnot">Önce güvenini kazan: ödülün büyüklüğü bu görüşmeye bağlı. Sohbet bitmeden ayrılamazsın.</p></div>`;}
+ ${S2?`<button class="go ikdevam" data-a="krl" data-t="zs158" data-k="tdv">▶ Devam</button>`:`<div class="ikbtn">${YOL2.map(([n,i,a])=>`<button data-a="krl" data-t="zs158" data-k="tsc" data-n="${n}" ${n==='hediye'&&!hl.length?'disabled':''}><b>${i}</b>${a}</button>`).join('')}<button data-a="tanisKapat"><b>🚪</b>İzin iste, ayrıl</button></div>`}
+ ${S2?'<button class="chip exit" data-a="tanisKapat">🚪 İzin iste, ayrıl</button>':''}<p class="dnot">Önce güvenini kazan: ödülün büyüklüğü bu görüşmeye bağlı. Ayrılırsan sonra kaldığın yerden sürer.</p></div>`;}
 function tur1(T,P){return T.tur===1&&!T.son?P.giris:'“'+esc(T.soz)+'”';}
 /* ===== HANCI: normal sohbet ekranı (tur, sabır, ruh hâli yok; sorulan cevaplanır, istenince çıkılır) ===== */
 const HSOR={haber:'🧺 Çarşıdan haber sor',lord:'🏛 Lordu sor',dedikodu:'🗣 Başka şehirleri sor',intikam:'🗡 Kızıl akrepli adamları sor',is:'📜 İş var mı?',hayat:'🏠 Hayat hikâyesini sor',hikaye:'📖 Bir hikâye anlattır',ismarla:'🍵 Şerbet ısmarla'};
@@ -737,7 +738,12 @@ PANEL_YAP.mulk=()=>{const c=S.sehir;try{return `<div class="sec">${emlakSehirHTM
  const _sh=sohbetHTML;sohbetHTML=function(){const h=_sh.apply(this,arguments);try{const sh=S.sohbet;if(!sh||sh.tur!=null)return h;const k=S.kisiler.find(x=>x.id===sh.id);if(!k)return h;
   const bar=`<div class="sfbar">💗 Gönül <span class="bar"><i style="width:${k.gonul}%;background:#e88aa8"></i></span> <b>${k.gonul}</b></div>`;
   return fsYap(h,k.yer,k.tanis?k.ad:'Bir yabancı',bar);}catch(e){return h;}};
- const _tH=tanisHTML;tanisHTML=function(){const h=_tH.apply(this,arguments);try{const T=S.tanis;if(!T||(T.tur!=null&&T.faz!=='sec'&&T.secildi==null))return h;const P=SAHISLAR.find(x=>x.id===T.id);return fsYap(h,null,P?P.ad:'');}catch(e){return h;}};
+ const _tH=tanisHTML;tanisHTML=function(){const h=_tH.apply(this,arguments);try{const T=S.tanis;if(!T||(T.tur!=null&&T.faz!=='sec'&&T.secildi==null))return h;const P=SAHISLAR.find(x=>x.id===T.id);let g=h;if(T.secildi!=null){/* balonda karşılama değil son cevap, üstünde oyuncunun son sorusu durur */
+   const d=document.createElement('div');d.innerHTML=h;const D=[...d.querySelectorAll('.diyalog')],E=T.ek&&T.ek.length?T.ek[T.ek.length-1]:null,son=D[D.length-1],w=d.querySelector('.win');
+   if(D.length>1&&son&&w){D.slice(0,-1).forEach(x=>x.remove());if(E){const p=son.querySelector('.balon p');if(p)p.innerHTML=E[1];}
+    const N=[...w.querySelectorAll('p.muted,p.note')].filter(p=>!p.closest('.diyalog'));const pr=N[N.length-1];N.slice(0,-1).forEach(p=>p.remove());
+    if(pr)pr.insertAdjacentHTML('beforebegin',`<p class="note"><b>Sen:</b> ${E?E[0]:P.sec[T.secildi].m}</p>`);g=d.innerHTML;}}
+  return fsYap(g,null,P?P.ad:'');}catch(e){return h;}};
  try{const st=document.createElement('style');st.textContent='.sohbetfs .sfic{position:relative;z-index:2;flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;display:flex;flex-direction:column;gap:8px;padding:6px 2px 4px}.sohbetfs .sfic .diyalog{margin:0!important;background:none!important;border:0!important}.sohbetfs .sfinfo{margin:0;text-align:center;font-size:13px;color:#e9dcc0;background:rgba(0,0,0,.45);border-radius:10px;padding:5px 8px}.sohbetfs .sfbar{position:relative;z-index:2;display:flex;align-items:center;gap:8px;font-size:13px;padding:2px 6px}.sohbetfs .sfbar .bar{flex:1;height:8px;border-radius:5px;background:rgba(255,255,255,.15);overflow:hidden;display:block}.sohbetfs .sfbar .bar i{display:block;height:100%}.sohbetfs .chips.tilegrid{display:grid!important;grid-template-columns:1fr 1fr;gap:7px;margin:0!important}.sohbetfs .chips.tilegrid .chip{margin:0!important;min-width:0!important;min-height:64px;background:rgba(30,24,14,.82)!important;backdrop-filter:blur(2px)}.sohbetfs .go{margin:4px auto 0!important;display:block;width:80%}.sohbetfs .fskarart{background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.55))!important}';document.head.appendChild(st);}catch(e){}
 })();
 

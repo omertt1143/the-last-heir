@@ -191,3 +191,8 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - `python3 kaynak/test/video24.py [en boy]` telefon ölçüsünde (402×704, dokunmatik) sınar: yaş sınırı, yenilgide tek soygun, düelloda yenilen çete, savaş düğmelerindeki sayı, çantanın sığması, yuvaya dokunup takma, mühürlü mektup. `TEMİZ` bitmeli.
 - Yazışma ve buluşma `resit()` ister (`oyun_54` `kucuk()`; `oyun_15` `hayran`, `kadin`). Yeni gönül olayı yazınca şartına ekle.
 - Çanta kutuları karedir, pencereyi küçültmek yer açmaz; `tekYap()` sütun sayısını (`--kk`) artırır.
+
+## Görevler penceresi ve tanışma sohbeti (Ömer, 25 Aralık)
+- Görev kartı alanları (`oyun_20` `gorevHTML`): `st` şartlar, `ya` aynı hedefe giden öteki yollar (`[tamam mı, yazı]`), `ipucu:1` altta ayrı durur ve rozette sayılmaz, `git` + `k` "Git" düğmesi. Sayılar `__yl199.iler(ad, değer, hedef)` ile yazılır. Rüya hedeflerinin şartları `oyun_21` `__ruyaDurum`'dadır; `HIKAYE` değişince orası da değişir. Sığmazsa `gorevSig()` önce ipuçlarını eksiltir.
+- Tarihî kişilerle sohbetten her an çıkılır; güven turu yarıda kalırsa `S.tanisYarim`'dan sürer (çıkıp girerek şans yenilenmez). Balonda hep son cevap yazar.
+- Test: `python3 kaynak/test/gorevler.py [en boy]`.
