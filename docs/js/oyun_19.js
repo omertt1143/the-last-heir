@@ -1,197 +1,3 @@
-/* ================= ADIM 186: EV SOYMA + KAÇAKÇILIK =================
-   Arka sokağın iki gece işi, yankesicilik gibi okuma üstüne:
-   · Ev soyma: evi seç, kilidi aç (pimleri sesinden oku), odaları gez (uyuyanı dinle), şafaktan önce çık.
-   · Kaçakçılık: bir yatakçının yükünü şehre sok. Yolu seç, her noktada muhafızın hâlini oku, doğru hamleyi yap. */
-(function(){
-if(typeof window==='undefined'||window.__sz186)return;window.__sz186=1;
-let _x=0x3c9d21;const R=()=>{_x^=_x<<13;_x^=_x>>>17;_x^=_x<<5;return ((_x>>>0)%100000)/100000;};
-const sec=a=>a[Math.floor(R()*a.length)];
-const gun=()=>S.gun||0;
-const SR=()=>window.__sr187&&window.__sr187.rutbe?window.__sr187:null;
-const SRP=n=>{try{SR()&&SR().puan(n);}catch(e){}};
-const esc2=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const shAd=c=>{try{return CITIES[c].ad;}catch(e){return c;}};
-const bOf=()=>{try{return CITY_EK[S.sehir].b||1;}catch(e){return 1;}};
-const YR=()=>{const y=S.yeralti=S.yeralti||{};y.heat=y.heat||0;y.saygi=y.saygi||0;return y;};
-const heat=n=>{const y=YR();y.heat=Math.max(0,Math.min(100,y.heat+n));};
-const bec=k=>(S.beceri&&S.beceri[k])||0;
-const kz=(k,n)=>{try{kazan(k,n);}catch(e){}};
-function enerjiAl(n){let e=100;try{e=enerji();}catch(x){}if(e<n)return false;try{S.enerji=Math.max(0,e-n);}catch(x){}return true;}
-
-/* ================= EV SOYMA ================= */
-(function(){if(typeof document==='undefined'||!document.head||!document.createElement)return;const st=document.createElement('style');st.textContent=`.lk-bar{position:relative;height:46px;margin:10px 4px 6px;border-radius:10px;background:linear-gradient(180deg,#1a140e,#2c2218);border:2px solid #6a4a22;box-shadow:inset 0 0 14px rgba(0,0,0,.8)}.lk-zon{position:absolute;top:6px;bottom:6px;border-radius:6px;background:rgba(111,209,138,.45);box-shadow:0 0 12px rgba(111,209,138,.6)}.lk-bar.dinle .lk-zon{background:rgba(111,209,138,.65)}.lk-im{position:absolute;top:-4px;bottom:-4px;width:6px;margin-left:-3px;border-radius:3px;background:linear-gradient(180deg,#fff2c4,#c9a227);box-shadow:0 0 8px #ffd98a}.lk-e{position:absolute;bottom:-17px;font-size:11px;opacity:.7}.lk-e.l{left:2px}.lk-e.r{right:2px}.lk-bas{font-size:17px!important;font-weight:800}`;document.head.appendChild(st);})();
-const EVLER=[
- {k:'dul',img:'kart/cep/ev_dul.jpg',ad:'Dul hanımın evi',ik:'🏠',pim:2,oda:['mutfak','yatak'],kat:0.6,uyku:1,kopek:0,not:'Kilidi eski, ev sessiz.'},
- {k:'esnaf',img:'kart/cep/ev_bakirci.jpg',ad:'Bakırcının evi',ik:'🏘',pim:3,oda:['mutfak','dukkan','yatak'],kat:1,uyku:1,kopek:0,not:'Arka avluda dükkânı var.'},
- {k:'tuccar',img:'kart/cep/ev_tuccar.jpg',ad:'Tüccar konağı',ik:'🏛',pim:3,oda:['kiler','calisma','yatak','hazine'],kat:1.8,uyku:2,kopek:1,not:'Bahçede köpek, içeride hizmetkâr.'},
- {k:'kuyumcu',img:'kart/cep/ev_kuyumcu.jpg',ad:'Kuyumcu dükkânı',ik:'💍',pim:4,oda:['tezgah','kasa'],kat:2.2,uyku:0,kopek:0,not:'Kimse yatmaz ama kilit çetin.'},
- {k:'kadi',img:'kart/cep/ev_kadi.jpg',ad:'Kadının konağı',ik:'⚖',pim:4,oda:['calisma','yatak','hazine'],kat:2.6,uyku:2,kopek:1,not:'Yakalanırsan ceza ağır olur.'}];
-const ODA={mutfak:{ad:'Mutfak',ik:'🍲',p:[8,25],r:0},kiler:{ad:'Kiler',ik:'🛢',p:[15,40],r:0},dukkan:{ad:'Dükkân tezgâhı',ik:'🪙',p:[30,70],r:1},
- calisma:{ad:'Çalışma odası',ik:'📜',p:[40,110],r:1},yatak:{ad:'Yatak odası',ik:'🛏',p:[50,140],r:2},hazine:{ad:'Sandık odası',ik:'🧰',p:[120,260],r:2},
- tezgah:{ad:'Tezgâh',ik:'💍',p:[60,150],r:0},kasa:{ad:'Demir kasa',ik:'🔐',p:[180,380],r:1}};
-const DERIN=['sığ','orta','derin'];
-function evYeni(){const r=SR()?SR().rutbe():4;const hs=EVLER.filter(e=>!SR()||r>=SR().EV_R[e.k]).slice().sort(()=>R()-0.5).slice(0,3);return {is:'ev',faz:'sec',hs};}
-function evSec(E,i){const h=E.hs[i];E.h=h;E.faz='kilit';E.pimler=Array.from({length:h.pim},()=>Math.floor(R()*3));E.pi=0;E.elenen=[];E.maymun=3;E.gece=0;E.gurultu=Math.max(0,Math.round(((window.__sh192?window.__sh192.guv(S.sehir):55)-60)/2));E.not='Kapının önündesin. Maymuncuğu kilide soktun. İğne yeşil yerden geçerken bastır.';E.kaz=0;E.gez=[];E.kt0=performance.now()-R()*900;E.dinle=0;lkBasla();}
-/* kilit oyunu: iğne gidip gelir; pimin derinliğindeki yeşil yerden geçerken bastır. Zanaat becerisi yeşil yeri genişletir. */
-function lkHiz(E){return (0.5+E.h.pim*0.12)*(E.dinle?0.6:1);}
-function lkZon(E){const d=E.pimler[E.pi];const hw=Math.min(.16,.06+bec('zanaat')/5000)+(E.dinle?.03:0);return {c:[.2,.5,.8][d],hw};}
-function lkPoz(E,now){const t=(now-E.kt0)/1000*lkHiz(E);return Math.abs((t%2)-1);}
-let lkTim=0;function lkBasla(){if(lkTim)return;lkTim=setInterval(()=>{const E=UI.sz186;if(!E||E.is!=='ev'||E.faz!=='kilit'){clearInterval(lkTim);lkTim=0;return;}const m=document.querySelector('#sz186 .lk-im');if(m)m.style.left=(lkPoz(E,performance.now())*100).toFixed(1)+'%';},30);}
-function evKilit(E,k){const d=E.pimler[E.pi];
- if(k==='dinle'){if(E.dinle){E.not='Zaten kulağın kilitte; iğne yavaş, yeşil yer geniş.';return;}E.gece+=10;E.dinle=1;E.not=R()<0.55+bec('zanaat')/1500?`Kulağını kilide dayadın: bu pim ${DERIN[d]}. İğneyi yavaşlattın.`:'Kulağını kilide dayadın; iğne yavaşladı ama içeriden bir horultu geliyor.';evKontrol(E);return;}
- let x;if(k==='bas'){const p=lkPoz(E,performance.now()),Z=lkZon(E);x=p<Z.c-Z.hw?-1:p>Z.c+Z.hw?3:d;E.kt0=performance.now()-R()*900;}else x=+k;E.gece+=6;
- if(x===d){E.pi++;E.elenen=[];E.dinle=0;E.not=`Tık! ${E.pi}. pim yerine oturdu.`;kz('zanaat',3);if(E.pi>=E.pimler.length){E.faz='ic';E.not='Kilit döndü. Kapıyı yavaşça araladın, içerisi karanlık.';E.oda=E.h.oda.slice();evOdaIpucu(E);}evKontrol(E);return;}
- E.gurultu+=x>d?22:12;E.not=x>d?'Çok sert! Maymuncuk gıcırdadı.':'Boşta döndü; erken bastın.';
- if(x>d&&R()<0.3+E.h.pim*0.05-bec('zanaat')/3000){E.maymun--;E.not+=' Maymuncuğun kırıldı!';if(E.maymun<=0){E.faz='son';E.zafer=0;E.not='Son maymuncuğun da kırıldı. Elin boş, karanlıkta sıvıştın.';return;}}
- evKontrol(E);}
-function evOdaIpucu(E){E.ip=E.oda.map(o=>{const O=ODA[o];const risk=0.04+O.r*0.13*E.h.uyku+E.gurultu/250;const uyan=R()<risk,yan=R()<Math.max(0.06,0.22-bec('izsurme')/2500),g=yan?!uyan:uyan;return {o,uyan,ip:g?sec(['Yatak gıcırdıyor, biri dönüyor.','Horultu kesildi.','Bir öksürük sesi.']):sec(['Düzenli horultu.','Derin bir sessizlik.','Sadece saatin tıkırtısı.'])};});}
-function evKontrol(E){if(E.h.kopek&&E.gurultu>=40&&!E.kopekUyandi){E.kopekUyandi=1;E.not+=' Bahçede köpek havlamaya başladı!';E.gurultu+=15;}
- if(E.gurultu>=100){E.faz='kac';E.not='Ev halkı uyandı! Bir fener yandı, ayak sesleri geliyor.';E.kac={tur:0};evKacIpucu(E);}
- if(E.gece>=100&&E.faz!=='kac'&&E.faz!=='son'){E.faz='son';E.zafer=E.kaz>0?1:0;E.not=`Şafak sökmek üzere; işi bırakıp çıktın.${E.kaz?' Torbada: '+torbaUzun(E)+'.':''}`;evBitir(E);}}
-const MAL={mutfak:[['gumus',.3,1]],kiler:[['sarap',.8,2]],dukkan:[['gumus',.6,1]],calisma:[['kitap',.4,1],['sahte',.3,1]],yatak:[['mucevher',.6,1],['kumas',.5,1]],hazine:[['gumus',.9,2],['kumas',.6,1],['mucevher',.4,1]],tezgah:[['mucevher',1,1]],kasa:[['mucevher',.3,1]]};
-const AKCE={mutfak:[5,20],kiler:[0,10],dukkan:[15,40],calisma:[20,60],yatak:[10,40],hazine:[30,80],tezgah:[10,30],kasa:[150,350]};
-const K85=()=>(window.__y85&&window.__y85.KACAK)||{};
-function torba(E){const K=K85();const m=Object.keys(E.mal||{}).filter(g=>E.mal[g]>0).map(g=>(K[g]?K[g].ik:'📦')+'×'+E.mal[g]);return m.join(' ')+(E.akce?(m.length?' · ':'')+E.akce+' akçe':'');}
-function torbaUzun(E){const K=K85();const m=Object.keys(E.mal||{}).filter(g=>E.mal[g]>0).map(g=>(K[g]?K[g].ik+' '+K[g].ad:g)+' ×'+E.mal[g]);return (m.length?m.join(', '):'')+(E.akce?(m.length?' ve ':'')+E.akce+' akçe':'');}
-function evOda(E,i){const I=E.ip[i];if(!I)return;const O=ODA[I.o];E.gece+=14;
- if(I.uyan){E.gurultu+=60;E.not=`${O.ad}'na girdin ama biri uyandı!`;evKontrol(E);if(E.faz!=='kac'){E.faz='kac';E.not=`${O.ad}'nda biri doğruldu: "Kim var orada?"`;E.kac={tur:0};evKacIpucu(E);}return;}
- const A=AKCE[I.o]||[5,20],ak=Math.round((A[0]+R()*(A[1]-A[0]))*(I.o==='kasa'?E.h.kat:1)*(0.7+bOf()*0.3));E.akce=(E.akce||0)+ak;E.mal=E.mal||{};const al=[];
- (MAL[I.o]||[]).forEach(([g,sh,n])=>{if(R()<sh){const nn=n+(E.h.kat>1.5&&R()<0.5?1:0);E.mal[g]=(E.mal[g]||0)+nn;al.push(((K85()[g]||{}).ik||'📦')+' '+((K85()[g]||{}).ad||g)+' ×'+nn);}});
- const p=ak+al.length*60;E.kaz+=p;E.gurultu+=6;kz('izsurme',4);
- E.oda.splice(i,1);E.ip.splice(i,1);E.gez.push(O.ik);E.not=`${O.ik} ${O.ad}: ${al.length?al.join(', ')+(ak?', '+ak+' akçe':''):(ak?ak+' akçe':'boş çıktı')}.`;
- if(!E.oda.length){E.faz='son';E.zafer=1;E.not+=' Evde alınacak bir şey kalmadı; geldiğin gibi çıktın.';evBitir(E);return;}
- evOdaIpucu(E);evKontrol(E);}
-function evCik(E){E.faz='son';E.zafer=E.kaz>0?1:0;E.not=E.kaz?`Sessizce çıktın. Torbada: ${torbaUzun(E)}.`:'Eli boş çıktın.';evBitir(E);}
-function evBitir(E){if(E.bitti)return;E.bitti=1;if(E.zafer&&E.kaz){E.akce=Math.round((E.akce||0)*(window.__bcM?window.__bcM('ev'):1));S.para+=E.akce;try{const y=S.yeralti=S.yeralti||{};y.kacak=y.kacak||{};Object.keys(E.mal||{}).forEach(g=>{y.kacak[g]=(y.kacak[g]||0)+E.mal[g];});if(Object.keys(E.mal||{}).some(g=>E.mal[g]>0))E.not+=' Mallar deponda: 🧪 Atölyede işle, 🕶 Kara borsada sat.';}catch(e){}YR().saygi+=2;heat(4+Math.round(E.h.kat*2));kz('izsurme',6);}}
-function evKacIpucu(E){/* saklan mı, pencere mi: ayak sesi yaklaşıyor mu uzaklaşıyor mu */E.kac.yak=R()<0.5;E.kac.ip=E.kac.yak?sec(['Ayak sesleri sana doğru geliyor.','Fener ışığı kapının altından büyüyor.']):sec(['Ayak sesleri öbür odaya gidiyor.','Biri "kedidir" diye söylendi, uzaklaşıyor.']);}
-function evKac(E,k){const yak=E.kac.yak;
- if(k==='saklan'){if(!yak){E.kac.tur++;if(E.kac.tur>=2){E.faz='son';E.zafer=E.kaz>0?1:0;E.not=`Perdenin arkasında nefesini tuttun; ev yeniden uyudu. Usulca çıktın.${E.kaz?' Torbada: '+torbaUzun(E)+'.':''}`;evBitir(E);return;}E.not='Sesler uzaklaştı... ama biri hâlâ uyanık.';evKacIpucu(E);return;}
-  return evYakala(E,'Saklandığın perdeyi açtılar!');}
- if(k==='pencere'){const ok=45+bec('izsurme')/20+(yak?15:-5);if(R()*100<ok){E.faz='son';E.zafer=E.kaz>0?1:0;S.can=Math.max(5,(S.can??100)-6);E.not=`Pencereden avluya atladın, dizini sıyırdın (can −6) ama kurtuldun.${E.kaz?' Torba sende: '+torbaUzun(E)+'.':''}`;evBitir(E);return;}
-  return evYakala(E,'Pencereden atlarken kiremit kaydı, düştün.');}
- if(k==='dovus'){E.faz='dovus';return;}}
-function evYakala(E,m){const c=Math.round(80*E.h.kat);E.kaz=0;E.mal={};E.akce=0;S.para=Math.max(0,S.para-c);S.can=Math.max(5,(S.can??100)-15);heat(14+Math.round(E.h.kat*4));E.faz='son';E.zafer=0;E.bitti=1;E.not=`${m} Subaşıya teslim edildin: ${c} akçe ceza, dayak (can −15), aranma arttı.`;}
-
-/* ================= KAÇAKÇILIK ================= */
-const YUK=[{k:'sarap',ad:'Yasak şarap fıçıları',ik:'🍷',u:1},{k:'tutun',ad:'Tütün denkleri',ik:'🍂',u:1.2},{k:'barut',ad:'Kaçak barut',ik:'💣',u:1.8},{k:'ipek',ad:'Gümrüksüz ipek',ik:'🧵',u:1.5},{k:'kitap',ad:'Yasak kitaplar',ik:'📕',u:1.3}];
-const YOL=[{k:'ana',ad:'Ana kapı',ik:'🏰',n:3,not:'Kalabalık; çok muhafız ama kervanlar arasında kaybolursun.'},
- {k:'su',ad:'Su yolu',ik:'⛵',n:2,not:'Sandalla gece; az kontrol ama yakalanırsan kaçış yok.'},
- {k:'delik',ad:'Sur gediği',ik:'🧱',n:2,not:'Kimse bilmez; ama devriye denk gelirse kötü.'}];
-const MUH={yorgun:{ad:'Yorgun nöbetçi',ip:['Esniyor, mızrağına dayanmış.','Gözleri kapanıyor.','Ateşin başında uyukluyor.'],dogru:'gizle'},
- rusvetci:{ad:'Rüşvetçi gümrükçü',ip:['Parmaklarını ovuşturup kesene bakıyor.','"Yük ağır görünüyor" diye sırıtıyor.','Yüzüğü parlıyor, cebi şişkin.'],dogru:'rusvet'},
- keskin:{ad:'Gözü keskin subaşı',ip:['Her sandığı tek tek açtırıyor.','Elinde liste, adları tek tek soruyor.','Kaşları çatık, kimseyi geçirmiyor.'],dogru:'bekle'},
- meraklı:{ad:'Geveze muhafız',ip:['Herkesle laflıyor, memleketini soruyor.','Önceki kervancıyla şakalaşıyor.','Bir türkü mırıldanıyor.'],dogru:'laf'}};
-const MK=Object.keys(MUH);
-function kacYeni(){const r=SR()?SR().rutbe():4;const y=sec(YUK.filter(x=>!SR()||r>=SR().YUK_R[x.k]));const ucret=Math.round((90+R()*80)*y.u*(0.7+bOf()*0.3));return {is:'kacak',faz:'sec',yuk:y,ucret};}
-function kacYolSec(K,i){const Y=YOL[i];K.yol=Y;K.faz='nokta';K.ni=0;K.supe=Math.max(0,(Y.k==='ana'?0:10)+Math.round(((window.__sh192?window.__sh192.guv(S.sehir):55)-50)/4));K.noktalar=Array.from({length:Y.n},(_,j)=>({m:sec(MK)}));K.not=`${Y.ik} ${Y.ad}. Yük arabada, üstü saman.`;kacIpucuYap(K);}
-function kacIpucuYap(K){const N=K.noktalar[K.ni];const m=MUH[N.m];const az=bec('izsurme')+bec('hitabet')<220;
- /* az tecrübede ipucu bazen yanıltır */
- const yan=az&&R()<0.25?sec(MK.filter(x=>x!==N.m)):N.m;N.ip=sec(MUH[yan].ip);N.gor=yan;N.poz=0;N.adGor=R()<0.5?MUH[N.m].ad:'Bir muhafız';}
-function kacHamle(K,k){const N=K.noktalar[K.ni],m=MUH[N.m];
- if(k==='bekle'&&!N.bekledi){N.bekledi=1;K.supe+=8;const eski=N.m;N.m=sec(MK);kacIpucuYap(K);K.not=eski==='keskin'?'Sıranı savdın; nöbet değişti, yeni biri geldi.':'Bekledin; nöbet değişti. Kervancılar söylenmeye başladı.';return;}
- let ok;
- if(k==='rusvet'){const b=Math.round(K.ucret*0.25);if(S.para<b){K.not='Rüşvete yetecek akçen yok.';return;}S.para-=b;K.rusvet=(K.rusvet||0)+b;ok=N.m==='rusvetci'?92:N.m==='yorgun'?55:N.m==='meraklı'?45:12;if(N.m==='keskin'&&R()<0.6){K.supe+=40;}}
- else if(k==='gizle')ok=N.m==='yorgun'?90:N.m==='meraklı'?50:N.m==='rusvetci'?40:22;
- else if(k==='laf')ok=(N.m==='meraklı'?88:N.m==='yorgun'?60:N.m==='rusvetci'?38:18)+bec('hitabet')/40;
- else if(k==='bekle')ok=N.m==='keskin'?40:50;
- if(K.yol.k==='su')ok+=6;if(K.yol.k==='delik')ok+=4;
- ok-=K.supe/5;
- if(R()*100<ok){N.poz=2;K.gecen=N;K.ni++;K.supe=Math.max(0,K.supe-5);K.not={rusvet:'Kese el değiştirdi, muhafız başını çevirdi.',gizle:'Yükü samanın altına gömdün; şöyle bir bakıp geçirdi.',laf:'Laf lafı açtı; gülüşerek el salladı, geçtin.',bekle:'Sabrın işe yaradı, geçtin.'}[k];kz(k==='laf'?'hitabet':'izsurme',4);
-  if(K.ni>=K.noktalar.length){K.faz='son';K.zafer=1;S.para+=K.ucret;try{const g={sarap:'sarap',barut:'barut',ipek:'kumas',kitap:'kitap'}[K.yuk.k];if(g){const y=S.yeralti;y.kacak=y.kacak||{};const n=1+(R()<0.5?1:0);y.kacak[g]=(y.kacak[g]||0)+n;K.pay=`${(K85()[g]||{}).ik||''} ${(K85()[g]||{}).ad||g} ×${n}`;}}catch(e){}YR().saygi+=2;heat(3);kz('ticaret',6);K.not=`${K.yuk.ik} Yük yatakçının mahzenine indi. Ücretin: +${K.ucret} akçe${K.rusvet?' (rüşvete '+K.rusvet+' gitti)':''}.${K.pay?' Yatakçı yükten pay ayırdı: '+K.pay+' (🧪 atölyede işlenir).':''}`;return;}
-  kacIpucuYap(K);return;}
- N.poz=1;K.supe+=35;K.not=`${m.ad} şüphelendi: "Şu samanı bir kaldırın bakalım!"`;
- if(K.supe>=60){K.faz='yakalandi';K.not+=' Yük ortaya çıktı!';}}
-function kacSon(K,k){if(k==='kac'){const ok=K.yol.k==='su'?15:40+bec('izsurme')/20;if(R()*100<ok){K.faz='son';K.zafer=0;heat(10);K.not='Arabayı bırakıp kalabalığa daldın. Yük gitti ama sen kurtuldun. Yatakçı bu işi unutmayacak.';return;}}
- const c=Math.round(K.ucret*0.8);S.para=Math.max(0,S.para-c);heat(18);S.can=Math.max(5,(S.can??100)-10);K.faz='son';K.zafer=0;K.not=`Yük el konuldu, sen zindana atıldın. Bir gece sonra ${c} akçe ceza ile salındın (can −10, aranma +18).`;}
-
-/* ================= EKRANLAR ================= */
-const bar=(ad,v,cls)=>`<div class="sy-supe ${cls||''}"><span>${ad}</span><i><b style="width:${Math.min(100,v||0)}%"></b></i></div>`;
-function ekranEv(){const E=UI.sz186;const h=E.h;
- if(E.faz==='sec')return `<div class="sy-ust"><b>🔓 Ev soyma · ${esc2(shAd(S.sehir))}</b><button class="sy-x" data-sz="kapat">✕</button></div>
-  <p class="sy-not2">Gece yarısı. Yatakçının verdiği üç adres:</p>
-  <div class="sz-liste">${E.hs.map((x,i)=>`<button class="sz-ev${x.img?' resim':''}" data-sz="evsec" data-i="${i}" ${x.img?`style="background-image:linear-gradient(90deg,rgba(0,0,0,.85) 35%,rgba(0,0,0,.2)),url(${x.img})"`:''}><span class="sz-ik">${x.ik}</span><span><b>${x.ad}</b><small>Kilit ${'🔒'.repeat(x.pim-1)} · Ganimet ${'💰'.repeat(Math.min(3,Math.ceil(x.kat)))}${x.kopek?' · 🐕':''}${x.uyku?' · 😴'.repeat(x.uyku):''}</small><small class="y">${x.not}</small></span></button>`).join('')}</div>
-  <p class="sy-not2 k">Kilitte iğne gidip gelir: yeşil yerden geçerken bastır. Erken ya da geç basmak ses yapar, maymuncuk kırılabilir. Odalara girmeden önce içeriyi dinle.</p>`;
- const ust=`<div class="sy-ust"><b>${h.ik} ${esc2(h.ad)}</b>${E.faz==='son'?'<span></span>':'<button class="sy-x" data-sz="evcik">🚪</button>'}</div>${bar('🌙 Gece',E.gece,'gece')}${bar('🔊 Ses',E.gurultu)}`;
- if(E.faz==='kilit')return `${ust}<div class="sz-kilit"><div class="sz-pimler">${E.pimler.map((_,i)=>`<i class="${i<E.pi?'on':i===E.pi?'su':''}"></i>`).join('')}</div><div class="sz-may">🗝 Maymuncuk ×${E.maymun}</div></div>
-  ${(()=>{lkBasla();const Z=lkZon(E);return `<div class="lk-bar${E.dinle?' dinle':''}"><i class="lk-zon" style="left:${((Z.c-Z.hw)*100).toFixed(1)}%;width:${(Z.hw*200).toFixed(1)}%"></i><b class="lk-im" style="left:${(lkPoz(E,performance.now())*100).toFixed(1)}%"></b><span class="lk-e l">hafif</span><span class="lk-e r">derin</span></div>`;})()}
-  <div class="sy-olay">${esc2(E.not)}</div>
-  <div class="sy-btn2"><button class="lk-bas" data-sz="kilit" data-k="bas">🗝 Bastır</button><button data-sz="kilit" data-k="dinle" ${E.dinle?'disabled':''}>👂 Dinle<small>yavaşlat · gece +</small></button></div>
-  <div class="sy-btn2"><button data-sz="evcik">↩ Vazgeç</button><span></span></div>`;
- if(E.faz==='ic')return `${ust}<div class="sz-oda">${E.gez.length?'Torbada: <b>'+torba(E)+'</b>':'Karanlık bir hol. Hangi odaya?'}</div>
-  <div class="sy-olay">${esc2(E.not)}</div>
-  <div class="sz-liste">${E.ip.map((I,i)=>{const O=ODA[I.o];return `<button class="sz-ev resim" data-sz="oda" data-i="${i}" style="background-image:linear-gradient(90deg,rgba(0,0,0,.88) 40%,rgba(0,0,0,.25)),url(kart/cep/oda_${{hazine:'sandik'}[I.o]||I.o}.jpg)"><span class="sz-ik">${O.ik}</span><span><b>${O.ad}</b><small>👂 ${esc2(I.ip)}</small></span></button>`;}).join('')}</div>
-  <div class="sy-btn2"><button data-sz="evcik">🚪 Çık, yeter</button><span></span></div>`;
- if(E.faz==='kac')return `<div class="sy-ust kirmizi"><b>🚨 Ev uyandı!</b><span></span></div><div class="sy-olay k">${esc2(E.not)}</div>
-  <div class="sy-ipucu">👂 ${esc2(E.kac.ip)}</div>
-  <div class="sy-btn3"><button data-sz="evkac" data-k="saklan">🫥<b>Saklan</b><small>Sesler uzaklaşırsa</small></button><button data-sz="evkac" data-k="pencere">🪟<b>Pencere</b><small>Atla, kaç</small></button><button data-sz="evkac" data-k="dovus">🥊<b>Dövüş</b><small>Ev sahibine</small></button></div>`;
- return sonHTML(E,'ev');}
-function ekranKacak(){const K=UI.sz186;
- if(K.faz==='sec')return `<div class="sy-ust"><b>📦 Kaçakçılık · ${esc2(shAd(S.sehir))}</b><button class="sy-x" data-sz="kapat">✕</button></div>
-  <div class="sz-yuk"><span class="sz-ik">${K.yuk.ik}</span><span><b>${K.yuk.ad}</b><small>Yatakçı şehre sokmanı istiyor. Ücret: <b>${K.ucret} akçe</b></small></span></div>
-  <p class="sy-not2">Hangi yoldan?</p><div class="sz-liste">${YOL.map((y,i)=>`<button class="sz-ev" data-sz="yol" data-i="${i}"><span class="sz-ik">${y.ik}</span><span><b>${y.ad}</b><small>${y.n} kontrol noktası</small><small class="y">${y.not}</small></span></button>`).join('')}</div>
-  <p class="sy-not2 k">Her noktada muhafızı oku: yorgun olanın gözünden kaçır, rüşvetçiye kese uzat, gevezeyi laf ile oyala, keskin olanı sıra savarak atlat.</p>`;
- if(K.faz==='nokta'){const N=K.noktalar[K.ni];return `<div class="sy-ust"><b>${K.yol.ik} ${K.yol.ad}</b><span>${K.yuk.ik}</span></div>
-  <div class="sz-yol">${K.noktalar.map((_,i)=>`<i class="${i<K.ni?'on':i===K.ni?'su':''}">${i<K.ni?'✓':i===K.ni?'🛡':'·'}</i>`).join('<b></b>')}<i class="hedef">🏚</i></div>
-  ${bar('Şüphe',K.supe)}
-  <div class="sz-muh"><div class="sz-muhik" style="background-image:url(kart/cep/${{yorgun:'muhafiz_yorgun',rusvetci:'muhafiz_rusvet',keskin:'muhafiz_keskin','meraklı':'muhafiz_geveze'}[N.gor||N.m]}.webp);background-position:${(N.poz||0)*50}% 100%"></div><div><b>${esc2(N.adGor)}</b><p>💭 ${esc2(N.ip)}</p></div></div>
-  <div class="sy-olay">${esc2(K.not||'')}</div>
-  <div class="sz-4"><button data-sz="kh" data-k="gizle">🙈<b>Gözden kaçır</b></button><button data-sz="kh" data-k="rusvet">🪙<b>Rüşvet</b><small>${Math.round(K.ucret*0.25)} akçe</small></button><button data-sz="kh" data-k="laf">💬<b>Laf at</b></button><button data-sz="kh" data-k="bekle" ${N.bekledi?'disabled':''}>⏳<b>Sıra sav</b><small>nöbet değişsin</small></button></div>`;}
- if(K.faz==='yakalandi')return `<div class="sy-ust kirmizi"><b>🚨 Yük ortaya çıktı!</b><span></span></div><div class="sy-olay k">${esc2(K.not)}</div>
-  <div class="sy-btn2"><button data-sz="ks" data-k="kac">🏃 Arabayı bırak, kaç</button><button data-sz="ks" data-k="teslim">🙇 Teslim ol</button></div>`;
- return sonHTML(K,'kacak');}
-function sonHTML(X,is){return `<div class="sy-ust"><b>${X.zafer?'✅ İş tamam':'⛓ Kötü bitti'}</b><span></span></div>
- <div class="sy-sonuc ${X.zafer?'iyi':'kotu'}"><div class="sy-buyukik">${X.zafer?(is==='ev'?'🧰':'📦'):'⛓'}</div><p>${esc2(X.not)}</p><small>Aranma ${Math.round(YR().heat)}/100 · Akçe ${fmt(S.para)}</small></div>
- <div class="sy-btn2"><button data-sz="${is}">${is==='ev'?'🔓 Başka ev':'📦 Başka yük'}</button><button data-sz="kapat">🚪 Arka sokağa dön</button></div>`;}
-function ac(){let o=document.getElementById('sz186');if(!o){o=document.createElement('div');o.id='sz186';document.body.appendChild(o);}ciz();}
-function ciz(){const o=document.getElementById('sz186');if(!o)return;const X=UI.sz186;if(!X)return;if(X.faz==='son'&&X.zafer&&!X.pv){X.pv=1;SRP(X.is==='ev'?Math.round(8+X.h.kat*5):10);}let bg='';if(X.is==='ev'){if(X.faz==='kilit')bg='kart/cep/kilit.jpg';else if(X.faz==='kac')bg='kart/cep/ev_uyandi.jpg';else if(X.faz==='son'&&!X.zafer)bg='kart/mekan/yakala.jpg';}
- else{if(X.faz==='nokta')bg='kart/cep/yol_'+({ana:'ana',su:'su',delik:'gedik'}[X.yol.k])+'.jpg';else if(X.faz==='son'&&X.zafer)bg='kart/cep/yuk_teslim.jpg';else if(X.faz==='son'||X.faz==='yakalandi')bg='kart/mekan/yakala.jpg';}
- o.style.backgroundImage=bg?`url(${bg})`:'';o.className='szm-'+X.is+' f-'+X.faz+(X.yol&&X.yol.k==='su'?' su':'')+(X.faz==='yakalandi'?' zindan':'');o.innerHTML=`<div class="sy-ic">${X.is==='ev'?ekranEv():ekranKacak()}</div>`;}
-function kapat(){UI.sz186=null;const o=document.getElementById('sz186');if(o)o.remove();try{render();}catch(e){}}
-function dovusAc(ad,hasar,set){UI.sz186=null;const o=document.getElementById('sz186');if(o)o.remove();duelloBaslat({tip:'sokak',ad,hasar,sure:3,ek:0,odul:0,sg:1});const d=S.duello;if(d){d.ad=ad;d.cep185=1;d.set179=set;}heat(6);try{render();}catch(e){}}
-window.__sz186={evYeni,evSec,evKilit,evOda,evCik,evKac,kacYeni,kacYolSec,kacHamle,kacSon,kapat};
-function tikla(b){const a=b.dataset.sz,X=UI.sz186;
- if(a==='kapat')return kapat();
- if(a==='ev'||a==='kacak'){if(SR()&&!SR().izin(a))return;const en=a==='ev'?15:12;if(!enerjiAl(en)){toast('Çok yorgunsun; önce dinlen.');return;}UI.sz186=a==='ev'?evYeni():kacYeni();return ac();}
- if(!X)return;
- if(a==='evsec')evSec(X,+b.dataset.i);
- else if(a==='kilit')evKilit(X,b.dataset.k);
- else if(a==='oda')evOda(X,+b.dataset.i);
- else if(a==='evcik'){if(X.faz==='kilit'||X.faz==='sec'){X.faz='son';X.zafer=0;X.bitti=1;X.not='Vazgeçip karanlığa karıştın.';}else evCik(X);}
- else if(a==='evkac'){evKac(X,b.dataset.k);if(X.faz==='dovus')return dovusAc(X.h.k==='kuyumcu'?'Kuyumcunun bekçisi':'Ev sahibi',X.h.k==='kadi'?18:12,X.h.k==='tuccar'||X.h.k==='kadi'?'yumruk2':'yumruk');}
- else if(a==='yol')kacYolSec(X,+b.dataset.i);
- else if(a==='kh')kacHamle(X,b.dataset.k);
- else if(a==='ks')kacSon(X,b.dataset.k);
- ciz();}
-if(typeof document!=='undefined'&&document.body&&document.addEventListener)document.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-sz]');if(!b||b.disabled)return;ev.preventDefault();ev.stopPropagation();try{tikla(b);}catch(e){if(window.console)console.error('sz186',e);}},true);
-
-if(typeof document!=='undefined'&&document.head){const st=document.createElement('style');st.id='sz186css';st.textContent=`
-#sz186{position:fixed;inset:0;z-index:9600;display:flex;justify-content:center;background:#0c0806 url(kart/mekan/gece.jpg) center/cover;color:#f3e6c6}#sz186.szm-ev.f-kilit{background-image:url(kart/mekan/casus.jpg)}
-#sz186.szm-ev.f-ic,#sz186.szm-ev.f-kac{background-image:url(kart/sahne_oda.jpg)}#sz186.szm-kacak{background-image:url(kart/mekan/sehir_kapisi.jpg)}#sz186.szm-kacak.f-son{background-image:url(kart/mekan/han.jpg)}
-#sz186.szm-kacak.su{background-image:url(kart/mekan/liman.jpg)}#sz186.zindan{background-image:url(kart/mekan/yakala.jpg)}#sz186::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,6,12,.6),rgba(8,6,12,.88) 45%,rgba(8,6,12,.96))}
-#sz186.szm-ev::before{background:linear-gradient(180deg,rgba(6,8,20,.7),rgba(6,8,20,.9) 45%,rgba(6,6,12,.97))}
-.sz-liste{flex:1;min-height:0;display:flex;flex-direction:column;gap:8px}
-.sz-ev{flex:1;max-height:120px;min-height:0;display:flex;align-items:center;gap:12px;padding:8px 12px;border-radius:12px;border:1.5px solid #c99a3c;background:rgba(0,0,0,.5);color:#f3e6c6;text-align:left}
-.sz-ev span:last-child{display:flex;flex-direction:column;gap:2px}.sz-ev b{font-size:17px;color:#ffd98a}.sz-ev small{font-size:13px;opacity:.9}.sz-ev small.y{font-size:13px;opacity:.7;font-style:italic}
-.sz-ev.resim{background-size:cover;background-position:center}.sz-ik{font-size:36px;flex:none;width:46px;text-align:center}
-.sy-supe.gece b{background:linear-gradient(90deg,#3a4a8a,#e8c070)}
-.sz-kilit{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
-.sz-pimler{display:flex;gap:14px}.sz-pimler i{width:22px;height:70px;border-radius:6px;border:2px solid #8a7a5a;background:rgba(0,0,0,.5);position:relative}
-.sz-pimler i.on{background:#c99a3c;border-color:#ffd98a}.sz-pimler i.su{border-color:#ffd98a;animation:szTit .9s ease-in-out infinite}
-@keyframes szTit{50%{transform:translateY(-4px)}}
-.sz-may{font-size:15px;opacity:.85}
-.sz-oda{font-size:15px;padding:8px 10px;border-radius:10px;background:rgba(0,0,0,.45)}
-.sz-yuk{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:12px;border:1.5px solid #e0b354;background:rgba(60,30,10,.7)}.sz-yuk span:last-child{display:flex;flex-direction:column}.sz-yuk b{font-size:17px}.sz-yuk small{font-size:13px}
-.sz-yol{display:flex;align-items:center;justify-content:center;gap:4px;padding:8px 0}.sz-yol i{width:34px;height:34px;border-radius:50%;border:2px solid #8a7a5a;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:17px;background:rgba(0,0,0,.5)}
-.sz-yol i.on{background:#2f6b33;border-color:#6fbf73}.sz-yol i.su{border-color:#ffd98a;box-shadow:0 0 10px #ffd98a}.sz-yol b{width:22px;height:2px;background:#8a7a5a}
-.sz-muh{flex:1;min-height:0;display:flex;align-items:center;gap:14px;padding:12px;border-radius:14px;background:rgba(0,0,0,.5);border:1.5px solid #c99a3c}
-.sz-muhik{width:38%;max-width:170px;aspect-ratio:360/470;flex:none;background-size:300% 100%;background-repeat:no-repeat;filter:drop-shadow(0 4px 8px rgba(0,0,0,.7))}.sz-muh b{font-size:17px;color:#ffd98a}.sz-muh p{font-size:15px;font-style:italic;margin:6px 0 0;color:#ffe9b8}
-.sz-4{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.sz-4 button{min-height:62px;border-radius:12px;border:1.5px solid #c99a3c;background:linear-gradient(180deg,#4a2a18,#24140b);color:#f6e7c4;font-size:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px}
-.sz-4 b{font-size:15px}.sz-4 small{font-size:11px;opacity:.75}.sz-4 button:disabled,.sy-btn3 button:disabled{opacity:.35}
-@media (max-height:700px){.sz-4 button{min-height:52px}.sz-pimler i{height:54px}}`;document.head.appendChild(st);}
-})();
-if(typeof document!=='undefined'&&document.head){const st=document.createElement('style');st.id='sz186b';st.textContent='#sz186.szm-ev.f-kilit::before,#sz186.szm-kacak.f-nokta::before{background:linear-gradient(180deg,rgba(8,6,12,.35),rgba(8,6,12,.55) 50%,rgba(8,6,12,.92))}';document.head.appendChild(st);}
-
 /* ================= ADIM 187: SOKAK RÜTBESİ + TAYFA =================
    Arka sokakta yaptığın her iş sokak puanı getirir; puan rütbeyi yükseltir, rütbe yeni işleri açar:
    Serseri → Yankesici → Kabadayı → Sokak Ağası → Sokakların Sultanı.
@@ -212,11 +18,11 @@ function gfn(ad){try{return (0,eval)(ad);}catch(e){return null;}}
 function bagla(ad,fab){const f=gfn(ad);if(typeof f!=='function')return;window.__srTmp=fab(f);try{(0,eval)(ad+'=window.__srTmp');}catch(e){}}
 
 const RT=[
- {ad:'Serseri',ik:'🧢',p:0,acar:'Yankesicilik, mahalle şampiyonu'},
- {ad:'Yankesici',ik:'👛',p:18,acar:'Ev soyma (küçük evler), kaçakçılık (şarap, tütün, kitap)'},
- {ad:'Kabadayı',ik:'🗡',p:130,acar:'Kendi tayfan (3 adam), tüccar konağı, kuyumcu, barut ve ipek'},
- {ad:'Sokak Ağası',ik:'🎩',p:320,acar:'Tayfa 6 adam, kadının konağı, haftalık haraç'},
- {ad:'Sokakların Sultanı',ik:'👑',p:650,acar:'Tayfa 10 adam; her şehirde adın korkuyla anılır'}];
+ {ad:'Serseri',ik:'🧢',p:0,acar:'Kese kapma, yüzük oyunu, mahalle şampiyonu'},
+ {ad:'Yankesici',ik:'👛',p:18,acar:'Konak soygunu, kaçak kayığı'},
+ {ad:'Kabadayı',ik:'🗡',p:130,acar:'Kendi tayfan (3 adam), sahte belge, çete baskını'},
+ {ad:'Sokak Ağası',ik:'🎩',p:320,acar:'Tayfa 6 adam, hazine konvoyu, haftalık haraç'},
+ {ad:'Sokakların Sultanı',ik:'👑',p:650,acar:'Tayfa 10 adam, saray soygunu; her şehirde adın korkuyla anılır'}];
 const ST=()=>{const s=S.sr187=S.sr187||{};s.sp=s.sp||0;s.adam=s.adam||[];s.aday=s.aday||[];s.r=s.r||0;s.hafta=s.hafta||gun();return s;};
 function rutbe(){const s=ST();let r=0;RT.forEach((t,i)=>{if(s.sp>=t.p)r=i;});
  const n=Object.keys(YR().lider).filter(c=>YR().lider[c]).length;if(n>=1)r=Math.max(r,2);if(n>=3)r=Math.max(r,3);
@@ -227,9 +33,6 @@ function puan(n){const s=ST();const once=rutbe();s.sp+=Math.max(0,Math.round(n))
  if(yeni>once&&yeni>s.r){s.r=yeni;const T=RT[yeni];
   try{S.hikayeKart={baslik:T.ik+' '+T.ad,satir:[['','Sokak seni tanımaya başladı. Kapı aralarında adın fısıldanıyor.','Bıçak çekenler artık önce sana bakıyor.','Esnaf haraç kesesini kendi eliyle uzatıyor.','Yedi düvelin arka sokakları tek bir adı anıyor.'][yeni],'Açılanlar: '+T.acar+'.'],odul:'Yeni sokak rütben: '+T.ad,dugme:'Devam et'};}catch(e){}
   try{gunlukYaz('🎖 Sokak rütben yükseldi: '+T.ad);}catch(e){}}}
-/* hangi iş hangi rütbede */
-const EV_R={dul:1,esnaf:1,tuccar:2,kuyumcu:2,kadi:3};const YUK_R={sarap:1,tutun:1,kitap:1,barut:2,ipek:2};
-function izin(a){const r=rutbe();if((a==='ev'||a==='kacak')&&r<1){try{toast('🔒 Önce Yankesici ol: pazarda birkaç kese kes, mahalle şampiyonunu yen.');}catch(e){}return false;}return true;}
 
 /* ---------------- TAYFA ---------------- */
 const AD={osm:['Hüsnü','Cafer','Veli','Rıza','Kâzım','Tahir','Recep','Nuri'],saf:['Bahram','Kâmran','Ferhad','Rüstem'],kir:['Kurtka','Aydar','Bulat','Temir'],mos:['Grişka','Stepan','Yegor','Fedka'],ven:['Nino','Bepi','Toni','Zuan'],ita:['Paolo','Rocco','Enzo','Gigi'],alm:['Klaus','Jörg','Hänsel','Utz'],fra:['Pierrot','Gilles','Rémy','Jacquot'],leh:['Janek','Bolek','Stach','Wojtek']};
@@ -271,7 +74,7 @@ function ekran(){const s=ST(),r=rutbe(),T=RT[r],N=RT[r+1];const kap=kapasite();
  if(UI.sr187=='bul'){const A=adaylar();
   h+=`<p class="sy-not2">${esc2(shAd(S.sehir))} meyhanesinde iş arayan iki adam. Haftada 15 akçe pay alırlar, ganimetin %30'u onların.</p><div class="sr-liste">${A.map(a=>`<div class="sr-adam aday"><img src="${porAdam(a)}" alt=""><span><b>${esc2(a.ad)}</b><small>👛 ${nokta(a.el)}</small><small>🔓 ${nokta(a.kilit)}</small><small>💪 ${nokta(a.kol)}</small></span><button class="sr-al" data-sr="al" data-id="${a.id}" ${S.para>=a.ucret&&s.adam.length<kap?'':'disabled'}>Tut<small>${a.ucret} akçe</small></button></div>`).join('')}</div>
   <div class="sy-btn2"><button data-sr="geri">↩ Tayfaya dön</button><span></span></div>`;return h;}
- if(r<2){h+=`<div class="sr-kilitli"><p>🔒 Tayfa kurmak için <b>Kabadayı</b> olmalısın.</p><p class="k">Puan getirenler: kese kesmek (+5), ev soymak (+8 ile +20), yük geçirmek (+10), mahalle şampiyonu (+10), namlıları devirmek (+15 ve fazlası).</p>
+ if(r<2){h+=`<div class="sr-kilitli"><p>🔒 Tayfa kurmak için <b>Kabadayı</b> olmalısın.</p><p class="k">Puan getirenler: kese kapmak (+6), konak soymak (+10), kaçak kayığı (+14), sahte belge (+14), mahalle şampiyonu (+10), namlıları devirmek (+15 ve fazlası).</p>
   ${RT.map((t,i)=>`<div class="sr-sat${i<=r?' on':''}"><b>${t.ik} ${t.ad}</b><small>${t.p} puan · ${t.acar}</small></div>`).join('')}</div>`;return h;}
  h+=`<div class="sr-baslik"><span>Tayfan ${s.adam.length}/${kap}</span><button class="sr-bul" data-sr="bul" ${s.adam.length<kap?'':'disabled'}>➕ Adam bul</button></div><div class="sr-liste">`;
  if(!s.adam.length)h+=`<p class="sy-not2 k">Henüz adamın yok. Meyhanede iş arayanlara bak.</p>`;
@@ -288,7 +91,7 @@ function tikla(b){const a=b.dataset.sr,s=ST();
  if(a==='gonder'){gonder(b.dataset.id,b.dataset.is);return ciz();}
  if(a==='kefalet'){const m=s.adam.find(x=>x.id===b.dataset.id);if(m&&S.para>=120){S.para-=120;m.durum='bos';m.sad=Math.min(100,m.sad+10);try{toast(`💰 ${m.ad} kefaletle çıktı; minnettar (+10 sadakat).`);}catch(e){}}return ciz();}}
 if(typeof document!=='undefined'&&document.body&&document.addEventListener)document.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-sr]');if(!b||b.disabled)return;ev.preventDefault();ev.stopPropagation();try{tikla(b);}catch(e){if(window.console)console.error('sr187',e);}},true);
-window.__sr187={ST,rutbe,puan,izin,EV_R,YUK_R,gunSR,gonder,adaylar,RT,kapasite,ac,kapat};
+window.__sr187={ST,rutbe,puan,gunSR,gonder,adaylar,RT,kapasite,ac,kapat};
 
 bagla('gunIsle',f=>function(){const r=f.apply(this,arguments);try{if(S&&S.ekran==='oyun'&&S.sr187)gunSR();}catch(e){}return r;});
 /* arka sokak paneli: rütbe şeridi, kilitli kartlar, rütbe adı */
@@ -296,7 +99,6 @@ try{PANEL_EK.push({k:'*',yer:'donustur',f:(k,h)=>{if(k!=='arka')return h;try{con
  h=h.replace(/Rütben: <b>([^<]+)<\/b>/,(m,eski)=>`Rütben: <b>${T.ad}</b>${/Serseri|Sokak adamı/.test(eski)?'':' · '+eski}`);
  const ser=`<button class="sr-serit" data-sr="ac"><span class="sr-sik">${T.ik}</span><span class="sr-st"><b>${T.ad}</b><span class="sy-nam"><i style="width:${N?Math.min(100,Math.round((s.sp-T.p)/(N.p-T.p)*100)):100}%"></i></span></span><span class="sr-ty">👥 ${r>=2?'Tayfa '+s.adam.length:'Tayfa 🔒'}</span></button>`;
  h=h.replace('<div class="sy-bant">',ser+'<div class="sy-bant">');
- if(r<1){h=h.replace('<small>Gece, kilit ve sessizlik</small>','<small>🔒 Yankesici olunca</small>').replace('<small>Yükü şehre sok</small>','<small>🔒 Yankesici olunca</small>');}
  }catch(e){}return h;}});}catch(e){}
 
 if(typeof document!=='undefined'&&document.head){const st=document.createElement('style');st.id='sr187css';st.textContent=`
@@ -323,273 +125,21 @@ if(typeof document!=='undefined'&&document.head){const st=document.createElement
 window.__sr187.ok=1;window.__sr187x=1;
 })();
 
-/* ================= ADIM 188: GİZLİ İŞLER =================
-   "Yasak bilgi" satın alma kalktı: bilgiler sokak rütbesiyle kendiliğinden gelir.
-   Arka sokakta tek menü: 🕶 Gizli işler. Her işin kendi oyunu var:
-   👛 Yankesicilik · 🔓 Ev soyma · 📦 Kaçakçılık (önceki adımlar) ·
-   📜 Sahte evrak (mührü aklında tut, kopyala) · 🎲 Barbut (kumarbazı oku, hileli zarı doğru anda çıkar) ·
-   🕵 İz sürme ve şantaj (hedefi takip et, sırrını bul, sat ya da şantaj yap). */
+/* ================= ADIM 188: RÜTBEYLE GELEN BİLGİLER =================
+   "Yasak bilgi" satın alma kalktı: bilgiler sokak rütbesiyle kendiliğinden gelir. Gizli işlerin kendisi oyun_56…59'dedir. */
 (function(){
 if(typeof window==='undefined'||window.__gi188)return;window.__gi188=1;
-let _x=0x2b7d53;const R=()=>{_x^=_x<<13;_x^=_x>>>17;_x^=_x<<5;return ((_x>>>0)%100000)/100000;};
-const sec=a=>a[Math.floor(R()*a.length)];
-const esc2=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const shAd=c=>{try{return CITIES[c].ad;}catch(e){return c;}};
-const bOf=()=>{try{return CITY_EK[S.sehir].b||1;}catch(e){return 1;}};
-const YR=()=>{const y=S.yeralti=S.yeralti||{};y.heat=y.heat||0;y.saygi=y.saygi||0;y.bilgi=y.bilgi||{};return y;};
-const heat=n=>{const y=YR();y.heat=Math.max(0,Math.min(100,y.heat+n));};
-const bec=k=>(S.beceri&&S.beceri[k])||0;
-const kz=(k,n)=>{try{kazan(k,n);}catch(e){}};
-const SR=()=>window.__sr187||null;
-const rutbe=()=>{try{return SR()?SR().rutbe():0;}catch(e){return 0;}};
-const puan=n=>{try{SR()&&SR().puan(n);}catch(e){}};
-function enerjiAl(n){let e=100;try{e=enerji();}catch(x){}if(e<n)return false;try{S.enerji=Math.max(0,e-n);}catch(x){}return true;}
-const RAD=['Serseri','Yankesici','Kabadayı','Sokak Ağası','Sultan'];
-
-/* ---- bilgiler rütbeyle gelir ---- */
+const YR=()=>{const y=S.yeralti=S.yeralti||{};y.bilgi=y.bilgi||{};return y;};
+const rutbe=()=>{try{return window.__sr187?window.__sr187.rutbe():0;}catch(e){return 0;}};
 function bilgiEsitle(){try{const y=YR(),r=rutbe();if(r>=1){y.bilgi.cep=1;y.bilgi.kilit=1;}if(r>=2){y.bilgi.kirli=1;y.bilgi.sahte=1;}if(r>=3){y.bilgi.zehir=1;y.bilgi.barutk=1;}
  const k=r>=4?5:r>=3?3:r;if((y.kad134||0)<k)y.kad134=k;}catch(e){}}
-
-/* ---- iş kartları ---- */
-const ISLER=[
- {k:'cep',ad:'Yankesicilik',ik:'👛',r:0,img:'kart/cep/el_kes.jpg',not:'Çarşıda kese kes',btn:'data-sy="cep"'},
- {k:'barbut',ad:'Barbut',ik:'🎲',r:0,img:'kart/cep/barbut_masa.jpg',not:'Kumarbazı oku, zarı değiştir',btn:'data-gi="barbut"'},
- {k:'ev',ad:'Ev soyma',ik:'🔓',r:1,img:'kart/cep/ev_kadi.jpg',not:'Gece, kilit ve sessizlik',btn:'data-sz="ev"'},
- {k:'kacak',ad:'Kaçakçılık',ik:'📦',r:1,img:'kart/cep/yol_su.jpg',not:'Yükü şehre sok',btn:'data-sz="kacak"'},
- {k:'sahte',ad:'Sahte evrak',ik:'📜',r:1,img:'kart/mekan/kutuphane.jpg',not:'Mührü aklında tut, kopyala',btn:'data-gi="sahte"'},
- {k:'santaj',ad:'İz sürme · şantaj',ik:'🕵',r:2,img:'kart/mekan/casus.jpg',not:'Hedefi izle, sırrını bul',btn:'data-gi="santaj"'}];
-function hubHTML(){const r=rutbe();
- return `<div class="sy-ust"><b>🕶 Gizli işler · ${esc2(shAd(S.sehir))}</b><button class="sy-x" data-gi="kapat">✕</button></div>
- <p class="sy-not2 k">Rütben: <b>${RAD[r]}</b> · Aranma ${Math.round(YR().heat)}/100. Her iş sokak puanı getirir.${(()=>{const E=esyaG(),L=[];if(E.muhur)L.push('🔏 mühür ×'+E.muhur);if(E.mektup)L.push('✉ gizli mektup ×'+E.mektup);return L.length?' Elinde: '+L.join(', ')+'.':'';})()}</p>
- <div class="gi-izgara">${ISLER.map(I=>{const kilit=r<I.r;return `<button class="gi-kart${kilit?' kilit':''}" ${kilit?'data-gi="kilit" data-r="'+I.r+'"':I.btn} style="background-image:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.85)),url(${I.img})"><span class="gi-ik">${kilit?'🔒':I.ik}</span><b>${I.ad}</b><small>${kilit?RAD[I.r]+' olunca':I.not}</small></button>`;}).join('')}</div>`;}
-
-/* ================= 📜 SAHTE EVRAK ================= */
-const OZ=[{k:'sekil',ad:'Mühür',v:['◯','◇','⬡']},{k:'simge',ad:'Simge',v:['☾','✦','⚜','♜']},{k:'kenar',ad:'Kenar',v:['düz','tırtıklı','çift halka']},{k:'murekkep',ad:'Mürekkep',v:['siyah','lacivert','kızıl']},{k:'imza',ad:'İmza',v:['tuğralı','kıvrık','düz']}];
-const MRK={siyah:'#1a1410',lacivert:'#1d2f6b',kızıl:'#8a1f14'};
-const EVRAK=[{ad:'Yol izni',p:[70,120]},{ad:'Gümrük tezkeresi',p:[110,180]},{ad:'Tapu senedi',p:[160,260]},{ad:'Kadı hücceti',p:[200,320]},{ad:'Ferman sureti',p:[300,480]}];
-function esyaG(){const y=YR();y.esya=y.esya||{};return y.esya;}
-function sahteYeni(){const r=rutbe();const E=sec(EVRAK.slice(0,2+r));const asil={};OZ.forEach(o=>asil[o.k]=sec(o.v));return {is:'sahte',faz:'bak',E,asil,sec:{},bakis:0,muhur:(esyaG().muhur||0)>0?1:0,ucret:Math.round((E.p[0]+R()*(E.p[1]-E.p[0]))*(0.7+bOf()*0.3))};}
-function muhur(o,buyuk){const m=MRK[o.murekkep]||'#1a1410';const kn=o.kenar==='tırtıklı'?'gi-tirtik':o.kenar==='çift halka'?'gi-cift':'';
- return `<div class="gi-muhur ${kn}${buyuk?' b':''}" style="--m:${m}"><span class="gi-sek">${o.sekil||'?'}</span><span class="gi-sim">${o.simge||'?'}</span></div><div class="gi-imza" style="color:${m}">${o.imza==='tuğralı'?'﷽':o.imza==='kıvrık'?'∿ʃ∿':o.imza==='düz'?'—✍—':'…'}</div>`;}
-/* süreli bakış: müşteri belgeyi kısa bir süre gösterir; bilgi becerisi süreyi uzatır */
-function giSure(X,f){const T=f==='bak'?Math.min(9,4+bec('bilgi')/120):Math.min(3.5,1.6+bec('bilgi')/400);if(X.sf!==f+X.bakis){X.sf=f+X.bakis;X.tBit=performance.now()+T*1000;}
- const kalan=Math.max(0,(X.tBit-performance.now())/1000);if(!window.__giSt){window.__giSt=setInterval(()=>{const Y=UI.gi188;if(!Y||Y.is!=='sahte'||(Y.faz!=='bak'&&Y.faz!=='goz')){clearInterval(window.__giSt);window.__giSt=0;return;}if(performance.now()>=Y.tBit){Y.faz='yap';ciz();}},120);}
- return `<div class="gi-sure"><i style="animation-duration:${kalan.toFixed(2)}s"></i></div>`;}
-function sahteHTML(X){
- if(X.faz==='bak')return `<div class="sy-ust"><b>📜 ${X.E.ad}</b><button class="sy-x" data-gi="kapat">✕</button></div>
-  <p class="sy-not2">Müşteri asıl belgeyi yalnız birkaç saniye gösteriyor. İyi bak: mühür, simge, kenar, mürekkep, imza. Çubuk bitince belge cebine girer.</p>${X.muhur?'<p class="sy-not2 k">🔏 Çaldığın gerçek mühür elinde: bir bakış bedava, ücret +%15. İş bitince mühür gider.</p>':''}
-  <div class="gi-belge">${muhur(X.asil,1)}<small>${X.E.ad} · asıl</small></div>${giSure(X,'bak')}
-  <div class="sy-btn2"><button data-gi="sh" data-k="basla">✒ Kalemi al</button><span></span></div>`;
- if(X.faz==='yap'){const eksik=OZ.filter(o=>!X.sec[o.k]).length;
-  return `<div class="sy-ust"><b>📜 Kopya · ${X.E.ad}</b><span class="gi-bakis">👁 ${2+(X.muhur||0)-X.bakis}</span></div>
-  <div class="gi-belge kopya">${muhur(X.sec,1)}<small>senin kopyan</small></div>
-  <div class="gi-secim">${OZ.map(o=>`<div class="gi-sat"><span>${o.ad}</span>${o.v.map(v=>`<button class="${X.sec[o.k]===v?'on':''}" data-gi="sh" data-k="sec" data-o="${o.k}" data-v="${v}">${o.k==='murekkep'?`<i class="gi-renk" style="background:${MRK[v]}"></i>`:''}${v}</button>`).join('')}</div>`).join('')}</div>
-  <div class="sy-btn2"><button data-gi="sh" data-k="bak" ${X.bakis>=2+(X.muhur||0)?'disabled':''}>👁 Bir daha bak<small>${X.muhur&&X.bakis<1?'🔏 mühürle bedava':'ücret −10%'}</small></button><button data-gi="sh" data-k="teslim" ${eksik?'disabled':''}>🤝 Teslim et</button></div>`;}
- if(X.faz==='goz')return `<div class="sy-ust"><b>📜 Asıl belge</b><span></span></div><div class="gi-belge">${muhur(X.asil,1)}<small>bir an daha…</small></div>${giSure(X,'goz')}<div class="sy-btn2"><button data-gi="sh" data-k="geri">✒ Kopyaya dön</button><span></span></div>`;
- return sonHTML(X,'sahte');}
-function sahteHamle(X,k,b){
- if(k==='basla'){X.faz='yap';return;}
- if(k==='sec'){X.sec[b.dataset.o]=b.dataset.v;return;}
- if(k==='bak'&&X.bakis<2+(X.muhur||0)){X.bakis++;X.faz='goz';return;}
- if(k==='geri'){X.faz='yap';return;}
- if(k==='teslim'){const dogru=OZ.filter(o=>X.sec[o.k]===X.asil[o.k]).length;let pay=Math.round(X.ucret*(dogru/5)*(1-Math.max(0,X.bakis-(X.muhur||0))*0.1)*(dogru===5?1.15:1));if(X.muhur){const E=esyaG();E.muhur=Math.max(0,(E.muhur||0)-1);pay=Math.round(pay*1.15);}
-  X.dogru=dogru;X.faz='son';
-  if(dogru>=4){S.para+=pay;X.zafer=1;heat(dogru===5?2:4);kz('bilgi',6);puan(dogru===5?10:6);X.not=`${dogru}/5 doğru. Müşteri belgeyi mumun ışığında çevirdi, memnun: +${pay} akçe.${dogru===5?' Kusursuz iş; adın kalpazanlar arasında anılacak.':''}`;}
-  else if(dogru>=2){const y=Math.round(pay*0.5);S.para+=y;X.zafer=0;heat(8);X.not=`${dogru}/5 doğru. Müşteri kaşlarını çattı; yarı fiyat verdi (+${y}). Bu belge bir gün ele verebilir, aranma arttı.`;}
-  else{X.zafer=0;heat(14);S.can=Math.max(5,(S.can??100)-8);X.not=`${dogru}/5 doğru. Müşteri belgeyi yüzüne fırlattı: "Bununla beni asarlar!" Para yok, bir tokat (can −8), aranma arttı.`;}}}
-
-/* ================= 🎲 BARBUT (yeniden: canlı okuma, zarı avuçta değiştirme, hileyi yakalama) =================
-   · Kumarbazın gözü canlı döner: 👁 seni izliyor → ↻ dönüyor → 🙈 dalgın. Dalgınken "Zarı değiştir"e basılı tut;
-     çubuk dolana kadar bırakma. Tam o sırada gözü sana dönerse yakalanırsın. Değiştirdiğin zar sonraki atışta yüksek gelir.
-   · Kumarbaz da hile yapabilir: atışından sonra ipucunu oku. "☝ Hile var!" dersen ve haklıysan bahsin iki katını alırsın;
-     haksızsan masa sana döner (şüphe artar, bahsi kaybedersin).
-   · El çabukluğu iz sürme becerinle büyür: basılı tutma süresi kısalır, ipuçları daha doğru okunur. */
-const KUMAR=[{ad:'Tavlacı Rıza',ik:'🧔',hile:.18,hiz:1},{ad:'Kör Nuri',ik:'👴',hile:.08,hiz:.8},{ad:'Gemici Petro',ik:'🧑‍✈️',hile:.25,hiz:1.15},{ad:'Zarcı Haşmet',ik:'🎩',hile:.4,hiz:1.3}];
-const BK={dikkat:['Gözünü ellerinden ayırmıyor.','"Yavaş at, göreyim" dedi.','Zarları avucunda tartıyor, seni süzüyor.'],donuyor:['Başını sana çeviriyor…','Kadehi bıraktı, masaya dönüyor…'],dalgin:['Kadehini doldurmaya döndü.','Arkadaki kızla şakalaşıyor.','Kazandığı paraları sayıyor, başı önde.','Kapıdan gelen biriyle selamlaşıyor.'],kuskulu:['"Bu gece şansın fazla yaver gidiyor" diye homurdandı.','Kaşları çatık, bir senin yüzüne bir zarlara bakıyor.']};
-const HILE_IP={var:['Zarları avucunda fazla uzun tuttu.','Atmadan önce elini cebine götürdü.','Zarlar masada garip bir sesle durdu.','Aynı sayı üçüncü kez geldi.'],yok:['Zarları rahatça avucundan bıraktı.','Atarken gözü seninle buluştu.','Kolunu sıvayıp attı.','Zarlar masada uzun uzun yuvarlandı.']};
-const PIP={1:[5],2:[1,9],3:[1,5,9],4:[1,3,7,9],5:[1,3,5,7,9],6:[1,3,4,6,7,9]};
-const zarHTML=(n,cls)=>`<i class="bz-zar ${cls||''}">${[1,2,3,4,5,6,7,8,9].map(i=>`<b class="${(PIP[n]||[]).indexOf(i)>=0?'p':''}"></b>`).join('')}</i>`;
-const elHizi=()=>Math.max(260,820-bec('izsurme')*0.55);
-function barbutYeni(){const K=sec(KUMAR);const X={is:'barbut',faz:'oyun',K,tur:0,kese:0,supe:0,hal:'dalgin',ip:sec(BK.dalgin),son:null,bahis:20+bOf()*10,kat:1,yuklu:0,tut:null,itiraz:0,ohile:0};X.halBit=performance.now()+1200;return X;}
-function halSonraki(X,now){const K=X.K,s=X.supe/100;
- if(X.hal==='dalgin'){X.hal='donuyor';X.halBit=now+Math.max(280,520-K.hiz*120);}
- else if(X.hal==='donuyor'){X.hal=s>.45&&R()<.5?'kuskulu':'dikkat';X.halBit=now+(900+R()*900)*(1+s*.8);}
- else{X.hal='dalgin';X.halBit=now+(700+R()*1300)/K.hiz*(1-s*.4);}
- X.ip=sec(BK[X.hal]);}
-function barbutCanli(){const X=UI.gi188;if(!X||X.is!=='barbut'||X.faz!=='oyun')return;const now=performance.now();if(now>=X.halBit)halSonraki(X,now);
- const o=document.getElementById('gi188');if(!o)return;const ik=o.querySelector('.bz-kik');if(ik){ik.className='bz-kik '+X.hal;}const hb=o.querySelector('.bz-hal');if(hb){hb.className='bz-hal '+X.hal;hb.textContent={dikkat:'👁 Seni izliyor',donuyor:'↻ Dönüyor…',dalgin:'🙈 Dalgın',kuskulu:'😠 Şüpheli'}[X.hal];}
- const ip=o.querySelector('.bz-ip');if(ip&&!X.itiraz)ip.textContent='💭 '+X.ip;
- if(X.tut){const p=Math.min(1,(now-X.tut.t0)/X.tut.T);const bar=o.querySelector('.bz-tut i');if(bar)bar.style.width=(p*100).toFixed(0)+'%';
-  if(X.hal==='dikkat'||X.hal==='kuskulu'){if(!X.tut.gor){X.tut.gor=1;const yak=.55+X.supe/250-bec('izsurme')/4000;if(R()<yak){X.tut=null;X.faz='yakalandi';X.not=`${X.K.ad} elini yakaladı: avucunda ikinci bir zar! "Hileci!" Meyhane ayağa kalktı.`;heat(4);ciz();return;}X.supe=Math.min(100,X.supe+22);}}
-  if(p>=1){X.tut=null;X.yuklu=1;X.supe=Math.min(100,X.supe+4);X.not='Zarlar avucunda yer değiştirdi. Sıradaki atış senin.';kz('izsurme',2);ciz();}}}
-let bzTim=0;function bzBasla(){if(!bzTim)bzTim=setInterval(()=>{try{barbutCanli();}catch(e){}if(!UI.gi188||UI.gi188.is!=='barbut'){clearInterval(bzTim);bzTim=0;}},70);}
-function barbutHamle(X,k){
- if(k==='bahis'){X.kat=X.kat===1?2:X.kat===2?4:1;X.not=`Bahsi ${Math.round(X.bahis*X.kat)} akçeye çektin.`;return;}
- if(k==='kalk'){X.faz='son';X.zafer=X.kese>0?1:0;X.not=X.kese>=0?`Masadan kalktın. Kâr: +${X.kese} akçe.`:`Masadan kalktın. Zarar: ${X.kese} akçe.`;if(X.kese>0){kz('hitabet',4);puan(4);}return;}
- const b=Math.round(X.bahis*(X.kat||1));
- if(k==='itiraz'){if(!X.itiraz)return;X.itiraz=0;
-  if(X.ohile){S.para+=b*2;X.kese+=b*2;X.supe=Math.max(0,X.supe-15);X.not=`"Zarlarını göster!" Avucundan ikinci zar düştü. Masa senden yana: +${b*2} akçe.`;kz('izsurme',5);puan(3);}
-  else{S.para-=b;X.kese-=b;X.supe=Math.min(100,X.supe+25);X.not=`Haksız çıktın. ${X.K.ad} küplere bindi; bahis senden gitti (−${b}).`;if(X.supe>=90){X.faz='yakalandi';X.not+=' Meyhane sana döndü!';return;}}
-  X.ohile=0;return turSonu(X);}
- if(k!=='at'||X.tur>=7)return;if(S.para<b){X.not=`Bahis ${b} akçe, kesende o kadar yok.`;return;}
- if(X.itiraz){X.itiraz=0;}
- const at=()=>1+Math.floor(R()*6);const z1=[at(),at()],z2=[at(),at()];
- if(X.yuklu){z1[0]=Math.max(z1[0],4+Math.floor(R()*3));z1[1]=Math.max(z1[1],4+Math.floor(R()*3));X.yuklu=0;}
- X.ohile=R()<X.K.hile*(X.supe>40?1.4:1)?1:0;if(X.ohile){z2[0]=Math.max(z2[0],5);z2[1]=Math.max(z2[1],4);}
- const t1=z1[0]+z1[1],t2=z2[0]+z2[1];X.son={z1,z2,id:(X.son?X.son.id:0)+1};X.tur++;
- if(t1>t2){const bk=Math.round(b*(window.__bcM?window.__bcM('barbut'):1));S.para+=bk;X.kese+=bk;X.not=`${t1} – ${t2}. Kazandın: +${bk}.`;X.supe=Math.min(100,X.supe+3);}
- else if(t1<t2){S.para-=b;X.kese-=b;X.not=`${t1} – ${t2}. Kaybettin: −${b}.`;X.supe=Math.max(0,X.supe-6);}
- else X.not=`${t1} – ${t2}. Berabere, bahis yerinde.`;
- /* rakibin atışını oku: iz sürme yüksekse ipucu doğru */
- const dogru=R()<Math.min(.92,.62+bec('izsurme')/1500);const gercek=X.ohile?'var':'yok',gorunen=dogru?gercek:(gercek==='var'?'yok':'var');
- X.itiraz=1;X.hip=sec(HILE_IP[gorunen]);
- return turSonu(X,true);}
-function turSonu(X,bekle){if(X.tur>=7&&!X.itiraz){X.faz='son';X.zafer=X.kese>0?1:0;X.not+=` ${X.K.ad} kalktı: "Yeter bu gecelik." Toplam: ${X.kese>=0?'+':''}${X.kese} akçe.`;if(X.kese>0){kz('hitabet',5);puan(5);}heat(1);}}
-function barbutSon(X,k){if(k==='kac'){if(R()<0.45+bec('izsurme')/1500){X.faz='son';X.zafer=0;heat(5);X.not='Masayı devirip kapıdan fırladın; kazancın masada kaldı ama derin sağlam.';X.kese=Math.min(0,X.kese);return;}
-  const c=Math.max(0,X.kese)+40;S.para=Math.max(0,S.para-c);S.can=Math.max(5,(S.can??100)-12);heat(6);X.faz='son';X.zafer=0;X.not=`Kapıda yakaladılar. Kazancın ve 40 akçe daha alındı, bir de dayak (can −12).`;return;}
- X.faz='dovus';}
-function barbutHTML(X){
- if(X.faz==='oyun'){bzBasla();const s=X.son,yeni=s&&s.id!==X.goster;X.goster=s&&s.id;
-  const zarlar=(a,kim)=>a?a.map((n,i)=>zarHTML(n,(yeni?'yuv ':'')+'d'+i)).join(''):zarHTML(6,'bos')+zarHTML(6,'bos');
-  return `<div class="sy-ust"><b>🎲 Barbut · ${esc2(X.K.ad)}</b><span class="gi-bakis">${X.tur}/7</span></div>
-  <div class="bz-masa"><div class="bz-kumar"><span class="bz-kik ${X.hal}">${X.K.ik}</span><span class="bz-hal ${X.hal}"></span><div class="bz-zarlar">${zarlar(s&&s.z2)}</div></div>
-   <div class="bz-orta"><span class="bz-kese ${X.kese<0?'k':''}">${X.kese>=0?'+':''}${X.kese}</span><small>kese</small></div>
-   <div class="bz-kumar"><span class="bz-kik ben">🫵</span><span class="bz-hal ben">${X.yuklu?'🎲 Yüklü zar avucunda':'Sen'}</span><div class="bz-zarlar">${zarlar(s&&s.z1)}</div></div></div>
-  <div class="sy-supe"><span>Şüphe</span><i><b style="width:${X.supe}%"></b></i></div>
-  <div class="sy-ipucu bz-ip">💭 ${esc2(X.itiraz?'Atışını oku: '+X.hip:X.ip)}</div>
-  <div class="sy-olay"><button class="chip" data-gi="bb" data-k="bahis">🎯 Bahis ${Math.round(X.bahis*(X.kat||1))} ▾</button> ${esc2(X.not||'Gözü dalgınken zarı değiştir, sonra at. Onun atışını da oku.')}</div>
-  <div class="bz-tut"><i></i></div>
-  <div class="sy-btn3">${X.tur>=7?`<button data-gi="bb" data-k="kalk">🏁<b>Bitir</b><small>son el oynandı</small></button>`:`<button data-gi="bb" data-k="at">🎲<b>At</b><small>${X.yuklu?'yüklü zarla':'dürüst'}</small></button>`}<button class="bz-hold" data-bz="tut" ${X.yuklu?'disabled':''}>🤞<b>Zarı değiştir</b><small>basılı tut</small></button>${X.itiraz?`<button data-gi="bb" data-k="itiraz">☝<b>Hile var!</b><small>emin misin?</small></button>`:`<button data-gi="bb" data-k="kalk">🚪<b>Kalk</b><small>kârı al</small></button>`}</div>`;}
- if(X.faz==='yakalandi')return `<div class="sy-ust kirmizi"><b>🚨 Hileci!</b><span></span></div><div class="sy-olay k">${esc2(X.not)}</div>
-  <div class="sy-btn2"><button data-gi="bs" data-k="kac">🏃 Kapıya koş</button><button data-gi="bs" data-k="dovus">🥊 Dövüş</button></div>`;
- return sonHTML(X,'barbut');}
-/* basılı tutma */
-function bzTut(ev,bas){const b=ev.target&&ev.target.closest&&ev.target.closest('[data-bz="tut"]');const X=UI.gi188;if(!X||X.is!=='barbut'||X.faz!=='oyun')return;
- if(bas){if(!b||b.disabled)return;ev.preventDefault();if(!X.tut)X.tut={t0:performance.now(),T:elHizi(),gor:0};return;}
- if(X.tut){const p=(performance.now()-X.tut.t0)/X.tut.T;X.tut=null;if(p<1){X.supe=Math.min(100,X.supe+3);X.not='Erken bıraktın; zarlar yerinde kaldı.';}const bar=document.querySelector('#gi188 .bz-tut i');if(bar)bar.style.width='0';ciz();}}
-document.addEventListener('pointerdown',ev=>bzTut(ev,1),true);document.addEventListener('pointerup',ev=>bzTut(ev,0),true);document.addEventListener('pointercancel',ev=>bzTut(ev,0),true);
-(function(){if(typeof document==='undefined'||!document.head||!document.createElement)return;const st=document.createElement('style');st.textContent=`
-.bz-masa{flex:1;min-height:0;display:flex;align-items:center;justify-content:space-around;padding:10px;border-radius:14px;background:radial-gradient(circle,rgba(30,70,30,.85),rgba(10,25,10,.92));border:2px solid #6a4a22;box-shadow:inset 0 0 30px rgba(0,0,0,.6)}
-.bz-kumar{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:38%}
-.bz-kik{font-size:54px;transition:filter .2s,transform .2s;display:block}.bz-kik.dikkat{filter:drop-shadow(0 0 12px #e8b33c);transform:scale(1.06)}.bz-kik.kuskulu{filter:drop-shadow(0 0 14px #e0503c);transform:scale(1.1)}.bz-kik.donuyor{transform:rotate(-8deg)}.bz-kik.dalgin{transform:rotate(14deg) translateX(6px);filter:grayscale(.3)}
-.bz-hal{font-size:12.5px;font-weight:700;padding:2px 10px;border-radius:12px;background:#2f6b33;color:#fff;min-height:18px}.bz-hal.dikkat{background:#8a6514}.bz-hal.kuskulu{background:#8a2414}.bz-hal.donuyor{background:#a8761a;animation:bzNab .3s infinite alternate}.bz-hal.ben{background:rgba(0,0,0,.45)}
-@keyframes bzNab{to{opacity:.55}}
-.bz-zarlar{display:flex;gap:8px;margin-top:4px}
-.bz-zar{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);width:38px;height:38px;padding:4px;border-radius:8px;background:linear-gradient(145deg,#fffaf0,#d9cfb8);box-shadow:0 3px 0 #9a8f78,0 5px 8px rgba(0,0,0,.6)}
-.bz-zar b{display:block;border-radius:50%;margin:1.5px}.bz-zar b.p{background:radial-gradient(circle at 35% 35%,#5a1a12,#1a0604)}.bz-zar.bos{opacity:.35}
-.bz-zar.yuv{animation:bzYuv .75s cubic-bezier(.2,.8,.3,1)}.bz-zar.yuv.d1{animation-duration:.9s}
-@keyframes bzYuv{0%{transform:translate(-60px,-40px) rotate(-540deg) scale(.6);opacity:.2}55%{transform:translate(6px,4px) rotate(30deg) scale(1.08);opacity:1}75%{transform:translate(-2px,0) rotate(-10deg)}100%{transform:none}}
-.bz-orta{display:flex;flex-direction:column;align-items:center}.bz-kese{font-size:22px;font-weight:800;color:#ffd98a}.bz-kese.k{color:#ff8a70}.bz-orta small{font-size:11px;opacity:.75}
-.bz-tut{height:6px;border-radius:4px;background:rgba(0,0,0,.45);overflow:hidden;margin:4px 0}.bz-tut i{display:block;height:100%;width:0;background:linear-gradient(90deg,#e8b33c,#6fd18a)}
-.bz-hold{touch-action:none;-webkit-user-select:none;user-select:none}
-@media (max-height:700px){.bz-kik{font-size:42px}.bz-zar{width:32px;height:32px}}`;document.head.appendChild(st);})();
-
-/* ================= 🕵 İZ SÜRME VE ŞANTAJ ================= */
-const HEDEFS=[{ad:'Kadı efendi',sir:'gece yarısı rüşvet keseleri alıyor',p:[260,420]},{ad:'Zengin tüccar',sir:'kaçak mal sakladığı bir mahzeni var',p:[200,340]},{ad:'Subaşı',sir:'çetelerle ortak iş yapıyor',p:[220,380]},{ad:'Lordun kâhyası',sir:'hazineden para çalıyor',p:[300,520]}];
-const DURAK=[{ad:'Çarşı',img:'kart/mekan/pazar2.jpg'},{ad:'Hamam',img:'kart/mekan/hamam.jpg'},{ad:'Meyhane',img:'kart/mekan/meyhane2.jpg'},{ad:'Cami avlusu',img:'kart/mekan/cami.jpg'},{ad:'Liman',img:'kart/mekan/liman.jpg'},{ad:'Arka sokak',img:'kart/mekan/casus.jpg'}];
-const IT={rahat:['Acele ediyor, hiç arkasına bakmıyor.','Biriyle hararetle konuşuyor.','Bir dükkâna girdi, kapıyı kapattı.'],tetik:['Durdu; vitrin camından arkasını süzüyor.','Bir köşede ayakkabısını bağlar gibi yaptı.','Adımlarını yavaşlattı, kulak kabartıyor.']};
-function santajYeni(){const H=sec(HEDEFS);const yol=DURAK.slice().sort(()=>R()-0.5).slice(0,6);const E=esyaG(),mk=(E.mektup||0)>0;if(mk)E.mektup--;return {is:'santaj',faz:'iz',H,yol,d:0,ipucu:mk?1:0,mektup:mk?1:0,supe:0,kilik:1,hal:'rahat',ip:sec(IT.rahat),not:mk?`✉ Çaldığın mektup ${H.ad} adına yazılmış; bir ipucu baştan elinde.`:''};}
-function izHal(X){X.hal=R()<0.45+X.supe/200?'tetik':'rahat';X.ip=sec(IT[X.hal]);X.halBit=performance.now()+(X.hal==='rahat'?1300+R()*1500:900+R()*900);X.durT0=performance.now();}
-/* canlı iz sürme: hedefin hâli kendi kendine değişir; dönmeden önce "duraksıyor" der. Her durakta az vaktin var. */
-const IT_D=['Adımları ağırlaştı…','Bir an duraksadı…'];
-function izCanli(){const X=UI.gi188;if(!X||X.is!=='santaj'||X.faz!=='iz')return;const now=performance.now();if(!X.halBit)izHal(X);
- if(now>=X.halBit){if(X.hal==='rahat'){X.hal='duraks';X.ip=sec(IT_D);X.halBit=now+420;}else if(X.hal==='duraks'){X.hal='tetik';X.ip=sec(IT.tetik);X.halBit=now+900+R()*900*(1+X.supe/120);}else{X.hal='rahat';X.ip=sec(IT.rahat);X.halBit=now+(1300+R()*1500)*(1-X.supe/250);}}
- const DT=7000;if(now-(X.durT0||now)>DT){X.d++;X.not='Oyalandın; hedef bir sonraki durağa geçti.';if(X.d>=X.yol.length){X.faz='son';X.zafer=0;X.not=`${X.H.ad} evine girdi, gün bitti. Elinde yeterli kanıt yok.`;}X.durT0=now;ciz();return;}
- const o=document.getElementById('gi188');if(!o)return;const hb=o.querySelector('.gi-hal');if(hb){hb.className='gi-hal '+(X.hal==='duraks'?'tetik dr':X.hal);hb.textContent=X.hal==='rahat'?'🚶 Rahat':X.hal==='duraks'?'⏸ Duraksıyor':'👀 Tetikte';}
- const ip=o.querySelector('.sy-ipucu');if(ip)ip.textContent='💭 '+X.ip;const db=o.querySelector('.gi-dzaman i');if(db)db.style.width=Math.max(0,100-(now-X.durT0)/DT*100).toFixed(0)+'%';}
-let izTim=0;function izBasla(){if(!izTim)izTim=setInterval(()=>{try{izCanli();}catch(e){}if(!UI.gi188||UI.gi188.is!=='santaj'){clearInterval(izTim);izTim=0;}},90);}
-function izHamle(X,k){
- if(k==='kilik'&&X.kilik){X.kilik=0;X.supe=Math.round(X.supe/2);X.not='Bir hamal yeleği giydin, sırtına çuval aldın. Seni tanımaz artık.';izHal(X);return;}
- if(k==='yakin'){if(X.hal==='duraks'){X.supe+=24;X.not='Tam duraksadığında yanındaydın; omzunun üstünden baktı ama seçemedi.';}else if(X.hal==='rahat'){X.ipucu++;X.supe+=6;X.not=`${X.yol[X.d].ad}: yakınından geçtin, bir şey duydun. İpucu ${X.ipucu}/3.`;kz('izsurme',3);}else{X.supe+=48;X.not='Tam döndüğü anda dibindeydin! Seni gördü, şüphelendi.';}}
- else if(k==='uzak'){X.supe=Math.max(0,X.supe-10);if(R()<0.25+bec('izsurme')/2000){X.ipucu++;X.not=`Uzaktan da olsa kiminle buluştuğunu gördün. İpucu ${X.ipucu}/3.`;}else X.not='Uzakta kaldın; bir şey göremedin ama o da seni görmedi.';}
- if(X.supe>=100){X.faz='son';X.zafer=0;heat(8);S.can=Math.max(5,(S.can??100)-6);X.not=`${X.H.ad} seni fark etti, adamlarına işaret verdi. Kalabalıkta sıyrıldın ama iş yandı (aranma arttı).`;return;}
- if(X.ipucu>=3){X.faz='sir';X.not=`Sırrı buldun: ${X.H.ad} ${X.H.sir}.`;return;}
- X.d++;if(X.d>=X.yol.length){X.faz='son';X.zafer=0;X.not=`${X.H.ad} evine girdi, gün bitti. Elinde yeterli kanıt yok.`;return;}
- izHal(X);}
-function sirHamle(X,k){const P=Math.round((X.H.p[0]+R()*(X.H.p[1]-X.H.p[0]))*(0.7+bOf()*0.3));X.faz='son';X.zafer=1;
- if(k==='sat'){S.para+=Math.round(P*0.6);heat(2);puan(10);kz('izsurme',8);X.not=`Bilgiyi rakiplerine sattın: +${Math.round(P*0.6)} akçe. Temiz iş.`;}
- else{if(R()<(X.mektup?0.88:0.75)){S.para+=P;heat(6);puan(14);kz('hitabet',8);X.not=`Gece kapısına bir pusula bıraktın. Ertesi sabah kese geldi: +${P} akçe. ${X.H.ad} artık sana borçlu… ve senden nefret ediyor.`;}
-  else{X.zafer=0;heat(16);S.can=Math.max(5,(S.can??100)-15);X.not=`${X.H.ad} pazarlığa gelmedi; adamlarını gönderdi. Sokakta pusuya düştün (can −15, aranma +16).`;}}}
-function santajHTML(X){
- if(X.faz==='iz'){const D=X.yol[X.d];return `<div class="sy-ust"><b>🕵 ${esc2(X.H.ad)}</b><button class="sy-x" data-gi="kapat">↩</button></div>
-  ${(izBasla(),'')}<div class="gi-durak" style="background-image:url(${(window.__krallik&&__krallik.yer||String)(D.img)})"><span class="gi-dad">📍 ${D.ad}</span><span class="gi-dzaman"><i></i></span><span class="gi-hal ${X.hal}">${X.hal==='rahat'?'🚶 Rahat':'👀 Tetikte'}</span>
-   <div class="gi-yol">${X.yol.map((y,i)=>`<i class="${i<X.d?'on':i===X.d?'su':''}"></i>`).join('')}</div><div class="gi-ipc">${'🔎'.repeat(X.ipucu)}${'·'.repeat(3-X.ipucu)}</div></div>
-  <div class="sy-supe"><span>Fark edilme</span><i><b style="width:${Math.min(100,X.supe)}%"></b></i></div>
-  <div class="sy-ipucu">💭 ${esc2(X.ip)}</div><div class="sy-olay">${esc2(X.not||'Sırrını öğrenmek için yakınına girmelisin; ama tetikteyken değil.')}</div>
-  <div class="sy-btn3"><button data-gi="iz" data-k="yakin">👂<b>Yakın takip</b><small>rahatken</small></button><button data-gi="iz" data-k="uzak">🔭<b>Uzaktan izle</b><small>güvenli, az bilgi</small></button><button data-gi="iz" data-k="kilik" ${X.kilik?'':'disabled'}>🧥<b>Kılık değiştir</b><small>bir kez</small></button></div>`;}
- if(X.faz==='sir')return `<div class="sy-ust"><b>🕵 Sır elinde</b><span></span></div><div class="gi-durak" style="background-image:url(kart/mekan/casus.jpg)"><span class="gi-dad">🔎🔎🔎</span></div>
-  <div class="sy-olay k">${esc2(X.not)}</div>
-  <div class="sy-btn2"><button data-gi="sir" data-k="sat">💰 Bilgiyi sat<small>güvenli, orta</small></button><button data-gi="sir" data-k="santaj">✉ Şantaj et<small>çok para, risk</small></button></div>`;
- return sonHTML(X,'santaj');}
-
-/* ---- ortak ---- */
-function sonHTML(X,is){return `<div class="sy-ust"><b>${X.zafer?'✅ İş tamam':'⛓ Kötü bitti'}</b><span></span></div>
- <div class="sy-sonuc ${X.zafer?'iyi':'kotu'}"><div class="sy-buyukik">${X.zafer?{sahte:'📜',barbut:'🎲',santaj:'✉'}[is]:'⛓'}</div><p>${esc2(X.not)}</p><small>Aranma ${Math.round(YR().heat)}/100 · Akçe ${fmt(S.para)}</small></div>
- <div class="sy-btn2"><button data-gi="${is}">↻ Bir daha</button><button data-gi="hub">🕶 Gizli işler</button></div>`;}
-function ekran(){const X=UI.gi188;if(!X||X.is==='hub')return hubHTML();if(X.is==='sahte')return sahteHTML(X);if(X.is==='barbut')return barbutHTML(X);if(X.is==='santaj')return santajHTML(X);return hubHTML();}
-function ac(X){UI.gi188=X||{is:'hub'};let o=document.getElementById('gi188');if(!o){o=document.createElement('div');o.id='gi188';document.body.appendChild(o);}ciz();}
-function ciz(){const o=document.getElementById('gi188');if(!o)return;const X=UI.gi188||{is:'hub'};const bg={sahte:'kart/mekan/kutuphane.jpg',barbut:'kart/cep/barbut_masa.jpg',santaj:'kart/mekan/casus.jpg'}[X.is]||'kart/arka/sokak.jpg';
- o.style.backgroundImage=`url(${X.faz==='yakalandi'?'kart/mekan/yakala.jpg':(window.__krallik&&__krallik.dik||String)(bg)})`;o.innerHTML=`<div class="sy-ic">${ekran()}</div>`;}
-function kapat(){UI.gi188=null;const o=document.getElementById('gi188');if(o)o.remove();try{render();}catch(e){}}
-window.__gi188={ac,kapat,sahteYeni,sahteHamle,barbutYeni,barbutHamle,santajYeni,izHamle,sirHamle,OZ};
-const EN={sahte:10,barbut:8,santaj:14};
-function tikla(b){const a=b.dataset.gi,X=UI.gi188;
- if(a==='kapat')return kapat();
- if(a==='hub')return ac({is:'hub'});
- if(a==='kilit'){try{toast('🔒 Bu iş için rütben: '+RAD[+b.dataset.r]+'. Sokak puanı topla.');}catch(e){}return;}
- if(a==='sahte'||a==='barbut'||a==='santaj'){if(!enerjiAl(EN[a])){try{toast('Çok yorgunsun; önce dinlen.');}catch(e){}return;}return ac(a==='sahte'?sahteYeni():a==='barbut'?barbutYeni():santajYeni());}
- if(!X)return;
- if(a==='sh')sahteHamle(X,b.dataset.k,b);
- else if(a==='bb')barbutHamle(X,b.dataset.k);
- else if(a==='bs'){barbutSon(X,b.dataset.k);if(X.faz==='dovus'){UI.gi188=null;const o=document.getElementById('gi188');if(o)o.remove();duelloBaslat({tip:'sokak',ad:X.K.ad,hasar:12,sure:3,ek:0,odul:0,sg:1});const d=S.duello;if(d){d.ad=X.K.ad;d.cep185=1;d.set179='yumruk';}heat(6);try{render();}catch(e){}return;}}
- else if(a==='iz')izHamle(X,b.dataset.k);
- else if(a==='sir')sirHamle(X,b.dataset.k);
- ciz();}
-if(typeof document!=='undefined'&&document.body&&document.addEventListener)document.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-gi]');if(!b||b.disabled)return;ev.preventDefault();ev.stopPropagation();try{tikla(b);}catch(e){if(window.console)console.error('gi188',e);}},true);
-/* hub içinden 185/186 işleri açılınca menü kapansın */
-if(typeof document!=='undefined'&&document.body&&document.addEventListener)document.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('#gi188 [data-sy],#gi188 [data-sz]');if(!b)return;setTimeout(()=>{const o=document.getElementById('gi188');if(o&&(document.getElementById('sy185')||document.getElementById('sz186'))){UI.gi188=null;o.remove();}},0);},true);
-
-/* ---- arka sokak paneli: yasak bilgi sekmesi kalkar, bilgiler rütbeden gelir ---- */
 try{bilgiEsitle();}catch(e){}
-try{const _g=gfn('gunIsle');}catch(e){}
 function gfn(ad){try{return (0,eval)(ad);}catch(e){return null;}}
 try{const f=gfn('gunIsle');if(typeof f==='function'){window.__giTmp=function(){const r=f.apply(this,arguments);try{if(S&&S.ekran==='oyun')bilgiEsitle();}catch(e){}return r;};(0,eval)('gunIsle=window.__giTmp');}}catch(e){}
 try{const f=gfn('render');if(typeof f==='function'){window.__giTmp2=function(){try{if(UI&&UI.arkaSek==='bilgi')UI.arkaSek='dovus';}catch(e){}return f.apply(this,arguments);};(0,eval)('render=window.__giTmp2');}}catch(e){}
 try{PANEL_EK.push({k:'*',yer:'donustur',f:(k,h)=>{if(k!=='arka')return h;try{bilgiEsitle();if(UI.arkaSek==='bilgi')UI.arkaSek='dovus';
  h=h.replace(/<button class="[^"]*" data-a="krl" data-t="y85" data-k="sek" data-v="bilgi">[^<]*<\/button>/,'');}catch(e){}return h;}});}catch(e){}
 
-if(typeof document!=='undefined'&&document.head){const st=document.createElement('style');st.id='gi188css';st.textContent=`
-#gi188{position:fixed;inset:0;z-index:9600;display:flex;justify-content:center;background:#120b07 center/cover no-repeat;color:#f3e6c6}
-#gi188::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,6,4,.6),rgba(10,6,4,.88) 40%,rgba(10,6,4,.96))}
-.gi-izgara{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:8px}
-.gi-kart{position:relative;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:10px;border-radius:14px;border:1.5px solid #c99a3c;background-size:cover;background-position:center;color:#fff;text-align:left;box-shadow:0 4px 12px rgba(0,0,0,.6);min-height:0}
-.gi-kart b{font-size:17px;text-shadow:0 2px 4px #000}.gi-kart small{font-size:13px;opacity:.9;text-shadow:0 1px 3px #000}
-.gi-ik{position:absolute;top:8px;left:10px;font-size:28px;filter:drop-shadow(0 2px 4px #000)}
-.gi-kart.kilit{filter:grayscale(.85) brightness(.7)}
-.gi-bakis{font-size:15px;color:#ffd98a}
-.gi-belge{display:flex;flex-direction:column;align-items:center;gap:8px;padding:16px;border-radius:12px;background:linear-gradient(180deg,#efe2bf,#d9c592);color:#3a2a14;box-shadow:inset 0 0 30px rgba(120,80,30,.4),0 6px 18px rgba(0,0,0,.6)}
-.gi-belge small{font-size:13px;opacity:.75}.gi-belge.kopya{padding:10px}
-.gi-muhur{position:relative;width:96px;height:96px;border-radius:50%;border:3px solid var(--m);display:flex;align-items:center;justify-content:center;color:var(--m)}
-.gi-muhur.b{width:110px;height:110px}.gi-muhur.gi-tirtik{border-style:dashed;border-width:4px}.gi-muhur.gi-cift{box-shadow:0 0 0 4px #e8d8ae,0 0 0 6px var(--m)}
-.gi-sek{position:absolute;font-size:74px;opacity:.55;line-height:1}.gi-sim{position:relative;font-size:38px}
-.gi-imza{font-size:22px;font-style:italic;letter-spacing:2px}
-.gi-secim{flex:1;min-height:0;display:flex;flex-direction:column;gap:6px;justify-content:center}
-.gi-sat{display:flex;align-items:center;gap:6px}.gi-sat span{width:74px;font-size:13px;color:#ffd98a}
-.gi-sat button{flex:1;min-height:38px;border-radius:9px;border:1.5px solid #8a6a32;background:#2a1a0e;color:#f3e6c6;font-size:15px}.gi-sat button.on{background:#c99a3c;color:#2a1608;border-color:#ffd98a;font-weight:700}
-.gi-renk{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:5px;border:1.5px solid #f3e6c6;vertical-align:-1px}.sy-btn2 button small{display:block;font-size:11px;opacity:.75}
-.gi-masa{flex:1;min-height:0;display:flex;align-items:center;justify-content:space-around;padding:14px;border-radius:14px;background:radial-gradient(circle,rgba(30,70,30,.85),rgba(10,25,10,.9));border:2px solid #6a4a22}
-.gi-kumar{display:flex;flex-direction:column;align-items:center;gap:4px}.gi-kik{font-size:58px;transition:filter .3s}.gi-kik.dikkat{filter:drop-shadow(0 0 10px #e8b33c)}.gi-kik.kuskulu{filter:drop-shadow(0 0 12px #e0503c)}
-.gi-kumar small{font-size:13px}.gi-zar{font-size:44px;letter-spacing:4px;color:#fff;text-shadow:0 2px 6px #000}.gi-zar.at{animation:giZar .5s ease-out}
-@keyframes giZar{0%{transform:rotate(-30deg) scale(.5);opacity:0}70%{transform:rotate(10deg) scale(1.15)}100%{transform:none;opacity:1}}
-.gi-vs{font-size:19px;color:#ffd98a;font-weight:700}
-.gi-durak{position:relative;flex:1;min-height:180px;border-radius:14px;background-size:cover;background-position:center;border:1.5px solid #c99a3c;box-shadow:inset 0 -60px 50px rgba(0,0,0,.6)}
-.gi-dad{position:absolute;left:10px;top:10px;padding:4px 12px;border-radius:16px;background:rgba(0,0,0,.65);font-size:15px}
-.gi-hal{position:absolute;right:10px;top:10px;padding:4px 12px;border-radius:16px;font-weight:700;font-size:15px;background:#2f6b33}.gi-hal.tetik{background:#8a2414;animation:syBak 1s infinite}
-.gi-yol{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);display:flex;gap:6px}.gi-yol i{width:14px;height:14px;border-radius:50%;border:2px solid #c99a3c;background:rgba(0,0,0,.6)}.gi-yol i.on{background:#c99a3c}.gi-yol i.su{background:#ffd98a;box-shadow:0 0 8px #ffd98a}
-.gi-ipc{position:absolute;bottom:10px;right:12px;font-size:19px;letter-spacing:2px}
-.gi-dzaman{position:absolute;left:8px;right:8px;top:2px;height:4px;border-radius:3px;background:rgba(0,0,0,.5);overflow:hidden}.gi-dzaman i{display:block;height:100%;width:100%;background:#e8b33c;transition:width .1s linear}.gi-hal.dr{background:#a8761a!important;animation:bzNab .25s infinite alternate}
-.gi-sure{height:7px;border-radius:4px;background:rgba(0,0,0,.5);overflow:hidden;margin:6px 0}.gi-sure i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#e0503c,#e8b33c);transform-origin:left;animation:giSure linear forwards}@keyframes giSure{from{transform:scaleX(1)}to{transform:scaleX(0)}}
-@media (max-height:700px){.gi-muhur.b{width:86px;height:86px}.gi-sek{font-size:58px}.gi-kik{font-size:46px}}`;document.head.appendChild(st);}
 })();
 
 /* ================= ADIM 190: KÜÇÜK DÜZELTMELER =================
@@ -597,7 +147,7 @@ if(typeof document!=='undefined'&&document.head){const st=document.createElement
    2) Düello bitince tek sonuç: sonuç kartında "Tamam" düello ekranını da kapatır, aynı yazı bir de üstte bildirim olarak çıkmaz. */
 (function(){
 if(typeof window==='undefined'||window.__dz190)return;window.__dz190=1;
-const anahtar=()=>{try{return [S.ekran,S.mod,S.panel,UI.sekme,!!S.duello,!!S.savas,!!S.sohbet,!!S.tanis,!!S.huzur,UI.sy185||'',UI.sz186||''].join('|');}catch(e){return '';}};
+const anahtar=()=>{try{return [S.ekran,S.mod,S.panel,UI.sekme,!!S.duello,!!S.savas,!!S.sohbet,!!S.tanis,!!S.huzur,UI.sy185||''].join('|');}catch(e){return '';}};
 let sonAnahtar=null;const KAY=new Set();try{document.addEventListener('scroll',e=>{const t=e.target;if(t&&t.nodeType===1)KAY.add(t);},true);}catch(e){}
 try{const _r=render;render=function(){let kayit=null;const app=document.getElementById&&document.getElementById('app');
  try{if(app&&sonAnahtar===anahtar()){kayit=[];let el=null;KAY.forEach(e0=>{if(!e0.isConnected){KAY.delete(e0);return;}if(e0===app){kayit.push([-1,app.scrollTop,'#app']);return;}if(!app.contains(e0)||e0 instanceof SVGElement||e0.classList.contains('harkap')||!(e0.scrollTop>0))return;el=el||app.getElementsByTagName('*');kayit.push([Array.prototype.indexOf.call(el,e0),e0.scrollTop,e0.className]);});}}catch(e){kayit=null;}
@@ -673,17 +223,10 @@ const K={
  sahaf:{ad:'Sahaf',ik:'📚',img:'kart/mekan/kutuphane.jpg',m:[['📖','<b>Kitap al</b>, oku'],['⭐','Beceri kalıcı artar'],['🔎','Kitap nadir; görünce al']]},
  mekan:{ad:'Mekân',ik:'🕌',img:'kart/mekan/hamam.jpg',m:[['♨','<b>Hamam:</b> can dolar'],['🙏','<b>İbadet:</b> ordu morali'],['🧑‍🤝‍🧑','Kişilerle tanış']]},
  harita:{ad:'Dünya haritası',ik:'🗺',img:'kart/mekan/ordugah.jpg',m:[['👆','<b>Şehre dokun</b>, yola çık'],['🍞','<b>Erzak</b> al, yolda tükenmesin'],['🏴','Haydutları kovala, yağmala']]},
- arka:{ad:'Arka sokaklar',ik:'🕶',img:'kart/arka/sokak.jpg',m:[['🥊','<b>Yasak dövüş:</b> saygı kazan'],['🕶','<b>Gizli işler:</b> kese, soygun, kaçak'],['🔥','Dikkat: <b>aranma</b> artar']]},
+ arka:{ad:'Arka sokaklar',ik:'🕶',img:'kart/arka/sokak.jpg',m:[['🥊','<b>Yasak dövüş:</b> saygı kazan'],['🕶','<b>Gizli işler:</b> kese, baskın, soygun'],['🔥','Dikkat: <b>aranma</b> artar']]},
  /* ---- arka sokak işleri ---- */
  namli:{ad:'Sokağın Namlıları',ik:'🏆',img:'kart/cep/cukur.jpg',m:[['🥊','Önce <b>mahalle şampiyonunu</b> yen'],['📍','Aynı şehirde, <b>3 sıra üstüne</b> meydan oku'],['👑','Bir numara: <b>Demir Dalan</b>']]},
- cep:{ad:'Yankesicilik',ik:'👛',img:'kart/cep/el_kes.jpg',m:[['👀','<b>Dalgın</b> birini seç; ganimet kişiye göre'],['🚶','Yavaşça <b>yaklaş</b>'],['✂','Bakmadığı an <b>kes</b>']]},
- ev:{ad:'Ev soygunu',ik:'🏠',img:'kart/cep/kilit.jpg',m:[['🗝','İğne <b>yeşilden</b> geçerken bastır'],['🤫','Sessiz ol, <b>gürültü</b> uyandırır'],['🎒','Malı <b>atölyede</b> işle, kara borsada sat']]},
- kacak:{ad:'Kaçakçılık',ik:'📦',img:'kart/cep/yol_ana.jpg',m:[['🧍','<b>Muhafıza</b> bak'],['💰','Rüşvet ya da başka yol'],['🚚','Yükü <b>teslim et</b>']]},
- sahte:{ad:'Sahte evrak',ik:'📜',img:'kart/mekan/kutuphane.jpg',m:[['🔍','Asıl belgeye <b>bak</b>'],['✒','Aynısını <b>seç</b>'],['💰','İyi kopya iyi para']]},
- barbut:{ad:'Barbut',ik:'🎲',img:'kart/cep/barbut_masa.jpg',m:[['🙈','Kumarbaz <b>dalgınken</b> zarı değiştir: düğmeye basılı tut'],['👁','Gözü sana dönerse <b>bırak</b>, yoksa yakalanırsın'],['☝','Onun atışını oku; hile yaptıysa <b>Hile var!</b> de']]},
- santaj:{ad:'İz sürme · şantaj',ik:'🕵',img:'kart/mekan/casus.jpg',m:[['👣','Adamı <b>izle</b>'],['🧩','<b>3 ipucu</b> topla'],['💰','Sırrı <b>sat</b> ya da şantaj yap']]},
  tayfa:{ad:'Tayfa',ik:'👥',img:'kart/arka/sokak.jpg',m:[['🤝','<b>Adam</b> tut'],['🗺','<b>İşe</b> gönder'],['💵','Haftalık pay öde']]},
- hub:{ad:'Gizli işler',ik:'🕶',img:'kart/arka/sokak.jpg',m:[['🃏','Bir <b>iş</b> seç'],['⭐','Rütben arttıkça <b>yeni işler</b>'],['🔥','Her iş <b>aranma</b> getirir']]},
  atolye:{ad:'Atölye · kara borsa',ik:'⚒',img:'kart/mekan/atolye.jpg',m:[['🎒','Çalıntı mal <b>ham satılmaz</b>'],['⚒','Atölyede <b>işle</b>'],['🕶','<b>Kara borsada</b> sat']]},
  /* ---- devlet ve savaş ---- */
  divan:{ad:'Divan',ik:'🏛',img:'kart/mekan/divan.jpg',m:[['🗳','Lordlar <b>oy</b> verir'],['🎖','<b>Nüfuzla</b> ikna et'],['🏰','Tımar ve savaş burada karar']]},
@@ -697,9 +240,8 @@ function aktif(){try{
  if(gor(document.querySelector('#sf194')))return 'sefer';
  if(gor(document.querySelector('.in195 .in-bil')))return 'in';
  if(S.duello&&!S.duello.bitti&&S.duello.faz==='sec'&&document.querySelector('.duelfs'))return 'duello';
- if(UI.sz186&&UI.sz186.is)return UI.sz186.is;
- if(UI.gi188)return UI.gi188.is||'hub';
- if(UI.sy185)return UI.sy185==='namli'?'namli':'cep';
+ if(document.getElementById('gz52'))return null;/* gizli işlerin kendi anlatımı var */
+ if(UI.sy185)return 'namli';
  if(UI.sr187)return 'tayfa';
  if(S.panel==='arka'&&(UI.arkaSek==='atolye'||UI.arkaSek==='kbors'))return 'atolye';
  if(S.ekran!=='oyun'||S.hikayeKart||S.sohbet||S.konusma||S.enc||S.yerOlay||S.savas||S.duello||S.kusatma)return null;
@@ -998,7 +540,7 @@ function sonucGoster(m){let el=document.getElementById('nf193');if(!el)return;el
 /* divan çağrısı: sakin anda haber kartı */
 let sonCagri=-1;
 setInterval(()=>{try{if(typeof S==='undefined'||!S||S.ekran!=='oyun')return;const n=NF();if(!n.oy||n.oy.gordu||document.getElementById('nf193'))return;
- if(S.aktif||S.duello||S.savas||S.sohbet||S.hikayeKart||document.querySelector('#sy185,#sz186,#sr187,#gi188,#tk191,#sh192,#lh175ov'))return;
+ if(S.aktif||S.duello||S.savas||S.sohbet||S.hikayeKart||document.querySelector('#sy185,#sr187,#gz52,#tk191,#sh192,#lh175ov'))return;
  if(sonCagri===gun())return;sonCagri=gun();
  let el=document.createElement('div');el.id='nf193';document.body.appendChild(el);
  el.innerHTML=`<div class="nf-cagri"><div class="nf-cres"></div><small>Ulak geldi</small><b>🏛 Divan toplanıyor</b><p>${esc2(n.oy.baslik)}</p><div class="sy-btn2"><button data-nf="ac">🏛 Divana git</button><button data-nf="sonra">⏳ Sonra</button></div></div>`;}catch(e){}},1200);

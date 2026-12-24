@@ -105,6 +105,11 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
   Her gece `gunIsle()` ile bir gün geçer. Hâli `kusat.sv50` içinde kayıtlıdır; çıkıp girince kaldığı geceden sürer. Figür sayısı en çok ~100'e 300'dür, `K.per` bir figürün kaç asker olduğudur; ekranda hep gerçek sayı yazar.
   Son gün oyuncu şehirdeyse `krlKusatCoz` sonucu bu savaşa bırakır (`son50`); şehirde değilse, WebGL yoksa ya da node testinde eskisi gibi kendiliğinden sonuçlanır. Resimler `kart/kusatma/sv_*.webp`.
   Eski "surlara çık" ekranı (ADIM 219, `S.svn219`) silindi, geri eklenmez.
+- Gizli işler (`oyun_56_gizli.js` çerçeve + `oyun_57` sokak · `oyun_58` çete · `oyun_59` efsane; `window.__gz52`): sekiz iş, her biri `OY[k]` içinde `kur/adim/ciz/bas/surukle/birak`, tuvalde çizilir. İş tablosu `IS` (rütbe `r`, taban para, aranma), enerji `ENRJ`, büyük işlerin bekleme günü `BEK`, aynı gün tekrar kazancı `pay()`.
+  İşler sokak rütbesiyle, zorluk kazandıkça açılır; hâli `S.gz52` (`lv` yıldız, `bk` bekleme, `gs` günlük sayı). Oyunlar `o.k,L,t,W,H,para,taban,ust,tk,pr,yz,bitti` alanlarını ezmez.
+  Sahte belge şehre göre değişir: çizgiler `AMB`, kâğıt `kart/cep/fr_<kültür>.webp` (yazısı resmin içinde), mühür `fr_m_*`. Çatı kaçışının manzarası `ct_gece_<kültür>.jpg`. Yeni kültür eklenirse üçü de gerekir.
+  Gizlilik yetenekleri (`__bcM` kese/ev/barbut/ceza) sonuç ekranında `yet()` ile uygulanır.
+  Eski yankesicilik, ev soyma, kaçakçılık, sahte evrak, barbut ve şantaj ekranları (ADIM 185–188) silindi, geri eklenmez.
 - Ses etkileri `oyun_27`'de çözülmüş WebAudio tamponundan çalar. `<audio>.cloneNode()` kullanma: iPhone'da kareyi 4 FPS'e düşürüyordu.
 - Bir düğmede ekranı yalnız bir kez çiz. Yalnız düğme bulmak için gereken ara çizimde `window.__hafifCiz()` kullan (ekran ölçümü yapmaz).
 - `duelloCevap` içindeki bütün `render()` çağrıları hamle sonunda tek çizime iner (`window.__bekCiz`).

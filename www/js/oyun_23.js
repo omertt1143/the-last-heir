@@ -367,12 +367,7 @@ function arenaDon(){const g=S.panel==='arena'&&$('#app [data-a="arenaAna284"]');
 const Y=()=>S.yol199;
 const ZN={kervan:2,kilic:2,sokak:2,saray:1};
 function zorunlu(){const y=Y();if(!y||y.bitti||!S.rp229z||S.rp229serbest)return false;if(y.adim>=(ZN[y.k]||2)){S.rp229serbest=1;try{S.son={metin:'🎓 Öğretici bitti! Artık serbestsin: dilediğin yere git, dilediğini yap. 📋 Görevler yolunu göstermeye devam edecek.',chg:[]};kaydet();setTimeout(()=>{try{render();}catch(e){}},50);}catch(e){}return false;}return true;}
-function hedef(){const y=Y();if(!y||y.bitti||S.rp229off)return [null];{const sy=document.getElementById('sy185'),C=UI.cp185;if(sy&&UI.sy185==='cep'&&C){const q=x=>{const e=sy.querySelector(x);return e&&!e.disabled&&vis(e)?e:null;};
- if(C.faz==='sec'){const h=q('[data-sy="hedef"]');if(h)return [h,'Bu keseyi seç'];const k=q('[data-sy="kisi"]');if(k)return [k,'Kesesi şişkin birine dokun'];}
- if(C.faz==='yaklas'){if(C.dur==='dalgin'){const e=q('[data-k="adim"]');if(e)return [e,'Dalgın! Yaklaş'];}const e=q('[data-k="karis"]');if(e)return [e,'Etrafına bakıyor: kalabalığa karış'];}
- if(C.faz==='cek'){const e=q(C.dur==='dalgin'?'[data-k="kes"]':'[data-k="suz"]');if(e)return [e,C.dur==='dalgin'?'Dalgın: ipi kes!':'Tetikte: süzdür, az ama güvenli'];}
- if(C.faz==='kac'){const e=q('[data-sy="h"]');if(e)return [e,'Kaç! Bir sokağa dal'];}
- if(C.faz==='son'){const e=q('[data-sy="kapat"]');if(e)return [e,'Arka sokağa dön'];}}}if(S.huzur&&S.panel==='lord'){const H=S.huzur;if(H.cevap){const kb=$('#app [data-a="huzurKapat"]');if(kb&&vis(kb))return [kb,'Huzurdan çekil'];}else{const xi=(H.sec||[]).findIndex(z=>z.d);const cb=xi>=0&&$(`#app [data-a="huzurCevap"][data-i="${xi}"]`);if(cb&&vis(cb))return [cb,'İpucu: lordun derdine uygun söz bu'];}}if(y.son){if(S.panel)return [geri(),'✅ Görev tamam! Geri dön'];return [null];}const k=y.k,a=y.adim,B=y.baz||{};if(S.enc&&!(k==='kilic'&&a===3)){const sira=(k==='kilic'||k==='sokak')?['reis','savas','kac','ode']:['ode','kac','reis','savas'];let eb=null;for(const q of sira){const e=$(`#app [data-a="encSec"][data-k="${q}"]:not([disabled])`);if(e&&vis(e)){eb=e;break;}}if(eb)return [eb,{ode:'Haracı ver, yoluna devam et',kac:'Geri çekil, yoluna bak',reis:'Reisi teke tek dövüşe çağır',savas:'Savaşa gir'}[eb.dataset.k]];}if(UI.erzakUyari){const eb=$('#app [data-a="erzakYol"]');if(eb&&vis(eb))return [eb,'Erzakın yok! Önce yol erzağı al'];}
+function hedef(){const y=Y();if(!y||y.bitti||S.rp229off)return [null];if(S.huzur&&S.panel==='lord'){const H=S.huzur;if(H.cevap){const kb=$('#app [data-a="huzurKapat"]');if(kb&&vis(kb))return [kb,'Huzurdan çekil'];}else{const xi=(H.sec||[]).findIndex(z=>z.d);const cb=xi>=0&&$(`#app [data-a="huzurCevap"][data-i="${xi}"]`);if(cb&&vis(cb))return [cb,'İpucu: lordun derdine uygun söz bu'];}}if(y.son){if(S.panel)return [geri(),'✅ Görev tamam! Geri dön'];return [null];}const k=y.k,a=y.adim,B=y.baz||{};if(S.enc&&!(k==='kilic'&&a===3)){const sira=(k==='kilic'||k==='sokak')?['reis','savas','kac','ode']:['ode','kac','reis','savas'];let eb=null;for(const q of sira){const e=$(`#app [data-a="encSec"][data-k="${q}"]:not([disabled])`);if(e&&vis(e)){eb=e;break;}}if(eb)return [eb,{ode:'Haracı ver, yoluna devam et',kac:'Geri çekil, yoluna bak',reis:'Reisi teke tek dövüşe çağır',savas:'Savaşa gir'}[eb.dataset.k]];}if(UI.erzakUyari){const eb=$('#app [data-a="erzakYol"]');if(eb&&vis(eb))return [eb,'Erzakın yok! Önce yol erzağı al'];}
  if(k==='kervan'){
   if(a===0)return pazarAl();
   if(a===1){if(S.sehir===B.sehir){if(S.panel==='pazar'||sehirde()||S.panel)return cik();return yolculuk(komsu);}if(haritada()&&!S.aktif){const g=$('.harsheet [data-a="sehreDon"]');return [g||$(`#app text.lbl[data-c="${S.sehir}"]`),'Şehre gir'];}return pazarSat();}
@@ -399,9 +394,9 @@ function hedef(){const y=Y();if(!y||y.bitti||S.rp229off)return [null];{const sy=
   if(a===1||a===4)return yedek(sekmeDugme('lord','Lordun salonuna gir',null,/Konuş|Kâtibe bahşiş|Huzura çık/,'Gönlünü kazan: huzura çık, doğru sözü söyle'));
   if(a===3||a===5)return sekmeDugme('lord','Lordun salonuna gir',null,/Hizmet/,'Hizmete gir');}
  if(k==='sokak'){
-  if(a>=1&&a<=3&&S.panel==='arka'&&UI.ak201&&UI.ak201!=='is'&&!document.getElementById('gi188')){const g=$('#app [data-ak201=""]');if(g&&vis(g))return [g,'Arka sokağa dön'];}
+  if(a>=1&&a<=3&&S.panel==='arka'&&UI.ak201&&UI.ak201!=='is'&&!document.getElementById('gz52')){const g=$('#app [data-ak201=""]');if(g&&vis(g))return [g,'Arka sokağa dön'];}
   if(a===0)return binaya('arka','Arka sokaklara gir')||[null];
-  if(a===1||a===2||a===3){const gi=document.getElementById('gi188');if(gi){const y=gi.querySelector('[data-sy="cep"]');if(y)return [y,'Yankesicilik: kese kes'];}if(window.__tk238f&&window.__tk238f.yorgun())return sekmeDugme('han','Yorgunsun: hana git',null,/dinlen/i,'Bir gece kal, dinlen');const r=sekmeDugme('arka','Arka sokaklara gir',null,/Yankesici|Kese|Cep/i,'Yankesicilik: kese kes');if(r&&r[0])return r;return sekmeDugme('arka','Arka sokaklara gir',null,/^\s*(?:🕶)?\s*Gizli işler\s*›?\s*$/,'Gizli işler');}
+  if(a===1||a===2||a===3){const gi=document.getElementById('gz52');if(gi){const q=x=>gi.querySelector(x),son=q('.gz-haz.son');if(son){const b=q('[data-g="kapat"]');return b?[b,'Arka sokağa dön']:[null];}const b=q('[data-g="is"][data-k="kese"]')||q('[data-g="basla"]');return b?[b,b.dataset.g==='is'?'Kese kapma: ilk işin':'Başla: basılı tut, altın bantta bırak']:[null];}if(window.__tk238f&&window.__tk238f.yorgun())return sekmeDugme('han','Yorgunsun: hana git',null,/dinlen/i,'Bir gece kal, dinlen');const r=sekmeDugme('arka','Arka sokaklara gir',null,/İşler.*kese/i,'Gizli işler: kese kap');if(r&&r[0])return r;return sekmeDugme('arka','Arka sokaklara gir',null,/^\s*(?:🕶)?\s*Gizli işler\s*›?\s*$/,'Gizli işler');}
   if(a===5)return sekmeDugme('arka','Arka sokaklara gir',null,/Dövüş|Gizli işler/,'Dövüş ya da gizli iş');
   if(a===4)return sekmeDugme('arka','Arka sokaklara gir',null,/Tayfa/,'Tayfana adam al');}
  return [null];}
@@ -773,9 +768,9 @@ document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.clos
 
 /* ================= ADIM 238: "TIKLIYORUM AMA OLMUYOR" DÜZELTMESİ =================
    Sorun: üst bildirim (toast) kullanıcı isteğiyle gizlendi. Bir düğme "olmaz" deyince (yorgunsun, paran yetmiyor, önce oda kirala…)
-   oyuncu hiçbir şey görmüyordu; özellikle Gizli işler ekranında Yankesicilik yorgunken sessizce reddediliyordu.
+   oyuncu hiçbir şey görmüyordu; özellikle Gizli işler ekranında işler yorgunken sessizce reddediliyordu.
    · Reddetme/uyarı cümleleri artık ekranın altında küçük, sakin bir balonda 2,5 sn görünür (kırmızı üst bildirim geri gelmez).
-   · Gizli işler ekranında yorgunsan kartın üstüne "😮‍💨 Yorgunsun" yazar; dokununca "Hana git, dinlen" kartı açılır.
+   · Gizli işte yorgunsan "Hana git, dinlen" kartı açılır (oyun_56 çağırır).
    · Handa odasız dinlen: tek gecelik oda (2 akçe) kendiliğinden tutulur, oyuncu takılmaz.
    · Rehber parmağı yorgunken yankesiciliğe değil, hana dinlenmeye götürür. */
 (function(){
@@ -788,7 +783,7 @@ try{const _t=toast;toast=function(m){const r=_t.apply(this,arguments);try{if(m&&
 /* handa odasız dinlen → tek gece oda */
 try{const _k=krlTik;krlTik=function(a,b){try{if(a==='dinlen'&&S.panel==='han'&&!S.aktif&&!(S.kira&&S.kira.bit>S.gun&&S.kira.c===S.sehir)&&S.para>=2){S.para-=2;S.kira={c:S.sehir,bit:S.gun+1,uy:0};}}catch(e){}return _k.apply(this,arguments);};}catch(e){}
 const yorgun=()=>{try{return enerji()<10;}catch(e){return false;}};
-window.__tk238f={balon,yorgun};
+window.__tk238f={balon,yorgun,kart:(a,b)=>kart(a,b)};
 if(typeof document==='undefined'||!document.body)return;
 const css=document.createElement('style');css.textContent=`#tk238{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 84px);transform:translate(-50%,20px);z-index:99990;max-width:88%;background:rgba(20,13,8,.95);color:#f6e7c2;border:1px solid #c99a3c;border-radius:14px;padding:9px 14px;font-size:15px;line-height:1.35;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
 #tk238.g{opacity:1;transform:translate(-50%,0)}#tk238.dl{bottom:auto;top:calc(env(safe-area-inset-top,0px) + 172px)}
@@ -798,15 +793,10 @@ const css=document.createElement('style');css.textContent=`#tk238{position:fixed
 #tk238k h3{margin:0 0 6px;font-size:19px}#tk238k p{font-size:15px;line-height:1.45;margin:6px 0 12px}
 #tk238k button{display:block;width:100%;min-height:46px;margin-top:7px;border-radius:11px;border:1px solid rgba(201,162,39,.5);background:rgba(255,255,255,.06);color:inherit;font:inherit;font-weight:800;font-size:15px}
 #tk238k button.a{background:linear-gradient(160deg,#7a5a1c,#3e2a0c)}`;document.head.appendChild(css);
-/* gizli işler kartına yorgun rozeti */
-function rozet(){const gi=document.getElementById('gi188');if(!gi)return;const c=gi.querySelector('[data-sy="cep"]');if(!c)return;const v=c.querySelector('.tk238y');if(yorgun()){if(!v){c.style.position=c.style.position||'relative';c.insertAdjacentHTML('beforeend','<span class="tk238y">😮‍💨 Yorgunsun</span>');}}else if(v)v.remove();}
-try{new MutationObserver(()=>{try{rozet();}catch(e){}}).observe(document.body,{childList:true,subtree:true});}catch(e){}
-function kart(){if(document.getElementById('tk238k'))return;let e=0;try{e=Math.round(enerji());}catch(x){}const d=document.createElement('div');d.id='tk238k';
- d.innerHTML=`<div class="k"><h3>😮‍💨 Çok yorgunsun</h3><p>Enerjin ${e}/100. Kese kesmek için en az 10 gerekir. Handa bir gece kal, sabah dinç uyanırsın.</p><button class="a" data-tk238="han">🛏 Hana git, dinlen</button><button data-tk238="x">Kapat</button></div>`;document.body.appendChild(d);}
-/* window capture: 185'in document capture'ından önce çalışır */
-window.addEventListener('click',ev=>{try{const b=ev.target.closest&&ev.target.closest('#gi188 [data-sy="cep"],#app button[data-k="cep"][data-t="y85"]');if(!b||!S||!yorgun())return;ev.preventDefault();ev.stopPropagation();kart();}catch(e){}},true);
+function kart(ne,en){if(document.getElementById('tk238k'))return;let e=0;try{e=Math.round(enerji());}catch(x){}const d=document.createElement('div');d.id='tk238k';
+ d.innerHTML=`<div class="k"><h3>😮‍💨 Çok yorgunsun</h3><p>Enerjin ${e}/100. ${ne||'Bu iş'} için en az ${en||10} gerekir. Handa bir gece kal, sabah dinç uyanırsın.</p><button class="a" data-tk238="han">🛏 Hana git, dinlen</button><button data-tk238="x">Kapat</button></div>`;document.body.appendChild(d);}
 document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-tk238]');if(!b)return;ev.preventDefault();ev.stopPropagation();const k=document.getElementById('tk238k');if(k)k.remove();
- if(b.dataset.tk238==='han'){try{if(window.__gi188)window.__gi188.kapat();}catch(e){}try{const o=document.getElementById('sy185');if(o){UI.sy185=null;o.remove();}}catch(e){}try{UI.hanSek=null;S.panel='han';S.mod='sehir';render();window.scrollTo(0,0);}catch(e){}}},true);
+ if(b.dataset.tk238==='han'){try{if(window.__gz52)window.__gz52.kapat();}catch(e){}try{const o=document.getElementById('sy185');if(o){UI.sy185=null;o.remove();}}catch(e){}try{UI.hanSek=null;S.panel='han';S.mod='sehir';render();window.scrollTo(0,0);}catch(e){}}},true);
 })();
 
 /* ================= ADIM 239: DÖVÜŞÇÜ YOLU — 20 NAMLI DÖVÜŞÇÜ + GÜNLÜK TURNUVALAR =================

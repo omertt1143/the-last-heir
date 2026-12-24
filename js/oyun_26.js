@@ -407,38 +407,6 @@ if(hf){window.__hhB=function(){let h=hf.apply(this,arguments);try{if(typeof UI!=
  try{(0,eval)('hanHTML=window.__hhB');}catch(e){}}
 }catch(e){}})();
 
-/* ===== ARKA SOKAK v2: beceriye dayalı yeni mekanikler (kilit refleksi, nöbetçi bakışı) ===== */
-(function(){try{if(typeof document==='undefined'||window.__amg0)return;window.__amg0=1;
-const st=document.createElement('style');st.textContent='#amg{position:fixed;inset:0;z-index:410;background:rgba(0,0,0,.86);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:18px;color:#f3e2b8;text-align:center;touch-action:manipulation}#amg h3{margin:0;font-size:22px}#amg p{margin:0;font-size:14px;opacity:.9;max-width:340px}#amg .ab{position:relative;width:min(88vw,360px);height:38px;border:2px solid #c9a227;border-radius:19px;background:#2a1a0c;overflow:hidden}#amg .az{position:absolute;top:0;bottom:0;background:rgba(80,200,90,.55)}#amg .am{position:absolute;top:-2px;width:6px;bottom:-2px;background:#fff;box-shadow:0 0 8px #fff}#amg .ag{font-size:84px;line-height:1;transition:filter .15s}#amg .ag.bak{filter:drop-shadow(0 0 18px #e33)}#amg .ag.yok{filter:drop-shadow(0 0 18px #3c5);opacity:.75}#amg .al{font-weight:800;font-size:17px;min-height:22px}#amg .as{width:min(88vw,360px);height:8px;border-radius:4px;background:#2a1a0c;overflow:hidden}#amg .as i{display:block;height:100%;background:#c9a227}#amg button{padding:15px 40px;font-size:21px;border-radius:12px;border:2px solid #c9a227;background:#c9a227;color:#2b1a08;font-weight:800}';document.head.appendChild(st);
-let gec=0,acik=0;
-const bitir=(o,msg,cb)=>{o.querySelector('.al').textContent=msg;setTimeout(()=>{o.remove();acik=0;cb();},700);};
-function pin(baslik,ipucu,w,hiz,cb){acik=1;const c=.2+Math.random()*.6;const o=document.createElement('div');o.id='amg';
- o.innerHTML=`<h3>${baslik}</h3><p>${ipucu}</p><div class="ab"><div class="az" style="left:${(c-w/2)*100}%;width:${w*100}%"></div><div class="am"></div></div><button>TIK</button><div class="al"></div>`;
- document.body.appendChild(o);const m=o.querySelector('.am');const t0=performance.now();let p=0,bit=0;
- (function fr(t){if(bit)return;const u=((t-t0)/hiz)%2;p=u<1?u:2-u;m.style.left='calc('+(p*100)+'% - 3px)';requestAnimationFrame(fr);})(t0);
- const son=()=>{if(bit)return;bit=1;const d=Math.abs(p-c),ok=d<=w/2,q=ok?.7+.3*(1-d/(w/2)):0;bitir(o,ok?(q>.9?'Tık! Mükemmel.':'Tık. Pim oturdu.'):'Kaydı…',()=>cb(q));};
- o.querySelector('button').addEventListener('click',son);o.addEventListener('pointerdown',e=>{if(e.target.tagName!=='BUTTON')son();});}
-function bakis(baslik,ipucu,yesil,cb){acik=1;const o=document.createElement('div');o.id='amg';
- o.innerHTML=`<h3>${baslik}</h3><p>${ipucu}</p><div class="ag bak">👁</div><div class="as"><i style="width:100%"></i></div><button>GEÇ!</button><div class="al">Bakıyor… bekle</div>`;
- document.body.appendChild(o);const g=o.querySelector('.ag'),L=o.querySelector('.al'),B=o.querySelector('.as i');
- let yok=false,bit=0,ts=performance.now(),kal=0,faz0=performance.now(),sure=700+Math.random()*500;const LIM=7000;
- function sonra(q,msg){if(bit)return;bit=1;bitir(o,msg,()=>cb(q));}
- (function dongu(t){if(bit)return;const gec_=t-ts;B.style.width=Math.max(0,100-gec_/LIM*100)+'%';
-  if(gec_>=LIM){sonra(0,'Vakit doldu…');return;}
-  if(t-faz0>=sure){yok=!yok;faz0=t;sure=yok?yesil*(.8+Math.random()*.5):600+Math.random()*700;g.className='ag '+(yok?'yok':'bak');g.textContent=yok?'🙈':'👁';L.textContent=yok?'Başını çevirdi — ŞİMDİ!':'Bakıyor… bekle';}
-  requestAnimationFrame(dongu);})(ts);
- const tik=()=>{if(bit)return;if(yok){const kalan=Math.max(0,1-(performance.now()-faz0)/(yesil*1.1));sonra(.6+.4*kalan,'Sıvıştın!');}else sonra(0,'Gördü!');};
- o.querySelector('button').addEventListener('click',tik);o.addEventListener('pointerdown',e=>{if(e.target.tagName!=='BUTTON')tik();});}
-const gec2=(b)=>{gec=1;try{b.click();}catch(e){}gec=0;};
-window.addEventListener('click',ev=>{try{if(gec||acik)return;const b=ev.target&&ev.target.closest&&ev.target.closest('[data-sz],[data-gi]');if(!b||b.disabled)return;
- const z=b.dataset.sz,g=b.dataset.gi;
- /* 2) KAÇAKÇILIK: nöbetçinin bakışı */
- if(z==='kh'&&b.dataset.k==='gizle'){const K=UI.sz186;if(!K||K.faz!=='nokta')return;ev.stopImmediatePropagation();ev.preventDefault();
-  bakis('🙈 Yükü gizle','Muhafız bakarken bekle. Başını çevirince GEÇ! de. Erken davranırsan yakalanırsın.',Math.max(450,900-((S.beceri&&S.beceri.izsurme)||0)*-3),q=>{
-   const N=K.noktalar&&K.noktalar[K.ni];if(q>0){K.supe=0;if(q>.8&&N)N.m='yorgun';}else{K.supe=(K.supe||0)+18;}gec2(b);});return;}
-}catch(e){window.__amgErr=String(e&&e.stack||e).slice(0,240);}},true);
-}catch(e){}})();
-
 /* ===== GRUP C: sahte evrak süreli bakış, kütüphanede eski kayıtlar ===== */
 (function(){try{if(typeof document==='undefined'||window.__grc0)return;window.__grc0=1;
 const st=document.createElement('style');st.textContent='.sev-sure{margin:6px 0;height:8px;border-radius:4px;background:#2a1a0c;overflow:hidden}.sev-sure i{display:block;height:100%;background:#c9a227;transition:width .2s linear}.sev-yz{text-align:center;font-weight:800;color:#e8c25a;font-size:13px}.ekayit{width:100%;margin:8px 0;padding:12px;border-radius:12px;border:1.5px solid rgba(224,179,84,.7);background:rgba(40,26,12,.8);color:#f3e2b8;font:inherit;font-weight:700}';document.head.appendChild(st);
