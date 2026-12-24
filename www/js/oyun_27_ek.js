@@ -99,13 +99,16 @@ window.__sig62=()=>{try{olc();}catch(e){}};let z=0;const sonra=()=>{clearTimeout
 setTimeout(()=>{const _r=render;render=function(){const x=_r.apply(this,arguments);try{if(S&&S.mod==='sehir'&&!S.panel){window.__sig62();sonra();}}catch(e){}return x;};},0);
 window.addEventListener('resize',sonra);if(window.visualViewport)window.visualViewport.addEventListener('resize',sonra);})();
 ;(function __sh284(){try{if(typeof document==='undefined'||window.__sh284)return;window.__sh284=1;
-const st=document.createElement('style');st.textContent='.sh200k,.sh200p,body.sd228 #app .win .sh200k{display:none!important}body.sh200on #app .win .sh200{padding:0 8px;margin:6px 0 10px}body.sd228.sh200on #app .win .sh200 .sh200b{height:var(--sht,clamp(66px,11.6vh,112px))!important;max-height:none!important}body.sh200on #app .win .sh200 .sh200b[data-sd228c]{grid-column:1/-1!important;background-position:center 40%}.p284{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 10px 6px}.p284 button{padding:9px 4px;border-radius:12px;border:1.5px solid rgba(224,179,84,.6);background:rgba(30,18,8,.85);color:#f2dfae;font:inherit;font-size:13px;display:flex;flex-direction:column;align-items:center;gap:2px}.p284 button i{font-style:normal;font-size:20px}.p284 button:active{transform:scale(.97)}';document.head.appendChild(st);
+const st=document.createElement('style');st.textContent='.sh200k,.sh200p,body.sd228 #app .win .sh200k{display:none!important}body.sh200on #app .win .sh200{padding:0 8px;margin:6px 0 10px}body.sd228.sh200on #app .win .sh200 .sh200b{height:var(--sht,clamp(66px,11.6vh,112px))!important;max-height:none!important}body.sh200on #app .win .sh200 .sh200b[data-sd228c]{grid-column:1/-1!important;background-position:center 40%}body.sh200on #app .win .sh200.evv .sh200b[data-sd228c]{grid-column:span 2!important}.p284{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 10px 6px}.p284 button{padding:9px 4px;border-radius:12px;border:1.5px solid rgba(224,179,84,.6);background:rgba(30,18,8,.85);color:#f2dfae;font:inherit;font-size:13px;display:flex;flex-direction:column;align-items:center;gap:2px}.p284 button i{font-style:normal;font-size:20px}.p284 button:active{transform:scale(.97)}';document.head.appendChild(st);
 const gfn=ad=>{try{return (0,eval)('typeof '+ad+'==="function"?'+ad+':null');}catch(e){return null;}};
 const f0=gfn('render');
 if(f0){window.__rTmp284=function(){const r=f0.apply(this,arguments);try{const g=document.querySelector('#app .sh200');
  if(g&&!g.querySelector('[data-b="mulk"]')){const cik=g.querySelector('[data-sd228c]');
   const h='<button class="sh200b" data-b="mulk" style="background-image:linear-gradient(180deg,rgba(10,6,3,.05) 25%,rgba(10,6,3,.88)),url(kart/mekan/hazine.jpg)"><i>🏠</i><b>Mülkler</b><small>ev, banka</small></button>';
-  if(cik)cik.insertAdjacentHTML('beforebegin',h);else g.insertAdjacentHTML('beforeend',h);}}catch(e){}return r;};
+  if(cik)cik.insertAdjacentHTML('beforebegin',h);else g.insertAdjacentHTML('beforeend',h);}
+ /* evin bu şehirdeyse kapısı şehir menüsündedir */
+ const e=S.ev2,var_=g&&g.querySelector('[data-b="evim"]');if(g&&e&&e.c===S.sehir&&!var_){let n=0;try{n=window.__gl159.okunmamis();}catch(x){}const m=g.querySelector('[data-b="mulk"]');
+  if(m){g.classList.add('evv');m.insertAdjacentHTML('afterend','<button class="sh200b" data-b="evim" style="background-image:linear-gradient(180deg,rgba(10,6,3,.05) 25%,rgba(10,6,3,.88)),url(kart/mekan/harem.jpg)"><i>🔑</i><b>Evin</b><small>'+(e.tadilat?'tadilat sürüyor':n?n+' yeni mektup':e.kira?'kiralık ev':'dinlen, aile')+'</small></button>');}}}catch(e){}return r;};
  try{(0,eval)('render=window.__rTmp284');}catch(e){}}
 const B=(k,i,ad)=>`<button data-b="${k}"><i>${i}</i>${ad}</button>`;
 const EKP={pazar:'<div class="p284">'+B('tuccar','🧳','Tüccar')+B('demirci','⚒','Demirci')+B('atolye','🏗','Atölye')+'</div>',mulk:'<div class="p284">'+B('banka','🏦','Banka')+'</div>',lord:'<div class="p284">'+B('m_ibadet','🕌','Ulu Cami')+'</div>'};
@@ -156,7 +159,7 @@ if(pi){const prev=window.__pTmp284||pi;const w=function(k){const h=prev.apply(th
  const keep=KEEP[k]&&tp.content.querySelector(KEEP[k]);
  return (keep?keep.outerHTML:'')+'<div class="m285g">'+M[k].map(t=>{const en=k==='lord'?lordEngel(t):null;return '<button '+t[3]+(en?' class="engel"':'')+'><i>'+t[0]+'</i><b>'+t[1]+'</b><small>'+(en||t[2])+'</small></button>';}).join('')+'</div>';}catch(e){return h;}};
  window.__pTmp284=w;try{(0,eval)('panelIcerik=window.__pTmp284');}catch(e){}
- try{const st=document.createElement('style');st.textContent='.m285g button.engel i,.m285g button.engel b{opacity:.5}.m285g button.engel small{color:#f0c98a!important}.win .note.lordned{margin:6px 0!important;padding:0 12px!important;font-size:13px}';document.head.appendChild(st);}catch(e){}}
+ try{const st=document.createElement('style');st.textContent='.m285g.mlk{grid-template-columns:repeat(3,1fr)!important}.m285g button.engel i,.m285g button.engel b{opacity:.5}.m285g button.engel small{color:#f0c98a!important}.win .note.lordned{margin:6px 0!important;padding:0 12px!important;font-size:13px}';document.head.appendChild(st);}catch(e){}}
 const r0=gfn('render');
 if(r0){window.__rTmp285=function(){window.__cizSay=(window.__cizSay||0)+1;try{for(const k in M)if(S.panel!==k)UI.m285[k]=null;}catch(e){}return r0.apply(this,arguments);};
  try{(0,eval)('render=window.__rTmp285');}catch(e){}}
@@ -180,24 +183,40 @@ const M={
  mulk:[['🔑','Ev kirala','günlük kira','[data-t="ev159"][data-k="kira"]','clk'],['🏠','Ev satın al','kendi evin','[data-t="ev159"][data-k="al"]','clk'],['🌾','Çiftlik','toprak, ürün','[data-k="ciftlik"]','clk'],['🏚','Han','han satın al','[data-a="emAl"][data-k="han"]','clk'],['🏛','Vakıf','hayır eseri','[data-t="mk164"][data-k="vakif"]','clk'],['🏦','Banka','para, borç','[data-b="banka"]','clk']],
  banka:[['📥','Para yatır','mevduat, hesap','[data-k^="mevYatir"],[data-k="bankaAc"]','grp'],['💰','Lorda borç','lordla ilişki','[data-a="borcVer"]','grp'],['📜','İltizam','şehir vergisi','[data-a="iltizam"]','clk']]};
 UI.m286=UI.m286||{};
+/* Mülkler: evin, bu şehirdeki mülklerin, alınabilecek her mülk (fiyatı ve eksiğiyle), vakıf, banka */
+const KISA={maden:'Maden',liman:'Liman payı',hara:'Hara'};
+function mulkMenu(t,h,g){if(UI.mulkSek==='vakif')return h;const geri='<button class="m285b" data-m286="back">‹ Menü</button>',c=S.sehir,e=S.ev2,fm=n=>Math.round(n).toLocaleString('tr-TR'),L=[];
+ const ev=t.querySelector('.evsec'),kart=[...t.querySelectorAll('.emlakkart')];
+ if(g==='ev'&&ev)return geri+ev.outerHTML;if(g==='benim'&&kart.length)return geri+'<div class="sec">'+kart.map(x=>x.outerHTML).join('')+'</div>';
+ const oz=o=>[...o.attributes].filter(a=>a.name.startsWith('data-')).map(a=>a.name+'="'+a.value+'"').join(' ');
+ const al=(sec,i,ad,alt,f)=>{const o=typeof sec==='string'?t.querySelector(sec):sec;if(!o)return;const en=S.aktif?'Yoldayken alınmaz':o.disabled?fm(Math.max(1,f-S.para))+' akçe eksik':'';L.push([en?'data-m286yok="'+ad+': '+fm(f)+' akçe gerek, '+en+'."':oz(o),i,ad,alt,!!en]);};
+ if(!e){al('[data-t="ev159"][data-k="kira"]','🔑','Ev kirala','günde 4 akçe',28);al('[data-t="ev159"][data-k="al"]','🏠','Ev satın al','3.000 akçe',3000);}
+ else if(e.c===c)L.push(['data-b="evim"','🔑','Evine gir',e.kira?'kiralık · '+e.oda+' oda':e.oda+' oda']);
+ else L.push(['data-m286="ev"','🏠','Evin',CITIES[e.c].ad+' · taşın']);
+ if(kart.length)L.push(['data-m286="benim"','🧾','Mülklerin',kart.length+' mülk · yönet']);
+ t.querySelectorAll('[data-a="emAl"]').forEach(o=>{const k=o.dataset.k,T=EMLAK_TUR[k],f=emlakBedel(k,c);al(o,T.i,KISA[k]||T.ad,fm(f)+' akçe',f);});
+ L.push(['data-a="krl" data-t="mk164" data-k="vakif"','🏛','Vakıf','hayır eseri'],['data-b="banka"','🏦','Banka','para, borç']);
+ return '<div class="m285g mlk">'+L.map(x=>'<button '+x[0]+(x[4]?' class="engel"':'')+'><i>'+x[1]+'</i><b>'+x[2]+'</b><small>'+x[3]+'</small></button>').join('')+'</div>';}
+document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-m286yok]');if(!b)return;ev.stopPropagation();ev.preventDefault();toast(b.dataset.m286yok);},true);
 const pi=gfn('panelIcerik');
 if(pi){const prev=window.__pTmp284||pi;const w=function(k){const h=prev.apply(this,arguments);try{if(!M[k]||typeof h!=='string')return h;
  const tp=document.createElement('template');tp.innerHTML=h;
  const tp0=tp.content.cloneNode(true);
  tp.content.querySelectorAll('.p284').forEach(e=>e.remove());
  const g=UI.m286[k];
+ if(k==='mulk')return mulkMenu(tp0,tp.innerHTML,g);
  if(g!=null&&M[k][g]&&M[k][g][4]==='grp'){const bs=[...tp.content.querySelectorAll(M[k][g][3])];
   return '<button class="m285b" data-m286="back">‹ Menü</button><div class="chips m286c">'+bs.map(b=>{b.classList.remove('sd228x');return b.outerHTML}).join('')+'</div>';}
  const tx=k==='banka'?tp.content.querySelector('.tx'):null;
  return (tx?tx.outerHTML:'')+'<div class="m285g">'+M[k].map((t,i)=>{const o=tp0.querySelector(t[3]);if(!o)return '';const at=t[4]==='clk'?[...o.attributes].filter(a=>a.name.startsWith('data-')).map(a=>a.name+'="'+a.value+'"').join(' '):'data-m286="'+i+'"';return '<button '+at+'><i>'+t[0]+'</i><b>'+t[1]+'</b><small>'+t[2]+'</small></button>';}).join('')+'</div>';}catch(e){return h;}};
  window.__pTmp284=w;try{(0,eval)('panelIcerik=window.__pTmp284');}catch(e){}}
 const r0=gfn('render');
-if(r0){window.__rTmp286=function(){try{for(const k in M)if(S.panel!==k)UI.m286[k]=null;}catch(e){}return r0.apply(this,arguments);};
+if(r0){window.__rTmp286=function(){try{if(S.panel!=='mulk'&&UI.mulkSek)UI.mulkSek=null;for(const k in M)if(S.panel!==k)UI.m286[k]=null;}catch(e){}return r0.apply(this,arguments);};
  try{(0,eval)('render=window.__rTmp286');}catch(e){}}
 document.addEventListener('click',function(ev){try{const b=ev.target.closest&&ev.target.closest('[data-m286]');if(!b||!M[S.panel])return;const k=S.panel,v=b.dataset.m286;
  ev.stopPropagation();ev.preventDefault();
  if(v==='back'){UI.m286[k]=null;render();return;}
- UI.m286[k]=+v;render();}catch(e){}},true);
+ UI.m286[k]=isNaN(+v)?v:+v;render();}catch(e){}},true);
 }catch(e){}})();
 ;(function __bz287(){try{if(typeof document==='undefined'||window.__bz287)return;window.__bz287=1;const st=document.createElement('style');st.textContent='#harFab,.harhud #harFab,body.harHareket .harhud button#harFab{display:none!important}';document.head.appendChild(st);}catch(e){}})();
 ;(function __mn288(){try{if(typeof document==='undefined'||window.__mn288)return;window.__mn288=1;
