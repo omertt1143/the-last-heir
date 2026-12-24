@@ -291,7 +291,7 @@ bagla('koySec',f=>function(k){if(k!=='yagma')return f.apply(this,arguments);cons
  return `Köy alevler içinde kaldı. ${n} ${MALLAR[g]?MALLAR[g].ad.toLowerCase():'mal'} ve ${p} akçe topladın. ${CITIES[c].ad} lordu ve halkı bunu unutmayacak; ${CITIES[c].ad} pazarında ${MALLAR[g]?MALLAR[g].ad.toLowerCase():'mal'} kıtlığı başladı.`;});
 
 /* ---------- 3) YOLDAŞ İSTEKLERİ ---------- */
-function yoldasAy(){const Y=S.yoldas||[];if(!Y.length||R()>.35)return;const y=Y[Math.floor(R()*Y.length)];y.sad=y.sad==null?60:y.sad;
+function yoldasAy(){const Y=(S.yoldas||[]).filter(y=>!y.ozel);if(!Y.length||R()>.35)return;const y=Y[Math.floor(R()*Y.length)];y.sad=y.sad==null?60:y.sad;
  const L=mulk();const tipler=['ucret','ucret','ayril','evlen'];if(L.length)tipler.push('timar');if(y.sad<35)tipler.push('ayril','ayril');
  kartEkle({tip:'yoldas',y:y.ad,k:tipler[Math.floor(R()*tipler.length)],gun:S.gun});}
 function yoldasHTML(c){const y=(S.yoldas||[]).find(x=>x.ad===c.y);if(!y)return null;const u=Math.max(1,Math.round((y.ucret||1)*30));

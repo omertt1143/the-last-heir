@@ -715,7 +715,7 @@ const mz=y=>{if(y.mz237)return y.mz237;let h=7;for(const c of String(y.ad||''))h
 const K=()=>{const k=S.kim237=S.kim237||{};return k;};
 const anah=(a,b)=>[a.ad,b.ad].sort().join('|');
 const zit=(a,b)=>ZIT.some(([x,y])=>(mz(a)===x&&mz(b)===y)||(mz(a)===y&&mz(b)===x));
-function ciftler(){const L=(S.yoldas||[]).filter(y=>y&&y.ad&&!y.cocuk);const o=[];for(let i=0;i<L.length;i++)for(let j=i+1;j<L.length;j++)o.push([L[i],L[j]]);return o;}
+function ciftler(){const L=(S.yoldas||[]).filter(y=>y&&y.ad&&!y.cocuk&&!y.ozel);const o=[];for(let i=0;i<L.length;i++)for(let j=i+1;j<L.length;j++)o.push([L[i],L[j]]);return o;}
 let KART=null;
 function haftalik(){const k=K();for(const [a,b] of ciftler()){const s=anah(a,b);let v=k[s]||0;v+=zit(a,b)?-8:2;v+=Math.round((R()-.5)*6);if(mz(a)===mz(b))v+=2;k[s]=cl(v,-100,100);
  if(k[s]<=-90){ayril(a,b);continue;}

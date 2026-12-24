@@ -85,7 +85,7 @@ N.ekle('salgin',{ana:1,oran:100,bas:'ip',sart:yok,kur:function(){var v=iki();v.k
  }});
 
 /* ---- Adını kullanan biri ---- */
-N.ekle('sahte',{oran:80,bas:'borc',sart:function(){return S.gun>=30&&nam()>=1;},kur:function(){var v=iki();v.tuc=ad();v.sahte=ad(v.c2);v.ana=ad(v.c2,'k');return v;},ipucu:{koy:['Yola çık, {a2} yakınındaki köyü ara','Orada sana minnettarlar. Neden, bilmiyorsun.'],yuz:['{s2} hana uğra','{ben} orada bir masada oturuyormuş. Yani o.'],dava:['Hana uğra','{sahte} haber yollamış.']},
+N.ekle('sahte',{oran:80,bas:'borc',sart:function(){return S.gun>=30&&nam()>=1&&S.cins!=='kadin';},kur:function(){var v=iki();v.tuc=ad();v.sahte=ad(v.c2);v.ana=ad(v.c2,'k');return v;},ipucu:{koy:['Yola çık, {a2} yakınındaki köyü ara','Orada sana minnettarlar. Neden, bilmiyorsun.'],yuz:['{s2} hana uğra','{ben} orada bir masada oturuyormuş. Yani o.'],dava:['Hana uğra','{sahte} haber yollamış.']},
  d:{
  borc:{yer:'pazar',davet:'Bir tüccar seni görünce tezgâhını bırakıp koştu, elinde uzun bir liste var.',kim:'{tuc}|Alacaklı tüccar',tip:'tuccar',yas:50,a:{
   bas:['Listeyi burnuna dayadı.','{ben}! Nihayet! On iki battaniye, dört çuval un, bir de çocuk ayakkabısı! “Parasını sonra yollarım” dedin, yemin ettin, imza attın! (İmza seninkine hiç benzemiyor.)',[['Bu ben değilim.','degil'],['Çocuk ayakkabısı mı?','ayak'],['(Borcu öde. 60 akçe)','ode','60']]],
@@ -117,7 +117,7 @@ N.ekle('sahte',{oran:80,bas:'borc',sart:function(){return S.gun>=30&&nam()>=1;},
  }});
 
 /* ---- Üstünde adın yazan mezar taşı ---- */
-N.ekle('mezar',{oran:80,bas:'tas',sart:function(){return S.gun>=20;},kur:function(){var v=iki();v.usta=ad();v.ana=ad(v.c2,'k');v.gunu=S.gun+40;return v;},ipucu:{kim:['{s2} pazara uğra','Taşın parasını veren kadın orada.'],gun:['Yola çık, taştaki gün geldi','Bakalım kim ölecek.']},
+N.ekle('mezar',{oran:80,bas:'tas',sart:function(){return S.gun>=20&&S.cins!=='kadin';},kur:function(){var v=iki();v.usta=ad();v.ana=ad(v.c2,'k');v.gunu=S.gun+40;return v;},ipucu:{kim:['{s2} pazara uğra','Taşın parasını veren kadın orada.'],gun:['Yola çık, taştaki gün geldi','Bakalım kim ölecek.']},
  d:{
  tas:{yer:'pazar',davet:'Taşçının dükkânında yeni bitmiş bir mezar taşı duruyor. Üstünde senin adın yazıyor.',kim:'{usta}|Taşçı',tip:'tuccar',yas:57,a:{
   bas:['Adın, altında bir gün. Hesapladın: kırk gün sonrası.','Beğendin mi? Lale motifi benden. Parası ödendi, teslimi kırk gün sonra. ... Ne oldu, rengin attı? Tanıdığın mıydı?',[['Bu benim adım.','benim'],['Kim ısmarladı?','kim'],['Laleyi biraz eğri kesmişsin.','lale']]],

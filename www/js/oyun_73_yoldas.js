@@ -2,6 +2,7 @@
    İşe alırken konuşulur ("al"), sonra bağ (0-100) arttıkça bölümler açılır (b1…b4). Uzun süre konuşulmazsa küserler ("kus"), savaştan sonra söyleyecekleri olur (zafer/yenik).
    Kişilik uzmanlığa bağlıdır (K): aynı uzmanlıktan ikinci kişi aynı hikâyeyi anlatmaz (S.yl73.s), ona ortak sohbetler (ORTAK) kalır. Görülen metin bir daha çıkmaz (gor).
    Bölüm biçimi: {anahtar:[anlatım, söz, [[cevap, anahtar, para, şart(v)]…], etki]} · etki: bag, al (işe alma; çarpan), git, v (hatırlanacaklar), zincir (sır hikâyesi), k (beceri), para.
+   Parayla tutulmayan dört özel yoldaş (oyun_72_yoldas.js, y.ozel) buraya girmez.
    Açılan yerler: handa "Yoldaş arayanlar", Karakter › Yoldaşlar › Konuş, yolda kamp gecesi, hana girince haber kartı. */
 (function(){
 'use strict';
@@ -184,11 +185,11 @@ var ORTAK=[
 var ST=function(){var s=S.yl73=S.yl73||{};s.k=s.k||{};s.s=s.s||{};s.gor=s.gor||{};return s;};
 var kayit=function(ad){var s=ST();return s.k[ad]=s.k[ad]||{bag:0,b:0,son:S.gun,v:{}};};
 var bul=function(ad){return (S.yoldas||[]).find(function(y){return y.ad===ad;});};
-var hikayeli=function(y){var s=ST();if(!KIM[y.uzm]||y.es||y.cocuk)return false;if(!s.s[y.uzm])s.s[y.uzm]=y.ad;return s.s[y.uzm]===y.ad;};
+var hikayeli=function(y){var s=ST();if(!KIM[y.uzm]||y.es||y.cocuk||y.ozel)return false;if(!s.s[y.uzm])s.s[y.uzm]=y.ad;return s.s[y.uzm]===y.ad;};
 var BAG=['Yeni tanıştınız','Alıştı sana','Yakın','Dost','Kardeş gibi'],derece=function(b){return b>=80?4:b>=55?3:b>=30?2:b>=10?1:0;};
 var bagi=function(y){var k=kayit(y.ad);return Math.max(0,k.bag-Math.floor(Math.max(0,S.gun-k.son-20)/12));};
 /* sıradaki konuşma: küslük, bölüm, savaş sonrası, kısa sohbet, ortak sohbet */
-function sirada(y){if(y.es)return null;var k=kayit(y.ad),h=hikayeli(y),K=KIM[y.uzm],g=ST().gor,e=function(x){return y.uzm+'.'+x;};
+function sirada(y){if(y.es||y.ozel)return null;/* özel yoldaşların (oyun_72_yoldas) sözü kendi hikâyesindedir */var k=kayit(y.ad),h=hikayeli(y),K=KIM[y.uzm],g=ST().gor,e=function(x){return y.uzm+'.'+x;};
   if(h&&S.gun-k.son>=20&&!g[e('kus')]&&k.b>0)return ['kus',K.kus];
   if(h&&k.b<4&&k.bag>=ESIK[k.b]&&S.gun-(k.bg==null?-99:k.bg)>=6)return ['b'+(k.b+1),K['b'+(k.b+1)]];
   if(h&&k.sv&&!g[e(k.sv)])return [k.sv,K[k.sv]];
@@ -200,8 +201,8 @@ var OR=function(B){var y=1,k;for(k in B)if(B[k][3]&&B[k][3].al&&B[k][3].al<1)y=B
 var metin=function(t,a){return String(t||'').replace(/\{f\}/g,a.p||0).replace(/\{y\}/g,a.b==='al'?fiyatY(a,OR(KIM[a.u].al)):0).replace(/\{ben\}/g,S.ad).replace(/\{ad\}/g,a.ad);};
 function secim(x,a){var v=a.b==='al'?{}:kayit(a.ad).v;return (x[2]||[]).filter(function(s){return !s[3]||s[3](v);}).map(function(s){var p=s[2]==='f'?a.p:s[2]==='y'?fiyatY(a,OR(KIM[a.u].al)):+s[2]||0;return [(/^[▶⚔(]/.test(s[0])?'':'💬 ')+metin(s[0],a),s[1],p&&S.para<p?'paran yok':''];});}
 function etki(e,a){var chg=[];if(!e)return chg;var y=bul(a.ad);
-  if(e.al){var p=fiyatY(a,e.al);if(S.para<p||y||S.yoldas.length>=3+(window.__bcV?window.__bcV('Yoldaşlık'):0))return chg;S.para-=p;y={ad:a.ad,uzm:a.u,ucret:a.uc};if(KIM[a.u].cins)y.cins=KIM[a.u].cins;S.yoldas.push(y);hikayeli(y);kayit(a.ad).son=S.gun;chg.push(['🤝 Yoldaşın oldu',true]);try{gunlukYaz(a.ad+' yoldaşın oldu.');}catch(x){}}
-  if(y){var k=kayit(a.ad),n0=derece(k.bag);k.bag=cl(bagi(y)+(e.bag||0),0,100);k.son=S.gun;if(e.v)Object.assign(k.v,e.v);if(e.bag)chg.push(['💛 Bağ +'+e.bag,true]);y.sad=Math.max(y.sad==null?60:y.sad,cl(45+k.bag/2,0,100));y.xp=(y.xp||0)+4;try{yoldasSeviye(y,true);}catch(x){}
+  if(e.al){var p=fiyatY(a,e.al);if(S.para<p||y||S.yoldas.length>=3+(window.__bcV?window.__bcV('Yoldaşlık'):0))return chg;S.para-=p;y={ad:a.ad,uzm:a.u,ucret:a.uc};if(KIM[a.u].cins)y.cins=KIM[a.u].cins;y.p={tip:KIM[a.u].tip,kul:a.kul,seed:'yl'+a.ad,yas:KIM[a.u].yas};S.yoldas.push(y);hikayeli(y);kayit(a.ad).son=S.gun;chg.push(['🤝 Yoldaşın oldu',true]);try{gunlukYaz(a.ad+' yoldaşın oldu.');}catch(x){}}
+  if(y){var k=kayit(a.ad),n0=derece(k.bag);k.bag=cl(bagi(y)+(e.bag||0),0,100);k.son=S.gun;if(e.v)Object.assign(k.v,e.v);if(e.bag)chg.push(['💛 Bağ +'+e.bag,true]);y.sad=Math.max(y.sad==null?60:y.sad,cl(45+k.bag/2,0,100));y.xp=(y.xp||0)+4;/* gönül defteri (oyun_71_gonul) aynı yakınlığı okur */try{var gd=window.__gd71;if(gd&&e.bag){gd.yaz('y:'+y.ad,e.al?'Handa seninle gelmeyi kabul etti.':'Baş başa oturup konuştunuz.',e.bag);gd.G().sn['y:'+y.ad]=y.sad;}}catch(x){}try{yoldasSeviye(y,true);}catch(x){}
     if(derece(k.bag)>n0){chg.push(['🤝 '+BAG[derece(k.bag)],true]);if(derece(k.bag)>=3&&!k.uc&&y.ucret){k.uc=1;y.ucret=Math.round(y.ucret*50)/100;chg.push(['Artık yarı ücret alıyor',true]);}}}
   if(e.k)Object.keys(e.k).forEach(function(b){kazan(b,e.k[b]);});if(e.para)S.para=Math.max(0,S.para+e.para);
   if(e.zincir&&window.__zn67&&window.__zn67.ZN[e.zincir]&&!window.__zn67.D()[e.zincir]){window.__zn67.basla(e.zincir);var z=window.__zn67.D()[e.zincir];z.v.yad=a.ad;z.v.ykul=a.kul;z.v.yu=a.u;chg.push(['📖 Yeni hikâye',true]);}
@@ -218,12 +219,12 @@ function ac(ad,yol){var y=bul(ad),q=y&&sirada(y);if(!q)return false;var k=kayit(
 function isAl(i){var c=S.sehir,a=yoldasAday(c)[i];if(!a||!KIM[a.uzm]||bul(a.ad)||S.para<Math.min(a.bedel,1e9)*.5)return false;ST();var s=S.yl73;/* bu kişiyle daha önce konuşulup ayrıldıysa ya da hikâyesi başkasında ise sözü uzatma */
   if(s.gor['al.'+a.uzm])return false;s.gor['al.'+a.uzm]=1;s.ac={ad:a.ad,u:a.uzm,b:'al',p:a.bedel,uc:a.ucret,kul:kulB()};kayit(a.ad).kul=kulB();O.olayBaslat(E,false);return true;}
 /* savaştan sonra söyleyecekleri olur */
-{var _sb=savasBitir;savasBitir=function(s){var sv=S.savas,once=sv&&sv.bitti,r=_sb.apply(this,arguments);try{if(sv&&!once&&!sv.ogr&&(S.yoldas||[]).length)S.yoldas.forEach(function(y){if(!y.es)kayit(y.ad).sv=s==='zafer'?'zafer':'yenik';});}catch(e){}return r;};}
+{var _sb=savasBitir;savasBitir=function(s){var sv=S.savas,once=sv&&sv.bitti,r=_sb.apply(this,arguments);try{if(sv&&!once&&!sv.ogr&&(S.yoldas||[]).length)S.yoldas.forEach(function(y){if(!y.es&&!y.ozel)kayit(y.ad).sv=s==='zafer'?'zafer':'yenik';});}catch(e){}return r;};}
 /* kamp gecesi: bazen asker değil yoldaş gelir */
 if(window.__rs65){var _ks=window.__rs65.kampSohbet;window.__rs65.kampSohbet=function(a){try{if(a&&!S.olay161&&!S.enc&&!S.dv67&&R()<.5){var L=(S.yoldas||[]).filter(function(y){return !y.es&&S.gun-kayit(y.ad).son>=3&&sirada(y);});if(L.length){a.durdu=true;return ac(L[Math.floor(R()*L.length)].ad,true);}}}catch(e){if(window.console)console.error('yl73 kamp',e);}return _ks.apply(this,arguments);};}
 window.__yl73={KIM:KIM,ORTAK:ORTAK,ST:ST,kayit:kayit,sirada:sirada,ac:ac,isAl:isAl,bagi:bagi,derece:derece,BAG:BAG,E:E,bolum:bolum};
 /* Karakter › Yoldaşlar: konuş düğmesi */
-{var _yp=yoldasPanelHTML;yoldasPanelHTML=function(){var h=_yp.apply(this,arguments);try{(S.yoldas||[]).forEach(function(y){if(y.es)return;var k=kayit(y.ad),q=sirada(y),bugun=k.son===S.gun&&k.kn===S.gun,A=esc(y.ad),i=h.indexOf('<span>'+A+' · ');if(i<0)return;var j=h.indexOf('</p>',i);if(j<0)return;
+{var _yp=yoldasPanelHTML;yoldasPanelHTML=function(){var h=_yp.apply(this,arguments);try{(S.yoldas||[]).forEach(function(y){if(y.es||y.ozel)return;var k=kayit(y.ad),q=sirada(y),bugun=k.son===S.gun&&k.kn===S.gun,A=esc(y.ad),i=h.indexOf('<span>'+A+' · ');if(i<0)return;var j=h.indexOf('</p>',i);if(j<0)return;
   h=h.slice(0,j+4)+'<button class="yl73" data-yl73="'+A+'" '+(q&&!bugun?'':'disabled')+'>💬 '+(bugun?'Bugün konuştunuz':q?'Konuş':'Şimdilik sözü yok')+'<small>'+BAG[derece(bagi(y))]+' · '+bagi(y)+'/100'+(q&&/^b\d/.test(q[0])?' · anlatacağı var':q&&q[0]==='kus'?' · kırgın':'')+'</small></button>'+h.slice(j+4);});}catch(e){if(window.console)console.error('yl73 panel',e);}return h;};}
 if(typeof document==='undefined'||!document.body||!document.head)return;
 document.addEventListener('click',function(ev){try{if(!S||S.ekran!=='oyun')return;var t=ev.target,b=t.closest&&t.closest('[data-yl73]');
