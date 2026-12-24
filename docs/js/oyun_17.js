@@ -375,7 +375,7 @@ if(document.body)document.addEventListener('click',ev=>{const t=ev.target;if(!t|
  const g=t.closest('[data-np]');if(g&&S&&S.mod==='dunya'){ev.stopImmediatePropagation();ev.preventDefault();kartAc(g.dataset.np);return;}
  const b=t.closest('[data-np2]');if(b){ev.stopImmediatePropagation();ev.preventDefault();const k=b.dataset.np2,D=N();
   if(k==='kapat'){kapat();if(t.id==='np169k')kapat();return;}
-  if(k==='git'){kapat();S.hedef=b.dataset.c;S.hedefYer=null;kaydet();render();return;}
+  if(k==='git'){kapat();window.__git25(b.dataset.c);return;}
   if(k==='kervan'){const p=D.kv.find(x=>x.id===b.dataset.id);kapat();if(!p)return;D.gor[p.id]=S.gun;try{kazan('hitabet',3);}catch(e){}
    let hb='';try{hb=dedikoduUret();}catch(e){}sonuc(`Kervancı ${ekle(CITIES[p.to].ad,'ye')} ${p.yuk} götürdüklerini anlattı. ${hb?'Yolda duyduklarını da anlattı: '+hb:''}`);return;}
   if(k==='selam'){const p=D.or.find(x=>x.id===b.dataset.id);kapat();if(!p)return;D.gor[p.id]=S.gun;try{S.lordIliski=S.lordIliski||{};S.lordIliski[p.ev]=Math.min(100,(S.lordIliski[p.ev]||0)+2);kazan('hitabet',2);}catch(e){}

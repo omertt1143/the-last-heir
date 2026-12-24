@@ -287,7 +287,7 @@ document.addEventListener('click',ev=>{
   if(k==='git'&&UI.nokta218){const N=UI.nokta218;el('sd218p',null);noktayaGit(N.x,N.y);return;}
   if(k==='iptal'){UI.nokta218=null;el('sd218p',null);render();return;}
   if(k==='bekle'){try{gunIsle();}catch(e){}tst('⏳ Bir gün ordugâhta bekledin.');try{kaydet();}catch(e){}render();return;}
-  if(k==='sehir'&&S.poz218){S.hedef=enYakin(S.poz218.x,S.poz218.y);render();return;}
+  if(k==='sehir'&&S.poz218){window.__git25(enYakin(S.poz218.x,S.poz218.y));return;}
   return;}
  /* yoldayken başka hedefe dokun: dur ve yön değiştir */
  try{if(S&&S.ekran==='oyun'&&S.mod==='dunya'&&S.aktif&&S.aktif.tur==='yol'&&!S.enc&&!S.savas){const h=ev.target.closest&&ev.target.closest('.harkap [data-c],.harkap [data-y]');if(h){dur();}}}catch(e){}

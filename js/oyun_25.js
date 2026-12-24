@@ -15,6 +15,11 @@ try{const _d=dunyaHTML;dunyaHTML=function(){let h=_d.apply(this,arguments);try{i
   const i=h.indexOf('data-a="yolaCik"');if(i>=0){const j=h.indexOf('</button>',i);if(j>0)return h.slice(0,j+9)+ek+h.slice(j+9);}
   const k=h.indexOf('<span id="yolPanel"></span>');if(k>=0)return h.slice(0,k)+ek+h.slice(k);
  }catch(e){}return h;};}catch(e){}
+/* sade haritada "yola çık" düğmesi gizlidir: "şuraya git" diyen her düğme bunu çağırır ve hemen yola çıkarır */
+window.__git25=c=>{if(!S||S.aktif||S.enc||S.savas||!CITIES[c]||(c===S.sehir&&!S.poz218)){try{render();}catch(e){}return;}
+ S.hedef=c;S.hedefYer=null;UI.nokta218=null;UI.erzakUyari=null;try{yolaBasla(false);}catch(e){}if(!S.aktif){try{kaydet();}catch(e){}render();}};
+/* yola çıkılamıyorsa sebebi hep görünür: para yetmezse yazar, erzak uyarısı kapalı kartı açar */
+try{const _yb=yolaBasla;yolaBasla=function(){const h=S.hedefYer||S.hedef,x=_yb.apply(this,arguments);try{if(!S.aktif&&h){if(UI.erzakUyari){if(UI.harSheetMan!=null){UI.harSheetMan=null;render();}}else{const g=yolBilgi(h).gider;if(S.para<g)toast(`💰 Yol gideri ${g} akçe, paran yetmiyor.`);}}}catch(e){}return x;};}catch(e){}
 const st=document.createElement('style');st.textContent=`
 .cv240{margin:6px 0 2px}.cv240>small{display:block;color:var(--muted);font-size:12px;margin-bottom:4px}
 .cv240l{display:grid;grid-template-columns:1fr 1fr;gap:5px}.cv240l .chip{margin:0;text-align:left;font-size:12.5px;line-height:1.2;padding:6px 8px}

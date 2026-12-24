@@ -34,5 +34,16 @@ with sync_playwright() as p:
     W(400);r=pg.evaluate("()=>{const G=__glHarita,c=G.sehirler.find(c=>c.id==='edirne');G.dokun(c.x*G.cam.z+G.cam.x,c.y*G.cam.z+G.cam.y);clearInterval(TICK);return [S.aktif&&S.aktif.to,S.aktif&&S.aktif.yer];}");ol('başka şehre yön değişiyor',r[0]=='edirne',r)
     # kervan şehirden uzaktayken kart yine açılır
     pg.evaluate("()=>{S.aktif=null;S.poz218=null;S.hedef=null;}");W(400);r=pg.evaluate("()=>{"+U+"G.cam.z=8;G.cam.x=200-c.x*8;G.cam.y=300-c.y*8;const u=Object.values(G.birimler)[0];u.spr.x=c.x+11;u.spr.y=c.y-11;G.dokun((c.x+11)*8+G.cam.x,(c.y-11)*8+G.cam.y);clearInterval(TICK);return !!document.querySelector('#np169k');}");ol('uzaktaki kervanın kartı açılıyor',r)
+    SIF="S.aktif=null;S.enc=null;S.poz218=null;S.hedef=null;S.hedefYer=null;UI.erzakUyari=null;S.sehir='kefe';S.mod='dunya';S.para=5000;S.ordu={};const e=document.querySelector('#np169k');if(e)e.remove();render();clearInterval(TICK);"
+    DUR="()=>{const r={to:S.aktif&&S.aktif.to,uyari:!!UI.erzakUyari,yazi:document.body.innerText.includes('Erzakın yetmiyor')};clearInterval(TICK);return r;}"
+    KV="()=>{"+SIF+"const D=__yh169.N(),k=D.kv[0];k.from='istanbul';k.to='edirne';k.t=0;k.p=0;__yh169.kartAc(k.id);return !!document.querySelector('[data-np2=git]');}"
+    print('  kart düğmesi',pg.evaluate(KV));c=pg.evaluate("document.querySelector('[data-np2=git]').dataset.c");pg.click('[data-np2=git]');W(300);r=pg.evaluate(DUR);ol('karttaki düğme yola çıkarıyor',r['to']==c,[c,r])
+    pg.evaluate(KV);pg.evaluate("()=>{S.ordu={azap:49};orduSay();UI.harSheetMan=0;S.stok=S.stok||{};}");pg.click('[data-np2=git]');W(500);r=pg.evaluate(DUR);ol('erzak azsa uyarı görünüyor',r['to']==c or r['yazi'],r)
+    p1=pg.evaluate("S.para");pg.evaluate("document.querySelector('[data-a=erzakYol]').click()");W(400);r=pg.evaluate(DUR);ol('erzak alınca yola çıkıyor',r['to']==c,[r,p1,pg.evaluate("S.para")])
+    pg.evaluate(KV);pg.evaluate("()=>{S.para=0;}");pg.click('[data-np2=git]');W(200);ol('para yoksa sebebi yazıyor',pg.evaluate("!S.aktif&&document.body.innerText.includes('paran yetmiyor')"))
+    pg.evaluate("()=>{"+SIF+"S.poz218={x:CITIES.kefe.x+3,y:CITIES.kefe.y-3};render();}");W(400);v=pg.locator('[data-sd=sehir]');print('  ordugâh düğmesi',v.count());
+    if v.count():pg.evaluate("document.querySelector('[data-sd=sehir]').click()");W(200);ol('ordugâhtan şehre git',bool(pg.evaluate(DUR)['to']),pg.evaluate("S.aktif&&S.aktif.to"))
+    pg.evaluate("()=>{"+SIF+"__hs198.araAc();}");W(300);pg.evaluate("()=>{const i=document.querySelector('#hs198a');i.value='ista';i.dispatchEvent(new Event('input',{bubbles:true}));}");W(300);n=pg.evaluate("document.querySelectorAll('#hs198 [data-c]').length");print('  arama listesi',n)
+    if n:pg.evaluate("document.querySelector('#hs198 [data-c]').click()");W(400);ol('aramadan şehir seçince yola çıkıyor',bool(pg.evaluate(DUR)['to']),pg.evaluate("S.aktif&&S.aktif.to"))
     b.close()
 print('hatalar',hata[:5]);print('SORUN' if sorun or hata else 'TEMİZ',sorun);sys.exit(1 if sorun or hata else 0)

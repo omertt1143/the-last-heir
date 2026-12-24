@@ -389,7 +389,7 @@ document.addEventListener('click',ev=>{
  if(a==='tanisSec'){yap(()=>tanisSec(+b.dataset.i));return;}
  if(a==='molaSec'){yap(()=>molaSec(b.dataset.k));zamanla();return;}
  if(a==='yerSec'){yap(()=>yerSec(b.dataset.k));zamanla();return;}
- if(a==='erzakYol'){yap(()=>{const U=UI.erzakUyari;if(!U)return null;const m=erzakAl(U.g+2);UI.erzakUyari=null;return m;});return;}
+ if(a==='erzakYol'){yap(()=>{const U=UI.erzakUyari;if(!U)return null;const m=erzakAl(U.g+2);UI.erzakUyari=null;return m;});/* erzak yol için alındı: ardından yola çıkılır */if(!S.aktif&&!UI.erzakUyari&&(S.hedef||S.hedefYer)){S.son=null;yolaBasla(false);}return;}
  if(a==='yolaCikZorla'){yolaBasla(true);return;}
  if(a==='harZoomSet'){UI.harZoom=+b.dataset.z;UI.harOto=false;render();return;}
 
