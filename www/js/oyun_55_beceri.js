@@ -84,6 +84,10 @@ window.__bcSinif=r=>{try{return oranR(r)/oranR();}catch(e){return 1;}};
 window.__bcSur=t=>(1+.02*pas('muhendis'))*(1+.2*v(t?'Topçubaşı':'Mancınıkçı'));
 window.__bcSavas=()=>({men:1+.15*v('Keskin göz'),okh:1/(1+.15*v('Hızlı el')),dol:20*v('Dolu sadak'),zir:1+.2*v('Zırh delen'),dem:1-.08*v('Ordu demircisi'),atl:1-.15*v('Atlı okçu'),bas:1+.15*v('Baskın'),
  hil:1+.15*v('Hilal'),huc:1+.15*v('Hücum'),yar:Math.max(.6,1-.1*v('İlk ok')-.08*v('Kurt kapanı'))});
+/* şehir savunması (oyun_50 → oyun_48): kal bütün askerin, p/o/s sınıfların çarpanı; ötekiler canlı savaştakiyle aynı. dus = düşmanın gücü (moral), az = gelen düşman sayısı */
+window.__bcSavun=()=>{const sk=1+.05*v('Seçkin birlik');return Object.assign(window.__bcSavas(),{kal:(1+.01*pas('taktik'))*(1+.12*v('Yüksek yer'))*(ittifakVar()?1+.1*v('Serdar'):1)*(v('Can feda')>1&&S.asker.moral<40?1.15:1)*sk,p:sinif('p'),o:sinif('o'),s:sinif('s'),
+ dus:Math.max(.7,1-(.65*pas('korku')+10*v('Titreyen saflar'))/165),az:1-.06*v('Pusu kurucu'),moral:10*v('Nutuk'),duvar:1+.15*v('Sağlam sur'),top:1+.2*v('Topçubaşı')});};
+window.__bcSavunSon=z=>{try{if(!z)return;const m=v('Zafer coşkusu');if(m&&orduSay())S.asker.moral=Math.min(100,S.asker.moral+10*m);if(v('Cihangir'))itibarEkle(40*.15*v('Cihangir'));if(v('Destan')&&window.halkGonulEkle)window.halkGonulEkle(S.sehir,2*v('Destan'));kazan('liderlik',12);}catch(e){}};
 const kayipM=window.__bcKayip=()=>{try{let m=(1-.01*pas('hekimlik'))*(1-.08*v('Sahra hekimi'));if(S.kusatma)m*=1-.2*v('Köprücü')-.15*v('Sur nişancısı');const sv=S.savas;if(sv&&sv.cek54)m*=1-.25*v('Düzenli çekiliş');if(sv&&sv.gece54)m*=1-.15*v('Erken uyarı');return Math.max(.25,m);}catch(e){return 1;}};
 
 const al_=ad=>{try{return (0,eval)('typeof '+ad+'==="function"?'+ad+':null');}catch(e){return null;}};
@@ -129,7 +133,7 @@ bagla('savasBitir',f=>function(s){const sv=S.savas,once=sv&&sv.bitti,dz=denizde(
  kazan('liderlik',Math.min(20,6+Math.round(ilk/20)));}}catch(e){hata54(e);}return r;});
 /* düello */
 const OGR=d=>!d||/^ogr/.test(d.tip||'')||d.ogr;
-bagla('duelloBaslat',f=>function(){const r=f.apply(this,arguments);try{const d=S.duello;if(d&&!OGR(d)&&d.kalan!=null&&!d.bc54){d.bc54=1;const m=(1-.1*v('Korkunç nam'))/(1+.02*pas('dovus'));if(m<1)d.kalan=d.gerek=Math.max(2,Math.round(d.kalan*m));}}catch(e){hata54(e);}return r;});
+bagla('duelloBaslat',f=>function(){const r=f.apply(this,arguments);try{const d=S.duello;if(d&&!OGR(d)&&d.kalan!=null&&!d.bc54){d.bc54=1;const m=(1-.1*v('Korkunç nam'))/(1+.02*pas('dovus')),n=v('Ağır darbe');if(m<1||n)d.kalan=d.gerek=Math.max(2,Math.round(d.kalan*Math.min(1,m))-n);}}catch(e){hata54(e);}return r;});
 bagla('duelloTur',f=>function(){try{const d=S.duello;if(d&&!d.bitti&&!OGR(d)){const a=v('Kanlı kılıç'),b=v('İkinci nefes');
  if(a&&!d.kk54&&d.kalan>1&&d.kalan<=d.gerek/2){d.kk54=1;d.kalan=Math.max(1,d.kalan-Math.max(1,Math.round(d.kalan*.2*a)));}
  if(b&&!d.nf54&&d.can>0&&d.can<d.canMax*.3){d.nf54=1;d.can=Math.min(d.canMax,Math.round(d.can+d.canMax*.2*b));toast('İkinci nefes: canın toparlandı.');}}}catch(e){hata54(e);}return f.apply(this,arguments);});
@@ -165,8 +169,8 @@ bagla('kaleMx',f=>function(){const n=v('Korkulu saygı');if(!n)return f.apply(th
 bagla('kusatmaBas',f=>function(){const r=f.apply(this,arguments);try{kusBasi();}catch(e){}return r;});bagla('sehirKusatBas',f=>function(){const r=f.apply(this,arguments);try{kusBasi();}catch(e){}return r;});
 function kusBasi(){const K=S.kusatma;if(K&&!K.bc54){K.bc54=1;if(typeof K.moral==='number')K.moral=Math.max(5,K.moral-10*v('Ateşli ok'));}}
 bagla('kusGun',f=>function(n){try{const h=v('Hızlı kurulum');if(h&&n>=2)n=Math.max(1,Math.round(n*(1-.2*h)));}catch(e){}return f.call(this,n);});
-bagla('kusEylem',f=>function(k){const w=(S.stok&&S.stok.kereste)||0,r=f.apply(this,arguments);try{const d=w-((S.stok&&S.stok.kereste)||0);if(d>0){S.stok.kereste+=Math.round(d*.2*v('Tutumlu marangoz'));if(k==='top'&&S.kusatma)S.kusatma.moral=Math.max(5,S.kusatma.moral-10*v('Şahi top'));}}catch(e){}return r;});
-try{const L=window.__gv42&&window.__gv42.ISLER,g=L&&(L.lagim||L['lağım']);if(g&&g.uygula){const u=g.uygula;g.uygula=function(K){const s=K.sur,r=u.apply(this,arguments);try{const d=s-K.sur,n=v('Lağımcı');if(d>0&&n)K.sur=Math.max(0,Math.round(K.sur-d*.2*n));}catch(e){}return r;};}}catch(e){}
+bagla('kusEylem',f=>function(k){const w=(S.stok&&S.stok.kereste)||0,de0=(S.stok&&S.stok.demir)||0,r=f.apply(this,arguments);try{const d=w-((S.stok&&S.stok.kereste)||0);if(d>0)S.stok.kereste+=Math.round(d*.2*v('Tutumlu marangoz'));/* top keresteyle değil demirle dökülür */if(k==='top'&&S.kusatma&&((S.stok&&S.stok.demir)||0)<de0)S.kusatma.moral=Math.max(5,S.kusatma.moral-10*v('Şahi top'));}catch(e){}return r;});
+/* Lağımcı oyun_46'da, kuşatma kulesinin keresteği oyun_45'te uygulanır */
 /* insanlar */
 bagla('sohbetSec',f=>function(s){const sh=S.sohbet,k=sh&&S.kisiler&&S.kisiler.find(x=>x.id===sh.id),t=k&&k.tanis,g=k&&k.gonul,r=f.apply(this,arguments);try{if(k){if(s==='tanis'&&!t&&k.tanis)k.gonul=Math.min(100,k.gonul+5*v('Bakış'));if(s==='hediye'&&k.gonul>g)k.gonul=Math.min(100,k.gonul+Math.round((k.gonul-g)*.2*v('Hediye bilir')));}}catch(e){}return r;});
 bagla('hanciAc',f=>function(){const c=S.sehir,r=f.apply(this,arguments);try{const n=v('Han dostu');if(n){const q=st(),h=q.t.han||{};if(h.g!==S.gun||h.c!==c)q.t.han={g:S.gun,c,n:0};if(q.t.han.n<n){q.t.han.n++;delete S.hanciGun[c];}}}catch(e){}return r;});

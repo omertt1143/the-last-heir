@@ -49,12 +49,12 @@ const FAD=()=>S.sehir==='roma'?['Sahte bulla','Papanın armasını kendin çiz']
 const IS=[
  {k:'kese',ad:'Kese kapma',kd:0,r:0,ik:'👛',img:'kart/cep/el_kes.jpg',alt:'Kalabalıkta el çabukluğu',para:260,sp:6,ht:5,bc:'gizlilik',
   nasil:[['👆','Birine <b>basılı tut</b>: elin keseye uzanır'],['🗡','Bıçak <b>altın bantta</b> iken bırak'],['🏮','<b>Bekçinin fenerinde</b> sakın kesme']]},
- {k:'yuzuk',ad:'Yüzük oyunu',kd:0,r:0,ik:'💍',img:'kart/cep/barbut_masa.jpg',alt:'Fincanı takip et, ikiye katla',para:0,sp:4,ht:2,bc:'hitabet',
-  nasil:[['💍','Yüzüğün hangi <b>fincanda</b> olduğunu gör'],['👀','Fincanlar karışırken <b>gözünü ayırma</b>'],['💰','Bilince al çık ya da <b>katla</b>']]},
+ {k:'yuzuk',ad:'Yüzük oyunu',kd:0,r:0,ik:'💍',img:'kart/cep/barbut_masa.jpg',alt:'Fincanı takip et, payını büyüt',para:0,sp:4,ht:2,bc:'hitabet',
+  nasil:[['💍','Yüzüğün hangi <b>fincanda</b> olduğunu gör'],['👀','Fincanlar karışırken <b>gözünü ayırma</b>'],['💰','Bilince al çık ya da <b>devam et</b>']]},
  {k:'konak',ad:'Konak soygunu',kd:0,r:1,ik:'🏚',img:'kart/cep/ev_tuccar.jpg',alt:'Karanlıkta sessizce gez',para:620,sp:10,ht:9,bc:'gizlilik',
   nasil:[['🕹','Parmağını <b>sürükle</b>: az çek sessiz, çok çek koşar'],['🏮','<b>Fenere girme</b>, perdeye saklan, mumları söndür'],['😴','Ev sahibini <b>uyandırmadan</b> topla, kapıdan çık']]},
  {k:'kayik',ad:'Kaçak kayığı',kd:1,r:1,ik:'🛶',img:'kart/cep/yol_su.jpg',alt:'Devriye ışıklarını atlat',para:1300,sp:14,ht:9,bc:'denizcilik',
-  nasil:[['👆','<b>Sürükle</b>: kürek çek. <b>Kaldır</b>: yavaşla'],['🔦','Kule ve kadırga <b>ışığından</b> kaç'],['🌾','<b>Sazlığa</b> sokul, kimse görmez']]},
+  nasil:[['👆','<b>Sürükle</b>: kürek çek. <b>Kaldır</b>: yavaşla'],['🔦','<b>Işıktan</b> kaç, <b>sazlığa</b> sokul, kimse görmez'],['🌅','<b>Gün ağarmadan</b> iskeleye var']]},
  {k:'ferman',get ad(){return FAD()[0];},kd:1,r:2,ik:'📜',img:'kart/mekan/kutuphane.jpg',get alt(){return FAD()[1];},para:1700,sp:14,ht:8,bc:'zanaat',
   nasil:[['✒','Parlayan <b>noktadan başla</b>, armayı çiz'],['〰','Çizgiyi parmağınla <b>taşmadan</b> izle'],['⏳','Mum sönmeden <b>bitir</b>, mührü bas']]},
  {k:'baskin',ad:'Çete baskını',kd:1,r:2,ik:'🗡',img:'kart/arka/gece_baskin.jpg',alt:'Rakip çetenin inini bas',para:3200,sp:26,ht:14,bc:'taktik',
@@ -90,7 +90,7 @@ function hub(){try{if(!S||S.aktif||S.duello||S.savas)return;}catch(e){return;}du
  ${KD.map((d,n)=>`<h3>${d[0]} <small>${d[1]}</small></h3><div class="gz-sr s${n}">${IS.filter(i=>i.kd===n).map(kart).join('')}</div>`).join('')}</div>`;}
 
 /* ---- hazırlık ---- */
-function hazirlik(k){dur();O=null;ekran='haz';sec52=k;const i=isB(k),b=ST().lv[k]||0;const kz=k==='yuzuk'?'Bahsin 2, 4, 8… katı':`≈ ${fmt2(taban(k,LV)*pay(k))} akçe`,bk=bekle(k),yor=enj()<ENRJ[k];
+function hazirlik(k){dur();O=null;ekran='haz';sec52=k;const i=isB(k),b=ST().lv[k]||0;const kz=k==='yuzuk'?'Bahsin 10 katına kadar':`≈ ${fmt2(taban(k,LV)*pay(k))} akçe`,bk=bekle(k),yor=enj()<ENRJ[k];
  kutu().innerHTML=`<div class="gz-haz" style="background-image:linear-gradient(180deg,rgba(10,6,3,.15),rgba(10,6,3,.5) 34%,rgba(14,8,4,.97) 60%),url(${i.img})"><header><button class="gz-x" data-g="hub" aria-label="Geri">←</button></header>
  <div class="gz-al"><h2>${i.ik} ${i.ad}</h2><ul>${i.nasil.map(n=>`<li><span>${n[0]}</span><p>${n[1]}</p></li>`).join('')}</ul>
  ${k==='saray'?`<div class="gz-et">Yanına iki şey al</div><div class="gz-tk">${Object.entries(TK).map(([t,a])=>`<button data-g="tk" data-k="${t}" class="${tk.includes(t)?'on':''}"><span>${a[0]}</span><b>${a[1]}</b><small>${a[2]}</small></button>`).join('')}</div>`:''}
@@ -102,7 +102,7 @@ function yorgunMu(k){if(enj()>=ENRJ[k])return false;const f=window.__tk238f;try{
 function basla(k,L){dur();sec52=k;LV=L||LV;if(bekle(k)||!lvAcik(k,LV)||!acikMi(isB(k))||(k==='yuzuk'&&S.para<BAHIS_EN(LV)))return hazirlik(k);if(yorgunMu(k))return hazirlik(k);S.enerji=Math.max(0,enj()-ENRJ[k]);const kz=pay(k),n0=kacinci(k);ST().gs.n[k]=n0+1;ekran='oyun';const i=isB(k);
  kutu().innerHTML=`<div class="gz-oy"><header><b class="gz-ad">${i.ik} ${i.kisa||i.ad}</b><span class="gz-pr"></span><button class="gz-x" data-g="cik" aria-label="Çık">✕</button></header><div class="gz-sh"><canvas></canvas></div><footer class="gz-ft"></footer></div>`;
  cv=el.querySelector('canvas');g=cv.getContext('2d');
- O={k,L:LV,t:0,para:0,taban:Math.round(taban(k,LV)*kz),pr:[],yz:[],tk:tk.slice(),W:0,H:0,ust:1+Math.min(.3,bec(i.bc)/1000*.3),bitti:0};
+ O={k,L:LV,kc:n0,t:0,para:0,taban:Math.round(taban(k,LV)*kz),pr:[],yz:[],tk:tk.slice(),W:0,H:0,ust:1+Math.min(.3,bec(i.bc)/1000*.3),bitti:0};
  const G=OY[k];altCiz();olc();G.kur(O);altCiz();olc();G.boyut&&G.boyut(O);
  const P=e=>{const r=cv.getBoundingClientRect();return [(e.clientX-r.left)*O.W/r.width,(e.clientY-r.top)*O.H/r.height];};
  cv.onpointerdown=e=>{e.preventDefault();if(!O||O.bitti)return;try{cv.setPointerCapture(e.pointerId);}catch(x){}O.pid=e.pointerId;const p=P(e);G.bas&&G.bas(O,p[0],p[1]);};
@@ -123,17 +123,17 @@ function dongu(t){raf=0;if(!O||!el)return;const dt=Math.min(.045,(t-sonT)/1000);
 function kazandi(o,m,oran){if(o.bitti)return;o.zafer=1;o.m=m;o.oran=oran==null?1:oran;o.bitti=.9;ses('coin');}
 function kaybetti(o,m){if(o.bitti)return;o.zafer=0;o.m=m;o.bitti=1.1;o.kizar=.5;sars(o,14);ses('hasar');titre(120);}
 const bm=a=>{try{return window.__bcM?window.__bcM(a):1;}catch(e){return 1;}},yet=k=>k==='kese'?bm('kese')*(1+(window.__bcP?window.__bcP('gizlilik')*.01:0)):k==='konak'||k==='saray'?bm('ev'):k==='yuzuk'?bm('barbut'):1;
-function sonuc(){const o=O,i=isB(o.k),y=yer();dur();ekran='son';const c=[],q=o.L;let p=0,sp=0,h=0;
- if(o.zafer){if(BEK[o.k])(ST().bk=ST().bk||{})[o.k]=gun()+BEK[o.k];p=Math.round(o.para*yet(o.k));sp=Math.round(i.sp*(1+(q-1)*.35)*cl(o.oran,.4,1.3));h=i.ht;S.para+=p;ST().lv[o.k]=Math.max(ST().lv[o.k]||0,o.oran>=.6?q:0);y.saygi+=Math.max(1,Math.round(sp/6));try{kazan(i.bc,4+q*2);}catch(e){}try{window.__sr187.puan(sp);}catch(e){}ses(q>=4||i.kd===2?'zafer':'coin',0);}
+function sonuc(){const o=O,i=isB(o.k),y=yer();dur();ekran='son';const c=[],q=o.L,bos=o.zafer&&!(o.para>0);/* eli boş dönen ne kazanır ne yakalanır */let p=0,sp=0,h=0;
+ if(bos)o.oran=0;else if(o.zafer){if(BEK[o.k])(ST().bk=ST().bk||{})[o.k]=gun()+BEK[o.k];p=Math.round(o.para*yet(o.k));sp=Math.round(i.sp*(1+(q-1)*.35)*cl(o.oran,.4,1.3));h=i.ht;S.para+=p;ST().lv[o.k]=Math.max(ST().lv[o.k]||0,o.oran>=.6?q:0);y.saygi+=Math.max(1,Math.round(sp/6));try{kazan(i.bc,4+q*2);}catch(e){}try{window.__sr187.puan(sp);}catch(e){}ses(q>=4||i.kd===2?'zafer':'coin',0);}
  else{h=Math.round(i.ht*1.6);const cz=o.kayip!=null?o.kayip:Math.min(S.para,Math.round(o.taban*.08*bm('ceza')));p=-Math.min(S.para,cz);S.para+=p;ses('yenilgi',0);}
- y.heat=cl(y.heat+h,0,100);if(o.zafer&&(o.k==='baskin'||o.k==='konvoy'))S.korku=cl((S.korku||0)+4+q,0,100);
- c.push([p>=0?'iyi':'kotu',(p>=0?'+':'−')+fmt2(Math.abs(p)),'akçe']);if(sp)c.push(['iyi','+'+sp,'sokak puanı']);c.push(['kotu','+'+h,'aranma']);
+ y.heat=cl(y.heat+h,0,100);if(o.zafer&&!bos&&(o.k==='baskin'||o.k==='konvoy'))S.korku=cl((S.korku||0)+4+q,0,100);
+ c.push([p>=0?'iyi':'kotu',(p>=0?'+':'−')+fmt2(Math.abs(p)),'akçe']);if(sp)c.push(['iyi','+'+sp,'sokak puanı']);if(h)c.push(['kotu','+'+h,'aranma']);
  if(o.zafer&&(o.k==='baskin'||o.k==='konvoy'))c.push(['iyi','+'+(4+q),'korku']);
- const yl=o.zafer?(o.oran>=1?3:o.oran>=.75?2:1):0;
- kutu().innerHTML=`<div class="gz-haz son" style="background-image:linear-gradient(180deg,rgba(10,6,3,.1),rgba(10,6,3,.45) 36%,rgba(14,8,4,.97) 60%),url(${o.zafer?(i.kd===2?'kart/mekan/hazine.jpg':'kart/cep/yuk_teslim.jpg'):'kart/mekan/yakala.jpg'})"><div class="gz-al">
- <div class="gz-3y">${[1,2,3].map(n=>`<span class="${n<=yl?'on':''}">★</span>`).join('')}</div><h2>${o.zafer?'İş tamam':'Yakayı ele verdin'}</h2><p class="gz-m">${o.m}</p>
+ const yl=bos?0:o.zafer?(o.oran>=1?3:o.oran>=.75?2:1):0;
+ kutu().innerHTML=`<div class="gz-haz son" style="background-image:linear-gradient(180deg,rgba(10,6,3,.1),rgba(10,6,3,.45) 36%,rgba(14,8,4,.97) 60%),url(${bos?i.img:o.zafer?(i.kd===2?'kart/mekan/hazine.jpg':'kart/cep/yuk_teslim.jpg'):'kart/mekan/yakala.jpg'})"><div class="gz-al">
+ <div class="gz-3y">${[1,2,3].map(n=>`<span class="${n<=yl?'on':''}">★</span>`).join('')}</div><h2>${bos?'Elin boş kaldı':o.zafer?'İş tamam':'Yakayı ele verdin'}</h2><p class="gz-m">${o.m}</p>
  <div class="gz-c">${c.map(a=>`<div class="${a[0]}"><b>${a[1]}</b><small>${a[2]}</small></div>`).join('')}</div>
- ${bekle(o.k)?`<button class="gz-bas" data-g="kapat">Arka sokağa dön</button>`:o.zafer&&q<5&&lvAcik(o.k,q+1)?`<button class="gz-bas" data-g="ileri">Daha zoru: ${q+1}. seviye</button>`:`<button class="gz-bas" data-g="tekrar">↻ Bir daha</button>`}
+ ${bekle(o.k)?`<button class="gz-bas" data-g="kapat">Arka sokağa dön</button>`:o.zafer&&!bos&&q<5&&lvAcik(o.k,q+1)?`<button class="gz-bas" data-g="ileri">Daha zoru: ${q+1}. seviye</button>`:`<button class="gz-bas" data-g="tekrar">↻ Bir daha</button>`}
  <div class="gz-iki">${bekle(o.k)?'<button data-g="haz">📖 İşe bak</button>':'<button data-g="kapat">🚪 Çık</button>'}<button data-g="hub">🕶 İşler</button></div></div></div>`;O=null;try{kaydet();}catch(e){}}
 
 function tikla(e){const b=e.target.closest('[data-g]');if(!b||b.disabled)return;const a=b.dataset.g,k=b.dataset.k;e.stopPropagation();

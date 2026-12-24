@@ -1,5 +1,5 @@
 /* ================= YAZIŞMA: her kadınla uzun sohbet ve mektuplaşma =================
-   Metinler oyun_55_soz1…6.js'te; biçimi oradaki başlıkta. Karakter (8 mizaç) ve kişisel sırlar oyun_16'dan (window.__mf165) gelir.
+   Metinler oyun_55_soz1…7.js'te; biçimi oradaki başlıkta. Karakter (8 mizaç) ve kişisel sırlar oyun_16'dan (window.__mf165) gelir.
    · Yüz yüze (aynı şehir, evde eş): bir "sahne" 4 karşılıklı bölümdür; biten sahnenin ardından sıradaki açılır, metin tekrar etmez, bitince söz biter.
    · Mektup: uzun, kâğıda yazılı metindir; gidişi, yazılması ve dönüşü gün alır (yolaVer). Ulak yolda, kuşatmada, savaş sonrasında ve şehirde bulur. O an cevap verilirse yazışma sürer;
      verilmezse mektup eve gider ve cevap yalnız evdeki odadan (evi yoksa handaki odadan) yazılır.
@@ -34,6 +34,8 @@ function tanidik(){const L=(S.kisiler||[]).filter(k=>k.tanis&&k.cins==='k').map(
 const gonul=w=>w.k.gonul||0;
 function yaninda(w){if(w.sv)return false;if(w.es&&window.__h53&&window.__h53.esYer(w.k.id)==='ordu')return true;return S.mod==='sehir'&&!S.aktif&&S.sehir===w.c;}
 const masada=()=>S.mod==='sehir'&&!S.aktif&&((S.ev2&&S.ev2.c===S.sehir)||(!S.ev2&&S.kira&&S.kira.c===S.sehir&&S.kira.bit>S.gun));
+/* Şık giyim (yüz yüze) ve Hediye bilir (armağanlı mektup): küsurat birikir, gönül tam sayı kalır */
+function ekPay(w,p,ad){const n=window.__bcV?window.__bcV(ad):0;if(!n||p<=0)return p;const t=T(w.key),x=(t.kus54||0)+p*.2*n,k=Math.floor(x+1e-6);t.kus54=x-k;return p+k;}
 function ode(w,p){const t=T(w.key);if(t.gk==null||t.gk.g!==S.gun)t.gk={g:S.gun,n:0};if(p>=3&&((S.beceri||{}).hitabet||0)>=150)p+=1;
  if(p>0)p=Math.min(p,Math.max(0,GUNLUK-t.gk.n));const o=gonul(w);w.k.gonul=cl(o+p,0,100);if(p>0)t.gk.n+=p;return w.k.gonul-o;}
 function yaz(s,w){let t=String(s||'').replace(/\{ben\}/g,S.ad||'yolcu').replace(/\{ad\}/g,w.ad).replace(/\{sehir\}/g,(CITIES[w.c]||{}).ad||'');
@@ -48,11 +50,13 @@ const tekSec=L=>{const A=(L||[]).filter(yeni_);return A.length?goruldu(pick(A)):
 /* ---------- sıradaki sahne ---------- */
 function havuz(w){const s=coz();if(w.sv)return s.t_saray||[];return (w.es?s.t_es||[]:[]).concat(s[M5.mzKey(w.k)]||[],w.es?[]:s['t_'+w.k.tur]||[]);}
 /* aynı karakterden ikinci bir kadınla da konuşacak söz kalsın: erken sahnelerin üçü ilk kadına açılmaz (eşin hariç) */
-const AYR={};function ayrik(w,s){if(w.sv||w.es||!var_(s,'y')||s.g!==M5.mzKey(w.k))return false;const L=AYR[s.g]=AYR[s.g]||coz()[s.g].filter(x=>var_(x,'y')).sort((a,b)=>a.min-b.min||(a.id<b.id?-1:1)).map(x=>x.id);return L.indexOf(s.id)>=2&&L.indexOf(s.id)<=4&&[undefined,w.key].includes(Y().gl[L[0]]);}
+const AYR={},AYRL=g=>AYR[g]=AYR[g]||coz()[g].filter(x=>var_(x,'y')&&!var_(x,'r')).sort((a,b)=>a.min-b.min||(a.id<b.id?-1:1)).map(x=>x.id);function ayrik(w,s){if(w.sv||w.es||!var_(s,'y')||s.g!==M5.mzKey(w.k))return false;if(var_(s,'r'))return ilkMi(w);const L=AYRL(s.g);return L.indexOf(s.id)>=2&&L.indexOf(s.id)<=4&&[undefined,w.key].includes(Y().gl[L[0]]);}
 function sirada(w,mod,durum){const t=T(w.key),gl=Y().gl,g=gonul(w);
  const L=havuz(w).filter(s=>var_(s,mod)&&!t.gor[s.id]&&!gl[s.id]&&s.min<=g&&!ayrik(w,s)&&(!var_(s,'b')||!w.es)&&(!var_(s,'e')||w.es)&&(durum?var_(s,durum):!DURUM.some(d=>var_(s,d))));
  if(!L.length)return null;return L.sort((a,b)=>a.min-b.min||hs(w.key+a.id)-hs(w.key+b.id))[0];}
 const gordu=(w,s)=>{T(w.key).gor[s.id]=S.gun||1;if(!Y().gl[s.id])Y().gl[s.id]=w.key;};
+/* yedek sahneler (r): aynı karakterden ilk konuşulan kadına değil, sonrakilere ve eşe ayrılır */
+const ilkMi=w=>{const L=AYRL(M5.mzKey(w.k)),s=Y().gl[L[0]];return s===undefined||s===w.key;};
 const kalan=w=>{const gl=Y().gl;return havuz(w).filter(s=>!gl[s.id]&&!ayrik(w,s)&&var_(s,'y')&&(!var_(s,'b')||!w.es)&&(!var_(s,'e')||w.es));};
 
 /* ---------- mektup dolaşımı ---------- */
@@ -119,7 +123,7 @@ function mekCevap(w,o){const t=T(w.key),M=t.taslak&&t.taslak.p?t.taslak:benimMek
 const ucret=w=>10+yolGun(w.c)*4;
 function yeniTaslak(w,tur){const t=T(w.key),x=gist(w,tur);if(!x)return null;t.taslak=Object.assign({tur},benimMektubum(w,x,false));return t.taslak;}
 function yeniMektup(w,tur,hed){const t=T(w.key),u=ucret(w);if(!window.FL_BEN[tur]||!bosta(t)||S.para<u||!masada()||!yazabilir(w,tur))return false;const m=M5.mz(w.k);let p=turPuan(w,tur),k=tekSec([m.y[tur]]);
- if(hed){const g=Object.keys(MALLAR).find(x=>MALLAR[x].kat==='hediye'&&(S.stok[x]||0)>0);if(!g)return false;S.stok[g]--;p+=4;k=[tekSec([m.y.hediye]),k].filter(Boolean).join(' ');}
+ if(hed){const g=Object.keys(MALLAR).find(x=>MALLAR[x].kat==='hediye'&&(S.stok[x]||0)>0);if(!g)return false;S.stok[g]--;p+=ekPay(w,4,'Hediye bilir');k=[tekSec([m.y.hediye]),k].filter(Boolean).join(' ');}
  const M=t.taslak&&t.taslak.tur===tur?t.taslak:yeniTaslak(w,tur);S.para-=u;t.gs[tur]=null;t.par=null;mkt(t,{b:1,g:S.gun,y:nerede(),p:M.p.concat(hed?['(Yanına bir armağan koydun.)']:[]),im:M.im});t.taslak=null;try{kazan('hitabet',2);}catch(e){}
  yolaVer(w,Object.assign({tepki:k,puan:p},siradakiEk(w)));return true;}
 
@@ -133,7 +137,7 @@ function bolum(t){const s=t.sahne;if(!s||!coz().hepsi[s.sid])return null;return 
 function bolumAc(w){const t=T(w.key),s=t.sahne;const b=bolum(t);if(!b){t.sahne=null;return;}b.h.forEach(([a,m])=>not(t,a?2:0,yaz(m,w)));}
 function secenek(w){const t=T(w.key),b=bolum(t);if(!b)return [];const L=b.o.map((o,i)=>({o,i})).sort((x,y)=>hs(w.key+x.o.t)-hs(w.key+y.o.t));
  const H=t.sahne.hc;if(H&&t.sahne.i===1&&!t.sahne.hat)L.push({o:{t:H.t,p:4,k:H.k,hat:H.c},i:'h',ik:'💭'});return L;}
-function sec(w,o){const t=T(w.key),s=t.sahne;not(t,1,yaz(o.t,w));const d=ode(w,o.p);not(t,0,yaz(o.k,w),{d});if(o.b)t.bay[o.b]=1;s.top+=o.p;t.son=S.gun;w.k.son=Math.max(w.k.son||0,S.gun-1);
+function sec(w,o){const t=T(w.key),s=t.sahne;not(t,1,yaz(o.t,w));let gy=0;try{gy=kiyHit();}catch(e){}const d=ode(w,gy>0?ekPay(w,o.p,'Şık giyim'):o.p);not(t,0,yaz(o.k,w),{d});if(o.b)t.bay[o.b]=1;s.top+=o.p;t.son=S.gun;w.k.son=Math.max(w.k.son||0,S.gun-1);
  if(o.hat){s.hat=1;w.k.hat162=w.k.hat162||{};w.k.hat162[o.hat]=S.gun;}
  const sn=coz().hepsi[s.sid];s.i++;
  if(s.top<=-5){not(t,2,`${w.ad} bugün daha fazla konuşmak istemiyor.`);t.kus=S.gun;t.sahne=null;return 'son';}

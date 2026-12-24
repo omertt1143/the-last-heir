@@ -473,7 +473,7 @@ window.__pkLv=lv;
 /* ---- etkiler ---- */
 const sar=(ad,yeni)=>{try{const f=(0,eval)(ad);if(typeof f!=='function')return;(0,eval)(ad+'=window.__pkTmp');}catch(e){}};
 function bagla(ad,fab){try{const f=(0,eval)('typeof '+ad+'==="function"?'+ad+':null');if(!f)return;window.__pkTmp=fab(f);(0,eval)(ad+'=window.__pkTmp');}catch(e){}}
-bagla('vurusGerek',f=>function(){const r=f.apply(this,arguments);return Math.max(3,r-lv('dovus','A'));});
+/* Ağır darbe oyun_55'te, düello küçültüldükten sonra uygulanır (yoksa yuvarlama ikinci basamağı yutar) */
 bagla('duelloBaslat',f=>function(o){try{if(o&&o.hasar)o=Object.assign({},o,{hasar:Math.round(o.hasar*(1-0.12*lv('dovus','B')))});}catch(e){}const r=f.call(this,o);try{const n=lv('hekimlik','B');if(n&&S.duello){const e=Math.round(S.duello.canMax*0.1*n);S.duello.can+=e;S.duello.canMax+=e;}}catch(e){}return r;});
 bagla('yolBilgi',f=>function(){const r=f.apply(this,arguments);try{if(r){const a=lv('binicilik','A'),b=lv('binicilik','B');if(a&&r.g)r.g=Math.max(1,Math.round(r.g*(1-0.08*a)));if(b&&r.gider)r.gider=Math.round(r.gider*(1-0.12*b));}}catch(e){}return r;});
 const paraFark=(f,oran)=>function(){const p0=S.para;const r=f.apply(this,arguments);try{const o=oran();if(o){const d=S.para-p0;if(d!==0)S.para+=Math.round(Math.abs(d)*o);}}catch(e){}return r;};
