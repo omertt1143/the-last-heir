@@ -6,12 +6,12 @@ if(typeof window==='undefined')return;
 /* son birkaç söz: önceki karşılıklı sözler soluk görünür */
 window.__boy68={son:function(L){return L.slice(-5);},tam:function(h){return String(h||'').replace('<svg ','<svg preserveAspectRatio="xMidYMin slice" ');}};
 /* konuşmanın geçtiği yer: şehrin krallığına göre mekân resmi. o.fon verilirse o resim (hikâye düğümünde fon:'yol/dosya.jpg') */
-var DOGU={osm:1,saf:1,kir:1},YER={pazar:'yer/pazar_',tuccar:'yer/pazar_',demirci:'yer/demirci_',atolye:'yer/atolye_',arena:'yer/dik_arena_',arka:'yer/dik_sokak_',banka:'yer/sarraf_',m_hamam:'yer/hamam_',evim:'yer/ev_',kapi:'yer/kapi_',liman:'yer/liman_'},
+var DOGU={osm:1,saf:1,kir:1},YER={pazar:'yer/pazar_',tuccar:'yer/pazar_',atolye:'yer/atolye_',arena:'yer/dik_arena_',arka:'yer/dik_sokak_',banka:'yer/sarraf_',m_hamam:'yer/hamam_',evim:'yer/ev_',kapi:'yer/kapi_',liman:'yer/liman_'},
  KUM={kahire:1,sam:1,kudus:1,bagdat:1,kazvin:1,isfahan:1,hemedan:1},SONK={mulk:'arka/koy.jpg',m_kutup:'mekan/kutuphane.jpg',m_tiyatro:'mekan/eglence.jpg',varis:'mekan/divan.jpg'};
 function ulke(c){var k='osm';try{k=SEHIR_KULTUR(c)||'osm';}catch(e){}return /^(osm|saf|ven|alm|mos|kir|ita|fra|leh)$/.test(k)?k:'osm';}
 function resim(o){o=o||{};if(o.fon)return o.fon;var c=S.sehir,pn=o.yer68||S.panel||'',k=ulke(c),dg=DOGU[k];
- if(!o.yer68&&(o.yol||S.mod==='dunya'||S.aktif)){if(o.yerAd==='Kampta')return 'mekan/ordugah.jpg';var a=S.aktif,t=a&&a.to||c;if(KUM[t]&&KUM[a&&a.from||c])return 'arka/col.jpg';return Math.floor((S.gun%365)/91.3)>=3&&/^(mos|leh|alm|kir)$/.test(ulke(t))?'arka/kar.jpg':'arka/orman.jpg';}
- if(pn==='han')return k==='osm'||k==='saf'?'arka/han.jpg':k==='kir'?'mekan/meyhane.jpg':'mekan/meyhane2.jpg';if(pn==='lord')return dg?'mekan/divan.jpg':'mekan/salon_bati.jpg';if(pn==='pazar'&&k==='osm')return 'arka/carsi.jpg';if(pn==='m_ibadet')return dg?'mekan/cami.jpg':k==='mos'?'mekan/kilise_mos.jpg':'mekan/kilise.jpg';
+ if(!o.yer68&&(o.yol||S.mod==='dunya'||S.aktif)){if(o.yerAd==='Kampta')return 'arka/s_kamp_gece.jpg';var a=S.aktif,t=a&&a.to||c;if(KUM[t]&&KUM[a&&a.from||c])return 'arka/col.jpg';return Math.floor((S.gun%365)/91.3)>=3&&/^(mos|leh|alm|kir)$/.test(ulke(t))?'arka/s_kervan_kis.jpg':DOGU[ulke(t)]?'arka/s_bozkir_yol.jpg':'arka/orman.jpg';}
+ if(pn==='han')return k==='osm'||k==='saf'?'arka/han.jpg':k==='kir'?'mekan/meyhane.jpg':'arka/s_han_bati.jpg';if(pn==='lord')return dg?'arka/s_saray_dogu.jpg':'arka/s_saray_bati.jpg';if(pn==='demirci')return 'arka/s_demirhane.jpg';if(pn==='pazar'&&/^(alm|fra|leh)$/.test(k))return 'arka/s_pazar_bati.jpg';if(pn==='pazar'&&k==='osm')return 'arka/carsi.jpg';if(pn==='m_ibadet')return dg?'mekan/cami.jpg':k==='mos'?'mekan/kilise_mos.jpg':'mekan/kilise.jpg';
  return YER[pn]?YER[pn]+k+'.jpg':SONK[pn]||(pn.indexOf('m_')===0?'mekan/eglence.jpg':'yer/kapi_'+k+'.jpg');}
 var GEC=null,kac=function(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
 window.__fon68={resim:resim,html:function(o){var f=resim(o);return '<div class="fon68'+(/^arka\/|dik_/.test(f)?' dik':'')+'" style="background-image:url(kart/'+f+')"></div>';},

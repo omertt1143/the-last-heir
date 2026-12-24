@@ -47,7 +47,7 @@ with sync_playwright() as p:
         ol('dokununca atıyor',pg.evaluate("S.oklar")<40,pg.evaluate("[S.oklar,S.beceri.okculuk]"));pg.click('#cs_ok') if pg.locator('#cs_ok').is_visible() else None;o=pg.evaluate("S.oklar");W(5000);ol('kapalıyken kendi atıyor',pg.evaluate("S.oklar")<o or not pg.evaluate("__canliSavas.d.D.some(u=>u.can>0)"),pg.evaluate("S.oklar"));ss('savas5')
         pg.evaluate("()=>{__canliSavas.d.D.forEach(u=>u.can=0);}");W(3000);ss('savas6')
     if 'kusatma' in SEC:
-        pg.evaluate(HZ);pg.evaluate(YAY,['arbalet',30]);pg.evaluate("()=>{S.savas=null;S.itibar=900;S.ordu={acemi:300,okcu:80,sipahi:60};S.sehir='venedik';if(sahipOf('venedik')==='oyuncu')S.sehir='roma';sehirKusatBas();S.son=null;S.savas=null;render();}");W(6000);ss('kus0');print('  kusatma',pg.evaluate("S.kusatma&&Object.keys(S.kusatma)"),pg.evaluate("[S.savas&&1,S.son,S.sehir,orduSay()]"))
+        pg.evaluate(HZ);pg.evaluate(YAY,['arbalet',30]);pg.evaluate("()=>{S.savas=null;S.itibar=900;S.ordu={acemi:300,okcu:80,sipahi:60};S.sehir='venedik';if(sahipOf('venedik')==='oyuncu')S.sehir='roma';sehirKusatBas();S.son=null;S.savas=null;S.esirSecim=null;S.esir207=null;render();}");W(6000);ss('kus0');print('  kusatma',pg.evaluate("S.kusatma&&Object.keys(S.kusatma)"),pg.evaluate("[S.savas&&1,S.son,S.sehir,orduSay()]"))
         print('  ',pg.evaluate("[...document.querySelectorAll('#kf41 [data-kf]')].filter(e=>e.offsetHeight).map(e=>e.dataset.kf+':'+e.textContent.slice(0,18))"));pg.get_by_text("Kuşatma kampı kur").first.click();W(500);pg.evaluate("document.querySelector('[data-ab=kamp2]').click()");W(7000);ss("kus05");pg.evaluate("__kf41f.hucumBasla()");W(1500);ss('kus1')
         print('  ',pg.evaluate("[...document.querySelectorAll('#kf41 [data-kf]')].filter(e=>e.offsetHeight).map(e=>e.dataset.kf+':'+(e.dataset.k||'')+':'+e.textContent.slice(0,22))"));pg.click('#kf41 [data-kf=nis][data-k=ok]');W(400)
         # at öne gelir, burçtaki okçuya dokunulur
@@ -68,7 +68,7 @@ with sync_playwright() as p:
             if not pg.evaluate("!!(__kf41f.durum()||{}).H1"):break
         ol('hücum bitti',pg.evaluate("!(__kf41f.durum()||{}).H1"),pg.evaluate("[S.beceri.okculuk,S.kusatma&&S.kusatma.garnizon,S.oklar]"));W(1500);ss('kus7')
     if 'savunma' in SEC:
-        pg.evaluate(HZ);pg.evaluate(YAY,['uzunyay',40]);pg.evaluate("()=>{S.kusatma=null;S.savas=null;S.sehir='bursa';S.mulk=S.mulk||{};S.mulk.bursa=Object.assign({vali:null,halk:70},S.mulk.bursa||{});S.mulk.bursa.kusat={k:'fra',t:400,bit:S.gun,bas:S.gun-6};render();}");W(2500)
+        pg.evaluate(HZ);pg.evaluate(YAY,['uzunyay',40]);pg.evaluate("()=>{S.kusatma=null;S.savas=null;S.esirSecim=null;S.esir207=null;S.son=null;S.konusma=null;S.panel=null;S.sehir='bursa';S.mulk=S.mulk||{};S.mulk.bursa=Object.assign({vali:null,halk:70},S.mulk.bursa||{});S.mulk.bursa.kusat={k:'fra',t:400,bit:S.gun,bas:S.gun-6};render();}");W(2500)
         T=lambda t:pg.locator('#savun50 button:visible',has_text=t).first.click(timeout=4000)
         T('Askerini diz');W(400);T('Önerilen diziliş');W(500);T('Hücumu karşıla');W(1200);print('  faz',pg.evaluate("__sv50.faz"));ss('sav1');pg.click('#sv_ok');W(300)
         # surun üstündeki karakterin menziline düşman girene dek ilerle
