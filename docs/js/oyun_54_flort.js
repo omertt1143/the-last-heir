@@ -230,7 +230,7 @@ function ciz(opt){opt=opt||{};if(!AC)return;let h='';
  h=`<header>${dg(AC.don==='liste'?'liste':'kapat','‹','ge',0,'aria-label="Geri"')}<span class="fy">${yuz(w,opt.ruh)}</span><div><b>${esc(w.ad)}</b><small>${!yy&&t.ms>1?`${sure0(kacG(w))} · ${t.ms} mektup`:esc(w.kim)}</small><small>${bil?`${m.i} ${esc(m.ad)}`:'Henüz çözemedin'}${nb!=null?` · sır ${nb}/7`:''}</small><span class="gb"><i style="width:${gonul(w)}%"></i></span></div><strong>♥ ${gonul(w)}</strong></header>`;
  const mp=yy?null:mektupCiz(w,t);
  const L=opt.gizle?t.log.slice(0,-opt.gizle):t.log;
- if(mp)h+=`<main>${mp.g}</main><footer>${mp.f}`;else h+=`<div class="boy68">${window.__boy68.tam(yuz(w,opt.ruh))}</div><main>${window.__boy68.son(L).map(x=>balon(x,w,1,[x,x])).join('')}${opt.bek?'<div class="b o yz"><span></span><span></span><span></span></div>':''}</main><footer>`;
+ if(mp)h+=`<main>${mp.g}</main><footer>${mp.f}`;else h+=`${window.__fon68.html({})}<div class="boy68">${window.__boy68.tam(yuz(w,opt.ruh))}</div><main>${window.__boy68.son(L).map(x=>balon(x,w,1,[x,x])).join('')}${opt.bek?'<div class="b o yz"><span></span><span></span><span></span></div>':''}</main><footer>`;
  if(mp);else if(opt.bek)h+='<p class="nt">…</p>';
  else if(yy){const S1=t.sahne?secenek(w):[];
   if(S1.length)h+=S1.map(x=>dg('sec',(x.ik?x.ik+' ':'')+esc(yaz(x.o.t,w)),'op',0,`data-i="${x.i}"`)).join('');
