@@ -70,6 +70,9 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
   Evlilik ve gönül işleri yalnız 18+: oyuncu 18 yaşında başlar, adaylar ve evlendirilen çocuklar en az 18'dir; bu sınır düşürülmez.
 - Hane olayları `oyun_53_hane.js` (`window.__h53`): eşi orduya alma (yoldaş yeri tutar, `y.es`), çocuğu sancağa (`mulk[c].vali`, `cocuk`) ya da göreve (`c.gor`) gönderme, çocuk bağlılığı (`c.bag`), ev içi hikâyeler (`L` listesi).
   Hikâyeler `oyun_15`'in portreli sahnesinde açılır, sırası `S.hane`'dedir (`bek` bekleyen, `kuy` zincirin devamı). Zar yoktur: sonuç beceriye, eğitime, bağlılığa bakar. Yeni hikâye `L.push({id,ara,sart,ctx,kur,sec})` ile eklenir; `p.duz` yerel ağız süslemesini kapatır.
+- Kadınlarla sohbet ve mektup `oyun_54_flort.js` (`window.__fl54`, durum `S.yz54`): yüz yüze sahneler, ulak, evden yazma. Metinler `oyun_55_soz1…4.js`'te, biçimi `soz1`'in başında; yeni metin aynı biçimle eklenir, kod değişmez.
+  Ulak yolda, şehirde, kuşatmada gün geçince ve savaş bitince gelir (en sık 2 günde bir, aynı anda en çok 3 yazışma). O an cevaplanmayan mektup yalnız evdeki (evi yoksa kiralık) odadan cevaplanır.
+  Yazışma geçmişi kayar: tek ekran kuralının tek istisnasıdır. Gönül günde en çok 16 artar. Metinler romantiktir, cinsel içerik yazılmaz. Eski sohbet ekranı "Armağan, evlilik ve öteki işler" düğmesiyle açılır.
 - Haritadaki şehir menüsü (Pazar · Asker al · Şehre gir) `oyun_36_sehirmenu.js`; öğretici sürerken çıkmaz, buradan açılan yer kapanınca haritaya dönülür.
 - Haritadaki haydutlar `oyun_29_harita`: çete yürüyen gruptur (`ceteKoy`, sayıya göre 3 boy), kamp çadırlıdır (`kampYap`), haydutlu yolda kurukafalı direk vardır (`pusuKoy`). Yalnız görünüm; kural `S.ceteler`/`YER`'dedir. Çevrimiçi oyunda da aynısı vardır.
 - Yolda gece ve gündüz `oyun_37_gece.js` (kural: kamp / gece yürüyüşü / pusu, `S.aktif` üstünde); karartma ve ışıkları `oyun_29_harita` çizer (`geceCiz`). Öğreticide sorulmaz, kamp kurulur.
