@@ -290,7 +290,7 @@ function evlilikTeklif(k){const E=CITY_EK[k.sehir];const meh=MEHIR[k.tur];const 
  else if(S.para<meh){m=`${S.cins==='kadin'?'Düğün ve çeyiz':'Mehir ve düğün'} için ${meh} akçe gerek.`;}
  else{S.para-=meh;k.evli=true;S.es=k.id;S.esGun=S.gun;let bon='';
   if(k.tur==='lord'){S.lordIliski[k.sehir]=clamp((S.lordIliski[k.sehir]||0)+25,0,100);itibarEkle(Math.round(150/namBolen()));bon=`${E.lord} artık akraban: ilişki +25.`;}
-  else if(k.tur==='tuccar')bon='Eşinin ailesi tüccar: al/sat farkın %2 daralır.';
+  else if(k.tur==='tuccar')bon='Eşinin ailesi tüccar: al/sat farkın %1,5 daralır.';
   else if(k.tur==='han')bon=`${CITIES[k.sehir].ad} hanında konaklamak artık bedava.`;
   else{S.para+=200;bon='Eşin önceki evliliğinden 200 akçe getirdi.';}
   const ipek=S.donanim.kiyafet==='ipek';if(ipek)itibarEkle(Math.round(80/namBolen()));

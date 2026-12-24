@@ -65,6 +65,9 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - Kişilerin yüz çeşitliliği ve asker resimleri `oyun_34_yuzler.js`: yüz, kişinin adından seçilir ve değişmez; portreler `por/x_*.jpg`, askerler `kart/asker/ask.webp` (16×4).
 - Pazar `oyun_51_pazar.js`: resimli giriş (`[data-pz51]` bölümler), mallar, al/sat; 21 ek mal (`Y`, `IK`, `URET`), üretim dengesi (`uretimKur`), sofra çeşidi → moral sınırı (`moralTavani`). Dönem paketi MALLAR'ı baştan doldurur, `malEkle()` yeniden ekler. Öğretici parmağı bu düğmeleri `oyun_23` `pazarAl/pazarSat`'ta arar.
   Aynı dosya çevrimiçi oyunda da vardır; değişiklik ikisine de yapılır. Yeni js parçası `index.html`, `docs/` ve `www/` içindeki `index.html` + `sw.js` listelerine elle eklenir.
+- Aile ekranı `oyun_52_aile.js` (`window.__a52`): eşler, evliliğin katkısı, eş görevleri, çocuklar, harem dairesi, bekâr için şartlar. Eski `haremEkran` (oyun_14) yalnız mektup/ev ve hata yedeği içindir.
+  En çok 4 eş (`EN_COK`). Her eşin tek gönlü vardır: `k.gonul` ile `ask9.hr[].gonul` `esit()` ile eşlenir. Görevler `S.evl.is[id]`, şans `40 + gönül/2`. Başka eş adına eski eylem `yerine(id, …)` ile çalışır.
+  Evlilik ve gönül işleri yalnız 18+: oyuncu 18 yaşında başlar, adaylar ve evlendirilen çocuklar en az 18'dir; bu sınır düşürülmez.
 - Haritadaki şehir menüsü (Pazar · Asker al · Şehre gir) `oyun_36_sehirmenu.js`; öğretici sürerken çıkmaz, buradan açılan yer kapanınca haritaya dönülür.
 - Haritadaki haydutlar `oyun_29_harita`: çete yürüyen gruptur (`ceteKoy`, sayıya göre 3 boy), kamp çadırlıdır (`kampYap`), haydutlu yolda kurukafalı direk vardır (`pusuKoy`). Yalnız görünüm; kural `S.ceteler`/`YER`'dedir. Çevrimiçi oyunda da aynısı vardır.
 - Yolda gece ve gündüz `oyun_37_gece.js` (kural: kamp / gece yürüyüşü / pusu, `S.aktif` üstünde); karartma ve ışıkları `oyun_29_harita` çizer (`geceCiz`). Öğreticide sorulmaz, kamp kurulur.

@@ -278,7 +278,7 @@ const _py=PANEL_YAP.evim;PANEL_YAP.evim=function(){let h=_py.apply(this,argument
   if(!G.length)h=h.replace(/<button class="chip" data-a="krl" data-t="evs159" data-k="gelen">[\s\S]*?<\/button>/,'');
   let hr=0;try{hr=window.__as9.A9().hr.length;}catch(x){}const C=(S.cocuklar||[]).length;
   if(S.es)h=h.replace(/<div class="sec"><h4>👨‍👩‍👧 Aile<\/h4>[\s\S]*?<\/div>(?=<div class="chips tilegrid">)/,'');
-  const ek=`<button class="chip" data-a="krl" data-t="evt160" data-k="defter">📜 Defter<small>hedefler, kayıtlar, gelir-gider</small></button>`+(S.es||C||hr?`<button class="chip" data-a="krl" data-t="evt160" data-k="harem">💍 Aile<small>${S.es?'eşin':''}${C?' · '+C+' çocuk':''}${hr>1?' · '+hr+' hanım':''}</small></button>`:'');
+  const ek=`<button class="chip" data-a="krl" data-t="evt160" data-k="defter">📜 Defter<small>hedefler, kayıtlar, gelir-gider</small></button>`+`<button class="chip" data-a="krl" data-t="evt160" data-k="harem">💍 Aile<small>${S.es?'eşin':'evlen, yuva kur'}${C?' · '+C+' çocuk':''}${hr>1?' · '+hr+' hanım':''}</small></button>`;
   const i=h.lastIndexOf('</div>');h=h.slice(0,i)+ek+h.slice(i);
   if(S.es)h=h.replace('3 gün · eşin sevinir','3 gün · eşinle (çocuk için)');}catch(x){}
  return h;};
@@ -378,7 +378,7 @@ const _py=PANEL_YAP.evim;PANEL_YAP.evim=function(){const e=S.ev2;if(!e||e.c!==S.
  if(sek==='yolla')return geri('kabul','✉ Elçi yolla')+(window.__mk159?window.__mk159.mektupHTML():'');
  if(sek)return _py.apply(this,arguments);
  let h=window.__mk159.evHTML(S.sehir);let hr=0;try{hr=window.__as9.A9().hr.length;}catch(x){}const C=(S.cocuklar||[]).length;
- h+=`<div class="chips tilegrid"><button class="chip" data-a="krl" data-t="evs159" data-k="oda">🛋 Kendi odan<small>dinlen, vakit geçir, oku</small></button><button class="chip" data-a="krl" data-t="evs159" data-k="kabul">🕊 Elçi kabulü<small>${n?'📨 '+n+' yeni mektup':bekl?bekl+' cevap bekliyor':'mektuplar, elçiler'}</small></button>${S.es||C||hr?`<button class="chip" data-a="krl" data-t="evt160" data-k="harem">💍 Aile<small>${S.es?'eşin':''}${C?' · '+C+' çocuk':''}</small></button>`:''}<button class="chip" data-a="krl" data-t="evt160" data-k="defter">📜 Defter<small>hedefler, gelir-gider</small></button>${e.calisma?`<button class="chip" data-a="krl" data-t="evs159" data-k="calisma">🗄 Çalışma odası<small>para, tapular, kütüphane</small></button>`:''}</div>`;
+ h+=`<div class="chips tilegrid"><button class="chip" data-a="krl" data-t="evs159" data-k="oda">🛋 Kendi odan<small>dinlen, vakit geçir, oku</small></button><button class="chip" data-a="krl" data-t="evs159" data-k="kabul">🕊 Elçi kabulü<small>${n?'📨 '+n+' yeni mektup':bekl?bekl+' cevap bekliyor':'mektuplar, elçiler'}</small></button><button class="chip" data-a="krl" data-t="evt160" data-k="harem">💍 Aile<small>${S.es?'eşin':'evlen, yuva kur'}${C?' · '+C+' çocuk':''}</small></button><button class="chip" data-a="krl" data-t="evt160" data-k="defter">📜 Defter<small>hedefler, gelir-gider</small></button>${e.calisma?`<button class="chip" data-a="krl" data-t="evs159" data-k="calisma">🗄 Çalışma odası<small>para, tapular, kütüphane</small></button>`:''}</div>`;
  return h;};
 /* çalışma odasında mektup/elçi düğmeleri yok (Elçi kabulü'nde) */
 PANEL_EK.push({k:'evim',yer:'donustur',f:(k,h)=>{if(UI.evSek!=='calisma')return h;return h.replace(/<button class="chip" data-a="krl" data-t="evs159" data-k="(gelen|elci)">[\s\S]*?<\/button>/g,'').replace('Elçilerin buraya gelir.','Hesaplar, tapular ve kitaplar burada.');}});

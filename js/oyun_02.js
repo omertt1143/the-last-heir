@@ -45,7 +45,7 @@ const HOME_EK={floransa:{beceri:{bilgi:10},not:'Sanatçılar ve bankerler arası
 const ASAMALAR=[
 {yas:5,b:'Beş yaşındasın.',s:[{m:'Sokakta koşturdun, güreştin.',e:{dovus:12,binicilik:6}},{m:'Ağaçlara tırmanıp atlara baktın.',e:{binicilik:12,izsurme:6}},{m:'Büyüklerin konuşmalarını dinledin.',e:{bilgi:8,hitabet:6}}]},
 {yas:10,b:'On yaşındasın.',s:[{m:'Bakkalda çalıştın.',e:{ticaret:10}},{m:'Demircinin yanında yardım ettin.',e:{zanaat:10,dovus:4}},{m:'Mektepte okudun.',e:{bilgi:12}},{m:'Ormanda avlanıp iz sürdün.',e:{izsurme:10,dovus:4}}]},
-{yas:15,b:'On beş yaşındasın. Hayat artık senin.',s:[{m:'Bir lordun atlarına baktın.',e:{binicilik:12,taktik:6}},{m:'Bir kervana katılıp yola çıktın.',e:{ticaret:8,izsurme:6}},{m:'Köy meydanında konuşmacılık yaptın.',e:{hitabet:12,siyaset:6}},{m:'Bir sarayda elçi yardımcısı oldun.',e:{siyaset:12,bilgi:6}}]}
+{yas:18,b:'On sekiz yaşındasın. Hayat artık senin.',s:[{m:'Bir lordun atlarına baktın.',e:{binicilik:12,taktik:6}},{m:'Bir kervana katılıp yola çıktın.',e:{ticaret:8,izsurme:6}},{m:'Köy meydanında konuşmacılık yaptın.',e:{hitabet:12,siyaset:6}},{m:'Bir sarayda elçi yardımcısı oldun.',e:{siyaset:12,bilgi:6}}]}
 ];
 /* Dünya haritası (aynen korunuyor) */
 const CITIES={
@@ -491,7 +491,7 @@ function yoldaDarlik(){return S.mod==='dunya'&&!(S.rp229z&&!S.rp229serbest);}
 function gunIsle(){if(S)enerjiYenile(12);akisGun();kervanGun();mulkGun();dunyaGun();yasGun();yoldasGun();emlakGun();iltizamGun();alacakGun();vakifGun();zaferKontrol();if((S.can??100)<100)S.can=Math.min(100,(S.can??100)+2);
  S.gun++;pazarGun();
  /* geçim */
- const esH=S.es&&S.kisiler.find(x=>x.id===S.es);const bedava=esH&&esH.tur==='han'&&esH.sehir===S.sehir&&S.mod==='sehir'&&!S.aktif;
+ const esH=S.es&&(window.__a52&&window.__a52.hanEs()||S.kisiler.find(x=>x.id===S.es));const bedava=esH&&esH.tur==='han'&&esH.sehir===S.sehir&&S.mod==='sehir'&&!S.aktif;
  if(bedava){S.acGun=0;}else if(S.para>=GECIM){S.para-=GECIM;S.acGun=0;}else{S.para=0;S.acGun++;
   /* yolda beş parasız: ikinci günden sonra can düşer (20'nin altına inmez) */
   if(yoldaDarlik()&&S.acGun>=2&&(S.can??100)>20){S.can=Math.max(20,(S.can??100)-6);S.parasizGun=S.gun;}}
@@ -719,7 +719,7 @@ function ekranHikaye(){const c=S.civ,sh=CITIES[S.dogum].ad;
  <div class="chips"><button class="chip" data-a="yer" data-y="han">🏚 ${c.han} · ${sh}<small>Ucuz, kalabalık; kervancılar ve tüccarlar burada konuşur.</small></button>
  <button class="chip" data-a="yer" data-y="merkez">🏛 ${c.merkez} · ${sh}<small>Şehrin kalbi; pazar ve lordun salonu birkaç adım ötede.</small></button></div></div>`;}
 function ekranOzet(){const bon=bonusHarita();
- return `${adimlar(4)}<div class="win"><h3>❖ Hazır mısın?</h3><div class="tx"><p><b>${esc(S.ad)}</b> · ${S.cins==='erkek'?'Erkek':'Kadın'} · 15 yaşında · ${S.civ.ad}, ${CITIES[S.dogum].ad}</p>
+ return `${adimlar(4)}<div class="win"><h3>❖ Hazır mısın?</h3><div class="tx"><p><b>${esc(S.ad)}</b> · ${S.cins==='erkek'?'Erkek':'Kadın'} · 18 yaşında · ${S.civ.ad}, ${CITIES[S.dogum].ad}</p>
  <p class="muted">Konum: ${esc(S.mekan)} · Para: 400 akçe · Nam: Kimsesiz</p></div><div class="sec"><h4>Başlangıç becerileri</h4>
  ${SKILLS.map(s=>{const v=(S.beceri[s.k]||0)+(bon[s.k]||0);return `<div class="sk"><span>${s.ad}</span><span class="bar"><i style="width:${v/10}%"></i></span><b>${v}${bon[s.k]?' <span class="dot">+'+bon[s.k]+'</span>':''}</b></div>`}).join('')}
  <p class="note">Altın renkli sayı medeniyet ve doğduğun şehirden gelir. Beceriler 0-1000 arasıdır; yaptıkça gelişir, ilk puanlar hızlı gelir.</p>

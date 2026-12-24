@@ -679,13 +679,13 @@ function atPazarHTML(){const a=atBilgi();const eski=AT[S.at203];const geri=eski?
 const ADLAR={e:['Mehmed','Ahmed','Osman','Selim','Murad','Hasan','Yusuf','Kasım'],k:['Ayşe','Fatma','Hatice','Hümaşah','Gevher','Safiye']};
 const rad=c=>{const L=ADLAR[c];return L[Math.floor(Math.random()*L.length)];};
 function kurtarSecenek(){const L=[];
- L.push({k:'evlat',ik:'🧒',m:'Bir yetimi evlat edin',n:'16 yaşında bir yetim adını taşır. Para ve mülkün %80\'i kalır; nam ve beceriler epey düşer.'});
+ L.push({k:'evlat',ik:'🧒',m:'Bir yetimi evlat edin',n:'18 yaşında bir yetim adını taşır. Para ve mülkün %80\'i kalır; nam ve beceriler epey düşer.'});
  L.push({k:'akraba',ik:'🧔',m:'Uzak bir akrabayı çağır',n:'Tecrübeli bir kuzen gelir. Mirasın yarısı paylaşılır; beceriler daha az düşer.'});
  const Y=(S.yoldas||[]).slice().sort((a,b)=>(b.lvl||b.xp||0)-(a.lvl||a.xp||0))[0];
  if(Y)L.push({k:'yoldas',ik:'🛡',m:`${Y.ad} sancağı devralsın`,n:'En sadık yoldaşın hanedanı kurtarır. Ordu ve şehirler ona bağlı kalır; paranın %70\'i kalır.'});
  return L;}
 function kurtar(k){if(!S.olum)return null;const ad0=S.ad;let ad,cins,yas,pk,bk,ik;
- if(k==='evlat'){cins=Math.random()<0.5?'e':'k';ad=rad(cins);yas=16;pk=0.8;bk=0.4;ik=0.5;}
+ if(k==='evlat'){cins=Math.random()<0.5?'e':'k';ad=rad(cins);yas=18;pk=0.8;bk=0.4;ik=0.5;}
  else if(k==='akraba'){cins='e';ad=rad('e');yas=26+Math.floor(Math.random()*8);pk=0.5;bk=0.6;ik=0.6;
   if((S.emlak||[]).length>1)S.emlak=S.emlak.filter((e,i)=>i%2===0);}
  else if(k==='yoldas'){const Y=(S.yoldas||[]).slice().sort((a,b)=>(b.lvl||b.xp||0)-(a.lvl||a.xp||0))[0];if(!Y)return null;ad=Y.ad;cins=Y.cins==='k'?'k':'e';yas=30;pk=0.7;bk=0.55;ik=0.65;S.yoldas=S.yoldas.filter(x=>x!==Y);}
