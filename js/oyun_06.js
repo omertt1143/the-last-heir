@@ -325,7 +325,7 @@ document.addEventListener('click',ev=>{
  if(a==='cins'){S.cins=b.dataset.v;adZarla();const y=window.scrollY;render();window.scrollTo(0,y);return;}
  if(a==='civ'){const c=CIVS[+b.dataset.i];S.civ=c;if(!CIV_EK[c.k].sehirler.includes(S.dogum))S.dogum=CIV_EK[c.k].sehirler[0];adZarla();render();return;}
  if(a==='dogum'){S.dogum=b.dataset.k;render();return;}
- if(a==='kimlikIleri'){if(!S.ad){hata('Önce bir ad yaz.');return;}if(!S.civ){hata('Bir medeniyet seç.');return;}S.ekran='cocuk';S.asama=0;render();window.scrollTo(0,0);return;}
+ if(a==='kimlikIleri'){if(!S.civ){hata('Bir medeniyet seç.');return;}if(!String(S.ad||'').trim()){/* ad yazılmadıysa oyun koyar: düğme boşa basılmış gibi durmasın */const L=(S.cins==='kadin'?ADLAR.k:ADLAR.e)[S.civ.k]||ADLAR.e.osm;S.ad=L[Math.floor(Math.random()*L.length)];}S.ekran='cocuk';S.asama=0;render();window.scrollTo(0,0);return;}
  if(a==='secim'){const s=ASAMALAR[S.asama].s[+b.dataset.i];for(const k in s.e)beceriArt(k,s.e[k]);S.asama++;if(S.asama>=ASAMALAR.length)S.ekran='hikaye';render();window.scrollTo(0,0);return;}
  if(a==='yer'){S.mekan=b.dataset.y==='han'?S.civ.han:S.civ.merkez;S.ekran='ozet';render();return;}
  if(a==='geriHikaye'){S.ekran='hikaye';render();return;}
@@ -654,7 +654,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Enter'&&S&&S.ekran==='kimlik
   h=h.replace('<div class="sec"><h4>Başlangıç becerileri</h4>',ek+'<div class="sec"><h4>Başlangıç becerileri</h4>').replace('Para: 400 akçe',`Para: ${K.oksuz?340:220+K.para} akçe`);}catch(e){}return h;};
  /* eylemler (oluşturma ekranları): yakalama aşamasında */
  if(document.body)document.addEventListener('click',ev=>{try{const b=ev.target&&ev.target.closest?ev.target.closest('[data-a]'):null;if(!b)return;const a=b.dataset.a;
-  if(a==='kimlikIleri'&&S.ekran==='kimlik'){ev.stopImmediatePropagation();if(!S.ad){hata('Önce bir ad yaz.');return;}if(!S.civ){hata('Bir medeniyet seç.');return;}S.ekran='koken';render();window.scrollTo(0,0);return;}
+  if(a==='kimlikIleri'&&S.ekran==='kimlik'){ev.stopImmediatePropagation();if(!S.civ){hata('Bir medeniyet seç.');return;}if(!String(S.ad||'').trim()){/* ad yazılmadıysa oyun koyar: düğme boşa basılmış gibi durmasın */const L=(S.cins==='kadin'?ADLAR.k:ADLAR.e)[S.civ.k]||ADLAR.e.osm;S.ad=L[Math.floor(Math.random()*L.length)];}S.ekran='koken';render();window.scrollTo(0,0);return;}
   if(a==='koken'){ev.stopImmediatePropagation();S.koken=b.dataset.k;soyKur();render();return;}
   if(a==='kokenGeri'){ev.stopImmediatePropagation();S.ekran='kimlik';render();window.scrollTo(0,0);return;}
   if(a==='kokenIleri'){ev.stopImmediatePropagation();if(!S.koken){const e=document.getElementById('hata');if(e)e.textContent='Bir köken seç.';return;}if(!S.soy||S.soy.koken!==S.koken)soyKur();const A=asamaKur();ASAMALAR.length=0;A.forEach(x=>ASAMALAR.push(x));S.asama=0;S.hayat=[];S.ekran='cocuk';render();window.scrollTo(0,0);return;}

@@ -132,6 +132,13 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
   Kod kökteki `deniz/` içinde değiştirilir, `yayin.py` kopyalar; resim ve sesler yalnız `docs/deniz` ile `www/deniz` içindedir. Yeni dosya `docs/sw.js` ve `www/sw.js` listelerine elle eklenir.
   Akçe, beceri, yetenek, savaş hâli ve kayıt `__dnz.api`'den geçer; hâl `S.dnz`'dedir (`l` filo, `h` harita, `yolda`). Denizdeki günler limana yanaşınca `varis()` içinde `gunIsle()` ile işler (haritada 2 gün = oyunda 1 gün). `yolda` iken kapanan oyun denizde açılır. Ganimet ve onarım ölçeği `OLCEK` (`ekran.js` başı).
   Sınama: `python3 kaynak/test/deniz.py`.
+- İsyan eden oğul `oyun_70_isyan.js` (`window.__is70`, durum `S.is70`): sahneler `__h53.ekle({id,sahne,sart,kur,sec})` ile oyun_53 düzenine eklenir. Oğlun kırgınlıkları `c.kn` (`KIN`), güzel hatıraları `c.iy` (`IYI`) ev hikâyelerindeki cevaplardan yazılır (`DEF`).
+  Sancaktaki oğul 60 günden uzun uğranmazsa bağlılığı düşer. İsyanda şehir `S.mulk`'tan çıkar (`I.mulk`'ta saklanır), barışınca `geriAl()` ile döner. `c.asi` (1 | 'bey') ve `c.surg` (dönüş günü) çocuğun yeridir (`cYer`). Tahtı bırakmak `varisSec` ile oyuncuyu oğul yapar.
+- Gönül defteri `oyun_71_gonul.js` (`window.__gd71`): küsme (`SINIR`, `TRIP`), dost ve düşman sayfası, savaş lafları (`LAF`). Yakınlık değişiminin nedenini `izle()` kendisi yazar; özel neden için `__gd71.yaz(anahtar, metin, değişim)`. Sohbet açan her yeni ekran önce `__gd71.kesti(anahtar)` sorar (true = küs, sohbet açılmaz).
+- Kazanılan yoldaşlar `oyun_72_yoldas.js` (`y.ozel`): dört zincir, ücretsiz, sınıra sayılmaz, kendiliğinden ayrılmaz; yenilgide biri geride kalabilir (`y_geride`) ve ölebilir (`y_yas`). Elle seçilmiş yüz `p.res` ile verilir (`oyun_68`).
+- Yabancı prenses `oyun_73_prenses.js` (`S.prn`): suçlu (`suc`) evlilikte belirlenir, tuzakta üç kişiye üç yer söylenir; oyuncuya kime ne dediği hatırlatılmaz, bilerek.
+- Kadın oyuncunun sohbeti de `oyun_54`'tür: `oyun_74_soz_erkek.js` ortak metinleri süzer (`FL_ERK.sert`), kelimeleri çevirir (`cev`) ve erkek adaylara özel sahneleri tutar (`FL_SOZ_E`). Ortak dosyalara kadına özgü yeni kelime yazınca `sert` ya da `cev`'e de ekle.
+- 70 ve sonrası sınamalar `kaynak/test/ortak70.py`'yi kullanır: `isyan.py`, `gonul.py`, `yoldaslar.py`, `prenses.py`, `kadin.py`, `siklik.py` (hikâyeler oyuncuyu ne sıklıkta bölüyor). Hepsi `TEMİZ` bitmeli.
 - Ses etkileri `oyun_27`'de çözülmüş WebAudio tamponundan çalar. `<audio>.cloneNode()` kullanma: iPhone'da kareyi 4 FPS'e düşürüyordu.
 - Bir düğmede ekranı yalnız bir kez çiz. Yalnız düğme bulmak için gereken ara çizimde `window.__hafifCiz()` kullan (ekran ölçümü yapmaz).
 - `duelloCevap` içindeki bütün `render()` çağrıları hamle sonunda tek çizime iner (`window.__bekCiz`).

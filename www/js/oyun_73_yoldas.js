@@ -215,7 +215,7 @@ var E={id:'yl73',yer:[],w:0,yuru:'Yoldaşının yanına gidiyorsun…',sart:func
    var r={anlat:k==='_son'?'':metin(x[0],a),soz:k==='_son'?'(Omzuna dokunup geçti.)':metin(x[1],a)};if(x[2]&&x[2].length&&k!=='_son')return {devam:{anlat:r.anlat,soz:r.soz,sec:secim(x,a)}};r._chg=etki(x[3],a);isaretle(a);return r;}};
 var kulB=function(){try{return SEHIR_KULTUR(S.sehir)||'osm';}catch(e){return 'osm';}};
 O.OLAY.push(E);O.YOL.push(E);
-function ac(ad,yol){var y=bul(ad),q=y&&sirada(y);if(!q)return false;var k=kayit(ad);k.kul=k.kul||kulB();ST().ac={ad:ad,u:y.uzm,b:q[0],kul:k.kul};S.dv67=null;O.olayBaslat(E,!!yol);if(yol)Object.assign(S.olay161,{yerAd:'Kampta',baslik:'Ateş başında'});return true;}
+function ac(ad,yol){var y=bul(ad),q=y&&sirada(y);if(!q)return false;try{if(!yol&&window.__gd71&&window.__gd71.kesti&&window.__gd71.kesti('y:'+ad))return true;}catch(e){}/* küsse önce gönlü alınır (oyun_71_gonul) */var k=kayit(ad);k.kul=k.kul||kulB();ST().ac={ad:ad,u:y.uzm,b:q[0],kul:k.kul};S.dv67=null;O.olayBaslat(E,!!yol);if(yol)Object.assign(S.olay161,{yerAd:'Kampta',baslik:'Ateş başında'});return true;}
 function isAl(i){var c=S.sehir,a=yoldasAday(c)[i];if(!a||!KIM[a.uzm]||bul(a.ad)||S.para<Math.min(a.bedel,1e9)*.5)return false;ST();var s=S.yl73;/* bu kişiyle daha önce konuşulup ayrıldıysa ya da hikâyesi başkasında ise sözü uzatma */
   if(s.gor['al.'+a.uzm])return false;s.gor['al.'+a.uzm]=1;s.ac={ad:a.ad,u:a.uzm,b:'al',p:a.bedel,uc:a.ucret,kul:kulB()};kayit(a.ad).kul=kulB();O.olayBaslat(E,false);return true;}
 /* savaştan sonra söyleyecekleri olur */
