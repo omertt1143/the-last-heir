@@ -206,3 +206,11 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - Rastgele olaylar seyrektir (şehirde en az 7 gün arayla, girişte %7; yeni hikâye 12 günde bir; kadın mektubu 8–14 günde bir, aynı anda en çok iki yazışma). Sıklaştırma.
 - Karakterdeki "Ün ve korku" bölümü kaldırıldı, korku Beceriler'dedir.
 - Test: `python3 kaynak/test/pazar_dokun.py [en boy]`.
+
+## Lordun savaş çağrısı, davetler (Ömer, 25 Aralık)
+- `oyun_78_sefer.js` (`window.__sf78`, durum `S.sf78`): hizmetindeki lord mektupla savaşa çağırır (`CAGRI`), arada kısa mektup yazar (`MEK`). Emir kaydı `S.vs227.emir` `t:'sefer'`'dir (kural ve puan `oyun_23`). Paralı askere 14–22 günde bir, tımarlıya öteki emirlerin arasında gelir. Düşman sayısı çağrı anındaki orduya göredir ve yazdığı sayıda gelir.
+- Mektup yalnız oyuncu şehirde ya da haritada boştayken açılır (`mesgul()`); mekân içinde araya girmez. Yeni tam ekran pencere eklenince kimliği `mesgul()` listesine de yazılır.
+- Karakter › Hizmet bölümünü bu dosya çizer (`hizmetEk`), hizmetten ayrılma da oradadır.
+- Görevler'e buradan eklenir (`__vs227g` sarması): savaş çağrısı, ziyafet daveti (`__lh175.Q().dvt`), kadının daveti (`S.yz54.dav`). **Süresi olan her davet Görevler'de yeri, günü ve "Yola çık" düğmesiyle durur.**
+- Kadın mektubunun altında nerede olduğu ve "Yanına yola çık" yazar; arası iyi olan (gönül 25+) mektubun sonunda çağırır (`DAV`, `oyun_54`), en sık 18 günde bir.
+- Test: `python3 kaynak/test/sefer.py [en boy]`.

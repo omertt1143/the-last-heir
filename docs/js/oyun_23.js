@@ -124,13 +124,13 @@ function dusmanlar(k){let L=[];try{L=DUSMANLAR.filter(x=>x.includes(k)).map(x=>x
  if(!L.length){try{L=[...new Set(Object.keys(CITIES).map(c=>sahipOf(c)))].filter(x=>x&&x!==k&&x!=='oyuncu');}catch(e){}}return L;}
 function sinirSehri(k){const B=sehirlerOf(k),D=dusmanlar(k).flatMap(sehirlerOf);if(!B.length)return null;if(!D.length)return B[Math.floor(R()*B.length)];
  return B.map(c=>[c,Math.min(...D.map(d=>Math.hypot(CITIES[c].x-CITIES[d].x,CITIES[c].y-CITIES[d].y)))]).sort((a,b)=>a[1]-b[1])[0][0];}
-function emirUret(){const l=efendi(),k=devlet();if(!l||!k)return null;const r=R();
+function emirUret(){const l=efendi(),k=devlet();if(!l||!k)return null;/* savaş çağrısı: oyun_78 */if(window.__sf78&&R()<.35){const sf=window.__sf78.uret();if(sf)return sf;}const r=R();
  if(r<.3){const c=sinirSehri(k)||l;return {t:'nobet',c,gun:4,say:0,son:S.gun+25};}
  if(r<.5)return {t:'divan',c:l,son:S.gun+15};
  if(r<.75&&orduSay()>=10)return {t:'asker',n:Math.max(5,Math.round(orduSay()*.12))};
  return {t:'akce',n:Math.round(150+(HIZMET[S.hizmet.tur].gelir||60)*1.5)};}
 function emirMetin(e){if(!e)return '';if(e.t==='nobet')return `${CA(e.c)} kalesinde ${e.gun} gün nöbet tut (${e.say||0}/${e.gun})`;if(e.t==='divan')return `${E(CA(e.c),'ye')} gel, divanda bulun`;
- if(e.t==='asker')return `Efendine ${e.n} asker gönder`;if(e.t==='akce')return `Hazineye ${e.n} akçe yardım et`;if(e.t==='savun')return `${CA(e.c)} kuşatmasını kır`;return '';}
+ if(e.t==='asker')return `Efendine ${e.n} asker gönder`;if(e.t==='akce')return `Hazineye ${e.n} akçe yardım et`;if(e.t==='savun')return `${CA(e.c)} kuşatmasını kır`;if(e.t==='sefer')return `${CA(e.c)} önünde ${KA(e.k)} ordusuyla savaş (${e.guc} kişi)`;return '';}
 function emirBitti(e,ok){const v=V(),l=efendi();v.emir=null;v.sonEmir=S.gun;
  if(ok){const p=e.t==='nobet'?30:e.t==='divan'?20:e.t==='asker'?25:20;pEkle(p,'emir yerine geldi');if(l)ilEkle(l,6);nf(3,'efendinin emri');return `📜 Emir yerine geldi: ${emirMetin(e)}. ${LA(l)} memnun (hizmet +${p}, ilişki +6).`;}
  pEkle(-15);if(l)ilEkle(l,-10);try{gunlukYaz(`📜 Efendinin emrini yerine getirmedin: ${emirMetin(e)} (ilişki −10).`);toast('📜 Emir kaçtı: ilişki −10');}catch(x){}return '';}
@@ -190,7 +190,7 @@ function ayril(yol){const l=efendi(),k=devlet();if(!l||!k)return '';const n=(()=
  for(const c of sehirlerOf(k)){if(c===l||/Padişah|Sultan|Kral|Çar|Şah|Doj/.test(LA(c)))continue;if(il(c)>=50&&R()<.5){try{if(window.__sy220f)window.__sy220f.devredil(c,'isyana katıldı');else{S.sahip[c]='oyuncu';}gelen.push(CA(c));}catch(e){}}}
  try{akisEkle(`⚔ ${S.ad} ${E(KA(k),'e')} karşı isyan bayrağı açtı!`,'oyuncu');}catch(e){}
  return `İsyan bayrağını açtın! ${KA(k)} artık düşmanın.${gelen.length?` Sana katılan beyler: ${gelen.join(', ')}.`:' Hiçbir bey henüz sana katılmadı.'}`;}
-window.__vs227f={ekOy,ayril,kart:()=>KART,dusmanlar,sinirSehri,devlet,RUT,rutbe,puan,pEkle,emirUret,emirKabul,emirRet,ksBaslat,ksBitir,savunma,kir,gir,yolla,V};
+window.__vs227f={ekOy,ayril,kart:()=>KART,dusmanlar,sinirSehri,devlet,RUT,rutbe,puan,pEkle,emirUret,emirMetin,emirKabul,emirRet,ksBaslat,ksBitir,savunma,kir,gir,yolla,V};
 window.__vs227g=function(){const L=[];try{const v=S.vs227;if(!v)return L;if(v.emir){const e=v.emir;L.push({ik:'📜',b:`Efendinin emri${e.son?' · '+Math.max(0,e.son-S.gun)+' gün':''}`,m:emirMetin(e),ip:LA(efendi())+' bekliyor.'});}
  if(v.ks&&vasal()){const q=v.ks;L.push({ik:'🏰',b:`Kuşatma · hücuma ${Math.max(0,q.bit-S.gun)} gün`,m:`${CA(q.c)} kuşatma altında (${KA(q.k)})`,ip:q.ic?'İçerdesin: son hücumda surlarda olacaksın.':'Git: kuşatmayı kır ya da hattı yarıp içeri gir.'});}}catch(e){}return L;};
 if(typeof document==='undefined'||!document.body)return;
