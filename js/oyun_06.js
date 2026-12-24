@@ -614,7 +614,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Enter'&&S&&S.ekran==='kimlik
    mk(8,'Sekiz yaşındasın. '+(hep?'Sokaklar ev oldu.':U.length>2?'{k1} ile aranda bitmeyen bir yarış var.':'Evde senden başka çocuk yok.'),hep?[]:G8.slice(0,2),OK[1]),
    mk(10,'On yaşındasın. '+(hep?'Birileri sana iş vermeye başladı.':'{baba} artık seni yetişkin gibi dinliyor.'),hep?[]:G10,OK[2]),
    mk(12,hep?'On iki yaşındasın. Kış çok sert.':U.some(u=>u.rol==='kardes')?'On iki yaşındasın. {k1} ağır hastalandı; evde herkes sessiz.':'On iki yaşındasın. {anne} ateşler içinde yatıyor.',hep?[]:G12,OK[3]),
-   mk(15,'On beş yaşındasın. Hayat artık senin.',hep?[]:G15,OK[4])];
+   mk(18,'On sekiz yaşındasın. Hayat artık senin.',hep?[]:G15,OK[4])];
   A.forEach(a=>a.s.forEach(s=>{if(s.r==='h'){s.r=U.some(u=>u.rol==='kardes')?'kardes':'anne';}}));
   return A;}
  /* seçim uygula */
@@ -643,7 +643,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Enter'&&S&&S.ekran==='kimlik
   <div class="chips">${a.s.map((s,i)=>`<button class="chip" data-a="ksecim" data-i="${i}">${esc(s.m)}<small>${Object.entries(s.e).map(([k,v])=>SKAD(k)+' +'+v).join(' · ')}${s.r&&s.x&&s.x.il&&S.soy&&S.soy.uyeler.length?' · aile bağı +'+s.x.il:''}</small></button>`).join('')}</div></div>`;};
  const _eh=ekranHikaye;ekranHikaye=function(){if(!S.koken)return _eh.apply(this,arguments);if(S.koken==='oksuz')return _eh.apply(this,arguments).replace('150 akçe',(kokenOf('oksuz').oksuz?340:220+kokenOf('oksuz').para)+' akçe');
   const c=S.civ,sh=CITIES[S.dogum].ad,K=kokenOf(S.koken),U=S.soy.uyeler,b=U.find(x=>x.rol==='baba'),a=U.find(x=>x.rol==='anne'),n=U.filter(x=>x.rol==='kardes').length,para=220+K.para;
-  return `${stepBar(3)}<div class="win"><h3>❖ Hikâyen</h3>${scene('kapi')}<div class="tx"><p>${esc(S.ad)}, ${ekle(sh,'da')} doğdun. ${esc(b.ad)} ${esc(b.meslek)}, ${esc(a.ad)} ${esc(a.meslek)}.${n?` ${n} kardeşinle birlikte büyüdün.`:' Evin tek çocuğuydun.'} Bugün on beş yaşındasın ve ilk kez kendi yolunu seçiyorsun. Cebinde ${para} akçe var; ailen her zaman ${ekle(sh,'da')} seni bekleyecek.</p><p class="muted">İlk adımını nerede atacaksın?</p></div>
+  return `${stepBar(3)}<div class="win"><h3>❖ Hikâyen</h3>${scene('kapi')}<div class="tx"><p>${esc(S.ad)}, ${ekle(sh,'da')} doğdun. ${esc(b.ad)} ${esc(b.meslek)}, ${esc(a.ad)} ${esc(a.meslek)}.${n?` ${n} kardeşinle birlikte büyüdün.`:' Evin tek çocuğuydun.'} Bugün on sekiz yaşındasın ve ilk kez kendi yolunu seçiyorsun. Cebinde ${para} akçe var; ailen her zaman ${ekle(sh,'da')} seni bekleyecek.</p><p class="muted">İlk adımını nerede atacaksın?</p></div>
   <div class="chips"><button class="chip" data-a="yer" data-y="han">🏚 ${c.han} · ${sh}<small>Ucuz, kalabalık; kervancılar ve tüccarlar burada konuşur.</small></button>
   <button class="chip" data-a="yer" data-y="merkez">🏛 ${c.merkez} · ${sh}<small>Şehrin kalbi; pazar ve lordun salonu birkaç adım ötede.</small></button></div></div>`;};
  const _eo=ekranOzet;ekranOzet=function(){/* ailenin beceri katkısı (oyuna başlarken eklenir) özette de görünsün */
