@@ -582,7 +582,13 @@ function kur(){
     kamplar.forEach(function(k){if(k.id)dene(Math.hypot(k.x-wx,k.y-wy)*z*.9,28,'y',k.id);});
     kamplar.forEach(function(k){if(k.pusu&&z>=2.6)dene(Math.hypot(k.x-wx,k.y-wy)*z*.95,22,'pusu',1);});
     if(z>=4.6)yerler.forEach(function(k){if(k.koy&&z<7)return;dene(Math.hypot(k.x-wx,k.y-wy)*z*.9,k.koy?24:28,'y',k.id);});
+    /* şehrin üstüne denk gelen kervan, ordu ya da çete dokunuşu çalmaz: şehre basıldıysa şehir seçilir, ötekiler için haritayı yaklaştır */
+    if(en&&en.tip!=='c'){var sEn=null,sD=30;sehirler.forEach(function(c){var d=Math.hypot(c.x-wx,c.y-wy)*z;if(d<sD){sD=d;sEn=c.id;}});
+      if(sEn&&ed+(en.tip==='np'?20:10)>sD)en={tip:'c',id:sEn};}
     var A=S&&S.ekran==='oyun'&&S.mod==='dunya';if(!A)return;
+    /* zaten gidilen yere dokunmak yolculuğu baştan başlatmaz (gemi parası ikinci kez alınmaz); duruyorsa devam ettirir */
+    var ak=S.aktif;if(en&&ak&&ak.tur==='yol'&&!ak.nokta&&(en.tip==='c'?!ak.yer&&ak.to===en.id:en.tip==='y'&&ak.yer===en.id)){
+      if(ak.bekle218)proxyTik('data-sd','dur');else try{toast('🧭 Zaten oraya gidiyorsun.');}catch(e){}return;}
     if(en&&en.tip==='pusu'){try{toast('☠ Bu yolu haydutlar kesiyor. Geçerken pusuya düşebilirsin.');}catch(e){}return;}
     if(en){proxyTik(en.tip==='c'?'data-c':en.tip==='y'?'data-y':'data-np',en.id);
       if(en.tip!=='np'&&!S.aktif&&!S.enc&&!S.savas&&!S.yerOlay&&(S.hedefYer||(S.hedef&&(S.hedef!==S.sehir||S.poz218)))){try{yolaBasla(false);}catch(e){}}
