@@ -628,7 +628,7 @@ ekle({id:'hayran',yer:['han','pazar','arena'],w:2,sart:()=>S.itibar>=30&&!(OL().
 ekle({id:'bilek',yer:['han','arena'],w:2,kur:()=>{const ad=adSec(kul(),'e');return {ad,kim:'Yeniçeri neferi',v:{ad},p:kisiP('delikanli','bl'+ad,'mutlu'),anlat:'Masaların birinde bilek güreşi yapılıyor; kalabalık bağırıyor. Kazanan nefer seni gösterdi.',soz:'Sen! Şu kolunda kuvvet var mı, yoksa sadece kılıç mı sallarsın? 10 akçesine!',
   sec:[['💪 Kabul et (10 akçe)','evet',S.para<10?'paran yok':''],['🙅 Gülüp geç','hayir']]};},
  sec:(k,o)=>{if(k==='hayir')return {anlat:'Kalabalık biraz yuhaladı ama çabuk unuttu.',soz:'Korktu korktu!'};
-  if(sans(.3,'dovus',1100)){S.para+=10;kazan('dovus',4);itibarEkle(2);return {anlat:`Uzun bir çekişmeden sonra ${o.v.ad}’in bileği masaya yapıştı. Kalabalık seni omuzladı.`,soz:'Vay be! Bir dahakine sana kafa tutmam.'};}
+  if(o.v.mk!=null?o.v.mk:sans(.3,'dovus',1100)){S.para+=10;kazan('dovus',4);itibarEkle(2);return {anlat:`Uzun bir çekişmeden sonra ${o.v.ad}’in bileği masaya yapıştı. Kalabalık seni omuzladı.`,soz:'Vay be! Bir dahakine sana kafa tutmam.'};}
   S.para-=10;kazan('dovus',2);return {anlat:'Bileğin masaya yapıştı. Kalabalık güldü ama kimse sana kötü bakmadı.',soz:'Fena değildin! Biraz daha talim et, gel yine dene.'};
  }});
 
