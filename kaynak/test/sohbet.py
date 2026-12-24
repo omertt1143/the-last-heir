@@ -51,7 +51,7 @@ with sync_playwright() as p:
         n=0
         while n<12:
             pg.evaluate("document.querySelector('#sb63 main').click()");pg.wait_for_timeout(120)
-            tas=pg.evaluate("(()=>{const f=document.querySelector('#sb63 footer').getBoundingClientRect(),m=document.querySelector('#sb63 main');return f.bottom>innerHeight+1||m.clientHeight<140||document.documentElement.scrollWidth>innerWidth+1})()")
+            tas=pg.evaluate("(()=>{const f=document.querySelector('#sb63 footer').getBoundingClientRect(),m=document.querySelector('#sb63 main').getBoundingClientRect(),L=document.querySelectorAll('#sb63 main>*'),l=L.length&&L[L.length-1].getBoundingClientRect(),p=document.querySelector('#sb63 .boy68').getBoundingClientRect(),h=document.querySelector('#sb63 header div').getBoundingClientRect();return f.bottom>innerHeight+1||(l&&(l.top<m.top-1||l.bottom>f.top+1))||p.top<h.bottom-1||document.documentElement.scrollWidth>innerWidth+1})()")
             if tas:sorun.append('taşma '+ad+str(n));pg.screenshot(path=f'/tmp/sb/tasma_{tip}{n}.png')
             if n==2:pg.screenshot(path=f'/tmp/sb/{tip}.png')
             if not pg.locator('#sb63 .op').count():break

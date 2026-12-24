@@ -151,7 +151,7 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 
 ## Karşılaşmalar, küçük oyunlar, uzun hikâyeler (Ömer, 24 Aralık)
 - **Haber önce gelir:** şehir ve yol olayları birden açılmaz; altta kart çıkar (`#dv67`, "Yanına git / Şimdi değil", yolda "Yaklaş / Yoluna devam et"). Yanına kendi gelenler `GELEN` listesindedir (`js/oyun_67_zincir.js`). Reddedilen karşılaşma 40 gün sonra yine çıkabilir, hikâye 3 gün sonra yeniden haber verir.
-- **Konuşma görünüşü** `js/oyun_68_tamekran.js`: yüz yüze her konuşmada kişi ekranı doldurur (`.boy68`), altta yalnız son sözler ve cevaplar. Mesaj balonu yapma. Mektup kâğıdı ayrıdır. Harita kipinde `#app` altındaki sahneler gizlenir; `.tam68` bunun dışındadır.
+- **Konuşma görünüşü** `js/oyun_68_tamekran.js`: mekân bütün ekranı kaplar (`.fon68`, `resim()` şehrin krallığına göre seçer; hikâye düğümü `fon:'arka/harabe.jpg'` verebilir), kişi çerçeveli küçük portredir (`.boy68`). **Portreyi tam ekrana büyütme**: 480×560'lık resimler pikselleşir (Ömer, 24 Aralık). Bir önceki söz ve oyuncunun cevabı soluk durur (`.gec68`). Mesaj balonu yapma. Mektup kâğıdı ayrıdır. Harita kipinde `#app` altındaki sahneler gizlenir; `.tam68` bunun dışındadır.
 - **Küçük oyunlar** `oyun_64_minik_ek.js` (testi atışı, taş sektirme, huysuz at, üç fincan, davul, halat; çerçeve oyun_61). Zorluk: `node kaynak/test/minik_denge.js`.
 - **Karşılaşmalar** `oyun_65_rastla.js`: aynı oyunun değişik hikâyeleri ve sohbetler. Her hayatta bir kısmı vardır (`S.rs65.t` tohumu), sıklık olağandır; amaç hepsinin bir hayatta görülmemesi. Kamp sohbetleri de burada.
 - **Dama** `oyun_66_dama.js`: `__dama66.ac({ad,zor:1-3,yuz,bitti})`, Türk daması kuralı.
@@ -164,3 +164,9 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
   Eskime `w.a` (silah) ve `S.us71.z` (zırh), 0–100; hiçbir şey kırılıp yok olmaz. Şehirde tam tamir, köyde (`tamir71`) yarım ve en çok 30'a kadar. Tanışıklık `S.us71.t[şehir]`: fiyat iner, dövme kalitesi artar. `S.us71.bd[şehir]` o ustada tamir bedava.
 - `oyun_72_zincir4.js` `usta` hikâyesi: usta "Tanıdık" olunca başlar, beş sonu vardır (`v.son`), yalnız ikisinde kılıç çıkar; görülen son telefonda `tlh_usta_son`'da tutulur ki yeni oyunda başkası gelsin. Örs oyunu `r_ors` (`oyun_64`).
 - Test: `python3 kaynak/test/usta.py [en boy]`.
+
+## Yoldaş sohbetleri, yeni zincirler, ana hikâye ekleri (Ömer, 24 Aralık)
+- **Yoldaşlar** `oyun_73_yoldas.js` (`window.__yl73`, durum `S.yl73`): uzmanlığa göre altı kişilik (`KIM`), işe alma konuşması (`al`), bağla açılan dört bölüm, küslük, savaş sonrası sözler; görülen metin bir daha çıkmaz. Aynı uzmanlıktan ikinci kişiye `ORTAK` sohbetler kalır. Dört yoldaşın sırrı zincir başlatır (`zincir`).
+- **Zincirler 5** `oyun_74_zincir5.js`: tepe, kuskanat, kopru, salgin (yoldaş sırları), sahte, mezar, sandik. `ana:1` olan hikâye üç yan hikâye sınırına sayılmaz; `yl:1` yoldaşın yüzünü getirir; `kos(v)` şart sağlanana kadar düğümü bekletir.
+- **Ana hikâye** `oyun_75_soy.js`: ninni (14. gün), öteki varis ve Kara Kâtip (varislik kabul edilince, bölümler `S.varis.asama`'yı bekler), miras (ilandan sonra). `oyun_08`'deki ana görevin kuralı değişmedi.
+- Test: `python3 kaynak/test/yoldas.py [en boy]`.

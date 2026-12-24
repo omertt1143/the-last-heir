@@ -734,7 +734,7 @@ function olayBitir(r,o){const E=(o.yol?YOL:OLAY).find(x=>x.id===o.id)||{};
  if(r.cik){S.olay161=null;S.panel=null;yolDevam(o);kaydet();render();return;}
  if(r.devam){Object.assign(o,{anlat:r.devam.anlat,soz:r.devam.soz,sec:r.devam.sec});if(r.devam.ad){o.ad=r.devam.ad;o.kim=r.devam.kim||o.kim;o.p=r.devam.p||o.p;}kaydet();render();return;}
  if(r.kavga){S.olay161=null;const K=r.kavga;duelloBaslat({ad:K.ad,tip:'kavga',hasar:K.hasar,can:K.can,ek:K.ek||0,odul:0,sure:3.6,yol161:o.yol,sonra161:K.sonra||null,v161:K.v||o.v||null,an154:1});kaydet();render();return;}
- S.olay161=null;S.konusma={anlat:r.anlat,soz:r.soz,chg:(r._chg||[]).concat(r.chg||[]),ad:r.ad||o.ad,kim:r.kim||o.kim,p:Object.assign({},r.p||o.p,{ruh:r.ruh||(r.p&&r.p.ruh)||'notr'})};yolDevam(o);kaydet();render();}
+ S.olay161=null;S.konusma={fon:o.fon,yer68:o.yer68,yol:o.yol,yerAd:o.yerAd,anlat:r.anlat,soz:r.soz,chg:(r._chg||[]).concat(r.chg||[]),ad:r.ad||o.ad,kim:r.kim||o.kim,p:Object.assign({},r.p||o.p,{ruh:r.ruh||(r.p&&r.p.ruh)||'notr'})};yolDevam(o);kaydet();render();}
 function yolDevam(o){if(o&&o.yol&&S.aktif&&S.aktif.durdu){S.aktif.durdu=false;try{zamanla();}catch(e){}}}
 
 /* tıklama */
