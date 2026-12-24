@@ -20,7 +20,7 @@ with sync_playwright() as p:
         except Exception:pass
     ss=lambda a:pg.screenshot(path=f'/tmp/ok/{a}.png');W=pg.wait_for_timeout
     if 'pazar' in SEC:
-        pg.evaluate(HZ);pg.evaluate("()=>{S.donanim.sirt=null;S.oklar=0;S.panel='pazar';UI.pz51='';render();}");W(2500);ss('pazar0');pg.click('[data-ok62=ac]');W(500);ss('pazar1')
+        pg.evaluate(HZ);pg.evaluate("()=>{S.donanim.sirt=null;S.oklar=0;S.panel='pazar';UI.pz51='';render();}");W(2500);ss('pazar0');pg.click('.dk76 [data-ok62=ac]');W(500);ss('pazar1')
         tas=pg.evaluate("(()=>{const e=document.querySelector('.ok62'),n=document.querySelector('#nav');const r=e.getBoundingClientRect();return [Math.round(r.bottom),n?Math.round(n.getBoundingClientRect().top):0,e.scrollWidth-e.clientWidth,document.scrollingElement.scrollHeight-innerHeight];})()");ol('ekrana sığıyor',tas[2]<=0 and (not tas[1] or tas[0]<=tas[1]+1),tas)
         pg.click('[data-ok62=al][data-t=arbalet]');W(300);pg.click('[data-ok62=ok][data-n="60"]');W(300);ss('pazar2')
         print('  adlar',pg.evaluate("[SILAHLAR.arbalet.ad,silahAd(S.donanim.sirt),silahAd({t:'kisayay',q:40})]"));print('  satış',pg.evaluate("[...['kisayay','yay','uzunyay','arbalet','agirarbalet'].map(t=>[t,...['istanbul','venedik','konya'].map(c=>silahFiyat(c,{t,q:68}))])]"));ol('yay ve ok alındı',pg.evaluate("S.donanim.sirt&&S.donanim.sirt.t==='arbalet'&&S.oklar===60&&S.para===9000-950-110"),pg.evaluate("[S.donanim.sirt,S.oklar,S.para]"))

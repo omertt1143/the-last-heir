@@ -385,7 +385,7 @@ document.addEventListener('click',ev=>{
  if(a==='sohbetAc'){sohbetAc(b.dataset.id);kaydet();render();window.scrollTo(0,0);return;}
  if(a==='sohbetSec'){sohbetSec(b.dataset.k);kaydet();render();return;}
  if(a==='sohbetKapat'){if(!window.zsKapat('sohbet'))return;const zk=S.son;S.sohbet=null;kaydet();render();return;}
- if(a==='tanisAc'){if(S.aktif)return;S.tanisilan=S.tanisilan||{};S.tanis={id:b.dataset.id,secildi:null};S.son=null;kaydet();render();window.scrollTo(0,0);return;}
+ if(a==='tanisAc'){if(S.aktif)return;S.tanisilan=S.tanisilan||{};S.tanis=(S.tanisYarim&&S.tanisYarim[b.dataset.id])||{id:b.dataset.id,secildi:null};S.son=null;kaydet();render();window.scrollTo(0,0);return;}
  if(a==='tanisSec'){yap(()=>tanisSec(+b.dataset.i));return;}
  if(a==='molaSec'){yap(()=>molaSec(b.dataset.k));zamanla();return;}
  if(a==='yerSec'){yap(()=>yerSec(b.dataset.k));zamanla();return;}
@@ -431,7 +431,7 @@ document.addEventListener('click',ev=>{
  if(a==='kervanDagit'){yap(()=>{const L=S.kervanlar||[],i=L.findIndex(x=>x.id===b.dataset.id);if(i<0)return null;const kv=L[i];L.splice(i,1);S.para+=400;return `${ekle(kv.ad,'in')} kervanını dağıttın; develer ve kalan mal 400 akçeye satıldı.`;});return;}
  if(a==='mekanSec'){yap(()=>mekanSec(b.dataset.k));return;}
  if(a==='gitDirek'){if(S.aktif)return;S.hedef=b.dataset.k;S.hedefYer=null;UI.erzakUyari=null;yolaBasla(false);if(!S.aktif)yolPaneleKaydir();return;}
- if(a==='tanisKapat'){if(!window.zsKapat('tanis'))return;S.tanis=null;S.son=null;kaydet();render();return;}
+ if(a==='tanisKapat'){if(!window.zsKapat('tanis'))return;{const T=S.tanis;S.tanisYarim=S.tanisYarim||{};if(T){if(T.secildi==null&&T.tur!=null)S.tanisYarim[T.id]=T;else delete S.tanisYarim[T.id];}}S.tanis=null;S.son=null;kaydet();render();return;}
  if(S.aktif&&a!=='sehreDon')return; /* uzun iş sürerken başka eylem yok */
  if(a==='panelKapat'){S.panel=null;S.son=null;kaydet();render();return;}
  if(a==='dunyayaCik'){S.mod='dunya';S.panel=null;S.son=null;sehirKaydi();render();window.scrollTo(0,0);return;}

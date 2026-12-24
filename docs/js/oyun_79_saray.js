@@ -3,7 +3,7 @@
       Namı yetmeyeni kapıda kâtip karşılar; verdiği küçük görev bitince huzur o hükümdarda kalıcı açılır.
    2) Görev listesi: yalnız kabul edilen işler, süren hikâyeler ve verilen sözler. Rehber, "yolun", ipuçları ve rüya hedefleri listede yoktur (Ömer, 25 Aralık).
    3) Emanet mektup: yolda ulaktan ya da lorddan alınan mektup S.gorevler'e girer (sy79:1), haritada işaretlidir, varınca haber verir.
-   4) Şehirde Evin düğmesi, handa Oda düğmesi, haritada Liman kapısı (oyun_36/60). */
+   4) Handa Oda düğmesi, haritada Liman kapısı (oyun_36/60). bil(): kısa bildirim (üst bildirim #toast gizlidir). */
 (function(){
 'use strict';
 if(typeof window==='undefined'||window.__sy79)return;
@@ -14,6 +14,9 @@ var lKey=function(c){var R=ruler(c);return R?R.id:c;},ogr=function(){return !!(S
 var il=function(c,n){var L=S.lordIliski=S.lordIliski||{},o=L[c]||0;L[c]=cl(o+n,0,100);return L[c]-o;};
 /* huzura kabul: nam yeter, bugünlük bahşiş verilmiş ya da görevle kazanılmış */
 function kabul(c){var R=ruler(c);if(D().iz[lKey(c)])return true;if(S.kabulIzin&&S.kabulIzin[c]===S.gun&&(!R||R.nam<=1))return true;return nam()>=(R?R.nam:1);}
+
+/* kısa bildirim: altta birkaç saniye durur, dokunmayı engellemez */
+var bT=0;function bil(m){if(!DOM)return;var o=document.getElementById('bl79');if(!o){o=document.createElement('div');o.id='bl79';o.setAttribute('role','status');document.body.appendChild(o);}o.textContent=m;o.classList.remove('g');void o.offsetWidth;o.classList.add('g');clearTimeout(bT);bT=setTimeout(function(){o.remove();},Math.min(6500,2600+String(m).length*35));}
 
 /* ================= EMANET MEKTUP ve küçük görev ================= */
 var SINIR=5;
@@ -29,15 +32,13 @@ function teslim(){var g=emanet();if(!g)return null;var c=S.sehir;il(c,8);if(g.ka
 
 /* ================= GÖREV LİSTESİ ================= */
 var AT=/^(İlk hedef|Yol\b|Rehber|İpucu|Rüya|Kan davası)/;
-function liste(L){L=L.filter(function(x){return !AT.test(String(x.b||''));});
+function liste(L){L=L.filter(function(x){return !x.ipucu&&!AT.test(String(x.b||''))||ogr()&&/^Yol\b/.test(String(x.b||''));});
   /* süren hikâyeler: nerede bekledikleri */
   try{var N=window.__zn67;Object.keys(N.IPU).forEach(function(a){var z=N.D()[a],n=z&&z.d!=='son'&&N.ZN[a].d[z.d],p=n&&N.IPU[a][z.d];if(!p||n.kos&&!n.kos(z.v))return;var k=(n.bek||0)-(S.gun-z.g),c=N.yeri(z,n);L.push({ik:'📖',b:'Hikâye'+(k>0?' · '+k+' gün sonra':''),m:N.V(p[0],z.v),ip:N.V(p[1],z.v),c:c,k:k>0?90+k:60});});}catch(e){}
   try{if(window.__ht78)L=L.concat(window.__ht78.gorevler());}catch(e){}
   L.forEach(function(x){if(x.k==null){var m=/(\d+) gün/.exec(x.b);x.k=m?+m[1]:x.b==='İntikam'?80:70;}if(x.c&&CITIES[x.c]&&!x.btn&&x.c!==S.sehir)x.btn='<button class="chip" data-sd203="sehirgit" data-c="'+x.c+'">🗺 Haritada</button>';});
   L.sort(function(a,b){return a.k-b.k;});var n=L.length;if(n>5){L=L.slice(0,5);L[4]=Object.assign({},L[4],{ip:(L[4].ip?L[4].ip+' · ':'')+'ve '+(n-5)+' iş daha, bunlar bitince görünür'});}return L;}
-window.__sade228=liste;
-/* görevdeki "Haritada" düğmesi mektupta teslim yerini göstersin */
-{var _g3=window.__gorev203;}
+window.__sade228eski=window.__sade228;window.__sade228=liste;
 var pusSon='';
 function pusula(){if(!DOM)return;var o=document.getElementById('gv79'),L=[],a=S&&S.ekran==='oyun'&&S.mod==='dunya'&&(UI.sekme||'harita')==='harita'&&!S.panel&&!ogr()&&!(S.enc||S.savas||S.duello||S.kov218||S.yerOlay||S.mola||S.hikayeKart||S.olay161||S.konusma||S.kusatma||S.son);if(a){try{L=window.__gorev203();}catch(e){}}
   if(!a||!L.length){if(o)o.remove();pusSon='';return;}var x=L[0],h='<b>'+x.ik+' '+kac(String(x.m).replace(/<[^>]+>/g,''))+'</b><small>'+kac(x.b)+(L.length>1?' · toplam '+L.length+' iş':'')+'</small>';if(!o){o=document.createElement('button');o.id='gv79';o.type='button';o.dataset.sd203='gorev';document.body.appendChild(o);pusSon='';}
@@ -93,8 +94,8 @@ function katip(c){var R=ruler(c),E=CITY_EK[c],n=R?R.nam:1,b=n<=1,var_=(S.gorevle
   var t=document.getElementById('kt79');if(t)t.remove();t=document.createElement('div');t.id='kt79';var yz='';try{yz=portre(Object.assign({},P.p,{uid:'kt79',ruh:'notr'}));}catch(e){}
   var soz=var_?'Mektup '+ek(cAd(var_.hedef),'ye')+' vardı mı? Varmadıysa burada konuşacak bir şeyimiz yok. Varsa, buyur, kapı senin.':E.lord+' her geleni kabul etmez. Adın henüz bu duvarların içine girmedi. Ama okur yazar, ağzı sıkı bir yolcuya ihtiyacım var. Şu mektubu '+(hd?ek(cAd(hd),'ye'):'yerine')+' götür, dönüşte seni huzura ben çıkarırım.';
   t.innerHTML='<div class="k"><div class="u"><span class="y">'+yz+'</span><div><b>'+P.ad+'</b><small>'+kac(P.kim)+'</small></div></div><p>“'+kac(soz)+'”</p>'+(var_?'':hd&&(S.gorevler||[]).length<SINIR?'<button data-k="al">✉ Mektubu al<small>'+kac(cAd(hd))+' · bitince '+kac(E.lord)+' seni hep kabul eder</small></button>':'')+(b&&S.para>=BAHSIS?'<button data-k="bah">🪙 Avucuna '+BAHSIS+' akçe koy<small>yalnız bugün içeri alır</small></button>':'')+'<p class="n">Namın “'+NAM[nam()].ad+'”. “'+NAM[n].ad+'” olunca kapı kendiliğinden açılır.</p><button data-k="git">Ayrıl</button></div>';
-  t.onclick=function(e){e.stopPropagation();var q=e.target.closest('[data-k]');if(!q)return;t.remove();if(q.dataset.k==='al'){var g=mektupVer('Saray kâtibi',c,hd,{kapi:lKey(c)});if(g)toast('📋 Görevlerine yazıldı: '+g.metin);kaydet();render();}else if(q.dataset.k==='bah'){S.para-=BAHSIS;S.kabulIzin=S.kabulIzin||{};S.kabulIzin[c]=S.gun;kaydet();window.__sb63.ac('lord',c);}else render();};document.body.appendChild(t);}
-window.__sy79={kabul:kabul,konular:konular,konu:konu,sor:function(){return SOR;},sorCevap:function(i){var x=SOR&&SOR[i];if(!x)return null;SOR=null;var L=x[1]()||[];return [[1,x[0].replace(/^💡 /,'')]].concat(L);},bitir:function(){SOR=null;},katip:katip,mektupVer:mektupVer,haydutVer:haydutVer,emanet:emanet,teslim:teslim,liste:liste,D:D,yakin:yakin};
+  t.onclick=function(e){e.stopPropagation();var q=e.target.closest('[data-k]');if(!q)return;t.remove();if(q.dataset.k==='al'){var g=mektupVer('Saray kâtibi',c,hd,{kapi:lKey(c)});if(g)bil('📋 Görevlerine yazıldı: '+g.metin);kaydet();render();}else if(q.dataset.k==='bah'){S.para-=BAHSIS;S.kabulIzin=S.kabulIzin||{};S.kabulIzin[c]=S.gun;kaydet();window.__sb63.ac('lord',c);}else render();};document.body.appendChild(t);}
+window.__sy79={bil:bil,kabul:kabul,konular:konular,konu:konu,sor:function(){return SOR;},sorCevap:function(i){var x=SOR&&SOR[i];if(!x)return null;SOR=null;var L=x[1]()||[];return [[1,x[0].replace(/^💡 /,'')]].concat(L);},bitir:function(){SOR=null;},katip:katip,mektupVer:mektupVer,haydutVer:haydutVer,emanet:emanet,teslim:teslim,liste:liste,D:D,yakin:yakin};
 
 /* ================= yolda bulunan ulak ================= */
 try{var U=window.__ol161.YOL.find(function(e){return e.id==='ulak';});if(U){var _k=U.kur,_s=U.sec;
@@ -105,16 +106,13 @@ try{var U=window.__ol161.YOL.find(function(e){return e.id==='ulak';});if(U){var 
 if(!DOM)return;
 /* ================= giriş düğmeleri ================= */
 window.addEventListener('click',function(ev){try{var b=ev.target.closest&&ev.target.closest('[data-sy79]');if(!b||!S)return;ev.preventDefault();ev.stopImmediatePropagation();var k=b.dataset.sy79;
-  if(k==='is'){UI.m285=UI.m285||{};UI.m285.lord='sec';UI.lordSek='huzur';render();}else if(k==='oda'){UI.m285=UI.m285||{};UI.m285.han='sec';UI.hanSek='oda';UI.hanOdaSek=null;render();}else if(k==='evim'){S.panel='evim';UI.evSek=null;UI.sekme='harita';render();}
+  if(k==='is'){UI.m285=UI.m285||{};UI.m285.lord='sec';UI.lordSek='huzur';render();}else if(k==='oda'){UI.m285=UI.m285||{};UI.m285.han='sec';UI.hanSek='oda';UI.hanOdaSek=null;render();}
 }catch(e){if(window.console)console.error('sy79',e);}},true);
 /* eski görev zinciri: öğretici bitince kalkar */
 function gorevTemizle(){if(!S||S.ekran!=='oyun')return;if(S.yol199&&S.rp229z!=null&&!ogr()){S.yol199=null;var k=document.getElementById('yl199');if(k)k.remove();}}
-/* Evin düğmesi: şehir ekranında */
-function evDugme(){var g=document.querySelector('#app .sh200');if(!g||!S.ev2||S.ev2.c!==S.sehir||g.querySelector('[data-sy79="evim"]'))return;var c=g.querySelector('[data-sd228c]'),n=0,E=null;try{n=window.__gl159.okunmamis();E=window.__ev159.EVS[S.ev2.sv];}catch(e){}
-  var h='<button class="sh200b" data-sy79="evim" style="background-image:linear-gradient(180deg,rgba(10,6,3,.05) 25%,rgba(10,6,3,.88)),url(kart/mekan/harem.jpg)"><i>🏠</i><b>Evin</b><small>'+(n?n+' yeni mektup':(E?kac(E.ad):'Kiralık')+', '+S.ev2.oda+' oda')+'</small></button>';if(c){c.insertAdjacentHTML('beforebegin',h);c.style.setProperty('grid-column','span 2','important');}else g.insertAdjacentHTML('beforeend',h);}
-{var _r=render;render=function(){try{gorevTemizle();}catch(e){}var r=_r.apply(this,arguments);try{evDugme();pusula();varisKart();}catch(e){if(window.console)console.error('sy79r',e);}return r;};}
+{var _r=render;render=function(){try{gorevTemizle();}catch(e){}var r=_r.apply(this,arguments);try{pusula();varisKart();}catch(e){if(window.console)console.error('sy79r',e);}return r;};}
 setInterval(function(){try{if(typeof S!=='undefined'&&S){pusula();varisKart();}}catch(e){}},700);
-var st=document.createElement('style');st.textContent=
+var st=document.createElement('style');st.textContent='html body #app .win [data-a="krl"][data-t="hz161"]{display:none!important}/* bu sorular konuşmanın içinde */#bl79{position:fixed;left:16px;right:16px;bottom:calc(96px + env(safe-area-inset-bottom,0px));z-index:99999;max-width:420px;margin:0 auto;padding:12px 16px;border-radius:14px;background:#f1e6cf;color:#2a2015;font-size:16px;line-height:1.35;text-align:center;box-shadow:0 8px 26px #000a;pointer-events:none;opacity:0}#bl79.g{opacity:1;animation:bl79 .3s ease-out}@keyframes bl79{from{opacity:0;transform:translateY(12px)}}'+
 '#app [data-sd203="konus"],#app .win [data-t="lord159"][data-k="konu"],#app .win [data-a="kabul"],.yl-kk{display:none!important}'+
 '#gv79{position:fixed;left:10px;z-index:28;max-width:min(250px,60vw);text-align:left;padding:7px 12px;border-radius:12px;background:var(--card,#12305f);border:1px solid var(--accent,#e6bd62);color:var(--fg,#f4efe2);font:inherit;box-shadow:0 4px 12px #0007}#gv79 b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14.5px;line-height:1.25;font-weight:600}#gv79 small{display:block;font-size:13px;color:var(--accent,#e6bd62);margin-top:1px}'+
 '#vr79{position:fixed;left:10px;right:10px;bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:141;max-width:460px;margin:0 auto;padding:13px;border-radius:16px;background:var(--card,#12305f);border:2px solid var(--accent,#e6bd62);color:var(--fg,#f4efe2);box-shadow:0 10px 30px #000a}#vr79 p{margin:0 0 10px;font-size:16.5px;line-height:1.35}#vr79 div{display:grid;grid-template-columns:1fr 1fr;gap:8px}#vr79 button{min-height:48px;font:inherit;font-size:16px;border-radius:12px;border:1px solid var(--accent,#e6bd62);background:#0004;color:inherit}#vr79 [data-v="1"]{background:var(--accent,#e6bd62);color:#1a1206;font-weight:600}'+

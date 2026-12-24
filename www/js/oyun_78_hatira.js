@@ -26,6 +26,7 @@ window.__yt78={izin:izin,yol:yol,mola:mola,YT:YT,DK:DK,mektup:function(){if(!DOM
 var F=window.__fl54;if(!F||!window.HT_SOZ||!window.__mf165)return;
 var M5=window.__mf165,cl=function(v,a,b){return Math.max(a,Math.min(b,v));},hs=function(s){var h=2166136261;s=String(s);for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;};
 var kac=function(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
+var bil=function(m){if(window.__sy79)window.__sy79.bil(m);};
 var KD=function(){return S.cins==='kadin';},D=function(){var d=S.ht78=S.ht78||{};d.es=d.es||[];d.gl=d.gl||{};return d;};
 var tH=function(w){var t=F.T(w.key);return t.ht=t.ht||{son:-9};},hk=function(w){return M5.mzKey(w.k);},SZ=function(w){return window.HT_SOZ[hk(w)]||window.HT_SOZ.sicak;};
 var gon=function(w,n){var o=w.k.gonul||0;w.k.gonul=cl(o+n,0,100);return w.k.gonul-o;};
@@ -63,8 +64,8 @@ function cevapla(w,i){var t=F.T(w.key),o=t.ol,c=o&&CVP[o.t][i],h=tH(w),n,b='';if
 function gun(){if(!S||S.ekran!=='oyun'||!S.yz54)return;var th=F.Y().th;Object.keys(th).forEach(function(k){var t=th[k],h=t.ht;
   if(t.mek&&t.mek.yer==='ev'&&S.gun-t.mek.g>=12&&(S.gun-t.mek.g)%6===0&&S.gun-t.mek.g<=42){var w0=F.kim(k);if(w0)gon(w0,-1);}
   if(!h)return;
-  if(h.dv&&S.gun>h.dv.bit){var w=F.kim(k);h.dv=null;h.gelme=1;if(w){gon(w,-8);if(DOM)toast('💔 '+w.ad+' seni bekledi, gitmedin.');gunlukYaz(w.ad+' seni kırk gün bekledi, gitmedin.');}}
-  if(h.gy&&S.gun>=h.gy.g){var w2=F.kim(k);if(w2&&CITIES[h.gy.c]){w2.k.sehir=h.gy.c;var m=w2.ad+' yola çıkmış, '+window.ekle(CITIES[h.gy.c].ad,'ye')+' yerleşti. Seni bekliyor.';if(DOM)toast('💌 '+m);gunlukYaz(m);}h.gy=null;}});
+  if(h.dv&&S.gun>h.dv.bit){var w=F.kim(k);h.dv=null;h.gelme=1;if(w){gon(w,-8);if(DOM)bil('💔 '+w.ad+' seni bekledi, gitmedin.');gunlukYaz(w.ad+' seni kırk gün bekledi, gitmedin.');}}
+  if(h.gy&&S.gun>=h.gy.g){var w2=F.kim(k);if(w2&&CITIES[h.gy.c]){w2.k.sehir=h.gy.c;var m=w2.ad+' yola çıkmış, '+window.ekle(CITIES[h.gy.c].ad,'ye')+' yerleşti. Seni bekliyor.';if(DOM)bil('💌 '+m);gunlukYaz(m);}h.gy=null;}});
   /* eşyanın pazarda çalınması: hikâye bir kez, eşya en az 5 gündür sendeyken */
   try{var N=window.__zn67,es=D().es.find(function(x){return x.d==='sende'&&S.gun-x.g>=5;});if(es&&!N.D().mendil&&N.ZN.mendil){var z=N.basla('mendil');Object.assign(z.v,{eid:es.id,esya:es.n,esyayi:es.i,kadin:es.ad});}}catch(e){}}
 {var _g=gunIsle;gunIsle=function(){var r=_g.apply(this,arguments);try{gun();}catch(e){if(window.console)console.error('ht78',e);}return r;};}

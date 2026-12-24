@@ -8,7 +8,7 @@ class S0(http.server.SimpleHTTPRequestHandler):
     def log_message(self,*a):pass
 sv=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(S0,directory=K+'/docs'));threading.Thread(target=sv.serve_forever,daemon=True).start()
 BAS=open(K+'/kaynak/test/sweep158.py').read().split("JS='''")[1].split("'''")[0];hata=[];sorun=[]
-KUR="""(o)=>{o=o||{};S.hikayeKart=null;S.parsomen=false;S.ruya=null;S.ogretici=null;S.enc=null;S.rp229serbest=1;S.yol199=null;document.querySelectorAll('#yl199').forEach(e=>e.remove());if(S.zincir)S.zincir.adim=99;S.tanit=new Proxy({},{get:()=>1,set:()=>true});
+KUR="""(o)=>{o=o||{};if(window.__yt78)__yt78.kapali=1;S.hikayeKart=null;S.parsomen=false;S.ruya=null;S.ogretici=null;S.enc=null;S.rp229serbest=1;S.yol199=null;document.querySelectorAll('#yl199').forEach(e=>e.remove());if(S.zincir)S.zincir.adim=99;S.tanit=new Proxy({},{get:()=>1,set:()=>true});
  Object.assign(S,{para:5000,itibar:500,gun:9000,yasBaz:20,yasGun:0,sehir:o.sehir||'istanbul',konusma:null,olay161:null,dv67:null,duello:null,savas:null,dugun:null,aktif:null,can:100,mod:'sehir',panel:null,namT170:99,son:null,olum:null,esir207:null,esirSecim:null,cins:o.cins||'erkek',is70:null,is70son:null,hane:null,yoldas:[],krl:null});UI.sekme='harita';['kriz226','kr226','hikayeKart','huzur','aw'].forEach(k=>{S[k]=null;});document.querySelectorAll('#kr226').forEach(e=>e.remove());
  const kk=S.kisiler.find(k=>k.cins==='k');kk.evli=true;kk.gonul=80;kk.tanis=true;S.es=kk.id;S.esGun=100;
  S.cocuklar=[{ad:'Selim',cins:'e',dogum:9000-22*365,anne:kk.ad,bag:o.bag==null?30:o.bag,puan:2,kn:o.kn||['erken','emir'],iy:['ates']},{ad:'Kasım',cins:'e',dogum:9000-19*365,anne:kk.ad,bag:70,puan:1}];

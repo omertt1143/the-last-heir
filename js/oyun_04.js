@@ -843,14 +843,14 @@ function hikayeKartHTML(){const K=S.hikayeKart;const yasli=portre({tip:'tuccar',
  return `<div class="win ruya"><h3>❖ ${K.baslik}</h3><div class="hksohbet"><div class="hkpor">${yasli}<div class="dad">Yaşlı bilge<small>rüyalarda gelen</small></div></div><div class="hkbalonlar">${satir}</div></div><div class="tx">${K.odul?`<p class="note">${K.odul}</p>`:''}</div><div class="chips"><button class="go" data-a="hikayeKapat">${K.dugme}</button></div></div>`;}
 /* ---------- 6. rehber: ilk adımlar ve “ne nerede” ---------- */
 const REHBER=[
- {id:'sat',m:'Pazarda bir mal sat',ip:'Şehir › Pazar › bir mala dokun › Sat.',k:()=>(S.say&&S.say.sat)>0,o:{para:40}},
+ {id:'sat',m:'Pazarda bir mal sat',ip:'Şehir › Ticaret › Pazar › bir mala dokun › Sat.',k:()=>(S.say&&S.say.sat)>0,o:{para:40}},
  {id:'asker',m:'5 asker topla',ip:'Şehir › 🏟 Arena › Asker al, ya da haritadan bir köy (🌾).',k:()=>orduSay()>=5,o:{para:60}},
  {id:'yol',m:'Başka bir şehre yolculuk et',ip:'Şehirden çık › haritada bir şehre dokun › Yola çık (ya da listede 🧭 Git).',k:()=>(S.say&&S.say.yol)>0,o:{para:40}},
  {id:'han',m:'Handa dinlen ya da hancıyla konuş',ip:'Şehir › Han.',k:()=>(S.say&&S.say.dinlen)>0||Object.keys(S.hanciGun||{}).length>0,o:{para:30}},
- {id:'silah',m:'Bir silah döv ya da kuşan',ip:'Şehir › Demirci › bir silah seç; malzemeler pazardan.',k:()=>S.kiliclar.length>0||!!(S.donanim.silah&&S.donanim.silah.t!=='sopa'),o:{para:60}},
+ {id:'silah',m:'Bir silah döv ya da kuşan',ip:'Şehir › Ticaret › Demirci › bir silah seç; malzemeler pazardan.',k:()=>S.kiliclar.length>0||!!(S.donanim.silah&&S.donanim.silah.t!=='sopa'),o:{para:60}},
  {id:'haydut',m:'Bir haydut çetesini yen',ip:'Yolda çıkan haydutlar ya da haritada ⛺ haydut kampı.',k:()=>(S.say&&S.say.haydut)>0,o:{para:80,itibar:20}},
  {id:'nam',m:'Nam: Tanınan ol (itibar 100)',ip:'Savaşlar, görevler, arena ve tarihî kişilerle tanışmak itibar verir.',k:()=>nam()>=1,o:{para:100}},
- {id:'gelir',m:'Bir kervan kur ya da atölye aç',ip:'Tüccar › 🐪 Kervanlar ya da Atölye / dükkân.',k:()=>(S.kervanlar||[]).length>0||S.atolyeler.length>0,o:{para:150}},
+ {id:'gelir',m:'Bir kervan kur ya da atölye aç',ip:'Ticaret › Tüccar › Kervanlar ya da Ticaret › Atölye / dükkân.',k:()=>(S.kervanlar||[]).length>0||S.atolyeler.length>0,o:{para:150}},
  {id:'hizmet',m:'Bir lordun hizmetine gir',ip:'Lordun salonu › Lordun hizmeti (paralı askerlik, tımar, vasallık).',k:()=>!!S.hizmet,o:{para:100,itibar:30}}];
 function rehberKontrol(){return;/* rehber görevleri kaldırıldı (Ömer, 25 Aralık) */if(!S||S.ekran!=='oyun')return;S.rehber=S.rehber||{};REHBER.forEach(R=>{if(S.rehber[R.id]==null&&R.k()){S.rehber[R.id]=S.gun;S.para+=R.o.para||0;if(R.o.itibar)itibarEkle(R.o.itibar);toast(`📌 Rehber: “${R.m}” tamam! +${R.o.para} akçe`);}});}
 function aktifHedef(){const R=null;const I=S.intikam;

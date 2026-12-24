@@ -8,6 +8,14 @@ Oyun `index.html` + `js/oyun_NN*.js` parçalarından oluşur.
 **Özellik ekleme durdu. Bundan sonra yalnızca hata düzeltme.**
 Yeni bir şey istenirse önce "bu yeni özellik, hata değil" diye uyar, sonra bekle.
 
+## İki sohbet aynı anda çalışıyor (Ömer aracılık etmez, bunu Claude'lar kendisi halleder)
+
+- İşe başlarken ve her push'tan hemen önce `git fetch`; `origin/main`'de yeni commit varsa önce birleştir, testleri yeniden çalıştır, sonra gönder. `--force` kullanma.
+- `docs/sw.js` ve `www/sw.js` çakışırsa bir tarafı al, `python3 kaynak/yayin.py` sürümü yeniden yazar. `CLAUDE.md` çakışırsa iki tarafın notunu da tut.
+- Ötekinin eklediğini geri alma ya da baştan yazma; önce `git log -5 origin/main` ile ne yaptığına bak.
+- Son durum (25 Aralık 01:40): Ticaret, Pazar girişi, Mülkler, Evin, çanta, Görevler, terfi ve lord salonu nedenleri yayında (`a8cb98c`). Lordun **Hizmet** sayfası öteki sohbette, bu sohbet ona dokunmaz. 
+- **EKSİK: 4 çanta resmi.** Ömer başka hesaptan üretecek; resim hangi sohbete gelirse o yerleştirir. Hangi resim hangi dosyaya, hangi kare hangi eşyaya: `kaynak/gorsel/EKSIK_CANTA_RESIMLERI.md` (istek metinleri `kaynak/gorsel/canta_resim_istekleri.txt`).
+
 ## Komutlar
 
 ```bash
@@ -192,6 +200,17 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - Yazışma ve buluşma `resit()` ister (`oyun_54` `kucuk()`; `oyun_15` `hayran`, `kadin`). Yeni gönül olayı yazınca şartına ekle.
 - Çanta kutuları karedir, pencereyi küçültmek yer açmaz; `tekYap()` sütun sayısını (`--kk`) artırır.
 
+## Görevler penceresi ve tanışma sohbeti (Ömer, 25 Aralık)
+- Görev kartı alanları (`oyun_20` `gorevHTML`): `st` şartlar, `ya` aynı hedefe giden öteki yollar (`[tamam mı, yazı]`), `ipucu:1` altta ayrı durur ve rozette sayılmaz, `git` + `k` "Git" düğmesi. Sayılar `__yl199.iler(ad, değer, hedef)` ile yazılır. Rüya hedeflerinin şartları `oyun_21` `__ruyaDurum`'dadır; `HIKAYE` değişince orası da değişir. Sığmazsa `gorevSig()` önce ipuçlarını eksiltir.
+- Tarihî kişilerle sohbetten her an çıkılır; güven turu yarıda kalırsa `S.tanisYarim`'dan sürer (çıkıp girerek şans yenilenmez). Balonda hep son cevap yazar.
+- Test: `python3 kaynak/test/gorevler.py [en boy]`.
+- Asker terfisi (`oyun_17` `terfiHTML`, `eksik()`): tecrübe birliğin ortak havuzudur; satırda `tec. 5/10`, hazır olunca ok parlar ve sayı yazar, eksik olan pencerede söylenir. Test: `python3 kaynak/test/terfi.py [en boy]`.
+- **Üst bildirim (`#toast`) gizlidir**; `toast()` yalnız `oyun_23` `RED` kalıbına uyan yazıları alttaki balonda (`#tk238`) gösterir. Düğme "olmaz" diyorsa yazısı bu kalıba uymalı ya da nedeni düğmenin üstünde yazmalı; yoksa oyuncu düğmeyi bozuk sanır.
+- Lordun salonu: kapalı "Konuş" ve "Sohbet"in nedeni `window.__lordEngel` (`oyun_27_ek`), Huzur sayfasındaki açıklama `huzurNeden` (`oyun_14`). "Denizdesin" şeridi `SAHNE` listesindeki sahnelerde çıkmaz (`oyun_23`). Yol sahnelerinin resmi `sigdir()` ile kalan yere göre kısalır (`oyun_39`; iPhone'da `100vh` görünenden büyüktür). Test: `python3 kaynak/test/salon.py [en boy]`.
+- **Ev ve Mülkler:** evin bu şehirdeyse şehir menüsünde "Evin" düğmesi çıkar (`oyun_27_ek` `__sh284`, `.sh200.evv`). Eski `SEHIR_EK` düğmeleri 6 kapılı yeni menüde **görünmez**; yeni şehir yeri eklenince bu menüye de konur. Mülkler menüsü `mulkMenu()` (`oyun_27_ek`) eski sayfadaki düğmeleri okur: alınabilir her mülk, alınan mülk (yeşil işaretli, dokununca yönetim kartı; listeden hiç kalkmaz), vakıf. Test: `python3 kaynak/test/mulk.py [en boy]`.
+- **Ticaret** (Ömer'in isteği): şehirde Pazar yerine `ticaret` paneli; içinde yalnız Pazar, Demirci, Atölye, Tüccar (`oyun_27_ek` sonu, `UI.tic61` geri dönüş yeri). Usta işi (en üstte), yay ve at dükkânı Pazar girişindedir (`oyun_76` sonu, `.us76`, `.dk76`). Öğretici `binaya()` (`oyun_23`) önce Ticaret'i gösterir. Test: `python3 kaynak/test/ticaret.py [en boy]`.
+- **Çanta** (`oyun_76`): silah ve zırh resimleri `CS`/`CZ` tablolarında usta atlaslarından; malların ve hafif zırhların resmi Ömer'den bekleniyor (4 atlas, 4×4), gelene kadar emoji. Eşyaya dokununca ayrıntı `#ed76` kartında açılır. Test: `python3 kaynak/test/canta.py [en boy]`.
+
 ## Gizli işler kapısı: kaçak mal, atölye, kara borsa (Ömer, 25 Aralık)
 - `oyun_77_kacak.js` (`window.__kc77`, durum `S.kc77`, ekran `UI.kc77`): arka sokağın "Gizli işler" kapısının (`UI.ak201==='is'`) bütün içeriğini çizer; en son yüklenir. Para, mal, ürün ve aranma kuralı `oyun_08` `islem()`'dedir, oraya `krlTik` ile gidilir ki korku, okul ve devriye etkileri işlesin.
 - Bu ekranda zar yok: "sokağın gözü" (`goz`) alışverişle dolar, günde 30 söner; dolunca devriye oyunu (`kc_dev`) açılır, sonucu `d.yk` ile kurala gider. `d.yk` verilmezse (test botu) eski zarlı kural çalışır.
@@ -206,3 +225,13 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - Rastgele olaylar seyrektir (şehirde en az 7 gün arayla, girişte %7; yeni hikâye 12 günde bir; kadın mektubu 8–14 günde bir, aynı anda en çok iki yazışma). Sıklaştırma.
 - Karakterdeki "Ün ve korku" bölümü kaldırıldı, korku Beceriler'dedir.
 - Test: `python3 kaynak/test/pazar_dokun.py [en boy]`.
+
+## Hatıra, saray, gerçek süre, deniz haritası (Ömer, sesli görüşme, 25 Aralık)
+- **Gerçek süre** `oyun_78_hatira.js` `window.__yt78`: yol olayları, molalar ve mektuplar oyun gününe değil oynanan süreye bağlıdır (en az 5 dakikada bir). Yeni yol olayı eklerken `__yt78.yol()`/`izin(dk)` sorulur. Yere ya da savaşa bağlı sahneler (`oyun_53` `ac`) beklemez. `kapali` yalnız sınamalar içindir.
+- **Mektup ve hatıra** `__ht78` (metinler `oyun_78_soz_hatira.js`): 60 gönülden sonra dil olgunlaşır, hitap değişir, kâğıtta iz, hatıra eşyası, davet, kıskançlık. Cevapsız mektup gönlü yavaş düşürür. Kadın başına mektup arşivi ve hatıra kutusu Karakter menüsünde.
+- **Lord** `oyun_79_saray.js` `__sy79`: tek "Konuş" düğmesi; siyaset, hizmet, himaye, emir onun içindedir. Namı yetmeyeni kapıda kâtip karşılar, verdiği iş bitince huzur kalıcı açılır. "Sohbet" ile "Huzura çık" yeniden ayrılmaz.
+- **Görev listesi** yalnız kabul edilen işleri, süren hikâyeleri ve sözleri gösterir (en çok 5). Rehber, "yolun", ilk hedef, rüya hedefi ve ipuçları listeye GERİ KONMAZ; Ömer "hepsini kaldır" dedi. `oyun_20` ve `oyun_21`'deki şart satırları kodda durur, `__sade228eski` ile sınanır.
+- `#toast` gizlidir; oyuncunun görmesi gereken kısa haber `__sy79.bil(yazı)` ile verilir.
+- **Deniz**: gemi yoksa denize açılınmaz, "Limana git" harita şehir menüsündedir (şehrin içinde değil). Deniz haritası ana haritanın renk ve simgelerini kullanır (`oyun_29` `API.ikon`, `API.yazilar`).
+- `kaynak/test/hatira.py` bunları, `kaynak/test/erisim.py` menülerden varılamayan yapı kalıp kalmadığını sınar. Menü sadeleştirince `erisim.py` çalıştır: handaki oda ve evin düğmesi böyle kaybolmuştu.
+- Bilerek kapalı duranlar (kodu var): hamam, kahvehane/eğlence, handa inziva, camide vaaz, söylenti, tövbe ve derviş. Ömer isterse açılır.
