@@ -90,7 +90,7 @@ function kart(s,tip){const g=seferGuc(s),gl=s.gelen.length+1;
 function ac(html){if(!html)return;let el=document.getElementById('sf194');if(!el){el=document.createElement('div');el.id='sf194';document.body.appendChild(el);}el.innerHTML=html;}
 function kapatEl(){const el=document.getElementById('sf194');if(el)el.remove();try{render();}catch(e){}}
 function sonGoster(){const D=SF();if(!D.sonMesaj)return;const m=D.sonMesaj;D.sonMesaj=null;ac(`<div class="nf-cagri"><div class="nf-cres" style="background-image:url(kart/mekan/${/düştü/.test(m)?'sonuc_zafer':'sonuc_yenilgi'}.jpg)"></div><small>Sefer bitti</small><b>${/düştü/.test(m)?'🏰 Zafer':'🛡 Çekiliş'}</b><p>${esc2(m)}</p><div class="sy-btn2"><button data-sf="kapat">Tamam</button><span></span></div></div>`);}
-const mesgul=()=>S.aktif||S.duello||S.savas||S.sohbet||S.hikayeKart||S.kusatma&&!S.kusatma.bitti||document.querySelector('#sy185,#sz186,#sr187,#gi188,#tk191,#sh192,#nf193,#sf194,#lh175ov');
+const mesgul=()=>S.aktif||S.duello||S.savas||S.sohbet||S.hikayeKart||S.kusatma&&!S.kusatma.bitti||document.querySelector('#sy185,#sr187,#gz52,#tk191,#sh192,#nf193,#sf194,#lh175ov');
 setInterval(()=>{try{if(typeof S==='undefined'||!S||S.ekran!=='oyun')return;const D=SF();
  if(!S.savas&&D.sonMesaj&&!mesgul())return sonGoster();
  if(mesgul())return;
@@ -377,8 +377,8 @@ const BAZ=()=>({arena:(S.yol199&&S.yol199.ev.arena)||0,haydut:say('haydut'),sat:
 const YOL={
  sokak:{ik:'🕯',ad:'Sokak yolu',giris:'Sokakta büyüdün. Kimse sana bir şey vermedi; ne aldıysan kendin aldın. Bu şehrin arka sokakları seni tanır, sen de onları. Önce bir kese kes, adını duyur; sonra sokaklara hükmet.',
   A:[{m:'Arka sokaklara git',ip:'Şehir › Han ve sokaklar › Arka sokaklar',ok:B=>S.panel==='arka',go:git({panel:'arka'}),o:{para:20,itibar:5}},
-     {m:'Çarşıda ilk kesesini kes',ip:'Arka sokaklar › Yankesicilik: bir kişi seç, yaklaş, kes',ok:B=>(sr().sp||0)>B.sp,go:git({panel:'arka',ui:{sy185:'cep'}}),o:{para:30,itibar:10}},
-     {m:'Sokakta 6 puan daha topla',ip:'Yankesicilik, yasak dövüş, gizli işler puan verir',ok:B=>(sr().sp||0)>=B.sp+6,go:git({panel:'arka'}),o:{para:40,itibar:12}},
+     {m:'Çarşıda ilk keseni kap',ip:'Arka sokaklar › Gizli işler › Kese kapma: basılı tut, altın bantta bırak',ok:B=>(sr().sp||0)>B.sp,go:git({panel:'arka',ui:{ak201:'is'}}),o:{para:30,itibar:10}},
+     {m:'Sokakta 6 puan daha topla',ip:'Gizli işler ve yasak dövüş puan verir',ok:B=>(sr().sp||0)>=B.sp+6,go:git({panel:'arka'}),o:{para:40,itibar:12}},
      {m:'Yankesici rütbesine yüksel',ip:'Sokak puanı 40 olunca rütbe gelir',ok:B=>(sr().r||0)>=1||(sr().sp||0)>=40,go:git({panel:'arka'}),o:{para:60,itibar:15}},
      {m:'Tayfana ilk adamı al',ip:'Arka sokaklar › 👥 Tayfa',ok:B=>(sr().adam||[]).length>=1,go:git({panel:'arka',ui:{sr187:'tayfa'}}),o:{para:80,itibar:15}},
      {m:'Kabadayı rütbesine yüksel',ip:'Sokak puanı 130',ok:B=>(sr().r||0)>=2||(sr().sp||0)>=130,go:git({panel:'arka'}),o:{para:150,itibar:25}}]},
@@ -429,7 +429,7 @@ function tamamKart(){const y=Y(),T=YOL[y.k],s=y.son,A=adimObj();
  <div class="yl-od">${s.o.para?`<span>🪙 +${s.o.para} akçe</span>`:''}${s.o.itibar?`<span>⭐ +${s.o.itibar} itibar</span>`:''}</div>
  ${A?`<div class="yl-ilk">Sıradaki: <b>${esc2(A.m)}</b><em>${esc2(A.ip)}</em></div>`:`<div class="yl-ilk"><b>Yolu tamamladın!</b><em>Artık dünya senin; dilediğin gibi oyna.</em></div>`}
  <div class="yl-b">${A?`<button data-yl="git">➜ Görevin yerine git</button><button class="ikinci" data-yl="kapat">Sonra</button>`:`<button data-yl="kapat">Tamam</button>`}</div>`);}
-const mesgul=()=>!document.body||S.duello||S.savas||S.dal||S.sohbet||S.konusma||S.hikayeKart||S.olum||S.dugun||S.parsomen||S.enc||S.yerOlay||(S.aktif&&!S.aktif.durdu)||[...document.querySelectorAll('#sy185,#sz186,#sr187,#gi188,#tk191,#sh192,#nf193,#sf194,#in195s,#hs198,#pk171,#nm170,#sinema')].some(e=>getComputedStyle(e).display!=='none'&&getComputedStyle(e).visibility!=='hidden');
+const mesgul=()=>!document.body||S.duello||S.savas||S.dal||S.sohbet||S.konusma||S.hikayeKart||S.olum||S.dugun||S.parsomen||S.enc||S.yerOlay||(S.aktif&&!S.aktif.durdu)||[...document.querySelectorAll('#sy185,#sr187,#gz52,#tk191,#sh192,#nf193,#sf194,#in195s,#hs198,#pk171,#nm170,#sinema')].some(e=>getComputedStyle(e).display!=='none'&&getComputedStyle(e).visibility!=='hidden');
 function kartBak(){try{if(typeof S==='undefined'||!S||S.ekran!=='oyun'||document.getElementById('yl199'))return;const y=Y();if(!y)return;if(mesgul())return;
  if(!y.giris){y.giris=1;try{kaydet();}catch(e){}girisKart();return;}
  if(y.son){tamamKart();y.son=null;try{kaydet();}catch(e){}}}catch(e){}}
@@ -527,7 +527,7 @@ window.__ss200={uygula};
 /* ================= ADIM 201: SADE ARKA SOKAK — 3 KAPI =================
    Kullanıcı isteği (sadeleştirme 2. madde): tek ekranda 7 sekme + Namlılar + Gizli işler + Tayfa yerine 3 büyük kapı:
      🥊 Dövüş           → yasak dövüş turnuvası + Namlılar
-     🕶 Gizli işler     → işler (yankesicilik, ev, kaçakçılık…) + kaçak mal, atölye, kara borsa
+     🕶 Gizli işler     → işler (kese, konak, baskın…) + kaçak mal, atölye, kara borsa
      👥 Tayfa ve çete   → tayfa + çete ve tefeci, sokak isyanı, kiralık ocağı
    Hiçbir şey silinmedi; eski ekranın parçaları kapıya göre gösterilir. "‹ Arka sokak" ana kapılara döner. */
 (function(){
@@ -559,7 +559,7 @@ function uygula(){try{
   if(bant){goster(bant,k!=='cete');bant.querySelectorAll('.sy-kart').forEach(c=>goster(c,(k==='dovus'&&c.classList.contains('nm'))||(k==='is'&&c.classList.contains('gi'))));}
   if(k==='cete'&&!serit){let n=0,r='';try{const R=S.sr187||{};n=(R.adam||[]).length;r=(window.__sr187&&window.__sr187.rutbe)?window.__sr187.rutbe().ad:'';}catch(e){}
    seg.insertAdjacentHTML('beforebegin',`<div class="ak201"><button class="ak201b ak201is" data-sr="ac" style="background-image:linear-gradient(90deg,rgba(10,6,3,.92) 35%,rgba(10,6,3,.3)),url(kart/arka/sokak.jpg)"><i>👥</i><span><b>Tayfan${n?` · ${n} adam`:''}</b><small>${r?r+' · ':''}adam tut, işe gönder</small></span><em>›</em></button></div>`);}
-  if(k==='is'){goster(bant,false);const isb=`<button class="ak201b ak201is" data-gi="hub" style="background-image:linear-gradient(90deg,rgba(10,6,3,.92) 35%,rgba(10,6,3,.3)),url(kart/cep/carsi_dogu.jpg)"><i>🃏</i><span><b>İşler</b><small>yankesicilik, ev soygunu, kaçakçılık, sahte evrak, barbut, şantaj</small></span><em>›</em></button>`;seg.insertAdjacentHTML('beforebegin','<div class="ak201">'+isb+'</div>');}
+  if(k==='is'){goster(bant,false);const isb=`<button class="ak201b ak201is" data-gi="hub" style="background-image:linear-gradient(90deg,rgba(10,6,3,.92) 35%,rgba(10,6,3,.3)),url(kart/cep/carsi_dogu.jpg)"><i>🃏</i><span><b>İşler</b><small>kese, konak, kayık, belge, baskın, konvoy, saray</small></span><em>›</em></button>`;seg.insertAdjacentHTML('beforebegin','<div class="ak201">'+isb+'</div>');}
   const g=`<button class="ak201g" data-ak201="">‹ Arka sokak <span>${K.ik} ${K.ad}</span></button>`;
   const sah=w.querySelector('.asahne');(sah||w.querySelector('h3')).insertAdjacentHTML('afterend',g);}
 }catch(e){}}
@@ -817,7 +817,7 @@ document.addEventListener('click',function(ev){const b=ev.target.closest&&ev.tar
 
 /* --- tek pencere kuralı --- */
 const PASIF=['bl208','nm170','pk171','tk191','yl199','nf193','sf194','lh175ov','o173ov'];
-const AKTIF=['sd203','bl207','gi188','sr187','sy185','sz186','sh192','hs198'];
+const AKTIF=['sd203','bl207','gz52','sr187','sy185','sh192','hs198'];
 let sonTik=0;document.addEventListener('pointerdown',()=>{sonTik=Date.now();},true);document.addEventListener('click',()=>{sonTik=Date.now();},true);
 const gorunur=e=>{if(!e||!e.isConnected||e.hidden)return false;const s=getComputedStyle(e);return s.display!=='none'&&s.visibility!=='hidden'&&+s.opacity>0.05;};
 const appModal=()=>{try{return !!(S&&S.ekran==='oyun'&&(S.olum||S.konusma||S.sohbet||S.duello||S.savas||S.hikayeKart||S.enc||S.mola||S.yerOlay||S.dugun||S.tanis||S.hanciKonus||S.ruya||S.kusatma||S.esirSecim||S.olay161||S.huzur&&S.huzur.c===S.sehir));}catch(e){return false;}};

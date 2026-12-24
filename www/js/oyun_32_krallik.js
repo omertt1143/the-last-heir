@@ -94,7 +94,6 @@ function css(k){var t=T[k],h='html[data-krl="'+k+'"]',b=h+' body',sr=u(t.sr[0],t
  ' .sh200b::after':'content:"";position:absolute;inset:-1px;pointer-events:none;background:'+km+' center/100% 100% no-repeat',
  ' body.sh200on #app .win .sh200 button.sh200b b':t.tb===0||t.tb?'font-size:'+(t.tb||14)+'px'+I+'white-space:nowrap':'',
  ' .sh200b>*':'position:relative;z-index:1',
- ' #sz186.szm-kacak.su':'background-image:url(kart/yer/liman_'+k+'.jpg)',
  ' #sy185:not(.sy-cep):not(.sy-namli)':'background-image:url(kart/yer/dik_sokak_'+k+'.jpg)',
  ' .sh200b>i':'position:absolute;background:'+t.p1+I+'border-color:'+t.m+I+'color:'+t.y+I,
  ' body #app .sh200b b,H body #app .m285g button b':t.tb===0?'letter-spacing:.2px':'font-family:'+t.f+',Georgia,serif'+I+'font-weight:700;letter-spacing:.2px;'+(t.bh?'text-transform:uppercase;':'')+(t.tb?'font-size:'+(t.tb+1)+'px'+I:''),

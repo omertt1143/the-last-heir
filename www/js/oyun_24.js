@@ -47,20 +47,6 @@ const st=document.createElement('style');st.textContent='body.lowfx .harkap *,bo
 let n=0,t0=0,dusuk=0;function f(t){if(!t0)t0=t;n++;if(t-t0>=2000){const fps=n*1000/(t-t0);const harita=document.body.classList.contains('harTam');if(harita){if(fps<40){if(++dusuk>=2)document.body.classList.add('lowfx');}else dusuk=0;}n=0;t0=t;}requestAnimationFrame(f);}
 requestAnimationFrame(f);}catch(e){}})();
 
-/* YANKESİCİLİK: son hamle zamanlama oyunu (beceri belirler, şans değil) */
-(function(){try{if(typeof document==='undefined'||window.__cepTm0)return;window.__cepTm0=1;
-const st=document.createElement('style');st.textContent='#cmg{position:fixed;inset:0;z-index:400;background:rgba(0,0,0,.82);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:18px;color:#f3e2b8;text-align:center}#cmg h3{margin:0}#cmg .cb{position:relative;width:min(88vw,360px);height:34px;border:2px solid #c9a227;border-radius:17px;background:#2a1a0c;overflow:hidden}#cmg .cz{position:absolute;top:0;bottom:0;background:rgba(80,200,90,.55)}#cmg .cm{position:absolute;top:-2px;width:6px;bottom:-2px;background:#fff;box-shadow:0 0 8px #fff}#cmg button{padding:14px 34px;font-size:20px;border-radius:12px;border:2px solid #c9a227;background:#c9a227;color:#2b1a08;font-weight:800}';document.head.appendChild(st);
-let gec=0;
-window.addEventListener('click',ev=>{try{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-sy="h"]');if(!b)return;const k=b.dataset.k;if(!/^(kes|suz|carp)$/.test(k))return;const C=UI&&UI.cp185;if(!C||C.faz!=='cek'||gec)return;
-ev.stopImmediatePropagation();ev.preventDefault();
-const dik=(C.h&&C.h.dik)||2,w={kes:.14,suz:.22,carp:.3}[k]-dik*.015,c=.2+Math.random()*.6,hiz=1500-dik*120;
-const o=document.createElement('div');o.id='cmg';o.style.background='linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.85)),url(kart/cep/el_'+k+'.jpg) center/cover #000';o.innerHTML='<h3>'+({kes:'✂ İpi kes',suz:'🤏 Cebi süz',carp:'💥 Omuzla çarp'}[k])+'</h3><p>Beyaz işaret yeşil bölgedeyken dokun. Ne kadar ortada, o kadar temiz iş.</p><div class="cb"><div class="cz" style="left:'+((c-w/2)*100)+'%;width:'+(w*100)+'%"></div><div class="cm"></div></div><button>DOKUN</button><p class="cs"></p>';
-document.body.appendChild(o);const m=o.querySelector('.cm');let t0=performance.now(),p=0,bit=0;
-function fr(t){if(bit)return;const u=((t-t0)/hiz)%2;p=u<1?u:2-u;m.style.left='calc('+(p*100)+'% - 3px)';requestAnimationFrame(fr);}requestAnimationFrame(fr);
-function son(){if(bit)return;bit=1;const d=Math.abs(p-c);const sk=d<=w/2?0.75+0.25*(1-d/(w/2)):Math.max(0,0.7-(d-w/2)*2.5);C.tm=sk;o.querySelector('.cs').textContent=sk>.9?'Mükemmel!':sk>.7?'Temiz.':sk>.4?'Biraz sert oldu…':'Kaçırdın!';setTimeout(()=>{o.remove();gec=1;try{b.click();}catch(e){}gec=0;},650);}
-o.querySelector('button').addEventListener('click',son);o.addEventListener('pointerdown',e=>{if(e.target.tagName!=='BUTTON')son();});
-}catch(e){window.__cepErr=String(e&&e.stack||e).slice(0,240);}},true);}catch(e){}})();
-
 /* SAVAŞ EKRANI: sprite'lı canlı sahne, sık ok yağmuru, isabet ve hasar sayıları */
 (function(){try{if(typeof document==='undefined'||window.__bv0)return;window.__bv0=1;
 /* savaş sahnesini oyun_26 (tv243) çizer; burada yalnız emir çubuğu kaldı */

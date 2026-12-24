@@ -25,7 +25,7 @@ OLC="""(tag)=>{const r={tag,err:[],uyari:[]};const app=document.getElementById('
  if(!fs&&nav&&tag!=='dunya'&&getComputedStyle(nav).display!=='none'){const lim=nav.getBoundingClientRect().top;const alt=w.getBoundingClientRect().bottom+scrollY;if(alt>lim+4)r.uyari.push('aşağı taşma '+Math.round(alt-lim)+'px');}
  if(document.getElementById('pgbar')&&getComputedStyle(document.getElementById('pgbar')).display!=='none')r.err.push('sayfa çubuğu görünüyor');
  r.btn=btn.length;return r;}"""
-DUZ=r"""()=>{const app=document.getElementById('app');const ov=[...document.querySelectorAll('#sy185,#sz186,#sr187,#gi188,#tk191,#sh192,#nf193,#sf194,#in195s')].pop();const fs=document.querySelector('.duelfs');const w=ov||fs||app.querySelector('.win')||app;const ZM=document.body.classList.contains('pgz')?(parseFloat(getComputedStyle(document.body).getPropertyValue('--pgz'))||1):1;const o={tasan:[],grup:[],kucuk:[],buyuk:[],fon:{},zoom:ZM};
+DUZ=r"""()=>{const app=document.getElementById('app');const ov=[...document.querySelectorAll('#sy185,#sr187,#gz52,#tk191,#sh192,#nf193,#sf194,#in195s')].pop();const fs=document.querySelector('.duelfs');const w=ov||fs||app.querySelector('.win')||app;const ZM=document.body.classList.contains('pgz')?(parseFloat(getComputedStyle(document.body).getPropertyValue('--pgz'))||1):1;const o={tasan:[],grup:[],kucuk:[],buyuk:[],fon:{},zoom:ZM};
  const gor=e=>{const r=e.getBoundingClientRect();return r.width>0&&r.height>0&&getComputedStyle(e).visibility!=='hidden';};
  const ad=e=>(e.tagName.toLowerCase()+(e.className&&typeof e.className==='string'?'.'+e.className.trim().split(/\s+/).slice(0,2).join('.'):'')+(e.dataset&&e.dataset.a?'['+e.dataset.a+']':''));
  const B=[...w.querySelectorAll('button,.chip,.tile')].filter(gor);
@@ -116,8 +116,8 @@ with sync_playwright() as p:
     pg.evaluate("()=>{S.sohbet=null}")
     r=ac("S.tanis={id:SAHISLAR[0].id};UI.sekme='harita';S.panel=null;","tanis")
     # yeni ekranlar (arka sokak alt ekranları, düello, in, şehir hâli, divan)
-    def kapat_ov():pg.evaluate("()=>{UI.sy185=null;UI.sz186=null;UI.sr187=null;UI.gi188=null;S.duello=null;S.dal=null;S.yerOlay=null;S.mola=null;S.enc=null;S.esirSecim=null;S.aktif=null;window.__in195son=null;document.querySelectorAll('#sy185,#sz186,#sr187,#gi188,#tk191,#sh192,#nf193,#sf194,#in195s').forEach(e=>e.remove());}")
-    for kod,tg in [("S.panel='arka';UI.sy185='namli';","arka>namli"),("S.panel='arka';UI.sy185='cep';","arka>cep"),("S.panel='arka';UI.sr187='tayfa';","arka>tayfa"),("S.panel='arka';UI.gi188={is:'hub'};","arka>gizli"),
+    def kapat_ov():pg.evaluate("()=>{UI.sy185=null;UI.sr187=null;window.__gz52&&window.__gz52.dur();S.duello=null;S.dal=null;S.yerOlay=null;S.mola=null;S.enc=null;S.esirSecim=null;S.aktif=null;window.__in195son=null;document.querySelectorAll('#sy185,#sr187,#gz52,#tk191,#sh192,#nf193,#sf194,#in195s').forEach(e=>e.remove());}")
+    for kod,tg in [("S.panel='arka';UI.sy185='namli';","arka>namli"),("S.panel='arka';setTimeout(()=>__gz52.hazirlik('kese'),0);","arka>kese"),("S.panel='arka';UI.sr187='tayfa';","arka>tayfa"),("S.panel='arka';setTimeout(()=>__gz52.hub(),0);","arka>gizli"),
                    ("S.panel=null;duelloBaslat({ad:'Kabadayı Ali',ek:0});","duello"),
                    ("S.panel=null;const Y=Object.values(YER).find(y=>y.tur==='kamp');S.aktif={tur:'yol',from:S.sehir,to:Y.c,yer:Y.id,p:1,gecen:0,durdu:true,yerVardi:true,sure:5,prev:snap()};S.mod='dunya';S.yerOlay={id:Y.id,cevap:null};","in"),
                    ("S.panel=null;const Y=Object.values(YER).find(y=>y.kale==='derbent');S.aktif={tur:'yol',from:S.sehir,to:Y.c,yer:Y.id,p:1,gecen:0,durdu:true,yerVardi:true,gun:5,sure:5,prev:snap()};S.mod='dunya';S.yerOlay={id:Y.id,cevap:null};","yer>derbent"),
