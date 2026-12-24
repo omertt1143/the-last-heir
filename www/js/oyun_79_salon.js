@@ -12,7 +12,7 @@ var L=window.SAL,O=window.__ol161,X=window.__as9;
 var hs=function(s){var h=2166136261;s=String(s);for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}h^=h>>>15;h=Math.imul(h,2246822519);return (h^h>>>13)>>>0;},cl=function(v,a,b){return Math.max(a,Math.min(b,v));};
 var D=function(){var d=S.sl79=S.sl79||{t:Math.floor(Math.random()*1e9),ad:S.ad};if(d.ad!==S.ad){d.ad=S.ad;d.t=Math.floor(Math.random()*1e9);d.c={};d.yol={};d.sf={};d.bl={};}d.c=d.c||{};d.yol=d.yol||{};d.sf=d.sf||{};d.bl=d.bl||{};d.sg=d.sg||{};return d;};
 var il=function(c){return Math.round((S.lordIliski||{})[c||S.sehir]||0);},iliEkle=function(c,n){var K=S.lordIliski=S.lordIliski||{},o=K[c]||0;K[c]=cl(o+n,0,100);return Math.round(K[c]-o);};
-var gir=function(c){return nam()>=1||S.kabulIzin&&S.kabulIzin[c]===S.gun;};
+var gir=function(c){return nam()>=1||S.kabulIzin&&S.kabulIzin[c]===S.gun||!!(window.__sy79&&!ogr()&&window.__sy79.kabul(c));};
 var ogr=function(){return !!(S.rp229z&&!S.rp229serbest);},erk=function(){return S.cins!=='kadin';},yetiskin=function(){return typeof resit!=='function'||resit();};
 var kul=function(c){try{return SEHIR_KULTUR(c);}catch(e){return 'osm';}},ek=function(a,b){try{return window.ekle(a,b);}catch(e){return a;}};
 var lordu=function(c){return (CITY_EK[c]||{}).lord||'';};
@@ -78,8 +78,12 @@ var secB=function(b,ad,n){return {t:ad||metin(b)[0],n:n===undefined?metin(b)[1]:
 var HK={'':'',um:'ım',un:'ın',u:'ı',dan:'dan'};
 function agiz(c){var R=ruler(c),k=(S.sb63&&S.sb63.k||{})['l:'+(R?R.id:c)];if(k&&k.hal)return L.lord[k.hal];var H=R?['sert','hesap','bilge']:['sert','hesap','bilge','sen'];return L.lord[H[hs(c+lordu(c))%H.length]];}
 var L_=function(k){var c=AC.c,t=agiz(c)[k];return ruler(c)?t.replace(/([Ll])ord(um|un|u|dan)?(?![a-zçğıöşü])/g,function(m,l,e){return (l==='L'?'Hükümdar':'hükümdar')+HK[e||''];}):t;};
+var Y79=function(){return window.__sy79;},LW=function(){return window.__sb63.kim('lord',AC.c);};
+/* siyaset, emir, emanet mektup, hükümdar konuları: kural oyun_79_saray'dadır (konu/sorCevap), sözler burada gösterilir */
+function satir(L){(L||[]).forEach(function(x){AC.log.push([x[0],x[1]]);});var q=Y79().sor();AC.ik=0;if(q)AC.op=q.map(function(x,i){return {t:x[0],w:'sor',f:function(){satir(Y79().sorCevap(i));}};});else kok();}
+function konus(k){satir(Y79().konu(LW(),k));}
 function lordAc(kon){var c=S.sehir,E=CITY_EK[c];if(S.aktif||yab(c))return false;
-  var izin=gir(c);AC={c:c,log:[],op:[],ad:izin?E.lord:'Kapı kâtibi',un:(izin?E.unvan+' · ':'Lordun kapısında · ')+CITIES[c].ad,p:izin?{tip:'lord',kul:kul(c),seed:c+'lord',ruh:il(c)>=30?'mutlu':'notr'}:{tip:'tuccar',yas:45,kul:kul(c),seed:'ktp'+c,ruh:'notr',res:{d:'efe04',b:'baj01'}},sag:izin?function(){return '🤝 '+il(c);}:null};
+  var izin=ogr()||!Y79()?gir(c):Y79().kabul(c);if(!izin&&!ogr()&&Y79()){Y79().katip(c);return true;}if(window.__gd71&&window.__gd71.kesti('l:'+c))return true;if(Y79())Y79().bitir();AC={c:c,log:[],op:[],ad:izin?E.lord:'Kapı kâtibi',un:(izin?E.unvan+' · ':'Lordun kapısında · ')+CITIES[c].ad,p:izin?{tip:'lord',kul:kul(c),seed:c+'lord',ruh:il(c)>=30?'mutlu':'notr'}:{tip:'tuccar',yas:45,kul:kul(c),seed:'ktp'+c,ruh:'notr',res:{d:'efe04',b:'baj01'}},sag:izin?function(){return '🤝 '+il(c);}:null};
   if(!izin){o_('Efendim, defterde adınız yok. Adı olmayanı içeri alamam. Tabii defteri başka türlü de tutabilirim.');kapi();}
   else{o_(L_(il(c)<15?'sel0':il(c)<40?'sel1':'sel2'));if(kon==='hizmet')hizmet(1);else if(kon==='armagan')armagan(1);else kok();}
   AC.cik=izin?veda:null;ciz();return true;}
@@ -87,11 +91,12 @@ function kapi(){AC.op=[{t:'(Avucuna bahşiş bırak.)',n:BAHSIS+' akçe · bugü
 function geri(){return {t:'Başka bir şey konuşalım.',tam:1,f:function(){kok();}};}
 var neden=function(k){return window.__lordEngel?window.__lordEngel(k):null;};
 function kok(){var c=AC.c,H=topla('huzur'),kb=H.find(function(b){return b.dataset.a==='kabul';}),sb=!ogr()&&window.__sb63&&window.__sb63.durum('lord',c),R=ruler(c),hz=S.hizmet,op=[];AC.ik=1;
-  op.push({t:'Şehrin hâlini konuşalım',n:kb&&kb.disabled?neden('konus')||'bu hafta konuştunuz':'ilişki, siyaset',w:'siyaset',d:!kb||kb.disabled,f:function(){gercek(kb);}});
-  if(!ogr())op.push({t:'Oturup dertleşelim',n:neden('sohbet')||(R&&nam()<R.nam)?neden('sohbet')||'daha çok nam gerek':sb?(sb.ac?'uzun sohbet':sb.m):'',d:!sb||!sb.ac||nam()<1||R&&nam()<R.nam,f:function(){var x=AC;AC=null;el.hidden=true;if(!window.__sb63.ac('lord',c)){AC=x;ciz();}}});
+  op.push({t:'Şehrin hâlini konuşalım',n:kb&&kb.disabled?neden('konus')||'bu hafta konuştunuz':'ilişki, siyaset',w:'siyaset',d:!kb||kb.disabled,f:function(){if(ogr()||!Y79())gercek(kb);else konus('dert');}});
+  if(!ogr()&&Y79()){var KN=Y79().konular(LW());if(KN.some(function(x){return x[0]==='mektup';}))op.unshift({t:'Size bir emanet getirdim',n:'mektubu ver',w:'mektup',go:1,tam:1,f:function(){konus('mektup');}});}
+  if(!ogr())op.push({t:'Oturup dertleşelim',w:'uzun',n:sb?(sb.ac?'uzun sohbet':sb.m):'',d:!sb||!sb.ac,f:function(){var x=AC;AC=null;el.hidden=true;if(!window.__sb63.ac('lord',c,1)){AC=x;ciz();}}});
   op.push({t:'Size bir armağanım var',n:'gönlünü kazan',w:'armagan',f:function(){armagan();}});
   op.push({t:hz&&hz.lord===c?'Hizmetim hakkında':'Hizmetinize girmek istiyorum',n:hz&&hz.lord===c?HIZMET[hz.tur].ad:'asker ol, toprak al',w:'hizmet',f:function(){hizmet();}});
-  if(!ogr()){op.push({t:'Bir ricam var',n:'geçiş izni, hayır işi',f:rica});if(R&&nam()>=R.nam)op.push({t:'Size bir şey sorayım',n:'sefer, hatıra, fıkra',f:sor});}
+  if(!ogr()){op.push({t:'Bir ricam var',n:'emir, geçiş izni, hayır işi',w:'rica',f:rica});if(R)op.push({t:'Size bir şey sorayım',n:'sefer, hatıra, fıkra',w:'sor79',f:sor});}
   op.push({t:'İzninizle',go:1,tam:1,f:veda});AC.op=op;}
 /* kalkarken: tanıdığı kişiyi sofrasına buyur eder */
 function veda(){var c=AC.c;if(AC.son){kapat();return;}if(gir(c)&&il(c)>=15&&!ogr()&&var_(c)&&!D().sf['ilk_'+c]&&!(D().dvt||{})[c+S.gun]){(D().dvt={})[c+S.gun]=1;AC.log=[];AC.ik=0;AC.son=1;o_(L_('sofra'));AC.op=[{t:'(Sofrasına otur.)',f:function(){sofraAc(c);}},{t:'Bu akşam olmaz, bağışlayın.',f:kapat}];ciz();return;}kapat();}
@@ -117,11 +122,11 @@ function iste(k){var c=AC.c,N=HIZMET[k],n=nam()>=N.nam,i=il(c)>=N.iliski,p=k!=='
   op.push(geri());AC.op=op;AC.ik=0;}
 function rica(){var c=AC.c,H=topla('huzur'),op=[],g=function(f){return H.find(f);};AC.ik=1;ben('Bir ricam var.');o_({sert:'Söyle.',hesap:'Bakalım bana kaça patlayacak.',bilge:'Söyle, utanma.',sen:'Rica mı? Korkuttun beni, söyle.'}[Object.keys(L.lord).find(function(k){return L.lord[k]===agiz(c);})]);
   try{var k=sahipOf(c),bitis=((S.gm234||{}).izin||{})[k]||0,f=120+((CITY_EK[c]||{}).b||2)*40;if(!window.__gm234f.benim(k))op.push(bitis>S.gun?{t:'Geçiş iznim',n:(bitis-S.gun)+' gün daha geçerli',d:1,f:function(){}}:{t:'Geçiş izni isterim',n:f+' akçe · 90 gün gümrüksüz',f:function(){ben('Topraklarınızdan gümrüksüz geçmek isterim.');if(il(c)<10){o_(L_('iI'));an('İlişki 10 gerek, sende '+il(c));}else if(S.para<f){o_(L_('iP'));an(f+' akçe gerek');}else{window.__gm234f.izinAl(c);o_(L_('iK'));an('📜 90 gün gümrük yok · 💰 −'+f);}kok();}});}catch(e){}
+  if(Y79()&&Y79().konular(LW()).some(function(x){return x[0]==='emir';}))op.unshift({t:'Bir emriniz var mı?',n:'küçük bir görev',w:'emir',f:function(){konus('emir');}});
   var b=g(function(x){return x.dataset.a==='hayir';});if(b)op.push(secB(b,'Halk için hayır yaptırayım',(400*(nam()+1)*(nam()+1))+' akçe · nam, ilişki'));
-  b=topla('hediye').find(function(x){return x.dataset.k==='ferman';});if(b)op.push(secB(b,'İhsan ve himaye isterim'));op.push(geri());AC.op=op;}
-function sor(){var AD={sefer:'Seferleriniz nasıl?',hatira:'Gençliğiniz nasıldı?',methiye:'Sizi övmeme izin verin',fikra:'Size bir fıkra anlatayım',gorus:'Bir mesele danışın bana'};AC.ik=1;ben('Size bir şey sorayım.');
-  AC.op=topla('huzur').filter(function(b){return b.dataset.t==='hz161';}).map(function(b){return secB(b,AD[b.dataset.k]);});if(topla('konu').length)AC.op.push({t:'Bugün divanda ne var?',n:'yeni konular',f:konu});AC.op.push(geri());}
-function konu(){AC.ik=1;ben('Bugün neler konuşuldu?');AC.op=topla('konu').slice(0,6).map(function(b){var m=metin(b);return secB(b,m[0].replace(/^🆕 |^📜 /,''),m[1].replace(/^Yeni konu · /,''));});AC.op.push(geri());}
+  op.push(geri());AC.op=op;}
+function sor(){var AD={gorus:'Bir fikrim var',hatira:'Gençliğiniz nasıldı?',sefer:'Seferleriniz nasıl?',fikra:'Size bir fıkra anlatayım',methiye:'Sizi övmeme izin verin',gundem:'Bugün divanda ne var?',ferman:'Himayenizi isterim'},w=LW();AC.ik=1;ben('Size bir şey sorayım.');
+  var K=['gorus','hatira','sefer','fikra','methiye','gundem','ferman'],var_=Y79().hepsi(w);AC.op=var_.filter(function(x){return K.indexOf(x[0])>=0||/^konu:/.test(x[0]);}).slice(0,8).map(function(x){return {t:AD[x[0]]||x[1].replace(/^📖 /,''),n:x[2],w:x[0],f:function(){konus(x[0]);}};});if(!AC.op.length)an('Bugünlük konuşulacak yeni bir şey yok.');AC.op.push(geri());}
 
 /* ---- salondaki savaş beyi (oyun_13 `__d155`): lordun değil, onun işidir; Kişiler'den konuşulur ---- */
 var beyi=function(c){try{return window.__d155.BEY.find(function(b){return b.c===c;})||null;}catch(e){return null;}};

@@ -1,4 +1,4 @@
-/* HARİTADA ŞEHİR MENÜSÜ: bulunduğun şehre dokununca Pazar · Asker al · Şehre gir (çevrimiçi oyundaki menünün eşi).
+/* HARİTADA ŞEHİR MENÜSÜ: bulunduğun şehre dokununca Pazar · Asker al · Şehre gir · Limana git (çevrimiçi oyundaki menünün eşi).
    Şehirden haritaya çıkınca da açılır. Buradan açılan pazar ya da arena kapanınca haritaya dönülür. */
 (function(){
 'use strict';
@@ -22,7 +22,7 @@ function ciz(){var o=document.getElementById('sm36'),g=haritada()&&UI.sm36===S.s
   var trn=false,un='',dnz=!!(window.__dnz&&window.__dnz.var(S.sehir));try{trn=!!turnuvaBurada(S.sehir);}catch(e){}try{un=CITY_EK[S.sehir].unvan||'';}catch(e){}
   var h='<div class="k" role="dialog" aria-label="'+kac(CITIES[S.sehir].ad)+' şehir menüsü"><div class="h"><span>🏙</span><b>'+kac(CITIES[S.sehir].ad)+'</b><small>'+kac(un)+'</small><button class="x" data-sm36="kapat" aria-label="Kapat">✕</button></div><div class="l'+(dnz?' l4':'')+'">'+
   '<button data-sm36="pazar"><i>⚖️</i><b>Pazar</b><small>al, sat</small></button><button data-sm36="asker"><i>🧑</i><b>Asker al</b><small>sancağa yazdır</small></button>'+
-  '<button data-a="sehreDon"'+(trn?' class="on"':'')+'><i>🏰</i><b>Şehre gir</b><small>'+(trn?'turnuva var!':'bütün yerler')+'</small></button>'+(dnz?'<button data-sm36="deniz"><i>⛵</i><b>Denize açıl</b><small>filo, liman</small></button>':'')+'</div></div>';
+  '<button data-a="sehreDon"'+(trn?' class="on"':'')+'><i>🏰</i><b>Şehre gir</b><small>'+(trn?'turnuva var!':'bütün yerler')+'</small></button>'+(dnz?'<button data-sm36="deniz"><i>⚓</i><b>Limana git</b><small>gemi, tersane</small></button>':'')+'</div></div>';
   if(o.__h!==h){o.__h=h;o.innerHTML=h;}}
 function ac(p){var kid=null;try{kid=binaKilit(p);if(kid&&!acik(kid)){var K=KILIT.find(function(x){return x.id===kid;});toast('🔒 '+K.ad+': '+kilitKosul(K));return;}}catch(e){}
   UI.sm36=null;UI.sm36don=1;S.hedef=S.hedefYer=null;S.mod='sehir';S.panel=p;S.son=null;kaydet();render();try{window.scrollTo(0,0);}catch(e){}}

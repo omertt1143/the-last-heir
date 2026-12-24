@@ -7,9 +7,9 @@ SIF="Object.assign(S,{hikayeKart:null,son:null,olay161:null,dv67:null,konusma:nu
 SIGMA="""()=>{const e=document.getElementById('sl79'),o=[];if(e.hidden)return ['kapalı'];e.querySelectorAll('footer button,main p,.boy68,header b').forEach(x=>{const r=x.getBoundingClientRect();if(r.height<4||r.bottom>innerHeight+1||r.top<-1||r.right>innerWidth+1||r.left<-1||x.scrollWidth>x.clientWidth+2&&x.tagName==='BUTTON')o.push(Math.round(r.top)+'-'+Math.round(r.bottom)+' '+x.textContent.slice(0,40))});const m=e.querySelector('main');if(m.scrollHeight>m.clientHeight+4)o.push('main taşıyor '+m.scrollHeight+'/'+m.clientHeight);[...e.querySelectorAll('footer *')].forEach(x=>{if(parseFloat(getComputedStyle(x).fontSize)<13)o.push('küçük yazı '+x.textContent.slice(0,20))});return o}"""
 with basla('/tmp/salon',W,H) as t:
     pg=t.pg;ol=t.ol;J=pg.evaluate;t.kur()
-    pg.add_style_tag(content='#sr210,#fl54,#bl208,#nf193,#lh175ov,#yl199{display:none!important}')
+    pg.add_style_tag(content='#sr210,#fl54,#bl208,#nf193,#gv79,#vr79,#lh175ov,#yl199{display:none!important}')
     def hal(c='smolensk',nam=900,il=5,para=9000,ek=''):
-        J("([c,n,i,p,e])=>{"+SIF+"S.sehir=c;S.itibar=n;S.para=p;S.lordIliski={};S.lordIliski[c]=i;S.kabulIzin={};S.kabulGun={};S.lh203={};S.sir135=null;S.ask9=null;S.sl79=null;S.stok={kumas:2};S.panel=null;render();eval(e);S.panel='lord';render()}",[c,nam,il,para,ek]);pg.wait_for_timeout(350);J("()=>{document.querySelectorAll('#tk191,#sonkart').forEach(e=>e.remove())}")
+        J("([c,n,i,p,e])=>{"+SIF+"S.sehir=c;S.itibar=n;S.para=p;S.lordIliski={};S.lordIliski[c]=i;S.kabulIzin={};S.kabulGun={};S.lh203={};S.sir135=null;S.ask9=null;S.sl79=null;S.sy79=null;S.gorevler=[];S.stok={kumas:2};S.panel=null;render();eval(e);S.panel='lord';render()}",[c,nam,il,para,ek]);pg.wait_for_timeout(350);J("()=>{document.querySelectorAll('#tk191,#sonkart').forEach(e=>e.remove())}")
     def bas(m):
         J("(m)=>{const b=[...document.querySelectorAll('#sl79 footer button')].find(b=>b.textContent.includes(m));if(!b)throw Error('yok: '+m+' | '+[...document.querySelectorAll('#sl79 footer button')].map(x=>x.textContent).join(' / '));if(b.disabled)throw Error('kapalı: '+m);b.click()}",m);pg.wait_for_timeout(120)
     yaz=lambda:J("()=>[...document.querySelectorAll('#sl79 main p')].map(p=>p.textContent).join(' | ')")
@@ -30,13 +30,13 @@ with basla('/tmp/salon',W,H) as t:
     hal();J("__sl79.ac()");bas('armağanım');sig('armağan');t.sh('6armagan');bas('Dolgun');ol('armağan ilişkiyi artırır',J("()=>S.lordIliski.smolensk===12&&S.para===8700"),J("()=>[S.lordIliski.smolensk,S.para]"));bas('armağanım');ol('aynı hafta ikinci armağan yok',J("()=>[...document.querySelectorAll('#sl79 [data-w=hediye]')].every(b=>b.disabled)"))
     bas('Başka bir şey');bas('ricam');sig('rica');t.sh('7rica');bas('Geçiş izni');ol('geçiş izni konuşarak alınır',J("()=>Object.values(S.gm234.izin).some(x=>x>S.gun)"),yaz())
     # adı duyulmamış oyuncu
-    hal(nam=0,il=0);J("__sl79.ac()");sig('kâtip');t.sh('8katip');bas('bahşiş');ol('bahşişle lordun yanına girilir',J("()=>S.kabulIzin.smolensk===S.gun")and 'Pyotr' in J("()=>document.querySelector('#sl79 header b').textContent"))
+    hal(nam=0,il=0);J("__sl79.ac()");pg.wait_for_timeout(200);t.sh('8katip');pg.locator('#kt79 [data-k=bah]').click();pg.wait_for_timeout(300);ol('bahşişle lordun yanına girilir',J("()=>S.kabulIzin.smolensk===S.gun")and 'Pyotr' in J("()=>document.querySelector('#sl79 header b').textContent"))
     # siyaset gerçek ekrana gider
-    hal();J("__sl79.ac()");bas('Şehrin hâlini');pg.wait_for_timeout(300);ol('siyaset huzur ekranını açar',J("()=>!!S.huzur&&!__sl79.acik()"))
+    hal();J("__sl79.ac()");bas('Şehrin hâlini');sig('siyaset');t.sh('8siyaset');J("()=>document.querySelector('#sl79 [data-w=sor]').click()");ol('siyaset konuşmanın içinde işler',J("()=>S.kabulGun.smolensk===S.gun&&!S.huzur&&__sl79.acik()"));sig('siyaset sonucu');J('__sl79.kapat()')
     # öğretici sürerken de çalışır
     hal(ek="S.rp229z=1;S.rp229serbest=0;S.rp229off=0;S.yol199={k:'saray',adim:0,baz:{},giris:1}");J("__sl79.ac()");pg.wait_for_timeout(900);bas('Şehrin hâlini');pg.wait_for_timeout(300);ol('öğreticide huzura çıkılır',J("()=>!!S.huzur"));J("()=>{S.rp229serbest=1;S.yol199={k:'saray',adim:0,baz:{},giris:1,bitti:1}}")
     # hükümdar
-    hal('istanbul',9000,50);J("__sl79.ac()");sig('hükümdar');t.sh('9hukumdar');bas('Size bir şey sorayım');sig('hükümdara soru');bas('Bugün divanda');sig('divan konuları');t.sh('10divan');bas('Başka bir şey')
+    hal('istanbul',9000,50);J("__sl79.ac()");sig('hükümdar');t.sh('9hukumdar');bas('Size bir şey sorayım');sig('hükümdara soru');bas('Gençliğiniz');sig('hükümdar hatırası');t.sh('10divan')
     ol('Hürrem Sultan’a yol yok',J("()=>{const e=__y152.esler;__y152.esler=()=>[{ozel:'hurrem'}];const r=__sl79.var_('istanbul');__y152.esler=e;return !r}"))
     # kalkarken sofraya çağrı
     hal(il=20,ek="S.sl79={t:5,ad:S.ad,c:{smolensk:{y:null}}}");J("__sl79.ac()");bas('İzninizle');sig('sofraya çağrı');t.sh('11cagri');bas('Sofrasına otur');sig('sofra ilk');t.sh('12sofra');ol('sohbette hanım seçeneği yok',True)

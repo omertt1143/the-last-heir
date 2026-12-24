@@ -226,6 +226,16 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - Karakterdeki "Ün ve korku" bölümü kaldırıldı, korku Beceriler'dedir.
 - Test: `python3 kaynak/test/pazar_dokun.py [en boy]`.
 
+## Hatıra, saray, gerçek süre, deniz haritası (Ömer, sesli görüşme, 25 Aralık)
+- **Gerçek süre** `oyun_78_hatira.js` `window.__yt78`: yol olayları, molalar ve mektuplar oyun gününe değil oynanan süreye bağlıdır (en az 5 dakikada bir). Yeni yol olayı eklerken `__yt78.yol()`/`izin(dk)` sorulur. Yere ya da savaşa bağlı sahneler (`oyun_53` `ac`) beklemez. `kapali` yalnız sınamalar içindir.
+- **Mektup ve hatıra** `__ht78` (metinler `oyun_78_soz_hatira.js`): 60 gönülden sonra dil olgunlaşır, hitap değişir, kâğıtta iz, hatıra eşyası, davet, kıskançlık. Cevapsız mektup gönlü yavaş düşürür. Kadın başına mektup arşivi ve hatıra kutusu Karakter menüsünde.
+- **Lord** konuşmasının ekranı `oyun_79_salon.js`'tedir (`__sl79`, aşağıda); siyaset, emir, emanet mektup ve hükümdar konularının kuralı `oyun_79_saray.js` `__sy79`'da (`konu`/`sorCevap`), kapıdaki kâtip de oradadır. `__sb63.ac('lord',c)` salona yönlenir, uzun sohbet için üçüncü değer 1 verilir. İkinci bir lord ekranı açma. Tek "Konuş" düğmesi; siyaset, hizmet, himaye, emir onun içindedir. Namı yetmeyeni kapıda kâtip karşılar, verdiği iş bitince huzur kalıcı açılır. "Sohbet" ile "Huzura çık" yeniden ayrılmaz.
+- **Görev listesi** yalnız kabul edilen işleri, süren hikâyeleri ve sözleri gösterir (en çok 5). Rehber, "yolun", ilk hedef, rüya hedefi ve ipuçları listeye GERİ KONMAZ; Ömer "hepsini kaldır" dedi. `oyun_20` ve `oyun_21`'deki şart satırları kodda durur, `__sade228eski` ile sınanır.
+- `#toast` gizlidir; oyuncunun görmesi gereken kısa haber `__sy79.bil(yazı)` ile verilir.
+- **Deniz**: gemi yoksa denize açılınmaz, "Limana git" harita şehir menüsündedir (şehrin içinde değil). Deniz haritası ana haritanın renk ve simgelerini kullanır (`oyun_29` `API.ikon`, `API.yazilar`).
+- `kaynak/test/hatira.py` bunları, `kaynak/test/erisim.py` menülerden varılamayan yapı kalıp kalmadığını sınar. Menü sadeleştirince `erisim.py` çalıştır: handaki oda ve evin düğmesi böyle kaybolmuştu.
+- Bilerek kapalı duranlar (kodu var): hamam, kahvehane/eğlence, handa inziva, camide vaaz, söylenti, tövbe ve derviş. Ömer isterse açılır.
+
 ## Lordun savaş çağrısı, davetler (Ömer, 25 Aralık)
 - `oyun_78_sefer.js` (`window.__sf78`, durum `S.sf78`): hizmetindeki lord mektupla savaşa çağırır (`CAGRI`), arada kısa mektup yazar (`MEK`). Emir kaydı `S.vs227.emir` `t:'sefer'`'dir (kural ve puan `oyun_23`). Paralı askere 14–22 günde bir, tımarlıya öteki emirlerin arasında gelir. Düşman sayısı çağrı anındaki orduya göredir ve yazdığı sayıda gelir.
 - Mektup yalnız oyuncu şehirde ya da haritada boştayken açılır (`mesgul()`); mekân içinde araya girmez. Yeni tam ekran pencere eklenince kimliği `mesgul()` listesine de yazılır.

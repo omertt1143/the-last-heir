@@ -140,7 +140,7 @@ const gfn=ad=>{try{return (0,eval)('typeof '+ad+'==="function"?'+ad+':null');}ca
 // t: [simge, başlık, alt yazı, öznitelikler, mod] mod: go=bölüm aç, act=bölüm aç + eylemi çalıştır, pass=yalnız eylem
 const M={
  pazar:[['🛒','Al / Sat','yemek, ham, mamul','data-m285="go"'],['🧳','Tüccar','kıyafet, zırh','data-b="tuccar" data-m285="pass"'],['⚒','Demirci','silah, zırh dövme','data-b="demirci" data-m285="pass"'],['🏗','Atölye','üretim','data-b="atolye" data-m285="pass"'],['🐴','At pazarı','at, katır','data-sd203="atpazar" data-m285="act"'],['📦','Elimdekiler','sat, bak','data-pz205="el" data-m285="act"']],
- han:[['💼','İşverenler','iş, görev','data-iv="1" data-a="krl" data-t="han159" data-k="kisi" data-m285="act"'],['🗣','Hancı','sohbet','data-a="hanci" data-m285="act"'],['🛏','Dinlen','bir gece kal','data-a="dinlen" data-m285="pass"'],['👥','Kişiler','han halkı','data-alt="tanis" data-a="krl" data-t="han159" data-k="kisi" data-m285="act"'],['🕵','Muhbir','haftalık 15 akçe','data-is235="tut" data-m285="act"']],
+ han:[['💼','İşverenler','iş, görev','data-iv="1" data-a="krl" data-t="han159" data-k="kisi" data-m285="act"'],['🗣','Hancı','sohbet','data-a="hanci" data-m285="act"'],['🛏','Dinlen','bir gece kal','data-a="dinlen" data-m285="pass"'],['🗝','Odan','kirala, elçi, mektup','data-sy79="oda"'],['👥','Kişiler','han halkı','data-alt="tanis" data-a="krl" data-t="han159" data-k="kisi" data-m285="act"'],['🕵','Muhbir','haftalık 15 akçe','data-is235="tut" data-m285="act"']],
  lord:[['🤝','Konuş','sohbet, armağan, hizmet','data-a="krl" data-t="sl79" data-k="ac" data-m285="pass"'],['👥','Kişiler','saray halkı','data-a="krl" data-t="lord159" data-k="kisi" data-m285="act"'],['🕌','Ulu Cami','dua, vakıf','data-b="m_ibadet" data-m285="pass"']]};
 const KEEP={lord:'.lr203'};
 /* lordun kapısı neden kapalı? kısa neden ya da null. Düğmenin altında ve Huzur sayfasında yazar */
@@ -149,7 +149,7 @@ window.__lordEngel=function(ne){try{const c=S.sehir,n=nam(),R=window.__t152&&win
  if(ne==='konus'){const g=S.kabulGun&&S.kabulGun[c];return g!=null&&S.gun-g<7?(7-(S.gun-g))+' gün sonra':null;}
  if(R&&n<R.nam)return NAM[R.nam].ad+' olmalısın';
  if(ne==='sohbet'&&window.__sb63){const d=window.__sb63.durum('lord',c);return d&&!d.ac?d.m:null;}}catch(e){}return null;};
-const lordEngel=t=>/sb63/.test(t[3])?window.__lordEngel('sohbet'):/"konus"/.test(t[3])?window.__lordEngel('konus'):null;
+const lordEngel=t=>/sb63/.test(t[3])?null/* konuşma hep açık: namı yetmeyeni kapıda kâtip karşılar (oyun_79) */:/"konus"/.test(t[3])?window.__lordEngel('konus'):null;
 UI.m285=UI.m285||{};
 const pi=gfn('panelIcerik');
 if(pi){const prev=window.__pTmp284||pi;const w=function(k){const h=prev.apply(this,arguments);try{if(!M[k]||typeof h!=='string')return h;
@@ -157,7 +157,7 @@ if(pi){const prev=window.__pTmp284||pi;const w=function(k){const h=prev.apply(th
  tp.content.querySelectorAll('.p284').forEach(e=>e.remove());
  if(UI.m285[k]==='sec')return '<button class="m285b" data-m285="back">‹ Menü</button>'+tp.innerHTML;
  const keep=KEEP[k]&&tp.content.querySelector(KEEP[k]);
- return (keep?keep.outerHTML:'')+'<div class="m285g">'+M[k].map(t=>{const en=k==='lord'?lordEngel(t):null;return '<button '+t[3]+(en?' class="engel"':'')+'><i>'+t[0]+'</i><b>'+t[1]+'</b><small>'+(en||t[2])+'</small></button>';}).join('')+'</div>';}catch(e){return h;}};
+ return (keep?keep.outerHTML:'')+'<div class="m285g">'+M[k].map(t=>{const en=k==='lord'?lordEngel(t):null;return '<button '+t[3]+(en?' class="engel"':'')+'><i>'+t[0]+'</i><b>'+t[1]+'</b><small>'+(en||(k==='lord'&&/sb63/.test(t[3])&&window.__sy79&&!window.__sy79.kabul(S.sehir)?'önce kapıdaki kâtip':t[2]))+'</small></button>';}).join('')+'</div>';}catch(e){return h;}};
  window.__pTmp284=w;try{(0,eval)('panelIcerik=window.__pTmp284');}catch(e){}
  try{const st=document.createElement('style');st.textContent='.m285g button.benim{position:relative;background:linear-gradient(160deg,color-mix(in srgb,var(--accent) 34%,var(--card)),var(--card))!important}.m285g button.benim small{color:#a9d98a!important;opacity:1}.m285g button.benim::before{content:"✓";position:absolute;top:6px;right:8px;font:700 13px/1 system-ui;color:#a9d98a}.m285g.mlk{grid-template-columns:repeat(3,1fr)!important}.m285g button.engel i,.m285g button.engel b{opacity:.5}.m285g button.engel small{color:#f0c98a!important}.win .note.lordned{margin:6px 0!important;padding:0 12px!important;font-size:13px}';document.head.appendChild(st);}catch(e){}}
 const r0=gfn('render');

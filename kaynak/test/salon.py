@@ -11,7 +11,8 @@ with basla('/tmp/sl',W,H) as T:
         for b in pg.get_by_text('Anladım',exact=True).all():
             if b.is_visible():b.click();pg.wait_for_timeout(600);pg.evaluate("()=>{S.panel='lord';render();}");pg.wait_for_timeout(600)
     ac=lambda:(pg.locator('.m285g [data-t="sl79"]').click(),pg.wait_for_timeout(400));yz=lambda:pg.locator('#sl79 footer').inner_text()
-    salon();ac();T.sh('salon');t=yz();ol('Dertleşme nedeni yazıyor','Nam salmış olmalısın' in t,t);ol('Şehrin hâli nedeni yazıyor','5 gün sonra' in t,t);s=T.sig('#sl79 footer button');ol('sığıyor',not s,s);pg.evaluate("__sl79.kapat()")
+    salon();ac();T.sh('katip');ol('namı yetmeyeni kâtip karşılıyor',pg.locator('#kt79').count()==1);pg.locator('#kt79 [data-k=git]').click()
+    salon(950);ac();T.sh('salon');t=yz();ol('Şehrin hâli nedeni yazıyor','5 gün sonra' in t,t);s=T.sig('#sl79 footer button');ol('sığıyor',not s,s);pg.evaluate('__sl79.kapat()')
     salon(950,"S.kabulGun={}");ac();t=yz();ol('nam yetince açık','olmalısın' not in t and 'gün sonra' not in t,t);pg.locator('#sl79 footer button',has_text='dertleşelim').click();pg.wait_for_timeout(1500);T.sh('acik');ol('sohbet açılıyor',pg.locator('#sb63:not([hidden])').count()==1);pg.evaluate("__sb63.kapat()")
     # denizde esir kararı: şerit düğmelerin üstünde durmaz
     T.kur();pg.evaluate("()=>{(0,eval)('denizde=()=>true;yolXY=()=>({x:1,y:1})');S.itibar=320;S.mulk={};S.sahip={};S.mod='dunya';S.panel=null;S.son=null;S.aktif={tur:'yol',durdu:1,p:.5,from:'istanbul',to:'venedik',gun:9};}")

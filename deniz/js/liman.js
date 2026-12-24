@@ -43,7 +43,8 @@ export const rakip = (ev, kullar) => MED[ev].rak.find(k => !kullar.includes(k)) 
 const bosSev = () => ({ govde: 0, top: 0, yelken: 0, dumen: 0, guverte: 0 });
 
 export class Liman {
-  constructor(k) {
+  constructor(k, oyunda) {
+    this.oyunda = oyunda ? 1 : 0; /* oyunun içinde bedava gemi yok: önce limandan alınır */
     this.akce = 6000; this.sehir = 'istanbul'; this.no = 0; this.L = []; let ok = false;
     try { if (k && Array.isArray(k.L) && isFinite(k.akce)) { this.akce = Math.max(0, Math.round(k.akce)); this.sehir = SEHIR[k.sehir] ? k.sehir : 'istanbul'; this.no = k.no | 0; for (const g of k.L.slice(0, EN_COK)) if (TIP[g.tip] && FIYAT[g.tip]) { const v = bosSev(); for (const a in v) v[a] = Math.max(0, Math.min(3, (g.sev && g.sev[a]) | 0)); const y = { id: g.id | 0, tip: g.tip, kul: MED[g.kul] && g.kul !== 'kor' ? g.kul : 'osm', ad: String(g.ad).slice(0, 24), sev: v, f: g.f ? 1 : 0, gov: Math.max(.05, Math.min(1, +g.gov || 1)), mur: 0 }; y.mur = Math.max(0, Math.min(this.tam(y).mur, isFinite(g.mur) ? Math.round(g.mur) : 0)); this.L.push(y); } ok = true; } } catch (e) { ok = false; }
     if (!ok) { this.L = []; this.yeni('kadirga', 1); this.yeni('kalyata', 1); } this.yedek();
@@ -57,7 +58,7 @@ export class Liman {
   donat(g) { if (g.kul === this.S.k) return 'Bu gemi zaten buranın usulünde.'; if (!this.ode(300)) return 'Akçen yetmiyor.'; g.kul = this.S.k; g.ad = this.adBul(g.kul); return ''; }
   yeni(tip, f) { const k = this.S.k, g = { id: ++this.no, tip, kul: k, ad: this.adBul(k), sev: bosSev(), f: f ? 1 : 0, gov: 1, mur: TIP[tip].mur }; this.L.push(g); return g; }
   /* hiç gemi kalmazsa tersane emini eski bir kalyata verir */
-  yedek() { if (this.L.length) return false; const g = this.yeni('kalyata', 1); g.gov = .7; return true; }
+  yedek() { if (this.L.length || this.oyunda) return false; const g = this.yeni('kalyata', 1); g.gov = .7; return true; }
   bul(id) { return this.L.find(g => g.id === id); }
   tam(g) { const T = TIP[g.tip], v = g.sev; return { gov: Math.round(T.gov * (1 + .15 * v.govde)), yel: Math.round(T.yel * (1 + .1 * v.yelken)), mur: Math.round(T.mur * (1 + .12 * v.guverte)), hiz: T.hiz * (1 + .05 * v.yelken), don: T.don * (1 + .12 * v.dumen), n: T.yan.n + v.top }; }
   filo(yer) { return this.L.filter(g => g.f).slice(0, yer); }
