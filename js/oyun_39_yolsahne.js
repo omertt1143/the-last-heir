@@ -15,6 +15,15 @@ function sahne(o){return '<div class="hy-s ys'+(o.gece?' gece':'')+'" style="--f
   (o.soz?'<div class="hy-b">“'+kac(o.soz)+'”</div>':'')+(o.ad?'<div class="hy-ad"><b>'+kac(o.ad)+'</b>'+(o.alt?'<small>'+kac(o.alt)+'</small>':'')+'</div>':'')+'</div>';}
 function cete(ad){var r='kabadayi';try{r=window.__dl30.kiyafet({ad:ad,tip:'reis'})||r;}catch(e){}return [['duel/bicakci_1',20,58],['duel/korsan_1',80,58,0,-1],['duel/'+r+'_1',50,86]];}
 window.__ys39f={sahne:sahne,kul:kul,kac:kac};
+/* iPhone'da 100vh görünen boydan büyüktür: resim uzayıp düğmeleri alt menünün altına itiyordu. Resim kalan yere göre kısalır, yetmezse düğmeler sıkışır. */
+var olcu='';
+function sigdir(){try{var w=document.querySelector('#app .win.hy38'),s=w&&w.querySelector('.hy-s');if(!s){olcu='';return;}
+  var n=document.getElementById('nav'),nr=n&&n.offsetParent!==null||n&&getComputedStyle(n).display!=='none'?n.getBoundingClientRect():null,alt=nr&&nr.height?nr.top:innerHeight,key=innerHeight+'|'+Math.round(alt)+'|'+w.textContent.length;
+  if(key===olcu&&s.style.height)return;olcu=key;w.classList.remove('sk39');s.style.height='';
+  var tas=function(){return Math.ceil(w.getBoundingClientRect().bottom+(window.scrollY||0)+4-alt);},t=tas(),b=s.offsetHeight;
+  if(t>0&&b-t<150){w.classList.add('sk39');t=tas();b=s.offsetHeight;}
+  s.style.height=(t>0?Math.max(110,b-t):b)+'px';}catch(e){}}
+try{var _rs=render;render=function(){var x=_rs.apply(this,arguments);sigdir();return x;};window.addEventListener('resize',sigdir);}catch(e){}
 /* eski html → parçalar */
 function coz(h){var t=document.createElement('template');t.innerHTML=h;var w=t.content.querySelector('.win');if(!w)return null;var B=[].slice.call(w.querySelectorAll('.chips button')),tx=w.querySelector('.tx p'),h3=w.querySelector('h3'),bil=w.querySelector('.in-bil');
   var son=[].slice.call(w.children).filter(function(e){return !e.matches('h3,.loc,.asahne,.sfscene,svg,.tx,.chips,.in-res,.in-bil,.in-not,.dlg,[class*="diy"],[class*="kon"]');}).map(function(e){return e.outerHTML;}).join('');
@@ -70,7 +79,7 @@ function kov(){var o=document.getElementById('kv218'),K=S&&S.kov218;if(!o||!K||o
   h3.insertAdjacentHTML('afterend',sahne({fon:kis()?ara('kar'):ara(['ova','tepe','gecit'][a%3]),ad:K.ad,alt:K.sayi+' kişi · senin ordun '+b,k:[['savas/dusman_suvari'+['','2','3'][a%3],50,78]]}));o.classList.add('ys');}
 var _r=render;render=function(){var r=_r.apply(this,arguments);try{kov();resimEkle();}catch(e){}return r;};
 var st=document.createElement('style');
-st.textContent='.hy-s.ys{height:clamp(180px,calc(100vh - 500px),360px)}.hy-s .ys-k{position:absolute;bottom:3%;transform:translateX(-50%) scaleX(var(--s));max-width:none;animation:hya .5s ease-out backwards;filter:drop-shadow(0 6px 6px rgba(0,0,0,.55))}'+
+st.textContent='.hy38.sk39 .hy-o{margin-top:4px;margin-bottom:4px;line-height:1.3}.hy38.sk39 .hy-l{gap:5px}.hy38.sk39 .hy-l button{min-height:0;padding:5px 6px}.hy38.sk39 .hy-l i{font-size:18px}.hy38.sk39 .hy-l small{-webkit-line-clamp:2;line-height:1.2}.hy-s.ys{height:clamp(180px,calc(100vh - 500px),360px)}.hy-s .ys-k{position:absolute;bottom:3%;transform:translateX(-50%) scaleX(var(--s));max-width:none;animation:hya .5s ease-out backwards;filter:drop-shadow(0 6px 6px rgba(0,0,0,.55))}'+
 '.hy-s span.ys-k{aspect-ratio:360/470;background:var(--u) var(--p) 100%/300% 100% no-repeat}.hy-s img.ys-k{width:auto}.hy-s img.ord{bottom:14%;height:auto!important;width:86%}'+
 '.ys39 .hy-o{-webkit-line-clamp:4;font-size:14px;color:var(--fg)}.ys39 .in-bil{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;margin:8px 8px 0;font-size:14px}'+
 '.ys39 .hy-l.kt1 button,.ys39 .hy-l .cik{grid-column:1/-1}.ys39 .hy-l.kt2 button:not(.cik),.ys39 .hy-l.kt4 button:not(.cik){grid-column:span 3}.ys39 .hy-l.kt5 button:nth-child(-n+2){grid-column:span 3}.ys-kr{display:block;width:100%;max-width:420px;margin:0 auto 10px;border-radius:12px;border:1px solid var(--accent);aspect-ratio:16/9;object-fit:cover}.ys39 .hy-l .cik{flex-direction:row;gap:8px;min-height:46px;border-style:dashed}.ys39 .hy-l .cik i{font-size:18px}'+

@@ -140,6 +140,13 @@ const M={
  han:[['💼','İşverenler','iş, görev','data-iv="1" data-a="krl" data-t="han159" data-k="kisi" data-m285="act"'],['🗣','Hancı','sohbet','data-a="hanci" data-m285="act"'],['🛏','Dinlen','bir gece kal','data-a="dinlen" data-m285="pass"'],['👥','Kişiler','han halkı','data-alt="tanis" data-a="krl" data-t="han159" data-k="kisi" data-m285="act"'],['🕵','Muhbir','haftalık 15 akçe','data-is235="tut" data-m285="act"']],
  lord:[['🤝','Konuş','lordla görüş','data-sd203="konus" data-m285="act"'],['💬','Sohbet','oturup uzun uzun','data-a="krl" data-t="sb63" data-k="lord" data-m285="pass"'],['🎁','Hediye','gönül kazan','data-sd203="hediyeac" data-m285="act"'],['⚔','Hizmet','sancak, görev','data-sd203="hizmet" data-m285="act"'],['👥','Kişiler','saray halkı','data-a="krl" data-t="lord159" data-k="kisi" data-m285="act"'],['🕌','Ulu Cami','dua, vakıf','data-b="m_ibadet" data-m285="pass"']]};
 const KEEP={lord:'.lr203'};
+/* lordun kapısı neden kapalı? kısa neden ya da null. Düğmenin altında ve Huzur sayfasında yazar */
+window.__lordEngel=function(ne){try{const c=S.sehir,n=nam(),R=window.__t152&&window.__t152.rulerOf(c),izin=S.kabulIzin&&S.kabulIzin[c]===S.gun;
+ if(n<1&&!izin)return 'önce nam kazan';
+ if(ne==='konus'){const g=S.kabulGun&&S.kabulGun[c];return g!=null&&S.gun-g<7?(7-(S.gun-g))+' gün sonra':null;}
+ if(R&&n<R.nam)return NAM[R.nam].ad+' olmalısın';
+ if(ne==='sohbet'&&window.__sb63){const d=window.__sb63.durum('lord',c);return d&&!d.ac?d.m:null;}}catch(e){}return null;};
+const lordEngel=t=>/sb63/.test(t[3])?window.__lordEngel('sohbet'):/"konus"/.test(t[3])?window.__lordEngel('konus'):null;
 UI.m285=UI.m285||{};
 const pi=gfn('panelIcerik');
 if(pi){const prev=window.__pTmp284||pi;const w=function(k){const h=prev.apply(this,arguments);try{if(!M[k]||typeof h!=='string')return h;
@@ -147,8 +154,9 @@ if(pi){const prev=window.__pTmp284||pi;const w=function(k){const h=prev.apply(th
  tp.content.querySelectorAll('.p284').forEach(e=>e.remove());
  if(UI.m285[k]==='sec')return '<button class="m285b" data-m285="back">‹ Menü</button>'+tp.innerHTML;
  const keep=KEEP[k]&&tp.content.querySelector(KEEP[k]);
- return (keep?keep.outerHTML:'')+'<div class="m285g">'+M[k].map(t=>'<button '+t[3]+'><i>'+t[0]+'</i><b>'+t[1]+'</b><small>'+t[2]+'</small></button>').join('')+'</div>';}catch(e){return h;}};
- window.__pTmp284=w;try{(0,eval)('panelIcerik=window.__pTmp284');}catch(e){}}
+ return (keep?keep.outerHTML:'')+'<div class="m285g">'+M[k].map(t=>{const en=k==='lord'?lordEngel(t):null;return '<button '+t[3]+(en?' class="engel"':'')+'><i>'+t[0]+'</i><b>'+t[1]+'</b><small>'+(en||t[2])+'</small></button>';}).join('')+'</div>';}catch(e){return h;}};
+ window.__pTmp284=w;try{(0,eval)('panelIcerik=window.__pTmp284');}catch(e){}
+ try{const st=document.createElement('style');st.textContent='.m285g button.engel i,.m285g button.engel b{opacity:.5}.m285g button.engel small{color:#f0c98a!important}.win .note.lordned{margin:6px 0!important;padding:0 12px!important;font-size:13px}';document.head.appendChild(st);}catch(e){}}
 const r0=gfn('render');
 if(r0){window.__rTmp285=function(){window.__cizSay=(window.__cizSay||0)+1;try{for(const k in M)if(S.panel!==k)UI.m285[k]=null;}catch(e){}return r0.apply(this,arguments);};
  try{(0,eval)('render=window.__rTmp285');}catch(e){}}
@@ -162,7 +170,7 @@ window.addEventListener('click',function(ev){try{const b=ev.target.closest&&ev.t
  else if(m==='act'){UI.m285[k]='sec';if(k==='han')UI.hanSek=null;ev.stopImmediatePropagation();ev.preventDefault();
   const sel=[...b.attributes].filter(a=>a.name.startsWith('data-')&&a.name!=='data-m285').map(a=>'['+a.name+'="'+a.value+'"]').join('');
   const bul=()=>[...document.querySelectorAll('#app .win '+sel)].find(e=>!e.closest('.m285g'));
-  hafifCiz();const t=bul();if(!t||t.disabled){render();return;}const n0=window.__cizSay;t.click();if(window.__cizSay===n0)render();}
+  hafifCiz();const t=bul();if(!t||t.disabled){render();return;}const n0=window.__cizSay;t.click();if(b.dataset.sd203==='hediyeac')UI.m285[k]=null;/* hediye kendi penceresinde açılır; arkada ana menü kalsın */if(window.__cizSay===n0)render();}
  }catch(e){}},true);
 }catch(e){}})();
 ;(function __mn286(){try{if(typeof document==='undefined'||window.__mn286)return;window.__mn286=1;

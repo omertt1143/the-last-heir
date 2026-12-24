@@ -637,6 +637,12 @@ try{const c=document.createElement('style');c.textContent='.hanhub{display:grid!
 
 /* 159h: Lord salonu — lord + birkaç kategori butonu; her kategori kendi küçük ızgarası */
 (function(){const _pl=panelIcerik;
+ /* sönük düğmelerin nedeni */
+ function huzurNeden(){try{const L=[],c=S.sehir,n=nam(),R=window.__t152&&window.__t152.rulerOf(c),E=CITY_EK[c],g=window.__lordEngel&&window.__lordEngel('konus');
+  if(S.aktif)L.push('Yoldayken huzura çıkılmaz.');else if(g)L.push(/gün/.test(g)?`${E.lord} seni bu hafta dinledi; ${g} yeniden konuşabilirsiniz.`:`${E.lord} seni henüz tanımıyor; önce nam kazan ya da kâtibe bahşiş ver.`);
+  if(R&&n<R.nam)L.push(`Divan sohbeti ve himaye için namın <b>${NAM[R.nam].ad}</b> olmalı: itibar ${Math.floor(S.itibar||0)}/${NAM[R.nam].i}.`);
+  const f=400*(n+1)*(n+1),h=S.hayirGun&&S.hayirGun[c];if(h!=null&&S.gun-h<30)L.push(`Hayır işi ${30-(S.gun-h)} gün sonra yine yapılır.`);else if(S.para<f)L.push(`Hayır işi için ${fmt(f)} akçe gerekir, sende ${fmt(Math.floor(S.para))} var.`);
+  return L.map(x=>`<p class="note lordned">${x}</p>`).join('');}catch(e){return '';}}
  const KAT=[['huzur','🤝','Huzur'],['konu','💬','Sohbet'],['hediye','🎁','Hediye ve ferman'],['hizmet','⚔','Hizmet ve asker'],['kisi','👥','Kişiler']];
  const kat=b=>{const d=b.dataset,t=(b.textContent||'');
   if(d.t==='k154'||(d.t==='h152'&&d.k==='gundem'))return 'konu';
@@ -659,7 +665,7 @@ try{const c=document.createElement('style');c.textContent='.hanhub{display:grid!
  if(sek){const K=KAT.find(x=>x[0]===sek);const SOZ={huzur:'Huzurumdasın. Söyle bakalım, ne arzun var?',konu:'Divanda bugün çok şey konuşuldu. Hangisini merak ediyorsun?',hediye:'Armağan gönülleri açar; ferman da sadık kullara verilir.',hizmet:'Sancağımın altında kılıç sallayacak yiğit ararım.',kisi:'Sarayımın insanlarıyla tanış; kimi dost olur, kimi daha fazlası.'};
   let dy2=dy;try{const t=document.createElement('div');t.innerHTML=dy;const bl=t.querySelector('.balon,.bl2,[class*="balon"]');if(bl){const p=bl.querySelector('p')||bl;p.textContent='"'+SOZ[sek]+'"';}dy2=t.innerHTML;}catch(e){}
   const n=G[sek].length,ac=G[sek].filter(b=>!b.disabled).length;
-  return `${dy2}<div class="lordalt"><button class="chip" data-a="krl" data-t="lord159" data-k="">←</button><b>${K[1]} ${K[2]}</b><small>${ac}/${n} şu an yapılabilir</small></div><div class="chips lordgrid lordalt2">${G[sek].map(b=>b.outerHTML).join('')}</div>`;}
+  return `${dy2}<div class="lordalt"><button class="chip" data-a="krl" data-t="lord159" data-k="">←</button><b>${K[1]} ${K[2]}</b><small>${ac}/${n} şu an yapılabilir</small></div><div class="chips lordgrid lordalt2">${G[sek].map(b=>b.outerHTML).join('')}</div>${sek==='huzur'?huzurNeden():''}`;}
  const kb=KAT.filter(x=>G[x[0]]&&G[x[0]].length).map(x=>{const ac=G[x[0]].filter(b=>!b.disabled).length;return `<button class="chip" data-a="krl" data-t="lord159" data-k="${x[0]}">${x[1]} ${x[2]}<small>${ac}/${G[x[0]].length} açık</small></button>`;}).join('');
  return dy+mut+`<div class="chips lordgrid lordkat">${kb}</div>`;};
  const _kt=krlTik;krlTik=function(a,b){if(a==='krl'&&b&&b.dataset&&b.dataset.t==='lord159'){UI.lordSek=b.dataset.k||null;render();try{window.scrollTo(0,0);}catch(e){}return true;}return _kt.apply(this,arguments);};})();

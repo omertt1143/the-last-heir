@@ -556,11 +556,13 @@ if(typeof document==='undefined'||!document.body)return;
 const css=document.createElement('style');css.textContent=`#eg232d{position:fixed;left:10px;right:64px;bottom:calc(70px + env(safe-area-inset-bottom));max-width:340px;height:96px;border-radius:12px;overflow:hidden;border:1px solid rgba(232,194,90,.6);box-shadow:0 6px 18px rgba(0,0,0,.6);z-index:60;pointer-events:none}
 #eg232d svg{width:100%;height:100%;display:block}#eg232d b{position:absolute;left:10px;bottom:8px;color:#fff3d8;font-size:15px;text-shadow:0 1px 4px #000}`;document.head.appendChild(css);
 let SEC=null;
+/* bu sahneler açıkken şerit üstlerine binmesin (esir kararı düğmelerini kapatıyordu) */
+const SAHNE=['esirSecim','esir207','enc','duello','kusatma','konusma','sohbet','tanis','hanciKonus','hikayeKart','olay161','parsomen','dugun','ruya','olum','kov218','yeniSilah'];
 const _r=render;render=function(){const x=_r.apply(this,arguments);return serit(x);};
 /* yolda sayfa her adımda yeniden çizilmez: karaya çıkınca şerit kendisi kalkar */
 setInterval(()=>{try{if(S&&!document.hidden&&(document.getElementById('eg232d')||(S.aktif&&S.aktif.tur==='yol')))serit();}catch(e){}},600);
 function serit(x){try{let d=document.getElementById('eg232d');const a=S&&S.aktif;let deniz=false;
- if(a&&a.tur==='yol'&&S.mod==='dunya'&&!S.savas&&!S.yerOlay&&!S.mola){try{const p=yolXY(a);deniz=!!(p&&denizde(p.x,p.y));}catch(e){}}
+ if(a&&a.tur==='yol'&&S.mod==='dunya'&&!S.savas&&!S.yerOlay&&!S.mola&&(UI.sekme||'harita')==='harita'&&!SAHNE.some(k=>S[k])){try{const p=yolXY(a);deniz=!!(p&&denizde(p.x,p.y));}catch(e){}}
  if(!deniz){if(d)d.remove();SEC=null;return x;}
  if(SEC==null){let kis=false;try{kis=mevsim()==='kis';}catch(e){}const L=kis?[20,21,22,23,26]:[24,25,22,21];SEC=L[Math.floor(Math.random()*L.length)];}
  if(!d){d=document.createElement('div');d.id='eg232d';d.innerHTML=kes(SEC)+'<b>⛵ Denizdesin</b>';document.body.appendChild(d);}
@@ -778,7 +780,7 @@ document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.clos
    · Rehber parmağı yorgunken yankesiciliğe değil, hana dinlenmeye götürür. */
 (function(){
 if(typeof window==='undefined'||window.__tk238)return;window.__tk238=1;
-const RED=/yetm|yorgun|bitmiş|tükendi|önce |olmadan|olmalı|kalamaz|ayrılamaz|bitmeden|gerek|lazım|yasak|kapalı|alamazsın|giremezsin|yapamazsın|edemezsin|olmaz|yok[.;! ]|yok$|dinlen/i;
+const RED=/yetm|yorgun|bitmiş|tükendi|önce |olmadan|olmalı|kalamaz|ayrılamaz|bitmeden|gerek|lazım|yasak|kapalı|alamazsın|giremezsin|yapamazsın|edemezsin|olmaz|yok[.;! ]|yok$|dinlen|ister\.|18 yaş|bekle|🔒|zaten|tanımıyor|gün sonra|yarın yine|bakmıyor|konuşacak kimse|söz bitti|olunca açılır|en çok|kurulmaz|okunamadı|dolu|işaretlendi|varınca bak|yaraların/i;
 let son='',sonT=0;
 function balon(m){if(typeof document==='undefined'||!document.body)return;const t=Date.now();if(m===son&&t-sonT<1500)return;son=m;sonT=t;let b=document.getElementById('tk238');if(!b){b=document.createElement('div');b.id='tk238';document.body.appendChild(b);}
  b.textContent=String(m).replace(/<[^>]+>/g,'');b.classList.toggle('dl',!!(S&&S.duello&&!S.duello.bitti));b.classList.remove('g');void b.offsetWidth;b.classList.add('g');clearTimeout(b._t);b._t=setTimeout(()=>b.classList.remove('g'),2600);}

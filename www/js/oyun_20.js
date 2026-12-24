@@ -823,7 +823,7 @@ document.addEventListener('click',function(ev){const b=ev.target.closest&&ev.tar
  if(a==='atal'){const m=atAl(b.dataset.k);kapat();sonuc(m);return;}
  if(a==='hediye'){const m=hediyeVer(+b.dataset.p,+b.dataset.v);kapat();sonuc(m);return;}
  if(a==='hediyeac'){ac(hediyeHTML());return;}
- if(a==='hediyeek'){kapat();UI.lordSek='hediye';render();return;}
+ if(a==='hediyeek'){kapat();UI.lordSek='hediye';if(UI.m285)UI.m285.lord='sec';render();return;}
  if(a==='konus'){UI.lordSek='huzur';if(window.__hafifCiz)window.__hafifCiz();else render();const k=document.querySelector('#app [data-a="kabul"]:not([disabled])');const n0=window.__cizSay;if(k)k.click();if(!k||window.__cizSay===n0)render();return;}
  if(a==='hizmet'){UI.lordSek='hizmet';render();return;}
  if(a==='kurtar'){const p=typeof snap==='function'?snap():null;const m=kurtar(b.dataset.k);if(m){S.son={metin:m,chg:p&&typeof fark==='function'?fark(p):[]};}try{kaydet();}catch(e){}render();try{zamanla();}catch(e){}return;}

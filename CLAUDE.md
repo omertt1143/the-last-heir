@@ -197,3 +197,5 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - Tarihî kişilerle sohbetten her an çıkılır; güven turu yarıda kalırsa `S.tanisYarim`'dan sürer (çıkıp girerek şans yenilenmez). Balonda hep son cevap yazar.
 - Test: `python3 kaynak/test/gorevler.py [en boy]`.
 - Asker terfisi (`oyun_17` `terfiHTML`, `eksik()`): tecrübe birliğin ortak havuzudur; satırda `tec. 5/10`, hazır olunca ok parlar ve sayı yazar, eksik olan pencerede söylenir. Test: `python3 kaynak/test/terfi.py [en boy]`.
+- **Üst bildirim (`#toast`) gizlidir**; `toast()` yalnız `oyun_23` `RED` kalıbına uyan yazıları alttaki balonda (`#tk238`) gösterir. Düğme "olmaz" diyorsa yazısı bu kalıba uymalı ya da nedeni düğmenin üstünde yazmalı; yoksa oyuncu düğmeyi bozuk sanır.
+- Lordun salonu: kapalı "Konuş" ve "Sohbet"in nedeni `window.__lordEngel` (`oyun_27_ek`), Huzur sayfasındaki açıklama `huzurNeden` (`oyun_14`). "Denizdesin" şeridi `SAHNE` listesindeki sahnelerde çıkmaz (`oyun_23`). Yol sahnelerinin resmi `sigdir()` ile kalan yere göre kısalır (`oyun_39`; iPhone'da `100vh` görünenden büyüktür). Test: `python3 kaynak/test/salon.py [en boy]`.
