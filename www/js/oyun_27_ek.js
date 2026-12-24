@@ -306,3 +306,25 @@ body[data-ekr]:not([data-ekr="oyun"]) #app{padding-bottom:0!important}body[data-
 const r0=render;(0,eval)('window.__rTk292=render');window.__rTk=function(){const x=r0.apply(this,arguments);try{kur();}catch(e){if(window.console)console.error('tk292',e);}return x;};(0,eval)('render=window.__rTk');
 addEventListener('resize',()=>{try{kur();ov();}catch(e){}});try{kur();}catch(e){}window.__tk292f={kur,ov};
 }catch(e){if(window.console)console.error('tk292',e);}})();
+
+/* ===== TİCARET (Ömer, 25 Aralık): şehirdeki tek kapı; içinde Pazar, Demirci, Atölye, Tüccar ve küçük dükkânlar.
+   Buradan girilen yerin geri düğmesi şehre değil Ticaret'e döner (UI.tic61). */
+;(function(){if(typeof window==='undefined'||window.__tic61||typeof PANEL_YAP==='undefined')return;window.__tic61=1;
+const IC=['pazar','demirci','atolye','tuccar'];
+const BUY=[['pazar','⚖','Pazar','al, sat','kart/mekan/pazar.jpg'],['demirci','⚒','Demirci','silah, zırh, tamir','kart/mekan/demirhane.jpg'],['atolye','🏗','Atölye','üretim, gelir','kart/mekan/atolye.jpg'],['tuccar','🧳','Tüccar','kervan, terzi, kitap','kart/mekan/liman.jpg']];
+PANEL_YAP.ticaret=()=>{let at=null;try{at=window.__at203&&window.__at203();}catch(e){}const K=[];
+ if(window.__ok62)K.push(['data-tic61="yay"','🏹','Yay, ok']);if(window.__us71)K.push(['data-tic61="usta"','🌟','Usta işi']);if(at)K.push(['data-sd203="atpazar"','🐴','At pazarı']);
+ return `<div class="tic61"><div class="b">${BUY.map(([k,i,a,n,r])=>`<button class="sh200b" data-b="${k}" ${S.aktif?'disabled':''} style="background-image:linear-gradient(180deg,rgba(10,6,3,.05) 25%,rgba(10,6,3,.88)),url(${r})"><i>${i}</i><b>${a}</b><small>${n}</small></button>`).join('')}</div>${K.length?`<div class="k">${K.map(x=>`<button ${x[0]}><i>${x[1]}</i>${x[2]}</button>`).join('')}</div>`:''}</div>`;};
+if(typeof document==='undefined'||!document.body)return;
+const st=document.createElement('style');st.textContent=`.tic61{padding:10px 10px 6px}.tic61 .b{display:grid;grid-template-columns:1fr 1fr;gap:8px}html body #app .tic61 .b .sh200b{height:clamp(96px,19vh,150px)!important;margin:0}html body #app .tic61 .b .sh200b b{font-size:19px!important}html body #app .tic61 .b .sh200b small{font-size:13px!important}
+.tic61 .k{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px;margin-top:8px}.tic61 .k button{min-height:52px;border:1px solid var(--accent);border-radius:12px;background:var(--card);color:var(--fg);font:inherit;font-size:14px;display:flex;align-items:center;justify-content:center;gap:6px;margin:0}.tic61 .k i{font-style:normal;font-size:20px}
+html body #app .win:has(.tic61) .asahne,html body #app .win:has(.tic61) .sfscene,html body #app .win:has(.tic61) .loc{display:none!important}.pz51 .p5a:not(:has([data-a="pd30ac"])){display:none}`;document.head.appendChild(st);
+const don=()=>{UI.tic61=null;UI.pz51=null;UI.us71=null;S.panel='ticaret';S.son=null;try{kaydet();}catch(e){}render();try{window.scrollTo(0,0);}catch(e){}};
+window.addEventListener('click',ev=>{try{const t=ev.target;if(!t||!t.closest||!S||S.ekran!=='oyun')return;
+ const g=t.closest('[data-tic61]');if(g&&S.panel==='ticaret'){ev.preventDefault();ev.stopImmediatePropagation();if(S.aktif)return;if(g.dataset.tic61==='yay'){S.panel='pazar';UI.pz51='yayok';}else{S.panel='demirci';UI.us71='usta';}UI.tic61='dogru';S.son=null;render();return;}
+ const b=t.closest('.tic61 [data-b]');if(b&&S.panel==='ticaret'){UI.tic61='ic';return;}
+ if(!UI.tic61||!IC.includes(S.panel))return;
+ if(t.closest('#app .win [data-a="panelKapat"]')||UI.tic61==='dogru'&&t.closest('#app .win [data-pz51=""],#app .win [data-us71=""]')){ev.preventDefault();ev.stopImmediatePropagation();don();}}catch(e){}},true);
+const _r=render;render=function(){try{if(S&&UI.tic61&&S.panel!=='ticaret'&&!IC.includes(S.panel))UI.tic61=null;}catch(e){}const x=_r.apply(this,arguments);
+ try{if(UI.tic61==='dogru'){const b=document.querySelector('#app .win .m285b[data-pz51=""],#app .win .m285b[data-us71=""]');if(b)b.textContent='‹ Ticaret';}}catch(e){}return x;};
+})();

@@ -347,7 +347,9 @@ const haritada=()=>S.mod==='dunya';
 const bina=b=>$(`#app .sh200 [data-b="${b}"]`)||$(`#app .sd228t [data-b="${b}"]`);
 const geri=()=>$('#app .win h3 .geri')||$('#app [data-a="panelKapat"]');
 function cik(){if(S.panel)return [geri(),'Geri dön'];if(sehirde())return [$('#app [data-sd228c]')||$('#app [data-a="dunyayaCik"]'),'Şehirden çık'];return [null];}
-function binaya(b,ad){if(S.panel===b)return null;if(S.panel)return [geri(),'Geri dön, sonra '+ad];if(haritada()&&!S.aktif)return [$(`#app text.lbl[data-c="${S.sehir}"]`)||$('.harsheet [data-a="sehreDon"]'),'Şehre gir'];if(sehirde())return [bina(b),ad];return [null];}
+/* pazar, demirci, atölye ve tüccar Ticaret'in içindedir */
+const TIC=['pazar','demirci','atolye','tuccar'];
+function binaya(b,ad){if(S.panel===b)return null;if(S.panel==='ticaret'&&TIC.includes(b))return [$(`#app .tic61 [data-b="${b}"]`),ad];if(TIC.includes(b)&&sehirde()&&!S.panel)return [bina('ticaret'),'Ticarete gir'];if(S.panel)return [geri(),'Geri dön, sonra '+ad];if(haritada()&&!S.aktif)return [$(`#app text.lbl[data-c="${S.sehir}"]`)||$('.harsheet [data-a="sehreDon"]'),'Şehre gir'];if(sehirde())return [bina(b),ad];return [null];}
 function komsu(){try{const c=S.sehir,L=(komsular(c)||[]).filter(x=>CITIES[x]);if(L.length)return L.sort((a,b)=>Math.hypot(CITIES[a].x-CITIES[c].x,CITIES[a].y-CITIES[c].y)-Math.hypot(CITIES[b].x-CITIES[c].x,CITIES[b].y-CITIES[c].y))[0];}catch(e){}return null;}
 function yolculuk(hedefSec){/* haritada bir şehre git */
  if(S.aktif)return [null];if(!haritada())return cik();

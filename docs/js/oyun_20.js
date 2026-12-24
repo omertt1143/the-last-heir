@@ -394,11 +394,11 @@ const YOL={
      {m:'Bir turnuvaya katıl',ip:'Arena › Turnuva',ok:B=>kupa()>B.kupa,go:git({panel:'arena'}),o:{para:60,itibar:12}},
      {m:'Bir lordun hizmetine gir',ip:'Saray › Lordun salonu › Hizmet ve asker',ok:B=>!!S.hizmet,go:git({panel:'lord'}),o:{para:120,itibar:20}}]},
  kervan:{ik:'⚖',ad:'Kervan yolu',giris:'Evde terazi, defter ve yabancı diller vardı. Sen akçenin dilini bilirsin: ucuz al, pahalı sat. Önce bir mal al, başka şehirde kârla sat; sonra atölyeler, kervanlar.',
-  A:[{m:'Pazardan bir mal al',ip:'Çarşı › Pazar › bir mala dokun › Al',ok:B=>stokTop()>B.stok,go:git({panel:'pazar'}),o:{para:20,itibar:5}},
-     {m:'Malı başka bir şehirde sat',ip:'Haritadan başka şehre git, Pazar › Sat',ok:B=>say('sat')>B.sat&&S.sehir!==B.sehir,go:git({dunya:1}),o:{para:40,itibar:10}},
+  A:[{m:'Pazardan bir mal al',ip:'Ticaret › Pazar › bir mala dokun › Al',ok:B=>stokTop()>B.stok,go:git({panel:'pazar'}),o:{para:20,itibar:5}},
+     {m:'Malı başka bir şehirde sat',ip:'Haritadan başka şehre git, Ticaret › Pazar › Sat',ok:B=>say('sat')>B.sat&&S.sehir!==B.sehir,go:git({dunya:1}),o:{para:40,itibar:10}},
      {m:'500 akçe biriktir',ip:'Ucuz aldığını pahalı sat',st:()=>[iler('Akçe',S.para,500)],ok:B=>(S.para||0)>=500,go:git({panel:'pazar'}),o:{para:0,itibar:12}},
-     {m:'Bir atölye aç',ip:'Çarşı › Atölye / dükkân',ok:B=>(S.atolyeler||[]).length>B.atolye,go:git({panel:'atolye'}),o:{para:80,itibar:15}},
-     {m:'İlk kervanını yola çıkar',ip:'Çarşı › Tüccar › 🐪 Kervanlar',ok:B=>(S.kervanlar||[]).length>B.kervan,go:git({panel:'tuccar',ui:{tucSek:'kervan'}}),o:{para:100,itibar:15}},
+     {m:'Bir atölye aç',ip:'Ticaret › Atölye',ok:B=>(S.atolyeler||[]).length>B.atolye,go:git({panel:'atolye'}),o:{para:80,itibar:15}},
+     {m:'İlk kervanını yola çıkar',ip:'Ticaret › Tüccar › 🐪 Kervanlar',ok:B=>(S.kervanlar||[]).length>B.kervan,go:git({panel:'tuccar',ui:{tucSek:'kervan'}}),o:{para:100,itibar:15}},
      {m:'3.000 akçe biriktir',ip:'Atölye ve kervan geliri birikir',st:()=>[iler('Akçe',S.para,3000)],ok:B=>(S.para||0)>=3000,go:git({panel:'pazar'}),o:{para:0,itibar:25}}]},
  saray:{ik:'🏛',ad:'Saray yolu',giris:'Eski bir adın, tanıdık kapıların var; ama cebin boş. Saray dili senin dilin. Önce lordun huzuruna çık, gönlünü kazan, hizmetine gir; sonra kendi tımarını al.',
   A:[{m:'Lordun huzuruna çık',ip:'Saray › Lordun salonu › Huzur',ok:B=>Object.keys(S.kabulGun||{}).length>B.kabul||S.panel==='lord'&&!!S.huzur,go:git({panel:'lord'}),o:{para:20,itibar:5}},
@@ -406,7 +406,7 @@ const YOL={
      {m:'Siyaset ve hitabetini 10 puan artır',ip:'Huzur konuşmaları, han sohbetleri, kitaplar',st:B=>[iler('Puan',((S.beceri||{}).siyaset||0)+((S.beceri||{}).hitabet||0)-B.soz,10)],ok:B=>(((S.beceri||{}).siyaset||0)+((S.beceri||{}).hitabet||0))>=B.soz+10,go:git({panel:'lord'}),o:{para:40,itibar:12}},
      {m:'Bir lordun hizmetine gir',ip:'Lordun salonu › Hizmet ve asker',ok:B=>!!S.hizmet,go:git({panel:'lord'}),o:{para:80,itibar:15}},
      {m:'Bir lordla ilişkini 40\'a çıkar',ip:'Hizmet et, görev yap, hediye ver',st:()=>[iler('İlişki',lordMax(),40)],ok:B=>lordMax()>=40,go:git({panel:'lord'}),o:{para:100,itibar:15}},
-     {m:'Tımar al',ip:'Lordun salonu › Hizmet › Tımar',st:timarSart,ok:B=>!!(S.hizmet&&/timar|zeamet/.test(S.hizmet.tur)),go:git({panel:'lord'}),o:{para:150,itibar:25}}]}};
+     {m:'Tımar al',ip:'Bağlı olduğun lordun salonu › Hizmet › Tımar',st:timarSart,yer:()=>S.hizmet&&S.hizmet.lord!==S.sehir&&CITIES[S.hizmet.lord]?S.hizmet.lord:null,ok:B=>!!(S.hizmet&&/timar|zeamet/.test(S.hizmet.tur)),go:git({panel:'lord'}),o:{para:150,itibar:25}}]}};
 function yolSec(){const k=S.koken||'';if(k==='oksuz')return 'sokak';if(k==='asker')return 'kilic';if(k==='tuccar'||k==='esnaf')return 'kervan';if(k==='dusmus'||k==='alim')return 'saray';
  const b=S.beceri||{};const p={kilic:(b.dovus||0)+(b.binicilik||0)/2+(b.taktik||0),kervan:(b.ticaret||0)+(b.zanaat||0)/2,saray:(b.siyaset||0)+(b.hitabet||0),sokak:(b.izsurme||0)};
  if(k==='koylu')p.kilic+=6;return Object.keys(p).sort((a,c)=>p[c]-p[a])[0];}
@@ -494,7 +494,7 @@ window.__yl199={YOL,yolSec,baslat,kontrol,adimObj,git,iler,BAZ};
    Şehirde olmayan yapı gösterilmez, yerine sıradaki gelir. */
 (function(){
 if(typeof document==='undefined'||!document.body||window.__ss200)return;window.__ss200=1;
-const ANA=[['pazar','⚖','Pazar','al, sat','kart/mekan/pazar.jpg'],['han','🏚','Han','kal, sohbet, yoldaş','kart/mekan/han.jpg'],['arena','🏟','Arena','dövüş, asker, turnuva','kart/arka/arena.jpg'],
+const ANA=[['ticaret','⚖','Ticaret','pazar, demirci','kart/mekan/pazar.jpg'],['han','🏚','Han','kal, sohbet, yoldaş','kart/mekan/han.jpg'],['arena','🏟','Arena','dövüş, asker, turnuva','kart/arka/arena.jpg'],
  ['lord','🏛','Lord','huzur, hizmet','kart/mekan/divan.jpg'],['arka','🕶','Arka sokak','yasak dövüş, gizli işler','kart/arka/sokak.jpg']];
 const YEDEK=[['tuccar','🧳','Tüccar','terzi, kervan, sahaf','kart/mekan/pazar2.jpg'],['demirci','⚒','Demirci','silah, zırh','kart/mekan/demirhane.jpg'],['atolye','🏗','Atölye','üretim','kart/mekan/atolye.jpg']];
 function anaMi(){try{return S&&S.ekran==='oyun'&&S.mod==='sehir'&&!S.panel&&(UI.sekme||'harita')==='harita'&&!UI.semt&&!UI.sh200d&&!S.hikayeKart&&!S.sohbet&&!S.konusma;}catch(e){return false;}}
@@ -709,7 +709,7 @@ window.__kurtar203=kurtar;
 /* ---------- 7) GÖREVLER LİSTESİ ---------- */
 function gorevler(){const L=[];
  try{const g=window.__ih209g&&window.__ih209g();if(g)L.push(g);}catch(e){}
- try{const Yl=window.__yl199;const A=Yl&&Yl.adimObj();if(A){const y=S.yol199;const T=Yl.YOL[y.k];L.push({ik:T.ik,b:`Yol · ${y.adim+1===T.A.length?`${y.adim+1}. adım (son)`:`${y.adim+1}. adım / ${T.A.length}`}`,m:A.m,ip:A.ip,st:A.st?A.st(y.baz||Yl.BAZ()):null,btn:'<button class="chip" data-sd203="yolgit">Git ›</button>'});}}catch(e){}
+ try{const Yl=window.__yl199;const A=Yl&&Yl.adimObj();if(A){const y=S.yol199;const T=Yl.YOL[y.k];L.push({ik:T.ik,b:`Yol · ${y.adim+1===T.A.length?`${y.adim+1}. adım (son)`:`${y.adim+1}. adım / ${T.A.length}`}`,m:A.m,ip:A.ip,st:A.st?A.st(y.baz||Yl.BAZ()):null,btn:A.yer&&A.yer()?`<button class="chip" data-sd203="sehirgit" data-c="${A.yer()}">🗺 ${CITIES[A.yer()].ad}</button>`:'<button class="chip" data-sd203="yolgit">Git ›</button>'});}}catch(e){}
  try{const R=REHBER.find(r=>(S.rehber||{})[r.id]==null);if(R)L.push({ik:'📌',b:'Rehber',m:R.m,ip:R.ip});}catch(e){}
  try{const I=S.intikam;if(I&&!I.bitti)L.push({ik:'🗡',b:'İntikam',m:CETE.ad+' çetesini bul',ip:'Hancılara intikamı sor; izi sür.'});}catch(e){}
  try{const H=S.ruyaGoruldu?hikayeHedef():null;if(H){const d=window.__ruyaDurum?window.__ruyaDurum(H):null;L.push(Object.assign({ik:'🌙',b:'Rüya · hikâye',m:H.hedef},d||{}));}}catch(e){}

@@ -111,8 +111,8 @@ function ipuclari(){const L=[];try{
  if(!evli()&&(S.itibar||0)>=60)L.push({ik:'💍',...yol('evlen',{panel:'han',ui:{hanSek:'kisi'}}),b:'İpucu',ipucu:1,m:'Ev al ve evlen: aile, harem ve çocuklar açılır.',ip:'Han › Kişiler ya da tanıştığın biriyle gönül ilişkisi.'});
  if((S.asker&&S.asker.sayi||0)>=30)L.push({ik:'🚩',b:'İpucu',ipucu:1,m:'Savaş çıkınca beyler ortak sefer toplar; katılabilirsin.',ip:'Haritada ordu toplanan şehre git.'});
  if((S.para||0)>=3000)L.push({ik:'🏦',...yol('faiz',{panel:'banka'}),b:'İpucu',ipucu:1,m:'Bankada “Tefecilik” bölümünden lordlara faizle borç ver.',ip:'Şehir › Banka › Tefecilik.'});
- const A=window.__at203?window.__at203():null;if(A&&A.k==='yabu'&&(S.para||0)>=450)L.push({ik:'🐎',...yol('at',{panel:'pazar'}),b:'İpucu',ipucu:1,m:'İyi bir at yolu kısaltır, haydutlardan kaçırır.',ip:'Pazar › At pazarı.'});
- if(!(S.kervanlar||[]).length&&(S.para||0)>=1500)L.push({ik:'🐪',...yol('kervan',{panel:'tuccar',ui:{tucSek:'kervan'}}),b:'İpucu',ipucu:1,m:'Kervan kur: mallar sen yokken de taşınır.',ip:'Şehir › Tüccar › Kervanlar.'});
+ const A=window.__at203?window.__at203():null;if(A&&A.k==='yabu'&&(S.para||0)>=450)L.push({ik:'🐎',...yol('at',{panel:'pazar'}),b:'İpucu',ipucu:1,m:'İyi bir at yolu kısaltır, haydutlardan kaçırır.',ip:'Ticaret › At pazarı.'});
+ if(!(S.kervanlar||[]).length&&(S.para||0)>=1500)L.push({ik:'🐪',...yol('kervan',{panel:'tuccar',ui:{tucSek:'kervan'}}),b:'İpucu',ipucu:1,m:'Kervan kur: mallar sen yokken de taşınır.',ip:'Ticaret › Tüccar › Kervanlar.'});
 }catch(e){}const g=Math.floor((S.gun||0)/7);return L.length>2?[L[g%L.length],L[(g+1)%L.length]]:L;}
 /* ---- rüya hedefinin kısa adı, şartları ve öteki yolları (Görevler kartı) ---- */
 window.__ruyaDurum=function(H){try{const i=HIKAYE.indexOf(H),I=window.__yl199.iler,sehir=mulkler().length,sr=window.__sr187,RT=sr&&sr.RT||[],r=rutbe();
