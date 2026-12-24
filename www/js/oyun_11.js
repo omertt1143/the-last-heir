@@ -18,7 +18,7 @@ function gunOlay(K){
  if(K.gun%3===0&&K.sur<100&&!K.topladi){K.sur=Math.min(100,K.sur+4);}
  if(K.gun%6===0&&K.garnizon>0&&K.garnizon<K.ilk*0.9&&K.yemek>0){const ek=Math.round(K.ilk*0.03);K.garnizon+=ek;ekM(K,`Şehirden gizlice ${ek} milis kaleye sızdı.`);}
  if((erzakGun()||0)<=0){S.asker.moral=clamp(S.asker.moral-2,0,100);const f=askerKayip(Math.round(orduSay()*0.03));if(f)ekM(K,`Erzaksız ordu: ${f} asker kaçtı.`);}
- K.hast+=((erzakGun()||0)>0?1.2:3)-(K.tahkim?0.5:0);
+ K.hast+=(((erzakGun()||0)>0?1.2:3)-(K.tahkim?0.5:0))*(window.__bcM?window.__bcM('salgin'):1);
  if(K.gun>8&&Math.random()<K.hast/260){const k=askerKayip(Math.max(1,Math.round(orduSay()*0.025)));ekM(K,`🤒 Kampta salgın: ${k} asker hastalıktan öldü.`);K.hast=Math.max(0,K.hast-12);}
  if(K.garnizon>K.ilk*0.25&&Math.random()<0.14){const kb=Math.round(orduSay()*0.04*(K.tahkim?0.5:1))+2,k2=askerKayipSv?askerKayipSv(kb):askerKayip(kb);K.sur=Math.min(100,K.sur+6);ekM(K,`🌙 Gece çıkışı! Savunanlar kampa saldırıp ${k2} askerini kesti, siper işlerini yaktı (sur +6).`);}
  const ac=K.yardimDurum==='yok'&&K.dalga<2&&K.gun>=K.yardimGun-(kesifVar()||K.kesif?8:4);
@@ -519,7 +519,7 @@ try{const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{if(
  const v=SV();
  if(v<=25){L.forEach(c=>huz(c,-2));if(Math.random()<.3)rap('🗣 Halk seni lanetliyor; çarşıda hükümdarın adı küfürle anılıyor. Şehirlerinde huzur −2.');}
  else if(v>=75){L.forEach(c=>huz(c,1));if(Math.random()<.2)rap('🌹 Halk seni seviyor; mahallelerde adına dua ediliyor. Şehirlerinde huzur +1.');}
- if((S.korku||0)>=60&&v<=30&&Math.random()<.06&&!S.aktif&&!S.savas&&!S.duello){S.can=Math.max(5,(S.can??100)-20);kor(-15);rap('🗡 Korku ve nefret bir arada: saraya sızan biri sana suikast girişiminde bulundu! Can −20, korku −15.');}
+ if((S.korku||0)>=60&&v<=30&&Math.random()<.06*(window.__bcM?window.__bcM('suikast'):1)&&!S.aktif&&!S.savas&&!S.duello){S.can=Math.max(5,(S.can??100)-20);kor(-15);rap('🗡 Korku ve nefret bir arada: saraya sızan biri sana suikast girişiminde bulundu! Can −20, korku −15.');}
  }catch(e){}return r;};}catch(e){}
 /* karakter ekranı */
 try{const _k=karakterHTML;karakterHTML=function(){const h=_k.apply(this,arguments);const v=Math.round(SV());const s=v>=75?'Halk seni seviyor.':v>=45?'Halk tarafsız.':v>=25?'Halk huzursuz.':'Halk sana düşman.';
@@ -1058,7 +1058,7 @@ function bitir(c,o,a){const T=TUR[a.k],y=Y(),p=oran(o,T,y);const ok=Math.random(
   if(T.lord&&S.lordIliski)S.lordIliski[c]=cl((S.lordIliski[c]||0)+T.lord,0,100);
   if(T.lordz&&S.lordIliski&&Math.random()<.5)S.lordIliski[c]=cl((S.lordIliski[c]||0)+T.lordz,0,100);
   m=`${T.ik} ${T.ad} tamam: ${a.hd?a.hd+' ile iş bitti. ':''}+${fm(a.od)} akçe, ün +${T.un}.`;}
- else{const kay=Math.max(1,Math.floor(a.gon*(a.k==='suikast'||a.k==='kacirma'?.6:.35)));o.n=Math.max(2,o.n-kay);y.heat=cl(y.heat+T.heat*1.5,0,100);const ceza=Math.min(S.para,Math.round(a.od*.3));S.para-=ceza;
+ else{const kay=Math.max(1,Math.floor(a.gon*(a.k==='suikast'||a.k==='kacirma'?.6:.35)*(window.__bcM?window.__bcM('kiralik'):1)));o.n=Math.max(2,o.n-kay);y.heat=cl(y.heat+T.heat*1.5,0,100);const ceza=Math.min(S.para,Math.round(a.od*.3*(window.__bcM?window.__bcM('ceza'):1)));S.para-=ceza;
   if(T.ko)S.korku=cl((S.korku||0)+1,0,100);
   m=`${T.ik} ${T.ad} ters gitti! ${kay} kiralık geri dönmedi${ceza?`, ${fm(ceza)} akçe rüşvet ve ceza ödedin`:''}. Aranma +${Math.round(T.heat*1.5)}.`;}
  try{gunlukYaz(m);}catch(e){}try{S.raporlar=S.raporlar||[];S.raporlar.unshift({gun:S.gun,m});S.raporlar=S.raporlar.slice(0,14);}catch(e){}try{toast(m.slice(0,70));}catch(e){}

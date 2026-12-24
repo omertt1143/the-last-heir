@@ -263,16 +263,18 @@ const KISILIK={sakin:{ad:'Sakin',konu:'aile'},nese:{ad:'Neşeli',konu:'saka'},gu
 const KONU={aile:{m:'Ailesini ve memleketini sor',ok:'Gözleri parladı; uzun uzun annesini, köyünü anlattı.'},saka:{m:'Hafif bir şaka yap',ok:'Kahkahası avluda yankılandı.'},cesaret:{m:'Yollardaki maceralarını anlat',ok:'Nefesini tutup dinledi; "Gerçekten mi?" dedi.',sart:()=>S.itibar>=100,sartN:'itibar 100'},ilim:{m:'Okuduğun bir beyti söyle',ok:'Beyti tekrarladı, sonra kendisi bir beyitle karşılık verdi.',sart:()=>S.beceri.bilgi>=25,sartN:'bilgi 25'}};
 const MEHIR={lord:1500,tuccar:300,han:100,dul:150};
 function adSec(c,cins){const L=ADLAR[cins];return rnd(L[c]||L.osm);}
-function kisilerKur(){S.kisiler=S.kisiler||[];const ben=S.cins==='kadin'?'e':'k';let n=S.kisiler.length+1000*(S.kisiler.length?1:0);
+/* gönül ve evlilik işleri iki taraf için de 18 yaşından sonra */
+function resit(){return yas()>=18;}
+function kisilerKur(){S.kisiler=S.kisiler||[];S.kisiler.forEach(k=>{if(k.yas<18)k.yas+=4;});const ben=S.cins==='kadin'?'e':'k';let n=S.kisiler.length+1000*(S.kisiler.length?1:0);
  for(const c in CITIES){if(S.kisiler.some(x=>x.sehir===c))continue;const E=CITY_EK[c];const kul=SEHIR_KULTUR(c);const ek=ben==='k'?'kızı':'oğlu';
-  S.kisiler.push({id:'k'+(n++),ad:adSec(kul,ben),cins:ben,kul,sehir:c,yer:'lord',tur:'lord',kim:`${ekle(E.lord,'in')} ${ek}`,yas:16+Math.floor(Math.random()*7),kis:rnd(Object.keys(KISILIK)),hediye:rnd(['kolye','mucevher','kumas']),gonul:0,tanis:false,son:-1,konus:0});
+  S.kisiler.push({id:'k'+(n++),ad:adSec(kul,ben),cins:ben,kul,sehir:c,yer:'lord',tur:'lord',kim:`${ekle(E.lord,'in')} ${ek}`,yas:18+Math.floor(Math.random()*7),kis:rnd(Object.keys(KISILIK)),hediye:rnd(['kolye','mucevher','kumas']),gonul:0,tanis:false,son:-1,konus:0});
   const t=rnd(['han','tuccar','dul']);const [,hc]=HANLAR[c];const v=rnd(kulIsim(c).t);
-  S.kisiler.push({id:'k'+(n++),ad:adSec(kul==='osm'?c:kul,ben),cins:ben,kul,sehir:c,yer:t==='tuccar'?'tuccar':'han',tur:t,kim:t==='han'?`Hancı ${ekle(hc,'in')} ${ek}`:t==='tuccar'?`${ekle(v,'in')} ${ek}`:(ben==='k'?'Genç bir dul':'Genç bir dul erkek'),yas:t==='dul'?24+Math.floor(Math.random()*6):16+Math.floor(Math.random()*7),kis:rnd(Object.keys(KISILIK)),hediye:rnd(['kolye','kumas','ipek']),gonul:0,tanis:false,son:-1,konus:0});}}
-function buradakiler(yer){return (S.kisiler||[]).filter(k=>k.sehir===S.sehir&&k.yer===yer&&!k.evli);}
+  S.kisiler.push({id:'k'+(n++),ad:adSec(kul==='osm'?c:kul,ben),cins:ben,kul,sehir:c,yer:t==='tuccar'?'tuccar':'han',tur:t,kim:t==='han'?`Hancı ${ekle(hc,'in')} ${ek}`:t==='tuccar'?`${ekle(v,'in')} ${ek}`:(ben==='k'?'Genç bir dul':'Genç bir dul erkek'),yas:t==='dul'?24+Math.floor(Math.random()*6):18+Math.floor(Math.random()*7),kis:rnd(Object.keys(KISILIK)),hediye:rnd(['kolye','kumas','ipek']),gonul:0,tanis:false,son:-1,konus:0});}}
+function buradakiler(yer){if(!resit())return [];return (S.kisiler||[]).filter(k=>k.sehir===S.sehir&&k.yer===yer&&!k.evli);}
 function kisilerHTML(yer){const l=buradakiler(yer);if(!l.length)return '';
  return `<div class="sec"><h4>💬 Burada tanışabileceğin biri</h4></div><div class="chips">${l.map(k=>{const bug=k.son===S.gun;const izin=k.tur!=='lord'||nam()>=1||S.kabulIzin[S.sehir]===S.gun;
   return `<button class="chip" data-a="sohbetAc" data-id="${k.id}" ${bug||!izin||S.aktif?'disabled':''}>💬 ${k.tanis?esc(k.ad):'Bir '+(k.cins==='k'?'genç kız':'genç adam')} · ${esc(k.kim)}<small>${!izin?'Lordun ailesiyle görüşmek için nam Tanınan ya da bahşiş gerek.':bug?'Bugün zaten konuştunuz.':k.tanis?`Gönül ${k.gonul}/100${k.konus>=2||S.beceri.hitabet>=100?' · '+KISILIK[k.kis].ad:''}`:'Henüz tanışmadınız.'}</small></button>`;}).join('')}</div>`;}
-function sohbetAc(id){const k=S.kisiler.find(x=>x.id===id);if(!k||k.son===S.gun)return null;const konular=Object.keys(KONU).sort(()=>Math.random()-0.5).slice(0,3);if(!konular.includes(KISILIK[k.kis].konu)&&Math.random()<0.6)konular[0]=KISILIK[k.kis].konu;S.sohbet={id,konular,sonuc:null};return undefined;}
+function sohbetAc(id){const k=S.kisiler.find(x=>x.id===id);if(!k||k.son===S.gun)return null;if(!resit()){try{toast('Bu işler 18 yaşından sonra açılır.');}catch(e){}return null;}if(k.yas<18)k.yas+=4;const konular=Object.keys(KONU).sort(()=>Math.random()-0.5).slice(0,3);if(!konular.includes(KISILIK[k.kis].konu)&&Math.random()<0.6)konular[0]=KISILIK[k.kis].konu;S.sohbet={id,konular,sonuc:null};return undefined;}
 function sohbetSec(sec){const sh=S.sohbet,k=S.kisiler.find(x=>x.id===sh.id);let d=0,m;const p=snap();
  if(sec==='tanis'){d=6+Math.round(S.beceri.hitabet/40);k.tanis=true;m=`"Adım ${k.ad}," dedi utangaç bir gülümsemeyle.`;}
  else if(sec==='hediye'){const g=k.hediye;const l=Object.keys(MALLAR).filter(x=>MALLAR[x].kat==='hediye'&&(S.stok[x]||0)>0);const ver=l.includes(g)?g:l[0];if(!ver)return;S.stok[ver]--;d=ver===g?22:8;m=ver===g?`${MALLAR[ver].ad} görünce yüzü aydınlandı: "Tam da istediğim!"`:`${MALLAR[ver].ad} için kibarca teşekkür etti.`;}
@@ -504,7 +506,7 @@ function intikamKur(){if(!S.intikam)S.intikam={asama:0,sorulan:[],yol:null,bitti
 function parsomenHTML(){const sh=CITIES[S.dogum||S.sehir].ad;
  const satir=[`Ben ${esc(S.ad)}, ${ekle(sh,'da')} doğmuş, ${S.civ?S.civ.ad:'Osmanlı'} topraklarının kimsesiz bir evladı.`,
  `O gece köyün itleri sustuğunda kapımız kırıldı. Kızıl akrep işaretli adamlar evimizi yağmaladı; anamı ve babamı gözümün önünde kılıçtan geçirdiler. Ocağımız söndü, kapımız kül oldu.`,
- `Ben saman yığınının altında saklanıp sağ kaldım. Elimde ne bir evim, ne bir dostum kaldı; yalnız biriktirdiğim 400 akçe ve içimde sönmeyen bir ateş.`,
+ `Ben saman yığınının altında saklanıp sağ kaldım. Elimde ne bir evim, ne bir dostum kaldı; yalnız biriktirdiğim birkaç akçe ve içimde sönmeyen bir ateş.`,
  `Anamın mezarı başında yemin ettim: Bu kanı yerde bırakmayacağım. O çeteyi bulacak, reislerini kendi elimle yere sereceğim.`,
  `Bu parşömeni, unutmamak için kendi elimle yazdım.`];
  return `<div class="psar"><div class="parsomen"><div class="pbas">❖ Yemin ❖</div>${satir.map((t,i)=>`<p style="animation-delay:${(0.9+i*1.3).toFixed(1)}s">${t}</p>`).join('')}<div class="muhur" style="animation-delay:${(0.9+satir.length*1.3).toFixed(1)}s">✦</div></div>
@@ -722,7 +724,7 @@ function silahKalite(t,m){const M=madenli(t)?MADEN[m||'demir']:{bonus:0,cap:100}
 function egitimUcret(k,n){let u=0;for(let i=0;i<n;i++)u+=egitimFiyat(S.beceri[k]+i);if(k==='dovus'&&S.sehir&&SEHIR_KULTUR(S.sehir)==='ita')u=Math.round(u*0.6);return u;}
 function zirhFiyat(c,k){return Math.round(ZIRHLAR[k].b*Math.sqrt(fiyat(c,'demir')/18)*(SEHIR_KULTUR(c)==='saf'?0.8:1));}
 function kiyFiyat(c,k){const K=KIYAFET[k],ku=SEHIR_KULTUR(c);return Math.round(K.b*Math.sqrt(fiyat(c,'kumas')/35)*(ku==='alm'?0.85:1)*(ku==='mos'&&K.kurk?0.75:1));}
-const kiyHit=()=>Math.round(GIYSI_SLOT.reduce((a,s)=>a+(S.donanim[s]&&KIYAFET[S.donanim[s]]?KIYAFET[S.donanim[s]].hit:0),0)*0.6)+(S.temizGun!=null&&S.gun-S.temizGun<=3?4:0);
+const kiyHit=()=>Math.round(GIYSI_SLOT.reduce((a,s)=>a+(S.donanim[s]&&KIYAFET[S.donanim[s]]?KIYAFET[S.donanim[s]].hit:0),0)*0.6*(window.__bcM?window.__bcM('giysi'):1))+(S.temizGun!=null&&S.gun-S.temizGun<=3?4:0);
 function yuk(){let y=0;for(const g in S.stok)y+=(S.stok[g]||0)*((MALLAR[g]||{w:0}).w);return Math.round(y+S.kiliclar.length*0.5+S.canta.reduce((a,k)=>a+((ZIRHLAR[k]&&ZIRHLAR[k].ag)||3),0)+(S.kiyafetler||[]).length*0.2);}
 
 /* ---- kültüre göre isimler ---- */
@@ -742,7 +744,7 @@ function haydutAdlar(){const c=(S.aktif&&S.aktif.to)||S.sehir;return kulIsim(c).
 function arenaAdla(){const L=kulIsim(S.sehir).a;ARENA.forEach((r,i)=>r.ad=L[i]);}
 function yoldasHTML(){const A=yoldasAday(S.sehir),mesgul=!!S.aktif;const bos=A.map((a,i)=>[a,i]).filter(([a])=>!S.yoldas.some(y=>y.ad===a.ad));
  return `<div class="sec"><h4>🤝 Yoldaş arayanlar</h4><p class="note">En fazla 3 yoldaş. Günlük ücretlerini her gün ödersin; para biterse ayrılırlar. Her şehirde o diyarın insanları yoldaşlık arar.</p></div><div class="chips">`+
- (bos.map(([a,i])=>`<button class="chip" data-a="yoldasTut" data-i="${i}" ${S.para>=a.bedel&&S.yoldas.length<3&&!mesgul?'':'disabled'}>🤝 ${a.ad} · ${SKAD(a.uzm)}<small>${a.not} Katılım ${a.bedel} akçe, günde ${a.ucret} akçe.</small></button>`).join('')||'<p class="note">Buradaki herkes zaten yanında.</p>')+`</div>`;}
+ (bos.map(([a,i])=>`<button class="chip" data-a="yoldasTut" data-i="${i}" ${S.para>=a.bedel&&S.yoldas.length<3+(window.__bcV?window.__bcV('Yoldaşlık'):0)&&!mesgul?'':'disabled'}>🤝 ${a.ad} · ${SKAD(a.uzm)}<small>${a.not} Katılım ${a.bedel} akçe, günde ${a.ucret} akçe.</small></button>`).join('')||'<p class="note">Buradaki herkes zaten yanında.</p>')+`</div>`;}
 
 /* ---- dünya akışı: dünyada olup bitenler ---- */
 const DUSMANLAR=[['osm','alm'],['osm','saf'],['osm','ven'],['osm','alm'],['osm','saf'],['mos','kir'],['mos','leh'],['fra','alm'],['fra','ita'],['kir','leh'],['osm','ita'],['mos','saf']];

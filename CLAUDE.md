@@ -49,6 +49,7 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - Nam azalmaz; kötü işler korku, lord ilişkisi ve halkın gönlü üzerinden karşılık bulur.
 - Oyun tamamen çevrimdışı çalışır: harici yazı tipi, CDN veya ağ isteği yok.
 - Öğretici yalnızca yeni oyunda çıkar ve sürdüğü sürece oyun kolaydır.
+- Gönül, buluşma ve evlilik işleri 18 yaşından sonra açılır (`resit()`, `oyun_03`): oyuncu, adaylar ve evlendirilen çocuklar için. Kaldırılmaz.
 
 ## Tuzaklar
 
@@ -57,6 +58,12 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
   Düelloyu gerçekten sınamak için Playwright ile gerçek tarayıcıda oyna.
 - Artifact 512/512 dosya ile dolu. Yeni görsel eklenemez; mevcut atlaslara (`kart/`, `savas/`, `alanlar.webp`) girer.
 - Yayın sırası: `git fetch` → değişiklik → `yayin.py` → testler → commit + push (GitHub Pages kendiliğinden yayınlar).
+
+- Düzenli ifadede emojiyi isteğe bağlı yapmak için `(?:🥊)?` yaz; `🥊?` emojiyi zorunlu yapar (u bayrağı yok).
+- `yumruk2`, `pehlivan`, `kabadayi`, `bicakci` düello resimleri silahlıdır; eli boş olan yalnız `yumruk`. Yumruk dövüşünün düğmeleri `ik/dugme_y.webp`.
+- Yol görevindeki arena galibiyeti `duelloBitir`'den sayılır, `arenaLog` yazısından değil.
+
+- Aile ve karakter kurma ekranlarının resimleri `oyun_54_gorsel.js` (yalnız görünüm, çizimden sonra giydirir): düğme arkası `kap()`, üst bölüm arkası `zemin()`, boş kalan yere `bant()`. Yeni aile düğmesi eklenince resmi `R` tablosuna yazılır.
 
 ## Hız kuralları
 
@@ -75,6 +82,9 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
   Konuşma balonu yalnız yüz yüzedir. Mektup kâğıtta tek tek okunur (`t.mkt`), `onunMektubu`/`benimMektubum` onu `oyun_55_soz5.js`'teki parçalardan kurar; gidiş + 1 gün yazma + dönüş mesafeye göre gün alır (`yolaVer`).
   Ulak yolda, şehirde, kuşatmada gün geçince ve savaş bitince gelir (en sık 2 günde bir, aynı anda en çok 3 yazışma). O an cevaplanmayan mektup yalnız evdeki (evi yoksa kiralık) odadan cevaplanır.
   Yazışma geçmişi kayar: tek ekran kuralının tek istisnasıdır. Gönül günde en çok 16 artar. Metinler romantiktir, cinsel içerik yazılmaz. Eski sohbet ekranı "Armağan, evlilik ve öteki işler" düğmesiyle açılır.
+- Beceriler `oyun_55_beceri.js`: 18 beceri, 6 özellik, odak ve yetenek ağacı. Karakter → Beceriler düğmesi açar; ekran kendi gölge kökündedir (oyun CSS'i ve `boya` karışmaz). Resimler `kart/beceri/`.
+  Seçimler `S.bc54`'tedir; eski `S.perk171` ilk açılışta oraya taşınır. Ekranı kaplayan seçim kartı kaldırıldı, geri eklenmez; bildirim yalnız Karakter sekmesindeki ve düğmedeki altın sayıdır.
+  Etki yazarken `__bcV(ad)` (yetenek 0–2 kez), `__bcP(beceri)` (25'lik kademe), `__bcM(ad)` (çarpan, `CARP`) kullanılır. Öteki dosyalardaki `window.__bc…` çağrıları bu ağaca bağlıdır. Etki sınaması: `python3 kaynak/test/beceri.py` (hiçbir satır `AYNI` olmamalı).
 - Haritadaki şehir menüsü (Pazar · Asker al · Şehre gir) `oyun_36_sehirmenu.js`; öğretici sürerken çıkmaz, buradan açılan yer kapanınca haritaya dönülür.
 - Haritadaki haydutlar `oyun_29_harita`: çete yürüyen gruptur (`ceteKoy`, sayıya göre 3 boy), kamp çadırlıdır (`kampYap`), haydutlu yolda kurukafalı direk vardır (`pusuKoy`). Yalnız görünüm; kural `S.ceteler`/`YER`'dedir. Çevrimiçi oyunda da aynısı vardır.
 - Yolda gece ve gündüz `oyun_37_gece.js` (kural: kamp / gece yürüyüşü / pusu, `S.aktif` üstünde); karartma ve ışıkları `oyun_29_harita` çizer (`geceCiz`). Öğreticide sorulmaz, kamp kurulur.

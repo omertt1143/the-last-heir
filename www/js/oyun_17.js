@@ -339,7 +339,7 @@ if(typeof gunIsle==='function'){const _g=gunIsle;gunIsle=function(){const r=_g.a
 let kacmaUyari=0;
 if(typeof adim==='function'){const _a=adim;adim=function(){try{const a=S&&S.aktif;if(a&&a.tur==='yol'&&!a.durdu&&!a.deniz&&!S.enc&&typeof yolXY==='function'){const P=yolXY(a);a.cg=a.cg||{};
   const ord=(typeof orduSay==='function'?orduSay():0);
-  const C=(S.ceteler||[]).find(C=>!C.olu&&!a.cg[C.id]&&a.yer!==C.id&&Math.hypot(C.x-P.x,C.y-P.y)<3.2);
+  const C=(S.ceteler||[]).find(C=>!C.olu&&!a.cg[C.id]&&a.yer!==C.id&&Math.hypot(C.x-P.x,C.y-P.y)<3.2*(window.__bcM?window.__bcM('cete'):1));
   if(C){a.cg[C.id]=1;
    if(ord>=10&&C.sayi<ord*0.45){if(Date.now()-kacmaUyari>4000){kacmaUyari=Date.now();try{toast(`🏴 ${C.ad} çetesi ordunu görünce dağlara kaçtı.`);}catch(e){}}}
    else{S.enc={tip:'haydut',ad:C.ad,sayi:C.sayi,metin:`Haritada gördüğün ${C.ad} çetesi yolunu kesti; ${C.sayi} adam etrafını sardı. "Kesene bakalım yolcu!"`};S.encCete=C.id;try{izKazan();}catch(e){}
@@ -468,7 +468,7 @@ const P={
  muhendis:{A:['Mancınıkçı','Kuşatmada surlara verdiğin hasar %20 artar.'],B:['Sabırlı kuşatma','Kuşatmada düşman garnizonu her gün %3 erir.']},
  hekimlik:{A:['Yara sarıcı','Her gün canın 3 yenilenir.'],B:['Hekim çadırı','Düelloya %10 fazla canla başlarsın.']}};
 const K=()=>{S.perk171=S.perk171||{};return S.perk171;};
-const lv=(k,y)=>{try{return (K()[k]||[]).filter(x=>x===y).length;}catch(e){return 0;}};
+const lv=(k,y)=>window.__bcT?window.__bcT(k,0,y):0;   /* seçimler oyun_55'teki yetenek ağacında (S.bc54); bu bölüm ilk basamağın etkilerini uygular */
 window.__pkLv=lv;
 /* ---- etkiler ---- */
 const sar=(ad,yeni)=>{try{const f=(0,eval)(ad);if(typeof f!=='function')return;(0,eval)(ad+'=window.__pkTmp');}catch(e){}};
@@ -496,32 +496,9 @@ function iliskiIzle(){try{const a=lv('hitabet','A'),b=lv('hitabet','B');const L=
  if(iz&&(a||b)){if(a)Object.keys(L).forEach(c=>{const d=(L[c]||0)-(iz.L[c]||0);if(d>=2)L[c]=Math.min(100,L[c]+Math.max(1,Math.round(d*0.15*a)));});
   if(b)(S.kisiler||[]).forEach(k=>{const d=(k.gonul||0)-(iz.G[k.id]||0);if(d>=2){k.gonul=Math.min(100,k.gonul+Math.max(1,Math.round(d*0.15*b)));}});}
  const L2={};Object.keys(S.lordIliski||{}).forEach(c=>L2[c]=S.lordIliski[c]);const G2={};(S.kisiler||[]).forEach(k=>G2[k.id]=k.gonul||0);iz={L:L2,G:G2};}catch(e){}}
-/* ---- seçim kartı ---- */
-function bekleyen(){if(!S||!S.beceri)return null;for(const k of Object.keys(P)){const v=S.beceri[k]||0,ul=ESIK.filter(e=>v>=e).length,sec=(K()[k]||[]).length;if(sec<ul)return {k,esik:ESIK[sec]};}return null;}
-const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const CSS=`#pk171{position:fixed;inset:0;z-index:9600;display:flex;align-items:center;justify-content:center;background:rgba(6,4,2,.66);padding:14px}
-#pk171 .k{width:100%;max-width:400px;background:linear-gradient(180deg,#3a2418,#1c110a);border:1.5px solid #c99a3c;border-radius:16px;padding:14px;color:#f3e6c6;box-shadow:0 10px 30px rgba(0,0,0,.7);text-align:center}
-#pk171 .ik{font-size:42px;line-height:1.1}
-#pk171 h4{margin:4px 0 2px;font-family:'Cinzel',Georgia,serif;color:#f6dc9a;font-size:19px}
-#pk171 p{margin:0 0 10px;font-size:13px;color:#d8c49a}
-#pk171 button{display:block;width:100%;text-align:left;margin:8px 0 0;padding:12px;border-radius:12px;border:1px solid #c99a3c;background:linear-gradient(180deg,#6e121c,#3e080e);color:#f8e9c4;font:inherit}
-#pk171 button b{display:block;font-family:'Cinzel',Georgia,serif;font-size:17px;color:#f6dc9a}
-#pk171 button small{display:block;font-size:13px;line-height:1.35;margin-top:2px;color:#f3e6c6}
-#pk171 button em{font-style:normal;font-size:11px;color:#e8c25a}
-.pk-liste{margin:10px 4px 0;font-size:13px;color:#e6d4ae}
-.pk-liste b{color:#f6dc9a}`;
-if(document.head){const st=document.createElement('style');st.id='pk171css';st.textContent=CSS;document.head.appendChild(st);}
-function kartGoster(){const B=bekleyen();if(!B||document.getElementById('pk171'))return;const k=B.k,T=P[k];
- const sec=y=>{const n=lv(k,y);return `<button data-pk="${y}" data-k="${k}"><b>${esc(T[y][0])}${n?` <em>(${n+1}. kez: etkisi katlanır)</em>`:''}</b><small>${esc(T[y][1])}</small></button>`;};
- const d=document.createElement('div');d.id='pk171';d.innerHTML=`<div class="k"><div class="ik">${IK[k]}</div><h4>${AD[k]} ${B.esik}'e ulaştı</h4><p>Ustalığın bir yol ayrımına geldi. Birini seç; bu seçim kalıcıdır.</p>${sec('A')}${sec('B')}</div>`;document.body.appendChild(d);}
-const engel=()=>S.savas||S.duello||S.konusma||S.sohbet||S.enc||S.huzur||S.dugun||S.parsomen||S.ikna||S.tanis||S.hanciKonus||(S.aktif&&!S.aktif.durdu)||document.getElementById('sinema')||document.getElementById('nm170')||document.getElementById('sonkart');
-const _r=render;render=function(){const r=_r.apply(this,arguments);try{if(S&&S.ekran==='oyun'&&document.body&&document.querySelector){iliskiIzle();if(!engel()&&bekleyen())setTimeout(()=>{try{if(!engel())kartGoster();}catch(e){}},500);}}catch(e){}return r;};
-if(document.body)document.addEventListener('click',ev=>{const t=ev.target;if(!t||!t.closest)return;const b=t.closest('[data-pk]');if(!b)return;ev.stopImmediatePropagation();ev.preventDefault();
- const k=b.dataset.k,y=b.dataset.pk;K()[k]=K()[k]||[];const B=bekleyen();if(!B||B.k!==k)return;K()[k].push(y);const e=document.getElementById('pk171');if(e)e.remove();
- try{toast(`${IK[k]} ${P[k][y][0]} seçildi.`);}catch(x){}try{kaydet();}catch(x){}render();},true);
-/* nam merdiveni ekranının altına seçimlerin listesi */
-try{if(window.__nm170){const m0=window.__nm170.merdiven;window.__nm170.merdiven=function(){m0.apply(this,arguments);try{const k=document.querySelector('#nm170 .k');const L=Object.keys(K()).filter(x=>(K()[x]||[]).length);if(k&&L.length){const h=`<div class="pk-liste"><b>🎖 Yetenek seçimlerin:</b> ${L.map(x=>`${IK[x]} ${AD[x]}: ${['A','B'].filter(y=>lv(x,y)).map(y=>P[x][y][0]+(lv(x,y)>1?' ×'+lv(x,y):'')).join(', ')}`).join(' · ')}</div>`;k.querySelector('.tm').insertAdjacentHTML('beforebegin',h);}}catch(e){}};}}catch(e){}
-window.__pk171={P,lv,bekleyen,kartGoster};
+/* ekranı kaplayan seçim kartı kalktı: seçim oyun_55 Beceriler ekranında yapılır */
+const _r=render;render=function(){const r=_r.apply(this,arguments);try{if(S&&S.ekran==='oyun')iliskiIzle();}catch(e){}return r;};
+window.__pk171={P,lv};
 })();
 
 /* ================= ADIM 172: DÜNYAYA BAĞLI GÖREVLER — görevin hedefi haritada gerçekten durur =================

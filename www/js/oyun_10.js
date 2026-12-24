@@ -478,7 +478,7 @@ const HEDEF=window.__HEDEF112=[
  {k:'tuccar',ad:'Şişman tüccarın kesesi',ik:'💰',b:.30,od:[110,260],ce:90,dm:12,hs:6,not:'Adamları yakalarsa sert döver.'},
  {k:'asker',ad:'Sarhoş askerin kemeri',ik:'🪖',b:.24,od:[160,340],ce:120,dm:18,hs:8,not:'Kılıçlı biri; yakalanmak pahalı.'},
  {k:'soylu',ad:'Soylunun maiyeti',ik:'👑',b:.16,od:[320,700],ce:250,dm:22,hs:14,lord:-12,nam:1,not:'Büyük kese; yakalanırsan lord duyar.'}];
-function cepSans(h,c){const y=Y();return clamp(h.b+(S.beceri.izsurme||0)/600+(S.beceri.ticaret||0)/2500+y.saygi/500-y.heat/350,.06,.85);}
+function cepSans(h,c){const y=Y();return clamp(h.b+(window.__bcP?window.__bcP('gizlilik')*.01:0)+(S.beceri.izsurme||0)/600+(S.beceri.ticaret||0)/2500+y.saygi/500-y.heat/350,.06,.85);}
 function cepYap(k){const c=S.sehir,y=Y(),h=HEDEF.find(x=>x.k===k);if(!h||!y.bilgi.cep||S.aktif)return null;
  if(h.nam&&nam()<h.nam)return null;
  y.cepGun=y.cepGun===gn()?y.cepGun:gn();y.cepSay=(y.cepGunKey===gn())?y.cepSay:0;y.cepGunKey=gn();
@@ -486,9 +486,9 @@ function cepYap(k){const c=S.sehir,y=Y(),h=HEDEF.find(x=>x.k===k);if(!h||!y.bilg
  if(y.heat>=90)return '🚨 Aranman çok yüksek; her köşede göz var. Önce ortalık yatışsın.';
  y.cepSay=(y.cepSay||0)+1;
  const p=cepSans(h,c);
- if(Math.random()<p){const g=Math.round(rr(h.od[0],h.od[1])*(0.7+bb(c)*0.3));S.para+=g;heat(h.hs);y.saygi++;kazan('izsurme',h===HEDEF[0]?2:4);
+ if(Math.random()<p){const g=Math.round((window.__bcM?window.__bcM('kese'):1)*rr(h.od[0],h.od[1])*(0.7+bb(c)*0.3));S.para+=g;heat(h.hs);y.saygi++;kazan('izsurme',h===HEDEF[0]?2:4);
   return `${h.ik} ${h.ad}: kalabalıkta bir omuz, bir bıçak, bir an... Kese cebinde. +${fmt(g)} akçe. (aranma +${h.hs})`;}
- const ce=Math.min(S.para,h.ce);S.para-=ce;S.can=Math.max(5,(S.can??100)-h.dm);heat(h.hs*2);
+ const ce=Math.min(S.para,Math.round(h.ce*(window.__bcM?window.__bcM('ceza'):1)));S.para-=ce;S.can=Math.max(5,(S.can??100)-h.dm);heat(h.hs*2);
  let ek='';if(h.lord){S.lordIliski[c]=clamp((S.lordIliski[c]||0)+h.lord,0,100);ek=` ${CITY_EK[c].lord} olayı duydu; ilişkiniz bozuldu.`;}
  return `🚨 ${h.ad}: elin yakalandı! Dayak yedin (can −${h.dm}) ve ${fmt(ce)} akçe ceza ödedin. (aranma +${h.hs*2})${ek}`;}
 function cepHTML(){const c=S.sehir,y=Y(),mes=!!S.aktif;

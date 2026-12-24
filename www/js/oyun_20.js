@@ -368,7 +368,8 @@ const stokTop=()=>{try{return Object.entries(S.stok||{}).filter(([k])=>!!(typeof
 const sr=()=>S.sr187||{sp:0,r:0,adam:[]};
 const lordMax=()=>{try{return Math.max(0,...Object.values(S.lordIliski||{}));}catch(e){return 0;}};
 const kupa=()=>(S.kupalar||[]).length+Object.keys(S.turnuvaKatil||{}).length+Object.keys((S.gt239&&S.gt239.gun)||{}).length;
-const git=(o)=>()=>{try{S.olay161=null;S.hikayeKart=null;if(o.dunya){S.mod='dunya';S.panel=null;UI.sekme='harita';}else{if(S.mod==='dunya'&&!S.aktif){S.mod='sehir';}UI.sekme=o.sekme||'harita';S.panel=o.panel||null;}
+const git=(o)=>()=>{try{S.olay161=null;S.hikayeKart=null;if(o.dunya){S.mod='dunya';S.panel=null;UI.sekme='harita';}else if(S.mod==='dunya'&&(S.aktif||S.poz218)&&o.panel){/* yoldayken şehir mekânı açılmaz */S.panel=null;UI.sekme='harita';try{toast('Yoldasın. Önce bir şehre var, görev seni orada bekler.');}catch(e){}}
+ else{if(S.mod==='dunya'&&!S.aktif){S.mod='sehir';}UI.sekme=o.sekme||'harita';S.panel=o.panel||null;}
  if(o.ui)Object.assign(UI,o.ui);render();}catch(e){}};
 /* baz: adım başlarken anlık değerler */
 const BAZ=()=>({arena:(S.yol199&&S.yol199.ev.arena)||0,haydut:say('haydut'),sat:say('sat'),sehir:S.sehir,stok:stokTop(),sp:sr().sp||0,dovus:(S.beceri||{}).dovus||0,
@@ -408,11 +409,9 @@ function yolSec(){const k=S.koken||'';if(k==='oksuz')return 'sokak';if(k==='aske
 function Y(){return S.yol199;}
 function baslat(k,sessiz){S.yol199={k,adim:0,baz:BAZ(),ev:{arena:0},bitti:false,giris:sessiz?1:0,son:null,t0:S.gun||0};}
 function adimObj(){const y=Y();if(!y||y.bitti)return null;return YOL[y.k].A[y.adim]||null;}
-let sonArena=null;
 function kontrol(){if(typeof S==='undefined'||!S||S.ekran!=='oyun')return;
  if(S.yol199===undefined){const yeni=(S.itibar||0)<60&&!S._hazir;if(yeni)baslat(yolSec(),false);else S.yol199=null;}
  const y=Y();if(!y||y.bitti)return;y.ev=y.ev||{arena:0};
- try{const top=(S.arenaLog||[])[0];if(top&&top!==sonArena){if(sonArena!==null&&/yendin|kazandın|zafer|yere serildi|ödül aldın|pes etti/i.test(top)&&!/seni yendi|seni yere/i.test(top))y.ev.arena=(y.ev.arena||0)+1;sonArena=top;}else if(sonArena===null)sonArena=top||'';}catch(e){}
  if(S.duello||S.savas||S.dal||y.son)return;
  const A=adimObj();if(!A)return;let ok=false;try{ok=A.ok(y.baz||BAZ());}catch(e){}
  if(ok){S.para=(S.para||0)+(A.o.para||0);try{itibarEkle(A.o.itibar||0);}catch(e){S.itibar=(S.itibar||0)+(A.o.itibar||0);}
@@ -439,6 +438,8 @@ function gfn(ad){try{return (0,eval)(ad);}catch(e){return null;}}
 function bagla(ad,fab){const f=gfn(ad);if(typeof f!=='function')return;window.__ylTmp=fab(f);try{(0,eval)(ad+'=window.__ylTmp');}catch(e){}}
 bagla('aktifHedef',f=>function(){try{const A=adimObj();if(A){const y=Y();return {i:YOL[y.k].ik,m:`Yolun ${y.adim+1}/${YOL[y.k].A.length}: ${A.m}`,ip:A.ip,yol:1};}}catch(e){}return f.apply(this,arguments);});
 bagla('hedefSeritHTML',f=>function(){let h=f.apply(this,arguments);try{if(adimObj()&&h)h=h.replace('class="hedefserit" data-a="sekme" data-v="defter"','class="hedefserit yl199s'+((S.itibar||0)<60?' yl-on':'')+'" data-yl="git"');}catch(e){}return h;});
+/* arena galibiyeti duello sonucundan sayılır (yazıdan sayınca aynı rakibe ikinci galibiyet sayılmıyordu) */
+bagla('duelloBitir',f=>function(z){const t=S.duello&&S.duello.tip;const r=f.apply(this,arguments);try{const y=Y();if(z&&y&&!y.bitti&&/^(arena|turnuva|trn239)$/.test(t||'')){y.ev=y.ev||{arena:0};y.ev.arena=(y.ev.arena||0)+1;}}catch(e){}return r;});
 bagla('render',f=>function(){try{kontrol();}catch(e){}const r=f.apply(this,arguments);try{karakterKart();}catch(e){}try{setTimeout(kartBak,40);}catch(e){}return r;});
 bagla('gunIsle',f=>function(){const r=f.apply(this,arguments);try{kontrol();}catch(e){}return r;});
 /* ---- karakter sekmesi kartı ---- */
@@ -515,7 +516,7 @@ const st=document.createElement('style');st.textContent=`
 .sh200{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0 4px}
 .sh200b{position:relative;height:clamp(78px,11vh,104px);border-radius:14px;border:1.5px solid rgba(224,179,84,.75);background-size:cover;background-position:center;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:8px 10px;text-align:left;color:#f6e7c4;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(0,0,0,.4),0 3px 8px rgba(0,0,0,.4)}
 .sh200b i{position:absolute;top:7px;left:8px;font-style:normal;font-size:19px;width:32px;height:32px;border-radius:50%;background:rgba(20,12,6,.75);border:1px solid rgba(224,179,84,.7);display:flex;align-items:center;justify-content:center}
-.sh200b b{font-size:17px;line-height:1.1;text-shadow:0 2px 4px #000}.sh200b small{font-size:11px;opacity:.85;text-shadow:0 1px 3px #000;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.sh200b b{white-space:nowrap;font-size:17px;line-height:1.1;text-shadow:0 2px 4px #000}.sh200b small{font-size:11px;opacity:.85;text-shadow:0 1px 3px #000;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
 .sh200b:active{transform:scale(.98)}
 body.sh200on #app .win>svg.sh200sv{height:118px!important;width:100%}
 .ks-semt .sh200g{grid-column:1/-1!important;min-height:38px!important;height:38px!important;padding:4px 12px!important;justify-content:flex-start!important;width:auto!important}
@@ -655,7 +656,7 @@ bagla('gunNokta',f=>function(A,B){const g=f.apply(this,arguments);try{const a=at
 bagla('kisiselGuc',f=>function(){const g=f.apply(this,arguments);try{return Math.round(g*(1+atBilgi().sav));}catch(e){return g;}});
 bagla('duelloBaslat',f=>function(d){try{const a=atBilgi();if(d&&typeof d.hasar==='number'&&a.sav)d.hasar=Math.max(1,Math.round(d.hasar*(1-a.sav)));}catch(e){}return f.apply(this,arguments);});
 bagla('itibarEkle',f=>function(n){try{if(n>0){const a=atBilgi();if(a.nam)n=n*(1+a.nam*0.03);}}catch(e){}return f.call(this,n);});
-function kacSans(e){const a=atBilgi();return Math.max(0.1,Math.min(0.9,0.2+a.kac+(S.beceri.binicilik||0)/900-(e&&e.sayi?Math.min(0.15,e.sayi/400):0)));}
+function kacSans(e){const a=atBilgi();return Math.max(0.1,Math.min(0.9,0.2+a.kac+.1*((window.__bcV?window.__bcV('At canbazı'):0)+(window.__bcV?window.__bcV('Gizli patika'):0))+(S.beceri.binicilik||0)/900-(e&&e.sayi?Math.min(0.15,e.sayi/400):0)));}
 bagla('encHTML',f=>function(){let h=f.apply(this,arguments);try{const e=S.enc;if(e&&e.tip==='haydut'&&!e.intikam){const a=atBilgi(),p=Math.round(kacSans(e)*100);
  const ch=`<button class="chip" data-a="encSec" data-k="at203kac">${a.ik} Atını mahmuzla, kaç<small>${a.ad} · kurtulma ≈%${p}</small></button>`;
  h=h.replace(/<\/div><\/div>$/,ch+'</div></div>');}}catch(x){}return h;});

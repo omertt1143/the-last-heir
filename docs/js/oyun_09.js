@@ -510,7 +510,7 @@ const ERK=()=>S.cins!=='kadin';/* oyuncu erkekse hedef hanım, kadınsa bey */
 const hn=()=>ERK()?'k':'e';
 const KRAL_BASKENT={istanbul:'osm',venedik:'ven',viyana:'alm',moskova:'mos',bahcesaray:'kir',kazvin:'saf'};
 const KRAL_UNVAN={osm:'Padişah',ven:'Doge',alm:'Arşidük',mos:'Knez',kir:'Han',saf:'Şah',ita:'Dük',fra:'Kral',leh:'Kral'};window.__KRAL_UNVAN=KRAL_UNVAN;
-function hedefler(c){const E=CITY_EK[c],h=[];
+function hedefler(c){if(typeof resit==='function'&&!resit())return [];const E=CITY_EK[c],h=[];
  h.push({key:'l:'+c,c,tur:'lord',kral:null,unvan:E.unvan+' '+E.lord,kim:`${ekle(E.lord,'in')} ${ERK()?'hanımı':'eşi'}`});
  const kk=KRAL_BASKENT[c];if(kk&&nam()>=2)h.push({key:'k:'+kk,c,tur:'kral',kral:kk,unvan:KRAL_UNVAN[kk],kim:`${KRAL_UNVAN[kk]}’ın ${ERK()?'haseki hanımı':'eşi'}`});
  return h;}

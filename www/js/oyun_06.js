@@ -397,11 +397,11 @@ document.addEventListener('click',ev=>{
  if(a==='vergi'){const M=(S.mulk||{})[S.sehir];if(M){M.vergi=b.dataset.k;kaydet();render();}return;}
  if(a==='garnizon'){yap(()=>{const M=S.mulk[S.sehir],n=+b.dataset.n;if(!M)return null;if(n>0){if(orduSay()<n)return null;askerKayip(n);M.garnizon+=n;return `${n} asker garnizona katıldı (${M.garnizon}).`;}if(M.garnizon<=20||orduSay()-n>cap())return null;M.garnizon+=n;askerEkle(tk('acemi',SEHIR_KULTUR(S.sehir)),-n);return `Garnizondan ${-n} asker ordunu katıldı.`;});return;}
  if(a==='valiAta'){yap(()=>{const M=S.mulk[S.sehir],i=S.yoldas.findIndex(y=>y.ad===b.dataset.ad);if(!M||M.vali||i<0)return null;M.vali=S.yoldas.splice(i,1)[0];lordUygula();return `${M.vali.ad} ${CITIES[S.sehir].ad} valisi oldu.`;});return;}
- if(a==='valiCagir'){yap(()=>{const M=S.mulk[S.sehir];if(!M||!M.vali||S.yoldas.length>=3)return null;const v=M.vali;M.vali=null;S.yoldas.push(v);lordUygula();return `${v.ad} valilikten çekilip yanına döndü.`;});return;}
+ if(a==='valiCagir'){yap(()=>{const M=S.mulk[S.sehir];if(!M||!M.vali||S.yoldas.length>=3+(window.__bcV?window.__bcV('Yoldaşlık'):0))return null;const v=M.vali;M.vali=null;S.yoldas.push(v);lordUygula();return `${v.ad} valilikten çekilip yanına döndü.`;});return;}
  if(a==='devletKur'){yap(()=>{if(S.devlet||mulkler().length<3)return null;S.devlet={ad:DEVLET_AD[+b.dataset.i](S),gun:S.gun};const m=`🏳 ${S.ad}, “${S.devlet.ad}” adıyla devletini ilan etti!`;akisEkle(m,'oyuncu');gunlukYaz(m);itibarEkle(Math.round(200/namBolen()));hikayeKontrol();return m;});return;}
  if(a==='hikayeKapat'){S.hikayeKart=null;kaydet();render();window.scrollTo(0,0);return;}
  if(a==='varisSec'){yap(()=>varisSec(+b.dataset.i));zamanla();return;}
- if(a==='cocukYoldas'){yap(()=>{const c=(S.cocuklar||[]).find(x=>x.ad===b.dataset.ad);if(!c||S.yoldas.length>=3||S.yoldas.some(y=>y.ad===c.ad))return null;S.yoldas.push({ad:c.ad,uzm:rnd(['dovus','izsurme','binicilik']),ucret:0,cocuk:true,cins:c.cins,dogum:c.dogum,lvl:1,xp:0});return `${c.ad} artık yanında, sancağını taşıyor.`;});return;}
+ if(a==='cocukYoldas'){yap(()=>{const c=(S.cocuklar||[]).find(x=>x.ad===b.dataset.ad);if(!c||S.yoldas.length>=3+(window.__bcV?window.__bcV('Yoldaşlık'):0)||S.yoldas.some(y=>y.ad===c.ad))return null;S.yoldas.push({ad:c.ad,uzm:rnd(['dovus','izsurme','binicilik']),ucret:0,cocuk:true,cins:c.cins,dogum:c.dogum,lvl:1,xp:0});return `${c.ad} artık yanında, sancağını taşıyor.`;});return;}
  if(a==='kvAta'){yap(()=>kvYoldasAta(b.dataset.id,b.dataset.ad));return;}
  if(a==='kvCagir'){yap(()=>kvYoldasCagir(b.dataset.id));return;}
  if(a==='kayitDisa'){const k=kayitKodu();$('#ovc').innerHTML=`<label>Kayıt kodun (${Math.round(k.length/1024)} KB)</label><textarea id="kayitKod" readonly style="width:100%;height:160px;font-size:11px">${k}</textarea><button class="go" data-a="kayitKopyala">📋 Kopyala</button><p class="note">Bu kodu not defterine ya da kendine mesaj olarak sakla. Başka cihazda ☰ › Kayıt kodu yükle ile devam edersin.</p>`;return;}
@@ -488,7 +488,7 @@ document.addEventListener('click',ev=>{
  if(a==='sarSek'){UI.sarSek=b.dataset.k;render();return;}
  if(a==='kabul'){yap(()=>{huzurAc();return null;});return;}
  if(a==='arena'){yap(()=>arenaDovus(+b.dataset.i,b.dataset.s));return;}
- if(a==='yoldasTut'){yap(()=>{const y=yoldasAday(S.sehir)[+b.dataset.i];if(S.para<y.bedel||S.yoldas.length>=3)return null;S.para-=y.bedel;S.yoldas.push({ad:y.ad,uzm:y.uzm,ucret:y.ucret});return `${y.ad} yoldaşın oldu. Günde ${y.ucret} akçe ücret alacak.`;});return;}
+ if(a==='yoldasTut'){yap(()=>{const y=yoldasAday(S.sehir)[+b.dataset.i];if(S.para<y.bedel||S.yoldas.length>=3+(window.__bcV?window.__bcV('Yoldaşlık'):0))return null;S.para-=y.bedel;S.yoldas.push({ad:y.ad,uzm:y.uzm,ucret:y.ucret});return `${y.ad} yoldaşın oldu. Günde ${y.ucret} akçe ücret alacak.`;});return;}
  if(a==='atolyeAc'){yap(()=>{const t=b.dataset.t;if(S.para<ATOLYE_BEDEL||S.atolyeler.some(x=>x.sehir===S.sehir))return null;S.para-=ATOLYE_BEDEL;S.atolyeler.push({tur:t,sehir:S.sehir,son:null});gunlukYaz(ATOLYE_TUR[t].ad+' açtın ('+CITIES[S.sehir].ad+').');return `${ATOLYE_TUR[t].ad} açıldı. Hafta sonunda ilk kâr ya da zarar kasana işlenecek.`;});return;}
  if(a==='atolyeSat'){yap(()=>{const i=S.atolyeler.findIndex(x=>x.sehir===S.sehir);if(i<0)return null;const t=S.atolyeler[i].tur;S.atolyeler.splice(i,1);S.para+=ATOLYE_BEDEL/2;return `${ATOLYE_TUR[t].ad} satıldı.`;});return;}
 });
@@ -641,7 +641,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Enter'&&S&&S.ekran==='kimlik
   ${U.length?`<div class="ukizg ky">${U.map(u=>uKart(u,a.yas)).join('')}</div>`:''}
   <div class="tx"><p>${esc(a.b)}</p>${son?`<p class="note">Önceki yıl: ${esc(son.m)}</p>`:''}<p class="muted">Bu yaşta ne yaptın?</p></div>
   <div class="chips">${a.s.map((s,i)=>`<button class="chip" data-a="ksecim" data-i="${i}">${esc(s.m)}<small>${Object.entries(s.e).map(([k,v])=>SKAD(k)+' +'+v).join(' · ')}${s.r&&s.x&&s.x.il&&S.soy&&S.soy.uyeler.length?' · aile bağı +'+s.x.il:''}</small></button>`).join('')}</div></div>`;};
- const _eh=ekranHikaye;ekranHikaye=function(){if(!S.koken)return _eh.apply(this,arguments);if(S.koken==='oksuz')return _eh.apply(this,arguments).replace('150 akçe',(220+kokenOf('oksuz').para)+' akçe');
+ const _eh=ekranHikaye;ekranHikaye=function(){if(!S.koken)return _eh.apply(this,arguments);if(S.koken==='oksuz')return _eh.apply(this,arguments).replace('150 akçe',(kokenOf('oksuz').oksuz?340:220+kokenOf('oksuz').para)+' akçe');
   const c=S.civ,sh=CITIES[S.dogum].ad,K=kokenOf(S.koken),U=S.soy.uyeler,b=U.find(x=>x.rol==='baba'),a=U.find(x=>x.rol==='anne'),n=U.filter(x=>x.rol==='kardes').length,para=220+K.para;
   return `${stepBar(3)}<div class="win"><h3>❖ Hikâyen</h3>${scene('kapi')}<div class="tx"><p>${esc(S.ad)}, ${ekle(sh,'da')} doğdun. ${esc(b.ad)} ${esc(b.meslek)}, ${esc(a.ad)} ${esc(a.meslek)}.${n?` ${n} kardeşinle birlikte büyüdün.`:' Evin tek çocuğuydun.'} Bugün on sekiz yaşındasın ve ilk kez kendi yolunu seçiyorsun. Cebinde ${para} akçe var; ailen her zaman ${ekle(sh,'da')} seni bekleyecek.</p><p class="muted">İlk adımını nerede atacaksın?</p></div>
   <div class="chips"><button class="chip" data-a="yer" data-y="han">🏚 ${c.han} · ${sh}<small>Ucuz, kalabalık; kervancılar ve tüccarlar burada konuşur.</small></button>

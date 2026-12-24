@@ -430,14 +430,14 @@ function esler0(c){const lord=sahibi(c);if(!lord)return [];const key=c+'|'+lord;
  const g={};out.forEach((e,i)=>{if(g[e.ad]){e.ad=L[(H(key+'b'+i)+i+1)%L.length];}g[e.ad]=1;});
  return ONB[key]=out;}
 const YS=()=>{S.yasak152=S.yasak152||{son:{},yasak:{},dost:{},deneme:0};return S.yasak152;};
-const KISA={sir:{ad:'Şiir ve iltifat',i:'🌹',mod:0,risk:0,krit:0,not:'Söz ustalığına dayanır.'},hediye:{ad:'Gizli armağan (hediye)',i:'🎁',mod:9,risk:2,krit:2,not:'Elinde bir hediye olmalı; harcanır.'},gece:{ad:'Gece buluşma ayarla',i:'🌙',mod:15,risk:12,krit:4,not:'Çok daha tehlikeli.'}};
+const KISA={sir:{ad:'Şiir ve iltifat',i:'🌹',get mod(){return 8*(window.__bcV?window.__bcV('Şiir ustası'):0);},risk:0,krit:0,not:'Söz ustalığına dayanır.'},hediye:{ad:'Gizli armağan (hediye)',i:'🎁',mod:9,risk:2,krit:2,not:'Elinde bir hediye olmalı; harcanır.'},gece:{ad:'Gece buluşma ayarla',i:'🌙',mod:15,risk:12,krit:4,not:'Çok daha tehlikeli.'}};
 const sirBonus=p=>{const x=(window.__eser133||[]).find(z=>z.id===p);if(!x)return -6;return (x.tur==='ask'?8:4)+(x.q||1)*3;};
 function sansHesap(e,kt,p){if(e.ozel)return {bas:0,kri:0,fel:0};const hit=(S.beceri&&S.beceri.hitabet)||0,iz=(S.beceri&&S.beceri.izsurme)||0;const T=KISA[kt];const ys=YS();const dost=ys.dost[e.id]?1:0;
  const bec=Math.min(35,hit/6+iz/20);
  const baz=40-0.34*e.sad;
  const bas=cl(Math.round(baz+bec+T.mod+dost*12+(kt==='sir'?sirBonus(p):0)),3,88);
  const kri=cl(Math.round(1.5+hit/22-e.sad/30+T.krit+dost*4+(kt==='sir'&&p&&sirBonus(p)>0?3:0)),1,32);
- const fel=cl(Math.round(3+e.sad/9+T.risk-hit/70-dost*6),1,35);
+ const fel=cl(Math.round((3+e.sad/9+T.risk-hit/70-dost*6)*(window.__bcM?window.__bcM('yasak'):1)),1,35);
  return {bas,kri:Math.min(kri,bas),fel};}
 const baglilik=s=>s>100?'Sarayın kalbi · ulaşılmaz':s>=85?'Lorda çok sadık':s>=60?'Sadık':s>=35?'Mesafeli':'Küskün';
 const hediyeVar=()=>Object.keys(MALLAR).some(x=>MALLAR[x].kat==='hediye'&&(S.stok[x]||0)>0);
@@ -495,7 +495,7 @@ window.__y152={hanimAcik,esler,sansHesap,KISA,dene,yasakHTML};
 if(window.__ok153)return;
 const cl=(v,a,b)=>Math.max(a,Math.min(b,v));
 /* Doğru tarafı gösteren ok/ipucu olasılığı: dövüş becerisi 0 → %10, 1000 → %90 */
-function oran(){const b=(S.beceri&&S.beceri.dovus)||0;return cl(0.10+0.80*Math.min(1,b/1000),0.10,0.90);}
+function oran(){const b=(S.beceri&&S.beceri.dovus)||0;return cl(0.10+0.80*Math.min(1,b/1000)+.15*(window.__bcV?window.__bcV('Çelik bilek'):0),0.10,0.95);}
 function ipucuVar(d){if(!d)return false;if(d.tip==='ogretici')return true;
  let s=0;const k='ok'+(d.ad||'')+'|'+(d.tur||0)+'|'+(d.hamle||'');for(let i=0;i<k.length;i++){s=(Math.imul(s,31)+k.charCodeAt(i))>>>0;}
  s=Math.imul(s^(s>>>15),2246822519)>>>0;s=(s^(s>>>13))>>>0;return (s%1000)/1000<oran();}

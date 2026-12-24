@@ -495,7 +495,7 @@ function gfn(ad){try{return (0,eval)(ad);}catch(e){return null;}}
 function bagla(ad,fab){const f=gfn(ad);if(typeof f!=='function')return;window.__syTmp=fab(f);try{(0,eval)(ad+'=window.__syTmp');}catch(e){}}
 
 /* ---------------- NAMLILAR ---------------- */
-const STIL={gures:['Güreş','pehlivan'],bicak:['Bıçak','bicakci'],bicak2:['Bıçak','kabadayi'],yumruk:['Yumruk','yumruk'],yumruk2:['Yumruk','yumruk2']};
+const STIL={gures:['Güreş','yumruk'],bicak:['Bıçak','bicakci'],bicak2:['Bıçak','kabadayi'],yumruk:['Yumruk','yumruk'],yumruk2:['Yumruk','yumruk']};
 const F0=[
  ['dalan','Demir Dalan','gures','istanbul'],['yusuf','Kanlı Yusuf','bicak','halep'],['ivan','Ayı İvan','yumruk2','moskova'],
  ['marco','Marco il Toro','yumruk','venedik'],['murtaza','Kara Murtaza','bicak2','izmir'],['hans','Hans Demiryumruk','yumruk2','nurnberg'],
@@ -606,7 +606,7 @@ function cepHamle(C,k){const h=C.h;
   cepIlerle(C);return;}
  if(C.faz==='cek'){C.hamle=k;let ok={kes:{dalgin:90,doner:48,bakar:8},suz:{dalgin:74,doner:62,bakar:28},carp:{dalgin:58,doner:52,bakar:42}}[k][C.dur]+izB()-h.dik*4-C.supe/8;if(C.tm!=null){ok=Math.max(5,Math.min(97,ok*0.4+C.tm*62+(C.tm>0.9?8:0)));C.tm=null;}
   const pay=k==='suz'?0.6:1;
-  if(R()*100<ok){const p=Math.round(h.para*pay);C.kaz=p;S.para+=p;SRP(k==='carp'?3:5);if(h.taki&&k!=='suz'&&R()<h.taki){try{const y=S.yeralti;y.kacak=y.kacak||{};y.kacak.mucevher=(y.kacak.mucevher||0)+1;C.taki=1;}catch(e){}}heat(k==='carp'?6:3);C.gan=ganimet(h,k);try{kazan('izsurme',k==='carp'?6:9);}catch(e){}YR().saygi+=1;
+  if(R()*100<ok*(1+(window.__bcP?window.__bcP('gizlilik')*.01:0))){const p=Math.round(h.para*pay*(window.__bcM?window.__bcM('kese'):1));C.kaz=p;S.para+=p;SRP(k==='carp'?3:5);if(h.taki&&k!=='suz'&&R()<h.taki){try{const y=S.yeralti;y.kacak=y.kacak||{};y.kacak.mucevher=(y.kacak.mucevher||0)+1;C.taki=1;}catch(e){}}heat(k==='carp'?6:3);C.gan=ganimet(h,k);try{kazan('izsurme',k==='carp'?6:9);}catch(e){}YR().saygi+=1;
    if(k==='carp'&&R()<0.45){C.faz='kac';C.not=`Keseyi aldın (+${p} akçe) ama ${h.ad} çarpmayı fark etti! Peşinde.`+(C.gan?' '+C.gan:'');C.kac=kacYeni();return;}
    C.faz='son';C.zafer=1;C.not=(C.gan?C.gan+' ':'')+(C.taki?'Kesenin içinde bir de yüzük var! 💎 Çalıntı mücevher deponda (atölyede işle). ':'')+(k==='kes'?`İpi tek hamlede kestin; kese avucunda. +${p} akçe.`:k==='suz'?`Parmakların cebin içinden geçti; birkaç sikke süzdün. +${p} akçe.`:`Omuz omuza çarptın, özür dileyip uzaklaştın. +${p} akçe.`);return;}
   C.faz='kac';C.not=`Elin keseye değdi ama ${h.ad} bileğini yakaladı! ${h.yakala}`;C.kac=kacYeni();return;}

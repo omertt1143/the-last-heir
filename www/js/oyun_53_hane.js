@@ -22,7 +22,7 @@ const esY=id=>(S.yoldas||[]).find(y=>y.es===id);
 const esOrdu=tur=>(S.yoldas||[]).some(y=>y.es&&(kisi(y.es)||{}).tur===tur);
 /* eş nerede: ordu | vali şehri | kervan | null = evde */
 function esYer(id){if(esY(id))return 'ordu';const c=Object.keys(S.mulk||{}).find(c=>S.mulk[c].vali&&S.mulk[c].vali.es===id);if(c)return c;return (S.kervanlar||[]).some(k=>k.yoldas&&k.yoldas.es===id)?'kervan':null;}
-function esAl(id){const k=kisi(id);if(!k||esYer(id)||S.yoldas.length>=3||((S.evl||{}).is||{})[id])return null;
+function esAl(id){const k=kisi(id);if(!k||esYer(id)||S.yoldas.length>=3+(window.__bcV?window.__bcV('Yoldaşlık'):0)||((S.evl||{}).is||{})[id])return null;
  S.yoldas.push({ad:k.ad,uzm:(ESU[k.tur]||ESU.dul)[0],ucret:0,es:id,cins:k.cins,lvl:k.ylvl||1,xp:k.yxp||0});return `${k.ad} atına bindi; artık orduda yanında.`;}
 function esYolla(id){const i=S.yoldas.findIndex(y=>y.es===id);if(i<0)return null;const y=S.yoldas.splice(i,1)[0],k=kisi(id);if(k){k.ylvl=y.lvl;k.yxp=y.xp;}return `${y.ad} eve döndü.`;}
 {const f=orduGucHam;orduGucHam=function(){const g=f.apply(this,arguments);try{return esOrdu('lord')?g*1.05:g;}catch(e){return g;}};}

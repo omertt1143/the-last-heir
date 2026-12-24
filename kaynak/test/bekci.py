@@ -9,7 +9,7 @@ nums=[int(x) for x in sys.argv[1:] if x.isdigit()];W,H=(nums+[414,794])[:2]
 src=open('/home/claude/test/sweep158.py').read();START=src.split("JS='''")[1].split("'''")[0]
 SET="""window.__pgOff=false;S.hikayeKart=null;S.acik=S.acik||{};['atolye','demirci','emlak','fetih','kervan','mekan','ordu','saray','sarraf','tuccar'].forEach(k=>S.acik[k]=1);
 if(S.zincir){S.zincir.adim=99;['lonca','hoca','pazar','arena','tuccar','demirci','saray','hamam','harita','atolye','mulk','kapi','han','lord','sahaf','arka'].forEach(k=>S.zincir.ac[k]=1);}
-S.tanit=new Proxy({},{get:()=>1,set:()=>true});S.yol199=null;document.querySelectorAll('#yl199').forEach(e=>e.remove());S.para=90000;S.itibar=900;S.ordu={acemi:30,okcu:10};S.hanciKonus=null;S.sohbet=null;S.tanis=null;S.dugun=null;S.mod='sehir';S.sehir='istanbul';S.namT170=99;"""
+S.tanit=new Proxy({},{get:()=>1,set:()=>true});S.yol199=null;document.querySelectorAll('#yl199').forEach(e=>e.remove());S.para=90000;S.itibar=900;S.ordu={acemi:30,okcu:10};S.hanciKonus=null;S.sohbet=null;S.tanis=null;S.dugun=null;S.mod='sehir';S.sehir='istanbul';S.namT170=99;S.yasBaz=20;"""
 # beklenen şehir butonları (görünmezse HATA)
 SEHIR=['Pazar','Arena','Han','Saray','Tüccar','Demirci','Atölye','Mülk','Harita','Banka']
 PANEL=['han','demirci','lord','atolye','m_hamam','m_ibadet','tuccar','arena','banka','arka','mulk','pazar']

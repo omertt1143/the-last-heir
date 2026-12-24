@@ -379,7 +379,7 @@ function sec(n){const sh=S.sohbet,k=S.kisiler.find(x=>x.id===sh.id);if(!sh||sh.f
  if(n==='ilim'){const pb=poemSay();if(pb>0){ik+=1;not='Öğrendiğin şiiri okudun.';}else if(S.beceri.bilgi>=25){ik=Math.max(0,ik-1);not='Bildiğin beyit az; kekeledin.';}else{ik=0;bk=1;not='Okuyacak beyit bilmiyorsun; sözün havada kaldı.';}}
  if(n==='cesaret'&&S.itibar<100){ik=0;bk=Math.max(bk,1);not='Anlatacak adın sanın yok; inandıramadın.';}
  const sans=Math.random();let sn='';if(sans<0.12){ik=Math.max(0,ik-1);bk++;sn='🎲 Şanssız an: tam sırasında biri girdi.';}else if(sans>0.88){ik++;sn='🎲 Şanslı an: ortam tam yerinde.';}
- if(ik>0){const x=ik*(1+S.beceri.hitabet/700+kiyHit()/300);ik=Math.floor(x)+(Math.random()<x%1?1:0);}
+ if(ik>0){const x=ik*(1+S.beceri.hitabet/700+(window.__bcP?window.__bcP('hitabet')*.01:0)+kiyHit()/300);ik=Math.floor(x)+(Math.random()<x%1?1:0);}
  const kat=ik>=3?'iyi':bk>=2?'kotu':ik>=1?'orta':'bos';
  sh.gk+=ik;sh.bik=clamp(sh.bik+bk-(kat==='iyi'?1:0),0,6);
  const tep={iyi:['(Gözleri parladı) Böyle konuşan birine az rastlanır.','(Güldü) Hoşuma gitti, devam et.'],orta:['Hımm, fena değil.','(Hafifçe gülümsedi.)'],bos:['(Omuz silkti.)','Peki...'],kotu:['(Yüzünü ekşitti) Bunu duymak istemezdim.','Böyle söz mü olur?']}[kat];
@@ -446,7 +446,7 @@ function tSec(n){const T=S.tanis;if(!T||T.faz!=='ikna')return;let [ik,bk]=ETKI[T
  if(n==='ilim'){if(poemSay()>0){ik+=1;not='Öğrendiğin şiirle konuştun.';}else if(S.beceri.bilgi<25){ik=0;bk=1;not='Bilgin yetmedi; söz havada kaldı.';}}
  if(n==='cesaret'&&S.itibar<100){ik=0;bk=Math.max(bk,1);not='Adın sanın yok; inandıramadın.';}
  const sn=Math.random();let st='';if(sn<0.12){ik=Math.max(0,ik-1);bk++;st='🎲 Şanssız an: bir görevli lafı kesti.';}else if(sn>0.88){ik++;st='🎲 Şanslı an: tam yerinde bir söz oldu.';}
- if(ik>0){const x=ik*(1+S.beceri.hitabet/700);ik=Math.floor(x)+(Math.random()<x%1?1:0);}
+ if(ik>0){const x=ik*(1+S.beceri.hitabet/700+(window.__bcP?window.__bcP('hitabet')*.01:0));ik=Math.floor(x)+(Math.random()<x%1?1:0);}
  const kat=ik>=3?'iyi':bk>=2?'kotu':ik>=1?'orta':'bos';T.gk+=ik;T.bik=clamp(T.bik+bk-(kat==='iyi'?1:0),0,6);
  const tep={iyi:['(Başını salladı) Seni dinlemeye değer.','(Gülümsedi) Akıllı bir yolcusun.'],orta:['Hımm.','(Dikkatle süzdü.)'],bos:['(Sessiz kaldı.)','Peki.'],kotu:['(Kaşlarını çattı) Bu yakışmadı.','Haddini aştın.']}[kat];
  T.son={soz:rnd(SEN2[n]),tepki:rnd(tep),ik,bk,kat,not:[not,st].filter(Boolean).join(' ')};T.faz='sonuc';kazan('hitabet',kat==='iyi'?3:1);}
