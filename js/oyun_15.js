@@ -55,7 +55,7 @@ function konusan(t,anlat){const c=S.sehir;let RA='';try{const R=window.__t152&&w
  const tip=S.panel==='tuccar'||/tüccar/i.test(ad)?'tuccar':S.panel==='arka'?'haydut':'delikanli';return {ad,kim:'',por:o=>portre(Object.assign({tip,kul:SEHIR_KULTUR(c),seed:'ks'+ad},o))};}
 function kart(){const K=S.konusma;if(!K)return '';const k=K.ad?{ad:K.ad,kim:K.kim||'',por:o=>portre(Object.assign({},K.p||{tip:'delikanli',seed:K.ad},o))}:konusan(K.t,K.anlat);let por='';try{por=k.por({ruh:'notr',konusuyor:true,uid:'ks'});}catch(e){}
  const chg=(K.chg||[]).map(([t,iyi])=>`<span class="kschg ${iyi?'iyi':'kotu'}">${esc(String(t))}</span>`).join('');
- return `<div class="duelfs iknafs sohbetfs ksfs">${fsArka(arka())}<div class="dust"><div class="dad2">💬 ${esc(k.ad)}</div>${k.kim?`<span class="iktur">${esc(k.kim)}</span>`:''}</div><div class="sfic">${K.anlat?`<p class="sfinfo">${esc(K.anlat)}</p>`:''}${diyalogHTML(por,k.ad,k.kim,'“'+esc(K.soz)+'”','o')}${chg?`<div class="kschgs">${chg}</div>`:''}<button class="go" data-a="krl" data-t="ks159" data-k="tamam">Devam</button></div></div>`;}
+ return `<div class="duelfs iknafs sohbetfs ksfs tam68">${fsArka(arka())}<div class="boy68">${window.__boy68?window.__boy68.tam(por):por}</div><div class="dust"><div class="dad2">${esc(k.ad)}</div>${k.kim?`<span class="iktur">${esc(k.kim)}</span>`:''}</div><div class="sfic">${K.anlat?`<p class="sfinfo">${esc(K.anlat)}</p>`:''}<p class="soz68">${/^\(/.test(K.soz||'')?esc(K.soz):'“'+esc(K.soz)+'”'}</p>${chg?`<div class="kschgs">${chg}</div>`:''}<button class="go" data-a="krl" data-t="ks159" data-k="tamam">Devam</button></div></div>`;}
 window.__ks159={kart};
 const _eo=ekranOyun;ekranOyun=function(){const h=_eo.apply(this,arguments);try{if(S.konusma&&!S.savas&&!S.duello)return h+kart();}catch(e){if(window.console)console.error('ks159',e);}return h;};
 const _kt=krlTik;krlTik=function(a,b){
@@ -725,9 +725,11 @@ function haberIpucu(){try{const G=Object.keys(MALLAR).filter(g=>MALLAR[g].kat!==
 /* ---------- ekran ---------- */
 function olayHTML(){const o=S.olay161;if(!o)return '';let por='';try{por=portre(Object.assign({},o.p||{tip:'delikanli',seed:o.ad},{konusuyor:true,uid:'ol'}));}catch(e){}
  const sec=(o.sec||[]).map(([t,k,eng],i)=>`<button class="chip" data-a="krl" data-t="ol161" data-k="${k}" ${eng?'disabled':''}>${t}${eng?`<small>${esc(eng)}</small>`:''}</button>`).join('');
- return `<div class="duelfs iknafs sohbetfs ksfs olfs">${fsArka(o.sahne||'meyhane')}<div class="dust"><div class="dad2">❖ ${esc(o.baslik||'Bir şey oluyor')}</div><span class="iktur">${esc(o.yerAd||'')}</span></div><div class="sfic"><p class="sfinfo">${esc(o.anlat||'')}</p>${diyalogHTML(por,o.ad,o.kim||'',/^\(/.test(o.soz||'')?esc(o.soz):'“'+esc(o.soz||'')+'”','o')}<div class="chips olsec">${sec}</div></div></div>`;}
+ return `<div class="duelfs iknafs sohbetfs ksfs olfs tam68">${fsArka(o.sahne||'meyhane')}<div class="boy68">${window.__boy68?window.__boy68.tam(por):por}</div><div class="dust"><div class="dad2">${esc(o.ad||'')}</div><span class="iktur">${esc([o.kim,o.yerAd].filter(Boolean).join(' · '))}</span></div><div class="sfic"><p class="sfinfo">${esc(o.anlat||'')}</p><p class="soz68">${/^\(/.test(o.soz||'')?esc(o.soz):'“'+esc(o.soz||'')+'”'}</p><div class="chips olsec">${sec}</div></div></div>`;}
+/* aynı karşılaşma her görülüşten sonra daha geç döner; E.tek olan bir oyunda bir kez çıkar */
+function araGun(E,n){const k=(OL().say||{})[E.id]||(OL().son[E.id]!=null?1:0);return E.tek&&k?1e9:n+k*200;}
 function olayBaslat(E,yol){const o=E.kur();const pn=S.panel||'';Object.assign(o,{id:E.id,yol:!!yol,sahne:yol?'cadir':(SAHNE[pn]||(pn.startsWith('m_')?SAHNE[pn]||'meyhane':'meyhane')),yerAd:yol?'Yolda':yerAd(),baslik:yol?'Yolda bir karşılaşma':'Şehirde bir an'});
- S.olay161=o;OL().gun=S.gun;OL().son[E.id]=S.gun;}
+ S.olay161=o;OL().gun=S.gun;OL().son[E.id]=S.gun;const sy=OL().say=OL().say||{};sy[E.id]=(sy[E.id]||0)+1;}
 function olayBitir(r,o){const E=(o.yol?YOL:OLAY).find(x=>x.id===o.id)||{};
  if(r.cik){S.olay161=null;S.panel=null;yolDevam(o);kaydet();render();return;}
  if(r.devam){Object.assign(o,{anlat:r.devam.anlat,soz:r.devam.soz,sec:r.devam.sec});if(r.devam.ad){o.ad=r.devam.ad;o.kim=r.devam.kim||o.kim;o.p=r.devam.p||o.p;}kaydet();render();return;}
@@ -746,16 +748,16 @@ const _eo=ekranOyun;ekranOyun=function(){const h=_eo.apply(this,arguments);try{i
 
 /* tetik: bir mekâna her girişte küçük bir ihtimal */
 let sonPanel=null;
-const engel=()=>!S||S.ekran!=='oyun'||S.mod!=='sehir'||S.aktif||S.konusma||S.sohbet||S.duello||S.savas||S.hikayeKart||S.huzur||S.tanis||S.hanciKonus||S.dugun||S.ruya||S.parsomen||S.olay161||S.ogretici||S.olum||S.yerOlay||S.mola||S.enc;
+const engel=()=>!S||S.ekran!=='oyun'||S.mod!=='sehir'||S.aktif||S.konusma||S.sohbet||S.duello||S.savas||S.hikayeKart||S.huzur||S.tanis||S.hanciKonus||S.dugun||S.ruya||S.parsomen||S.olay161||S.ogretici||S.olum||S.yerOlay||S.mola||S.enc||S.dv67;
 const _r=render;render=function(){const rr=_r.apply(this,arguments);let yeni=false;try{if(S&&S.ekran==='oyun'){const pn=S.panel||null;if(pn!==sonPanel){sonPanel=pn;if(pn&&!engel()){
    const ar=aramaOlayi(pn);if(ar){S.olay161=ar;yeni=true;}
-   else if(S.gun>=4&&S.gun-OL().gun>=3&&Math.random()<0.13){const L=OLAY.filter(E=>E.yer.some(y=>y===pn||(y.startsWith('m_')&&pn===y))&&S.gun-(OL().son[E.id]??-999)>=40&&(!E.sart||E.sart()));
-    if(L.length){const top=L.reduce((t,E)=>t+(E.w||1),0);let x=Math.random()*top;const E=L.find(E=>(x-=(E.w||1))<0)||L[0];olayBaslat(E,false);yeni=true;}}}}}}catch(e){if(window.console)console.error('ol161 tetik',e);}
+   else if(S.gun>=4&&S.gun-OL().gun>=3&&Math.random()<0.13){const L=OLAY.filter(E=>E.yer.some(y=>y===pn||(y.startsWith('m_')&&pn===y))&&S.gun-(OL().son[E.id]??-9999)>=araGun(E,40)&&(!E.sart||E.sart()));
+    if(L.length){const top=L.reduce((t,E)=>t+(E.w||1),0);let x=Math.random()*top;const E=L.find(E=>(x-=(E.w||1))<0)||L[0];(window.__ol161.cagir||olayBaslat)(E,false);yeni=true;}}}}}}catch(e){if(window.console)console.error('ol161 tetik',e);}
  if(yeni){kaydet();return _r.apply(this,arguments);}return rr;};
 
 /* yolda: eşkıya karşılaşması yoksa ara sıra bir yol olayı */
 const _ks=karsilasma;karsilasma=function(){const r=_ks.apply(this,arguments);if(r)return r;
- try{if(S.aktif&&S.aktif.tur==='yol'&&S.gun>=6&&Math.random()<0.14){const L=YOL.filter(E=>S.gun-(OL().son[E.id]??-999)>=30&&(!E.sart||E.sart()));if(L.length){const top=L.reduce((t,E)=>t+(E.w||1),0);let x=Math.random()*top;const E=L.find(E=>(x-=(E.w||1))<0)||L[0];olayBaslat(E,true);return true;}}}catch(e){}
+ try{if(S.aktif&&S.aktif.tur==='yol'&&S.gun>=6&&Math.random()<0.14){const L=YOL.filter(E=>S.gun-(OL().son[E.id]??-9999)>=araGun(E,30)&&(!E.sart||E.sart()));if(L.length){const top=L.reduce((t,E)=>t+(E.w||1),0);let x=Math.random()*top;const E=L.find(E=>(x-=(E.w||1))<0)||L[0];(window.__ol161.cagir||olayBaslat)(E,true);return true;}}}catch(e){}
  return false;};
 
 /* kavga sonucu */

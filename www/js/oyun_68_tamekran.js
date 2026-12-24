@@ -1,0 +1,24 @@
+/* YÜZ YÜZE KONUŞMA GÖRÜNÜŞÜ: kişi ekranı doldurur (.boy68), mekân arkasında kalır; altta yalnız son sözler ve cevaplar. Mesaj balonu yoktur.
+   Kullananlar: oyun_54_flort (#fl54.yy), oyun_63_sohbet (#sb63), oyun_15 olay ve konuşma ekranı (.tam68). Mektup ekranı ayrıdır. */
+(function(){
+if(typeof window==='undefined')return;
+/* oyuncunun son sözü ve ona verilen karşılık (en çok 4 satır) */
+window.__boy68={son:function(L){var i=L.length-1;while(i>0&&L[i].b!==1)i--;return L.slice(Math.max(i,L.length-4));},
+/* resim dar ekranda yanlarda boşluk bırakmasın */
+tam:function(h){return String(h||'').replace('<svg ','<svg preserveAspectRatio="xMidYMin slice" ');}};
+/* çocuk konuşuyorsa yüzü de çocuktur (p.cocuk: 'e' | 'k') */
+if(window.__cocukImg&&typeof portre==='function'){var _p=portre;portre=function(o){if(o&&o.cocuk)try{return window.__cocukImg({yas:9,kul:o.kul,cins:o.cocuk,seed:o.seed})||_p.apply(this,arguments);}catch(e){}return _p.apply(this,arguments);};}
+if(typeof document==='undefined'||!document.head)return;
+var st=document.createElement('style'),A=['#fl54.yy','#sb63.yy'],x=function(s){return A.map(function(a){return a+s;}).join(',');};
+st.textContent='body:has(.tam68) #hb212,body:has(.tam68) #sd218h,body:has(#dv67) #sd218h{display:none!important}html body .tam68>.boy68{position:absolute!important}.boy68{position:absolute;left:0;right:0;top:0;height:74%;max-width:560px;margin:0 auto;z-index:0;overflow:hidden;pointer-events:none;-webkit-mask-image:linear-gradient(#000 72%,transparent);mask-image:linear-gradient(#000 72%,transparent)}html body .boy68>svg{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;margin:0!important;border:0!important;border-radius:0!important;display:block;animation:boy68 9s ease-in-out infinite alternate;transform-origin:50% 40%}@keyframes boy68{from{transform:scale(1.01)}to{transform:scale(1.045)}}@media(prefers-reduced-motion:reduce){.boy68 svg{animation:none}}'+
+x(' header')+'{z-index:2;background:linear-gradient(#000b,#0000)!important;border:0!important;box-shadow:none!important}'+x(' header .fy')+'{display:none!important}'+
+x(' main')+'{width:100%;max-width:560px;align-self:center;box-sizing:border-box;position:relative;z-index:1;flex:1 1 auto;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;background:none!important;padding:0 18px 12px!important;overflow:hidden!important}'+
+x(' main::before')+'{content:"";position:absolute;left:0;right:0;bottom:0;height:min(300px,100%);background:linear-gradient(#0000,#0b0705e6 60%,#0b0705);z-index:-1}'+
+x(' .b')+'{align-self:stretch!important;max-width:none!important;background:none!important;border:0!important;box-shadow:none!important;padding:0!important;margin:0!important;border-radius:0!important}'+x(' .b::before')+','+x(' .b::after')+'{display:none!important}'+
+x(' .b p')+'{margin:0;font-size:19px;line-height:1.42;color:#fff8ea;text-shadow:0 1px 6px #000}'+x(' .b.sen p')+'{font-size:15px;color:#cdbf9f;font-style:italic}'+x(' .b.sen p::before')+'{content:"Sen: "}'+
+x(' .b.yz')+'{display:flex;gap:6px;height:27px;align-items:center}'+x(' .b em')+'{position:static!important;display:inline-block;margin-top:4px}'+x(' .an')+'{align-self:stretch!important;max-width:none!important;text-align:left!important;margin:0!important;text-shadow:0 1px 6px #000}'+
+x(' footer')+'{position:relative;z-index:2;background:#0b0705!important;border:0!important}'+
+'body.harTam #app#app#app#app#app#app>.tam68,html body .tam68{display:flex!important;flex-direction:column;justify-content:flex-end}.tam68 .dust{position:relative;z-index:2;flex-direction:column;align-items:flex-start!important;gap:2px!important;padding:0 6px!important;background:none!important;border:0!important;text-shadow:0 1px 8px #000,0 0 3px #000}.tam68 .dust .dad2{white-space:nowrap;max-width:none!important;font-size:24px!important;margin:0}.tam68 .dust .iktur{margin:0!important;align-self:flex-start!important;text-align:left!important;background:none!important;border:0!important;padding:0!important;font-size:15px!important}'+
+'html body .tam68 .sfic{flex:0 1 auto!important;justify-content:flex-end!important;z-index:2;gap:8px;margin:auto -10px -10px!important;padding:40px 20px 24px!important;background:linear-gradient(#0000,#0b0705e0 70px,#0b0705)!important;overflow:visible!important}html body .tam68 .sfinfo{background:none!important;text-align:left!important;padding:0!important;font-size:15.5px!important;line-height:1.4;font-style:italic;color:#d9cba9!important;text-shadow:0 1px 5px #000}html body .tam68 .soz68{margin:0;font-size:19px;line-height:1.42;color:#fff8ea;text-shadow:0 1px 6px #000}html body .tam68 .olsec{margin:4px 0 0!important}html body .tam68 .kschgs{justify-content:flex-start!important}';
+document.head.appendChild(st);
+})();

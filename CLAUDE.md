@@ -148,3 +148,12 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - Boydan giysiler `xc_eRC` / `xc_kRC` (`kiy7`–`kiy11`): `ELY`'de kol ağzı yeri vardır, eller oradan çıkar; `_o` parçası yakanın önüdür ve boynun üstüne çizilir.
   Şapkalar `shRC` (`bas3`), kadın saçları `h_kRC` (`sac3`); `_a` parçası başın arkasına çizilir. Yeni 4×4 resim paketini kesen betikler `kaynak/gorsel/` içindedir (çalışma klasörü `/tmp/up`).
 - Sonradan gelen yüzler `oyun_34`'te yalnız `EK`/`EKR`/`EKK`/`HAY` listelerine eklenir; tanınan kişilerin yüzü `S.yuz35`'te kayıtlıdır, değişmez.
+
+## Karşılaşmalar, küçük oyunlar, uzun hikâyeler (Ömer, 24 Aralık)
+- **Haber önce gelir:** şehir ve yol olayları birden açılmaz; altta kart çıkar (`#dv67`, "Yanına git / Şimdi değil", yolda "Yaklaş / Yoluna devam et"). Yanına kendi gelenler `GELEN` listesindedir (`js/oyun_67_zincir.js`). Reddedilen karşılaşma 40 gün sonra yine çıkabilir, hikâye 3 gün sonra yeniden haber verir.
+- **Konuşma görünüşü** `js/oyun_68_tamekran.js`: yüz yüze her konuşmada kişi ekranı doldurur (`.boy68`), altta yalnız son sözler ve cevaplar. Mesaj balonu yapma. Mektup kâğıdı ayrıdır. Harita kipinde `#app` altındaki sahneler gizlenir; `.tam68` bunun dışındadır.
+- **Küçük oyunlar** `oyun_64_minik_ek.js` (testi atışı, taş sektirme, huysuz at, üç fincan, davul, halat; çerçeve oyun_61). Zorluk: `node kaynak/test/minik_denge.js`.
+- **Karşılaşmalar** `oyun_65_rastla.js`: aynı oyunun değişik hikâyeleri ve sohbetler. Her hayatta bir kısmı vardır (`S.rs65.t` tohumu), sıklık olağandır; amaç hepsinin bir hayatta görülmemesi. Kamp sohbetleri de burada.
+- **Dama** `oyun_66_dama.js`: `__dama66.ac({ad,zor:1-3,yuz,bitti})`, Türk daması kuralı.
+- **Uzun hikâyeler** `oyun_67_zincir.js` `ZN`: hancının kızı (dama, kaçma, baskın, bayılıp handa uyanma, arama, barışma; kadın oyuncuda hancının oğlu), yarım harita, kefil. Yeni hikâye aynı düğüm biçimiyle eklenir, aynı anda en çok iki hikâye sürer. Gönül hikâyesi `resit()` ister. Bayılınca en yakın hana düşmek Ömer'in isteğidir; başka olaylar oyuncuyu taşımaz.
+- Test: `python3 kaynak/test/hikaye.py [en boy]`.
