@@ -266,7 +266,7 @@ function varisKart(){if(S.ekran!=='oyun'||S.gun<1||S.hikayeKart||S.aktif||S.sohb
  try{const Z=S.zincir;if(Z&&window.__z149&&Z.adim<window.__z149.ZINCIR.length)return;}catch(e){}
  const c=S.sehir,R=rulerOf(c);if(!R)return;const H=HY();const kz=c+':'+R.id;if(H.gor[kz])return;H.gor[kz]=S.gun;
  const yil=Math.floor(Y());
- S.hikayeKart={tanit:1,ikon:'👑',baslik:`${CITIES[c].ad}: ${R.unvan} ${R.ad}`,maddeler:[esc(R.bio),`Lord salonundan huzura çıkabilirsin (gerekli nam: ${NAM[R.nam].ad}).`,'Hükümdara armağan sunmak, divanı dinlemek ve himaye istemek ilişkiyi ve namını yükseltir.'],dugme:'Anladım'};}
+ S.hikayeKart={tanit:1,ikon:'👑',baslik:`${CITIES[c].ad}: ${R.unvan} ${R.ad}`,maddeler:[esc(R.bio),`Lordun salonunda onunla konuşabilirsin. Namın “${NAM[R.nam].ad}” değilse kapıdaki kâtip sana bir iş verir, bitirince kapı açılır.`,'Sohbet, siyaset, hizmet ve himaye hepsi aynı konuşmanın içinde.'],dugme:'Anladım'};}
 
 /* ---------- 2) Konuya göre tarih alıntıları ---------- */
 /* [kültürler|null, y0, metin] */

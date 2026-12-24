@@ -422,7 +422,7 @@ function kart(ic){let o=document.getElementById('yl199');if(!o){o=document.creat
 function kartKapat(){const o=document.getElementById('yl199');if(o)o.remove();}
 function girisKart(){const y=Y(),T=YOL[y.k],A=adimObj();let kk='';try{const K=(window.KOKEN||[]).find(x=>x.k===S.koken);if(K)kk=K.ik+' '+K.ad;}catch(e){}
  kart(`<div class="yl-res yl-${y.k}"><span>${T.ik}</span></div><small>${kk?esc2(kk)+' · ':''}Senin yolun</small><b>${T.ik} ${T.ad}</b><p>${esc2(T.giris)}</p>
- <div class="yl-ilk">İlk görev: <b>${esc2(A.m)}</b><em>${esc2(A.ip)}</em></div><p class="yl-not">Tanınan olana kadar görevler seni yönlendirir. Üstteki şeride dokunursan seni görevin yerine götürür. Yolu karakter sekmesinden değiştirebilirsin.</p>
+ <div class="yl-ilk">İlk görev: <b>${esc2(A.m)}</b><em>${esc2(A.ip)}</em></div><p class="yl-not">Oyunu öğrenene kadar bir iki küçük iş. Sonrası senin.</p>
  <div class="yl-b"><button data-yl="git">${T.ik} Yola koyul</button></div>`);}
 function tamamKart(){const y=Y(),T=YOL[y.k],s=y.son,A=adimObj();
  kart(`<div class="yl-res yl-${y.k} ok"><span>✔</span></div><small>${T.ik} ${T.ad} · görev ${s.i+1}/${T.A.length}</small><b>Görev tamam</b><p>${esc2(s.m)}</p>
@@ -709,7 +709,7 @@ function gorevler(){const L=[];
  try{const R=REHBER.find(r=>(S.rehber||{})[r.id]==null);if(R)L.push({ik:'📌',b:'Rehber',m:R.m,ip:R.ip});}catch(e){}
  try{const I=S.intikam;if(I&&!I.bitti)L.push({ik:'🗡',b:'İntikam',m:CETE.ad+' çetesini bul',ip:'Hancılara intikamı sor; izi sür.'});}catch(e){}
  try{const H=S.ruyaGoruldu?hikayeHedef():null;if(H)L.push({ik:'🌙',b:'Rüya · hikâye',m:H.hedef});}catch(e){}
- try{(S.gorevler||[]).forEach(g=>{const kal=g.son-S.gun;L.push({ik:'📜',b:`İş · ${kal} gün`,m:(g.metin||'').replace(/<[^>]+>/g,''),ip:g.veren?('Veren: '+g.veren+(g.sehir&&CITIES[g.sehir]?' · '+CITIES[g.sehir].ad:'')):''  ,btn:(g.sehir&&CITIES[g.sehir])?`<button class="chip" data-sd203="sehirgit" data-c="${g.sehir}">🗺 Haritada</button>`:''});});}catch(e){}
+ try{(S.gorevler||[]).forEach(g=>{const kal=g.son-S.gun;L.push({ik:'📜',b:`İş · ${kal} gün`,m:(g.metin||'').replace(/<[^>]+>/g,''),ip:g.veren?('Veren: '+g.veren+(g.sehir&&CITIES[g.sehir]?' · '+CITIES[g.sehir].ad:'')):''  ,btn:(g.sehir&&CITIES[g.sehir])?`<button class="chip" data-sd203="sehirgit" data-c="${g.tur==='mektup'?g.hedef:g.sehir}">🗺 Haritada</button>`:''});});}catch(e){}
  try{(window.__kanca204?window.__kanca204():[]).forEach(x=>L.push(x));}catch(e){}
  try{(window.__ipucu206?window.__ipucu206():[]).forEach(x=>L.push(x));}catch(e){}
  try{(window.__sir210?window.__sir210():[]).forEach(x=>L.push(x));}catch(e){}

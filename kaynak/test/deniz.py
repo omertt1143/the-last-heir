@@ -16,7 +16,7 @@ with sync_playwright() as p:
     b=p.chromium.launch(args=['--use-gl=swiftshader','--enable-webgl','--ignore-gpu-blocklist','--enable-unsafe-swiftshader']);c=b.new_context(viewport={'width':W,'height':H},has_touch=True,service_workers='block');pg=c.new_page()
     pg.on('pageerror',lambda e:hata.append(str(e)[:300]));pg.on('console',lambda m:hata.append(m.text[:300]) if m.type=='error' else None);pg.on('response',lambda r:hata.append(f'{r.status} {r.url}') if r.status>399 else None)
     U=f'http://127.0.0.1:{sv.server_port}/index.html';pg.goto(U);pg.wait_for_timeout(2500);pg.evaluate(BAS,{})
-    hazir="()=>{S.hikayeKart=null;S.parsomen=false;S.ruya=null;S.ogretici=null;S.enc=null;S.rp229serbest=1;S.yol199=null;document.querySelectorAll('#yl199').forEach(e=>e.remove());if(S.zincir)S.zincir.adim=99;S.para=5000;S.sehir='istanbul';S.panel=null;UI.sekme='harita';S.mod='dunya';UI.sm36='istanbul';render();}"
+    hazir="()=>{S.dnz=S.dnz||{l:{L:[{id:1,tip:'kalyata',kul:'osm',ad:'Ejder',sev:{},f:1,gov:.7,mur:85}],akce:0,sehir:'istanbul',no:1},h:null,yolda:0,og:1};S.hikayeKart=null;S.parsomen=false;S.ruya=null;S.ogretici=null;S.enc=null;S.rp229serbest=1;S.yol199=null;document.querySelectorAll('#yl199').forEach(e=>e.remove());if(S.zincir)S.zincir.adim=99;S.para=5000;S.sehir='istanbul';S.panel=null;UI.sekme='harita';S.mod='dunya';UI.sm36='istanbul';render();}"
     for _ in range(4):
         g=pg.get_by_text('Geç',exact=False).first
         if pg.evaluate("S.ekran")!='oyun' or g.count():
@@ -36,12 +36,12 @@ with sync_playwright() as p:
     pg.evaluate("()=>{S.sehir='bursa';UI.sm36='bursa';render();}");ol('iç şehirde yok',pg.locator('[data-sm36=deniz]').count()==0);pg.evaluate(hazir)
     pg.wait_for_timeout(300);anladim();pg.click('[data-sm36=deniz]');pg.wait_for_selector('#dnz60 .dnzp',state='detached',timeout=30000);pg.wait_for_timeout(1500);cek()
     f=lambda:[x for x in pg.frames if '/deniz/' in x.url][0]
-    ol('akçe ana oyundan',f().evaluate("__dn.LM.akce")==pg.evaluate("S.para"),pg.evaluate("S.para"));ol('yeni oyuncu tek kalyata',f().evaluate("__dn.LM.L.length")==1)
+    ol('akçe ana oyundan',f().evaluate("__dn.LM.akce")==pg.evaluate("S.para"),pg.evaluate("S.para"));ol('filo kayıttan geldi',f().evaluate("__dn.LM.L.length")==1)
     f().click('[data-is=gelis]');f().locator('[data-is=yap]:not([disabled])').first.click();pg.wait_for_timeout(200);ol('harcama oyuna işledi',pg.evaluate("S.para")<5000,pg.evaluate("S.para"));f().click('[data-is=geri]')
     f().click('[data-is=harita]');pg.wait_for_timeout(1200);g0=pg.evaluate("S.gun");f().evaluate("window.__elle=1;__dn.D.ben.dokunma=999;__dn.D.L.forEach(f=>f.dinlen=999);__dn.D.limana('izmir')");f().evaluate("for(let i=0;i<150;i++)__dn.kareCiz(1/30)");cek()
     pg.evaluate("kaydet()");pg.reload();pg.wait_for_timeout(2500);dev=pg.locator('[data-a=devam]');
     if dev.count():dev.first.click()
-    pg.wait_for_timeout(5000);ol('yenileyince denizde açıldı',pg.evaluate("window.__dnz.acik()") and f().evaluate("__dn.faz")=='harita')
+    pg.wait_for_timeout(5000);cek();ol('yenileyince denizde açıldı',pg.evaluate("window.__dnz.acik()") and f().evaluate("__dn.faz")=='harita')
     f().evaluate("window.__elle=1;__dn.D.ben.dokunma=999;__dn.D.limana('izmir');for(let i=0;i<1500&&__dn.faz==='harita';i++){__dn.D.ben.dokunma=99;__dn.kareCiz(1/30)}");pg.wait_for_timeout(500);cek()
     ol("İzmir'e vardı",pg.evaluate("S.sehir")=='izmir' and f().evaluate("__dn.faz")=='menu');ol('günler geçti',pg.evaluate("S.gun")>g0,f'{g0} → {pg.evaluate("S.gun")}')
     f().click('[data-is=harita]');pg.wait_for_timeout(600);nm=pg.evaluate("[S.itibar,S.beceri.denizcilik||0,S.para]");f().evaluate("__dn.karsila(__dn.D.L.find(f=>f.tur==='kor'),1)");pg.wait_for_timeout(300);cek();f().click('[data-is=hsavas]');pg.wait_for_timeout(800);f().evaluate("for(let i=0;i<20;i++)__dn.kareCiz(1/30)");cek()

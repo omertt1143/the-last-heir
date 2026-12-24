@@ -34,8 +34,8 @@ function adim(){const a=S&&S.aktif;if(!a||a.durdu){clearInterval(TICK);return;}
  let gunGecti=false;
  while(Math.floor(a.p*a.gun+1e-9)>a.gecen&&a.gecen<a.gun){a.gecen++;gunIsle();gunGecti=true;}
  const dur=()=>{a.durdu=true;clearInterval(TICK);UI.sekme='harita';kaydet();render();window.scrollTo(0,0);};
- if(a.tur==='yol'&&!a.encBakildi&&a.p>=a.encAt){a.encBakildi=true;if(karsilasma()){dur();return;}}
- if(a.tur==='yol'&&a.duraklar&&(a.durakI||0)<a.duraklar.length&&a.p>=a.duraklar[a.durakI||0]){a.durakI=(a.durakI||0)+1;S.mola=molaKur(a);dur();return;}
+ if(a.tur==='yol'&&(window.__yt78?window.__yt78.yol(a):!a.encBakildi&&a.p>=a.encAt)){a.encBakildi=true;if(karsilasma()){dur();return;}}
+ if(a.tur==='yol'&&a.duraklar&&(a.durakI||0)<a.duraklar.length&&a.p>=a.duraklar[a.durakI||0]){a.durakI=(a.durakI||0)+1;if(!window.__yt78||window.__yt78.mola(a)){S.mola=molaKur(a);dur();return;}}
  if(a.tur==='yol'&&a.yer&&a.p>=1&&!a.yerVardi){a.yerVardi=true;S.yerOlay={id:a.yer,cevap:null};dur();return;}
  if(a.p>=1){clearInterval(TICK);bitir();return;}
  const b=$('#sbar');if(b)b.style.width=Math.round(a.p*100)+'%';
@@ -840,7 +840,7 @@ function hikayeKontrol(){if(!S||!S.intikam||!S.intikam.bitti)return;S.hikaye=S.h
   S.hikayeKart={baslik:H.son?'Rüya gerçek oldu':'Rüya',satir:(N?N.kart:H.kart),odul:`Ödül: ${H.odul.para} akçe, itibar +${H.odul.itibar}.`,dugme:H.son?'Hükmetmeye devam et':'Uyan',son:!!H.son};}}
 function hikayeKartHTML(){const K=S.hikayeKart;const yasli=portre({tip:'tuccar',kul:S.civ?S.civ.k:'osm',seed:'yasli-bilge',yas:82,ruh:'notr',konusuyor:true,uid:'hk'});
  const satir=K.satir.map((t,i)=>{const sen=/^—|^Sen:/.test(t);return `<div class="hksatir ${sen?'sen':''}" style="animation-delay:${(0.3+i*1.4).toFixed(1)}s"><p>${t}</p></div>`;}).join('');
- return `<div class="win ruya"><h3>❖ ${K.baslik}</h3><div class="hksohbet"><div class="hkpor">${yasli}<div class="dad">Yaşlı bilge<small>rüyalarda gelen</small></div></div><div class="hkbalonlar">${satir}</div></div><div class="tx">${K.odul?`<p class="note">${K.odul}</p>`:''}${hikayeHedef()?`<p class="note">🎯 Yeni hedef: ${hikayeHedef().hedef}</p>`:''}</div><div class="chips"><button class="go" data-a="hikayeKapat">${K.dugme}</button></div></div>`;}
+ return `<div class="win ruya"><h3>❖ ${K.baslik}</h3><div class="hksohbet"><div class="hkpor">${yasli}<div class="dad">Yaşlı bilge<small>rüyalarda gelen</small></div></div><div class="hkbalonlar">${satir}</div></div><div class="tx">${K.odul?`<p class="note">${K.odul}</p>`:''}</div><div class="chips"><button class="go" data-a="hikayeKapat">${K.dugme}</button></div></div>`;}
 /* ---------- 6. rehber: ilk adımlar ve “ne nerede” ---------- */
 const REHBER=[
  {id:'sat',m:'Pazarda bir mal sat',ip:'Şehir › Pazar › bir mala dokun › Sat.',k:()=>(S.say&&S.say.sat)>0,o:{para:40}},
@@ -852,15 +852,14 @@ const REHBER=[
  {id:'nam',m:'Nam: Tanınan ol (itibar 100)',ip:'Savaşlar, görevler, arena ve tarihî kişilerle tanışmak itibar verir.',k:()=>nam()>=1,o:{para:100}},
  {id:'gelir',m:'Bir kervan kur ya da atölye aç',ip:'Tüccar › 🐪 Kervanlar ya da Atölye / dükkân.',k:()=>(S.kervanlar||[]).length>0||S.atolyeler.length>0,o:{para:150}},
  {id:'hizmet',m:'Bir lordun hizmetine gir',ip:'Lordun salonu › Lordun hizmeti (paralı askerlik, tımar, vasallık).',k:()=>!!S.hizmet,o:{para:100,itibar:30}}];
-function rehberKontrol(){if(!S||S.ekran!=='oyun')return;S.rehber=S.rehber||{};REHBER.forEach(R=>{if(S.rehber[R.id]==null&&R.k()){S.rehber[R.id]=S.gun;S.para+=R.o.para||0;if(R.o.itibar)itibarEkle(R.o.itibar);toast(`📌 Rehber: “${R.m}” tamam! +${R.o.para} akçe`);}});}
-function aktifHedef(){const R=REHBER.find(r=>(S.rehber||{})[r.id]==null);const I=S.intikam;
+function rehberKontrol(){return;/* rehber görevleri kaldırıldı (Ömer, 25 Aralık) */if(!S||S.ekran!=='oyun')return;S.rehber=S.rehber||{};REHBER.forEach(R=>{if(S.rehber[R.id]==null&&R.k()){S.rehber[R.id]=S.gun;S.para+=R.o.para||0;if(R.o.itibar)itibarEkle(R.o.itibar);toast(`📌 Rehber: “${R.m}” tamam! +${R.o.para} akçe`);}});}
+function aktifHedef(){const R=null;const I=S.intikam;
  if(R&&Object.keys(S.rehber||{}).length<5)return {i:'📌',m:R.m,ip:R.ip};
  if(I&&!I.bitti)return {i:'🗡',m:'İntikam: '+CETE.ad+' çetesini bul',ip:'Hancılara “intikam”ı sor; izi sür.'};
- const H=hikayeHedef();if(H)return {i:'🎯',m:H.hedef};if(R)return {i:'📌',m:R.m,ip:R.ip};return null;}
+ return null;}
 function hedefSeritHTML(){const H=aktifHedef();return H?`<div class="hedefserit" data-a="sekme" data-v="defter">${H.i} <b>${H.m}</b>${H.ip?`<small>${H.ip}</small>`:''}</div>`:'';}
 function rehberHTML(){S.rehber=S.rehber||{};const H=hikayeHedef();
- return `<h4>📌 Rehber · ilk adımlar (${Object.keys(S.rehber).length}/${REHBER.length})</h4><div class="rehber">${REHBER.map(R=>`<p class="${S.rehber[R.id]!=null?'ok':''}">${S.rehber[R.id]!=null?'✅':'⬜'} ${R.m} <span class="note">· ${R.ip} · ödül ${R.o.para} akçe</span></p>`).join('')}</div>
- ${H?`<h4>🎯 Rüyanın yolu</h4><p class="note">${H.hedef}</p>`:''}
+ return `
  <details open><summary>🧭 Ne nerede?</summary><p class="note">• <b>Asker:</b> Şehir › 🏟 Arena › Asker al, köyler (haritada 🌾), başkent köylerinde özel ocaklar (🌟)<br>• <b>Turnuva ve nam:</b> 🏟 Arena › Turnuva (takvim orada)<br>• <b>Haydut çeteleri:</b> haritada S/O/B rozetli 🏴 işaretler (küçük, orta, büyük); dokun, git, saldır<br>• <b>Zırh:</b> Demirci › Zırhçı · <b>Kıyafet:</b> Tüccar › Terzi<br>• <b>Kervan:</b> Tüccar › 🐪 Kervanlar · <b>Atölye:</b> Atölye / dükkân<br>• <b>Yoldaş:</b> Han · <b>Dedikodu, iş, intikam izi:</b> Hancı<br>• <b>Moral ve can:</b> Cami/kilise, hamam/banya, eğlence mekânları<br>• <b>Erzak:</b> Pazar › Kısayol: 10 günlük erzak<br>• <b>Şehir fethi:</b> Dünya haritası › şehir kapısında 🏰 Kuşat (nam Saygın, 50+ asker)<br>• <b>Envanter:</b> alt menü 🎒 · yuvaya dokun, uyan eşya yeşil yanar<br>• <b>Kayıt yedeği:</b> sağ üst ☰ menü</p></details>`;}
 
 /* ---------- 7. yaşlanma, ölüm, veraset ---------- */

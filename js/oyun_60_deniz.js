@@ -33,13 +33,19 @@ var api={
       if(o.dost0&&S.lordIliski)LIM.forEach(function(c){if(CITIES[c]&&sahipOf(c)===o.kul)S.lordIliski[c]=kls((S.lordIliski[c]||0)-(o.tur==='bey'?10:6),0,100);});
       if(o.s==='zafer')gunlukYaz(o.kul==='kor'?'Denizde bir korsan filosunu yendin.':(KUL_AD[o.kul]||'Yabancı')+(o.tur==='yuk'?' tüccarını denizde soydun.':' filosunu denizde yendin.'));}
     catch(e){if(window.console)console.error('deniz savas',e);}},
+  /* ana haritanın karası: parseller, şehirler, bölge adları; deniz haritası bunları aynı renklerle çizer */
+  kara:function(){var o={P:[],S:[],I:{},Y:null},rk=function(k){return k==='oyuncu'?'#f2c75c':(KUL_RENK[k]||'#dddddd');},G=null;try{G=window.__gl29api.G;}catch(e){}
+    try{var g=parselGeo();Object.keys(g).forEach(function(c){var p=g[c];if(p&&p.length>2&&CITIES[c])o.P.push({c:rk(sahipOf(c)),k:sahipOf(c),n:p.map(function(e){return [e[0][0],e[0][1],e[1]===-1?null:e[1]!=null&&CITIES[e[1]]&&sahipOf(e[1])!==sahipOf(c)?1:0];})});});}catch(e){}
+    try{Object.keys(CITIES).forEach(function(c){var k=sahipOf(c),b=(CITY_EK[c]&&CITY_EK[c].b>=3)?1:0,i=k+b;o.S.push({id:c,ad:CITIES[c].ad,x:CITIES[c].x,y:CITIES[c].y,b:b,r:rk(k),i:i});if(o.I[i]==null)o.I[i]=G&&G.ikon?G.ikon(k,b):'';});}catch(e){}
+    try{o.Y=G&&G.yazilar?G.yazilar():null;}catch(e){}return JSON.parse(JSON.stringify(o));},
+  ogrendi:function(v){var d=st();if(v)d.og=1;return !!d.og;},
   hazir:function(){HATA=0;clearTimeout(BEK);if(KUTU){var p=KUTU.querySelector('.dnzp');if(p)p.remove();}},
   kapat:function(){clearTimeout(BEK);var k=KUTU;KUTU=null;if(k)k.remove();document.body.classList.remove('dnzv');if(!S)return;
     if(S.dnz)S.dnz.yolda=0;S.aktif=null;S.panel=null;S.mod='dunya';UI.sekme='harita';UI.sm36=S.sehir;UI.sm36don=0;try{kaydet();}catch(e){}render();}
 };
 function ac(){if(KUTU)return;st();S.hedef=S.hedefYer=null;UI.sm36=null;UI.sm36don=0;S.panel=null;S.mod='sehir';
   /* çerçeve sayfanın dışında durur: render() ona dokunmaz */
-  var o=document.createElement('div');o.id='dnz60';o.innerHTML='<div class="dnzp"><b>Denize açılıyor…</b><button type="button" hidden>Vazgeç</button></div>';
+  var o=document.createElement('div');o.id='dnz60';o.innerHTML='<div class="dnzp"><b>Limana iniliyor…</b><button type="button" hidden>Vazgeç</button></div>';
   var f=document.createElement('iframe');f.title='Deniz haritası';f.setAttribute('allow','autoplay');
   f.addEventListener('load',function(){try{var c=getComputedStyle(o),r=f.contentDocument.documentElement.style;r.setProperty('--ust',c.paddingTop);r.setProperty('--alt',c.paddingBottom);}catch(e){}});
   f.src='deniz/index.html';o.insertBefore(f,o.firstChild);document.body.appendChild(o);document.body.classList.add('dnzv');KUTU=o;

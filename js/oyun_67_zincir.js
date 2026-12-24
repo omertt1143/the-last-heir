@@ -190,7 +190,7 @@ function olayYap(ad,nk){var Z=ZN[ad],n=Z.d[nk],id='zn_'+ad+'_'+nk,yol=n.yer==='y
    sec:function(k,o){var v=D()[ad].v,x=n.a[k],e=x&&x[3];if(!x)return {anlat:'',soz:'(Sustu.)'};
      if(e&&e.dama){var son=function(z){S.olay161=o;var r=E.sec(z?e.dama[1]:e.dama[2],o);r._chg=[];S.olay161=null;S.konusma={fon:o.fon,yol:o.yol,anlat:r.anlat,soz:r.soz,chg:[],ad:o.ad,kim:o.kim,p:Object.assign({},o.p,{ruh:z?'mutlu':'notr'})};kaydet();render();};
        if(!DOM||!window.__dama66){return E.sec(R()<.5?e.dama[1]:e.dama[2],o);}var yz='';try{yz=portre(Object.assign({},o.p,{uid:'dm'}));}catch(x2){}window.__dama66.ac({ad:o.ad,zor:e.dama[0],yuz:yz,bitti:son});return {devam:{anlat:o.anlat,soz:o.soz,sec:o.sec}};}
-     if(e&&e.oyun){if(!DOM||!window.__mk61)return E.sec(R()<.5?e.oyun[1]:e.oyun[2],o);window.__mk61.ac(e.oyun[0],o,function(z){var r=E.sec(z?e.oyun[1]:e.oyun[2],o),yol=o.yol;S.olay161=null;S.konusma={fon:o.fon,yol:o.yol,anlat:r.anlat,soz:r.soz,chg:[],ad:o.ad,kim:o.kim,p:o.p};if(yol&&S.aktif)S.aktif.durdu=true;kaydet();render();});return {devam:{anlat:o.anlat,soz:o.soz,sec:o.sec}};}
+     if(e&&e.oyun){if(!DOM||!window.__mk61)return E.sec(R()<.5?e.oyun[1]:e.oyun[2],o);window.__mk61.ac(e.oyun[0],o,function(z){var r=E.sec(z?e.oyun[1]:e.oyun[2],o),yol=o.yol;if(r.devam){S.olay161=Object.assign(o,{anlat:r.devam.anlat,soz:r.devam.soz,sec:r.devam.sec});kaydet();render();return;}S.olay161=null;S.konusma={fon:o.fon,yol:o.yol,anlat:r.anlat,soz:r.soz,chg:[],ad:o.ad,kim:o.kim,p:o.p};if(yol&&S.aktif)S.aktif.durdu=true;kaydet();render();});return {devam:{anlat:o.anlat,soz:o.soz,sec:o.sec}};}
      if(e&&e.kavga){var K=e.kavga;return {kavga:{ad:V(K.ad,v),hasar:K.hasar,can:K.can,ek:K.ek,sonra:'zn67',v:{zn:ad,nk:nk,w:K.w,l:K.l,o:{fon:o.fon,yol:o.yol,ad:o.ad,kim:o.kim,p:o.p}}}};}
      etki(E,o,e);var r={anlat:V(x[0],v),soz:V(x[1],v)};if(x[2]&&x[2].length)return {devam:{anlat:r.anlat,soz:r.soz,sec:dug(x[2],v)}};return r;}};
   (yol?O.YOL:O.OLAY).push(E);n.E=E;n.id=id;}
@@ -203,7 +203,7 @@ var sonP=null;
 function sehirTetik(){var pn=S.panel||null,an=pn+'|'+S.sehir;if(an===sonP)return false;if(!pn){sonP=an;return false;}if(!bosMu())return false;sonP=an;var L=Object.keys(ZN);
   for(var i=0;i<L.length;i++)if(uygun(L[i],false)){var n=ZN[L[i]].d[D()[L[i]].d];cagir(n.E,false,{dogrudan:n.dogrudan,davet:V(n.davet,D()[L[i]].v)});return true;}
   /* yeni hikâye: aynı anda en çok üç yan hikâye sürer (ana hikâye ve yoldaş sırları, ana:1, sayılmaz) */
-  var sur=L.filter(function(a){return D()[a]&&!ZN[a].ana&&D()[a].d!=='son'&&S.gun-D()[a].g<200;}).length;if(sur>=3||S.gun-(D()._son||-99)<12||S.gun-((S.ol161||{}).gun||-99)<4||R()>.2)return false;
+  var sur=L.filter(function(a){return D()[a]&&!ZN[a].ana&&D()[a].d!=='son'&&S.gun-D()[a].g<200;}).length;if(sur>=3||window.__yt78&&!window.__yt78.izin(3)||S.gun-(D()._son||-99)<12||S.gun-((S.ol161||{}).gun||-99)<4||R()>.2)return false;
   var A=L.filter(function(a){var Z=ZN[a],b=Z.d[Z.bas];return !D()[a]&&b.yer===pn&&Z.sart();});if(!A.length)return false;var a=sec1(A);D()._son=S.gun;var z=basla(a),m=ZN[a].d[z.d];cagir(m.E,false,{davet:V(m.davet,z.v)});return true;}
 {var _r2=render;render=function(){var x=_r2.apply(this,arguments);try{if(S&&S.ekran==='oyun'&&!NODE&&sehirTetik()){kaydet();return _r2.apply(this,arguments);}}catch(e){if(window.console)console.error('zn67',e);}return x;};}
 {var _ks=karsilasma;karsilasma=function(){try{if(!NODE&&S.aktif&&S.aktif.tur==='yol'&&!S.aktif.deniz&&!ogr()){var a=Object.keys(ZN).find(function(k){return uygun(k,true);});
@@ -211,6 +211,6 @@ function sehirTetik(){var pn=S.panel||null,an=pn+'|'+S.sehir;if(an===sonP)return
 /* hedef şeridi: süren hikâyenin nerede beklediği */
 var IPU={hanci:{iki:['{ev} hanına uğra','{ad} seni bekliyor olabilir.'],baba:['{ev} hanına uğra','Hancının gözü üstünde.'],kacis:['{ev} hanına uğra','Hikâye bitmedi.'],rovans:['{ev} hanında rövanş','Hancı hep sağdan açar, solu unutur.'],ara:['{ev} hanına dön, {ad} nerede?','Onu babası aldırdı.'],hala:['{hala} {ad} seni bekliyor','Halasının evi hanın karşısında.']},harita:{kiz:['{s2} arenada {r} adlı kılıç ustasını bul','Haritanın öteki yarısı onda.'],magara:['{r} ile yola çık','Haritanın sonu yolda.']},kefil:{bul:['{s2} handa {ad} adlı kaçağı ara','Kefil olmuştun.']}};
 {var _ah=aktifHedef;aktifHedef=function(){try{var L=Object.keys(IPU);for(var i=0;i<L.length;i++){var z=D()[L[i]],p=z&&z.d!=='son'&&IPU[L[i]][z.d];if(p&&S.gun-z.g>=(ZN[L[i]].d[z.d].bek||0)&&!(ZN[L[i]].d[z.d].kos&&!ZN[L[i]].d[z.d].kos(z.v)))return {i:'📖',m:V(p[0],z.v),ip:V(p[1],z.v)};}}catch(e){}return _ah.apply(this,arguments);};}
-window.__zn67={komsu:komsu,ekle:function(a,Z){ZN[a]=Z;if(Z.ipucu)IPU[a]=Z.ipucu;kurZ(a);},ZN:ZN,D:D,cagir:cagir,git:dvBitir,basla:basla,uygun:uygun,V:V};
+window.__zn67={IPU:IPU,yeri:yeri,komsu:komsu,ekle:function(a,Z){ZN[a]=Z;if(Z.ipucu)IPU[a]=Z.ipucu;kurZ(a);},ZN:ZN,D:D,cagir:cagir,git:dvBitir,basla:basla,uygun:uygun,V:V};
 O.cagir=cagir;
 })();

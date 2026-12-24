@@ -28,7 +28,7 @@ def basla(kls,W=414,H=736):
             for _ in range(4):
                 try:pg.get_by_text('Geç',exact=False).first.click(timeout=1000)
                 except Exception:pass
-        def kur(**o):pg.evaluate("(K)=>{"+KART+"const o=K[1];eval(K[0])(o);S.gd71=null;S.prn=null;S.yd72=null;S.zn67={};"+"}",[KUR,o]);pg.evaluate('render()');pg.wait_for_timeout(300)
+        def kur(**o):pg.evaluate("(K)=>{"+KART+"const o=K[1];eval(K[0])(o);S.gd71=null;S.prn=null;S.yd72=null;S.zn67={};if(window.__yt78)__yt78.kapali=1;"+"}",[KUR,o]);pg.evaluate('render()');pg.wait_for_timeout(300)
         def sig(sec='.tam68 .sfic button,.tam68 p,.tam68 .dust'):return pg.evaluate("(s)=>{const o=[];document.querySelectorAll(s).forEach(e=>{const r=e.getBoundingClientRect();if(r.width&&(r.bottom>innerHeight+1||r.top<-1||r.right>innerWidth+1||r.left<-1))o.push(Math.round(r.top)+'-'+Math.round(r.bottom)+' '+e.textContent.slice(0,40));});return o;}",sec)
         t.ol,t.kur,t.sig,t.yukle,t.sh=ol,kur,sig,yukle,lambda a:pg.screenshot(path=f'{kls}/{a}.png')
         yukle()

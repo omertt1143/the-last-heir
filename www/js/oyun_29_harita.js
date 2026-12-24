@@ -733,6 +733,9 @@ function kur(){
   var API={app:app,cam:cam,oyuncu:oyuncu,sehirler:sehirler,birimler:birimler,yerS:yerS,kamplar:kamplar,boyut:boyut,senk:senk,ilkKonum:ilkKonum,zoomDugme:zoomDugme,orta:orta,
     baslat:function(){app.start();},durdur:function(){app.stop();},sahip:function(){sahipSenk(true);},planRota:planRota,dokun:dokun,
     yolDurum:function(){return{p:oyuncu.T?oyuncu.T.d/oyuncu.T.rota.L:null,gemi:oyuncu.gemi,gecis:!!oyuncu.gecis,x:oyuncu.x,y:oyuncu.y};}};
+  /* deniz haritası aynı şehir resimlerini ve bölge adlarını kullanır (oyun_60) */
+  var ikT={};API.ikon=function(kod,big){var k=krKod(kod)+(big?'B':'S');if(ikT[k])return ikT[k];try{var e=app.renderer.extract||app.renderer.plugins.extract,s=new P.Sprite(sehirT(krKod(kod),big));ikT[k]=e.canvas(s).toDataURL();}catch(x){ikT[k]='';}return ikT[k];};
+  API.yazilar=function(){return bolgeKat.children.map(function(t){return [t.text,t.x,t.y,t.scale.x*48,t.rotation,t.style.letterSpacing>3?1:0];});};
   sahipSenk(true);sezCiz();yerSenk();hayduSenk();birimSenk();olcekle();
   return API;
 }
