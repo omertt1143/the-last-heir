@@ -422,10 +422,8 @@ try{document.fonts&&document.fonts.ready&&document.fonts.ready.then(()=>{window.
  const _r=render;render=function(){if(S&&S.beceri&&S.beceri.iase==null)S.beceri.iase=0;if(S&&S.beceri){if(S.beceri.muhendis==null)S.beceri.muhendis=0;if(S.beceri.hekimlik==null)S.beceri.hekimlik=0;}const r=_r.apply(this,arguments);try{const tb=window.__hafif?null:document.getElementById('topbar');if(tb){const im=innerWidth+'|'+(document.body?document.body.className:'')+'|'+(tb.textContent||'').replace(/\d/g,'0');if(im!==window.__tbIm){const h=tb.offsetHeight;if(h){document.documentElement.style.setProperty('--tbh',(h-1)+'px');window.__tbIm=im;}}}}catch(e){}try{window.tileDonustur&&window.tileDonustur();}catch(e){}return r;};})();
 
 SILAHLAR.sopa={ad:'Tahta kılıç',girdi:{kereste:1},zor:0,gun:1,b:6,s:[10,4,28,40,45]};
-(function(){const _k=karakterHTML;karakterHTML=function(){const h=_k.apply(this,arguments),ko=Math.round(S.korku||0),hu=Math.round(S.husumet||0);
- const bl=`<h4>🩸 Ün ve korku</h4><div class="sk"><span>Korku</span><span class="bar"><i style="width:${ko}%;background:var(--red)"></i></span><b>${ko}</b></div><div class="sk"><span>Husumet</span><span class="bar"><i style="width:${hu}%;background:#a8601c"></i></span><b>${hu}</b></div><p class="note">Korku: askerlerin firarını azaltır, ama kaleler ve halk senden çekinir; idamla artar. Husumet: öldürdüğün adamların dostları intikam peşindedir; yüksekse yollarda pusuya düşersin. İntikamcıları yenersen azalır, zamanla da söner.</p>`;
- return h.replace('<h4>Beceriler (0-1000)</h4>',bl+'<h4>Beceriler (0-1000)</h4>');};
- const _g2=gunIsle;gunIsle=function(){const r=_g2.apply(this,arguments);try{if(S&&S.husumet>0&&S.gun%6===0)S.husumet=Math.max(0,S.husumet-1);}catch(e){}return r;};})();
+/* karakter ekranındaki "Ün ve korku" bölümü kaldırıldı: korku artık Beceriler'de (Ömer, 25 Aralık). Kural S.korku ve S.husumet ile sürer */
+(function(){const _g2=gunIsle;gunIsle=function(){const r=_g2.apply(this,arguments);try{if(S&&S.husumet>0&&S.gun%6===0)S.husumet=Math.max(0,S.husumet-1);}catch(e){}return r;};})();
 /* paneller: uzun yazılı seçenekler küçük simgeli karolara döner */
 (function(){
  const st=document.createElement&&document.head?document.createElement('style'):null;
