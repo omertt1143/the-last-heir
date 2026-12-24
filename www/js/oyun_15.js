@@ -689,7 +689,7 @@ ekle({id:'harac',yer:['arka'],w:3,kur:()=>{const ad=adSec(kul(),'e');return {ad,
  sec:(k,o)=>{const h=Math.min(60,Math.max(5,Math.round(S.para*0.1)));
   if(k==='ode'){S.para-=h;return {anlat:`${h} akçeyi uzattın. Kabadayı sırıttı.`,soz:'Akıllı adamsın. Bu sokakta sana kimse dokunmaz… bu hafta.'};}
   if(k==='kavga')return {kavga:{ad:o.v.ad,hasar:11,can:90,ek:1}};
-  if((S.korku||0)>=30||nam()>=2){korkuEkle(1);return {anlat:'Adını söyleyince kabadayının yüzü bembeyaz oldu.',soz:'Bilemedik ağam, bilemedik… Buyur, yol senin.'};}
+  if((S.korku||0)>=30||nam()>=2||(window.__bcV?window.__bcV('Sert bakış'):0)){korkuEkle(1);return {anlat:'Adını söyleyince kabadayının yüzü bembeyaz oldu.',soz:'Bilemedik ağam, bilemedik… Buyur, yol senin.'};}
   return {devam:{anlat:'Kabadayı kahkahayı bastı.',soz:'Sen kim oluyorsun da bana gözdağı veriyorsun?',sec:[['⚔ Dövüş','kavga'],['💰 Öde','ode']]}};}});
 
 /* ---------- YOL OLAYLARI ---------- */
@@ -699,7 +699,7 @@ YOL.push({id:'kadin',sart:()=>erkekMi()&&!(OL().kadinGun>S.gun-200),w:2,kur:()=>
  sec:(k,o)=>{const ad=o.v.ad;
   if(k==='gec')return {anlat:'Atını sürdün. Arkandan bir süre kadının sesi geldi, sonra kesildi.',soz:'(Yol sessizleşti.)'};
   if(k==='yardim')return {devam:{anlat:'Atını durdurdun. Az sonra tepede üç atlı göründü.',soz:'İşte geliyorlar! Kılıcın varsa şimdi lazım!',sec:[['⚔ Karşılarına çık','kavga'],['🐎 Kadını atına alıp kaç','kac']]}};
-  if(k==='kac'){if(sans(.45,'atlilik',900)){kazan('atlilik',4);return {devam:gece(ad)};}return {kavga:{ad:'Alacaklının adamı',hasar:10,can:85,ek:0,sonra:'kadinGece',v:{ad}}};}
+  if(k==='kac'){if(sans(.45,'binicilik',900)){kazan('binicilik',4);return {devam:gece(ad)};}return {kavga:{ad:'Alacaklının adamı',hasar:10,can:85,ek:0,sonra:'kadinGece',v:{ad}}};}
   if(k==='kavga')return {kavga:{ad:'Alacaklının adamı',hasar:10,can:85,ek:0,sonra:'kadinGece',v:{ad}}};
   if(k==='geceKal'){OL().kadinGun=S.gun;const kd=kisiEkle({ad,cins:'k',tur:'dul',kim:'Yolda kurtardığın kadın',gonul:60});if(R_()<0.6){S.pic161=S.pic161||[];S.pic161.push({kid:kd.id,ad,c:enYakinSehir(),gun:S.gun,dogum:S.gun+270,haber:S.gun+600+Math.floor(R_()*800),cins:R_()<.5?'e':'k',durum:'gebe'});}
    return {anlat:'Mum söndü; gece ikinizindi. Sabah uyandığında yanında kimse yoktu; yastıkta işlemeli bir mendil duruyordu.',soz:'(Mendilin köşesinde iğneyle işlenmiş bir ad var: '+ad+'.)',ad,kim:'Yolda kurtardığın kadın',p:kisiP('kiz','yk'+ad,'mutlu'),chg:[[`💗 ${ad} seni unutmayacak`,true]]};}
@@ -796,7 +796,7 @@ const UQ=()=>S.ulak161=S.ulak161||[];
 window.lordBilgi=lordBilgi; function lordBilgi(c){let R=null;try{R=window.__t152&&window.__t152.rulerOf(c);}catch(e){}if(R)return R;const E=CITY_EK[c]||{};return E.lord?{id:'l_'+c,ad:E.lord,unvan:(E.unvan||'Bey')+' · '+((CITIES[c]||{}).ad||'')}:null;}
 const lordlar=()=>{const K=new Set([...Object.keys(S.kabulGun||{}),...Object.keys(S.lordIliski||{}).filter(c=>S.lordIliski[c]),]);
  return [...K].filter(c=>CITIES[c]).map(c=>{const R=lordBilgi(c);return R?{c,R,il:S.lordIliski[c]||0}:null;}).filter(Boolean).sort((a,b)=>b.il-a.il);};
-const ULT={hurmet:{ad:'✉ Hürmet mektubu',ek:0,il:2,s:'selam ve saygı'},hediye:{ad:'🎁 Armağanla',ek:150,il:6,s:'+150 akçelik armağan'},haber:{ad:'📰 Haber iste',ek:0,il:0,s:'çarşı ve savaş haberi'},hizmet:{ad:'🛡 Hizmet teklif et',ek:0,il:3,s:'kılıcını sun'},tehdit:{ad:'⚠ Gözdağı ver',ek:0,il:-8,s:'korku artar, ilişki düşer'}};
+const ULT={hurmet:{ad:'✉ Hürmet mektubu',ek:0,il:2,s:'selam ve saygı'},hediye:{ad:'🎁 Armağanla',ek:150,il:6,s:'+150 akçelik armağan'},haber:{ad:'📰 Haber iste',ek:0,il:0,s:'çarşı ve savaş haberi'},hizmet:{ad:'🛡 Hizmet teklif et',ek:0,il:3,s:'kılıcını sun'},tehdit:{ad:'⚠ Gözdağı ver',ek:0,get il(){return -8+4*(window.__bcV?window.__bcV('Kara mektup'):0);},s:'korku artar, ilişki düşer'}};
 function ucretL(c){try{return window.__mk159&&typeof ucret==='function'?ucret(c):15+mesafe161(c)*6;}catch(e){return 15+mesafe161(c)*6;}}
 function mesafe161(c){if(!c||c===S.sehir)return 1;try{return Math.max(1,yolBilgi(c).g||3);}catch(e){return 4;}}
 function lordHTML(){const L=lordlar(),dis=S.aktif?'disabled':'';const sec=UI.ulakLord;

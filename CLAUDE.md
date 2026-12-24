@@ -77,6 +77,9 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
   Evlilik ve gönül işleri yalnız 18+: oyuncu 18 yaşında başlar, adaylar ve evlendirilen çocuklar en az 18'dir; bu sınır düşürülmez.
 - Hane olayları `oyun_53_hane.js` (`window.__h53`): eşi orduya alma (yoldaş yeri tutar, `y.es`), çocuğu sancağa (`mulk[c].vali`, `cocuk`) ya da göreve (`c.gor`) gönderme, çocuk bağlılığı (`c.bag`), ev içi hikâyeler (`L` listesi).
   Hikâyeler `oyun_15`'in portreli sahnesinde açılır, sırası `S.hane`'dedir (`bek` bekleyen, `kuy` zincirin devamı). Zar yoktur: sonuç beceriye, eğitime, bağlılığa bakar. Yeni hikâye `L.push({id,ara,sart,ctx,kur,sec})` ile eklenir; `p.duz` yerel ağız süslemesini kapatır.
+- Beceriler `oyun_55_beceri.js`: 18 beceri, 6 özellik, odak ve yetenek ağacı. Karakter → Beceriler düğmesi açar; ekran kendi gölge kökündedir (oyun CSS'i ve `boya` karışmaz). Resimler `kart/beceri/`.
+  Seçimler `S.bc54`'tedir; eski `S.perk171` ilk açılışta oraya taşınır. Ekranı kaplayan seçim kartı kaldırıldı, geri eklenmez; bildirim yalnız Karakter sekmesindeki ve düğmedeki altın sayıdır.
+  Etki yazarken `__bcV(ad)` (yetenek 0–2 kez), `__bcP(beceri)` (25'lik kademe), `__bcM(ad)` (çarpan, `CARP`) kullanılır. Öteki dosyalardaki `window.__bc…` çağrıları bu ağaca bağlıdır. Etki sınaması: `python3 kaynak/test/beceri.py` (hiçbir satır `AYNI` olmamalı).
 - Haritadaki şehir menüsü (Pazar · Asker al · Şehre gir) `oyun_36_sehirmenu.js`; öğretici sürerken çıkmaz, buradan açılan yer kapanınca haritaya dönülür.
 - Haritadaki haydutlar `oyun_29_harita`: çete yürüyen gruptur (`ceteKoy`, sayıya göre 3 boy), kamp çadırlıdır (`kampYap`), haydutlu yolda kurukafalı direk vardır (`pusuKoy`). Yalnız görünüm; kural `S.ceteler`/`YER`'dedir. Çevrimiçi oyunda da aynısı vardır.
 - Yolda gece ve gündüz `oyun_37_gece.js` (kural: kamp / gece yürüyüşü / pusu, `S.aktif` üstünde); karartma ve ışıkları `oyun_29_harita` çizer (`geceCiz`). Öğreticide sorulmaz, kamp kurulur.

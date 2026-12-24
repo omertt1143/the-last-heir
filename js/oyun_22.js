@@ -232,7 +232,7 @@ function kovKontrol(){const a=S.aktif;if(!a||a.tur!=='yol'||a.durdu||S.savas||S.
 try{const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{kovKontrol();}catch(e){}return r;};}catch(e){}
 function kovSec(k){const K=S.kov218;if(!K)return;const a=S.aktif;S.kov218=null;
  if(k==='savas'){try{if(window.__bl207o&&orduSay()>=20)window.__bl207o(K.id);else{savasBaslat({ad:K.ad,sayi:K.sayi});}}catch(e){}S.kovSavas218=1;render();return;}
- if(k==='kac'){const b=(S.beceri&&S.beceri.binicilik)||0;const sans=cl(.35+b/1000*.4+((S.stok&&S.stok.binek)?.1:0)+(orduSay()<K.sayi*.5?.15:0)-(orduSay()>150?.15:0),.1,.9);
+ if(k==='kac'){const b=(S.beceri&&S.beceri.binicilik)||0;const sans=cl(.35+.15*(window.__bcV?window.__bcV('Ordu sayan'):0)+b/1000*.4+((S.stok&&S.stok.binek)?.1:0)+(orduSay()<K.sayi*.5?.15:0)-(orduSay()>150?.15:0),.1,.9);
   if(Math.random()<sans){if(a){a.durdu=false;try{zamanla();}catch(e){}}S.son={metin:`🐎 Atları kamçıladın; ${K.ad} izini kaybetti.`,chg:[]};try{kazan('binicilik',6);}catch(e){}render();return;}
   try{savasBaslat({ad:K.ad,sayi:K.sayi});if(S.savas){S.savas.dmoral=Math.min(100,(S.savas.dmoral||60)+10);S.savas.kayit.push('Kaçamadın; yakalandın!');if(window.__bl207o)S.savas.bl207o={or:K.id};}}catch(e){}S.kovSavas218=1;render();return;}
  if(k==='teslim'){const kayip=Math.round((S.para||0)*.3);S.para-=kayip;try{const O=S.ordu;for(const t in O)O[t]=Math.floor(O[t]*.7);orduSay();}catch(e){}
@@ -617,8 +617,8 @@ try{const _gn=gunNokta;gunNokta=function(){let g=_gn.apply(this,arguments);try{i
 try{const _sbs=savasBaslat;savasBaslat=function(){const r=_sbs.apply(this,arguments);try{if(S.yara224&&S.yara224.tr>=50&&S.asker){S.asker.moral=cl(S.asker.moral-5,0,100);if(S.savas&&S.savas.kayit)S.savas.kayit.push('😰 Eski savaşların sesleri kulağında; elin titriyor.');}}catch(e){}return r;};}catch(e){}
 try{const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{const y=S.yara224;if(y&&y.tr>0){const ev=S.ev2&&S.ev2.c===S.sehir&&!S.aktif;y.tr=cl(y.tr-(ev?3:0.7),0,100);
  if(y.tr>=50&&R()<.08){S.enerji=Math.max(0,(S.enerji??100)-15);try{gunlukYaz('😰 Gece kâbusla uyandın; savaş meydanı gözünün önünden gitmiyor.');}catch(e){}}}}catch(e){}return r;};}catch(e){}
-function tedavi(t){try{kazan('hekimlik',8);}catch(e){}if(R()*100<Math.round(cl(.2+hekim()/1500+(hekimY()?.2:0),.1,.8)*100))return '⚕ Cerrahın elleri titremedi; yara temiz kapandı. Şanslısın.';ekle(t);travma(10);return `Tedavi tutmadı. ${T[t].ik} ${T[t].ad} artık senin bir parçan.`;}
-window.__yr224f={T,ekle,yaraAl,travma,Y,tedavi,OLAY,sansY:()=>Math.round(cl(.2+hekim()/1500+(hekimY()?.2:0),.1,.8)*100)};
+function tedavi(t){try{kazan('hekimlik',8);}catch(e){}if(R()*100<Math.round(cl(.2+.1*(window.__bcV?window.__bcV('Şifalı ot'):0)+hekim()/1500+(hekimY()?.2:0),.1,.8)*100))return '⚕ Cerrahın elleri titremedi; yara temiz kapandı. Şanslısın.';ekle(t);travma(10);return `Tedavi tutmadı. ${T[t].ik} ${T[t].ad} artık senin bir parçan.`;}
+window.__yr224f={T,ekle,yaraAl,travma,Y,tedavi,OLAY,sansY:()=>Math.round(cl(.2+.1*(window.__bcV?window.__bcV('Şifalı ot'):0)+hekim()/1500+(hekimY()?.2:0),.1,.8)*100)};
 /* ---------- karakter ekranında rozetler ---------- */
 try{const _kh=karakterHTML;karakterHTML=function(){let h=_kh.apply(this,arguments);try{const y=S.yara224;if(y&&(y.l.length||y.tr>=25)){
  const r=y.l.map(x=>`<span class="yr2r" data-yr224="${x.t}">${T[x.t].ik} ${T[x.t].ad}</span>`).join('')+(y.tr>=25?`<span class="yr2r" data-yr224="tr">😰 Travma ${Math.round(y.tr)}</span>`:'');
@@ -628,7 +628,7 @@ const css=document.createElement('style');css.textContent=`.yr2s{display:flex;fl
 #yr224{position:fixed;inset:0;z-index:9746;background:rgba(10,3,2,.84);display:flex;align-items:center;justify-content:center;padding:14px}
 #yr224 .k{width:100%;max-width:420px;background:#2a1412;border:1px solid #c0503a;border-radius:14px;padding:14px;color:#f6e2d8;text-align:center}#yr224 h3{margin:0 0 6px;font-size:19px}#yr224 p{font-size:15px;line-height:1.45;margin:6px 0 12px}
 #yr224 .b{display:flex;flex-direction:column;gap:7px}#yr224 .b button{min-height:48px;border-radius:11px;border:1px solid rgba(224,120,96,.5);background:rgba(255,255,255,.06);color:inherit;font:inherit;font-weight:800;font-size:15px}#yr224 .b button small{display:block;font-weight:600;font-size:11px;opacity:.75}`;document.head.appendChild(css);
-const sans=()=>Math.round(cl(.2+hekim()/1500+(hekimY()?.2:0),.1,.8)*100);
+const sans=()=>Math.round(cl(.2+.1*(window.__bcV?window.__bcV('Şifalı ot'):0)+hekim()/1500+(hekimY()?.2:0),.1,.8)*100);
 const mesgul=()=>!!(S.savas||S.duello||S.olum||S.konusma||S.hikayeKart||S.esirSecim||S.kusatma||S.kov218);
 function ov(h){let o=document.getElementById('yr224');if(!h){if(o)o.remove();return;}if(!o){o=document.createElement('div');o.id='yr224';document.body.appendChild(o);}if(o.innerHTML!==h)o.innerHTML=h;}
 const _r=render;render=function(){const x=_r.apply(this,arguments);try{const K=S&&S.yk224;if(K&&S.ekran==='oyun'&&!mesgul()){const t=T[K.t];

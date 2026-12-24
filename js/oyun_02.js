@@ -508,7 +508,7 @@ function gunIsle(){if(S)enerjiYenile(12);akisGun();kervanGun();mulkGun();dunyaGu
   while(S.erzakKesir>=1){const g=YEMEKLER.filter(x=>(S.stok[x]||0)>0).sort((x,y)=>S.stok[y]-S.stok[x])[0];if(g){S.stok[g]--;S.erzakKesir--;}else{ac=true;S.erzakKesir=0;break;}}
   if(ac){if(S.asker.sayi)S.asker.moral=clamp(S.asker.moral-5,0,100);aclikGun();}
   else if(S.asker.sayi){const tavan=moralTavani();if(S.asker.moral<tavan)S.asker.moral=Math.min(tavan,S.asker.moral+moralArtis());}
-  if(S.asker.sayi&&S.asker.moral<25){const kac=Math.max(1,Math.ceil(S.asker.sayi*0.1*(1-Math.min(0.6,(S.korku||0)/150))));askerKayip(kac);gunlukYaz(kac+' asker gece kaçtı (moral düşük); adın lekelendi.');toast(kac+' asker kaçtı');}}
+  if(S.asker.sayi&&S.asker.moral<25){const kac=Math.max(1,Math.ceil(S.asker.sayi*0.1*(1-Math.min(0.6,(S.korku||0)/150))*(window.__bcM?window.__bcM('kacak'):1)));askerKayip(kac);gunlukYaz(kac+' asker gece kaçtı (moral düşük); adın lekelendi.');toast(kac+' asker kaçtı');}}
  gorevSure();cocukGun();tarihGun();
  if(S.hizmet&&S.hizmet.tur==='parali'){S.hizmetKesir+=6+0.8*S.asker.sayi;const o=Math.floor(S.hizmetKesir);S.para+=o;S.hizmetKesir-=o;
   if((S.gun-S.hizmet.bas)%10===0){itibarEkle(5*(1));S.lordIliski[S.hizmet.lord]=clamp((S.lordIliski[S.hizmet.lord]||0)+1,0,100);}}
@@ -521,14 +521,14 @@ function haftalik(){
   for(let i=0;i<ATOLYE_GIRDI;i++){if(S.pazar[a.sehir][T.g]<1)break;alis+=fiyat(a.sehir,T.g);S.pazar[a.sehir][T.g]-=1;n++;}
   const cik=Math.floor(n*ATOLYE_CIKTI/ATOLYE_GIRDI);let satis=0;
   for(let i=0;i<cik;i++){satis+=fiyat(a.sehir,T.c);S.pazar[a.sehir][T.c]+=1;}
-  const sansA=ticSans()*((typeof window!=='undefined'&&window.__sh192)?window.__sh192.refahCarp(a.sehir):1),kar=Math.round((satis-alis-ATOLYE_UCRET)*ATOLYE_OLCEK*sansA/(1+0.08*Math.max(0,S.atolyeler.length-1)));a.son={alis:Math.round(alis*ATOLYE_OLCEK),satis:Math.round(satis*ATOLYE_OLCEK),kar,n,cik,gun:S.gun};top+=kar;a.top=(a.top||0)+kar;a.ciro=(a.ciro||0)+a.son.satis;a.girdi=(a.girdi||0)+a.son.alis;a.hafta=(a.hafta||0)+1;
+  const sansA=ticSans()*((typeof window!=='undefined'&&window.__sh192)?window.__sh192.refahCarp(a.sehir):1),kar=Math.round((window.__bcM?window.__bcM('atolye'):1)*(satis-alis-ATOLYE_UCRET)*ATOLYE_OLCEK*sansA/(1+0.08*Math.max(0,S.atolyeler.length-1)));a.son={alis:Math.round(alis*ATOLYE_OLCEK),satis:Math.round(satis*ATOLYE_OLCEK),kar,n,cik,gun:S.gun};top+=kar;a.top=(a.top||0)+kar;a.ciro=(a.ciro||0)+a.son.satis;a.girdi=(a.girdi||0)+a.son.alis;a.hafta=(a.hafta||0)+1;
   sat.push(`${T.ad} (${CITIES[a.sehir].ad}): ${isaret(kar)}`);});
  if(S.hizmet&&HIZMET[S.hizmet.tur].gelir){const H=HIZMET[S.hizmet.tur];S.para+=H.gelir;S.raporlar.unshift({gun:S.gun,m:`${H.ad}: ${S.hizmet.koy} köyünden ${H.gelir} akçe tımar geliri.`});if(S.gun%14===0)itibarEkle(5*(1));}
  if(S.atolyeler.length){S.para=Math.max(0,S.para+top);S.raporlar.unshift({gun:S.gun,m:'Haftalık atölye raporu: '+sat.join(' · ')});S.raporlar=S.raporlar.slice(0,12);toast('Atölyeler bu hafta: '+isaret(top)+' akçe');}
 }
 /* Dedikodu: doğruluğu ticaret becerisine bağlı */
 function dedikoduUret(){
- const dogruOlas=0.45+S.beceri.ticaret/1000*0.5;const dogru=Math.random()<dogruOlas;let d;
+ const dogruOlas=(window.__bcV?window.__bcV('Doğru haber'):0)+0.45+S.beceri.ticaret/1000*0.5;const dogru=Math.random()<dogruOlas;let d;
  if(dogru){
   const sk=S.sok.filter(s=>s.c!==S.sehir);
   if(sk.length&&Math.random()<0.6){const s=rnd(sk);d={c:s.c,g:s.g,yon:s.tip==='bolluk'?-1:1,mesaj:s.metin};}

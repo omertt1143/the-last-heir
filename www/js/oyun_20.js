@@ -656,7 +656,7 @@ bagla('gunNokta',f=>function(A,B){const g=f.apply(this,arguments);try{const a=at
 bagla('kisiselGuc',f=>function(){const g=f.apply(this,arguments);try{return Math.round(g*(1+atBilgi().sav));}catch(e){return g;}});
 bagla('duelloBaslat',f=>function(d){try{const a=atBilgi();if(d&&typeof d.hasar==='number'&&a.sav)d.hasar=Math.max(1,Math.round(d.hasar*(1-a.sav)));}catch(e){}return f.apply(this,arguments);});
 bagla('itibarEkle',f=>function(n){try{if(n>0){const a=atBilgi();if(a.nam)n=n*(1+a.nam*0.03);}}catch(e){}return f.call(this,n);});
-function kacSans(e){const a=atBilgi();return Math.max(0.1,Math.min(0.9,0.2+a.kac+(S.beceri.binicilik||0)/900-(e&&e.sayi?Math.min(0.15,e.sayi/400):0)));}
+function kacSans(e){const a=atBilgi();return Math.max(0.1,Math.min(0.9,0.2+a.kac+.1*((window.__bcV?window.__bcV('At canbazı'):0)+(window.__bcV?window.__bcV('Gizli patika'):0))+(S.beceri.binicilik||0)/900-(e&&e.sayi?Math.min(0.15,e.sayi/400):0)));}
 bagla('encHTML',f=>function(){let h=f.apply(this,arguments);try{const e=S.enc;if(e&&e.tip==='haydut'&&!e.intikam){const a=atBilgi(),p=Math.round(kacSans(e)*100);
  const ch=`<button class="chip" data-a="encSec" data-k="at203kac">${a.ik} Atını mahmuzla, kaç<small>${a.ad} · kurtulma ≈%${p}</small></button>`;
  h=h.replace(/<\/div><\/div>$/,ch+'</div></div>');}}catch(x){}return h;});

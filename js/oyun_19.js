@@ -62,7 +62,7 @@ function evOda(E,i){const I=E.ip[i];if(!I)return;const O=ODA[I.o];E.gece+=14;
  if(!E.oda.length){E.faz='son';E.zafer=1;E.not+=' Evde alınacak bir şey kalmadı; geldiğin gibi çıktın.';evBitir(E);return;}
  evOdaIpucu(E);evKontrol(E);}
 function evCik(E){E.faz='son';E.zafer=E.kaz>0?1:0;E.not=E.kaz?`Sessizce çıktın. Torbada: ${torbaUzun(E)}.`:'Eli boş çıktın.';evBitir(E);}
-function evBitir(E){if(E.bitti)return;E.bitti=1;if(E.zafer&&E.kaz){S.para+=E.akce||0;try{const y=S.yeralti=S.yeralti||{};y.kacak=y.kacak||{};Object.keys(E.mal||{}).forEach(g=>{y.kacak[g]=(y.kacak[g]||0)+E.mal[g];});if(Object.keys(E.mal||{}).some(g=>E.mal[g]>0))E.not+=' Mallar deponda: 🧪 Atölyede işle, 🕶 Kara borsada sat.';}catch(e){}YR().saygi+=2;heat(4+Math.round(E.h.kat*2));kz('izsurme',6);}}
+function evBitir(E){if(E.bitti)return;E.bitti=1;if(E.zafer&&E.kaz){E.akce=Math.round((E.akce||0)*(window.__bcM?window.__bcM('ev'):1));S.para+=E.akce;try{const y=S.yeralti=S.yeralti||{};y.kacak=y.kacak||{};Object.keys(E.mal||{}).forEach(g=>{y.kacak[g]=(y.kacak[g]||0)+E.mal[g];});if(Object.keys(E.mal||{}).some(g=>E.mal[g]>0))E.not+=' Mallar deponda: 🧪 Atölyede işle, 🕶 Kara borsada sat.';}catch(e){}YR().saygi+=2;heat(4+Math.round(E.h.kat*2));kz('izsurme',6);}}
 function evKacIpucu(E){/* saklan mı, pencere mi: ayak sesi yaklaşıyor mu uzaklaşıyor mu */E.kac.yak=R()<0.5;E.kac.ip=E.kac.yak?sec(['Ayak sesleri sana doğru geliyor.','Fener ışığı kapının altından büyüyor.']):sec(['Ayak sesleri öbür odaya gidiyor.','Biri "kedidir" diye söylendi, uzaklaşıyor.']);}
 function evKac(E,k){const yak=E.kac.yak;
  if(k==='saklan'){if(!yak){E.kac.tur++;if(E.kac.tur>=2){E.faz='son';E.zafer=E.kaz>0?1:0;E.not=`Perdenin arkasında nefesini tuttun; ev yeniden uyudu. Usulca çıktın.${E.kaz?' Torbada: '+torbaUzun(E)+'.':''}`;evBitir(E);return;}E.not='Sesler uzaklaştı... ama biri hâlâ uyanık.';evKacIpucu(E);return;}
@@ -437,7 +437,7 @@ function barbutHamle(X,k){
  if(X.yuklu){z1[0]=Math.max(z1[0],4+Math.floor(R()*3));z1[1]=Math.max(z1[1],4+Math.floor(R()*3));X.yuklu=0;}
  X.ohile=R()<X.K.hile*(X.supe>40?1.4:1)?1:0;if(X.ohile){z2[0]=Math.max(z2[0],5);z2[1]=Math.max(z2[1],4);}
  const t1=z1[0]+z1[1],t2=z2[0]+z2[1];X.son={z1,z2,id:(X.son?X.son.id:0)+1};X.tur++;
- if(t1>t2){S.para+=b;X.kese+=b;X.not=`${t1} – ${t2}. Kazandın: +${b}.`;X.supe=Math.min(100,X.supe+3);}
+ if(t1>t2){const bk=Math.round(b*(window.__bcM?window.__bcM('barbut'):1));S.para+=bk;X.kese+=bk;X.not=`${t1} – ${t2}. Kazandın: +${bk}.`;X.supe=Math.min(100,X.supe+3);}
  else if(t1<t2){S.para-=b;X.kese-=b;X.not=`${t1} – ${t2}. Kaybettin: −${b}.`;X.supe=Math.max(0,X.supe-6);}
  else X.not=`${t1} – ${t2}. Berabere, bahis yerinde.`;
  /* rakibin atışını oku: iz sürme yüksekse ipucu doğru */

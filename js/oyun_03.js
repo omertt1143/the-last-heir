@@ -724,7 +724,7 @@ function silahKalite(t,m){const M=madenli(t)?MADEN[m||'demir']:{bonus:0,cap:100}
 function egitimUcret(k,n){let u=0;for(let i=0;i<n;i++)u+=egitimFiyat(S.beceri[k]+i);if(k==='dovus'&&S.sehir&&SEHIR_KULTUR(S.sehir)==='ita')u=Math.round(u*0.6);return u;}
 function zirhFiyat(c,k){return Math.round(ZIRHLAR[k].b*Math.sqrt(fiyat(c,'demir')/18)*(SEHIR_KULTUR(c)==='saf'?0.8:1));}
 function kiyFiyat(c,k){const K=KIYAFET[k],ku=SEHIR_KULTUR(c);return Math.round(K.b*Math.sqrt(fiyat(c,'kumas')/35)*(ku==='alm'?0.85:1)*(ku==='mos'&&K.kurk?0.75:1));}
-const kiyHit=()=>Math.round(GIYSI_SLOT.reduce((a,s)=>a+(S.donanim[s]&&KIYAFET[S.donanim[s]]?KIYAFET[S.donanim[s]].hit:0),0)*0.6)+(S.temizGun!=null&&S.gun-S.temizGun<=3?4:0);
+const kiyHit=()=>Math.round(GIYSI_SLOT.reduce((a,s)=>a+(S.donanim[s]&&KIYAFET[S.donanim[s]]?KIYAFET[S.donanim[s]].hit:0),0)*0.6*(window.__bcM?window.__bcM('giysi'):1))+(S.temizGun!=null&&S.gun-S.temizGun<=3?4:0);
 function yuk(){let y=0;for(const g in S.stok)y+=(S.stok[g]||0)*((MALLAR[g]||{w:0}).w);return Math.round(y+S.kiliclar.length*0.5+S.canta.reduce((a,k)=>a+((ZIRHLAR[k]&&ZIRHLAR[k].ag)||3),0)+(S.kiyafetler||[]).length*0.2);}
 
 /* ---- kültüre göre isimler ---- */
@@ -744,7 +744,7 @@ function haydutAdlar(){const c=(S.aktif&&S.aktif.to)||S.sehir;return kulIsim(c).
 function arenaAdla(){const L=kulIsim(S.sehir).a;ARENA.forEach((r,i)=>r.ad=L[i]);}
 function yoldasHTML(){const A=yoldasAday(S.sehir),mesgul=!!S.aktif;const bos=A.map((a,i)=>[a,i]).filter(([a])=>!S.yoldas.some(y=>y.ad===a.ad));
  return `<div class="sec"><h4>🤝 Yoldaş arayanlar</h4><p class="note">En fazla 3 yoldaş. Günlük ücretlerini her gün ödersin; para biterse ayrılırlar. Her şehirde o diyarın insanları yoldaşlık arar.</p></div><div class="chips">`+
- (bos.map(([a,i])=>`<button class="chip" data-a="yoldasTut" data-i="${i}" ${S.para>=a.bedel&&S.yoldas.length<3&&!mesgul?'':'disabled'}>🤝 ${a.ad} · ${SKAD(a.uzm)}<small>${a.not} Katılım ${a.bedel} akçe, günde ${a.ucret} akçe.</small></button>`).join('')||'<p class="note">Buradaki herkes zaten yanında.</p>')+`</div>`;}
+ (bos.map(([a,i])=>`<button class="chip" data-a="yoldasTut" data-i="${i}" ${S.para>=a.bedel&&S.yoldas.length<3+(window.__bcV?window.__bcV('Yoldaşlık'):0)&&!mesgul?'':'disabled'}>🤝 ${a.ad} · ${SKAD(a.uzm)}<small>${a.not} Katılım ${a.bedel} akçe, günde ${a.ucret} akçe.</small></button>`).join('')||'<p class="note">Buradaki herkes zaten yanında.</p>')+`</div>`;}
 
 /* ---- dünya akışı: dünyada olup bitenler ---- */
 const DUSMANLAR=[['osm','alm'],['osm','saf'],['osm','ven'],['osm','alm'],['osm','saf'],['mos','kir'],['mos','leh'],['fra','alm'],['fra','ita'],['kir','leh'],['osm','ita'],['mos','saf']];
