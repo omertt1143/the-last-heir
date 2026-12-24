@@ -168,9 +168,12 @@ function bankaHTML(){const c=S.sehir,B=BK(),m=B.mev[c],bank=B.bank[c],mes=!!S.ak
 /* ---------------- ATÖLYE VE KARA BORSA ---------------- */
 const RECETE={fisek:{ad:'Kaçak fişek',ik:'🎆',gir:{barut:2},para:30,gun:3,adet:3,b:75,bias:'barut'},raki:{ad:'Mühürsüz rakı',ik:'🥃',gir:{sarap:2},para:20,gun:2,adet:3,b:55,bias:'sarap'},surup:{ad:'Afyon şurubu',ik:'🧴',gir:{afyon:2,sarap:1},para:40,gun:4,adet:3,b:105,bias:'afyon'},risale:{ad:'Şifreli risale',ik:'📜',gir:{kitap:2,sahte:1},para:50,gun:5,adet:2,b:180,bias:'kitap'},sikke:{ad:'Sahte sikke kesesi',ik:'🪙',gir:{sahte:3,mucevher:1},para:80,gun:5,adet:2,b:280,bias:'sahte'},kulce:{ad:'Gümüş külçe',ik:'🧈',gir:{gumus:2},para:25,gun:2,adet:2,b:150,bias:'gumus'},taki:{ad:'Yeniden dövülmüş takı',ik:'💍',gir:{mucevher:2},para:60,gun:4,adet:2,b:260,bias:'mucevher'},kaftan:{ad:'Boyanmış ipek kaftan',ik:'👘',gir:{kumas:2},para:35,gun:3,adet:2,b:120,bias:'kumas'}};
 const URUN_CAP=40;
+/* atölyenin üç geliştirmesi (A.lv) */
+const AT_SV=[{ad:'Büyük ocak',f:500,not:'her partiden +1 ürün'},{ad:'Usta kalfa',f:1000,not:'işler bir gün erken biter'},{ad:'Gizli duvar',f:1600,not:'subaşı atölyeni bulamaz'}];
+const atAdet=(A,R)=>R.adet+((A&&A.lv||0)>=1?1:0),atSure=(A,R)=>Math.max(1,R.gun-((A&&A.lv||0)>=2?1:0));
 const urunSay=()=>Object.values(YR().urun).reduce((a,b)=>a+(b||0),0);
 const atBedel=c=>700*bn(c);
-function kbfiyat(c,r){const y=YR(),R=RECETE[r],h=hsh(c+r+Math.floor(gun()/7))%100,k=SEHIR_KULTUR(c),bias=(KBIAS[k]&&KBIAS[k][R.bias])||1;const doy=Math.min(8,Math.floor(y.kbs[c+'|'+r]||0));return Math.max(10,Math.round((window.__bcM?window.__bcM('kbors'):1)*R.b*(0.75+h/200)*bias*(1-0.04*doy)));}
+function kbfiyat(c,r){const y=YR(),R=RECETE[r],h=hsh(c+r+Math.floor(gun()/7))%100,k=SEHIR_KULTUR(c),bias=(KBIAS[k]&&KBIAS[k][R.bias])||1;const doy=Math.min(8,Math.floor(y.kbs[c+'|'+r]||0));return Math.max(10,Math.round((window.__bcM?window.__bcM('kbors'):1)*R.b*(0.75+h/200)*bias*(1-0.04*doy)*((y.kal&&y.kal[r])||1)));}
 function atolyeHTML(){const c=S.sehir,y=YR(),mes=!!S.aktif,A=y.atolye[c];
  let h=`<div class="sec"><h4>🧪 Gizli atölye · ${CITIES[c].ad}</h4><p class="note">Kaçak mallar burada <b>işlenir</b>: barut fişeğe, şarap rakıya, sahte kalıp sahte sikkeye dönüşür. İşlenmiş ürün ham maldan daha çok eder ve <b>🕶 Kara borsa</b>da satılır. Ham maddeyi <b>📦 Kaçak mal</b> sekmesinden al ya da <b>🔓 ev soygunundan</b> getir: çalıntı gümüş külçeye, mücevher takıya, ipek kaftana döner.</p>`;
  if(!A){h+=`<p class="note">Bu şehirde atölyen yok. Bir mahzen kiralayıp tezgâh kurmak ${fmt(atBedel(c))} akçe, ${y.saygi>=10?'saygın yeterli.':'<b>saygı 10</b> gerekir.'}</p><div class="chips"><button class="chip" data-a="krl" data-t="y85" data-k="atKur" ${S.para>=atBedel(c)&&y.saygi>=10&&!mes?'':'disabled'}>🔨 Atölye kur · ${fmt(atBedel(c))} akçe<small>Mahzende tek seferde bir parti işlenir.</small></button></div></div>`;return h;}
@@ -222,7 +225,8 @@ function arkaHTML(){const c=S.sehir,y=YR(),mes=!!S.aktif,sk=UI.arkaSek||'dovus';
   h+=`</div>`;}
  return h+'</div>';}
 /* ---------------- İŞLEMLER ---------------- */
-function islem(d){const c=S.sehir,y=YR(),B=BK(),k=d.k;
+/* d.yk: yakalanma sonucunu ekran (oyun_77) belirler, '1' yakalandı '0' kurtuldu; yoksa eski kural. d.n adet, d.f pazarlık edilmiş birim fiyat, d.c toptancı çarpanı, d.q ürün kalitesi */
+function islem(d){const c=S.sehir,y=YR(),B=BK(),k=d.k,yakala=p=>d.yk!=null?d.yk==='1':Math.random()<p;
  if(k==='sek'){UI.arkaSek=d.v;return null;}
  if(k==='mevYatir'||k==='mevYatirHepsi'){const n=k==='mevYatir'?+d.n:Math.floor(S.para/2/100)*100;if(!(n>0)||S.para<n)return null;S.para-=n;const m=B.mev[c]=B.mev[c]||{t:0,sahip:sahipOf(c),faiz:0};m.sahip=sahipOf(c);m.t+=n;return `🏦 ${fmt(n)} akçe ${CITIES[c].ad} sarrafının sandığına yattı. Defter mühürlendi.`;}
  if(k==='mevCek'){const m=B.mev[c];if(!m||!(m.t>0))return null;const t=Math.round(m.t);S.para+=t;delete B.mev[c];kazan('ticaret',4);return `📤 ${fmt(t)} akçeyi (faiz dahil) geri aldın.`;}
@@ -231,17 +235,18 @@ function islem(d){const c=S.sehir,y=YR(),B=BK(),k=d.k;
  if(k==='bankaBuyut'){const k2=B.bank[c];const sv=k2?(k2.sv||0):0,mal=Math.round(4000*bn(c)*Math.pow(1.4,sv));if(!k2||sv>=10||S.para<mal)return null;if(!k2.h0)k2.h0=k2.halk;S.para-=mal;k2.sv=sv+1;k2.halk=Math.round(k2.halk+k2.h0*0.25);return '➕ Banka şubesi büyüdü (seviye '+k2.sv+'); halk mevduatı arttı.';}
  if(k==='dovus'){const T=[['Çırak',50,150,10,1,0],['Usta',200,620,14,2,30],['Kanlı çukur',800,3200,19,3,80]][+d.n];if(!T||S.para<T[1]||y.saygi<T[5]||(S.can??100)<=25)return null;S.para-=T[1];heatEkle(4);const L=kulIsim(c).h,ad=rnd(L)+' ('+T[0]+')';
   duelloBaslat({tip:'sokak',ad,hasar:T[3],sure:3.2-T[4]*0.2,ek:Math.max(0,T[4]-(y.bilgi.kirli?1:0)),odul:T[2],sg:T[5]?2+T[4]:2});return undefined;}
- if(k==='kal'){const g=d.g,K=KACAK[g],f=kfiyat(c,g);if(!K||S.para<f||kacakSay()>=kacakCap())return null;S.para-=f;y.kacak[g]=(y.kacak[g]||0)+1;y.maliyet=y.maliyet||{};const o=y.kacak[g]-1;y.maliyet[g]=((y.maliyet[g]||0)*o+f)/y.kacak[g];heatEkle(3);
-  if(Math.random()<yakalanma(c)*0.6){const z=60+bn(c)*30;S.para=Math.max(0,S.para-z);y.kacak[g]--;heatEkle(12);return `🚨 Subaşının adamları alışverişi bastı! ${K.ad} elden gitti, ${z} akçe ceza kesildi.`;}
-  return `${K.ik} ${K.ad} aldın (${f} akçe). Yükün: ${kacakSay()}/${kacakCap()}.`;}
- if(k==='ksat'){const g=d.g,K=KACAK[g];if(!K||!(y.kacak[g]>0))return null;const f=Math.round(kfiyat(c,g)*0.9*(y.lider[c]?1.1:1));
-  if(Math.random()<yakalanma(c)){const z=80+bn(c)*40;y.kacak[g]--;S.para=Math.max(0,S.para-z);heatEkle(15);return `🚨 Alıcı muhbirmiş! ${K.ad} müsadere edildi, ${z} akçe ceza.`;}
-  y.kacak[g]--;S.para+=f;heatEkle(3);y.saygi++;const ort=y.maliyet&&y.maliyet[g]?y.maliyet[g]:0;kazan('ticaret',3);return `${K.ik} ${K.ad} sattın: +${f} akçe${ort?` (kâr ${isaret(f-Math.round(ort))})`:''}.`;}
+ if(k==='kal'){const g=d.g,K=KACAK[g];if(!K)return null;const f=kfiyat(c,g),n=Math.min(Math.max(1,Math.floor(+d.n||1)),Math.floor(S.para/f),kacakCap()-kacakSay());if(n<1)return null;S.para-=f*n;const o=y.kacak[g]||0;y.maliyet=y.maliyet||{};y.maliyet[g]=((y.maliyet[g]||0)*o+f*n)/(o+n);y.kacak[g]=o+n;heatEkle(d.yk!=null?1+n:3*n);
+  if(yakala(yakalanma(c)*0.6)){const z=Math.min(S.para,60+bn(c)*30);S.para-=z;y.kacak[g]-=n;heatEkle(12);return `🚨 Subaşının adamları alışverişi bastı! ${n}× ${K.ad} elden gitti, ${z} akçe ceza kesildi.`;}
+  return `${K.ik} ${n}× ${K.ad} aldın (−${fmt(f*n)} akçe). Yükün: ${kacakSay()}/${kacakCap()}.`;}
+ if(k==='ksat'){const g=d.g,K=KACAK[g];if(!K||!(y.kacak[g]>0))return null;const n=Math.min(Math.max(1,Math.floor(+d.n||1)),y.kacak[g]),f=Math.round(kfiyat(c,g)*0.9*(y.lider[c]?1.1:1))*n;
+  if(yakala(yakalanma(c))){const z=Math.min(S.para,80+bn(c)*40);y.kacak[g]-=n;S.para-=z;heatEkle(15);return `🚨 Alıcı muhbirmiş! ${n}× ${K.ad} müsadere edildi, ${z} akçe ceza.`;}
+  y.kacak[g]-=n;S.para+=f;heatEkle(d.yk!=null?1+n:3*n);y.saygi++;const ort=y.maliyet&&y.maliyet[g]?y.maliyet[g]:0;kazan('ticaret',3);return `${K.ik} ${n}× ${K.ad} sattın: +${fmt(f)} akçe${ort?` (kâr ${isaret(f-Math.round(ort*n))})`:''}.`;}
  if(k==='atKur'){if(y.atolye[c]||S.para<atBedel(c)||y.saygi<10)return null;S.para-=atBedel(c);y.atolye[c]={sahip:sahipOf(c),is:null};heatEkle(4);return `🔨 ${ekTR(CITIES[c].ad,'de')} gizli bir mahzene tezgâh kurdun. Artık ham kaçak malı işleyebilirsin.`;}
- if(k==='uret'){const A=y.atolye[c],R=RECETE[d.g];if(!A||A.is||!R||S.para<R.para||urunSay()+R.adet>URUN_CAP)return null;if(!Object.keys(R.gir).every(g=>(y.kacak[g]||0)>=R.gir[g]))return null;Object.keys(R.gir).forEach(g=>{y.kacak[g]-=R.gir[g];});S.para-=R.para;A.is={r:d.g,bit:gun()+R.gun,adet:R.adet,top:R.gun};heatEkle(2);kazan('ticaret',2);return `${R.ik} ${R.ad} partisi tezgâha sürüldü; ${R.gun} gün sonra ${R.adet} adet hazır.`;}
+ if(k==='uret'){const A=y.atolye[c],R=RECETE[d.g];if(!A||A.is||!R||S.para<R.para||urunSay()+atAdet(A,R)>URUN_CAP)return null;if(!Object.keys(R.gir).every(g=>(y.kacak[g]||0)>=R.gir[g]))return null;Object.keys(R.gir).forEach(g=>{y.kacak[g]-=R.gir[g];});S.para-=R.para;const ad=atAdet(A,R),sr=atSure(A,R);A.is={r:d.g,bit:gun()+sr,adet:ad,top:sr,q:+d.q||1};heatEkle(2);kazan('ticaret',2);return `${R.ik} ${R.ad} partisi tezgâha sürüldü; ${sr} gün sonra ${ad} adet hazır.`;}
+ if(k==='atSv'){const A=y.atolye[c],u=A&&AT_SV[A.lv||0];if(!u||S.para<u.f*bn(c))return null;S.para-=u.f*bn(c);A.lv=(A.lv||0)+1;return `🔨 ${u.ad} hazır: ${u.not}.`;}
  if(k==='rusvet'){const g=d.g;if(!KACAK[g]||!(y.kacak[g]>0))return null;y.kacak[g]--;heatEkle(-8);return `🎁 ${KACAK[g].ad} subaşının kapısına bırakıldı; aranman düştü (${Math.round(y.heat)}/100).`;}
- if(k==='kbSat'){const r=d.g,R=RECETE[r];if(!R||!(y.urun[r]>0))return null;let n=d.n==='h'?y.urun[r]:1;n=Math.min(n,y.urun[r]);let top=0;for(let i=0;i<n;i++){top+=Math.round(kbfiyat(c,r)*(y.lider[c]?1.1:1));y.kbs[c+'|'+r]=(y.kbs[c+'|'+r]||0)+1;}
-  if(!y.lider[c]&&Math.random()<yakalanma(c)*0.8){const z=70+bn(c)*30;y.urun[r]-=n;S.para=Math.max(0,S.para-z);heatEkle(16);return `🚨 Kara borsacı muhbir çıktı! ${n}× ${R.ad} müsadere edildi, ${z} akçe ceza kesildi.`;}
+ if(k==='kbSat'){const r=d.g,R=RECETE[r];if(!R||!(y.urun[r]>0))return null;let n=d.n==='h'?y.urun[r]:Math.max(1,Math.floor(+d.n||1));n=Math.min(n,y.urun[r]);let top=0;for(let i=0;i<n;i++){top+=+d.f>0?Math.round(+d.f):Math.round(kbfiyat(c,r)*(+d.c||1)*(y.lider[c]?1.1:1));y.kbs[c+'|'+r]=(y.kbs[c+'|'+r]||0)+1;}
+  if(d.yk!=null?d.yk==='1':!y.lider[c]&&Math.random()<yakalanma(c)*0.8){const z=Math.min(S.para,70+bn(c)*30);y.urun[r]-=n;S.para-=z;heatEkle(16);return `🚨 Kara borsayı subaşı bastı! ${n}× ${R.ad} müsadere edildi, ${z} akçe ceza kesildi.`;}
   y.urun[r]-=n;S.para+=top;heatEkle(2+n*0.5);y.saygi++;kazan('ticaret',3);return `${R.ik} ${n}× ${R.ad} kara borsada gitti: +${fmt(top)} akçe.`;}
  if(k==='ders'){const B2=BILGI[d.g];if(!B2||y.bilgi[d.g]||S.para<B2.b)return null;S.para-=B2.b;y.bilgi[d.g]=1;kazan(B2.b2,15);heatEkle(2);return `${B2.ik} ${B2.ad} öğrendin. Usta kapıyı kapatırken fısıldadı: "Bunu benden öğrenmedin, anladın mı? Biri sorarsa beni tanımıyorsun."`;}
  if(k==='cep'){if(!y.bilgi.cep)return null;const sh=0.35+(S.beceri.izsurme||0)/500+(S.beceri.ticaret||0)/2000;if(Math.random()<sh){const g=40+Math.floor(Math.random()*120)*bn(c);S.para+=g;heatEkle(6);y.saygi++;return `👛 Kalabalıkta bir kese tuttun: +${g} akçe.`;}
@@ -271,8 +276,8 @@ function yeraltiGun(){const y=YR();
  Object.keys(y.kbs).forEach(k=>{y.kbs[k]=Math.max(0,y.kbs[k]-0.3);if(y.kbs[k]<=0)delete y.kbs[k];});
  Object.keys(y.atolye).forEach(c=>{const A=y.atolye[c];if(!A)return;
   if(A.sahip!==sahipOf(c)){const u=A.is;delete y.atolye[c];const t=`🧪 ${CITIES[c].ad} el değiştirdi; gizli atölyen yağmalandı${u?', işlenen parti de gitti':''}.`;gunlukYaz(t);S.raporlar.unshift({gun:gun(),m:t});toast(t);return;}
-  if(A.is&&y.heat>=60&&Math.random()<0.01){const t=`🚨 Subaşı ${CITIES[c].ad}'daki atölyeni bastı! Tezgâhtaki parti müsadere edildi.`;A.is=null;heatEkle(-15);gunlukYaz(t);S.raporlar.unshift({gun:gun(),m:t});toast(t);return;}
-  if(A.is&&gun()>=A.is.bit){const R=RECETE[A.is.r];y.urun[A.is.r]=(y.urun[A.is.r]||0)+A.is.adet;const t=`${R.ik} ${CITIES[c].ad} atölyesinde ${A.is.adet} adet ${R.ad} hazır; kara borsada satabilirsin.`;A.is=null;gunlukYaz(t);S.raporlar.unshift({gun:gun(),m:t});S.raporlar=S.raporlar.slice(0,14);toast(t);}});
+  if(A.is&&!((A.lv||0)>=3)&&y.heat>=60&&Math.random()<0.01){const t=`🚨 Subaşı ${CITIES[c].ad}'daki atölyeni bastı! Tezgâhtaki parti müsadere edildi.`;A.is=null;heatEkle(-15);gunlukYaz(t);S.raporlar.unshift({gun:gun(),m:t});toast(t);return;}
+  if(A.is&&gun()>=A.is.bit){const R=RECETE[A.is.r],n0=y.urun[A.is.r]||0;y.kal=y.kal||{};y.kal[A.is.r]=((y.kal[A.is.r]||1)*n0+(A.is.q||1)*A.is.adet)/(n0+A.is.adet);y.urun[A.is.r]=(y.urun[A.is.r]||0)+A.is.adet;const t=`${R.ik} ${CITIES[c].ad} atölyesinde ${A.is.adet} adet ${R.ad} hazır; kara borsada satabilirsin.`;A.is=null;gunlukYaz(t);S.raporlar.unshift({gun:gun(),m:t});S.raporlar=S.raporlar.slice(0,14);toast(t);}});
  y.heat=Math.max(0,y.heat-(0.8+(y.bilgi.sahte?0.8:0)));
  if(gun()%7===0){let g=0,ruset=0;const say=liderSay(),mult=1/(1+0.04*Math.max(0,say-1));Object.keys(y.lider).forEach(c=>{if(!y.lider[c])return;const C=cete(c);const h=Math.round((window.__bcM?window.__bcM('harac'):1)*C.n*2.1*(C.tefeci?1.3:1)*(1+bn(c)*0.1)*mult);const r=Math.round(5*bn(c));S.para+=h-r;g+=h;ruset+=r;C.n=Math.min(50,C.n+(Math.random()<0.35?1:0));heatEkle(0.8+say*0.05);});
   if(g){S.raporlar.unshift({gun:gun(),m:`🏴 Çete haracı +${fmt(g)} akçe (subaşı ve muhbirlere rüşvet −${fmt(ruset)})`});S.raporlar=S.raporlar.slice(0,14);}}
@@ -305,7 +310,7 @@ PANEL_YAP.arka=()=>arkaHTML();PANEL_YAP.banka=()=>bankaHTML();
 const _sh=sehirHTML;
 SEHIR_EK.push(c=>{const dis=S.aktif?'disabled':'';const T=(k,i,ad,alt)=>`<button class="tile" data-b="${k}" ${dis}><span class="ti">${i}</span><b>${ad}</b><small>${alt}</small></button>`;
   let t=T('arka','🕳','Arka sokaklar','kaçak, dövüş, çete');if(acik('sarraf')||nam()>=1)t+=T('banka','🏦','Banka',((S.tf156&&S.tf156.mek&&S.tf156.mek.length)?'📨 '+S.tf156.mek.length+' mektup · ':'')+(BK().mev[S.sehir]?fmt(BK().mev[S.sehir].t)+' akçe':'mevduat'));return t;});
-window.__y85={KACAK,RECETE,YR};
+window.__y85={KACAK,RECETE,YR,kfiyat,kbfiyat,kacakSay,kacakCap,urunSay,URUN_CAP,atBedel,AT_SV,atAdet,atSure,rutbe,bn};
 const _kt=krlTik;
 krlTik=function(a,b){if(a==='krl'&&b.dataset&&b.dataset.t==='y85'){const d=b.dataset;let m;const p0=snap();if(d.k==='evlen')m=evlen(d);else m=islem(d);if(d.k==='sek'){UI.arkaAnim=1;render();return true;}
   if(m===undefined){kaydet();render();return true;}if(m!==null){S.son={metin:m,chg:fark(p0)};toast(m.slice(0,90));}kaydet();render();return true;}return _kt(a,b);};

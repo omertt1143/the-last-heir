@@ -202,3 +202,18 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - **Ev ve Mülkler:** evin bu şehirdeyse şehir menüsünde "Evin" düğmesi çıkar (`oyun_27_ek` `__sh284`, `.sh200.evv`). Eski `SEHIR_EK` düğmeleri 6 kapılı yeni menüde **görünmez**; yeni şehir yeri eklenince bu menüye de konur. Mülkler menüsü `mulkMenu()` (`oyun_27_ek`) eski sayfadaki düğmeleri okur: alınabilir her mülk, `Mülklerin` (yönetme), vakıf. Test: `python3 kaynak/test/mulk.py [en boy]`.
 - **Ticaret** (Ömer'in isteği): şehirde Pazar yerine `ticaret` paneli; içinde Pazar, Demirci, Atölye, Tüccar, Yay/ok, Usta işi, At pazarı (`oyun_27_ek` sonu, `UI.tic61` geri dönüş yeri). Öğretici `binaya()` (`oyun_23`) önce Ticaret'i gösterir. Test: `python3 kaynak/test/ticaret.py [en boy]`.
 - **Çanta** (`oyun_76`): silah ve zırh resimleri `CS`/`CZ` tablolarında usta atlaslarından; malların ve hafif zırhların resmi Ömer'den bekleniyor (4 atlas, 4×4), gelene kadar emoji. Eşyaya dokununca ayrıntı `#ed76` kartında açılır. Test: `python3 kaynak/test/canta.py [en boy]`.
+
+## Gizli işler kapısı: kaçak mal, atölye, kara borsa (Ömer, 25 Aralık)
+- `oyun_77_kacak.js` (`window.__kc77`, durum `S.kc77`, ekran `UI.kc77`): arka sokağın "Gizli işler" kapısının (`UI.ak201==='is'`) bütün içeriğini çizer; en son yüklenir. Para, mal, ürün ve aranma kuralı `oyun_08` `islem()`'dedir, oraya `krlTik` ile gidilir ki korku, okul ve devriye etkileri işlesin.
+- Bu ekranda zar yok: "sokağın gözü" (`goz`) alışverişle dolar, günde 30 söner; dolunca devriye oyunu (`kc_dev`) açılır, sonucu `d.yk` ile kurala gider. `d.yk` verilmezse (test botu) eski zarlı kural çalışır.
+- Sipariş 10 günde bir yenilenir (`siparis()`), alıcılar 5 günde bir (`alicilar()`; yeni alıcı `KIM`, sözü `ISTE`). Alıcının gizli üst sınırı `a.lk`'dir, ekrana yazılmaz.
+- Atölye geliştirmeleri `A.lv` (`AT_SV`), ürün kalitesi `y.kal[ürün]` fiyatı çarpar (çırak 1, oyuncu 0,9 / 1,15 / 1,35). Oyunlar: `kc_kiv` (ocak) ve `kc_vur` (tezgâh).
+- `.kc77` içinde uzun yazıyı `p` yapma, oyunun kısaltıcısı "devamı" ekler; `div.kcnot` kullan. Kalan boşluğu `doldur()` `--ek` ile sahneye verir.
+- Test: `python3 kaynak/test/kacak.py [en boy]`.
+
+## Dokunarak alma ve okunur yazı (Ömer, 25 Aralık)
+- Artı eksi ve miktar paneli yok: karta dokununca 1 alınır/satılır, basılı tutunca hızlanır, yanında yalnız "Hepsini al/sat" durur. Ortak düzen `window.__dk` (`oyun_51`): düğmeye `data-dk="iş"`, kurala `__dk.IS.iş=(veri,adet)=>…` (false dönerse durur). Pazar, arenada asker alma ve kaçak mal kullanır.
+- Yazılar küçülmesin: ekran sığmıyorsa pencereyi küçültmek yerine bölüme ayır. Ömer'in telefonunda oyun alanı 414×726'dır; yeni ekranı bu ölçüde sına, en küçük yazı 13 px. Pazarda "Elimdekiler" bu yüzden Mallar, Yiyecek, Silahlar diye ayrıldı.
+- Rastgele olaylar seyrektir (şehirde en az 7 gün arayla, girişte %7; yeni hikâye 12 günde bir; kadın mektubu 8–14 günde bir, aynı anda en çok iki yazışma). Sıklaştırma.
+- Karakterdeki "Ün ve korku" bölümü kaldırıldı, korku Beceriler'dedir.
+- Test: `python3 kaynak/test/pazar_dokun.py [en boy]`.
