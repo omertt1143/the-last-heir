@@ -185,3 +185,4 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - Örs çekici, davul ve dama tahtası da `kart/usta/` içindedir; resim yüklenmezse eski çizim görünür.
 - Test: `python3 kaynak/test/resim.py [en boy]`.
 - Kadın yüzleri `por/x_{dog,kir,mos,leh,alm,bat,bab}NN.jpg` (`oyun_34` `EK.genc_kadin`); taçlılar yalnız prensesindir (`oyun_76` `TAC`). **Çerçeveli, kemerli, hilalli eski çizimler (`<krallık>_genc_kadin`, `_lord`, `_tuccar`, `oyuncu_*`…) kaldırıldı; hiçbir kişiye verilmez, tanıdıklarda da yenilenir (`oyun_34` `yeniMi`).** Yeni yüz seçerken geri ekleme. Yalnız bebekler ve adlı tarihî kişiler (`01_…`–`70_…`) o tarzda kaldı, yerlerine resim bekliyor.
+- İkinci paket (24 Aralık gece): `x_{sar,har,sul,seh,efe,baj,mey,koy,hal,val,asi,asb,asc,tac}NN.jpg`. efe Osmanlı beyleri, baj batı beyleri, val ve sul yaşlı hanımlar ile taçlılar, mey/koy/hal halk kadınları. Birbirinin aynısı ve çocuksu duran hücreler bilerek kesilmedi.

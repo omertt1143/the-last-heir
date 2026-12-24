@@ -14,23 +14,24 @@ const H={
  cocuk_erkek:{osm:'O33',ita:'Q32',ven:'Q32',fra:'Q32',alm:'N23',leh:'N23'}};
 /* sonradan eklenen yüzler: yeni paket hep buraya yazılır (eski kayıtlardaki tanıdıklar H'den seçilmiş yüzünü korur) */
 const EK={
+ yasli_kadin:{osm:'sul03 sul05 sul07 sul09 sul11 sul13 sul15 seh02 seh06 seh10 val00 val01 val02 val03 val14',saf:'val00 val01 val02 val03 val14 seh10',kir:'val13 seh06',mos:'val08 val10',leh:'val09 val11 koy03 koy11 koy15 hal08',alm:'val04 val05 val06 val07 val12 val15 mey03 mey07 mey11 mey13 mey14 koy03 koy07 koy10 hal06 hal08 hal15',fra:'val04 val05 val06 val07 val12 val15 mey03 mey07 mey11 mey13 mey14 koy03 koy07 koy10 hal06 hal08 hal15',ita:'val04 val05 val06 val07 val12 val15 mey03 mey07 mey11 mey13 mey14 koy03 koy07 koy10 hal06 hal08 hal15',ven:'val04 val05 val06 val07 val12 val15 mey03 mey07 mey11 mey13 mey14 koy03 koy07 koy10 hal06 hal08 hal15'},
  /* Ömer'in kadın yüzleri (24 Aralık): dog doğu · kir bozkır · mos Moskova · leh Lehistan · alm Alman · bat, bab batı. Taçlı olanlar burada yoktur, prenseslerindir (oyun_76 TAC) */
- genc_kadin:{osm:'dog00 dog01 dog02 dog03 dog04 dog06 dog07 dog08 dog11 dog12 dog13 dog15',
-  saf:'dog00 dog01 dog02 dog03 dog04 dog06 dog07 dog08 dog11 dog12 dog13 dog15',
-  kir:'kir00 kir01 kir02 kir04 kir05 kir06 kir08 kir09 kir10 kir11 kir12 kir13 kir14 kir15',
-  mos:'mos00 mos01 mos02 mos04 mos05 mos06 mos08 mos10 mos11 mos12 mos13 mos14 mos15',
-  leh:'leh00 leh01 leh02 leh04 leh05 leh06 leh08 leh09 leh10 leh11 leh12 leh13 leh14 leh15',
-  alm:'alm00 alm01 alm02 alm04 alm05 alm06 alm08 alm09 alm10 alm11 alm12 alm13 alm14 alm15',
-  ven:'bat00 bat01 bat02 bat03 bat04 bat05 bat06 bat07 bat08 bat09 bat10 bat11 bat12 bat14 bat15 bab00 bab01 bab05 bab10 bab11',
-  ita:'bat00 bat01 bat02 bat03 bat04 bat05 bat06 bat07 bat08 bat09 bat10 bat11 bat12 bat14 bat15 bab00 bab01 bab05 bab10 bab11',
-  fra:'bat00 bat01 bat02 bat03 bat04 bat05 bat06 bat07 bat08 bat09 bat10 bat11 bat12 bat14 bat15 bab00 bab01 bab05 bab10 bab11'},
- genc_erkek:{saf:'W01 W02',kir:'W20 W30',ven:'U32 U33',ita:'U32 U33',alm:'U32 U33',fra:'U32 U33',leh:'U33',mos:'U11'},
- lord:{saf:'W00 W12 W13',kir:'W30 W33',mos:'N32'},
+ genc_kadin:{osm:'dog00 dog01 dog02 dog03 dog04 dog06 dog07 dog08 dog11 dog12 dog13 dog15 har00 har02 har06 har09 har11 har13 seh00 seh01 seh03 seh04 seh05 seh08 seh09 seh11 seh12 seh13 hal03 hal09 asi08 asi10 asb08 asb09 asb11 asb15 asc00 asc01',
+  saf:'dog00 dog01 dog02 dog03 dog04 dog06 dog07 dog08 dog11 dog12 dog13 dog15 asi08 asi10 asi11 asb08 asb11 asb12 asb15 asc00 asc03 hal05',
+  kir:'kir00 kir01 kir02 kir04 kir05 kir06 kir08 kir09 kir10 kir11 kir12 kir13 kir14 kir15 asc02 asc12 asc13 asc14 asc15 asi10',
+  mos:'mos00 mos01 mos02 mos04 mos05 mos06 mos08 mos10 mos11 mos12 mos13 mos14 mos15 asi04 koy01',
+  leh:'leh00 leh01 leh02 leh04 leh05 leh06 leh08 leh09 leh10 leh11 leh12 leh13 leh14 leh15 asi04 asi05 asi06 asi07 asb04 asb06 asb14 asc04 asc11 koy00 koy08 hal13',
+  alm:'alm00 alm01 alm02 alm04 alm05 alm06 alm08 alm09 alm10 alm11 alm12 alm13 alm14 alm15 asi01 asi04 asi05 asi06 asi07 asb04 asb06 asb14 asc04 asc06 mey00 mey01 mey04 mey05 mey08 mey10 mey12 koy00 koy01 koy04 koy08 hal01 hal02 hal04 hal10 hal13',
+  ven:'bat00 bat01 bat02 bat03 bat04 bat05 bat06 bat07 bat08 bat09 bat10 bat11 bat12 bat14 bat15 bab00 bab01 bab05 bab10 bab11 sar00 sar03 sar05 sar10 sar13 hal00 hal11 hal14 asi00 asi02 asi03 asi12 asi13 asi15 asb00 asb01 asb02 asb03 asb05 asb07 asb13 asc05 asc07 mey00 mey01 mey04 mey05 mey08 mey10 mey12 hal02 hal04 hal10',
+  ita:'bat00 bat01 bat02 bat03 bat04 bat05 bat06 bat07 bat08 bat09 bat10 bat11 bat12 bat14 bat15 bab00 bab01 bab05 bab10 bab11 sar00 sar03 sar05 sar10 sar13 hal00 hal11 hal14 asi00 asi02 asi03 asi12 asi13 asi15 asb00 asb01 asb02 asb03 asb05 asb07 asb13 asc05 asc07 mey00 mey01 mey04 mey05 mey08 mey10 mey12 hal02 hal04 hal10',
+  fra:'bat00 bat01 bat02 bat03 bat04 bat05 bat06 bat07 bat08 bat09 bat10 bat11 bat12 bat14 bat15 bab00 bab01 bab05 bab10 bab11 asi00 asi02 asi03 asi12 asi13 asi15 asb00 asb01 asb02 asb03 asb05 asb07 asb13 asc05 asc07 asb04 asc04 asc06 mey00 mey01 mey04 mey05 mey08 mey10 mey12 hal02 hal04 hal10 hal07'},
+ genc_erkek:{saf:'W01 W02',kir:'W20 W30',ven:'U32 U33 baj07 baj13',ita:'U32 U33 baj07 baj13',alm:'U32 U33 baj07 baj13',fra:'U32 U33 baj07 baj13',leh:'U33',mos:'U11'},
+ lord:{saf:'W00 W12 W13',kir:'W30 W33',mos:'N32',osm:'efe00 efe01 efe04 efe05 efe06 efe08 efe09 efe10 efe12 efe13 efe14',ven:'baj00 baj01 baj02 baj04 baj05 baj06 baj08 baj09 baj10 baj11 baj12',ita:'baj00 baj01 baj02 baj04 baj05 baj06 baj08 baj09 baj10 baj11 baj12',alm:'baj00 baj01 baj02 baj04 baj05 baj06 baj08 baj09 baj10 baj11 baj12',fra:'baj00 baj01 baj02 baj04 baj05 baj06 baj08 baj09 baj10 baj11 baj12'},
  tuccar:{saf:'W03',kir:'W22',ven:'U00 U03 U10 U31',ita:'U00 U03 U10 U31',alm:'U00 U03 U10 U31',fra:'U00 U03 U10 U31',leh:'U10 U31',mos:'U21'},
- yasli_erkek:{saf:'W10 W11 W13',kir:'W23',ven:'U30 U02 U00',ita:'U30 U02 U00',alm:'U30 U02 U00',fra:'U30 U02 U00',leh:'U30',mos:'U20 U21'},
+ yasli_erkek:{saf:'W10 W11 W13',kir:'W23',ven:'U30 U02 U00 baj03 baj14 baj15',ita:'U30 U02 U00 baj03 baj14 baj15',alm:'U30 U02 U00 baj03 baj14 baj15',fra:'U30 U02 U00 baj03 baj14 baj15',leh:'U30',mos:'U20 U21',osm:'efe03 efe07 efe11 efe15'},
  cocuk_erkek:{osm:'Y00 Y01',saf:'Y02 Y03',kir:'Y00 Y11',mos:'Y10 Y11',leh:'Y10 Y12 Y13',ven:'Y12 Y13',ita:'Y12 Y13',alm:'Y12 Y13',fra:'Y12 Y13'},
  cocuk_kiz:{osm:'Y20 Y21',saf:'Y22 Y23',kir:'Y20 Y31',mos:'Y30 Y31',leh:'Y30 Y32 Y33',ven:'Y32 Y33',ita:'Y32 Y33',alm:'Y32 Y33',fra:'Y32 Y33'}};
-const EKR={kir_asker:'W33 W21',saf_asker:'W12 W01',kir_koylu:'W31',kir_kervan:'W22',saf_kervan:'W03',
+const EKR={bati_kadin:'mey02 mey06 mey09 mey15 koy00 koy02 koy04 koy05 koy06 koy09 koy12 koy13 koy14 hal01 hal06 hal12',dertli_kadin:'seh04 seh08 seh12 hal03',kir_asker:'W33 W21',saf_asker:'W12 W01',kir_koylu:'W31',kir_kervan:'W22',saf_kervan:'W03',
  liman_iscisi:'U02 U11',bati_koylu:'U12 U13 U23',mos_koylu:'U12 U21',koylu:'U23',orman_korucusu:'U12',korsan_kaptani:'V20 V21',yankesici:'V03',bati_yankesici:'V30 V31 V23',mos_yankesici:'V12 V23',kabadayi:'V01 V32',bati_kabadayi:'V32 V33 V10',mos_kabadayi:'V33',sarhos:'V03',bati_sarhos:'V31 U33',yarali_asker:'U30',sahte_kuyumcu:'V22',bati_kuyumcu:'V22 V31',bati_ulak:'U33',bati_pehlivan:'V33 U01',bati_kervan:'V13 U31',mos_kervan:'U21'};
 const EKK={demircilik_ustasi:{kir:'W32',saf:'W32'},seyyah_alim:{saf:'W10 W02'},koy_bilgesi:{saf:'W11',kir:'W23'},gezgin_ozan:{ven:'U32',ita:'U32',alm:'U32',fra:'U32',leh:'U32'}};
 const R={demircilik_ustasi:'N22 Q23',kesis_bati:'Q30 Q13',dervis_osm:'O20',korsan_kaptani:'O13',orman_korucusu:'N32',liman_iscisi:'N30',bati_koylu:'N30',mos_koylu:'N32',bati_asker:'Q12',mos_asker:'N10',kir_asker:'N11',yarali_asker:'O03',kervan_tuccari:'O32',mos_kervan:'N32',mos_kabadayi:'N03',kir_kabadayi:'N03',bati_yankesici:'N20',mos_yankesici:'N20',dertli_kadin:'K01 K10 K23',bati_kadin:'K22 K32 K33 K12',mos_kadin:'K00 K20 K30',kir_kadin:'K20 K31',saf_kadin:'K21'};
@@ -47,7 +48,7 @@ function havuz(k,o){
  const T=TEK[k]||(/^\w{3}_hukumdar$/.test(k)&&HUK[k.slice(0,3)]);if(T)return w(T);
  const L=havuz1(k,o),Y=L&&L.filter(yeniMi);return Y&&Y.length?Y:L;}
 const yeniMi=x=>/^(x|z|rol)_/.test(x);
-const TEK={'05_mihrimah_sultan': 'dog09', '17_catherine_de_medici': 'L23', '53_louise_lab': 'bab01'},HUK={osm:'O01',saf:'W13',kir:'N02',mos:'N01',leh:'N33',ven:'Q03',ita:'Q22',alm:'Q00',fra:'Q21'};
+const TEK={'05_mihrimah_sultan': 'dog09', '17_catherine_de_medici': 'L23', '53_louise_lab': 'bab01'},HUK={osm:'O01 efe02',saf:'W13',kir:'N02',mos:'N01',leh:'N33',ven:'Q03',ita:'Q22',alm:'Q00',fra:'Q21'};
 function havuz1(k,o){if(/^(rol_)?haydut_/.test(k)){const d=/_(saf|kir)$/.test(k)||(/_(haydut|reis)$/.test(k)&&DOGU[(o&&o.kul)||cul()]);return w(HAY[d?'d':'b']).concat(d||k.indexOf('rol_')?[]:[k]);}const L=havuz0(k,o),m=/^(\w{3})_(.+)$/.exec(k);let e='';if(m&&EK[m[2]])e=EK[m[2]][m[1]]||'';if(k.indexOf('rol_')===0){const r=k.slice(4),q=EKK[r]&&EKK[r][(o&&o.kul)||cul()];if(q)return w(q);e=EKR[r]||'';}if(m&&e&&m[2].indexOf('cocuk_')===0)return w(e+' '+((H[m[2]]||{})[m[1]]||''));return e?(L||[k]).concat(w(e)):L;}
 function havuz0(k,o){let m=/^(osm|saf|kir|mos|ven|ita|alm|fra|leh)_(.+)$/.exec(k);
  if(m&&H[m[2]]){let L=[k].concat(w(H[m[2]][m[1]]||''));if(m[2]==='genc_kadin'||m[2]==='genc_erkek')L=L.concat(TEN.map(t=>'oyuncu_'+m[1]+'_'+(m[2]==='genc_kadin'?'kadin':'erkek')+'_'+t));
