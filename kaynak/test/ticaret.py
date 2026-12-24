@@ -16,8 +16,11 @@ with basla('/tmp/tc',W,H) as T:
     pg.locator('.sh200 [data-b="ticaret"]').click();pg.wait_for_timeout(1500);tem();T.sh('ticaret');ol('Ticaret açıldı',P()=='ticaret');r=pg.evaluate(SG);ol('sığıyor',not r,r)
     for k in ('pazar','demirci','atolye','tuccar'):
         tem();pg.locator(f'.tic61 [data-b="{k}"]').click();pg.wait_for_timeout(1500);tem();T.sh(k);a=P();r=pg.evaluate(SG);pg.locator('#app .win h3 .geri').click();pg.wait_for_timeout(1200);ol(f'{k}: giriş ve geri',a==k and P()=='ticaret' and not r,[a,P(),r])
-    for k,sec in (('yay','[data-pz51=""]'),('usta','[data-us71=""]')):
-        tem();pg.locator(f'[data-tic61="{k}"]').click();pg.wait_for_timeout(900);T.sh(k);t=pg.locator('#app .win .m285b').first.inner_text();pg.locator('#app .win .m285b'+sec).click();pg.wait_for_timeout(700);ol(k+' ve geri',P()=='ticaret' and 'Ticaret' in t,[t,P()])
+    tem();pg.locator('.tic61 [data-b="pazar"]').click();pg.wait_for_timeout(1500);tem();T.sh('pazar');t=pg.locator('.pz51').inner_text();ol('usta işi en üstte, yay ve at içeride',t.strip().startswith('🌟') and 'Yay ve ok' in t and 'At pazarı' in t,t)
+    f=pg.evaluate("[...document.querySelectorAll('.pz76 *')].filter(e=>e.offsetHeight&&[...e.childNodes].some(n=>n.nodeType===3&&n.textContent.trim())).map(e=>[parseFloat(getComputedStyle(e).fontSize),e.textContent.slice(0,20)]).sort((a,b)=>a[0]-b[0])[0]");ol('en küçük yazı 13',f[0]>=13,f)
+    for sel,ad in (('.us76','usta'),('.dk76 [data-ok62]','yay')):
+        tem();pg.locator(sel).click();pg.wait_for_timeout(700);T.sh(ad);r=pg.evaluate(SG);pg.locator('#app .win .m285b').first.click();pg.wait_for_timeout(600);ol(ad+' ve Pazara dönüş',P()=='pazar' and pg.locator('.us76').count()==1 and not r,r)
+    tem();pg.locator('.dk76 [data-sd203]').click();pg.wait_for_timeout(500);T.sh('at');ol('at pazarı',pg.locator('#sd203').count()==1);pg.locator('#sd203 [data-sd203="kapat"]').click();pg.wait_for_timeout(500);pg.locator('#app .win h3 .geri').click();pg.wait_for_timeout(900)
     tem();pg.locator('.tic61 [data-b="pazar"]').click();pg.wait_for_timeout(1200);pg.locator('[data-pz51="yemek"]').click();pg.wait_for_timeout(400);tem();n=pg.evaluate("S.para");pg.locator('.p5s .al').click();pg.wait_for_timeout(400);ol('pazardan alışveriş',pg.evaluate("S.para")<n)
     pg.locator('#app .win h3 .geri').click();pg.wait_for_timeout(700);pg.locator('#app .win h3 .geri').click();pg.wait_for_timeout(900);ol('Ticaretten şehre',P() is None)
     pg.evaluate("()=>{S.panel='pazar';render();}");pg.wait_for_timeout(500);pg.locator('#app .win h3 .geri').click();pg.wait_for_timeout(500);ol('görevden gelince şehre döner',P() is None)

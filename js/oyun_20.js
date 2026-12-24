@@ -406,7 +406,7 @@ const YOL={
      {m:'Siyaset ve hitabetini 10 puan artır',ip:'Huzur konuşmaları, han sohbetleri, kitaplar',st:B=>[iler('Puan',((S.beceri||{}).siyaset||0)+((S.beceri||{}).hitabet||0)-B.soz,10)],ok:B=>(((S.beceri||{}).siyaset||0)+((S.beceri||{}).hitabet||0))>=B.soz+10,go:git({panel:'lord'}),o:{para:40,itibar:12}},
      {m:'Bir lordun hizmetine gir',ip:'Lordun salonu › Hizmet ve asker',ok:B=>!!S.hizmet,go:git({panel:'lord'}),o:{para:80,itibar:15}},
      {m:'Bir lordla ilişkini 40\'a çıkar',ip:'Hizmet et, görev yap, hediye ver',st:()=>[iler('İlişki',lordMax(),40)],ok:B=>lordMax()>=40,go:git({panel:'lord'}),o:{para:100,itibar:15}},
-     {m:'Tımar al',ip:'Bağlı olduğun lordun salonu › Hizmet › Tımar',st:timarSart,yer:()=>S.hizmet&&S.hizmet.lord!==S.sehir&&CITIES[S.hizmet.lord]?S.hizmet.lord:null,ok:B=>!!(S.hizmet&&/timar|zeamet/.test(S.hizmet.tur)),go:git({panel:'lord'}),o:{para:150,itibar:25}}]}};
+     {m:'Tımar al',ip:'Lordun salonu › Hizmet › Tımar',st:timarSart,ok:B=>!!(S.hizmet&&/timar|zeamet/.test(S.hizmet.tur)),go:git({panel:'lord'}),o:{para:150,itibar:25}}]}};
 function yolSec(){const k=S.koken||'';if(k==='oksuz')return 'sokak';if(k==='asker')return 'kilic';if(k==='tuccar'||k==='esnaf')return 'kervan';if(k==='dusmus'||k==='alim')return 'saray';
  const b=S.beceri||{};const p={kilic:(b.dovus||0)+(b.binicilik||0)/2+(b.taktik||0),kervan:(b.ticaret||0)+(b.zanaat||0)/2,saray:(b.siyaset||0)+(b.hitabet||0),sokak:(b.izsurme||0)};
  if(k==='koylu')p.kilic+=6;return Object.keys(p).sort((a,c)=>p[c]-p[a])[0];}
@@ -709,7 +709,7 @@ window.__kurtar203=kurtar;
 /* ---------- 7) GÖREVLER LİSTESİ ---------- */
 function gorevler(){const L=[];
  try{const g=window.__ih209g&&window.__ih209g();if(g)L.push(g);}catch(e){}
- try{const Yl=window.__yl199;const A=Yl&&Yl.adimObj();if(A){const y=S.yol199;const T=Yl.YOL[y.k];L.push({ik:T.ik,b:`Yol · ${y.adim+1===T.A.length?`${y.adim+1}. adım (son)`:`${y.adim+1}. adım / ${T.A.length}`}`,m:A.m,ip:A.ip,st:A.st?A.st(y.baz||Yl.BAZ()):null,btn:A.yer&&A.yer()?`<button class="chip" data-sd203="sehirgit" data-c="${A.yer()}">🗺 ${CITIES[A.yer()].ad}</button>`:'<button class="chip" data-sd203="yolgit">Git ›</button>'});}}catch(e){}
+ try{const Yl=window.__yl199;const A=Yl&&Yl.adimObj();if(A){const y=S.yol199;const T=Yl.YOL[y.k];L.push({ik:T.ik,b:`Yol · ${y.adim+1===T.A.length?`${y.adim+1}. adım (son)`:`${y.adim+1}. adım / ${T.A.length}`}`,m:A.m,ip:A.ip,st:A.st?A.st(y.baz||Yl.BAZ()):null,btn:'<button class="chip" data-sd203="yolgit">Git ›</button>'});}}catch(e){}
  try{const R=REHBER.find(r=>(S.rehber||{})[r.id]==null);if(R)L.push({ik:'📌',b:'Rehber',m:R.m,ip:R.ip});}catch(e){}
  try{const I=S.intikam;if(I&&!I.bitti)L.push({ik:'🗡',b:'İntikam',m:CETE.ad+' çetesini bul',ip:'Hancılara intikamı sor; izi sür.'});}catch(e){}
  try{const H=S.ruyaGoruldu?hikayeHedef():null;if(H){const d=window.__ruyaDurum?window.__ruyaDurum(H):null;L.push(Object.assign({ik:'🌙',b:'Rüya · hikâye',m:H.hedef},d||{}));}}catch(e){}

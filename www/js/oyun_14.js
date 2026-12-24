@@ -643,14 +643,6 @@ try{const c=document.createElement('style');c.textContent='.hanhub{display:grid!
   if(R&&n<R.nam)L.push(`Divan sohbeti ve himaye için namın <b>${NAM[R.nam].ad}</b> olmalı: itibar ${Math.floor(S.itibar||0)}/${NAM[R.nam].i}.`);
   const f=400*(n+1)*(n+1),h=S.hayirGun&&S.hayirGun[c];if(h!=null&&S.gun-h<30)L.push(`Hayır işi ${30-(S.gun-h)} gün sonra yine yapılır.`);else if(S.para<f)L.push(`Hayır işi için ${fmt(f)} akçe gerekir, sende ${fmt(Math.floor(S.para))} var.`);
   return L.map(x=>`<p class="note lordned">${x}</p>`).join('');}catch(e){return '';}}
- /* Hizmet sayfası: başka lorda bağlıyken ya da şart eksikken ne yapılacağı (eskiden yalnız "Arena" düğmesi görünüyordu) */
- function hizmetNeden(){try{const c=S.sehir,H=S.hizmet,p=x=>`<p class="note lordned">${x}</p>`;
-  if(H&&H.lord!==c&&CITY_EK[H.lord]){const E=CITY_EK[H.lord],sh=CITIES[H.lord].ad,sonra=H.tur==='parali'?'timar':H.tur==='timar'?'zeamet':null,N=sonra&&HIZMET[sonra],il=Math.floor((S.lordIliski||{})[H.lord]||0),n=nam();
-   return p(`Zaten bir lordun hizmetindesin: <b>${esc(E.lord)}</b>, ${esc(sh)} (${esc(HIZMET[H.tur].ad)}).`)+(N?p(`${sonra==='timar'?'Tımarı':'Zeameti'} yalnız ondan isteyebilirsin. Gereken: nam <b>${NAM[N.nam].ad}</b> ${n>=N.nam?'✓':`(sende ${NAM[n].ad})`} · ilişki <b>${il}/${N.iliski}</b>${il>=N.iliski?' ✓':''}.`):'')+
-    `<div class="chips"><button class="chip" data-sd203="sehirgit" data-c="${H.lord}">🗺 ${esc(sh)} haritada</button></div>`+p('Buradaki lorda bağlanmak istersen önce orada hizmetten ayrılmalısın.');}
-  if(typeof acik==='function'&&!acik('saray')){const K=KILIT.find(x=>x.id==='saray');return p('🔒 Lordun hizmeti henüz açılmadı'+(K?': '+kilitKosul(K):'')+'.');}
-  const sonra=!H?'timar':H.tur==='parali'?'timar':H.tur==='timar'?'zeamet':null,N=sonra&&HIZMET[sonra],il=Math.floor((S.lordIliski||{})[c]||0);
-  return N?p(`${sonra==='timar'?'Tımar':'Zeamet'} için: nam <b>${NAM[N.nam].ad}</b> ${nam()>=N.nam?'✓':`(sende ${NAM[nam()].ad})`} · ilişki <b>${il}/${N.iliski}</b>${il>=N.iliski?' ✓':'. Konuş, hediye ver, işini yap.'}`):'';}catch(e){return '';}}
  const KAT=[['huzur','🤝','Huzur'],['konu','💬','Sohbet'],['hediye','🎁','Hediye ve ferman'],['hizmet','⚔','Hizmet ve asker'],['kisi','👥','Kişiler']];
  const kat=b=>{const d=b.dataset,t=(b.textContent||'');
   if(d.t==='k154'||(d.t==='h152'&&d.k==='gundem'))return 'konu';
@@ -673,7 +665,7 @@ try{const c=document.createElement('style');c.textContent='.hanhub{display:grid!
  if(sek){const K=KAT.find(x=>x[0]===sek);const SOZ={huzur:'Huzurumdasın. Söyle bakalım, ne arzun var?',konu:'Divanda bugün çok şey konuşuldu. Hangisini merak ediyorsun?',hediye:'Armağan gönülleri açar; ferman da sadık kullara verilir.',hizmet:'Sancağımın altında kılıç sallayacak yiğit ararım.',kisi:'Sarayımın insanlarıyla tanış; kimi dost olur, kimi daha fazlası.'};
   let dy2=dy;try{const t=document.createElement('div');t.innerHTML=dy;const bl=t.querySelector('.balon,.bl2,[class*="balon"]');if(bl){const p=bl.querySelector('p')||bl;p.textContent='"'+SOZ[sek]+'"';}dy2=t.innerHTML;}catch(e){}
   const n=G[sek].length,ac=G[sek].filter(b=>!b.disabled).length;
-  return `${dy2}<div class="lordalt"><button class="chip" data-a="krl" data-t="lord159" data-k="">←</button><b>${K[1]} ${K[2]}</b><small>${ac}/${n} şu an yapılabilir</small></div><div class="chips lordgrid lordalt2">${G[sek].map(b=>b.outerHTML).join('')}</div>${sek==='huzur'?huzurNeden():sek==='hizmet'?hizmetNeden():''}`;}
+  return `${dy2}<div class="lordalt"><button class="chip" data-a="krl" data-t="lord159" data-k="">←</button><b>${K[1]} ${K[2]}</b><small>${ac}/${n} şu an yapılabilir</small></div><div class="chips lordgrid lordalt2">${G[sek].map(b=>b.outerHTML).join('')}</div>${sek==='huzur'?huzurNeden():''}`;}
  const kb=KAT.filter(x=>G[x[0]]&&G[x[0]].length).map(x=>{const ac=G[x[0]].filter(b=>!b.disabled).length;return `<button class="chip" data-a="krl" data-t="lord159" data-k="${x[0]}">${x[1]} ${x[2]}<small>${ac}/${G[x[0]].length} açık</small></button>`;}).join('');
  return dy+mut+`<div class="chips lordgrid lordkat">${kb}</div>`;};
  const _kt=krlTik;krlTik=function(a,b){if(a==='krl'&&b&&b.dataset&&b.dataset.t==='lord159'){UI.lordSek=b.dataset.k||null;render();try{window.scrollTo(0,0);}catch(e){}return true;}return _kt.apply(this,arguments);};})();

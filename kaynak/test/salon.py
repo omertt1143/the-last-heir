@@ -21,13 +21,6 @@ with basla('/tmp/sl',W,H) as T:
     if b.count():b.click();pg.wait_for_timeout(500);ol('öteki armağanlar açılıyor',pg.locator('.lordalt2 button').count()>0);T.sh('ferman')
     pg.evaluate("()=>{const o=document.getElementById('sd203');if(o)o.remove();}")
     salon(950,"S.kabulGun={}");t=pg.locator('.m285g').inner_text();ol('nam yetince açık','olmalısın' not in t and 'gün sonra' not in t,t);pg.locator('.m285g [data-t="sb63"]').click();pg.wait_for_timeout(1500);T.sh('acik');ol('sohbet açılıyor',pg.locator('#sb63:not([hidden])').count()==1);pg.evaluate("__sb63.kapat()")
-    # başka lordun hizmetindeyken Hizmet sayfası yol gösterir
-    pg.evaluate("()=>{S.konusma=null;S.olay161=null;}")
-    salon(320,"S.sehir='kazvin';S.para=123;S.hizmet={tur:'parali',lord:'istanbul',bas:S.gun-30};S.lordIliski={istanbul:12,kazvin:17};S.sr210son=1e9;__yl199.baslat('saray',true);S.yol199.adim=5;S.yol199.giris=1;")
-    pg.locator('.m285g [data-sd203="hizmet"]').click();pg.wait_for_timeout(700);T.sh('hizmet');t=pg.locator('#app .win').inner_text();ol('Hizmet nedeni yazıyor','Zaten bir lordun hizmetindesin' in t and '12/30' in t,t);s=T.sig('#app .win button,.lordned');ol('sığıyor',not s,s)
-    pg.locator('#gd213').click();pg.wait_for_timeout(400);T.sh('hizmet_gorev');b=pg.locator('#sd203 [data-sd203="sehirgit"][data-c="istanbul"]');ol('görev doğru şehri gösteriyor',b.count()==1);pg.locator('#sd203 [data-sd203="kapat"]').click();pg.wait_for_timeout(400)
-    pg.locator('#app .win [data-sd203="sehirgit"]').click();pg.wait_for_timeout(1500);ol('haritada işaretli',pg.evaluate("[S.mod,S.hedef]")==['dunya','istanbul'],pg.evaluate("[S.mod,S.hedef]"))
-    salon(320,"S.sehir='kazvin';S.yol199=null;S.hizmet=null;S.hedef=null;");pg.locator('.m285g [data-sd203="hizmet"]').click();pg.wait_for_timeout(700);T.sh('hizmet2');t=pg.locator('#app .win').inner_text();ol('bağsızken tımar şartı','0/30' in t,t);pg.evaluate("()=>{S.sehir='istanbul';UI.lordSek=null;}")
     # denizde esir kararı: şerit düğmelerin üstünde durmaz
     T.kur();pg.evaluate("()=>{(0,eval)('denizde=()=>true;yolXY=()=>({x:1,y:1})');S.itibar=320;S.mulk={};S.sahip={};S.mod='dunya';S.panel=null;S.son=null;S.aktif={tur:'yol',durdu:1,p:.5,from:'istanbul',to:'venedik',gun:9};}")
     r=pg.evaluate("()=>{const g=()=>!!document.getElementById('eg232d');render();const a=g();S.esirSecim={esir:4,kaynak:'Cezayirli korsan reisi'};render();return [a,g()];}");pg.wait_for_timeout(900);T.sh('esir')
