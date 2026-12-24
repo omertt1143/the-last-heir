@@ -463,7 +463,7 @@ document.addEventListener('click',ev=>{
  if(a==='gorevAl'){yap(()=>gorevKabul(b.dataset.id));return;}
  if(a==='teslim'){yap(()=>gorevTeslim(b.dataset.id));return;}
  if(a==='erzakAl'){yap(()=>erzakAl());return;}
- if(a==='zirhAl'){yap(()=>{const k=b.dataset.k,Z=ZIRHLAR[k],f=zirhFiyat(S.sehir,k);if(S.para<f)return null;S.para-=f;if(S.donanim[Z.slot])S.canta.push(S.donanim[Z.slot]);S.donanim[Z.slot]=k;return `${Z.ad} aldın ve giydin. Zırhın artık ${zirh()}.`;});return;}
+ if(a==='zirhAl'){yap(()=>{const k=b.dataset.k,Z=ZIRHLAR[k],f=zirhFiyat(S.sehir,k);if(S.para<f)return null;S.para-=f;if(S.donanim[Z.slot])S.canta.push(S.donanim[Z.slot]);S.donanim[Z.slot]=k;if(window.__us71)window.__us71.yeni(k);return `${Z.ad} aldın ve giydin. Zırhın artık ${zirh()}.`;});return;}
  if(a==='zirhSat'){yap(()=>{const i=+b.dataset.i,k=S.canta[i];if(!k)return null;const f=Math.round(zirhFiyat(S.sehir,k)/2);S.canta.splice(i,1);S.para+=f;return `${ZIRHLAR[k].ad} ${f} akçeye satıldı.`;});return;}
  if(a==='giy'){yap(()=>{const i=+b.dataset.i,k=S.canta[i];if(!k)return null;const sl=ZIRHLAR[k].slot;S.canta.splice(i,1);if(S.donanim[sl])S.canta.push(S.donanim[sl]);S.donanim[sl]=k;return `${ZIRHLAR[k].ad} giydin.`;});return;}
  if(a==='cikar'){yap(()=>{const sl=b.dataset.s,v=S.donanim[sl];if(!v)return null;if(sl==='silah')S.kiliclar.push(v);else S.canta.push(v);S.donanim[sl]=null;return `${SLOTAD[sl]} çıkarıldı.`;});return;}

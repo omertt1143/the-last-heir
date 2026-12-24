@@ -157,3 +157,10 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - **Dama** `oyun_66_dama.js`: `__dama66.ac({ad,zor:1-3,yuz,bitti})`, Türk daması kuralı.
 - **Uzun hikâyeler** `oyun_67_zincir.js` `ZN`: hancının kızı (dama, kaçma, baskın, bayılıp handa uyanma, arama, barışma; kadın oyuncuda hancının oğlu), yarım harita, kefil. `oyun_69_zincir2.js`: kulağı kesik at, rakip, mühürlü mektup, okuma bilmeyen asker. Yeni hikâye `__zn67.ekle` ile aynı düğüm biçiminde eklenir; aynı anda en çok üç hikâye sürer. Cevabın 4. alanı şarttır: hikâyeler birbirine böyle bağlanır (kılıç ustası, bezzaz, rakip başka hikâyede yardıma gelir). `etki.oyun` küçük oyun açar, `hay:'at'|'mektup'` çizim portredir (oyun_68). Gönül hikâyesi `resit()` ister. Bayılınca en yakın hana düşmek Ömer'in isteğidir; başka olaylar oyuncuyu taşımaz.
 - Test: `python3 kaynak/test/hikaye.py [en boy]`.
+- **Bağlı hikâyeler 3** `oyun_70_zincir3.js`: anasının perdesi, eğik serviler, denizcinin alacaklısı, komşu reis (kazanınca o şehrin yeraltı da oyuncunun). `{s2}` "Şam'da" diye okunur, yalın ad için `{a2}`, `{s3}`, `{ev}` kullan. `etki.gitf(v)` sonraki düğümü seçer.
+
+## Şehir ustaları, eskime, tamir, demirci ustası (Ömer, 24 Aralık)
+- `oyun_71_usta.js` (`window.__us71`, durum `S.us71`): her şehrin usta silahı, zırhı ve malı `IS` tablosunda; yeni şehir eklenince satırı da eklenir. Usta zırhları `ZIRHLAR['us_<şehir>']`, sayılmaz (enumerable değil), yoksa zırhçı listeleri 62 satır uzar.
+  Eskime `w.a` (silah) ve `S.us71.z` (zırh), 0–100; hiçbir şey kırılıp yok olmaz. Şehirde tam tamir, köyde (`tamir71`) yarım ve en çok 30'a kadar. Tanışıklık `S.us71.t[şehir]`: fiyat iner, dövme kalitesi artar. `S.us71.bd[şehir]` o ustada tamir bedava.
+- `oyun_72_zincir4.js` `usta` hikâyesi: usta "Tanıdık" olunca başlar, beş sonu vardır (`v.son`), yalnız ikisinde kılıç çıkar; görülen son telefonda `tlh_usta_son`'da tutulur ki yeni oyunda başkası gelsin. Örs oyunu `r_ors` (`oyun_64`).
+- Test: `python3 kaynak/test/usta.py [en boy]`.

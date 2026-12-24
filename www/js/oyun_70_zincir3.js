@@ -31,7 +31,7 @@ anasi:{oran:100,bas:'sir',sart:function(){var h=z('hanci');return bitti('hanci',
   baba:['Mektubu göğsüne bastırdı.','Babama sorarsam yine susar. On beş yıl sustu. Bu sefer önce kendim okuyacağım. Sen de dinle.',[['Oku.','oku']]],
   kapa:['Mektubu sandığa geri koydu, kapağı kapattı. Kilidi takmadı.','Haklısın belki. Ama kilidi takmayacağım. Bir gün açarsam yanımda ol.',0,{git:'son',is:function(v){gon(v,-6);}}],
   oku:['Yüksek sesle okudu. Sesi bir yerde kırıldı, devam etti.','“{evladim}, beni affet. Bir dama oyunu için verildim, her akşam bir dama oyunu için kalmam istendi. Ben gittim. {s3} tarafında perde dokuyorum.” ... {hatir}',[['Gidip bulalım.','git'],['Sen ne istiyorsan o.','git']]],
-  git:['Yüzünü sildi. Sandığı kapattı, kilidi bu sefer de takmadı.','Perde dokuyormuş. {bez} Mektupta bir de {s2} pazarından söz ediyor: perdelerini bir kadına bırakırmış. Oradan başlayalım.',0,{git:'iz',is:function(v){gon(v,14);}}]}},
+  git:['Yüzünü sildi. Sandığı kapattı, kilidi bu sefer de takmadı.','Perde dokuyormuş. {bez} Mektupta bir de {a2} pazarından söz ediyor: perdelerini bir kadına bırakırmış. Oradan başlayalım.',0,{git:'iz',is:function(v){gon(v,14);}}]}},
  iz:{yer:'pazar',cx2:1,bek:2,kim:'{yasli}|Perdeci kadın',tip:'tuccar',yas:64,davet:'Bir tezgâhta bir perde asılı: üstünde kırmızı nar dalları, sağdaki dal ters dokunmuş.',a:{
   bas:['İhtiyar kadın perdeye uzandığını görünce elini tuttu.','O perde satılık değil. Onu dokuyan kadın her yıl bir tane yollar, ben asarım, kimseye satmam. Neden soruyorsunuz? (Gözü yanındakiyle senin aranda gidip geldi.)',[['Dokuyanın evladı bu.','soyle'],['Dokuyanı arıyoruz, borcumuz var.','yalan'],['(Perdeyi satın almak iste. 30 akçe)','al','30']]],
   soyle:['Kadın {ad} adlı yolcunun yüzüne uzun uzun baktı. Sonra tezgâhın altından bir yumak çıkardı.','Aynı kaş. Aynı inat. {ana} {s3} hanının üst katında oturur, bir tüccarla evli. Kocası geçmişini bilmez. Kapıyı o açarsa sakın “ana” demeyin.',0,{git:'ana'}],
@@ -51,7 +51,7 @@ anasi:{oran:100,bas:'sir',sart:function(){var h=z('hanci');return bitti('hanci',
  }},
 /* ---- Eğik serviler: dul yazmacı ---- */
 yazma:{oran:100,bas:'ilk',sart:function(){return S.gun>=30&&resit()&&S.cins!=='kadin';},
- kur:function(){return {c:S.sehir,ad:adSec(kul(),'k'),abi:adSec(kul(),'e'),tip:'kiz'};},
+ kur:function(){return {c:S.sehir,ad:adSec(kul(),'k'),abi:adSec(kul(),'e'),tip:'kiz',esAd:'Eşin'};},
  d:{
  ilk:{yer:'pazar',davet:'Bir yazma tezgâhında bir kadın kumaşı rüzgâra tutuyor. Rüzgâr yazmayı kaptı, ayağının dibine düşürdü.',kim:'{ad}|Yazmacı, dul',tip:'kiz',yas:27,a:{
   bas:['Yazmayı yerden aldın. Üstünde lale ve servi, boyası taze.','Dokunmayın, kurumadı! ... Geç kaldınız, eliniz boyandı. O renk iki gün çıkmaz; herkes benim tezgâhımda durduğunuzu bilecek.',[['Bilsinler.','bil'],['Bunu yıkamanın yolu var mı?','yika'],['(Yazmayı geri ver, git.)','git']]],
@@ -107,26 +107,26 @@ alacak:{oran:100,bas:'kapi',sart:function(){return bitti('harita',30);},
  }},
 /* ---- Komşu şehrin reisi: çete reisliğinden sonra ---- */
 reis:{oran:100,bas:'haber',sart:function(){return lider().length>=1&&S.gun>=20;},
- kur:function(){var L=lider(),c=L.indexOf(S.sehir)>=0?S.sehir:L[0],c2=komsu(c),y=S.yeralti||{};if(y.lider&&y.lider[c2]){var A=Object.keys(CITIES).filter(function(x){return !y.lider[x]&&x!==c;});if(A.length)c2=A[Math.floor(R()*A.length)];}return {c:c,c2:c2,reis:adSec(kul(c2),'e'),adam:adSec(kul(c),'e')};},
+ kur:function(){var L=lider(),c=!L.length||L.indexOf(S.sehir)>=0?S.sehir:L[0],c2=komsu(c),y=S.yeralti||{};if(y.lider&&y.lider[c2]){var A=Object.keys(CITIES).filter(function(x){return !y.lider[x]&&x!==c;});if(A.length)c2=A[Math.floor(R()*A.length)];}return {c:c,c2:c2,reis:adSec(kul(c2),'e'),adam:adSec(kul(c),'e')};},
  d:{
  haber:{yer:'arka',c:1,davet:'Arka sokakta adamların bir köşede toplanmış. Biri yerde, yüzü kan içinde. Seni görünce susuyorlar.',kim:'{adam}|Çetenden biri',tip:'haydut',yas:24,a:{
-  bas:['Yerdeki çocuk doğrulmaya çalıştı.','Reis... {s2} çetesinden geldiler. Haraç kesemizi aldılar, bana da bunu bıraktılar. (Kanlı bir mendil uzattı; köşesinde bir nal işlenmiş.) “Reisinize söyleyin, {reis} selam yolladı” dediler.',[['Kesemizi geri alacağız.','al'],['Önce kim olduğunu öğrenelim.','ogren'],['(Mendili cebine koy, sus.)','sus']]],
+  bas:['Yerdeki çocuk doğrulmaya çalıştı.','Reis... {a2} çetesinden geldiler. Haraç kesemizi aldılar, bana da bunu bıraktılar. (Kanlı bir mendil uzattı; köşesinde bir nal işlenmiş.) “Reisinize söyleyin, {reis} selam yolladı” dediler.',[['Kesemizi geri alacağız.','al'],['Önce kim olduğunu öğrenelim.','ogren'],['(Mendili cebine koy, sus.)','sus']]],
   al:['Adamların ayağa kalktı, bıçaklar kınından yarım çıktı.','Emret reis, bu gece gideriz! (En yaşlısı başını salladı.) Acele etme reis. {reis} kör değildir, yolda bekler.',0,{git:'pusu'}],
-  ogren:['Yaşlı bir hırsız yanına sokuldu.','{reis}: {s2} arka sokaklarının reisi. Eskiden nalbanttı, nal fırlatır, kafa kırar. Üç şehrin hepsine göz dikmiş. Ya şimdi durdurursun, ya senin şehrin dördüncüsü olur.',[['Ona haber yollayalım: konuşalım.','elci'],['Yolunu keselim.','al']]],
+  ogren:['Yaşlı bir hırsız yanına sokuldu.','{reis}: {a2} arka sokaklarının reisi. Eskiden nalbanttı, nal fırlatır, kafa kırar. Üç şehrin hepsine göz dikmiş. Ya şimdi durdurursun, ya senin şehrin dördüncüsü olur.',[['Ona haber yollayalım: konuşalım.','elci'],['Yolunu keselim.','al']]],
   sus:['Mendili cebine koydun. Adamların birbirine baktı.','(Fısıltıyla) Reis korktu mu? ... Korkmadı. Bekliyor. Değil mi?',0,{git:'pusu',is:function(){try{var y=S.yeralti;y.saygi=Math.max(0,(y.saygi||0)-3);}catch(e){}}}],
-  elci:['Bir çocuğu nal işlemeli mendille {s2} yoluna yolladın.','(Üç gün sonra çocuk döndü.) Reis {reis} “konuşacaksa yolda konuşsun” dedi. Bir de mendilin öbür köşesine bir bıçak saplamış.',0,{git:'pusu'}]}},
- pusu:{yer:'yol',bek:2,kim:'{reis}|{s2} reisi',tip:'haydut',yas:41,davet:'Yolun kıvrımında bir nal çakılı bir ağaç. Ağacın arkasından ıslık sesi.',a:{
+  elci:['Bir çocuğu nal işlemeli mendille {a2} yoluna yolladın.','(Üç gün sonra çocuk döndü.) Reis {reis} “konuşacaksa yolda konuşsun” dedi. Bir de mendilin öbür köşesine bir bıçak saplamış.',0,{git:'pusu'}]}},
+ pusu:{yer:'yol',bek:2,kim:'{reis}|{a2} reisi',tip:'haydut',yas:41,davet:'Yolun kıvrımında bir nal çakılı bir ağaç. Ağacın arkasından ıslık sesi.',a:{
   bas:['Ağacın arkasından iri yarı bir adam çıktı, elinde bir nal. Arkasında altı adam.','Demek {ev} reisi sensin. Kesen bende. İstersen yolda konuşalım dedim, işte yol. Konuş.',[['Kesemi ver, şehrine dön.','soz'],['Haraç yollarını bölüşelim.','ortak'],['⚔ Konuşmaya gelmedim.','kavga']]],
   soz:['Adam güldü, nalı havaya atıp tuttu.','Kesen mi? Al. (Keseyi attı, boştu.) İçindekini adamlarıma dağıttım. Onlar senin adamlarından daha iyi saklar.',[['⚔ O zaman ödeşelim.','kavga'],['Haraç yollarını bölüşelim.','ortak']]],
-  ortak:['Adam nalı cebine koydu, ilk defa ciddi baktı.','Bölüşmek... Sen {ev}, ben {s2}. Aradaki yol ikimizin. Kervan basan senin adamın olursa yarısı benim, benim adamım olursa yarısı senin. El sıkış.',0,{git:'ihanet',is:function(v){v.ortak=1;}}],
+  ortak:['Adam nalı cebine koydu, ilk defa ciddi baktı.','Bölüşmek... Sen {ev}, ben {a2}. Aradaki yol ikimizin. Kervan basan senin adamın olursa yarısı benim, benim adamım olursa yarısı senin. El sıkış.',0,{git:'ihanet',is:function(v){v.ortak=1;}}],
   kavga:['','',0,{kavga:{ad:'{reis} ve adamları',hasar:13,can:125,ek:2,w:'yendin',l:'yenildin'}}],
-  yendin:['Adamları dağıldı. {reis} yerden doğruldu, nalını aradı, bulamadı: sen ayağına basıyordun.','Tamam. Bu yol senin. Ama {s2} benim. Oraya gelirsen nal değil, kapı bulursun.',0,{git:'in',is:function(){try{var y=S.yeralti;y.saygi=(y.saygi||0)+8;}catch(e){}}}],
+  yendin:['Adamları dağıldı. {reis} yerden doğruldu, nalını aradı, bulamadı: sen ayağına basıyordun.','Tamam. Bu yol senin. Ama {a2} benim. Oraya gelirsen nal değil, kapı bulursun.',0,{git:'in',is:function(){try{var y=S.yeralti;y.saygi=(y.saygi||0)+8;}catch(e){}}}],
   yenildin:['Gözünü açtığında yolun kenarındaydın. Kesen boştu, mendil göğsüne iğnelenmişti.','(Mendilin üstüne kömürle yazılmış:) “Bir dahakine şehrine gelirim.”',0,{git:'in',is:function(v){v.yenik=1;}}]}},
  ihanet:{yer:'arka',c:1,bek:25,dogrudan:1,kim:'{adam}|Çetenden biri',tip:'haydut',yas:24,a:{
-  bas:['O yüzü kan içindeki çocuk koşarak geldi, bu sefer yüzü sağlam, gözleri kocaman.','Reis! Ortağın {reis}, bizim kervanı bastı, payını vermedi; üstüne bizim iki adamı kendi çetesine almış. “Ortaklık bitti” diyor herkes.',[['Kendi adamlarımız döndü mü?','don'],['{s2} yoluna çıkıyoruz.','git']]],
-  don:['Çocuk başını eğdi.','Biri döndü. Öteki dönmeyecekmiş. ... Reis, mendil hâlâ cebinde mi?',[['Cebimde. {s2} yoluna çıkıyoruz.','git']]],
-  git:['Adamların sessizce silahlarını kuşandı.','(Yaşlı hırsız) {s2} arka sokaklarına gece girilir reis. Kapısının önünde nal çakılıdır, oradan bilirsin.',0,{git:'in'}]}},
- in:{yer:'arka',cx2:1,bek:3,kim:'{reis}|{s2} reisi',tip:'haydut',yas:41,davet:'Dar bir kapının eşiğine bir nal çakılmış. İçeriden çekiç sesi geliyor: biri gece yarısı nal dövüyor.',a:{
+  bas:['O yüzü kan içindeki çocuk koşarak geldi, bu sefer yüzü sağlam, gözleri kocaman.','Reis! Ortağın {reis}, bizim kervanı bastı, payını vermedi; üstüne bizim iki adamı kendi çetesine almış. “Ortaklık bitti” diyor herkes.',[['Kendi adamlarımız döndü mü?','don'],['{a2} yoluna çıkıyoruz.','git']]],
+  don:['Çocuk başını eğdi.','Biri döndü. Öteki dönmeyecekmiş. ... Reis, mendil hâlâ cebinde mi?',[['Cebimde. {a2} yoluna çıkıyoruz.','git']]],
+  git:['Adamların sessizce silahlarını kuşandı.','(Yaşlı hırsız) {a2} arka sokaklarına gece girilir reis. Kapısının önünde nal çakılıdır, oradan bilirsin.',0,{git:'in'}]}},
+ in:{yer:'arka',cx2:1,bek:3,kim:'{reis}|{a2} reisi',tip:'haydut',yas:41,davet:'Dar bir kapının eşiğine bir nal çakılmış. İçeriden çekiç sesi geliyor: biri gece yarısı nal dövüyor.',a:{
   bas:['Örsün başında {reis}. Seni görünce çekici bırakmadı.','Geldin demek. Herkes gelir, kimse çıkmaz derler buradan. ... Yalan, çıkan çok oldu, topallayarak.',[['⚔ Teke tek. Kazanan iki şehrin reisi.','kavga'],['Bu şehir sana kalsın; benimkine bir daha girme.','barıs'],['(Mendili örsün üstüne bırak.)','mendil']]],
   mendil:['{reis} kanlı mendile uzun uzun baktı. Köşesindeki nalı parmağıyla okşadı.','Bunu kızım işlemişti. Çocuğunu dövdürdüğüm adama bunu bıraktım, kızım duysa yüzüme bakmaz. ... Teke tek, ama silahsız. Kazanan iki şehrin reisi, kaybeden bu mendili saklar.',[['⚔ Kabul.','kavga']]],
   'barıs':['Adam çekici indirdi.','Akıllıca. Ama akıllı reisin adamları onu az sever. Haydi, sözümüz söz.',0,{git:'son',is:function(){try{var y=S.yeralti;y.saygi=Math.max(0,(y.saygi||0)-5);}catch(e){}}}],
@@ -136,10 +136,10 @@ reis:{oran:100,bas:'haber',sart:function(){return lider().length>=1&&S.gun>=20;}
  }}
 };
 var IP={
- anasi:{iz:['{s2} pazarında narlı perdeyi ara','Perdeci bir kadın, perdeleri satmıyor.'],ana:['{s3} hanının üst katına çık','Tezgâh sesi gelen oda.'],bulus:['{ev} hanına dönün','Hancıya söyleyecekleriniz var.']},
+ anasi:{iz:['{a2} pazarında narlı perdeyi ara','Perdeci bir kadın, perdeleri satmıyor.'],ana:['{s3} hanının üst katına çık','Tezgâh sesi gelen oda.'],bulus:['{ev} hanına dönün','Hancıya söyleyecekleriniz var.']},
  yazma:{cesme:['Akşam pazarın çeşmesine in','Boyalı parmaklar yıkanacak.'],gece:['Perşembe akşamı yazma tezgâhı','Ağabeyi kahvede.'],nikah:['Yazmacının tezgâhına git','Ağabeyi bir hafta verdi.']},
  alacak:{kin:['Arenaya uğra','Biri seni bekliyor.']},
- reis:{pusu:['{s2} yoluna çık','Nal çakılı ağaç.'],in:['{s2} arka sokaklarına gir','Kapısında nal çakılı.']}
+ reis:{pusu:['{a2} yoluna çık','Nal çakılı ağaç.'],in:['{a2} arka sokaklarına gir','Kapısında nal çakılı.']}
 };
 Object.keys(YENI).forEach(function(a){if(IP[a])YENI[a].ipucu=IP[a];Z.ekle(a,YENI[a]);});
 })();

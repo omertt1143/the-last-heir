@@ -14,7 +14,7 @@ var ogr=function(){return !!(S.rp229z&&!S.rp229serbest);};
 /* ================= 1) DAVET ================= */
 var GELEN={yankesici:1,harac:1,hayran:1,dedikodu:1,sarhos:1,dervis:1,cocuk:1,kadin:1,arama:1};
 var DV={bakan:'Köşedeki masada bir adam seni yan gözle süzüyor.',bilek:'Bir masada bilek güreşi var, kalabalık bağırıyor. Kazanan nefer seni gösteriyor.',nadir:'Pelerinli bir satıcı sana avcunu açıp kapatıyor; içinde bir şey parladı.',toy:'Bir delikanlı uzaktan hareketlerini taklit ediyor, elinde tahta bir kılıç.',ulak:'Yolun kenarında ölü bir at, yanında kımıldayan biri var.',kervan:'İleride çamura saplanmış bir araba, başında bağıran bir adam.'};
-var YUR={han:['kart/mekan/han.jpg','Masaların arasından geçiyorsun…'],pazar:['kart/mekan/pazar.jpg','Kalabalığı yarıp yaklaşıyorsun…'],arena:['kart/arka/arena.jpg','Kum ayağının altında gıcırdıyor…'],arka:['kart/arka/sokak.jpg','Dar sokağa giriyorsun…'],yol:['kart/arka/orman.jpg','Atını o yana çeviriyorsun…'],kamp:['kart/mekan/cadir.jpg','Ateşin başına oturuyorsun…']};
+var YUR={han:['kart/mekan/han.jpg','Masaların arasından geçiyorsun…'],pazar:['kart/mekan/pazar.jpg','Kalabalığı yarıp yaklaşıyorsun…'],arena:['kart/arka/arena.jpg','Kum ayağının altında gıcırdıyor…'],demirci:['kart/mekan/demirhane.jpg','Örsün sesine doğru yürüyorsun…'],arka:['kart/arka/sokak.jpg','Dar sokağa giriyorsun…'],yol:['kart/arka/orman.jpg','Atını o yana çeviriyorsun…'],kamp:['kart/mekan/cadir.jpg','Ateşin başına oturuyorsun…']};
 var ilkCumle=function(s){s=String(s||'');var m=/^(.{18,150}?[.!?…])(\s|$)/.exec(s);return m?m[1]:s.slice(0,140);};
 var bul=function(id,yol){return (yol?O.YOL:O.OLAY).find(function(e){return e.id===id;});};
 var asilBas=O.olayBaslat,kart=null;
