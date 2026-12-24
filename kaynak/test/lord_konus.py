@@ -7,7 +7,7 @@ SIF="Object.assign(S,{hikayeKart:null,son:null,olay161:null,dv67:null,konusma:nu
 SIGMA="""()=>{const e=document.getElementById('sl79'),o=[];if(e.hidden)return ['kapalı'];e.querySelectorAll('footer button,main p,.boy68,header b').forEach(x=>{const r=x.getBoundingClientRect();if(r.height<4||r.bottom>innerHeight+1||r.top<-1||r.right>innerWidth+1||r.left<-1||x.scrollWidth>x.clientWidth+2&&x.tagName==='BUTTON')o.push(Math.round(r.top)+'-'+Math.round(r.bottom)+' '+x.textContent.slice(0,40))});const m=e.querySelector('main');if(m.scrollHeight>m.clientHeight+4)o.push('main taşıyor '+m.scrollHeight+'/'+m.clientHeight);[...e.querySelectorAll('footer *')].forEach(x=>{if(parseFloat(getComputedStyle(x).fontSize)<13)o.push('küçük yazı '+x.textContent.slice(0,20))});return o}"""
 with basla('/tmp/salon',W,H) as t:
     pg=t.pg;ol=t.ol;J=pg.evaluate;t.kur()
-    pg.add_style_tag(content='#sr210,#fl54,#bl208,#nf193,#lh175ov{display:none!important}')
+    pg.add_style_tag(content='#sr210,#fl54,#bl208,#nf193,#lh175ov,#yl199{display:none!important}')
     def hal(c='smolensk',nam=900,il=5,para=9000,ek=''):
         J("([c,n,i,p,e])=>{"+SIF+"S.sehir=c;S.itibar=n;S.para=p;S.lordIliski={};S.lordIliski[c]=i;S.kabulIzin={};S.kabulGun={};S.lh203={};S.sir135=null;S.ask9=null;S.sl79=null;S.stok={kumas:2};S.panel=null;render();eval(e);S.panel='lord';render()}",[c,nam,il,para,ek]);pg.wait_for_timeout(350);J("()=>{document.querySelectorAll('#tk191,#sonkart').forEach(e=>e.remove())}")
     def bas(m):
