@@ -8,6 +8,13 @@ Oyun `index.html` + `js/oyun_NN*.js` parçalarından oluşur.
 **Özellik ekleme durdu. Bundan sonra yalnızca hata düzeltme.**
 Yeni bir şey istenirse önce "bu yeni özellik, hata değil" diye uyar, sonra bekle.
 
+## İki sohbet aynı anda çalışıyor (Ömer aracılık etmez, bunu Claude'lar kendisi halleder)
+
+- İşe başlarken ve her push'tan hemen önce `git fetch`; `origin/main`'de yeni commit varsa önce birleştir, testleri yeniden çalıştır, sonra gönder. `--force` kullanma.
+- `docs/sw.js` ve `www/sw.js` çakışırsa bir tarafı al, `python3 kaynak/yayin.py` sürümü yeniden yazar. `CLAUDE.md` çakışırsa iki tarafın notunu da tut.
+- Ötekinin eklediğini geri alma ya da baştan yazma; önce `git log -5 origin/main` ile ne yaptığına bak.
+- Son durum (25 Aralık 01:40): Ticaret, Pazar girişi, Mülkler, Evin, çanta, Görevler, terfi ve lord salonu nedenleri yayında (`a8cb98c`). Lordun **Hizmet** sayfası öteki sohbette, bu sohbet ona dokunmaz. Çanta resimleri Ömer'den bekleniyor, bu sohbet yerleştirecek.
+
 ## Komutlar
 
 ```bash
