@@ -758,7 +758,7 @@ html[data-fx="d"] .g2ha,html[data-fx="d"] .g2btn.devam,html[data-fx="d"] .g2btn.
   if(a==='medIleri'){dur();if(!S.civ){const e=document.getElementById('hata');if(e)e.textContent='Bir medeniyet seç.';return;}if(!S.dogum||!CITIES[S.dogum])S.dogum=CIV_EK[S.civ.k].sehirler[0];S.medOk=true;S.ekran='kimlik';render();window.scrollTo(0,0);return;}
   if(a==='medGeri'){dur();if(window.DONEM&&!(window.DONEM.liste&&window.DONEM.liste().length===1)){S.donemOk=false;S.ekran='donem';render();window.scrollTo(0,0);return;}S.ekran='baslangic';UI.girisSek='ana';render();window.scrollTo(0,0);return;}
   if(a==='medDegis'){dur();const ad=document.getElementById('ad');if(ad)S.ad=ad.value;S.medOk=false;S.ekran='medeniyet';render();window.scrollTo(0,0);return;}
-  if(a==='kimlikIleri'&&S.ekran==='medeniyet'){dur();if(!S.ad){hata('Önce bir ad yaz.');return;}if(!S.civ){hata('Bir medeniyet seç.');return;}S.medOk=true;S.ekran='koken';render();window.scrollTo(0,0);return;}
+  if(a==='kimlikIleri'&&S.ekran==='medeniyet'){dur();if(!S.civ){hata('Bir medeniyet seç.');return;}if(!String(S.ad||'').trim()){/* ad yazılmadıysa oyun koyar: düğme boşa basılmış gibi durmasın */const L=(S.cins==='kadin'?ADLAR.k:ADLAR.e)[S.civ.k]||ADLAR.e.osm;S.ad=L[Math.floor(Math.random()*L.length)];}S.medOk=true;S.ekran='koken';render();window.scrollTo(0,0);return;}
  }catch(e){}},true);
 })();
 
