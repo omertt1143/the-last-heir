@@ -13,7 +13,8 @@ Yeni bir şey istenirse önce "bu yeni özellik, hata değil" diye uyar, sonra b
 - İşe başlarken ve her push'tan hemen önce `git fetch`; `origin/main`'de yeni commit varsa önce birleştir, testleri yeniden çalıştır, sonra gönder. `--force` kullanma.
 - `docs/sw.js` ve `www/sw.js` çakışırsa bir tarafı al, `python3 kaynak/yayin.py` sürümü yeniden yazar. `CLAUDE.md` çakışırsa iki tarafın notunu da tut.
 - Ötekinin eklediğini geri alma ya da baştan yazma; önce `git log -5 origin/main` ile ne yaptığına bak.
-- Son durum (25 Aralık 01:40): Ticaret, Pazar girişi, Mülkler, Evin, çanta, Görevler, terfi ve lord salonu nedenleri yayında (`a8cb98c`). Lordun **Hizmet** sayfası öteki sohbette, bu sohbet ona dokunmaz. Çanta resimleri Ömer'den bekleniyor, bu sohbet yerleştirecek.
+- Son durum (25 Aralık 01:40): Ticaret, Pazar girişi, Mülkler, Evin, çanta, Görevler, terfi ve lord salonu nedenleri yayında (`a8cb98c`). Lordun **Hizmet** sayfası öteki sohbette, bu sohbet ona dokunmaz. 
+- **EKSİK: 4 çanta resmi.** Ömer başka hesaptan üretecek; resim hangi sohbete gelirse o yerleştirir. Hangi resim hangi dosyaya, hangi kare hangi eşyaya: `kaynak/gorsel/EKSIK_CANTA_RESIMLERI.md` (istek metinleri `kaynak/gorsel/canta_resim_istekleri.txt`).
 
 ## Komutlar
 
