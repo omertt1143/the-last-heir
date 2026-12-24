@@ -866,7 +866,8 @@ function rehberHTML(){S.rehber=S.rehber||{};const H=hikayeHedef();
  <details open><summary>🧭 Ne nerede?</summary><p class="note">• <b>Asker:</b> Şehir › 🏟 Arena › Asker al, köyler (haritada 🌾), başkent köylerinde özel ocaklar (🌟)<br>• <b>Turnuva ve nam:</b> 🏟 Arena › Turnuva (takvim orada)<br>• <b>Haydut çeteleri:</b> haritada S/O/B rozetli 🏴 işaretler (küçük, orta, büyük); dokun, git, saldır<br>• <b>Zırh:</b> Demirci › Zırhçı · <b>Kıyafet:</b> Tüccar › Terzi<br>• <b>Kervan:</b> Tüccar › 🐪 Kervanlar · <b>Atölye:</b> Atölye / dükkân<br>• <b>Yoldaş:</b> Han · <b>Dedikodu, iş, intikam izi:</b> Hancı<br>• <b>Moral ve can:</b> Cami/kilise, hamam/banya, eğlence mekânları<br>• <b>Erzak:</b> Pazar › Kısayol: 10 günlük erzak<br>• <b>Şehir fethi:</b> Dünya haritası › şehir kapısında 🏰 Kuşat (nam Saygın, 50+ asker)<br>• <b>Envanter:</b> alt menü 🎒 · yuvaya dokun, uyan eşya yeşil yanar<br>• <b>Kayıt yedeği:</b> sağ üst ☰ menü</p></details>`;}
 
 /* ---------- 7. yaşlanma, ölüm, veraset ---------- */
-const yas=()=>(S.yasBaz||15)+Math.floor((S.gun-(S.yasGun||0))/365);
+/* oyuncu 18 yaşında başlar; yasBaz yalnız miras devralan varistedir ve onun gerçek yaşıdır */
+const yas=()=>(S.yasBaz||18)+Math.floor((S.gun-(S.yasGun||0))/365);
 function yasGun(){const y=yas();if(y<58||S.olum)return;const p=(y-55)*0.000045;if(Math.random()<p){S.olum={yas:y,gun:S.gun};gunlukYaz(`${S.ad} ${y} yaşında hayata gözlerini yumdu.`);}}
 function varisler(){return (S.cocuklar||[]).filter(c=>Math.floor((S.gun-c.dogum)/365)>=16).concat(S.yoldas.filter(y=>y.cocuk&&!(S.cocuklar||[]).some(c=>c.ad===y.ad)).map(y=>({ad:y.ad,cins:y.cins||'e',dogum:y.dogum||S.gun-16*365,yoldas:true})));}
 function olumHTML(){const O=S.olum,V=varisler();

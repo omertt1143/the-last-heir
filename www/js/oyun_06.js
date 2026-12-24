@@ -557,8 +557,8 @@ document.addEventListener('keydown',e=>{if(e.key==='Enter'&&S&&S.ekran==='kimlik
   if(R()<.4){const c=R()<.5?'e':'k';mk('dede',c,Math.round(62+R()*10),'emekli');}
   S.soy={civ170:civ+'|'+(S.dogum||''),koken:k,uyeler:U,ev:S.dogum,olay:null,gecmis:[]};}
  window.soyKur=soyKur;
- const yasU=(u,a)=>Math.floor(u.yas0+((a!=null?a-15:(S.gun||0)/365)));
- const yasUX=(u)=>Math.floor(u.yas0+(S.ekran==='oyun'?(S.gun||0)/365:0));
+ const yasU=(u,a)=>Math.floor(u.yas0+((a!=null?a-15:3+(S.gun||0)/365)));
+ const yasUX=(u)=>Math.floor(u.yas0+(3+(S.ekran==='oyun'?(S.gun||0)/365:0)));
  const pg=u=>{const g=S.gorunum||{},aa=yasUX(u);const kad=u.cins==='k';return {tip:kad?(aa>=45?'dul':'kiz'):(aa>=62?'hanci':'delikanli'),kul:S.civ?S.civ.k:'osm',seed:'soy-'+S.ad+u.id,ten:g.ten,sac:u.rol==='dede'||aa>=55?undefined:(u.rol==='kardes'?g.sac:undefined),goz:u.rol==='kardes'?g.goz:undefined,yas:aa,uid:'sy'+u.id,ruh:'notr',sakal:undefined};};
  const por=(u,a)=>{try{const o=pg(u);if(a!=null)o.yas=yasU(u,a);if(o.yas<14&&window.__cocukImg){const c=window.__cocukImg({yas:o.yas,kul:o.kul,cins:u.cins,seed:o.seed});if(c)return c;}return portre(o);}catch(e){return '';}};
  /* küçük kardeşin mesleği yaşına göre: bebek / çocuk, büyüyünce asıl işi */

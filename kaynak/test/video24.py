@@ -23,6 +23,7 @@ with sync_playwright() as p:
         try:pg.get_by_text('Geç',exact=False).first.click(timeout=800)
         except Exception:pass
     pg.evaluate(TEMIZ);pg.wait_for_timeout(300)
+    r=pg.evaluate("()=>{const o=[S.gun,yas()];S.yasBaz=16;S.yasGun=S.gun;o.push(yas(),resit());S.yasBaz=null;S.yasGun=0;return o;}");ol('oyuncu 18 başlar, 16 yaşındaki varis 16 kalır',r==[233,18,16,False],r)
     # 1) yaş sınırı
     r=pg.evaluate("""()=>{temiz();const k=S.kisiler.find(k=>k.cins==='k');k.tanis=true;k.gonul=46;k.sehir='izmir' in CITIES?'izmir':k.sehir;S.yz54=null;const o={};
       const dene=y=>{S.yasBaz=y;S.yasGun=S.gun;S.yz54=null;for(let i=0;i<25;i++){try{gunIsle();}catch(e){}temiz();S.yasGun=S.gun;}render();const q=S.yz54?(S.yz54.kuy||[]).length+Object.keys(S.yz54.th||{}).filter(a=>(S.yz54.th[a].mkt||[]).length).length:0;__fl54.ac({m:'kisi',key:'k:'+k.id,yer:'m'});const a=__fl54.acik();if(a)__fl54.kapat();const H=__ol161.OLAY.find(e=>e.id==='hayran').sart(),Y=__ol161.YOL.find(e=>e.id==='kadin').sart();return {q,a,H,Y};};
