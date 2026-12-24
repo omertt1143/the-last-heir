@@ -307,7 +307,7 @@ body.sd228 #app .sh200k button{flex-direction:column!important;justify-content:c
 body.sd228 #app .sh200k i{font-size:17px!important}body.sd228 #app .sh200k span{font-size:11px!important;font-weight:700;max-width:100%}
 body.sd228 #app .sh200k [data-a="dunyayaCik"]{order:-1;border-color:#e8c25a!important;background:linear-gradient(160deg,#5a3c14,#2a1a08)!important}
 body.sd228 #app .sh200 .sh200b{height:clamp(86px,15vh,130px)!important}body.sd228 #app .sh200 .sh200b b{font-size:17px!important}body.sd228 #app .sh200 .sh200b small{font-size:11px!important}
-body.sd228.sh200on #app .win:has(.sh200k)>svg.sh200sv{height:clamp(130px,24vh,200px)!important}
+body.sd228.sh200on #app .win:has(.sh200k)>svg.sh200sv{height:var(--shr,clamp(130px,24vh,200px))!important}
 #tk191q{display:none!important}
 body.sd228 #app .chip.exit[data-a="panelKapat"]{display:none!important}
 body.sd228 #app [data-pz205="ayr"].sd228x,body.sd228 #app [data-k="inz"][data-t="han159"],body.sd228 #app .sd228x{display:none!important}
@@ -556,12 +556,15 @@ if(typeof document==='undefined'||!document.body)return;
 const css=document.createElement('style');css.textContent=`#eg232d{position:fixed;left:10px;right:64px;bottom:calc(70px + env(safe-area-inset-bottom));max-width:340px;height:96px;border-radius:12px;overflow:hidden;border:1px solid rgba(232,194,90,.6);box-shadow:0 6px 18px rgba(0,0,0,.6);z-index:60;pointer-events:none}
 #eg232d svg{width:100%;height:100%;display:block}#eg232d b{position:absolute;left:10px;bottom:8px;color:#fff3d8;font-size:15px;text-shadow:0 1px 4px #000}`;document.head.appendChild(css);
 let SEC=null;
-const _r=render;render=function(){const x=_r.apply(this,arguments);try{let d=document.getElementById('eg232d');const a=S&&S.aktif;let deniz=false;
+const _r=render;render=function(){const x=_r.apply(this,arguments);return serit(x);};
+/* yolda sayfa her adımda yeniden çizilmez: karaya çıkınca şerit kendisi kalkar */
+setInterval(()=>{try{if(S&&!document.hidden&&(document.getElementById('eg232d')||(S.aktif&&S.aktif.tur==='yol')))serit();}catch(e){}},600);
+function serit(x){try{let d=document.getElementById('eg232d');const a=S&&S.aktif;let deniz=false;
  if(a&&a.tur==='yol'&&S.mod==='dunya'&&!S.savas&&!S.yerOlay&&!S.mola){try{const p=yolXY(a);deniz=!!(p&&denizde(p.x,p.y));}catch(e){}}
  if(!deniz){if(d)d.remove();SEC=null;return x;}
  if(SEC==null){let kis=false;try{kis=mevsim()==='kis';}catch(e){}const L=kis?[20,21,22,23,26]:[24,25,22,21];SEC=L[Math.floor(Math.random()*L.length)];}
  if(!d){d=document.createElement('div');d.id='eg232d';d.innerHTML=kes(SEC)+'<b>⛵ Denizdesin</b>';document.body.appendChild(d);}
-}catch(e){}return x;};
+}catch(e){}return x;}
 })();
 
 /* ================= ADIM 233: PUSU VE SAHTE GERİ ÇEKİLME =================

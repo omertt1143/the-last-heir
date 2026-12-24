@@ -262,7 +262,7 @@ function kur(){
   if(A){m=metin(d,A.m);renk={vur:0x9be8a6,yedi:0xff9a88,blok:0xc8dcf0,takas:0xffc070,bos:0xeadfc6}[A.t]||0xeadfc6;}
   else{let gor=true;try{if(HM.k==='sal'&&window.__ok153)gor=window.__ok153.ipucuVar(d);}catch(e){}
    m=HM.k==='sal'&&!gor?'Saldırıyor — duruşuna bak!':metin(d,HM.m).replace(/[⟵⟶⬇]/g,'').trim();if(d.fake156&&HM.k==='sal')m='ALDATTI! '+m;renk={sal:0xff8468,kor:0xa8ccff,acik:0xffdc5a}[HM.k];
-   ip=HM.k==='sal'?(gor?(HM.dogru==='egil'?'Eğil!':'Doğru tarafı blokla'):metin(d,'Kılıcın yönüne bak')):HM.k==='kor'?'Açık tarafa vur':'Şimdi vur!';if(HM.k==='sal'&&gor)ok=d.hamle;}
+   ip=HM.k==='sal'?(gor?(HM.dogru==='egil'?'Eğil!':'Doğru tarafı blokla'):metin(d,'Kılıcın yönüne bak')):HM.k==='kor'?(HM.acik==='vsol'?'Kalkan sağda, soldan vur':'Kalkan solda, sağdan vur'):'Şimdi vur!';if(HM.k==='sal'&&gor)ok=d.hamle;}
   const bz=sec&&d.karsi&&d.hamle==='acik';if(bz){m='DENGESİ BOZUK!';ip='Şimdi vur!';}
   const mb=Y.mes;mesaj.style.fontSize=A?16.5:20;mesaj.style.lineHeight=A?20:23;mesaj.yaz(m,renk);const sn=mb[2]-(ip?22:6);if(mesaj.height-12>sn)mesaj.scale.set(sn/(mesaj.height-12));if(mesaj.width>Y.en-8)mesaj.scale.set(mesaj.scale.x*(Y.en-8)/mesaj.width);
   mesaj.position.set(mb[0],mb[1]+(ip?mb[2]*.38:mb[2]/2));ipucu.yaz(ip,0xe8d8b4);ipucu.position.set(mb[0],mb[1]+mb[2]-12);
@@ -275,7 +275,7 @@ function kur(){
   if(ogr)n='Sol/sağ: ekranda gördüğün taraf. Bloklarsan dengesi bozulur, sonra vur.';
   else if(d.nefes!=null&&d.nefes<=0){n='Bitkinsin! Darbelerin zayıf, ağır vuruş yok. Nefeslen.';nr=0xff9a88;}
   else if(d.yorgunNot&&d.tur<=2){n=d.yorgunNot;nr=0xe8c070;}
-  else{try{const K=kalkanVar()?kalkan():null;n=`${K?K.ad:'Kalkansız'} · blok tutar %${Math.round(blokTutar(d)*100)} · rakip bloklar %${Math.round(rakipBlok(d)*100)}`;}catch(e){}}
+  else{try{const K=kalkanVar()?kalkan():null;n=`${K?K.ad:'Kalkansız'} · çubuk kızarmadan karşılık ver`;}catch(e){}}
   if(A&&!ogr&&V.can<.6){n=V.can<.15?'Gözün şişti, ayakta zor duruyorsun.':V.can<.35?'Dudağın patladı, ağzında kan tadı var.':'Gözünün altı morarmaya başladı.';nr=0xe8a090;}
   notY.yaz(n,nr,Y.not);rozetler(d);
   /* düğmeler */
@@ -344,7 +344,7 @@ function kur(){
   if(vurB.visible){vurB.position.set(W/2,Y.et-4);const q=1+Math.sin(zaman*11)*.05;vurB.scale.set(q);}
   if(FX.yildiz.visible)FX.yildiz.position.set(Y.fx,Y.taban-405*fs+Math.sin(zaman*3)*4);
   /* göstergeler */
-  if(!d.bitti){let v=0;if(d.faz==='sec'){v=d.basla?cl(1-(Date.now()-d.basla)/(d.sure*1000),0,1):1;if(document.getElementById('tk191')||!goster||saatBek)v=1;}sure.v=sure.h=v;sure.ciz(v,0);sure.d.tint=v<.3?0xff4a34:v<.6?0xff8a38:0xffb648;
+  if(!d.bitti){let v=0;if(d.faz==='sec'){v=d.basla?cl(1-(Date.now()-d.basla)/(d.sure*1000),0,1):1;if(document.getElementById('tk191')||!goster||saatBek)v=1;}sure.v=sure.h=v;sure.ciz(v,0);{/* kırmızı: artık blok kırılır ya da rakip karşılar (duelloGec) */let es=.3;try{if(!ogr){const hk=HAMLE2[d.hamle].k;es=hk==='sal'&&d.hamle!=='ust'?1-blokTutar(d):hk==='acik'&&!d.karsi?rakipBlok(d):.15;}}catch(e){}sure.d.tint=v<es?0xff2a1a:0xffb648;}
    can.ciz(V.can,dt0);if(!ogr)nef.ciz(V.nef,dt0);
    for(const k in DS){const q=DS[k];if(!q.visible)continue;q.scale.set(basili===k?.95:Math.min(1,q.scale.x+dt0*.6));}if(basili){basT+=dt0;if(basT>.16)basili=null;}
    if(halka.visible&&V.par)halka.alpha=.65+.35*Math.sin(zaman*7);else halka.alpha=1;}

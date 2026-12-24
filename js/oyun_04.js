@@ -1198,25 +1198,27 @@ function duelloSaat(){clearTimeout(DUEL_T2);const d=S&&S.duello;if(!d||d.bitti||
  DUEL_T2=setTimeout(()=>{if(S&&S.duello&&!S.duello.bitti&&S.duello.tur===t&&S.duello.faz==='sec')duelloCevap(null);},d.sure*1000);}
 function duelloTur(){const d=S.duello;if(!d||d.bitti)return;clearTimeout(DUEL_A);
  d.hamle=duelloSec();d.tur++;d.faz='sec';d.anim=null;duelloSaat();}
+/* geçen sürenin oranı: zar yerine zamanlama. Blok, sürenin blokTutar kadarında tutar; çubuk kızarınca geç kalınmıştır (renk oyun_31) */
+function duelloGec(d){return d&&d.basla&&d.sure?Math.max(0,Math.min(1,(Date.now()-d.basla)/(d.sure*1000))):0;}
 function duelloCevap(c){const d=S.duello;if(!d||d.bitti||d.faz!=='sec')return;clearTimeout(DUEL_T2);clearTimeout(DUEL_T);
  const H=HAMLE2[d.hamle]||HAMLE2.sol;
  const zor=!['ogretici','ogrreis'].includes(d.tip),tam0=Math.max(4,Math.round(d.hasar*(zor?1.3:1)*(d.zirhsiz?1.5:1)*(1-Math.min(0.4,zirh()/130)))),bekle=(c===null&&!d.girdi),tam=bekle?0:tam0;if(c!==null)d.girdi=1;
  let yedi=0,vur=0,m,anim='bos';
  const vurus=c==='vsol'||c==='vsag';
  if(H.k==='sal'){
-  if(c===H.dogru&&c!=='egil'&&zor&&typeof blokTutar==='function'&&d.can>d.canMax*0.25&&Math.random()>blokTutar(d)){const kv=kalkanVar();yedi=Math.min(Math.round(tam*(kv?0.35:0.6)),Math.max(0,Math.floor(d.can-d.canMax*0.25)));/* 162: blok kırılması can götürür ama canı %25'in altına indiremez; doğru oynayan sırf kırılmadan ölmez */d.sonKir=true;m=kv?'💥 Blok kırıldı! Kalkanın sarsıldı, darbenin bir kısmı geçti.':'💥 Blok kırıldı! Boş kolla tutamadın, darbe geçti. Bir kalkan iyi olurdu.';anim='yedi';d.blokKir=(d.blokKir||0)+1;}
-  else if(c===H.dogru){d.sonKir=false;m=c==='egil'?'Eğildin! Kılıç başının üstünden geçti; dengesi bozuldu.':'Darbeyi kalkanla karşıladın! Dengesi bozuldu.';d.sonraki=(!zor||Math.random()<0.6)?'acik':(Math.random()<0.5?'sol':'sag');if(d.sonraki!=='acik')m+=' Ama hemen toparlandı!';anim='blok';}
+  if(c===H.dogru&&c!=='egil'&&zor&&typeof blokTutar==='function'&&d.can>d.canMax*0.25&&duelloGec(d)>blokTutar(d)){const kv=kalkanVar();yedi=Math.min(Math.round(tam*(kv?0.35:0.6)),Math.max(0,Math.floor(d.can-d.canMax*0.25)));/* 162: blok kırılması can götürür ama canı %25'in altına indiremez; doğru oynayan sırf kırılmadan ölmez */d.sonKir=true;m=kv?'💥 Geç blokladın! Kalkanın sarsıldı, darbenin bir kısmı geçti.':'💥 Geç blokladın, darbe geçti! Çubuk kızarmadan blokla.';anim='yedi';d.blokKir=(d.blokKir||0)+1;}
+  else if(c===H.dogru){d.sonKir=false;m=c==='egil'?'Eğildin! Kılıç başının üstünden geçti; dengesi bozuldu.':(typeof kalkanVar==='function'&&!kalkanVar()?'Darbeyi karşıladın! Dengesi bozuldu.':'Darbeyi kalkanla karşıladın! Dengesi bozuldu.');d.sonraki=(!zor||Math.random()<0.6)?'acik':(Math.random()<0.5?'sol':'sag');if(d.sonraki!=='acik')m+=' Ama hemen toparlandı!';anim='blok';}
   else if(c===null){yedi=tam;m=bekle?'Rakip seni süzüyor; hazırlan, ilk hamleni yap!':`Geç kaldın! Darbe tam yerine indi.`;anim=bekle?'bos':'yedi';}
   else if(vurus){yedi=tam;if(Math.random()<(zor?0.25:0.4)){vur=1;m='Aynı anda vurdunuz! İkiniz de yara aldınız.';anim='takas';}else{m='Saldırırken açık verdin; onun kılıcı önce indi.';anim='yedi';}}
   else if(c==='egil'||(H.dogru==='egil'&&c!=='egil')){yedi=Math.round(tam*0.5);m=c==='egil'?'Eğildin ama kılıç yandan sıyırdı.':'Kalkanı kaldırdın ama tepeden gelen darbe yarı yarıya geçti.';anim='yedi';}
   else{yedi=tam;m='Yanlış tarafı kapattın! Darbe öbür yandan geldi.';anim='yedi';}
  }else if(H.k==='kor'){
   if(c===H.acik){vur=1;m='Açık tarafından vurdun! Darbe yerine oturdu.';anim='vur';}
-  else if(vurus){yedi=Math.round(tam*0.4);m='Kılıcın kalkana çarptı; kısa bir karşılık yedin.';anim='blok';}
+  else if(vurus){yedi=Math.round(tam*0.4);m=`Kalkana vurdun, karşılık yedin! ${H.acik==='vsol'?'Sol':'Sağ'} tarafı açıktı.`;anim='blok';}
   else if(c===null){m='İkiniz de birbirinizi kolladınız.';}
   else{m='Bekledin; o da kalkanının ardında bekledi.';}
  }else{
-  if(vurus&&zor&&!d.karsi&&typeof rakipBlok==='function'&&Math.random()<rakipBlok(d)){m='🛡 Rakip son anda kalkanını kaldırdı; darbeni karşıladı!';anim='blok';d.rBlok=(d.rBlok||0)+1;}
+  if(vurus&&zor&&!d.karsi&&typeof rakipBlok==='function'&&duelloGec(d)>1-rakipBlok(d)){m='🛡 Geç vurdun! Rakip kalkanını kaldırıp darbeni karşıladı.';anim='blok';d.rBlok=(d.rBlok||0)+1;}
   else if(vurus){vur=d.karsi?1:2;m=d.karsi?'Dengesi bozukken vurdun! Darbe yerine oturdu.':'Açığı yakaladın! Ağır bir darbe indirdin.';anim='vur';}
   else{if(!d.karsi&&c!==null&&Math.random()<0.35){yedi=Math.round(tam*0.6);m='Beklerken nefeslendi ve ani bir hamleyle seni yakaladı!';anim='yedi';}else m=c===null?'Fırsatı kaçırdın; toparlandı.':'Fırsatı savunmada harcadın.';}
  }
