@@ -118,6 +118,10 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
   Eli boş biten iş ödül vermez (`bos`). Kayıkta gün ağarır (`o.safak`): kürek çekmeyen yetişemez. Yüzükte yedi el ≈ 10 kat (`KATLA`), aynı gün üçüncü oyundan sonra bahis sınırlanır (`izin`).
   Gizlilik yetenekleri (`__bcM` kese/ev/barbut/ceza) sonuç ekranında `yet()` ile uygulanır.
   Eski yankesicilik, ev soyma, kaçakçılık, sahte evrak, barbut ve şantaj ekranları (ADIM 185–188) silindi, geri eklenmez.
+- Deniz (`oyun_60_deniz.js`, `window.__dnz`): liman şehirlerinin harita menüsündeki "Denize açıl" düğmesi `deniz/index.html`'i tam ekran çerçevede açar. Deniz haritası, filo, tersane ve deniz savaşı orada, kendi dosyalarındadır (`deniz/js/`: `deniz` harita kuralı, `harita` çizimi, `kural` savaş, `liman` tersane, `ekran` ekranlar, `gemi`/`sahne` three.js).
+  Kod kökteki `deniz/` içinde değiştirilir, `yayin.py` kopyalar; resim ve sesler yalnız `docs/deniz` ile `www/deniz` içindedir. Yeni dosya `docs/sw.js` ve `www/sw.js` listelerine elle eklenir.
+  Akçe, beceri, yetenek, savaş hâli ve kayıt `__dnz.api`'den geçer; hâl `S.dnz`'dedir (`l` filo, `h` harita, `yolda`). Denizdeki günler limana yanaşınca `varis()` içinde `gunIsle()` ile işler (haritada 2 gün = oyunda 1 gün). `yolda` iken kapanan oyun denizde açılır. Ganimet ve onarım ölçeği `OLCEK` (`ekran.js` başı).
+  Sınama: `python3 kaynak/test/deniz.py`.
 - Ses etkileri `oyun_27`'de çözülmüş WebAudio tamponundan çalar. `<audio>.cloneNode()` kullanma: iPhone'da kareyi 4 FPS'e düşürüyordu.
 - Bir düğmede ekranı yalnız bir kez çiz. Yalnız düğme bulmak için gereken ara çizimde `window.__hafifCiz()` kullan (ekran ölçümü yapmaz).
 - `duelloCevap` içindeki bütün `render()` çağrıları hamle sonunda tek çizime iner (`window.__bekCiz`).
