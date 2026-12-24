@@ -533,7 +533,7 @@ function krlDivan(){const K=krl(),act=Object.keys(K.ferman).filter(f=>K.ferman[f
  if(K.talep){const T=K.talep,F=KRL_FAK[T.f],tx={ord:'Ordu ağaları maaş ve ganimet payı istiyor.',tuc:'Esnaf, çarşıya yeni bir bedesten için avans bekliyor.',ulm:'Ulema, şehrin camisinin onarımı için bağış istiyor.'}[T.f];
   tl=`<div class="sec"><h4>🏛 Divanda talep</h4><p class="note">${F.i} <b>${F.ad}:</b> ${tx} (${Math.max(0,15-(S.gun-T.gun))} gün içinde yanıt ver)</p><div class="chips"><button class="chip" data-a="krl" data-t="talepOk" ${S.para>=T.para?'':'disabled'}>✔ Karşıla (${T.para} akçe)<small>Sadakat +15.</small></button><button class="chip" data-a="krl" data-t="talepRed">✖ Reddet<small>Sadakat −10.</small></button></div></div>`;}
  return tl+`<div class="sec"><h4>📜 Fermanlar (${act}/3)</h4><p class="note">Aynı anda en çok üç ferman yürürlükte olabilir; etkileri her hafta işler.</p><div class="chips">${Object.keys(KRL_FERMAN).map(f=>{const F=KRL_FERMAN[f],on=K.ferman[f];return `<button class="chip${on?' on':''}" data-a="krl" data-t="ferman" data-k="${f}" ${!on&&act>=3?'disabled':''}>${F.i} ${F.ad} · ${on?'açık':'kapalı'}<small>${F.not}</small></button>`;}).join('')}</div></div>`;}
-function krlDis(){const K=krl(),cocuk=(S.cocuklar||[]).filter(c=>Math.floor((S.gun-c.dogum)/365)>=16&&c.ad!==K.varis);
+function krlDis(){const K=krl(),cocuk=(S.cocuklar||[]).filter(c=>Math.floor((S.gun-c.dogum)/365)>=18&&c.ad!==K.varis);
  if(!mulkler().length)return `<div class="sec"><h4>🌍 Diplomasi</h4><p class="note">Diplomasi için önce en az bir şehir fethetmelisin.</p></div>`;
  const ks=krlKrallar().sort((a,b)=>krlMesafe(a)-krlMesafe(b));
  return ks.map(k=>{const X=diplo(k),n=krlSehirSay(k),yak=krlMesafe(k),gun=S.gun-X.bas;

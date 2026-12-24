@@ -63,6 +63,8 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - `yumruk2`, `pehlivan`, `kabadayi`, `bicakci` düello resimleri silahlıdır; eli boş olan yalnız `yumruk`. Yumruk dövüşünün düğmeleri `ik/dugme_y.webp`.
 - Yol görevindeki arena galibiyeti `duelloBitir`'den sayılır, `arenaLog` yazısından değil.
 
+- Aile ve karakter kurma ekranlarının resimleri `oyun_54_gorsel.js` (yalnız görünüm, çizimden sonra giydirir): düğme arkası `kap()`, üst bölüm arkası `zemin()`, boş kalan yere `bant()`. Yeni aile düğmesi eklenince resmi `R` tablosuna yazılır.
+
 ## Hız kuralları
 
 - Karakterin yüzü/bedeni `oyun_33_yuz.js`: seçimler `S.yz`, parçalar `kart/yz/*.webp` atlaslarında, yerleri aynı dosyadaki `HARITA`'da (taban 493×1219).
