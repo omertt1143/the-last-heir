@@ -14,8 +14,18 @@ const H={
  cocuk_erkek:{osm:'O33',ita:'Q32',ven:'Q32',fra:'Q32',alm:'N23',leh:'N23'}};
 /* sonradan eklenen yüzler: yeni paket hep buraya yazılır (eski kayıtlardaki tanıdıklar H'den seçilmiş yüzünü korur) */
 const EK={
+ /* Ömer'in kadın yüzleri (24 Aralık): dog doğu · kir bozkır · mos Moskova · leh Lehistan · alm Alman · bat, bab batı. Taçlı olanlar burada yoktur, prenseslerindir (oyun_76 TAC) */
+ genc_kadin:{osm:'dog00 dog01 dog02 dog03 dog04 dog06 dog07 dog08 dog11 dog12 dog13 dog15',
+  saf:'dog00 dog01 dog02 dog03 dog04 dog06 dog07 dog08 dog11 dog12 dog13 dog15',
+  kir:'kir00 kir01 kir02 kir04 kir05 kir06 kir08 kir09 kir10 kir11 kir12 kir13 kir14 kir15',
+  mos:'mos00 mos01 mos02 mos04 mos05 mos06 mos08 mos10 mos11 mos12 mos13 mos14 mos15',
+  leh:'leh00 leh01 leh02 leh04 leh05 leh06 leh08 leh09 leh10 leh11 leh12 leh13 leh14 leh15',
+  alm:'alm00 alm01 alm02 alm04 alm05 alm06 alm08 alm09 alm10 alm11 alm12 alm13 alm14 alm15',
+  ven:'bat00 bat01 bat02 bat03 bat04 bat05 bat06 bat07 bat08 bat09 bat10 bat11 bat12 bat14 bat15 bab00 bab01 bab05 bab10 bab11',
+  ita:'bat00 bat01 bat02 bat03 bat04 bat05 bat06 bat07 bat08 bat09 bat10 bat11 bat12 bat14 bat15 bab00 bab01 bab05 bab10 bab11',
+  fra:'bat00 bat01 bat02 bat03 bat04 bat05 bat06 bat07 bat08 bat09 bat10 bat11 bat12 bat14 bat15 bab00 bab01 bab05 bab10 bab11'},
  genc_erkek:{saf:'W01 W02',kir:'W20 W30',ven:'U32 U33',ita:'U32 U33',alm:'U32 U33',fra:'U32 U33',leh:'U33',mos:'U11'},
- lord:{saf:'W00 W12 W13',kir:'W30 W33'},
+ lord:{saf:'W00 W12 W13',kir:'W30 W33',mos:'N32'},
  tuccar:{saf:'W03',kir:'W22',ven:'U00 U03 U10 U31',ita:'U00 U03 U10 U31',alm:'U00 U03 U10 U31',fra:'U00 U03 U10 U31',leh:'U10 U31',mos:'U21'},
  yasli_erkek:{saf:'W10 W11 W13',kir:'W23',ven:'U30 U02 U00',ita:'U30 U02 U00',alm:'U30 U02 U00',fra:'U30 U02 U00',leh:'U30',mos:'U20 U21'},
  cocuk_erkek:{osm:'Y00 Y01',saf:'Y02 Y03',kir:'Y00 Y11',mos:'Y10 Y11',leh:'Y10 Y12 Y13',ven:'Y12 Y13',ita:'Y12 Y13',alm:'Y12 Y13',fra:'Y12 Y13'},
@@ -32,7 +42,13 @@ const hs=s=>{let h=2166136261;s=String(s);for(let i=0;i<s.length;i++){h^=s.charC
 const cul=()=>{try{return SEHIR_KULTUR((S.aktif&&(S.aktif.to||S.aktif.from))||S.sehir);}catch(e){return 'osm';}};
 /* haydutlar: doğuda sarıklı, batıda geniş kenarlı şapkalı */
 const HAY={d:'V00 V01 V02 V03',b:'V10 V11 V12 V13'};
-function havuz(k,o){if(/^(rol_)?haydut_/.test(k)){const d=/_(saf|kir)$/.test(k)||(/_(haydut|reis)$/.test(k)&&DOGU[(o&&o.kul)||cul()]);return w(HAY[d?'d':'b']).concat(d||k.indexOf('rol_')?[]:[k]);}const L=havuz0(k,o),m=/^(\w{3})_(.+)$/.exec(k);let e='';if(m&&EK[m[2]])e=EK[m[2]][m[1]]||'';if(k.indexOf('rol_')===0){const r=k.slice(4),q=EKK[r]&&EKK[r][(o&&o.kul)||cul()];if(q)return w(q);e=EKR[r]||'';}if(m&&e&&m[2].indexOf('cocuk_')===0)return w(e+' '+((H[m[2]]||{})[m[1]]||''));return e?(L||[k]).concat(w(e)):L;}
+function havuz(k,o){
+ /* çerçeveli eski çizimler (krallığın ortak resimleri, üç hazır yüz) kaldırıldı: Ömer, 24 Aralık. Yerine geçecek yüzü olmayan (bebekler, adlı tarihî kişiler) kalır */
+ const T=TEK[k]||(/^\w{3}_hukumdar$/.test(k)&&HUK[k.slice(0,3)]);if(T)return w(T);
+ const L=havuz1(k,o),Y=L&&L.filter(yeniMi);return Y&&Y.length?Y:L;}
+const yeniMi=x=>/^(x|z|rol)_/.test(x);
+const TEK={'05_mihrimah_sultan': 'dog09', '17_catherine_de_medici': 'L23', '53_louise_lab': 'bab01'},HUK={osm:'O01',saf:'W13',kir:'N02',mos:'N01',leh:'N33',ven:'Q03',ita:'Q22',alm:'Q00',fra:'Q21'};
+function havuz1(k,o){if(/^(rol_)?haydut_/.test(k)){const d=/_(saf|kir)$/.test(k)||(/_(haydut|reis)$/.test(k)&&DOGU[(o&&o.kul)||cul()]);return w(HAY[d?'d':'b']).concat(d||k.indexOf('rol_')?[]:[k]);}const L=havuz0(k,o),m=/^(\w{3})_(.+)$/.exec(k);let e='';if(m&&EK[m[2]])e=EK[m[2]][m[1]]||'';if(k.indexOf('rol_')===0){const r=k.slice(4),q=EKK[r]&&EKK[r][(o&&o.kul)||cul()];if(q)return w(q);e=EKR[r]||'';}if(m&&e&&m[2].indexOf('cocuk_')===0)return w(e+' '+((H[m[2]]||{})[m[1]]||''));return e?(L||[k]).concat(w(e)):L;}
 function havuz0(k,o){let m=/^(osm|saf|kir|mos|ven|ita|alm|fra|leh)_(.+)$/.exec(k);
  if(m&&H[m[2]]){let L=[k].concat(w(H[m[2]][m[1]]||''));if(m[2]==='genc_kadin'||m[2]==='genc_erkek')L=L.concat(TEN.map(t=>'oyuncu_'+m[1]+'_'+(m[2]==='genc_kadin'?'kadin':'erkek')+'_'+t));
   if(o&&o.tip==='hanci'&&!DOGU[m[1]])return ['x_N21',k];return L;}
@@ -42,8 +58,10 @@ function havuz0(k,o){let m=/^(osm|saf|kir|mos|ven|ita|alm|fra|leh)_(.+)$/.exec(k
 function tanidik(sd){return (S.kisiler||[]).some(k=>(k.tanis||k.id===S.es)&&k.id+k.ad===sd)||kendi(sd);}
 /* kendi çocukların: kardeşler mümkün oldukça ayrı yüz alır */
 function kendi(sd){return (S.cocuklar||[]).some(c=>'c'+c.ad+c.dogum===sd);}
-function cevir(h,o){try{if(typeof h!=='string')return h;const m=/href="por\/([^"]+)\.jpg"/.exec(h);if(!m)return h;const sd=String((o&&(o.seed||o.ad))||'');if(!sd||!S)return h;const L=havuz(m[1],o);if(!L||!L.length)return h;
+function cevir(h,o){try{if(typeof h!=='string')return h;const m=/href="por\/([^"]+)\.jpg"/.exec(h);if(!m)return h;const sd=String((o&&(o.seed||o.ad))||m[1]);if(!S)return h;const L=havuz(m[1],o);if(!L||!L.length)return h;
  let y=null,t=false;if(S.ekran==='oyun'){if(!S.yuz35){S.yuz35={};const B=(S.kisiler||[]).filter(k=>k.tanis||k.id===S.es).map(k=>k.id+k.ad);if(!S.por34)S.por34=B;S.yuz35e=B;}t=tanidik(sd);if(t){const g=S.yuz35[sd+'|'+m[1]];if(g)y=g;else if(S.por34.indexOf(sd)>=0)y=m[1];else if((S.yuz35e||[]).indexOf(sd)>=0){const L0=havuz0(m[1],o);y=L0&&L0.length?L0[hs(sd)%L0.length]:m[1];}}}
+ /* tanıdığın kişi eski çizimle kayıtlıysa o da yenilenir */
+ if(y&&!yeniMi(y)&&L.some(yeniMi))y=null;
  if(!y){const n=hs(sd)%L.length;y=L[n];if(t&&kendi(sd)){const d=(S.cocuklar||[]).map(c=>S.yuz35['c'+c.ad+c.dogum+'|'+m[1]]);for(let i=0;i<L.length;i++){const z=L[(n+i)%L.length];if(d.indexOf(z)<0){y=z;break;}}}}if(t)S.yuz35[sd+'|'+m[1]]=y;return y===m[1]?h:h.replace(m[0],'href="por/'+y+'.jpg"');}catch(e){return h;}}
 try{const p=portre;portre=function(o){return cevir(p.apply(this,arguments),o);};}catch(e){}
 if(window.__cocukImg){const c=window.__cocukImg;window.__cocukImg=function(o){return cevir(c.apply(this,arguments),o);};}

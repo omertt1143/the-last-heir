@@ -177,3 +177,11 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - **Zincirler 5** `oyun_74_zincir5.js`: tepe, kuskanat, kopru, salgin (yoldaş sırları), sahte, mezar, sandik. `ana:1` olan hikâye üç yan hikâye sınırına sayılmaz; `yl:1` yoldaşın yüzünü getirir; `kos(v)` şart sağlanana kadar düğümü bekletir.
 - **Ana hikâye** `oyun_75_soy.js`: ninni (14. gün), öteki varis ve Kara Kâtip (varislik kabul edilince, bölümler `S.varis.asama`'yı bekler), miras (ilandan sonra). `oyun_08`'deki ana görevin kuralı değişmedi.
 - Test: `python3 kaynak/test/yoldas.py [en boy]`.
+
+## Ömer'in resimleri (24 Aralık)
+- `oyun_76_resim.js` (`window.__rs76`) **en son yüklenir** (portre çizen `oyun_68`'den sonra). `H` tablosu: hikâye düğümü → [kişi `por/z_*.jpg`, sahne `kart/arka/s_*.jpg`, yanda duran eşya]. Yeni resim gelince oraya bir satır eklenir; dosyalar hem `docs/` hem `www/` içine konur.
+- Parayla tutulan yoldaşın resmi uzmanlığına göredir ve yalnız o uzmanlığın hikâyesini taşıyanındır; aynı uzmanlıktan ikinci kişi genel yüzünde kalır.
+- Usta silahı, zırhı, malı ve yaylar 4×4 atlaslardadır (`kart/usta/*.webp`, hücre 168 px); şehir → hücre eşlemesi aynı dosyadadır, yeni şehir eklenince satırı eklenir.
+- Örs çekici, davul ve dama tahtası da `kart/usta/` içindedir; resim yüklenmezse eski çizim görünür.
+- Test: `python3 kaynak/test/resim.py [en boy]`.
+- Kadın yüzleri `por/x_{dog,kir,mos,leh,alm,bat,bab}NN.jpg` (`oyun_34` `EK.genc_kadin`); taçlılar yalnız prensesindir (`oyun_76` `TAC`). **Çerçeveli, kemerli, hilalli eski çizimler (`<krallık>_genc_kadin`, `_lord`, `_tuccar`, `oyuncu_*`…) kaldırıldı; hiçbir kişiye verilmez, tanıdıklarda da yenilenir (`oyun_34` `yeniMi`).** Yeni yüz seçerken geri ekleme. Yalnız bebekler ve adlı tarihî kişiler (`01_…`–`70_…`) o tarzda kaldı, yerlerine resim bekliyor.
