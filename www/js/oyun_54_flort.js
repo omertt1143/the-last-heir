@@ -33,7 +33,9 @@ function kim(key){const i=String(key).indexOf(':'),tip=key.slice(0,i),id=key.sli
  if(tip==='k'){const k=(S.kisiler||[]).find(x=>x.id===id);if(!k)return null;const es=!!(window.__a52&&window.__a52.esler().some(e=>e.k.id===id));
   return {key,k,ad:k.ad,kim:es?'Eşin':k.kim,c:k.sehir,es,p:{tip:k.cins==='e'?'delikanli':k.tur==='dul'?'dul':'kiz',yas:k.yas,kul:k.kul||SEHIR_KULTUR(k.sehir),seed:k.id+k.ad}};}
  const A=window.__as9&&window.__as9.A9?window.__as9.A9():null,s=A&&A.sv[id];if(!s||s.kes)return null;return {key,k:s,sv:1,ad:s.ad,kim:s.kim||'saray hanımı',c:s.c,p:{tip:'kiz',yas:s.yas,kul:s.kul,seed:'sv'+id}};}
-function tanidik(){const L=(S.kisiler||[]).filter(k=>k.tanis&&k.cins===(KD()?'e':'k')).map(k=>'k:'+k.id);const A=window.__as9&&window.__as9.A9?window.__as9.A9():null;
+/* 18 yaşından önce yazışma da buluşma da yoktur; eski kayıttaki mektuplar bekler */
+const kucuk=()=>typeof resit==='function'&&!resit();
+function tanidik(){if(kucuk())return [];const L=(S.kisiler||[]).filter(k=>k.tanis&&k.cins===(KD()?'e':'k')).map(k=>'k:'+k.id);const A=window.__as9&&window.__as9.A9?window.__as9.A9():null;
  if(A&&A.sv&&S.cins!=='kadin')Object.keys(A.sv).forEach(i=>{if(A.sv[i].tanis&&!A.sv[i].kes)L.push('sv:'+i);});return L.map(kim).filter(Boolean);}
 const gonul=w=>w.k.gonul||0;
 function yaninda(w){if(w.sv)return false;if(w.es&&window.__h53&&window.__h53.esYer(w.k.id)==='ordu')return true;return S.mod==='sehir'&&!S.aktif&&S.sehir===w.c;}
@@ -117,7 +119,7 @@ const cevapYolda=w=>{const m=T(w.key).mek;return !!(m&&m.yer==='ulak');};
 const nerede=()=>S.kusatma?'Surların dibinden':S.mod==='dunya'||S.aktif?'Yoldan':(CITIES[S.sehir]||{}).ad||'';
 const yerAd=m=>m.y||(CITIES[m.c]||{}).ad||'';
 const mkt=(t,m)=>{t.mkt.push(m);t.ms=(t.ms||0)+1;if(t.ilk==null)t.ilk=m.g;if(t.mkt.length>24)t.mkt.splice(0,t.mkt.length-24);};
-function gun(){if(!S||S.ekran!=='oyun'||ogr())return;const y=Y();
+function gun(){if(!S||S.ekran!=='oyun'||ogr()||kucuk())return;const y=Y();
  /* eski düzenin tek cümlelik özlem/sitem mektupları yerine bu yazışma gelir */
  if(S.gelen)S.gelen=S.gelen.filter(g=>!(g.gun===S.gun&&!g.okundu&&(g.tur==='ozlem'||g.tur==='sitem')&&kim((g.tip==='sv'?'sv:':'k:')+g.id)&&(KD()||kim((g.tip==='sv'?'sv:':'k:')+g.id).k.cins!=='e')));
  y.kuy=y.kuy.filter(q=>kim(q.key));
@@ -196,7 +198,7 @@ let AC=null,bekT=0,durdu=false;/* AC: {m:'liste'|'kisi'|'ulak',key,q,yer:'y'|'m'
 const acik=()=>!el.hidden;
 function dur(){const a=S.aktif;if(a&&!a.durdu){a.durdu=true;a.fl54=1;}}
 function devam(){const a=S.aktif;if(a&&a.fl54){a.fl54=0;a.durdu=false;try{zamanla();}catch(e){}}}
-function ac(o){AC=o;if(el.hidden){el.hidden=false;dur();}ciz();}
+function ac(o){if(kucuk()){toast('Bu işler 18 yaşından sonra açılır.');return;}AC=o;if(el.hidden){el.hidden=false;dur();}ciz();}
 function kapat(){clearTimeout(bekT);if(AC&&AC.key){const t=T(AC.key);t.taslak=null;if(t.mek&&t.mek.yer==='ulak')t.mek.yer='ev';}AC=null;el.hidden=true;el.innerHTML='';kaydet();devam();render();}
 const yuz=(w,r)=>portre(Object.assign({},w.p,{ruh:r||'notr',uid:'f54'+hs(w.key)}));
 const dg=(a,ic,cls,kap,ek)=>`<button data-f="${a}" class="${cls||''}" ${ek||''} ${kap?'disabled':''}>${ic}</button>`;
@@ -243,7 +245,7 @@ function ciz(opt){opt=opt||{};if(!AC)return;let h='';
  const mn=el.querySelector('main');mn.scrollTop=yy?mn.scrollHeight:0;}
 /* karşılığı "yazıyor…" bekleyişiyle göster: gizle = henüz gösterilmeyen satır sayısı */
 function akit(w,n,ruh){let g=n;const ad=()=>{if(!AC||AC.key!==w.key)return;if(g<=0){ciz({ruh});return;}ciz({gizle:g,bek:1,ruh});bekT=setTimeout(()=>{g--;ad();},Math.min(1500,500+String((T(w.key).log.slice(-g)[0]||{}).m||'').length*7));};ad();}
-function kisiAc(w,yer,don){if(yer==='y'&&window.__gd71&&!w.sv&&window.__gd71.kesti(w.key)){if(AC)kapat();return;}if(yer==='y'){const t=T(w.key),n0=t.log.length;if(!t.sahne){t.log=[];if(t.kus!==S.gun)sahneAc(w);}const n=t.log.length-(n0&&t.sahne&&t.sahne.i?n0:0);ac({m:'kisi',key:w.key,yer,don});akit(w,Math.min(3,Math.max(0,n)));kaydet();}else ac({m:'kisi',key:w.key,yer:'m',don});}
+function kisiAc(w,yer,don){if(kucuk()){toast('Bu işler 18 yaşından sonra açılır.');return;}if(yer==='y'&&window.__gd71&&!w.sv&&window.__gd71.kesti(w.key)){if(AC)kapat();return;}if(yer==='y'){const t=T(w.key),n0=t.log.length;if(!t.sahne){t.log=[];if(t.kus!==S.gun)sahneAc(w);}const n=t.log.length-(n0&&t.sahne&&t.sahne.i?n0:0);ac({m:'kisi',key:w.key,yer,don});akit(w,Math.min(3,Math.max(0,n)));kaydet();}else ac({m:'kisi',key:w.key,yer:'m',don});}
 el.addEventListener('click',ev=>{ev.stopPropagation();const b=ev.target.closest('[data-f]');if(!b||!AC){if(AC&&AC.key&&bekT&&el.querySelector('.yz')){clearTimeout(bekT);ciz();}return;}if(b.disabled)return;const f=b.dataset.f,w=AC.key&&kim(AC.key);
  if(f==='kapat')return kapat();
  if(f==='liste')return ac({m:'liste'});
@@ -282,7 +284,7 @@ if(window.__mk159){const f=window.__mk159.mektupHTML;window.__mk159.mektupHTML=f
 /* ---------- ulak seni bulur ---------- */
 const sakin=()=>S&&S.ekran==='oyun'&&!ogr()&&!acik()&&!(window.__sb63&&window.__sb63.acik())&&!(S.savas||S.duello||S.enc||S.konusma||S.sohbet||S.olay161||S.hikayeKart||S.huzur||S.tanis||S.hanciKonus||S.dugun||S.ruya||S.parsomen||S.ogretici||S.olum||S.yerOlay||S.mola||S.son||S.aw||S.esirSecim||S.esir207||S.kov218||S.kr226||S.cephe);
 const ustte=()=>['bl208','sr210','s134','o173ov'].some(i=>{const e=document.getElementById(i);return e&&e.offsetHeight>0;})||!!(window.__sv50&&window.__sv50.acik);
-function ulak(){if(!sakin()||ustte())return;if(S.aktif&&S.aktif.tur!=='yol')return;const y=Y();if(y.ulg!=null&&S.gun>=y.ulg&&S.gun-y.ulg<2)return;const q=y.kuy.find(x=>S.gun>=x.g);if(!q)return;
+function ulak(){if(kucuk()||!sakin()||ustte())return;if(S.aktif&&S.aktif.tur!=='yol')return;const y=Y();if(y.ulg!=null&&S.gun>=y.ulg&&S.gun-y.ulg<2)return;const q=y.kuy.find(x=>S.gun>=x.g);if(!q)return;
  if(!kim(q.key)){Y().kuy=Y().kuy.filter(x=>x!==q);return;}
  /* söylenecek yeni metin yoksa kâğıt açılmaz, ulak yalnız selam getirir */
  const w=kim(q.key);if(!q.sid&&!(q.gen&&haberVar(w))&&!q.tepki){y.kuy=y.kuy.filter(x=>x!==q);T(q.key).yolda=0;const d=q.puan!=null?ode(w,q.puan):0;toast(`✉ Ulak ${w.ad} adına selam getirdi.${d>0?` ♥ +${d}`:''}`);return;}

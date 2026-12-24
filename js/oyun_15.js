@@ -615,7 +615,7 @@ ekle({id:'bakan',yer:['han'],w:3,kur:()=>{const ad=adSec(kul(),'e');return {ad:'
  }});
 
 /* HAN · gizli hayran */
-ekle({id:'hayran',yer:['han','pazar','arena'],w:2,sart:()=>S.itibar>=30&&!(OL().hayranGun>S.gun-120),kur:()=>{const c=karsi();return {ad:'Hancının çırağı',kim:yerAd(),p:kisiP('delikanli','cirak'+S.gun,'mutlu'),v:{c},anlat:'Bir çırak çocuk koşarak yanına geldi, eline katlanmış bir pusula sıkıştırdı.',soz:c==='k'?'Bir hanım verdi efendim, adını söylemedi. ‘Arenada seni gördüm; yarın akşam çeşme başında olacağım’ dedi.':'Bir efendi verdi hanımım, adını söylemedi. “Seni pazarda gördüm; yarın akşam çeşme başında olacağım” dedi.',
+ekle({id:'hayran',yer:['han','pazar','arena'],w:2,sart:()=>resit()&&S.itibar>=30&&!(OL().hayranGun>S.gun-120),kur:()=>{const c=karsi();return {ad:'Hancının çırağı',kim:yerAd(),p:kisiP('delikanli','cirak'+S.gun,'mutlu'),v:{c},anlat:'Bir çırak çocuk koşarak yanına geldi, eline katlanmış bir pusula sıkıştırdı.',soz:c==='k'?'Bir hanım verdi efendim, adını söylemedi. ‘Arenada seni gördüm; yarın akşam çeşme başında olacağım’ dedi.':'Bir efendi verdi hanımım, adını söylemedi. “Seni pazarda gördüm; yarın akşam çeşme başında olacağım” dedi.',
   sec:[['🌹 Buluşmaya git','git'],['🪙 Çırağa bahşiş ver, kim olduğunu sor (2 akçe)','sor',S.para<2?'paran yok':''],['🙈 Pusulayı at','at']]};},
  sec:(k,o)=>{OL().hayranGun=S.gun;const c=o.v.c;
   if(k==='at')return {anlat:'Pusulayı ocağa attın. Belki de birinin kalbi kırıldı.',soz:'(Kâğıt alevler içinde kıvrıldı.)'};
@@ -694,7 +694,7 @@ ekle({id:'harac',yer:['arka'],w:3,kur:()=>{const ad=adSec(kul(),'e');return {ad,
 
 /* ---------- YOL OLAYLARI ---------- */
 const YOL=[];
-YOL.push({id:'kadin',sart:()=>erkekMi()&&!(OL().kadinGun>S.gun-200),w:2,kur:()=>{const ad=adSec(kul(S.sehir),'k');return {ad,kim:'Yol kenarında',v:{ad},p:kisiP('kiz','yk'+ad,'korkmus'),anlat:'Yol kenarında devrilmiş bir araba; yanında genç bir kadın el sallıyor. Elbisesi yırtık, yüzü toz içinde.',soz:'Ne olur dur! Peşimde adamlar var; kocamın borcu yüzünden beni kaçırmak istiyorlar!',
+YOL.push({id:'kadin',sart:()=>resit()&&erkekMi()&&!(OL().kadinGun>S.gun-200),w:2,kur:()=>{const ad=adSec(kul(S.sehir),'k');return {ad,kim:'Yol kenarında',v:{ad},p:kisiP('kiz','yk'+ad,'korkmus'),anlat:'Yol kenarında devrilmiş bir araba; yanında genç bir kadın el sallıyor. Elbisesi yırtık, yüzü toz içinde.',soz:'Ne olur dur! Peşimde adamlar var; kocamın borcu yüzünden beni kaçırmak istiyorlar!',
   sec:[['🤝 Yardım et','yardim'],['🚶 Yoluna devam et','gec']]};},
  sec:(k,o)=>{const ad=o.v.ad;
   if(k==='gec')return {anlat:'Atını sürdün. Arkandan bir süre kadının sesi geldi, sonra kesildi.',soz:'(Yol sessizleşti.)'};

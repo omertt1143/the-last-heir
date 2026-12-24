@@ -139,14 +139,14 @@ function kervanSoy(id){const D=S.npc169;const p=D&&D.kv.find(x=>x.id===id);if(!p
  try{gunlukYaz(`🗡 ${KUL_AD[p.kul]||''} kervanına saldırdın. Bu, o ülkenin lordlarında unutulmayacak.`);}catch(e){}
  savasBaslat({ad:`${KUL_AD[p.kul]||'Yabancı'} kervan muhafızları`,sayi:p.sayi});
  if(S.savas)S.savas.bl207={kv:id,yuk:p.yuk,sayi:p.sayi};render();}
-bagla('savasBitir',f=>function(s){const sv=S.savas;const r=f.apply(this,arguments);try{
+bagla('savasBitir',f=>function(s){const sv=S.savas,para0=S.para||0;const r=f.apply(this,arguments);try{
  if(sv&&sv.bl207){const K=sv.bl207;const D=S.npc169;
   if(s==='zafer'){if(D)D.kv=D.kv.filter(x=>x.id!==K.kv);const g=MAL[K.yuk];const n=Math.max(4,Math.round(K.sayi*1.5));const ek=Math.round(K.sayi*25);
    if(g&&typeof MALLAR!=='undefined'&&MALLAR[g]){S.stok[g]=(S.stok[g]||0)+n;sv.kayit.push(`🐪 Kervanın yükü senin: ${n} ${MALLAR[g].br||''} ${MALLAR[g].ad.toLowerCase()} ve ${ek} akçe.`);}else sv.kayit.push(`🐪 Kervanın sandıklarından ${ek} akçe çıktı.`);
    S.para+=ek;try{halkGonulEkle&&halkGonulEkle(S.sehir,-2);}catch(e){}}}
  if(sv&&sv.bl207o&&s==='zafer'){const D=S.npc169;if(D)D.or=D.or.filter(x=>x.id!==sv.bl207o.or);try{itibarEkle(25);}catch(e){}sv.kayit.push(`⚑ ${sv.bl207o.lord||'Düşman'} ordusu dağıldı; namın bütün ülkeye yayıldı.`);}
  /* ---------- 2) ESİR DÜŞMEK ---------- */
- if(sv&&!sv.kus&&!S.esir207&&(s==='yenilgi'||(s==='bozgun'&&R()<.35))){const kayip=Math.round((S.para||0)*.25);S.para-=kayip;
+ if(sv&&!sv.kus&&!S.esir207&&(s==='yenilgi'||(s==='bozgun'&&R()<.35))){/* bozgun ve yenilgi kesesini zaten yağmaladı: esir düşünce ikinci kez alınmaz */const alindi=para0-(S.para||0),kayip=alindi>0?alindi:Math.round((S.para||0)*.25);if(alindi<=0)S.para-=kayip;
   S.esir207={kim:(sv.dusman&&sv.dusman.ad)||'düşman',gun:S.gun,kayip,deneme:0};try{gunlukYaz(`⛓ ${S.esir207.kim} seni esir aldı. Kesendeki ${kayip} akçeyi aldılar.`);}catch(e){}}
 }catch(e){if(window.console)console.error('bl207',e);}return r;});
 function fidye(){const ust=Math.max(150,(S.para||0)*.6);return Math.round(Math.min(ust,150+(S.itibar||0)*.25)/10)*10;}

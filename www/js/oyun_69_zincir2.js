@@ -79,7 +79,7 @@ N.ekle('rakip',{oran:80,bas:'bilek',sart:function(){return S.gun>=12;},kur:funct
   yenildin:['Kılıcı boğazındaydı. Elini uzattı, seni kaldırdı.','İşte böyle durulur. Gördün mü, zor değilmiş.',0,{git:'son',is:function(v){v.dost=1;}}]}}
  }});
 /* ---- Mühürlü mektup ---- */
-N.ekle('casus',{oran:75,bas:'mektup',sart:function(){return S.gun>=35;},kur:function(){var c2=N.komsu(S.sehir);return {c:S.sehir,ad:adSec(SEHIR_KULTUR(c2),'k'),c2:c2};},ipucu:{teslim:['{a2} pazarına git, mühürlü mektubu götür','Mavi kapıya bırakacaksın.'],donus:['{ev} hanına dön','Biri seni bekliyor.']},
+N.ekle('casus',{oran:75,bas:'mektup',sart:function(){return S.gun>=35;},kur:function(){var c2=N.komsu(S.sehir);return {c:S.sehir,ad:adSec(SEHIR_KULTUR(c2),'k'),c2:c2};},ipucu:{teslim:['{a2} pazarına git, mühürlü mektubu götür','Mavi kapıya bırakacaksın.'],ihbar:['{ev} hanına dön','Mektubu lordun muhafızına ver.'],donus:['{ev} hanına dön','Biri seni bekliyor.']},
  d:{
  mektup:{yer:'pazar',davet:'Peçeli bir kadın kumaşlara bakıyor gibi yapıyor. Aynı kumaşa dördüncü kez dokundu, gözü sende.',kim:'{ad}|Yabancı bir hanım',tip:'kiz',yas:27,a:{
   bas:['Yanından geçerken elbisenin kıvrımına bir şey bıraktı. Mühürlü bir mektup.','Bakmayın bana, kumaşa bakın. Bu mektup {y2} gidecek, mavi kapıya. İki yüz akçe, yarısı şimdi. Açmazsanız ikimiz de yaşarız.',[['Götürürüm.','al'],['İçinde ne var?','ne'],['Beni bu işe karıştırma.','red']]],
@@ -94,6 +94,9 @@ N.ekle('casus',{oran:75,bas:'mektup',sart:function(){return S.gun>=35;},kur:func
   yak:['Kâğıt kıvrıldı. Mührün mumu en son eridi, anahtar bir an parladı.','(Birinin iki yüz akçesi, birinin şehri. Hangisi yandı, bilmiyorsun.)',0,{git:'donus',is:function(v){v.yak=1;}}],
   degis:['Elin titremedi. Mum soğuyunca kimse anlayamazdı.','(Güney kapısında kırk nöbetçi var. Hiçbiri uykucu değil.)',0,{git:'teslim',is:function(v){v.degis=1;}}],
   bil:['Mührü bastırdın. Artık sen de uyuyamayanlardansın.','(Kuzey kapısındaki iki nöbetçiyi tanıyor olabilirsin.)',0,{git:'teslim',is:function(v){v.bil=1;}}],
+  lorda:['Mektubu katlayıp koynuna koydun.','({ev} uzak. Ama lordun bunu görmesi gerek.)',0,{git:'ihbar'}]}},
+ ihbar:{yer:'han',c:1,davet:'Lordun muhafızı köşede tek başına oturuyor. Mektup hâlâ koynunda.',kim:'Lordun muhafızı|Köşe masada',tip:'haydut',yas:38,a:{
+  bas:['Mektubu masaya bıraktın. Muhafız mühürdeki anahtarı görünce ayağa fırladı.','Bunu nereden buldun? Dur, söyleme. Bana değil, lorda söyleyeceksin.',[['(Peşinden git.)','lorda']]],
   lorda:['Lord mektubu iki kere okudu, sonra kuzey kapısına kendi yürüdü. O gece şehirde kırk meşale fazla yandı.','(Lord) Bunu açan elin sahibini unutmam. Kapıda uyuyan ikisini de.',0,{nam:8,git:'donus',is:function(v){lord(v.c,15);v.ihbar=1;}}]}},
  teslim:{yer:'pazar',cx2:1,bek:0,davet:'Sokağın sonunda mavi bir kapı var. Önünde gülümseyen bir adam duruyor. Arkasında iki kişi daha.',kim:'Gülümseyen adam|Mavi kapıda',tip:'haydut',a:{
   bas:['Elini uzattı. Gülümsemesi yüzünde asılı duruyor, duvardaki kılıç gibi.','Mektup? ... Mührü biraz sıcak. Yol sıcaktı herhâlde.',[['Yol sıcaktı.','sicak'],['Paramı ver, gideyim.','para'],['⚔ (Kılıcına davran.)','kavga']]],

@@ -345,6 +345,9 @@ if(typeof adim==='function'){const _a=adim;adim=function(){try{const a=S&&S.akti
    else{S.enc={tip:'haydut',ad:C.ad,sayi:C.sayi,metin:`Haritada gördüğün ${C.ad} çetesi yolunu kesti; ${C.sayi} adam etrafını sardı. "Kesene bakalım yolcu!"`};S.encCete=C.id;try{izKazan();}catch(e){}
     a.durdu=true;clearInterval(TICK);UI.sekme='harita';kaydet();render();return;}}}}catch(e){}
  return _a.apply(this,arguments);};}
+/* reisi düelloda yenilen çete de dağılır: haritadan silinir, aynı reis yolunu yine kesmez */
+if(typeof duelloBaslat==='function'){const _d=duelloBaslat;duelloBaslat=function(o){const c=S.encCete,r=_d.apply(this,arguments);if(c&&o&&o.tip==='reis'&&S.duello)S.duello.cete=c;return r;};}
+if(typeof duelloBitir==='function'){const _d=duelloBitir;duelloBitir=function(z){const c=z&&S.duello&&S.duello.cete;const r=_d.apply(this,arguments);if(c)ceteSil(c);return r;};}
 /* çete savaşı kazanılınca haritadan silinir */
 const _r=render;render=function(){try{if(S&&S.encCete){if(S.savas&&S.savas.sonuc==='zafer'){if(typeof ceteSil==='function')ceteSil(S.encCete);S.encCete=null;}else if(!S.enc&&!S.savas&&!S.esirSecim&&!S.ikna)S.encCete=null;}}catch(e){}return _r.apply(this,arguments);};
 /* bilgi kartı */

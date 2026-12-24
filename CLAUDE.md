@@ -177,3 +177,8 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - **Zincirler 5** `oyun_74_zincir5.js`: tepe, kuskanat, kopru, salgin (yoldaş sırları), sahte, mezar, sandik. `ana:1` olan hikâye üç yan hikâye sınırına sayılmaz; `yl:1` yoldaşın yüzünü getirir; `kos(v)` şart sağlanana kadar düğümü bekletir.
 - **Ana hikâye** `oyun_75_soy.js`: ninni (14. gün), öteki varis ve Kara Kâtip (varislik kabul edilince, bölümler `S.varis.asama`'yı bekler), miras (ilandan sonra). `oyun_08`'deki ana görevin kuralı değişmedi.
 - Test: `python3 kaynak/test/yoldas.py [en boy]`.
+
+## Ekran kaydından düzeltilenler (24 Aralık)
+- `python3 kaynak/test/video24.py [en boy]` telefon ölçüsünde (402×704, dokunmatik) sınar: yaş sınırı, yenilgide tek soygun, düelloda yenilen çete, savaş düğmelerindeki sayı, çantanın sığması, yuvaya dokunup takma, mühürlü mektup. `TEMİZ` bitmeli.
+- Yazışma ve buluşma `resit()` ister (`oyun_54` `kucuk()`; `oyun_15` `hayran`, `kadin`). Yeni gönül olayı yazınca şartına ekle.
+- Çanta kutuları karedir, pencereyi küçültmek yer açmaz; `tekYap()` sütun sayısını (`--kk`) artırır.

@@ -343,7 +343,7 @@ document.addEventListener('click',ev=>{
  if(a==='savasKapat'){yap(()=>{const sv=S.savas;if(sv.yarali){for(let i=0;i<4;i++)gunIsle();S.yaraliGun=S.gun+4;gunlukYaz('Yaralandın; dört gün hekim başında yattın.');}if(!S.esirSecim){S.savas=null;if(S.aktif)S.aktif.durdu=false;}else S.savas=null;return sv.sonuc==='zafer'?`${sv.dusman.ad} çetesini dağıttın.`:sv.sonuc==='yenilgi'?'Yenildin; kalanlarla yolun ortasındasın.':sv.sonuc==='bozgun'?'Bozguna uğradın; dağılan askerlerini yeniden topladın.':'Geri çekildin.';});zamanla();return;}
  if(a==='esir'){yap(()=>esirSec(b.dataset.k));zamanla();return;}
  if(a==='dugunKapat'){S.son={metin:S.dugun.m,chg:[]};S.dugun=null;kaydet();render();return;}
- if(a==='envSlot'){UI.envSlot=UI.envSlot===b.dataset.s?null:b.dataset.s;UI.envSec=null;render();return;}
+ if(a==='envSlot'){/* çantadan eşya seçiliyken ona uyan yuvaya dokunmak eşyayı takar */const se=UI.envSec&&!S.aktif&&esyalar().find(e=>e.id===UI.envSec);if(se&&se.slot===b.dataset.s){yap(()=>envGiy(se.id));UI.envSlot=null;render();return;}UI.envSlot=UI.envSlot===b.dataset.s?null:b.dataset.s;UI.envSec=null;render();return;}
  if(a==='envSec'){UI.envSec=UI.envSec===b.dataset.id?null:b.dataset.id;render();return;}
  if(a==='envGiy'){yap(()=>envGiy(b.dataset.id));return;}
  if(a==='envCikar'){yap(()=>envCikar(b.dataset.s));return;}

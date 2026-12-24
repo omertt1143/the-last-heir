@@ -853,7 +853,7 @@ const TK=['tek0','tek1','tek2','tekz','teks','teko','teky','tekk'];
 /* odak: bir öğe seçiliyken yalnız onun ayrıntısı kalır, liste gizlenir */
 function tekOdak(w){return [...w.children].some(c=>c.classList.contains('win'))||!!w.querySelector('.mlist>.mal.on+.detay')||!!w.querySelector('.edetay');}
 function tekGeri(w){const m=w.querySelector('.mlist>.mal.on');if(!m||!w.querySelector('.mlist>.mal.on+.detay')||w.querySelector('.tekgeri'))return;const b=document.createElement('button');b.className='tekgeri';b.textContent='‹ Bütün liste';b.onclick=ev=>{ev.stopPropagation();w.__tek=null;m.click();};m.after(b);}
-function tekSifir(w){TK.forEach(c=>w.classList.remove(c));w.style.removeProperty('zoom');w.querySelectorAll('.sk291h').forEach(e=>e.classList.remove('sk291h'));w.querySelectorAll('.sk291,.sk291n,.tekgeri').forEach(e=>e.remove());}
+function tekSifir(w){TK.forEach(c=>w.classList.remove(c));w.style.removeProperty('zoom');w.querySelectorAll('.kutugrid').forEach(e=>e.style.removeProperty('--kk'));w.querySelectorAll('.sk291h').forEach(e=>e.classList.remove('sk291h'));w.querySelectorAll('.sk291,.sk291n,.tekgeri').forEach(e=>e.remove());}
 function tekGrup(w){const ust=[],G=[],kap=[];let g=null;const ad=h=>{const c=h.cloneNode(true);c.querySelectorAll('em,small,.bs-ok').forEach(x=>x.remove());return (c.textContent||'').trim().split(/ · | \(/)[0].slice(0,30);};
  const yur=e=>{[...e.children].forEach(c=>{if(c.matches('h3,script,style,.asahne,.sfscene,.sk291'))return;
   if(S.ekran!=='oyun'&&c.matches('button.go,button.link,button.mini,.err')){ust.push(c);return;}
@@ -873,6 +873,8 @@ function tekYap(w,lim){const sig=()=>w.getBoundingClientRect().bottom<=lim+2;con
   T.G.forEach((g,j)=>g.el.forEach(e=>e.classList.toggle('sk291h',j!==i||e===g.h)));
   T.kap.slice().reverse().forEach(c=>{if(![...c.children].some(x=>!x.classList.contains('sk291h')))c.classList.add('sk291h');});
   if(sig())return true;w.classList.add('tek2');if(sig())return true;
+  /* çanta: kutular kare olduğu için küçültmek yer açmaz; sütun artar, kutu küçülür */
+  const kg=[...w.querySelectorAll('.kutugrid')].find(e=>e.offsetHeight>0);if(kg){w.querySelectorAll('.at203c,p.note').forEach(e=>e.classList.add('sk291h'));if(sig())return true;for(const n of [6,7,8,9,10]){kg.style.setProperty('--kk',n);if(sig())return true;}}
   /* yalnız yazıdan oluşan uzun günlükler: sığan kadarı */
   const g=T.G[i]||{el:[]},N=g.el.filter(e=>e!==g.h);if(N.length>6&&N.every(e=>e.matches('p'))){let n=0;while(N.length&&!sig()){N.pop().classList.add('sk291h');n++;}if(sig())return true;}}
  w.classList.add('tek2','teky');if(merdiven([1,.94,.88,.82]))return true;z(1);w.classList.add('tekk');if(merdiven([1,.94,.88,.82,.76,.7,.65,.6,.55]))return true;return false;}
