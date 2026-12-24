@@ -1,0 +1,149 @@
+THE LAST HEIR · ÇANTA RESİMLERİ
+
+4 resim var. Her birinde 16 eşya bulunur. Her bölümün İngilizce kısmını olduğu gibi kopyalayıp resim aracına yapıştır.
+Sıra önemli: eşyalar soldan sağa, yukarıdan aşağıya bu sırayla durmalı. Yer değişirse söyle, ben eşleştiririm.
+Resimleri bu sohbete at, dosya adı önemli değil.
+
+============================================================
+1. RESİM: YİYECEK VE İÇECEK
+============================================================
+
+--- KOPYALA ---
+One square image, 4 columns x 4 rows = exactly 16 equal cells, 2048x2048 pixels. No borders, no lines between cells, no text, no letters, no numbers, no watermark.
+Every cell has the same flat, very dark warm background, almost black (#191814). No frame, no table, no ground shadow.
+One single item in the middle of each cell, filling about 80 percent of the cell and never touching the edge or the next cell.
+Style: realistic hand painted game icon, 16th century, soft light from the upper left, clear details, muted natural colors, easy to recognize when it is very small. All 16 items look like one set by the same painter.
+No people and no hands.
+
+Items, left to right, top to bottom:
+Row 1:
+  1. open small sack of wheat grain with a few wheat ears
+  2. three dried salted fish tied together with string
+  3. small wooden bowl full of green and black olives
+  4. bunch of dark purple grapes with one leaf
+Row 2:
+  5. stack of hard round ship biscuits
+  6. open small sack of white rice
+  7. clay bowl full of dry chickpeas
+  8. three golden onions with dry skin, tied together
+Row 3:
+  9. round wheel of white cheese with one slice cut
+  10. dried figs threaded on a string
+  11. clay honey pot with a wooden honey dipper
+  12. one piece of dark red spiced cured beef, partly sliced
+Row 4:
+  13. dark glass wine bottle and a pewter cup
+  14. wooden beer mug with foam
+  15. tall clay oil jug with a drop of golden oil
+  16. small open wooden tub of black caviar
+--- BİTTİ ---
+
+Türkçesi: 1 Buğday, 2 Tuzlu balık, 3 Zeytin, 4 Üzüm, 5 Peksimet, 6 Pirinç, 7 Nohut, 8 Soğan, 9 Peynir, 10 Kuru incir, 11 Bal, 12 Pastırma, 13 Şarap, 14 Bira, 15 Zeytinyağı, 16 Havyar
+
+============================================================
+2. RESİM: HAM MADDE
+============================================================
+
+--- KOPYALA ---
+One square image, 4 columns x 4 rows = exactly 16 equal cells, 2048x2048 pixels. No borders, no lines between cells, no text, no letters, no numbers, no watermark.
+Every cell has the same flat, very dark warm background, almost black (#191814). No frame, no table, no ground shadow.
+One single item in the middle of each cell, filling about 80 percent of the cell and never touching the edge or the next cell.
+Style: realistic hand painted game icon, 16th century, soft light from the upper left, clear details, muted natural colors, easy to recognize when it is very small. All 16 items look like one set by the same painter.
+No people and no hands.
+
+Items, left to right, top to bottom:
+Row 1:
+  1. tied bundle of barley ears
+  2. ball of raw white sheep wool
+  3. rolled raw brown cow hide tied with cord
+  4. three rough dark iron bars
+Row 2:
+  5. small pile of black charcoal in a basket
+  6. three sawn wooden planks tied with rope
+  7. broken block of white rock salt
+  8. three shiny blue grey steel bars
+Row 3:
+  9. one round steel ingot with wavy Damascus pattern
+  10. two curved buffalo horns and a bundle of sinew
+  11. open cotton bolls on a branch
+  12. stack of three reddish copper ingots
+Row 4:
+  13. rolled fine red goat leather
+  14. stack of old cream paper tied with string
+  15. one iron horseshoe with a few nails
+  16. coil of thick hemp rope
+--- BİTTİ ---
+
+Türkçesi: 1 Arpa, 2 Yün, 3 Deri, 4 Demir, 5 Kömür, 6 Kereste, 7 Tuz, 8 Çelik, 9 Dımışk çeliği, 10 Boynuz ve sinir, 11 Pamuk, 12 Bakır, 13 Sahtiyan, 14 Kâğıt, 15 Nal ve çivi, 16 Halat
+
+============================================================
+3. RESİM: MAMUL VE HEDİYELİK
+============================================================
+
+--- KOPYALA ---
+One square image, 4 columns x 4 rows = exactly 16 equal cells, 2048x2048 pixels. No borders, no lines between cells, no text, no letters, no numbers, no watermark.
+Every cell has the same flat, very dark warm background, almost black (#191814). No frame, no table, no ground shadow.
+One single item in the middle of each cell, filling about 80 percent of the cell and never touching the edge or the next cell.
+Style: realistic hand painted game icon, 16th century, soft light from the upper left, clear details, muted natural colors, easy to recognize when it is very small. All 16 items look like one set by the same painter.
+No people and no hands.
+
+Items, left to right, top to bottom:
+Row 1:
+  1. three stacked olive oil soap bars
+  2. three yellow beeswax candles, one is burning
+  3. round brown clay cooking pot
+  4. folded natural linen cloth
+Row 2:
+  5. skein of shiny raw silk thread
+  6. folded red and gold brocade fabric
+  7. silver necklace with an oval pendant
+  8. gold ring with a red ruby
+Row 3:
+  9. elegant blue Venetian glass goblet
+  10. folded dark brown sable fur
+  11. rolled Persian carpet with a red pattern
+  12. small round brass drum shaped table clock
+Row 4:
+  13. three small open sacks of red, yellow and brown spice
+  14. copper coffee pot with a few roasted coffee beans
+  15. large polished piece of golden amber
+  16. standing brown ox, whole body, side view
+--- BİTTİ ---
+
+Türkçesi: 1 Sabun, 2 Balmumu mumu, 3 Çömlek, 4 Keten bezi, 5 Ham ipek, 6 Kumaş, 7 Gümüş kolye, 8 Mücevherli yüzük, 9 Murano camı, 10 Samur kürkü, 11 İran halısı, 12 Nürnberg saati, 13 Baharat, 14 Kahve, 15 Kehribar, 16 Öküz
+
+============================================================
+4. RESİM: HAYVAN VE HAFİF ZIRH
+============================================================
+
+--- KOPYALA ---
+One square image, 4 columns x 4 rows = exactly 16 equal cells, 2048x2048 pixels. No borders, no lines between cells, no text, no letters, no numbers, no watermark.
+Every cell has the same flat, very dark warm background, almost black (#191814). No frame, no table, no ground shadow.
+One single item in the middle of each cell, filling about 80 percent of the cell and never touching the edge or the next cell.
+Style: realistic hand painted game icon, 16th century, soft light from the upper left, clear details, muted natural colors, easy to recognize when it is very small. All 16 items look like one set by the same painter.
+No people and no hands.
+
+Items, left to right, top to bottom:
+Row 1:
+  1. sturdy brown pack horse with two bags, whole body, side view
+  2. grey mule with a pack saddle, whole body, side view
+  3. elegant bay riding horse with a saddle, whole body, side view
+  4. camel with a decorated saddle, whole body, side view
+Row 2:
+  5. simple brown leather cap helmet with stitching
+  6. tall soft beige felt cap
+  7. thick grey felt sleeveless body armor
+  8. quilted cream cotton gambeson jacket
+Row 3:
+  9. pair of brown leather arm guards with straps
+  10. pair of short leather wrist cuffs with small studs
+  11. pair of chain mail sleeves
+  12. pair of brown leather leg gaiters
+Row 4:
+  13. pair of chain mail leggings
+  14. round plain wooden shield with planks
+  15. round shield covered with dark brown leather
+  16. simple wooden training sword, placed diagonally
+--- BİTTİ ---
+
+Türkçesi: 1 Yük beygiri, 2 Katır, 3 Binek atı, 4 Deve, 5 Deri başlık, 6 Keçe külah, 7 Keçe zırh, 8 Gambeson, 9 Deri kolçak, 10 Deri manşet, 11 Zincir kolluk, 12 Deri tozluk, 13 Zincir bacaklık, 14 Tahta kalkan, 15 Deri kaplı kalkan, 16 Tahta kılıç

@@ -101,11 +101,11 @@ function evHTML(c){const e=EV(),dis=S.aktif?'disabled':'';let h='<div class="sec
  return h+'</div></div>';}
 PANEL_EK.push({k:'mulk',yer:'bas',f:()=>UI.mulkSek==='vakif'?'':evHTML(S.sehir)});
 {const _kt=krlTik;krlTik=function(a,b){if(a==='krl'&&b&&b.dataset&&b.dataset.t==='ev159'){const k=b.dataset.k,c=S.sehir,e=EV(),p=snap();let m=null;
-  if(k==='kira'&&!e&&S.para>=KIRA_G*7){S.ev2={c,sv:0,oda:KIRA_ODA,harem:false,kira:true,gecik:0};m=`${ekTR(CITIES[c].ad,'de')} küçük bir ev kiraladın (günlük ${KIRA_G} akçe). Artık bir yuvan var; evlenebilir, aile kurabilirsin.`;}
+  if(k==='kira'&&!e&&S.para>=KIRA_G*7){S.ev2={c,sv:0,oda:KIRA_ODA,harem:false,kira:true,gecik:0};m=`${ekTR(CITIES[c].ad,'de')} küçük bir ev kiraladın (günlük ${KIRA_G} akçe). Artık bir yuvan var; evlenebilir, aile kurabilirsin. Şehir menüsündeki “Evin” düğmesinden girersin.`;}
   else if(k==='satinal'&&e&&e.kira&&e.c===c&&S.para>=EVS[0].f){S.para-=EVS[0].f;e.kira=false;e.gecik=0;e.sv=0;e.oda=Math.max(e.oda,EVS[0].oda);m=`Ev sahibiyle anlaştın: kiraladığın ev artık senin. Tapusu sandığında.`;itibarEkle(5);}
   else if(k==='birak'&&e&&e.kira&&!S.es){S.ev2=null;m='Kiraladığın evi boşalttın.';}
   else if(e&&e.kira&&['oda','buyut','harem','calisma'].includes(k)){toast('🔑 Kiralık evde tadilat yapılmaz; önce evi satın al.');}
-  else if(k==='al'&&!e&&S.para>=EVS[0].f){S.para-=EVS[0].f;S.ev2={c,sv:0,oda:EVS[0].oda,harem:false};m=`${ekTR(CITIES[c].ad,'de')} bir ev aldın. Artık burada yaşıyorsun; evlenebilir, aile kurabilirsin.`;}
+  else if(k==='al'&&!e&&S.para>=EVS[0].f){S.para-=EVS[0].f;S.ev2={c,sv:0,oda:EVS[0].oda,harem:false};m=`${ekTR(CITIES[c].ad,'de')} bir ev aldın. Artık burada yaşıyorsun; evlenebilir, aile kurabilirsin. Şehir menüsündeki “Evin” düğmesinden girersin.`;}
   else if(e&&e.tadilat&&['oda','buyut','harem','calisma'].includes(k)){toast('🔨 Evde zaten tadilat var.');}
   else if(k==='oda'&&e&&e.c===c&&e.oda<odaMaks()){const f=1200*(e.sv+1);if(S.para>=f){S.para-=f;e.tadilat={k:'oda',bit:S.gun+5,bas:S.gun};m=`Ustalar işe koyuldu: yeni oda 5 gün içinde hazır olacak.`;}}
   else if(k==='buyut'&&e&&e.c===c&&EVS[e.sv+1]&&S.para>=EVS[e.sv+1].f){S.para-=EVS[e.sv+1].f;const g=8+e.sv*5;e.tadilat={k:'buyut',bit:S.gun+g,bas:S.gun};m=`Büyük tadilat başladı: ev ${g} gün içinde ${EVS[e.sv+1].ad}na dönüşecek. O zamana kadar eski hâliyle kullanılıyor.`;}

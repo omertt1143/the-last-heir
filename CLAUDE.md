@@ -8,6 +8,14 @@ Oyun `index.html` + `js/oyun_NN*.js` parçalarından oluşur.
 **Özellik ekleme durdu. Bundan sonra yalnızca hata düzeltme.**
 Yeni bir şey istenirse önce "bu yeni özellik, hata değil" diye uyar, sonra bekle.
 
+## İki sohbet aynı anda çalışıyor (Ömer aracılık etmez, bunu Claude'lar kendisi halleder)
+
+- İşe başlarken ve her push'tan hemen önce `git fetch`; `origin/main`'de yeni commit varsa önce birleştir, testleri yeniden çalıştır, sonra gönder. `--force` kullanma.
+- `docs/sw.js` ve `www/sw.js` çakışırsa bir tarafı al, `python3 kaynak/yayin.py` sürümü yeniden yazar. `CLAUDE.md` çakışırsa iki tarafın notunu da tut.
+- Ötekinin eklediğini geri alma ya da baştan yazma; önce `git log -5 origin/main` ile ne yaptığına bak.
+- Son durum (25 Aralık 01:40): Ticaret, Pazar girişi, Mülkler, Evin, çanta, Görevler, terfi ve lord salonu nedenleri yayında (`a8cb98c`). Lordun **Hizmet** sayfası öteki sohbette, bu sohbet ona dokunmaz. 
+- **EKSİK: 4 çanta resmi.** Ömer başka hesaptan üretecek; resim hangi sohbete gelirse o yerleştirir. Hangi resim hangi dosyaya, hangi kare hangi eşyaya: `kaynak/gorsel/EKSIK_CANTA_RESIMLERI.md` (istek metinleri `kaynak/gorsel/canta_resim_istekleri.txt`).
+
 ## Komutlar
 
 ```bash
@@ -192,6 +200,17 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - Yazışma ve buluşma `resit()` ister (`oyun_54` `kucuk()`; `oyun_15` `hayran`, `kadin`). Yeni gönül olayı yazınca şartına ekle.
 - Çanta kutuları karedir, pencereyi küçültmek yer açmaz; `tekYap()` sütun sayısını (`--kk`) artırır.
 
+## Görevler penceresi ve tanışma sohbeti (Ömer, 25 Aralık)
+- Görev kartı alanları (`oyun_20` `gorevHTML`): `st` şartlar, `ya` aynı hedefe giden öteki yollar (`[tamam mı, yazı]`), `ipucu:1` altta ayrı durur ve rozette sayılmaz, `git` + `k` "Git" düğmesi. Sayılar `__yl199.iler(ad, değer, hedef)` ile yazılır. Rüya hedeflerinin şartları `oyun_21` `__ruyaDurum`'dadır; `HIKAYE` değişince orası da değişir. Sığmazsa `gorevSig()` önce ipuçlarını eksiltir.
+- Tarihî kişilerle sohbetten her an çıkılır; güven turu yarıda kalırsa `S.tanisYarim`'dan sürer (çıkıp girerek şans yenilenmez). Balonda hep son cevap yazar.
+- Test: `python3 kaynak/test/gorevler.py [en boy]`.
+- Asker terfisi (`oyun_17` `terfiHTML`, `eksik()`): tecrübe birliğin ortak havuzudur; satırda `tec. 5/10`, hazır olunca ok parlar ve sayı yazar, eksik olan pencerede söylenir. Test: `python3 kaynak/test/terfi.py [en boy]`.
+- **Üst bildirim (`#toast`) gizlidir**; `toast()` yalnız `oyun_23` `RED` kalıbına uyan yazıları alttaki balonda (`#tk238`) gösterir. Düğme "olmaz" diyorsa yazısı bu kalıba uymalı ya da nedeni düğmenin üstünde yazmalı; yoksa oyuncu düğmeyi bozuk sanır.
+- Lordun salonu: konuşmadaki kapalı "Şehrin hâli" ve "Dertleşelim" seçeneklerinin nedeni `window.__lordEngel`'den (`oyun_27_ek`) gelir, `oyun_79` kullanır. "Denizdesin" şeridi `SAHNE` listesindeki sahnelerde çıkmaz (`oyun_23`). Yol sahnelerinin resmi `sigdir()` ile kalan yere göre kısalır (`oyun_39`; iPhone'da `100vh` görünenden büyüktür). Test: `python3 kaynak/test/salon.py [en boy]`.
+- **Ev ve Mülkler:** evin bu şehirdeyse şehir menüsünde "Evin" düğmesi çıkar (`oyun_27_ek` `__sh284`, `.sh200.evv`). Eski `SEHIR_EK` düğmeleri 6 kapılı yeni menüde **görünmez**; yeni şehir yeri eklenince bu menüye de konur. Mülkler menüsü `mulkMenu()` (`oyun_27_ek`) eski sayfadaki düğmeleri okur: alınabilir her mülk, alınan mülk (yeşil işaretli, dokununca yönetim kartı; listeden hiç kalkmaz), vakıf. Test: `python3 kaynak/test/mulk.py [en boy]`.
+- **Ticaret** (Ömer'in isteği): şehirde Pazar yerine `ticaret` paneli; içinde yalnız Pazar, Demirci, Atölye, Tüccar (`oyun_27_ek` sonu, `UI.tic61` geri dönüş yeri). Usta işi (en üstte), yay ve at dükkânı Pazar girişindedir (`oyun_76` sonu, `.us76`, `.dk76`). Öğretici `binaya()` (`oyun_23`) önce Ticaret'i gösterir. Test: `python3 kaynak/test/ticaret.py [en boy]`.
+- **Çanta** (`oyun_76`): silah ve zırh resimleri `CS`/`CZ` tablolarında usta atlaslarından; malların ve hafif zırhların resmi Ömer'den bekleniyor (4 atlas, 4×4), gelene kadar emoji. Eşyaya dokununca ayrıntı `#ed76` kartında açılır. Test: `python3 kaynak/test/canta.py [en boy]`.
+
 ## Gizli işler kapısı: kaçak mal, atölye, kara borsa (Ömer, 25 Aralık)
 - `oyun_77_kacak.js` (`window.__kc77`, durum `S.kc77`, ekran `UI.kc77`): arka sokağın "Gizli işler" kapısının (`UI.ak201==='is'`) bütün içeriğini çizer; en son yüklenir. Para, mal, ürün ve aranma kuralı `oyun_08` `islem()`'dedir, oraya `krlTik` ile gidilir ki korku, okul ve devriye etkileri işlesin.
 - Bu ekranda zar yok: "sokağın gözü" (`goz`) alışverişle dolar, günde 30 söner; dolunca devriye oyunu (`kc_dev`) açılır, sonucu `d.yk` ile kurala gider. `d.yk` verilmezse (test botu) eski zarlı kural çalışır.
@@ -222,4 +241,4 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
   Tanışma: ilişki 15 olunca lordun sofrası ya da `SAL.yol`'daki on iki yoldan biri (dadı, eldiven, at, kitap, satranç, papağan, arena, peçe, terzi, pusula, ozan, çuval). Önce haber kartı çıkar. Aynı yol bir hayatta iki kez çıkmaz, şehirlerin dörtte birinde hiç yoktur. Yeni yol `SAL.yol`'a aynı biçimde eklenir.
   Gizli buluşma gönül 60 ister, zar yoktur: saklanma oyunu (`kc_dev`, sonucu `__as9.zk`), sonra bir kez görülen sahne (`SAL.bulus`).
 - **Olaylar çeşitli girer** (Ömer: "bütün olayları böyle yap"): `oyun_80_cesit.js` tekrar gelebilen olaylara başka başlangıçlar verir; yeni tekrar eden olay yazınca oraya en az iki giriş ekle.
-- Test: `python3 kaynak/test/salon.py [en boy]`.
+- Test: `python3 kaynak/test/lord_konus.py [en boy]`.

@@ -85,9 +85,10 @@ function lordAc(kon){var c=S.sehir,E=CITY_EK[c];if(S.aktif||yab(c))return false;
   AC.cik=izin?veda:null;ciz();return true;}
 function kapi(){AC.op=[{t:'(Avucuna bahşiş bırak.)',n:BAHSIS+' akçe · bugün içeri girersin',w:'bahsis',d:S.para<BAHSIS,f:function(){S.para-=BAHSIS;S.kabulIzin[AC.c]=S.gun;lordAc();}},{t:'Başka zaman gelirim.',f:kapat}];}
 function geri(){return {t:'Başka bir şey konuşalım.',tam:1,f:function(){kok();}};}
+var neden=function(k){return window.__lordEngel?window.__lordEngel(k):null;};
 function kok(){var c=AC.c,H=topla('huzur'),kb=H.find(function(b){return b.dataset.a==='kabul';}),sb=!ogr()&&window.__sb63&&window.__sb63.durum('lord',c),R=ruler(c),hz=S.hizmet,op=[];AC.ik=1;
-  op.push({t:'Şehrin hâlini konuşalım',n:kb&&kb.disabled?'bu hafta konuştunuz':'ilişki, siyaset',w:'siyaset',d:!kb||kb.disabled,f:function(){gercek(kb);}});
-  if(!ogr())op.push({t:'Oturup dertleşelim',n:R&&nam()<R.nam?'daha çok nam gerek':sb?(sb.ac?'uzun sohbet':sb.m):'',d:!sb||!sb.ac||nam()<1||R&&nam()<R.nam,f:function(){var x=AC;AC=null;el.hidden=true;if(!window.__sb63.ac('lord',c)){AC=x;ciz();}}});
+  op.push({t:'Şehrin hâlini konuşalım',n:kb&&kb.disabled?neden('konus')||'bu hafta konuştunuz':'ilişki, siyaset',w:'siyaset',d:!kb||kb.disabled,f:function(){gercek(kb);}});
+  if(!ogr())op.push({t:'Oturup dertleşelim',n:neden('sohbet')||(R&&nam()<R.nam)?neden('sohbet')||'daha çok nam gerek':sb?(sb.ac?'uzun sohbet':sb.m):'',d:!sb||!sb.ac||nam()<1||R&&nam()<R.nam,f:function(){var x=AC;AC=null;el.hidden=true;if(!window.__sb63.ac('lord',c)){AC=x;ciz();}}});
   op.push({t:'Size bir armağanım var',n:'gönlünü kazan',w:'armagan',f:function(){armagan();}});
   op.push({t:hz&&hz.lord===c?'Hizmetim hakkında':'Hizmetinize girmek istiyorum',n:hz&&hz.lord===c?HIZMET[hz.tur].ad:'asker ol, toprak al',w:'hizmet',f:function(){hizmet();}});
   if(!ogr()){op.push({t:'Bir ricam var',n:'geçiş izni, hayır işi',f:rica});if(R&&nam()>=R.nam)op.push({t:'Size bir şey sorayım',n:'sefer, hatıra, fıkra',f:sor});}

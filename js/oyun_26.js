@@ -426,9 +426,11 @@ document.addEventListener('click',ev=>{try{const b=ev.target&&ev.target.closest&
 window.addEventListener('click',ev=>{try{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-sd203="sehirgit"]');if(!b)return;ev.preventDefault();ev.stopImmediatePropagation();
  const c=b.dataset.c;if(!c||!CITIES[c])return;const o=document.getElementById('sd203');if(o)o.remove();
  window.__gSeh={c,t:Date.now()};
- if(S.mod!=='dunya'){const d=document.querySelector('[data-a="dunyayaCik"]');if(d)d.click();}
+ if(S.mod!=='dunya'){const d=document.querySelector('[data-a="dunyayaCik"]');if(d)d.click();if(S.mod!=='dunya'&&window.__yl199)window.__yl199.git({dunya:1})();}
  else{try{render();}catch(e){}}
- try{toast('🗺 '+CITIES[c].ad+' haritada işaretlendi');}catch(e){}}catch(e){}},true);
+ /* yeni harita S.hedef'e uçar ve halkayla gösterir; yola çıkarmaz */
+ const isaret=()=>{try{if(S.mod==='dunya'&&!S.aktif&&c!==S.sehir){UI.sm36=null;S.hedefYer=null;S.hedef=c;render();}}catch(e){}};if(S.mod==='dunya')isaret();else setTimeout(isaret,400);
+ try{toast('🗺 '+CITIES[c].ad+(S.aktif?': yoldasın, varınca bak':' haritada işaretlendi'));}catch(e){}}catch(e){}},true);
 setInterval(()=>{try{const G=window.__gSeh;if(!G)return;if(Date.now()-G.t>15000){window.__gSeh=null;const r=document.getElementById('gsr');if(r)r.remove();return;}
  const g=document.getElementById('harS');if(!g)return;const C=CITIES[G.c];if(!C)return;
  let r=document.getElementById('gsr');if(!r||r.parentNode!==g){if(r)r.remove();r=document.createElementNS('http://www.w3.org/2000/svg','g');r.id='gsr';r.setAttribute('pointer-events','none');
