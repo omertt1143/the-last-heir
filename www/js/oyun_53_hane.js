@@ -197,7 +197,7 @@ function gun(){const h=H();if(S.rp229z&&!S.rp229serbest){h.son=S.gun;return;}
  const r=sec();h.son=S.gun;h.ara=(n>1?22:30)+Math.floor(Math.random()*14);if(r){h.bek={id:r[0].id,v:r[1]};h.gec[r[0].id]=S.gun;}}
 
 /* aile üyesi yoldaşken: maaş yüzünden ayrılmaz, zam ya da evlilik istemez */
-const aileden=y=>!!(y&&(y.es||y.cocuk));
+const aileden=y=>!!(y&&(y.es||y.cocuk||y.ozel));/* ozel: oyun_72 */
 {const f=gunIsle;gunIsle=function(){if(!S||S.ekran!=='oyun')return f.apply(this,arguments);const once=(S.yoldas||[]).filter(aileden);if(once.length)S.yoldas=once.concat(S.yoldas.filter(y=>!aileden(y)));
  const uzak=A5.esler().filter(e=>esYer(e.k.id)),eg=S.esGun,ana=uzak.some(e=>e.k.id===S.es),sak=uzak.filter(e=>e.w).map(e=>[e.w,e.w.son]);
  /* uzaktaki eşten o gün çocuk olmaz */if(ana)S.esGun=S.gun+2000;sak.forEach(([w])=>w.son=S.gun+1);
