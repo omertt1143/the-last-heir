@@ -31,6 +31,7 @@ function esit(){if(!S||S.ekran!=='oyun')return;const A=A9();
 function esler(){if(!S.es)return [];const A=A9();const L=A.hr.length?A.hr.map(w=>({w,k:kisi(w.id)})):[{w:null,k:kisi(S.es)}];
  return L.filter(e=>e.k).sort((a,b)=>(b.k.id===S.es)-(a.k.id===S.es));}
 const kadar=()=>esler().length;
+const H5=()=>window.__h53;/* orduya alma, çocuk gönderme, ev içi olaylar: oyun_53_hane.js */
 const hanEs=()=>{const e=esler().find(e=>e.k.tur==='han'&&e.k.sehir===S.sehir);return e?e.k:null;};
 window.__a52={esler,esit,hanEs,EN_COK};
 /* tüccar aileden gelen eş kaçıncı eş olursa olsun al/sat farkını daraltır */
@@ -51,7 +52,7 @@ function isBitir(id,g){const k=kisi(id);if(!k||!GV[g.t])return;const ok=Math.ran
  const r=f.apply(this,arguments);try{esit();}catch(e){}return r;};}
 /* konuşma açılınca oyun sekmeyi haritaya alır (oyun_20 sekmeDuzelt); konuşma kapanınca aile ekranına geri dön */
 function don(){if(!UI.a52don||!S||S.ekran!=='oyun')return;if(S.mod==='dunya'||S.olum||S.savas||S.duello||S.enc){UI.a52don=false;return;}
- if(S.konusma||S.aktif||S.aw||S.sohbet||S.tanis||S.dugun||S.hikayeKart)return;UI.a52don=false;if(evde()){UI.sekme='harem';UI.haremSek=null;S.panel=null;}}
+ if(S.konusma||S.olay161||S.aktif||S.aw||S.sohbet||S.tanis||S.dugun||S.hikayeKart)return;UI.a52don=false;if(evde()){UI.sekme='harem';UI.haremSek=null;S.panel=null;}}
 {const f=render;render=function(){try{esit();don();}catch(e){}return f.apply(this,arguments);};}
 
 /* ---------- eski gizli menüye düşen sonuçlar artık bu ekrana döner; eş sınırı ---------- */
@@ -90,21 +91,21 @@ function katkilar(k){const L=[],ana=k.id===S.es;
  else if(k.tur==='han')L.push([1,'🏚',`${esc(CITIES[k.sehir].ad)} hanı sana bedava`]);
  else L.push([1,'💰','Düğünde 200 akçe getirdi']);
  if(ana){const u=S.gun-(k.son||-99)<=45;L.push([k.gonul>=70&&u,'🪙',k.gonul<70?'Ayda +80 akçe · gönül 70 olunca':u?'Ayda +80 akçe':'Ayda +80 akçe · önce sohbet et']);}
- const g=IS()[k.id];L.push(g?[1,GV[g.t][0],`${GV[g.t][1]} · ${Math.max(0,g.bit-S.gun)} gün kaldı`]:[0,'📋','Görevi yok · bir iş ver']);
+ const g=IS()[k.id],yr=H5().esYer(k.id);if(yr==='ordu')L.push([1,'⚔',`Orduda · ${H5().ESU[k.tur][2]}`]);else if(yr)L.push([1,'🏛',yr==='kervan'?'Kervanının başında':`${esc(CITIES[yr].ad)} valisi`]);else L.push(g?[1,GV[g.t][0],`${GV[g.t][1]} · ${Math.max(0,g.bit-S.gun)} gün kaldı`]:[0,'📋','Evde · görev ver ya da orduya al']);
  return `<ul class="a52k">${L.map(([v,i,t])=>`<li class="${v?'':'yok'}"><i>${i}</i>${t}</li>`).join('')}</ul>`;}
 
 function anaHTML(){const E=esler(),n=E.length;let e=E.find(x=>x.k.id===UI.a52es)||E[0];const k=e.k,w=e.w,id=k.id,dis=mesgul();
  const hl=Object.keys(MALLAR).filter(x=>MALLAR[x].kat==='hediye'&&(S.stok[x]||0)>0).length;
- const bs=k.son===S.gun,bv=bek(id,'vakit',2),bg=bek(id,'gece',3),bh=bek(id,'hed',3),bf=bek(id,'sofra',7),g=IS()[id],C=S.cocuklar||[];
+ const bs=k.son===S.gun,bv=bek(id,'vakit',2),bg=bek(id,'gece',3),bh=bek(id,'hed',3),bf=bek(id,'sofra',7),g=IS()[id],C=S.cocuklar||[],yr=H5().esYer(id);
  let h=`<div class="a52s">${E.map(x=>`<button class="${x.k.id===id?'on':''}" data-a="krl" data-t="a52" data-k="es" data-id="${x.k.id}"><span class="a52y">${yuz(x.k)}</span><b>${esc(x.k.ad)}</b></button>`).join('')}${n<EN_COK?`<button class="bos" data-a="krl" data-t="a52" data-k="yeni"><span class="a52y">＋</span><b>${n+1}. eş</b></button>`:''}</div>`;
  h+=`<div class="a52d"><p><b>${esc(k.ad)}</b> <small>${esc(k.kim)}</small></p>${cubuk('Gönül',k.gonul,'g')}${w&&n>1?cubuk('Kıskançlık',w.kisk,'r'):`<p class="a52n">${durum(k.gonul)}</p>`}</div>`;
  h+=katkilar(k);
- h+=`<div class="a52g">${dg('esg','💬','Sohbet et',bs?'yarın yine':'gönül +4',dis||bs)}${dg('vakit','🌹','Vakit geçir',bv?bv+' gün sonra':'1 gün · gönül +8',dis||bv)}${dg('gece','🌙','Evde gecele',bg?bg+' gün sonra':'gönül +6 · çocuk',dis||bg)}${dg('esh','🎁','Armağan ver',!hl?'hediyen yok':bh?bh+' gün sonra':'gönül +6',dis||!hl||bh)}${dg('ess','🍽','Sofra kur',bf?bf+' gün sonra':'50 akçe · gönül +5',dis||bf||S.para<50)}${dg('is','📋','Görev ver',g?'görevde':'20 günlük iş',dis||g)}</div>`;
+ h+=`<div class="a52g">${dg('esg','💬','Sohbet et',bs?'yarın yine':'gönül +4',dis||bs)}${dg('vakit','🌹','Vakit geçir',bv?bv+' gün sonra':'1 gün · gönül +8',dis||bv)}${dg('gece','🌙','Evde gecele',yr?'evde değil':bg?bg+' gün sonra':'gönül +6 · çocuk',dis||bg||yr)}${dg('esh','🎁','Armağan ver',!hl?'hediyen yok':bh?bh+' gün sonra':'gönül +6',dis||!hl||bh)}${dg('ess','🍽','Sofra kur',bf?bf+' gün sonra':'50 akçe · gönül +5',dis||bf||S.para<50)}${yr==='ordu'?dg('eveyolla','🏠','Eve yolla','ordudan ayrılır',dis):dg('is','📋','Görev · ordu',g?'görevde':yr?'dışarıda':'işe ya da orduya',dis||g||yr)}</div>`;
  h+=`<div class="a52f">${dg('cocuk','🧒','Çocuklar',C.length?C.length+' çocuk':'henüz yok',!C.length)}${n>1?dg('daire','🏰','Harem',n+' eş · huzur'):''}${dg('bilgi','📖','Ne işe yarar?','kurallar')}</div>`;
  return h;}
 
 function isHTML(){const e=esler().find(x=>x.k.id===UI.a52es)||esler()[0],k=e.k,tek=kadar()<2;
- return baslik(`📋 ${esc(k.ad)} · görev`)+`<p class="a52p">Görev ${SURE} gün sürer. Başarı şansı <b>%${sans(k)}</b>; gönlü yükseldikçe artar.</p><div class="a52l">${Object.keys(GV).filter(t=>t!=='ev'||!tek).map(t=>dg('isver',GV[t][0],GV[t][1],`${t==='dip'?(k.tur==='lord'?'lordla ilişki +15, nam +20':'nam +25'):GV[t][2]}<br>${GV[t][3]}`,mesgul()||IS()[k.id],`data-n="${t}" data-id="${k.id}"`)).join('')}</div>`;}
+ return baslik(`📋 ${esc(k.ad)} · görev`)+`<div class="a52l">${dg('orduya',H5().ESU[k.tur][1],'Orduya al',S.yoldas.length>=3?'Yoldaş yerlerin dolu (3/3)':`${H5().ESU[k.tur][2]}<br>evde olmaz: görev yok, çocuk olmaz`,mesgul()||S.yoldas.length>=3,`data-id="${k.id}"`)}</div><p class="a52p">Görevler ${SURE} gün sürer. Başarı şansı <b>%${sans(k)}</b>; gönlü yükseldikçe artar.</p><div class="a52l">${Object.keys(GV).filter(t=>t!=='ev'||!tek).map(t=>dg('isver',GV[t][0],GV[t][1],`${t==='dip'?(k.tur==='lord'?'lordla ilişki +15, nam +20':'nam +25'):GV[t][2]}<br>${GV[t][3]}`,mesgul()||IS()[k.id],`data-n="${t}" data-id="${k.id}"`)).join('')}</div>`;}
 
 function yeniHTML(){const e=S.ev2,n=kadar(),bek2=!n;let h=baslik(bek2?'💍 Evlilik':`💍 ${n+1}. eş`);
  if(bek2)h+=`<ul class="a52t">${sart(!!e,'Bir şehirde evin olsun (kira yeter)')}${sart(adaylar().some(k=>k.gonul>=70),'Gönlü 70 olan bir aday')}</ul>`;
@@ -120,32 +121,37 @@ function daireHTML(){const E=esler(),A=A9(),H=S.harem142||{lv:0,aga:false},n=E.l
 
 const EG=[['dovus','⚔','Silah'],['bilgi','📚','İlim'],['ticaret','🧳','Ticaret'],['siyaset','🏛','Saray']];
 const AILE=[['lord','🏛','Lord ailesi',400,'ilişki +20'],['tuccar','🧳','Tüccar ailesi',200,'çeyiz 700+'],['yeralti','🗡','Mahalle ailesi',150,'çete +35']];
-function cocukHTML(){const C=S.cocuklar||[];if(!C.length)return anaHTML();const c=C.find(x=>x.ad===UI.a52c)||C[0],y=yil(c.dogum),dis=mesgul(),K=krl(),v=K.varis===c.ad,b=c.egGun!=null?Math.max(0,60-(S.gun-c.egGun)):0,yan=S.yoldas.some(z=>z.ad===c.ad),ue=EG.find(e=>e[0]===c.uzm);
+function cocukHTML(){const C=S.cocuklar||[];if(!C.length)return anaHTML();const c=C.find(x=>x.ad===UI.a52c)||C[0],y=yil(c.dogum),dis=mesgul(),K=krl(),v=K.varis===c.ad,b=c.egGun!=null?Math.max(0,60-(S.gun-c.egGun)):0,yr=H5().cYer(c),ev=yr.k==='ev',ue=EG.find(e=>e[0]===c.uzm);
  const q=esc(c.ad);let h=baslik('🧒 Çocuklar')+`<div class="a52s cc n${Math.min(6,C.length)}">${C.slice(0,12).map(x=>`<button class="${x===c?'on':''}" data-a="krl" data-t="a52" data-k="cc" data-id="${esc(x.ad)}"><span class="a52y">${cYuz(x)}</span><b>${esc(x.ad)}</b></button>`).join('')}</div>
- <div class="a52d"><p><b>${q}</b> <small>${y} yaşında${c.anne?' · annesi '+esc(c.anne):''}${c.torun?' · torunun':''}</small></p><p class="a52n">${ue?`${ue[2]} eğitimi: ${c.puan||1}/3`:'Henüz eğitim almadı'}${c.yetenek?' · yetenekli':''}${v?` · veliaht, hoca ${K.edu}/5`:''}</p></div>`;
- h+=`<h5 class="a52b5">Eğitim · 150 akçe</h5><div class="a52g dort">${EG.map(([k,i,a])=>`<button class="a52b" data-a="as9" data-k="egit" data-ad="${q}" data-e="${k}" ${dis||y<3||b||S.para<150?'disabled':''}><i>${i}</i><b>${a}</b><em>${y<3?'3 yaşında':b?b+' gün':'başlat'}</em></button>`).join('')}</div>`;
- h+=`<h5 class="a52b5">Geleceği</h5><div class="a52g iki">${v?`<button class="a52b" data-a="krl" data-t="edu" ${dis||K.edu>=5||S.para<150?'disabled':''}><i>🎓</i><b>Veliahda hoca</b><em>${K.edu>=5?'eğitimi tamam':'150 akçe · miras kaybı azalır'}</em></button>`:`<button class="a52b" data-a="krl" data-t="veliaht" data-i="${q}" ${dis?'disabled':''}><i>👑</i><b>Veliaht yap</b><em>ölünce yerine geçer (18+)</em></button>`}<button class="a52b" data-a="cocukYoldas" data-ad="${q}" ${dis||yan||y<16||S.yoldas.length>=3?'disabled':''}><i>⚔</i><b>Yanına al</b><em>${yan?'zaten yanında':y<16?'16 yaşında':S.yoldas.length>=3?'yoldaş yerin dolu':'orduda yoldaş olur'}</em></button></div>`;
- h+=y>=RESIT?`<h5 class="a52b5">Evlendir</h5><div class="a52g">${AILE.map(([k,i,a,f,n])=>`<button class="a52b" data-a="krl" data-t="y85" data-k="evlen" data-g="${k}" data-ad="${q}" ${dis||S.para<f?'disabled':''}><i>${i}</i><b>${a}</b><em>${f} akçe · ${n}</em></button>`).join('')}</div>`:'<p class="a52p">18 yaşına gelince evlendirebilirsin.</p>';
+ <div class="a52d"><p><b>${q}</b> <small>${y} yaşında${c.anne?' · annesi '+esc(c.anne):''}${c.torun?' · torunun':''} · ${esc(yr.m)}</small></p>${y>=6?cubuk('Bağlılık',Math.round(H5().bag(c)),'g'):''}<p class="a52n">${ue?`${ue[2]} eğitimi: ${c.puan||1}/3`:'Henüz eğitim almadı'}${c.yetenek?' · yetenekli':''}${v?` · veliaht, hoca ${K.edu}/5`:''}</p></div>`;
+ h+=`<h5 class="a52b5">Eğitim · 150 akçe</h5><div class="a52g dort">${EG.map(([k,i,a])=>`<button class="a52b" data-a="as9" data-k="egit" data-ad="${q}" data-e="${k}" ${dis||y<3||b||S.para<150||(!ev&&yr.k!=='yara')?'disabled':''}><i>${i}</i><b>${a}</b><em>${y<3?'3 yaşında':!ev&&yr.k!=='yara'?'evde değil':b?b+' gün':'başlat'}</em></button>`).join('')}</div>`;
+ h+=`<h5 class="a52b5">Geleceği</h5><div class="a52g">${v?`<button class="a52b" data-a="krl" data-t="edu" ${dis||K.edu>=5||S.para<150?'disabled':''}><i>🎓</i><b>Veliahda hoca</b><em>${K.edu>=5?'eğitimi tamam':'150 akçe · miras kaybı azalır'}</em></button>`:`<button class="a52b" data-a="krl" data-t="veliaht" data-i="${q}" ${dis?'disabled':''}><i>👑</i><b>Veliaht yap</b><em>ölünce yerine geçer (18+)</em></button>`}${dg('cvakit','🤗','Vakit geçir',!evde()||!ev&&yr.k!=='yara'?'evde değil':S.es&&bek(S.es,'cocuk',2)?bek(S.es,'cocuk',2)+' gün sonra':'bağlılık +8',dis||(!ev&&yr.k!=='yara')||(S.es&&bek(S.es,'cocuk',2)))}${['ordu','sancak'].includes(yr.k)?dg('ccagir','🏠','Eve çağır',yr.k==='sancak'?'sancak boşalır':'ordudan ayrılır',dis):dg('gonder','🐎','Gönder',y<16?'16 yaşında':ev?'ordu, sancak, görev':yr.k==='yara'?'yarası var':'yolda',dis||y<16||!ev)}</div>`;
+ h+=y>=RESIT&&ev?`<h5 class="a52b5">Evlendir</h5><div class="a52g">${AILE.map(([k,i,a,f,n])=>`<button class="a52b" data-a="krl" data-t="y85" data-k="evlen" data-g="${k}" data-ad="${q}" ${dis||S.para<f?'disabled':''}><i>${i}</i><b>${a}</b><em>${f} akçe · ${n}</em></button>`).join('')}</div>`:`<p class="a52p">${y>=RESIT?'Evlendirmek için önce eve dönmeli.':'18 yaşına gelince evlendirebilirsin.'}</p>`;
  return h;}
 
-function bilgiHTML(){return baslik('📖 Evlilik ne işe yarar?')+`<dl class="a52i"><dt>Eşin ailesi</dt><dd>🏛 Lord: ${KATKI.lord}. 🧳 Tüccar: ${KATKI.tuccar}. 🏚 Hancı: ${KATKI.han}. 💰 Dul: ${KATKI.dul}.</dd><dt>Gönül</dt><dd>70 üstünde ilk eşin ayda 80 akçe katar. Gönül, görevlerin başarı şansını da belirler. 20 gün konuşmazsan soğur.</dd><dt>Görevler</dt><dd>Her eşine 20 günde bir iş verebilirsin: ticaret, elçilik, haber toplama.</dd><dt>Çocuklar</dt><dd>Boş oda ister, evde birlikte kalınca olur. Eğitirsin, yanına alırsın, 18’inde evlendirir ya da mirası bırakırsın.</dd><dt>Birden çok eş</dt><dd>En çok ${EN_COK} eş. Daha çok görev ve akrabalık demektir; karşılığı kıskançlık, entrika ve aylık giderdir.</dd></dl>`;}
+function gonderHTML(){const c=(S.cocuklar||[]).find(x=>x.ad===UI.a52c)||S.cocuklar[0],q=esc(c.ad),dis=mesgul(),h5=H5(),B=h5.bosSancak().slice(0,2),own=sahipOf(S.sehir)==='oyuncu';
+ return baslik(`🐎 ${q} · gönder`)+`<div class="a52l"><button class="a52b" data-a="cocukYoldas" data-ad="${q}" ${dis||S.yoldas.length>=3?'disabled':''}><i>⚔</i><b>Yanına al</b><em>${S.yoldas.length>=3?'Yoldaş yerlerin dolu (3/3)':'Orduda yoldaşın olur'}</em></button>${B.length?B.map(b=>dg('cgit','🏰',`${esc(CITIES[b].ad)} sancağı`,'Şehri yönetir, sana mektup yazar',dis,`data-id="${q}" data-n="sancak" data-y="${b}"`)).join(''):dg('cgit','🏰','Sancağa çıkar',Object.keys(S.mulk||{}).length?'Bütün şehirlerinin valisi var':'Önce bir şehrin olmalı',1)}${Object.keys(h5.GOR).map(t=>{const G=h5.GOR[t],ok=h5.hazir(c,t);return dg('cgit',G[0],t==='lord'?`${esc(CITIES[S.sehir].ad)} lorduna yolla`:G[1],t==='lord'&&own?'Bu şehir zaten senin':`${G[2]} gün · ${ok?'hazır: '+G[4]:'eğitimi az: '+G[5]}`,dis||(t==='lord'&&own),`data-id="${q}" data-n="${t}"`);}).join('')}</div>`;}
+
+function bilgiHTML(){return baslik('📖 Evlilik ne işe yarar?')+`<dl class="a52i"><dt>Eşin ailesi</dt><dd>🏛 Lord: ${KATKI.lord}. 🧳 Tüccar: ${KATKI.tuccar}. 🏚 Hancı: ${KATKI.han}. 💰 Dul: ${KATKI.dul}.</dd><dt>Gönül</dt><dd>70 üstünde ilk eşin ayda 80 akçe katar. Gönül, görevlerin başarı şansını da belirler. 20 gün konuşmazsan soğur.</dd><dt>Görev ve ordu</dt><dd>Eşine 20 günlük iş verir ya da orduya alırsın. Lord kızı gücü, tüccar kızı erzağı, hancı kızı morali artırır; dul hekimlik yapar.</dd><dt>Çocuklar</dt><dd>Boş oda ister, evde birlikte kalınca olur. 16’sında orduya, sancağa ya da göreve yollarsın; 18’inde evlendirirsin.</dd><dt>Birden çok eş</dt><dd>En çok ${EN_COK} eş. Daha çok görev ve akrabalık demektir; karşılığı kıskançlık, entrika ve aylık giderdir.</dd></dl>`;}
 
 const _an=ansikHTML;ansikHTML=function(){if(!S||UI.sekme!=='harem')return _an.apply(this,arguments);
  try{esit();ust='❖ Ailen';const s=UI.haremSek,evli=kadar()>0;
   if(s==='mektup'||s==='ev')return _an.apply(this,arguments);
-  const ic=s==='cocuk'&&(S.cocuklar||[]).length?cocukHTML():s==='bilgi'?bilgiHTML():!evli||s==='yeni'?yeniHTML():s==='is'?isHTML():s==='daire'&&kadar()>1?daireHTML():anaHTML();
+  const ic=s==='cocuk'&&(S.cocuklar||[]).length?cocukHTML():s==='gonder'&&(S.cocuklar||[]).length?gonderHTML():s==='bilgi'?bilgiHTML():!evli||s==='yeni'?yeniHTML():s==='is'?isHTML():s==='daire'&&kadar()>1?daireHTML():anaHTML();
   const ek=!evli&&!s?`<div class="a52f">${(S.cocuklar||[]).length?dg('cocuk','🧒','Çocuklar',S.cocuklar.length+' çocuk'):''}${dg('bilgi','📖','Ne işe yarar?','evliliğin katkısı')}</div>`:'';
   return `<div class="win a52w"><h3>${ust}</h3><div class="a52">${ic}${ek}</div></div>`;
  }catch(e){if(window.console)console.error('a52',e);return _an.apply(this,arguments);}};
 
 /* ---------- tıklama ---------- */
 {const f=krlTik;krlTik=function(a,b){const d=b&&b.dataset;
- if(a==='krl'&&d&&d.t==='evg160'&&UI.sekme==='harem'&&UI.haremSek){UI.haremSek=null;render();try{window.scrollTo(0,0);}catch(e){}return true;}/* alt sayfadan geri: önce aileye */
+ if(a==='krl'&&d&&d.t==='evg160'&&UI.sekme==='harem'&&UI.haremSek){UI.haremSek=UI.haremSek==='gonder'?'cocuk':null;render();try{window.scrollTo(0,0);}catch(e){}return true;}/* alt sayfadan geri: önce aileye */
  if(a!=='krl'||!d||d.t!=='a52')return f.apply(this,arguments);
  const k=d.k,t=this,sec=()=>{const L=esler();return (L.find(x=>x.k.id===UI.a52es)||L[0]||{k:{}}).k.id;};
  if(k==='es'){UI.a52es=d.id;UI.haremSek=null;}
  else if(k==='cc')UI.a52c=d.id;
- else if(['cocuk','daire','bilgi','yeni','is'].includes(k))UI.haremSek=k;
+ else if(['cocuk','daire','bilgi','yeni','is','gonder'].includes(k))UI.haremSek=k;
+ else if(['orduya','eveyolla','cgit','ccagir'].includes(k)){if(mesgul())return true;const h=H5(),m=k==='orduya'?h.esAl(d.id):k==='eveyolla'?h.esYolla(sec()):k==='cgit'?h.gonder(d.id,d.n,d.y):h.cagir(UI.a52c||S.cocuklar[0].ad);if(m)toast(m);UI.haremSek=k==='cgit'||k==='ccagir'?'cocuk':null;kaydet();}
+ else if(k==='cvakit'){const c=(S.cocuklar||[]).find(x=>x.ad===UI.a52c)||S.cocuklar[0];if(mesgul()||!evde())return true;if(S.es){if(bek(S.es,'cocuk',2))return true;UI.a52don=true;f.call(t,'krl',{dataset:{a:'krl',t:'zs158',k:'esc'}});}else toast(`🤗 ${c.ad} ile güzel bir gün geçirdin.`);c.bag=cl(H5().bag(c)+8,0,100);if(S.konusma)S.konusma.chg.push([`🧒 ${c.ad} bağlılık +8`,true]);kaydet();}
  else if(k==='isver'){const w=kisi(d.id);if(!w||mesgul()||IS()[w.id]||!GV[d.n]||!esler().some(x=>x.k.id===w.id))return true;IS()[w.id]={t:d.n,bit:S.gun+SURE};UI.haremSek=null;toast(`📋 ${w.ad}: ${GV[d.n][1]} · ${SURE} gün`);kaydet();}
  else{const id=sec();if(!id||!evde()||mesgul())return true;
   const dt=k==='vakit'||k==='gece'?'es161':'zs158';

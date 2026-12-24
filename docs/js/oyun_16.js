@@ -335,7 +335,7 @@ function agiz(t,sp,o){if(!t||typeof t!=='string')return t;o=o||{};sp=sp||{};cons
  const mektup=/—\s*[^—]{1,30}$/.test(t)&&t.length>30;
  if(!o.uslup){if(window.__uy167)t=window.__uy167.yerel(t,kod);
  t=kulturle(t,kod);}
- if(mektup||o.duz)return t;
+ if(mektup||o.duz||sp.duz)return t;/* p.duz: elle yazılmış söz, süslenmez */
  const seed=String(sp.seed||sp.ad||'x');const h=hs(seed+'|'+t.slice(0,60));
  if(t.length<14)return t;
  const tic=TIC[hs(seed)%TIC.length];const tic2=TIC[hs(seed+'2')%TIC.length];
@@ -363,7 +363,7 @@ function balon(metin,sp){if(!metin||typeof metin!=='string')return metin;
 
 /* konuşanın kimliği: portre çağrısından yakala (diyalogHTML(portre(...),...) sırasıyla çağrılır) */
 let SON=null;
-const _p=portre;portre=function(o){try{SON=o?{kul:o.kul,seed:o.seed,tip:o.tip}:null;}catch(e){}return _p.apply(this,arguments);};
+const _p=portre;portre=function(o){try{SON=o?{kul:o.kul,seed:o.seed,tip:o.tip,duz:o.duz}:null;}catch(e){}return _p.apply(this,arguments);};
 const _d=diyalogHTML;diyalogHTML=function(p,ad,unvan,metin,kim){try{if(typeof metin==='string'&&/^“\([^“”]*\)”$/.test(metin))metin=metin.slice(1,-1);if(typeof metin==='string'){const mm=metin.match(/^“(\([^()“”]*\))\s*([^()“”][\s\S]*)”$/);if(mm)metin=mm[1]+' “'+mm[2]+'”';}if(kim!=='sen'&&typeof metin==='string'){const sp=Object.assign({},SON||{},{ad});if(!sp.kul)sp.kul=SEHIR_KULTUR(S.sehir);if(!sp.seed)sp.seed=ad;metin=balon(metin,sp);}}catch(e){if(window.console)console.error('ag166',e);}SON=null;return _d.call(this,p,ad,unvan,metin,kim);};
 /* ikna tarzı ekranlardaki karşı taraf balonları */
 function ikbalon(h,sp){try{const kod=agizKod(sp&&sp.kul);h=h.replace(/(<div class="ikbalon sen">)([\s\S]*?)(<\/div>)/g,(m,a,i,b)=>a+kulturle(i,kod)+b);return h.replace(/(<div class="ikbalon o[^"]*">)([\s\S]*?)(<\/div>)/g,(m,a,i,b)=>a+balon(i,sp)+b);}catch(e){return h;}}

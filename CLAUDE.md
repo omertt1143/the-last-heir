@@ -68,6 +68,8 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - Aile ekranı `oyun_52_aile.js` (`window.__a52`): eşler, evliliğin katkısı, eş görevleri, çocuklar, harem dairesi, bekâr için şartlar. Eski `haremEkran` (oyun_14) yalnız mektup/ev ve hata yedeği içindir.
   En çok 4 eş (`EN_COK`). Her eşin tek gönlü vardır: `k.gonul` ile `ask9.hr[].gonul` `esit()` ile eşlenir. Görevler `S.evl.is[id]`, şans `40 + gönül/2`. Başka eş adına eski eylem `yerine(id, …)` ile çalışır.
   Evlilik ve gönül işleri yalnız 18+: oyuncu 18 yaşında başlar, adaylar ve evlendirilen çocuklar en az 18'dir; bu sınır düşürülmez.
+- Hane olayları `oyun_53_hane.js` (`window.__h53`): eşi orduya alma (yoldaş yeri tutar, `y.es`), çocuğu sancağa (`mulk[c].vali`, `cocuk`) ya da göreve (`c.gor`) gönderme, çocuk bağlılığı (`c.bag`), ev içi hikâyeler (`L` listesi).
+  Hikâyeler `oyun_15`'in portreli sahnesinde açılır, sırası `S.hane`'dedir (`bek` bekleyen, `kuy` zincirin devamı). Zar yoktur: sonuç beceriye, eğitime, bağlılığa bakar. Yeni hikâye `L.push({id,ara,sart,ctx,kur,sec})` ile eklenir; `p.duz` yerel ağız süslemesini kapatır.
 - Haritadaki şehir menüsü (Pazar · Asker al · Şehre gir) `oyun_36_sehirmenu.js`; öğretici sürerken çıkmaz, buradan açılan yer kapanınca haritaya dönülür.
 - Haritadaki haydutlar `oyun_29_harita`: çete yürüyen gruptur (`ceteKoy`, sayıya göre 3 boy), kamp çadırlıdır (`kampYap`), haydutlu yolda kurukafalı direk vardır (`pusuKoy`). Yalnız görünüm; kural `S.ceteler`/`YER`'dedir. Çevrimiçi oyunda da aynısı vardır.
 - Yolda gece ve gündüz `oyun_37_gece.js` (kural: kamp / gece yürüyüşü / pusu, `S.aktif` üstünde); karartma ve ışıkları `oyun_29_harita` çizer (`geceCiz`). Öğreticide sorulmaz, kamp kurulur.
