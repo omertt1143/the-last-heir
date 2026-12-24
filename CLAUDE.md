@@ -214,3 +214,12 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - Görevler'e buradan eklenir (`__vs227g` sarması): savaş çağrısı, ziyafet daveti (`__lh175.Q().dvt`), kadının daveti (`S.yz54.dav`). **Süresi olan her davet Görevler'de yeri, günü ve "Yola çık" düğmesiyle durur.**
 - Kadın mektubunun altında nerede olduğu ve "Yanına yola çık" yazar; arası iyi olan (gönül 25+) mektubun sonunda çağırır (`DAV`, `oyun_54`), en sık 18 günde bir.
 - Test: `python3 kaynak/test/sefer.py [en boy]`.
+
+## Lordun salonu konuşmadır (Ömer, 25 Aralık)
+- `oyun_79_salon.js` (`window.__sl79`, durum `S.sl79`), metinler `oyun_79_soz_salon.js` (`SAL`). Salonda üç düğme vardır: Konuş, Kişiler, ibadethane; yeni düğme ekleme. Armağan, hizmet (gir, tımar, zeamet, ayrıl), geçiş izni, hayır işi, hükümdara sorular "Konuş" içindeki seçeneklerdir, lord dört ağızdan biriyle kabul eder ya da reddeder ve eksik olanı söyler.
+  Eski bölümün düğmesi kaybolmasın diye `topla(bölüm)` onları okur, `secB` gerçek düğmeye basar. Savaş beyi (`__d155`) lord değildir, Kişiler'dedir.
+- **Lordun hanımı lordla sohbette geçmez** (Ömer), Kişiler'dedir (`hanimKart`). Tek kişidir: `ask9.sv['l:'+şehir]`; sofradaki eş (`sir135`) ve saray hanımları listesinin başı ona eşitlenir (`hanim()`).
+  Tanışma: ilişki 15 olunca lordun sofrası ya da `SAL.yol`'daki on iki yoldan biri (dadı, eldiven, at, kitap, satranç, papağan, arena, peçe, terzi, pusula, ozan, çuval). Önce haber kartı çıkar. Aynı yol bir hayatta iki kez çıkmaz, şehirlerin dörtte birinde hiç yoktur. Yeni yol `SAL.yol`'a aynı biçimde eklenir.
+  Gizli buluşma gönül 60 ister, zar yoktur: saklanma oyunu (`kc_dev`, sonucu `__as9.zk`), sonra bir kez görülen sahne (`SAL.bulus`).
+- **Olaylar çeşitli girer** (Ömer: "bütün olayları böyle yap"): `oyun_80_cesit.js` tekrar gelebilen olaylara başka başlangıçlar verir; yeni tekrar eden olay yazınca oraya en az iki giriş ekle.
+- Test: `python3 kaynak/test/salon.py [en boy]`.

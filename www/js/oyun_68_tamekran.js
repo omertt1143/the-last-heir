@@ -31,7 +31,7 @@ if(window.__cocukImg&&typeof portre==='function'){var _p=portre;portre=function(
 /* kişiye elle seçilmiş resim: p.res = 'M31' ya da {d:doğu, b:batı, m:Moskova} (por/x_*.jpg) */
 if(typeof portre==='function'){var _q=portre;portre=function(o){var h=_q.apply(this,arguments);try{var r=o&&o.res;if(r&&typeof r==='object')r=/^(osm|saf|kir)$/.test(o.kul||'osm')?r.d:o.kul==='mos'&&r.m||r.b;if(r&&typeof h==='string')h=h.replace(/href="por\/[^"]+\.jpg"/,'href="por/x_'+r+'.jpg"');}catch(e){}return h;};}
 if(typeof document==='undefined'||!document.head)return;
-var st=document.createElement('style'),A=['#fl54.yy','#sb63.yy'],x=function(s){return A.map(function(a){return a+s;}).join(',');};
+var st=document.createElement('style'),A=['#fl54.yy','#sb63.yy','#sl79.yy'],x=function(s){return A.map(function(a){return a+s;}).join(',');};
 st.textContent='body:has(.tam68) #hb212,body:has(.tam68) #sd218h,body:has(#dv67) #sd218h{display:none!important}'+
 'html body .fon68{position:absolute!important;inset:0;z-index:0!important;background:#0b0705 center 0/auto 62% no-repeat;pointer-events:none;overflow:hidden}.fon68::after{content:"";position:absolute;inset:0;background:linear-gradient(#0b070599,#0b070500 16%,#0b070510 34%,#0b0705d9 56%,#0b0705 64%)}html body .fon68.dik{background-size:cover}@media(min-width:760px){html body .fon68{background-size:cover}}'+
 /* çerçeveli portre: gerçek çözünürlüğünü aşmaz */

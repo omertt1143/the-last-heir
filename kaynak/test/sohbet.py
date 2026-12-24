@@ -58,7 +58,7 @@ with sync_playwright() as p:
             pg.locator('#sb63 .op').first.click();n+=1
         pg.evaluate("document.querySelector('#sb63 main').click()");pg.wait_for_timeout(100);pg.screenshot(path=f'/tmp/sb/{tip}_son.png');pg.click('#sb63 .go');pg.wait_for_timeout(300);return n
     pg.evaluate(HZ);pg.evaluate("()=>{S.acik=new Proxy({},{get:()=>1});S.panel='lord';render();}");pg.wait_for_timeout(3500);pg.screenshot(path='/tmp/sb/lord_panel.png')
-    d=pg.locator('[data-t=sb63][data-k=lord]');ol('lord düğmesi',d.count()==1)
+    pg.locator('#app [data-t=sl79][data-k=ac]').first.click();pg.wait_for_timeout(300);d=pg.locator('#sl79 footer button',has_text='dertleşelim');ol('lord düğmesi',d.count()==1)
     if d.count():i0=pg.evaluate("S.lordIliski.istanbul||0");d.first.click();pg.wait_for_timeout(300);n=oyna('lord','lord');ol('lord sohbeti',n>=3,(n,i0,pg.evaluate("S.lordIliski.istanbul")))
     pg.evaluate("()=>{S.panel='tuccar';UI.tucSek='haber';render();}");pg.wait_for_timeout(500);pg.get_by_text('Sohbet ve haber').first.click();pg.wait_for_timeout(500);pg.screenshot(path='/tmp/sb/tuccar_panel.png');d=pg.locator('[data-t=sb63][data-k=tuccar]');ol('tüccar düğmesi',d.count()==1)
     if d.count():d.first.click();pg.wait_for_timeout(300);ol('tüccar sohbeti',oyna('tuccar','tüccar')>=3)

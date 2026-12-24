@@ -114,7 +114,7 @@ X.eylem=function(e,key){
   return r;}
  if(e==='bulus'){
   if(s.gonul<60){toast('Evli hanım gönül 60 olmadan gizlice buluşmaz');return;}
-  if(s.son!==S.gun&&Math.random()<.1+s.risk/450&&!(A.casusBit>S.gun)){S.aw={tip:'yakala',key:key};kaydet();render();window.scrollTo(0,0);return;}
+  if(s.son!==S.gun&&X.zk==null&&Math.random()<.1+s.risk/450&&!(A.casusBit>S.gun)){S.aw={tip:'yakala',key:key};kaydet();render();window.scrollTo(0,0);return;}
   const r0=s.risk,r=_e.apply(this,arguments);if(s.risk>r0)s.risk=clamp(s.risk+5,0,100);return r;}
  return _e.apply(this,arguments);};
 })();
@@ -952,7 +952,7 @@ krlTik=function(a,b){const d=b&&b.dataset;if(!(a==='krl'&&d&&d.t==='sir135'))ret
  if(m){S.son={metin:m,chg};}
  kaydet();render();return true;};
 /* ozan entegrasyonu */
-window.__sir135={siir:function(c,n){const w=esHan(c);if(!w||w.asama<1)return null;const g=Math.round(n*TIP[w.tip].m.siir*0.5);w.gonul=cl(w.gonul+g,0,100);w.son=gun();sup(w,2);terfi(w);return {ad:w.ad,n:g};}};
+window.__sir135={es:esHan,siir:function(c,n){const w=esHan(c);if(!w||w.asama<1)return null;const g=Math.round(n*TIP[w.tip].m.siir*0.5);w.gonul=cl(w.gonul+g,0,100);w.son=gun();sup(w,2);terfi(w);return {ad:w.ad,n:g};}};
 /* ---- HAFTALIK/GÜNLÜK OLAYLAR ---- */
 try{const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{if(!S||S.ekran!=='oyun')return r;const R=SR();
  Object.keys(R.w).forEach(c=>{const w=R.w[c];if(!w||w.asama<1)return;

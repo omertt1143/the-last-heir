@@ -422,7 +422,7 @@ function sahibi(c){try{const E=CITY_EK[c];if(!E)return null;if(/Papa|Kardinal|Be
 /* Lordun hanımları: şehir + hükümdar (veya lord) adına göre sabit */
 const ONB={};
 const HUR={id:'hurrem',ad:'Hürrem Sultan',rol:'Haseki Sultan',sad:101,ozel:'hurrem'};
-function esler(c){const L=esler0(c);try{if(c==='istanbul'&&L.length&&/Kanuni/.test(sahibi(c)||'')&&yilNow()<1558.3){const o=L.slice();o[0]=HUR;return o;}}catch(e){}return L;}
+function esler(c){const L=esler0(c);try{if(c==='istanbul'&&L.length&&/Kanuni/.test(sahibi(c)||'')&&yilNow()<1558.3){const o=L.slice();o[0]=HUR;return o;}const a=ADLA&&ADLA(c);if(a&&L.length&&L[0].ad!==a){const o=L.slice();o[0]=Object.assign({},o[0],{ad:a});return o;}}catch(e){}return L;}let ADLA=null;
 function esler0(c){const lord=sahibi(c);if(!lord)return [];const key=c+'|'+lord;if(ONB[key])return ONB[key];
  const kul=KUL(c),mix=ROL[kul]||ROL.ita,n=cok(kul)?3+H(key+'n')%3:2+H(key+'n')%2;const L=(ADLAR&&ADLAR.k&&(ADLAR.k[kul]||ADLAR.k.osm))||['Ayşe','Fatma','Zeynep','Hatice','Safiye'];const out=[];
  for(let i=0;i<n;i++){const ad=L[H(key+'a'+i)%L.length];const sad=i===0?80+H(key+'s0')%21:10+H(key+'s'+i)%81;out.push({id:key+'#'+i,i,ad,rol:mix[Math.min(i,mix.length-1)],sad});}
@@ -487,7 +487,7 @@ const _k=krlTik;krlTik=function(a,b){if(a==='krl'&&b&&b.dataset&&b.dataset.t==='
   if(d.k==='kapat'){UI.yasak=null;render();return true;}
   return true;}
  return _k.apply(this,arguments);};
-window.__y152={hanimAcik,esler,sansHesap,KISA,dene,yasakHTML};
+window.__y152={adla:f=>{ADLA=f;},hanimAcik,esler,sansHesap,KISA,dene,yasakHTML};
 })();
 
 /* ================= ADIM 153: BLOK OKLARI BECERİYE BAĞLI (yeni başlayana nadiren, usta olunca sık) ================= */
