@@ -196,3 +196,4 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - Görev kartı alanları (`oyun_20` `gorevHTML`): `st` şartlar, `ya` aynı hedefe giden öteki yollar (`[tamam mı, yazı]`), `ipucu:1` altta ayrı durur ve rozette sayılmaz, `git` + `k` "Git" düğmesi. Sayılar `__yl199.iler(ad, değer, hedef)` ile yazılır. Rüya hedeflerinin şartları `oyun_21` `__ruyaDurum`'dadır; `HIKAYE` değişince orası da değişir. Sığmazsa `gorevSig()` önce ipuçlarını eksiltir.
 - Tarihî kişilerle sohbetten her an çıkılır; güven turu yarıda kalırsa `S.tanisYarim`'dan sürer (çıkıp girerek şans yenilenmez). Balonda hep son cevap yazar.
 - Test: `python3 kaynak/test/gorevler.py [en boy]`.
+- Asker terfisi (`oyun_17` `terfiHTML`, `eksik()`): tecrübe birliğin ortak havuzudur; satırda `tec. 5/10`, hazır olunca ok parlar ve sayı yazar, eksik olan pencerede söylenir. Test: `python3 kaynak/test/terfi.py [en boy]`.
