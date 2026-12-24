@@ -34,7 +34,7 @@ with basla('/tmp/salon',W,H) as t:
     # siyaset gerçek ekrana gider
     hal();J("__sl79.ac()");bas('Şehrin hâlini');pg.wait_for_timeout(300);ol('siyaset huzur ekranını açar',J("()=>!!S.huzur&&!__sl79.acik()"))
     # öğretici sürerken de çalışır
-    hal(ek="S.rp229z=1;S.rp229serbest=0;S.rp229off=0;S.yol199={k:'saray',adim:0,baz:{},giris:1}");J("__sl79.ac()");pg.wait_for_timeout(900);bas('Şehrin hâlini');pg.wait_for_timeout(300);ol('öğreticide huzura çıkılır',J("()=>!!S.huzur"));J("()=>{S.rp229serbest=1;S.yol199=null}")
+    hal(ek="S.rp229z=1;S.rp229serbest=0;S.rp229off=0;S.yol199={k:'saray',adim:0,baz:{},giris:1}");J("__sl79.ac()");pg.wait_for_timeout(900);bas('Şehrin hâlini');pg.wait_for_timeout(300);ol('öğreticide huzura çıkılır',J("()=>!!S.huzur"));J("()=>{S.rp229serbest=1;S.yol199={k:'saray',adim:0,baz:{},giris:1,bitti:1}}")
     # hükümdar
     hal('istanbul',9000,50);J("__sl79.ac()");sig('hükümdar');t.sh('9hukumdar');bas('Size bir şey sorayım');sig('hükümdara soru');bas('Bugün divanda');sig('divan konuları');t.sh('10divan');bas('Başka bir şey')
     ol('Hürrem Sultan’a yol yok',J("()=>{const e=__y152.esler;__y152.esler=()=>[{ozel:'hurrem'}];const r=__sl79.var_('istanbul');__y152.esler=e;return !r}"))
