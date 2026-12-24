@@ -308,7 +308,7 @@ FL_SOZ.ketum=String.raw`
 > Mektup yazmam. Bunu saklama. İyi misin?
 - İyiyim. Sakladım. | 3 | Saklama demiştim. ... İyi ki dinlemiyorsun.
 - Mektup yazmayan birinden mektup aldım. Bugün bayram. | 3 | Bayram kısa sürsün. Kâğıt pahalı. Yine yazacağım.
-- Bu kadar mı? | -1 | Bu kadar. Her kelimesini düşündüm.
+- Mektubun hepsi bu kadar mı? | -1 | Bu kadar. Her kelimesini düşündüm.
 
 # m2 | 30 | Yağmur üstüne | m
 > Burada yağmur var. Orada da varsa, aynı buluttur belki. Bunu yazmak için bir saat oturdum.
@@ -387,7 +387,7 @@ FL_SOZ.nazli=String.raw`
 # oyun | 20 | Üç doğru, bir yalan | y
 > Oyun oynayalım. Sana dört şey söyleyeceğim, biri yalan. Bilirsen bir dilek hakkın var.
 - Bilmezsem? | 3 | Dilek hakkı bende. İki türlü de kazançlı çıkıyorsun aslında, farkında değilsin.
-- Başla. | 2 | Sabırsız! Tamam. Otur. Gözüme bakma, okursun.
+- Haydi, başlat oyununu. | 2 | Sabırsız! Tamam. Otur. Gözüme bakma, okursun.
 - Çocuk oyunu bu. | -1 | Çocuklar senden iyi oynuyor o zaman. Otur diyorum.
 > Bir: nar tanelerini sayarak yerim. İki: gece aynaya bakmam. Üç: bir adama şiir yazdırdım, okumadan yırttım. Dört: dün seni hiç düşünmedim.
 - Dördüncüsü yalan. | 4 | (Nar gibi kızardı.) O kadar emin misin kendinden? ... Dilek hakkı senin.
@@ -622,7 +622,7 @@ FL_SOZ.sair=String.raw`
 - Kaybetmeni istemem, yaz sen. | 2 | İkisi birden olsun. İlk ben yapayım. Mutluyken yazan ilk şair.
 > Elini yüzüme koy. Kelime deneyeceğim.
 - (Koydun.) | 4 | “Ev.” ... “Ev” çıktı. O kadar büyük kelimeler ararken. Üç yerine iki harf.
-- Hangi kelime? | 2 | Koymadan bilmem ki. Kelimeler dokununca çıkıyor. Tamam... “Ev.”
+- O kelime neydi? | 2 | Koymadan bilmem ki. Kelimeler dokununca çıkıyor. Tamam... “Ev.”
 - Biri görür. | -2 | Görsün. Görülmeyecek bir şey yok burada, ama olsun, vazgeçtim.
 > Yazacağım bunu. Tek kelimelik bir şiir. Kimse şiir demeyecek.
 - Ben derim. | 4 | Sen dersin. Bir okur yeter. Homeros'un bile bir köpeği varmış onu tanıyan. | ^ev

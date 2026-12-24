@@ -509,7 +509,7 @@ FL_SOZ.magrur=String.raw`
 
 # my | 18 | Yenilene saygı | m yenil
 > Yenilmişsin. Sana acımayacağım, acımak alçaltır. Sana bir şey hatırlatacağım: ilk satrancımızda on yedi hamle dayandın. Kaybettiğin halde rövanş istedin. O gün sana saygı duymaya başladım. Taşlar dizili.
-- Rövanş isterim. | 4 | Biliyordum. O kelimeyi görünce ayağa kalktım. Odada yalnızdım, yine de kalktım.
+- O adamlardan rövanş alacağım. | 4 | Biliyordum. O kelimeyi görünce ayağa kalktım. Odada yalnızdım, yine de kalktım.
 - Bugün taşları göremiyorum. | 4 | O zaman yere otur. Halıya. Yüze kadar say. Ben de burada sayıyorum. Aynı anda.
 - Oyunla savaş bir değil. | -1 | Değil. Ama dayanan adam aynı adam.
 `;

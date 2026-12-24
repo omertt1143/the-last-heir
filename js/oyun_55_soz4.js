@@ -219,7 +219,7 @@ FL_SOZ.sair=FL_SOZ.sair+String.raw`
 - Senin elin bu. | 4 | Ben kırıntı bırakmıştım... Elimi çekmemişim. Bu rengin adı yok, dokunma, bozulur.
 - Kırıntı bu. | 0 | Kırıntı, evet. Gözünü açtın mı renk gidiyor.
 > Kör adama seni de anlattım. “Nasıl biri?” dedi.
-- Ne dedin? | 4 | “Kapı sesi” dedim. “Beklenen bir kapının sesi.” Adam güldü, “Bildim, sevmişsin” dedi. Körler görüyor. | ^kapisesi
+- Nasıl anlattın beni? | 4 | “Kapı sesi” dedim. “Beklenen bir kapının sesi.” Adam güldü, “Bildim, sevmişsin” dedi. Körler görüyor. | ^kapisesi
 - Beni de götür ona. | 3 | Götüreyim. Sana neyi soracağını merak ediyorum. Belki beyazı sorar.
 - Boyumu mu anlattın? | 1 | (Güldü.) Boyunu da. “Eğilince kulağıma yetişiyor” dedim.
 
@@ -244,7 +244,7 @@ FL_SOZ.sair=FL_SOZ.sair+String.raw`
 
 # sozluk | 58 | Sözlük | y
 > Bir sözlük yazıyorum. Ama kelimelerin herkesçe bilinen anlamını değil, benimkini. “Ayrılık” maddesinde takıldım.
-- Ne yazdın? | 3 | “Bkz. akşam.” Sonra akşama baktım, “bkz. kapı” yazmışım. Kapıda da senin adın var. Döndüm durdum.
+- Oraya ne yazdın? | 3 | “Bkz. akşam.” Sonra akşama baktım, “bkz. kapı” yazmışım. Kapıda da senin adın var. Döndüm durdum.
 - Boş bırak. | 4 | Boş mu? ... Boş bırakılmış bir madde. Okuyan kendi ayrılığını yazar. Kitabın en kalabalık yeri orası olur.
 - “Birinin olmaması.” | 1 | Doğru ve soğuk. Seninle dolu bir cümle bekliyordum, yetim bir cümle geldi.
 > Sana birkaç madde okuyayım. “Hancı: gidenlerin kapısını tutan.” “Kılıç: konuşamayanın dili.” Beğendin mi?
@@ -388,7 +388,7 @@ FL_SOZ.utangac+=String.raw`
 > Üç... üçüncüsü yok. İki taneymiş. Ama çok büyük hissediyordum içimde. Sanki yirmi tane.
 - Yirmisi de geçerli. Biriktirmişsiniz. | 4 | Başkalarına kızamadıklarımı da mı size... Haksızlık bu. Siz nasıl hâlâ gülümsüyorsunuz?
 - Kızınca çok güzel konuşuyorsunuz. | 4 | (Şaşkınlıktan kızgınlığını düşürdü.) Hiç takılmadım değil mi? Hiç! Fark ettiniz mi? Kızgınken takılmıyormuşum!
-- Bitti mi? | -2 | Bitti. ... Bitti galiba.
+- Söyleyeceklerin bitti mi? | -2 | Bitti. ... Bitti galiba.
 > Şimdi ne oluyor? Kavga edince ne yapılır? Bilmiyorum. Bizim evde susulurdu.
 - Barışılır. Şöyle. (Kollarını açtın.) | 4 | (İki adım attı, durdu, üçüncüyü de attı.) Kavga bu kadar güzel bitiyorsa... haftaya yine kızayım mı? | ^barisma
 - Birlikte bir şey yenir. | 4 | Ben yaparım! Hayır, siz yapın! Kızgındım ben! (Güldü.) Birlikte yapalım.
