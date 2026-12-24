@@ -58,7 +58,7 @@ OY.kese={
   if(T.t<.16){o.tut=null;return;}
   if(this.gorur(o,p)){o.sup+=34;return this.kac(o,p,'Bekçi gördü!');}
   if(u>gen+.05)return this.kac(o,p,v<.76?'Erken davrandın!':'Geç kaldın!');
-  const tam=u<gen*.42,ist=p.ad===o.ist;o.tut=null;p.bitti=1;p.fark=ar(1.8,3.4);o.enk++;o.kombo=Math.min(8,o.kombo+(tam?2:1));const k=1+o.kombo*.15,d=Math.max(2,Math.round(o.taban*.012*p.deg*k*(tam?1.4:1)*(ist?2.5:1)));o.para+=d;
+  const tam=u<gen*.42,ist=p.ad===o.ist;o.tut=null;p.bitti=1;p.fark=ar(1.8,3.4);o.enk++;o.kombo=Math.min(8,o.kombo+(tam?2:1));const k=1+o.kombo*.15,d=Math.max(1,Math.round(o.taban*.012*p.deg*k*(tam?1.4:1)*(ist?2.5:1)));o.para+=d;
   o.sonuc={ok:1,t:0,m:(ist?'Aranan kese! ':tam?'Kusursuz! ':'')+'+'+fmt2(d),tam,v,ist};const X=p.x,Y=this.yy(o,p.z)-this.bb(o,p.z)*.48;for(let i=0;i<(ist?9:tam?7:5);i++)o.ucs.push({x:X+ar(-10,10),y:Y+ar(-8,8),t:-i*.07,s:.62,k:ar(-60,60)});if(ist)this.istek(o);ses('coin');titre(tam?[12,30,12]:15);},
  ust:o=>`⏳ ${Math.ceil(o.kal)}  💰 ${fmt2(o.para)}`,
  cik(o){if(o.para>0){kazandi(o,`${o.enk} keseyle vaktinde sıvıştın.`,cl(o.para/(o.taban*1.1),.2,1.2));return true;}},
@@ -101,7 +101,7 @@ OY.kese={
 
 /* ================= 💍 YÜZÜK OYUNU (fincan oyunu) =================
    Resimler: cep/yz_arka (meyhane), yz_sofra (çuhalı masa, perspektif şeritlerle), yz_fincan, yz_yuzuk, yz_altin, fr_mum. Karışma sırası o.q: her adım aynı anda yapılan hamleler [a,b,aldatma]. */
-const BAHIS=[[50,150,400],[150,400,1000],[300,1000,2500],[600,1800,4000],[1000,3000,6000]];
+const BAHIS=[[10,30,80],[30,80,200],[60,200,500],[120,360,800],[200,600,1200]];
 /* n. elin çarpanı: yedi el üst üste ≈ 10 kat */const KATLA=[2,1.5,1.4,1.3,1.25,1.2,1.2],kat=o=>KATLA[Math.min(6,o.tur-1)];
 /* aynı gün üçüncü oyundan sonra masadakiler seni tanır, büyük bahsi kabul etmez */const izin=(o,i)=>i<=Math.max(0,3-Math.max(1,o.kc||0));
 OY.yuzuk={

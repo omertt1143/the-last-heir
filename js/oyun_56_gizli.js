@@ -47,21 +47,21 @@ const sars=(o,n)=>{o.sars=Math.max(o.sars||0,n);};
 const FAD=()=>S.sehir==='roma'?['Sahte bulla','Papanın armasını kendin çiz']:({osm:['Sahte ferman','Tuğrayı kendi elinle çek'],saf:['Sahte ferman','Şahın mührünü kendin çiz'],kir:['Sahte yarlık','Tarak tamgayı kendin çiz'],mos:['Sahte gramota','Çift başlı kartalı çiz'],leh:['Sahte berat','Taçlı kartalı kendin çiz'],alm:['Sahte berat','İmparator kartalını çiz'],fra:['Sahte mektup','Kralın zambağını çiz'],ven:['Sahte ferman','Kanatlı aslanı kendin çiz'],ita:['Sahte berat','Şehrin armasını kendin çiz']})[kul()]||['Sahte ferman','Tuğrayı kendi elinle çek'];
 /* ================= İŞLER ================= */
 const IS=[
- {k:'kese',ad:'Kese kapma',kd:0,r:0,ik:'👛',img:'kart/cep/el_kes.jpg',alt:'Kalabalıkta el çabukluğu',para:260,sp:6,ht:5,bc:'gizlilik',
+ {k:'kese',ad:'Kese kapma',kd:0,r:0,ik:'👛',img:'kart/cep/el_kes.jpg',alt:'Kalabalıkta el çabukluğu',para:50,sp:6,ht:5,bc:'gizlilik',
   nasil:[['👆','Birine <b>basılı tut</b>: elin keseye uzanır'],['🗡','Bıçak <b>altın bantta</b> iken bırak'],['🏮','<b>Bekçinin fenerinde</b> sakın kesme']]},
  {k:'yuzuk',ad:'Yüzük oyunu',kd:0,r:0,ik:'💍',img:'kart/cep/barbut_masa.jpg',alt:'Fincanı takip et, payını büyüt',para:0,sp:4,ht:2,bc:'hitabet',
   nasil:[['💍','Yüzüğün hangi <b>fincanda</b> olduğunu gör'],['👀','Fincanlar karışırken <b>gözünü ayırma</b>'],['💰','Bilince al çık ya da <b>devam et</b>']]},
- {k:'konak',ad:'Konak soygunu',kd:0,r:1,ik:'🏚',img:'kart/cep/ev_tuccar.jpg',alt:'Karanlıkta sessizce gez',para:620,sp:10,ht:9,bc:'gizlilik',
+ {k:'konak',ad:'Konak soygunu',kd:0,r:1,ik:'🏚',img:'kart/cep/ev_tuccar.jpg',alt:'Karanlıkta sessizce gez',para:130,sp:10,ht:9,bc:'gizlilik',
   nasil:[['🕹','Parmağını <b>sürükle</b>: az çek sessiz, çok çek koşar'],['🏮','<b>Fenere girme</b>, perdeye saklan, mumları söndür'],['😴','Ev sahibini <b>uyandırmadan</b> topla, kapıdan çık']]},
- {k:'kayik',ad:'Kaçak kayığı',kd:1,r:1,ik:'🛶',img:'kart/cep/yol_su.jpg',alt:'Devriye ışıklarını atlat',para:1300,sp:14,ht:9,bc:'denizcilik',
+ {k:'kayik',ad:'Kaçak kayığı',kd:1,r:1,ik:'🛶',img:'kart/cep/yol_su.jpg',alt:'Devriye ışıklarını atlat',para:260,sp:14,ht:9,bc:'denizcilik',
   nasil:[['👆','<b>Sürükle</b>: kürek çek. <b>Kaldır</b>: yavaşla'],['🔦','<b>Işıktan</b> kaç, <b>sazlığa</b> sokul, kimse görmez'],['🌅','<b>Gün ağarmadan</b> iskeleye var']]},
- {k:'ferman',get ad(){return FAD()[0];},kd:1,r:2,ik:'📜',img:'kart/mekan/kutuphane.jpg',get alt(){return FAD()[1];},para:1700,sp:14,ht:8,bc:'zanaat',
+ {k:'ferman',get ad(){return FAD()[0];},kd:1,r:2,ik:'📜',img:'kart/mekan/kutuphane.jpg',get alt(){return FAD()[1];},para:350,sp:14,ht:8,bc:'zanaat',
   nasil:[['✒','Parlayan <b>noktadan başla</b>, armayı çiz'],['〰','Çizgiyi parmağınla <b>taşmadan</b> izle'],['⏳','Mum sönmeden <b>bitir</b>, mührü bas']]},
- {k:'baskin',ad:'Çete baskını',kd:1,r:2,ik:'🗡',img:'kart/arka/gece_baskin.jpg',alt:'Rakip çetenin inini bas',para:3200,sp:26,ht:14,bc:'taktik',
+ {k:'baskin',ad:'Çete baskını',kd:1,r:2,ik:'🗡',img:'kart/arka/gece_baskin.jpg',alt:'Rakip çetenin inini bas',para:700,sp:26,ht:14,bc:'taktik',
   nasil:[['🃏','Adam seç, <b>bir yola dokun</b>: oradan yürür'],['⚔','Kalkan <b>kurşunu keser</b>, bıçak <b>tüfekçiyi</b> biçer'],['🚪','İnin <b>kapısını kır</b>, reisi devir']]},
- {k:'konvoy',ad:'Hazine konvoyu',kisa:'Pusu',kd:2,r:3,ik:'🐎',img:'kart/savas/arazi_orman.jpg',alt:'Ormanda pusu kur',para:7200,sp:34,ht:18,bc:'taktik',
+ {k:'konvoy',ad:'Hazine konvoyu',kisa:'Pusu',kd:2,r:3,ik:'🐎',img:'kart/savas/arazi_orman.jpg',alt:'Ormanda pusu kur',para:1800,sp:34,ht:18,bc:'taktik',
   nasil:[['🌳','Çalılara dokun, <b>adamını gizle</b>'],['⬆','Vurdukça para gelir, <b>güçlendir</b>'],['💰','<b>Hazine arabaları</b> kaçmadan durdur']]},
- {k:'saray',ad:'Saray soygunu',kd:2,r:4,ik:'👑',img:'kart/mekan/hazine.jpg',alt:'Avlu, kasa, çatı: üç perde',para:18000,sp:60,ht:30,bc:'gizlilik',
+ {k:'saray',ad:'Saray soygunu',kd:2,r:4,ik:'👑',img:'kart/mekan/hazine.jpg',alt:'Avlu, kasa, çatı: üç perde',para:5000,sp:60,ht:30,bc:'gizlilik',
   nasil:[['🌙','<b>1.</b> Muhafızlara görünmeden hazineye var'],['🔐','<b>2.</b> Kasanın halkalarını tam yerinde durdur'],['🏃','<b>3.</b> Çatılardan <b>atlayarak</b> kaç']]}];
 const KD=[['Sokak','küçük işler, hızlı para'],['Çete','adam ve cesaret ister'],['Efsane','adı dilden dile dolaşır']];
 const TK={duman:['💨','Duman ×2','yakayı sıyır'],kilik:['🧥','Muhafız kılığı','geç fark ederler'],maymun:['🗝','Usta maymuncuk','kasa kolaylaşır'],ip:['🪢','İpli kanca','düşünce kurtarır']};
@@ -83,7 +83,7 @@ function kapat(){dur();O=null;if(el)el.remove();el=null;ekran='';try{render();}c
 function dur(){cancelAnimationFrame(raf);raf=0;}
 
 /* ---- menü ---- */
-const BAHIS_EN=L=>[50,150,300,600,1000][L-1];
+const BAHIS_EN=L=>[10,30,60,120,200][L-1];
 function hub(){try{if(!S||S.aktif||S.duello||S.savas)return;}catch(e){return;}dur();O=null;ekran='hub';const y=yer(),kart=i=>{const a=acikMi(i),l=ST().lv[i.k]||0;return `<button class="gz-k${a?'':' kilit'}${i.k==='saray'?' buyuk':''}" data-g="${a?'is':'kilit'}" data-k="${i.k}" style="background-image:linear-gradient(180deg,rgba(0,0,0,.06) 20%,rgba(8,4,2,.92)),url(${i.img})"><span class="gz-ik">${a?i.ik:'🔒'}</span>${l?`<span class="gz-yl">${'★'.repeat(l)}</span>`:''}<b>${i.ad}</b><small>${!a?RAD[i.r]+' olunca':bekle(i.k)?`⏳ ${bekle(i.k)} gün sonra`:i.alt}</small></button>`;};
  kutu().innerHTML=`<div class="gz-ic"><header><div><h2>🕶 Gizli işler</h2><p>${CITIES[S.sehir].ad} · ${RAD[rutbe()]} · 💰 ${fmt2(S.para)}</p></div><button class="gz-x" data-g="kapat" aria-label="Kapat">✕</button></header>
  <div class="gz-ar" title="Aranma"><span>Aranma</span><i><u style="width:${cl(y.heat,0,100)}%"></u></i><b>${Math.round(y.heat)}</b></div>

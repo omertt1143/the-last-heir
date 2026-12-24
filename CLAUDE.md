@@ -114,6 +114,7 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - Gizli işler (`oyun_56_gizli.js` çerçeve + `oyun_57` sokak · `oyun_58` çete · `oyun_59` efsane; `window.__gz52`): sekiz iş, her biri `OY[k]` içinde `kur/adim/ciz/bas/surukle/birak`, tuvalde çizilir. İş tablosu `IS` (rütbe `r`, taban para, aranma), enerji `ENRJ`, büyük işlerin bekleme günü `BEK`, aynı gün tekrar kazancı `pay()`.
   İşler sokak rütbesiyle, zorluk kazandıkça açılır; hâli `S.gz52` (`lv` yıldız, `bk` bekleme, `gs` günlük sayı). Oyunlar `o.k,L,t,W,H,para,taban,ust,tk,pr,yz,bitti` alanlarını ezmez.
   Sahte belge şehre göre değişir: çizgiler `AMB`, kâğıt `kart/cep/fr_<kültür>.webp` (yazısı resmin içinde), mühür `fr_m_*`. Çatı kaçışının manzarası `ct_gece_<kültür>.jpg`. Yeni kültür eklenirse üçü de gerekir.
+  Taban paralar savaş ganimetine göre ayarlıdır (düşman başına 3 akçe; 100 kişilik ordu 300): kese 50 … saray 5000. Yükseltirken buna bak.
   Eli boş biten iş ödül vermez (`bos`). Kayıkta gün ağarır (`o.safak`): kürek çekmeyen yetişemez. Yüzükte yedi el ≈ 10 kat (`KATLA`), aynı gün üçüncü oyundan sonra bahis sınırlanır (`izin`).
   Gizlilik yetenekleri (`__bcM` kese/ev/barbut/ceza) sonuç ekranında `yet()` ile uygulanır.
   Eski yankesicilik, ev soyma, kaçakçılık, sahte evrak, barbut ve şantaj ekranları (ADIM 185–188) silindi, geri eklenmez.
