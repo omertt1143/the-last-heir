@@ -334,7 +334,7 @@ const bonus=()=>{try{if(!S||!S.sf143)return 0;return vasIds().reduce((a,c)=>a+25
 try{NAM.forEach(n=>{if(n.__b143)return;const o=n.cap;Object.defineProperty(n,'cap',{get(){return o+bonus();},configurable:true,enumerable:true});n.__b143=1;});}catch(e){}
 const guc=()=>{let g=0;vasIds().forEach(c=>g+=bb(c)*10);try{g+=mulkler().length*5;}catch(e){}return g;};
 /* ---------- ikna ---------- */
-const KIZ=()=>(S.cocuklar||[]).filter(c=>c.cins==='k'&&Math.floor((S.gun-c.dogum)/365)>=16);
+const KIZ=()=>(S.cocuklar||[]).filter(c=>c.cins==='k'&&Math.floor((S.gun-c.dogum)/365)>=18);
 const OKB=id=>{try{return (S.okunan||[]).includes(id);}catch(e){return false;}};
 function sans(c,t){const il=S.lordIliski[c]||0;let p=.12+il/100*.35+nam()*.04+((S.beceri&&S.beceri.siyaset)||0)/800-bb(c)*.04+(OKB('siyasetname')?.05:0)+(OKB('kutadgu')?.03:0)+(OKB('mukaddime')?.05:0)+(OKB('prens')?.07:0)+(OKB('kabus')?.03:0)+(OKB('retorik')?.03:0);
  if(t==='para')p+=.3;else if(t==='kale')p+=.45;else if(t==='kiz')p+=.5;return cl(p,.05,.92);}
@@ -344,7 +344,7 @@ function iknaHTML(){const c=S.sehir;if(!kosul(c)){if(F().vas[c])return `<div cla
  const E=CITY_EK[c],f=F(),bek=(f.red&&f.red[c]&&S.gun<f.red[c]),dis=(mesgul()||bek)?'disabled':'',K=(S.kale141&&S.kale141.k)?Object.keys(S.kale141.k):[],kz=KIZ();
  const b=(t,i,ad,alt,ok)=>`<button class="chip" data-a="krl" data-t="vs143" data-k="${t}" data-c="${c}" ${(dis||!ok)?'disabled':''}>${i} ${ad}<small>%${Math.round(sans(c,t)*100)} · ${alt}</small></button>`;
  return `<div class="sec"><h4>👑 Vassallığa ikna et</h4><p class="note">${esc(E.unvan)} ${esc(E.lord)}’ı sana bağlı bir vassal yap: haraç öder, ordu sınırını büyütür, çağrında asker verir. Savaşmak istemiyorsan bu yol açık. ${bek?'Az önce reddetti, biraz sonra tekrar dene.':''}</p><div class="chips">
- ${b('soz','🗣','Sadece söz ver','bedava, düşük şans',true)}${b('para','💰','Altınla bağla',fm(maliyet(c))+' akçe',S.para>=maliyet(c))}${b('kale','🏰','Kale ver',K.length?'bir kalen onun olur':'kalen yok',K.length>0)}${b('kiz','💍','Kızınla evlendir',kz.length?'kızın ona gelin gider':'16+ yaşında kızın yok',kz.length>0)}</div></div>`;}
+ ${b('soz','🗣','Sadece söz ver','bedava, düşük şans',true)}${b('para','💰','Altınla bağla',fm(maliyet(c))+' akçe',S.para>=maliyet(c))}${b('kale','🏰','Kale ver',K.length?'bir kalen onun olur':'kalen yok',K.length>0)}${b('kiz','💍','Kızınla evlendir',kz.length?'kızın ona gelin gider':'18+ yaşında kızın yok',kz.length>0)}</div></div>`;}
 function vasOl(c,t){const f=F(),E=CITY_EK[c];f.vas[c]={gun:S.gun,sad:70};S.lordIliski[c]=Math.max(S.lordIliski[c]||0,60);itibarEkle(30*bb(c));
  try{S.hikayeKart={baslik:'Yeni vassal',satir:[`${E.unvan} ${E.lord} sana biat etti.`,t==='kiz'?'Düğün alayı kapıdan geçerken davullar çaldı.':t==='kale'?'Kale anahtarlarını törenle teslim ettin.':'Altınlar sayıldı, el sıkışıldı.'],odul:`Hanedan gücü ${guc()} · ordu sınırı +${25*bb(c)}`,dugme:'Tamam'};}catch(e){}
  try{gunlukYaz('🤝 '+E.lord+' vassalın oldu.');}catch(e){}}

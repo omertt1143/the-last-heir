@@ -118,7 +118,7 @@ PANEL_EK.push({k:'mulk',yer:'bas',f:()=>UI.mulkSek==='vakif'?'':evHTML(S.sehir)}
  if(a==='krl'&&b&&b.dataset&&b.dataset.t==='evd159'){const n=+b.dataset.n||1;if(S.aktif||!EV()||EV().c!==S.sehir)return true;isBaslat({tur:'evdinlen',gun:n,sure:1.1*n});return true;}
  return _kt.apply(this,arguments);};}
 /* evlenmek için ev şart */
-{const _et=evlilikTeklif;evlilikTeklif=function(k){if(!EV()&&!S.es){return 'Evlenmek için önce bir evin olmalı. Bir şehrin Mülk bölümünden ev al; sonra gel.';}return _et.apply(this,arguments);};}
+{const _et=evlilikTeklif;evlilikTeklif=function(k){if(!EV()&&!S.es){const m='Evlenmek için önce bir evin olmalı. Bir şehrin Mülkler bölümünden ev al; sonra gel.';if(S.sohbet)S.sohbet.sonuc={m,d:0};S.son={metin:m,chg:[]};return m;}return _et.apply(this,arguments);};}
 /* çocuk için boş oda şart */
 {const _cg=cocukGun;cocukGun=function(){gocEt();const e=EV();if(S.es&&e&&odaDolu()>=odaKap()){const sahte={ad:'__',cins:'e',dogum:S.gun};S.cocuklar=(S.cocuklar||[]).concat([sahte]);try{return _cg.apply(this,arguments);}finally{S.cocuklar=S.cocuklar.filter(x=>x!==sahte);if(S.gun%90===0&&!S.odaUyari){S.odaUyari=S.gun;toast('🏠 Evde boş oda yok; yeni çocuk için eve oda ekle.');}}}return _cg.apply(this,arguments);};}
 /* ikinci eş için haremlik */
@@ -149,7 +149,7 @@ PANEL_EK.push({k:'lord',yer:'son',f:()=>{const A=A9();if(!A||!window.__as9.hedef
   const i=h.lastIndexOf('</div>',h.lastIndexOf('<button class="go"'));if(h.indexOf('class="chips tilegrid"')>=0)h=h.replace(/(<div class="chips tilegrid">[\s\S]*?)(<\/div>)/,'$1'+bt+'$2');}catch(e){}return h;};}
 
 /* ---------- ELÇİYLE MEKTUP ---------- */
-function kadinlar(){const L=[];(S.kisiler||[]).forEach(k=>{if(k.tanis&&(k.cins==='k'||S.cins==='kadin'&&k.cins==='e'))L.push({tip:'k',id:k.id,ad:k.ad,kim:k.kim,c:k.sehir,gonul:k.gonul,es:S.es===k.id});});
+function kadinlar(){const L=[];if(!resit())return L;(S.kisiler||[]).forEach(k=>{if(k.tanis&&(k.cins==='k'||S.cins==='kadin'&&k.cins==='e'))L.push({tip:'k',id:k.id,ad:k.ad,kim:k.kim,c:k.sehir,gonul:k.gonul,es:S.es===k.id});});
  const A=A9();if(A&&A.sv)Object.keys(A.sv).forEach(key=>{const s=A.sv[key];if(s&&s.tanis&&!s.kes)L.push({tip:'sv',id:key,ad:s.ad,kim:s.kim||'saray hanımı',c:s.c,gonul:s.gonul,gizli:1});});return L;}
 function mesafe(c){if(!c||c===S.sehir)return 1;try{return Math.max(1,yolBilgi(c).g||3);}catch(e){return 4;}}
 function ucret(c){return 15+mesafe(c)*6;}

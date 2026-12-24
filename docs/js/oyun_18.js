@@ -495,7 +495,7 @@ function gfn(ad){try{return (0,eval)(ad);}catch(e){return null;}}
 function bagla(ad,fab){const f=gfn(ad);if(typeof f!=='function')return;window.__syTmp=fab(f);try{(0,eval)(ad+'=window.__syTmp');}catch(e){}}
 
 /* ---------------- NAMLILAR ---------------- */
-const STIL={gures:['Güreş','pehlivan'],bicak:['Bıçak','bicakci'],bicak2:['Bıçak','kabadayi'],yumruk:['Yumruk','yumruk'],yumruk2:['Yumruk','yumruk2']};
+const STIL={gures:['Güreş','yumruk'],bicak:['Bıçak','bicakci'],bicak2:['Bıçak','kabadayi'],yumruk:['Yumruk','yumruk'],yumruk2:['Yumruk','yumruk']};
 const F0=[
  ['dalan','Demir Dalan','gures','istanbul'],['yusuf','Kanlı Yusuf','bicak','halep'],['ivan','Ayı İvan','yumruk2','moskova'],
  ['marco','Marco il Toro','yumruk','venedik'],['murtaza','Kara Murtaza','bicak2','izmir'],['hans','Hans Demiryumruk','yumruk2','nurnberg'],

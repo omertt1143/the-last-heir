@@ -22,13 +22,15 @@ const hs=x=>{let h=7;x=String(x||'');for(let i=0;i<x.length;i++)h=(Math.imul(h,3
 /* ---------- rakibin kıyafeti: ada ve kültüre göre, kayıtta set179 olarak durur ---------- */
 const HAV={osm:['pehlivan','yeniceri','pehlivan'],kir:['tatar','tatarok'],saf:['kizilbas','arap','bedevi'],mos:['moskof','tatar'],leh:['landsk','moskof','parali'],alm:['landsk','parali'],fra:['eskrim','parali'],ita:['eskrim','parali','korsan'],ven:['eskrim','korsan','parali'],arap:['arap','bedevi'],mem:['arap','bedevi']};
 const CETE=['kabadayi','bicakci','dervis','yumruk2','korsan'],HAYDUT=['dervis','bicakci','bedevi','kabadayi','tatar'];
-function kiyafet(d){if(d.set179)return d.set179;const ad=eski(d.ad);let L;
- if(d.tip==='sokak')L=['yumruk','yumruk2'];
+/* yumruk2 ve pehlivan resimleri silahlıdır; sokaktaki yumruk dövüşünde yalnız 'yumruk' takımı eli boştur */
+function kiyafet(d){if(d.tip==='sokak'&&/^(yumruk2|pehlivan)$/.test(d.set179||''))d.set179='yumruk';if(d.set179)return d.set179;const ad=eski(d.ad);let L;
+ if(d.tip==='sokak')L=['yumruk'];
  else if(['cetelider','cetekapi','arka'].includes(d.tip)||d.cete)L=CETE;
  else if(/haydut|eşkıya|reis|çete|yol kesen|Deli|Kara|Kanlı/i.test(ad)||d.tip==='ogrreis')L=HAYDUT;
  else if(/korsan|reis/i.test(ad))L=['korsan','bicakci'];
  else{let k=d.kul;try{if(!k&&S.sehir&&typeof SEHIR_KULTUR==='function')k=SEHIR_KULTUR(S.sehir);}catch(e){}L=HAV[k]||HAV.osm;}
  return d.set179=L[hs(ad)%L.length];}
+const eliBos=d=>!!d&&(d.yumruk||d.tip==='sokak')&&kiyafet(d)==='yumruk';
 /* ---------- arka plan: [resim, parlaklık, seyirci şeridi] ---------- */
 function fonSec(d){const t=d.tip,A=k=>`kart/arka/${k}.jpg`;
  if(t==='saf'&&S.dal){let u='kart/savas/arazi_ova.jpg';try{u=window.__sd180.bgUrl();}catch(e){}return [u,.55,false];}
@@ -140,10 +142,11 @@ function kur(){
   vurus(x,s,y){x.save();x.translate(y*s*.95,0);x.scale(y,1);x.strokeStyle=x.fillStyle='#ffd76a';x.lineWidth=s*.42;x.lineCap='butt';x.beginPath();x.moveTo(-s*.35,-s*.55);x.quadraticCurveTo(s*.55,-s*.5,s*.75,-s*.02);x.stroke();x.beginPath();x.moveTo(s*.98,s*.85);x.lineTo(s*.2,s*.12);x.lineTo(s*1.32,-s*.2);x.closePath();x.fill();x.restore();x.save();x.translate(-y*s*.75,0);SIM.kilic(x,s*.95,y);x.restore();},
   simsek(x,s){x.fillStyle='#ffd24a';x.beginPath();x.moveTo(s*.2,-s);x.lineTo(-s*.6,s*.15);x.lineTo(-s*.05,s*.15);x.lineTo(-s*.2,s);x.lineTo(s*.6,-s*.2);x.lineTo(s*.05,-s*.2);x.closePath();x.fill();},
   gurz(x,s){x.save();x.rotate(Math.PI/5);x.fillStyle='#b98a4a';x.fillRect(-s*.12,-s*.4,s*.24,s*1.45);x.fillStyle='#f6d9a0';kutu(x,-s*.68,-s,s*1.36,s*.72,s*.14);x.fill();x.restore();}};
+ let yum=false;/* eli boş dövüş: düğmelerde yumruk resimleri */
  function dugmeDoku(w,h,o){return doku(w,h,x=>{const g=x.createLinearGradient(0,0,0,h);g.addColorStop(0,o.r[0]);g.addColorStop(1,o.r[1]);kutu(x,1,1,w-2,h-2,YR);x.fillStyle=g;x.fill();x.lineWidth=2;x.strokeStyle=o.r[2];x.stroke();
    kutu(x,4.5,4.5,w-9,h-9,Math.max(2,YR-3));x.lineWidth=1;x.strokeStyle=sa(KR.m,.38);x.stroke();
    const yan=o.yan||!o.sim,s=Math.min(h*.2,14);
-   const D6=RES.get('kart/duel/ik/dugme.webp');if(o.res!=null&&D6&&D6.t){const q=h*(o.alt?.54:.64),z=D6.im.height;x.drawImage(D6.im,o.res*z,0,z,z,w/2-q/2,h*.05,q,q);}
+   const D6=RES.get(yum?'kart/duel/ik/dugme_y.webp':'kart/duel/ik/dugme.webp');if(o.res!=null&&D6&&D6.t){const q=h*(o.alt?.54:.64),z=D6.im.height;x.drawImage(D6.im,o.res*z,0,z,z,w/2-q/2,h*.05,q,q);}
    else if(o.sim){x.save();x.translate(yan?20:w/2,yan?h/2:h*(o.alt?.27:.33));SIM[o.sim](x,s,o.y||1);x.restore();}
    x.textAlign='center';x.textBaseline='middle';x.fillStyle='#f8edd4';const ol=(t,p,y,cx,en)=>{let f=p;do{x.font=`700 ${f}px ${FONT}`;f-=.5;}while(x.measureText(t).width>en&&f>8);x.fillText(t,cx,y);};
    const cx=yan&&o.sim?w/2+10:w/2,en=w-(yan&&o.sim?44:12);const D7=o.res!=null&&D6&&D6.t;ol(o.ad,o.p||(D7?Math.min(15,h*.215):Math.min(16.5,h*.25)),o.alt?(yan?h*.36:D7?h*.69:h*.6):(yan?h*.52:D7?h*.825:h*.74),cx,en);
@@ -181,8 +184,8 @@ function kur(){
 
  function yerlestir(){
   const r=kok.getBoundingClientRect(),w=Math.max(1,Math.round(r.width)),h=Math.max(1,Math.round(r.height)),cs=getComputedStyle(kok),u=parseFloat(cs.paddingTop)||0,a=parseFloat(cs.paddingBottom)||0;
-  const o=!!(D&&OGR.includes(D.tip)),cekil=!!(D&&D.tip==='saf');
-  if(w===W&&h===H&&u===ust&&a===alt&&KD===o+'|'+cekil)return;W=w;H=h;ust=u;alt=a;ogr=o;KD=o+'|'+cekil;
+  const o=!!(D&&OGR.includes(D.tip)),cekil=!!(D&&D.tip==='saf');yum=eliBos(D);
+  if(w===W&&h===H&&u===ust&&a===alt&&KD===o+'|'+cekil+'|'+yum)return;W=w;H=h;ust=u;alt=a;ogr=o;KD=o+'|'+cekil+'|'+yum;
   app.renderer.resize(W,H);halka.visible=false;dokular.splice(0).forEach(t=>t.destroy(true));
   const cw=Math.min(W,480),x0=(W-cw)/2+10,en=cw-20,bh=Math.round(cl(H*.1,50,82)),ar=8;Y={x0,en,cw};
   /* üst: ad, teslim, vuruş hanesi, mesaj, süre */
@@ -194,7 +197,7 @@ function kur(){
   let b=H-alt-10;const s3=(en-ar*2)/3,s2=(en-ar)/2;b-=bh;
   if(ogr){yer('vsol',x0,b,s2,bh,dugmeDoku(s2,bh,{r:KIRM,sim:'vurus',y:-1,res:3,ad:'Sol vuruş'}));yer('vsag',x0+s2+ar,b,s2,bh,dugmeDoku(s2,bh,{r:KIRM,sim:'vurus',res:5,ad:'Sağ vuruş'}));gizle('tip');}
   else{yer('vsol',x0,b,s3,bh,dugmeDoku(s3,bh,{r:KIRM,sim:'vurus',y:-1,res:3,ad:'Sol vuruş'}));yer('vsag',x0+(s3+ar)*2,b,s3,bh,dugmeDoku(s3,bh,{r:KIRM,sim:'vurus',res:5,ad:'Sağ vuruş'}));
-   V.hafif=dugmeDoku(s3,bh,{r:ALTN,sim:'simsek',res:4,ad:'Hızlı',alt:'−10 nefes'});V.agir=dugmeDoku(s3,bh,{r:ATES,sim:'gurz',ad:'Ağır',alt:'−28 nefes · 2 kat'});yer('tip',x0+s3+ar,b,s3,bh,V.hafif);}
+   V.hafif=dugmeDoku(s3,bh,{r:ALTN,sim:'simsek',res:4,ad:'Hızlı',alt:'−10 nefes'});V.agir=dugmeDoku(s3,bh,{r:ATES,sim:'gurz',res:yum?6:null,ad:'Ağır',alt:'−28 nefes · 2 kat'});yer('tip',x0+s3+ar,b,s3,bh,V.hafif);}
   b-=bh+ar;[['bsol','kalkan','Sol blok',-1],['egil','egil','Eğil',1],['bsag','kalkan','Sağ blok',1]].forEach(([k,sim,ad,yn],i)=>yer(k,x0+(s3+ar)*i,b,s3,bh,dugmeDoku(s3,bh,{r:MAVI,sim,y:yn,res:i,ad})));
   V.h3=doku(s3+8,bh+8,x=>{kutu(x,2.5,2.5,s3+3,bh+3,16);x.lineWidth=4;x.strokeStyle='#ffe08a';x.stroke();});V.h2=ogr?doku(s2+8,bh+8,x=>{kutu(x,2.5,2.5,s2+3,bh+3,16);x.lineWidth=4;x.strokeStyle='#ffe08a';x.stroke();}):V.h3;halka.anchor.set(.5);
   b-=13;notY.position.set(W/2,b);Y.not=en;b-=11;
@@ -231,7 +234,7 @@ function kur(){
  function kayma(k){if(k!==2&&k!==3)return 0;const u=pozU(k);if(UZ[u]==null){let n=300;try{const im=RES.get(u).im,c=document.createElement('canvas');c.width=180;c.height=118;const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(im,0,0,180,118);const a=x.getImageData(0,0,180,118).data;n=0;for(let i=0;i<180;i++)for(let j=0;j<118;j++)if(a[(j*180+i)*4+3]>70){n=Math.max(n,Math.abs(i-90)*4+4);}}catch(e){}UZ[u]=n;}
   const t=Math.max(0,UZ[u]-(W/2-8)/fs);return k===2?t:-t;}
  function pozaGec(k,ms){if(k===poz||!pozT(k))return k===poz;figB.texture=golB.texture=figA.texture;kayB=kayA;poz=k;figA.texture=golA.texture=pozT(k);kayA=kayma(k);gecis={t:0,m:ms||.2};return true;}
- const metin=(d,s)=>{s=String(s||'');return d.yumruk||d.tip==='sokak'?KEL.reduce((a,[r,t])=>a.replace(r,t),s):s;};
+ const metin=(d,s)=>{s=String(s||'');return eliBos(d)?KEL.reduce((a,[r,t])=>a.replace(r,t),s):s;};
  const nokt=(x,y)=>[Y.fx+(x-150)*kk,Y.taban+(y-331)*kk];
  const YAY={sol:[[10,40],[120,10],[250,230]],sag:[[290,40],[180,10],[50,230]],ust:[[150,-40],[185,110],[150,300]],vsol:[[-10,70],[140,120],[300,250]],vsag:[[310,70],[160,120],[0,250]]};
  function izAt(k,renk,w,kes){izler.push({p:YAY[k].map(q=>nokt(q[0],q[1])),renk,w:w*kk,kes:kes||1,t:0});}
@@ -365,7 +368,7 @@ function kur(){
    sahneOku(d);
    /* önceki rakibin resimlerini bırak, yenisini hazırla */
    for(const u of [...RES.keys()])if((/kart\/duel\/[a-z0-9]+_\d/.test(u)&&u.indexOf('kart/duel/'+SH.set+'_')<0)||(/kart\/(arka|yer)\//.test(u)&&u!==SH.fon&&!/sey_/.test(u))){if(fon.__u===u){fon.texture=P.Texture.EMPTY;fon.__u=null;}at(u);}
-   yukle('kart/duel/ik/dugme.webp',()=>{W=0;yerlestir();kirli=true;});W=0;yerlestir();
+   yukle('kart/duel/ik/dugme.webp',()=>{W=0;yerlestir();kirli=true;});yukle('kart/duel/ik/dugme_y.webp',()=>{W=0;yerlestir();kirli=true;});W=0;yerlestir();
    if(fon.__u!==SH.fon){fon.texture=P.Texture.EMPTY;const u=SH.fon;yukle(u,t=>{if(SH.fon!==u)return;fon.texture=t;fon.__u=u;fonYer();});}
    const p=cl(Math.round(SH.par*255),60,255);fon.tint=(p<<16)|(p<<8)|p;arkaKirli=true;V.fk=V.ft=0;V.ilk=0;
    [1,2,3,4,5,6,7].forEach(k=>yukle(pozU(k)));FXU.forEach(k=>yukle(`kart/duel/fx/${k}.webp`));

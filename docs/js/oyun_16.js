@@ -610,11 +610,11 @@ const _sh=sahafHTML;sahafHTML=function(){let h;const sv=S.kitaplar;let fazla=0;t
   h=h.replace('</p></div>',' Aldığın kitaplar evindeki kitaplığa gider; orada bölüm bölüm okursun.</p></div>');}}catch(e){}return h;};
 window.__kt170={KO,kitaplikHTML,bolumOku,kac,N};
 try{const st=document.createElement?document.createElement('style'):null;if(st&&document.head){st.textContent=`
-.kraf{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:4px 0;overflow-y:auto;max-height:calc(100vh - 230px);padding:2px}
+.kraf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:4px 0;overflow-y:auto;max-height:calc(100vh - 230px);padding:2px}
 .kbtn{background:none;border:0;padding:0;display:flex;flex-direction:column;gap:3px;align-items:stretch;color:inherit;font:inherit}
 .kbtn small{font-size:11px;text-align:center;color:#e9dcc0}.kbtn.bitti .kpk{filter:saturate(.55) brightness(.85)}
 .kpk{position:relative;aspect-ratio:3/4;border-radius:4px 8px 8px 4px;background:linear-gradient(90deg,rgba(0,0,0,.45) 0 7%,rgba(255,255,255,.08) 7% 9%,transparent 9%),linear-gradient(160deg,var(--kc),#140c06);border:1px solid #c9a24a;box-shadow:2px 3px 6px rgba(0,0,0,.5),inset 0 0 0 3px rgba(201,162,74,.25);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:6px 6px 6px 10px;text-align:center;color:#f5e6c0}
-.kpk .ki{font-size:19px}.kpk b{font-size:11px;line-height:1.15;margin-top:3px}.kpk small{font-size:11px;opacity:.8;margin-top:2px}
+.kpk .ki{font-size:19px}.kpk b{font-size:11px;line-height:1.15;margin-top:3px;max-width:100%;overflow-wrap:anywhere;hyphens:auto}.kpk small{font-size:11px;opacity:.8;margin-top:2px}
 .kpk.b{width:96px;flex:0 0 96px}.kpk.b .ki{font-size:28px}.kpk.b b{font-size:13px}
 .kil{display:block;height:6px;border-radius:4px;background:rgba(255,255,255,.15);overflow:hidden}.kil i{display:block;height:100%;background:linear-gradient(90deg,#c9a24a,#ffe08a)}
 .kt170 .kust{display:flex;gap:10px;align-items:flex-start;background:rgba(0,0,0,.45);border-radius:10px;padding:8px}

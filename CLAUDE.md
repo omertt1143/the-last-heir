@@ -49,6 +49,7 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - Nam azalmaz; kötü işler korku, lord ilişkisi ve halkın gönlü üzerinden karşılık bulur.
 - Oyun tamamen çevrimdışı çalışır: harici yazı tipi, CDN veya ağ isteği yok.
 - Öğretici yalnızca yeni oyunda çıkar ve sürdüğü sürece oyun kolaydır.
+- Gönül, buluşma ve evlilik işleri 18 yaşından sonra açılır (`resit()`, `oyun_03`): oyuncu, adaylar ve evlendirilen çocuklar için. Kaldırılmaz.
 
 ## Tuzaklar
 
@@ -57,6 +58,10 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
   Düelloyu gerçekten sınamak için Playwright ile gerçek tarayıcıda oyna.
 - Artifact 512/512 dosya ile dolu. Yeni görsel eklenemez; mevcut atlaslara (`kart/`, `savas/`, `alanlar.webp`) girer.
 - Yayın sırası: `git fetch` → değişiklik → `yayin.py` → testler → commit + push (GitHub Pages kendiliğinden yayınlar).
+
+- Düzenli ifadede emojiyi isteğe bağlı yapmak için `(?:🥊)?` yaz; `🥊?` emojiyi zorunlu yapar (u bayrağı yok).
+- `yumruk2`, `pehlivan`, `kabadayi`, `bicakci` düello resimleri silahlıdır; eli boş olan yalnız `yumruk`. Yumruk dövüşünün düğmeleri `ik/dugme_y.webp`.
+- Yol görevindeki arena galibiyeti `duelloBitir`'den sayılır, `arenaLog` yazısından değil.
 
 ## Hız kuralları
 
