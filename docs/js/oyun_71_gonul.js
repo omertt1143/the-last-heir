@@ -17,7 +17,7 @@ var M5=function(){return window.__mf165;},esId=function(id){try{return window.__
 /* ================= KİŞİLER ================= */
 var TIPI={nazli:'nazli',ketum:'ketum',utangac:'ketum',magrur:'gurur',asi:'gurur',sicak:'sicak',sair:'sair',hazir:'hazir'};
 function kim(key){var t=key[0],id=key.slice(2),k;
-  if(t==='k'){k=(S.kisiler||[]).find(function(x){return x.id===id;});if(!k)return null;var es=esId(id);return {key:key,ad:k.ad,kim:(es?'Eşin':k.kim)+' · '+sAd(k.sehir),c:k.sehir,v:k.gonul||0,es:es,k:k,tip:TIPI[M5().mzKey(k)]||'sicak',p:{tip:k.cins==='e'?'delikanli':k.tur==='dul'?'dul':'kiz',yas:k.yas,kul:k.kul||kul(k.sehir),seed:k.id+k.ad}};}
+  if(t==='k'){k=(S.kisiler||[]).find(function(x){return x.id===id;});if(!k)return null;var es=esId(id);return {key:key,ad:k.ad,kim:(es?'Eşin':k.kim)+' · '+sAd(es&&S.ev2?S.ev2.c:k.sehir),c:es&&S.ev2?S.ev2.c:k.sehir,v:k.gonul||0,es:es,k:k,tip:TIPI[M5().mzKey(k)]||'sicak',p:{tip:k.cins==='e'?'delikanli':k.tur==='dul'?'dul':'kiz',yas:k.yas,kul:k.kul||kul(k.sehir),seed:k.id+k.ad}};}
   if(t==='l'){if(!CITY_EK[id]||sahipOf(id)==='oyuncu')return null;var E=CITY_EK[id];return {key:key,ad:E.lord,kim:E.unvan+' · '+sAd(id),c:id,v:cl((S.lordIliski||{})[id]||0,0,100),tip:'sert',p:{tip:'lord',kul:kul(id),seed:id+'lord'}};}
   if(t==='h')return HANLAR[id]?{key:key,ad:HANLAR[id][1],kim:'Hancı · '+sAd(id),c:id,v:G().v[key]==null?50:G().v[key],tip:'baba',p:{tip:'hanci',kul:kul(id),seed:id+'hanci'}}:null;
   if(t==='t')return {key:key,ad:'Yaşlı tüccar',kim:sAd(id)+' iskelesi',c:id,v:G().v[key]==null?50:G().v[key],tip:'kurnaz',p:{tip:'tuccar',kul:kul(id),yas:66,seed:id+'tuc63'}};
