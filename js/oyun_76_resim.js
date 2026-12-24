@@ -32,7 +32,7 @@ try{var O=window.__ol161;O.OLAY.concat(O.YOL).forEach(function(E){if(E.id!=='rs_
 function resimli(r){return '<svg viewBox="0 0 120 140" class="portre"><image href="por/'+r+'.jpg" width="120" height="140" preserveAspectRatio="xMidYMid slice"/></svg>';}
 
 /* yoldaşın yüzü: her uzmanlığın resmi, o uzmanlığın hikâyesini taşıyan yoldaşındır; aynı uzmanlıktan ikinci kişi kendi genel yüzünde kalır */
-function yoldas(ad){var s=S&&S.yl73,u,a;if(!s)return null;for(u in s.s||{})if(s.s[u]===ad)return 'z_yl_'+u;a=s.ac;return a&&a.b==='al'&&a.ad===ad&&!(s.s||{})[a.u]?'z_yl_'+a.u:null;}
+function yoldas(ad){var s=S&&S.yl73,u,a;if(!s)return null;for(u in s.s||{})if(s.s[u]===ad)return 'z_yl_'+u;a=s.ac;return a&&a.b==='al'&&!a.oz&&a.ad===ad&&!(s.s||{})[a.u]?'z_yl_'+a.u:null;}
 var TAC={osm:'dog05 dog09 dog14',saf:'dog05 dog09 dog14',kir:'kir03 kir07',mos:'mos03 mos07 mos09',leh:'leh03 leh07',alm:'alm03 alm07',ven:'bat13',ita:'bat13',fra:'bat13'};
 var UZM=/^z_yl_(dovus|izsurme|binicilik|muhendis|hekimlik|iase)$/;
 function kim(o){if(!o)return null;var r=o.res,sd=o.seed;if(typeof r==='string'&&/^z_/.test(r))return r;if(typeof sd!=='string'||typeof S==='undefined'||!S)return null;

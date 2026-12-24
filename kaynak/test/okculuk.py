@@ -68,7 +68,7 @@ with sync_playwright() as p:
             if not pg.evaluate("!!(__kf41f.durum()||{}).H1"):break
         ol('hücum bitti',pg.evaluate("!(__kf41f.durum()||{}).H1"),pg.evaluate("[S.beceri.okculuk,S.kusatma&&S.kusatma.garnizon,S.oklar]"));W(1500);ss('kus7')
     if 'savunma' in SEC:
-        pg.evaluate(HZ);pg.evaluate(YAY,['uzunyay',40]);pg.evaluate("()=>{S.kusatma=null;S.savas=null;S.sehir='bursa';S.mulk=S.mulk||{};S.mulk.bursa=Object.assign({vali:null,halk:70},S.mulk.bursa||{});S.mulk.bursa.kusat={k:'fra',t:400,bit:S.gun,bas:S.gun-6};render();}");W(2500)
+        pg.evaluate(HZ);pg.evaluate(YAY,['uzunyay',40]);pg.evaluate("()=>{S.kusatma=null;S.savas=null;S.esirSecim=null;S.esir207=null;S.son=null;S.konusma=null;S.panel=null;S.sehir='bursa';S.mulk=S.mulk||{};S.mulk.bursa=Object.assign({vali:null,halk:70},S.mulk.bursa||{});S.mulk.bursa.kusat={k:'fra',t:400,bit:S.gun,bas:S.gun-6};render();}");W(2500)
         T=lambda t:pg.locator('#savun50 button:visible',has_text=t).first.click(timeout=4000)
         T('Askerini diz');W(400);T('Önerilen diziliş');W(500);T('Hücumu karşıla');W(1200);print('  faz',pg.evaluate("__sv50.faz"));ss('sav1');pg.click('#sv_ok');W(300)
         # surun üstündeki karakterin menziline düşman girene dek ilerle
