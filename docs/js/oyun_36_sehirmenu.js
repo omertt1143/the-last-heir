@@ -12,16 +12,17 @@ st.textContent='#sm36{position:fixed;left:0;right:0;bottom:0;z-index:29;display:
 '#sm36 .h{display:flex;align-items:center;gap:7px;margin:0 2px 6px}#sm36 .h b{font-size:16px;color:var(--accent)}#sm36 .h small{flex:1;color:var(--muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}'+
 '#sm36 .x{background:none;border:0;color:var(--muted);width:40px;height:34px;font-size:17px}'+
 '#sm36 .l{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}#sm36 .l button{display:flex;flex-direction:column;align-items:center;gap:1px;min-width:0;min-height:72px;justify-content:center;padding:7px 2px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:10px;color:var(--fg);font:inherit;line-height:1.2}'+
+'#sm36 .l4{grid-template-columns:repeat(4,1fr)}#sm36 .l4 b{font-size:13px}'+
 '#sm36 .l button:active{transform:scale(.97)}#sm36 .l i{font-style:normal;font-size:22px}#sm36 .l b{font-size:14px}#sm36 .l small{font-size:11px;color:var(--muted)}#sm36 .l .on{border-color:var(--accent)}'+
 'body.sm36v .harsheet{display:none!important}';
 document.head.appendChild(st);
 function ciz(){var o=document.getElementById('sm36'),g=haritada()&&UI.sm36===S.sehir&&!S.hedef&&!S.hedefYer;document.body.classList.toggle('sm36v',!!g);
   if(!g){if(o)o.remove();return;}
   if(!o){o=document.createElement('div');o.id='sm36';document.body.appendChild(o);}
-  var trn=false,un='';try{trn=!!turnuvaBurada(S.sehir);}catch(e){}try{un=CITY_EK[S.sehir].unvan||'';}catch(e){}
-  var h='<div class="k" role="dialog" aria-label="'+kac(CITIES[S.sehir].ad)+' şehir menüsü"><div class="h"><span>🏙</span><b>'+kac(CITIES[S.sehir].ad)+'</b><small>'+kac(un)+'</small><button class="x" data-sm36="kapat" aria-label="Kapat">✕</button></div><div class="l">'+
+  var trn=false,un='',dnz=!!(window.__dnz&&window.__dnz.var(S.sehir));try{trn=!!turnuvaBurada(S.sehir);}catch(e){}try{un=CITY_EK[S.sehir].unvan||'';}catch(e){}
+  var h='<div class="k" role="dialog" aria-label="'+kac(CITIES[S.sehir].ad)+' şehir menüsü"><div class="h"><span>🏙</span><b>'+kac(CITIES[S.sehir].ad)+'</b><small>'+kac(un)+'</small><button class="x" data-sm36="kapat" aria-label="Kapat">✕</button></div><div class="l'+(dnz?' l4':'')+'">'+
   '<button data-sm36="pazar"><i>⚖️</i><b>Pazar</b><small>al, sat</small></button><button data-sm36="asker"><i>🧑</i><b>Asker al</b><small>sancağa yazdır</small></button>'+
-  '<button data-a="sehreDon"'+(trn?' class="on"':'')+'><i>🏰</i><b>Şehre gir</b><small>'+(trn?'turnuva var!':'bütün yerler')+'</small></button></div></div>';
+  '<button data-a="sehreDon"'+(trn?' class="on"':'')+'><i>🏰</i><b>Şehre gir</b><small>'+(trn?'turnuva var!':'bütün yerler')+'</small></button>'+(dnz?'<button data-sm36="deniz"><i>⛵</i><b>Denize açıl</b><small>filo, liman</small></button>':'')+'</div></div>';
   if(o.__h!==h){o.__h=h;o.innerHTML=h;}}
 function ac(p){var kid=null;try{kid=binaKilit(p);if(kid&&!acik(kid)){var K=KILIT.find(function(x){return x.id===kid;});toast('🔒 '+K.ad+': '+kilitKosul(K));return;}}catch(e){}
   UI.sm36=null;UI.sm36don=1;S.hedef=S.hedefYer=null;S.mod='sehir';S.panel=p;S.son=null;kaydet();render();try{window.scrollTo(0,0);}catch(e){}}
@@ -36,6 +37,7 @@ var _r=render;render=function(){
 document.addEventListener('click',function(ev){try{var t=ev.target;if(!t||!t.closest||!S||S.ekran!=='oyun')return;
   var m=t.closest('[data-sm36]');
   if(m){ev.stopImmediatePropagation();ev.preventDefault();if(!haritada())return;var k=m.dataset.sm36;
+    if(k==='deniz'){if(window.__dnz)window.__dnz.ac();return;}
     if(k==='kapat'){UI.sm36=null;render();return;}
     if(k==='asker'){UI.arenaSek='asker';UI.arenaAna284=false;ac('arena');return;}
     ac(k);return;}

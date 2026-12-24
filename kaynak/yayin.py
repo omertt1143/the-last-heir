@@ -5,14 +5,17 @@ import re, hashlib, pathlib, shutil
 kok = pathlib.Path(__file__).resolve().parent.parent
 html = (kok/'index.html').read_text(encoding='utf-8')
 L = re.findall(r'<script[^>]*src="(js/[^"?]+)', html)
+# deniz haritası ayrı bir sayfadır: kodu deniz/ içinde, resim ve sesleri docs/deniz ile www/deniz içindedir
+DN = [str(f.relative_to(kok/'deniz')) for f in sorted((kok/'deniz').rglob('*')) if f.is_file()]
 for k in ('docs', 'www'):
     for f in L: shutil.copy2(kok/f, kok/k/f)
+    for f in DN: shutil.copy2(kok/'deniz'/f, kok/k/'deniz'/f)
 o = hashlib.sha256(html.encode())
-for f in L: o.update((kok/f).read_bytes())
+for f in L + ['deniz/' + x for x in DN]: o.update((kok/f).read_bytes())
 surum = o.hexdigest()[:10]
 for k in ('docs', 'www'):
     p = kok/k/'sw.js'; s = p.read_text(encoding='utf-8')
-    eksik = [f for f in L if './'+f not in s]
+    eksik = [f for f in L + ['deniz/' + x for x in DN] if './'+f not in s]
     assert not eksik, f'{k}/sw.js listesinde yok: {eksik}'
     s, n = re.subn(r"const AD = 'tlh-[0-9a-f]+'", f"const AD = 'tlh-{surum}'", s); assert n == 1
     p.write_text(s, encoding='utf-8')
