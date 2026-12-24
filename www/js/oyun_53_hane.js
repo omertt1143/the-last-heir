@@ -34,7 +34,7 @@ function esYolla(id){const i=S.yoldas.findIndex(y=>y.es===id);if(i<0)return null
 /* ---------- çocuk nerede, nereye gider ---------- */
 const GOR={lord:['🏛','Lordun yanına',60,'siyaset','ilişki +12, nam +15','ilişki +4'],kervan:['🐪','Kervanla ticarete',40,'ticaret','250+ akçe','60 akçe'],sinir:['🛡','Sınır boyuna',60,'dovus','nam +30','yaralı döner']};
 const sancak=ad=>Object.keys(S.mulk||{}).find(c=>S.mulk[c].vali&&S.mulk[c].vali.cocuk&&S.mulk[c].vali.ad===ad);
-function cYer(c){if(c.gor)return {k:'gorev',m:`${GOR[c.gor.t][1]} gitti · ${Math.max(0,c.gor.bit-S.gun)} gün`};if(S.yoldas.some(y=>y.ad===c.ad&&y.cocuk))return {k:'ordu',m:'Orduda, yanında'};
+function cYer(c){if(c.asi)return {k:'asi',m:c.asi==='bey'?'Kendi şehrinin beyi':'Sana başkaldırdı'};if(c.surg)return {k:'surgun',m:'Sürgünde'};if(c.gor)return {k:'gorev',m:`${GOR[c.gor.t][1]} gitti · ${Math.max(0,c.gor.bit-S.gun)} gün`};if(S.yoldas.some(y=>y.ad===c.ad&&y.cocuk))return {k:'ordu',m:'Orduda, yanında'};
  const s=sancak(c.ad);if(s)return {k:'sancak',c:s,m:`${sehirAd(s)} sancağında`};if((S.kervanlar||[]).some(k=>k.yoldas&&k.yoldas.cocuk&&k.yoldas.ad===c.ad))return {k:'kervan',m:'Kervanının başında'};
  if((c.yara||0)>S.gun)return {k:'yara',m:`Yarası iyileşiyor · ${c.yara-S.gun} gün`};return {k:'ev',m:'Evde'};}
 const hazir=(c,t)=>(c.puan||0)+(c.uzm===GOR[t][3]?1:0)>=2;
@@ -43,6 +43,7 @@ function gonder(ad,t,yer){const c=cocuk(ad);if(!c||yil(c.dogum)<16||cYer(c).k!==
  if(t==='sancak'){if(!bosSancak().includes(yer))return null;S.mulk[yer].vali={ad:c.ad,uzm:c.uzm||'siyaset',ucret:0,cocuk:true,cins:c.cins,dogum:c.dogum,lvl:Math.max(c.lvl||1,1+Math.min(4,c.puan||0)),xp:0};lordUygula();c.bag=cl(bag(c)+10,0,100);H().kuy.push({id:'h_sancak',gun:S.gun+25+Math.floor(Math.random()*15),v:{c:ad}});return `${c.ad}, ${sehirAd(yer)} sancağına çıktı. Ondan mektup bekle.`;}
  if(!GOR[t]||(t==='lord'&&sahipOf(S.sehir)==='oyuncu'))return null;c.gor={t,bit:S.gun+GOR[t][2],c:S.sehir};return `${c.ad} yola çıktı; ${GOR[t][2]} gün sonra döner.`;}
 function cagir(ad){const c=cocuk(ad);if(!c)return null;const y=cYer(c);
+ if(y.k==='sancak'&&S.is70&&S.is70.c===ad)return `${c.ad} haber yolladı: “İşim var.” Gelmiyor. Sen gitmelisin.`;/* oyun_70 */
  if(y.k==='sancak'){c.lvl=S.mulk[y.c].vali.lvl;S.mulk[y.c].vali=null;lordUygula();c.bag=cl(bag(c)-5,0,100);return `${c.ad} sancaktan ayrılıp eve döndü.`;}
  if(y.k==='ordu'){S.yoldas=S.yoldas.filter(x=>!(x.ad===ad&&x.cocuk));return `${c.ad} eve döndü.`;}return null;}
 
@@ -178,7 +179,7 @@ L.push({id:'h_ordu',ara:90,ctx:()=>{const y=(S.yoldas||[]).find(y=>y.es);return 
 
 /* ---------- sahne kaydı ---------- */
 function duz(e){const o=Object.assign(e.kur(CTX),{v:Object.assign({},CTX)});o.p.duz=1;return o;}
-const BY={};L.forEach(e=>{BY[e.id]=e;O.OLAY.push({id:e.id,yer:[],w:0,kur:()=>duz(e),sec:(k,o)=>{const r=e.sec(k,o.v||{});if(r.p)r.p.duz=1;return r;}});});
+const BY={};const kayit=e=>{BY[e.id]=e;O.OLAY.push({id:e.id,yer:[],w:0,kur:()=>duz(e),sec:(k,o)=>{const r=e.sec(k,o.v||{});if(r.p)r.p.duz=1;return r;}});};L.forEach(kayit);
 const uygun=(e,v)=>{try{return (e.essiz||!!kisi(v.a))&&(!e.cok||(kisi(v.b)&&v.a!==v.b))&&(!e.sart||e.sart(v));}catch(x){return false;}};
 function esSec(){const E=A5.esler().filter(x=>!esYer(x.k.id));if(!E.length)return {};const s=E.slice().sort(()=>Math.random()-.5);if(E.length>1){/* kavgayı daha kıskanç olan başlatır */s.sort((x,y)=>(y.w?y.w.kisk:0)+Math.random()*30-(x.w?x.w.kisk:0)-Math.random()*30);}return {a:s[0].k.id,b:s[1]&&s[1].k.id};}
 function sec(){const v0=esSec(),h=H(),A=[];L.filter(e=>!e.zincir&&S.gun-(h.gec[e.id]??-999)>=e.ara*2.5).forEach(e=>{let c={};if(e.ctx){try{c=e.ctx();}catch(x){c=null;}if(!c)return;}const v=Object.assign({},v0,c);if(uygun(e,v))A.push([e,v]);});
@@ -214,7 +215,7 @@ const aileden=y=>!!(y&&(y.es||y.cocuk));
 const ogr=()=>!!(S.rp229z&&!S.rp229serbest);/* öğretici sürerken oyun_24 olayları siler */
 const bos=()=>S&&S.ekran==='oyun'&&!ogr()&&S.mod==='sehir'&&(!S.panel||S.panel==='evim')&&!(S.aktif||S.konusma||S.sohbet||S.duello||S.savas||S.hikayeKart||S.huzur||S.tanis||S.hanciKonus||S.dugun||S.ruya||S.parsomen||S.olay161||S.ogretici||S.olum||S.yerOlay||S.mola||S.enc||S.son||S.aw||S.kusatma||S.esirSecim||S.esir207)&&(UI.sekme==='harita'||UI.sekme==='harem');
 function ac(){const h=S&&S.hane;if(!h||!h.bek||!bos())return false;const b=h.bek,e=BY[b.id];h.bek=null;if(!e||!uygun(e,b.v))return false;CTX=b.v;
- try{O.olayBaslat({id:b.id,kur:()=>duz(e)},false);Object.assign(S.olay161,{baslik:e.essiz?'Evladın':'Evinde',sahne:b.id==='h_ordu'?'cadir':b.id==='h_fisilti'||b.id==='h_sancak'?'divan':'ev',yerAd:evde()&&b.id!=='h_ordu'?'Ev':sehirAd(S.sehir)});if(UI.sekme==='harem')UI.a52don=true;return true;}catch(x){S.olay161=null;if(window.console)console.error('h53',x);return false;}}
+ try{O.olayBaslat({id:b.id,kur:()=>duz(e)},false);Object.assign(S.olay161,{baslik:e.essiz?'Evladın':'Evinde',sahne:e.sahne?e.sahne:b.id==='h_ordu'?'cadir':b.id==='h_fisilti'||b.id==='h_sancak'?'divan':'ev',yerAd:e.sahne?sehirAd(S.sehir):evde()&&b.id!=='h_ordu'?'Ev':sehirAd(S.sehir)});if(UI.sekme==='harem')UI.a52don=true;return true;}catch(x){S.olay161=null;if(window.console)console.error('h53',x);return false;}}
 {const f=render;render=function(){let y=false;try{y=ac();}catch(e){}const r=f.apply(this,arguments);if(y)kaydet();return r;};}
-window.__h53={L,BY,H,ESU,GOR,esYer,esAl,esYolla,cYer,gonder,cagir,hazir,bosSancak,bag,gun,et};
+window.__h53={ekle:e=>{L.push(e);kayit(e);},L,BY,H,ESU,GOR,esYer,esAl,esYolla,cYer,gonder,cagir,hazir,bosSancak,bag,gun,et};
 })();
