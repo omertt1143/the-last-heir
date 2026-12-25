@@ -46,7 +46,7 @@ function ziyaret(c){var d=D();if(d.c[c]||!var_(c)||hanim(c).tanis)return;var K=O
   if(!ilk&&(!K.length||hs(c+d.t)%100<25)){d.c[c]={y:null};return;}
   if(ilk)K=K.filter(function(k){return L.yol[k].yer==='cik';});K.sort(function(a,b){return hs(a+d.t)-hs(b+d.t);});d.c[c]={y:K[0],g:S.gun+(ilk?0:1+hs(d.t+c)%6)};}
 var bos=function(){return S&&S.ekran==='oyun'&&S.mod==='sehir'&&!ogr()&&!['aktif','konusma','sohbet','duello','savas','hikayeKart','huzur','tanis','hanciKonus','dugun','ruya','parsomen','olay161','ogretici','olum','yerOlay','mola','enc','dv67','kusatma','aw','son'].some(function(k){return S[k];})&&!(window.__sb63&&__sb63.acik())&&!AC;};
-function yolTetik(onc,pn){var c=S.sehir,d=D(),z=d.c[c];if(!z||!z.y||S.gun<z.g||S.gun<(d.ara||0)||!bos()||!var_(c)||hanim(c).tanis)return false;var Y=L.yol[z.y];if(nam()<1||(Y.yer==='cik'?!(onc==='lord'&&!pn):Y.yer!==pn))return false;
+function yolTetik(onc,pn){var c=S.sehir,d=D(),z=d.c[c];if(!z||!z.y||S.gun<z.g||S.gun<(d.ara||0)||window.__yt78&&!window.__yt78.izin(8)||!bos()||!var_(c)||hanim(c).tanis)return false;var Y=L.yol[z.y];if(nam()<1||(Y.yer==='cik'?!(onc==='lord'&&!pn):Y.yer!==pn))return false;
   z.g=S.gun+3;d.ara=S.gun+2;var E=O.OLAY.find(function(e){return e.id==='hn_'+z.y;});O.cagir(E,false,{davet:Y.davet});return true;}
 var son1=null;
 if(DOM){var _r=render;render=function(){var o=son1,pn=S&&S.ekran==='oyun'&&S.mod==='sehir'?(S.panel||null)+'|'+S.sehir:null,x;

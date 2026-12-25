@@ -1,6 +1,6 @@
 /* SEFER ÇAĞRISI: hizmetindeki lord mektup yazar ve seni savaşa çağırır (window.__sf78; durum S.sf78)
    Emir kaydı ve puanı eskisi gibi oyun_23'tedir (S.vs227.emir, t:'sefer' {c şehir, k düşman, guc, son gün, para}); burası çağrıyı üretir, mektubu, savaşı ve teşekkürü gösterir.
-   • Paralı askere 14–22 günde bir çağrı gelir (ilki 4 gün sonra), tımarlıya öteki emirlerin arasında. Arada bir lordun kısa mektubu gelir (MEK). Görülen mektup bir daha çıkmaz.
+   • Paralı askere 30–38 günde bir çağrı gelir (ilki 4 gün sonra), tımarlıya öteki emirlerin arasında. Arada bir lordun kısa mektubu gelir (MEK). Görülen mektup bir daha çıkmaz.
    • Düşman sayısı çağrı anındaki ordunun büyüklüğüne göredir ve mektupta yazan sayıda gelir. Savaş canlı savaş ekranında oynanır (S.savas.sf78).
    • Mektup yalnız oyuncu şehirde ya da haritada boştayken açılır; mekân içinde, yolda, başka pencere varken bekler.
    Karakter › Hizmet bölümünü de burası çizer. */
@@ -58,9 +58,10 @@ function sira(){if(mesgul())return null;const s=ST(),h=S.hizmet,a=h.lord+h.bas;
  if(s.bit)return {t:'bit'};const e=emir();
  if(e){if(e.c===S.sehir&&S.mod==='sehir'&&!e.gor78)return {t:'var'};return null;}
  if(S.vs227&&S.vs227.emir)return null;
+ if(window.__yt78&&!window.__yt78.izin(8))return null;/* yeni çağrı ve mektup, son olaydan sonra nefes aldırır */
  if(parali()&&S.gun>=s.sn){if(!s.yeni){s.yeni=uret();if(s.yeni){s.n++;s.yeni.m=sec(CAGRI,'c');}else s.sn=S.gun+10;}if(s.yeni)return {t:'cagri'};}
  if(S.gun>=s.mk&&s.sn-S.gun>3){if(s.mi==null)s.mi=sec(MEK,'m');return {t:'mek'};}return null;}
-const ertele=()=>{const s=ST();s.sn=S.gun+14+hsh('ar'+S.gun+s.n)%9;s.mk=S.gun+7;s.yeni=null;};
+const ertele=()=>{const s=ST();s.sn=S.gun+30+hsh('ar'+S.gun+s.n)%9;s.mk=S.gun+18;s.yeni=null;};
 
 let ACK=null,CV=null;
 function html(q){const s=ST(),l=lord(),dg=(k,t,a,c)=>`<button data-sf78="${k}" class="${c||''}">${t}${a?`<small>${a}</small>`:''}</button>`;

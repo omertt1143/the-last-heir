@@ -788,7 +788,7 @@ function gunluk(){const D=Q();if(!S||S.ekran!=='oyun')return;
  D.borc=D.borc.filter(x=>{if(S.gun<x.vade)return true;if(x.kac){hat(x.c,`Borcunu ödemedi (${fmt(x.amt)} akçe)`,-1);try{toast(`🦊 ${lad(x.c)} borcunu ödemedi. "Hazine boş, sonra" diyor.`);gunlukYaz(`${lad(x.c)} ${fmt(x.amt)} akçelik borcunu ödemedi.`);}catch(e){}D.alacak=D.alacak||{};D.alacak[x.c]=(D.alacak[x.c]||0)+x.amt;}
   else{S.para+=x.geri;ilEkle(x.c,4);hat(x.c,`Borcunu faiziyle ödedi; sana güveni arttı (+4)`,4);try{toast(`💰 ${lad(x.c)} borcunu ödedi: +${fmt(x.geri)} akçe.`);}catch(e){}}return false;});
  Object.keys(D.dvt).forEach(c=>{if(D.dvt[c]<S.gun){delete D.dvt[c];if(!huyVar(c,'sakaci')){ilEkle(c,-3);hat(c,'Ziyafetine gelmedin (−3)',-3);}}});
- if(D.q.length||S.gun-(D.son||0)<9||R()>1/7)return;const x=teklifUret();if(!x)return;D.son=S.gun;D.son175=D.son175||{};D.son175[x.c]=S.gun;D.q.push(x);}
+ if(D.q.length||S.gun-(D.son||0)<25||R()>1/7)return;const x=teklifUret();if(!x)return;D.son=S.gun;D.son175=D.son175||{};D.son175[x.c]=S.gun;D.q.push(x);}
 bagla('gunIsle',f=>function(){const r=f.apply(this,arguments);try{gunluk();}catch(e){if(window.console)console.error('lh175',e);}return r;});
 /* ---- kart ---- */
 function bosMu(){return S&&S.ekran==='oyun'&&!S.aktif&&!S.savas&&!S.duello&&!S.enc&&!S.konusma&&!S.huzur&&!S.sohbet&&!S.tanis&&!S.dugun&&!S.ikna&&!S.son&&!S.hikayeKart&&!document.getElementById('o173ov')&&!document.getElementById('np169k');}
@@ -803,7 +803,7 @@ function kartHTML(x){const H=x.huy.map(k=>`<span class="lhh">${HUY[k].ik} ${HUY[
  const m=(Q().m[x.c]||[]).slice(0,2);
  return `<div class="k"><div class="lhust">🕊 Ulak geldi</div><div class="lhbas"><div class="lhp">${por(x.c)}</div><div><b>${esc(x.ad)}</b><small>${esc(x.unvan)} · ${esc(CITIES[x.c].ad)} · 🤝 ${(LI()[x.c]||0)}</small><div>${H}</div></div></div>
  <p class="lhm">“${esc(sel(x.c))} ${esc(x.metin)}”</p>${m.length?`<p class="lhn">🧠 Hatırladıkları: ${m.map(z=>esc(z.t)).join(' · ')}</p>`:''}<div class="lhbt">${dg}</div></div>`;}
-function goster(){if(document.getElementById('lh175ov'))return;const D=Q();if(!D.q.length||!bosMu())return;const x=D.q[0];const o=document.createElement('div');o.id='lh175ov';o.innerHTML=kartHTML(x);document.body.appendChild(o);}
+function goster(){if(document.getElementById('lh175ov'))return;const D=Q();if(!D.q.length||!bosMu()||window.__yt78&&!window.__yt78.izin(10))return;const x=D.q[0];const o=document.createElement('div');o.id='lh175ov';o.innerHTML=kartHTML(x);document.body.appendChild(o);}
 function kapat(){const o=document.getElementById('lh175ov');if(o)o.remove();}
 function sec(k){const D=Q(),x=D.q.shift();kapat();if(!x)return;const c=x.c,ad=x.ad;let m='',chg=[];
  const kib=huyVar(c,'kibirli')?1.5:1;

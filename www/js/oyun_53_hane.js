@@ -194,7 +194,7 @@ function gun(){const h=H();if(S.rp229z&&!S.rp229serbest){h.son=S.gun;return;}
  const i=h.kuy.findIndex(q=>S.gun>=q.gun);
  if(i>=0){const q=h.kuy.splice(i,1)[0],e=BY[q.id];if(e&&uygun(e,q.v)){h.bek={id:q.id,v:q.v};h.son=S.gun;if(e.tekrar)h.kuy.push({id:q.id,gun:S.gun+e.tekrar+Math.floor(Math.random()*15),v:{c:q.v.c}});}return;}
  const n=A5.esler().length;if(!n&&!buyuk().length)return;if(h.ara==null)h.ara=15;if(S.gun-h.son<h.ara)return;
- const r=sec();h.son=S.gun;h.ara=(n>1?22:30)+Math.floor(Math.random()*14);if(r){h.bek={id:r[0].id,v:r[1]};h.gec[r[0].id]=S.gun;}}
+ const r=sec();h.son=S.gun;h.ara=(n>1?40:50)+Math.floor(Math.random()*14);if(r){h.bek={id:r[0].id,v:r[1]};h.gec[r[0].id]=S.gun;}}
 
 /* aile üyesi yoldaşken: maaş yüzünden ayrılmaz, zam ya da evlilik istemez */
 const aileden=y=>!!(y&&(y.es||y.cocuk||y.ozel));/* ozel: oyun_72 */
@@ -214,7 +214,7 @@ const aileden=y=>!!(y&&(y.es||y.cocuk||y.ozel));/* ozel: oyun_72 */
 /* bekleyen hikâyeyi uygun anda aç */
 const ogr=()=>!!(S.rp229z&&!S.rp229serbest);/* öğretici sürerken oyun_24 olayları siler */
 const bos=()=>S&&S.ekran==='oyun'&&!ogr()&&S.mod==='sehir'&&(!S.panel||S.panel==='evim')&&!(S.aktif||S.konusma||S.sohbet||S.duello||S.savas||S.hikayeKart||S.huzur||S.tanis||S.hanciKonus||S.dugun||S.ruya||S.parsomen||S.olay161||S.ogretici||S.olum||S.yerOlay||S.mola||S.enc||S.son||S.aw||S.kusatma||S.esirSecim||S.esir207)&&(UI.sekme==='harita'||UI.sekme==='harem');
-function ac(){const h=S&&S.hane;if(!h||!h.bek||!bos()||window.__yt78&&!/^i_(yuz|kapi|yuru|hukum|yenik)$/.test(h.bek.id)/* yere ya da savaşa bağlı sahne beklemez */&&!window.__yt78.izin(2))return false;const b=h.bek,e=BY[b.id];h.bek=null;if(!e||!uygun(e,b.v))return false;CTX=b.v;
+function ac(){const h=S&&S.hane;if(!h||!h.bek||!bos()||window.__yt78&&!/^i_(yuz|kapi|yuru|hukum|yenik)$/.test(h.bek.id)/* yere ya da savaşa bağlı sahne beklemez */&&!window.__yt78.izin(10))return false;const b=h.bek,e=BY[b.id];h.bek=null;if(!e||!uygun(e,b.v))return false;CTX=b.v;
  try{O.olayBaslat({id:b.id,kur:()=>duz(e)},false);Object.assign(S.olay161,{baslik:e.essiz?'Evladın':'Evinde',sahne:e.sahne?e.sahne:b.id==='h_ordu'?'cadir':b.id==='h_fisilti'||b.id==='h_sancak'?'divan':'ev',fon:(S.olay161||{}).fon||(e.sahne==='cadir'||b.id==='h_ordu'?'arka/s_isyan_cadiri.jpg':b.id==='p_teklif'?'arka/s_elci_salonu.jpg':undefined),yerAd:e.sahne?sehirAd(S.sehir):evde()&&b.id!=='h_ordu'?'Ev':sehirAd(S.sehir)});if(UI.sekme==='harem')UI.a52don=true;return true;}catch(x){S.olay161=null;if(window.console)console.error('h53',x);return false;}}
 {const f=render;render=function(){let y=false;try{y=ac();}catch(e){}const r=f.apply(this,arguments);if(y)kaydet();return r;};}
 window.__h53={ekle:e=>{L.push(e);kayit(e);},L,BY,H,ESU,GOR,esYer,esAl,esYolla,cYer,gonder,cagir,hazir,bosSancak,bag,gun,et};

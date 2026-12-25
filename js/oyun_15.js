@@ -751,13 +751,13 @@ let sonPanel=null;
 const engel=()=>!S||S.ekran!=='oyun'||S.mod!=='sehir'||S.aktif||S.konusma||S.sohbet||S.duello||S.savas||S.hikayeKart||S.huzur||S.tanis||S.hanciKonus||S.dugun||S.ruya||S.parsomen||S.olay161||S.ogretici||S.olum||S.yerOlay||S.mola||S.enc||S.dv67;
 const _r=render;render=function(){const rr=_r.apply(this,arguments);let yeni=false;try{if(S&&S.ekran==='oyun'){const pn=S.panel||null;if(pn!==sonPanel){sonPanel=pn;if(pn&&!engel()){
    const ar=aramaOlayi(pn);if(ar){S.olay161=ar;yeni=true;}
-   else if(S.gun>=4&&S.gun-OL().gun>=7&&(!window.__yt78||window.__yt78.izin(5))&&Math.random()<0.12){const L=OLAY.filter(E=>E.yer.some(y=>y===pn||(y.startsWith('m_')&&pn===y))&&S.gun-(OL().son[E.id]??-9999)>=araGun(E,40)&&(!E.sart||E.sart()));
+   else if(S.gun>=4&&S.gun-OL().gun>=15&&(!window.__yt78||window.__yt78.izin(15))&&Math.random()<0.12){const L=OLAY.filter(E=>E.yer.some(y=>y===pn||(y.startsWith('m_')&&pn===y))&&S.gun-(OL().son[E.id]??-9999)>=araGun(E,40)&&(!E.sart||E.sart()));
     if(L.length){const top=L.reduce((t,E)=>t+(E.w||1),0);let x=Math.random()*top;const E=L.find(E=>(x-=(E.w||1))<0)||L[0];(window.__ol161.cagir||olayBaslat)(E,false);yeni=true;}}}}}}catch(e){if(window.console)console.error('ol161 tetik',e);}
  if(yeni){kaydet();return _r.apply(this,arguments);}return rr;};
 
 /* yolda: eşkıya karşılaşması yoksa ara sıra bir yol olayı */
 const _ks=karsilasma;karsilasma=function(){const r=_ks.apply(this,arguments);if(r)return r;
- try{if(S.aktif&&S.aktif.tur==='yol'&&S.gun>=6&&S.gun-OL().gun>=4&&Math.random()<0.09){const L=YOL.filter(E=>S.gun-(OL().son[E.id]??-9999)>=araGun(E,30)&&(!E.sart||E.sart()));if(L.length){const top=L.reduce((t,E)=>t+(E.w||1),0);let x=Math.random()*top;const E=L.find(E=>(x-=(E.w||1))<0)||L[0];(window.__ol161.cagir||olayBaslat)(E,true);return true;}}}catch(e){}
+ try{if(S.aktif&&S.aktif.tur==='yol'&&S.gun>=6&&S.gun-OL().gun>=10&&Math.random()<0.09){const L=YOL.filter(E=>S.gun-(OL().son[E.id]??-9999)>=araGun(E,30)&&(!E.sart||E.sart()));if(L.length){const top=L.reduce((t,E)=>t+(E.w||1),0);let x=Math.random()*top;const E=L.find(E=>(x-=(E.w||1))<0)||L[0];(window.__ol161.cagir||olayBaslat)(E,true);return true;}}}catch(e){}
  return false;};
 
 /* kavga sonucu */

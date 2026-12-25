@@ -52,10 +52,10 @@ function kapat(ne){const K=S.kr226;if(!K)return;S.kr226=null;ov(null);const m=uy
  if(m)S.son={metin:m,chg:[]};try{gunlukYaz(m);}catch(e){}try{kaydet();}catch(e){}try{render();}catch(e){}}
 window.__kriz226=ac;window.__kriz226.kayit=(t,d)=>{KR[t]=d;};window.__kriz226.KR=KR;window.__kriz226.kapat=kapat;
 /* ---------- tetikleyiciler ---------- */
-function hafta(){if(S.kr226||R()>.22)return;const L=benim();const r=R();
+function hafta(){if(S.kr226||window.__yt78&&!window.__yt78.izin(15)||R()>.22)return;const L=benim();const r=R();
  if(r<.35&&L.length){const lim=L.filter(c=>{try{return LIMANLI(c);}catch(e){return false;}});if(lim.length){ac('veba',{c:lim[Math.floor(R()*lim.length)]});return;}}
  if(r<.7&&L.length){ac('yangin',{c:L[Math.floor(R()*L.length)]});return;}
- if(S.aktif&&S.aktif.tur==='yol'&&!S.savas&&orduSay()>=10&&(!window.__yt78||window.__yt78.izin(5)))ac('pusu',{n:8+Math.floor(R()*25)});}
+ if(S.aktif&&S.aktif.tur==='yol'&&!S.savas&&orduSay()>=10)ac('pusu',{n:8+Math.floor(R()*25)});}
 try{const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{if(S.gun%10===7)hafta();}catch(e){}return r;};}catch(e){}
 if(typeof document==='undefined'||!document.body)return;
 /* ---------- arayüz ---------- */
@@ -174,8 +174,8 @@ function gunluk(){if(!S.hizmet){return;}const v=V(),e=v.emir;
  ksGun();const q=v.ks;if(q&&q.ulak&&vasal()){q.ulak=0;if(!node()&&S.sehir!==q.c&&!KART)KART={t:'ks'};else if(node()&&orduSay()>20)yolla(Math.round(orduSay()*.1));}}
 function haftalik(){if(!S.hizmet)return;const v=V();pEkle(vasal()?2:1);
  if(vasal()){const r=rutbe();if(RUT[r].nf)nf(RUT[r].nf);
-  if(!v.emir&&S.gun-(v.sonEmir||0)>=18&&!node()&&!KART&&R()<.6){const e=emirUret();if(e)KART={t:'emir',e};}
-  if(!v.ks&&R()<.22)ksBaslat();}}
+  if(!v.emir&&S.gun-(v.sonEmir||0)>=35&&!node()&&!KART&&R()<.6){const e=emirUret();if(e)KART={t:'emir',e};}
+  if(!v.ks&&R()<.08)ksBaslat();}}
 try{const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{gunluk();if(S.gun%7===4)haftalik();}catch(e){}return r;};}catch(e){}
 function ekOy(){const r=rutbe();return r>=3?2:r>=2?1:0;}
 function ayril(yol){const l=efendi(),k=devlet();if(!l||!k)return '';const n=(()=>{try{return S.nf193&&S.nf193.timar||{};}catch(e){return {};}})();
@@ -747,7 +747,7 @@ function nemEkle(ad,sebep,guc){const L=S.nem238=S.nem238||[];if(L.filter(n=>n.du
 /* ayda bir güçlenir; üst sınırı senin ordunla orantılı (eski kayıtlarda aşırı büyümüş olan bir kez indirilir) */
 const nemTavan=()=>Math.max(60,Math.round(orduSay()*0.9));
 function aylik(){const t=nemTavan();for(const n of (S.nem238||[]))if(n.durum==='aktif'){if(!n.tv){n.tv=1;n.guc=Math.min(n.guc,t);}if(n.guc<t)n.guc=Math.min(t,Math.round(n.guc*1.08+3));}}
-function pusu(){if(window.__yt78&&!window.__yt78.izin(5))return;for(const n of (S.nem238||[])){if(n.durum!=='aktif')continue;
+function pusu(){if(window.__yt78&&!window.__yt78.izin(15))return;for(const n of (S.nem238||[])){if(n.durum!=='aktif')continue;
  const a=S.aktif;if(a&&a.tur==='yol'&&!S.savas&&!S.kov218&&S.gun-n.gun>20&&R()<.07){n.gun=S.gun;try{savasBaslat({ad:`${n.ad} (kan davası)`,sayi:n.guc});if(S.savas){S.savas.nem238=n.id;(S.savas.kayit=S.savas.kayit||[]).push(`🩸 ${n.ad} yolunu kesti: "${n.sebep}! Bugün hesabı kapatacağız!"`);}}catch(e){}break;}}}
 try{const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{if(window.__ogr240&&window.__ogr240())return r;if(S.gun%7===1)haftalik();if(S.gun%30===4)aylik();pusu();}catch(e){}return r;};}catch(e){}
 window.__nem238g=function(){const L=[];try{(S.nem238||[]).filter(n=>n.durum==='aktif').forEach(n=>L.push({ik:'🩸',b:'Kan davası · güç '+n.guc,m:n.ad,ip:n.sebep}));}catch(e){}return L;};

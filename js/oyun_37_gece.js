@@ -44,8 +44,8 @@ var _a=adim;adim=function(){var a=null;try{a=yolda();
     if(!z.son&&geceVar(a,z.i)&&z.f>=AKSAM&&(a.geceI==null||a.geceI<z.i)){
       if(denizde37(a)){a.geceI=z.i;S.geceSon37=S.gun;}
       else if(!a.gece&&!ogretici()){sor(a);return;}
-      else{if(!a.gece)a.gece='kamp';geceBasla(a,z.i);ciz();if(a.uyku>0){if(!ogretici()&&window.__rs65&&window.__rs65.kampSohbet(a)){clearInterval(TICK);kaydet();render();}return;}}}
-    if(a.pusu&&z.f>=.76){if(window.__yt78&&!window.__yt78.izin(2))a.pusu=0;else{pusuKur(a);return;}}
+      else{if(!a.gece)a.gece='kamp';geceBasla(a,z.i);ciz();if(a.uyku>0){if(!ogretici()&&window.__rs65&&(!window.__yt78||window.__yt78.izin(12))&&window.__rs65.kampSohbet(a)){clearInterval(TICK);kaydet();render();}return;}}}
+    if(a.pusu&&z.f>=.76){if(window.__yt78&&!window.__yt78.izin(10))a.pusu=0;else{pusuKur(a);return;}}
     /* gece yürüyüşünün kazandırdığı gün: yol ilerler, takvim ilerlemez */
     if((a.kazanc||0)>=.99&&Math.floor(Math.min(1,a.p+.1/a.sure*(UI.hiz||1))*a.gun+1e-9)>a.gecen&&a.gecen<a.gun){a.gecen++;a.kazanc-=1;try{toast('🌙 Gece yürüyüşü sana bir gün kazandırdı');}catch(e){}}
   }}catch(e){if(window.console)console.error('gece37',e);}

@@ -221,7 +221,7 @@ if(DOMV()){try{const _sb=savasBaslat;savasBaslat=function(){const r=_sb.apply(th
  try{const _db=duelloBaslat;duelloBaslat=function(){const r=_db.apply(this,arguments);if(S.aktif&&S.aktif.tur==='yol'&&S.duello)S.aktif.dovus9=1;return r;};}catch(e){}}
 window.__sd218={noktayaGit,dur,enYakin,dovusSonu};
 /* ---------- kovalamaca ---------- */
-function kovKontrol(){if(window.__yt78&&!window.__yt78.izin(2))return;const a=S.aktif;if(!a||a.tur!=='yol'||a.durdu||S.savas||S.enc||S.kov218||S.esir207)return;const D=S.npc169;if(!D||!D.or)return;let P;try{P=yolXY(a);}catch(e){return;}
+function kovKontrol(){if(window.__yt78&&!window.__yt78.izin(5))return;const a=S.aktif;if(!a||a.tur!=='yol'||a.durdu||S.savas||S.enc||S.kov218||S.esir207)return;const D=S.npc169;if(!D||!D.or)return;let P;try{P=yolXY(a);}catch(e){return;}
  D.gor218=D.gor218||{};
  for(const p of D.or){let hasim=false;try{hasim=p.kul!=='oyuncu'&&diplo(p.kul).d==='savas';}catch(e){}if(!hasim)continue;
   const A=CITIES[p.from],B=CITIES[p.to];if(!A||!B)continue;const x=A.x+(B.x-A.x)*p.t,y=A.y+(B.y-A.y)*p.t;if(Math.hypot(x-P.x,y-P.y)>7)continue;
