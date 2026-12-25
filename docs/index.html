@@ -505,6 +505,10 @@ body .tilegrid .chip.exit .ti{width:auto;height:auto;background:none;border:0;bo
 </style>
 </head>
 <body>
+<!-- Parçalar inerken oyun_04'ün eski açılış menüsü çizilir; hepsi hazır olana kadar perdeyle örtülür (Ömer, 25 Aralık) -->
+<style id="perdeCss">#perde{position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;background:#0b1a38;color:#e6bd62;font:700 34px/1.1 'EB Garamond',Georgia,serif;letter-spacing:5px;text-align:center}#perde small{display:block;font-size:14px;letter-spacing:7px;margin-bottom:6px}html.yukl #app{visibility:hidden}</style>
+<div id="perde"><div><small>THE LAST</small>HEIR</div></div>
+<script>document.documentElement.classList.add('yukl');document.addEventListener('DOMContentLoaded',function(){document.documentElement.classList.remove('yukl');['perde','perdeCss'].forEach(function(i){var e=document.getElementById(i);if(e)e.remove();});});</script>
 <main id="app"></main>
 <div id="ov" hidden><div class="ovb"><div class="ovh"><b id="ovt"></b><button data-a="ovKapat" aria-label="Kapat">✕</button></div><div id="ovc"></div></div></div>
 <div id="toast" hidden></div>

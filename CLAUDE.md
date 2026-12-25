@@ -20,6 +20,8 @@ Yeni bir şey istenirse önce "bu yeni özellik, hata değil" diye uyar, sonra b
 - Oyun açılınca önce Hikâye / Online seçilir (`oyun_35_giris.js` `mod()`, `modSec`). Online ayrı sitedir (`omertt1143/Heir-oda-`, kaynağı `the-last-heir-online`); oradaki "Hikâye modu" düğmesi `#hikaye` ile döner ve seçim ekranını atlar.
 - İki oyun aynı adrestedir ama kayıtları karışmaz: çevrimiçi oyun bütün depo adlarına `tlo:` ön eki koyar.
 
+- Açılış perdesi `#perde` (`index.html`, `docs/` ve `www/` kopyalarıyla): parçalar inerken eski menü çizilir, perde onu örter ve hepsi yüklenince kalkar. Kaldırma.
+
 ## Komutlar
 
 ```bash
