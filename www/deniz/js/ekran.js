@@ -119,7 +119,8 @@ function basla(ozel) {
 }
 
 /* ---------- deniz haritası ---------- */
-let HS = null, hKart = null, bekle = false, hHiz = 1, hdg = 0, hzYaz = 0;
+/* harita 7 kat büyüyünce gemi ekranda uçmasın: 1 deniz günü 5 saniyedir (1x), yolların gün sayısı aynı */
+const YAVAS = .2; let HS = null, hKart = null, bekle = false, hHiz = 1, hdg = 0, hzYaz = 0;
 const HR = haritaKur({ g: g2, A: $('alan'), aktif: () => faz === 'harita' && !hKart, D: () => D, olay: haritaDok, kara: ANA && ANA.kara ? () => ANA.kara() : null });
 const filom = () => { const L = LM.filo(yerSay()); return { L, G: L.map(g => ({ tip: g.tip })), guc: Deniz.benGuc(L, g => LM.tam(g)) * (sec.yet.levent ? 1.12 : 1), hiz: Math.min(...L.map(g => LM.tam(g).hiz * (.8 + .2 * g.gov))) * (AV ? AV.hizC : 1), yel: L.some(g => !TIP[g.tip].kurek) ? 1 : 0, gorus: 19 + sec.yet.den / 60 }; };
 let FL = null;
@@ -132,7 +133,7 @@ function haritaDok(t, x) {
   sesAc(); bekle = false; if (t === 'filo') { D.pesine(x); HR.odak(); hYazi(x.C ? 'Savaşa doğru yöneldin.' : `${x.reis} peşindesin. Yetişemezsen küreğe asıl.`, 2.4); cal('boru', .4, 1.15); } else if (t === 'liman') { if (!D.limana(x)) hYazi('Oraya denizden yol yok.'); } else if (!D.yelken(x.x, x.y)) hYazi('Orası kara. Denize dokun.', 2); haritaDugme();
 }
 function haritaKare(dt) {
-  const b = D.ben; D.akis = !hKart && $('pen').hidden && (bekle || b.yol.length || b.pes) ? 1 : 0; if (D.akis) { let q = dt * hHiz; while (q > 0 && !hKart) { D.adim(Math.min(q, .04), FL); q -= .04; if (D.olay.length) haritaOlay(); } } if (faz !== 'harita') return; const av = D.L.some(f => f.hal === 'av' && f.av === -1); HR.ciz(dt, FL, av && D.akis); hdg += dt; if (hdg > .15) { hdg = 0; haritaDugme(); } if ((hzYaz += dt) > (ANA ? 15 : 5)) { hzYaz = 0; dSakla(); }
+  const b = D.ben; D.akis = !hKart && $('pen').hidden && (bekle || b.yol.length || b.pes) ? 1 : 0; if (D.akis) { let q = dt * hHiz * YAVAS; while (q > 0 && !hKart) { D.adim(Math.min(q, .04), FL); q -= .04; if (D.olay.length) haritaOlay(); } } if (faz !== 'harita') return; const av = D.L.some(f => f.hal === 'av' && f.av === -1); HR.ciz(dt, FL, av && D.akis); hdg += dt; if (hdg > .15) { hdg = 0; haritaDugme(); } if ((hzYaz += dt) > (ANA ? 15 : 5)) { hzYaz = 0; dSakla(); }
 }
 function haritaOlay() {
   const L = D.olay; D.olay = []; for (const o of L) { const gor = q => Math.hypot(q.x - D.ben.x, q.y - D.ben.y) < FL.gorus;
@@ -179,7 +180,7 @@ function haritaDugme() {
   const m = av || pf, bs = av ? `${av.reis} seni kovalıyor` : pf ? `${pf.reis} peşindesin` : '', bn = m ? `${TUR(m)} · ${gemiler(m)} · ${denk(D.guc(m) / FL.guc)}` : ''; const yol = b.yol.length || b.pes, kod = [bs, bn, yl, !!yol, b.asil, bekle, b.nefes > 8].join(); if (kod !== hAlt) { hAlt = kod; $('halt').innerHTML = `${m ? `<div class="hbil ${av ? 'teh' : ''}"><b>${bs}</b><span>${bn}</span></div>` : ''}${yl ? `<button class="ana" data-h="gir" data-k="${yl}">${SEHIR[yl].ad} limanına gir</button>` : ''}<div class="sira">${yol ? `<button data-h="asil" class="nef ${b.asil ? 'sec' : ''}" ${b.nefes > 8 || b.asil ? '' : 'disabled'}>Küreğe asıl</button><button data-h="dur">Dur</button>` : `<button data-h="bekle" class="${bekle ? 'sec' : ''}">${bekle ? 'Bekliyorsun, zaman akıyor' : 'Bekle, zaman aksın'}</button>`}</div>`; } const n = $('halt').querySelector('.nef'); if (n) n.style.setProperty('--d', Math.round(b.nefes) + '%');
 }
 $('halt').addEventListener('click', e => { const x = e.target.closest('button'); if (!x || x.disabled || hKart) return; sesAc(); const h = x.dataset.h; if (h === 'gir') limanaGir(x.dataset.k); else if (h === 'asil') D.ben.asil = D.ben.asil ? 0 : 1; else if (h === 'dur') { D.dur(); bekle = false; } else if (h === 'bekle') bekle = !bekle; haritaDugme(); });
-$('hodak').onclick = () => HR.odak(); $('hhiz').onclick = () => { hHiz = hHiz === 1 ? 2 : 1; $('hhiz').textContent = hHiz + 'x'; };
+$('hodak').onclick = () => HR.odak(); $('hhiz').onclick = () => { hHiz = hHiz === 1 ? 2 : hHiz === 2 ? 4 : 1; $('hhiz').textContent = hHiz + 'x'; };
 
 /* ---------- savaş düğmeleri: yalnız işe yarayan görünür ---------- */
 let gelGeri = 'liman', altKod = '', filoAcik = '';

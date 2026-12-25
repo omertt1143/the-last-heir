@@ -6,8 +6,8 @@ import { HX0, HY0, GX, GY, YERI, SU64 } from './harita_veri.js';
 const R = Math.random, sec = L => L[Math.floor(R() * L.length)], ara = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
 
 /* ---------- AYARLAR ---------- */
-export const AY = { hiz: .36, aiHiz: .88, kurek: 1.4, gorus: 19, aiGorus: 15, temas: 1.5, siginak: 4.5, sulari: 19, kapali: 40, bolge: 26 };
-export const KAC = { kor: 10, bey: { osm: 3, ven: 2, ita: 2, fra: 2, alm: 3 }, yuk: 8 };
+export const AY = { hiz: .36, aiHiz: .88, kurek: 1.4, gorus: 19, aiGorus: 6.5, /* büyük haritada daha yakın görür, deniz boş durmasın diye tüccar ve bey filosu çoktur: baskın sıklığı eskisi gibidir (sefer başına ~0,3) */ temas: 1.5, siginak: 4.5, sulari: 19, kapali: 40, bolge: 26 };
+export const KAC = { kor: 10, bey: { osm: 4, ven: 3, ita: 3, fra: 3, alm: 3 }, yuk: 14 };
 /* savaşta olan krallıklar: beyleri birbirini görünce saldırır, limanları birbirine kapalıdır */
 const SAVAS = [['osm', 'alm'], ['fra', 'alm']];
 /* ana oyundan gelen hâl: oyuncunun savaşta olduğu krallıklar ve kendi şehirleri */
@@ -46,7 +46,7 @@ const demir = a => ({ x: YERI[a][2], y: YERI[a][3] }), LIMAN = Object.keys(YERI)
 export class Deniz {
   constructor(k, sehir, ev) {
     let ok = false; this.olay = []; this.C = []; this.akis = 0;
-    try { if (k && MED[k.ev] && k.ben && denizMi(k.ben.x, k.ben.y) && Array.isArray(k.L)) { Object.assign(this, { ev: k.ev, gun: +k.gun || 0, cikis: +k.cikis || 0, no: k.no | 0, ruz: +k.ruz || 0, dus: Object.assign({}, k.dus), duyum: k.duyum || null, ben: this.yeniBen(k.ben.x, k.ben.y) }); this.L = k.L.filter(f => MED[f.kul] && denizMi(f.x, f.y) && Array.isArray(f.G) && f.G.length && f.G.every(g => TIP[g.tip])).map(f => this.sar(f)); ok = true; } } catch (e) { ok = false; }
+    /* kıyı çizgisi değişti: eski kayıttaki gemi karada kaldıysa en yakın denize alınır */ const cek = q => { const d = q && denizeCek(+q.x || 0, +q.y || 0); if (d) { q.x = d.x; q.y = d.y; } }; try { if (k && k.ben) { cek(k.ben); (k.L || []).forEach(cek); } if (k && MED[k.ev] && k.ben && denizMi(k.ben.x, k.ben.y) && Array.isArray(k.L)) { Object.assign(this, { ev: k.ev, gun: +k.gun || 0, cikis: +k.cikis || 0, no: k.no | 0, ruz: +k.ruz || 0, dus: Object.assign({}, k.dus), duyum: k.duyum || null, ben: this.yeniBen(k.ben.x, k.ben.y) }); this.L = k.L.filter(f => MED[f.kul] && denizMi(f.x, f.y) && Array.isArray(f.G) && f.G.length && f.G.every(g => TIP[g.tip])).map(f => this.sar(f)); ok = true; } } catch (e) { ok = false; }
     if (!ok) this.yerles(sehir, ev);
   }
   yeniBen(x, y) { return { x, y, h: 0, yol: [], pes: 0, sehir: null, nefes: 100, asil: 0, v: 0, dokunma: 3 }; }
