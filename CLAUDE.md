@@ -38,6 +38,8 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 
 Kayıt sınamaları: `kaynak/test/kayit_sil.py` (silinen karakter yedekten dönmez), `kaynak/test/kayit_yuva.py` (yeni hayatta eski oyun 1–5 arası bir yuvaya yedeklenir).
 Yuvalar 1–5'tir, 0 yoktur. Mal adını küçültürken `toLocaleLowerCase('tr')` kullan. Hikâyede `['… (60 akçe)','düğüm','60']` yalnız paran yetiyor mu diye bakar; parayı düğümün `{para:-60}` etkisi keser.
+25 Aralık kod okumasının sınaması: `kaynak/test/hata25.py` (`TEMİZ` bitmeli). Dönem paketi `NAM` ve `CITY_EK`'i baştan yazar; bunlara getter kuran kod `DONEM.turet`'e de eklenir. Aynı gün aynı pazarda alınan mal kârla satılamaz (`S.al55`, `oyun_55`).
+Node'da WebGL olmadığı için sim196 `cerr` içinde yalnız `gl29` satırları çıkabilir; başka satır hatadır.
 
 ## Mimari
 
