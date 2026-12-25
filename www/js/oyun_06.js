@@ -627,7 +627,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Enter'&&S&&S.ekran==='kimlik
  const stepBar=(n)=>`<div class="steps">${[0,1,2,3,4,5].map(i=>`<span class="${i<=n+1?'on':''}"></span>`).join('')}</div>`;
  function uKart(u,a){const yy=a!=null?yasU(u,a):yasUX(u);if(yy<0)return '';return `<div class="uk"><div class="up">${por(u,a)}</div><b>${esc(u.ad)}</b><span class="note">${rolAd[u.rol].replace('Baban','Baba').replace('Annen','Anne').replace('Kardeşin','Kardeş').replace('Dedenin',u.cins==='k'?'Nine':'Dede')} · ${yy}</span><small>${esc(isU(u,yy))}</small></div>`;}
  window.ekranKoken=function(){const sec=S.koken,K=kokenOf(sec);
-  const YOLU={esnaf:'⚖ Kervan yolu · ticaret, atölye',tuccar:'⚖ Kervan yolu · ticaret, kervan',asker:'⚔ Kılıç yolu · arena, asker, haydut',alim:'🏛 Saray yolu · lord, divan',dusmus:'🏛 Saray yolu · lord, tımar',oksuz:'🕯 Sokak yolu · arka sokak, çete'};
+  const YOLU={esnaf:'⚖ Kervan yolu · ticaret, atölye',tuccar:'⚖ Kervan yolu · ticaret, kervan',asker:'⚔ Kılıç yolu · arena, asker, haydut',dusmus:'🏛 Saray yolu · lord, tımar',oksuz:'🕯 Sokak yolu · arka sokak, çete'};
   const lst=KOKEN.filter(x=>YOLU[x.k]).map(x=>{const on=sec===x.k;return `<button class="chip kd200 ${on?'on':''}" data-a="koken" data-k="${x.k}">${x.ik} ${x.ad}<em>${YOLU[x.k]}</em><small>${x.tanim}</small></button>`;}).join('');
   let det='';
   if(K){if(!S.soy||S.soy.koken!==K.k||S.soy.civ170!==((S.civ&&S.civ.k)||'osm')+'|'+(S.dogum||''))soyKur();const U=S.soy.uyeler,para=K.oksuz?340:220+K.para;

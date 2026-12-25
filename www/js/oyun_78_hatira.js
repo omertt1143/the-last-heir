@@ -14,7 +14,7 @@ if(DOM)setInterval(function(){try{var n=Date.now(),d=Math.min(1000,n-(son||n));s
 var izin=function(dk){if(!DOM||!S||window.__yt78.kapali)return true;/* kapali: yalnız sınamalar için */var y=YT();return y.t-y.so>=dk*6e4;};
 /* yolda karşılaşma: zorunlu olan (görev, intikam, süren hikâye) beklemez; gerisi 15 dakikada bir gelir ve süresi dolunca yol boyunca aranır */
 var DK=15,dene=0;
-function zorunlu(a){try{if(typeof intikamYolda==='function'&&intikamYolda())return true;if((S.gorevler||[]).some(function(g){return g.tur==='haydut'&&g.yol.includes(a.from)&&g.yol.includes(a.to);}))return true;}catch(e){}
+function zorunlu(a){try{if(window.__uf84&&window.__uf84.yolda(a))return true;if(typeof intikamYolda==='function'&&intikamYolda())return true;if((S.gorevler||[]).some(function(g){return g.tur==='haydut'&&g.yol.includes(a.from)&&g.yol.includes(a.to);}))return true;}catch(e){}
   try{var N=window.__zn67;return !a.deniz&&izin(8)&&Object.keys(N.ZN).some(function(k){return N.uygun(k,true);});}catch(e){return false;}}
 function yol(a){if(!DOM)return !a.encBakildi&&a.p>=a.encAt;if(!a.encBakildi&&a.p>=a.encAt){a.encBakildi=true;if(zorunlu(a))return true;}
   if(a.p<.12||a.p>.92||!izin(DK)||Date.now()-dene<4000)return false;dene=Date.now();return true;}

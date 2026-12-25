@@ -395,6 +395,7 @@ const YOL={
      {m:'Bir lordun hizmetine gir',ip:'Saray › Lordun salonu › Hizmet ve asker',ok:B=>!!S.hizmet,go:git({panel:'lord'}),o:{para:120,itibar:20}}]},
  kervan:{ik:'⚖',ad:'Kervan yolu',giris:'Evde terazi, defter ve yabancı diller vardı. Sen akçenin dilini bilirsin: ucuz al, pahalı sat. Önce bir mal al, başka şehirde kârla sat; sonra atölyeler, kervanlar.',
   A:[{m:'Pazardan bir mal al',ip:'Ticaret › Pazar › bir mala dokun › Al',ok:B=>stokTop()>B.stok,go:git({panel:'pazar'}),o:{para:20,itibar:5}},
+     {m:'Yol için 3 asker tut',ip:'Yollar haydut dolu. Dış mahalle › Arena › Asker al',st:()=>[iler('Asker',ordu(),3)],ok:B=>ordu()>=3,go:git({panel:'arena'}),o:{para:0,itibar:5}},
      {m:'Malı başka bir şehirde sat',ip:'Haritadan başka şehre git, Ticaret › Pazar › Sat',ok:B=>say('sat')>B.sat&&S.sehir!==B.sehir,go:git({dunya:1}),o:{para:40,itibar:10}},
      {m:'500 akçe biriktir',ip:'Ucuz aldığını pahalı sat',st:()=>[iler('Akçe',S.para,500)],ok:B=>(S.para||0)>=500,go:git({panel:'pazar'}),o:{para:0,itibar:12}},
      {m:'Bir atölye aç',ip:'Ticaret › Atölye',ok:B=>(S.atolyeler||[]).length>B.atolye,go:git({panel:'atolye'}),o:{para:80,itibar:15}},
@@ -728,7 +729,7 @@ const durumHTML=(D,bas)=>D&&D.length?`<div class="gv203d">${bas?`<span class="gv
 function gorevHTML(){const H=gorevler(),L=H.filter(g=>!g.ipucu),P=H.filter(g=>g.ipucu);
  const k=g=>`<div class="gv203${g.ipucu?' ip':''}"><span class="gv203i">${g.ik}</span><div>${g.ipucu?'':`<small>${esc(g.b)}</small>`}<b>${esc(g.m)}</b>${g.ip?`<em>${esc(g.ip)}</em>`:''}${durumHTML(g.st)}${durumHTML(g.ya,'ya da')}</div>${g.btn||''}</div>`;
  return `<div class="sd203p"><h3>📋 Görevler</h3>${L.length||P.length?`<div class="gv203l">${L.map(k).join('')}${P.length?`<h4 class="gv203h">İpuçları</h4>${P.map(k).join('')}`:''}</div>`:'<p class="sd203n">Şu an bekleyen bir görev yok. Şehirde iş ara ya da yola çık.</p>'}<button class="go sd203x" data-sd203="kapat">Kapat</button></div>`;}
-bagla('hedefSeritHTML',f=>function(){let h=f.apply(this,arguments);try{const n=gorevler().length;if(!h&&!n)return h;
+bagla('hedefSeritHTML',f=>function(){let h=f.apply(this,arguments);try{const n=gorevler().filter(g=>!g.ufuk).length;if(!h&&!n)return h;
  if(!h){h=`<div class="hedefserit">📋 <b>Görevler</b></div>`;}
  h=h.replace(/<div class="hedefserit([^"]*)"[^>]*>/,`<div class="hedefserit$1" data-sd203="gorev">`).replace(/<\/div>$/,`${n>1?`<i class="gv203n">${n}</i>`:''}</div>`);}catch(e){}return h;});
 
