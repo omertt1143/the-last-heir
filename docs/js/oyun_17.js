@@ -339,7 +339,7 @@ if(typeof gunIsle==='function'){const _g=gunIsle;gunIsle=function(){const r=_g.a
 let kacmaUyari=0;
 if(typeof adim==='function'){const _a=adim;adim=function(){try{const a=S&&S.aktif;if(a&&a.tur==='yol'&&!a.durdu&&!a.deniz&&!S.enc&&typeof yolXY==='function'){const P=yolXY(a);a.cg=a.cg||{};
   const ord=(typeof orduSay==='function'?orduSay():0);
-  const C=(S.ceteler||[]).find(C=>!C.olu&&!a.cg[C.id]&&a.yer!==C.id&&Math.hypot(C.x-P.x,C.y-P.y)<3.2*(window.__bcM?window.__bcM('cete'):1));
+  const C=(S.ceteler||[]).find(C=>!C.olu&&!a.cg[C.id]&&a.yer!==C.id&&Math.hypot(C.x-P.x,C.y-P.y)<2.1*(window.__bcM?window.__bcM('cete'):1));
   if(C&&window.__yt78&&!C.gorev&&!window.__yt78.izin(1.5))a.cg[C.id]=1;
   else if(C){a.cg[C.id]=1;
    if(ord>=10&&C.sayi<ord*0.45){if(Date.now()-kacmaUyari>4000){kacmaUyari=Date.now();try{toast(`🏴 ${C.ad} çetesi ordunu görünce dağlara kaçtı.`);}catch(e){}}}

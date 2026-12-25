@@ -50,7 +50,7 @@ const ASAMALAR=[
 /* Dünya haritası (aynen korunuyor) */
 const CITIES={
  istanbul:{ad:"İstanbul",lon:28.97,lat:41.01},edirne:{ad:"Edirne",lon:26.56,lat:41.68},selanik:{ad:"Selanik",lon:22.94,lat:40.64},
- belgrad:{ad:"Belgrad",lon:20.46,lat:44.79},bursa:{ad:"Bursa",lon:29.06,lat:40.19},izmir:{ad:"İzmir",lon:27.14,lat:38.42},
+ belgrad:{ad:"Belgrad",lon:20.46,lat:44.79},bursa:{ad:"Bursa",lon:29.35,lat:39.55/* gerçeği 29.06/40.19: İstanbul'a yapışıyordu, Ömer ayırttı */},izmir:{ad:"İzmir",lon:27.14,lat:38.42},
  ankara:{ad:"Ankara",lon:32.85,lat:39.93},konya:{ad:"Konya",lon:32.49,lat:37.87},halep:{ad:"Halep",lon:37.16,lat:36.2}
 };
 Object.assign(CITIES,{

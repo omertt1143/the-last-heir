@@ -544,7 +544,9 @@ function ceteGun(){if(!S||S.ekran!=='oyun')return;S.ceteler=S.ceteler||[];const 
  S.ceteler.forEach(C=>{if(hedefte(C.id))return;if(Math.random()<0.25){const a=Math.random()*6.283,nx=clamp(C.x+Math.cos(a)*1.2,8,312),ny=clamp(C.y+Math.sin(a)*1.2,22,184);if(!(typeof denizde==='function'&&denizde(nx,ny))){C.x=+nx.toFixed(2);C.y=+ny.toFixed(2);}}if(Math.random()<0.03&&C.sayi<60)C.sayi+=1+Math.floor(Math.random()*3);});
  S.ceteOl=(S.ceteOl||[]).filter(g=>S.gun-g<20);/* dağıtılan çetenin yerine 20 gün yenisi gelmez, 8 gün de yakına küçük çete doğmaz */
  const yeniOl=S.ceteOl.some(g=>S.gun-g<8);
- while(S.ceteler.filter(C=>!C.olu).length<65-Math.min(40,S.ceteOl.length)){const kucukYakin=!yeniOl&&S.ceteler.filter(C=>!C.olu&&C.sayi<=12&&Math.hypot(C.x-CITIES[S.sehir].x,C.y-CITIES[S.sehir].y)<16).length<2;const C=ceteYeni(kucukYakin?S.sehir:null,kucukYakin);if(!C)break;S.ceteler.push(C);}
+ while(S.ceteler.filter(C=>!C.olu).length<110-Math.min(60,S.ceteOl.length)){const kucukYakin=!yeniOl&&S.ceteler.filter(C=>!C.olu&&C.sayi<=12&&Math.hypot(C.x-CITIES[S.sehir].x,C.y-CITIES[S.sehir].y)<16).length<2;const C=ceteYeni(kucukYakin?S.sehir:null,kucukYakin);if(!C)break;S.ceteler.push(C);}
+ /* büyük haritada boş durmasın: oyuncunun çevresinde en az dört çete dolaşır (yeni dağıttıysa bir süre boş) */
+ if(!yeniOl)for(let i=0;i<4&&S.ceteler.filter(C=>!C.olu&&Math.hypot(C.x-CITIES[S.sehir].x,C.y-CITIES[S.sehir].y)<13).length<4;i++){const C=ceteYeni(S.sehir,i%2===0);if(C)S.ceteler.push(C);}
  ceteSenkron();}
 function ceteSil(id){(S.ceteler||[]).forEach(C=>{if(C.id===id){if(!C.olu)(S.ceteOl=S.ceteOl||[]).push(S.gun);C.olu=true;}});if(S.hedefYer===id)S.hedefYer=null;ceteSenkron();}
 function ceteGoster(C){const kesif=S.beceri.izsurme>=100||S.yoldas.some(y=>y.uzm==='izsurme');return kesif?String(C.sayi):'~'+Math.max(5,Math.round(C.sayi/5)*5);}

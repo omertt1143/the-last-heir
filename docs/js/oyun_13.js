@@ -773,19 +773,19 @@ OZEL.forEach(Y=>{let best=null;
 function aktifler(){return Object.values(YER).filter(Y=>Y.tur!=='koy').map(Y=>({x:Y.x,y:Y.y}));}
 ceteYeni=function(yakin,kucuk){const Ls=Object.keys(CITIES);let _AK=null,_KY=null;/* 161: listeler bir kez hesaplanır */
  for(let deneme=0;deneme<60;deneme++){let x,y;
-  if(yakin&&CITIES[yakin]&&deneme<30){const A=CITIES[yakin],a=Math.random()*6.283,d=13+Math.random()*9;x=A.x+Math.cos(a)*d;y=A.y+Math.sin(a)*d*0.85;}
+  if(yakin&&CITIES[yakin]&&deneme<30){const A=CITIES[yakin],a=Math.random()*6.283,d=6.5+Math.random()*7;x=A.x+Math.cos(a)*d;y=A.y+Math.sin(a)*d*0.85;}
   else{x=10+Math.random()*300;y=24+Math.random()*158;}
   x=clamp(x,8,312);y=clamp(y,22,184);if(!LAND(x,y))continue;
-  const [c,dc]=nearest(x,y);if(dc<10.5)continue;
+  const [c,dc]=nearest(x,y);if(dc<6)continue;/* harita 7 kat büyük: eski 10,5 ekranın dışında kalıyordu */
   if(!_KY)_KY=Object.values(YER).filter(Y=>Y.tur==='koy');if(_KY.some(Y=>Math.hypot(Y.x-x,Y.y-y)<4))continue;
-  if(!_AK)_AK=aktifler();if(_AK.some(o=>Math.hypot(o.x-x,o.y-y)<8))continue;
+  if(!_AK)_AK=aktifler();if(_AK.some(o=>Math.hypot(o.x-x,o.y-y)<(yakin?3.5:8)))continue;
   const id='cete_'+(S.ceteSay=(S.ceteSay||0)+1);
   return {id,c,x:+x.toFixed(2),y:+y.toFixed(2),sayi:kucuk?5+Math.floor(Math.random()*6):ceteBoy(),ad:rnd(haydutAdlar()),dog:S.gun,omur:35+Math.floor(Math.random()*30)};}
  return null;};
 /* çete etiketleri yalnız yakınlaşınca görünsün */
 const _ys=yerlerSVG;yerlerSVG=function(lv){let h=_ys.apply(this,arguments);if(lv<3)h=h.replace(/<text[^>]*haylbl[^>]*>.*?<\/text>/g,'');return h;};
 /* çeteler hareket ederken şehre yaklaşmasın */
-const _cg=ceteGun;ceteGun=function(){const r=_cg.apply(this,arguments);try{(S.ceteler||[]).forEach(C=>{const [c,d]=nearest(C.x,C.y);if(d<9&&!(S.aktif&&S.aktif.yer===C.id)&&S.hedefYer!==C.id){const A=CITIES[c],a=Math.atan2(C.y-A.y,C.x-A.x),nx=clamp(A.x+Math.cos(a)*11,8,312),ny=clamp(A.y+Math.sin(a)*11,22,184);if(LAND(nx,ny)){C.x=+nx.toFixed(2);C.y=+ny.toFixed(2);}}});ceteSenkron();}catch(e){console.error('h154c',e);}return r;};
+const _cg=ceteGun;ceteGun=function(){const r=_cg.apply(this,arguments);try{(S.ceteler||[]).forEach(C=>{const [c,d]=nearest(C.x,C.y);if(d<5.5&&!(S.aktif&&S.aktif.yer===C.id)&&S.hedefYer!==C.id){const A=CITIES[c],a=Math.atan2(C.y-A.y,C.x-A.x),nx=clamp(A.x+Math.cos(a)*7,8,312),ny=clamp(A.y+Math.sin(a)*7,22,184);if(LAND(nx,ny)){C.x=+nx.toFixed(2);C.y=+ny.toFixed(2);}}});ceteSenkron();}catch(e){console.error('h154c',e);}return r;};
 window.__h154m={KOY,yerler};
 })();
 

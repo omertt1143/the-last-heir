@@ -48,10 +48,10 @@ body.harTam .harsheet .chip.exit{height:auto!important;line-height:1.2!important
 body.sd218kVar .harsheet,body.sd218kVar #sd218h{display:none!important}`;
 document.head.appendChild(st);
 try{const _r2=render;render=function(){const x=_r2.apply(this,arguments);try{document.body.classList.toggle('sd218kVar',!!document.getElementById('sd218k'));}catch(e){}return x;};}catch(e){}
-const uzak=(x,y)=>{for(const k in CITIES){const C=CITIES[k];if(Math.hypot(C.x-x,C.y-y)<9.5)return false;}return true;};
+const uzak=(x,y)=>{for(const k in CITIES){const C=CITIES[k];if(Math.hypot(C.x-x,C.y-y)<5.8)return false;}return true;};
 try{const _cg=ceteGun;ceteGun=function(){const r=_cg.apply(this,arguments);try{const hedefte=id=>(S.aktif&&S.aktif.yer===id)||S.hedefYer===id||(S.yerOlay&&S.yerOlay.id===id);
   (S.ceteler||[]).forEach(C=>{if(C.olu||hedefte(C.id))return;const A=CITIES[C.c];if(!A)return;
-   if(C.wx==null||Math.hypot(C.wx-C.x,C.wy-C.y)<1){for(let k=0;k<8;k++){const a=Math.random()*6.283,d=11+Math.random()*7,x=cl(A.x+Math.cos(a)*d,8,312),y=cl(A.y+Math.sin(a)*d*.85,22,184);if(!(typeof denizde==='function'&&denizde(x,y))&&uzak(x,y)){C.wx=+x.toFixed(2);C.wy=+y.toFixed(2);break;}}}
+   if(C.wx==null||Math.hypot(C.wx-C.x,C.wy-C.y)<1){for(let k=0;k<8;k++){const a=Math.random()*6.283,d=6.5+Math.random()*8,x=cl(A.x+Math.cos(a)*d,8,312),y=cl(A.y+Math.sin(a)*d*.85,22,184);if(!(typeof denizde==='function'&&denizde(x,y))&&uzak(x,y)){C.wx=+x.toFixed(2);C.wy=+y.toFixed(2);break;}}}
    if(C.wx==null)return;const dx=C.wx-C.x,dy=C.wy-C.y,d=Math.hypot(dx,dy),adim=Math.min(d,1.2+Math.random()*1.3);if(d<.01)return;
    const nx=+(C.x+dx/d*adim).toFixed(2),ny=+(C.y+dy/d*adim).toFixed(2);if((typeof denizde==='function'&&denizde(nx,ny))||!uzak(nx,ny)){C.wx=null;return;}C.x=nx;C.y=ny;});
   ceteSenkron();}catch(e){}return r;};}catch(e){}

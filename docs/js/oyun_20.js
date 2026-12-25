@@ -155,9 +155,9 @@ function reisAd(Y,o){const b=String(Y.ad||'').split(' kampı')[0];const r=b.repl
 function bilgi(Y){const I=IN();let o=I[Y.id];if(!o)o=I[Y.id]={sayi:Y.sayi,temiz:null,nesil:0,yen:0};
  if(o.temiz!=null&&(S.gun||0)-o.temiz>=BOS){o.temiz=null;o.nesil++;o.sayi=Math.round(Y.sayi*0.8);const p=yeniYer(Y);if(p){o.x=p[0];o.y=p[1];}}yerlestir(Y,o);return o;}
 /* yeni kamp eskisinin yerine değil, aynı şehrin çevresinde başka bir yere kurulur (yeri in195 kaydındadır) */
-function yeniYer(Y){const A=CITIES[Y.c];for(let i=0;i<60;i++){const a=((hsh(Y.id+'|'+(S.gun||0)+'|'+i)%628)/100),d=11+(hsh('u'+Y.id+i+(S.gun||0))%90)/10,x=cl(A.x+Math.cos(a)*d,8,312),y=cl(A.y+Math.sin(a)*d*.85,22,184);
-  if(typeof denizde==='function'&&denizde(x,y))continue;if(Math.hypot(x-Y.x,y-Y.y)<6)continue;if(Object.values(CITIES).some(C=>Math.hypot(C.x-x,C.y-y)<9.5))continue;if(Object.values(YER).some(Q=>Q!==Y&&Q.tur!=='cete'&&Q.tur!=='koy'&&Math.hypot(Q.x-x,Q.y-y)<7))continue;return [+x.toFixed(2),+y.toFixed(2)];}return null;}
-function yerlestir(Y,o){if(!Y.ilk)Y.ilk={x:Y.x,y:Y.y,ad:Y.ad};Y.x=o.x!=null?o.x:Y.ilk.x;Y.y=o.y!=null?o.y:Y.ilk.y;Y.ad=o.nesil?ekle(reisAd(Y,o),'in')+' kampı':Y.ilk.ad;}
+function yeniYer(Y,ilk){const A=CITIES[Y.c],gn=ilk?0:(S.gun||0);for(let i=0;i<90;i++){const a=((hsh(Y.id+'|'+gn+'|'+i)%628)/100),d=7+(hsh('u'+Y.id+i+gn)%60)/10,x=cl(A.x+Math.cos(a)*d,8,312),y=cl(A.y+Math.sin(a)*d*.85,22,184);
+  if(typeof denizde==='function'&&denizde(x,y))continue;if(!ilk&&Math.hypot(x-Y.x,y-Y.y)<4)continue;if(Object.values(CITIES).some(C=>Math.hypot(C.x-x,C.y-y)<6.3))continue;if(Object.values(YER).some(Q=>Q!==Y&&Q.tur!=='cete'&&Q.tur!=='koy'&&Math.hypot(Q.x-x,Q.y-y)<4))continue;return [+x.toFixed(2),+y.toFixed(2)];}return null;}
+function yerlestir(Y,o){if(!Y.ilk){/* harita büyüyünce inler şehirlerden çok uzakta kalıyordu: ilk yeri de şehrin yakını */const p=yeniYer(Y,1);Y.ilk={x:p?p[0]:Y.x,y:p?p[1]:Y.y,ad:Y.ad};}Y.x=o.x!=null?o.x:Y.ilk.x;Y.y=o.y!=null?o.y:Y.ilk.y;Y.ad=o.nesil?ekle(reisAd(Y,o),'in')+' kampı':Y.ilk.ad;}
 const aktifMi=Y=>bilgi(Y).temiz==null;
 const inler=()=>Object.values(YER).filter(Y=>Y.tur==='kamp');
 function sh(){return window.__sh192;}
