@@ -65,7 +65,7 @@ try{var _es=esirHTML;esirHTML=function(){var h=_es.apply(this,arguments);try{var
   P.tx=kac(ad)+' yenildi. '+E.esir+' kişi silahını bıraktı, kararını bekliyor.';P.son='';
   return kur(P,{fon:kis()?ara('kar'):'kart/mekan/sonuc_zafer.jpg',yer:90,ad:E.esir+' esir',alt:'Kaderleri senin elinde',k:k},'⛓ Esirler');}catch(x){return h;}};}catch(e){}
 /* kararın resmi: sonuç penceresinin üstünde */
-var KR={serbest:'af',idam:'oldur',fidye:'esir',isci:'esir',zindan:'esir'},karar=null;
+var KR={serbest:'af',idam:'oldur',fidye:'esir',yanina:'esir',isci:'esir',zindan:'esir'},karar=null;
 document.addEventListener('click',function(ev){try{var b=ev.target.closest&&ev.target.closest('[data-a="esir"]');if(!b)return;karar=KR[b.dataset.k]||null;setTimeout(function(){kararResmi(0);},0);}catch(e){}},true);
 function kararResmi(n){if(!karar)return;var o=document.querySelector('#sonkart .k')||document.querySelector('#app .ksfs .sfic');
   if(o){if(!o.querySelector('.ys-kr')){var i=document.createElement('img');i.className='ys-kr';i.alt='';i.src='kart/duel/karar_'+karar+'.jpg';o.insertBefore(i,o.firstChild);var q=o.querySelector('.ik');if(q)q.remove();}karar=null;return;}
