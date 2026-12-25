@@ -44,7 +44,7 @@ function hizmetHTML(gir){const c=S.sehir,E=CITY_EK[c],t=nam(),il=S.lordIliski[c]
  else if(H){const sonra=H.tur==='parali'?'timar':H.tur==='timar'?'zeamet':null;
   h+=`<p class="note">Durumun: <b>${HIZMET[H.tur].ad}</b>${H.koy?' · '+H.koy+' köyü':''} · ${S.gun-H.bas} gündür hizmettesin.</p><p class="note">${HIZMET[H.tur].not}</p></div><div class="chips">`;
   if(sonra){const N=HIZMET[sonra],ok=t>=N.nam&&il>=N.iliski;h+=`<button class="chip" data-a="hizmet" data-k="${sonra}" ${ok&&gir&&!mesgul?'':'disabled'}>⚜ ${sonra==='timar'?'Sadakat yemini et, tımar iste':'Zeamet iste'}<small>${N.not} Gerekli: nam ${NAM[N.nam].ad} (sende ${NAM[t].ad}), ilişki ${N.iliski} (sende ${il}).</small></button>`;}
-  h+=`<button class="chip exit" data-a="hizmetBirak" ${mesgul?'disabled':''}>Hizmetten ayrıl<small>${H.tur==='parali'?'Sözleşme biter, ilişki 5 düşer.':'Yeminini bozarsın: tımar gider, ilişki 25 ve itibar 5 düşer.'}</small></button></div>`;}
+  h+=`<button class="chip exit" data-a="hizmetBirak" ${mesgul?'disabled':''}>Hizmetten ayrıl<small>${H.tur==='parali'?'Sözleşme biter, ilişki 5 düşer.':'Yeminini bozarsın: tımar gider, ilişki 25 düşer.'}</small></button></div>`;}
  else{const P=HIZMET.parali,T=HIZMET.timar;const pOk=t>=P.nam&&gir,tOk=t>=T.nam&&il>=T.iliski&&gir;
   h+=`<p class="note">Hizmet dereceleri: Kimsesiz → bahşişle görüşme · ${NAM[1].ad} → paralı asker · ${NAM[2].ad} + ilişki 30 → tımarlı sipahi · ${NAM[3].ad} + ilişki 60 → zeamet.</p></div><div class="chips">
   <button class="chip" data-a="hizmet" data-k="parali" ${pOk&&S.para>=PARALI_HARC&&!mesgul?'':'disabled'}>⚔ Paralı asker olarak sancağına katıl · ${PARALI_HARC} akçe harç<small>${P.not}${t<P.nam?' Gerekli nam: '+NAM[1].ad+'.':''}</small></button>
@@ -56,7 +56,7 @@ function hizmetAl(k){const c=S.sehir,E=CITY_EK[c],N=HIZMET[k];if(nam()<N.nam||(S
  gunlukYaz(`${ekle(E.lord,'ye')} sadakat yemini ettin: ${N.ad}, ${koy} köyü.`);
  return k==='timar'?`Divanda diz çöküp sadakat yemini ettin. ${E.unvan} ${E.lord} sana ${koy} köyünün tımarını bağışladı. Artık bir sipahisin: haftada ${N.gelir} akçe gelir, ordu sınırın +${N.capEk}.`:`${E.lord} sadakatini ödüllendirdi: tımarın zeamete çevrildi. Haftada ${N.gelir} akçe gelir, ordu sınırın +${N.capEk}.`;}
 function hizmetBirak(){const H=S.hizmet;if(!H)return null;const E=CITY_EK[H.lord];if(H.tur==='parali'){S.lordIliski[H.lord]=clamp((S.lordIliski[H.lord]||0)-5,0,100);}else{S.lordIliski[H.lord]=clamp((S.lordIliski[H.lord]||0)-25,0,100);itibarEkle(5*(-5));}
- S.hizmet=null;gunlukYaz(`${ekle(E.lord,'in')} hizmetinden ayrıldın.`);return `${ekle(E.lord,'in')} hizmetinden ayrıldın.`;}
+ S.hizmet=null;if(S.vs227)S.vs227.emir=null;gunlukYaz(`${ekle(E.lord,'in')} hizmetinden ayrıldın.`);return `${ekle(E.lord,'in')} hizmetinden ayrıldın.`;}
 function askerUcret(){return birimUcret('azap')*5;}
 function askerUcretEski(){const vas=S.hizmet&&S.hizmet.tur!=='parali'&&S.hizmet.lord===S.sehir;return Math.round(5*ASKER_PESIN*(S.askerCarpan||1)*(1-(S.lordIliski[S.sehir]||0)/250)*(vas?0.7:1));}
 function hediyeHTML(){const c=S.sehir,l=Object.keys(MALLAR).filter(g=>MALLAR[g].kat==='hediye'&&(S.stok[g]||0)>0);

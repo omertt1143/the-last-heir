@@ -331,7 +331,9 @@ const bb=c=>(CITY_EK[c]&&CITY_EK[c].b)||1;
 const vasIds=()=>Object.keys(F().vas).filter(c=>F().vas[c]);
 /* hanedan gücü: ordu sınırına katkı */
 const bonus=()=>{try{if(!S||!S.sf143)return 0;return vasIds().reduce((a,c)=>a+25*bb(c),0);}catch(e){return 0;}};
-try{NAM.forEach(n=>{if(n.__b143)return;const o=n.cap;Object.defineProperty(n,'cap',{get(){return o+bonus();},configurable:true,enumerable:true});n.__b143=1;});}catch(e){}
+/* dönem paketi NAM'ı baştan yazınca yeniden kurulur */
+const kurCap=()=>NAM.forEach(n=>{const q=Object.getOwnPropertyDescriptor(n,'cap');if(q&&q.get)return;const o=n.cap;Object.defineProperty(n,'cap',{get(){return o+bonus();},configurable:true,enumerable:true});});
+try{kurCap();window.DONEM.turet.push(kurCap);}catch(e){}
 const guc=()=>{let g=0;vasIds().forEach(c=>g+=bb(c)*10);try{g+=mulkler().length*5;}catch(e){}return g;};
 /* ---------- ikna ---------- */
 const KIZ=()=>(S.cocuklar||[]).filter(c=>c.cins==='k'&&Math.floor((S.gun-c.dogum)/365)>=18);

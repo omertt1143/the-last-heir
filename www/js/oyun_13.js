@@ -222,8 +222,9 @@ Object.keys(HUK).forEach(c=>HUK[c].forEach(R=>{if(SEEDMAP[R.id])R.p=Object.assig
 const HC={};Object.keys(HUK).forEach(c=>HC[c]=1);
 function rulerOf(c){const L=HUK[c];if(!L)return null;const y=Y();for(let i=0;i<L.length;i++)if(y>=L[i].b&&y<L[i].s)return L[i];return null;}
 /* CITY_EK: lord ve unvan artık yıla göre gerçek hükümdarı döndürür */
-Object.keys(HUK).forEach(c=>{const E=CITY_EK[c];if(!E)return;
- ['lord','unvan'].forEach(f=>{let base=E[f];Object.defineProperty(E,f,{get(){try{const R=rulerOf(c);if(R)return f==='lord'?R.ad:R.unvan;}catch(e){}return base;},set(v){base=v;},configurable:true,enumerable:true});});});
+const kurLord=()=>Object.keys(HUK).forEach(c=>{const E=CITY_EK[c];if(!E)return;
+ ['lord','unvan'].forEach(f=>{const q=Object.getOwnPropertyDescriptor(E,f);if(q&&q.get)return;let base=E[f];Object.defineProperty(E,f,{get(){try{const R=rulerOf(c);if(R)return f==='lord'?R.ad:R.unvan;}catch(e){}return base;},set(v){base=v;},configurable:true,enumerable:true});});});
+kurLord();try{window.DONEM.turet.push(kurLord);}catch(e){}/* dönem paketi CITY_EK'i baştan yazar */
 /* portre: şehir lordunun yüzü hükümdarın yüzü olur */
 const _pt=portre;portre=function(o){try{if(o&&typeof o.seed==='string'&&/lord$/.test(o.seed)){const c=o.seed.slice(0,-4);const R=HC[c]&&rulerOf(c);if(R)o=Object.assign({},o,R.p);}}catch(e){}return _pt.call(this,o);};
 

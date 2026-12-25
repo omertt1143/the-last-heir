@@ -801,7 +801,7 @@ const TT=[
 const TUR=['Çeyrek final','Yarı final','FİNAL'];
 const ST=()=>{const y=Y();y.trn113=y.trn113||null;return y.trn113;};
 function turHTML(){const y=Y(),c=S.sehir,mes=!!S.aktif,bugun=false;
- return `<div class="sec"><h4>🥊 Yasak dövüş turnuvası</h4><p class="note">Kapalı ahırda her gün bir turnuva: <b>3 tur</b>, her turda başka bir dövüşçü. Turlar arasında yalnız biraz nefes alırsın; hepsini kazanırsan büyük ödül senin, her tur kazanınca da küçük bahis payı alırsın. Günde bir turnuva.${y.bilgi.kirli?' (Kirli dövüş bilgin var: bir vuruş az gerekir.)':''}</p>
+ return `<div class="sec"><h4>🥊 Yasak dövüş turnuvası</h4><p class="note">Kapalı ahırda turnuva: <b>3 tur</b>, her turda başka bir dövüşçü. Turlar arasında yalnız biraz nefes alırsın; hepsini kazanırsan büyük ödül senin, her tur kazanınca da küçük bahis payı alırsın.${y.bilgi.kirli?' (Kirli dövüş bilgin var: bir vuruş az gerekir.)':''}</p>
  <div class="chips">${TT.map((T,i)=>{const ok=S.para>=T.gir&&y.saygi>=T.sg&&!mes&&(S.can??100)>40&&!bugun;return `<button class="chip" data-a="trn113" data-n="${i}" ${ok?'':'disabled'}>${T.i} ${T.ad} · giriş ${T.gir} akçe<small>Şampiyon ödülü ${fmt(T.odul)} akçe + tur payları${T.sg?` · saygı ${T.sg} gerekir`:''}${bugun?' · bugün zaten katıldın':''}${(S.can??100)<=40?' · canın düşük':''}</small></button>`;}).join('')}</div></div>`;}
 function turRakip(n,rd){const y=Y(),T=TT[n],c=S.sehir,L=kulIsim(c).h,S0=ST();
  const arc=S0.arcs[rd],ad=ARC[arc].ad+' '+L[(tohum('trn'+c+gn()+rd+n)%L.length)]+' ('+TUR[rd]+')';
@@ -831,7 +831,7 @@ const _dk=duelloKapat;duelloKapat=function(){const d=S.duello;
 
  if(d&&d.trn&&d.tip==='sokak'&&d.bitti){const y=Y(),T=TT[d.tn];clearTimeout(DUEL_T2);clearTimeout(DUEL_A);S.duello=null;
   if(d.zafer&&d.rd<2){S.can=Math.min(100,(S.can??100)+12);y.trn113.rd=d.rd+1;S.son={metin:d.sonMetin+` ${TUR[d.rd]} bitti, nefes aldın (can +12). Sıradaki: ${TUR[d.rd+1]}.`,chg:d.chg||[]};kaydet();turRakip(d.tn,d.rd+1);render();window.scrollTo(0,0);return;}
-  if(d.zafer){const pr=T.odul;S.para+=pr;y.saygi+=2+d.tn;itibarEkle(6+d.tn*6);heat(4);y.trn113=null;S.son={metin:d.sonMetin+` 🏆 ${T.ad} şampiyonu oldun! Büyük ödül: +${fmt(pr)} akçe, saygı +${3+d.tn*2}.`,chg:d.chg||[]};}
+  if(d.zafer){const pr=T.odul;S.para+=pr;y.saygi+=2+d.tn;itibarEkle(6+d.tn*6);heat(4);y.trn113=null;S.son={metin:d.sonMetin+` 🏆 ${T.ad} şampiyonu oldun! Büyük ödül: +${fmt(pr)} akçe, saygı +${2+d.tn}.`,chg:d.chg||[]};}
   else{y.trn113=null;S.son={metin:d.sonMetin+` Turnuvadan ${TUR[d.rd]} turunda elendin.`,chg:d.chg||[]};}
   kaydet();render();window.scrollTo(0,0);return;}
  return _dk.apply(this,arguments);};

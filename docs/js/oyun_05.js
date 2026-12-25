@@ -471,17 +471,19 @@ function turnuvalar(d){d=d==null?Math.floor(S.gun/30):d;const L=Object.keys(CITI
  for(let i=0;i<5&&out.length<4;i++){const c=L[(h>>>(i*5))%L.length];if(out.some(x=>x.c===c))continue;const bas=d*30+((h>>>(i*3))%10),bit=bas+12+((h>>>(i*4))%6);out.push({c,bas,bit,d,silah:['kılıç','gürz','mızrak','kılıç ve kalkan'][(h>>>(i*2))%4]});}
  return out;}
 function turnuvaBurada(c){c=c||S.sehir;return turnuvalar().find(t=>t.c===c&&S.gun>=t.bas&&S.gun<=t.bit);}
-function turnuvaHTML(){const c=S.sehir,t=turnuvaBurada(c),T=S.turnuva,mesgul=!!S.aktif,b=CITY_EK[c].b,gir=15*b;
+function turnuvaHTML(){turnuvaGecti();const c=S.sehir,t=turnuvaBurada(c),T=S.turnuva,mesgul=!!S.aktif,b=CITY_EK[c].b,gir=15*b;
  let h='';
  if(T&&T.c===c&&!T.bitti){const tur=['Çeyrek final','Yarı final','Final'][T.tur];h=`<div class="sec trnaktif"><h4>🏆 ${CITIES[c].ad} turnuvası · ${tur}</h4><p>Sıradaki rakibin: <b>${esc(T.rakip[T.tur])}</b>.</p><button class="go" data-a="turnuvaTur" ${mesgul?'disabled':''}>⚔ ${tur} dövüşüne çık</button><button class="chip exit" data-a="turnuvaBirak">Turnuvadan çekil</button></div>`;}
  else if(t){const kat=(S.turnuvaKatil||{})[c+'_'+t.d];h=`<div class="sec trnaktif"><h4>🏆 ${CITIES[c].ad} ${t.silah} turnuvası</h4><p>Meydan kalabalık; davullar çalıyor. Üç tur düello var: çeyrek final, yarı final ve final.</p><p class="note">Ödüller: çeyrek finali geçmek nam +15, yarı finali geçmek nam +40, şampiyonluk <b>nam +${90+40*b}</b> ve <b>${60*b} akçe</b>. Giriş ${gir} akçe.</p><button class="go" data-a="turnuvaGir" ${kat||mesgul||S.para<gir?'disabled':''}>${kat?'Bu turnuvaya zaten katıldın':'🏆 Turnuvaya yazıl · '+gir+' akçe'}</button></div>`;}
- else h=`<div class="tx"><p>Bu ay ${CITIES[c].ad} arenasında turnuva yok. Aşağıdaki takvimden en yakın turnuvayı seç; "📍 Yol" düğmesi haritada hedefler.</p></div>`;
+ else h=`<div class="tx"><p>Bu ay ${CITIES[c].ad} arenasında turnuva yok. Aşağıdaki takvimden en yakın turnuvayı seç; karta dokununca haritada hedeflenir.</p></div>`;
  return h+turnuvaListeHTML();}
+/* yarım bırakılan turnuva, ayı geçince kapanır */
+function turnuvaGecti(){const T=S.turnuva;if(T&&!T.bitti&&S.gun>=(T.d+1)*30)T.bitti=true;}
 function turnuvaGir(){const c=S.sehir,t=turnuvaBurada(c);if(!t)return null;const b=CITY_EK[c].b,gir=15*b;if(S.para<gir)return 'Giriş ücretine paran yetmiyor.';
  S.turnuvaKatil=S.turnuvaKatil||{};S.turnuvaKatil[c+'_'+t.d]=true;S.para-=gir;const L=kulIsim(c).a.concat(kulIsim(c).s||[]);
  S.turnuva={c,d:t.d,tur:0,bitti:false,rakip:[rnd(L)||'Pehlivan',rnd(L)||'Yiğit',(rnd(kulIsim(c).a)||'Şampiyon')+' (şampiyon)']};UI.arenaSek='turnuva';
  return `${CITIES[c].ad} turnuvasına yazıldın. Davullar senin adını duyurdu!`;}
-function turnuvaTur(){const T=S.turnuva;if(!T||T.bitti)return;const b=CITY_EK[T.c].b;const P=[{h:11,e:0,s:3.8},{h:16,e:1,s:3.3},{h:26+b*2,e:3,s:2.7}][T.tur];
+function turnuvaTur(){turnuvaGecti();const T=S.turnuva;if(!T||T.bitti)return;const b=CITY_EK[T.c].b;const P=[{h:11,e:0,s:3.8},{h:16,e:1,s:3.3},{h:26+b*2,e:3,s:2.7}][T.tur];
  duelloBaslat({tip:'turnuva',ad:T.rakip[T.tur],hasar:P.h,sure:P.s,ek:P.e,kul:SEHIR_KULTUR(T.c)});}
 let ITIBAR_SERBEST=false;
 function turnuvaSonuc(z){const T=S.turnuva,b=CITY_EK[T.c].b;let m;ITIBAR_SERBEST=true;
@@ -603,7 +605,7 @@ function kitapNot(K){return Object.entries(K.b).map(([k,v])=>`${SKAD(k)} +${v}`)
 function sahafHTML(){const c=S.sehir,mesgul=!!S.aktif;S.kitaplar=S.kitaplar||[];S.okunan=S.okunan||[];const L=sahafKitaplari(c);
  const satir=k=>{const K=KITAPLAR[k],var_=S.kitaplar.includes(k),ok=S.okunan.includes(k);if(!K)return "";return `<div class="kitap"><span class="kik">${K.ik}</span><span><b>${K.ad}</b><small>${K.yazar} · ${kitapNot(K)} · ${K.gun} günde okunur</small></span>${ok?'<span class="tag">okundu</span>':var_?`<button class="mini" data-a="kitapOku" data-k="${k}" ${mesgul?'disabled':''}>📖 Oku</button>`:`<button class="mini" data-a="kitapAl" data-k="${k}" ${S.para>=K.f&&!mesgul?'':'disabled'}>${K.f} akçe</button>`}</div>`;};
  const benim=S.kitaplar.filter(k=>!S.okunan.includes(k)&&!L.includes(k));
- return `<div class="tx"><p>Sahafın tozlu raflarında elyazması kitaplar. Taktik, siyaset ve hitabet ancak okuyarak ya da bir ustadan ders alarak öğrenilir; savaş meydanı ancak bildiğini pekiştirir.</p></div><div class="sec">${L.length?L.map(satir).join(''):'<p class="note">Sahafın rafları bu sefer boş. Değerli yazma eserler çok nadir bulunur; bir ay sonra ya da başka şehirde dene. Âlimler ve hükümdarlar bazen kitap hediye eder.</p>'}</div>${benim.length?`<div class="sec"><h4>📚 Okunmamış kitapların</h4>${benim.map(satir).join('')}</div>`:''}`;}
+ return `<div class="tx"><p>Sahafın tozlu raflarında elyazması kitaplar. Taktik, siyaset ve hitabet ancak okuyarak ya da bir ustadan ders alarak öğrenilir; savaş meydanı ancak bildiğini pekiştirir.</p></div><div class="sec">${L.length?L.map(satir).join(''):'<p class="note">Sahafın rafları bu sefer boş. Değerli yazma eserler çok nadir bulunur; iki üç ay sonra ya da başka şehirde dene. Âlimler ve hükümdarlar bazen kitap hediye eder.</p>'}</div>${benim.length?`<div class="sec"><h4>📚 Okunmamış kitapların</h4>${benim.map(satir).join('')}</div>`:''}`;}
 function kitapBitir(k){const K=KITAPLAR[k];S.okunan=S.okunan||[];if(!S.okunan.includes(k))S.okunan.push(k);for(const b in K.b)beceriArt(b,K.b[b]);enerjiYenile(30);return `${K.yazar}, ${K.ad} kitabını bitirdin: ${kitapNot(K)}.`;}
 /* taktik bilgisi savaşta */
 const EMIR_TAKTIK={kalkan:0,merkez:0,okcu:30,kanat:80,yedek:50,pusu:120};
@@ -716,12 +718,12 @@ function turnuvaListeHTML(){const sim=turnuvalar(),son=turnuvalar(Math.floor(S.g
  return `<div class="sec"><h4>📅 Turnuva takvimi</h4><p class="note">Kareye dokun: haritada hedeflenir.</p>${kume(sim)}<h4 class="trnsonra">Gelecek ay</h4>${kume(son)}</div>`;}
 function trnSeyirciHTML(c){const L=(S.kisiler||[]).filter(k=>k.sehir===c&&k.tanis&&(k.gonul||0)>=15);if(!L.length)return '';
  return `<p class="note">💐 Seyirciler arasında ${L.map(k=>`<b>${esc(k.ad)}</b>`).join(', ')} da var.${S.turnuvaAdak&&L.some(k=>k.id===S.turnuvaAdak)?` Zaferini ${esc(ekle(L.find(k=>k.id===S.turnuvaAdak).ad,'ye'))} adadın.`:' Onunla konuşup zaferini adayabilirsin.'}</p>`;}
-function turnuvaHTML(){const c=S.sehir,t=turnuvaBurada(c),T=S.turnuva,mesgul=!!S.aktif,b=CITY_EK[c].b,gir=15*b,E=CITY_EK[c];let h;
+function turnuvaHTML(){turnuvaGecti();const c=S.sehir,t=turnuvaBurada(c),T=S.turnuva,mesgul=!!S.aktif,b=CITY_EK[c].b,gir=15*b,E=CITY_EK[c];let h;
  if(T&&T.c===c&&!T.bitti){const tur=['Çeyrek final','Yarı final','Final'][T.tur];const od=TRN_ODUL[trnOdulTur(T)];
   h=`<div class="sec trnaktif"><h4>🏆 ${ekTR(E.lord,'in')} şenliği · ${tur}</h4><p>Sıradaki rakibin: <b>${esc(T.rakip[T.tur])}</b>. Şampiyonluk ödülü: ${od.i} ${od.ad}.</p>${trnSeyirciHTML(c)}${bahisHTML()}<button class="go" data-a="turnuvaTur" ${mesgul?'disabled':''}>⚔ ${tur} dövüşüne çık</button><button class="chip exit" data-a="turnuvaBirak">Turnuvadan çekil</button></div>`;}
  else if(t){const kat=(S.turnuvaKatil||{})[c+'_'+t.d];const od=TRN_ODUL[trnOdulTur(t)];
   h=`<div class="sec trnaktif"><h4>🏆 ${ekTR(E.lord,'in')} şenliği · ${t.silah} turnuvası</h4><p>${E.unvan} ${E.lord} şehrin meydanında şenlik kurdurdu; davullar çalıyor, ileri gelenler locada. Üç tur düello var: çeyrek final, yarı final ve final.</p><p class="note">Şampiyona: ${od.i} <b>${od.ad}</b>, nam +${90+40*b}; ${E.lord} ve şehrin ileri gelenleriyle ilişkin artar. Çeyrek finali geçmek nam +15, yarı finali geçmek nam +40. Her tur öncesi kendine bahis yatırabilirsin. Giriş ${gir} akçe.</p>${trnSeyirciHTML(c)}<button class="go" data-a="turnuvaGir" ${kat||mesgul||S.para<gir?'disabled':''}>${kat?'Bu turnuvaya zaten katıldın':'🏆 Turnuvaya yazıl · '+gir+' akçe'}</button></div>`;}
- else h=`<div class="tx"><p>Bu ay ${CITIES[c].ad} arenasında turnuva yok. Aşağıdaki takvimden en yakın turnuvayı seç; "📍 Yol" düğmesi haritada hedefler. Her turnuvanın ödülü başkadır.</p></div>`;
+ else h=`<div class="tx"><p>Bu ay ${CITIES[c].ad} arenasında turnuva yok. Aşağıdaki takvimden en yakın turnuvayı seç; karta dokununca haritada hedeflenir. Her turnuvanın ödülü başkadır.</p></div>`;
  return h+turnuvaListeHTML();}
 function turnuvaSonuc(z){const T=S.turnuva,b=CITY_EK[T.c].b,E=CITY_EK[T.c];let m;ITIBAR_SERBEST=true;const bh=bahisSonuc(z);
  if(!z){T.bitti=true;m=`${T.rakip[T.tur]} seni turnuvadan eledi. ${T.tur>0?'Yine de seyirci adını öğrendi.':''}`;if(T.tur>0){itibarEkle(5);turnuvaIliski(T.c,false);}kazan('dovus',10);S.turnuvaAdak=null;}

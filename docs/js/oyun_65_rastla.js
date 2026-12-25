@@ -10,7 +10,7 @@ var kul=function(){try{return SEHIR_KULTUR(S.sehir);}catch(e){return 'osm';}},ya
 var KIS=function(){return mev()==='kis';},YAZ=function(){return mev()==='yaz';};
 var DOGU=function(){return ['osm','saf','kir','arap'].indexOf(kul())>=0;},BATI=function(){return !DOGU();},NAM=function(n){return function(){return nam()>=n;};},YAS=function(a,b){return function(){var y=yasi();return y>=a&&y<=(b||200);};},ORDU=function(){return orduSay()>=5;};
 /* bu hayatta var mı ve kaçıncı günden sonra */
-function var_(id,oran,ilk){S.rs65=S.rs65||{t:Math.floor(Math.random()*1e9),bas:S.gun||0,ad:S.ad};var r=S.rs65;if(r.ad!==S.ad){r.ad=S.ad;r.bas=S.gun;r.t=Math.floor(Math.random()*1e9);r.g={};r.er={};}
+function var_(id,oran,ilk){S.rs65=S.rs65||{t:Math.floor(Math.random()*1e9),bas:S.gun||0,ad:S.ad};var r=S.rs65;if(r.ad!==S.ad){r.ad=S.ad;r.bas=S.gun;r.t=Math.floor(Math.random()*1e9);r.g={};r.er={};r.iz={};}
   if((r.g||{})[id]||((r.er||{})['rs_'+id]||0)>S.gun)return false;var h=hs(id+'|'+r.t);if(h%100>=oran)return false;var u=((h>>>8)%1000)/1000;return S.gun-r.bas>=ilk+Math.floor(u*u*u*7000);}
 var gor=function(id){S.rs65=S.rs65||{t:1,bas:0,ad:S.ad};(S.rs65.g=S.rs65.g||{})[id]=S.gun||1;};
 var P=function(tip,id,yas_){return {tip:tip,kul:kul(),seed:'rs'+id+S.sehir,ruh:'notr',yas:yas_,cocuk:/^(tas1|savascocuk)/.test(id)?'e':undefined};};

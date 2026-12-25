@@ -13,7 +13,7 @@ var cl=function(v,a,b){return Math.max(a,Math.min(b,v));},ek=function(a,b){retur
 var lKey=function(c){var R=ruler(c);return R?R.id:c;},ogr=function(){return !!(S.rp229z&&!S.rp229serbest);};
 var il=function(c,n){var L=S.lordIliski=S.lordIliski||{},o=L[c]||0;L[c]=cl(o+n,0,100);return L[c]-o;};
 /* huzura kabul: nam yeter, bugünlük bahşiş verilmiş ya da görevle kazanılmış */
-function kabul(c){var R=ruler(c);if(D().iz[lKey(c)])return true;if(S.kabulIzin&&S.kabulIzin[c]===S.gun&&(!R||R.nam<=1))return true;return nam()>=(R?R.nam:1);}
+function kabul(c){var R=ruler(c);if(D().iz[lKey(c)]||c===S.sehir&&emanet())return true;if(S.kabulIzin&&S.kabulIzin[c]===S.gun&&(!R||R.nam<=1))return true;return nam()>=(R?R.nam:1);}
 
 /* kısa bildirim: altta birkaç saniye durur, dokunmayı engellemez */
 var bT=0;function bil(m){if(!DOM)return;var o=document.getElementById('bl79');if(!o){o=document.createElement('div');o.id='bl79';o.setAttribute('role','status');document.body.appendChild(o);}o.textContent=m;o.classList.remove('g');void o.offsetWidth;o.classList.add('g');clearTimeout(bT);bT=setTimeout(function(){o.remove();},Math.min(6500,2600+String(m).length*35));}

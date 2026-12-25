@@ -63,7 +63,7 @@ E({id:'p_tuzak',sahne:'divan',kur:function(){P().zl=[];P().t={};return VZ('{vz} 
 /* ---------- 4) iz ---------- */
 E({id:'p_iz',sahne:'divan',
  kur:function(){return {ad:'Gözcü',kim:'Üç gündür uyumamış',p:{tip:'delikanli',yas:26,kul:SEHIR_KULTUR(S.sehir),seed:'gozcu73',duz:1},anlat:'Çizmesinde kurumuş çamur, elinde bir düşman tokası.',soz:T('Oradaydılar. Kırk atlı, {yrde}, sabaha kadar beklediler. Kervan gelmeyince birbirlerine küfrettiler. Ben ağaçtaydım, dinledim. Gülmemek zor oldu.'),
-  sec:sL([['👉 Orayı kâtip {ktyi} yollamıştım.','katip'],['👉 Orayı vezire söylemiştim.','vezir'],['👉 Orayı {adye} söylemiştim.','es']])};},
+  sec:sL([['👉 Oraya kâtip {ktyi} yollamıştım.','katip'],['👉 Orayı vezire söylemiştim.','vezir'],['👉 Orayı {adye} söylemiştim.','es']])};},
  sec:function(k){var p=P(),dogru=p.t&&p.t[k]===p.yr;
   if(!dogru){p.yan=(p.yan||0)+1;
    if(k==='es'){sonra('p_ozur',18);return SN(ES('Suçlamayı ayakta dinledi. Sonra masadaki ekmeği ikiye böldü, yarısını senin tabağına koydu, çıktı.','Bana dediğiniz yer orası değildi. Hatırlamıyorsunuz bile. Ben hatırlıyorum, çünkü ilk kez benimle devlet işi konuşmuştunuz.'),gon(-30),'kizgin');}

@@ -679,7 +679,7 @@ ekle({id:'toy',yer:['arena'],w:2,kur:()=>{const ad=adSec(kul(),'e');return {ad,k
   kazan('dovus',3);itibarEkle(3);return {anlat:`${o.v.ad}’e saatlerce gard ve hamle gösterdin. Arenada herkes izledi.`,soz:'Sağ ol usta! Adını herkese anlatacağım!',chg:[['🎖 Gençler adını anıyor',true]]};}});
 
 /* MEKÂN · dedikodu */
-ekle({id:'dedikodu',yer:['m_hamam','han'],w:2,kur:()=>({ad:'Geveze tellak',kim:yerAd(),p:kisiP('tuccar','tl'+S.gun,'mutlu'),anlat:'Yanındaki adam sesini alçaltıp sana doğru eğildi.',soz:'Sana bir şey diyeceğim ama benden duymadın, tamam mı?',
+ekle({id:'dedikodu',yer:['m_hamam','han'],w:2,kur:()=>({ad:'Geveze yolcu',kim:yerAd(),p:kisiP('tuccar','tl'+S.gun,'mutlu'),anlat:'Yanındaki adam sesini alçaltıp sana doğru eğildi.',soz:'Sana bir şey diyeceğim ama benden duymadın, tamam mı?',
   sec:[['👂 Dinle','dinle'],['🙅 Dedikodu dinlemem','hayir']]}),
  sec:(k)=>{if(k==='hayir')return {anlat:'Adam omuz silkti.',soz:'Sen bilirsin, kazanacağın parayı kaçırıyorsun.'};return {anlat:'Adam etrafa bakınıp fısıldadı.',soz:haberIpucu()};}});
 
@@ -779,16 +779,16 @@ function picGun(){const L=S.pic161;if(!L||!L.length)return;L.forEach(x=>{
   toast(`📨 Bir ulak sana mühürsüz bir mektup getirdi. ${S.ev2?'Evinde':'Handaki odanda'} okuyabilirsin.`);gunlukYaz(`Bir kadından haber geldi: ${CITIES[x.c].ad}’da bir çocuğun varmış.`);}});}
 function aramaOlayi(pn){const L=S.pic161;if(!L||pn!=='han')return null;const x=L.find(x=>x.durum==='haber'&&x.c===S.sehir&&(S.gelen||[]).some(g=>g.id===x.kid&&g.okundu));if(!x)return null;
  const yas=Math.floor((S.gun-x.dogum)/365);const evVar=!!(S.ev2);const oda=window.__ev159?window.__ev159.odaDolu()<window.__ev159.odaKap():evVar;
- return {id:'arama',arama:x.kid,yol:false,sahne:'meyhane',yerAd:yerAd(),baslik:'Kayıp bir iz',ad:x.cocukAd,kim:`${yas} yaşında · annesi ${x.ad}`,p:kisiP(x.cins==='e'?'delikanli':'kiz','cc'+x.cocukAd,'notr',x.c),
-  anlat:`Hancıya ${x.ad}’ı sordun. Seni şehrin kenarında, çeşmenin yanındaki küçük bir eve götürdü. Kapıyı ${yas} yaşlarında bir çocuk açtı; gözleri tıpkı seninkiler.`,soz:x.cins==='e'?'Sen kimsin? Annem içeride… Anne! Kapıda bir yabancı var!':'Sen kimsin? Annem içeride… Anne! Kapıda bir yabancı var!',
+ return {id:'arama',arama:x.kid,yol:false,sahne:'meyhane',yerAd:yerAd(),baslik:'Kayıp bir iz',ad:x.cocukAd,kim:`${yas>0?yas+' yaşında':'kundakta'} · annesi ${x.ad}`,p:kisiP(x.cins==='e'?'delikanli':'kiz','cc'+x.cocukAd,'notr',x.c),
+  anlat:`Hancıya ${x.ad}’ı sordun. Seni şehrin kenarında, çeşmenin yanındaki küçük bir eve götürdü. ${yas<4?`Kapıyı ${x.ad} açtı; kucağında gözleri tıpkı seninkiler gibi bir çocuk vardı.`:`Kapıyı ${yas} yaşlarında bir çocuk açtı; gözleri tıpkı seninkiler.`}`,soz:yas<4?`(${x.ad}) Geldin… Gelmezsin sanmıştım. Bak, bu ${x.cocukAd}.`:x.cins==='e'?'Sen kimsin? Annem içeride… Anne! Kapıda bir yabancı var!':'Sen kimsin? Annem içeride… Anne! Kapıda bir yabancı var!',
   sec:[['🏠 Yanına al: soyunu taşısın','al',!evVar?'önce bir ev gerekir':!oda?'evde boş oda yok':''],['💰 Annesine para bırak, uzaktan kolla (100 akçe)','para',S.para<100?'paran yok':''],['🚶 Uzaktan bak ve git','git']]};}
 OLAY.push({id:'arama',yer:[],w:0,kur:()=>({}),sec:(k,o)=>{const x=(S.pic161||[]).find(x=>x.kid===o.arama);if(!x)return {anlat:'',soz:''};
  if(k==='git'){x.durum='haber';return {anlat:'Kapının önünde bir süre durdun, sonra döndün. Belki bir gün…',soz:'(Arkandan kapı kapandı.)'};}
  const A=window.__as9&&window.__as9.A9&&window.__as9.A9();
  if(k==='para'){S.para-=100;x.durum='bulundu';try{A.gc=A.gc||[];A.gc.push({id:'gc'+x.kid,ad:x.cocukAd,cins:x.cins,dogum:x.dogum,anne:x.ad,c:x.c,durum:'uzakta'});}catch(e){}
   return {anlat:`${x.ad} parayı ağlayarak aldı. ${x.cocukAd} artık senin gizli çocukların arasında; ara sıra haber alacaksın.`,soz:'Bize kızmadın… Bu yeter. Onu sana layık büyüteceğim.',ad:x.ad,kim:'Çocuğunun annesi',p:kisiP('kiz','yk'+x.ad,'mutlu',x.c)};}
- x.durum='bulundu';S.cocuklar=S.cocuklar||[];S.cocuklar.push({ad:x.cocukAd,cins:x.cins,dogum:x.dogum,anne:x.ad,disari161:true});itibarEkle(-5);
- return {anlat:`${x.cocukAd}’ı evine götürdün. Artık soyunu taşıyor; bir gün vârisin olabilir. Şehirde dedikodusu yapılacak elbet.`,soz:'Baba… Sana böyle diyebilir miyim?',chg:[['👶 Çocukların arasına katıldı',true],['🗣 İtibar −5 (dedikodu)',false]]};}});
+ x.durum='bulundu';S.cocuklar=S.cocuklar||[];S.cocuklar.push({ad:x.cocukAd,cins:x.cins,dogum:x.dogum,anne:x.ad,disari161:true});const kucuk=S.gun-x.dogum<4*365;
+ return {anlat:`${x.cocukAd}’ı evine götürdün. Artık soyunu taşıyor; bir gün vârisin olabilir. Şehirde dedikodusu yapılacak elbet.`,soz:kucuk?'(Annesi) Ona iyi bak. Adını ben koydum, değiştirme.':'Baba… Sana böyle diyebilir miyim?',chg:[['👶 Çocukların arasına katıldı',true]]};}});
 
 /* hedef şeridinde arayış */
 const _ah=aktifHedef;aktifHedef=function(){try{const x=(S.pic161||[]).find(x=>x.durum==='haber'&&(S.gelen||[]).some(g=>g.id===x.kid&&g.okundu));if(x&&S.mod==='sehir'&&S.sehir!==x.c||x&&S.mod!=='sehir')return {i:'👶',m:`${CITIES[x.c].ad}: çocuğunu ara`,ip:`${x.ad} handa sorulursa bulunur.`};if(x)return {i:'👶',m:'Handa çocuğunu sor',ip:`${x.ad} bu şehirde.`};}catch(e){}return _ah.apply(this,arguments);};

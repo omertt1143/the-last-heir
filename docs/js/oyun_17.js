@@ -590,7 +590,7 @@ bagla('ceteGoster',f=>function(C){try{if(rolGuc('izci')>=100)return String(C.say
 /* hekim: kayıp azaltma + yara */
 bagla('askerKayipSv',f=>function(n){try{const p=rolGuc('hekim');if(p&&n>0){const ex=Math.min(0.15,0.05+p/10000*1),k=Math.round(n*(1-ex)),kurt=n-k;if(kurt>0){gunlukYaz(`🩺 ${rolKim('hekim')==='Sen'?'Sen':rolKim('hekim')} ${kurt} yaralıyı daha kurtardı.`);if(S.rol173.hekim==='ben')kazan('hekimlik',3);}return f.call(this,k);}}catch(e){}return f.apply(this,arguments);});
 /* levazımcı: erzak + ordu sınırı ; hekim: yara iyileşmesi */
-bagla('gunIsle',f=>function(){const k0=S?S.erzakKesir:0;const r=f.apply(this,arguments);try{const pl=rolGuc('levazim');if(pl&&S.erzakKesir>k0)S.erzakKesir=k0+(S.erzakKesir-k0)*(1-levOran(pl));
+bagla('gunIsle',f=>function(){const n0=S?partiSayi():0;const r=f.apply(this,arguments);try{const pl=rolGuc('levazim');if(pl&&n0)S.erzakKesir=(S.erzakKesir||0)-n0/ADAM_GUN_CUVAL*levOran(pl);
   const ph=rolGuc('hekim');if(ph&&(S.can??100)<100)S.can=Math.min(100,(S.can??100)+Math.round(1+ph/250));
   if(S.rol173&&S.aktif){RK.forEach(q=>{if(S.rol173[q]==='ben'&&R()<0.25)kazan(ROL[q].sk,1);});}}catch(e){}return r;});
 bagla('erzakGun',f=>function(){const g=f.apply(this,arguments);try{const p=rolGuc('levazim');if(g!=null&&p)return Math.floor(g/(1-levOran(p)));}catch(e){}return g;});

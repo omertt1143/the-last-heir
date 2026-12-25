@@ -220,7 +220,7 @@ export class Savas {
     if (this.ben.hal !== 'yuzer' && !this.r) { const y = this.filo()[0]; if (y && this.ben.batT > 1.6) { const e = this.ben; e.hal === 'batiyor' && (this.r = null); this.gec(y); this.de('yazi', { m: `${e.ad} battı. Sandalla ${y.ad} gemisine geçtin.` }); return; } if (!y && this.ben.batT > 4) this.son('yenilgi', 'Gemin battı.'); return; }
     if (!this.r && !this.gemi.some(q => q.taraf === 'd' && (q.hal === 'yuzer' || q.hal === 'teslim' || q.hal === 'batiyor' && q.batT < 4))) this.son('zafer');
   }
-  son(s, n) { if (this.bitti) return; for (const g of this.gemi) if (g.zapt && (g.hal === 'yuzer')) this.kazanc.akce += g.zapt; if (s === 'yenilgi') this.kazanc = { akce: 0, mal: {}, esir: 0, katilan: 0, zapt: 0, batan: this.kazanc.batan, kacan: this.kazanc.kacan, korku: 0, nam: 0 }; this.bitti = { s, n }; this.de('son', { s }); }
+  son(s, n) { if (this.bitti) return; for (const g of this.gemi) if (g.zapt && g.kid == null && g.hal === 'yuzer') this.kazanc.akce += g.zapt; if (s === 'yenilgi') this.kazanc = { akce: 0, mal: {}, esir: 0, katilan: 0, zapt: 0, batan: this.kazanc.batan, kacan: this.kazanc.kacan, korku: 0, nam: 0 }; this.bitti = { s, n }; this.de('son', { s }); }
   benYon(g) {
     { /* rotayı kovala: geçilen, yanda kalan ya da dönüş çemberinin içinde kalan nokta atlanır; gemi geri dönüp nokta aramaz */
       const Y = g.yol, uz = p => Math.hypot(p.x - g.x, p.z - g.z), don = g.v / g.T.don; let en = 0; for (let i = 1; i < Math.min(Y.length, 14); i++) if (uz(Y[i]) < uz(Y[en])) en = i; if (en && uz(Y[en]) < g.T.L * 1.2) Y.splice(0, en);

@@ -140,10 +140,10 @@ export class Deniz {
   kiz(k, n) { if (k !== 'kor') this.dus[k] = Math.min(100, (this.dus[k] || 0) + n); }
   sehirde(a) { const d = demir(a), b = this.ben; b.x = d.x; b.y = d.y; b.yol = []; b.pes = 0; b.sehir = null; b.nefes = 100; b.dokunma = 3; const h = this.L.find(f => f.tur === 'hazine'); if (h) this.duyum = { x: h.x, y: h.y, gun: Math.floor(this.gun), ad: denizAd(h.x, h.y) }; }
   /* yenilince en yakın açık limana sürüklenirsin */
-  kiyiyaVur() { let e = null, m = 1e9; for (const a of LIMAN) { const d = ara(demir(a), this.ben); if (this.limanAcik(a) && d < m) { m = d; e = a; } } return e || LIMAN.find(a => SEHIR[a].k === this.ev); }
+  kiyiyaVur() { let e = null, m = 1e9; for (const a of LIMAN) { const d = ara(demir(a), this.ben); if (this.limanAcik(a) && d < m) { m = d; e = a; } } return e || LIMAN.find(a => SEHIR[a].k === this.ev) || LIMAN.slice().sort((a, b) => ara(demir(a), this.ben) - ara(demir(b), this.ben))[0]; }
   /* savaş sonucu: S.gemi içinde hid taşıyanlar bu filonundur */
   sonuc(f, S, c) {
-    const s = S.bitti.s, R2 = { odul: 0, not: '' }, kalan = S.gemi.filter(g => g.taraf === 'd' && g.hid != null && (g.hal === 'yuzer' || g.hal === 'kacti')).map(g => f.G[g.hid]).filter(Boolean), kazandi = s === 'zafer'; if (c) this.ayir(c);
+    const s = S.bitti.s, R2 = { odul: 0, not: '' }, kalan = S.gemi.filter(g => g.taraf === 'd' && g.hid != null && (g.hal === 'yuzer' || g.hal === 'kacti' && !g.birak)).map(g => f.G[g.hid]).filter(Boolean), kazandi = s === 'zafer'; if (c) this.ayir(c);
     if (kazandi && f.tur !== 'yuk' || !kalan.length) { const i = this.L.indexOf(f); if (i >= 0) this.L.splice(i, 1); if (f.kul === 'kor') { const y = suK(this.ben.x, this.ben.y).k; if (y && this.acik(y) && S.kazanc.batan + S.kazanc.zapt + S.kazanc.esir + S.kazanc.akce > 0) { R2.odul = 90 * f.G.length + (f.tur === 'hazine' ? 300 : 0); R2.kim = y; } for (const k in this.dus) this.dus[k] = Math.max(0, this.dus[k] - 6 * f.G.length); if (f.tur === 'hazine') this.duyum = null; } }
     else { f.G = kalan; this.birak(f); } if (c && kazandi) { const d = c.a === f ? c.b : c.a; if (d.kul !== 'kor') { this.dus[d.kul] = Math.max(0, (this.dus[d.kul] || 0) - 25); R2.dost = d.kul; } }
     this.ben.dokunma = 5; this.ben.yol = []; this.ben.pes = 0; return R2;

@@ -34,7 +34,7 @@ N.ekle('usta',{oran:100,bas:'ocak',sart:function(){return S.gun>=15&&U.sev(S.seh
   sanma:['Ocak çıtırdadı. Usta uzun süre cevap vermedi.','On bir yıldır bunu kendime bir tek ben söylüyordum. Başkasının ağzından daha hafifmiş.',pb],
   nerede:['Usta eliyle doğuyu gösterdi, sonra batıyı, sonra elini dizine indirdi.','Biri {s2} gördüm dedi, biri {s3} yolunda. Gidip sormadım. Sorarsam cevap verirler diye korktum.',pb],
   elal:['Kılıç hafif, ama ağırlığı yanlış yerde: bitmemiş. Ustanın eli havada kaldı, sonra indi.','Onu eline alan ilk sensin. Herkese “dokunma” derdim. Sana demeyi unuttum.',pb],
-  nal:['Usta ilk defa güldü, sonra gülüşü yarıda kaldı.','{nalbant} mi? İki kış yanımda çıraklık etti o! Nalı iyi vururdu, lafı kötü. {ogul} ile aynı döşekte yattılar. Örsü duruyor demek. ... İyi. İçinde bir şey kalmış.',pb],
+  nal:['Usta ilk defa güldü, sonra gülüşü yarıda kaldı.','{nalbant}, öyle mi? İki kış yanımda çıraklık etti o! Nalı iyi vururdu, lafı kötü. {ogul} ile aynı döşekte yattılar. Örsü duruyor demek. ... İyi. İçinde bir şey kalmış.',pb],
   bitir:['Kılıcı örsün üstüne, ikinizin tam arasına koydu.','Bilmiyorum. On bir yıldır bilmiyorum. Bana on gün ver. O gün ne yapmış olursam, doğrusu odur.',0,{k:{hitabet:8},gitf:function(v){return v.son;},is:function(v){tani(v.c,2);}}]}},
 
  /* --- son 1: sana göre dövülmüş kılıç --- */

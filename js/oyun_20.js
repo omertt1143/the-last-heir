@@ -1115,7 +1115,7 @@ ekle({id:'h_grev',yer:['atolye','mulk'],w:2,sart:()=>((S.atolyeler||[]).length+(
 /* HAN · firari asker */
 ekle({id:'h_firari',yer:['han'],w:2,kur:()=>{const a=ad('e');return {ad:a,kim:'Yaralı yeniçeri',v:{a},p:P('delikanli','fr'+a,'korkmus'),
  anlat:`Ahırda samanların arasında biri saklanıyor: ${a}, seferden kaçmış yaralı bir asker. Kapıda subaşının adamları dolaşıyor.`,soz:'Ne olur ele verme! Kardeşlerim gözümün önünde öldü, dönemedim…',
- sec:[['🤫 Sakla, yarasını sar','sakla'],['🛡 Yanına al (asker olur)','al'],['🏛 Subaşına teslim et','teslim']]};},
+ sec:[['🤫 Sakla, yarasını sar','sakla'],['🛡 Yanına al (asker olur)','al',S.asker.sayi>=cap()?'ordun dolu':''],['🏛 Subaşına teslim et','teslim']]};},
  sec:(k,o)=>{const a=o.v.a;
   if(k==='sakla'){egEkle('comert');ara(4);yor(10);return {anlat:'Gece boyunca yarasını sardın; şafakta kılık değiştirip şehirden çıktı.',soz:'Bir gün bu iyiliği öderim.'};}
   if(k==='al'){egEkle('comert');ara(6);try{if(S.asker.sayi<cap())askerEkle('acemi',1);}catch(e){}return {anlat:`${a} kılıcını sana uzattı. Artık senin sancağının altında.`,soz:'Canım senindir.',chg:[['🛡 Bir asker katıldı',true]]};}
@@ -1195,7 +1195,7 @@ yol({id:'h_harabe',w:2,kur:()=>({ad:'Harabe',kim:'Eski bir kale',p:P('haydut','h
   return {kavga:{ad:'Harabe eşkıyası',hasar:10,can:80,ek:0}};}});
 
 /* ===== EK HİKÂYELER: kavga şahidi, hazine haritası, komik, acıklı ===== */
-ekle({id:'h_kavga',yer:['pazar','han'],w:3,kur:()=>{const a=ad('e'),b=ad('e');return {ad:a,kim:'Kavga eden',v:{a,b},p:P('delikanli','kv'+a,'kizgin'),
+ekle({id:'h_kavga',yer:['pazar','han'],w:3,kur:()=>{const a=ad('e');let b=ad('e');for(let i=0;i<20&&b===a;i++)b=ad('e');return {ad:a,kim:'Kavga eden',v:{a,b},p:P('delikanli','kv'+a,'kizgin'),
  anlat:`${a} ile ${b} yumruk yumruğa birbirine girmiş. Etraf toplanmış ama kimse ayırmıyor.`,soz:`Bunu yanına bırakmam ${b}! Herkes duysun ne yaptığını!`,
  sec:[['🤚 Araya gir, ayır','ayir'],['❓ "Neden kavga ediyorsunuz?"','sor'],['🍿 Kenarda izle','izle']]};},
  sec:(k,o)=>{const {a,b}=o.v;
@@ -1246,7 +1246,7 @@ ekle({id:'h_ana',yer:['han','m_ibadet','pazar'],w:2,kur:()=>{const og=ad('e');re
  anlat:`Kapıda yaşlı bir kadın her gelen askere ${og} adında bir delikanlıyı soruyor. Sen o adı tanıyorsun: Geçen seferde düşenlerin listesindeydi.`,soz:`Oğlum ${og}… Uzun boylu, kara kaşlı. Gördün mü onu? Bayrama gelecekti…`,
  sec:[['💔 Doğruyu söyle','dogru'],['🕯 "Görmedim, ama umut et"','umut'],['🤲 Kesesine para bırak, sessizce git','para',S.para<30?'30 akçe gerek':'']]};},
  sec:(k,o)=>{const og=o.v.og;
-  if(k==='dogru'){nm(1);return {anlat:'Kadın bir süre hiçbir şey söylemedi. Sonra başörtüsünü düzeltti, elini öptü.',soz:`Allah razı olsun evladım. Bekletmedin beni. ${og}'um şehit… Mezarına bir dua okursun, olur mu?`,ruh:'notr'};}
+  if(k==='dogru'){nm(1);return {anlat:'Kadın bir süre hiçbir şey söylemedi. Sonra başörtüsünü düzeltti, elini öptü.',soz:`Allah razı olsun evladım. Bekletmedin beni. Oğlum ${og} şehit… Mezarına bir dua okursun, olur mu?`,ruh:'notr'};}
   if(k==='umut'){egEkle('comert');return {anlat:'Kadının yüzü aydınlandı. Yürüyüp gittin; içinde bir taş kaldı.',soz:'Gelir değil mi? Gelir… Ben kapıda beklerim.',ruh:'mutlu'};}
   para(-30);egEkle('comert',2);nm(2);return {anlat:'Kesesine 30 akçe sıkıştırdın, kimse görmeden uzaklaştın.',soz:'(Arkandan bir dua duydun.)'};}});
 yol({id:'h_davulcu',w:2,kur:()=>({ad:'Küçük davulcu',kim:'Yolda yaralı',p:P('delikanli','dv'+S.gun,'korkmus'),
@@ -1259,7 +1259,7 @@ yol({id:'h_davulcu',w:2,kur:()=>({ad:'Küçük davulcu',kim:'Yolda yaralı',p:P(
 /* ===== EK 2: tüccar, demirci, banka, kapı, arena, lord ===== */
 ekle({id:'h_kervan',yer:['tuccar'],w:3,kur:()=>{const a=ad('e');return {ad:a,kim:'Kervanbaşı',v:{a},p:P('tuccar','kv'+a,'mutlu'),
  anlat:`${a} adında bir kervanbaşı uzak bir pazara yük götürecek; ortak arıyor.`,soz:'Sermayenin yarısı benden, yarısı senden. Kâr ikiye bölünür. Ama yollar… yollar belli olmaz.',
- sec:[['💰 200 akçe yatır','yatir',S.para<200?'paran yok':''],['🗣 Daha büyük pay iste','pazar'],['🚶 Uzak dur','uzak']]};},
+ sec:[['💰 200 akçe yatır','yatir',S.para<200?'paran yok':''],['🗣 Daha büyük pay iste','pazar',S.para<200?'paran yok':''],['🚶 Uzak dur','uzak']]};},
  sec:(k,o)=>{const a=o.v.a;if(k==='uzak')return uzak('Kervanbaşı omuz silkti.');
   if(k==='pazar'&&!sans(.35,'ticaret',600))return {anlat:'Pazarlık uzadı, adam kızdı.',soz:'Ben kervanımı başka ortakla da yürütürüm!',ruh:'kizgin'};
   para(-200);egEkle('hirs');const pay=k==='pazar'?.6:.5;kancaEkle({ik:'🐪',m:`${a}’ın kervanı dönünce payını al`,ip:'Bir ay sonra bu şehrin tüccarına uğra.',c:S.sehir,pn:'tuccar',ev:'h_kervan2',v:{a,pay},son:S.gun+120,erken:S.gun+30});
@@ -1330,7 +1330,7 @@ const ISLAM=['osm','saf','kir'];
 const IPEK={osm:'Bursa ipeği',saf:'Kâşân ipeği',kir:'Kefe ipeği',ven:'Floransa ipeği',ita:'Floransa ipeği',fra:'Lyon ipeği',alm:'Flaman kumaşı',mos:'Buhara ipeği',leh:'Danzig kumaşı'};
 const BATI=[[/Kadıya/g,'Yargıca'],[/kadıya/g,'yargıca'],[/kadıyı/g,'yargıcı'],[/Kadı(?![A-Za-zçğıöşüÇĞİÖŞÜâîû])/g,'Yargıç'],[/kadı(?![A-Za-zçğıöşüÇĞİÖŞÜâîû])/g,'yargıç'],
  [/[Ss]ubaşı/g,m=>m[0]==='S'?'Muhafız başı':'muhafız başı'],[/muhtesibe/g,'çarşı kâhyasına'],[/muhtesibin/g,'çarşı kâhyasının'],[/[Mm]uhtesip/g,m=>m[0]==='M'?'Çarşı kâhyası':'çarşı kâhyası'],
- [/yeniçeri/g,'paralı asker'],[/Yeniçeri/g,'Paralı asker'],[/sipahi/g,'şövalye'],[/Sipahi/g,'Şövalye'],[/tımarını/g,'malikânesini'],[/tımar/g,'malikâne'],
+ [/yeniçeri/g,'paralı asker'],[/Yeniçeri/g,'Paralı asker'],[/sipahi/g,'şövalye'],[/Sipahi/g,'Şövalye'],[/tımarını/g,'malikânesini'],[/tımar(?! ed)/g,'malikâne'],
  [/[Cc]ami/g,m=>m[0]==='C'?'Kilise':'kilise'],[/[Dd]erviş/g,m=>m[0]==='D'?'Keşiş':'keşiş'],[/imam/g,'papaz'],[/Allah Allah/g,'Tanrım'],[/Allah/g,'Tanrı'],[/şehit/g,'savaşta düştü'],
  [/Barbaros'un reislerinden kalma/g,'eski bir korsandan kalma'],[/mehter/g,'davullar'],[/akıncı/g,'süvari']];
 function yerel(m){if(!m||typeof m!=='string')return m;let k='osm';try{k=SEHIR_KULTUR(S.sehir);}catch(e){}

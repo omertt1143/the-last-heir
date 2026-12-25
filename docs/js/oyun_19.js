@@ -50,7 +50,7 @@ function gonder(id,is){const s=ST(),m=s.adam.find(x=>x.id===id),I=ISLER[is];if(!
 function isSonuc(m){const s=ST(),I=ISLER[m.is.t],sh=m.is.sh,sk=m[I.sk];const y=YR();
  const p=Math.max(8,Math.min(92,30+sk*12+m.g*1.5-y.heat/3-(m.is.t==='ev'?5:0)));const r=R()*100;let msg;
  if(r<p){const brut=Math.round((I.p[0]+R()*(I.p[1]-I.p[0]))*(0.7+bOf(sh)*0.3)*(1+sk*0.08));
-  if(m.sad<30&&R()<0.35){s.adam=s.adam.filter(x=>x!==m);msg=`🐍 ${m.ad} ${shAd(sh)}'daki ${I.ad.toLowerCase()} işinden ${brut} akçeyle döndü... sana değil. Ganimetle sırra kadem bastı.`;}
+  if(m.sad<30&&R()<0.35){s.adam=s.adam.filter(x=>x!==m);msg=`🐍 ${m.ad} ${ekTR(shAd(sh),'de')}ki ${I.ad.toLocaleLowerCase('tr')} işinden ${brut} akçeyle döndü... sana değil. Ganimetle sırra kadem bastı.`;}
   else if(m.is.t==='ev'){const pay=Math.round(brut*0.3),net=Math.round((brut-pay)*0.35);S.para+=net;const g=sec(['gumus','gumus','mucevher','kumas']),n=1+(sk>=3?1:0);try{const y=YR();y.kacak=y.kacak||{};y.kacak[g]=(y.kacak[g]||0)+n;}catch(e){}const K=(window.__y85&&window.__y85.KACAK[g])||{ik:'📦',ad:g};m.g++;m.sad=Math.min(100,m.sad+4);if(R()<0.25&&m[I.sk]<5)m[I.sk]++;heat(2);puan(1);
    msg=`🔓 ${m.ad} ${ekTR(shAd(sh),'de')} bir ev soydu: ${K.ik} ${K.ad} ×${n} ve ${net} akçe getirdi (atölyede işle).`;m.durum='bos';m.is=null;}
   else{const pay=Math.round(brut*0.3),net=brut-pay;S.para+=net;m.g++;m.sad=Math.min(100,m.sad+4);if(R()<0.25&&m[I.sk]<5)m[I.sk]++;heat(2);puan(1);
@@ -480,7 +480,7 @@ function kapat(o,secim){const n=NF();let ev=0,ha=0,sayac={};
  n.gec.unshift({g:gun(),b:o.baslik,s:o.tip==='timar'?(kazanan==='BEN'?'sen':lAd(kazanan)):(gecti?'kabul':'ret')});n.gec=n.gec.slice(0,6);
  n.oy=null;n.son=gun();try{akisEkle('🏛 '+m,'oyuncu');gunlukYaz('🏛 '+m);}catch(e){}return m;}
 function uygula(o){const sh=window.__sh192;
- if(o.hukum){const D=diplo(o.x);
+ if(o.hukum){const D=o.x?diplo(o.x):null;
   if(o.tip==='savas'){D.d='savas';D.bas=gun();D.skor=0;D.il=Math.max(-100,D.il-30);return `Divan kabul etti: ${E(kAd(o.x),'ye')} savaş ilan edildi!`;}
   if(o.tip==='baris'){D.d='ateskes';D.ateskeBit=gun()+60;D.il=Math.min(100,D.il+15);return `Divan kabul etti: ${kAd(o.x)} ile ateşkes imzalandı.`;}
   krl().ferman[o.f]=true;return `Divan kabul etti: ${KRL_FERMAN[o.f].ad}${/fermanı$/.test(KRL_FERMAN[o.f].ad)?'':' fermanı'} yürürlükte.`;}

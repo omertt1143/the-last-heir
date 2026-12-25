@@ -339,7 +339,7 @@ function haftalik(){
  try{if(S.devlet&&!S.ilt220){const L=Object.keys(CITIES).filter(c=>{const k=sahipOf(c);return k!=='oyuncu'&&il(c)>=50&&!HUKUMDAR(c);});
   for(const c of L){if(S.gun-((S.ilt220son||{})[c]||-999)<120)continue;if(R()<sans(c,0)*.25){S.ilt220={c};S.ilt220son=S.ilt220son||{};S.ilt220son[c]=S.gun;break;}}}}catch(e){}
  /* küsen vasallar bağımsızlık ilan eder */
- try{Object.keys(S.diplo||{}).forEach(k=>{const D=S.diplo[k];if(D.vasal&&D.il<-20&&R()<.12){D.vasal=false;D.d='baris';D.il=Math.max(-100,D.il-10);haber(`🏳 ${KA(k)} vasallığını bozdu ve bağımsızlığını ilan etti!`);}});}catch(e){}}
+ try{Object.keys(S.diplo||{}).forEach(k=>{const D=S.diplo[k];if(D.vasal&&D.il<-20&&R()<.12){D.vasal=false;D.haraci=0;D.haraciBit=0;D.d='baris';D.il=Math.max(-100,D.il-10);haber(`🏳 ${KA(k)} vasallığını bozdu ve bağımsızlığını ilan etti!`);}});}catch(e){}}
 try{const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{if(S.gun%7===3)haftalik();}catch(e){}return r;};}catch(e){}
 function teklif(c,kese){if(!S.devlet)return 'Önce kendi devletini kurmalısın.';if(sahipOf(c)==='oyuncu')return null;if(HUKUMDAR(c))return `${LA(c)} bir hükümdar; sancağını kimseye vermez.`;
  S.yk220=S.yk220||{};if(S.gun-(S.yk220[c]||-99)<30)return `${LA(c)} bu konuyu ${30-(S.gun-S.yk220[c])} gün daha konuşmak istemiyor.`;S.yk220[c]=S.gun;
@@ -670,8 +670,8 @@ function ambar(c,g){const n=N();const bedel=Math.round(150+((CITY_EK[c]||{}).b||
  (S.sok||[]).forEach(s=>{if(s.c===c&&s.g===g)s.son=Math.min(s.son,S.gun+3);});n.isyan[c]=cl((n.isyan[c]||0)-30,0,100);H(c,'sadakat',6);
  return `Ambarlar açıldı (−${bedel} akçe). Ekmek kuyrukları kısaldı, halk adını hayırla anıyor.`;}
 function serbest(c,g){N().soruldu[c+'|'+g]=S.gun;return 'Fiyatlara karışmadın. Tüccarlar keyifli; yoksul mahalleler söyleniyor.';}
-function isyanSec(c,k){const n=N();n.isyan[c]=k==='bekle'?60:20;const M=S.mulk[c];
- if(k==='ambar'){const g=(kitlik(c)[0]||{}).g||'bugday';return ambar(c,g);}
+function isyanSec(c,k){const n=N(),r0=n.isyan[c];n.isyan[c]=k==='bekle'?60:20;const M=S.mulk[c];
+ if(k==='ambar'){const g=(kitlik(c)[0]||{}).g||'bugday',p0=S.para,m=ambar(c,g);if(S.para===p0)n.isyan[c]=r0;return m;}
  if(k==='asker'){if(M){M.garnizon=Math.max(10,Math.round(M.garnizon*.9));}S.korku=(S.korku||0)+8;H(c,'sadakat',-12);try{itibarEkle(-20);}catch(e){}return 'Askerler meydanı kılıçla boşalttı. Sokaklar sustu ama kimse unutmayacak.';}
  if(M)M.garnizon=Math.max(10,Math.round(M.garnizon*.85));H(c,'sadakat',-8);H(c,'refah',-8);return 'Ayaklananlar çarşıyı yağmaladı, birkaç asker linç edildi. Kendi kendine söndü ama bedeli ağır.';}
 function dagit(c,g){const n=N();const m=S.stok[g]||0;const f=Math.max(1,Math.floor(MALLAR[g].b*.8));S.para+=m*f;S.pazar[c][g]=(S.pazar[c][g]||0)+m;S.stok[g]=0;n.stok[c]=S.gun;

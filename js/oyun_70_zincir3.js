@@ -57,7 +57,7 @@ yazma:{oran:100,bas:'ilk',sart:function(){return S.gun>=30&&resit()&&S.cins!=='k
   bas:['Yazmayı yerden aldın. Üstünde lale ve servi, boyası taze.','Dokunmayın, kurumadı! ... Geç kaldınız, eliniz boyandı. O renk iki gün çıkmaz; herkes benim tezgâhımda durduğunuzu bilecek.',[['Bilsinler.','bil'],['Bunu yıkamanın yolu var mı?','yika'],['(Yazmayı geri ver, git.)','git']]],
   bil:['Güldü, sonra etrafına baktı, gülüşünü sakladı.','Burada dul bir kadına “bilsinler” denmez efendi. Ağabeyim duyarsa... Akşam ezanından sonra pazarın dibindeki çeşmede boya yıkanır. Ben de oraya su almaya inerim. Tesadüf olur.',0,{git:'cesme',is:function(v){tanit2(v,24,'Yazmacı, dul','k',27);}}],
   yika:['Bir kese kül uzattı.','Kül ve sabır. İkisi de bende var, ikisi de satılık değil. Akşam çeşmede yıkayın. Ben de oraya su almaya inerim.',0,{git:'cesme',is:function(v){tanit2(v,18,'Yazmacı, dul','k',27);}}],
-  git:['Arkandan hiçbir şey demedi. Ertesi gün parmaklarındaki boya hâlâ duruyordu.','',0,{git:'son'}]}},
+  git:['Arkandan hiçbir şey demedi. Ertesi gün parmaklarındaki boya hâlâ duruyordu.','(Tezgâhtan ses gelmedi.)',0,{git:'son'}]}},
  cesme:{yer:'pazar',c:1,bek:1,tipv:1,kim:'{ad}|Yazmacı',davet:'Akşam ezanından sonra pazarın dibindeki çeşmede bir testi doluyor. Başında o yazmacı kadın.',a:{
   bas:['Testisi çoktan doldu, taşıyor; kadın hâlâ kaldırmıyor.','Testim taşıyor, görüyor musunuz? Üç yıl önce kocam öldü. O günden beri kimse bana adımla seslenmedi, herkes “dul” diyor. Bir kere adımı söyler misiniz?',[['“{ad}.”','ad'],['Burada görülmesek iyi olur.','gizli']]],
   ad:['Bir an gözlerini kapattı.','Bir daha. ... Tamam, yeter, alışırım sonra. (Testiyi omzuna aldı, gitmedi.) Perşembe akşamları ağabeyim kahveye gider.',0,{git:'gece',is:function(v){gon(v,20);}}],
@@ -132,7 +132,7 @@ reis:{oran:100,bas:'haber',sart:function(){return lider().length>=1&&S.gun>=20;}
   'barıs':['Adam çekici indirdi.','Akıllıca. Ama akıllı reisin adamları onu az sever. Haydi, sözümüz söz.',0,{git:'son',is:function(){try{var y=S.yeralti;y.saygi=Math.max(0,(y.saygi||0)-5);}catch(e){}}}],
   kavga:['','',0,{kavga:{ad:'{reis}',hasar:15,can:130,ek:1,w:'yendin',l:'yenildin'}}],
   yendin:['{reis} örsün dibine çöktü. Adamları birer birer bıçaklarını yere bıraktı.','Bu şehrin arka sokakları artık senin. Yalnız... şu örsü yerinden kaldırma. Kızım her sabah buraya bakar.',0,{git:'son',nam:10,is:function(v){try{var y=S.yeralti;y.lider=y.lider||{};y.lider[v.c2]=true;y.saygi=(y.saygi||0)+20;}catch(e){}v.aldi=1;}}],
-  yenildin:['Örsün soğuk demiri yanağına değiyor. {reis} ayağını göğsünden çekti.','Git. Şehrine dön, adamlarına “{reis} merhamet etti” de. İnanmazlar, ama söyle.',0,{git:'son',is:function(v){try{var y=S.yeralti;y.saygi=Math.max(0,(y.saygi||0)-10);if(R()<.5&&y.lider)y.lider[v.c]=false;}catch(e){}}}]}}
+  yenildin:['Örsün soğuk demiri yanağına değiyor. {reis} ayağını göğsünden çekti.','Git. Şehrine dön, adamlarına “{reis} merhamet etti” de. İnanmazlar, ama söyle.',0,{git:'son',is:function(v){try{var y=S.yeralti;y.saygi=Math.max(0,(y.saygi||0)-10);}catch(e){}}}]}}
  }}
 };
 var IP={

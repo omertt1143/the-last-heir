@@ -532,7 +532,7 @@ function sonuc185(z,d){const n=NL();n.son=gun();let m='';
  if(z){F.y++;n.g++;SRP(15+Math.round((21-(i+1))*1.5));const ns=3+Math.round((21-(i+1))/3);n.nam+=ns;YR().saygi+=3;heat(4);try{kazan('dovus',16);}catch(e){}
   n.L=n.L.filter(x=>x!=='BEN');n.L.splice(i,0,'BEN');const yeni=sira();
   haber(`${ekTR(shAd(S.sehir),'de')} ${S.ad}, ${ekTR(ad,'yi')} yere serdi. Artık #${yeni}.`);
-  m=`🏆 ${ad} toza düştü! Bahisçiler çıldırdı: +${fmt(d.odul)} akçe, sokak namı +${ns}.\nArtık Namlılar listesinde #${yeni}'sın.`;
+  m=`🏆 ${ad} toza düştü! Bahisçiler çıldırdı: +${fmt(d.odul)} akçe, sokak namı +${ns}.\nNamlılar listesindeki yerin artık #${yeni}.`;
   if(yeni===1){n.unvan=1;m+=`\n👑 Sokakların Sultanı sensin. Her şehrin arka sokağında adın fısıltıyla anılıyor.`;try{S.hikayeKart={baslik:'Sokakların Sultanı',satir:['Demir yumruklar, kanlı bıçaklar, hepsi önünde eğildi.','Bundan sonra seni yenen, senin yerini alacak.'],odul:'Namlılar listesinin bir numarası sensin.',dugme:'Devam et'};}catch(e){}}}
  else{F.g++;n.y++;n.nam=Math.max(0,n.nam-2);
   const s=n.L.indexOf('BEN');if(s>=0&&s<n.L.length-1){n.L.splice(s,1);n.L.splice(s+1,0,'BEN');}
@@ -543,7 +543,7 @@ function gunNL(){const n=NL();
  if(gun()%7===0){const i=1+Math.floor(R()*18),a=n.L[i],b=n.L[i+1];if(a&&b&&a!=='BEN'&&b!=='BEN'&&R()<0.4){n.L[i]=b;n.L[i+1]=a;n.F[b].g++;n.F[a].y++;haber(`${ekTR(shAd(n.F[a].sh),'de')} ${FD[b].ad}, ${ekTR(FD[a].ad,'yi')} devirdi; artık #${i+1}.`);}
   else if(a&&b&&a!=='BEN'&&b!=='BEN'){n.F[a].g++;n.F[b].y++;}}
  if(gun()%30===0){const ks=Object.keys(CITIES);n.L.slice(5,20).forEach(id=>{if(id!=='BEN'&&R()<0.3){const c=sec(ks);n.F[id].sh=c;haber(`${FD[id].ad} ${ekTR(shAd(c),'ye')} geçti.`);}});}
- const s=sira();if(s&&gun()-n.son>30&&s<20){n.L.splice(s-1,1);n.L.splice(s,0,'BEN');n.son=gun()-20;haber(`Sokak unutkandır: ${S.ad} uzun süredir dövüşmedi, #${s+1}'e düştü.`);}}
+ const s=sira();if(s&&gun()-n.son>30&&s<20){n.L.splice(s-1,1);n.L.splice(s,0,'BEN');n.son=gun()-20;haber(`Sokak unutkandır: ${S.ad} uzun süredir dövüşmedi, bir sıra geriledi: #${s+1}.`);}}
 
 /* ---------------- EKRANLAR ---------------- */
 const esc2=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));

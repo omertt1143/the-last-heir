@@ -1094,10 +1094,10 @@ function guc(c){const y=Y(),I=ISY(c);const P=cn(c)*5+I.ates*1.5+I.hazir*2+y.sayg
 function bar(l,v,c){return `<div class="sk"><span>${l}</span><span class="bar"><i style="width:${cl(v,0,100)}%;background:${c}"></i></span><b>${Math.round(v)}</b></div>`;}
 function yeraltiHTML(){const y=Y(),L=led(),b=B(),dis=mesgul()?'disabled':'';
  let h=`<div class="sec"><h4>🕳 Yeraltı Baronluğu · ${unvan(L.length)}</h4><p class="note">${L.length} şehrin arka sokaklarında sözün geçiyor. Haraç topla, öfkeyi ısıt; ya da bir şehri içeriden çökert. Üç şehir baronluk, beş şehir büyük baronluk, yedi şehir yeraltı krallığı demektir.</p>`;
- let top=0;L.forEach(c=>{top+=Math.round(cn(c)*HAR[b.har[c]||1].m);});
+ let top=0;L.forEach(c=>{top+=Math.round(cn(c)*HAR[b.har[c]??1].m);});
  h+=`<p class="note">Haftalık haraç: <b>${fm(top)}</b> akçe · aranma ${Math.round(y.heat)} · saygı ${y.saygi} · nam ${NAM?NAM[nam()].ad:''}</p></div>`;
  if(!L.length)return h+'<div class="sec"><p class="note">Henüz hiçbir şehirde çete reisi değilsin. Arka sokaklarda “Çete ve tefeci” sekmesinden reisleri yen.</p></div>';
- L.forEach(c=>{const I=ISY(c),har=b.har[c]||1,g=guc(c),E=CITY_EK[c],aci=S.sehir===c,n=cn(c);
+ L.forEach(c=>{const I=ISY(c),har=b.har[c]??1,g=guc(c),E=CITY_EK[c],aci=S.sehir===c,n=cn(c);
   const sartI=[[n>=8,`çete ≥8 (${n})`],[I.ates>=35,`öfke ≥35 (${Math.round(I.ates)})`],[I.hazir>=30,`silah ≥30 (${Math.round(I.hazir)})`],[y.heat<=85,'aranma ≤85'],[(S.can??100)>40,'can >40'],[nam()>=1,'nam ≥ Tanınan']];
   const okI=sartI.every(s=>s[0]),sartM=[[nam()>=2,'nam ≥ Saygın'],[n>=12,'çete ≥12'],[y.saygi>=40,'saygı ≥40'],[(S.can??100)>50,'can >50']],okM=sartM.every(s=>s[0]);
   h+=`<div class="sec"><h4>🏴 ${esc(CITIES[c].ad)} <small>(${esc(E.unvan)} ${esc(E.lord)})</small></h4>${bar('Çete',n*4,'#8a7a5a')}${bar('Halkın öfkesi',I.ates,'#d8483a')}${bar('Silah hazırlığı',I.hazir,'#6a8fd8')}

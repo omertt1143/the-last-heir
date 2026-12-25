@@ -14,7 +14,7 @@ OYUN.bilek={sec:'evet',ad:'Bilek güreşi',arka:'kart/arka/han.jpg',
   adim:function(o,dt,bas){if(o.son!=null)return;o.t+=dt;o.et-=dt;o.sal=Math.max(0,o.sal-dt);
     if(o.et<=0){if(o.e==='yuk'||o.e==='gev'){o.e='dur';o.et=.55+R()*.75;}else if(o.e==='uyar'){o.e='yuk';o.et=.85+R()*.55;o.sal=.2;}else if(R()<.5){o.e='uyar';o.et=.42;}else{o.e='gev';o.et=.95+R()*.5;}}
     if(o.yor>0){o.yor-=dt;bas=false;}o.bas=bas;
-    o.n=kls(o.n+(bas?(o.e==='yuk'?-62:-30):34)*dt,0,100);if(o.n<=0&&!o.yor)o.yor=1.7;
+    o.n=kls(o.n+(bas?(o.e==='yuk'?-62:-30):34)*dt,0,100);if(o.n<=0&&!(o.yor>0))o.yor=1.7;
     var h=bas?{dur:.13,uyar:.02,yuk:-.62,gev:.46}[o.e]*(o.e==='yuk'?1/o.g:o.g):{dur:-.05,uyar:-.05,yuk:-.13,gev:-.01}[o.e]/o.g;if(o.yor>0)h-=.22;
     o.x+=h*(h<0?o.r:1/o.r)*dt;if(o.x>=1)o.son=1;else if(o.x<=-1)o.son=0;else if(o.t>40)o.son=o.x>0?1:0;},
   yazi:function(o){return o.yor>0?['Nefesin bitti!','#ff9172']:{dur:['Kollar kilitli','#f4efe2'],uyar:['Kasılıyor…','#ffd45e'],yuk:['Yükleniyor! Bırak','#ff7a58'],gev:['Gevşedi! Bastır','#8fe39a']}[o.e];},

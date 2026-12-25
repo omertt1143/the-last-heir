@@ -6,7 +6,7 @@
 'use strict';
 if(typeof window==='undefined'||window.__ok62||typeof SILAHLAR==='undefined')return;
 var YAY={
- kisayay:{ad:'Kısa yay',men:300,has:46,dol:1.5,f:140,not:'Hızlı atar, yakından vurur',kul:null,b:1,sil:{girdi:{kereste:2,boynuz:1},zor:60,gun:3,b:60,s:[0,60,0,85,60]}},
+ kisayay:{ad:'Kısa yay',men:300,has:46,dol:1.5,f:155,not:'Hızlı atar, yakından vurur',kul:null,b:1,sil:{girdi:{kereste:2,boynuz:1},zor:60,gun:3,b:60,s:[0,60,0,85,60]}},
  yay:{men:390,has:60,dol:1.8,f:480,not:'At üstünde en rahatı',kul:['osm','kir','saf','mos','leh'],b:1},
  uzunyay:{ad:'Uzun yay',men:440,has:72,dol:2.4,f:560,not:'Uzağa atar, germesi zor',kul:['fra','alm','ita','ven','leh'],b:1,sil:{girdi:{kereste:4,deri:1},zor:180,gun:5,b:170,s:[0,88,0,45,100]}},
  arbalet:{ad:'Kundaklı yay',men:480,has:135,dol:4.4,f:950,not:'Yavaş dolar, sert vurur',kul:['ven','ita','alm','fra','leh','osm'],b:2,kundak:1},

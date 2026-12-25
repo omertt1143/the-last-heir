@@ -61,7 +61,7 @@ function alicilar(){const s=ST(),c=S.sehir,p=Math.floor(gun()/5);let A=s.al[c];i
  [ilk].concat(ad).forEach(a=>{if(!a||L.length>2||L.some(x=>x.f===a))return;const h=hsh('al'+a+c+p+s.t),r=a===ilk?el:T[a][1].filter(q=>!al[q])[h%Math.max(1,T[a][1].filter(q=>!al[q]).length)];if(!r)return;al[r]=1;
   L.push({f:a,r,n:2+(h>>>5)%4,lk:1.08+((h>>>9)%38)/100,tk:.8,sb:3+(bec('hitabet')>=150?1:0)+(bec('hitabet')>=400?1:0),soz:null,git:0});});
  A=s.al[c]={p,L};return L;}
-const adi=a=>(KIM.d[a.f]||KIM.b[a.f]||['Alıcı'])[0];
+const adi=a=>(KIM[dogu()?'d':'b'][a.f]||KIM.d[a.f]||KIM.b[a.f]||['Alıcı'])[0];
 /* temel fiyat pazarlık sürerken oynamasın diye alıcıda saklanır */
 const temel=a=>{const f=Y8.kbfiyat(S.sehir,a.r);if(!a.f0)a.f0=f;return a.f0;};
 function soyle(a,f){const y=Y8.YR(),n=Math.min(a.n,y.urun[a.r]||0);if(!n||a.git)return;const sn=temel(a)*a.lk;
@@ -156,7 +156,7 @@ document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.clos
  else if(k==='sv')return yolla({k:'atSv'});
  else if(k==='cirak')return yolla({k:'uret',g:UI.kc77r});
  else if(k==='usta'){const r=UI.kc77r,o='kc_'+(TUR[r]||'vur'),T=window.__mk61.OYUN[o];if(window.__mk61.acik())return;T.r=r;T.ad=RC[r].ad;window.__mk61.ac(o,{ad:'tezgâhtaki '+RC[r].ad.toLocaleLowerCase('tr')},()=>{const p=T.puan||0,q=p>=.78?1.35:p>=.5?1.15:.9;try{kazan('zanaat',p>=.5?6:3);}catch(e){}yolla({k:'uret',g:r,q:String(q)});});return;}
- else if(k==='al'){const o=siparis();if(o&&s.sp.length<3){delete o.yol;o.son=gun()+o.sure;s.sp.push(o);UI.kc77g=o.g;UI.kc77m=`Anlaştık. ${CITIES[o.h].ad} şehrinde benim adamımı bul, malı ona ver.`;kaydet();}}
+ else if(k==='al'){const o=siparis();if(o&&s.sp.length<3){delete o.yol;o.son=gun()+o.sure;s.gr[S.sehir]=Math.floor(gun()/10);s.sp.push(o);UI.kc77g=o.g;UI.kc77m=`Anlaştık. ${CITIES[o.h].ad} şehrinde benim adamımı bul, malı ona ver.`;kaydet();}}
  else if(k==='teslim'){const i=s.sp.findIndex(x=>x.id===v),x=s.sp[i],y=Y8.YR();if(x&&x.h===S.sehir&&(y.kacak[x.g]||0)>=x.n){y.kacak[x.g]-=x.n;S.para+=x.para;y.saygi+=3;y.heat=cl(y.heat+4,0,100);s.sp.splice(i,1);try{kazan('ticaret',6);window.SFX&&SFX.coin&&SFX.coin(1);}catch(e){}UI.kc77m=`Tam vaktinde. ${fmt(x.para)} akçen burada, adını da unutmam (saygı +3).`;kaydet();}}
  render();},true);
 

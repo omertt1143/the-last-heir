@@ -28,6 +28,7 @@ var api={
       gunler(n);if(S.aktif)bitir();S.sehir=c;S.mod='sehir';S.panel=null;kaydet();if(S.olum)api.kapat();}
     catch(e){S.aktif=null;S.sehir=c;if(window.console)console.error('deniz varis',e);}},
   savas:function(o){try{if(o.s==='zafer'){if(o.nam>0)itibarEkle(o.nam*.5);kazan('denizcilik',8+3*(o.batan||0));kazan('taktik',3);}else kazan('denizcilik',4);
+      if(o.korku<0)S.korku=kls((S.korku||0)+Math.round(o.korku/2),0,100);/* merhamet korkuyu azaltır */
       if(o.korku>0&&typeof korkuEkle==='function')korkuEkle(Math.round(o.korku/2));
       /* dost krallığın gemisine saldırdıysa liman beyleri soğur */
       if(o.dost0&&S.lordIliski)LIM.forEach(function(c){if(CITIES[c]&&sahipOf(c)===o.kul)S.lordIliski[c]=kls((S.lordIliski[c]||0)-(o.tur==='bey'?10:6),0,100);});

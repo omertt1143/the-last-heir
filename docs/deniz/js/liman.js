@@ -84,7 +84,7 @@ export class Liman {
   donus(S, yer) {
     const R = { kayip: [], gelen: [], akce: S.kazanc.akce }; for (const o of S.filo0) { const g = this.bul(o.kid); if (!g) continue; if (o.taraf === 'b' && o.hal === 'yuzer') { g.gov = Math.max(.05, Math.min(1, o.gov / o.govM)); g.mur = Math.min(this.tam(g).mur, Math.round(o.mur)); } else { this.L.splice(this.L.indexOf(g), 1); R.kayip.push(g.ad); } }
     this.eski = R.kayip;
-    if (S.bitti.s !== 'yenilgi') for (const o of S.gemi) if (o.zapt && o.taraf === 'b' && o.hal === 'yuzer' && FIYAT[o.tip] && this.L.length < EN_COK) { const g = this.yeni(o.tip, this.L.filter(q => q.f).length < yer); g.gov = Math.max(.05, Math.min(1, o.gov / o.govM)); g.mur = Math.min(this.tam(g).mur, Math.round(o.mur)); R.gelen.push(`${o.ad} (yeni adı ${g.ad})`); R.akce -= o.zapt; }
+    if (S.bitti.s !== 'yenilgi') for (const o of S.gemi) if (o.zapt && o.kid == null && o.taraf === 'b' && o.hal === 'yuzer' && FIYAT[o.tip] && this.L.length < EN_COK) { const g = this.yeni(o.tip, this.L.filter(q => q.f).length < yer); g.gov = Math.max(.05, Math.min(1, o.gov / o.govM)); g.mur = Math.min(this.tam(g).mur, Math.round(o.mur)); R.gelen.push(`${o.ad} (yeni adı ${g.ad})`); R.akce -= o.zapt; }
     this.akce += Math.max(0, Math.round(R.akce)); if (this.L.length && !this.L.some(g => g.f)) this.L[0].f = 1; R.yedek = this.yedek(); return R;
   }
 }
