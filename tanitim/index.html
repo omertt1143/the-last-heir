@@ -211,7 +211,7 @@ footer{text-align:center;color:#8f7a63;font-size:15px;padding:26px 20px 40px;bor
 .kanat.sag{right:0;transform-origin:100% 50%;border-radius:0 100% 0 0/0 48% 0 0;box-shadow:inset 6px 0 10px rgba(0,0,0,.5)}
 .halka{position:absolute;top:52%;width:34px;height:34px;border:5px solid var(--pirinc);border-radius:50%;box-shadow:0 2px 6px rgba(0,0,0,.6)}
 .sol .halka{right:14px}.sag .halka{left:14px}
-.kapibaslik{position:absolute;left:0;right:0;top:max(70px,9svh);z-index:1;padding:0 12vw;text-align:center;font:900 clamp(34px,9.6vw,96px)/1 Cinzel,serif;color:var(--parsomen);text-shadow:0 0 30px rgba(240,165,74,.45);will-change:opacity,transform}
+.kapibaslik{position:absolute;left:0;right:0;top:max(70px,9svh);z-index:5;padding:0 12vw;text-align:center;font:900 clamp(34px,9.6vw,96px)/1 Cinzel,serif;color:var(--parsomen);text-shadow:0 0 30px rgba(240,165,74,.45);will-change:opacity,transform}
 .kapialt{display:block;font:italic 400 clamp(17px,3.6vw,22px) "EB Garamond",serif;color:var(--kor);margin-top:10px;text-shadow:none}
 .sancak{position:absolute;top:-10px;width:clamp(44px,10vw,110px);height:clamp(150px,32svh,360px);background:linear-gradient(90deg,#5a101c,#8a1a2b 50%,#5a101c);clip-path:polygon(0 0,100% 0,100% 100%,50% 86%,0 100%);box-shadow:inset 0 0 0 3px var(--pirinc);transform-origin:50% 0;will-change:transform}
 .sancak::after{content:"";position:absolute;left:22%;right:22%;top:30%;aspect-ratio:678/867;background:url(img/logo_agac.png) center/contain no-repeat;opacity:.9}
@@ -220,7 +220,7 @@ footer{text-align:center;color:#8f7a63;font-size:15px;padding:26px 20px 40px;bor
 @keyframes dalga{from{transform:skewY(1.5deg)}to{transform:skewY(-1.5deg)}}
 .kapiyazi{position:absolute;left:0;right:0;top:44%;z-index:1;text-align:center;font:700 clamp(26px,6vw,54px)/1.15 Cinzel,serif;color:var(--parsomen);text-shadow:0 2px 24px #000;opacity:0;padding:0 20px;will-change:opacity,transform}
 .kapiyazi small{display:block;font:italic 400 clamp(18px,3.8vw,26px) "EB Garamond",serif;color:var(--kor);margin-top:10px}
-.kapiipucu{position:absolute;left:0;right:0;bottom:1.6svh;text-align:center;color:var(--soluk);font-size:15px;z-index:2}
+.kapiipucu{position:absolute;left:0;right:0;bottom:1.6svh;text-align:center;color:var(--soluk);font-size:15px;z-index:5}
 .karart{position:absolute;inset:0;background:var(--gece);opacity:0;pointer-events:none}
 
 /* videolu sahne: ortadaki video büyüyüp ekranı kaplar */
@@ -314,6 +314,23 @@ footer{text-align:center;color:#8f7a63;font-size:15px;padding:26px 20px 40px;bor
 .az .yolbas{padding-top:24px;margin-bottom:24px}
 .az .kapiipucu{display:none}
 
+
+/* gerçek kale çizimi: kapı iki kanada ayrıldı, menteşesinden açılır */
+.kale3{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform,opacity}
+.kaleimg{width:100%;height:100%;display:block;position:relative;z-index:2}
+.kanatlar{position:absolute;left:45.57%;top:54.98%;width:8.86%;height:20.9%;perspective:500px;z-index:1}
+.kanatlar::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 60% at 50% 60%,transparent 30%,rgba(10,3,2,.75));z-index:0}
+.kanatlar::after{content:"";position:absolute;inset:-30%;background:radial-gradient(closest-side,rgba(255,196,120,var(--isik,0)),transparent);mix-blend-mode:screen;z-index:3;pointer-events:none}
+.kn{position:absolute;top:0;height:100%;width:50%;z-index:1;will-change:transform;backface-visibility:visible}
+.kn.sol{left:0;transform-origin:0 50%}.kn.sag{right:0;transform-origin:100% 50%}
+.mesale{position:absolute;width:7%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;z-index:3;background:radial-gradient(closest-side,rgba(255,210,140,.9),rgba(255,140,40,.35) 45%,transparent);mix-blend-mode:screen;animation:titre 1.4s ease-in-out infinite alternate}
+@keyframes titre{0%{opacity:.75;transform:translate(-50%,-50%) scale(1)}35%{opacity:1;transform:translate(-50%,-52%) scale(1.08)}70%{opacity:.82;transform:translate(-50%,-49%) scale(.96)}100%{opacity:.95;transform:translate(-50%,-51%) scale(1.04)}}
+.sis{position:absolute;left:-30%;right:-30%;height:34svh;bottom:-6svh;z-index:3;pointer-events:none;background:radial-gradient(50% 50% at 30% 60%,rgba(240,228,210,.28),transparent 70%),radial-gradient(40% 50% at 75% 50%,rgba(240,228,210,.22),transparent 70%);filter:blur(6px);animation:sisak 22s ease-in-out infinite alternate;will-change:transform}
+.sis.s2{bottom:4svh;height:26svh;opacity:.7;animation-duration:31s;animation-direction:alternate-reverse}
+@keyframes sisak{to{transform:translateX(14%)}}
+.renk{position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(rgba(28,5,8,.82),rgba(28,5,8,.35) 32%,transparent 52%,transparent 72%,rgba(22,4,6,.7)),radial-gradient(120% 70% at 50% 62%,transparent 40%,rgba(22,4,6,.55));will-change:opacity}
+.az .kale3{position:relative;width:100%!important;height:auto!important;left:0!important;top:0!important}.az .kaleimg{height:auto}.az .sis{display:none}
+
 /* hareket azaltılınca: sahneler sabitlenmez, her şey yerinde durur */
 .az *,.az *::before,.az *::after{animation:none!important;transition:none!important}
 .az #giris,.az #hikaye,.az #kareler{height:auto!important}
@@ -342,12 +359,13 @@ footer{text-align:center;color:#8f7a63;font-size:15px;padding:26px 20px 40px;bor
 <section id="kapi" aria-label="The Last Heir">
 <div class="yapis">
 <div class="ic" id="kapiIc"><img src="img/salon.jpg" alt="Sarayın divan salonu"></div>
-<div class="kapi" id="kapiCer">
-<div class="kemer"></div>
-<div class="kanat sol" id="kSol"><i class="halka"></i></div>
-<div class="kanat sag" id="kSag"><i class="halka"></i></div>
+<div class="kale3" id="kale3">
+<img class="kaleimg" src="img/kale_on.webp" alt="Osmanlı kalesinin kapısı">
+<div class="kanatlar" id="kanatlar"><img class="kn sol" id="kSol" src="img/kanat_sol.webp" alt=""><img class="kn sag" id="kSag" src="img/kanat_sag.webp" alt=""></div>
+<span class="mesale" style="left:41.6%;top:60%" aria-hidden="true"></span><span class="mesale" style="left:58.4%;top:60%;animation-delay:-.7s" aria-hidden="true"></span>
 </div>
-<div class="dis" id="dis"><img src="img/dis_kale.jpg" alt="Gece, meşalelerle aydınlanan kale kapısı" id="disImg"></div>
+<div class="renk" id="renk" aria-hidden="true"></div>
+<div class="sis s1" aria-hidden="true"></div><div class="sis s2" aria-hidden="true"></div>
 <span class="kivilcim" style="left:12%;--x:30px;animation-duration:8s;animation-delay:-1s" aria-hidden="true"></span><span class="kivilcim" style="left:28%;--x:-20px;animation-duration:10s;animation-delay:-5s" aria-hidden="true"></span><span class="kivilcim" style="left:46%;--x:25px;animation-duration:9s;animation-delay:-3s" aria-hidden="true"></span><span class="kivilcim" style="left:63%;--x:-30px;animation-duration:11s;animation-delay:-7s" aria-hidden="true"></span><span class="kivilcim" style="left:81%;--x:20px;animation-duration:8.5s;animation-delay:-2s" aria-hidden="true"></span><span class="kivilcim" style="left:92%;--x:-15px;animation-duration:12s;animation-delay:-6s" aria-hidden="true"></span>
 <h1 class="kapibaslik" id="kapiBas">The Last Heir<span class="kapialt">Yetimden tahta. Hiçlikten hükümdarlığa.</span></h1>
 <p class="kapiipucu" id="kapiIp">Kaydır, saraya yaklaş<br><span class="asagi" aria-hidden="true">⌄</span></p>
@@ -569,12 +587,18 @@ if('IntersectionObserver' in window){
 if(az)vids.forEach(v=>v.querySelector('video').controls=true);
 
 
-/* kapı noktası: dış resimde sol kemerli kapı (%31, %49) */
-const disImg=$('disImg'),sutunlar=[...document.querySelectorAll('.sutun')];
-const gate={px:0,py:0,cx:0,cy:0,S:3.4};
-const kapiOlc=()=>{const W=innerWidth,H=innerHeight,iw=720,ih=1280,s=Math.max(W/iw,H/ih),rw=iw*s,rh=ih*s;
- gate.px=(W-rw)/2+rw*.31;gate.py=(H-rh)/2+rh*.49;gate.cx=W/2;gate.cy=H/2;gate.S=Math.max(3,Math.min(6,(Math.min(W,H)*.9)/(rw*.13)))};
+/* kale resmi: 1536x1024, kapının ortası (%50, %65.4), kapı yüksekliği resmin %20.9'u */
+const kale3=$('kale3'),sutunlar=[...document.querySelectorAll('.sutun')];
+const KG={W:0,H:0,w:0,h:0,l:0,t:0,cx:0,cy:0,Zf:1,Ze:1};
+const kapiOlc=()=>{const W=innerWidth,H=innerHeight,s=Math.max(W/1536,H/1024),w=1536*s,h=1024*s;
+ Object.assign(KG,{W,H,w,h,l:(W-w)/2,t:(H-h)/2,cx:w*.5,cy:h*.654});
+ KG.Zf=Math.min(.7*H/(.209*h),.86*W/(.0886*w));KG.Ze=Math.max(1.5*W/(.0886*w),1.5*H/(.209*h));
+ kale3.style.width=w+'px';kale3.style.height=h+'px';kale3.style.left=KG.l+'px';kale3.style.top=KG.t+'px'};
 kapiOlc();addEventListener('resize',kapiOlc);
+/* yumuşak kaydırma: sahne ilerlemesi gerçek kaydırmanın biraz arkasından gelir */
+let yum=scrollY,kapiUst=0,kapiBoy=1;
+const kapiYer=()=>{const e=$('kapi');kapiUst=e.offsetTop;kapiBoy=e.offsetHeight};
+kapiYer();addEventListener('resize',kapiYer);addEventListener('load',kapiYer);
 const YOL=[{"k": "sokak", "ad": "Sokak", "img": "img/arka_sokak.jpg", "giris": "Sokakta büyüdün. Kimse sana bir şey vermedi; ne aldıysan kendin aldın. Bu şehrin arka sokakları seni tanır, sen de onları. Önce bir kese kes, adını duyur; sonra sokaklara hükmet.", "adim": ["Arka sokaklara git", "Çarşıda ilk keseni kap", "Tayfana ilk adamı al", "Kabadayı rütbesine yüksel"]}, {"k": "kilic", "ad": "Kılıç", "img": "img/duello_kart.jpg", "giris": "Avluda talim sesiyle büyüdün. Kılıç senin dilin. Önce arenada adını duyur, sonra adam topla ve yolları kesen haydutları kovala. Bir lord seni fark edene kadar durma.", "adim": ["Arenada bir rakibi yen", "10 asker topla", "Haritada bir haydut çetesini yen", "Bir lordun hizmetine gir"]}, {"k": "kervan", "ad": "Kervan", "img": "img/pazar.jpg", "giris": "Evde terazi, defter ve yabancı diller vardı. Sen akçenin dilini bilirsin: ucuz al, pahalı sat. Önce bir mal al, başka şehirde kârla sat; sonra atölyeler, kervanlar.", "adim": ["Pazardan bir mal al", "Malı başka bir şehirde sat", "Bir atölye aç", "İlk kervanını yola çıkar"]}, {"k": "saray", "ad": "Saray", "img": "img/divan.jpg", "giris": "Eski bir adın, tanıdık kapıların var; ama cebin boş. Saray dili senin dilin. Önce lordun huzuruna çık, gönlünü kazan, hizmetine gir; sonra kendi tımarını al.", "adim": ["Lordun huzuruna çık", "Bir lordla ilişkini güçlendir", "Bir lordun hizmetine gir", "Tımar al"]}];
 const tomar=$('tomar');
 function acYol(k){const y=YOL.find(x=>x.k===k);if(!y)return;
@@ -602,23 +626,25 @@ function ciz(){
  if(az)return;
 
 
- /* 0. kapı: dıştan yaklaş, kapı açılsın, içeride sütunlar yükselsin */
- const kp=$('kapi').getBoundingClientRect();
- if(kp.top<vh&&kp.bottom>0){
-  const q=sabit($('kapi'));
-  const a=yumus(sik(q/.34)),f=sik((q-.3)/.08),ac=yumus(sik((q-.4)/.26)),ii=yumus(sik((q-.5)/.3)),su=sik((q-.66)/.2);
-  const g=gate,Z=1+a*(g.S-1);
-  disImg.style.transform=`translate(${(g.cx-g.px)*a}px,${(g.cy-g.py)*a}px) translate(${g.px}px,${g.py}px) scale(${Z}) translate(${-g.px}px,${-g.py}px)`;
-  $('dis').style.opacity=1-f;
-  $('kSol').style.transform=`rotateY(${ac*104}deg)`;$('kSag').style.transform=`rotateY(${-ac*104}deg)`;
-  const fill=Math.max(innerWidth/$('kapiCer').offsetWidth,vh/$('kapiCer').offsetHeight)*1.04;
-  $('kapiCer').style.transform=`translate(-50%,-50%) scale(${fill*(.78+ii*2.6)})`;
-  $('kapiCer').style.opacity=1-sik((q-.66)*10);
-  $('kapiIc').style.transform=`scale(${1.35-ii*.3})`;
-  $('kapiIc').style.setProperty('--isik',(ac*(1-ii)*.6).toFixed(3));
+ /* 0. kapı: kaleye yaklaş, kanatlar menteşesinden açılsın, içeri gir, sütunlar yükselsin */
+ yum+=(sy-yum)*.14;if(Math.abs(sy-yum)<.5)yum=sy;else iste();
+ if(yum<kapiUst+kapiBoy){
+  const q=sik((yum-kapiUst)/(kapiBoy-vh));
+  const a=yumus(sik(q/.36)),ac=yumus(sik((q-.38)/.24)),ii=sik((q-.56)/.26),su=sik((q-.7)/.18);
+  const Z1=1+a*(KG.Zf-1),Z=ii>0?KG.Zf*Math.pow(KG.Ze/KG.Zf,ii*ii):Z1;
+  const Ty=(KG.t+KG.cy)+(KG.H*.52-(KG.t+KG.cy))*a;
+  const tx=KG.W/2-KG.l-KG.cx*Z,ty=Ty-KG.t-KG.cy*Z;
+  kale3.style.transform=`translate(${tx}px,${ty}px) scale(${Z})`;
+  kale3.style.opacity=1-sik((q-.8)/.05);
+  $('kSol').style.transform=`rotateY(${ac*98}deg)`;$('kSag').style.transform=`rotateY(${-ac*98}deg)`;
+  $('kanatlar').style.setProperty('--isik',(ac*.7*(1-ii)).toFixed(3));
+  $('kapiIc').style.transform=`scale(${1.45-ii*.4})`;
+  $('kapiIc').style.setProperty('--isik',(ac*(1-ii)*.4).toFixed(3));
+  document.querySelectorAll('.sis').forEach((s,i)=>{s.style.opacity=(1-sik((q-.5)/.2))*(i?.7:1)});
+  $('renk').style.opacity=1-sik((q-.24)/.2)*.75;
   $('kapiBas').style.opacity=1-sik(q*6);$('kapiBas').style.transform=`translateY(${-q*260}px) scale(${1+q*.6})`;
   $('kapiIp').style.opacity=1-sik(q*10);
-  $('yolbas').style.opacity=sik((q-.62)/.1);
+  $('yolbas').style.opacity=sik((q-.66)/.1);
   sutunlar.forEach((s,i)=>{const t=yumus(sik(su*1.6-i*.2));s.style.opacity=t;s.style.transform=`translateY(${(1-t)*60}svh)`});
   $('yollar').classList.toggle('hazir',su>.5);
  }
