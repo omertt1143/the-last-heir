@@ -10,6 +10,9 @@ with basla('/tmp/sis93',W,H) as T:
     T.ol('Konya açık, Moskova kapalı',ev("__ss93.acik(CITIES.konya.x,CITIES.konya.y)&&!__ss93.acik(CITIES.moskova.x,CITIES.moskova.y)"))
     T.ol('bütün şehirler görünür',ev("__glHarita.sehirler.every(c=>c.spr.visible&&c.spr.alpha===1)"))
     T.ol('uzaktaki çete, kervan ve kamp gizli',ev("()=>{const G=__glHarita,o=G.oyuncu,r=__ss93.R()+3,L=G.kamplar.filter(k=>!k.id||k.cete).concat(Object.values(G.birimler).filter(b=>b.p.kul!=='oyuncu'));return L.length>20&&L.every(k=>{const x=k.spr.x,y=k.spr.y;return Math.hypot(x-o.x,y-o.y)<r||!k.spr.visible;})&&G.kamplar.filter(k=>k.tur==='kamp').every(k=>__ss93.acik(k.x,k.y)||!k.spr.visible);}"))
+    r=ev("()=>{window.__c0={...__glHarita.cam};return ['edirne','ankara','sam'].filter(c=>CITIES[c])}")
+    for c in r:ev('c=>__glHarita.goster(c)',c);w(1500);k=ev("c=>{const G=__glHarita,C=CITIES[c],f=p=>[p.x*G.cam.z+G.cam.x,p.y*G.cam.z+G.cam.y],a=f(C),b=f(G.oyuncu);return [a,b].every(q=>q[0]>30&&q[0]<innerWidth-30&&q[1]>15&&q[1]<G.app.screen.height-90)}",c);T.ol('öğretici şehri ekrana sığar '+c,k)
+    ev("()=>{__glHarita.ilkKonum()}")
     # görünmeyene dokunulmaz
     T.ol('gizli çeteye dokunmak onu seçmez',ev("()=>{const G=__glHarita,k=G.kamplar.find(k=>k.cete&&!k.spr.visible);G.dokun(k.x*G.cam.z+G.cam.x,k.y*G.cam.z+G.cam.y);clearInterval(TICK);const r=S.hedefYer!==k.id&&!(S.aktif&&S.aktif.yer===k.id);S.aktif=null;S.hedef=null;S.hedefYer=null;UI.nokta218=null;S.enc=null;S.poz218=null;render();return r;}"))
     # yolda açılır, geride kalan açık kalır

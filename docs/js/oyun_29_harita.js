@@ -133,7 +133,7 @@ function kur(){
   var tuval=host;
   var FONT=(function(){try{return getComputedStyle(document.body).fontFamily||'Georgia, serif';}catch(e){return 'Georgia, serif';}})();
   var world=new P.Container();app.stage.addChild(world);
-  var cam={x:0,y:0,z:5.4,zmin:1,zmax:22};
+  var cam={x:0,y:0,z:10.8,zmin:1,zmax:36};
   var tex=P.Texture.from(window.GL_ZEMIN,{mipmap:P.MIPMAP_MODES.ON,scaleMode:P.SCALE_MODES.LINEAR});
   var taban=new P.Sprite(tex);taban.scale.set(1/KS);world.addChild(taban);
   /* siyasi parseller ve mevsim: kara maskesiyle kırpılır */
@@ -364,9 +364,9 @@ function kur(){
         if(L<i)return;
         if(sahipOf(L)===sh)ic.push(seg);else sinir.push(seg);});});
     var yuv={cap:P.LINE_CAP.ROUND,join:P.LINE_JOIN.ROUND};
-    parselG.lineStyle({width:.22,color:0xfff6dc,alpha:.3,cap:yuv.cap});ic.forEach(function(s){parselG.moveTo(s[0],s[1]);parselG.lineTo(s[2],s[3]);});
-    dis.forEach(function(d){parselG.lineStyle({width:.5,color:d[1],alpha:.5,cap:yuv.cap});parselG.moveTo(d[0][0],d[0][1]);parselG.lineTo(d[0][2],d[0][3]);});
-    parselG.lineStyle({width:.7,color:0x2a1608,alpha:.8,cap:yuv.cap,join:yuv.join});sinir.forEach(function(s){parselG.moveTo(s[0],s[1]);parselG.lineTo(s[2],s[3]);});}
+    parselG.lineStyle({width:.12,color:0xfff6dc,alpha:.3,cap:yuv.cap});ic.forEach(function(s){parselG.moveTo(s[0],s[1]);parselG.lineTo(s[2],s[3]);});
+    dis.forEach(function(d){parselG.lineStyle({width:.28,color:d[1],alpha:.5,cap:yuv.cap});parselG.moveTo(d[0][0],d[0][1]);parselG.lineTo(d[0][2],d[0][3]);});
+    parselG.lineStyle({width:.36,color:0x2a1608,alpha:.8,cap:yuv.cap,join:yuv.join});sinir.forEach(function(s){parselG.moveTo(s[0],s[1]);parselG.lineTo(s[2],s[3]);});}
   var sonSahip='',sonAy=-1;
   function sahipSenk(zorla){var key='',ch=false;
     try{sehirler.forEach(function(c){var k=krKod(sahipOf(c.id));key+=k.charAt(0)+k.charAt(1)+k.length;if(k!==c.k){c.k=k;sehirBoya(c);ch=true;}});}catch(e){return;}
@@ -376,13 +376,13 @@ function kur(){
   /* nehirler */
   (function(){try{var Ls=NEHIRLER.map(function(p){return chaikin(p.map(function(q){return [HX(q[0]),HY(q[1])];}),2);});
     var cp={cap:P.LINE_CAP.ROUND,join:P.LINE_JOIN.ROUND};
-    Ls.forEach(function(p,i){nehirG.lineStyle({width:(i<14?.75:.5)+.35,color:0x1d4560,alpha:.55,cap:cp.cap,join:cp.join});yolCiz(nehirG,p);});
-    Ls.forEach(function(p,i){nehirG.lineStyle({width:(i<14?.75:.5),color:0x5f9ec0,alpha:.9,cap:cp.cap,join:cp.join});yolCiz(nehirG,p);});
-    Ls.forEach(function(p,i){nehirG.lineStyle({width:(i<14?.75:.5)*.3,color:0xbfe2f0,alpha:.55,cap:cp.cap,join:cp.join});yolCiz(nehirG,p);});}catch(e){}})();
+    Ls.forEach(function(p,i){nehirG.lineStyle({width:(i<14?.5:.34)+.2,color:0x1d4560,alpha:.55,cap:cp.cap,join:cp.join});yolCiz(nehirG,p);});
+    Ls.forEach(function(p,i){nehirG.lineStyle({width:(i<14?.5:.34),color:0x5f9ec0,alpha:.9,cap:cp.cap,join:cp.join});yolCiz(nehirG,p);});
+    Ls.forEach(function(p,i){nehirG.lineStyle({width:(i<14?.5:.34)*.3,color:0xbfe2f0,alpha:.55,cap:cp.cap,join:cp.join});yolCiz(nehirG,p);});}catch(e){}})();
   /* bölge ve deniz adları */
   (function(){try{DUNYA_YAZI.forEach(function(r){var deniz=r[3].charAt(0)==='d',fs=r[4];
     var tx=new P.Text(r[0],{fontFamily:'Cinzel, Georgia, serif',fontSize:48,fontStyle:'italic',fontWeight:'700',fill:deniz?0xd6ecf6:0x2e1c08,stroke:deniz?0x0f2e44:0xf2e6c4,strokeThickness:6,letterSpacing:deniz?5:3});
-    tx.anchor.set(.5);tx.resolution=2;tx.alpha=deniz?.8:.62;tx.scale.set(fs/48);tx.position.set(HX(r[1]),HY(r[2]));if(r[5])tx.rotation=r[5]*Math.PI/180;bolgeKat.addChild(tx);});}catch(e){}})();
+    tx.anchor.set(.5);tx.resolution=2;tx.alpha=deniz?.8:.62;tx.__s=fs/48;tx.scale.set(tx.__s);tx.position.set(HX(r[1]),HY(r[2]));if(r[5])tx.rotation=r[5]*Math.PI/180;bolgeKat.addChild(tx);});}catch(e){}})();
 
   /* ---------- haydut kampları, özel yerler, köyler ---------- */
   var kamplar=[],yerler=[],hareketli=[];
@@ -482,7 +482,7 @@ function kur(){
   var gAt=new P.Sprite(atYalnizT);gAt.anchor.set(.5,.74);gAt.visible=false;ustKat.addChild(gAt);
   var gGem=new P.Sprite(oyGemiT);gGem.anchor.set(.5,.72);gGem.visible=false;ustKat.addChild(gGem);
   var gBin=new P.Sprite(yayaT[0]);gBin.anchor.set(.5,.9);gBin.visible=false;ustKat.addChild(gBin);
-  function sc(t,px){return px*Math.max(.9,Math.min(1.3,cam.z/6))/cam.z/t.width;}
+  function sc(t,px){return px*Math.max(.9,Math.min(1.3,cam.z/12))/cam.z/t.width;}
   var rotaOnizleme=null,oyS=1,oyTex=-1,planKey='',hedefKey='';
 
   /* ---------- kamera ---------- */
@@ -492,17 +492,17 @@ function kur(){
   function uygula(){sinirla();world.position.set(cam.x,cam.y);world.scale.set(cam.z);bulut.tilePosition.set(-cam.x*.25+bulutX,-cam.y*.25);if(Math.abs(cam.z-sonZ)>1e-4){sonZ=cam.z;olcekle();}}
   function merkez(wx,wy,z){cam.z=z;cam.x=W/2-wx*z;cam.y=H/2-wy*z;uygula();}
   function olcekle(){
-    var z=cam.z,k=1/z,kucuk=Math.max(.7,Math.min(1.3,z/6));
+    var z=cam.z,k=1/z,kucuk=Math.max(.6,Math.min(1.3,z/12));
     sehirler.forEach(function(c){c.spr.scale.set(c.px*kucuk*k/c.tw);});
-    kamplar.forEach(function(c){var f=c.px*kucuk*k*.7/c.tw;c.spr.scale.set(f*(c.yon||1),f);if(c.et){c.et.visible=z>=6;c.et.scale.set(.5*(c.yon||1),.5);}});
-    yerler.forEach(function(y){y.spr.scale.set(y.px*kucuk*k/y.tw);y.uz=y.koy?z<10.5:z<5.6;});
-    hareketli.forEach(function(h){var f=h.px*.8*Math.max(.85,Math.min(1.25,z/6))*k/h.tw,sg=h.spr.scale.x<0?-1:1;h.spr.scale.set(f*sg,f);});
-    oyS=64*Math.max(.9,Math.min(1.3,z/6))*k/atT[0].width;oy.scale.set(oyS*(oy.scale.x<0?-1:1),oyS);
-    oyHalo.scale.set(58*k/oyHaloT.width*Math.max(.9,Math.min(1.2,z/6)));
+    kamplar.forEach(function(c){var f=c.px*kucuk*k*.7/c.tw;c.spr.scale.set(f*(c.yon||1),f);if(c.et){c.et.visible=z>=9;c.et.scale.set(.5*(c.yon||1),.5);}});
+    yerler.forEach(function(y){y.spr.scale.set(y.px*kucuk*k/y.tw);y.uz=y.koy?z<21:z<8;});
+    hareketli.forEach(function(h){var f=h.px*.8*Math.max(.85,Math.min(1.25,z/12))*k/h.tw,sg=h.spr.scale.x<0?-1:1;h.spr.scale.set(f*sg,f);});
+    oyS=64*Math.max(.9,Math.min(1.3,z/12))*k/atT[0].width;oy.scale.set(oyS*(oy.scale.x<0?-1:1),oyS);
+    oyHalo.scale.set(58*k/oyHaloT.width*Math.max(.9,Math.min(1.2,z/12)));
     pin.scale.set(34*k/pinT.height);
     halka.scale.set(1/z);
     var ls=0.5*k;sehirler.forEach(function(c){c.et.scale.set(ls);c.et.y=c.y+(c.px*kucuk*.52+3)*k;c.et.x=c.x;});
-    bolgeKat.visible=z<13;
+    bolgeKat.visible=z<30;var bk=Math.min(1,6/z);bolgeKat.children.forEach(function(t){t.scale.set(t.__s*bk);});
     roadCiz();etiketSec();rotaCiz();
   }
   function etiketSec(){
@@ -624,7 +624,7 @@ function kur(){
     var key=h.key+'|'+P0.x.toFixed(1)+','+P0.y.toFixed(1);
     if(h.nok){pin.visible=true;halka.visible=false;pin.position.set(h.x,h.y);}else{halka.visible=true;pin.visible=false;halka.position.set(h.x,h.y);}
     if(key!==planKey){planKey=key;var pl=null;try{pl=planRota(P0.x,P0.y,h.x,h.y,h.n,false,!!S.poz218);}catch(e){}rotaOnizleme=pl?pl.pts:null;rotaCiz();}
-    if(h.key!==hedefKey){hedefKey=h.key;if(!ilk){var zz=Math.max(cam.z,5.4);uc(h.x,h.y+(H*.2)/zz,zz,.7);}}}
+    if(h.key!==hedefKey){hedefKey=h.key;if(!ilk){var zz=Math.max(cam.z,10.8);uc(h.x,h.y+(H*.2)/zz,zz,.7);}}}
   /* ---------- görüş: çete, kervan ve ordu yalnız yakındayken; kamp ve özel yer oraya gidildiyse; görev ya da hedef olan her zaman ---------- */
   var gorX=-99,gorY=-99;
   function gorSenk(){var Q=window.__ss93;if(!Q)return;Q.ac(oyuncu.x,oyuncu.y);gorX=oyuncu.x;gorY=oyuncu.y;sisCiz();
@@ -651,7 +651,7 @@ function kur(){
   function ilkKonum(){var P0=oyuncuKonum();oyuncu.x=P0.x;oyuncu.y=P0.y;oyuncu.gemi=false;oyuncu.gecis=null;oyuncu.T=null;oyuncu.init=true;ucus=null;rotaOnizleme=null;rotaCiz();
     gAt.visible=gGem.visible=gBin.visible=false;ptr={};nPtr=0;pinch=null;tapBas=null;
     var a=aktifVar();if(a){var r=aktifRota(a),q=r.at(Math.max(0,Math.min(1,a.p||0))*r.L);oyuncu.x=q.x;oyuncu.y=q.y;}
-    planKey='';hedefKey='';merkez(oyuncu.x,oyuncu.y+(a?0:(H*.12)/Math.max(cam.z,6)),Math.max(cam.z,a?6.75:6));takip=!!a;}
+    planKey='';hedefKey='';merkez(oyuncu.x,oyuncu.y+(a?0:(H*.12)/Math.max(cam.z,12)),Math.max(cam.z,a?13:12));takip=!!a;}
   function oyuncuGuncelle(dt){
     var a=aktifVar(),gal=false;
     if(oyuncu.gecis){gecisGuncelle(dt);}
@@ -661,7 +661,7 @@ function kur(){
         rotaOnizleme=r.p;rotaCiz();halka.visible=false;pin.visible=false;planKey='';hedefKey='';
         var q0=r.at(T.d);if(T.d<.5){oyuncu.x=q0.x;oyuncu.y=q0.y;}
         /* hedefe başlayan uçuş (hedefSenk) iptal: kamera hedefe kayıp geri sıçramasın, oyuncuya yumuşakça dönsün */
-        var z1=Math.max(cam.z,6.75);uc(oyuncu.x,oyuncu.y+H*.1/z1,z1,.5);}
+        var z1=Math.max(cam.z,13);uc(oyuncu.x,oyuncu.y+H*.1/z1,z1,.5);}
       var tgt=Math.max(0,Math.min(1,a.p||0))*T.rota.L,gap=tgt-T.d;
       T.d+=gap*Math.min(1,dt*6);if(Math.abs(tgt-T.d)<.004)T.d=tgt;
       var q=T.rota.at(T.d);
@@ -709,13 +709,13 @@ function kur(){
     oy.visible=!oyuncu.gecis;
     var yeniT=oyuncu.gemi?-2:(gal?(((zaman*11)|0)%6):6+(((zaman*3)|0)%4));
     if(yeniT!==oyTex){oyTex=yeniT;if(yeniT===-2){oy.texture=oyGemiT;oy.anchor.set(.5,.72);oyBay.visible=false;oyBayG.visible=true;}else{oy.texture=atT[yeniT];oy.anchor.set(.5,.74);oyBay.visible=true;oyBayG.visible=false;}}
-    oyS=(oyuncu.gemi?72:64)*Math.max(.9,Math.min(1.3,cam.z/6))/cam.z/oy.texture.width;
+    oyS=(oyuncu.gemi?72:64)*Math.max(.9,Math.min(1.3,cam.z/12))/cam.z/oy.texture.width;
     var yb=oy.scale.x<0?-1:1,zp=efekt&&!gal?Math.sin(zaman*3)*.025:0,bob=efekt&&oyuncu.gemi?Math.sin(zaman*2.2)*.5/cam.z*2:0;
     oy.scale.set(yb*oyS,oyS*(1+zp));oy.position.set(oyuncu.x,oyuncu.y+bob+(gal&&!oyuncu.gemi&&efekt?-Math.abs(Math.sin(zaman*9))*.6/cam.z*1.5:0));
     oy.rotation=efekt&&oyuncu.gemi?Math.sin(zaman*1.8)*.05:0;
     oyBay.skew.y=Math.sin(zaman*6)*.3;oyBayG.skew.y=Math.sin(zaman*6)*.3;oyBay.scale.x=oyBayG.scale.x=1+.1*Math.sin(zaman*8);
     oyHalo.position.set(oyuncu.x,oyuncu.y);oyHalo.alpha=.65+(efekt?.25*Math.sin(zaman*3):0);
-    if(halka.visible){var pl=(zaman*1.4)%1;halka.alpha=1-pl*.7;halka.scale.set((1+pl*.25)/cam.z*Math.max(.9,Math.min(1.3,cam.z/6)));}
+    if(halka.visible){var pl=(zaman*1.4)%1;halka.alpha=1-pl*.7;halka.scale.set((1+pl*.25)/cam.z*Math.max(.9,Math.min(1.3,cam.z/12)));}
     if(pin.visible&&efekt){pin.scale.y=Math.abs(pin.scale.x)*(1+.04*Math.sin(zaman*4));}
     /* kuşlar */
     if(efekt)kuslar.forEach(function(k){k.x+=k.vx*dt;k.y+=k.vy*dt;if(k.x<-6)k.x=WW+6;if(k.x>WW+6)k.x=-6;if(k.y<0)k.y=WH;if(k.y>WH)k.y=0;
@@ -726,7 +726,9 @@ function kur(){
   });
   function boyut(){var w=host.clientWidth,h=host.clientHeight;if(!w||!h||(w===W&&h===H))return;W=w;H=h;app.renderer.resize(W,H);app.view.style.width='100%';app.view.style.height='100%';bulut.width=W;bulut.height=H;uygula();}
   function zoomDugme(yon){var z=cam.z*(yon>0?1.6:1/1.6);var cx=(W/2-cam.x)/cam.z,cy=(H/2-cam.y)/cam.z;uc(cx,cy,Math.max(cam.zmin,Math.min(cam.zmax,z)),.35);}
-  function orta(){takip=false;var a=aktifVar();uc(oyuncu.x,oyuncu.y+(a?0:(H*.12)/Math.max(cam.z,6)),Math.max(cam.z,a?6.75:5.7),.6);if(a)setTimeout(function(){takip=true;},650);}
+  function orta(){takip=false;var a=aktifVar();uc(oyuncu.x,oyuncu.y+(a?0:(H*.12)/Math.max(cam.z,12)),Math.max(cam.z,a?13:11.5),.6);if(a)setTimeout(function(){takip=true;},650);}
+  /* öğretici: gösterilen şehir ekran dışındaysa oyuncuyla ikisini birden sığdır */
+  function goster(c){var k=sehir[c];if(!k)return;var dx=Math.abs(k.x-oyuncu.x),dy=Math.abs(k.y-oyuncu.y),z=Math.max(cam.zmin,Math.min(12,(W-150)/Math.max(1,dx),(H-330)/Math.max(1,dy)));uc((k.x+oyuncu.x)/2,(k.y+oyuncu.y)/2+30/z,z,.6);}
   boyut();uygula();
   /* ---------- gece (oyun_37): karartma üstüne şehir, kamp ve oyuncu ışıkları ---------- */
   var geceV=0,geceG=new P.Sprite(P.Texture.WHITE);geceG.visible=false;app.stage.addChild(geceG);
@@ -746,12 +748,12 @@ function kur(){
     s=isik(n++);s.position.set(oyuncu.x+(gKamp.visible?15/cam.z:0),oyuncu.y);s.tint=0xffcf86;s.scale.set((gKamp.visible?170:120)*k);s.alpha=v*(gKamp.visible?.34:.22);
     for(;n<isiklar.length;n++)isiklar[n].visible=false;}
   app.ticker.add(function(){geceCiz(Math.min(.05,app.ticker.elapsedMS/1000));});
-  var API={app:app,cam:cam,oyuncu:oyuncu,sehirler:sehirler,birimler:birimler,yerS:yerS,kamplar:kamplar,boyut:boyut,senk:senk,ilkKonum:ilkKonum,zoomDugme:zoomDugme,orta:orta,
+  var API={app:app,cam:cam,oyuncu:oyuncu,sehirler:sehirler,birimler:birimler,yerS:yerS,kamplar:kamplar,boyut:boyut,senk:senk,ilkKonum:ilkKonum,zoomDugme:zoomDugme,orta:orta,goster:goster,
     baslat:function(){app.start();},durdur:function(){app.stop();},sahip:function(){sahipSenk(true);},planRota:planRota,dokun:dokun,
     yolDurum:function(){return{p:oyuncu.T?oyuncu.T.d/oyuncu.T.rota.L:null,gemi:oyuncu.gemi,gecis:!!oyuncu.gecis,x:oyuncu.x,y:oyuncu.y};}};
   /* deniz haritası aynı şehir resimlerini ve bölge adlarını kullanır (oyun_60) */
   var ikT={};API.ikon=function(kod,big){var k=krKod(kod)+(big?'B':'S');if(ikT[k])return ikT[k];try{var e=app.renderer.extract||app.renderer.plugins.extract,s=new P.Sprite(sehirT(krKod(kod),big));ikT[k]=e.canvas(s).toDataURL();}catch(x){ikT[k]='';}return ikT[k];};
-  API.yazilar=function(){return bolgeKat.children.map(function(t){return [t.text,t.x,t.y,t.scale.x*48,t.rotation,t.style.letterSpacing>3?1:0];});};
+  API.yazilar=function(){return bolgeKat.children.map(function(t){return [t.text,t.x,t.y,t.__s*48,t.rotation,t.style.letterSpacing>3?1:0];});};
   sahipSenk(true);sezCiz();yerSenk();hayduSenk();birimSenk();olcekle();
   return API;
 }

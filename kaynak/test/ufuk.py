@@ -36,7 +36,7 @@ if __name__=='__main__':
     # rehber parmağının gösterdiği yere basa basa ticaret öğreticisi baştan sona yürür
     T.yukle();T.kur();pg.evaluate("""()=>{S.koken='tuccar';S.uf84=null;S.gun=1;S.itibar=0;S.para=380;S.ordu={};orduSay();S.stok={};S.maliyet={};S.pazar=S.pazar;S.sehir='edirne';S.gorevler=[];S.havuz={};S.intikam={bitti:true};S.hizmet=null;S.yoldas=[];S.beceri={...S.beceri};S.enerji=100;S.rp229z=1;S.rp229serbest=0;__yl199.baslat('kervan',true);S.mod='sehir';S.panel=null;S.tanit=new Proxy({},{get:()=>1,has:()=>true});render();}""")
     iz=[];takip=0
-    for i in range(int(os.environ.get('N','170'))):
+    for i in range(int(os.environ.get('N','260'))):
         pg.wait_for_timeout(260)
         d=pg.evaluate("""()=>{if(S.rp229serbest)return ['bitti'];if(S.hikayeKart){S.hikayeKart=null;render();return ['kart'];}const y=document.querySelector('#yl199 [data-yl]');if(y){y.click();return ['yl'];}if(S.enc){return ['enc',S.enc.sayi];}if(S.savas)return ['savas',!!S.savas.bitti];if(S.esirSecim){esirSec('serbest');render();return ['esir'];}if(S.son&&document.querySelector('#sonbar button')){}const o=document.getElementById('rp229');if(!o||o.style.display==='none')return ['yok',S.aktif?Math.round(S.aktif.p*100):null,S.panel,S.mod];const h=o.querySelector('.h').getBoundingClientRect();return ['el',h.left+h.width/2,h.top+h.height/2,o.querySelector('.b span').textContent,S.yol199.adim];}""")
         if not iz or iz[-1][:1]+iz[-1][3:]!=d[:1]+d[3:]:iz.append(d)
