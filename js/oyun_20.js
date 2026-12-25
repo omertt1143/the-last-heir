@@ -159,6 +159,8 @@ function yeniYer(Y,ilk){const A=CITIES[Y.c],gn=ilk?0:(S.gun||0);for(let i=0;i<90
   if(typeof denizde==='function'&&denizde(x,y))continue;if(!ilk&&Math.hypot(x-Y.x,y-Y.y)<4)continue;if(Object.values(CITIES).some(C=>Math.hypot(C.x-x,C.y-y)<6.3))continue;if(Object.values(YER).some(Q=>Q!==Y&&Q.tur!=='cete'&&Q.tur!=='koy'&&Math.hypot(Q.x-x,Q.y-y)<4))continue;return [+x.toFixed(2),+y.toFixed(2)];}return null;}
 function yerlestir(Y,o){if(!Y.ilk){/* harita büyüyünce inler şehirlerden çok uzakta kalıyordu: ilk yeri de şehrin yakını */const p=yeniYer(Y,1);Y.ilk={x:p?p[0]:Y.x,y:p?p[1]:Y.y,ad:Y.ad};}Y.x=o.x!=null?o.x:Y.ilk.x;Y.y=o.y!=null?o.y:Y.ilk.y;Y.ad=o.nesil?ekle(reisAd(Y,o),'in')+' kampı':Y.ilk.ad;}
 const aktifMi=Y=>bilgi(Y).temiz==null;
+/* en kalabalık beş in haritada haydutların ele geçirdiği kale olarak çizilir (yalnız görünüm; Ömer'in çizimi) */
+let KL=null;const kaleMi=Y=>{if(!KL)KL=inler().sort((a,b)=>b.sayi-a.sayi||(a.id<b.id?-1:1)).slice(0,5).map(x=>x.id);return KL.includes(Y.id);};
 const inler=()=>Object.values(YER).filter(Y=>Y.tur==='kamp');
 function sh(){return window.__sh192;}
 /* ---- haftalık etki ---- */
@@ -176,7 +178,7 @@ function inHTML(Y){const o=bilgi(Y),c=Y.c,reis=reisAd(Y,o);let g=null;try{g=sh()
   <div class="tx"><p>Kül olmuş ocaklar, devrik çadır direkleri. Burayı sen temizledin; yollar şimdilik güvende. Yaklaşık ${Math.max(1,kal)} gün sonra başka bir reis yerleşebilir.</p></div>
   <div class="chips"><button class="chip exit" data-a="yerSec" data-k="devam">↩ Yoluna devam</button></div></div>`;}
  const adam=adamSay(),nb=nobetSay(Y),canAz=(S.can??100)<30;
- return `<div class="win in195"><div class="in-res" style="${bg}"><small>📍 ${esc2(shAd(c))} yakınları · Eşkıya ini</small><b>🏕 ${esc2(Y.ad)}</b></div>
+ return `<div class="win in195"><div class="in-res" style="${bg}"><small>📍 ${esc2(shAd(c))} yakınları · ${kaleMi(Y)?'Haydutların elindeki kale':'Eşkıya ini'}</small><b>${kaleMi(Y)?'🏰':'🏕'} ${esc2(Y.ad)}</b></div>
  <div class="in-bil"><span>👥 ~${o.sayi} eşkıya</span><span>👑 Reis: <b>${esc2(reis)}</b></span>${g!=null?`<span>🛡 ${esc2(shAd(c))} güvenliği ${Math.round(g)}</span>`:''}</div>
  <p class="in-not">Çeteler bu inden çıkıyor; durdukça şehrin güvenliği düşer.</p>
  <div class="chips">
@@ -219,7 +221,7 @@ if(typeof document!=='undefined'&&document.body&&document.addEventListener)docum
  const k=b.dataset.in195;
  if(k==='baskin')return baskin(b.dataset.id);
  if(k==='tamam'){window.__in195son=null;const el=document.getElementById('in195s');if(el)el.remove();try{if(S.aktif){if(window.__sd218&&S.aktif.tur==='yol'){window.__sd218.dur('⛺ Eşkıya ininin önünde ordugâh kurdun.');kaydet();}else{S.aktif.durdu=false;zamanla();}}}catch(e){}try{render();}catch(e){}}},true);
-window.__in195={IN,bilgi,aktifMi,inler,haftalik,baskin,temizle,nobetSay};
+window.__in195={IN,bilgi,aktifMi,kaleMi,inler,haftalik,baskin,temizle,nobetSay};
 if(typeof document!=='undefined'&&document.head){const st=document.createElement('style');st.textContent=`
 .in195 .in-res{height:19vh;border-radius:12px;background-size:cover,cover,cover;background-position:center;display:flex;flex-direction:column;justify-content:flex-end;padding:10px 12px;margin-bottom:6px}
 .in195 .in-res b{font-size:19px;color:#f6e7c4;text-shadow:0 2px 6px #000}.in195 .in-res small{color:#e8c25a;font-size:13px;text-shadow:0 1px 4px #000}
