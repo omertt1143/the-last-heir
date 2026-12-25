@@ -318,7 +318,8 @@ bagla('krlTik',f=>function(a,b){const d=b&&b.dataset;if(a==='krl'&&d&&d.t==='y85
   const eks=(y.saygi||0)<40||(S.gun||0)<40||((S.beceri&&S.beceri.dovus)||0)<60;if(y.lider&&y.lider[c]||(S.can??100)<=30||eks||S.aktif||S.duello||S.dal||(S.yaraliGun&&S.gun<S.yaraliGun))return true;
   let Ce=y.cete&&y.cete[c];try{if(!Ce){y.cete=y.cete||{};const h=hsh('cete85'+c),L=kulIsim(c).h;Ce=y.cete[c]={lider:L[h%L.length],n:7+CITY_EK[c].b*5+(h>>>5)%8,il:0,tefeci:(h>>>9)%2===0,son:-9};}}catch(e){}
   y.heat=Math.min(100,(y.heat||0)+6);S.son=null;
-  basla({mod:'cete',c,reis:Ce&&Ce.lider,dizi:['kalkan','mizrak','kalkan','komutan'],adlar:['Kapı bekçisi','Bıçaklı kolcu','Demirci kolu','Sağ kol'],img:['cp_c_bekci','cp_c_kolcu','cp_c_bekci','cp_c_sagkol'],set:'kabadayi',bg:'kart/cephe/cp_arka_sokak.jpg'});return true;}
+  const ck=window.__rs85?window.__rs85.cekilen(c):0;/* sana kayan adamlar kapıdan çekilir (oyun_85) */
+  basla({mod:'cete',c,reis:Ce&&Ce.lider,dizi:['kalkan','mizrak','kalkan','komutan'].slice(ck),adlar:['Kapı bekçisi','Bıçaklı kolcu','Demirci kolu','Sağ kol'].slice(ck),img:['cp_c_bekci','cp_c_kolcu','cp_c_bekci','cp_c_sagkol'].slice(ck),set:'kabadayi',bg:'kart/cephe/cp_arka_sokak.jpg'});return true;}
  return f.apply(this,arguments);});
 /* düello bitişi: kazanırsan sıradakine geç, kaybedersen zincir biter */
 bagla('duelloBitir',f=>function(z){const d=S.duello;if(!d||d.tip!=='saf'||!S.dal)return f.apply(this,arguments);const D=S.dal;

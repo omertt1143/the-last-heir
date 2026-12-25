@@ -539,7 +539,7 @@ window.__ss200={uygula};
 if(typeof document==='undefined'||!document.body||window.__as201)return;window.__as201=1;
 const KAPI={dovus:{ik:'🥊',ad:'Dövüş',alt:'yasak dövüş, Namlılar',img:'kart/cep/cukur.jpg',sek:['dovus']},
  is:{ik:'🕶',ad:'Gizli işler',alt:'kese, soygun, kaçak mal, kara borsa',img:'kart/cep/el_kes.jpg',sek:['mal','atolye','kbors']},
- cete:{ik:'👥',ad:'Tayfa ve çete',alt:'adamların, çeteler, isyan, kiralık ocak',img:'kart/arka/sokak.jpg',sek:['cete','isyan','ocak']}};
+ cete:{ik:'👥',ad:'Tayfa ve çete',alt:'adamların, çete, isyan, ocak',img:'kart/arka/sokak.jpg',sek:['cete','isyan','ocak']}};
 let tikliyor=false;
 function uygula(){try{
  if(typeof S==='undefined'||!S||S.panel!=='arka'){document.body.classList.remove('ak201');return;}
@@ -553,7 +553,7 @@ function uygula(){try{
  const goster=(e,v)=>{if(e)e.classList.toggle('ak201yok',!v);};
  if(!k){/* ana: rütbe şeridi + 3 kapı */
   [bant,alt,seg,icerik,ener].forEach(e=>goster(e,false));txs.forEach(e=>goster(e,false));goster(serit,true);
-  const h=`<div class="ak201">${Object.entries(KAPI).map(([id,K])=>`<button class="ak201b" data-ak201="${id}" style="background-image:linear-gradient(90deg,rgba(10,6,3,.92) 30%,rgba(10,6,3,.25)),url(${K.img})"><i>${K.ik}</i><span><b>${K.ad}</b><small>${K.alt}</small></span><em>›</em></button>`).join('')}</div>`;
+  const h=`<div class="ak201">${Object.entries(KAPI).map(([id,K])=>`<button class="ak201b" data-ak201="${id}" style="background-image:linear-gradient(90deg,rgba(10,6,3,.92) 30%,rgba(10,6,3,.25)),url(${K.img})"><i>${K.ik}</i><span><b>${K.ad}</b><small>${K.alt}</small></span><em>›</em></button>`).join('')}${window.__rs85?window.__rs85.kapi():''}</div>`;
   (serit||seg).insertAdjacentHTML('afterend',h);}
  else{const K=KAPI[k];if(!K){UI.ak201=null;return;}
   const on=(seg.querySelector('button.on')||{}).dataset||{};

@@ -38,9 +38,9 @@ function kontrol(){var A=adim();if(!A)return;var u=D(),L=YOL[u.k];if(!A.ok(u.b)|
 function satir(){var A=adim();if(!A)return null;var u=D();if(A===dunya&&A.ok())return null;var s=A.st&&A.st(u.b);return {ik:'🌅',b:'Ufuk · '+AD[u.k][1],m:yaz(A,u.b),ip:(s?s[0]+' / '+s[1]+(s[2]?' '+s[2]:'')+' · ':'')+(A.ip||''),ufuk:1,k:999,btn:'<button class="chip" data-uf84="deg">Başka yol</button>'};}
 
 /* ================= ÖDÜNÇ ASKER ================= */
-function odunc(c,n,gid){var u=D();if(u.od)iade();var t=tk('azap',SEHIR_KULTUR(c));u.od={c:c,n:n,t:t,k:(S.ordu||{})[t]||0,g:gid||null,bit:S.gun+45};askerEkle(t,n);return ASKERLER[t].ad;}
+function odunc(c,n,gid,kim){var u=D();if(u.od)iade();var t=tk('azap',SEHIR_KULTUR(c));u.od={c:c,n:n,t:t,kim:kim||'',k:(S.ordu||{})[t]||0,g:gid||null,bit:S.gun+45};askerEkle(t,n);return ASKERLER[t].ad;}
 function iade(){var u=D(),o=u.od;if(!o)return null;u.od=null;var v=(S.ordu||{})[o.t]||0,sag=cl(v-o.k,0,o.n);if(sag>0){S.ordu[o.t]=v-sag;if(!S.ordu[o.t])delete S.ordu[o.t];orduSay();}
-  var kay=o.n-sag,d=kay<=o.n*.25?3:kay>o.n*.6?-3:0;if(d)il(o.c,d);u.odSon={c:o.c,sag:sag,n:o.n,gun:S.gun};var m=sag===o.n?'Beyin verdiği '+o.n+' adamın hepsi '+ek(cAd(o.c),'ye')+' sağ döndü.':'Beyin verdiği '+o.n+' adamdan '+sag+' kişi '+ek(cAd(o.c),'ye')+' döndü.';gunlukYaz(m);bil('⚑ '+m+(d>0?' İlişki +3.':d<0?' Bey buna üzüldü: ilişki −3.':''));return u.odSon;}
+  var kay=o.n-sag,d=kay<=o.n*.25?3:kay>o.n*.6?-3:0;if(o.kim){d=0;}if(d)il(o.c,d);u.odSon={c:o.c,sag:sag,n:o.n,gun:S.gun};var m=sag===o.n?(o.kim?'Reisin':'Beyin')+' verdiği '+o.n+' adamın hepsi '+ek(cAd(o.c),'ye')+' sağ döndü.':(o.kim?'Reisin':'Beyin')+' verdiği '+o.n+' adamdan '+sag+' kişi '+ek(cAd(o.c),'ye')+' döndü.';gunlukYaz(m);bil('⚑ '+m+(d>0?' İlişki +3.':d<0?' Bey buna üzüldü: ilişki −3.':''));return u.odSon;}
 var gorevVar=function(id){return (S.gorevler||[]).some(function(g){return g.id===id;});};
 function gun(){var u=D(),o=u.od;if(!o)return;var A=ASKERLER[o.t];S.para+=Math.round(cl(((S.ordu||{})[o.t]||0)-o.k,0,o.n)*((A&&A.ucret)||0));if(!S.savas&&!S.aktif&&(o.g&&!gorevVar(o.g)||S.gun>=o.bit))iade();}
 {var _gb=gorevBitir;gorevBitir=function(g){var r=_gb.apply(this,arguments);try{if(g){D().bitti=D().bitti||{};if(g.uf)D().bitti[g.uf]=1;}}catch(e){}return r;};}
