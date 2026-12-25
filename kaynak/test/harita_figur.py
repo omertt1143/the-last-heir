@@ -24,4 +24,8 @@ with basla('/tmp/figur',W,H) as T:
         ev(git,p);w(2500);T.sh('ordu')
     ev("()=>{S.poz218=null;S.sehir='bursa';S.gorevler=S.gorevler.filter(g=>g.id==='d');S.para=9000;S.stok={bugday:50};S.hedef='istanbul';yolaBasla(true);clearInterval(TICK);if(S.aktif){S.aktif.kvg='d';S.aktif.p=.4;}render()}");w(400);ev(ANL);w(2500);T.sh('refakat')
     T.ol('korunan kervan yanında yürür',ev("!!__glHarita.gorF.refakat"))
+    for a,c in(('venedik','venedik'),('moskova','moskova'),('roma','roma'),('viyana','viyana')):
+        p=ev("c=>CITIES[c]&&[CITIES[c].x-3.4,CITIES[c].y-2.5]",c)
+        if p:
+            ev("()=>{S.aktif=null;S.hedef=null}");ev(git,p);w(1500);ev(ANL);w(1200);T.sh(a)
     T.ol('kare süresi',ev("()=>new Promise(r=>{let n=0,t=performance.now();const f=()=>{if(++n>30)r((performance.now()-t)/30<400);else requestAnimationFrame(f)};f()})"))
