@@ -663,7 +663,7 @@ function kur(){
     try{ch=yerSenk()||ch;}catch(e){}
     try{ch=hayduSenk()||ch;}catch(e){}
     try{birimSenk();}catch(e){}
-    try{gorevSenk();}catch(e){}
+    try{atliSec();gorevSenk();}catch(e){}
     if(ch)olcekle();
     try{gorSenk();}catch(e){}
     try{hedefSenk(ilk);}catch(e){}}
@@ -798,6 +798,8 @@ function kur(){
   function kareSec(T,yur,ph){var n=Math.floor(zaman*(T.length===9?10:6)+(ph||0));return T.length===9?T[yur?1+n%8:0]:T[yur?n%4:0];}
   function seritDoku(im,ay,fx,fy){var w=im.naturalWidth/9,bt=new P.BaseTexture(im,{resolution:w/BR,mipmap:P.MIPMAP_MODES.ON,scaleMode:P.SCALE_MODES.LINEAR}),T=[];
     for(var i=0;i<9;i++){var t=new P.Texture(bt,new P.Rectangle(i*BR,0,BR-.01,bt.height-.01));t.__ay=ay;t.__fx=fx||0;t.__fy=fy||0;T.push(t);}return T;}
+  /* atlı oyuncunun cinsiyetine göredir; kayıt yüklenince ya da varis başa geçince değişir */
+  var atliT=null;function atliSec(){if(!atliT)return;var T=S&&S.cins==='kadin'?atliT.k:atliT.e;if(atT!==T){atT=T;oyTex=-9;}}
   function resimKur(at,hk,R){
     var TUC=[[31,207,73,180],[178,207,68,180],[323,207,76,180]],BEY=[[481,407,67,180],[621,406,66,181],[770,407,68,180]];
     function yaya(r,c,x,y,b){return{c:c,r:r,x:x,y:y,b:b||27};}
@@ -808,7 +810,7 @@ function kur(){
       mos:[yaya(9,0,-20,-1,31),yaya(9,0,-9,4,31),yaya(9,0,2,-3,31),yaya(9,0,13,3,31)],ven:[atli(0,17,2),yaya(9,8,-20,0),yaya(9,8,-9,4),yaya(5,0,1,-3)],
       fra:[atli(0,17,2),yaya(5,4,-20,0),yaya(5,0,-9,4),yaya(5,0,1,-3)],alm:[atli(0,17,2),yaya(5,0,-20,0),yaya(5,0,-9,4),yaya(9,8,1,-3)],leh:[atli(0,17,2),atli(0,-18,-1),atli(0,-2,4)]};
     ordT={};Object.keys(KR).forEach(function(k){ordT[k]=grupYap(at,hk,OD[k]||OD.alm,-31);});
-    arabaT=seritDoku(R.kervan,.93);atT=seritDoku(R.atli,.9,-16.7,-68);oyBay.position.set(atT[0].__fx,atT[0].__fy);oyTex=-9;
+    arabaT=seritDoku(R.kervan,.93);atliT={e:seritDoku(R.atli,.9,-16.7,-68),k:seritDoku(R.atli_k,.9,-16.7,-68)};atliSec();oyBay.position.set(atT[0].__fx,atT[0].__fy);
     var kw=R.kervan.naturalWidth/9,kh=R.kervan.naturalHeight,arb=function(x,y){return{im:R.kervan,h:[1,3,5,7].map(function(i){return[i*kw,0,kw,kh];}),x:x,y:y,b:38,g:1,s:1};};
     gorT={ulak:grupYap(at,hk,[atli(1,0,2,42)]),mal:grupYap(at,hk,[arb(-7,-1),{h:TUC,x:27,y:3,b:25}]),bey:grupYap(at,hk,[{h:BEY,x:-6,y:1,b:28,s:1},yaya(5,0,9,3)]),
       kervan:arabaT,cete:ceteT[1]};
@@ -859,8 +861,8 @@ function kur(){
       o.x=o.x0+(e-.5)*3.4;o.ic.scale.x=ileri?1:-1;o.ic.texture=kareSec(gorT[o.tip],yur,o.ph);}
     if(o.K&&efekt){o.K.bay.skew.y=Math.sin(zaman*5+o.ph)*.16;o.K.ates.alpha=.55+.4*Math.sin(zaman*9+o.ph);}
     o.spr.position.set(o.x,o.y);o.un.y=o.uy+(efekt?Math.sin(zaman*3.4+o.ph)*1.8:0);});}
-  try{if(window.__tvIMG&&__tvIMG.b){var RK_='kart/harita/';Promise.all([resimYukle(__tvIMG.b),resimYukle('kart/kusatma/sv_halk.webp'),resimYukle(RK_+'kamp.webp'),resimYukle(RK_+'kamp_yikik.webp'),resimYukle(RK_+'kale.webp'),resimYukle(RK_+'bayrak.webp')].concat(['atli','kervan','sehir_i','sehir_o','sehir_v','sehir_k','sehir_kk'].map(function(a){return resimYukle(RK_+a+'.webp');}))).then(function(L){resimKur(L[0],L[1],{kamp:L[2],yikik:L[3],kale:L[4],bayrak:L[5],atli:L[6],kervan:L[7],s_i:L[8],s_o:L[9],s_v:L[10],s_k:L[11],s_kk:L[12]});}).catch(function(e){if(window.console)console.error('harita resimleri',e);});}}catch(e){}
-  var API={app:app,cam:cam,oyuncu:oyuncu,sehirler:sehirler,birimler:birimler,yerS:yerS,kamplar:kamplar,gorF:gorF,yikF:yikF,resim:function(){return !!resT;},boyut:boyut,senk:senk,ilkKonum:ilkKonum,zoomDugme:zoomDugme,orta:orta,goster:goster,
+  try{if(window.__tvIMG&&__tvIMG.b){var RK_='kart/harita/';Promise.all([resimYukle(__tvIMG.b),resimYukle('kart/kusatma/sv_halk.webp'),resimYukle(RK_+'kamp.webp'),resimYukle(RK_+'kamp_yikik.webp'),resimYukle(RK_+'kale.webp'),resimYukle(RK_+'bayrak.webp')].concat(['atli_k','atli','kervan','sehir_i','sehir_o','sehir_v','sehir_k','sehir_kk'].map(function(a){return resimYukle(RK_+a+'.webp');}))).then(function(L){resimKur(L[0],L[1],{kamp:L[2],yikik:L[3],kale:L[4],bayrak:L[5],atli_k:L[6],atli:L[7],kervan:L[8],s_i:L[9],s_o:L[10],s_v:L[11],s_k:L[12],s_kk:L[13]});}).catch(function(e){if(window.console)console.error('harita resimleri',e);});}}catch(e){}
+  var API={app:app,cam:cam,oyuncu:oyuncu,sehirler:sehirler,birimler:birimler,yerS:yerS,kamplar:kamplar,gorF:gorF,yikF:yikF,atli:function(){return atliT&&atT===atliT.k?'k':'e';},resim:function(){return !!resT;},boyut:boyut,senk:senk,ilkKonum:ilkKonum,zoomDugme:zoomDugme,orta:orta,goster:goster,
     baslat:function(){app.start();},durdur:function(){app.stop();},sahip:function(){sahipSenk(true);},planRota:planRota,dokun:dokun,
     yolDurum:function(){return{p:oyuncu.T?oyuncu.T.d/oyuncu.T.rota.L:null,gemi:oyuncu.gemi,gecis:!!oyuncu.gecis,x:oyuncu.x,y:oyuncu.y};}};
   /* deniz haritası aynı şehir resimlerini ve bölge adlarını kullanır (oyun_60) */

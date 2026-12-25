@@ -36,7 +36,6 @@ def kukla(im,bacak,n,teker=(),yayla=6):
     return K
 def serit(ad,K,kes,w):
     x0,y0,x1,y1=kes;S[ad]=yaz(ad,np.hstack([kucult(k[y0:y1,x0:x1],w) for k in K]))
-at=oku('c53be6c6-image.png')
 B=[([(640,1360),(800,1320),(780,1400),(760,1500),(900,1700),(900,1880),(760,1880),(600,1540),(610,1480)],(705,1390),11,np.pi*.5),
    ([(1195,1370),(1300,1430),(1260,1550),(1280,1900),(1080,1900),(1140,1480)],(1240,1430),13,np.pi*1.5),
    ([(320,1420),(540,1420),(480,1560),(500,1900),(300,1900)],(410,1500),12,np.pi*1.1),
@@ -45,7 +44,8 @@ def golge(k,m,r):
     d=np.zeros_like(k);cv2.ellipse(d,m,r,0,0,360,(0,0,0,80),-1,cv2.LINE_AA);return ust(d,k)
 def direk(k):
     d=np.zeros_like(k);cv2.line(d,(640,900),(640,72),(14,26,42,255),24,cv2.LINE_AA);cv2.line(d,(640,900),(640,80),(50,82,118,255),11,cv2.LINE_AA);return ust(d,k)
-serit('atli',[golge(direk(k),(960,1850),(600,42)) for k in [at]+kukla(at,B,8,yayla=14)],(160,60,1876,1896),200)
+for ad,f in(('atli','c53be6c6-image.png'),('atli_k','4220c78d-image.png')):
+    at=oku(f);serit(ad,[golge(direk(k),(960,1850),(600,42)) for k in [at]+kukla(at,B,8,yayla=14)],(160,60,1876,1896),200)
 kr=oku('ea67ba27-image.png')
 B=[([(1350,1360),(1420,1340),(1455,1490),(1355,1490),(1325,1330)],(1385,1365),11,np.pi*.5),([(1655,1360),(1750,1330),(1765,1400),(1720,1540),(1630,1540),(1690,1440)],(1715,1365),12,np.pi*1.5),
    ([(1190,1360),(1255,1360),(1240,1420),(1275,1510),(1175,1510),(1195,1420)],(1222,1380),11,np.pi*1.1),([(1530,1320),(1625,1320),(1590,1420),(1625,1580),(1525,1580),(1540,1440)],(1580,1350),11,np.pi*.1),
@@ -56,4 +56,4 @@ def goster(L,out,sut):
     for k,i in enumerate(L):
         y,x=k//sut*h,k%sut*w;a=i[...,3:]/255.;H[y:y+i.shape[0],x:x+i.shape[1]]=i[...,:3]*a+H[y:y+i.shape[0],x:x+i.shape[1]]*(1-a)
     cv2.imwrite(out,H)
-goster([S[k] for k in('sehir_v','sehir_i','sehir_o','sehir_k','sehir_kk')],'/tmp/w/s1.jpg',3);goster([S['atli'],S['kervan']],'/tmp/w/s2.jpg',1)
+goster([S[k] for k in('sehir_v','sehir_i','sehir_o','sehir_k','sehir_kk')],'/tmp/w/s1.jpg',3);goster([S['atli'],S['atli_k'],S['kervan']],'/tmp/w/s2.jpg',1)

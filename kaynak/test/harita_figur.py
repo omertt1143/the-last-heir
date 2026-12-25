@@ -28,4 +28,5 @@ with basla('/tmp/figur',W,H) as T:
         p=ev("c=>CITIES[c]&&[CITIES[c].x-3.4,CITIES[c].y-2.5]",c)
         if p:
             ev("()=>{S.aktif=null;S.hedef=null}");ev(git,p);w(1500);ev(ANL);w(1200);T.sh(a)
+    e0=ev("__glHarita.atli()");ev("()=>{S.cins='kadin';render()}");w(1500);T.sh('kadin');e1=ev("__glHarita.atli()");ev("()=>{S.cins='erkek';render()}");w(1500);T.ol('atlı cinsiyete göre değişir',[e0,e1,ev("__glHarita.atli()")]==['e','k','e'],[e0,e1])
     T.ol('kare süresi',ev("()=>new Promise(r=>{let n=0,t=performance.now();const f=()=>{if(++n>30)r((performance.now()-t)/30<400);else requestAnimationFrame(f)};f()})"))
