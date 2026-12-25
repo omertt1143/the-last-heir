@@ -39,7 +39,9 @@ with sync_playwright() as p:
     ol('akçe ana oyundan',f().evaluate("__dn.LM.akce")==pg.evaluate("S.para"),pg.evaluate("S.para"));ol('filo kayıttan geldi',f().evaluate("__dn.LM.L.length")==1)
     f().click('[data-is=gelis]');f().locator('[data-is=yap]:not([disabled])').first.click();pg.wait_for_timeout(200);ol('harcama oyuna işledi',pg.evaluate("S.para")<5000,pg.evaluate("S.para"));f().click('[data-is=geri]')
     f().click('[data-is=harita]');pg.wait_for_timeout(1200);g0=pg.evaluate("S.gun");f().evaluate("window.__elle=1;__dn.D.ben.dokunma=999;__dn.D.L.forEach(f=>f.dinlen=999);__dn.D.limana('izmir')");f().evaluate("for(let i=0;i<150;i++)__dn.kareCiz(1/30)");cek()
-    pg.evaluate("kaydet()");pg.reload();pg.wait_for_timeout(2500);dev=pg.locator('[data-a=devam]');
+    pg.evaluate("kaydet()");pg.reload();pg.wait_for_timeout(2500);hk=pg.locator('[data-mod35=h]').first  # önce Hikâye / Online seçimi çıkar
+    if hk.count():hk.click();pg.wait_for_timeout(600)
+    dev=pg.locator('[data-a=devam]')
     if dev.count():dev.first.click()
     pg.wait_for_timeout(5000);cek();ol('yenileyince denizde açıldı',pg.evaluate("window.__dnz.acik()") and f().evaluate("__dn.faz")=='harita')
     f().evaluate("window.__elle=1;__dn.D.ben.dokunma=999;__dn.D.limana('izmir');for(let i=0;i<1500&&__dn.faz==='harita';i++){__dn.D.ben.dokunma=99;__dn.kareCiz(1/30)}");pg.wait_for_timeout(500);cek()
