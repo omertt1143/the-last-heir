@@ -38,13 +38,14 @@ with sync_playwright() as p:
     f=lambda:[x for x in pg.frames if '/deniz/' in x.url][0]
     ol('akçe ana oyundan',f().evaluate("__dn.LM.akce")==pg.evaluate("S.para"),pg.evaluate("S.para"));ol('filo kayıttan geldi',f().evaluate("__dn.LM.L.length")==1)
     f().click('[data-is=gelis]');f().locator('[data-is=yap]:not([disabled])').first.click();pg.wait_for_timeout(200);ol('harcama oyuna işledi',pg.evaluate("S.para")<5000,pg.evaluate("S.para"));f().click('[data-is=geri]')
-    f().click('[data-is=harita]');pg.wait_for_timeout(1200);g0=pg.evaluate("S.gun");f().evaluate("window.__elle=1;__dn.D.ben.dokunma=999;__dn.D.L.forEach(f=>f.dinlen=999);__dn.D.limana('izmir')");f().evaluate("for(let i=0;i<150;i++)__dn.kareCiz(1/30)");cek()
+    f().click('[data-is=harita]');pg.wait_for_timeout(1200);g0=pg.evaluate("S.gun");f().evaluate("window.__elle=1;__dn.D.ben.dokunma=999;__dn.D.L.forEach(f=>f.dinlen=999);__dn.D.limana('izmir')");f().evaluate("for(let i=0;i<600;i++)__dn.kareCiz(1/30)");cek()
+    ol('harita 7 kat',f().evaluate("__dn.HR.c.z")==60)
     pg.evaluate("kaydet()");pg.reload();pg.wait_for_timeout(2500);hk=pg.locator('[data-mod35=h]').first  # önce Hikâye / Online seçimi çıkar
     if hk.count():hk.click();pg.wait_for_timeout(600)
     dev=pg.locator('[data-a=devam]')
     if dev.count():dev.first.click()
     pg.wait_for_timeout(5000);cek();ol('yenileyince denizde açıldı',pg.evaluate("window.__dnz.acik()") and f().evaluate("__dn.faz")=='harita')
-    f().evaluate("window.__elle=1;__dn.D.ben.dokunma=999;__dn.D.limana('izmir');for(let i=0;i<1500&&__dn.faz==='harita';i++){__dn.D.ben.dokunma=99;__dn.kareCiz(1/30)}");pg.wait_for_timeout(500);cek()
+    f().evaluate("window.__elle=1;__dn.D.ben.dokunma=999;__dn.D.limana('izmir');for(let i=0;i<9000&&__dn.faz==='harita';i++){__dn.D.ben.dokunma=99;__dn.kareCiz(1/30)}");pg.wait_for_timeout(500);cek()
     ol("İzmir'e vardı",pg.evaluate("S.sehir")=='izmir' and f().evaluate("__dn.faz")=='menu');ol('günler geçti',pg.evaluate("S.gun")>g0,f'{g0} → {pg.evaluate("S.gun")}')
     f().click('[data-is=harita]');pg.wait_for_timeout(600);nm=pg.evaluate("[S.itibar,S.beceri.denizcilik||0,S.para]");f().evaluate("__dn.karsila(__dn.D.L.find(f=>f.tur==='kor'),1)");pg.wait_for_timeout(300);cek();f().click('[data-is=hsavas]');pg.wait_for_timeout(800);f().evaluate("for(let i=0;i<20;i++)__dn.kareCiz(1/30)");cek()
     f().evaluate("(()=>{const S=__dn.S;S.gemi.forEach(g=>{if(g.taraf==='d'){g.gov=0;g.hal='batti'}});S.kazanc.batan=1;S.kazanc.nam=12;S.kazanc.akce=300;S.son('zafer');for(let i=0;i<5;i++)__dn.kareCiz(1/30)})()");pg.wait_for_timeout(2000);cek()
