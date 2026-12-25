@@ -20,6 +20,12 @@ with basla('/tmp/han86',W,H) as T:
     tik('.hn86 [data-k=kapat]','teşekkür et');tik('.hn86 [data-hn86=oku]','şiir oku');T.sh('oku');tik('.hn86 [data-hn86^="s:"]','şiiri seç');T.sh('kime');tik('.hn86 [data-h=halk]','handa oku');T.ol('okundu',pg.evaluate("()=>Object.keys(S.oz133.oku).length")==1);temiz()
     pg.evaluate("()=>{S.oz133.goster=null;UI.hn86=null;render()}");pg.wait_for_timeout(300);tik('.hn86 [data-hn86=yaz]','destan yazdır');T.sh('destan');tik('.hn86 [data-k=yaz]','destanı yazdı');T.ol('destan var',pg.evaluate("()=>S.oz133.des.length")==1);temiz()
     tik('[data-m285=back]','menüye dön');T.ol('han menüsü',pg.evaluate("()=>!!document.querySelector('.m285g')"))
+    # hanın resmi: düğme sayısı artınca ekrandan düşmemeli (Ömer, 25 Aralık); en kalabalık hâl 9 düğme
+    for ad,es in (('8 düğme',0),('9 düğme',1)):
+        pg.evaluate("(e)=>{const E=__es88.D();if(e&&!window._d88){window._d88=__es88.D;__es88.D=()=>Object.assign({},window._d88(),{n:5});}UI.m285={};UI.hanSek=null;render()}",es);pg.wait_for_timeout(600);T.sh('resim'+str(es))
+        T.ol('han resmi görünür, '+ad,pg.evaluate("()=>{const a=document.querySelector('#app .win>.asahne'),n=document.querySelectorAll('#app .m285g button').length;return a&&a.offsetHeight>=70&&!!a.querySelector('img')&&n>=8}"))
+        T.ol('düğmeler ekranda, '+ad,pg.evaluate("()=>{const n=document.getElementById('nav').getBoundingClientRect().top;return [...document.querySelectorAll('#app .m285g button')].every(b=>b.getBoundingClientRect().bottom<=n)}"))
+    pg.evaluate("()=>{if(window._d88)__es88.D=window._d88;render()}");pg.wait_for_timeout(300)
     # dama
     tik('[data-hn86=dama]','dama açılır');T.sh('dama');p=pg.evaluate("()=>S.para");n=pg.evaluate("()=>__hn86.rakip().b[0]")
     tik('.hn86 [data-hn86="d:%d"]'%n,'bahis koy');pg.wait_for_timeout(300);T.sh('tahta');T.ol('tahta açıldı',pg.evaluate("()=>__dama66.acik()"))
