@@ -28,6 +28,13 @@ with basla('/tmp/kacak',W,H) as t:
         r=ev("({n:S.yeralti.kacak.barut,p:S.para})");t.ol('devriye sonucu %d'%z,r['n']==n-1 and (r['p']>5000)==bool(z),r);ev("()=>{S.son=null;const e=document.getElementById('sonkart');if(e)e.remove();render()}")
     # sipariş: al, götür, teslim et; süresi geçince saygı düşer
     ac(e='mal');b('al');r=ev("S.kc77.sp[0]");t.ol('sipariş alındı',bool(r));ev("()=>{const x=S.kc77.sp[0];S.sehir=x.h;S.yeralti.kacak={[x.g]:x.n};render()}");pg.wait_for_timeout(300);t.sh('teslim');p=ev("S.para");b('teslim');t.ol('teslimat ödendi',ev("S.para")==p+r['para'] and ev("S.kc77.sp.length")==0)
+    # siparişi veren şehirde o mal satılmaz, öteki mallar ve öteki şehirler etkilenmez
+    ac(e='mal',kacak={});b('al');x=ev("S.kc77.sp[0]");ev("()=>{const x=S.kc77.sp[0];S.sehir=x.h;UI.kc77g=x.g;UI.kc77m=null;S.para=5000;render()}");pg.wait_for_timeout(300);dk(x['g']);pg.wait_for_timeout(200);t.sh('kalmadi')
+    t.ol('istenen mal orada satılmıyor',ev("(g)=>!(S.yeralti.kacak[g]>0)&&S.para===5000&&document.querySelector('[data-kc77=kal]').disabled",x['g']));r=ev(TAS);t.ol('sığıyor: kalmadı',not r,r)
+    ev("(g)=>krlTik('krl',{dataset:{t:'y85',k:'kal',g,n:'1',yk:'0'}})",x['g']);t.ol('kural da vermiyor',ev("(g)=>!(S.yeralti.kacak[g]>0)",x['g']))
+    o='afyon' if x['g']!='afyon' else 'barut';dk(o);t.ol('öteki mal satılıyor',ev("(g)=>S.yeralti.kacak[g]",o)==1)
+    ev("()=>{S.sehir='istanbul';UI.kc77m=null;render()}");dk(x['g']);t.ol('başka şehirde satılıyor',ev("(g)=>S.yeralti.kacak[g]",x['g'])==1)
+    ev("()=>{const x=S.kc77.sp[0];S.sehir=x.h;S.yeralti.kacak={[x.g]:x.n};render()}");b('teslim');dk(x['g']);t.ol('teslimattan sonra yine satılıyor',ev("(g)=>S.yeralti.kacak[g]",x['g'])==1)
     ac(e='mal');b('al');s=ev("()=>{S.kc77.sp[0].son=S.gun-1;const a=S.yeralti.saygi;gunIsle();return [a,S.yeralti.saygi,S.kc77.sp.length];}");t.ol('geciken sipariş düşer',s[1]<s[0] and s[2]==0,s)
     # atölye: kur, çırak, kendin işle, geliştir
     ac(e='atolye',at=0);b('kur');t.ol('tezgâh kuruldu',ev("!!S.yeralti.atolye.istanbul"))

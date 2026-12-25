@@ -225,7 +225,7 @@ Node'da WebGL olmadığı için sim196 `cerr` içinde yalnız `gl29` satırları
 ## Gizli işler kapısı: kaçak mal, atölye, kara borsa (Ömer, 25 Aralık)
 - `oyun_77_kacak.js` (`window.__kc77`, durum `S.kc77`, ekran `UI.kc77`): arka sokağın "Gizli işler" kapısının (`UI.ak201==='is'`) bütün içeriğini çizer; en son yüklenir. Para, mal, ürün ve aranma kuralı `oyun_08` `islem()`'dedir, oraya `krlTik` ile gidilir ki korku, okul ve devriye etkileri işlesin.
 - Bu ekranda zar yok: "sokağın gözü" (`goz`) alışverişle dolar, günde 30 söner; dolunca devriye oyunu (`kc_dev`) açılır, sonucu `d.yk` ile kurala gider. `d.yk` verilmezse (test botu) eski zarlı kural çalışır.
-- Sipariş 10 günde bir yenilenir (`siparis()`), alıcılar 5 günde bir (`alicilar()`; yeni alıcı `KIM`, sözü `ISTE`). Alıcının gizli üst sınırı `a.lk`'dir, ekrana yazılmaz.
+- Siparişi veren şehirde o mal teslimata kadar satılmaz (`yokMal`; Ömer, 25 Aralık). Sipariş 10 günde bir yenilenir (`siparis()`), alıcılar 5 günde bir (`alicilar()`; yeni alıcı `KIM`, sözü `ISTE`). Alıcının gizli üst sınırı `a.lk`'dir, ekrana yazılmaz.
 - Atölye geliştirmeleri `A.lv` (`AT_SV`), ürün kalitesi `y.kal[ürün]` fiyatı çarpar (çırak 1, oyuncu 0,9 / 1,15 / 1,35). Oyunlar: `kc_kiv` (ocak) ve `kc_vur` (tezgâh).
 - `.kc77` içinde uzun yazıyı `p` yapma, oyunun kısaltıcısı "devamı" ekler; `div.kcnot` kullan. Kalan boşluğu `doldur()` `--ek` ile sahneye verir.
 - Test: `python3 kaynak/test/kacak.py [en boy]`.
