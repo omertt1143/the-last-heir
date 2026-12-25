@@ -36,7 +36,7 @@ function pusuKur(a){a.pusu=0;var ord=orduSay(),ad=rnd(haydutAdlar()),n=Math.max(
   S.enc={tip:'haydut',ad:ad,sayi:n,gece:1,metin:'🌙 Gece pususu! Karanlıkta oklar vızıldadı; '+ad+' ve '+n+' adamı yolun iki yanından çıktı.'+(ord?' Askerlerin hazırlıksız yakalandı (moral −8).':'')+' "Bu saatte yola çıkanın kesesi de canı da bizimdir!"'};dur(a);try{toast('🌙 Gece pususu!'+(ord?' Askerlerin hazırlıksız yakalandı: moral −8':''));}catch(e){}}
 var _a=adim;adim=function(){var a=null;try{a=yolda();
   if(a&&!a.durdu&&!S.enc&&!S.savas){
-    if(!a.hiz37){a.hiz37=1;UI.hiz=1;a.sure=Math.max(a.sure,Math.min(120,a.gun*4));}   /* gün ile gece görülebilsin. Harita hızı her yolda aynı: kısa sınır (45 sn) uzun yolda atı uçuruyordu; ⏩ yalnız basıldığı yolculukta geçerli (Ömer, 25 Aralık: "haritada çok hızlıyım") */
+    if(!a.hiz37){a.hiz37=1;UI.hiz=1;a.sure=Math.max(a.sure,Math.min(150,a.gun*5));}   /* gün ile gece görülebilsin. Harita hızı her yolda aynı: kısa sınır (45 sn) uzun yolda atı uçuruyordu; ⏩ yalnız basıldığı yolculukta geçerli (Ömer, 25 Aralık: "haritada çok hızlıyım") */
     if(a.uyku>0){a.uyku-=(UI.hiz||1);if(a.uyku<=0){a.uyku=0;a.kampI=a.geceI;ciz();}return;}
     var z=an(a);
     if(a.geceSor){sor(a);return;}
