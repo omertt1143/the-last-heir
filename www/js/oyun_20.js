@@ -982,8 +982,7 @@ let imgT=0;document.addEventListener('load',ev=>{if(ev.target&&ev.target.tagName
    • Her hikâye: durum + 2-4 seçim + somut sonuç (akçe, nam, ilişki, aranma, yorgunluk, asker, bilgi)
    • Bazıları başka şehirde / yolda devam eden bir "kanca" bırakır → Görevler listesine düşer
    • Seçimler karakter eğilimini yazar: Hırs · Sertlik · Cömertlik · Kuşku; eğilimler sonraki hikâyelerde şansı değiştirir
-   • Nam ve kıyafete göre insanlar sana farklı davranır
-   • Hamam ve eğlence mekânları gizlendi (ana oynanışa katkısız) */
+   • Nam ve kıyafete göre insanlar sana farklı davranır */
 (function(){
 if(typeof window==='undefined'||window.__hk204)return;window.__hk204=1;
 const O=window.__ol161;if(!O||!O.OLAY)return;
@@ -1340,9 +1339,6 @@ function yerellestir(o){if(!o||o._yr===S.sehir)return;['anlat','soz','kim','ad']
 window.__yerel204=yerel;
 {const _ry=render;render=function(){try{if(S&&S.ekran==='oyun'){if(S.olay161){if(S.olay161._yr&&S.olay161._sv!==S.olay161.soz)S.olay161._yr=null;yerellestir(S.olay161);S.olay161._sv=S.olay161.soz;}if(S.konusma)yerellestir(S.konusma);}}catch(e){}return _ry.apply(this,arguments);};}
 
-/* ================= GİZLENEN MEKÂNLAR ================= */
-const gfn=a=>{try{return (0,eval)('typeof '+a+'==="function"?'+a+':null');}catch(e){return null;}};
-const mk=gfn('mekanlar');if(mk){window.__mkTmp=function(c){return mk.apply(this,arguments).filter(m=>m.tur!=='hamam'&&m.tur!=='eglence');};try{(0,eval)('mekanlar=window.__mkTmp');}catch(e){}}
 
 /* ================= KARAKTERDE EĞİLİM ================= */
 if(typeof document==='undefined'||!document.body)return;

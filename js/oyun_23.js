@@ -311,7 +311,6 @@ body.sd228.sh200on #app .win:has(.sh200k)>svg.sh200sv{height:var(--shr,clamp(130
 #tk191q{display:none!important}
 body.sd228 #app .chip.exit[data-a="panelKapat"]{display:none!important}
 body.sd228 #app [data-pz205="ayr"].sd228x,body.sd228 #app [data-k="inz"][data-t="han159"],body.sd228 #app .sd228x{display:none!important}
-body.sd228 #app [data-a="mekanSec"][data-k="vaaz"],body.sd228 #app [data-a="mekanSec"][data-k="x_soylenti"],body.sd228 #app [data-a="mekanSec"][data-k="x_tovbe"],body.sd228 #app [data-a="mekanSec"][data-k="x_dervis"]{display:none!important}
 .sd228z{grid-column:1/-1;font-size:11px;opacity:.75;padding:4px 2px}
 body.sd228bos #app .o173h,body.sd228bos #app .o173r,body.sd228yol #app .w207d{display:none!important}`;document.head.appendChild(css);
 const _r=render;render=function(){const x=_r.apply(this,arguments);try{const B=document.body;B.classList.add('sd228');

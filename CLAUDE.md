@@ -16,6 +16,10 @@ Yeni bir şey istenirse önce "bu yeni özellik, hata değil" diye uyar, sonra b
 - Son durum (25 Aralık 01:40): Ticaret, Pazar girişi, Mülkler, Evin, çanta, Görevler, terfi ve lord salonu nedenleri yayında (`a8cb98c`). Lordun **Hizmet** sayfası öteki sohbette, bu sohbet ona dokunmaz. 
 - 4 çanta resmi yerleşti (25 Aralık): `kart/usta/mal_{yiyecek,ham,hediye,hayvan}.webp`. Ömer'in gönderdiği 11 yedek 4×4 resim (at, çiftlik hayvanı, silah, okçuluk, eşya, yiyecek, takı) `kaynak/gorsel/yedek/` içindedir, oyunda kullanılmıyor.
 
+## Mod seçimi (Ömer, 25 Aralık)
+- Oyun açılınca önce Hikâye / Online seçilir (`oyun_35_giris.js` `mod()`, `modSec`). Online ayrı sitedir (`omertt1143/Heir-oda-`, kaynağı `the-last-heir-online`); oradaki "Hikâye modu" düğmesi `#hikaye` ile döner ve seçim ekranını atlar.
+- İki oyun aynı adrestedir ama kayıtları karışmaz: çevrimiçi oyun bütün depo adlarına `tlo:` ön eki koyar.
+
 ## Komutlar
 
 ```bash
@@ -234,7 +238,7 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - `#toast` gizlidir; oyuncunun görmesi gereken kısa haber `__sy79.bil(yazı)` ile verilir.
 - **Deniz**: gemi yoksa denize açılınmaz, "Limana git" harita şehir menüsündedir (şehrin içinde değil). Deniz haritası ana haritanın renk ve simgelerini kullanır (`oyun_29` `API.ikon`, `API.yazilar`).
 - `kaynak/test/hatira.py` bunları, `kaynak/test/erisim.py` menülerden varılamayan yapı kalıp kalmadığını sınar. Menü sadeleştirince `erisim.py` çalıştır: handaki oda ve evin düğmesi böyle kaybolmuştu.
-- Bilerek kapalı duranlar (kodu var): hamam, kahvehane/eğlence, handa inziva, camide vaaz, söylenti, tövbe ve derviş. Ömer isterse açılır.
+- Hamam, banya, kahvehane/eğlence mekânları ile camide vaaz, söylenti, tövbe ve derviş SİLİNDİ (Ömer, 25 Aralık), geri eklenmez. Hamam resimleri hikâye arka planı olarak durur. Handa inziva yalnız menüden kapalıdır.
 
 ## Lordun savaş çağrısı, davetler (Ömer, 25 Aralık)
 - `oyun_78_sefer.js` (`window.__sf78`, durum `S.sf78`): hizmetindeki lord mektupla savaşa çağırır (`CAGRI`), arada kısa mektup yazar (`MEK`). Emir kaydı `S.vs227.emir` `t:'sefer'`'dir (kural ve puan `oyun_23`). Paralı askere 14–22 günde bir, tımarlıya öteki emirlerin arasında gelir. Düşman sayısı çağrı anındaki orduya göredir ve yazdığı sayıda gelir.

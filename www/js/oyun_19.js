@@ -221,7 +221,7 @@ const K={
  atolye0:{ad:'Atölye',ik:'🏗',img:'kart/mekan/atolye.jpg',m:[['🏗','<b>Kur</b>, kendi üretsin'],['💵','Her hafta satar'],['🌾','Hammadde yakınsa kâr artar']]},
  kervan:{ad:'Kervan',ik:'🐪',img:'kart/mekan/pazar2.jpg',m:[['🧑‍💼','<b>Kervanbaşı</b> tut'],['🛡','<b>Muhafız</b> koy, yağma azalır'],['💵','Kâr kendiliğinden gelir']]},
  sahaf:{ad:'Sahaf',ik:'📚',img:'kart/mekan/kutuphane.jpg',m:[['📖','<b>Kitap al</b>, oku'],['⭐','Beceri kalıcı artar'],['🔎','Kitap nadir; görünce al']]},
- mekan:{ad:'Mekân',ik:'🕌',img:'kart/mekan/hamam.jpg',m:[['♨','<b>Hamam:</b> can dolar'],['🙏','<b>İbadet:</b> ordu morali'],['🧑‍🤝‍🧑','Kişilerle tanış']]},
+ mekan:{ad:'Mekân',ik:'🕌',img:'kart/mekan/cami.jpg',m:[['🙏','<b>İbadet:</b> can ve ordu morali'],['🧑‍🤝‍🧑','Kişilerle tanış']]},
  harita:{ad:'Dünya haritası',ik:'🗺',img:'kart/mekan/ordugah.jpg',m:[['👆','<b>Şehre dokun</b>, yola çık'],['🍞','<b>Erzak</b> al, yolda tükenmesin'],['🏴','Haydutları kovala, yağmala']]},
  arka:{ad:'Arka sokaklar',ik:'🕶',img:'kart/arka/sokak.jpg',m:[['🥊','<b>Yasak dövüş:</b> saygı kazan'],['🕶','<b>Gizli işler:</b> kese, baskın, soygun'],['🔥','Dikkat: <b>aranma</b> artar']]},
  /* ---- arka sokak işleri ---- */

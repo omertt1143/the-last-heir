@@ -77,12 +77,21 @@ const REHBER=[['oyun','Yolun senin','Savaşla şehir fethet, ticaretle en zengin
 const rehber=()=>REHBER.map(([i,a,m])=>`<div class="gy-reh">${ik(IK[i])}<span><b>${a}</b><small>${m}</small></span></div>`).join('');
 const hakkinda=()=>`<div class="gy-hak"><svg viewBox="176 6 448 548" role="img" aria-label="The Last Heir">${AGAC}${YAZI}</svg><p>16. yüzyıl dünyasında geçen, Mount &amp; Blade: Bannerlord’dan esinlenen bir yazı-strateji oyunu.</p><p>Hikâye 1550’de başlar. Şehzade Mustafa, Mimar Sinan, Michelangelo, Nostradamus ve IV. İvan gibi dönemin insanlarıyla karşılaşırsın; olaylar 1600’e kadar gerçek tarihe göre akar.</p><p class="gy-not">Sürüm 72</p></div>`;
 
+/* ---------- mod seçimi: Hikâye bu oyundur, Online ayrı sitededir (dosyaları, kayıtları ayrı) ---------- */
+const ONLINE='https://omertt1143.github.io/Heir-oda-/';let modSec=location.hash!=='#hikaye',modYok=false;
+const modKart=(k,r,ad,alt)=>`<button class="gy-mk" data-mod35="${k}"><img src="kart/arka/${r}.jpg" alt=""><span><b>${ad}</b><small>${alt}</small></span></button>`;
+const mod=()=>`<div class="gy mod"><svg class="gy-ml" viewBox="180 396 440 152" role="img" aria-label="The Last Heir">${AGAC.match(/<defs>[\s\S]*?<\/defs>/)[0]}${YAZI}</svg>${modKart('h','s_bozkir_yol','Hikâye modu','Tek başına oyna. İnternet gerekmez.')}${modKart('o','kale_top','Online modu',modYok?'<u>İnternet bağlantısı yok. Bağlanınca yeniden dokun.</u>':'Arkadaşlarınla aynı dünyada oyna.')}</div>`;
+window.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-mod35]');if(!b)return;ev.preventDefault();ev.stopImmediatePropagation();const k=b.dataset.mod35;try{SFX.tik();}catch(e){}
+ if(k==='o'){if(navigator.onLine===false){modYok=true;render();}else location.href=ONLINE;return;}
+ modSec=k==='sec';modYok=false;render();},true);
+
 /* ---------- açılış ---------- */
 const TEPE='<svg class="gy-tepe" viewBox="0 0 400 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 62C60 52 120 26 200 24C280 26 340 52 400 62V90H0Z"/></svg>';
 function ana(){const m=oto(),k=tema();
  const orta=m?`<button class="gy-devam" data-a="devam"><span class="gy-por">${yuz(m,'d')}</span><span class="gy-bil"><b>${E(m.ad)}</b><small>${yer(m)}</small><small>${para(m.para)} akçe, ${m.itibar} itibar</small></span><span class="gy-cta">Devam et</span></button><button class="gy-iki yeni" data-a="yeni">Yeni hayat<small>${zor(CFG.zorluk)}</small></button>`
   :`<button class="gy-bas" data-a="yeni">Yeni hayata başla<small>Zorluk: ${zor(CFG.zorluk)}</small></button>`;
  return `<div class="gy ana${m?' var':''}"><div class="gy-sahne"><img class="gy-sehir" src="kart/sehir/${k}.jpg" alt=""><i class="gy-isik"></i>${TEPE}<svg class="gy-agac" viewBox="206 4 388 372" aria-hidden="true">${AGAC}</svg>${[0,1,2,3].map(i=>`<i class="gy-yap y${i}"></i>`).join('')}</div>
+ <button class="gy-modb" data-mod35="sec">${ik(IK.geri)}Mod seç</button>
  <button class="gy-sesb" data-a="sesHizli" aria-label="${sesAcik()?'Sesi kapat':'Sesi aç'}">${ik(sesAcik()?IK.ses:IK.sessiz)}</button>
  <div class="gy-ad"><svg viewBox="180 396 440 152" role="img" aria-label="The Last Heir">${YAZI}</svg><p>Yetimden tahta. Hiçlikten hükümdarlığa.</p></div>
  <div class="gy-orta">${orta}</div>
@@ -90,7 +99,7 @@ function ana(){const m=oto(),k=tema();
 const BAS={kayit:'Kayıtlar',ayar:'Ayarlar',nasil:'Rehber',hakkinda:'Hakkında'};
 function alt(sk){const g=sk==='ayar'&&AYAR[UI.gy]?UI.gy:null,ic=g?AYAR[g].h(false):sk==='kayit'?kayitlar(false):sk==='ayar'?ayarAna(false):sk==='nasil'?rehber():hakkinda();
  return `<div class="gy sayfa"><div class="gy-pen"><header class="gy-bas2"><button class="gy-geri" ${g?'data-gy=""':'data-a="girisSek" data-k="ana"'} aria-label="Geri">${ik(IK.geri)}</button><h2>${g?AYAR[g].ad:BAS[sk]}</h2></header><div class="gy-ic s-${g||sk}">${ic}</div></div></div>`;}
-ekranBaslangic=function(){const sk=UI.girisSek||'ana';return BAS[sk]?alt(sk):ana();};
+ekranBaslangic=function(){const sk=UI.girisSek||'ana';return BAS[sk]?alt(sk):modSec?mod():ana();};
 
 /* ---------- oyun içi ☰ menüsü ---------- */
 function ov(bas,h,geri){const o=document.getElementById('ov');document.getElementById('ovt').textContent=bas;
@@ -131,6 +140,14 @@ const st=document.createElement('style');st.id='gy34css';st.textContent=`
 .y0{margin-left:-6px}.y1{margin-left:22px;animation-delay:2.900s}.y2{margin-left:-34px;animation-delay:5.700s}.y3{margin-left:8px;animation-delay:8.300s}
 @keyframes gyYap{0%{opacity:0;transform:translate(0,0) rotate(0)}6%{opacity:.95}45%{transform:translate(34px,16vh) rotate(200deg)}85%{opacity:.8}100%{opacity:0;transform:translate(-18px,32vh) rotate(430deg)}}
 .gy-sesb{position:absolute;z-index:5;right:12px;top:calc(12px + env(safe-area-inset-top));width:46px;height:46px;border-radius:var(--k-r);display:grid;place-items:center;padding:0;border:1.5px solid var(--k-m);background:color-mix(in srgb,var(--k-p2) 78%,transparent);color:var(--k-m)!important}
+.gy-modb{position:absolute;z-index:5;left:12px;top:calc(12px + env(safe-area-inset-top));min-height:46px;padding:0 14px 0 9px;border-radius:var(--k-r);display:flex;align-items:center;gap:5px;border:1.5px solid var(--k-m);background:color-mix(in srgb,var(--k-p2) 78%,transparent);font-size:15px;color:var(--k-y)!important}.gy-modb .gy-ik{width:20px;height:20px;color:var(--k-m)}
+.gy.mod{padding:calc(18px + env(safe-area-inset-top)) 16px calc(18px + env(safe-area-inset-bottom));gap:14px;align-items:center}
+.gy-ml{flex:none;width:min(50vw,24vh,230px)}
+.gy-mk{position:relative;flex:1 1 0;min-height:0;width:100%;max-width:460px;padding:0;overflow:hidden;border:1.5px solid var(--k-m);border-radius:var(--k-r);background:var(--k-p2);box-shadow:0 10px 24px rgba(0,0,0,.45);text-align:left}
+.gy-mk img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 38%}
+.gy-mk::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(8,7,6,.88))}
+.gy-mk span{position:absolute;z-index:1;left:18px;right:18px;bottom:16px;display:grid;gap:3px;color:#f6ecd4}.gy-mk b{font:700 27px/1.1 var(--k-f)}.gy-mk small{font-size:15.5px;line-height:1.35}.gy-mk u{text-decoration:none;color:#ffb3a2}
+.gy-mk:active{filter:brightness(1.2)}
 .gy-ad{position:relative;z-index:4;text-align:center;margin-top:-6px;padding:0 20px}.gy-ad svg{display:block;width:min(56vw,30vh,250px);margin:0 auto}
 .gy-ad p{margin:4px 0 0;font-style:italic;color:var(--k-y);font-size:15px}
 .gy-orta{position:relative;z-index:4;width:100%;max-width:460px;margin:0 auto;padding:16px 18px 18px;display:grid;gap:10px}
