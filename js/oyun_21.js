@@ -596,7 +596,8 @@ document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.clos
 const mesgul=()=>!!(S.olum||S.konusma||S.sohbet||S.duello||S.savas||S.hikayeKart||S.enc||S.son||S.olay161||S.esir207||S.yerOlay||S.kusatma||S.esirSecim||S.tanis||S.hanciKonus||S.dugun||document.getElementById('bl208'));
 const _r=render;render=function(){const x=_r.apply(this,arguments);try{
  const B=S&&S.ekran==='oyun'&&!mesgul()?bekleyen():null;
- if(!B){SIMDI=null;ov(null);}
+ /* yeni sır, haber kartının üstüne binmez ve son olaydan sonra nefes aldırır; süren iz beklemez */
+ if(!B||S.dv67||B.giris&&!SIMDI&&window.__yt78&&!window.__yt78.izin(15)){SIMDI=null;ov(null);}
  else{SIMDI=B;const s=B.s;let b,m,ss;if(B.giris){b=s.giris.b;m=s.giris.m();ss=typeof s.giris.s==='function'?s.giris.s():s.giris.s;}else{b=B.A.b;m=B.A.m();ss=B.A.s();}
   ov(`<div class="k"><small>${s.ik} SIR · ${esc(s.ad.toLocaleUpperCase('tr'))}${B.giris?'':` · ${B.st.a+1}/${s.adim.length}`}</small><h3>${esc(b)}</h3><p>${esc(m)}</p><div class="b">${ss.map(([t,k,d])=>`<button data-sr="${k}" ${d?'disabled':''}>${esc(t)}</button>`).join('')}</div></div>`);}
  /* şehre varınca bir kez hatırlat */

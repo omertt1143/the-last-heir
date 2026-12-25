@@ -34,7 +34,7 @@ function teslim(){var g=emanet();if(!g)return null;var c=S.sehir;il(c,8);if(g.ka
 var AT=/^(İlk hedef|Yol\b|Rehber|İpucu|Rüya|Kan davası)/;
 function liste(L){L=L.filter(function(x){return !x.ipucu&&!AT.test(String(x.b||''))||ogr()&&/^Yol\b/.test(String(x.b||''));});
   /* süren hikâyeler: nerede bekledikleri */
-  try{var N=window.__zn67;Object.keys(N.IPU).forEach(function(a){var z=N.D()[a],n=z&&z.d!=='son'&&N.ZN[a].d[z.d],p=n&&N.IPU[a][z.d];if(!p||n.kos&&!n.kos(z.v))return;var k=(n.bek||0)-(S.gun-z.g),c=N.yeri(z,n);L.push({ik:'📖',b:'Hikâye'+(k>0?' · '+k+' gün sonra':''),m:N.V(p[0],z.v),ip:N.V(p[1],z.v),c:c,k:k>0?90+k:60});});}catch(e){}
+  try{var N=window.__zn67;Object.keys(N.IPU).forEach(function(a){var z=N.D()[a],n=z&&z.d!=='son'&&N.ZN[a].d[z.d],p=n&&N.IPU[a][z.d];if(!p||n.kos&&!n.kos(z.v))return;var k=(n.bek||0)-(S.gun-z.g),c=N.yeri(z,n);L.push({ik:'📖',b:(window.__oz82&&window.__oz82.ad(a)||'Hikâye')+(k>0?' · '+k+' gün sonra':''),m:N.V(p[0],z.v),ip:N.V(p[1],z.v),c:c,k:k>0?90+k:60});});}catch(e){}
   try{if(window.__ht78)L=L.concat(window.__ht78.gorevler());}catch(e){}
   L.forEach(function(x){if(x.k==null){var m=/(\d+) gün/.exec(x.b);x.k=m?+m[1]:x.b==='İntikam'?80:70;}if(x.c&&CITIES[x.c]&&!x.btn&&x.c!==S.sehir)x.btn='<button class="chip" data-sd203="sehirgit" data-c="'+x.c+'">🗺 Haritada</button>';});
   L.sort(function(a,b){return a.k-b.k;});var n=L.length;if(n>5){L=L.slice(0,5);L[4]=Object.assign({},L[4],{ip:(L[4].ip?L[4].ip+' · ':'')+'ve '+(n-5)+' iş daha, bunlar bitince görünür'});}return L;}

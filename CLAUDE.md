@@ -248,7 +248,7 @@ Node'da WebGL olmadığı için sim196 `cerr` içinde yalnız `gl29` satırları
 - Hamam, banya, kahvehane/eğlence mekânları ile camide vaaz, söylenti, tövbe ve derviş SİLİNDİ (Ömer, 25 Aralık), geri eklenmez. Hamam resimleri hikâye arka planı olarak durur. Handa inziva yalnız menüden kapalıdır.
 
 ## Lordun savaş çağrısı, davetler (Ömer, 25 Aralık)
-- `oyun_78_sefer.js` (`window.__sf78`, durum `S.sf78`): hizmetindeki lord mektupla savaşa çağırır (`CAGRI`), arada kısa mektup yazar (`MEK`). Emir kaydı `S.vs227.emir` `t:'sefer'`'dir (kural ve puan `oyun_23`). Paralı askere 14–22 günde bir, tımarlıya öteki emirlerin arasında gelir. Düşman sayısı çağrı anındaki orduya göredir ve yazdığı sayıda gelir.
+- `oyun_78_sefer.js` (`window.__sf78`, durum `S.sf78`): hizmetindeki lord mektupla savaşa çağırır (`CAGRI`), arada kısa mektup yazar (`MEK`). Emir kaydı `S.vs227.emir` `t:'sefer'`'dir (kural ve puan `oyun_23`). Paralı askere 30–38 günde bir, tımarlıya öteki emirlerin arasında gelir. Düşman sayısı çağrı anındaki orduya göredir ve yazdığı sayıda gelir.
 - Mektup yalnız oyuncu şehirde ya da haritada boştayken açılır (`mesgul()`); mekân içinde araya girmez. Yeni tam ekran pencere eklenince kimliği `mesgul()` listesine de yazılır.
 - Karakter › Hizmet bölümünü bu dosya çizer (`hizmetEk`), hizmetten ayrılma da oradadır.
 - Görevler'e buradan eklenir (`__vs227g` sarması): savaş çağrısı, ziyafet daveti (`__lh175.Q().dvt`), kadının daveti (`S.yz54.dav`). **Süresi olan her davet Görevler'de yeri, günü ve "Yola çık" düğmesiyle durur.**
@@ -263,3 +263,10 @@ Node'da WebGL olmadığı için sim196 `cerr` içinde yalnız `gl29` satırları
   Gizli buluşma gönül 60 ister, zar yoktur: saklanma oyunu (`kc_dev`, sonucu `__as9.zk`), sonra bir kez görülen sahne (`SAL.bulus`).
 - **Olaylar çeşitli girer** (Ömer: "bütün olayları böyle yap"): `oyun_80_cesit.js` tekrar gelebilen olaylara başka başlangıçlar verir; yeni tekrar eden olay yazınca oraya en az iki giriş ekle.
 - Test: `python3 kaynak/test/lord_konus.py [en boy]`.
+
+## Hatırlatma, yeni hikâyeler, ev (Ömer, sesli görüşme, 25 Aralık)
+- **Hatırlatma** `oyun_82_ozet.js` (`window.__oz82`): iki bölümün arası 10 günden uzunsa sahne "İki ay önce, Edirne pazarında…" diye özetle ve kişinin kendi hatırlatmasıyla açılır, "Hatırlıyorum." asıl sahneye geçirir. Yer ve gün `z.on`'dadır. **Her yeni hikâye düğümüne `oz:[anlatım, söz]` yazılır** (ilk düğüm hariç), hangi cevapla gelinirse gelinsin doğru olmalıdır.
+- Görev listesinde hikâye kendi adıyla durur (`Z.isim` ya da `AD`), her bölümün nereye uğranacağı `ipucu`'dadır (eksikler `EK`).
+- **Yeni hikâyeler** `oyun_81_zincir6.js` (on zincir): oyuncunun yaptıklarından doğar (`S.z81`: savaş zaferi, yenilgi, arena galibiyeti). Ömer hikâyenin olabildiğince çoğalmasını istiyor, araya girme sıklığının artmasını istemiyor: yeni hikâye eklenir, bekleme süreleri değişmez. Devamı 25 günden uzak hikâye sırayı tutmaz (`surer`, `oyun_67`).
+- **Ev** `oyun_83_ev.js`: tek ekran, "Kendi odan" kaldırıldı, geri eklenmez. Her iş tek düğmededir; satın alma, kira ve büyütme `UI.evSek='bina'`. "Eski kayıtlar" Ulaklar sayfasındadır. Aile ekranının yazı boyları da buradadır.
+- Test: `python3 kaynak/test/ozet.py [en boy]`.

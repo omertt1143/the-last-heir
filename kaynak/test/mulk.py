@@ -19,7 +19,7 @@ with basla('/tmp/ml',W,H) as T:
     pg.locator('[data-m286yok]').first.click();pg.wait_for_timeout(300);ol('eksik akçe söyleniyor','eksik' in pg.locator('#tk238.g').inner_text());T.sh('eksik')
     pg.locator('.m285g [data-t="ev159"][data-k="kira"]').click();pg.wait_for_timeout(700);T.sh('kira');ol('kiraladı',pg.evaluate("S.ev2&&S.ev2.c")=='istanbul')
     git(None);T.sh('sehir');b=pg.locator('.sh200 [data-b="evim"]');ol('şehirde Evin düğmesi',b.count()==1);r=pg.evaluate(SG);ol('şehir sığıyor',not r,r)
-    b.click();bekle();T.sh('ev');ol('eve girdi',pg.evaluate("S.panel")=='evim' and pg.locator('[data-t="evs159"][data-k="oda"]').count()==1);r=pg.evaluate(SG);ol('ev sığıyor',not r,r)
+    b.click();bekle();T.sh('ev');ol('eve girdi',pg.evaluate("S.panel")=='evim' and pg.locator('.ev83 [data-t="evd159"]').count()==2);r=pg.evaluate(SG);ol('ev sığıyor',not r,r)
     git('mulk');T.sh('mulk1');pg.locator('.m285g [data-b="evim"]').click();pg.wait_for_timeout(700);ol('Mülklerden de giriliyor',pg.evaluate("S.panel")=='evim')
     git('mulk');pg.locator('.m285g [data-k="vakif"]').click();pg.wait_for_timeout(500);T.sh('vakif');ol('vakıf sayfası açılıyor','Çeşme' in pg.locator('#app .win').inner_text(),pg.locator('#app .win').inner_text()[:200])
     git(None);git('mulk',"UI.mulkSek='vakif';S.panel=null;render();");ol('yeniden girince menü tam',pg.locator('.m285g button').count()>=5)
