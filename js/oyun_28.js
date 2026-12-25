@@ -11,12 +11,15 @@
 if(typeof window==='undefined'||window.__muz246||typeof document==='undefined'||!document.body)return;
 const M=window.__ses95;if(!M||!M.DOSYA||!M.TEK)return;window.__muz246=1;
 const Y='ses/muzik/';
-const YENI={duello:'duello',okuma:'okuma',savas3:'savas3',savas4:'savas4',yol3:'yol3',sehir2:'sehir2',menu2:'menu2'};/* yeni parça: dosyayı ses/muzik/ altına koy, buraya bir satır ekle */
+const YENI={duello:'duello',okuma:'okuma',savas3:'savas3',savas4:'savas4',yol3:'yol3',sehir2:'sehir2',menu2:'menu2',savas_osm:'savas_osm'};/* yeni parça: dosyayı ses/muzik/ altına koy, buraya bir satır ekle */
 const bozuk={};
 Object.keys(YENI).forEach(k=>{M.DOSYA[k]=Y+YENI[k]+'.mp3';});
 /* dosyası açılmayan parça bir daha seçilmez */
 setInterval(()=>{try{Object.keys(YENI).forEach(k=>{const a=M.A[k];if(a&&a.error&&!bozuk[k]){bozuk[k]=1;try{M.esitle();}catch(e){}}});}catch(e){}},1000);
 const HAVUZ={savas:['savas','savas2','savas3','savas4'],kusatma:['savas2','savas4'],menu:['menu','menu2'],sehir:['sehir','sehir2'],yol:['yol','yol2','yol3']};
+/* krallığın kendi savaş müziği (Ömer, 25 Aralık): hizmetindeki lordun krallığı, hizmette değilse doğduğu krallık. Yeni parça: YENI'ye ve buraya birer satır */
+const KRL_SAVAS={osm:'savas_osm'};
+function krlSavas(){try{const k=S.hizmet&&S.hizmet.lord?SEHIR_KULTUR(S.hizmet.lord):S.civ&&S.civ.k,x=KRL_SAVAS[k];return x&&!bozuk[x]?x:null;}catch(e){return null;}}
 let sonGrup=null;const secim={},onceki={};
 function sec(g){const H=HAVUZ[g].filter(x=>M.DOSYA[x]&&!bozuk[x]);if(g===sonGrup&&secim[g]&&!bozuk[secim[g]])return secim[g];
  const L=H.length>1?H.filter(x=>x!==onceki[g]):H;const k=L[Math.floor(Math.random()*L.length)]||H[0];secim[g]=k;onceki[g]=k;return k;}
@@ -42,7 +45,7 @@ window.__muzSec=function(k,d){
  else if(okumaVar())out=yedek('okuma',k);
  else if(k==='sehir')g='sehir';
  else if(k==='yol'||k==='yol2')g='yol';
- if(g)out=sec(g);
+ const kr=(g==='savas'||g==='kusatma')&&krlSavas();if(kr)g=out=kr;else if(g)out=sec(g);
  sonGrup=g||out;return out;};
 /* zafer ve yenilgi ezgisi */
 M.TEK.zafer_m={url:Y+'zafer.mp3',k:'vMuz',v:.9,duk:.12};

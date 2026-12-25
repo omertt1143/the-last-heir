@@ -151,6 +151,7 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - Yabancı prenses `oyun_73_prenses.js` (`S.prn`): suçlu (`suc`) evlilikte belirlenir, tuzakta üç kişiye üç yer söylenir; oyuncuya kime ne dediği hatırlatılmaz, bilerek.
 - Kadın oyuncunun sohbeti de `oyun_54`'tür: `oyun_74_soz_erkek.js` ortak metinleri süzer (`FL_ERK.sert`), kelimeleri çevirir (`cev`) ve erkek adaylara özel sahneleri tutar (`FL_SOZ_E`). Ortak dosyalara kadına özgü yeni kelime yazınca `sert` ya da `cev`'e de ekle.
 - 70 ve sonrası sınamalar `kaynak/test/ortak70.py`'yi kullanır: `isyan.py`, `gonul.py`, `yoldaslar.py`, `prenses.py`, `kadin.py`, `siklik.py` (hikâyeler oyuncuyu ne sıklıkta bölüyor). Hepsi `TEMİZ` bitmeli.
+- Krallığa özel savaş müziği `oyun_28` `KRL_SAVAS`: meydan savaşı ve kuşatmada, hizmet edilen lordun krallığına (yoksa doğulan krallığa) göre çalar; dosya `docs/` ve `www/` içinde `ses/muzik/savas_<krallık>.mp3`. Şimdilik yalnız Osmanlı var (Ömer'in müziği), ötekiler ortak havuzdan.
 - Ses etkileri `oyun_27`'de çözülmüş WebAudio tamponundan çalar. `<audio>.cloneNode()` kullanma: iPhone'da kareyi 4 FPS'e düşürüyordu.
 - Bir düğmede ekranı yalnız bir kez çiz. Yalnız düğme bulmak için gereken ara çizimde `window.__hafifCiz()` kullan (ekran ölçümü yapmaz).
 - `duelloCevap` içindeki bütün `render()` çağrıları hamle sonunda tek çizime iner (`window.__bekCiz`).
