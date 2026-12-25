@@ -34,7 +34,7 @@ with sync_playwright() as p:
         global n;n+=1;pg.screenshot(path=f'/tmp/dnz/{n}.png')
     cek();ol('şehir menüsünde Denize açıl',pg.locator('[data-sm36=deniz]').count()==1)
     pg.evaluate("()=>{S.sehir='bursa';UI.sm36='bursa';render();}");ol('iç şehirde yok',pg.locator('[data-sm36=deniz]').count()==0);pg.evaluate(hazir)
-    pg.wait_for_timeout(300);anladim();pg.click('[data-sm36=deniz]');pg.wait_for_selector('#dnz60 .dnzp',state='detached',timeout=30000);pg.wait_for_timeout(1500);cek()
+    pg.wait_for_timeout(300);anladim();pg.click('[data-sm36=deniz]');pg.click('[data-lm87=deniz]');pg.wait_for_selector('#dnz60 .dnzp',state='detached',timeout=30000);pg.wait_for_timeout(1500);cek()
     f=lambda:[x for x in pg.frames if '/deniz/' in x.url][0]
     ol('akçe ana oyundan',f().evaluate("__dn.LM.akce")==pg.evaluate("S.para"),pg.evaluate("S.para"));ol('filo kayıttan geldi',f().evaluate("__dn.LM.L.length")==1)
     f().click('[data-is=gelis]');f().locator('[data-is=yap]:not([disabled])').first.click();pg.wait_for_timeout(200);ol('harcama oyuna işledi',pg.evaluate("S.para")<5000,pg.evaluate("S.para"));f().click('[data-is=geri]')
