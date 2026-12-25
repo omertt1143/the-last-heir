@@ -35,6 +35,12 @@ with basla('/tmp/hata25',W,H) as t:
     sor('kopan vasal haraç ödemez',"""S.diplo=S.diplo||{};S.diplo.ven=Object.assign(S.diplo.ven||{},{vasal:true,il:-90,haraci:160,haraciBit:0,d:'baris'});for(let i=0;i<300&&S.diplo.ven.vasal;i++)__sy220f.haftalik();return !S.diplo.ven.vasal?S.diplo.ven.haraci===0:'vasal kopmadı';""")
     sor('hükümdar adı yeni oyunda da yıla göre değişir',"""DONEM.uygula('d1550');const d=Object.getOwnPropertyDescriptor(CITY_EK.istanbul,'lord'),n=Object.getOwnPropertyDescriptor(NAM[0],'cap');return !!(d&&d.get&&n&&n.get);""")
     sor('parasız ambar açmak isyanı söndürmez',"""S.para=0;S.mulk={bursa:{garnizon:9,huzur:50}};__nr225f.isyanSec('bursa','bekle');const a=__nr225f.isyanSec('bursa','ambar');S.mulk={};const n=JSON.stringify(S).match(/"isyan":\\{"bursa":(\\d+)/);return (n&&+n[1]===60)||String(n)+a;""")
+    t.kur()
+    sor('köken ailesi baştan işler, gençler ölmez',"""const u=(rol,yas0,cins)=>({id:rol,rol,cins,ad:rol,yas0,meslek:'',saglik:85,iliski:70,hayatta:true,mek:0});S.koken='tuccar';S.gun=1;S.yasGun=1;S.yasBaz=20;
+      S.soy={koken:'tuccar',uyeler:[u('baba',45,'e'),u('anne',42,'k'),u('kardes',12,'e')],gecmis:[],ev:'bursa',basladi:true};let mek=0,para=0;const gy=window.gunlukYaz;
+      for(let i=0;i<1100;i++){S.erzakKesir=0;S.soy.olay&&(mek++,S.soy.olay=null);S.soy.uyeler.forEach(x=>x.iliski=80);const p=S.para=100;gunIsle();if(/Ailen ev/.test(JSON.stringify((S.gunluk||[]).slice(0,3))))para=1;S.hikayeKart=null;S.olum=null;}
+      return mek>3&&S.soy.uyeler.every(x=>x.hayatta)||JSON.stringify([mek,para,S.soy.uyeler]);""")
+    sor('esirleri zindana atma düğmesi yok',"""S.esirSecim={esir:20};let h='';try{h=esirHTML();}catch(e){h='hata '+e;}S.esirSecim=null;return /data-a="esir"/.test(h)&&!/data-k="zindan"/.test(h)||h.slice(0,150);""")
     # deniz kuralları
     pg.route('**/favicon.ico',lambda r:r.fulfill(status=204))
     pg.goto(pg.url.replace('index.html','deniz/index.html'));pg.wait_for_timeout(1500)

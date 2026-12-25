@@ -676,13 +676,14 @@ document.addEventListener('keydown',e=>{if(e.key==='Enter'&&S&&S.ekran==='kimlik
  function soyGun(){try{if(!S||S.ekran!=='oyun'||!S.soy||!S.soy.uyeler.length)return;const K=kokenOf(S.soy.koken);
   if(S.gun>0&&S.gun%30===0&&K&&K.gelir){const iy=hayatta().filter(u=>u.iliski>=50&&(u.rol==='baba'||u.rol==='anne')).length;if(iy){const g=K.gelir*(1+iy);S.para+=g;gunlukYaz('Ailen ev kazancından sana '+g+' akçe gönderdi.');}}
   if(S.gun%7!==0)return;
-  hayatta().forEach(u=>{const y=yasUX(u);let d=(y>=55?Math.random()*2.2:Math.random()*.6);if(u.saglik<50)d+=1.5;u.saglik=Math.max(0,u.saglik-d);u.iliski=Math.max(0,u.iliski-(S.gun-u.mek>60?.4:.1));
-   if(u.saglik<=0||(y>=78&&Math.random()<.05)){u.hayatta=false;S.soy.gecmis.push({gun:S.gun,m:`${u.ad} (${rolAd[u.rol].toLowerCase().replace('dedenin',u.cins==='k'?'ninen':'deden')}) hayata veda etti.`});gunlukYaz(`🕯 ${u.ad} vefat etti. Ailenden haber geldi.`);S.soy.olay=null;try{S.hikayeKart={baslik:'Kara haber',satir:[`${u.ad} vefat etti.`,'Yüreğin ağır; ama yola devam etmen gerek.'],odul:'',dugme:'Tamam'};}catch(e){}}});
+  hayatta().forEach(u=>{const y=yasUX(u);/* 55'ten genç kendini toplar; yaşlı, yaşına göre yıllar içinde zayıflar */let d=y>=55?Math.random()*(y-45)*.02+(u.saglik<50?.3:0):u.saglik<70?-1:Math.random()*.6;u.saglik=Math.max(0,u.saglik-d);u.iliski=Math.max(0,u.iliski-(S.gun-u.mek>60?.4:.1));
+   if(u.saglik<=0||(y>=78&&Math.random()<.05)){u.hayatta=false;S.soy.gecmis.push({gun:S.gun,m:`${u.ad} (${rolAd[u.rol].toLowerCase().replace('dedenin',u.cins==='k'?'ninen':'deden')}) hayata veda etti.`});gunlukYaz(`🕯 ${u.ad} vefat etti. Ailenden haber geldi.`);S.soy.olay=null;try{if(!S.hikayeKart)S.hikayeKart={baslik:'Kara haber',satir:[`${u.ad} vefat etti.`,'Yüreğin ağır; ama yola devam etmen gerek.'],odul:'',dugme:'Tamam'};}catch(e){}}});
   if(!S.soy.olay&&Math.random()<.09){const L=hayatta();if(L.length){const adaylar=OLAY.filter(o=>L.some(u=>(o.uy==='*'||u.rol===o.uy)&&(!o.min||yasUX(u)>=o.min)&&!(o.k==='dugun'&&u.evli)));if(adaylar.length){const o=P_(adaylar),us=L.filter(u=>(o.uy==='*'||u.rol===o.uy)&&(!o.min||yasUX(u)>=o.min)&&!(o.k==='dugun'&&u.evli)),u=P_(us);if(o.k==='dugun')u.evli=1;S.soy.olay={k:o.k,u:u.id,gun:S.gun};gunlukYaz('📜 Ailenden mektup var: '+u.ad+'.');}}}
   if(S.soy.olay&&S.gun-S.soy.olay.gun>20){const o=S.soy.olay,u=S.soy.uyeler.find(x=>x.id===o.u);if(u)u.iliski=Math.max(0,u.iliski-5);S.soy.olay=null;gunlukYaz('Mektuba cevap vermedin; ailen üzüldü.');}
  }catch(e){}}
  const P_=a=>a[Math.floor(Math.random()*a.length)];
- const _yg=yasGun;yasGun=function(){const r=_yg.apply(this,arguments);soyGun();return r;};
+ /* yasGun'a bağlama: oyun_55 onu 58 yaşından önce çağırmaz */
+ const _yg=gunIsle;gunIsle=function(){const r=_yg.apply(this,arguments);soyGun();return r;};
  const bar=(v,cl)=>`<span class="bar"><i style="width:${Math.max(0,Math.min(100,v))}%;${cl?'background:'+cl:''}"></i></span>`;
  function soyHTML(){try{if(!S.soy||!S.koken)return '';const K=kokenOf(S.soy.koken);if(!K)return '';
   let h=`<h4>${K.ik} Köken: ${K.ad}</h4>`;

@@ -333,8 +333,7 @@ const ZN=()=>{S.zn208=S.zn208||{lord:[],asker:0};return S.zn208;};
 bagla('savasBitir',f=>function(s){const sv=S.savas;const r=f.apply(this,arguments);try{
  if(s==='zafer'&&sv&&sv.bl207o&&R()<.55){const or=sv.bl207o;const k=(sv.dusman&&sv.dusman.ad||'').split(' · ').pop();ZN().lord.push({ad:or.lord||'Bir bey',k:or.kul||null,gun:S.gun});
   sv.kayit.push(`⛓ ${or.lord||'Düşman beyi'} esir düştü! Zindana atıldı.`);}}catch(e){}return r;});
-bagla('esirSec',f=>function(k){if(k==='zindan'){const n=S.esirSecim.esir;ZN().asker+=n;S.esirSecim=null;return `${n} esir zindana atıldı. Fidye ya da değiş tokuş için tutuluyor.`;}return f.apply(this,arguments);});
-bagla('esirHTML',f=>function(){let h=f.apply(this,arguments);try{h=h.replace('<button class="chip" data-a="esir" data-k="isci">','<button class="chip" data-a="esir" data-k="zindan">⛓ Zindana at<small>sonra fidye ya da değiş tokuş; kaçabilirler</small></button><button class="chip" data-a="esir" data-k="isci">');}catch(e){}return h;});
+/* "Zindana at" düğmesi kaldırıldı (Ömer, 25 Aralık), geri eklenmez; zindan yalnız esir lordlar içindir */
 function zindanHafta(){const Z=ZN();if(Z.asker>0){const k=Math.floor(Z.asker*(.05+R()*.08));if(k>0){Z.asker-=k;try{gunlukYaz(`⛓ Zindandan ${k} esir kaçtı.`);}catch(e){}}}
  Z.lord=Z.lord.filter(l=>{if(R()<.04){try{gunlukYaz(`⛓ ${l.ad} zindandan kaçtı!`);}catch(e){}return false;}return true;});
  if(Z.lord.length&&R()<.25){const l=Z.lord[0];kartEkle({tip:'fidye',y:l.ad,k:l.k||'x',gun:S.gun});}}
