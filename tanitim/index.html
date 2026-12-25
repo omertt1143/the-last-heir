@@ -53,7 +53,7 @@ section{padding:88px 0;overflow-x:clip}
 @media(max-width:720px){.ust nav{display:none}.ust .pill{margin-left:auto}}
 
 /* 1. giriş: sabitlenir, kaydırınca kareler yelpaze gibi açılır */
-#giris{height:190svh;padding:0}
+#giris{height:170svh;padding:0}
 #giris .wrap,#kareler .wrap{width:100%}
 #giris .yapis{display:flex;flex-direction:column;justify-content:center;text-align:center;padding:70px 0 20px}
 .baslik{font-size:clamp(38px,11vw,124px);font-weight:900;letter-spacing:.02em;text-shadow:0 0 40px rgba(240,165,74,.25);will-change:transform,opacity}
@@ -192,6 +192,57 @@ footer{text-align:center;color:#8f7a63;font-size:15px;padding:26px 20px 40px;bor
 @keyframes yuksel2{0%{transform:translate(0,0);opacity:0}10%{opacity:1}100%{transform:translate(var(--x,20px),-105svh);opacity:0}}
 .az .bant div{transform:none!important}.az .lead .w{opacity:1}.az .kivilcim{display:none}
 
+
+/* 0. kapı: kaydırdıkça kanatlar açılır, içeri doğru yaklaşırız */
+#kapi{height:330svh;padding:0;background:#0b0203}
+#kapi .yapis{perspective:1000px}
+.ic{position:absolute;inset:0;will-change:transform}
+.ic img{width:100%;height:100%;object-fit:cover}
+.ic::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 50% 55%,rgba(255,200,120,var(--isik,0)),transparent 70%)}
+.kapi{position:absolute;left:50%;bottom:6svh;width:min(84vw,calc(66svh*.66),520px);height:min(66svh,calc(84vw*1.52),790px);transform:translateX(-50%);transform-origin:50% 62%;will-change:transform;
+ box-shadow:0 0 0 14px #2a130c,0 0 0 18px #8a6431,0 0 0 200vmax #120605;border-radius:50% 50% 0 0/24% 24% 0 0;perspective:900px}
+.kemer{position:absolute;inset:-34px -34px 0;border-radius:50% 50% 0 0/26% 26% 0 0;border:12px solid #3b1f14;border-bottom:0;box-shadow:inset 0 0 0 3px #b8874a;pointer-events:none}
+.kanat{position:absolute;top:0;bottom:0;width:50%;will-change:transform;backface-visibility:hidden;
+ background:radial-gradient(circle,#e8c27a 0 2.6px,#6e4a1f 3.4px,transparent 4.4px) 17px 24px/34px 46px,
+ linear-gradient(transparent 21%,#8a6431 21% 24.5%,transparent 24.5% 74%,#8a6431 74% 77.5%,transparent 77.5%),
+ repeating-linear-gradient(90deg,rgba(0,0,0,.28) 0 2px,transparent 2px 36px),
+ linear-gradient(90deg,#3d1b0e,#6d3a1d 45%,#4a2412)}
+.kanat.sol{left:0;transform-origin:0 50%;border-radius:100% 0 0 0/48% 0 0 0;box-shadow:inset -6px 0 10px rgba(0,0,0,.5)}
+.kanat.sag{right:0;transform-origin:100% 50%;border-radius:0 100% 0 0/0 48% 0 0;box-shadow:inset 6px 0 10px rgba(0,0,0,.5)}
+.halka{position:absolute;top:52%;width:34px;height:34px;border:5px solid var(--pirinc);border-radius:50%;box-shadow:0 2px 6px rgba(0,0,0,.6)}
+.sol .halka{right:14px}.sag .halka{left:14px}
+.kapibaslik{position:absolute;left:0;right:0;top:max(70px,9svh);z-index:1;padding:0 12vw;text-align:center;font:900 clamp(34px,9.6vw,96px)/1 Cinzel,serif;color:var(--parsomen);text-shadow:0 0 30px rgba(240,165,74,.45);will-change:opacity,transform}
+.kapialt{display:block;font:italic 400 clamp(17px,3.6vw,22px) "EB Garamond",serif;color:var(--kor);margin-top:10px;text-shadow:none}
+.sancak{position:absolute;top:-10px;width:clamp(44px,10vw,110px);height:clamp(150px,32svh,360px);background:linear-gradient(90deg,#5a101c,#8a1a2b 50%,#5a101c);clip-path:polygon(0 0,100% 0,100% 100%,50% 86%,0 100%);box-shadow:inset 0 0 0 3px var(--pirinc);transform-origin:50% 0;will-change:transform}
+.sancak::after{content:"";position:absolute;left:22%;right:22%;top:30%;aspect-ratio:678/867;background:url(img/logo_agac.png) center/contain no-repeat;opacity:.9}
+.sancak.sol{left:2vw}.sancak.sag{right:2vw}
+.sancak>i{position:absolute;inset:0;animation:dalga 4s ease-in-out infinite alternate}
+@keyframes dalga{from{transform:skewY(1.5deg)}to{transform:skewY(-1.5deg)}}
+.kapiyazi{position:absolute;left:0;right:0;top:44%;z-index:1;text-align:center;font:700 clamp(26px,6vw,54px)/1.15 Cinzel,serif;color:var(--parsomen);text-shadow:0 2px 24px #000;opacity:0;padding:0 20px;will-change:opacity,transform}
+.kapiyazi small{display:block;font:italic 400 clamp(18px,3.8vw,26px) "EB Garamond",serif;color:var(--kor);margin-top:10px}
+.kapiipucu{position:absolute;left:0;right:0;bottom:1.6svh;text-align:center;color:var(--soluk);font-size:15px;z-index:2}
+.karart{position:absolute;inset:0;background:var(--gece);opacity:0;pointer-events:none}
+
+/* videolu sahne: ortadaki video büyüyüp ekranı kaplar */
+#sahneler{height:300svh;padding:0;background:var(--gece)}
+.vbas{position:absolute;top:76px;left:0;right:0;text-align:center;z-index:2;will-change:opacity}
+.vler{position:absolute;inset:0}
+.v{position:absolute;left:50%;top:54%;width:min(250px,40vw,calc(56svh*.5625));aspect-ratio:9/16;margin:0;border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px var(--pirinc),0 30px 60px rgba(0,0,0,.6);will-change:transform,opacity;transform:translate(-50%,-50%)}
+.v video{width:100%;height:100%;object-fit:cover;display:block;background:#000}
+.v figcaption{position:absolute;left:0;right:0;bottom:0;padding:8px;font:600 14px Cinzel,serif;text-align:center;background:linear-gradient(transparent,rgba(0,0,0,.8))}
+.vyazi{position:absolute;left:0;right:0;bottom:9svh;text-align:center;font:700 clamp(24px,5.4vw,44px) Cinzel,serif;text-shadow:0 2px 20px #000;opacity:0;z-index:2;padding:0 20px}
+.az #kapi,.az #sahneler{height:auto!important}
+.az #kapi .yapis{height:100svh}
+.az .kanat,.az .kemer,.az .sancak{display:none}
+.az .kapi{box-shadow:none}
+.az .karart{display:none}
+.az #sahneler .yapis{display:flex;flex-direction:column;gap:20px;padding:80px 20px}
+.az .vbas,.az .vler,.az .vyazi,.az .v{position:static;transform:none!important;opacity:1!important}
+.az .vler{display:flex;gap:12px;overflow-x:auto}
+.az .v{flex:0 0 auto;width:min(240px,70vw)}
+.az .vyazi{display:none}
+#giris:not(.gor) *{animation-play-state:paused!important}
+
 /* hareket azaltılınca: sahneler sabitlenmez, her şey yerinde durur */
 .az *,.az *::before,.az *::after{animation:none!important;transition:none!important}
 .az #giris,.az #hikaye,.az #kareler{height:auto!important}
@@ -212,10 +263,28 @@ footer{text-align:center;color:#8f7a63;font-size:15px;padding:26px 20px 40px;bor
 <div id="ilerle" aria-hidden="true"></div>
 
 <header class="ust" id="ust">
-<a href="#giris" aria-label="Sayfanın başına dön"><img src="img/logo_agac.png" alt="The Last Heir"></a>
+<a href="#kapi" aria-label="Sayfanın başına dön"><img src="img/logo_agac.png" alt="The Last Heir"></a>
 <nav aria-label="Bölümler"><a href="#hikaye">Hikâye</a><a href="#kareler">Kareler</a><a href="#ozellikler">Özellikler</a><a href="#aileler">Aileler</a><a href="#sss">Sorular</a></nav>
 <span class="pill">Pek yakında</span>
 </header>
+
+<section id="kapi" aria-label="The Last Heir">
+<div class="yapis">
+<div class="ic" id="kapiIc"><img src="img/avlu.jpg" alt="Sarayın avlusu"></div>
+<span class="kivilcim" style="left:12%;--x:30px;animation-duration:8s;animation-delay:-1s" aria-hidden="true"></span><span class="kivilcim" style="left:28%;--x:-20px;animation-duration:10s;animation-delay:-5s" aria-hidden="true"></span><span class="kivilcim" style="left:46%;--x:25px;animation-duration:9s;animation-delay:-3s" aria-hidden="true"></span><span class="kivilcim" style="left:63%;--x:-30px;animation-duration:11s;animation-delay:-7s" aria-hidden="true"></span><span class="kivilcim" style="left:81%;--x:20px;animation-duration:8.5s;animation-delay:-2s" aria-hidden="true"></span><span class="kivilcim" style="left:92%;--x:-15px;animation-duration:12s;animation-delay:-6s" aria-hidden="true"></span>
+<div class="kapi" id="kapiCer">
+<div class="kemer"></div>
+<div class="kanat sol" id="kSol"><i class="halka"></i></div>
+<div class="kanat sag" id="kSag"><i class="halka"></i></div>
+</div>
+<p class="kapibaslik" id="kapiBas" aria-hidden="true">The Last Heir<span class="kapialt">Yetimden tahta. Hiçlikten hükümdarlığa.</span></p>
+<div class="sancak sol" id="sSol" aria-hidden="true"><i></i></div>
+<div class="sancak sag" id="sSag" aria-hidden="true"><i></i></div>
+<p class="kapiyazi" id="kapiYazi">Yıl 1550<small>Dünya büyük imparatorlukların elinde. Kapı sana açıldı.</small></p>
+<p class="kapiipucu" id="kapiIp">Kaydır, kapı açılsın<br><span class="asagi" aria-hidden="true">⌄</span></p>
+<div class="karart" id="karart"></div>
+</div>
+</section>
 
 <section id="giris" class="salon">
 <div class="yapis">
@@ -234,7 +303,7 @@ footer{text-align:center;color:#8f7a63;font-size:15px;padding:26px 20px 40px;bor
 <div class="kareler" id="sahne"></div>
 </div>
 </div>
-<p class="ipucu" id="ipucu">16. yüzyılda geçen bir hayat ve hanedan oyunu. Kaydır, hikâye başlasın.<br><span class="asagi" aria-hidden="true">⌄</span></p>
+<p class="ipucu" id="ipucu">16. yüzyılda geçen bir hayat ve hanedan oyunu. Kaydır, kareler açılsın.<br><span class="asagi" aria-hidden="true">⌄</span></p>
 </div>
 </div>
 </section>
@@ -259,6 +328,13 @@ footer{text-align:center;color:#8f7a63;font-size:15px;padding:26px 20px 40px;bor
 </div>
 </section>
 
+<section id="sahneler" aria-label="Oyundan sahneler">
+<div class="yapis">
+<div class="vbas" id="vbas"><h2>Oyundan sahneler</h2><p class="lead" style="margin:10px auto 0">Kaydır, ortadaki sahneye yaklaş.</p></div>
+<div class="vler"><figure class="v" data-v="0"><video muted playsinline loop preload="none" poster="vid/duello.jpg" src="vid/duello.mp4" aria-label="Düello videosu"></video><figcaption>Düello</figcaption></figure><figure class="v" data-v="1"><video muted playsinline loop preload="none" poster="vid/kusatma.jpg" src="vid/kusatma.mp4" aria-label="Kuşatma videosu"></video><figcaption>Kuşatma</figcaption></figure><figure class="v" data-v="2"><video muted playsinline loop preload="none" poster="vid/ruya.jpg" src="vid/ruya.mp4" aria-label="Rüya videosu"></video><figcaption>Rüya</figcaption></figure></div>
+<p class="vyazi" id="vyazi">Surlar yüksek, ama sen daha güçlüsün</p>
+</div>
+</section>
 <div class="bant" aria-hidden="true"><div class="dolu" data-y="1">SOY · KILIÇ · TAHT · MİRAS · SOY · KILIÇ · TAHT · MİRAS ·</div><div class="bos" data-y="-1">YETİMDEN TAHTA · HİÇLİKTEN HÜKÜMDARLIĞA ·</div></div>
 <section id="kareler">
 <div class="yapis">
@@ -436,6 +512,17 @@ $('sahne').addEventListener('focusin',e=>{dur=true;const k=e.target.closest('.ka
 $('sahne').addEventListener('focusout',()=>dur=false);
 if(!az)setInterval(()=>{if(!dur&&!acildi&&!document.hidden)sec((aktif+1)%kareler.length)},3200);
 
+
+/* videolar yalnız görünürken oynar */
+const vids=[...document.querySelectorAll('.v')];
+if('IntersectionObserver' in window){
+ const vio=new IntersectionObserver(es=>es.forEach(x=>{const v=x.target.querySelector('video');if(x.isIntersecting){if(v.preload==='none'){v.preload='auto'}if(!az){const pr=v.play();if(pr)pr.catch(()=>{})}}else v.pause()}),{threshold:.15});
+ vids.forEach(v=>vio.observe(v));
+ const gio=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('gor');gio.unobserve(x.target)}}),{threshold:.2});
+ gio.observe($('giris'));
+}else{document.getElementById('giris').classList.add('gor')}
+if(az)vids.forEach(v=>v.querySelector('video').controls=true);
+
 /* kaydırma sahneleri */
 const ray=$('gal'),figs=[...ray.children];
 let rayFark=0;
@@ -456,6 +543,36 @@ function ciz(){
  $('ust').classList.toggle('dolu',sy>40);
  if(az)return;
 
+
+ /* 0. kapı */
+ const kp=$('kapi').getBoundingClientRect();
+ if(kp.top<vh&&kp.bottom>0){
+  const q=sabit($('kapi'));
+  const ac=yumus(sik((q-.04)/.42)),it=yumus(sik((q-.22)/.6));
+  $('kSol').style.transform=`rotateY(${ac*104}deg)`;$('kSag').style.transform=`rotateY(${-ac*104}deg)`;
+  const fill=Math.max(innerWidth/$('kapiCer').offsetWidth,vh/$('kapiCer').offsetHeight)*1.9;
+  $('kapiCer').style.transform=`translateX(-50%) scale(${1+it*(fill-1)})`;
+  $('kapiCer').style.opacity=1-sik((q-.62)*8);
+  $('kapiIc').style.transform=`scale(${1.12+q*.55}) translateY(${q*-3}%)`;
+  $('kapiIc').style.setProperty('--isik',(ac*(1-it)*.55).toFixed(3));
+  $('kapiBas').style.opacity=1-sik(q*7);$('kapiBas').style.transform=`translateY(${-q*200}px)`;
+  $('kapiIp').style.opacity=1-sik(q*10);
+  [$('sSol'),$('sSag')].forEach((s,i)=>{const d=i?1:-1;s.style.transform=`translateX(${d*it*55}vw) scale(${1+it*1.8}) rotate(${d*ac*4}deg)`});
+  const yz=sik((q-.58)/.12)*(1-sik((q-.84)/.1));$('kapiYazi').style.opacity=yz;$('kapiYazi').style.transform=`translateY(${(1-yz)*30}px) scale(${.94+yz*.06})`;
+  $('karart').style.opacity=Math.max(yz*.62,sik((q-.88)/.12));
+ }
+ /* videolu sahne: yanlar açılır, ortadaki ekranı kaplar */
+ const sv=$('sahneler').getBoundingClientRect();
+ if(sv.top<vh&&sv.bottom>0){
+  const q=sabit($('sahneler')),b=yumus(sik((q-.12)/.55));
+  const [v0,v1,v2]=vids,w=v1.offsetWidth,hh=v1.offsetHeight,fill=(innerWidth>vh?vh/hh:Math.max(innerWidth/w,vh/hh))*1.02;
+  const yan=Math.min(innerWidth*.34,w*1.08);
+  v0.style.transform=`translate(calc(-50% - ${yan+b*innerWidth*.5}px),-50%) scale(${.82-b*.2}) rotate(${-6-b*14}deg)`;v0.style.opacity=1-b;
+  v2.style.transform=`translate(calc(-50% + ${yan+b*innerWidth*.5}px),-50%) scale(${.82-b*.2}) rotate(${6+b*14}deg)`;v2.style.opacity=1-b;
+  v1.style.transform=`translate(-50%,calc(-50% - ${b*4}svh)) scale(${1+b*(fill-1)})`;v1.style.borderRadius=`${14*(1-b)}px`;
+  $('vbas').style.opacity=1-sik(b*3);vids.forEach(v=>v.lastElementChild.style.opacity=1-sik(b*4));
+  const yz=sik((q-.68)/.1)*(1-sik((q-.93)/.07));$('vyazi').style.opacity=yz;
+ }
  /* 1. giriş: başlık büyüyüp kaybolur, pano geriye yatar, kareler yelpaze gibi açılır */
  let p=sabit($('giris'));
  acildi=p>.04;$('pano').parentElement.classList.toggle('acik',acildi);
