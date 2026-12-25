@@ -909,6 +909,14 @@ if(typeof document!=='undefined'&&document.head&&document.body){const st=documen
 .ss176r .go{margin-top:6px!important}
 @media (max-height:700px){.ss176 .svsahne{height:clamp(105px,17vh,125px)!important}.ss176 .svbtn{gap:5px!important}.ss176 .svbtn button{min-height:40px!important;padding:4px!important}.ss176 .svbtn button small{display:none!important}.ss176 .svbtn button b{font-size:17px!important}.ss176 .srserit,.ss176 .svniyet>span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ss176 .srserit{padding:4px 8px!important;font-size:13px!important}.ss176 .svniyet{padding:4px 8px!important}.ss176 .svniyet em{display:none}.ss176 .svek .chip{padding:4px!important;font-size:13px!important}.ss176 .svek .chip small{font-size:11px!important}.ss176 .svkendin button small{display:none}.ss176 .svust small{font-size:11px}
 .ss176r .as9s,.ss176r .as9s svg{height:80px!important;max-height:80px!important}.ss176r .sryor{display:none}.ss176r .srozet h4{display:none}.ss176r .srslogan{font-size:13px!important}.ss176r .log p:nth-child(n+2){display:none}.ss176r .dsonuc h2{font-size:28px!important}}
+/* sonuç ekranı: yer darsa yazı değil resim küçülür (Ömer, 25 Aralık: "yazılar çok küçük") */
+.svfs:is(.gs179z,.gs179y) .dsonuc{display:flex!important;flex-direction:column}.svfs:is(.gs179z,.gs179y) .dsonuc>*{flex:none}
+.svfs:is(.gs179z,.gs179y) .dsonuc>.as9s{flex:0 1 190px!important;height:auto!important;min-height:64px!important;max-height:190px!important;overflow:hidden;border-radius:10px}.svfs:is(.gs179z,.gs179y) .dsonuc>.as9s>*{height:100%!important;width:100%!important;max-height:none!important}
+.svfs:is(.gs179z,.gs179y) .srslogan,.svfs:is(.gs179z,.gs179y) .dalt{font-size:17px!important;line-height:1.3}
+.svfs:is(.gs179z,.gs179y) .gnl{gap:6px!important}.svfs:is(.gs179z,.gs179y) .gnl span{font-size:16px!important;padding:4px 9px!important}
+.svfs:is(.gs179z,.gs179y) .ganimet h4,.svfs:is(.gs179z,.gs179y) .srozet h4{font-size:18px!important}
+.svfs:is(.gs179z,.gs179y) .srtab{font-size:17px!important;grid-template-columns:auto 1fr!important;gap:3px 12px!important}
+.svfs:is(.gs179z,.gs179y) .sryor{display:block!important;font-size:16px!important;line-height:1.35}.svfs:is(.gs179z,.gs179y) .log p{font-size:15px!important}.svfs:is(.gs179z,.gs179y) .log:empty{display:none}
 .ss176o{display:flex;justify-content:space-between;gap:8px;margin:6px 0 4px;font-size:15px}
 .ss176o span{flex:1;text-align:center;padding:7px 6px;border-radius:10px;background:rgba(0,0,0,.35);border:1px solid rgba(201,154,60,.4)}
 .ss176o .b b{color:#e0614f}.ss176o .d b{color:#6fbf73}`;document.head.appendChild(st);}

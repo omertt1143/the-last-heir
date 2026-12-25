@@ -102,7 +102,7 @@ const para=(ad,m,yon)=>bagla(ad,f=>function(){const p=S.para;const r=f.apply(thi
 bagla('kazan',f=>function(k,t){try{const q=st();if(B[k]&&typeof t==='number'){t*=hiz(k)*(1+.01*pas('bilgi')+(S.es?.05*v('Vefa'):0));
  if(de(k)>=sinir(k)){q.f[k]=(q.f[k]||0)+.25;if(q.f[k]<1)return 0;q.f[k]-=1;}}else if(!B[k])return f.apply(this,arguments);}catch(e){hata54(e);}return f.call(this,k,t);});
 /* yol */
-carp('gunNokta',()=>1/(1+.01*pas('binicilik')));bagla('gunNokta',f=>function(){return Math.max(1,f.apply(this,arguments));});
+carp('gunNokta',()=>1/(1+.01*pas('binicilik')));/* at, yoldaş, harita, binek ve yetenek üst üste binince yol en çok %40 kısalır */bagla('gunNokta',f=>function(A,B){return Math.max(1,Math.round(Math.hypot(A.x-B.x,A.y-B.y)/5.8*.6),f.apply(this,arguments));});
 bagla('yolBilgi',f=>function(){const r=f.apply(this,arguments);try{if(r&&r.deniz){const g=Math.max(1,Math.round(r.g*(1-.1*v('Rüzgâr bilir'))/(1+.015*pas('denizcilik')))),n=Math.round((r.navlun||0)*(1-.15*v('Liman dostu')));
  r.gider=Math.max(0,Math.round(r.gider-(r.g-g)*gunlukGider()-((r.navlun||0)-n)));r.g=g;r.navlun=n;}}catch(e){hata54(e);}return r;});
 const limanli=c=>{try{return !!LIMANLI(c);}catch(e){return false;}};

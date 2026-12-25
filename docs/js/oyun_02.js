@@ -794,7 +794,7 @@ function sehirMetni(){const c=S.sehir,E=CITY_EK[c];
  const sk=S.sok.filter(s=>s.c===c).map(s=>s.metin);
  return `<p>${CITIES[c].ad}, ${SEHIR_GORUNUM[c].yer}. ${E.not} Şehrin efendisi ${E.unvan.toLowerCase()} ${E.lord}.</p><p class="muted">Çevredeki köyler: ${koy}. Bugün çarşıda ${MALLAR[ucuz.g].ad.toLocaleLowerCase('tr')} ucuz, ${MALLAR[pah.g].ad.toLocaleLowerCase('tr')} pahalı.${sk.length?' '+sk.join(' '):''}</p>`;}
 function panelHTML(){const b=BINALAR.find(x=>x.k===S.panel)||mekanBina(S.panel)||BINALAR[0];const c=S.sehir;
- return `<div class="win"><h3 class="sabit"><button class="geri" data-a="panelKapat" aria-label="Geri">←</button>❖ ${b.ad} · ${CITIES[c].ad}</h3><div class="loc">📍 ${CITIES[c].ad} › ${b.ad}</div>${scene(b.sahne)}${sonHTML()}${panelIcerik(b.k)}<div class="chips"><button class="chip exit" data-a="panelKapat">🚪 ${b.k==='kapi'?'Şehre geri dön':'Dışarı çık · şehir meydanı'}</button></div></div>`;}
+ return `<div class="win"><h3 class="sabit"><button class="geri" data-a="panelKapat" aria-label="Geri">←</button>❖ ${b.ad} · ${CITIES[c].ad}</h3><div class="loc">📍 ${CITIES[c].ad} › ${b.ad}</div>${scene(b.k==='arena'&&window.arenaSahne181?window.arenaSahne181():b.sahne)}${sonHTML()}${panelIcerik(b.k)}<div class="chips"><button class="chip exit" data-a="panelKapat">🚪 ${b.k==='kapi'?'Şehre geri dön':'Dışarı çık · şehir meydanı'}</button></div></div>`;}
 /* KAYIT DEFTERİ (mekân içerikleri):
    PANEL_YAP[k]=()=>html  → mekânın tüm içeriğini üretir
    PANEL_EK.push({k,yer:'son'|'bas',f:(k,h)=>html}) → içeriğin sonuna/başına bölüm ekler (sırayla) */

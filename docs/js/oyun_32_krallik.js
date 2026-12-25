@@ -186,7 +186,7 @@ function ibadet(){if(!BATI[son]||!S)return;var b=document.querySelector('#app .w
  var i=b.querySelector('i'),y=b.querySelector('b'),k=b.querySelector('small');if(i)i.textContent=m.i;if(y)y.textContent=m.genel;if(k)k.textContent='ayin, vakıf';}
 /* sayfa sığsın diye kaldırılan mekân resmi (oyun_20 tekYap), altta yer kaldıysa kalan boya göre geri gelir */
 function resimGeri(){var w=document.querySelector('#app .win.tek1');if(!w||S.ekran!=='oyun')return;var a=w.querySelector(':scope>.asahne'),n=document.getElementById('nav');if(!a||!n||a.classList.contains('krg')||a.offsetHeight)return;
- var bos=n.getBoundingClientRect().top-18-w.getBoundingClientRect().bottom;if(bos<96)return;a.style.setProperty('--krg',Math.min(170,Math.floor(bos)-6)+'px');a.classList.add('krg');}
+ var bos=n.getBoundingClientRect().top-18-w.getBoundingClientRect().bottom;if(bos<82)return;a.style.setProperty('--krg',Math.min(170,Math.floor(bos)-6)+'px');a.classList.add('krg');}
 function evResmi(){try{BINALAR.forEach(function(b){if(b.k==='evim'&&!b.sahne)b.sahne='ev';});}catch(e){}}   /* evin kendi resmi vardı, eski çizim çıkıyordu */
 var son,st,sayi=0;
 function uygula(){var k=sec(),yn=document.styleSheets.length;if(k===son&&yn===sayi)return;if(k===son){boya(k);sayi=yn;return;}son=k;if(k&&S.ekran==='oyun')try{localStorage.setItem('tlh_krl',k);}catch(e){}var r=document.documentElement;
@@ -194,5 +194,5 @@ function uygula(){var k=sec(),yn=document.styleSheets.length;if(k===son&&yn===sa
   if(!st){st=document.createElement('style');st.id='krallikGorunum';}
   document.body.appendChild(st);st.textContent=css(k);r.dataset.krl=k;boya(k);sayi=document.styleSheets.length;}
 try{var _r=render;render=function(){evResmi();try{uygula();}catch(e){}var o=_r.apply(this,arguments);try{resimler();}catch(e){}try{ibadet();}catch(e){}try{baslik();requestAnimationFrame(function(){baslik();try{resimGeri();}catch(e){}});}catch(e){}return o;};uygula();}catch(e){}
-window.__krallik={yer:yer,dik:function(u){try{return S&&S.mod==='sehir'&&son&&dik(u,son)||u;}catch(e){return u;}},T:T,uygula:uygula,kod:function(){return son||'osm';},css:css,boya:boya,kurallar:KURAL,simdi:function(){return T[son]||T.osm;}};
+window.__krallik={resimGeri:function(){try{resimGeri();}catch(e){}},yer:yer,dik:function(u){try{return S&&S.mod==='sehir'&&son&&dik(u,son)||u;}catch(e){return u;}},T:T,uygula:uygula,kod:function(){return son||'osm';},css:css,boya:boya,kurallar:KURAL,simdi:function(){return T[son]||T.osm;}};
 })();

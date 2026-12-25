@@ -971,7 +971,7 @@ function sonra(){try{if(!S||S.ekran!=='oyun')return;
 }catch(e){if(window.console)console.error('sd203 sonra',e);}}
 let ZT=[];const _r=render;render=function(){
  sekmeDuzelt();
- const x=_r.apply(this,arguments);sonra();if(window.__hafif)return x;siraKontrol();sayfala();ZT.forEach(clearTimeout);ZT=[setTimeout(()=>{sayfala();siraKontrol();},90),setTimeout(sayfala,260),setTimeout(sayfala,600)];return x;};
+ const x=_r.apply(this,arguments);sonra();if(window.__hafif)return x;siraKontrol();sayfala();ZT.forEach(clearTimeout);{const rg=()=>{sayfala();try{window.__krallik.resimGeri();}catch(e){}};ZT=[setTimeout(()=>{rg();siraKontrol();},90),setTimeout(rg,260),setTimeout(rg,600)];};return x;};
 window.addEventListener('resize',()=>setTimeout(sayfala,100));
 document.addEventListener('click',ev=>{if(ev.target.closest&&ev.target.closest('#pg203'))return;setTimeout(sayfala,160);setTimeout(sayfala,420);});
 document.addEventListener('toggle',()=>setTimeout(sayfala,30),true);

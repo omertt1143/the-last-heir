@@ -383,14 +383,18 @@ const MEKAN={yer_harabe:'kart/savas/arazi_kusatma2.jpg',yer_oba:'kart/savas/araz
  kapi:'kart/mekan/sehir_kapisi.jpg',ev:'kart/sahne_oda.jpg',harem:'kart/mekan/harem.jpg',mektup:'kart/sahne_kitaplik.jpg',varis:'kart/mekan/kutuphane.jpg',arena:'kart/arka/arena.jpg',arka:'kart/arka/sokak.jpg',savas:'kart/cephe/cp_arka_meydan.jpg',
  liman:'kart/mekan/liman.jpg',cami:'kart/mekan/cami.jpg',kilise:'kart/mekan/kilise.jpg',hamam:'kart/mekan/hamam.jpg',eglence:'kart/mekan/eglence.jpg',casus:'kart/mekan/casus.jpg',yakala:'kart/mekan/yakala.jpg',
  fal:'kart/mekan/fal.jpg',gece:'kart/mekan/gece.jpg',satranc:'kart/mekan/satranc.jpg',dogum:'kart/mekan/dogum.jpg',sarraf:'kart/mekan/sarraf.jpg',atolye:'kart/mekan/atolye.jpg',han:'kart/mekan/han.jpg',
- hekim:'kart/mekan/hekim.jpg',hazine:'kart/mekan/hazine.jpg',kutuphane:'kart/mekan/kutuphane.jpg',ordugah:'kart/mekan/ordugah.jpg',kale:'kart/mekan/kale_avlu.jpg'};
+ hekim:'kart/mekan/hekim.jpg',hazine:'kart/mekan/hazine.jpg',kutuphane:'kart/mekan/kutuphane.jpg',ordugah:'kart/mekan/ordugah.jpg',kale:'kart/mekan/kale_avlu.jpg',
+ /* arenanın her bölümünün kendi resmi (Ömer, 25 Aralık: "her sekmede aynı görsel var") */
+ arturnuva:'kart/arka/turnuva.jpg',arasker:'kart/mekan/ordugah.jpg',aregitim:'kart/mekan/kale_avlu.jpg',ardovus:'kart/arka/arena_buyuk.jpg'};
+window.arenaSahne181=()=>UI.arenaAna284===false&&MEKAN['ar'+UI.arenaSek]?'ar'+UI.arenaSek:'arena';
 /* aynı mekânın şehirden şehre değişen resimleri */
 const CESIT={demirhane:['kart/mekan/demirhane.jpg','kart/mekan/demirhane2.jpg','kart/mekan/demirhane3.jpg'],meyhane:['kart/mekan/meyhane.jpg','kart/mekan/meyhane2.jpg'],pazar:['kart/mekan/pazar.jpg','kart/mekan/pazar2.jpg']};
 const DOGU=['osm','saf','kir'];
 function sec181(k){let src=MEKAN[k];try{let h=0;for(const ch of String(S.sehir))h=(h*31+ch.charCodeAt(0))>>>0;const kul=typeof SEHIR_KULTUR==='function'?SEHIR_KULTUR(S.sehir):'osm';
  if(CESIT[k]){let L=CESIT[k];if(k==='pazar'&&DOGU.indexOf(kul)<0)L=[L[0]];src=L[h%L.length];}
+ if(k==='aregitim'&&DOGU.indexOf(kul)>=0)src='kart/arka/kale_duel.jpg';
  if(k==='cami'&&DOGU.indexOf(kul)<0)src=MEKAN.kilise;}catch(e){}return src;}
-const POSY={divan:'50% 55%',pazar:'50% 55%',meyhane:'50% 60%',demirhane:'50% 45%',koy:'50% 30%'};
+const POSY={divan:'50% 55%',pazar:'50% 55%',meyhane:'50% 60%',demirhane:'50% 45%',koy:'50% 30%',arturnuva:'50% 25%',arasker:'50% 60%',aregitim:'50% 60%',ardovus:'50% 50%'};
 const ISIK={meyhane:'ates',demirhane:'ates',divan:'mum',pazar:'',koy:'',fal:'mum',satranc:'mum',hazine:'ates',yakala:'ates',dogum:'ates',eglence:'mum'};
 /* binaların kendi sahneleri */
 try{BINALAR.forEach(b=>{const m={banka:'sarraf',atolye:'atolye',mulk:'atolye',han:'han',evim:'ev'}[b.k];if(m)b.sahne=m;});}catch(e){}
@@ -404,6 +408,10 @@ window.oyuncuFigUrl181=figUrl;
 /* oyuncu figürü: katmanlı (yüz+sakal+saç+başlık+kıyafet) resimler gelene kadar çizim kalır */
 if(typeof document!=='undefined'&&document.head&&document.body){const st=document.createElement('style');st.id='gm181css';st.textContent=`
 .asahne.m181{position:relative;overflow:hidden;background:#1a0f08}
+#app .win:has(>.asahne:is(.s-arturnuva,.s-arasker,.s-aregitim,.s-ardovus))>:is(.tx,p.note,.chips:has(>.exit:only-child)),#app .win:has(>.asahne:is(.s-arturnuva,.s-arasker,.s-aregitim,.s-ardovus)) :is(.detaybtn,.sec>p.note){display:none!important}
+#app .win>.asahne.m181:is(.s-arturnuva,.s-arasker,.s-aregitim,.s-ardovus){height:112px!important;min-height:0!important}
+#app .win>.asahne:is(.s-arturnuva,.s-arasker,.s-aregitim,.s-ardovus)~.sec:has(>.sk){margin:-38px 0 8px!important;padding-left:168px!important}
+#app .win>.asahne:is(.s-arturnuva,.s-arasker,.s-aregitim,.s-ardovus)~.sec>.sk{grid-template-columns:auto 1fr auto!important;gap:10px!important}
 .asahne.m181 .m181img{display:block;width:100%;height:100%;min-height:132px;object-fit:cover;animation:m181kay 26s ease-in-out infinite alternate}
 @keyframes m181kay{from{transform:scale(1.04) translateX(-1.2%)}to{transform:scale(1.09) translateX(1.2%)}}
 .asahne.m181::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.05) 40%,rgba(20,10,4,.55) 100%)}

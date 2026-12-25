@@ -727,9 +727,13 @@ const anah=(a,b)=>[a.ad,b.ad].sort().join('|');
 const zit=(a,b)=>ZIT.some(([x,y])=>(mz(a)===x&&mz(b)===y)||(mz(a)===y&&mz(b)===x));
 function ciftler(){const L=(S.yoldas||[]).filter(y=>y&&y.ad&&!y.cocuk&&!y.ozel);const o=[];for(let i=0;i<L.length;i++)for(let j=i+1;j<L.length;j++)o.push([L[i],L[j]]);return o;}
 let KART=null;
-function haftalik(){const k=K();for(const [a,b] of ciftler()){const s=anah(a,b);let v=k[s]||0;v+=zit(a,b)?-8:2;v+=Math.round((R()-.5)*6);if(mz(a)===mz(b))v+=2;k[s]=cl(v,-100,100);
+/* kavga kartı seyrektir (Ömer, 25 Aralık: "beş dakikada bir çıkıyor"): iki kavga arası en az ARA237 gün ve 20 dakika.
+   Çözülen kavga SAKIN237 gün yeniden alevlenmez; yalnız barıştırma tutmazsa (Q.f) biri −90'da ayrılır */
+const ARA237=90,SAKIN237=150;
+const kav=()=>S.kav237||(S.kav237={son:Object.keys(K()).length?S.gun:-999,p:{},f:{}});
+function haftalik(){const k=K(),Q=kav();for(const [a,b] of ciftler()){const s=anah(a,b);let v=k[s]||0;v+=zit(a,b)?-8:2;v+=Math.round((R()-.5)*6);if(mz(a)===mz(b))v+=2;if(Q.p[s]>S.gun)v=Math.max(v,-50);if(!Q.f[s]&&!node())v=Math.max(v,-85);k[s]=cl(v,-100,100);
  if(k[s]<=-90){ayril(a,b);continue;}
- if(k[s]<=-60&&!KART){if(node())barisir(a,b);else KART={a:a.ad,b:b.ad};}}}
+ if(k[s]<=-60&&!KART){if(node())barisir(a,b);else if(S.gun-Q.son>=ARA237&&(!window.__yt78||window.__yt78.izin(20))){Q.son=S.gun;KART={a:a.ad,b:b.ad};}}}}
 function bul(ad){return (S.yoldas||[]).find(y=>y.ad===ad);}
 function ayril(a,b){const k=K();const giden=(a.lvl||1)<=(b.lvl||1)?a:b;const kalan=giden===a?b:a;S.yoldas=(S.yoldas||[]).filter(y=>y!==giden);delete k[anah(a,b)];
  try{akisEkle(`💢 ${giden.ad}, ${kalan.ad} ile kavgadan sonra eşyalarını toplayıp ordudan ayrıldı.`,'oyuncu');}catch(e){}
@@ -773,8 +777,8 @@ const _r=render;render=function(){const x=_r.apply(this,arguments);try{if(!S||S.
   const w=document.querySelector('#app .win');if(w&&L.length)w.insertAdjacentHTML('beforeend',`<p class="yk237">${L.map(([a,b,v])=>`${v>0?'❤':'⚡'} ${a.ad}–${b.ad}`).join(' · ')}</p>`);}
 }catch(e){}return x;};
 document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-ki]');if(!b)return;ev.preventDefault();ev.stopPropagation();const Kk=KART;KART=null;ov(null);if(!Kk)return;
- const a=bul(Kk.a),c=bul(Kk.b);if(!a||!c){render();return;}const k=K(),s=anah(a,c);let m;
- if(b.dataset.ki==='baris'){const p=cl(.3+((S.beceri.hitabet||0)/1500),.2,.8);try{kazan('hitabet',6);}catch(e){}if(R()<p){k[s]=0;m=`Ateşin başında ikisini konuşturdun; sonunda el sıkıştılar.`;}else{k[s]=-80;m=`Barıştırmaya çalıştın ama daha çok alevlendi. Biri yakında gidebilir.`;}}
+ const a=bul(Kk.a),c=bul(Kk.b);if(!a||!c){render();return;}const k=K(),s=anah(a,c);let m;const Q=kav();Q.p[s]=S.gun+SAKIN237;delete Q.f[s];
+ if(b.dataset.ki==='baris'){const p=cl(.3+((S.beceri.hitabet||0)/1500),.2,.8);try{kazan('hitabet',6);}catch(e){}if(R()<p){k[s]=0;m=`Ateşin başında ikisini konuşturdun; sonunda el sıkıştılar.`;}else{k[s]=-80;Q.p[s]=S.gun;Q.f[s]=1;m=`Barıştırmaya çalıştın ama daha çok alevlendi. Biri yakında gidebilir.`;}}
  else{const kazanan=b.dataset.ki==='a'?a:c,kirgin=kazanan===a?c:a;k[s]=-45;kirgin.kirgin237=S.gun;m=`${kazanan.ad} haklı dedin. ${kirgin.ad} sessizce çadırına çekildi; kırgın.`;}
  S.son={metin:m,chg:[]};try{kaydet();}catch(e){}render();},true);
 })();
