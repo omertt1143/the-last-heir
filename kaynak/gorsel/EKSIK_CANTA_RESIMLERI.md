@@ -1,6 +1,6 @@
-# Eksik: çanta resimleri (Ömer'den bekleniyor)
+# Çanta resimleri (tamam)
 
-**Durum:** 4 resim eksik. Ömer bunları başka bir hesaptan üretecek; hangi sohbete atarsa o sohbet yerleştirir. Yerleşince bu dosyadaki kutuyu işaretle ve `CLAUDE.md`'deki satırı güncelle.
+**Durum:** 4 resim de 25 Aralık'ta yerleşti; kare sırası aşağıdaki tabloyla aynıdır.
 
 Gelene kadar oyun bu eşyaları emoji ya da düz çizimle gösterir, bir şey bozulmaz. Silah ve zırhların çoğu zaten resimlidir (`oyun_76` `CS`/`CZ`).
 
@@ -8,10 +8,10 @@ Gelene kadar oyun bu eşyaları emoji ya da düz çizimle gösterir, bir şey bo
 
 | Bitti | Resim | Dosya (hem `docs/` hem `www/` içine) |
 |---|---|---|
-| [ ] | 1. resim | `kart/usta/mal_yiyecek.webp` |
-| [ ] | 2. resim | `kart/usta/mal_ham.webp` |
-| [ ] | 3. resim | `kart/usta/mal_hediye.webp` |
-| [ ] | 4. resim | `kart/usta/mal_hayvan.webp` |
+| [x] | 1. resim | `kart/usta/mal_yiyecek.webp` |
+| [x] | 2. resim | `kart/usta/mal_ham.webp` |
+| [x] | 3. resim | `kart/usta/mal_hediye.webp` |
+| [x] | 4. resim | `kart/usta/mal_hayvan.webp` |
 
 Hepsi 4 sütun × 4 satır. Boyu 672×672 webp'ye indir (hücre 168 px, öteki usta atlaslarıyla aynı). Kare sırası soldan sağa, yukarıdan aşağıya 0–15'tir. Üretilen resimde eşyalar yer değiştirmiş olabilir: önce resme bak, sıra tutmuyorsa tabloyu resme göre düzelt.
 

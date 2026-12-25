@@ -14,7 +14,7 @@ Yeni bir şey istenirse önce "bu yeni özellik, hata değil" diye uyar, sonra b
 - `docs/sw.js` ve `www/sw.js` çakışırsa bir tarafı al, `python3 kaynak/yayin.py` sürümü yeniden yazar. `CLAUDE.md` çakışırsa iki tarafın notunu da tut.
 - Ötekinin eklediğini geri alma ya da baştan yazma; önce `git log -5 origin/main` ile ne yaptığına bak.
 - Son durum (25 Aralık 01:40): Ticaret, Pazar girişi, Mülkler, Evin, çanta, Görevler, terfi ve lord salonu nedenleri yayında (`a8cb98c`). Lordun **Hizmet** sayfası öteki sohbette, bu sohbet ona dokunmaz. 
-- **EKSİK: 4 çanta resmi.** Ömer başka hesaptan üretecek; resim hangi sohbete gelirse o yerleştirir. Hangi resim hangi dosyaya, hangi kare hangi eşyaya: `kaynak/gorsel/EKSIK_CANTA_RESIMLERI.md` (istek metinleri `kaynak/gorsel/canta_resim_istekleri.txt`).
+- 4 çanta resmi yerleşti (25 Aralık): `kart/usta/mal_{yiyecek,ham,hediye,hayvan}.webp`. Ömer'in gönderdiği 11 yedek 4×4 resim (at, çiftlik hayvanı, silah, okçuluk, eşya, yiyecek, takı) `kaynak/gorsel/yedek/` içindedir, oyunda kullanılmıyor.
 
 ## Komutlar
 
@@ -209,7 +209,7 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 - Lordun salonu: konuşmadaki kapalı "Şehrin hâli" ve "Dertleşelim" seçeneklerinin nedeni `window.__lordEngel`'den (`oyun_27_ek`) gelir, `oyun_79` kullanır. "Denizdesin" şeridi `SAHNE` listesindeki sahnelerde çıkmaz (`oyun_23`). Yol sahnelerinin resmi `sigdir()` ile kalan yere göre kısalır (`oyun_39`; iPhone'da `100vh` görünenden büyüktür). Test: `python3 kaynak/test/salon.py [en boy]`.
 - **Ev ve Mülkler:** evin bu şehirdeyse şehir menüsünde "Evin" düğmesi çıkar (`oyun_27_ek` `__sh284`, `.sh200.evv`). Eski `SEHIR_EK` düğmeleri 6 kapılı yeni menüde **görünmez**; yeni şehir yeri eklenince bu menüye de konur. Mülkler menüsü `mulkMenu()` (`oyun_27_ek`) eski sayfadaki düğmeleri okur: alınabilir her mülk, alınan mülk (yeşil işaretli, dokununca yönetim kartı; listeden hiç kalkmaz), vakıf. Test: `python3 kaynak/test/mulk.py [en boy]`.
 - **Ticaret** (Ömer'in isteği): şehirde Pazar yerine `ticaret` paneli; içinde yalnız Pazar, Demirci, Atölye, Tüccar (`oyun_27_ek` sonu, `UI.tic61` geri dönüş yeri). Usta işi (en üstte), yay ve at dükkânı Pazar girişindedir (`oyun_76` sonu, `.us76`, `.dk76`). Öğretici `binaya()` (`oyun_23`) önce Ticaret'i gösterir. Test: `python3 kaynak/test/ticaret.py [en boy]`.
-- **Çanta** (`oyun_76`): silah ve zırh resimleri `CS`/`CZ` tablolarında usta atlaslarından; malların ve hafif zırhların resmi Ömer'den bekleniyor (4 atlas, 4×4), gelene kadar emoji. Eşyaya dokununca ayrıntı `#ed76` kartında açılır. Test: `python3 kaynak/test/canta.py [en boy]`.
+- **Çanta** (`oyun_76`): silah ve zırh resimleri `CS`/`CZ` tablolarında usta atlaslarından; mallar `CM` tablosunda (`__rs76.malR(mal)`, Pazar kartları da bunu kullanır); yeni mal eklenince satırı eklenir, yoksa emoji görünür. Eşyaya dokununca ayrıntı `#ed76` kartında açılır. Test: `python3 kaynak/test/canta.py [en boy]`.
 
 ## Gizli işler kapısı: kaçak mal, atölye, kara borsa (Ömer, 25 Aralık)
 - `oyun_77_kacak.js` (`window.__kc77`, durum `S.kc77`, ekran `UI.kc77`): arka sokağın "Gizli işler" kapısının (`UI.ak201==='is'`) bütün içeriğini çizer; en son yüklenir. Para, mal, ürün ve aranma kuralı `oyun_08` `islem()`'dedir, oraya `krlTik` ile gidilir ki korku, okul ve devriye etkileri işlesin.
