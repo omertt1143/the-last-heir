@@ -682,7 +682,7 @@ const I=()=>{const i=S.is235=S.is235||{m:{},s:null};i.m=i.m||{};return i;};
 /* 221'e: muhbirli şehir ya da devlet haberleri kesin */
 try{if(window.__bil221)window.__bil221.ek((e,m,t,L)=>{try{const M=I().m;const ks=Object.keys(M).map(c=>sahipOf(c));if(L.some(c=>M[c]||ks.indexOf(sahipOf(c))>=0))return Math.max(e,3);}catch(x){}return e;});}catch(e){}
 function haftalik(){const M=I().m;for(const c of Object.keys(M)){if(S.para>=15){S.para-=15;}else{delete M[c];try{gunlukYaz(`🕵 ${CA(c)} muhbirine para ödeyemedin; işi bıraktı.`);}catch(e){}continue;}
-  if(R()<.03){delete M[c];try{S.lordIliski[c]=Math.max(-100,((S.lordIliski||{})[c]||0)-10);}catch(e){}try{akisEkle(`🕵 ${CA(c)}'deki muhbirin yakalandı! Lord seni sordu (ilişki −10).`,'oyuncu');}catch(e){}continue;}
+  if(window.__cs91?window.__cs91.duser(c):R()<.03){delete M[c];/* zar değil: gizlilik ve izsürme ne kadar saklanacağını belirler (oyun_91) */try{S.lordIliski[c]=Math.max(-100,((S.lordIliski||{})[c]||0)-10);}catch(e){}try{akisEkle(`🕵 ${CA(c)}'deki muhbirin yakalandı! Lord seni sordu (ilişki −10).`,'oyuncu');}catch(e){}continue;}
   try{const C=CITIES[c];const L=((S.npc169&&S.npc169.or)||[]).filter(p=>{const A=CITIES[p.from],B=CITIES[p.to];if(!A||!B)return false;const x=A.x+(B.x-A.x)*p.t,y=A.y+(B.y-A.y)*p.t;return Math.hypot(x-C.x,y-C.y)<15;});
    if(L.length){const p=L[0];try{akisEkle(`🕵 ${CA(c)} muhbirin yazdı: ${KA(p.kul)} ordusu (${p.sayi} kişi) ${CA(p.to)} yönüne gidiyor.`,'oyuncu');}catch(e){}}}catch(e){}}}
 try{const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{if(S.gun%7===6)haftalik();

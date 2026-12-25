@@ -51,6 +51,7 @@ function ciz(){var o=document.getElementById('lm87');if(!o)return;var t=D().t,k=
   var h='<div class="k"><header><b>⚓ '+es(cAd(c))+' limanı</b><button type="button" data-lm87="kapat" aria-label="Kapat">✕</button></header>';
   if(msj)h+='<p class="m">'+es(msj)+'</p>';
   if(k)h+='<div class="kr"><p><b>'+es(t.ad)+'</b> '+es(window.ekle(k.ad,'in'))+' gemisini kovalıyor. Gücü '+t.guc+', '+Math.max(0,t.bit-S.gun)+' gün kaldı.</p>'+b('filo','⚔','Filonu yolla','senin gücün '+g+(g<t.guc?', yetmez':''),g<t.guc)+b('harac','🪙','Haraç ver',fm(harac())+' akçe',S.para<harac())+b('uzat','🧭','Yolu uzat','sekiz gün geç, yarı kâr')+'</div>';
+  if(window.__mv92){var mn=window.__mv92.not('liman');if(mn)h+='<p>'+es(mn)+'</p>';}
   h+=b('kur','⛵','Deniz kervanı kur · '+fm(BEDEL())+' akçe',n||'kara kervanından pahalı, kârı daha iyi',!!n);
   h+=L.slice(0,3).map(function(x){return '<p class="kv">⛵ <b>'+es(x.ad)+'</b> '+es(cAd(x.from))+' → '+es(cAd(x.to))+' · '+x.kalan+' gün · toplam '+fm(x.top||0)+' akçe</p>';}).join('');
   h+=b('deniz','🚢',gemiler().length?'Filon ve tersane':'Gemi al, tersaneye gir',gemiler().length?gemiler().length+' gemi · güç '+g+' · denize açıl':'korsan avla, kervanını koru, liman kapat');
