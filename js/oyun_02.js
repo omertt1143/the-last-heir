@@ -387,7 +387,8 @@ function fresh(){return{v:SURUM,itibarV:2,ekran:'kimlik',ad:'',cins:'erkek',civ:
  stok:{},maliyet:{},kiliclar:[],donanim:{bas:null,govde:null,kol:null,bacak:null,silah:null,kiyafet:'entari',kafa:null,alt:'salvar',ayak:'carik'},kiyafetler:['entari','salvar','carik'],canta:[],hediyeGun:{},isler:{},gorevler:[],hanciGun:{},hizmet:null,hizmetKesir:0,kabulIzin:{},kisiler:[],es:null,cocuklar:[],tarihDone:[],haberler:[],duello:null,kusatma:null,sohbet:null,atolyeler:[],raporlar:[],gunluk:[],
  asker:{sayi:0,moral:70},ordu:{},tecrube:{},havuz:{},ucretKesir:0,erzakKesir:0,acGun:0,yoldas:[],arenaLog:[],son:null}}
 function yukle(){try{let r=null;try{r=localStorage.getItem(KAYIT);}catch(e){}if(!r&&typeof BULUT!=='undefined')r=BULUT.yedekJ||null;if(!r){try{r=localStorage.getItem(YEDEK);}catch(e){}}if(!r)return null;let k;try{k=JSON.parse(r);}catch(e){let y=null;try{y=localStorage.getItem(YEDEK);}catch(e2){}k=y?JSON.parse(y):null;}if(!(k&&k.v===SURUM&&k.ekran==='oyun'))return null;k.donanim=k.donanim||{bas:null,govde:null,silah:null};k.donanim.kol=k.donanim.kol||null;k.donanim.bacak=k.donanim.bacak||null;k.donanim.kiyafet=k.donanim.kiyafet||'entari';k.kiyafetler=k.kiyafetler||['entari'];k.canta=k.canta||[];k.hediyeGun=k.hediyeGun||{};k.isler=k.isler||{};k.gorevler=k.gorevler||[];k.hanciGun=k.hanciGun||{};k.kabulIzin=k.kabulIzin||{};if(!k.itibarV){const o=[0,16,31,46,61,81,100],y=[0,100,500,1500,4000,10000,12000];const v=k.itibar||0;let r=0;for(let i=0;i<6;i++)if(v>=o[i])r=y[i]+(Math.min(v,o[i+1])-o[i])/(o[i+1]-o[i])*(y[i+1]-y[i]);k.itibar=Math.round(r);k.itibarV=2;}if(!k.ordu){k.ordu=k.asker.sayi?{azap:k.asker.sayi}:{};}k.tecrube=k.tecrube||{};k.havuz=k.havuz||{};if(k.hizmet===undefined)k.hizmet=null;k.hizmetKesir=k.hizmetKesir||0;k.kiliclar=(k.kiliclar||[]).map(w=>typeof w==='number'?{t:'kilic',q:w}:w);if(typeof k.donanim.silah==='number')k.donanim.silah={t:'kilic',q:k.donanim.silah};for(const c in CITIES){if(!k.pazar[c]){k.pazar[c]={};for(const g in MALLAR)k.pazar[c][g]=Math.max(5,MALLAR[g].t*CITY_EK[c].b*25)*(uretimi(c,g)>0?1.5:0.5);}}for(const c in k.pazar)for(const g in MALLAR)if(k.pazar[c][g]==null)k.pazar[c][g]=Math.max(5,MALLAR[g].t*CITY_EK[c].b*25);return gocEt23(k)}catch(e){return null}}
-function sil(){try{localStorage.removeItem(KAYIT)}catch(e){}}
+/* yedek de silinir, yoksa yukle() silinen karakteri geri getirir; başka karakterin yedeğine dokunulmaz */
+function sil(){try{const y=JSON.parse(localStorage.getItem(YEDEK)||'null'),k=S&&S.ad?S:JSON.parse(localStorage.getItem(KAYIT)||'null');if(!y||!k||(y.ad===k.ad&&y.dogum===k.dogum))localStorage.removeItem(YEDEK);}catch(e){}try{localStorage.removeItem(KAYIT)}catch(e){}}
 
 /* ================= YARDIMCILAR ================= */
 function tarih(){const y=S.yil0+Math.floor(S.gun/365);let m=null;try{m={ilkbahar:'İlkbahar',yaz:'Yaz',sonbahar:'Sonbahar',kis:'Kış'}[mevsim()];}catch(e){}return y+' '+(m||['İlkbahar','Yaz','Sonbahar','Kış'][Math.floor((S.gun%365)/91.25)%4]);}
@@ -479,11 +480,11 @@ function sokYarat(){
  const r=Math.random();const sure=10+Math.floor(Math.random()*16);
  if(r<0.75){const c=rnd(Object.keys(KOYLER));const [g,koy]=rnd(KOYLER[c]);if(sokBul(c,g))return;
   const tip=r<0.5?'kitlik':'bolluk';
-  const metin=tip==='kitlik'?`${koy} köyünü haydutlar yağmaladı; ${CITIES[c].ad} pazarına ${MALLAR[g].ad.toLowerCase()} gelmiyor.`:`${koy} köyünde bereketli hasat; ${ekle(CITIES[c].ad,'de')} ${MALLAR[g].ad.toLowerCase()} bollaşıyor.`;
+  const metin=tip==='kitlik'?`${koy} köyünü haydutlar yağmaladı; ${CITIES[c].ad} pazarına ${MALLAR[g].ad.toLocaleLowerCase('tr')} gelmiyor.`:`${koy} köyünde bereketli hasat; ${ekle(CITIES[c].ad,'de')} ${MALLAR[g].ad.toLocaleLowerCase('tr')} bollaşıyor.`;
   S.sok.push({c,g,tip,son:S.gun+sure,bas:S.gun,metin});
   try{window.__sh192&&window.__sh192.etki(c,'refah',tip==='kitlik'?-4:2);}catch(e){}
  }else{const c=rnd(Object.keys(CITIES));const [g,neden]=rnd([['at','sefer hazırlığı'],['demir','sefer hazırlığı'],['kilic','sefer hazırlığı'],['bugday','ordu iaşesi'],['kumas','büyük bir düğün'],['sarap','bayram şenliği'],['kereste','tersane yapımı']]);if(sokBul(c,g))return;
-  S.sok.push({c,g,tip:'talep',son:S.gun+sure,bas:S.gun,metin:`${ekle(CITIES[c].ad,'de')} ${neden}: ${MALLAR[g].ad.toLowerCase()} aranıyor, fiyatı yükseliyor.`});}
+  S.sok.push({c,g,tip:'talep',son:S.gun+sure,bas:S.gun,metin:`${ekle(CITIES[c].ad,'de')} ${neden}: ${MALLAR[g].ad.toLocaleLowerCase('tr')} aranıyor, fiyatı yükseliyor.`});}
  const s=S.sok[S.sok.length-1];if(s&&S.ekran==='oyun'&&s.c===S.sehir&&S.mod==='sehir')gunlukYaz('Çarşıda duyuldu: '+s.metin);
 }
 /* haritadayken parasızlık can ve asker götürür; şehirde ve öğretici sürerken götürmez */
@@ -524,7 +525,7 @@ function haftalik(){
   for(let i=0;i<cik;i++){satis+=fiyat(a.sehir,T.c);S.pazar[a.sehir][T.c]+=1;}
   const sansA=ticSans()*((typeof window!=='undefined'&&window.__sh192)?window.__sh192.refahCarp(a.sehir):1),kar=Math.round((window.__bcM?window.__bcM('atolye'):1)*(satis-alis-ATOLYE_UCRET)*ATOLYE_OLCEK*sansA/(1+0.08*Math.max(0,S.atolyeler.length-1)));a.son={alis:Math.round(alis*ATOLYE_OLCEK),satis:Math.round(satis*ATOLYE_OLCEK),kar,n,cik,gun:S.gun};top+=kar;a.top=(a.top||0)+kar;a.ciro=(a.ciro||0)+a.son.satis;a.girdi=(a.girdi||0)+a.son.alis;a.hafta=(a.hafta||0)+1;
   sat.push(`${T.ad} (${CITIES[a.sehir].ad}): ${isaret(kar)}`);});
- if(S.hizmet&&HIZMET[S.hizmet.tur].gelir){const H=HIZMET[S.hizmet.tur];S.para+=H.gelir;S.raporlar.unshift({gun:S.gun,m:`${H.ad}: ${S.hizmet.koy} köyünden ${H.gelir} akçe tımar geliri.`});if(S.gun%14===0)itibarEkle(5*(1));}
+ if(S.hizmet&&HIZMET[S.hizmet.tur].gelir){const H=HIZMET[S.hizmet.tur];S.para+=H.gelir;S.raporlar.unshift({gun:S.gun,m:`${H.ad}: ${S.hizmet.koy} köyünden ${H.gelir} akçe tımar geliri.`});S.raporlar=S.raporlar.slice(0,12);if(S.gun%14===0)itibarEkle(5*(1));}
  if(S.atolyeler.length){S.para=Math.max(0,S.para+top);S.raporlar.unshift({gun:S.gun,m:'Haftalık atölye raporu: '+sat.join(' · ')});S.raporlar=S.raporlar.slice(0,12);toast('Atölyeler bu hafta: '+isaret(top)+' akçe');}
 }
 /* Dedikodu: doğruluğu ticaret becerisine bağlı */
@@ -534,9 +535,9 @@ function dedikoduUret(){
   const sk=S.sok.filter(s=>s.c!==S.sehir);
   if(sk.length&&Math.random()<0.6){const s=rnd(sk);d={c:s.c,g:s.g,yon:s.tip==='bolluk'?-1:1,mesaj:s.metin};}
   else{let en=null;for(const c in CITIES){if(c===S.sehir)continue;for(const g in MALLAR){const r=fiyat(c,g)/MALLAR[g].b;const u=Math.abs(Math.log(r));if(!en||u>en.u)en={c,g,r,u};}}
-   const yon=en.r>1?1:-1;d={c:en.c,g:en.g,yon,mesaj:`${ekle(CITIES[en.c].ad,'de')} ${MALLAR[en.g].ad.toLowerCase()} ${yon>0?'çok pahalanmış':'çok ucuzlamış'}.`};}
+   const yon=en.r>1?1:-1;d={c:en.c,g:en.g,yon,mesaj:`${ekle(CITIES[en.c].ad,'de')} ${MALLAR[en.g].ad.toLocaleLowerCase('tr')} ${yon>0?'çok pahalanmış':'çok ucuzlamış'}.`};}
  }else{const c=rnd(Object.keys(CITIES).filter(x=>x!==S.sehir)),g=rnd(Object.keys(MALLAR)),yon=Math.random()<.5?1:-1;
-  d={c,g,yon,mesaj:yon>0?`${ekle(CITIES[c].ad,'de')} ${MALLAR[g].ad.toLowerCase()} kıtmış, fiyatı fırlamış.`:`${ekle(CITIES[c].ad,'de')} ${MALLAR[g].ad.toLowerCase()} bollaşmış, yok pahasına satılıyor.`};}
+  d={c,g,yon,mesaj:yon>0?`${ekle(CITIES[c].ad,'de')} ${MALLAR[g].ad.toLocaleLowerCase('tr')} kıtmış, fiyatı fırlamış.`:`${ekle(CITIES[c].ad,'de')} ${MALLAR[g].ad.toLocaleLowerCase('tr')} bollaşmış, yok pahasına satılıyor.`};}
  Object.assign(d,{gun:S.gun,kaynak:S.sehir,durum:'?'});
  S.dedikodu.unshift(d);S.dedikodu=S.dedikodu.slice(0,14);return d.mesaj;
 }
@@ -789,9 +790,9 @@ function anaGorunum(){
 /* ================= ŞEHİR ================= */
 function sehirMetni(){const c=S.sehir,E=CITY_EK[c];
  let ucuz=null,pah=null;for(const g in MALLAR){if(MALLAR[g].ozel)continue;const r=fiyat(c,g)/MALLAR[g].b;if(!ucuz||r<ucuz.r)ucuz={g,r};if(!pah||r>pah.r)pah={g,r};}
- const koy=KOYLER[c].map(([g,k])=>`${k} (${MALLAR[g].ad.toLowerCase()})`).join(', ');
+ const koy=KOYLER[c].map(([g,k])=>`${k} (${MALLAR[g].ad.toLocaleLowerCase('tr')})`).join(', ');
  const sk=S.sok.filter(s=>s.c===c).map(s=>s.metin);
- return `<p>${CITIES[c].ad}, ${SEHIR_GORUNUM[c].yer}. ${E.not} Şehrin efendisi ${E.unvan.toLowerCase()} ${E.lord}.</p><p class="muted">Çevredeki köyler: ${koy}. Bugün çarşıda ${MALLAR[ucuz.g].ad.toLowerCase()} ucuz, ${MALLAR[pah.g].ad.toLowerCase()} pahalı.${sk.length?' '+sk.join(' '):''}</p>`;}
+ return `<p>${CITIES[c].ad}, ${SEHIR_GORUNUM[c].yer}. ${E.not} Şehrin efendisi ${E.unvan.toLowerCase()} ${E.lord}.</p><p class="muted">Çevredeki köyler: ${koy}. Bugün çarşıda ${MALLAR[ucuz.g].ad.toLocaleLowerCase('tr')} ucuz, ${MALLAR[pah.g].ad.toLocaleLowerCase('tr')} pahalı.${sk.length?' '+sk.join(' '):''}</p>`;}
 function panelHTML(){const b=BINALAR.find(x=>x.k===S.panel)||mekanBina(S.panel)||BINALAR[0];const c=S.sehir;
  return `<div class="win"><h3 class="sabit"><button class="geri" data-a="panelKapat" aria-label="Geri">←</button>❖ ${b.ad} · ${CITIES[c].ad}</h3><div class="loc">📍 ${CITIES[c].ad} › ${b.ad}</div>${scene(b.sahne)}${sonHTML()}${panelIcerik(b.k)}<div class="chips"><button class="chip exit" data-a="panelKapat">🚪 ${b.k==='kapi'?'Şehre geri dön':'Dışarı çık · şehir meydanı'}</button></div></div>`;}
 /* KAYIT DEFTERİ (mekân içerikleri):
@@ -838,12 +839,12 @@ function panelIcerikTemel(k){const c=S.sehir,mesgul=!!S.aktif,dis=mesgul?'disabl
  if(k==='atolye'){const benim=S.atolyeler.find(a=>a.sehir===c);
   const is=`<button class="chip" data-a="calis" ${dis}>🔨 Bir atölyede gündelik çalış · 1 gün<small>${gundelik()} akçe kazanırsın (geçim düşünce ${gundelik()-GECIM}); zanaat biraz gelişir.</small></button>`;
   if(benim){const T=ATOLYE_TUR[benim.tur];const s=benim.son;
-   return `<div class="tx"><p>${T.ad} senin. Büyük ölçekli çalışır: her hafta pazardan ${ATOLYE_GIRDI*ATOLYE_OLCEK} ${MALLAR[T.g].br} ${MALLAR[T.g].ad.toLowerCase()} alır, ${ATOLYE_CIKTI*ATOLYE_OLCEK} ${MALLAR[T.c].br} ${MALLAR[T.c].ad.toLowerCase()} yapıp satar; ustalara haftada ${ATOLYE_UCRET*ATOLYE_OLCEK} akçe öder.</p>
+   return `<div class="tx"><p>${T.ad} senin. Büyük ölçekli çalışır: her hafta pazardan ${ATOLYE_GIRDI*ATOLYE_OLCEK} ${MALLAR[T.g].br} ${MALLAR[T.g].ad.toLocaleLowerCase('tr')} alır, ${ATOLYE_CIKTI*ATOLYE_OLCEK} ${MALLAR[T.c].br} ${MALLAR[T.c].ad.toLocaleLowerCase('tr')} yapıp satar; ustalara haftada ${ATOLYE_UCRET*ATOLYE_OLCEK} akçe öder.</p>
    <p class="muted">${s?`Geçen hafta: girdi ${s.alis} akçe, satış ${s.satis} akçe, kâr <b>${isaret(s.kar)}</b>.`:'İlk hafta henüz dolmadı.'} Şu anki fiyatlarla tahmini haftalık kâr: <b>${isaret(atolyeTahmin(c,benim.tur))}</b>.</p>${benim.hafta?`<p class="muted">Toplam ${benim.hafta} haftada: satış ${benim.ciro} akçe · gider ${benim.ciro-benim.top} akçe (hammadde ${benim.girdi}, ustalar ve genel gider ${benim.ciro-benim.top-benim.girdi}) · <b>net ${isaret(benim.top)} akçe</b>, haftalık ortalama ${isaret(Math.round(benim.top/benim.hafta))}.</p>`:''}</div>
    <div class="chips">${is}<button class="chip" data-a="atolyeSat" ${dis}>💰 Atölyeyi sat · ${ATOLYE_BEDEL/2} akçe</button></div>`;}
   if(!acik('atolye'))return `<div class="tx"><p>Ustaların yanında gündelik iş bulabilirsin: bir gün çalışır, akşam ücretini alırsın.</p><p class="muted">🔒 Kendi atölyeni kurmak ilerde açılacak.</p></div><div class="chips">${is}</div>`;
   const sec=Object.keys(ATOLYE_TUR).map(t=>{const T=ATOLYE_TUR[t];const koy=KOYLER[c].some(([g])=>g===T.g);const tah=atolyeTahmin(c,t);
-   return `<button class="chip" data-a="atolyeAc" data-t="${t}" ${S.para>=ATOLYE_BEDEL&&!mesgul?'':'disabled'}>${T.ad} · ${ATOLYE_BEDEL} akçe<small>${koy?'Çevrede '+MALLAR[T.g].ad.toLowerCase()+' köyü var, girdi ucuz.':'Çevrede '+MALLAR[T.g].ad.toLowerCase()+' köyü yok, girdi pahalı.'} Tahmini haftalık kâr: ${isaret(tah)} akçe.</small></button>`;}).join('');
+   return `<button class="chip" data-a="atolyeAc" data-t="${t}" ${S.para>=ATOLYE_BEDEL&&!mesgul?'':'disabled'}>${T.ad} · ${ATOLYE_BEDEL} akçe<small>${koy?'Çevrede '+MALLAR[T.g].ad.toLocaleLowerCase('tr')+' köyü var, girdi ucuz.':'Çevrede '+MALLAR[T.g].ad.toLocaleLowerCase('tr')+' köyü yok, girdi pahalı.'} Tahmini haftalık kâr: ${isaret(tah)} akçe.</small></button>`;}).join('');
   return `<div class="tx"><p>Kiralık dükkânlar ve iş arayan ustalar. Bir atölyenin kârı çevredeki köylere bağlıdır: hammaddesi yakında üretilen atölye kazanır, uzaktan gelen hammaddeyle çalışan zarar edebilir.</p><p class="muted">Bir şehirde bir atölye açabilirsin. Kâr ya da zarar her hafta kasana işlenir.</p></div><div class="chips">${is}${sec}</div>`;}
  return '';
 }
@@ -858,7 +859,7 @@ function hanHTML(){const c=S.sehir,mesgul=!!S.aktif,dis=mesgul?'disabled':'';con
 function hanciSohbet(){const c=S.sehir,[,hc]=HANLAR[c],E=CITY_EK[c];S.hanciGun[c]=S.gun;kazan('hitabet',4);
  let ucuz=null,pah=null;for(const g in MALLAR){if(MALLAR[g].ozel)continue;const r=fiyat(c,g)/MALLAR[g].b;if(!ucuz||r<ucuz.r)ucuz={g,r};if(!pah||r>pah.r)pah={g,r};}
  const sk=S.sok.find(x=>x.c===c);const parca=[];
- parca.push(`"Bu aralar çarşıda ${MALLAR[ucuz.g].ad.toLowerCase()} su gibi, ama ${MALLAR[pah.g].ad.toLowerCase()} arasan bulamazsın."`);
+ parca.push(`"Bu aralar çarşıda ${MALLAR[ucuz.g].ad.toLocaleLowerCase('tr')} su gibi, ama ${MALLAR[pah.g].ad.toLocaleLowerCase('tr')} arasan bulamazsın."`);
  if(sk)parca.push(`"Duydun mu? ${sk.metin}"`);
  else parca.push(rnd([`"${E.unvan} ${E.lord} ${(S.lordIliski[c]||0)>=20?'senden iyi söz ediyor':'kimsesizlere kapı açmaz; ama güzel bir hediye gönlünü yumuşatır'}."`,`"Yollar ${S.gorevler.some(g=>g.tur==='haydut')?'tehlikeli; o çeteyi kimse dağıtamadı daha':'eskisi kadar güvenli değil, eşkıya çoğaldı'}."`]));
  parca.push(`"Bir de şunu anlattılar: ${dedikoduUret()}"`);
@@ -866,7 +867,7 @@ function hanciSohbet(){const c=S.sehir,[,hc]=HANLAR[c],E=CITY_EK[c];S.hanciGun[c
  return `Hancı ${hc} tezgâhı silerken anlattı: ${parca.join(' ')}${ipucu} ${isS?`"İş arıyorsan ${isS} kişi adam arıyor, aşağıda yazdım."`:''}`;}
 function gundelik(){return 6+Math.min(5,Math.floor(S.beceri.zanaat/120));}
 function eksikUcret(t,m){const c=S.sehir,G=tarif(t,m);let u=0;for(const x in G){const e=G[x]-(S.stok[x]||0);if(e<=0)continue;if(S.pazar[c][x]<e)return -1;let st=S.pazar[c][x];for(let i=0;i<e;i++){const h=hedef(c,x);u+=Math.max(1,Math.ceil(MALLAR[x].b*Math.pow(clamp((h+2)/(st+2),0.25,4),0.5)*(1+marj())));st--;}}return u;}
-function eksikAl(t,m){const G=tarif(t,m);const al_=[];for(const x in G){const e=G[x]-(S.stok[x]||0);if(e>0){al(x,e);al_.push(e+' '+MALLAR[x].ad.toLowerCase());}}return al_.length?'Eksikleri aldın: '+al_.join(', ')+'.':null;}
+function eksikAl(t,m){const G=tarif(t,m);const al_=[];for(const x in G){const e=G[x]-(S.stok[x]||0);if(e>0){al(x,e);al_.push(e+' '+MALLAR[x].ad.toLocaleLowerCase('tr'));}}return al_.length?'Eksikleri aldın: '+al_.join(', ')+'.':null;}
 function statRenk(v){return v>=70?'var(--green)':v>=40?'var(--bar)':'var(--red)';}
 function silahIkon(t){return {kilic:'🗡',pala:'🗡',yatagan:'🗡',cifte:'⚔',balta:'🪓',gurz:'🔨',mizrak:'🔱',yay:'🏹',elbalta:'🪓',kargi:'🔱',ikielli:'⚔',arbalet:'🏹'}[t]||'⚔';}
 function silahSvg(t,q){const bl=q>=70?'#e8eef4':q>=40?'#c7ccd2':'#9a9a96',kn='#5a3a1e',gd='#c9a24a';

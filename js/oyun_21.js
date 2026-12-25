@@ -151,7 +151,7 @@ function kervanSoy(id){const D=S.npc169;const p=D&&D.kv.find(x=>x.id===id);if(!p
 bagla('savasBitir',f=>function(s){const sv=S.savas,para0=S.para||0;const r=f.apply(this,arguments);try{
  if(sv&&sv.bl207){const K=sv.bl207;const D=S.npc169;
   if(s==='zafer'){if(D)D.kv=D.kv.filter(x=>x.id!==K.kv);const g=MAL[K.yuk];const n=Math.max(4,Math.round(K.sayi*1.5));const ek=Math.round(K.sayi*25);
-   if(g&&typeof MALLAR!=='undefined'&&MALLAR[g]){S.stok[g]=(S.stok[g]||0)+n;sv.kayit.push(`🐪 Kervanın yükü senin: ${n} ${MALLAR[g].br||''} ${MALLAR[g].ad.toLowerCase()} ve ${ek} akçe.`);}else sv.kayit.push(`🐪 Kervanın sandıklarından ${ek} akçe çıktı.`);
+   if(g&&typeof MALLAR!=='undefined'&&MALLAR[g]){S.stok[g]=(S.stok[g]||0)+n;sv.kayit.push(`🐪 Kervanın yükü senin: ${n} ${MALLAR[g].br||''} ${MALLAR[g].ad.toLocaleLowerCase('tr')} ve ${ek} akçe.`);}else sv.kayit.push(`🐪 Kervanın sandıklarından ${ek} akçe çıktı.`);
    S.para+=ek;try{halkGonulEkle&&halkGonulEkle(S.sehir,-2);}catch(e){}}}
  if(sv&&sv.bl207o&&s==='zafer'){const D=S.npc169;if(D)D.or=D.or.filter(x=>x.id!==sv.bl207o.or);try{itibarEkle(25);}catch(e){}sv.kayit.push(`⚑ ${sv.bl207o.lord||'Düşman'} ordusu dağıldı; namın bütün ülkeye yayıldı.`);}
  /* ---------- 2) ESİR DÜŞMEK ---------- */
@@ -297,7 +297,7 @@ bagla('koySec',f=>function(k){if(k!=='yagma')return f.apply(this,arguments);cons
  try{halkGonulEkle&&halkGonulEkle(c,-6);}catch(e){}try{S.pazar[c][g]=Math.round((S.pazar[c][g]||0)*.4);}catch(e){}
  try{const H=koyHavuz(Y);H.n=0;H.e=0;}catch(e){}try{S.asker.moral=Math.min(100,S.asker.moral+4);}catch(e){}
  S.yerOlay=null;if(S.aktif){if(window.__sd218&&typeof document!=='undefined'&&document.body)window.__sd218.dur(`⛺ ${Y.ad} yakınında ordugâh kurdun.`);else S.aktif.durdu=false;}try{gunlukYaz(`🔥 ${Y.ad} köyünü yağmaladın.`);}catch(e){}
- return `Köy alevler içinde kaldı. ${n} ${MALLAR[g]?MALLAR[g].ad.toLowerCase():'mal'} ve ${p} akçe topladın. ${CITIES[c].ad} lordu ve halkı bunu unutmayacak; ${CITIES[c].ad} pazarında ${MALLAR[g]?MALLAR[g].ad.toLowerCase():'mal'} kıtlığı başladı.`;});
+ return `Köy alevler içinde kaldı. ${n} ${MALLAR[g]?MALLAR[g].ad.toLocaleLowerCase('tr'):'mal'} ve ${p} akçe topladın. ${CITIES[c].ad} lordu ve halkı bunu unutmayacak; ${CITIES[c].ad} pazarında ${MALLAR[g]?MALLAR[g].ad.toLocaleLowerCase('tr'):'mal'} kıtlığı başladı.`;});
 
 /* ---------- 3) YOLDAŞ İSTEKLERİ ---------- */
 function yoldasAy(){const Y=(S.yoldas||[]).filter(y=>!y.ozel);if(!Y.length||R()>.35)return;const y=Y[Math.floor(R()*Y.length)];y.sad=y.sad==null?60:y.sad;

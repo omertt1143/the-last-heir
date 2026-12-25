@@ -653,7 +653,7 @@ document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.clos
 (function(){
 if(typeof window==='undefined'||window.__nr225)return;window.__nr225=1;
 const R=Math.random,cl=(x,a,b)=>Math.max(a,Math.min(b,x));
-const CA=c=>{try{return CITIES[c].ad;}catch(e){return c;}};const CDE=c=>{try{return ekle(CA(c),'de');}catch(e){return CA(c)+'\'de';}};const MA=g=>{try{return MALLAR[g].ad.toLowerCase();}catch(e){return g;}};
+const CA=c=>{try{return CITIES[c].ad;}catch(e){return c;}};const CDE=c=>{try{return ekle(CA(c),'de');}catch(e){return CA(c)+'\'de';}};const MA=g=>{try{return MALLAR[g].ad.toLocaleLowerCase('tr');}catch(e){return g;}};
 const yemek=g=>{try{return MALLAR[g].kat==='yemek';}catch(e){return false;}};
 const N=()=>{const n=S.nr225=S.nr225||{narh:{},isyan:{},soruldu:{},muh:{},stok:{}};['narh','isyan','soruldu','muh','stok'].forEach(k=>n[k]=n[k]||{});return n;};
 const benim=c=>{try{return sahipOf(c)==='oyuncu'&&S.mulk&&S.mulk[c];}catch(e){return false;}};

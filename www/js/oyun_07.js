@@ -252,9 +252,11 @@
  function buluttaYaz(){}
  /* 162: yeni hayata başlarken eski oyun kaybolmasın: otomatik kaydı boş bir yuvaya (yoksa önceki oyuna) yedekle */
  window.__eskiYedekle=function(){try{const j=localStorage.getItem(KAYIT);if(!j)return null;const k=JSON.parse(j);if(!k||k.ekran!=='oyun'||!(k.gun>0))return null;
-  for(let i=0;i<SAY;i++){const r=yuvaOku(i);if(r&&r.m&&k._z&&r.m.z===k._z)return {yuva:i+1,ad:k.ad,zaten:true};}
-  for(let i=0;i<SAY;i++){if(!yuvaOku(i)){const rec={v:SURUM,z:k._z||Date.now(),m:meta(k),ham:j};localStorage.setItem(SLK+i,JSON.stringify(rec));try{buluttaYaz(i,rec);}catch(e){}return {yuva:i+1,ad:k.ad};}}
+  for(let i=1;i<=SAY;i++){const r=yuvaOku(i);if(r&&r.m&&k._z&&r.m.z===k._z)return {yuva:i,ad:k.ad,zaten:true};}
+  for(let i=1;i<=SAY;i++){if(!yuvaOku(i)){const rec={v:SURUM,z:k._z||Date.now(),m:meta(k),ham:j};localStorage.setItem(SLK+i,JSON.stringify(rec));try{buluttaYaz(i,rec);}catch(e){}return {yuva:i,ad:k.ad};}}
   localStorage.setItem(ONCEKI,j);return {yuva:0,ad:k.ad};}catch(e){return null;}};
+ /* eskiden yedek listede görünmeyen 0. yuvaya yazılıyordu: oradaki oyunu boş yuvaya taşı */
+ try{const r0=localStorage.getItem(SLK+0);if(r0)for(let i=1;i<=SAY;i++)if(!localStorage.getItem(SLK+i)){localStorage.setItem(SLK+i,r0);localStorage.removeItem(SLK+0);break;}}catch(e){}
  async function yuvaSil(i){try{localStorage.removeItem('tg_slot_'+i);}catch(e){}try{const r=yuvaRef(i);if(r)await r.delete();}catch(e){}delete SL.bulut[i];}
  async function yuvaAc(i){const rec=yuvaOku(i);if(!rec)return false;let k;try{k=await yuvaIcerik(rec);}catch(e){return false;}if(!k||k.ekran!=='oyun')return false;
   if(S&&S.ekran==='oyun'){try{localStorage.setItem(ONCEKI,JSON.stringify(S));}catch(e){}}

@@ -684,7 +684,7 @@ const gfn=ad=>{try{return (0,eval)('typeof '+ad+'==="function"?'+ad+':null');}ca
 function bagla(ad,fab){const f=gfn(ad);if(!f)return;window.__ceTmp=fab(f);try{(0,eval)(ad+'=window.__ceTmp');}catch(e){}}
 let _sd=7777;const R=()=>{_sd=(_sd+0x6D2B79F5)>>>0;let t=_sd;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296;};
 const Q=()=>{S.ce174=S.ce174||{f:{},g:{},m:{},of:{},h:[],log:0};const D=S.ce174;D.h=D.h||[];return D;};
-const malAd=g=>MALLAR[g].ad.toLowerCase();
+const malAd=g=>MALLAR[g].ad.toLocaleLowerCase('tr');
 const TASIN=()=>Object.keys(MALLAR).filter(g=>!MALLAR[g].ozel);
 function haber(c,g,yon,metin){const D=Q();if(D.h.some(x=>x.c===c&&x.g===g&&x.gun>=S.gun-2))return;D.h.unshift({gun:S.gun,c,g,yon,metin});D.h=D.h.slice(0,14);
  try{if(S.ekran==='oyun'&&S.sehir===c&&!S.aktif)gunlukYaz('Çarşıda duyuldu: '+metin);}catch(e){}}

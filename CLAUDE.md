@@ -36,6 +36,9 @@ ln -sfn "$PWD/kaynak/test" /home/claude/test; mkdir -p /tmp/sim196    # testler 
 | `python3 kaynak/test/eski_kayit.py` | 0 sorunlu |
 | `node kaynak/test/sim196.js <0-9> 30` | `nan {}`, `hata {}`, `cerr {}` |
 
+Kayıt sınamaları: `kaynak/test/kayit_sil.py` (silinen karakter yedekten dönmez), `kaynak/test/kayit_yuva.py` (yeni hayatta eski oyun 1–5 arası bir yuvaya yedeklenir).
+Yuvalar 1–5'tir, 0 yoktur. Mal adını küçültürken `toLocaleLowerCase('tr')` kullan. Hikâyede `['… (60 akçe)','düğüm','60']` yalnız paran yetiyor mu diye bakar; parayı düğümün `{para:-60}` etkisi keser.
+
 ## Mimari
 
 - Parçalar sıralıdır (`index.html`'deki etiket sırası); birbirinin işlevlerini kullanır, sırayı değiştirme.

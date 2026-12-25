@@ -4,7 +4,7 @@ function isUret(c){const l=[];const id=()=>'g'+S.gun+'_'+Math.floor(Math.random(
  /* 1) mal getir: bu şehirde pahalı olan bir mal */
  const pah=Object.keys(MALLAR).filter(g=>!MALLAR[g].ozel&&MALLAR[g].kat!=='hayvan'&&MALLAR[g].b<=60).sort((a,b)=>fiyat(c,b)/MALLAR[b].b-fiyat(c,a)/MALLAR[a].b);
  if(pah.length){const g=pah[Math.floor(Math.random()*3)];const n=MALLAR[g].b>=30?3:MALLAR[g].b>=12?6:10;
-  l.push({id:id(),tur:'mal',veren:rnd(kulIsim(c).t),sehir:c,g,n,odul:Math.round(n*MALLAR[g].b*1.7),itibar:15,sure:20,metin:`${n} ${MALLAR[g].br} ${MALLAR[g].ad.toLowerCase()} getir; bu şehirde bulunmuyor.`});}
+  l.push({id:id(),tur:'mal',veren:rnd(kulIsim(c).t),sehir:c,g,n,odul:Math.round(n*MALLAR[g].b*1.7),itibar:15,sure:20,metin:`${n} ${MALLAR[g].br} ${MALLAR[g].ad.toLocaleLowerCase('tr')} getir; bu şehirde bulunmuyor.`});}
  /* 2) mektup götür */
  const h=rnd(Object.keys(CITIES).filter(x=>x!==c));const gs=gunSayisi(c,h);
  l.push({id:id(),tur:'mektup',veren:rnd(kulIsim(c).t),sehir:c,hedef:h,odul:12+gs*5,itibar:8,sure:gs*2+6,metin:`Mühürlü bir mektubu ${ekle(CITIES[h].ad,'deki')} ortağına götür.`});
@@ -27,7 +27,7 @@ function gorevTeslim(id){const g=S.gorevler.find(x=>x.id===id);if(!g)return null
 function gorevSure(){S.gorevler.filter(g=>S.gun>g.son).forEach(g=>{itibarEkle(5*(-2));gunlukYaz('Görev süresi doldu: '+g.metin);toast('Görev başarısız: süre doldu');});S.gorevler=S.gorevler.filter(g=>S.gun<=g.son);}
 function hayduttanZafer(){S.husumet=clamp((S.husumet||0)+(S.misillemeSavas?-12:4),0,100);S.misillemeSavas=false;S.say=S.say||{};S.say.haydut=(S.say.haydut||0)+1;yoldasXP(8);const a=S.aktif;if(!a)return '';const g=S.gorevler.find(x=>x.tur==='haydut'&&x.yol.includes(a.from)&&x.yol.includes(a.to));return (g?' '+gorevBitir(g,`${g.veren} için yolu temizledin.`):'')+intikamZafer()+kampGanimet();}
 function gorevMetni(g){const kalan=g.son-S.gun;let d='';
- if(g.tur==='mal')d=`${ik(g.g)} ${CITIES[g.sehir].ad} hanına ${g.n} ${MALLAR[g.g].ad.toLowerCase()} getir (sende ${S.stok[g.g]||0})`;
+ if(g.tur==='mal')d=`${ik(g.g)} ${CITIES[g.sehir].ad} hanına ${g.n} ${MALLAR[g.g].ad.toLocaleLowerCase('tr')} getir (sende ${S.stok[g.g]||0})`;
  else if(g.tur==='mektup')d=`✉ Mektubu ${CITIES[g.hedef].ad} hanına götür`;
  else if(g.tur==='kale')d=`🏰 ${g.kale} (${CITIES[g.sehir].ad} kapısından kuşatmaya çık)`;
  else d=`⚔ ${CITIES[g.yol[0]].ad}–${CITIES[g.yol[1]].ad} yolundaki çeteyi dağıt`;
@@ -68,7 +68,7 @@ function erzakSec(c){return YEMEKLER.filter(x=>S.pazar[c][x]>=1).sort((x,y)=>ali
 function erzakAl(gun){const p=partiSayi();if(!p)return null;const hedefB=gun?Math.max(0,Math.ceil(p*gun/ADAM_GUN_CUVAL)-yemekToplam()):Math.ceil(p*10/ADAM_GUN_CUVAL);let alinan=0,top=0;const c=S.sehir;const say={};
  for(let i=0;i<hedefB;i++){const g=erzakSec(c);if(!g)break;const f=alis1(c,g);if(S.para<f)break;S.para-=f;S.pazar[c][g]-=1;S.stok[g]=(S.stok[g]||0)+1;maliyetEkle(g,1,f);say[g]=(say[g]||0)+1;alinan++;top+=f;}
  if(!alinan)return 'Erzak alamadın: para ya da pazarda yemek yok.';
- return `Erzak aldın: ${Object.entries(say).map(([g,n])=>n+' '+MALLAR[g].ad.toLowerCase()).join(', ')} · ${top} akçe. Erzakın artık ${erzakGun()} gün.`;}
+ return `Erzak aldın: ${Object.entries(say).map(([g,n])=>n+' '+MALLAR[g].ad.toLocaleLowerCase('tr')).join(', ')} · ${top} akçe. Erzakın artık ${erzakGun()} gün.`;}
 
 /* ================= ARENA VE YOLDAŞLAR ================= */
 function arenaHTML(){const mesgul=!!S.aktif;arenaAdla();
@@ -110,7 +110,7 @@ function orduHTML(){const e=erzakGun();
  ${S.asker.sayi?`<table><tr><th>Birlik</th><th class="r">Sayı</th><th class="r">Tecrübe</th></tr>${Object.keys(ASKERLER).filter(t=>S.ordu[t]).map(t=>{const A=ASKERLER[t];return `<tr><td>${A.ik} ${A.ad}<br><span class="note">${SINIFAD[A.sinif]} · güç ${A.guc} · günde ${A.ucret}</span>${(A.ust||[]).length?`<div class="terfiler">${A.ust.map(u=>{const U=ASKERLER[u],tn=terfiSayi(t,u);return `<button class="mini" data-a="terfi" data-k="${t}" data-u="${u}" ${tn&&!S.aktif?'':'disabled'}>→ ${U.ik} ${U.ad}<br><small>${U.egitim} akçe, ${terfiXP(u)} tecrübe${U.at?', binek atı':''}</small></button>`;}).join('')}</div>`:''}</td><td class="r">${S.ordu[t]}</td><td class="r note">${S.tecrube[t]||0}</td></tr>`;}).join('')}</table>
  <p class="note">Oran: ${Object.entries(orduOran()).map(([k,v])=>SINIFAD[k]+' %'+Math.round(v*100)).join(' · ')}. Savaşta süvari kanat saldırısını, okçular ok yağmurunu, piyade merkezi güçlendirir. Kazanılan savaşlar tecrübe verir. Asker ağacı: 🧑 acemi oğlan → 🛡 kalkanlı azap / 🏹 okçu / 🐎 akıncı → ⚔ yeniçeri / 🎯 kemankeş / 🏇 sipahi.</p>`:'<p class="note">Ordun yok. Lordun salonunda köylerden asker, handa paralı sekban toplayabilirsin.</p>'}
  <div class="sk"><span>Moral</span><span class="bar"><i style="width:${Math.round(S.asker.moral)}%"></i></span><b>${Math.round(S.asker.moral)}</b></div>
- <p class="note">Erzak: ${e===null?'ordu yok':e+' gün (envanterdeki yemek; 1 birim 20 adam-gün; ${yemekCesit()} çeşit, moral tavanı ${moralTavani()})'} · Günlük gider: ${fmt(gunlukGider())} akçe (geçim ${GECIM} + asker ${fmt(orduUcret())} + yoldaş ${fmt(S.yoldas.reduce((a,y)=>a+y.ucret,0))})</p>
+ <p class="note">Erzak: ${e===null?'ordu yok':e+` gün (envanterdeki yemek; 1 birim 20 adam-gün; ${yemekCesit()} çeşit, moral tavanı ${moralTavani()})`} · Günlük gider: ${fmt(gunlukGider())} akçe (geçim ${GECIM} + asker ${fmt(orduUcret())} + yoldaş ${fmt(S.yoldas.reduce((a,y)=>a+y.ucret,0))})</p>
  <p class="note">Ücret ödenmezse ya da erzak biterse moral düşer; moral 25'in altına inince askerler kaçar. Nam ${NAM[2].ad} ve 25+ askerle küçük çeteler yaklaşmaz; yalnız ordunu göze alan büyük çeteler saldırır.</p>
  <h4>🤝 Yoldaşlar</h4><p class="note">${S.yoldas.length?S.yoldas.map(y=>`${y.ad} (${SKAD(y.uzm)}, günde ${y.ucret} akçe)`).join(' · '):'Yok. Handa yoldaş arayanlar var.'}</p></div></div>`;}
 function defterHTML(){const g=UI.defterMal;
@@ -223,7 +223,7 @@ function maliyetEkle(g,n,t){const m=S.maliyet[g]||{a:0,t:0};m.a+=n;m.t+=t;S.mali
 function al(g,n){const c=S.sehir;let top=0,k=0;
  for(let i=0;i<n;i++){const f=alis1(c,g);if(S.para<f||S.pazar[c][g]<1)break;S.para-=f;S.pazar[c][g]-=1;top+=f;k++;}
  if(!k)return 'Alamadın: paran ya da pazardaki mal yetmedi.';
- const ind=Math.round(top*topAl(top));S.para+=ind;top-=ind;S.stok[g]=(S.stok[g]||0)+k;maliyetEkle(g,k,top);S.alisYer=S.alisYer||{};S.alisYer[g]={c,gun:S.gun,f:Math.round(top/k)};return `${k} ${MALLAR[g].br} ${MALLAR[g].ad.toLowerCase()} aldın, tanesi ort. ${Math.round(top/k)}, toplam ${top} akçe${ind>0?` (toptan indirimi −${ind})`:''}. Fiyat şimdi ${alis1(c,g)}.`;}
+ const ind=Math.round(top*topAl(top));S.para+=ind;top-=ind;S.stok[g]=(S.stok[g]||0)+k;maliyetEkle(g,k,top);S.alisYer=S.alisYer||{};S.alisYer[g]={c,gun:S.gun,f:Math.round(top/k)};return `${k} ${MALLAR[g].br} ${MALLAR[g].ad.toLocaleLowerCase('tr')} aldın, tanesi ort. ${Math.round(top/k)}, toplam ${top} akçe${ind>0?` (toptan indirimi −${ind})`:''}. Fiyat şimdi ${alis1(c,g)}.`;}
 function sat(g,n){S.say=S.say||{};S.say.sat=(S.say.sat||0)+1;const c=S.sehir;let top=0,k=0,kar=0;const m=S.maliyet[g];
  for(let i=0;i<n;i++){if(!(S.stok[g]>0))break;const f=satis1(c,g);S.stok[g]--;S.pazar[c][g]+=1;top+=f;k++;
   if(m&&m.a>0){const ort=m.t/m.a;kar+=f-ort;m.a--;m.t-=ort;}}
@@ -232,7 +232,7 @@ function sat(g,n){S.say=S.say||{};S.say.sat=(S.say.sat||0)+1;const c=S.sehir;let
  if(kar>=50){ITIBAR_SERBEST=true;itibarEkle(Math.min(12,Math.round(kar/60)));ITIBAR_SERBEST=false;}
  const ay=S.alisYer&&S.alisYer[g],ort0=m&&k?Math.round((top-kar)/k):null;
  if(m){S.ticaret=S.ticaret||{kar:0,kayit:[]};S.ticaret.kar+=Math.round(kar);S.ticaret.kayit.unshift({gun:S.gun,g,n:k,a:ort0,s:Math.round(top/k),kar:Math.round(kar),c,n0:ay?ay.c:null});S.ticaret.kayit=S.ticaret.kayit.slice(0,40);}
- return `${k} ${MALLAR[g].br} ${MALLAR[g].ad.toLowerCase()} sattın, ${top} akçe aldın${prim>0?` (toptan primi +${prim})`:''}.${m?` ${ay&&ay.c!==c?ekle(CITIES[ay.c].ad,'da'):'Tanesini'} ${ort0} akçeye almıştın, burada ${Math.round(top/k)} akçeye sattın: ${kar>=0?'kâr':'zarar'} ${isaret(Math.round(kar))} akçe.`:''}`;}
+ return `${k} ${MALLAR[g].br} ${MALLAR[g].ad.toLocaleLowerCase('tr')} sattın, ${top} akçe aldın${prim>0?` (toptan primi +${prim})`:''}.${m?` ${ay&&ay.c!==c?ekle(CITIES[ay.c].ad,'da'):'Tanesini'} ${ort0} akçeye almıştın, burada ${Math.round(top/k)} akçeye sattın: ${kar>=0?'kâr':'zarar'} ${isaret(Math.round(kar))} akçe.`:''}`;}
 function kilicSat(i){const w=S.kiliclar[i];if(!w)return null;const f=silahFiyat(S.sehir,w);S.kiliclar.splice(i,1);S.para+=f;S.pazar[S.sehir].kilic+=1;kazan('ticaret',4);return `${silahAd(w)} ${f} akçeye satıldı.`;}
 
 /* ================= DÜELLO (eski oyunun süreli dövüşü: rakibin hamlesini oku, doğru karşılığı ver) ================= */
@@ -539,7 +539,7 @@ function diyalogHTML(p,ad,unvan,metin,kim){return `<div class="diyalog"><div cla
 function hanciAc(){const c=S.sehir,[,hc]=HANLAR[c];S.hanciGun[c]=S.gun;S.hanciKonus={c,sorulan:[],keyif:false,ruh:'notr',satir:[{kim:'o',m:`"Hoş geldin yolcu! Ocak sıcak, çorba hazır. Ne istersin, ne sorarsın?"`}]};}
 function hanciKonu(k){const H=S.hanciKonus,c=H.c,E=CITY_EK[c];if(H.sorulan.includes(k))return;H.sorulan.push(k);kazan('hitabet',3);let sen,o,ruh='notr';
  let ucuz=null,pah=null;for(const g in MALLAR){if(MALLAR[g].ozel)continue;const r=fiyat(c,g)/MALLAR[g].b;if(!ucuz||r<ucuz.r)ucuz={g,r};if(!pah||r>pah.r)pah={g,r};}
- if(k==='haber'){sen='Çarşıda ne var ne yok?';const sk=S.sok.find(x=>x.c===c);o=`"Bu aralar ${MALLAR[ucuz.g].ad.toLowerCase()} su gibi, ama ${MALLAR[pah.g].ad.toLowerCase()} arasan bulamazsın.${sk?' Duydun mu? '+sk.metin:''}${H.keyif?` Sana bir sır: ${KOYLER[c][0][1]} köyünden yarın yeni mal gelecekmiş.`:''}"`;}
+ if(k==='haber'){sen='Çarşıda ne var ne yok?';const sk=S.sok.find(x=>x.c===c);o=`"Bu aralar ${MALLAR[ucuz.g].ad.toLocaleLowerCase('tr')} su gibi, ama ${MALLAR[pah.g].ad.toLocaleLowerCase('tr')} arasan bulamazsın.${sk?' Duydun mu? '+sk.metin:''}${H.keyif?` Sana bir sır: ${KOYLER[c][0][1]} köyünden yarın yeni mal gelecekmiş.`:''}"`;}
  else if(k==='lord'){sen=`${E.unvan} ${E.lord} nasıl biridir?`;const il=S.lordIliski[c]||0;o=il>=30?`"Senden iyi söz ettiğini duydum. Kapısı sana açık."`:`"Kimsesizlere kapı açmaz; ama güzel bir hediye, hele bir kolye, gönlünü yumuşatır.${H.keyif?' Kâtibine on beş akçe sıkıştır, gerisi kolay.':''}"`;}
  else if(k==='dedikodu'){sen='Başka şehirlerden ne haber?';let m=dedikoduUret();if(H.keyif){const d=S.dedikodu[0];if(d)d.guvenilir=true;}o=`"Bir kervancı anlattı: ${m}"${H.keyif?' Kadehini kaldırdı: "Bu doğrudur, ben derim."':''}`;}
  else if(k==='intikam'){sen=S.intikam&&S.intikam.asama===0?'Kollarında kızıl akrep dövmesi olan adamları duydun mu?':`${CETE.ad} çetesi hâlâ orada mı?`;ruh='kizgin';
@@ -764,7 +764,7 @@ function akisUret(){const tur=rnd(['savas','savas','savas','kusatma','duello','d
  else if(tur==='korsan'){const L=['venedik','zara','kandiye','izmir','selanik','cenova','napoli','marsilya','kahire'].filter(c=>CITIES[c]);const c=rnd(L);m=`⛵ ${rnd(['Cezayirli korsanlar','Malta şövalyeleri','Uskok korsanları','Turgut Reis\'in kadırgaları','Doria\'nın kalyonları'])} ${CITIES[c].ad} açıklarında yüklü bir gemiyi ele geçirdi.`;}
  else if(tur==='dugun'){const [d1,d2]=rnd(DOSTLAR),X=rnd(kulSehir(d1)),Y=rnd(kulSehir(d2));if(!X||!Y)return;m=`💍 ${ekle(lordAd(X),'in')} kızı ${rnd(ADLAR.k[CITY_EK[X].kul]||ADLAR.k.osm)}, ${ekle(lordAd(Y),'in')} yeğeniyle evlendi; iki hane arasında ittifak kuruldu.`;}
  else if(tur==='olum'){const c=rnd(Object.keys(CITIES));m=`✝ ${ekle(lordAd(c),'in')} yaşlı danışmanı ${erkekAd(CITY_EK[c].kul)} ${ekle(CITIES[c].ad,'da')} vefat etti; yerine kimin geçeceği konuşuluyor.`;}
- else if(tur==='ticaret'){const X=rnd(Object.keys(CITIES)),Y=rnd(Object.keys(CITIES).filter(c=>c!==X)),g=rnd(KOYLER[X])[0];m=`📦 ${rnd(kulIsim(X).t)} büyük bir kervanla ${ekle(CITIES[X].ad,'den')} ${ekle(CITIES[Y].ad,'ye')} ${MALLAR[g].ad.toLowerCase()} taşıdı.`;}
+ else if(tur==='ticaret'){const X=rnd(Object.keys(CITIES)),Y=rnd(Object.keys(CITIES).filter(c=>c!==X)),g=rnd(KOYLER[X])[0];m=`📦 ${rnd(kulIsim(X).t)} büyük bir kervanla ${ekle(CITIES[X].ad,'den')} ${ekle(CITIES[Y].ad,'ye')} ${MALLAR[g].ad.toLocaleLowerCase('tr')} taşıdı.`;}
  else if(tur==='isyan'){const c=rnd(Object.keys(CITIES));m=`🔥 ${rnd(kulIsim(c).s)}, ${CITIES[c].ad} yakınında isyan etti; ${lordAd(c)} üstüne asker gönderdi.`;}
  else if(tur==='salgin'){const c=rnd(Object.keys(CITIES));m=`☠ ${ekle(CITIES[c].ad,'da')} veba görüldü; pazarda ekmek fiyatı fırladı.`;if(!sokBul(c,'bugday'))S.sok.push({c,g:'bugday',tip:'talep',son:S.gun+20,bas:S.gun,metin:m});}
  else m=`🎉 ${lordAd(kaz)} ${ekle(CITIES[kaz].ad,'ye')} zaferle döndü; şehirde üç gün şenlik yapıldı.`;

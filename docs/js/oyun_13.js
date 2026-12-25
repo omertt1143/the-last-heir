@@ -797,7 +797,7 @@ function risk(g){const o=(typeof orduSay==='function')?orduSay():0;let kg=0;try{
  if(g.tur==='mal')return ['Düşük','#5aa36a','Parayla halledilir; fiyat çok oynarsa kâr azalır.'];
  return ['Düşük','#5aa36a','Yol uzadıkça haydut ihtimali artar.'];}
 function bilgi(g){let h='';const gs=g.tur==='mektup'?(()=>{try{return gunSayisi(g.sehir,g.hedef);}catch(e){return 0;}})():0;
- if(g.tur==='mal'){const var_=S.stok&&S.stok[g.g]||0;h=`<b>${g.n} ${MALLAR[g.g].br} ${MALLAR[g.g].ad.toLowerCase()}</b> getireceksin. Bu şehirde bulunmuyor; başka bir pazardan alıp buraya taşı. Şu an sende <b>${var_}</b> var. Piyasa değeri ≈ ${Math.round(g.n*MALLAR[g.g].b)} akçe; ödül bunun üstünde.`;}
+ if(g.tur==='mal'){const var_=S.stok&&S.stok[g.g]||0;h=`<b>${g.n} ${MALLAR[g.g].br} ${MALLAR[g.g].ad.toLocaleLowerCase('tr')}</b> getireceksin. Bu şehirde bulunmuyor; başka bir pazardan alıp buraya taşı. Şu an sende <b>${var_}</b> var. Piyasa değeri ≈ ${Math.round(g.n*MALLAR[g.g].b)} akçe; ödül bunun üstünde.`;}
  else if(g.tur==='mektup'){h=`Mühürlü bir mektubu <b>${CITIES[g.hedef].ad}</b> şehrine götüreceksin. Yol yaklaşık <b>${gs} gün</b>. Mektup açılmaz; zamanında teslim edersen ödül ve itibar alırsın.`;}
  else if(g.tur==='haydut'){h=`<b>${CITIES[g.yol[0]].ad}–${CITIES[g.yol[1]].ad}</b> yolundaki çete yolu kesiyor. Yaklaşık <b>${g.sayi}</b> adam var. Yolda karşına çıkacaklar; savaşmak ya da asker yollamak sana kalmış. Lordun hoşnutluğu artar.`;}
  else if(g.tur==='kale'){h=`<b>${g.kale}</b> vergi vermiyor. İçeride yaklaşık <b>${g.garnizon}</b> kişilik garnizon var. Şehir kapısından kuşatmaya çıkılır; kuşatma için asker şart.`;}

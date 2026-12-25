@@ -24,7 +24,7 @@ var TUR={mal:'📦 Mal getir',mektup:'✉️ Mektup götür',haydut:'🗡️ Çe
 function isYazi(g){var n=nere(g);return n?(TUR[g.tur]||'📜 İş')+' · '+n:'📜 '+String(g.metin||'İş').replace(/<[^>]*>/g,'');}
 function yuz(g){var k=Y.kul(g.sehir||S.sehir),E={};try{E=CITY_EK[g.sehir||S.sehir];}catch(e){}
   return portre(E.lord&&String(g.veren).indexOf(E.lord)>=0?{tip:'lord',kul:k,seed:(g.sehir||S.sehir)+'lord',ruh:'notr'}:{tip:'tuccar',kul:k,seed:'is'+g.veren,ruh:'notr'});}
-function nere(g){try{if(g.tur==='mal')return g.n+' '+MALLAR[g.g].br+' '+MALLAR[g.g].ad.toLowerCase();if(g.tur==='mektup')return CITIES[g.hedef].ad;if(g.tur==='haydut')return CITIES[g.yol[0]].ad+' – '+CITIES[g.yol[1]].ad+' yolu';if(g.tur==='kale')return g.kale;}catch(e){}return '';}
+function nere(g){try{if(g.tur==='mal')return g.n+' '+MALLAR[g.g].br+' '+MALLAR[g.g].ad.toLocaleLowerCase('tr');if(g.tur==='mektup')return CITIES[g.hedef].ad;if(g.tur==='haydut')return CITIES[g.yol[0]].ad+' – '+CITIES[g.yol[1]].ad+' yolu';if(g.tur==='kale')return g.kale;}catch(e){}return '';}
 function han(h){if(h.indexOf('data-t="i154"')<0)return h;var t=sablon(h),w=t.content.querySelector('.win');if(!w||!w.querySelector('.hanbas'))return h;var L=isListesi(S.sehir),k=Y.kul(S.sehir);
   var bl=w.querySelector('.hanbas'),B=[].slice.call(w.querySelectorAll('button.chip[data-t="i154"][data-k="ac"]')),kt=w.querySelector('.i154k');
   if(kt){var g=L.filter(function(x){return x.id===UI.isSec;})[0];if(g){kt.classList.add('iv-k');var p=kt.querySelector('p');if(p){p.innerHTML='<span class="iv-y">'+yuz(g)+'</span><span><b>'+kac(g.veren)+'</b><em>'+(TUR[g.tur]||'📜 İş')+'</em></span>';p.className='iv-b';}}}
