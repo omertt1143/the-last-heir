@@ -310,3 +310,9 @@ Node'da WebGL olmadığı için sim196 `cerr` içinde yalnız `gl29` satırları
 - Sözlükte olmayan yazı Türkçe görünür, hata vermez. Yeni menü yazısı eklenince karşılığı da eklenir. Eksikler: `window.__dil.eksik=new Map()` deyip gezince orada birikir; `dil.py` bunları `/tmp/dil_eksik.txt`'ye yazar.
 - Çevrilenler: açılış, ayarlar, karakter yaratma, menüler, mallar, askerler, şehirler, kısa açıklamalar. **Çevrilmeyenler: hikâyeler, konuşmalar, mektuplar, deniz sayfası (`deniz/`, ayrı sayfadır), çevrimiçi oyun.** Bu yüzden düğmede "beta" yazar.
 - Test: `python3 kaynak/test/dil.py [en boy]`.
+
+## İzle-kazan reklamları (Ömer istedi, 26 Aralık; yeni özellik olduğu söylendi, onayladı)
+- `oyun_95_reklam.js` (`window.__rk95`), en son yüklenir. **Şimdilik deneme reklamıdır, mağaza sürümünden önce gerçeği bağlanır:** yalnız `__rk95.saglayici` (`hazir()`, `goster(yazı, bitti)`) değişir, ağ isteği yalnız orada olur. Tarayıcı sürümünde AdMob çalışmaz.
+- Üç yer: yorgunluk kartı `#tk238k` (+40 enerji, 10 gerçek dakikada bir, `S.rk95.e`), savaşta yaralanma, savaş sonucu (ganimet +%50 ya da kaybın %30'u; savaş başındaki ordu `S.savas.rk0`). Bir savaşta tek ödül (`S.savas.rk95`).
+- Reklam yalnız düğmeyle açılır; kendiliğinden çıkan reklam ve afiş yok. Hikâye, sohbet, harita, savaş ve düello içine konmaz. Nam, beceri, hikâye sonucu reklamla verilmez. Öğreticide ve internet yokken düğme görünmez.
+- Test: `python3 kaynak/test/reklam95.py [en boy]`.
