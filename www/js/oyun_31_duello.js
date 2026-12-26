@@ -392,7 +392,7 @@ function kur(){
   yerlestir();app.ticker.start();}
  return {app,ac,dur(){app.ticker.stop();},yok(){bitik=true;clearTimeout(kayipT);app.ticker.stop();app.destroy(true,{children:true,texture:true,baseTexture:true});},bas(k){basili=k;basT=0;},
   birak(){D=null;[figA,figB,golA,golB,fon].forEach(s=>{s.texture=P.Texture.EMPTY;});fon.__u=null;siraK.removeChildren().forEach(s=>s.destroy());SH.sey=false;seyYer();for(const k in FX){FX[k].texture=P.Texture.EMPTY;FX[k].visible=false;}kanB.texture=P.Texture.EMPTY;for(const u of [...RES.keys()])at(u);kuyruk=[];},
-  bilgi:()=>({coz,poz,goster,W,H,fs,resim:RES.size,sahne:SH,kare:app.ticker.started}),yerlestir};
+  bilgi:()=>({derin:der.m.visible,coz,poz,goster,W,H,fs,resim:RES.size,sahne:SH,kare:app.ticker.started}),yerlestir};
 }
 addEventListener('resize',()=>{if(acik&&G)try{G.yerlestir();kirli=true;}catch(e){}});
 window.__dl30={kiyafet,get G(){return G;},get kapali(){return KAPALI;},get acik(){return acik;},yenidenKur};
