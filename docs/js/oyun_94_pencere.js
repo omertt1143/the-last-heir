@@ -16,7 +16,7 @@ var SH={
  sancak:function(a){return saray(a);},iltica:['mekan/kutuphane.jpg',60],gecit:['savas/arazi_kar.jpg',40],
  narh:carsi,isyan:['ikon/isyan.webp',55],stok:['cep/oda_kiler.jpg',50],
  emir:function(a){return saray(a);},kusatma:['savas/arazi_kusatma2.jpg',40],kavga:['arka/s_kamp_gece.jpg',62],meydan:['cep/cukur.jpg',50],
- cete:['savas/arazi_tepe.jpg',45],kervan:['savas/arazi_ova.jpg',45],ordu:['mekan/ordugah.jpg',55]
+ cete:['savas/arazi_tepe.jpg',45],in:['arka/s_kamp_gece.jpg',62],kervan:['savas/arazi_ova.jpg',45],ordu:['mekan/ordugah.jpg',55]
 };
 function sahne(t,a){var x=SH[t];if(x&&!Array.isArray(x)&&typeof x==='object')x=x[a]||x[Object.keys(x)[0]];return typeof x==='function'?x(a):x;}
 function yoldasYuz(ad){var y=(S.yoldas||[]).find(function(z){return z.ad===ad;}),K=(window.__yl73&&window.__yl73.KIM||{})[y&&y.uzm]||{};

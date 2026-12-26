@@ -34,10 +34,20 @@ function yaz(tip,p,x,y){p.av={x:x,y:y};if(tip==='cete'){p.x=p.wx=+x.toFixed(2);p
 function sal(tip,id){var p=bul(tip,id);if(!p||!p.av)return;var q=p.av;delete p.av;if(tip==='cete')return;
   /* yola en yakın yerden devam eder */var en=0,ed=1e9;for(var t=0;t<=.95;t+=.05){var r=yerAt(p,t),d=uz(r,q);if(d<ed){ed=d;en=t;}}p.t=en;var u=rota(p);if(u){u.vt=en;u.eski=null;}}
 /* karada bir adım: deniz çıkarsa kıyıdan dolanır */
-function adimla(x,y,a,d){for(var i=0;i<9;i++){var k=(i%2?1:-1)*Math.ceil(i/2)*.42,nx=x+Math.cos(a+k)*d,ny=y+Math.sin(a+k)*d*1;if(nx>6&&nx<314&&ny>20&&ny<186&&!su(nx+Math.cos(a+k)*.5,ny+Math.sin(a+k)*.5)&&!su(nx,ny))return {x:nx,y:ny,a:a+k};}return null;}
+var kiyida=function(x,y){for(var c in CITIES)if(Math.hypot(CITIES[c].x-x,CITIES[c].y-y)<3.5)return true;return false;};/* İstanbul gibi kıyı şehirlerinin kendisi suda sayılır: kapısından çıkılabilsin */
+function adimla(x,y,a,d){if(d<=0)return {x:x,y:y,a:a};var kk=kiyida(x,y),k0=kk&&su(x,y);for(var i=0;i<(kk?30:15);i++){if(i===15)k0=true;var j=i%15,k=(j%2?1:-1)*Math.ceil(j/2)*.42,nx=x+Math.cos(a+k)*d,ny=y+Math.sin(a+k)*d*1;if(nx>6&&nx<314&&ny>14&&ny<190&&(k0||!su(nx+Math.cos(a+k)*.5,ny+Math.sin(a+k)*.5)&&!su(nx,ny)))return {x:nx,y:ny,a:a+k};}return null;}
 /* kaçan çetenin yönü: süvariden uzağa, denizden ve şehirden sakınarak; baktığı yönü kolay bırakmaz */
 function kacYon(o,B,P){var en=B.a==null?Math.atan2(o.y-P.y,o.x-P.x):B.a,ep=-1e9;for(var i=0;i<16;i++){var a=i/16*6.283,x=o.x+Math.cos(a)*5,y=o.y+Math.sin(a)*5,p=uz({x:x,y:y},P);
-    if(x<10||x>310||y<24||y>182||su(x,y)||su((x+o.x)/2,(y+o.y)/2))p-=20;for(var c in CITIES)if(uz(CITIES[c],{x:x,y:y})<4)p-=6;if(B.a!=null)p+=Math.cos(a-B.a)*1.2;if(p>ep){ep=p;en=a;}}return en;}
+    if(x<10||x>310||y<24||y>182||su(x,y)||su((x+o.x)/2,(y+o.y)/2))p-=20;for(var c in CITIES)if(uz(CITIES[c],{x:x,y:y})<4)p-=6;if(B.a!=null)p+=Math.cos(a-B.a)*1.2;if(B.ev&&YER[B.ev]){var Y=YER[B.ev];p+=Math.cos(a-Math.atan2(Y.y-o.y,Y.x-o.x))*(uz(o,Y)<5||uz(o,P)>4.5?14:6);}if(p>ep){ep=p;en=a;}}return en;}
+
+/* kaçan çete inine koşar (Ömer, 26 Aralık: "çok kovalarsan inine gidiyor, arı kovanı gibi"): bir gün kovalanınca en yakın dolu ini seçer; oyuncunun arkasında kalan ya da deniz aşırı olan seçilmez. Görevin çetesi ine girmez, yoksa görev bitmez. */
+var KOVAN=40;/* çete sığınan in kovan gibidir, en az bu kadar haydut */
+var IN=function(){return window.__in195&&window.__in195.inler?window.__in195:null;};
+function inBul(o,P,p){var I=IN(),en=null,ed=45;if(!I||p.gorev)return null;I.inler().forEach(function(Y){if(!I.aktifMi(Y))return;var d=uz(o,Y);if(d>=ed||uz(P,Y)<d*.55)return;for(var t=.1;t<1;t+=.1)if(su(o.x+(Y.x-o.x)*t,o.y+(Y.y-o.y)*t))return;ed=d;en=Y.id;});return en;}
+function ineGir(v,p){var I=IN(),Y=YER[v.ev],o=I.bilgi(Y),n=p.sayi,ad=p.ad;S.av97=null;UI.hiz=1;o.sayi=Math.max(KOVAN,o.sayi+n);S.ceteler=S.ceteler.filter(function(c){return c.id!==p.id;});ceteSenkron();
+  try{window.__ss93.ac(Y.x,Y.y,8);}catch(e){}try{kazan('izsurme',12);gunlukYaz('🏕 '+ad+' çetesini inine kadar izledin: '+Y.ad+'.');}catch(e){}kaydet();render();inKart(Y,ad,n,o.sayi);}
+function inKart(Y,ad,n,top){var e=document.getElementById('np169k');if(e)e.remove();e=document.createElement('div');e.id='np169k';e.innerHTML='<div class="k av97k" data-g94="in"><h4>🏕 İnlerini buldun!</h4><p class="a">'+esc(ad)+' ve '+n+' adamı inine kaçtı: '+esc(Y.ad)+'. Burası arı kovanı gibi: '+top+' haydut. Senin '+asker()+' askerin var. '+(asker()<top?'Bu kadar askerle üstüne gitme.':'Askerin yeter, basabilirsin.')+'</p><div class="b">'+
+  '<button data-av="in" data-id="'+esc(Y.id)+'">⚔ İni bas<small>gece baskını ya da ordunla saldırı</small></button><button class="k2" data-np2="kapat">Kovalamayı bırak</button></div></div>';document.body.appendChild(e);}
 
 /* ---------- kaç günde yetişilir (null: yetişilmez) ---------- */
 function tahmin(tip,p){var P=ben(),q=yeri(tip,p),vo=hizO()*GUN,n=p.sayi||10,vh=hizH(tip,n)*GUN,d=uz(P,q),dt=.05,g=0;
@@ -73,7 +83,8 @@ function avAdim(){var v=S.av97,p=bul(v.tip,v.id);if(!p||S.aktif){birak(0);return
   /* hedef */
   var gel=v.gel||geliyor(v.tip,p);
   if(gel){var a0=Math.atan2(P.y-o.y,P.x-o.x),s0=adimla(o.x,o.y,a0,Math.min(vh,d));if(s0){v.x=s0.x;v.y=s0.y;}}
-  else if(v.tip==='cete'){if(d<9){v.yt=(v.yt||0)-gd;if(v.a==null||v.yt<=0){v.a=kacYon(o,v,P);v.yt=.18;}var s=adimla(o.x,o.y,v.a,vh*yorgun(v.g+v.f));if(s){v.x=s.x;v.y=s.y;}else v.a=null;}}
+  else if(v.tip==='cete'){if(d<9){if(!v.ev&&v.g+v.f>=(v.et||1)){v.ev=inBul(o,P,p);v.et=v.g+v.f+.25;}
+    if(v.ev&&YER[v.ev]&&uz(o,YER[v.ev])<1.3&&d>.9){ineGir(v,p);return;}v.yt=(v.yt||0)-gd;if(v.a==null||v.yt<=0){v.a=kacYon(o,v,P);v.yt=.18;}var s=adimla(o.x,o.y,v.a,vh*yorgun(v.g+v.f));if(s){v.x=s.x;v.y=s.y;}else v.a=null;}}
   else{var L=yerAt(p,0).L,hz=kaciyor(v.tip,p)?vh:Math.min(vh,L/Math.max(1,p.gun||4)*gd);p.t=(p.t||0)+hz/L;var q=yerAt(p,p.t);
     if(p.t>=.96){var sh=CITIES[p.to].ad;p.t=.95;birak(0,'🏰 '+adi(v.tip,p)+' '+sh+' surlarının ardına sığındı.');return;}v.x=q.x;v.y=q.y;}
   yaz(v.tip,p,v.x,v.y);
@@ -143,11 +154,12 @@ function serit(){var v=S&&S.av97,a=S&&S.aktif,k=!v&&a&&a.tur==='yol'&&a.kv97,x=v
   document.body.classList.toggle('av97a',!!(g&&v));if(!g){if(o)o.remove();onD=null;yT=0;return;}var p=bul(x.tip,x.id);if(!p)return;
   if(Date.now()-yT>700){yT=Date.now();yY=ara2(uz(x,ben()));}
   if(!o){o=document.createElement('div');o.id='av97';o.setAttribute('role','status');document.body.appendChild(o);}o.className=k||v.kova?'kv':'';
-  var b=k||v.kova?'⚠ '+adi(x.tip,p)+' peşinde':'🐎 '+adi(x.tip,p),h='<div class="y"><b>'+esc(b)+'</b><span>'+p.sayi+' kişi'+yY+'</span></div>'+(v&&!v.kova?'<button data-av="hiz" class="'+(UI.hiz>1?'on':'')+'" title="Hızlandır">⏩</button><button data-av="birak">Bırak</button>':'');
+  var b=k||v.kova?'⚠ '+adi(x.tip,p)+' peşinde':'🐎 '+adi(x.tip,p),h='<div class="y"><b>'+esc(b)+'</b><span>'+p.sayi+' kişi'+(v&&v.ev&&YER[v.ev]&&uz(v,YER[v.ev])<7?' · inine koşuyor':yY)+'</span></div>'+(v&&!v.kova?'<button data-av="hiz" class="'+(UI.hiz>1?'on':'')+'" title="Hızlandır">⏩</button><button data-av="birak">Bırak</button>':'');
   if(o.__h!==h){o.__h=h;o.innerHTML=h;}}
 document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('[data-av]');if(!b||b.disabled)return;ev.preventDefault();ev.stopPropagation();var k=b.dataset.av,c=document.getElementById('np169k');
   if(k==='bas'){var p=bul(b.dataset.tip,b.dataset.id);if(p&&b.dataset.tip==='or'&&!savasta(p.kul)&&!b.dataset.em){b.dataset.em=1;b.innerHTML='⚔ Eminim, peşine düş<small>'+esc(KA(p.kul))+' ile savaş çıkar, lordları sana küser</small>';return;}if(c)c.remove();basla(b.dataset.tip,b.dataset.id);return;}
   if(k==='yak'){if(c)c.remove();if(S.aktif&&!window.__sd218.dur())return;S.hedef=null;S.hedefYer=b.dataset.id;UI.erzakUyari=null;yolaBasla(false);if(!S.aktif)render();return;}
+  if(k==='in'){if(c)c.remove();S.hedef=null;S.hedefYer=b.dataset.id;UI.erzakUyari=null;yolaBasla(false);if(!S.aktif)render();return;}
   if(k==='hiz'){UI.hiz=(UI.hiz||1)>1?1:3;serit();return;}
   if(k==='birak'){birak(0);return;}},true);
 {var _r=render;render=function(){if(S&&S.av97&&(S.mod==='sehir'||!S.poz218))birak(1);var x=_r.apply(this,arguments);try{serit();}catch(e){}return x;};}

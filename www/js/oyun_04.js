@@ -90,7 +90,7 @@ function yerHTML(){const O=S.yerOlay,Y=YER[O.id],a=S.aktif;if(Y.tur==='koy')retu
 function yerSec(k){const O=S.yerOlay,Y=YER[O.id],a=S.aktif;if(!O||!a)return null;if(Y.tur==='koy')return koySec(k);const c=Y.c;S.yerGun=S.yerGun||{};
  const bitti=m=>{S.yerGun[Y.id]=S.gun;O.cevap=m;return m;};
  if(k==='devam'){S.yerOlay=null;a.durdu=false;return null;}
- if(k==='saldir'){S.yerOlay=null;a.kampSaldiri=Y.id;S.enc={tip:'haydut',ad:Y.ad.replace(/ kampı$/,''),sayi:Y.sayi,kamp:Y.id,metin:`${Y.ad} önündesin. Nöbetçiler seni gördü; borular çalıyor, haydutlar silahlarına koşuyor.`};return undefined;}
+ if(k==='saldir'){S.yerOlay=null;a.kampSaldiri=Y.id;S.enc={tip:'haydut',ad:Y.ad.replace(/ kampı$/,''),sayi:Y.tur==='kamp'&&window.__in195&&window.__in195.bilgi?window.__in195.bilgi(Y).sayi:Y.sayi/* inde yazan sayı */,kamp:Y.id,metin:`${Y.ad} önündesin. Nöbetçiler seni gördü; borular çalıyor, haydutlar silahlarına koşuyor.`};return undefined;}
  if(k==='konus'&&Y.tur==='cete'){S.yerOlay=null;iknaBaslat({ad:Y.ad.replace(/ çetesi$/,''),sayi:Y.sayi,cete:Y.id});return undefined;}
  if(k==='gozetle'){kazan('izsurme',8);return bitti('Saatlerce çalıların arasından kampı izledin; kaç kişi olduklarını, nöbet sıralarını öğrendin. Sonra sessizce uzaklaştın.');}
  if(k==='al'){const n=O.n;if(S.asker.sayi+n>cap())return null;askerEkle('acemi',n);return bitti(`${n} kaçak sana katıldı. "Ekmek ve ad ver, kılıcımız senin" dediler.`);}
