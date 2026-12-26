@@ -26,7 +26,7 @@ const OZEL=/^[^\p{L}]*(\p{Lu}[\p{L}.'’-]*\s?){1,4}$/u;
 /* {} içine giren: sözlükte varsa çevrilir, büyük harfle başlayan kısa ad olduğu gibi kalır, yoksa kalıp tutmaz */
 const ad=x=>{const y=bul(x,3);if(y!==undefined)return y;const m=/^(.+?)['’]\p{Ll}+$/u.exec(x);if(m)return ad(m[1]);return OZEL.test(x)?x:undefined;};
 const liste=x=>x.split(/(\s*[(),]\s*)/).map((p,i)=>{if(i%2||!p)return p;const y=bul(p,3);if(y!==undefined)return y;const w=p.split(' ');for(let i=w.length-1;i>0;i--){const z=bir(w.slice(0,i).join(' '));if(z!==undefined)return z+' '+w.slice(i).join(' ');}return p;}).join('');
-const AYR=[/(\s+[·•|›]\s+)/,/((?<=[.!?…:]["”’)]?)(?<!(?:^|[^\p{L}\d])(?:[IVX]+|\d+)\.)\s+)/u,/(\s+[—–→/]\s+|,\s+)/,/(\s*[()]\s*)/];
+const AYR=[/(\s+[·•|›]\s+)/,/((?<=[.!?…]["”’)]?)(?<!(?:^|[^\p{L}\d])(?:[IVX]+|\d+)\.)\s+)/u,/((?<=:)\s+)/,/(\s+[—–→/]\s+|,\s+)/,/(\s*[()]\s*)/];
 function bul(s,d){d=d||0;let v=bir(s);if(v!==undefined)return v;const nk=/^([\s\S]*[^.!?…:])([.!?…:]+)$/.exec(s);if(nk){v=bir(nk[1]);if(v!==undefined)return v+nk[2];}
  const m=/^((?:ℹ|[^\p{L}\d])*)(.*?)([^\p{L}\d]*)$/su.exec(s);if(m&&(m[1]||m[3])&&m[2]){
   for(const [a,b,c] of [['',m[1]+m[2],m[3]],[m[1],m[2]+m[3],''],[m[1],m[2],m[3]]]){v=bir(b);if(v!==undefined)return a+v+c;}}

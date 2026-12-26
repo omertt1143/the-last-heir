@@ -308,8 +308,9 @@ Node'da WebGL olmadığı için sim196 `cerr` içinde yalnız `gl29` satırları
 - `oyun_00_dil.js` (`window.__dil`, seçim `localStorage.tlh_dil`) en başta yüklenir. **Kod, kayıt ve metinler Türkçe kalır**; İngilizce seçiliyse yazı ekrana basılırken sözlükten çevrilir (innerHTML, textContent, tuval; WebGL harita adları `DIL()`). Türkçede hiçbir şeye dokunmaz. Kod `textContent` okuyunca yine Türkçesini görür, o yüzden `/Pazar/.test(...)` gibi denetimler bozulmaz.
 - Sözlük `kaynak/dil/en_*.txt` (`Türkçe = English`; sayı `{n}`, değişen ad `{}`, virgüllü liste `{*}`, ad eki `'~`). Değişince `python3 kaynak/dil/uret.py`, sonra `yayin.py`. `js/dil_en.js` elle değiştirilmez.
 - Sözlükte olmayan yazı Türkçe görünür, hata vermez. Yeni menü yazısı eklenince karşılığı da eklenir. Eksikler: `window.__dil.eksik=new Map()` deyip gezince orada birikir; `dil.py` bunları `/tmp/dil_eksik.txt`'ye yazar.
-- Çevrilenler: açılış, ayarlar, karakter yaratma, menüler, mallar, askerler, şehirler, kısa açıklamalar. **Çevrilmeyenler: hikâyeler, konuşmalar, mektuplar, deniz sayfası (`deniz/`, ayrı sayfadır), çevrimiçi oyun.** Bu yüzden düğmede "beta" yazar.
+- Çevrilenler: açılış, ayarlar, karakter yaratma, menüler, mallar, askerler, şehirler, öğretici, ufuk hikâyeleri (`oyun_84`), lordla konuşma, arka sokak reisi, düello ve meydan savaşı ekranı. **Çevrilmeyenler: yan hikâyeler, kadınlarla sohbet, lordun hanımı, mektuplar, kuşatma işleri, deniz sayfası (`deniz/`, ayrı sayfadır), çevrimiçi oyun.** Bu yüzden düğmede "beta" yazar.
 - Test: `python3 kaynak/test/dil.py [en boy]`.
+- `DIL=en python3 kaynak/test/<sınama>.py` ortak70 sınamalarını İngilizce yürütür, çevrilmemiş yazıları `/tmp/dil_topla/`'ya yazar. Yazıyı `inner_text` ile okuyan denetimler İngilizcede ✗ verir, bu hata değildir. Uzun metin için `kaynak/dil/numara.py`.
 
 ## İzle-kazan reklamları (Ömer istedi, 26 Aralık; yeni özellik olduğu söylendi, onayladı)
 - `oyun_95_reklam.js` (`window.__rk95`), en son yüklenir. **Şimdilik deneme reklamıdır, mağaza sürümünden önce gerçeği bağlanır:** yalnız `__rk95.saglayici` (`hazir()`, `goster(yazı, bitti)`) değişir, ağ isteği yalnız orada olur. Tarayıcı sürümünde AdMob çalışmaz.
