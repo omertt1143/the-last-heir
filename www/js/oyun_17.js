@@ -372,7 +372,7 @@ function kartAc(id){const D=N();const p=D.kv.find(x=>x.id===id)||D.or.find(x=>x.
   if(yakin){const son=D.gor[id];btn+=son!=null&&S.gun-son<7?`<button class="k2" data-np2="kapat">Kervancıyla bu hafta konuştun</button>`:`<button data-np2="kervan" data-id="${id}">🗣 Kervancıyla konuş, haber al</button>`;}}
  if(!yakin){const yc=yakinSehirAd(P);alt+=` Senden uzakta; en yakın şehir ${esc(CITIES[yc].ad)}.`;if(!S.aktif&&yc!==S.sehir)btn+=`<button data-np2="git" data-c="${yc}">🧭 ${esc(ekle(CITIES[yc].ad,'ye'))} doğru yol al</button>`;}
  btn+=`<button class="k2" data-np2="kapat">Kapat</button>`;
- kapat();const d=document.createElement('div');d.id='np169k';d.innerHTML=`<div class="k"><h4>${bas}</h4><p class="a">${alt}</p><div class="b">${btn}</div></div>`;document.body.appendChild(d);}
+ kapat();const d=document.createElement('div');d.id='np169k';d.innerHTML=`<div class="k" data-g94="${ordu?'ordu::'+(p.lord&&p.ev||''):'kervan'}"><h4>${bas}</h4><p class="a">${alt}</p><div class="b">${btn}</div></div>`;document.body.appendChild(d);}
 function kapat(){const e=document.getElementById('np169k');if(e)e.remove();}
 function sonuc(m){S.son={metin:m,chg:[],_ks:true};kaydet();render();}
 if(document.body)document.addEventListener('click',ev=>{const t=ev.target;if(!t||!t.closest)return;

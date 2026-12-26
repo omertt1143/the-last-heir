@@ -735,7 +735,7 @@ function ekranOyun(){
  const tam=S.duello?duelloHTML():S.ikna?iknaHTML():(S.savas&&!S.esirSecim)?(S.savas.bitti?savasSonTamHTML():savasTamHTML()):(S.ogretici&&!S.savas&&!S.esirSecim&&!S.parsomen)?ogreticiHTML():null;
  if(document.body&&document.body.classList)document.body.classList.toggle('kilit',!!tam);
  if(tam)return tam;
- const ust=`<div id="topbar"><div class="tb1"><span id="tbinfo">${esc(S.ad)} · ${yas()} yaşında · ${tarih()} · ${S.gun}. gün</span><span class="tbb"><button data-a="sekme" data-v="karakter" aria-label="Karakter">👤</button><button data-a="menu" aria-label="Menü">☰</button></span></div><div class="hud" data-a="sekme" data-v="karakter" id="hud">${hudHTML()}</div></div>`;
+ const ust=`<div id="topbar"><div class="tb1"><span id="tbinfo">${esc(S.ad)} · ${yas()} yaş · ${tarih()} · ${S.gun}. gün</span><span class="tbb"><button data-a="sekme" data-v="karakter" aria-label="Karakter">👤</button><button data-a="menu" aria-label="Menü">☰</button></span></div><div class="hud" data-a="sekme" data-v="karakter" id="hud">${hudHTML()}</div></div>`;
  let govde;
  if(UI.sekme==='harita')govde=anaGorunum();
  else if(UI.sekme==='karakter')govde=karakterHTML();
