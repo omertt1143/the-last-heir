@@ -122,7 +122,7 @@ function kvBitir(k,m,kaz){sal(k.tip,k.id);KV=null;if(m)bil(m);if(kaz)try{kazan('
     var g=Math.max(0,(a.p-p0)*a.gun),L=0;try{L=window.__gl29api.aktifRota(a).L;}catch(e){}var P=ben(),d=uz(k,P),v=(L?L/a.gun:GUN)*((hizH(k.tip,p.sayi)+.34)/hizO())*Math.max(.7,1-.04*k.g)*g;k.g+=g;
     var s=adimla(k.x,k.y,Math.atan2(P.y-k.y,P.x-k.x),Math.min(v,d));if(s){k.x=s.x;k.y=s.y;}yaz(k.tip,p,k.x,k.y);d=uz(k,P);
     if(S.enc||S.savas||S.kov218)return r;
-    if(d<=.9){a.kv97=null;kvBitir(k);a.durdu=true;clearInterval(TICK);a.hk=(a.hk||0)+1;UI.hiz=1;yakGoster();S.kov218={id:p.id,ad:adi(k.tip,p),sayi:p.sayi,av:k.tip};kaydet();render();return r;}
+    if(d<=.9){a.kv97=null;kvBitir(k);a.durdu=true;clearInterval(TICK);if(k.tip==='cete')a.hk=(a.hk||0)+1;UI.hiz=1;yakGoster();S.kov218={id:p.id,ad:adi(k.tip,p),sayi:p.sayi,av:k.tip};kaydet();render();return r;}
     if(d>13||k.g>=5){a.kv97=null;kvBitir(k,'🐎 '+adi(k.tip,p)+' arkanda kaldı, izini kaybettirdin.',1);}
     serit();}catch(e){if(window.console)console.error('av97',e);}return r;};}
 /* yakalandın: savaş, haraç, teslim (kart oyun_22'de çizilir) */

@@ -26,13 +26,13 @@ const OZEL=/^[^\p{L}]*(\p{Lu}[\p{L}.'’-]*\s?){1,4}$/u;
 /* {} içine giren: sözlükte varsa çevrilir, büyük harfle başlayan kısa ad olduğu gibi kalır, yoksa kalıp tutmaz */
 const ad=x=>{const y=bul(x,3);if(y!==undefined)return y;const m=/^(.+?)['’]\p{Ll}+$/u.exec(x);if(m)return ad(m[1]);return OZEL.test(x)?x:undefined;};
 const liste=x=>x.split(/(\s*[(),]\s*)/).map((p,i)=>{if(i%2||!p)return p;const y=bul(p,3);if(y!==undefined)return y;const w=p.split(' ');for(let i=w.length-1;i>0;i--){const z=bir(w.slice(0,i).join(' '));if(z!==undefined)return z+' '+w.slice(i).join(' ');}return p;}).join('');
-const AYR=[/(\s+[·•|›]\s+)/,/((?<=[.!?…]["”’)]?)(?<!(?:^|[^\p{L}\d])(?:[IVX]+|\d+)\.)\s+)/u,/((?<=:)\s+)/,/(\s+[—–→/]\s+|,\s+)/,/(\s*[()]\s*)/];
+const AYR=[/(\s+[·•|›]\s+)/,/((?<=[.!?…]["”’)]?)(?<!(?:^|[^\p{L}\d])(?:[IVX]+|\d+)\.)\s+)/u,/((?<=\d\.)\s+(?=[\p{Lu}“]))/u,/((?<=:)\s+)/,/(;\s+)/,/(\s+[—–→/]\s+|,\s+)/,/(\s*[()]\s*)/];
 function bul(s,d){d=d||0;let v=bir(s);if(v!==undefined)return v;const nk=/^([\s\S]*[^.!?…:])([.!?…:]+)$/.exec(s);if(nk){v=bir(nk[1]);if(v!==undefined)return v+nk[2];}
  const m=/^((?:ℹ|[^\p{L}\d])*)(.*?)([^\p{L}\d]*)$/su.exec(s);if(m&&(m[1]||m[3])&&m[2]){
-  for(const [a,b,c] of [['',m[1]+m[2],m[3]],[m[1],m[2]+m[3],''],[m[1],m[2],m[3]]]){v=bir(b);if(v!==undefined)return a+v+c;}}
+  for(const [a,b,c] of [['',m[1]+m[2],m[3]],[m[1],m[2]+m[3],''],...(m[3].length>1?[...m[3]].map((_,i)=>[m[1],m[2]+m[3].slice(0,-1-i),m[3].slice(m[3].length-1-i)]):[]),[m[1],m[2],m[3]]]){v=bir(b);if(v!==undefined)return a+v+c;}}
  if(m&&!m[2])return s;
  const g=m?m[2]:s;if(/^[\d.,]+$/.test(g))return s.replace(SAY,say);
- if(s.length<900){const B=[[s,'','']];if(m&&(m[1]||m[3])){B.push([g,m[1],m[3]]);if(m[1])B.push([m[2]+m[3],m[1],'']);}if(nk)B.push([nk[1],'',nk[2]]);
+ if(s.length<900){const B=[[s,'','']];if(m&&(m[1]||m[3])){B.push([g,m[1],m[3]]);for(let i=m[3].length-1;i>0;i--)B.push([m[2]+m[3].slice(0,i),m[1],m[3].slice(i)]);if(m[1])B.push([m[2]+m[3],m[1],'']);}if(nk)B.push([nk[1],'',nk[2]]);
  for(const [r,en,,T] of KAL)for(const [b,o,e] of B){const q=r.exec(b);if(!q)continue;
   const K={'{}':[],'{*}':[],'#':[]};let ok=true;T.forEach((t,i)=>{const x=q[i+1],y=t==='#'?say(x):t==='{*}'?liste(x):ad(x);if(y===undefined)ok=false;K[t].push(y);});if(!ok)continue;
   return o+en.replace(/\{(\d)\}/g,(_,i)=>K['{}'][i-1]||'').replace(/\{\*?\}|#/g,t=>K[t].length?K[t].shift():'')+e;}}
