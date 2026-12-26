@@ -15,6 +15,15 @@ for f in sorted(K.glob('en_*.txt')):
         ka=re.sub(r'(?<=[\w\)}”"\'’])[.!?…:]+$','',a);kb=re.sub(r'(?<=[\w\)}”"\'’])[.!?…:]+$','',b) if ka!=a else b
         if ka in D and D[ka]!=kb:iki.append(f'{f.name}:{i} {ka[:60]} → {D[ka][:40]} / {kb[:40]}')
         D.setdefault(ka,kb)
+# çok cümleli karşılıkları cümle cümle de ekle: aynı cümle başka yazının içinde geçince de çevrilsin
+CUM=re.compile(r'(?<=[a-zçğıöşü”)][.!?])\s+(?=[“A-ZÇĞİÖŞÜ])')
+for a,b in list(D.items()):
+    if re.search(r"\{|'~|#",a):continue
+    x,y=CUM.split(a),CUM.split(b)
+    if len(x)<2 or len(x)!=len(y):continue
+    for p,q in zip(x,y):
+        p,q=re.sub(r'[.!?…]+$','',p),re.sub(r'[.!?…]+$','',q)
+        if len(p)>8:D.setdefault(p,q)
 (K.parent.parent/'js/dil_en.js').write_text('/* kaynak/dil/uret.py üretir, elle değiştirme */\nwindow.__DIL_EN='+json.dumps(D,ensure_ascii=False,separators=(',',':'))+';\n',encoding='utf-8')
 print(len(D),'karşılık')
 for x in iki:print('ÇİFT',x)
