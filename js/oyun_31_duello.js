@@ -123,6 +123,8 @@ function kur(){
  dunya.addChildAt(izG,dunya.children.indexOf(fxK));izG.blendMode=P.BLEND_MODES.ADD;
  const golB=resim(figK),figB=resim(figK),golA=resim(figK),figA=resim(figK);[golA,figA,golB,figB].forEach(s=>s.anchor.set(.5,.985));golA.tint=golB.tint=0x000000;
  arka.position.set(-PAY,-PAY);arka.blendMode=P.BLEND_MODES.NONE;ham.position.set(PAY,PAY);let arkaRT=null,arkaKirli=true;
+ /* derinlik (oyun_98): hazır arka plan resminin üstüne aynı karenin derinlikli hâli çizilir; yalnız görünüş. Haritası yoksa ya da animasyonlar kapalıysa eski düz resim durur */
+ const der=derKur();dunya.addChildAt(der.m,dunya.children.indexOf(arka)+1);
  const kizil=resim(app.stage),flas=resim(app.stage,BEYAZ);flas.tint=0xd21a10;flas.alpha=0;
  const hud=kap(),sonuc=kap();
 
@@ -355,9 +357,21 @@ function kur(){
   /* arka plan ve sarsıntı */
   if(SH.sey){const kotu=d.bitti?!d.zafer:V.can<.4;if(V.kotu!==kotu){V.kotu=kotu;arkaKirli=true;}seyA.visible=!kotu&&!!seyT.coskulu;seyB.visible=kotu&&!!seyT.sonuk;seyA.alpha=.88;seyB.alpha=.7;}
   if(arkaKirli&&arkaRT){arkaKirli=false;app.renderer.render(ham,{renderTexture:arkaRT,clear:true});}
+  der.hazirla(SH.fon);der.kare(zaman);
   /* telefon yetişemezse çözünürlük kademe kademe iner: önce akıcılık */
   if(goster){V.fk=(V.fk||0)+1;V.ft=(V.ft||0)+app.ticker.elapsedMS;if(V.ft>2500){const f=V.fk*1000/V.ft;V.fk=V.ft=0;if(f<45&&V.ilk&&coz>1){coz=Math.max(1,coz-.5);app.renderer.resolution=coz;app.renderer.resize(W,H);}V.ilk=1;}}
   if(sars>0){sars-=dt0;const g=sarsG*cl(sars/V.ss,0,1);dunya.position.set(Math.sin(zaman*83)*g,Math.cos(zaman*71)*g*.6);}else if(dunya.x||dunya.y)dunya.position.set(0,0);
+ }
+ function derKur(){
+  const ge=new P.Geometry().addAttribute('aVertexPosition',[0,0,1,0,1,1,0,1],2).addIndex([0,1,2,0,2,3]);
+  const u={r:P.Texture.EMPTY,d:P.Texture.EMPTY,k:[0,0],f:[0,0,1,1],t:0,at:0};
+  const m=new P.Mesh(ge,P.Shader.from('precision highp float;attribute vec2 aVertexPosition;uniform mat3 translationMatrix,projectionMatrix;varying vec2 v;void main(){v=aVertexPosition;gl_Position=vec4((projectionMatrix*translationMatrix*vec3(aVertexPosition,1.)).xy,0.,1.);}',
+   'precision highp float;varying vec2 v;uniform sampler2D r,d;uniform vec2 k;uniform vec4 f;uniform float t,at;void main(){float h=1.,o=1.,b=-1.;vec2 s=v;for(int i=0;i<=12;i++){h=1.-float(i)/12.;s=v-k*(h-.62);float q=texture2D(d,(s-f.xy)*f.zw).r;if(q>=h){float a=q-h,c=max(o-b,0.);if(i>0){h=mix(h,o,a/(a+c+1e-4));s=v-k*(h-.62);}break;}o=h;b=q;}vec3 c=texture2D(r,s).rgb;float e=texture2D(d,(s-f.xy)*f.zw).b;c+=c*e*(.14+.15*sin(t*9.+s.x*30.)+.1*sin(t*23.+s.x*50.))*vec3(1.25,1.,.7);gl_FragColor=vec4(c,1.);}',u));
+  m.visible=false;let ad=null,doku=null;const D8=()=>window.__dr98;
+  return {m,hazirla(yol){const q=D8(),a=q?q.ad(yol):'';if(a===ad)return;ad=a;if(doku){doku.destroy(true);doku=null;}if(!a)return;q.harita(q.T[a][0]).then(h=>{if(ad!==a||bitik)return;doku=P.Texture.from(h.c);}).catch(()=>{});},
+   kare(z){const q=D8();m.visible=!!(doku&&arkaRT&&fon.__u===SH.fon&&q&&q.acik()&&fon.width>2);if(!m.visible)return;const w=W+PAY*2,h=H+PAY*2;m.position.set(-PAY,-PAY);m.scale.set(w,h);u.r=arkaRT;u.d=doku;u.t=z%900;
+    u.f=[(fon.x-fon.width*fon.anchor.x+PAY)/w,(fon.y-fon.height*fon.anchor.y+PAY)/h,w/fon.width,h/fon.height];
+    /* rakip hamle yaptıkça kamera da hafifçe kayar; kaydırma payın içinde kalır */const G2=PAY*1.5;u.k=[Math.sin(z*.55)*G2/w,Math.sin(z*.37+1)*G2*.45/h];}};
  }
  /* çizim de güvenlik ağının içinde: bir hata oyunu dondurmaz, tuval yeniden kurulur */
  app.ticker.remove(app.render,app);

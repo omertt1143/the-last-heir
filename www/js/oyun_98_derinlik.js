@@ -11,7 +11,7 @@ if(typeof window==='undefined'||typeof document==='undefined'||!document.body||!
 var T=window.DRN98,KARE=128,SUT=16,ODAK=.38,cl=function(x,a,b){return Math.max(a,Math.min(b,x));},R0=Math.random;
 var AD=/kart\/((?:arka|mekan|yer|sehir|cephe)\/\w+|savas\/arazi_\w+|sahne_\w+|giris_arka)\.jpg/;
 /* öncelik sırası: üstte açılan pencere, tam ekran sahne, pencere içindeki resim */
-var SEC=['#yr67>i','.nf-cres','.g94','#mk61 .ar','.gs179z','.gs179y','.fon68','.fsres','.hy-f','.g54z','.gy-sehir','#app .win .asahne img.m181img','svg.sh200sv image.sp182'];
+var SEC=['#yr67>i','.nf-cres','.g94','#mk61 .ar','#dm66 .ar','.gs179z','.gs179y','.fon68','.fsres','.hy-f','.g54z','.gy-sehir','#app .win .asahne img.m181img','svg.sh200sv image.sp182'];
 var sakin=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches),BIT=0;
 function acik(){try{return !BIT&&!sakin&&!(typeof CFG!=='undefined'&&(CFG.az||CFG.fx==='d'));}catch(e){return !BIT;}}
 /* ---- sahnenin huyu: adından ve haritasından çıkar ---- */
@@ -55,7 +55,10 @@ function dokuAl(ad){if(DOK[ad])return DOK[ad];var o=DOK[ad]={h:0};SIR.push(ad);i
 /* ---- hangi sahne ekranda ---- */
 var A=null,W=1,H=1,Y={},cam={x:0,y:0,z:0},hed={x:0,y:0},bas=null,son=-9,coz=1,KIS=[];
 function resimAdi(e){var u='';if(e.tagName==='IMG')u=e.getAttribute('src')||'';else if(e.tagName==='image')u=e.getAttribute('href')||'';else{u=e.style.backgroundImage||e.style.background||e.style.getPropertyValue('--f')||'';if(!AD.test(u))u=getComputedStyle(e,/^gs179/.test(String(e.className).split(' ').filter(function(c){return /^gs179/.test(c);})[0]||'')?'::before':null).backgroundImage||'';}var m=AD.exec(u);return m&&T[m[1]]?m[1]:'';}
-function bul(){for(var i=0;i<SEC.length;i++){var L=document.querySelectorAll(SEC[i]);for(var j=L.length-1;j>=0;j--){var e=L[j],r=e.getBoundingClientRect();if(r.width<200||r.height<64||r.bottom<=0||r.top>=innerHeight)continue;if(e.closest('[hidden]'))continue;var ad=resimAdi(e);if(ad)return {e:e,ad:ad,s:i,r:r};}}return null;}
+/* kendi sahnesini çizen tam ekranlar açıkken alttaki sayfa için boşuna çizilmez */
+var TAM='#dl30,#canliSv,#kf41,#ab43,#savun50,#gz52,#dnz60,#acilis';
+function ortulu(){var L=document.querySelectorAll(TAM);for(var i=0;i<L.length;i++){var r=L[i].getBoundingClientRect();if(r.width>200&&r.height>innerHeight*.6&&getComputedStyle(L[i]).visibility!=='hidden')return true;}return false;}
+function bul(){if(ortulu())return null;for(var i=0;i<SEC.length;i++){var L=document.querySelectorAll(SEC[i]);for(var j=L.length-1;j>=0;j--){var e=L[j],r=e.getBoundingClientRect();if(r.width<200||r.height<64||r.bottom<=0||r.top>=innerHeight)continue;if(e.closest('[hidden]'))continue;var ad=resimAdi(e);if(ad)return {e:e,ad:ad,s:i,r:r};}}return null;}
 function birak(){if(A&&A.e&&A.e.classList)A.e.classList.remove('drn98v');KIS.forEach(function(k){k.e.style.translate='';});KIS=[];A=null;if(cv)cv.remove();toz.remove();}
 function konum(s){/* css: "50% 40%" → kesilen payın nereden kesileceği */var p=String(s||'').split(' '),y=function(q){return /%$/.test(q)?parseFloat(q)/100:.5;};return [y(p[0]),y(p[1]||p[0])];}
 function tara(){bekle=0;if(!acik()){if(A)birak();return;}if(document.hidden)return;var B=bul();if(!B){if(A)birak();return;}if(!cv&&!glKur())return;if(!gl)return;
