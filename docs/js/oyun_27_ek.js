@@ -11,8 +11,8 @@ c+='[data-sh200="mulk"] i{font-size:0!important;background:url(kart/ikon/mulk.we
 c+='.sy-sonuc .sy-buyukik{font-size:0;width:120px;height:120px;margin:0 auto 4px;border-radius:12px;border:2px solid #6b4a1f;background:url(kart/cep/kacis4.jpg) no-repeat;background-size:480px 120px}';
 c+='.sy-sonuc.iyi .sy-buyukik{background-position:0 0}.sy-sonuc.kotu .sy-buyukik{background-position:-360px 0}';
 c+='.sy-olay.k::before{content:"";display:block;width:120px;height:120px;margin:0 auto 6px;border-radius:12px;border:2px solid #6b4a1f;background:url(kart/cep/kacis4.jpg) -240px 0/480px 120px no-repeat}';
-c+='#kr226 .k::before{content:"";display:block;height:92px;margin:0 0 8px;border-radius:10px;background:url(kart/ikon/kriz.webp) center/cover no-repeat;border:1px solid rgba(224,96,58,.5)}';
-c+='#kr226 .k.kt-veba::before{background-image:url(kart/ikon/liman.webp)}#kr226 .k.kt-isyan::before{background-image:url(kart/ikon/isyan.webp)}#kr226 .k.kt-yara::before{background-image:url(kart/ikon/yara.webp);background-color:#fff}';
+c+='#kr226 .k::before{content:"";display:block;height:158px;margin:0 0 8px;border-radius:10px;background:url(kart/ikon/kriz.webp) center/cover no-repeat;border:1px solid rgba(224,96,58,.5)}';
+c+='#kr226 .k.kt-veba::before{background-image:url(kart/ikon/liman.webp)}#kr226 .k.kt-pusu::before{background-image:url(kart/savas/arazi_orman.jpg)}#kr226 .k.kt-isyan::before{background-image:url(kart/ikon/isyan.webp)}#kr226 .k.kt-yara::before{background-image:url(kart/ikon/yara.webp);background-color:#fff}';
 const s=document.createElement('style');s.textContent=c;document.head.appendChild(s);}catch(e){}})();
 
 /* savaş: haberci/nutuk penceresi gösterilmez, savaş doğrudan izlenir */

@@ -209,10 +209,10 @@ function ov(h){let o=document.getElementById('vs227');if(!h){if(o)o.remove();ret
 /* emri yerine getirecek asker ya da akçe yok mu */
 const yetmez=e=>e.t==='asker'?orduSay()<e.n:e.t==='akce'?S.para<e.n:false;
 function kartHTML(K){const l=efendi();
- if(K.t==='emir'){const e=K.e;const imm=e.t==='asker'||e.t==='akce';return `<div class="k"><h3>📜 ${E(LA(l),'in')} fermanı</h3><p>Ulak mühürlü kâğıdı uzattı: "${emirMetin(e)}." ${e.son?`Süre: ${e.son-S.gun} gün.`:''}</p><div class="b">
+ if(K.t==='emir'){const e=K.e;const imm=e.t==='asker'||e.t==='akce';return `<div class="k" data-g94="emir:${SEHIR_KULTUR(l)}:${l}"><h3>📜 ${E(LA(l),'in')} fermanı</h3><p>Ulak mühürlü kâğıdı uzattı: "${emirMetin(e)}." ${e.son?`Süre: ${e.son-S.gun} gün.`:''}</p><div class="b">
  <button data-vs="kabul" ${yetmez(e)?'disabled':''}>✅ ${imm?'Hemen yerine getir':'Emri kabul et'}<small>${yetmez(e)?(e.t==='asker'?`${e.n} askerin yok`:'kesende o kadar akçe yok'):'hizmet puanı, ilişki ve nüfuz'}</small></button><button data-vs="ret">✋ Şimdi olmaz<small>ilişki −6 · hizmet −10</small></button></div></div>`;}
  const q=V().ks;if(!q)return '';const n=Math.max(5,Math.round(orduSay()*.3));
- return `<div class="k"><h3>📯 ${CA(q.c)} kuşatıldı!</h3><p>${E(LA(l),'in')} ulağı nefes nefese: "${KA(q.k)} ordusu (${q.guc} kişi) ${E(CA(q.c),'yi')} sardı. Son hücuma ${q.bit-S.gun} gün var. Efendimiz yardım bekliyor!"</p><div class="b">
+ return `<div class="k" data-g94="kusatma"><h3>📯 ${CA(q.c)} kuşatıldı!</h3><p>${E(LA(l),'in')} ulağı nefes nefese: "${KA(q.k)} ordusu (${q.guc} kişi) ${E(CA(q.c),'yi')} sardı. Son hücuma ${q.bit-S.gun} gün var. Efendimiz yardım bekliyor!"</p><div class="b">
  <button data-vs="git">🐎 Yola çık<small>şehre varınca kuşatmayı kır ya da içeri gir</small></button><button data-vs="yolla" ${orduSay()<5?'disabled':''}>📦 ${n} asker gönder<small>garnizon güçlenir · sen yerinde kalırsın</small></button><button data-vs="gidemem">✋ Gidemem<small>ilişki −6</small></button></div></div>`;}
 const _r=render;render=function(){const x=_r.apply(this,arguments);try{if(!S||S.ekran!=='oyun')return x;
  let tek=false;if(S.kv227&&!S.savas){S.son={metin:S.kv227,chg:[]};S.kv227=null;tek=true;}
@@ -771,7 +771,7 @@ const css=document.createElement('style');css.textContent=`#ki237{position:fixed
 const mesgul=()=>!!(S.savas||S.duello||S.olum||S.konusma||S.hikayeKart||S.esirSecim||S.kusatma||S.kov218||S.kr226||S.yk224||document.querySelector('#bl208,#sy220,#nr225,#vs227,#yl199 .yl-k'));
 function ov(h){let o=document.getElementById('ki237');if(!h){if(o)o.remove();return;}if(!o){o=document.createElement('div');o.id='ki237';document.body.appendChild(o);}if(o.innerHTML!==h)o.innerHTML=h;}
 const _r=render;render=function(){const x=_r.apply(this,arguments);try{if(!S||S.ekran!=='oyun')return x;
- if(KART&&!mesgul()){const a=bul(KART.a),b=bul(KART.b);if(!a||!b){KART=null;ov(null);}else ov(`<div class="k"><h3>💢 Ordugâhta kavga</h3><p>${a.ad} (${mz(a)}) ile ${b.ad} (${mz(b)}) yine birbirine girdi. Askerler etraflarında toplandı; senden bir söz bekliyorlar.</p><div class="b">
+ if(KART&&!mesgul()){const a=bul(KART.a),b=bul(KART.b);if(!a||!b){KART=null;ov(null);}else ov(`<div class="k" data-g94="kavga::${a.ad}|${b.ad}"><h3>💢 Ordugâhta kavga</h3><p>${a.ad} (${mz(a)}) ile ${b.ad} (${mz(b)}) yine birbirine girdi. Askerler etraflarında toplandı; senden bir söz bekliyorlar.</p><div class="b">
  <button data-ki="a">🤝 ${ekTR(a.ad,'in')} tarafını tut<small>${b.ad} kırılır</small></button><button data-ki="b">🤝 ${ekTR(b.ad,'in')} tarafını tut<small>${a.ad} kırılır</small></button><button data-ki="baris">🕊 İkisini barıştır<small>Hitabet şansı · tutmazsa daha da kötüleşir</small></button></div></div>`);}
  else if(!KART)ov(null);
  if(UI.sekme==='ordu'&&!document.querySelector('#app .yk237')&&(S.yoldas||[]).length>1){const k=K();const L=ciftler().map(([a,b])=>[a,b,k[anah(a,b)]||0]).filter(z=>Math.abs(z[2])>=30).sort((p,q)=>Math.abs(q[2])-Math.abs(p[2])).slice(0,3);
@@ -933,7 +933,7 @@ function yerlestir(){try{if(!S||S.ekran!=='oyun'||!S.sehir)return;const w=docume
  const eski=w.querySelector('.gt239');if(!t){if(eski)eski.remove();return;}const yeni=html(t);if(eski&&eski.outerHTML===yeni)return;if(eski)eski.remove();if(ref)ref.insertAdjacentHTML('afterend',yeni);else w.insertAdjacentHTML('afterbegin',yeni);}catch(e){}}
 const mesgul=()=>!!(S.savas||S.duello||S.olum||S.konusma||S.hikayeKart||S.esirSecim||S.kusatma||S.kr226||document.querySelector('#bl208,#sy220,#nr225,#vs227,#ki237,#tk238k'));
 function moCiz(){let o=document.getElementById('mo239');if(!MO||mesgul()){if(o)o.remove();return;}const x=nm(MO.r);
- const h=`<div class="k"><h3>⚔ Meydan okuma!</h3><p><b>${x.ad}</b> (#${MO.r}) karşına dikildi: "Dünyanın en namlı dövüşçüsü sen misin? Göster bakalım!"</p><button class="a" data-mo239="evet">⚔ Kabul et<small>kazanırsan nam +6 · kaybedersen birincilik onun</small></button><button data-mo239="hayir">🏃 Reddet<small>korkak derler · birincilik onun olur</small></button></div>`;
+ const h=`<div class="k" data-g94="meydan"><h3>⚔ Meydan okuma!</h3><p><b>${x.ad}</b> (#${MO.r}) karşına dikildi: "Dünyanın en namlı dövüşçüsü sen misin? Göster bakalım!"</p><button class="a" data-mo239="evet">⚔ Kabul et<small>kazanırsan nam +6 · kaybedersen birincilik onun</small></button><button data-mo239="hayir">🏃 Reddet<small>korkak derler · birincilik onun olur</small></button></div>`;
  if(!o){o=document.createElement('div');o.id='mo239';document.body.appendChild(o);}if(o.innerHTML!==h)o.innerHTML=h;}
 const _r=render;render=function(){const x=_r.apply(this,arguments);try{yerlestir();moCiz();}catch(e){}return x;};
 try{new MutationObserver(()=>{if(!S||(S.panel!=='arka'&&S.panel!=='arena'))return;const g=document.querySelector('#app .gt239');const want=S.panel==='arka'?'sokak':'arena';if(!g||g.dataset.gt239k!==want)yerlestir();}).observe(document.getElementById('app')||document.body,{childList:true,subtree:true});}catch(e){}

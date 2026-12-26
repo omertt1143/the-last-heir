@@ -176,7 +176,7 @@ function esirTik(k){const E=S.esir207;if(!E)return;
 
 /* ---------- 3) YOLDAŞ DEVRİYESİ ---------- */
 function dvHTML(){const Y=(S.yoldas||[]);const a=asker();
- return `<div class="es207"><h3>🧭 Devriyeye gönder</h3><p>Bir yoldaşına asker ver; yolları haydutlardan temizlesin. 7–12 gün sonra ganimetle ya da kayıpla döner.</p>
+ return `<div class="es207" data-g94="devriye"><h3>🧭 Devriyeye gönder</h3><p>Bir yoldaşına asker ver; yolları haydutlardan temizlesin. 7–12 gün sonra ganimetle ya da kayıpla döner.</p>
  <div class="es207b">${Y.map((y,i)=>`<button data-bl="dvsec" data-i="${i}" class="${UI.dv207i===i?'on':''}">${esc(y.ad)}<small>seviye ${y.lvl||1}${y.uzm?' · '+y.uzm:''}</small></button>`).join('')||'<p>Yoldaşın yok.</p>'}</div>
  <div class="es207b">${[.2,.35,.5].map(p=>`<button data-bl="dvgit" data-p="${p}" ${UI.dv207i==null||a<20?'disabled':''}>⚔ ${Math.floor(a*p)} asker<small>%${Math.round(p*100)}</small></button>`).join('')}</div>
  <button class="es207k" data-bl="dvkapat">Vazgeç</button></div>`;}
@@ -368,7 +368,7 @@ document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.clos
 const mesgul=()=>!!(S.olum||S.konusma||S.sohbet||S.duello||S.savas||S.hikayeKart||S.enc||S.son||S.olay161||S.esir207||S.yerOlay||S.kusatma||S.esirSecim);
 const _r=render;render=function(){const x=_r.apply(this,arguments);try{
  if(S&&S.ekran==='oyun'&&kartlar().length&&!mesgul()){let c=kartlar()[0],K=kartHTML(c);while(!K&&kartlar().length>1){kartlar().shift();c=kartlar()[0];K=kartHTML(c);}if(!K){kartlar().shift();ov(null);}
-  else ov(`<div class="k"><h3>${K.b}</h3><p>${K.m}</p><div class="b">${K.s.map(([t,k])=>`<button data-b8="${k}">${t}</button>`).join('')}</div></div>`);}else ov(null);
+  else ov(`<div class="k" data-g94="${esc(c.tip==='yoldas'?`yoldas:${c.k}:${c.y}`:c.tip==='fidye'?`fidye:${c.k}:${c.y}`:`${c.tip}::${c.k||''}`)}"><h3>${K.b}</h3><p>${K.m}</p><div class="b">${K.s.map(([t,k])=>`<button data-b8="${k}">${t}</button>`).join('')}</div></div>`);}else ov(null);
  if(UI.sekme==='karakter'&&!S.panel){const u=unvan();const app=document.getElementById('app');if(u&&app&&!app.querySelector('.un208')){const h3=app.querySelector('.win h3');if(h3){const d=document.createElement('div');d.className='un208';d.textContent='🏆 '+u;h3.after(d);}}}
 }catch(e){if(window.console)console.error('bl208 ui',e);}return x;};
 })();
@@ -599,7 +599,7 @@ const _r=render;render=function(){const x=_r.apply(this,arguments);try{
  /* yeni sır, haber kartının üstüne binmez ve son olaydan sonra nefes aldırır; süren iz beklemez */
  if(!B||S.dv67||B.giris&&!SIMDI&&window.__yt78&&!window.__yt78.izin(15)){SIMDI=null;ov(null);}
  else{SIMDI=B;const s=B.s;let b,m,ss;if(B.giris){b=s.giris.b;m=s.giris.m();ss=typeof s.giris.s==='function'?s.giris.s():s.giris.s;}else{b=B.A.b;m=B.A.m();ss=B.A.s();}
-  ov(`<div class="k"><small>${s.ik} SIR · ${esc(s.ad.toLocaleUpperCase('tr'))}${B.giris?'':` · ${B.st.a+1}/${s.adim.length}`}</small><h3>${esc(b)}</h3><p>${esc(m)}</p><div class="b">${ss.map(([t,k,d])=>`<button data-sr="${k}" ${d?'disabled':''}>${esc(t)}</button>`).join('')}</div></div>`);}
+  ov(`<div class="k" data-g94="sir:${B.giris?(S.panel||'kapi'):B.A.p}"><small>${s.ik} SIR · ${esc(s.ad.toLocaleUpperCase('tr'))}${B.giris?'':` · ${B.st.a+1}/${s.adim.length}`}</small><h3>${esc(b)}</h3><p>${esc(m)}</p><div class="b">${ss.map(([t,k,d])=>`<button data-sr="${k}" ${d?'disabled':''}>${esc(t)}</button>`).join('')}</div></div>`);}
  /* şehre varınca bir kez hatırlat */
  if(S&&S.ekran==='oyun'&&S.mod==='sehir'){aktif().forEach(s=>{const st=ST()[s.id],A=s.adim[st.a];if(A&&st.c===S.sehir&&!st.bil&&S.gun-st.gun>=(A.bekle||0)){st.bil=1;try{toast(`${s.ik} ${s.ad}: burada bir iz var · ${MEK[A.p]||A.p}`);}catch(e){}}});}
 }catch(e){if(window.console)console.error('sr210 ui',e);}return x;};

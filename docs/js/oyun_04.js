@@ -40,7 +40,7 @@ function adim(){const a=S&&S.aktif;if(!a||a.durdu){clearInterval(TICK);return;}
  if(a.p>=1){clearInterval(TICK);bitir();return;}
  const b=$('#sbar');if(b)b.style.width=Math.round(a.p*100)+'%';
  if(a.tur==='yol')birlikGuncelle(a);
- if(gunGecti){const df=$('#dovmeFaz');if(df&&a.tur==='kilic')df.textContent=dovmeFaz(a);const l=$('#slab b');if(l)l.textContent=a.gecen+'/'+a.gun+' gün';const tbi=$('#tbinfo');if(tbi)tbi.textContent=`${S.ad} · ${yas()} yaşında · ${tarih()} · ${S.gun}. gün`;const h=$('#hud');if(h)h.innerHTML=hudHTML();const t=$('#tbinfo');if(t)t.textContent=`${S.ad} · ${yas()} yaşında · ${tarih()}`;}
+ if(gunGecti){const df=$('#dovmeFaz');if(df&&a.tur==='kilic')df.textContent=dovmeFaz(a);const l=$('#slab b');if(l)l.textContent=a.gecen+'/'+a.gun+' gün';const tbi=$('#tbinfo');if(tbi)tbi.textContent=`${S.ad} · ${yas()} yaş · ${tarih()} · ${S.gun}. gün`;const h=$('#hud');if(h)h.innerHTML=hudHTML();}
 }
 /* yola çıkış: erzak uyarısı, süre, duraklar, kamera */
 function yolPaneleKaydir(){const e=document.getElementById&&document.getElementById('yolPanel');if(e&&e.scrollIntoView)e.scrollIntoView({behavior:'smooth',block:'center'});}

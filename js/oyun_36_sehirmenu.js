@@ -26,11 +26,16 @@ function ciz(){var o=document.getElementById('sm36'),g=haritada()&&UI.sm36===S.s
   if(o.__h!==h){o.__h=h;o.innerHTML=h;}}
 function ac(p){var kid=null;try{kid=binaKilit(p);if(kid&&!acik(kid)){var K=KILIT.find(function(x){return x.id===kid;});toast('🔒 '+K.ad+': '+kilitKosul(K));return;}}catch(e){}
   UI.sm36=null;UI.sm36don=1;S.hedef=S.hedefYer=null;S.mod='sehir';S.panel=p;S.son=null;kaydet();render();try{window.scrollTo(0,0);}catch(e){}}
-var once=null;
+var once=null,vardi=0;
+/* yolculuk bitince şehrin içine değil haritadaki şehir menüsüne varılır (Ömer, 26 Aralık). "Varınca" bir yer seçilmişse orası açılır; öğreticide eskisi gibi */
+try{var _b=bitir;bitir=function(){var a=S&&S.aktif,y=!!(a&&a.tur==='yol'&&!a.nokta),N=S&&S.niyet211;window.__varis36=y&&!(N&&N.c===a.to&&N.p&&N.p!=='kapi')&&!(S.rp229z&&!S.rp229serbest)?1:0;var r;try{r=_b.apply(this,arguments);}finally{window.__varis36=0;}vardi=0;if(y&&S.mod==='sehir'&&!S.aktif&&S.ekran==='oyun'){vardi=1;render();}return r;/* bitir kendi çiziminde şehri gösterir; aynı anda haritaya çevrilir */};}catch(e){}
 var _r=render;render=function(){
   try{if(S&&S.ekran==='oyun'){
     /* menüden açılan yer kapandı: şehir meydanına değil haritaya dön */
     if(UI.sm36don&&S.mod==='sehir'&&!S.panel&&!mesgul()&&(UI.sekme||'harita')==='harita'){UI.sm36don=0;S.mod='dunya';UI.sm36=S.sehir;}
+    if(vardi&&(S.mod!=='sehir'||S.panel||S.aktif||(S.rp229z&&!S.rp229serbest)))vardi=0;
+    if(vardi&&S.niyet211&&S.niyet211.c===S.sehir&&S.niyet211.p&&S.niyet211.p!=='kapi')vardi=0;
+    if(vardi&&!mesgul()&&(UI.sekme||'harita')==='harita'){vardi=0;S.mod='dunya';UI.sm36=S.sehir;S.hedef=S.hedefYer=null;S.niyet211=null;if(S.son&&typeof S.son.metin==='string'&&S.son.metin.length<160&&/vardın|döndün/.test(S.son.metin))S.son=null;}
     if(S.mod==='dunya'){UI.sm36don=0;if(once==='sehir'&&!S.aktif)UI.sm36=S.sehir;if(S.aktif)UI.sm36=null;}
     once=S.mod;}else once=null;}catch(e){}
   var r=_r.apply(this,arguments);try{ciz();}catch(e){}return r;};
