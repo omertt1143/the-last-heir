@@ -5,7 +5,7 @@
 window.AK_SOZ={
 sicak:{hit:['Canım {ben},','Canımın içi,','İki gözüm {ben},'],
 ac:['Canım, geldin! Dur, yüzüne bakayım. Zayıflamışsın yine.','Hayatım, kapıyı çalmana gerek yok artık. Adımını tanıyorum.','Canımın içi, tencereyi senin için kaynattım. Kimse gelmese dökecektim.','Gel hayatım, soğukta durma. Ellerin buz gibi, ver şunları bana.','Canım, bugün üç kere pencereye baktım. Dördüncüde geldin.'],
-gorucu:'{gor}. Kahveyi ben pişirdim, içine tuz attım, {talip} yine de içti, bir de “eline sağlık” dedi. {buyuk} memnun. Ben değilim canım. Ben o sofrada seni aradım.',
+gorucu:'{gor}. Sofrayı ben kurdum. {talip} üç tabak yedi, üçünde de tabağa baktı, bir kere bana bakmadı. {buyuk} memnun. Ben değilim canım. Ben o sofrada seni aradım.',
 yasak:'Canım, {buyuk} seninle görüşmemi istemiyor. “Yolcu dediğin yolda kalır, sen kapıda” dedi. Kapıya da kilit taktı. Ekmeği komşuya veriyorum, mektubu ekmeğin altında yolluyorum.',
 kac:'Hayatım, artık bekleyemem. Beni buradan al. Bohçam hazır, içine iki kaşık koydum. Biri senin.'},
 ketum:{hit:['Canım,','{ben}. Canım.','Hayatım,'],
@@ -40,7 +40,7 @@ yasak:'{buyuk} seninle görüşmemi yasakladı. Bana yasak koyan ilk kişi o, di
 kac:'Bu kapıdan davulla zurnayla çıkmayacağım belli oldu. Öyleyse gece çıkarım, başım dik. Hayatım, beni almaya gel. Bir daha istemem.'},
 asi:{hit:['Canım, deli {ben},','Hayatım be,','Bak {ben}, canım,'],
 ac:['Canım! Bak, dedim. Duvar yıkılmadı, ben yıkılmadım. Bir daha: canım.','Hayatım, geç kaldın. Az daha ben gelip seni getirecektim.','Canım, damdan gördüm seni. İnerken dizimi yaraladım, senin suçun.','Hayatım, bana “dur” desene. Bir tek sen deyince duruyorum, sinir bozucu.','Canım, bugün iki kavga ettim. Birini senin adın geçti diye, birini de geçmedi diye.'],
-gorucu:'{gor}! {talip} diye bir züppe. Kahvesine biber kattım, ağladı, “duygulandı” sandılar. {buyuk} söz verecek canım. Ben söz vermem, bıçak veririm. Çabuk gel!',
+gorucu:'{gor}! {talip} diye bir züppe. Çorbasına biber kattım, ağladı, “duygulandı” sandılar. {buyuk} söz verecek canım. Ben söz vermem, bıçak veririm. Çabuk gel!',
 yasak:'{buyuk} beni odaya kilitledi, seninle görüşmeyeyim diye. Pencere var, o aklına gelmemiş. Hayatım, bu mektubu bacadan attım, tuttuysa ulak cesur çocuk.',
 kac:'Yeter! İp hazır, at lazım. Beni kaçır, yoksa ben seni kaçırırım, daha gürültülü olur. Canım, bu iş bitecek!'}
 };

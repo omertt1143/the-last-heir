@@ -14,7 +14,7 @@ Her maddede geçerli kurallar: zar yok, nam azalmaz, yeni açılır pencereler s
 ## 2. Aşk ve evlilik
 1. ✅ **Önce hata:** gönül 70–80 olduğu hâlde evlenilemiyor. Nedeni bulunup düzeltilir.
 2. ✅ Gönül 70'i geçince kişi sana âşık gibi konuşur ("canım", "hayatım"); sohbet tekdüze kalmaz.
-3. ✅ Söz eyleme döner: "Görücü geldi", "Ailem görüşmemize izin vermiyor", "Beni kaçır". Oyuncu ister, kaçırır, bekletir ya da vazgeçer.
+3. ✅ Söz eyleme döner: "Görücü geldi", "Ailem görüşmemize izin vermiyor", "Beni kaçır". Oyuncu ister, kaçırır, bekletir ya da vazgeçer. ✅ Ek (Ömer, 26 Aralık): isterken babasının sınavı oynanır, görücüyle düello yapılabilir; tuzlu kahve yok.
 4. ✅ Kaçırırsan evlenirsin; ailesi düşman olur, kardeşi haritada peşine düşer.
 5. ✅ Ulakla giden gizli mektup yakalanabilir. Aşk mektubu yakalanırsa aile kızar, ilişki düşer. Siyasi mektup yakalanırsa krallıkla aran bozulur, iş savaşa varabilir.
 

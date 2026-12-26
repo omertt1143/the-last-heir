@@ -278,6 +278,9 @@ el.addEventListener('click',ev=>{ev.stopPropagation();const b=ev.target.closest(
  if(f==='gvn'){t.gv=t.gv?0:1;return ciz();}
  if(f==='kac'||f==='kack'){clearTimeout(bekT);AC.kac=f==='kac'?1:0;return ciz();}
  if(f==='kacg'){if(!yaninda(w))return;T(w.key).sahne=null;kapat();AK().kacir(w);return;}
+ if(f==='huz'){const x=window.__nk98.sinav(w),K=window.__mk61;if(!x||!K||K.acik())return;kapat();K.ac(x[0],{ad:'babası'},z=>{const m=window.__nk98.huzur(w,z);kaydet();ac({m:'kisi',key:w.key,yer:'y',evl:1});bilx(m);});return;}
+ if(f==='agir'){window.__nk98.artir(w);kaydet();return ciz();}
+ if(f==='tlp'){T(w.key).sahne=null;kapat();AK().dovus(w);return;}
  if(f==='ailg'){if(S.para<200)return;S.para-=200;AK().yasakKalk(w);kaydet();return ciz();}
  if(f==='evl'||f==='evlk'){clearTimeout(bekT);AC.evl=f==='evl'?1:0;return ciz();}
  if(f==='evls'){const m=yaninda(w)?window.__nk98.sor(w,+b.dataset.i):'Bu söz yüz yüze söylenir.';if(m){bilx(m);AC.evl=0;return ciz();}T(w.key).sahne=null;return kapat();}

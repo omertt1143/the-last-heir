@@ -13,7 +13,7 @@ var NODE=typeof process!=='undefined'&&process.versions&&process.versions.node,D
 var F=window.__fl54,H=window.__ht78,M5=window.__mf165,Z=window.AK_SOZ,ESIK=70,SON=30,SURE=40,GVN=30;
 var cl=function(v,a,b){return Math.max(a,Math.min(b,v));},hs=function(s){var h=2166136261;s=String(s);for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;};
 var kac_=function(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
-var D=function(){var d=S.ak99=S.ak99||{};d.a=d.a||{};d.gl=d.gl||{};return d;},KD=function(){return S.cins==='kadin';},E=function(a,b){try{return window.ekle(a,b);}catch(e){return a;}};
+var D=function(){var d=S.ak99=S.ak99||{ad:S.ad};if(d.ad==null)d.ad=S.ad;if(d.ad!==S.ad){/* mirasçı başladı: babasının gönül işleri ona geçmez */if(S.avk97&&S.avk97.kar)S.avk97=null;d=S.ak99={ad:S.ad};}d.a=d.a||{};d.gl=d.gl||{};return d;},KD=function(){return S.cins==='kadin';},E=function(a,b){try{return window.ekle(a,b);}catch(e){return a;}};
 var bil=function(m){if(DOM&&window.__sy79)window.__sy79.bil(m);try{gunlukYaz(m.replace(/^\S+ /,''));}catch(e){}},cAd=function(c){return (CITIES[c]||{}).ad||'';};
 var huy=function(w){var k=M5.mzKey(w.k);return Z[k]?k:'sicak';},gon=function(w,n){var o=w.k.gonul||0;w.k.gonul=cl(o+n,0,100);return w.k.gonul-o;};
 var il=function(c,n){S.lordIliski=S.lordIliski||{};var o=S.lordIliski[c]||0;S.lordIliski[c]=cl(o+n,-100,100);return Math.round(S.lordIliski[c]-o);};
@@ -37,32 +37,34 @@ function hitap(w,p){if(w.sv||(w.k.gonul||0)<ESIK||!p.length)return p;var t=F.T(w
 /* ================= 2) AİLE ================= */
 var CV={iste:['Seni usulünce isteyeceğim.','Seni ailenden usulünce isteyeceğim. Kırk gün ver bana, kapınıza yüzüm ak geleceğim.',4],kac:['Seni kaçıracağım.','Hazır ol. Kırk gün dolmadan geleceğim, bir gece, sessizce. Kimseye söyleme.',5],
   bekle:['Biraz bekle beni.','Biraz bekle beni. Elim şimdi bağlı, gönlüm değil. Çok sürmeyecek.',-3],vaz:['Bu iş olmayacak.','Bunu yazmak zor. Bu iş olmayacak. Beni bekleme, kendine kıyma.',-25]};
-var SIRA=['iste','kac','bekle','vaz'];
-function cevaplar(){return SIRA.map(function(k){return [CV[k][0],CV[k][1],CV[k][2],k];});}
-H.CVP.ak=cevaplar();
+CV.mey=['Talibin karşıma çıksın.','Talibine söyle, karşıma çıksın. Kılıcını da getirsin. Kim kime layıkmış, orada görülsün.',3];
+var SIRA=['iste','kac','bekle','vaz'],SIRA5=['iste','mey','kac','bekle','vaz'];
+function cevaplar(L){return L.map(function(k){return [CV[k][0],CV[k][1],CV[k][2],k];});}
+H.CVP.ak=cevaplar(SIRA);H.CVP.akg=cevaplar(SIRA5);/* akg: görücü geldiyse talibe meydan da okunur */
 /* cevabın işi; döner: oyuncuya kısa yazı */
 function sec(w,k){var a=A(w),ad=w.ad;a.sor=0;a.bek=null;a.is=null;a.bit=null;a.g=S.gun;
   if(k==='iste'){a.is='iste';a.bit=S.gun+SURE;return 'Görevlerine yazıldı: '+SURE+' gün içinde '+E(ad,'yi')+' ailesinden iste.';}
   if(k==='kac'){a.is='kac';a.bit=S.gun+SURE;return 'Görevlerine yazıldı: '+SURE+' gün içinde '+cAd(w.c)+' şehrine git, onu kaçır.';}
+  if(k==='mey'){a.is='mey';a.bit=S.gun+SURE;return 'Görevlerine yazıldı: '+SURE+' gün içinde '+cAd(w.c)+' şehrinde '+adi(w,'talip')+' ile dövüş.';}
   if(k==='bekle'){a.i=(a.i||0)+1;if(a.i>=a.sr.length){a.bit=S.gun+SON;a.is='son';return ad+' bekliyor, ama ailesi beklemez: '+SON+' gün içinde bir şey yapmalısın.';}return ad+' bekleyeceğini söyledi.';}
-  a.dn=S.gun+200;a.i=null;a.sr=null;a.ys=0;var t=F.T(w.key);if(t.ht)t.ht.bag=null;return 'Vazgeçtin.';}
-{var _cv=H.cevapla;H.cevapla=function(w,i){var t=F.T(w.key),o=t.ol;if(!o||o.t!=='ak')return _cv.apply(this,arguments);var c=H.CVP.ak[i];if(!c)return;t.htc=c[1];t.ol=null;var d=gon(w,c[2]),m=sec(w,c[3]);kaydet();return (d?'♥ '+(d>0?'+':'−')+Math.abs(d)+' · ':'')+m;};}
+  a.dn=S.gun+200;a.i=null;a.sr=null;a.ys=0;a.tl=0;var t=F.T(w.key);if(t.ht)t.ht.bag=null;return 'Vazgeçtin.';}
+{var _cv=H.cevapla;H.cevapla=function(w,i){var t=F.T(w.key),o=t.ol;if(!o||!/^akg?$/.test(o.t))return _cv.apply(this,arguments);var c=H.CVP[o.t][i];if(!c)return;t.htc=c[1];t.ol=null;var d=gon(w,c[2]),m=sec(w,c[3]);kaydet();return (d?'♥ '+(d>0?'+':'−')+Math.abs(d)+' · ':'')+m;};}
 var soz=function(w){var a=A(w),x=a.bek;return x?yaz(Z[huy(w)][x],w):'';};
 /* söylendi: cevap beklenir */
-function soylendi(w){var a=A(w);if(a.bek==='yasak')a.ys=1;a.sor=1;a.sg=S.gun;}
+function soylendi(w){var a=A(w);if(a.bek==='yasak')a.ys=1;if(a.bek==='gorucu')a.tl=1;a.sor=1;a.sg=S.gun;}
 {var _mk=H.mektup;H.mektup=function(w,q,M){if(w.sv||!w.k)return _mk.apply(this,arguments);var a=D().a[w.key],t=F.T(w.key);
   /* aile haberi, veda ve yakalanma mektubu kısadır: başka laf karışmaz */
-  if(q.ak||q.yak){if(q.ak==='soz'&&a&&a.bek){soylendi(w);t.ol={t:'ak'};}M.p=q.ak==='son'?[(S.ad||'yolcu')+',',q.tepki]:hitap(w,[(S.ad||'yolcu')+',',q.tepki]);M.im=w.ad;return M;}
+  if(q.ak||q.yak){if(q.ak==='soz'&&a&&a.bek){t.ol={t:a.bek==='gorucu'&&!KD()?'akg':'ak'};soylendi(w);}M.p=q.ak==='son'?[(S.ad||'yolcu')+',',q.tepki]:hitap(w,[(S.ad||'yolcu')+',',q.tepki]);M.im=w.ad;return M;}
   M=_mk.apply(this,arguments);
-  if(a&&a.bek&&!a.sor&&!t.ol&&(q.sid||q.gen)&&uygun(w)){M.p.splice(Math.max(1,M.p.length-1),0,soz(w));soylendi(w);t.ol={t:'ak'};}
+  if(a&&a.bek&&!a.sor&&!t.ol&&(q.sid||q.gen)&&uygun(w)){M.p.splice(Math.max(1,M.p.length-1),0,soz(w));t.ol={t:a.bek==='gorucu'&&!KD()?'akg':'ak'};soylendi(w);}
   M.p=hitap(w,M.p);return M;};}
 /* yüz yüze */
 {var _bb=H.basBolum;H.basBolum=function(w){var a=!w.sv&&D().a[w.key];if(a&&a.bek&&uygun(w)&&!((F.T(w.key).ht||{}).dv))return 'ht|ak|'+a.bek;return _bb.apply(this,arguments);};
  var KAR={iste:['(Yüzü aydınlandı.) Usulünce ha… {buyuk} şaşıracak canım. Ben şaşırmadım.','Usulünce. (Elini tuttu.) Kırk gün sayacağım, parmaklarımla değil, kapıya bakarak.'],kac:['(Etrafına baktı, sesini alçalttı.) Bu gece mi? Ya da söyle hangi gece, ben hazırım.','(Güldü, sonra ciddileşti.) Kapı gıcırdıyor, pencereden çıkarım. Yalnız gel.'],
-  bekle:['Beklerim. Ama ben beklerim hayatım, onlar beklemez.','(Bir süre sustu.) Peki. Bekle dedin, bekliyorum. Uzatma.'],vaz:['(Elini çekti.) Anladım. Hiç değilse yüzüme söyledin.','Olmayacak. (Ayağa kalktı, tekrar oturdu.) Tamam. Bunu duymak için mi geldin bu kadar yol?']};
+  bekle:['Beklerim. Ama ben beklerim hayatım, onlar beklemez.','(Bir süre sustu.) Peki. Bekle dedin, bekliyorum. Uzatma.'],mey:['Karşına mı? (Bir an korktu, sonra omuzlarını dikleştirdi.) Yenilme. Yenilirsen seni ben de affetmem.','(Gözleri parladı.) {talip} kılıcını yalnız duvara asar. Dikkat et yine de canım.'],vaz:['(Elini çekti.) Anladım. Hiç değilse yüzüme söyledin.','Olmayacak. (Ayağa kalktı, tekrar oturdu.) Tamam. Bunu duymak için mi geldin bu kadar yol?']};
  var _bl=H.bolum;H.bolum=function(id,w){var p=String(id).split('|');if(p[1]!=='ak')return _bl.apply(this,arguments);var z=Z[huy(w)][p[2]];if(!z)return null;var i=/magrur|asi|nazli|hazir/.test(huy(w))?1:0;
-  return {h:[[0,yaz(z,w)]],o:SIRA.map(function(k){return {t:CV[k][0],p:CV[k][2],k:yaz(KAR[k][i],w),ht:'ak:'+k};})};};
- var _yp=H.yap;H.yap=function(o,w,id){if(!/^ak:/.test(String(o.ht)))return _yp.apply(this,arguments);var a=A(w);if(a.bek==='yasak')a.ys=1;var m=sec(w,o.ht.slice(3));if(DOM&&window.__sy79)window.__sy79.bil(m);var t=F.T(w.key);if(t.ol&&t.ol.t==='ak')t.ol=null;};}
+  return {h:[[0,yaz(z,w)]],o:(p[2]==='gorucu'&&!KD()?SIRA5:SIRA).map(function(k){return {t:CV[k][0],p:CV[k][2],k:yaz(KAR[k][i],w),ht:'ak:'+k};})};};
+ var _yp=H.yap;H.yap=function(o,w,id){if(!/^ak:/.test(String(o.ht)))return _yp.apply(this,arguments);var a=A(w);if(a.bek==='yasak')a.ys=1;if(a.bek==='gorucu')a.tl=1;var m=sec(w,o.ht.slice(3));if(DOM&&window.__sy79)window.__sy79.bil(m);var t=F.T(w.key);if(t.ol&&/^akg?$/.test(t.ol.t))t.ol=null;};}
 
 /* gün: söz sırası gelir, süreler dolar */
 function basla(w){var a=A(w),d=w.k.tur==='dul',c=hs(w.key+'sr')%2;a.sr=d?['gorucu','kac']:c?['gorucu','yasak','kac']:['yasak','gorucu','kac'];a.i=0;a.g=S.gun;a.bek=a.sr[0];a.sor=0;D().ak=w.key;}
@@ -70,10 +72,10 @@ function verildi(w){var k=w.k,a=A(w),t=F.T(w.key);k.baska=1;k.evli=true;a.is=nul
   F.Y().kuy=F.Y().kuy.filter(function(q){return q.key!==w.key;});F.Y().kuy.push({key:w.key,yz:S.gun,g:S.gun+6,tepki:yaz(window.AK_SON[/magrur|asi|ketum|hazir/.test(huy(w))?1:0],w),ak:'son'});bil('💔 '+E(w.ad,'yi')+' ailesi başkasına verdi.');}
 function gun(){if(!S||S.ekran!=='oyun'||gun0()||typeof resit==='function'&&!resit())return;var d=D();
   Object.keys(d.a).forEach(function(key){var a=d.a[key],w=F.kim(key);if(!w){delete d.a[key];return;}if(w.k.baska)return;if(!uygun(w)){if(w.es||w.k.evli){a.is=a.bek=a.bit=null;a.sr=null;a.sor=0;}return;}
-    if(a.bit&&S.gun>a.bit){if(a.is==='son'){verildi(w);return;}var n=a.is;a.is=null;a.bit=null;gon(w,-8);bil('💔 '+w.ad+' seni bekledi, '+(n==='kac'?'onu almaya gelmedin':'ailesinin kapısını çalmadın')+'.');a.i=(a.i||0)+1;a.g=S.gun;if(a.i>=a.sr.length){a.is='son';a.bit=S.gun+SON;}return;}
+    if(a.bit&&S.gun>a.bit){if(a.is==='son'){verildi(w);return;}var n=a.is;a.is=null;a.bit=null;gon(w,-8);bil('💔 '+w.ad+' seni bekledi, '+(n==='kac'?'onu almaya gelmedin':n==='mey'?'meydana çıkmadın':'ailesinin kapısını çalmadın')+'.');a.i=(a.i||0)+1;a.g=S.gun;if(a.i>=a.sr.length){a.is='son';a.bit=S.gun+SON;}return;}
     if(!a.sr||a.is)return;
     /* cevapsız kalan söz de bekletmek sayılır */
-    if(a.bek&&a.sor&&S.gun-a.sg>=30){sec(w,'bekle');gon(w,-3);var t=F.T(key);if(t.ol&&t.ol.t==='ak')t.ol=null;return;}
+    if(a.bek&&a.sor&&S.gun-a.sg>=30){sec(w,'bekle');gon(w,-3);var t=F.T(key);if(t.ol&&/^akg?$/.test(t.ol.t))t.ol=null;return;}
     if(!a.bek&&S.gun-a.g>=20&&(w.k.gonul||0)>=55&&a.sr[a.i]){a.bek=a.sr[a.i];a.sor=0;a.g=S.gun;}
     /* on gün görüşülmediyse kendisi yazar */
     if(a.bek&&!a.sor&&S.gun-a.g>=10&&!a.yl){var T=F.T(key);if(!T.mek&&!T.yolda&&!(S.mod==='sehir'&&S.sehir===w.c)){a.yl=1;T.yolda=1;F.Y().kuy.push({key:key,yz:S.gun,g:S.gun+cl(Math.ceil(yolG(w.c)/2),1,10),gen:1,tepki:soz(w),ak:'soz'});}}
@@ -87,7 +89,7 @@ var yolG=function(c){try{return yolBilgi(c).g||4;}catch(e){return 4;}};
 
 /* Görevler: süresi olan sözler */
 {var _gr=H.gorevler;H.gorevler=function(){var L=_gr.apply(this,arguments);try{var d=D();Object.keys(d.a).forEach(function(k){var a=d.a[k],w=a.bit&&F.kim(k);if(!w||w.k.evli)return;var n=Math.max(0,a.bit-S.gun);
-   L.push({ik:'💍',b:(a.is==='iste'?'İstemeye git':a.is==='kac'?'Kaçırma sözü':'Son günler')+' · '+n+' gün',m:a.is==='kac'?E(w.ad,'yi')+' kaçır ('+cAd(w.c)+')':a.is==='iste'?E(w.ad,'yi')+' ailesinden iste ('+cAd(w.c)+')':w.ad+' başkasına verilecek ('+cAd(w.c)+')',ip:a.is==='kac'?'Yanına git, “Kaçır” de.':'Yanına git, “Evlenme teklif et” ya da kaçır.',c:w.c,k:n});});}catch(e){}return L;};}
+   L.push({ik:'💍',b:(a.is==='iste'?'İstemeye git':a.is==='kac'?'Kaçırma sözü':a.is==='mey'?'Meydan okudun':'Son günler')+' · '+n+' gün',m:a.is==='mey'?adi(w,'talip')+' ile dövüş ('+cAd(w.c)+')':a.is==='kac'?E(w.ad,'yi')+' kaçır ('+cAd(w.c)+')':a.is==='iste'?E(w.ad,'yi')+' ailesinden iste ('+cAd(w.c)+')':w.ad+' başkasına verilecek ('+cAd(w.c)+')',ip:a.is==='mey'?w.ad+' ile konuş, “Evlenme teklif et” sayfasından talibini çağır.':a.is==='kac'?'Yanına git, “Kaçır” de.':'Yanına git, “Evlenme teklif et” ya da kaçır.',c:w.c,k:n});});}catch(e){}return L;};}
 /* ================= 3) KAÇIRMA ================= */
 var kacVar=function(w){if(!uygun(w)||(w.k.gonul||0)<60)return false;var a=D().a[w.key];return !!(a&&(a.is==='kac'||a.is==='son'||a.sr&&a.i>=1||a.ys));};
 var karN=function(w){var n=Math.floor((S.asker&&S.asker.sayi)||0),o={lord:.9,tuccar:.7,han:.5,dul:.4}[w.k.tur]||.6;return cl(Math.round(n*o),{lord:20,tuccar:14}[w.k.tur]||8,150);};
@@ -107,6 +109,13 @@ function evlen(w){var k=w.k,c=w.c,n=0;try{n=window.__a52.esler().length;}catch(e
 function yakalandi(w){var a=A(w);a.kt=S.gun+6;if(a.bit)a.bit=Math.max(a.bit,S.gun+16);S.can=cl((S.can==null?100:S.can)-10,5,100);var n=w.k.tur==='lord'?il(w.c,-8):0;return 'Nöbetçiler seni bahçede gördü, duvardan zor atladın (can −10'+(n?', ilişki '+String(n).replace('-','−'):'')+'). 6 gün sonra yeniden dene.';}
 function kacir(w){if(!kacVar(w)||!F.yaninda(w)||(A(w).kt||0)>S.gun||S.aktif)return false;var son=function(z){if(z){if(evlen(w)){if(DOM&&window.__sy79)window.__sy79.bil('🐎 Kimse uyanmadan şehrin kapısından geçtiniz.');}}else bil('🌙 '+yakalandi(w));kaydet();render();};
   var K=DOM&&window.__mk61;if(!K||!K.OYUN.kc_dev){son(1);return true;}if(K.acik())return false;K.OYUN.kc_dev.arka=/^(osm|saf|kir|arap)$/.test(w.p.kul)?'kart/mekan/gece.jpg':'kart/arka/gece_kale.jpg';K.ac('kc_dev',{ad:w.k.tur==='lord'?'saray nöbetçisi':'gece bekçisi'},son);return true;}
+
+/* talip: şehirde teke tek. Yenilirse çekilir, ailesi sana döner; yenersen sınav da aranmaz. Yenilirsen günler kısalır */
+var talip=function(w){var a=D().a[w.key];return !!(a&&a.tl&&!KD()&&uygun(w));};
+function dovus(w){if(!talip(w)||!F.yaninda(w)||S.aktif||S.duello)return false;var z={lord:[13,3],tuccar:[10,3.4],han:[9,3.6]}[w.k.tur]||[9,3.6];duelloBaslat({tip:'talip99',ad:adi(w,'talip'),hasar:z[0],sure:z[1],ek:w.k.tur==='lord'?1:0,ak99:w.key});kaydet();render();return true;}
+function dovusSon(w,z){var a=A(w),t=adi(w,'talip');a.tl=0;if(z){a.is=a.bit=a.bek=null;a.sor=0;a.sr=null;a.ys=0;a.raz=1;a.dn=S.gun+120;gon(w,8);try{gunlukYaz(t+' ile '+w.ad+' için dövüştün, kazandın.');}catch(e){}return t+' kılıcını yerden aldı, sana değil kapıya baktı: “Ben onu istemiştim. Sen onun için dövüştün.” Gitti. Ailesi artık seni bekliyor. ♥ +8';}
+  a.is='son';a.bit=S.gun+15;a.bek=null;a.sor=0;a.i=(a.sr||[]).length;gon(w,-4);return t+' elini uzatıp seni kaldırdı, bu yenilgiden ağır geldi. Ailesi sözü ona vermek üzere: 15 günün var.';}
+if(typeof duelloBitir==='function'){var _dt=duelloBitir;duelloBitir=function(z){var d=S.duello;if(!d||d.tip!=='talip99')return _dt.apply(this,arguments);d.bitti=true;d.zafer=z;d.chg=[];var w=F.kim(d.ak99);d.sonMetin=w?dovusSon(w,z):'';try{kazan('dovus',z?12:5);}catch(e){}};}
 
 /* kardeş: uzun yolda haritada peşine düşer (oyun_97 ara), üç kez dener; yenilince vazgeçer */
 function karGun(){var k=D().kar;if(!k||k.d)return;var es=(S.kisiler||[]).find(function(x){return x.id===k.es;});if(!es||!S.es){k.d='bitti';if(S.avk97&&S.avk97.kar)S.avk97=null;return;}
@@ -148,6 +157,6 @@ function siyasiNot(c){var L=['haber','hizmet','tehdit'].map(function(k){return g
   return '<p class="note">🔎 '+s+' Tehlike %'+Math.min(100,n)+'.</p><div class="chips"><button class="chip '+(UI.gv99?'on':'')+'" data-a="krl" data-t="ak99" data-k="gvn">'+(UI.gv99?'✓ ':'')+'Güvenilir ulak<small>+'+GVN+' akçe · yakalanma tehlikesi azalır</small></button></div>';}
 {var _k=krlTik;krlTik=function(a,b){var d=b&&b.dataset;if(a==='krl'&&d&&d.t==='ak99'){if(d.k==='gvn')UI.gv99=UI.gv99?0:1;render();return true;}return _k.apply(this,arguments);};}
 
-window.__ak99={D:D,A:A,acilis:acilis,hitap:hitap,soz:soz,sec:sec,basla:basla,gun:gun,uygun:uygun,verildi:verildi,kacVar:kacVar,sayfa:sayfa,kacir:kacir,evlen:evlen,yakalandi:yakalandi,karGun:karGun,karBasladi:karBasladi,karYenildi:karYenildi,adi:adi,artis:artis,tehlike:tehlike,yolda:yolda,GVN:GVN,siyasi:siyasi,yakSiyasi:yakSiyasi,siyasiNot:siyasiNot,gozcu:gozcu,yasak:function(w){var a=D().a[w.key];return !!(a&&a.ys&&uygun(w));},yasakKalk:function(w){A(w).ys=0;}};
+window.__ak99={talip:talip,dovus:dovus,dovusSon:dovusSon,D:D,A:A,acilis:acilis,hitap:hitap,soz:soz,sec:sec,basla:basla,gun:gun,uygun:uygun,verildi:verildi,kacVar:kacVar,sayfa:sayfa,kacir:kacir,evlen:evlen,yakalandi:yakalandi,karGun:karGun,karBasladi:karBasladi,karYenildi:karYenildi,adi:adi,artis:artis,tehlike:tehlike,yolda:yolda,GVN:GVN,siyasi:siyasi,yakSiyasi:yakSiyasi,siyasiNot:siyasiNot,gozcu:gozcu,yasak:function(w){var a=D().a[w.key];return !!(a&&a.ys&&uygun(w));},yasakKalk:function(w){A(w).ys=0;}};
 if(DOM){var st=document.createElement('style');st.textContent='body:has(#fl54:not([hidden])) #bl79{bottom:auto;top:calc(96px + env(safe-area-inset-top,0px))}#fl54 .tk{padding:6px 10px;border-radius:9px;background:#ffffff10}#fl54 .tk.or{background:#7a5a1a66;color:#ffe2a3}#fl54 .tk.yk{background:#7a1f1f80;color:#ffd0c4}';document.head.appendChild(st);}
 })();
