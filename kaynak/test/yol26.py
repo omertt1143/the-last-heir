@@ -15,7 +15,7 @@ JS="""([to,ordu,ara,N])=>{__yt78.kapali=0;const D0=Date.now;let kay=0;Date.now=(
   a.gece='kamp';bilgi={gun:a.gun,sure:a.sure,deniz:a.deniz,ordu:orduSay(),hiz:UI.hiz,cete:S.ceteler.filter(c=>!c.olu).length};let hay=0,g=0,yakin={};
   while(S.aktif===a&&a.p<.995&&g++<9000){kay+=100;S.yt78.t+=100;a.durdu=false;const P=yolXY(a);S.ceteler.forEach(c=>{if(!c.olu&&Math.hypot(c.x-P.x,c.y-P.y)<2.1)yakin[c.id]=1;});
    try{adim();}catch(e){say('hata '+e.message);break;}clearInterval(TICK);
-   const k=S.enc?(S.enc.tip==='haydut'?'haydut':'olay'):S.dv67?'kart':S.olay161?'olay161':S.savas?'savas':S.mola?'mola':S.kov218?'kov':null;
+   const k=S.enc?(S.enc.tip==='haydut'?'haydut':'olay'):S.dv67?'kart':S.olay161?'olay161':S.savas?'savas':S.mola?'mola':S.kov218?(S.kov218.av==='cete'?'haydut':'kov'):null;
    if(k){say(k);if(k==='haydut'){hay++;say(S.encCete?'  haritadaki':'  rastgele');}['enc','dv67','olay161','savas','mola','kov218','encCete','son'].forEach(q=>S[q]=null);document.querySelectorAll('#dv67').forEach(e=>e.remove());S.yt78.so=S.yt78.t;S.aktif=a;}
   }
   top+=Object.keys(yakin).length;if(!hay)bos++;S.aktif=null;}
