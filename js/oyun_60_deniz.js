@@ -17,7 +17,8 @@ var api={
   paraYaz:function(v){S.para=Math.max(0,Math.round(v)||0);},
   veri:function(){var d=st(),b=(S.beceri&&S.beceri.denizcilik)||0,ps=0;try{ps=window.__bcP?window.__bcP('denizcilik'):0;}catch(e){}
     return JSON.parse(JSON.stringify({ev:(S.civ&&S.civ.k)||'osm',sehir:limanVar(S.sehir)?S.sehir:'istanbul',yolda:d.yolda?1:0,liman:d.l,harita:d.h,
-      yet:{den:Math.round(Math.min(300,b*.4)),levent:yt('Levent'),reis:yt('Korsan reisi'),avci:yt('Korsan avcısı'),ruz:yt('Rüzgâr bilir')},hizC:1+.015*ps}));},
+      yet:{den:Math.round(Math.min(300,b*.4)),levent:yt('Levent'),reis:yt('Korsan reisi'),avci:yt('Korsan avcısı'),ruz:yt('Rüzgâr bilir')},hizC:1+.015*ps,
+      fx:typeof CFG!=='undefined'&&CFG.fx||'y',az:typeof CFG!=='undefined'&&CFG.az?1:0}));},
   savasta:function(k){try{return typeof savasta==='function'&&!!savasta(k);}catch(e){return false;}},
   benim:function(c){try{return sahipOf(c)==='oyuncu';}catch(e){return false;}},
   ses:function(){try{if(typeof CFG!=='undefined'&&CFG.ses===false)return 0;return window.sesVol?kls(window.sesVol('vSfx'),0,1):1;}catch(e){return 1;}},
