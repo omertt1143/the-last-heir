@@ -25,34 +25,34 @@ Her maddede geçerli kurallar: zar yok, nam azalmaz, yeni açılır pencereler s
 
 ## 4. Kitaplar
 **Kitaplar ve sahaf**
-1. Toplam en az 80 kitap (bugün 18). En az 30'u aşk ve şiir. Hepsi o dönemde gerçekten var olan kitaplar.
-2. Her şehirde her zaman en az 3–4 kitap bulunur; sahafın rafı büyür. Bölgenin şehirleri kitapları paylaşır, bazı kitaplar tek şehirde bulunur.
-3. Fiyat: sıradan 400–600, iyi 800–1.200, nadir el yazması 2.000 akçe ve üstü. Basılı kitap Venedik'te ucuz, İstanbul'da pahalı; alıp satılabilir.
-4. Az para verip sahafta ödünç okunur; o kitaptan alıntı yapılamaz.
-5. Kitapta yazarı, ne anlattığı ve gerçek bir bilgi yazar: oyuncu öğrensin.
+1. ✅ Toplam en az 80 kitap (bugün 18). En az 30'u aşk ve şiir. Hepsi o dönemde gerçekten var olan kitaplar.
+2. ✅ Her şehirde her zaman en az 3–4 kitap bulunur; sahafın rafı büyür. Bölgenin şehirleri kitapları paylaşır, bazı kitaplar tek şehirde bulunur.
+3. ✅ Fiyat: sıradan 400–600, iyi 800–1.200, nadir el yazması 2.000 akçe ve üstü. Basılı kitap Venedik'te ucuz, İstanbul'da pahalı; alıp satılabilir.
+4. ✅ Az para verip sahafta ödünç okunur; o kitaptan alıntı yapılamaz.
+5. ✅ Kitapta yazarı, ne anlattığı ve gerçek bir bilgi yazar: oyuncu öğrensin.
 
 **Okumak**
-6. Evden başka handa, gece kampında ve kuşatmada da okunur. Yola çıkarken yanına bir iki kitap alınır.
-7. 20 günü aşan yolda bir hana girip dinlenmek zorunludur; orada okunur.
-8. Yolda han yoksa (haritada boş bir yerden yola çıkılmışsa) yorulan askerler seni kamp kurmaya zorlar. O kampta da kitap okunur.
+6. ✅ Evden başka handa, gece kampında ve kuşatmada da okunur. Yola çıkarken yanına bir iki kitap alınır.
+7. ✅ 20 günü aşan yolda bir hana girip dinlenmek zorunludur; orada okunur.
+8. ✅ Yolda han yoksa (haritada boş bir yerden yola çıkılmışsa) yorulan askerler seni kamp kurmaya zorlar. O kampta da kitap okunur.
 
 **Kitabın işe yaraması**
-9. Okumak hitabeti artırır, "Flört et" açılır. Bilgisi olmayan bocalar, yanlış anlaşılır, ilişkisi düşer. Hitabet lordla pazarlıkta da işe yarar.
-10. Mektuba okuduğun kitaptan alıntı ya da kendi şiirin girer. Yanlış alıntı (sevgiliye savaş kitabı) ters teper; huyuna göre hoşuna giden de olur.
-11. Mektuplaştığın kişiye kitap hediye edilir.
-12. Lord sorar: "Şu kitabı okudun mu?" Okuduysan doğru seçenek işaretli çıkar. Okumadan "okudum" dersen işaretsiz iki üç seçenekten birini sallarsın. "Okumadım" demek zarar vermez, lord kitabı anlatır. Yakalanan yalan ilişkiyi düşürür ve dedikodu olur. Yüksek hitabet bir yanlışı toparlar. Her lord kendi zevkine göre sorar.
-13. Aran iyiyse lord kitabı hediye eder: "Oku, sonra üzerine tartışalım." Görevler'de durur. Dönünce fikrini sorar; doğru cevap yoktur, lord huyuna göre karşılık verir.
-14. "Daha bitirmedim" demek serbesttir. İlişki üç durumda düşer: okumadan "okudum" demek, iki üç ay geciktirmek, hediye kitabı satmak. Böyle birine lord bir daha kitap vermez.
+9. ✅ Okumak hitabeti artırır, "Flört et" açılır. Bilgisi olmayan bocalar, yanlış anlaşılır, ilişkisi düşer. Hitabet lordla pazarlıkta da işe yarar.
+10. ✅ Mektuba okuduğun kitaptan alıntı ya da kendi şiirin girer. Yanlış alıntı (sevgiliye savaş kitabı) ters teper; huyuna göre hoşuna giden de olur.
+11. ✅ Mektuplaştığın kişiye kitap hediye edilir.
+12. ✅ Lord sorar: "Şu kitabı okudun mu?" Okuduysan doğru seçenek işaretli çıkar. Okumadan "okudum" dersen işaretsiz iki üç seçenekten birini sallarsın. "Okumadım" demek zarar vermez, lord kitabı anlatır. Yakalanan yalan ilişkiyi düşürür ve dedikodu olur. Yüksek hitabet bir yanlışı toparlar. Her lord kendi zevkine göre sorar.
+13. ✅ Aran iyiyse lord kitabı hediye eder: "Oku, sonra üzerine tartışalım." Görevler'de durur. Dönünce fikrini sorar; doğru cevap yoktur, lord huyuna göre karşılık verir.
+14. ✅ "Daha bitirmedim" demek serbesttir. İlişki üç durumda düşer: okumadan "okudum" demek, iki üç ay geciktirmek, hediye kitabı satmak. Böyle birine lord bir daha kitap vermez.
 
 **Soygun**
-15. Konak soygunundan paradan başka kitap ve mücevher de çıkar: tüccardan ticaret kitabı, kuyumcudan mücevher, kadıdan siyaset ve bilgi kitabı, duldan şiir kitabı; bakırcıdan pek bir şey çıkmaz.
-16. Çalıntı kitapta sahibinin mührü vardır. Hediye edersen ya da gösterirsen tanınabilir, aranman artar.
+15. ✅ Konak soygunundan paradan başka kitap ve mücevher de çıkar: tüccardan ticaret kitabı, kuyumcudan mücevher, kadıdan siyaset ve bilgi kitabı, duldan şiir kitabı; bakırcıdan pek bir şey çıkmaz.
+16. ✅ Çalıntı kitapta sahibinin mührü vardır. Hediye edersen ya da gösterirsen tanınabilir, aranman artar.
 
 **Kendi kitabını yazmak**
-17. 80 kitabın hepsini okuyan bir başarım kazanır.
-18. Kendi kitabını yazarsın. 10 kitap okuyanınki kötüdür, anlaşılmaz, arkasından konuşulur; 20'de ortalama, 40'ta iyi, 80'de mükemmel olur ve adın onunla anılır.
-19. Konusunu sen seçersin; tür okuduklarının aynasıdır (çok savaş kitabı: destan, çok şiir: divan). Kazandığın savaşlar ve gezdiğin şehirler içinde geçer.
-20. Kitabın başka şehirlerin sahafında dolaşır, adın duyulur. Ölünce mirasçın onu okuyabilir.
+17. ✅ 80 kitabın hepsini okuyan bir başarım kazanır.
+18. ✅ Kendi kitabını yazarsın. 10 kitap okuyanınki kötüdür, anlaşılmaz, arkasından konuşulur; 20'de ortalama, 40'ta iyi, 80'de mükemmel olur ve adın onunla anılır.
+19. ✅ Konusunu sen seçersin; tür okuduklarının aynasıdır (çok savaş kitabı: destan, çok şiir: divan). Kazandığın savaşlar ve gezdiğin şehirler içinde geçer.
+20. ✅ Kitabın başka şehirlerin sahafında dolaşır, adın duyulur. Ölünce mirasçın onu okuyabilir.
 
 ## 5. Yüksek nam, az asker
 1. ✅ Namın yüksek, askerin azsa (20–30) haydut çeteleri seni zengin ve korumasız sayar, yolunu keser. Ordunu büyütmek ya da korumayla gezmek bir anlam kazanır.

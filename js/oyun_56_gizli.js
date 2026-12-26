@@ -136,6 +136,7 @@ function sonuc(){const o=O,i=isB(o.k),y=yer(),yk=o.zafer&&o.para>0&&o.k!=='yuzuk
  y.heat=cl(y.heat+h,0,100);if(o.zafer&&!bos&&(o.k==='baskin'||o.k==='konvoy'))S.korku=cl((S.korku||0)+4+q,0,100);
  c.push([p>=0?'iyi':'kotu',(p>=0?'+':'−')+fmt2(Math.abs(p)),'akçe']);if(sp)c.push(['iyi','+'+sp,'sokak puanı']);if(h)c.push(['kotu','+'+h,'aranma']);
  if(o.zafer&&(o.k==='baskin'||o.k==='konvoy'))c.push(['iyi','+'+(4+q),'korku']);
+ if(o.zafer&&!bos&&o.k==='konak'&&window.__kt99){const g=window.__kt99.soygun(q);if(g){c.push(['iyi',g[0],q===4?'kaçak mal':'mühürlü']);o.m+=' '+g[1];}}
  const yl=bos?0:o.zafer?(o.oran>=1?3:o.oran>=.75?2:1):0;
  kutu().innerHTML=`<div class="gz-haz son" style="background-image:linear-gradient(180deg,rgba(10,6,3,.1),rgba(10,6,3,.45) 36%,rgba(14,8,4,.97) 60%),url(${bos?i.img:o.zafer?(i.kd===2?'kart/mekan/hazine.jpg':'kart/cep/yuk_teslim.jpg'):'kart/mekan/yakala.jpg'})"><div class="gz-al">
  <div class="gz-3y">${[1,2,3].map(n=>`<span class="${n<=yl?'on':''}">★</span>`).join('')}</div><h2>${bos?'Elin boş kaldı':o.zafer?'İş tamam':'Yakayı ele verdin'}</h2><p class="gz-m">${o.m}</p>

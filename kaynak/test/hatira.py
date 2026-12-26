@@ -32,7 +32,7 @@ with basla('/tmp/ht',W,H) as T:
         if b.count():b.first.click();pg.wait_for_timeout(500)
     ol('hikâye bitti',ev("S.zn67.mendil&&S.zn67.mendil.d==='son'"),ev("JSON.stringify(S.zn67.mendil)"))
     # lord: tek düğme, konular, hizmet, emir
-    ev("()=>{S.konusma=null;S.olay161=null;S.son=null;S.dv67=null;S.sb63=null;S.sy79=null;S.gorevler=[];S.itibar=1200;S.hizmet=null;S.lordIliski={istanbul:35};S.gun=700;S.kabulGun={};S.panel='lord';UI.m285.lord=null;UI.lordSek=null;S.hikayeKart=null;render();S.hikayeKart=null;render();}");pg.wait_for_timeout(2500);sh('lord');d=pg.locator('.m285g [data-t=sl79]');ol('lordda tek konuşma düğmesi',d.count()==1 and pg.locator('#app [data-sd203=konus]:visible').count()==0);d.first.click()
+    ev("()=>{S.konusma=null;S.olay161=null;S.son=null;S.dv67=null;S.sb63=null;S.sy79=null;S.kt99={sr:new Proxy({},{get:()=>S.gun})};S.gorevler=[];S.itibar=1200;S.hizmet=null;S.lordIliski={istanbul:35};S.gun=700;S.kabulGun={};S.panel='lord';UI.m285.lord=null;UI.lordSek=null;S.hikayeKart=null;render();S.hikayeKart=null;render();}");pg.wait_for_timeout(2500);sh('lord');d=pg.locator('.m285g [data-t=sl79]');ol('lordda tek konuşma düğmesi',d.count()==1 and pg.locator('#app [data-sd203=konus]:visible').count()==0);d.first.click()
     def kay():
         for _ in range(4):ev("document.querySelector('#sl79 main')&&document.querySelector('#sl79 main').click()");pg.wait_for_timeout(110)
     kay();sh('k_konu');x=ev(TAS);ol('konular sığıyor',not x,x)

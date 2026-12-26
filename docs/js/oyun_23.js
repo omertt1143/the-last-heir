@@ -656,10 +656,12 @@ function benimDevlet(k){if(k==='oyuncu')return true;try{if(S.hizmet&&S.hizmet.lo
 function oran(c){let k;try{k=sahipOf(c);}catch(e){return 0;}if(benimDevlet(k))return 0;if((G().izin[k]||0)>S.gun)return 0;let o=.05;try{if(diplo(k).d==='savas')o=.15;}catch(e){}return o;}
 try{const _s=sat;sat=function(g,n){const p0=S.para||0,c=S.sehir;const r=_s.apply(this,arguments);try{const kaz=(S.para||0)-p0;const o=oran(c)*(window.__bcM?window.__bcM('gumruk'):1);if(kaz>0&&o>0){const v=Math.max(1,Math.round(kaz*o));S.para-=v;G().top+=v;
  if(S.son&&S.son.metin)S.son.metin+=` · 🛃 Gümrük −${v} akçe (%${Math.round(o*100)})`;else{try{toast(`🛃 Gümrük −${v} akçe`);}catch(e){}}}}catch(e){}return r;};}catch(e){}
-function izinAl(c){const k=sahipOf(c);const il=(S.lordIliski&&S.lordIliski[c])||0;const b=120+(((CITY_EK[c]||{}).b)||2)*40;
+/* sözü güçlü olan ucuza alır: hitabet 300'de üçte bir iner */
+function bedel(c){return Math.round((120+(((CITY_EK[c]||{}).b)||2)*40)*(1-Math.min(.33,((S.beceri||{}).hitabet||0)/900)));}
+function izinAl(c){const k=sahipOf(c);const il=(S.lordIliski&&S.lordIliski[c])||0;const b=bedel(c);
  if(il<10)return `${(()=>{try{return lordAd(c);}catch(e){return 'Lord';}})()} seni tanımıyor; önce ilişkini 10'a çıkar.`;if(S.para<b)return `Geçiş izni ${b} akçe; kesen yetmiyor.`;
  S.para-=b;G().izin[k]=S.gun+90;try{gunlukYaz(`📜 ${KA(k)} topraklarında 90 günlük geçiş izni aldın.`);}catch(e){}return `📜 Mühürlü berat elinde: ${KA(k)} şehirlerinde 90 gün gümrük ödemeden ticaret yapabilirsin (−${b} akçe).`;}
-window.__gm234f={oran,izinAl,benim:benimDevlet};
+window.__gm234f={oran,izinAl,bedel,benim:benimDevlet};
 if(typeof document==='undefined'||!document.body)return;
 const _r=render;render=function(){const x=_r.apply(this,arguments);try{if(!S||S.ekran!=='oyun')return x;
  const pd=document.querySelector('#app .pzdur');if(pd&&S.panel==='pazar'&&!pd.querySelector('.gm234')){const o=oran(S.sehir);const k=sahipOf(S.sehir);const iz=(G().izin[k]||0)>S.gun;

@@ -548,7 +548,7 @@ function evde(){try{return !!(S.ev2&&S.ev2.c===S.sehir&&!S.ev2.tadilat);}catch(e
 function payVer(id,son){const K=KITAPLAR[id];const v=VER()[id]=VER()[id]||{};const n=N(id),i=IL()[id]||0;const kaz=[];
  for(const b in K.b){const hedef=son?K.b[b]:Math.floor(K.b[b]*i/n);const ver=hedef-(v[b]||0);if(ver>0){beceriArt(b,ver);v[b]=(v[b]||0)+ver;kaz.push([`${SKAD(b)} +${ver}`,true]);}}return kaz;}
 /* eski “tek seferde oku” da kısmi okumayı hesaba katsın (aynı beceri iki kez verilmesin) */
-kitapBitir=function(k){const K=KITAPLAR[k];S.okunan=S.okunan||[];IL()[k]=N(k);payVer(k,true);if(!S.okunan.includes(k))S.okunan.push(k);enerjiYenile(30);return `${K.yazar}, ${K.ad} kitabını bitirdin: ${kitapNot(K)}.`;};
+kitapBitir=function(k){const K=KITAPLAR[k];S.okunan=S.okunan||[];IL()[k]=N(k);payVer(k,true);if(!S.okunan.includes(k)){S.okunan.push(k);if(window.__kt99)window.__kt99.bitti(k);}enerjiYenile(30);return `${K.yazar}, ${K.ad} kitabını bitirdin: ${kitapNot(K)}.`;};
 /* kapak */
 function kapak(id,buyuk){const K=KITAPLAR[id];const h=hs(id);const R=['#7a1f1f','#1f4a7a','#2f5f2a','#6a3f1a','#4a2a6a','#1f5f5f','#7a5a1a'];const c=R[h%R.length];
  return `<div class="kpk ${buyuk?'b':''}" style="--kc:${c}"><span class="ki">${K.ik||'📕'}</span><b>${esc(K.ad)}</b><small>${esc(K.yazar)}</small></div>`;}
@@ -586,13 +586,14 @@ function sonucHTML(){const R=S.kitapSon170;if(!R)return '';const K=KITAPLAR[R.id
  ${chg?`<div class="kschgs">${chg}</div>`:''}<button class="go" data-a="krl" data-t="kt170" data-k="tamam">Devam</button></div></div>`;}
 function kesir(i,n){const g=(a,b)=>b?g(b,a%b):a;const d=g(i,n);const a=i/d,b=n/d;const ad={2:'yarısı',3:'üçte',4:'dörtte',5:'beşte',6:'altıda'};if(b===2)return 'yarısı';return `${ad[b]||b+'’de'} ${a}’${a===1?'i':a===2?'si':a===3?'ü':a===4?'ü':'i'}`;}
 function bolumOku(id){if(!KITAPLAR[id]||okundu(id)||S.aktif||!evde())return;isBaslat({tur:'okubol',gun:1,sure:1.3,kitap:id});}
-const _b=bitir;bitir=function(){const a=S.aktif;if(a&&a.tur==='okubol'){S.aktif=null;const id=a.kitap,K=KITAPLAR[id];if(K&&!okundu(id)){const O=ko(id),n=N(id);IL()[id]=Math.min(n,(IL()[id]||0)+1);const i=IL()[id];const son=i>=n;
+/* bir bölümü işler, sonucu döndürür (kamp, kuşatma ve han da kullanır: oyun_99_kitap) */
+function isle(id){const K=KITAPLAR[id];if(!K||okundu(id))return null;{const O=ko(id),n=N(id);IL()[id]=Math.min(n,(IL()[id]||0)+1);const i=IL()[id];const son=i>=n;
    let kaz=payVer(id,son);const R={id,i,n,baslik:O.bol[i-1][0],ders:O.bol[i-1][1],kaz,bitti:son};enerjiYenile(8);
    if(son){S.okunan=S.okunan||[];if(!S.okunan.includes(id))S.okunan.push(id);enerjiYenile(30);R.soz=O.soz;S.sozler=S.sozler||[];if(O.soz&&!S.sozler.includes(O.soz))S.sozler.push(O.soz);
     if(O.siir){try{S.oz133=S.oz133||{bil:{},des:[],oku:{},din:{},hab:{}};S.oz133.bil=S.oz133.bil||{};if(!S.oz133.bil[O.siir]){S.oz133.bil[O.siir]=1;const e=(window.__eser133||[]).find(x=>x.id===O.siir);R.siir=e?`${e.ad} (${e.sair})`:'yeni bir şiir';kaz.push(['📜 Şiir öğrenildi',true]);}}catch(e){}}
     kaz.push(['💡 Yeni bir söz öğrendin',true]);try{gunlukYaz(`${K.ad} kitabını bitirdin.`);}catch(e){}}
-   kazan('bilgi',2);S.kitapSon170=R;}
-  kaydet();render();return;}
+   kazan('bilgi',2);S.kitapSon170=R;if(son&&window.__kt99)window.__kt99.bitti(id);return R;}}
+const _b=bitir;bitir=function(){const a=S.aktif;if(a&&a.tur==='okubol'){S.aktif=null;isle(a.kitap);kaydet();render();return;}
  return _b.apply(this,arguments);};
 /* ekrana bağla */
 const _eo=ekranOyun;ekranOyun=function(){const h=_eo.apply(this,arguments);try{if(S.kitapSon170&&!S.konusma&&!S.aktif)return h+sonucHTML();if(UI.oku170&&!S.konusma&&!S.aktif)return h+okuyucuHTML();if(UI.kitap170&&!S.konusma&&!S.aktif)return h+kitapHTML();if(UI.raf170&&!S.konusma&&!S.aktif&&S.panel==='evim')return h+kitaplikHTML();}catch(e){if(window.console)console.error('kt170',e);}return h;};
@@ -608,7 +609,7 @@ PANEL_ON.push(k=>{if(k!=='evim'){UI.kitap170=null;UI.raf170=false;UI.oku170=null
 /* sahaf: evin varsa kitap eve gider, orada okunur */
 const _sh=sahafHTML;sahafHTML=function(){let h;const sv=S.kitaplar;let fazla=0;try{if(Array.isArray(sv)){const L=sahafKitaplari(S.sehir);if(S.ev2)S.kitaplar=sv.filter(k=>L.includes(k));else{const B=sv.filter(k=>!L.includes(k)&&!(S.okunan||[]).includes(k));if(B.length>3){fazla=B.length-3;const tut=B.slice(0,3);S.kitaplar=sv.filter(k=>L.includes(k)||tut.includes(k));}}}h=_sh.apply(this,arguments);}finally{S.kitaplar=sv;}if(fazla)h=h.replace(/(<h4>📚 Okunmamış kitapların<\/h4>)/,`$1<p class="note">…ve ${fazla} kitap daha. Bir ev alırsan hepsi kitaplığında durur.</p>`);try{if(S.ev2){h=h.replace(/<button class="mini" data-a="kitapOku" data-k="([a-z0-9_]+)"[^>]*>📖 Oku<\/button>/g,(m,id)=>{const k=kac(id),n=N(id);return `<span class="tag">🏠 kitaplığında${k?` · ${k}/${n}`:''}</span>`;});
   h=h.replace('</p></div>',' Aldığın kitaplar evindeki kitaplığa gider; orada bölüm bölüm okursun.</p></div>');}}catch(e){}return h;};
-window.__kt170={KO,kitaplikHTML,bolumOku,kac,N};
+window.__kt170={KO,kitaplikHTML,bolumOku,kac,N,isle};
 try{const st=document.createElement?document.createElement('style'):null;if(st&&document.head){st.textContent=`
 .kraf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:4px 0;overflow-y:auto;max-height:calc(100vh - 230px);padding:2px}
 .kbtn{background:none;border:0;padding:0;display:flex;flex-direction:column;gap:3px;align-items:stretch;color:inherit;font:inherit}

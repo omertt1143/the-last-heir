@@ -30,7 +30,7 @@ function dur(a){a.durdu=true;clearInterval(TICK);UI.sekme='harita';kaydet();rend
 function sor(a){a.geceSor=1;a.bekle218=true;dur(a);}
 function geceBasla(a,i){a.geceI=i;a.pusu=0;S.geceSon37=S.gun;
   if(a.gece==='yuru'){a.pusu=Math.random()<tehlike(a)*(window.__bcM?window.__bcM('gece'):1)?1:0;a.kazanc=(a.kazanc||0)+1;return;}
-  a.uyku=16;S.can=Math.min(100,(S.can==null?100:S.can)+10);if(S.asker&&S.asker.sayi&&S.asker.moral<80)S.asker.moral=Math.min(80,S.asker.moral+5);}
+  a.uyku=16;if(window.__kt99)window.__kt99.gece(a);S.can=Math.min(100,(S.can==null?100:S.can)+10);if(S.asker&&S.asker.sayi&&S.asker.moral<80)S.asker.moral=Math.min(80,S.asker.moral+5);}
 function pusuKur(a){a.pusu=0;var ord=orduSay(),ad=rnd(haydutAdlar()),n=Math.max([4,6,8,10,12,14][nam()]+Math.floor(Math.random()*8),Math.round(ord*(.4+Math.random()*.4)));n=Math.max(3,Math.round(n*(window.__bcM?window.__bcM('gecePusu'):1)));
   if(S.asker&&S.asker.sayi)S.asker.moral=Math.max(5,S.asker.moral-8);
   S.enc={tip:'haydut',ad:ad,sayi:n,gece:1,metin:'🌙 Gece pususu! Karanlıkta oklar vızıldadı; '+ad+' ve '+n+' adamı yolun iki yanından çıktı.'+(ord?' Askerlerin hazırlıksız yakalandı (moral −8).':'')+' "Bu saatte yola çıkanın kesesi de canı da bizimdir!"'};dur(a);try{toast('🌙 Gece pususu!'+(ord?' Askerlerin hazırlıksız yakalandı: moral −8':''));}catch(e){}}
