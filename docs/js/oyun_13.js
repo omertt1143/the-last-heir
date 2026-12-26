@@ -1109,7 +1109,7 @@ function hanKapali(c){const z=Z(),y=Y();
  if(y.heat>=60)return {ned:'ara',gun:0,m:`Hancı gözünü senden ayırmıyor: aranman ${Math.round(y.heat)}. Aranma 60'ın altına inene kadar iş vermez.`};
  return null;}
 const _gk=gorevKabul;
-gorevKabul=function(id){try{const k=hanKapali(S.sehir);if(k){toast(k.m.slice(0,80));return null;}}catch(e){console.error('h155',e);}return _gk.apply(this,arguments);};
+gorevKabul=function(id){try{const k=hanKapali(S.sehir);if(k){toast(k.m);return null;}}catch(e){console.error('h155',e);}return _gk.apply(this,arguments);};
 const _db=duelloBaslat;
 duelloBaslat=function(o){const r=_db.apply(this,arguments);
  try{const t=S.duello&&S.duello.tip;if(t&&/^cete|^meydan/.test(t)&&!(S.duello.k155)){S.duello.k155=1;const z=Z(),c=S.sehir;const yeni=!((z.kilit[c]||0)>S.gun);z.kilit[c]=S.gun+20;if(yeni)toast('Çete kanı döküldü; hancı 20 gün iş vermeyecek.');}}catch(e){console.error('d155',e);}

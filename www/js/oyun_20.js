@@ -704,7 +704,7 @@ function kurtar(k){if(!S.olum)return null;const ad0=S.ad;let ad,cins,yas,pk,bk,i
  else return null;
  S.para=Math.round(S.para*pk);S.ad=ad;S.cins=cins==='k'?'kadin':'erkek';S.yasBaz=yas;S.yasGun=S.gun;
  Object.keys(S.beceri).forEach(x=>S.beceri[x]=Math.round(S.beceri[x]*bk));S.itibar=Math.round(S.itibar*ik);
- S.es=null;S.esGun=null;S.can=100;S.olum=null;S.ruyaGoruldu=true;try{lordUygula();}catch(e){}
+ S.es=null;S.esGun=null;S.yoldas=(S.yoldas||[]).filter(y=>!y.es);S.can=100;S.olum=null;S.ruyaGoruldu=true;try{lordUygula();}catch(e){}
  const m=k==='evlat'?`${ad0} toprağa verildi. Evlat edindiği ${ad} adını ve sancağını taşıyacak.`:k==='akraba'?`${ad0} toprağa verildi. Uzak akrabası ${ad} mirası devraldı.`:`${ad0} toprağa verildi. Sadık yoldaşı ${ad} hanedanı ayakta tuttu.`;
  gunlukYaz(m);try{akisEkle('✝ '+m,'oyuncu');}catch(e){}return m+' Hikâye sürüyor.';}
 bagla('olumHTML',f=>function(){let h=f.apply(this,arguments);try{if(varisler().length)return h;
@@ -1269,13 +1269,13 @@ ekle({id:'h_kervan',yer:['tuccar'],w:3,kur:()=>{const a=ad('e');return {ad:a,kim
  sec:[['💰 200 akçe yatır','yatir',S.para<200?'paran yok':''],['🗣 Daha büyük pay iste','pazar',S.para<200?'paran yok':''],['🚶 Uzak dur','uzak']]};},
  sec:(k,o)=>{const a=o.v.a;if(k==='uzak')return uzak('Kervanbaşı omuz silkti.');
   if(k==='pazar'&&!sans(.35,'ticaret',600))return {anlat:'Pazarlık uzadı, adam kızdı.',soz:'Ben kervanımı başka ortakla da yürütürüm!',ruh:'kizgin'};
-  para(-200);egEkle('hirs');const pay=k==='pazar'?.6:.5;kancaEkle({ik:'🐪',m:`${a}’ın kervanı dönünce payını al`,ip:'Bir ay sonra bu şehrin tüccarına uğra.',c:S.sehir,pn:'tuccar',ev:'h_kervan2',v:{a,pay},son:S.gun+120,erken:S.gun+30});
+  para(-200);egEkle('hirs');const pay=k==='pazar'?.6:.5;kancaEkle({ik:'🐪',m:`${ekTR(a,'in')} kervanı dönünce payını al`,ip:'Bir ay sonra bu şehrin tüccarına uğra.',c:S.sehir,pn:'tuccar',ev:'h_kervan2',v:{a,pay},son:S.gun+120,erken:S.gun+30});
   return {anlat:'Senedi imzaladınız. Kervan şafakta yola çıktı.',soz:'Bir ay sonra gel. Allah yolumuzu açık etsin!',chg:[['🪝 Yan görev: kervanın dönüşü',true]]};}});
 ekle({id:'h_kervan2',yer:[],w:0,sart:()=>false,kur:()=>{const v=(S.kanca204Akt&&S.kanca204Akt.v)||{a:ad('e'),pay:.5};return {ad:v.a,kim:'Kervanbaşı',v,p:P('tuccar','kv'+v.a,'notr'),
  anlat:`${v.a} tozlu elbiseleriyle karşında.`,soz:'Döndük… ama hepimiz değil.',sec:[['💰 Hesabı gör','hesap']]};},
  sec:(k,o)=>{const r=R();if(r<.2)return {anlat:'Kervan yolda soyulmuş; elinde kalan tek şey bir özür.',soz:'Haydutlar her şeyi aldı. Kusura bakma ortak.',ruh:'korkmus'};
   const m=Math.round((r<.6?320:520)*(o.v.pay/.5));para(m);kz('ticaret',5);return {anlat:`Mallar iyi fiyata gitmiş. Payın ${m} akçe.`,soz:'Yine ortak olalım mı? Gözün tuttu beni.',ruh:'mutlu'};}});
-ekle({id:'h_gumruksuz',yer:['tuccar'],w:2,kur:()=>({ad:'Liman tüccarı',kim:'Gemiden inen',p:P('tuccar','gm'+S.gun,'notr'),
+ekle({id:'h_gumruksuz',yer:['tuccar'],sart:()=>!!window.__dnz&&__dnz.var(S.sehir),w:2,kur:()=>({ad:'Liman tüccarı',kim:'Gemiden inen',p:P('tuccar','gm'+S.gun,'notr'),
  anlat:'Bir gemiden inen tüccar fısıltıyla yaklaştı: gümrüğe uğramamış baharat, yarı fiyatına.',soz:'Kimse sormaz, kimse bilmez. İster misin?',
  sec:[['🌶 Al (120 akçe)','al',S.para<120?'paran yok':''],['🏛 Gümrüğe ihbar et','ihbar'],['🚶 Geç','uzak']]}),
  sec:(k)=>{if(k==='uzak')return uzak();if(k==='ihbar'){egEkle('sert');nm(2);lordIl(S.sehir,4);ara(-4);return {anlat:'Gümrük emini malı mühürledi, sana da teşekkür etti.',soz:'Devlet malına göz diken kör olur!'};}

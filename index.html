@@ -668,6 +668,7 @@ body .tilegrid .chip.exit .ti{width:auto;height:auto;background:none;border:0;bo
     try {
       var kart = document.querySelector('#sonkart button'); if (kart && gorunur(kart)) { kart.click(); return true; }
       var hile = document.getElementById('h157'); if (hile && gorunur(hile)) { hile.remove(); return true; }
+      var pen = [].filter.call(document.querySelectorAll('body > div [aria-label="Kapat"], body > div [aria-label="Geri"]'), function (b) { return !b.closest('#app') && gorunur(b); }); if (pen.length) { pen[pen.length - 1].click(); return true; }
       var adaylar = document.querySelectorAll('#app .geri, #app [data-a="panelKapat"], #app .lordalt .chip:first-child, #app [data-a="dunyaGeri"]');
       for (var i = 0; i < adaylar.length; i++) { if (gorunur(adaylar[i])) { adaylar[i].click(); return true; } }
       if (typeof S !== 'undefined' && S && S.ekran === 'oyun' && !S.konusma && !S.sohbet && !S.duello && !S.savas) {

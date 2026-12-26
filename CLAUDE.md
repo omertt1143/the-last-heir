@@ -43,6 +43,7 @@ Yuvalar 1–5'tir, 0 yoktur. Mal adını küçültürken `toLocaleLowerCase('tr'
 25 Aralık kod okumasının sınaması: `kaynak/test/hata25.py` (`TEMİZ` bitmeli). Dönem paketi `NAM` ve `CITY_EK`'i baştan yazar; bunlara getter kuran kod `DONEM.turet`'e de eklenir. Aynı gün aynı pazarda alınan mal kârla satılamaz (`S.al55`, `oyun_55`).
 Köken ailesi (`oyun_06` `soyGun`) baştan işler ve `gunIsle`'ye bağlıdır (Ömer, 25 Aralık); `yasGun`'a bağlama. Esirlerdeki eski "Zindana at" düğmesi kaldırıldı; zindana bağışlama artık `oyun_88`'dedir (Ömer istedi).
 26 Aralık kalan işler: `kaynak/test/kalan1.py`. Ordudan asker ölünce `askerKayip(n)` (ya da doğrudan eksiltiyorsan yanında `vasKayip(önceki, kayıp)`) çağrılır ki vassal kendi payını kaybetsin; garnizona ya da başkasına verilen asker `askerKayip(n,1)`'dir.
+- Kalan işler, bölüm 2 ve 3 (26 Aralık): sınamalar `kaynak/test/kalan2.py` (adların ekleri, ödüller, kale bırakma uyarısı) ve `kaynak/test/kalan3.py`. Kuşatmada günün kalan atışı `S.kusatma.bm41` içinde durur, kapatıp açınca yenilenmez. Aynı rütbenin namı bir kez verilir (`S.vs227.enr`). Soy devralınınca eş olan yoldaş kadrodan çıkar. Hancının çocuğunun hikâyesi sürerken başkasıyla evlenilirse hikâye kapanır. Denizde gemisi kalmayan haritaya dönmez, kıyıya çıkar. Android geri tuşu önce açık pencerenin Kapat ya da Geri düğmesine basar.
 Node'da WebGL olmadığı için sim196 `cerr` içinde yalnız `gl29` satırları çıkabilir; başka satır hatadır.
 
 ## Mimari

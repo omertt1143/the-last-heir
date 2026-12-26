@@ -240,6 +240,7 @@ portre=function(o){o=o||{};try{if(o.yuzTip==null&&!o.yuzSabit){const q=tohum('y'
  const m=h.match(/<clipPath id="(\w+?)c">/);if(!m||h.indexOf('</svg>')<0||h.indexOf('class="portre')<0)return h;const id=m[1]+'q';
  const kadin=o.tip==='kiz'||o.tip==='dul',EY=64+(kadin?1:0),MY=EY+20.5+(kadin?-.5:0);
  const face=m[1]+'c';const sd=(h.length*7)%97;
+ const LIPS=[['#e0405e','#a02440'],['#d86a6a','#a04050'],['#b83a4a','#7a1c30'],['#d89080','#a86058'],['#c04a78','#862a58']];const LIP=LIPS[tohum('l'+(o.seed||o.tip))%5];
  const f=`<defs>
  <filter id="${id}N" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="${sd}"/><feColorMatrix type="saturate" values="0"/></filter>
  <filter id="${id}P" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".22" numOctaves="3" seed="${sd+3}"/><feColorMatrix type="saturate" values="0"/></filter>
@@ -251,7 +252,6 @@ portre=function(o){o=o||{};try{if(o.yuzTip==null&&!o.yuzSabit){const q=tohum('y'
  <linearGradient id="${id}R" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffd9a0" stop-opacity=".0"/><stop offset=".82" stop-color="#ffd9a0" stop-opacity="0"/><stop offset="1" stop-color="#ffd9a0" stop-opacity=".28"/></linearGradient>
  <linearGradient id="${id}L" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${LIP[0]}"/><stop offset="1" stop-color="${LIP[1]}"/></linearGradient>
  </defs>`;
- const LIPS=[['#e0405e','#a02440'],['#d86a6a','#a04050'],['#b83a4a','#7a1c30'],['#d89080','#a86058'],['#c04a78','#862a58']];const LIP=LIPS[tohum('l'+(o.seed||o.tip))%5];
  let g='';
  /* ten dokusu ve ışık */
  g+=`<linearGradient id="${id}G" x1="0" y1="0" x2="0" y2="1"><stop offset="${((EY-13)/140).toFixed(3)}" stop-color="#000"/><stop offset="${((EY-3)/140).toFixed(3)}" stop-color="#fff"/></linearGradient><mask id="${id}A"><rect width="120" height="140" fill="url(#${id}G)"/></mask><g clip-path="url(#${face})"><g mask="url(#${id}A)"><rect width="120" height="140" filter="url(#${id}N)" opacity=".11" style="mix-blend-mode:soft-light"/><rect width="120" height="140" filter="url(#${id}P)" opacity=".08" style="mix-blend-mode:overlay"/><rect width="120" height="140" fill="url(#${id}K)" style="mix-blend-mode:soft-light"/>`;

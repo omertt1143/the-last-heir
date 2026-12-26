@@ -392,10 +392,10 @@ krlTik=function(a,b){const d=b&&b.dataset;if(!(a==='krl'&&d&&(d.t==='vs143'||d.t
   else if(d.k==='geri'){geriVer(d.c);m='⚑ Vassalın askerleriyle memleketine döndü.';}
   else if(d.k==='savun'){const T=f.tehdit;if(!T||mesgul())return true;f.tehdit=null;savasBaslat({ad:'Koalisyon ordusu',sayi:T.n});S.savas.sf='savun';S.savas.sfc=T.c;kaydet();render();window.scrollTo(0,0);return true;}
   else if(d.k==='sefer'){const t=d.v,T=TIP[t];if(!T||mesgul()||orduSay()<40)return true;const A=asama();let gun=Math.round(T[2]*(OKB('bahriye')?.8:1));
-   const l0=orduSay();let kay=0;
-   for(let i=0;i<gun;i++){if(S.enc||S.savas||S.duello||S.aktif)break;try{gunIsle();}catch(e){break;}
+   const l0=orduSay();let kay=0,gec=0;
+   for(let i=0;i<gun;i++){if(S.enc||S.savas||S.duello||S.aktif)break;try{gunIsle();}catch(e){break;}gec++;
     if(i%10===9&&Math.random()<.16){const x=Math.max(1,Math.round(orduSay()*.04));try{askerKayipSv(x);kay+=x;}catch(e){}}}
-   if(S.enc||S.duello||S.aktif){S.sf143&&0;kaydet();render();return true;}
+   if(S.enc||S.duello||S.aktif){const y=`📯 Sefer yolunda önüne bir iş çıktı; ${gec} gün sonra sefer yarıda kaldı.${kay?` Yolda ${kay} asker eridi.`:''}`;gunlukYaz(y);toast(y);kaydet();render();return true;}
    let n=A.n;if(t==='baskin')n=Math.round(n*.6);if(t==='kusatma')n=Math.round(n*1.25);
    savasBaslat({ad:A.ad,sayi:n});const sv=S.savas;sv.sf='yol';sv.sft=t;sv.sfz=f.z;
    if(t==='pusu'){sv.arazi='orman';sv.dmoral=Math.max(10,sv.dmoral-15);}if(t==='kusatma')sv.arazi='gecit';if(t==='baskin')sv.max=3;else if(n>=600)sv.max=8;else if(n>=400)sv.max=6;if(n>=400){sv.kayit.push(`⚔ Büyük savaş: iki ordu ${sv.max} tur boyunca çarpışacak.`);}

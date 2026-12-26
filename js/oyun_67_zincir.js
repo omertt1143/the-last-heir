@@ -216,4 +216,6 @@ var IPU={hanci:{iki:['{ev} hanına uğra','{ad} seni bekliyor olabilir.'],baba:[
 {var _ah=aktifHedef;aktifHedef=function(){try{var L=Object.keys(IPU);for(var i=0;i<L.length;i++){var z=D()[L[i]],p=z&&z.d!=='son'&&IPU[L[i]][z.d];if(p&&S.gun-z.g>=(ZN[L[i]].d[z.d].bek||0)&&!(ZN[L[i]].d[z.d].kos&&!ZN[L[i]].d[z.d].kos(z.v)))return {i:'📖',m:V(p[0],z.v),ip:V(p[1],z.v)};}}catch(e){}return _ah.apply(this,arguments);};}
 window.__zn67={IPU:IPU,yeri:yeri,komsu:komsu,ekle:function(a,Z){ZN[a]=Z;if(Z.ipucu)IPU[a]=Z.ipucu;kurZ(a);},ZN:ZN,D:D,cagir:cagir,git:dvBitir,basla:basla,uygun:uygun,V:V};
 O.cagir=cagir;
+/* hikâye sürerken başkasıyla evlenince hancının çocuğuyla nikâh olmaz: hikâye söylenerek kapanır */
+{var _gh=gunIsle;gunIsle=function(){var r=_gh.apply(this,arguments);try{var z=D().hanci;if(z&&z.d!=='son'&&S.es&&S.es!==z.v.kid){z.d='son';z.g=S.gun;gon(z.v,-20);gunlukYaz(z.v.ad+' evlendiğini duydu. Aranızdaki iş orada kapandı.');}}catch(e){}return r;};}
 })();

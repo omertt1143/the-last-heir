@@ -150,7 +150,7 @@ function bankaGun(){const B=BK();
  Object.keys(B.mev).forEach(c=>{const m=B.mev[c];if(!m||!(m.t>0)){delete B.mev[c];return;}
   if(sahipOf(c)!==m.sahip){const k=Math.round(m.t);delete B.mev[c];const t=`🏦 ${CITIES[c].ad} el değiştirdi; bankadaki ${fmt(k)} akçen yağmalandı!`;gunlukYaz(t);S.raporlar.unshift({gun:gun(),m:t});toast(t);return;}
   if(gun()%7===0){const tv=mevTavan(c);const f=Math.round((Math.min(m.t,tv)*mevOran(c)+Math.max(0,m.t-tv)*0.01)/52);m.t+=f;m.faiz=(m.faiz||0)+f;}
-  if(!B.bank[c]&&Math.random()<0.02/365*1){const k=Math.round(m.t*0.5);m.t-=k;const t=`🏦 ${CITIES[c].ad}'daki sarraf iflas etti; mevduatının yarısı (${fmt(k)} akçe) battı.`;gunlukYaz(t);S.raporlar.unshift({gun:gun(),m:t});toast(t);}});
+  if(!B.bank[c]&&Math.random()<0.02/365*1){const k=Math.round(m.t*0.5);m.t-=k;const t=`🏦 ${ekTR(CITIES[c].ad,'de')}ki sarraf iflas etti; mevduatının yarısı (${fmt(k)} akçe) battı.`;gunlukYaz(t);S.raporlar.unshift({gun:gun(),m:t});toast(t);}});
  Object.keys(B.bank).forEach(c=>{const k=B.bank[c];if(sahipOf(c)==='osm'&&false)return;
   if(k.sahip!==sahipOf(c)){delete B.bank[c];const t=`🏦 ${CITIES[c].ad} el değiştirdi; bankan elinden alındı.`;gunlukYaz(t);toast(t);return;}
   if(gun()%7!==0)return;
@@ -266,7 +266,7 @@ function dSonuc(z,d){const y=YR();
  if(d.tip==='sokak'){if(z){S.para+=d.odul;y.saygi+=d.sg;heatEkle(5);kazan('dovus',14);return `🥊 ${d.ad} yere serildi! Bahisçiler seni omuzladı: +${fmt(d.odul)} akçe, saygı +${d.sg}.`;}S.can=Math.max(5,(S.can??100)-15);kazan('dovus',6);return `🥊 ${d.ad} seni yere serdi. Giriş ücreti gitti, can −15.`;}
  if(d.tip==='cetelider'){const C=cete(d.cete);if(z){y.lider[d.cete]=true;C.il=100;y.saygi+=25;heatEkle(15);itibarEkle(30);kazan('dovus',22);let ek='';if(liderSay()>=7&&!y.kart){y.kart=1;S.hikayeKart={baslik:'Yeraltı Kralı',satir:['Yedi şehrin arka sokaklarında adın fısıltıyla anılıyor.','Subaşılar sana değil, sen onlara selam bekletiyorsun.'],odul:'Haraç ve tefeci gelirin artık bir devlet hazinesi gibi.',dugme:'Devam et'};}
    return `🏴 ${d.ad} toza düştü. Adamları sana bağlılık yemini etti: artık ${ekTR(CITIES[d.cete].ad,'in')} yeraltı reisi sensin!${ek}`;}
-  C.il=Math.max(0,C.il-20);S.para=Math.max(0,S.para-150);S.can=Math.max(5,(S.can??100)-20);return `⚔ ${d.ad} seni ezdi; cebin boşaltıldı (−150 akçe), can −20.`;}
+  C.il=Math.max(0,C.il-20);const alp=Math.max(0,Math.min(S.para,150));S.para-=alp;S.can=Math.max(5,(S.can??100)-20);return `⚔ ${d.ad} seni ezdi${alp?`; cebin boşaltıldı (−${alp} akçe)`:''}, can −20.`;}
  return null;}
 const _db=duelloBitir;
 duelloBitir=function(z){const d=S.duello;if(d&&(d.tip==='sokak'||d.tip==='cetelider')){const p=snap();d.bitti=true;d.zafer=z;d.sonMetin=dSonuc(z,d);d.chg=fark(p);return;}return _db.apply(this,arguments);};
@@ -276,7 +276,7 @@ function yeraltiGun(){const y=YR();
  Object.keys(y.kbs).forEach(k=>{y.kbs[k]=Math.max(0,y.kbs[k]-0.3);if(y.kbs[k]<=0)delete y.kbs[k];});
  Object.keys(y.atolye).forEach(c=>{const A=y.atolye[c];if(!A)return;
   if(A.sahip!==sahipOf(c)){const u=A.is;delete y.atolye[c];const t=`🧪 ${CITIES[c].ad} el değiştirdi; gizli atölyen yağmalandı${u?', işlenen parti de gitti':''}.`;gunlukYaz(t);S.raporlar.unshift({gun:gun(),m:t});toast(t);return;}
-  if(A.is&&!((A.lv||0)>=3)&&y.heat>=60&&Math.random()<0.01){const t=`🚨 Subaşı ${CITIES[c].ad}'daki atölyeni bastı! Tezgâhtaki parti müsadere edildi.`;A.is=null;heatEkle(-15);gunlukYaz(t);S.raporlar.unshift({gun:gun(),m:t});toast(t);return;}
+  if(A.is&&!((A.lv||0)>=3)&&y.heat>=60&&Math.random()<0.01){const t=`🚨 Subaşı ${ekTR(CITIES[c].ad,'de')}ki atölyeni bastı! Tezgâhtaki parti müsadere edildi.`;A.is=null;heatEkle(-15);gunlukYaz(t);S.raporlar.unshift({gun:gun(),m:t});toast(t);return;}
   if(A.is&&gun()>=A.is.bit){const R=RECETE[A.is.r],n0=y.urun[A.is.r]||0;y.kal=y.kal||{};y.kal[A.is.r]=((y.kal[A.is.r]||1)*n0+(A.is.q||1)*A.is.adet)/(n0+A.is.adet);y.urun[A.is.r]=(y.urun[A.is.r]||0)+A.is.adet;const t=`${R.ik} ${CITIES[c].ad} atölyesinde ${A.is.adet} adet ${R.ad} hazır; kara borsada satabilirsin.`;A.is=null;gunlukYaz(t);S.raporlar.unshift({gun:gun(),m:t});S.raporlar=S.raporlar.slice(0,14);toast(t);}});
  y.heat=Math.max(0,y.heat-(0.8+(y.bilgi.sahte?0.8:0)));
  if(gun()%7===0){let g=0,ruset=0;const say=liderSay(),mult=1/(1+0.04*Math.max(0,say-1));Object.keys(y.lider).forEach(c=>{if(!y.lider[c])return;const C=cete(c);const h=Math.round((window.__bcM?window.__bcM('harac'):1)*C.n*2.1*(C.tefeci?1.3:1)*(1+bn(c)*0.1)*mult);const r=Math.round(5*bn(c));S.para+=h-r;g+=h;ruset+=r;C.n=Math.min(50,C.n+(Math.random()<0.35?1:0));heatEkle(0.8+say*0.05);});
@@ -641,7 +641,7 @@ function hakIddia(){const s=V();if(s.asama!==4||S.aktif)return null;const O=S.hi
 /* -------- günlük: vasal seferi -------- */
 function seferAdim(f){const hedef=Object.keys(CITIES).filter(c=>sahipOf(c)===f.r);if(hedef.length<=1||f.kalan<=0)return false;
  const mer=seatOf(f.o)||Object.keys(CITIES).find(c=>sahipOf(c)===f.o);let b=hedef[0];if(mer)hedef.forEach(c=>{if(hamGun(c,mer)<hamGun(b,mer))b=c;});
- S.sahip=S.sahip||{};S.sahip[b]=f.o;f.kalan--;const m=`⚔ ${KUL_AD[f.o]} ordusu ${CITIES[b].ad} şehrini ${KUL_AD[f.r]}’dan aldı: Tonyukuk’un mirası uğruna.`;gunlukYaz(m);toast(m.slice(0,70));try{akisEkle(m,'dunya');}catch(e){}return true;}
+ S.sahip=S.sahip||{};S.sahip[b]=f.o;f.kalan--;const m=`⚔ ${KUL_AD[f.o]} ordusu ${CITIES[b].ad} şehrini ${ekTR(KUL_AD[f.r],'den')} aldı: Tonyukuk’un mirası uğruna.`;gunlukYaz(m);toast(m.slice(0,70));try{akisEkle(m,'dunya');}catch(e){}return true;}
 function gunluk(){const s=V();if(!s||!s.sefer)return;const f=s.sefer;if(S.gun-f.son<6)return;f.son=S.gun;
  if(!seferAdim(f)||f.kalan<=0){gunlukYaz('🏁 Sefer tamamlandı; hükümdar sana tımar ve şeref sözü verdi.');s.sefer=null;}}
 /* boyun eğen devlet sınır şehrini bırakır */

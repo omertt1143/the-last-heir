@@ -92,8 +92,8 @@ X.gorevHTML=function(w){if(w.gorev){const g=GV.find(x=>x[0]===w.gorev.t);return 
  return `<div class="chips">${GV.map(([k,a,b])=>`<button class="chip" data-a="as9" data-k="gorev" data-id="${w.id}" data-e="${k}">${a}<small>${b} · 20 gün</small></button>`).join('')}</div>`;};
 X.gorev=function(id,e){const w=A9().hr.find(x=>x.id===id);if(!w||w.gorev)return;w.gorev={t:e,bit:S.gun+20};toast(`📋 ${w.ad} göreve çıktı`);S.aw={tip:'hub'};UI.as9=UI.as9||{};UI.as9.tab='hr';kaydet();render();};
 function gorevBitir(w){const A=A9();const t=w.gorev.t;w.gorev=null;const ok=Math.random()<(t==='ticaret'?.8:.72);let m='',e={};
- if(t==='casus'){e=ok?{dis:-15,sk:['siyaset',4]}:{dis:10,kb:0};m=ok?`${w.ad} saray hizmetkârları arasında dolaşıp sırları topladı.`:`${w.ad}’ın casusluğu fark edildi; zor durumda kaldı.`;}
- else if(t==='ticaret'){e=ok?{para:120+Math.floor(Math.random()*180)}:{para:-100};m=ok?`${w.ad} tüccar akrabalarıyla iyi bir alışveriş yaptı.`:`${w.ad}’ın ticareti zararla bitti.`;}
+ if(t==='casus'){e=ok?{dis:-15,sk:['siyaset',4]}:{dis:10,kb:0};m=ok?`${w.ad} saray hizmetkârları arasında dolaşıp sırları topladı.`:`${ekTR(w.ad,'in')} casusluğu fark edildi; zor durumda kaldı.`;}
+ else if(t==='ticaret'){e=ok?{para:120+Math.floor(Math.random()*180)}:{para:-100};m=ok?`${w.ad} tüccar akrabalarıyla iyi bir alışveriş yaptı.`:`${ekTR(w.ad,'in')} ticareti zararla bitti.`;}
  else if(t==='dip'){e=ok?(w.tur==='lord'?{lord:15,it:20}:{it:25}):{it:-8};m=ok?`${w.ad} diplomasi görevinde nezaketiyle kapılar açtı.`:`${w.ad} yanlış bir söz etti; küçük bir kırgınlık oldu.`;}
  else{e=ok?{kall:-8,ic:-6}:{kall:4};m=ok?`${w.ad} haremi düzene soktu; ortam yumuşadı.`:`${w.ad} idare sırasında kavgaya karıştı.`;}
  const mm=X.ap(e,{c:w.sehir&&CITY_EK[w.sehir]?w.sehir:S.sehir});w.gonul=cl(w.gonul+(ok?4:-2),0,100);A.bek.push({tip:'sonuc',sahne:'harem',m:(ok?'✅ ':'⚠ ')+m+(mm.length?'\n'+mm.join(' · '):''),ba:'Tamam'});}
@@ -240,6 +240,7 @@ portre=function(o){o=o||{};try{if(o.yuzTip==null&&!o.yuzSabit){const q=tohum('y'
  const m=h.match(/<clipPath id="(\w+?)c">/);if(!m||h.indexOf('</svg>')<0||h.indexOf('class="portre')<0)return h;const id=m[1]+'q';
  const kadin=o.tip==='kiz'||o.tip==='dul',EY=64+(kadin?1:0),MY=EY+20.5+(kadin?-.5:0);
  const face=m[1]+'c';const sd=(h.length*7)%97;
+ const LIPS=[['#e0405e','#a02440'],['#d86a6a','#a04050'],['#b83a4a','#7a1c30'],['#d89080','#a86058'],['#c04a78','#862a58']];const LIP=LIPS[tohum('l'+(o.seed||o.tip))%5];
  const f=`<defs>
  <filter id="${id}N" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="${sd}"/><feColorMatrix type="saturate" values="0"/></filter>
  <filter id="${id}P" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".22" numOctaves="3" seed="${sd+3}"/><feColorMatrix type="saturate" values="0"/></filter>
@@ -251,7 +252,6 @@ portre=function(o){o=o||{};try{if(o.yuzTip==null&&!o.yuzSabit){const q=tohum('y'
  <linearGradient id="${id}R" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffd9a0" stop-opacity=".0"/><stop offset=".82" stop-color="#ffd9a0" stop-opacity="0"/><stop offset="1" stop-color="#ffd9a0" stop-opacity=".28"/></linearGradient>
  <linearGradient id="${id}L" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${LIP[0]}"/><stop offset="1" stop-color="${LIP[1]}"/></linearGradient>
  </defs>`;
- const LIPS=[['#e0405e','#a02440'],['#d86a6a','#a04050'],['#b83a4a','#7a1c30'],['#d89080','#a86058'],['#c04a78','#862a58']];const LIP=LIPS[tohum('l'+(o.seed||o.tip))%5];
  let g='';
  /* ten dokusu ve ışık */
  g+=`<linearGradient id="${id}G" x1="0" y1="0" x2="0" y2="1"><stop offset="${((EY-13)/140).toFixed(3)}" stop-color="#000"/><stop offset="${((EY-3)/140).toFixed(3)}" stop-color="#fff"/></linearGradient><mask id="${id}A"><rect width="120" height="140" fill="url(#${id}G)"/></mask><g clip-path="url(#${face})"><g mask="url(#${id}A)"><rect width="120" height="140" filter="url(#${id}N)" opacity=".11" style="mix-blend-mode:soft-light"/><rect width="120" height="140" filter="url(#${id}P)" opacity=".08" style="mix-blend-mode:overlay"/><rect width="120" height="140" fill="url(#${id}K)" style="mix-blend-mode:soft-light"/>`;
@@ -485,9 +485,9 @@ function isyanYap(k){const c=S.sehir,y=Y(),C=cete(c),I=ISY(c);if(S.aktif||sahipO
    Object.keys(CITIES).filter(k2=>sahipOf(k2)===eski).forEach(k2=>S.lordIliski[k2]=clamp((S.lordIliski[k2]||0)-20,0,100));
    const m=fethet(c);try{if(S.mulk&&S.mulk[c])S.mulk[c].huzur=70;}catch(e){}delete S.isyan111[c];
    return `🔥 Gece yarısı fenerler aynı anda söndü. Sokaklardan çıkan kalabalık kapıları kırdı; garnizon içerden çöktü. ${m} (çeteden ${kayip} adam kaybettin; halk seni hâlâ destekliyor.)`;}
-  C.n=Math.max(3,Math.round(C.n*0.5));S.can=Math.max(5,(S.can??100)-30);S.para=Math.max(0,S.para-Math.min(S.para,500));heat(30);I.ates=0;I.hazir=Math.floor(I.hazir/2);S.lordIliski[c]=0;
+  C.n=Math.max(3,Math.round(C.n*0.5));S.can=Math.max(5,(S.can??100)-30);const alp=Math.max(0,Math.min(S.para,500));S.para-=alp;heat(30);I.ates=0;I.hazir=Math.floor(I.hazir/2);S.lordIliski[c]=0;
   let ek='';if(Math.random()<.5){delete y.lider[c];ek=' Çetenin başındaki yerini de kaybettin.';}
-  return `💥 İsyan sönük başladı; garnizon önceden uyarılmıştı. Çetenin yarısı kırıldı, sen yaralı halde kaçtın (can −30, 500 akçe kaybı, aranma +30).${ek}`;}
+  return `💥 İsyan sönük başladı; garnizon önceden uyarılmıştı. Çetenin yarısı kırıldı, sen yaralı halde kaçtın (can −30${alp?`, ${alp} akçe kaybı`:''}, aranma +30).${ek}`;}
  return null;}
 
 /* ---------------- ARAYÜZ ---------------- */
