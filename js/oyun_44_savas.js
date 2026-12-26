@@ -222,7 +222,7 @@ function ses(k,v,ara){if(window.__sessiz||!window.SFX)return;const t=performance
 /* ================= ÇİZİM ================= */
 const c=$('alan'),mk=$('kucuk'),mg=mk.getContext('2d'),Z=window.Cizici(c);if(!Z)return;
 const SP=new Image();if(window.__tvIMG&&window.__tvIMG.b)SP.src=window.__tvIMG.b;const ZM={};let ZR=null;
-function zeminYukle(){const k=AK;if(!ZM[k]){ZM[k]=new Image();ZM[k].src=HARITALAR[k].res||'kart/savas/hrt_'+k+'.webp';}ZR=ZM[k];kucukZ=null;/* kale içi harita dikeydir: küçük harita da dikey olur */const ic=!!HARITALAR[k].res;if(ic!==mkIc){mkIc=ic;mk.width=ic?126:mk0[0];mk.height=ic?224:mk0[1];mk.style.width=ic?'74px':'';mk.style.height=ic?'131px':'';$('fps').style.marginTop=ic?'32px':'';}}
+function zeminYukle(){const k=AK;if(!ZM[k]&&HARITALAR[k].ur){for(const i in ZM)if(i[0]==='u'){delete ZM[i];Z.sil('z'+i);}ZM[k]=__su41.zemin(k);}if(!ZM[k]){ZM[k]=new Image();ZM[k].src=HARITALAR[k].res||'kart/savas/hrt_'+k+'.webp';}ZR=ZM[k];kucukZ=null;/* kale içi harita dikeydir: küçük harita da dikey olur */const ic=!!HARITALAR[k].res;if(ic!==mkIc){mkIc=ic;mk.width=ic?126:mk0[0];mk.height=ic?224:mk0[1];mk.style.width=ic?'74px':'';mk.style.height=ic?'131px':'';$('fps').style.marginTop=ic?'32px':'';}}
 let mkIc=false;const mk0=[mk.width,mk.height];
 let ATL=null,kucukZ=null;const hazir=i=>i&&i.complete&&i.naturalWidth;
 const SH={d_p:0,d_o:1,d_s:2,d_k:3,e_p:4,e_o:5,e_s:6,h_p:7,r_p:8,f_p:9,v_o:10,fx:11};
@@ -337,10 +337,11 @@ const HAYDUT=/haydut|eşkıya|eskiya|çete|kaçak|korsan|soyguncu|yağmacı|kira
 function gorunus(ad){const g={p:'e_p',o:'e_o',s:'e_s'};if(HAYDUT.test(ad))g.p='h_p';if(/rus|mosk|kazak|strelets/.test(ad))g.p='r_p';if(/safevi|kızılbaş|acem|şah|iran/.test(ad))g.p='f_p';if(/venedik|ceneviz|ital|frank|frans|alman|macar|habsburg|şövalye|leh|avusturya/.test(ad))g.o='v_o';return g;}
 /* arazi + mevsim + yer → harita (seçim savaşa yazılır: oyun kapanıp açılınca değişmez) */
 function haritaSec(sv){if(sv.hrt41&&HARITALAR[sv.hrt41])return;
+ /* meydan savaşının alanı haritadaki yerinden üretilir (oyun_41_savas_uret); üretilemezse aşağıdaki hazır haritalar */if((!sv.hrt41||sv.ur41)&&window.__su41&&__su41.sec(sv))return;
  /* kuşatmanın 2. aşaması (sv.ic41, oyun_45) kale avlusunda geçer */if(sv.ic41){let a='avr';try{a=window.__kc216f.geo(S.kusatma).ad;}catch(e){}sv.hrt41=HARITALAR['ic_'+a]?'ic_'+a:'ic_avr';sv.ayna41=0;return;}let k=-1;try{k=window.__sa230f.sec(sv);}catch(e){}const A=sv.arazi||'ova';
  sv.hrt41=[0,6,7].includes(k)?'kar':k===1?'col':k===4||k===5?'kopru':A==='tepe'?'tepe':A==='orman'?'orman':A==='gecit'?'gecit':R()<.3?'kopru':'ova';sv.ayna41=R()<.5?1:0;}
 /* ordunun gerçek gücü figürlere yansır: birlik cinsi, moral, taktik, erzak */
-function savasOku(sv){haritaSec(sv);if(!ELLE)DALGA_SINIR=FIGUR=Math.round(SIGAR[sv.hrt41]*HIZ[KADEME]);const ger={p:0,o:0,s:0},gt={p:0,o:0,s:0};for(const t in S.ordu){const a=ASKERLER[t],r=a&&SINIF[a.sinif];if(!r)continue;ger[r]+=S.ordu[t];gt[r]+=S.ordu[t]*a.guc;}
+function savasOku(sv){haritaSec(sv);if(!ELLE)DALGA_SINIR=FIGUR=Math.round((SIGAR[sv.hrt41]||HARITALAR[sv.hrt41].sg)*HIZ[KADEME]);const ger={p:0,o:0,s:0},gt={p:0,o:0,s:0};for(const t in S.ordu){const a=ASKERLER[t],r=a&&SINIF[a.sinif];if(!r)continue;ger[r]+=S.ordu[t];gt[r]+=S.ordu[t]*a.guc;}
  const topB=ger.p+ger.o+ger.s,gerD=Math.max(1,Math.round(sv.dusman.sayi)),ham=gt.p+gt.o+gt.s||1,per=Math.max(1,Math.ceil(topB/FIGUR),Math.ceil(gerD/(DALGA_SINIR*4)));
  const nB={};for(const r in ger)nB[r]=ger[r]?Math.max(1,Math.round(ger[r]/per)):0;
  let erz=1;try{erz=(erzakGun()||0)>0?1:.85;}catch(e){}const g=orduGucHam()/ham*(.5+S.asker.moral/200)/.85*(1+(S.beceri.taktik||0)/1000)*erz*(1+Math.min(.15,(S.yoldas||[]).length*4/ham));
@@ -366,7 +367,7 @@ function kapat(){kapali=true;acikSv=null;KOK.remove();document.body.classList.re
 function brif(sv){if(!sv.kus&&!sv.ic41||sv.brf)return;sv.brf=1;const n=gercekD(),b=gercekTop(),i=!!sv.ic41,p=$('panel');p.hidden=false;
  p.innerHTML=`<div class="cs_kutu"><h2>${i?'Şehre girdin':'Yardım ordusu geldi'}</h2><p>${i?'Surları aştın. Kalan savunanlar meydanda toplandı. Yenersen şehir senin olur, yenilirsen ordun dağılır ve kuşatma biter; zora girersen surların dışına çekil.':'Kuşatmayı kırmak için dışarıdan bir ordu geldi. Yenersen kuşatma kaldığı yerden sürer, yenilirsen kuşatma bozulur.'}</p><dl style="grid-template-columns:1fr 1fr"><div><dt>Senin ordun</dt><dd>${b}</dd></div><div><dt>${i?'Savunan':'Gelen ordu'}</dt><dd>${n}</dd></div></dl><p style="margin-top:12px">"Yedek ayır" ile bir kısmını geride tutabilirsin.</p><button class="ana" data-cse="kapat">Askerini diz</button></div>`;}
 function esle(){if(!uygun()){if(acikSv)kapat();return;}if(acikSv===S.savas)return;
- acikSv=S.savas;AYAR=savasOku(acikSv);kapali=false;tema();document.body.appendChild(KOK);document.body.classList.add('cs41');panelKapat();$('yazi').className='';$('yazi').textContent='';sb=sd=-1;baslat();brif(acikSv);on=0;ft=0;biriken=0;sirada=0;if(!calisiyor){calisiyor=true;requestAnimationFrame(dongu);}}
+ acikSv=S.savas;AYAR=savasOku(acikSv);kapali=false;tema();document.body.appendChild(KOK);document.body.classList.add('cs41');panelKapat();$('yazi').className='';$('yazi').textContent='';sb=sd=-1;baslat();{const M=HARITALAR[AK];if(M.ur)yazi(M.yer?M.ad+' · '+M.yer:M.ad,1);}brif(acikSv);on=0;ft=0;biriken=0;sirada=0;if(!calisiyor){calisiyor=true;requestAnimationFrame(dongu);}}
 /* savaş sürerken alttaki eski ekran hiç kurulmaz */
 const BOS='<div class="duelfs svcanli" style="background:none"><p style="opacity:0">Savaş alanında çarpışma sürüyor</p></div>';
 const _t=savasTamHTML;savasTamHTML=function(){return uygun()?BOS:_t.apply(this,arguments);};

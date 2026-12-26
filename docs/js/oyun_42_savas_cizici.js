@@ -24,7 +24,7 @@ window.Cizici=function(cv){
   g.fillStyle='#fff';g.fillRect(X+388,Y+4,40,40);g.beginPath();g.moveTo(X+500,Y+84);g.lineTo(X+440,Y+50);g.lineTo(X+440,Y+118);g.closePath();g.fill();
   g.beginPath();g.arc(X+410,Y+92,18,0,6.3);g.fill();return c;}
  function bosalt(){if(!n||!aktif){n=0;return;}gl.bufferSubData(gl.ARRAY_BUFFER,0,n===MAX?A:A.subarray(0,n*36));gl.drawElements(gl.TRIANGLES,n*6,gl.UNSIGNED_SHORT,0);n=0;}
- const D={gl,yukle,atlasHazirla,var:ad=>!!doku[ad],
+ const D={gl,yukle,atlasHazirla,var:ad=>!!doku[ad],sil(ad){if(doku[ad]){gl.deleteTexture(doku[ad].t);delete doku[ad];aktif=null;}},
   bas(z,cx,cy,W,H){gl.viewport(0,0,cv.width,cv.height);gl.clear(gl.COLOR_BUFFER_BIT);kx=2*z/W;ky=-2*z/H;ox=-cx*kx-1;oy=-cy*ky+1;gl.uniform4f(uK,kx,ky,ox,oy);n=0;},
   sec(ad){const d=doku[ad];if(!d||d===aktif)return !!d;bosalt();aktif=d;gl.bindTexture(gl.TEXTURE_2D,d.t);return true;},
   /* serbest dörtgen: dört köşe + doku dikdörtgeni */
