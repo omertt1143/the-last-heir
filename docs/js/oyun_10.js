@@ -92,8 +92,8 @@ X.gorevHTML=function(w){if(w.gorev){const g=GV.find(x=>x[0]===w.gorev.t);return 
  return `<div class="chips">${GV.map(([k,a,b])=>`<button class="chip" data-a="as9" data-k="gorev" data-id="${w.id}" data-e="${k}">${a}<small>${b} · 20 gün</small></button>`).join('')}</div>`;};
 X.gorev=function(id,e){const w=A9().hr.find(x=>x.id===id);if(!w||w.gorev)return;w.gorev={t:e,bit:S.gun+20};toast(`📋 ${w.ad} göreve çıktı`);S.aw={tip:'hub'};UI.as9=UI.as9||{};UI.as9.tab='hr';kaydet();render();};
 function gorevBitir(w){const A=A9();const t=w.gorev.t;w.gorev=null;const ok=Math.random()<(t==='ticaret'?.8:.72);let m='',e={};
- if(t==='casus'){e=ok?{dis:-15,sk:['siyaset',4]}:{dis:10,kb:0};m=ok?`${w.ad} saray hizmetkârları arasında dolaşıp sırları topladı.`:`${w.ad}’ın casusluğu fark edildi; zor durumda kaldı.`;}
- else if(t==='ticaret'){e=ok?{para:120+Math.floor(Math.random()*180)}:{para:-100};m=ok?`${w.ad} tüccar akrabalarıyla iyi bir alışveriş yaptı.`:`${w.ad}’ın ticareti zararla bitti.`;}
+ if(t==='casus'){e=ok?{dis:-15,sk:['siyaset',4]}:{dis:10,kb:0};m=ok?`${w.ad} saray hizmetkârları arasında dolaşıp sırları topladı.`:`${ekTR(w.ad,'in')} casusluğu fark edildi; zor durumda kaldı.`;}
+ else if(t==='ticaret'){e=ok?{para:120+Math.floor(Math.random()*180)}:{para:-100};m=ok?`${w.ad} tüccar akrabalarıyla iyi bir alışveriş yaptı.`:`${ekTR(w.ad,'in')} ticareti zararla bitti.`;}
  else if(t==='dip'){e=ok?(w.tur==='lord'?{lord:15,it:20}:{it:25}):{it:-8};m=ok?`${w.ad} diplomasi görevinde nezaketiyle kapılar açtı.`:`${w.ad} yanlış bir söz etti; küçük bir kırgınlık oldu.`;}
  else{e=ok?{kall:-8,ic:-6}:{kall:4};m=ok?`${w.ad} haremi düzene soktu; ortam yumuşadı.`:`${w.ad} idare sırasında kavgaya karıştı.`;}
  const mm=X.ap(e,{c:w.sehir&&CITY_EK[w.sehir]?w.sehir:S.sehir});w.gonul=cl(w.gonul+(ok?4:-2),0,100);A.bek.push({tip:'sonuc',sahne:'harem',m:(ok?'✅ ':'⚠ ')+m+(mm.length?'\n'+mm.join(' · '):''),ba:'Tamam'});}
@@ -485,9 +485,9 @@ function isyanYap(k){const c=S.sehir,y=Y(),C=cete(c),I=ISY(c);if(S.aktif||sahipO
    Object.keys(CITIES).filter(k2=>sahipOf(k2)===eski).forEach(k2=>S.lordIliski[k2]=clamp((S.lordIliski[k2]||0)-20,0,100));
    const m=fethet(c);try{if(S.mulk&&S.mulk[c])S.mulk[c].huzur=70;}catch(e){}delete S.isyan111[c];
    return `🔥 Gece yarısı fenerler aynı anda söndü. Sokaklardan çıkan kalabalık kapıları kırdı; garnizon içerden çöktü. ${m} (çeteden ${kayip} adam kaybettin; halk seni hâlâ destekliyor.)`;}
-  C.n=Math.max(3,Math.round(C.n*0.5));S.can=Math.max(5,(S.can??100)-30);S.para=Math.max(0,S.para-Math.min(S.para,500));heat(30);I.ates=0;I.hazir=Math.floor(I.hazir/2);S.lordIliski[c]=0;
+  C.n=Math.max(3,Math.round(C.n*0.5));S.can=Math.max(5,(S.can??100)-30);const alp=Math.max(0,Math.min(S.para,500));S.para-=alp;heat(30);I.ates=0;I.hazir=Math.floor(I.hazir/2);S.lordIliski[c]=0;
   let ek='';if(Math.random()<.5){delete y.lider[c];ek=' Çetenin başındaki yerini de kaybettin.';}
-  return `💥 İsyan sönük başladı; garnizon önceden uyarılmıştı. Çetenin yarısı kırıldı, sen yaralı halde kaçtın (can −30, 500 akçe kaybı, aranma +30).${ek}`;}
+  return `💥 İsyan sönük başladı; garnizon önceden uyarılmıştı. Çetenin yarısı kırıldı, sen yaralı halde kaçtın (can −30${alp?`, ${alp} akçe kaybı`:''}, aranma +30).${ek}`;}
  return null;}
 
 /* ---------------- ARAYÜZ ---------------- */

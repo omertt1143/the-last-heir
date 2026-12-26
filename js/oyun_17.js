@@ -496,10 +496,10 @@ bagla('gunIsle',f=>function(){const r=f.apply(this,arguments);try{const a=lv('he
 window.__pkCap=()=>{try{return Math.round(NAM[nam()].cap*0.08*lv('taktik','B'))+5*lv('iase','B');}catch(e){return 0;}};
 /* ilişki ve gönül artışları: değişimi izleyip artışı büyüt */
 let iz=null;
-function iliskiIzle(){try{const a=lv('hitabet','A'),b=lv('hitabet','B');const L=S.lordIliski||{},G={};(S.kisiler||[]).forEach(k=>G[k.id]=k.gonul||0);
+function iliskiIzle(){try{const a=lv('hitabet','A'),b=lv('hitabet','B');const L=S.lordIliski||{};if(iz&&iz.S!==S)iz=null;/* başka kayıt açıldı */
  if(iz&&(a||b)){if(a)Object.keys(L).forEach(c=>{const d=(L[c]||0)-(iz.L[c]||0);if(d>=2)L[c]=Math.min(100,L[c]+Math.max(1,Math.round(d*0.15*a)));});
   if(b)(S.kisiler||[]).forEach(k=>{const d=(k.gonul||0)-(iz.G[k.id]||0);if(d>=2){k.gonul=Math.min(100,k.gonul+Math.max(1,Math.round(d*0.15*b)));}});}
- const L2={};Object.keys(S.lordIliski||{}).forEach(c=>L2[c]=S.lordIliski[c]);const G2={};(S.kisiler||[]).forEach(k=>G2[k.id]=k.gonul||0);iz={L:L2,G:G2};}catch(e){}}
+ const L2={};Object.keys(S.lordIliski||{}).forEach(c=>L2[c]=S.lordIliski[c]);const G2={};(S.kisiler||[]).forEach(k=>G2[k.id]=k.gonul||0);iz={S,L:L2,G:G2};}catch(e){}}
 /* ekranı kaplayan seçim kartı kalktı: seçim oyun_55 Beceriler ekranında yapılır */
 const _r=render;render=function(){const r=_r.apply(this,arguments);try{if(S&&S.ekran==='oyun')iliskiIzle();}catch(e){}return r;};
 window.__pk171={P,lv};
