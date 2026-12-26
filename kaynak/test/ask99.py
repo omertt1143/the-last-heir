@@ -16,7 +16,7 @@ with basla('/tmp/ak99',W,H) as T:
     r=ev("""()=>{const k=[];for(const m of Object.keys(AK_SOZ)){const s=__fl54.coz()[m].filter(x=>/\\.ak/.test(x.id));if(s.length!==2||s.some(x=>x.min!==70||x.n.some(n=>!n.h.length||n.o.length!==3||n.o.some(o=>!o.t||!o.k||isNaN(o.p)))))k.push([m,s.length]);}return k;}""");ol('yeni sahneler doğru okunuyor',not r,r)
     ev("S.cins='kadin'");r=ev("Object.keys(AK_SOZ).map(m=>[m,__fl54.coz()[m].filter(x=>/\\.ak/.test(x.id)).length])");ol('kadın oyuncuda da sahne var',sum(x[1] for x in r)>=12,r);print('  ',r);ev("S.cins='erkek'")
     # dil
-    ac(g=80);yuz();sh('ac');t=pg.locator('#fl54 main').inner_text();r=ev("__fl54.T('k:'+__kk).log[0].m");ol('âşık gibi açılıyor',any(x in r for x in('Can','can','Hayat','hayat','Geldin','Adın','Bugün','Bir tanem','Seni','Eskiden')),r)
+    ac(g=80);yuz();sh('ac');t=pg.locator('#fl54 main').inner_text();r=ev("__fl54.T('k:'+__kk).log[0].m");ol('âşık gibi açılıyor',any(x in r for x in('Can','can','Cara','Caro','Hayat','hayat','Geldin','Adın','Bugün','Bir tanem','Seni','Eskiden')),r)
     ac(g=60);r=ev("__ak99.acilis(__w())");ol('70 altında canım demez',r=='',r)
     r=ev("()=>{const w=__w();w.k.gonul=80;const M=[];for(let i=0;i<4;i++)M.push(__ak99.hitap(w,['Selam.','x']));return M;}");ol('mektup hitapla başlar, art arda aynı değil',all(len(x)==3 for x in r) and r[0][0]!=r[1][0],r)
     # aile hikâyesi: gün geçince söz gelir

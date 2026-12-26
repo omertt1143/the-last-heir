@@ -1475,3 +1475,4 @@ fiyat en çok {n} akçe · tüccar getirmez, karaborsa doğar = price at most {n
 Serbest bırak = Leave it free
 fiyat uçar · isyan riski hızla artar = the price soars · the risk of a riot grows fast
 Ambarın basıldı: −{n} {} = Your granary was raided: −{n} {}
+Gece = Night
