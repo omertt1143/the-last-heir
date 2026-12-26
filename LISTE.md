@@ -55,7 +55,7 @@ Her maddede geçerli kurallar: zar yok, nam azalmaz, yeni açılır pencereler s
 20. Kitabın başka şehirlerin sahafında dolaşır, adın duyulur. Ölünce mirasçın onu okuyabilir.
 
 ## 5. Yüksek nam, az asker
-1. Namın yüksek, askerin azsa (20–30) haydut çeteleri seni zengin ve korumasız sayar, yolunu keser. Ordunu büyütmek ya da korumayla gezmek bir anlam kazanır.
+1. ✅ Namın yüksek, askerin azsa (20–30) haydut çeteleri seni zengin ve korumasız sayar, yolunu keser. Ordunu büyütmek ya da korumayla gezmek bir anlam kazanır.
 
 ## 6. Paralı birlikler ve gizli tarikatlar
 1. Hiçbir krallığa bağlı olmayan paralı birlikler: parasını verirsin, yanında savaşırlar. Onlarla savaşmak kimseyle aranı bozmaz. Parası kesilirse ihanet edebilirler.
