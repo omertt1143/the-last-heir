@@ -42,6 +42,7 @@ Kayıt sınamaları: `kaynak/test/kayit_sil.py` (silinen karakter yedekten dönm
 Yuvalar 1–5'tir, 0 yoktur. Mal adını küçültürken `toLocaleLowerCase('tr')` kullan. Hikâyede `['… (60 akçe)','düğüm','60']` yalnız paran yetiyor mu diye bakar; parayı düğümün `{para:-60}` etkisi keser.
 25 Aralık kod okumasının sınaması: `kaynak/test/hata25.py` (`TEMİZ` bitmeli). Dönem paketi `NAM` ve `CITY_EK`'i baştan yazar; bunlara getter kuran kod `DONEM.turet`'e de eklenir. Aynı gün aynı pazarda alınan mal kârla satılamaz (`S.al55`, `oyun_55`).
 Köken ailesi (`oyun_06` `soyGun`) baştan işler ve `gunIsle`'ye bağlıdır (Ömer, 25 Aralık); `yasGun`'a bağlama. Esirlerdeki eski "Zindana at" düğmesi kaldırıldı; zindana bağışlama artık `oyun_88`'dedir (Ömer istedi).
+26 Aralık kalan işler: `kaynak/test/kalan1.py`. Ordudan asker ölünce `askerKayip(n)` (ya da doğrudan eksiltiyorsan yanında `vasKayip(önceki, kayıp)`) çağrılır ki vassal kendi payını kaybetsin; garnizona ya da başkasına verilen asker `askerKayip(n,1)`'dir.
 Node'da WebGL olmadığı için sim196 `cerr` içinde yalnız `gl29` satırları çıkabilir; başka satır hatadır.
 
 ## Mimari

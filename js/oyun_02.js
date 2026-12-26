@@ -413,7 +413,10 @@ function moralTavani(){const n=yemekCesit();return n>=3?85:n===2?75:70;}
 function moralArtis(){return 1;}
 function orduSay(){S.asker.sayi=Object.values(S.ordu).reduce((a,n)=>a+n,0);return S.asker.sayi;}
 function askerEkle(t,n){S.ordu[t]=(S.ordu[t]||0)+n;orduSay();}
-function askerKayip(n){n=Math.min(n,orduSay());for(let i=0;i<n;i++){const top=S.asker.sayi;let r=Math.random()*top;for(const t in S.ordu){r-=S.ordu[t];if(r<0){S.ordu[t]--;if(!S.ordu[t])delete S.ordu[t];break;}}orduSay();}return n;}
+/* ordudaki vassal askerleri kayıptan kendi payını alır (S.sf143.kont[c].sag); memleketine sağ kalanlar döner */
+function vasKayip(b,l){const k=S.sf143&&S.sf143.kont;if(!k||!(b>0)||!(l>0))return;for(const c in k)k[c].sag=(k[c].sag==null?k[c].n:k[c].sag)*Math.max(0,1-l/b);}
+/* nakil: ölüm değil, garnizona ya da başkasına verilen asker */
+function askerKayip(n,nakil){n=Math.min(n,orduSay());if(!nakil)vasKayip(S.asker.sayi,n);for(let i=0;i<n;i++){const top=S.asker.sayi;let r=Math.random()*top;for(const t in S.ordu){r-=S.ordu[t];if(r<0){S.ordu[t]--;if(!S.ordu[t])delete S.ordu[t];break;}}orduSay();}return n;}
 function orduGucHam(){return Object.keys(S.ordu).reduce((a,t)=>a+S.ordu[t]*ASKERLER[t].guc,0);}
 function orduUcret(){return Object.keys(S.ordu).reduce((a,t)=>a+S.ordu[t]*ASKERLER[t].ucret,0);}
 function orduOran(){const o={piyade:0,okcu:0,suvari:0},n=orduSay()||1;for(const t in S.ordu)o[ASKERLER[t].sinif]+=S.ordu[t]/n;return o;}

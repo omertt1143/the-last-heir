@@ -750,7 +750,7 @@ function sehirKusatBas(){const c=S.sehir,G=sehirGarnizon(c);if(sahipOf(c)==='oyu
  Object.keys(CITIES).filter(k=>sahipOf(k)===sahipOf(c)).forEach(k=>S.lordIliski[k]=clamp((S.lordIliski[k]||0)-20,0,100));
  akisEkle(`🏰 ${S.ad} ${ekle(CITIES[c].ad,'yi')} kuşattı! ${KUL_AD[sahipOf(c)]} öfkeli.`,'oyuncu');
  return `${CITIES[c].ad} surlarının önüne çadırlarını kurdun. ${G} savunan surlarda; ${CITY_EK[c].unvan} ${CITY_EK[c].lord} teslim olmayı reddetti.`;}
-function fethet(c){const eski=sahipOf(c);S.sahip=S.sahip||{};S.mulk=S.mulk||{};const n=Math.min(200,Math.round(orduSay()*0.25));askerKayip(n);
+function fethet(c){const eski=sahipOf(c);S.sahip=S.sahip||{};S.mulk=S.mulk||{};const n=Math.min(200,Math.round(orduSay()*0.25));askerKayip(n,1);
  S.sahip[c]='oyuncu';S.mulk[c]={garnizon:n+30,vergi:'orta',huzur:40,vali:null,alinan:S.gun,eski,eskiLord:CITY_EK[c].lord};S.lordIliski[c]=100;
  if(S.hizmet&&S.hizmet.lord===c)S.hizmet=null;itibarEkle(Math.round(150*CITY_EK[c].b/namBolen())+50);lordUygula();
  const m=`👑 ${S.ad}, ${ekle(CITIES[c].ad,'yi')} ${KUL_AD[eski]} elinden aldı!`;akisEkle(m,'oyuncu');gunlukYaz(m);toast(m);hikayeKontrol();

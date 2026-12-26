@@ -56,7 +56,7 @@ function hizmetAl(k){const c=S.sehir,E=CITY_EK[c],N=HIZMET[k];if(nam()<N.nam||(S
  gunlukYaz(`${ekle(E.lord,'ye')} sadakat yemini ettin: ${N.ad}, ${koy} köyü.`);
  return k==='timar'?`Divanda diz çöküp sadakat yemini ettin. ${E.unvan} ${E.lord} sana ${koy} köyünün tımarını bağışladı. Artık bir sipahisin: haftada ${N.gelir} akçe gelir, ordu sınırın +${N.capEk}.`:`${E.lord} sadakatini ödüllendirdi: tımarın zeamete çevrildi. Haftada ${N.gelir} akçe gelir, ordu sınırın +${N.capEk}.`;}
 function hizmetBirak(){const H=S.hizmet;if(!H)return null;const E=CITY_EK[H.lord];if(H.tur==='parali'){S.lordIliski[H.lord]=clamp((S.lordIliski[H.lord]||0)-5,0,100);}else{S.lordIliski[H.lord]=clamp((S.lordIliski[H.lord]||0)-25,0,100);itibarEkle(5*(-5));}
- S.hizmet=null;if(S.vs227)S.vs227.emir=null;gunlukYaz(`${ekle(E.lord,'in')} hizmetinden ayrıldın.`);return `${ekle(E.lord,'in')} hizmetinden ayrıldın.`;}
+ S.hizmet=null;if(S.vs227)S.vs227.emir=S.vs227.ks=null;gunlukYaz(`${ekle(E.lord,'in')} hizmetinden ayrıldın.`);return `${ekle(E.lord,'in')} hizmetinden ayrıldın.`;}
 function askerUcret(){return birimUcret('azap')*5;}
 function askerUcretEski(){const vas=S.hizmet&&S.hizmet.tur!=='parali'&&S.hizmet.lord===S.sehir;return Math.round(5*ASKER_PESIN*(S.askerCarpan||1)*(1-(S.lordIliski[S.sehir]||0)/250)*(vas?0.7:1));}
 function hediyeHTML(){const c=S.sehir,l=Object.keys(MALLAR).filter(g=>MALLAR[g].kat==='hediye'&&(S.stok[g]||0)>0);
@@ -203,7 +203,7 @@ function zaferNam(n){return 0.3*Math.min(n,60)+0.6*Math.max(0,n-60);}
 function savasBitir(s){const sv=S.savas;sv.bitti=true;sv.sonuc=s;
  if(s==='zafer'){const gm=hayduttanZafer();if(gm)sv.kayit.push(gm.trim());const esir=Math.floor(sv.ilk*0.2);sv.esir=esir;sv.ganimet=sv.ilk*3;S.para+=sv.ganimet;sv.itibar=Math.max(2,Math.round(zaferNam(sv.ilk)*clamp(sv.ilk/Math.max(1,sv.biz||1),0.2,1.5)/namBolen()));itibarEkle(sv.itibar);kazan('taktik',3);S.asker.moral=clamp(S.asker.moral+5,0,100);for(const t in S.ordu)S.tecrube[t]=(S.tecrube[t]||0)+Math.round(S.ordu[t]*Math.min(6,2+sv.ilk/10));sv.kayit.push('Askerlerin tecrübe kazandı; Ordu sekmesinden terfi ettirebilirsin.');if(esir)S.esirSecim={esir,kaynak:sv.dusman.ad};gunlukYaz(`${sv.dusman.ad} çetesini yendin.`);}
  else if(s==='bozgun'){const k=askerKayipSv(Math.round(S.asker.sayi*0.35));const p=Math.round(S.para*0.1);S.para-=p;itibarEkle(-4);sv.kayit.push(`Ordun bozguna uğradı: ${k} asker kaçtı, ${p} akçe yağmalandı.`);gunlukYaz(sv.kus?'Yardım ordusu karşısında bozguna uğradın.':'Haydutlar karşısında bozguna uğradın.');}
- else if(s==='yenilgi'){itibarEkle(-8);const k=Math.round(S.para*0.2);S.para-=k;sv.kayit.push(`Ordun dağıldı; ${k} akçe yağmalandı.`);S.ordu={};orduSay();gunlukYaz(sv.kus?'Yardım ordusuna yenildin; kuşatma bozuldu.':'Haydutlara yenildin.');}
+ else if(s==='yenilgi'){itibarEkle(-8);const k=Math.round(S.para*0.2);S.para-=k;sv.kayit.push(`Ordun dağıldı; ${k} akçe yağmalandı.`);vasKayip(1,1);S.ordu={};orduSay();gunlukYaz(sv.kus?'Yardım ordusuna yenildin; kuşatma bozuldu.':'Haydutlara yenildin.');}
 }
 function esirHTML(){const es=S.esirSecim;
  return `<div class="win"><h3>❖ Esirler</h3><div class="tx"><p>${es.esir} esir aldın (${esc(es.kaynak)} çetesinden). Ne yapacaksın?</p></div><div class="chips">
