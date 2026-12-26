@@ -38,7 +38,7 @@ function bul(s,d){d=d||0;let v=bir(s);if(v!==undefined)return v;const nk=/^([\s\
  for(const [r,en,,T] of KAL)for(const [b,o,e] of B){const q=r.exec(b);if(!q)continue;
   const K={'{}':[],'{*}':[],'#':[]};let ok=true;T.forEach((t,i)=>{const x=q[i+1],y=t==='#'?say(x):t==='{*}'?liste(x):ad(x);if(y===undefined)ok=false;K[t].push(y);});if(!ok)continue;
   return o+en.replace(/\{(\d)\}/g,(_,i)=>K['{}'][i-1]||'').replace(/\{\*?\}|#/g,t=>K[t].length?K[t].shift():'')+e;}}
- if(d<4)for(const r of AYR){const P=s.split(r);if(P.length<2)continue;let tam=true,cv=0;const C=P.map((p,i)=>{if(i%2||!p)return p;const c=bul(p,d+1);if(c===undefined){if(r===AYR[0]&&OZEL.test(p))return p;tam=false;}else cv=1;return c;});if(tam&&cv)return C.join('');}
+ if(d<4)for(const r of AYR){const P=s.split(r);if(P.length<2)continue;let tam=true,cv=0;const C=P.map((p,i)=>{if(i%2||!p)return p;const c=bul(p,d+1);if(c===undefined){if((r===AYR[0]||r===AYR[3]&&i)&&OZEL.test(p))return p;tam=false;}else cv=1;return c;});if(tam&&cv)return C.join('');}
  return undefined;}
 let cevir=function(t){if(!t)return t;if(!/\p{L}/u.test(t))return /\d\.\d{3}(?!\d)/.test(t)?t.replace(SAY,say):t;let c=OB.get(t);if(c!==undefined)return c;if(!TAM&&!kur())return t;
  const m=/^(\s*)([\s\S]*?)(\s*)$/.exec(t),i=m[2].replace(/\s+/g,' '),v=bul(i);
