@@ -31,7 +31,7 @@ if __name__=='__main__':
                     ev("()=>{const b=[...document.querySelectorAll('.sv50 button,#sv50 button')].filter(b=>b.offsetParent&&!/bırak|abandon|Leave/i.test(b.textContent));if(b[0])b[0].click()}");W(400)
             except Exception as e:print('olay',g,str(e)[:90])
         print('savunma',ev("()=>[!!document.body.classList.contains('sv50'),__sv50.faz,__sv50.acik]"))
-        yeni=sorted(topla()-once);yeni=[x for x in yeni if re.search('[a-zçğıöşüA-ZÇĞİÖŞÜ]{3}',x) and not x.startswith(('Selim','Venedik düştü')) and not re.match(r'^(🔵|🟡|🟢|📜)',x) and not re.search(r'^(You:|Envoy|The castle|Open|cost|morning|master)',x)]
+        yeni=sorted(topla()-once);yeni=[x for x in yeni if re.search('[a-zçğıöşüA-ZÇĞİÖŞÜ]{3}',x) and not x.startswith(('Selim','Pietro','Venedik düştü')) and not re.match(r'^(🔵|🟡|🟢|📜)',x) and not re.search(r'^(You:|Envoy|The castle|Open|cost|morning|master)',x)]
         ING=' '.join(json.loads(open(K+'/js/dil_en.js',encoding='utf-8').read().split('=',1)[1].rstrip().rstrip(';')).values());yeni=[x for x in yeni if x not in ING and not x.endswith('FPS')]  # tuvalde satıra bölünen İngilizce söz
         open('/tmp/dil_kusatma.txt','w',encoding='utf-8').write('\n'.join(yeni));T.ol('kuşatma çevrildi',not yeni,len(yeni))
         T.hata[:]=[h for h in T.hata if not re.search("reading '(f|un)'",h)]  # sınama oyunu iki elden yürütüyor, kuşatma da ortadan kalkıyor: oyun hatası değil
