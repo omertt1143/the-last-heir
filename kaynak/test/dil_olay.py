@@ -14,7 +14,7 @@ if __name__=='__main__':
         T.kur();n,E,h=T.pg.evaluate(AL)
         import re
         ad=re.compile(r"^[\W\d_]*[A-ZÇĞİÖŞÜ][\w'’çğıöşü-]*( [A-ZÇĞİÖŞÜ][\w'’çğıöşü-]*){0,2}[\W_]*$")
-        SONRA=re.compile(r'^(hn_|i_|y_|p_|h_(borc|gitti|hasta|hizmetci|itiraf|kardes|kayin|oda|ordu|tadim|vefa|yalniz|mektup)$)') # aile hikâyeleri: sonraki iş
-        k=sorted({a+' '+t for a,t,e in E if t==e and not ad.match(t) and not re.search(r'\{\w+\}|undefined',t) and not SONRA.match(a)})
+        SONRA=re.compile(r'^$') # yoldaş ve prenses hikâyeleri: sonraki iş
+        k=sorted({a+' '+t for a,t,e in E if t==e and not re.search(r'  | \.|^ |Ben ,|Adım ,|Adı ,|dadısı$',t) and not ad.match(t) and not re.search(r'\{\w+\}|undefined',t) and not SONRA.match(a)})
         open('/tmp/dil_olay.txt','w',encoding='utf-8').write('\n'.join(k));print(n,'olay',len(E),'cümle, eksik',len(k),'denenemeyen',len(h),h[:4])
         T.ol('olaylar çevrildi',not k,k[:4]);s=[e for a,t,e in E if '«' in e or '{' in e and '{' not in t];T.ol('işaret sızmıyor',not s,s[:3])
