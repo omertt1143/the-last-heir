@@ -15,6 +15,8 @@ with basla('/tmp/vs98',W,H) as T:
     kur();r=ev("__vs98.kucukler()");print('  küçük krallıklar',r);ol('Venedik küçük, Osmanlı değil','ven' in r and 'osm' not in r,r)
     kur(it=200);davet();ol('nam üçüncü basamakta değilse davet yok',not ev("(S.vs98||{}).dv"))
     kur();davet();ol('nam yetince ulak gelir',pg.locator('#vs98').count()==1);T.sh('davet');s=ev(SIG);ol('davet sığıyor',not s,s)
+    ev("()=>{document.getElementById('vs98').remove();}")
+    kur();davet();ev("()=>{S.vs98.dv=null;render();S.vs98.dv={k:'ven',c:__vs98.bas('ven'),g:S.gun,m:0};S.av97={};}");r=ev("!!__sf78.dolu()");ol('kovalamacada araya girmez',r is True,r);ev("()=>{S.av97=null;}");ev(TMZ);pg.wait_for_timeout(300)
     b('dusun');ol('düşününce kapanır, Görevler’de durur',pg.locator('#vs98').count()==0 and ev("__vs227g().some(x=>/Vasallık daveti/.test(x.b)&&/data-vs98/.test(x.btn))"));ev(TMZ);pg.wait_for_timeout(200);ol('kendiliğinden yeniden açılmaz',pg.locator('#vs98').count()==0)
     ev("__sd203=1");ev("()=>{const d=document.createElement('div');d.id='t98';d.style.cssText='position:fixed;top:0;left:0;z-index:99999';d.innerHTML=__vs227g().find(x=>/Vasallık/.test(x.b)).btn;document.body.appendChild(d);}");b('ac');ev("document.getElementById('t98').remove()");ol('Görevler’den açılır',pg.locator('#vs98').count()==1);T.sh('dusun')
     b('kabul');T.sh('kabul');r=ev("[S.hizmet&&S.hizmet.tur,S.hizmet&&S.hizmet.lord,S.hizmet&&S.hizmet.koy,S.sehir,S.lordIliski]");ol('kabul edince vasal olur, yeri değişmez',r[0]=='timar' and bool(r[2]) and r[3]=='istanbul',r);b('tamam');ol('pencere kapandı',pg.locator('#vs98').count()==0)
