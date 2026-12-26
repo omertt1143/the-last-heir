@@ -318,7 +318,7 @@ function yeniOrdu(k){const L=Object.keys(CITIES).filter(c=>sah(c)===k&&kom(c).le
 function kur(){const D=N();if(D.kur)return;D.kur=1;for(let i=0;i<12;i++){const k=yeniKv();if(k)D.kv.push(k);}
  Object.keys(KUL_AD).forEach(k=>{const n=['osm','mos','alm','saf','leh'].includes(k)?2:1;for(let i=0;i<n;i++){const o=yeniOrdu(k);if(o)D.or.push(o);}});}
 const xy=p=>{const A=CITIES[p.from],B=CITIES[p.to];if(!A||!B)return {x:0,y:0};return {x:A.x+(B.x-A.x)*p.t,y:A.y+(B.y-A.y)*p.t};};
-function ilerle(p,ordu){p.t+=1/p.gun;if(p.t<1)return;const a=p.to;let K=kom(a);if(ordu){const ic=K.filter(c=>sah(c)===p.kul);if(ic.length&&R()<0.8)K=ic;}
+function ilerle(p,ordu){if(p.av)return;/* kovalamacada (oyun_97) */p.t+=1/p.gun;if(p.t<1)return;const a=p.to;let K=kom(a);if(ordu){const ic=K.filter(c=>sah(c)===p.kul);if(ic.length&&R()<0.8)K=ic;}
  K=K.filter(c=>c!==p.from).length?K.filter(c=>c!==p.from):K;const b=K[Math.floor(R()*K.length)]||p.from;p.from=a;p.to=b;p.t=0;p.gun=gun2(a,b);if(!ordu){p.kul=sah(a);p.yuk=YUK[Math.floor(R()*YUK.length)];}}
 function gunluk(){if(!S||S.ekran!=='oyun')return;kur();const D=N();D.kv.forEach(p=>ilerle(p,false));D.or.forEach(p=>ilerle(p,true));kaydir();}
 /* görünen simgeleri yerinde kaydır (yeniden çizmeden): yolculuk sırasında da hareket eder */
@@ -349,7 +349,7 @@ if(typeof adim==='function'){const _a=adim;adim=function(){try{const a=S&&S.akti
   const ord=(typeof orduSay==='function'?orduSay():0);
   if(a.hkp==null)a.hkp=.35+Math.random()*.3;
   const nefes=!window.__yt78||window.__yt78.izin(a.gun>=UZUN?.4:1.5);/* uzun yolda ara kısadır, yoksa yol nefes süresinde biter */
-  const C=(S.ceteler||[]).find(C=>!C.olu&&!a.cg[C.id]&&a.yer!==C.id&&Math.hypot(C.x-P.x,C.y-P.y)<2.1*(window.__bcM?window.__bcM('cete'):1));
+  const C=(S.ceteler||[]).find(C=>!C.olu&&!C.av&&!a.cg[C.id]&&a.yer!==C.id&&Math.hypot(C.x-P.x,C.y-P.y)<2.1*(window.__bcM?window.__bcM('cete'):1));
   const K=C||(nefes?yolCetesi(a,P,ord):null);
   if(K===C&&C&&!C.gorev&&(a.hk||0)>=yolSinir(a))a.cg[C.id]=1;
   else if(K&&(nefes||K.gorev)){a.cg[K.id]=1;/* nefes dolmadıysa işaretlenmez: çete hâlâ yakındaysa birazdan keser */
@@ -382,6 +382,7 @@ function kartAc(id){const D=N();const p=D.kv.find(x=>x.id===id)||D.or.find(x=>x.
  }else{bas=`🐪 ${esc(dev)} kervanı`;alt=`${p.sayi} katır ve muhafız, yükü ${esc(p.yuk)}. ${esc(ekle(A,'den'))} ${esc(ekle(Bc,'ye'))} gidiyor.`;
   if(yakin){const son=D.gor[id];btn+=son!=null&&S.gun-son<7?`<button class="k2" data-np2="kapat">Kervancıyla bu hafta konuştun</button>`:`<button data-np2="kervan" data-id="${id}">🗣 Kervancıyla konuş, haber al</button>`;}}
  if(!yakin){const yc=yakinSehirAd(P);alt+=` Senden uzakta; en yakın şehir ${esc(CITIES[yc].ad)}.`;if(!S.aktif&&yc!==S.sehir)btn+=`<button data-np2="git" data-c="${yc}">🧭 ${esc(ekle(CITIES[yc].ad,'ye'))} doğru yol al</button>`;}
+ if(window.__av97)btn=window.__av97.dugme(ordu?'or':'kv',p)+btn;
  btn+=`<button class="k2" data-np2="kapat">Kapat</button>`;
  kapat();const d=document.createElement('div');d.id='np169k';d.innerHTML=`<div class="k" data-g94="${ordu?'ordu::'+(p.lord&&p.ev||''):'kervan'}"><h4>${bas}</h4><p class="a">${alt}</p><div class="b">${btn}</div></div>`;document.body.appendChild(d);}
 function kapat(){const e=document.getElementById('np169k');if(e)e.remove();}

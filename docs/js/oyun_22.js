@@ -228,9 +228,10 @@ function kovKontrol(){if(window.__yt78&&!window.__yt78.izin(5))return;const a=S.
   if(S.gun-(D.gor218[p.id]||-99)<6)continue;D.gor218[p.id]=S.gun;
   const ad=(p.lord?p.lord+' · ':'')+((typeof KUL_AD!=='undefined'&&KUL_AD[p.kul])||'Düşman')+' ordusu';
   if(p.sayi<orduSay()*0.6){tst(`🏃 ${ad} seni görünce kaçtı.`);yazG(`🏃 ${ad} seni görünce geri çekildi.`);continue;}
+  if(window.__av97&&window.__av97.kovala(a,'or',p,1))return;/* haritada arkandan gelir (oyun_97) */
   a.durdu=true;S.kov218={id:p.id,ad,sayi:p.sayi};if(typeof document==='undefined'||!document.body){kovSec(orduSay()>=p.sayi*.7?'savas':'kac');return;}try{render();}catch(e){}return;}}
 try{const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{kovKontrol();}catch(e){}return r;};}catch(e){}
-function kovSec(k){const K=S.kov218;if(!K)return;const a=S.aktif;S.kov218=null;
+function kovSec(k){const K=S.kov218;if(!K)return;if(K.av&&window.__av97&&window.__av97.kov(k,K))return;const a=S.aktif;S.kov218=null;
  if(k==='savas'){try{if(window.__bl207o&&orduSay()>=20)window.__bl207o(K.id);else{savasBaslat({ad:K.ad,sayi:K.sayi});}}catch(e){}S.kovSavas218=1;render();return;}
  if(k==='kac'){const b=(S.beceri&&S.beceri.binicilik)||0;const sans=cl(.35+.15*(window.__bcV?window.__bcV('Ordu sayan'):0)+b/1000*.4+((S.stok&&S.stok.binek)?.1:0)+(orduSay()<K.sayi*.5?.15:0)-(orduSay()>150?.15:0),.1,.9);
   if(Math.random()<sans){if(a){a.durdu=false;try{zamanla();}catch(e){}}S.son={metin:`🐎 Atları kamçıladın; ${K.ad} izini kaybetti.`,chg:[]};try{kazan('binicilik',6);}catch(e){}render();return;}
@@ -264,14 +265,14 @@ function arayuz(){try{
  /* nokta kartı */
  const N=UI.nokta218;if(harita()&&!yol&&N){const A=S.poz218||CITIES[S.sehir];const g=Math.max(1,Math.round(gunNokta(A,N)));const gd=Math.ceil(g*gunlukGider());const c=enYakin(N.x,N.y);
   el('sd218k',`<b>📍 Buraya git</b><p>${CA(c)} yakınları · ${g} gün · ≈${gd} akçe. Varınca orada ⛺ ordugâh kurarsın.</p><div class="bb"><button data-sd="git" class="ana">🚶 Yola çık</button><button data-sd="iptal">✕</button></div>`);}
- else if(harita()&&!yol&&S.poz218&&!S.hedef&&!S.hedefYer){const c=enYakin(S.poz218.x,S.poz218.y);
+ else if(harita()&&!yol&&S.poz218&&!S.av97&&!S.hedef&&!S.hedefYer){const c=enYakin(S.poz218.x,S.poz218.y);
   el('sd218k',`<b>⛺ Ordugâhtasın</b><p>${CA(c)} yakınlarında. Haritada bir şehre, yere ya da boş bir noktaya dokun.</p><div class="bb"><button data-sd="bekle">⏳ 1 gün bekle</button><button data-sd="sehir" class="ana">🏙 ${ekTR(CA(c),'ye')} git</button></div>`);}
  else if(harita()&&yol&&S.aktif.kart9&&S.aktif.bekle218&&!S.enc&&!S.kov218){const a=S.aktif;let P=null;try{P=yolXY(a);}catch(e){}let su=false;try{su=denizde(P.x,P.y);}catch(e){}const vr=a.nokta?'':(a.yer&&YER[a.yer]?YER[a.yer].ad:CA(a.to));
   el('sd218k',`<b>⚔ Dövüş bitti</b><p>${P?CA(enYakin(P.x,P.y))+' yakınlarında, yoldasın. ':''}Yola devam et, burada kal ya da haritada başka bir yere dokun.</p><div class="bb">${su?'':'<button data-sd="kamp">⛺ Burada kal</button>'}<button data-sd="dur" class="ana">▶ ${vr?vr+': devam':'Yola devam'}</button></div>`);}
  else el('sd218k',null);
  if(!(harita()&&!yol&&N))el('sd218p',null);
  /* kovalamaca kartı */
- const K=S&&S.kov218;if(K&&S.ekran==='oyun')el('kv218',`<div class="k"><h3>⚔ Peşine düştüler!</h3><p><b>${K.ad}</b> (${K.sayi} kişi) seni gördü ve üstüne sürüyor.</p><div class="b"><button data-kv="savas">⚔ Savaş<small>meydan savaşı</small></button><button data-kv="kac">🐎 Kaç<small>binicilik ve hafif ordu işe yarar</small></button><button data-kv="teslim">🏳 Teslim ol<small>keseden ve ordudan kayıp, esir düşersin</small></button></div></div>`);else el('kv218',null);
+ const K=S&&S.kov218;if(K&&S.ekran==='oyun')el('kv218',`<div class="k"><h3>⚔ ${K.av?'Yakalandın!':'Peşine düştüler!'}</h3><p><b>${K.ad}</b> (${K.sayi} kişi) ${K.av?'sana yetişti ve etrafını sardı.':'seni gördü ve üstüne sürüyor.'}</p><div class="b"><button data-kv="savas">⚔ Savaş<small>${K.av==='cete'&&!orduSay()?'reisle teke tek':'meydan savaşı'}</small></button>${K.av?`<button data-kv="harac">💰 Haraç ver<small>${window.__av97.haracN(K)} akçe, yol açılır</small></button>`:'<button data-kv="kac">🐎 Kaç<small>binicilik ve hafif ordu işe yarar</small></button>'}<button data-kv="teslim">🏳 Teslim ol<small>keseden ve ordudan kayıp, esir düşersin</small></button></div></div>`);else el('kv218',null);
  /* kovalamaca savaşı bitti: yola devam */
  if(S&&S.kovSavas218&&!S.savas){S.kovSavas218=0;if(S.aktif&&S.aktif.tur==='yol'&&S.aktif.durdu&&!S.enc){S.aktif.durdu=false;try{zamanla();}catch(e){}}}
  /* ordugâhtayken şehir ekranına ışınlanma olmasın */

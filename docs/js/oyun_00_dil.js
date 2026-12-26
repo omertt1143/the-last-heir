@@ -9,6 +9,8 @@ let k='tr';try{k=localStorage.getItem('tlh_dil')==='en'?'en':'tr';}catch(e){}
 const D=window.__dil={k,sec(v){try{localStorage.setItem('tlh_dil',v==='en'?'en':'tr');}catch(e){}location.reload();},cevir:s=>s,eksik:null};
 if(k==='tr'||typeof document==='undefined'||typeof Node==='undefined')return;
 document.documentElement.lang='en';
+/* İngilizce unvanlar uzundur ("Murad the bridge keeper"): sahnedeki ad kesilmez, iki satıra iner */
+{const st=document.createElement('style');st.textContent='html[lang=en] body .tam68 .dust .dad2{white-space:normal!important;overflow:visible;font-size:21px!important}';(document.head||document.documentElement).appendChild(st);}
 let TAM=null,KUC,KAL,ING;const OB=new Map();
 const kac=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 function kur(){const S=window.__DIL_EN;if(!S)return false;TAM=new Map();KUC=new Map();KAL=[];ING=new Set();
