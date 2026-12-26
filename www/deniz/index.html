@@ -12,7 +12,7 @@
 :root{--g:#0a2148;--p:#12305f;--p2:#0a1c3c;--b1:#1a5aa6;--b2:#0f3672;--m:#e6bd62;--mk:#8f6a26;--y:#f4efe2;--s:#a9c3d9;--a:#e2563b;--bt:#f4efe2;--yf:Krosm;color-scheme:dark}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 html,body{height:100%;margin:0;overflow:hidden;background:#0c3b52;color:var(--y);font:15px/1.35 Georgia,serif;overscroll-behavior:none;-webkit-user-select:none;user-select:none}
-canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}#ust2{pointer-events:none}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}#ust2{pointer-events:none}#hgec{position:fixed;inset:0;pointer-events:none;background:#22356b;mix-blend-mode:multiply;opacity:0}#hbas em{font-style:normal;font-size:13px;color:#cfdcff;background:#1a2b5c;border-radius:8px;padding:0 8px;margin:0 auto 0 8px}
 button{font:inherit;color:var(--y);background:linear-gradient(var(--p),var(--p2));border:1px solid var(--mk);border-radius:12px;min-height:46px;padding:6px 10px;cursor:pointer;touch-action:manipulation}
 button:active{transform:scale(.97)}button:focus-visible{outline:2px solid var(--m);outline-offset:2px}button:disabled{opacity:.5}
 button.ana{background:linear-gradient(#f0cd7c,#c8973c);color:#2a1a05;border-color:#fbe2a4;font-weight:700}
@@ -21,7 +21,7 @@ h1,h2{font-family:var(--yf),Georgia,serif;font-weight:400;color:var(--m);margin:
 </style>
 </head>
 <body>
-<canvas id="alan" aria-label="Deniz savaşı alanı"></canvas><canvas id="ust2"></canvas>
+<canvas id="alan" aria-label="Deniz savaşı alanı"></canvas><canvas id="ust2"></canvas><div id="hgec"></div>
 
 <style>
 #hud{position:fixed;inset:0;pointer-events:none;padding:calc(8px + var(--ust,env(safe-area-inset-top))) 10px calc(10px + var(--alt,env(safe-area-inset-bottom)));display:flex;flex-direction:column;max-width:620px;margin:0 auto}

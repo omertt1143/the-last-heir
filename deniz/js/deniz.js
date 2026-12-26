@@ -86,6 +86,8 @@ export class Deniz {
   hasim(a, b) { return a.kul !== b.kul && (a.kul === 'kor' || b.kul === 'kor' || savasta(a.kul, b.kul)); }
   siginakta(p) { for (const a of LIMAN) if (Math.hypot(p.x - YERI[a][2], p.y - YERI[a][3]) < AY.siginak) return a; return null; }
 
+  /* gecenin koyuluğu 0–1. Karadaki gibi üç oyun gününde bir gece olur (denizde 2 gün = oyunda 1 gün); geceleyin girilen savaş gece geçer */
+  gece() { const f = this.gun % 6, y = (a, b) => cl((f - a) / (b - a), 0, 1); return y(4, 4.5) * (1 - y(5.7, 6)); }
   /* ---- bir adım: gun = geçen gün, F: oyuncu filosu { guc, hiz, yel, gorus } ---- */
   adim(gun, F) {
     this.F = F; const b = this.ben; this.gun += gun; this.ruz += (R() - .5) * gun * .18; b.dokunma = Math.max(0, b.dokunma - gun); for (const k in this.dus) this.dus[k] = Math.max(0, this.dus[k] - gun * .35);
