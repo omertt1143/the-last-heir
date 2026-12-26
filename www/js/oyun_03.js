@@ -17,7 +17,7 @@ function isListesi(c){const I=S.isler[c];if(!I||S.gun-I.gun>=7){S.isler[c]={gun:
 function gorevKabul(id){const c=S.sehir;const g=isListesi(c).find(x=>x.id===id);if(!g||S.gorevler.length>=MAX_GOREV)return null;
  const y=Object.assign({},g,{son:S.gun+g.sure,bas:S.gun});S.gorevler.push(y);S.isler[c].liste=S.isler[c].liste.filter(x=>x.id!==id);
  gunlukYaz('Görev aldın: '+y.metin);return `${y.veren} ile anlaştın: ${y.metin} Ödül ${y.odul} akçe, süre ${y.sure} gün.`;}
-function gorevBitir(g,m){if(g.tur==='haydut'&&S.hizmet&&S.hizmet.lord===g.sehir)g.odul=Math.round(g.odul*1.5);S.para+=g.odul;itibarEkle(g.itibar);if(g.tur==='haydut')S.lordIliski[g.sehir]=clamp((S.lordIliski[g.sehir]||0)+8,0,100);
+function gorevBitir(g,m){if(g.tur==='haydut'&&S.hizmet&&S.hizmet.lord===g.sehir)g.odul=Math.round(g.odul*1.5);S.para+=g.odul;itibarEkle(g.itibar);if(g.tur==='haydut')S.lordIliski[g.sehir]=clamp((S.lordIliski[g.sehir]||0)+8,-100,100);
  S.gorevler=S.gorevler.filter(x=>x.id!==g.id);gunlukYaz('Görev tamam: '+g.metin);return m+` ${g.odul} akçe ödül aldın.`;}
 function teslimEdilebilir(){const c=S.sehir;return S.gorevler.filter(g=>(g.tur==='mal'&&g.sehir===c&&(S.stok[g.g]||0)>=g.n)||(g.tur==='mektup'&&g.hedef===c));}
 function gorevTeslim(id){const g=S.gorevler.find(x=>x.id===id);if(!g)return null;
@@ -55,8 +55,8 @@ function hizmetAl(k){const c=S.sehir,E=CITY_EK[c],N=HIZMET[k];if(nam()<N.nam||(S
  const koy=S.hizmet&&S.hizmet.koy?S.hizmet.koy:rnd(KOYLER[c])[1];S.hizmet={tur:k,lord:c,bas:S.hizmet&&S.hizmet.lord===c?S.hizmet.bas:S.gun,koy};itibarEkle(5*((k==='timar'?4:6)));kazan('siyaset',20);
  gunlukYaz(`${ekle(E.lord,'ye')} sadakat yemini ettin: ${N.ad}, ${koy} köyü.`);
  return k==='timar'?`Divanda diz çöküp sadakat yemini ettin. ${E.unvan} ${E.lord} sana ${koy} köyünün tımarını bağışladı. Artık bir sipahisin: haftada ${N.gelir} akçe gelir, ordu sınırın +${N.capEk}.`:`${E.lord} sadakatini ödüllendirdi: tımarın zeamete çevrildi. Haftada ${N.gelir} akçe gelir, ordu sınırın +${N.capEk}.`;}
-function hizmetBirak(){const H=S.hizmet;if(!H)return null;const E=CITY_EK[H.lord];if(H.tur==='parali'){S.lordIliski[H.lord]=clamp((S.lordIliski[H.lord]||0)-5,0,100);}else{S.lordIliski[H.lord]=clamp((S.lordIliski[H.lord]||0)-25,0,100);itibarEkle(5*(-5));}
- S.hizmet=null;if(S.vs227)S.vs227.emir=null;gunlukYaz(`${ekle(E.lord,'in')} hizmetinden ayrıldın.`);return `${ekle(E.lord,'in')} hizmetinden ayrıldın.`;}
+function hizmetBirak(){const H=S.hizmet;if(!H)return null;const E=CITY_EK[H.lord];if(H.tur==='parali'){S.lordIliski[H.lord]=clamp((S.lordIliski[H.lord]||0)-5,-100,100);}else{S.lordIliski[H.lord]=clamp((S.lordIliski[H.lord]||0)-25,-100,100);itibarEkle(5*(-5));}
+ S.hizmet=null;if(S.vs227)S.vs227.emir=S.vs227.ks=null;gunlukYaz(`${ekle(E.lord,'in')} hizmetinden ayrıldın.`);return `${ekle(E.lord,'in')} hizmetinden ayrıldın.`;}
 function askerUcret(){return birimUcret('azap')*5;}
 function askerUcretEski(){const vas=S.hizmet&&S.hizmet.tur!=='parali'&&S.hizmet.lord===S.sehir;return Math.round(5*ASKER_PESIN*(S.askerCarpan||1)*(1-(S.lordIliski[S.sehir]||0)/250)*(vas?0.7:1));}
 function hediyeHTML(){const c=S.sehir,l=Object.keys(MALLAR).filter(g=>MALLAR[g].kat==='hediye'&&(S.stok[g]||0)>0);
@@ -203,7 +203,7 @@ function zaferNam(n){return 0.3*Math.min(n,60)+0.6*Math.max(0,n-60);}
 function savasBitir(s){const sv=S.savas;sv.bitti=true;sv.sonuc=s;
  if(s==='zafer'){const gm=hayduttanZafer();if(gm)sv.kayit.push(gm.trim());const esir=Math.floor(sv.ilk*0.2);sv.esir=esir;sv.ganimet=sv.ilk*3;S.para+=sv.ganimet;sv.itibar=Math.max(2,Math.round(zaferNam(sv.ilk)*clamp(sv.ilk/Math.max(1,sv.biz||1),0.2,1.5)/namBolen()));itibarEkle(sv.itibar);kazan('taktik',3);S.asker.moral=clamp(S.asker.moral+5,0,100);for(const t in S.ordu)S.tecrube[t]=(S.tecrube[t]||0)+Math.round(S.ordu[t]*Math.min(6,2+sv.ilk/10));sv.kayit.push('Askerlerin tecrübe kazandı; Ordu sekmesinden terfi ettirebilirsin.');if(esir)S.esirSecim={esir,kaynak:sv.dusman.ad};gunlukYaz(`${sv.dusman.ad} çetesini yendin.`);}
  else if(s==='bozgun'){const k=askerKayipSv(Math.round(S.asker.sayi*0.35));const p=Math.round(S.para*0.1);S.para-=p;itibarEkle(-4);sv.kayit.push(`Ordun bozguna uğradı: ${k} asker kaçtı, ${p} akçe yağmalandı.`);gunlukYaz(sv.kus?'Yardım ordusu karşısında bozguna uğradın.':'Haydutlar karşısında bozguna uğradın.');}
- else if(s==='yenilgi'){itibarEkle(-8);const k=Math.round(S.para*0.2);S.para-=k;sv.kayit.push(`Ordun dağıldı; ${k} akçe yağmalandı.`);S.ordu={};orduSay();gunlukYaz(sv.kus?'Yardım ordusuna yenildin; kuşatma bozuldu.':'Haydutlara yenildin.');}
+ else if(s==='yenilgi'){itibarEkle(-8);const k=Math.round(S.para*0.2);S.para-=k;sv.kayit.push(`Ordun dağıldı; ${k} akçe yağmalandı.`);vasKayip(1,1);S.ordu={};orduSay();gunlukYaz(sv.kus?'Yardım ordusuna yenildin; kuşatma bozuldu.':'Haydutlara yenildin.');}
 }
 function esirHTML(){const es=S.esirSecim;
  return `<div class="win"><h3>❖ Esirler</h3><div class="tx"><p>${es.esir} esir aldın (${esc(es.kaynak)} çetesinden). Ne yapacaksın?</p></div><div class="chips">
@@ -215,7 +215,7 @@ function esirSec(k){const n=S.esirSecim.esir;let m;
  if(k==='fidye'){S.para+=n*8;m=`${n} esiri fidye karşılığı sattın.`;}
  else if(k==='isci'){S.stok.kereste=(S.stok.kereste||0)+n;m=`${n} esiri kerestede çalıştırdın.`;}
  else if(k==='serbest'){itibarEkle(5*(3));m='Esirleri serbest bıraktın. Halk seni konuşuyor.';}
- else{korkuEkle(12);S.husumet=clamp((S.husumet||0)+10,0,100);S.lordIliski[S.sehir]=clamp((S.lordIliski[S.sehir]||0)-5,0,100);S.asker.moral=clamp(S.asker.moral+5,0,100);m='Esirler idam edildi. Askerlerin sana daha çok çekiniyor; ama halk ve lordlar zalimliğini konuşuyor (korku +12, ilişki −5; esirlerin dostları intikam peşinde).';}
+ else{korkuEkle(12);S.husumet=clamp((S.husumet||0)+10,0,100);S.lordIliski[S.sehir]=clamp((S.lordIliski[S.sehir]||0)-5,-100,100);S.asker.moral=clamp(S.asker.moral+5,0,100);m='Esirler idam edildi. Askerlerin sana daha çok çekiniyor; ama halk ve lordlar zalimliğini konuşuyor (korku +12, ilişki −5; esirlerin dostları intikam peşinde).';}
  S.esirSecim=null;S.savas=null;if(S.aktif)S.aktif.durdu=false;return m;}
 
 /* ================= TİCARET ================= */
@@ -291,7 +291,7 @@ function evlilikTeklif(k){const E=CITY_EK[k.sehir];const meh=MEHIR[k.tur];const 
  else if(k.tur==='tuccar'&&nam()<1){m='Ailesi namı olmayan birine söz vermez (nam Tanınan gerek).';}
  else if(S.para<meh){m=`${S.cins==='kadin'?'Düğün ve çeyiz':'Mehir ve düğün'} için ${meh} akçe gerek.`;}
  else{S.para-=meh;k.evli=true;S.es=k.id;S.esGun=S.gun;let bon='';
-  if(k.tur==='lord'){S.lordIliski[k.sehir]=clamp((S.lordIliski[k.sehir]||0)+25,0,100);itibarEkle(Math.round(150/namBolen()));bon=`${E.lord} artık akraban: ilişki +25.`;}
+  if(k.tur==='lord'){S.lordIliski[k.sehir]=clamp((S.lordIliski[k.sehir]||0)+25,-100,100);itibarEkle(Math.round(150/namBolen()));bon=`${E.lord} artık akraban: ilişki +25.`;}
   else if(k.tur==='tuccar')bon='Eşinin ailesi tüccar: al/sat farkın %1,5 daralır.';
   else if(k.tur==='han')bon=`${CITIES[k.sehir].ad} hanında konaklamak artık bedava.`;
   else{S.para+=200;bon='Eşin önceki evliliğinden 200 akçe getirdi.';}
@@ -311,7 +311,7 @@ function sohbetHTML(){const sh=S.sohbet,k=S.kisiler.find(x=>x.id===sh.id);const 
 function cocukGun(){if(!S.es||S.gun%30!==0)return;const es=S.kisiler.find(x=>x.id===S.es);if(!es)return;const esYas=es.yas+Math.floor((S.gun-S.esGun)/365);
  const sonC=(S.cocuklar||[]).reduce((m,c)=>Math.max(m,c.dogum),S.esGun-300);if((S.cocuklar||[]).length<6&&esYas<40&&S.gun-sonC>=420&&S.evBirlik!=null&&S.gun-S.evBirlik<=30&&Math.random()<0.35){const cins=Math.random()<0.5?'k':'e';const ad=rnd(ADLAR[cins].osm.filter(a=>!(S.cocuklar||[]).some(c=>c.ad===a)));S.cocuklar=(S.cocuklar||[]).concat([{ad,cins,dogum:S.gun}]);gunlukYaz(`${cins==='k'?'Bir kızın':'Bir oğlun'} dünyaya geldi: ${ad}.`);toast(`👶 ${cins==='k'?'Kızın':'Oğlun'} ${ad} doğdu!`);}}
 function aileHTML(){const es=S.es?S.kisiler.find(x=>x.id===S.es):null;const c=(S.cocuklar||[]);
- return `<h4>👨‍👩‍👧 Aile</h4><p class="note">${es?`Eşin <b>${esc(es.ad)}</b> (${esc(es.kim)}), ${ekle(CITIES[es.sehir].ad,'da')} yaşıyor.`:'Evli değilsin. Lord salonunda, handa ve tüccarda tanışabileceğin biri olabilir.'}</p>${c.length?`<p class="note">Çocukların: ${c.map(x=>`${x.cins==='k'?'👧':'👦'} ${x.ad} (${Math.floor((S.gun-x.dogum)/365)} yaşında)`).join(' · ')}</p>`:es?'<p class="note">Henüz çocuğunuz yok. Çocuk için evde eşinle vakit geçirmelisin.</p>':''}`;}
+ return `<h4>👨‍👩‍👧 Aile</h4><p class="note">${es?`Eşin <b>${esc(es.ad)}</b> (${esc(es.kim)}), ${ekle(CITIES[es.sehir].ad,'da')} yaşıyor.`:'Evli değilsin. Lord salonunda, handa ve tüccarda tanışabileceğin biri olabilir.'}</p>${c.length?`<p class="note">Çocukların: ${c.map(x=>`${x.cins==='k'?'👧':'👦'} ${x.ad} (${Math.floor((S.gun-x.dogum)/365)} yaşında)`).join(' · ')}</p>`:es?'<p class="note">Henüz çocuğunuz yok. Çocuk için evde eşinle vakit geçirmelisin.</p>':''}${kardesHTML()}`;}
 
 /* ================= TARİH (1550-1574, gerçek olaylar) ================= */
 const TARIH=[
@@ -586,7 +586,7 @@ function savasAlaniSVG(sv,ciplak){const A=sv.arazi||'ova',an=sv.anim||'';const z
 
 /* ================= RASTGELE RÜYALAR ================= */
 const RUYALAR={
- anne:{baslik:'Annen',fig:'kadin',satir:['Ocağın başında annen oturuyor; saçları hep olduğu gibi örülü.','“Ellerin büyümüş, oğlum. Ama yüreğin hâlâ o saman yığınının altında saklanıyor.”','“İntikam seni de yakmasın. Bizi yaşatmak istiyorsan, iyi bir insan ol.”'],etki:()=>{S.asker.moral=clamp(S.asker.moral+5,0,100);return 'Gözlerin yaşlı uyandın; içinde garip bir huzur var. (Ordunun morali +5)';}},
+ anne:{baslik:'Annen',fig:'kadin',satir:['Ocağın başında annen oturuyor; saçları hep olduğu gibi örülü.','“Ellerin büyümüş, yavrum. Ama yüreğin hâlâ o saman yığınının altında saklanıyor.”','“İntikam seni de yakmasın. Bizi yaşatmak istiyorsan, iyi bir insan ol.”'],etki:()=>{S.asker.moral=clamp(S.asker.moral+5,0,100);return 'Gözlerin yaşlı uyandın; içinde garip bir huzur var. (Ordunun morali +5)';}},
  kurt:{baslik:'Boz kurt',fig:'kurt',satir:['Karlı bir bozkırdasın. Uzakta gümüş tüylü bir boz kurt seni bekliyor.','Kurt bir tepeye tırmanıyor, dönüp sana bakıyor. Peşinden gidiyorsun.','Tepeden bakınca bütün yollar ayaklarının altında; hangisinin nereye çıktığını biliyorsun.'],etki:()=>{kazan('izsurme',12);kazan('binicilik',8);return 'Uyandığında yolları rüyada görmüş gibisin. (İz sürme ve binicilik gelişti)';}},
  savas:{baslik:'Kızıl gök',fig:'savas',satir:['Gök kızıl. Binlerce atlı bir ovada karşı karşıya duruyor.','Davullar susuyor. Herkes sana bakıyor; emri sen vereceksin.','Elini kaldırıyorsun ve uyanıyorsun.'],etki:()=>{kazan('taktik',12);return 'Kalbin hızla çarparak uyandın. (Taktik gelişti)';}},
  hazine:{baslik:'Altın kuyu',fig:'yasli',satir:['Kuru bir kuyunun dibinde bir şey parlıyor.','Yaşlı adam yine orada: “Altın yerin altında değil evlat, yolların üstünde. Benim çağımda da ipek, Tabgaç’tan kervanlarla gelirdi. Ucuz al, pahalı sat.”','Gülüyor ve kayboluyor.'],etki:()=>{kazan('ticaret',12);return 'Uyandığında aklında fiyatlar dönüyor. (Ticaret gelişti)';}}

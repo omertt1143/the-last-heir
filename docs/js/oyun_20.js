@@ -54,7 +54,7 @@ function coz(s,benGuc){const D=SF();const g=garn(s.hedef)*1.25,a=seferGuc(s)+ben
  D.gec.unshift({g:gun(),m:`${kAd(s.k)} → ${shAd(s.hedef)}: ${z?'alındı':'püskürtüldü'}`});D.gec=D.gec.slice(0,6);if(D.ben===s.id)D.ben=null;return z;}
 
 /* ---- oyuncunun katılımı ---- */
-function katil(s){const D=SF();D.ben=s.id;s.katildi=1;try{S.lordIliski[s.kom]=cl((S.lordIliski[s.kom]||0)+3,0,100);}catch(e){}}
+function katil(s){const D=SF();D.ben=s.id;s.katildi=1;try{S.lordIliski[s.kom]=cl((S.lordIliski[s.kom]||0)+3,-100,100);}catch(e){}}
 function yuru(s){s.cagri=null;S.hedef=s.hedef;S.hedefYer=null;try{yolaBasla(true);}catch(e){}}
 function hucumBaslat(s){s.benVar=1;s.hucum=1;const benim=(typeof orduSay==='function'?orduSay():0);const pay=cl(benim/(benim+seferGuc(s)),0.15,0.6);
  const n=Math.max(30,Math.round(garn(s.hedef)*pay));try{savasBaslat({ad:`${shAd(s.hedef)} surları (${kAd(s.x)} garnizonu)`,sayi:n});S.savas.sf194=s.id;S.savas.bg179='kusatma';}catch(e){}
@@ -63,7 +63,7 @@ function hucumSonuc(sv){const D=SF(),s=D.L.find(x=>x.id===sv.sf194);if(!s||s.dur
  const kazandim=sv.sonuc==='zafer';const benGuc=kazandim?Math.round((typeof orduSay==='function'?orduSay():0)*2.2):0;
  if(!kazandim)s.guc=Math.round(s.guc*0.85);
  const z=coz(s,benGuc);let m;
- if(z){const gan=Math.round((CITY_EK[s.hedef]?CITY_EK[s.hedef].b:1)*(kazandim?380:150));S.para+=gan;try{nf()&&nf().nEkle(kazandim?14:5);}catch(e){}try{S.lordIliski[s.kom]=cl((S.lordIliski[s.kom]||0)+(kazandim?10:3),0,100);itibarEkle(kazandim?40:10);}catch(e){}
+ if(z){const gan=Math.round((CITY_EK[s.hedef]?CITY_EK[s.hedef].b:1)*(kazandim?380:150));S.para+=gan;try{nf()&&nf().nEkle(kazandim?14:5);}catch(e){}try{S.lordIliski[s.kom]=cl((S.lordIliski[s.kom]||0)+(kazandim?10:3),-100,100);itibarEkle(kazandim?40:10);}catch(e){}
   m=`🏰 ${shAd(s.hedef)} düştü! ${kazandim?'Senin kanadın surları ilk aşan oldu. ':''}${lAd(s.kom)} seni övüyor. Ganimetten payın: ${gan} akçe${kazandim?', nüfuz +14':''}. Divanda şehrin tımarı oylanacak.`;}
  else m=`🛡 ${shAd(s.hedef)} surları dayandı; ordu çekildi.${kazandim?' Senin kanadın iyi dövüştü ama yetmedi.':''}`;
  try{gunlukYaz(m);toast(m.slice(0,80));}catch(e){}SF().sonMesaj=m;}
@@ -104,7 +104,7 @@ if(typeof document!=='undefined'&&document.body&&document.addEventListener)docum
  if(a==='yardim'){yardimCagir();return kapatEl();}
  if(!s)return kapatEl();
  if(a==='katil'){katil(s);try{toast(`⚔ Sefere katıldın. ${E(shAd(s.top),'ye')} git; ordu ${Math.max(0,s.yola-gun())} gün sonra yola çıkıyor.`);}catch(e){}return kapatEl();}
- if(a==='red'){if(D.ben===s.id){D.ben=null;try{S.lordIliski[s.kom]=cl((S.lordIliski[s.kom]||0)-4,0,100);}catch(e){}}return kapatEl();}
+ if(a==='red'){if(D.ben===s.id){D.ben=null;try{S.lordIliski[s.kom]=cl((S.lordIliski[s.kom]||0)-4,-100,100);}catch(e){}}return kapatEl();}
  if(a==='yuru'){kapatEl();return yuru(s);}
  if(a==='hucum'){const el=document.getElementById('sf194');if(el)el.remove();return hucumBaslat(s);}
  if(a==='geri'){s.benVar=0;coz(s,Math.round((typeof orduSay==='function'?orduSay():0)*0.8));D.sonMesaj=`${shAd(s.hedef)} kuşatması sen geride beklerken ${s.sonuc==='zafer'?'kazanıldı; ganimetten küçük bir pay aldın.':'başarısız oldu.'}`;if(s.sonuc==='zafer')S.para+=60;return kapatEl();}},true);
@@ -196,7 +196,7 @@ function temizle(Y,ordu){const o=bilgi(Y),c=Y.c;o.temiz=S.gun||0;
  if(Math.random()<0.4){S.stok=S.stok||{};S.stok.mucevher=(S.stok.mucevher||0)+1;m+=' Bir kesede mücevher buldun.';}
  const esir=3+Math.floor(Math.random()*5);let kap=0;try{kap=Math.max(0,cap()-S.asker.sayi);}catch(e){}const al=Math.min(esir,kap);
  if(al>0){try{askerEkle('acemi',al);m+=` Zincirdeki ${esir} esiri çözdün; ${al} tanesi sana katıldı.`;}catch(e){}}else m+=` Zincirdeki ${esir} esiri çözdün; köylerine döndüler.`;
- try{itibarEkle(ordu?8:15);}catch(e){}try{S.lordIliski[c]=cl((S.lordIliski[c]||0)+8,0,100);}catch(e){}
+ try{itibarEkle(ordu?8:15);}catch(e){}try{S.lordIliski[c]=cl((S.lordIliski[c]||0)+8,-100,100);}catch(e){}
  try{const H=sh();if(H){H.etki(c,'guvenlik',15);H.etki(c,'refah',4);}}catch(e){}
  try{window.__nf193&&window.__nf193.nEkle(3);}catch(e){}
  try{akisEkle(`🏕 ${shAd(c)} yakınlarındaki eşkıya ini temizlendi; yollar rahatladı.`,'olay');}catch(e){}
@@ -704,7 +704,7 @@ function kurtar(k){if(!S.olum)return null;const ad0=S.ad;let ad,cins,yas,pk,bk,i
  else return null;
  S.para=Math.round(S.para*pk);S.ad=ad;S.cins=cins==='k'?'kadin':'erkek';S.yasBaz=yas;S.yasGun=S.gun;
  Object.keys(S.beceri).forEach(x=>S.beceri[x]=Math.round(S.beceri[x]*bk));S.itibar=Math.round(S.itibar*ik);
- S.es=null;S.esGun=null;S.can=100;S.olum=null;S.ruyaGoruldu=true;try{lordUygula();}catch(e){}
+ S.es=null;S.esGun=null;S.yoldas=(S.yoldas||[]).filter(y=>!y.es);S.can=100;S.olum=null;S.ruyaGoruldu=true;try{lordUygula();}catch(e){}
  const m=k==='evlat'?`${ad0} toprağa verildi. Evlat edindiği ${ad} adını ve sancağını taşıyacak.`:k==='akraba'?`${ad0} toprağa verildi. Uzak akrabası ${ad} mirası devraldı.`:`${ad0} toprağa verildi. Sadık yoldaşı ${ad} hanedanı ayakta tuttu.`;
  gunlukYaz(m);try{akisEkle('✝ '+m,'oyuncu');}catch(e){}return m+' Hikâye sürüyor.';}
 bagla('olumHTML',f=>function(){let h=f.apply(this,arguments);try{if(varisler().length)return h;
@@ -1269,13 +1269,13 @@ ekle({id:'h_kervan',yer:['tuccar'],w:3,kur:()=>{const a=ad('e');return {ad:a,kim
  sec:[['💰 200 akçe yatır','yatir',S.para<200?'paran yok':''],['🗣 Daha büyük pay iste','pazar',S.para<200?'paran yok':''],['🚶 Uzak dur','uzak']]};},
  sec:(k,o)=>{const a=o.v.a;if(k==='uzak')return uzak('Kervanbaşı omuz silkti.');
   if(k==='pazar'&&!sans(.35,'ticaret',600))return {anlat:'Pazarlık uzadı, adam kızdı.',soz:'Ben kervanımı başka ortakla da yürütürüm!',ruh:'kizgin'};
-  para(-200);egEkle('hirs');const pay=k==='pazar'?.6:.5;kancaEkle({ik:'🐪',m:`${a}’ın kervanı dönünce payını al`,ip:'Bir ay sonra bu şehrin tüccarına uğra.',c:S.sehir,pn:'tuccar',ev:'h_kervan2',v:{a,pay},son:S.gun+120,erken:S.gun+30});
+  para(-200);egEkle('hirs');const pay=k==='pazar'?.6:.5;kancaEkle({ik:'🐪',m:`${ekTR(a,'in')} kervanı dönünce payını al`,ip:'Bir ay sonra bu şehrin tüccarına uğra.',c:S.sehir,pn:'tuccar',ev:'h_kervan2',v:{a,pay},son:S.gun+120,erken:S.gun+30});
   return {anlat:'Senedi imzaladınız. Kervan şafakta yola çıktı.',soz:'Bir ay sonra gel. Allah yolumuzu açık etsin!',chg:[['🪝 Yan görev: kervanın dönüşü',true]]};}});
 ekle({id:'h_kervan2',yer:[],w:0,sart:()=>false,kur:()=>{const v=(S.kanca204Akt&&S.kanca204Akt.v)||{a:ad('e'),pay:.5};return {ad:v.a,kim:'Kervanbaşı',v,p:P('tuccar','kv'+v.a,'notr'),
  anlat:`${v.a} tozlu elbiseleriyle karşında.`,soz:'Döndük… ama hepimiz değil.',sec:[['💰 Hesabı gör','hesap']]};},
  sec:(k,o)=>{const r=R();if(r<.2)return {anlat:'Kervan yolda soyulmuş; elinde kalan tek şey bir özür.',soz:'Haydutlar her şeyi aldı. Kusura bakma ortak.',ruh:'korkmus'};
   const m=Math.round((r<.6?320:520)*(o.v.pay/.5));para(m);kz('ticaret',5);return {anlat:`Mallar iyi fiyata gitmiş. Payın ${m} akçe.`,soz:'Yine ortak olalım mı? Gözün tuttu beni.',ruh:'mutlu'};}});
-ekle({id:'h_gumruksuz',yer:['tuccar'],w:2,kur:()=>({ad:'Liman tüccarı',kim:'Gemiden inen',p:P('tuccar','gm'+S.gun,'notr'),
+ekle({id:'h_gumruksuz',yer:['tuccar'],sart:()=>!!window.__dnz&&__dnz.var(S.sehir),w:2,kur:()=>({ad:'Liman tüccarı',kim:'Gemiden inen',p:P('tuccar','gm'+S.gun,'notr'),
  anlat:'Bir gemiden inen tüccar fısıltıyla yaklaştı: gümrüğe uğramamış baharat, yarı fiyatına.',soz:'Kimse sormaz, kimse bilmez. İster misin?',
  sec:[['🌶 Al (120 akçe)','al',S.para<120?'paran yok':''],['🏛 Gümrüğe ihbar et','ihbar'],['🚶 Geç','uzak']]}),
  sec:(k)=>{if(k==='uzak')return uzak();if(k==='ihbar'){egEkle('sert');nm(2);lordIl(S.sehir,4);ara(-4);return {anlat:'Gümrük emini malı mühürledi, sana da teşekkür etti.',soz:'Devlet malına göz diken kör olur!'};}

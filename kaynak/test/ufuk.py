@@ -24,7 +24,7 @@ if __name__=='__main__':
     pg.locator('[data-uf84="deg"]').click();pg.wait_for_timeout(200);ol('başka yol',pg.evaluate("S.uf84.k")=='kilic');T.sh('liste2')
     # hedef dolunca kişi gelir, akçe gelmez
     pg.evaluate("()=>{const o=document.getElementById('sd203');if(o)o.remove();__uf84.sec('kervan');S.beceri.ticaret=60;}");p=pg.evaluate("S.para");pg.evaluate("render()");ol('hedef doldu, tüccar bekliyor',pg.evaluate("S.uf84.i===1&&S.zn67.ufortak&&S.zn67.ufortak.d==='teklif'") and pg.evaluate("S.para")==p);T.sh('oldu')
-    pg.evaluate("()=>{S.sehir=S.zn67.ufortak.v.c;S.mod='sehir';S.panel='pazar';render();}");pg.wait_for_timeout(500);ol('haber kartı',pg.locator('#dv67').count()==1);T.sh('haber');pg.locator('#dv67 [data-g="1"]').click();pg.wait_for_timeout(1800);T.sh('sahne');ol('sahne sığıyor',not T.sig(),T.sig())
+    pg.evaluate("()=>{S.ol161={son:{},gun:S.gun};/* rastgele olay kartın önüne geçmesin */S.sehir=S.zn67.ufortak.v.c;S.mod='sehir';S.panel='pazar';render();}");pg.wait_for_timeout(500);ol('haber kartı',pg.locator('#dv67').count()==1);T.sh('haber');pg.locator('#dv67 [data-g="1"]').click();pg.wait_for_timeout(1800);T.sh('sahne');ol('sahne sığıyor',not T.sig(),T.sig())
     # ödünç asker
     r=pg.evaluate("()=>{S.konusma=null;S.olay161=null;S.dv67=null;S.panel=null;S.ordu={};orduSay();S.lordIliski={edirne:20};__uf84.odunc('edirne',20,null);const a=orduSay();askerKayip(3);__uf84.iade();return [a,orduSay(),S.lordIliski.edirne,S.uf84.od];}");ol('ödünç asker geri döner',r==[20,0,23,None],r)
     # âlim: yeni oyunda yok, eski kayıtta çalışır

@@ -78,7 +78,7 @@ function ciz(q){if(!el){el=document.createElement('div');el.id='sf78';document.b
 function savasAc(){const e=emir();if(!e||e.c!==S.sehir||S.aktif||S.savas||!orduSay())return false;kapat();S.panel=null;UI.sekme='harita';savasBaslat({ad:KA(e.k)+' askerleri',sayi:e.guc});if(S.savas){S.savas.sf78=1;S.savas.kayit.push(E(LA(lord()),'in')+' sancağı altında dövüşüyorsun.');}kaydet();render();return true;}
 {const f=savasBitir;savasBitir=function(s){const sv=S.savas,bz=sv&&sv.sf78&&!sv.bitti,r=f.apply(this,arguments);try{if(bz&&sv.bitti!==false&&S.hizmet&&emir()){const e=emir(),t=ST(),ok=s==='zafer';S.vs227.emir=null;S.vs227.sonEmir=S.gun;ertele();const l=lord();
   if(ok){t.kz++;VS.pEkle(40);t.bit={ok:1,para:e.para,il:8,m:sec(SAG,'s')};}else if(s==='cekildi')t.bit={ok:0,para:0,il:0,m:1};else{VS.pEkle(8);t.bit={ok:0,para:R0(e.para/2),il:2,m:2};}
-  S.para+=t.bit.para;S.lordIliski[l]=cl((S.lordIliski[l]||0)+t.bit.il,0,100);}}catch(x){if(window.console)console.error('sf78 savas',x);}return r;};}
+  S.para+=t.bit.para;S.lordIliski[l]=cl((S.lordIliski[l]||0)+t.bit.il,-100,100);}}catch(x){if(window.console)console.error('sf78 savas',x);}return r;};}
 document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-sf78]');if(!b||!S)return;ev.preventDefault();ev.stopImmediatePropagation();const k=b.dataset.sf78,s=ST(),e=s.yeni;
  if(k==='git'||k==='kabul'){if(!e)return kapat();VS.emirKabul(e);ertele();s.sn=Math.max(s.sn,e.son+7);kapat();kaydet();if(k==='git')window.__git25(e.c);else{toast('Çağrı Hizmet ekranında ve görevlerinde.');render();}return;}
  if(k==='ret'){VS.emirRet(e);ertele();kapat();kaydet();render();return;}
@@ -88,7 +88,7 @@ document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.clos
  if(k==='lord'){window.__git25(lord());return;}
  if(k==='savas'){{const o=document.getElementById('sd203');if(o)o.remove();}if(!savasAc()&&!orduSay())toast('Askerin yok. Arenadan ya da köylerden adam topla.');return;}
  if(k==='sonra'){const x=emir();if(x)x.gor78=1;kapat();kaydet();render();return;}
- if(/^cv/.test(k)){CV=+k.slice(2);const c=MEK[s.mi][1][CV],l=lord();if(c[3]<0&&S.para<-c[3]){CV=null;toast('Akçen yetmiyor.');return;}S.para+=c[3];VS.pEkle(c[2]);S.lordIliski[l]=cl((S.lordIliski[l]||0)+c[1],0,100);s.mb=S.gun;ciz(ACK);s.mi=null;s.mk=S.gun+24;kaydet();return;}
+ if(/^cv/.test(k)){CV=+k.slice(2);const c=MEK[s.mi][1][CV],l=lord();if(c[3]<0&&S.para<-c[3]){CV=null;toast('Akçen yetmiyor.');return;}S.para+=c[3];VS.pEkle(c[2]);S.lordIliski[l]=cl((S.lordIliski[l]||0)+c[1],-100,100);s.mb=S.gun;ciz(ACK);s.mi=null;s.mk=S.gun+24;kaydet();return;}
  if(k==='mekbit'){s.mi=null;s.mk=S.gun+24;kapat();kaydet();render();return;}
  if(k==='bitti'){s.bit=null;kapat();kaydet();render();}},true);
 

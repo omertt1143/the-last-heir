@@ -56,6 +56,7 @@ function goc(kk,g){const o=ilk(g),b=(m,k,a)=>{if(m[k]!=null)o[a]=m[k];};
  const c=(g==='k'?K:E)[kk.outfit];if(c)o.kiy='xc_'+c;return o;}
 function yz(){const g=G();let o=S.yz;if(!o||o.v!==1)o=S.yz=S.kk&&S.kk.skin?goc(S.kk,g):ilk(g);
  else if(S.ekran==='kimlik'&&(o.g!==g||o.c!==kul())){const y=ilk(g);if(o.g===g)['ten','goz','gozr','sacr'].forEach(a=>{y[a]=o[a];});o=S.yz=y;}
+ else if(S.ekran!=='kimlik'&&o.g!==g){/* miras öteki cinsten çocuğa geçti: ten ve renkler aileden, yüz kendisinin */const y=ilk(g,o.c);['ten','gozr','sacr'].forEach(a=>{y[a]=o[a];});o=S.yz=y;}
  if(!o.taki)o.taki={};if(o.bas&&!M[o.bas])o.bas=o.bas==='s_morion'?'xar_mig_morion':'';return o;}
 /* ---------- resimler ---------- */
 const AT={},BEK=[];

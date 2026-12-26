@@ -14,7 +14,7 @@ const SIMGE='kart/kusatma/simge.webp',SAY={d_p:0,d_o:1,d_k:3,e_p:4,e_o:5,h_p:7,r
 /* ---------- seçkin birlik: işe kimi yolladığın sonucu belirler ---------- */
 let TUR=null,Q=1,EK=1;/* tür, nitelik (acemi .7, yeniçeri 1.45), götürülen kişi */
 const nit=t=>cl(.48+ASKERLER[t].guc*.37+Math.min(.1,(S.tecrube[t]||0)/Math.max(1,S.ordu[t]||1)/300),.68,1.65),turler=n=>Object.keys(S.ordu).filter(t=>S.ordu[t]>=Math.min(n,Math.max(3,n*.4))).sort((a,b)=>nit(b)-nit(a)).slice(0,4);
-function birlikKayip(n){n=Math.max(0,Math.round(n));if(!TUR||!S.ordu[TUR])return askerKayipSv(n);if(n>0&&window.__bcKayip)n=Math.max(0,Math.round(n*window.__bcKayip()));n=Math.min(n,S.ordu[TUR],EK);S.ordu[TUR]-=n;if(!S.ordu[TUR])delete S.ordu[TUR];orduSay();return n;}
+function birlikKayip(n){n=Math.max(0,Math.round(n));if(!TUR||!S.ordu[TUR])return askerKayipSv(n);if(n>0&&window.__bcKayip)n=Math.max(0,Math.round(n*window.__bcKayip()));n=Math.min(n,S.ordu[TUR],EK);vasKayip(orduSay(),n);S.ordu[TUR]-=n;if(!S.ordu[TUR])delete S.ordu[TUR];orduSay();return n;}
 const turAd=()=>TUR?ASKERLER[TUR].ad.toLocaleLowerCase('tr'):'asker',atli=()=>TUR&&ASKERLER[TUR].sinif==='suvari',okcuMu=()=>TUR&&ASKERLER[TUR].sinif==='okcu';
 /* ---------- kabuk ---------- */
 const kok=document.createElement('div');kok.id='gv42';kok.hidden=true;

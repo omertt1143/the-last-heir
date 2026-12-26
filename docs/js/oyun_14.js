@@ -145,11 +145,11 @@ function kredi(c,n,mek){const T=TF(),il=S.lordIliski[c]||0;
  if(il<10&&n>500&&!mek)return 'Lord seni tanımıyor: ilk kredi en çok 500 akçe olabilir.';if((T.serm||0)<n)return 'Bankadaki tefecilik sermayen yetmiyor (önce bankaya sermaye yatır).';{const kk=T.kr[c];if(kk&&S.gun-kk.son<10)return `Lord yeni kredi için ${10-(S.gun-kk.son)} gün beklemeli.`;}
  const k=T.kr[c]=T.kr[c]||{borc:0,ilk:S.gun,son:S.gun};if(k.borc+n>cap(c)*1.6)return 'Lord bu kadar borç taşıyamaz; bu şehrin sınırı '+fk(Math.round(cap(c)*1.6))+' akçe.';
  T.serm-=n;k.borc+=n;k.son=S.gun;S.lordIliski[c]=Math.min(100,il+(mek?6:4));try{kazan('ticaret',4);}catch(e){}
- return `${CITY_EK[c].unvan} ${CITY_EK[c].lord} ${fk(n)} akçeyi aldı. Toplam borcu ${fk(k.borc)} (sınırın %${Math.round(bag(c)*100)}'i). Faiz her ay işliyor.`;}
+ return `${CITY_EK[c].unvan} ${CITY_EK[c].lord} ${fk(n)} akçeyi aldı. Toplam borcu ${fk(k.borc)} (sınırı %${Math.round(bag(c)*100)} doldu). Faiz her ay işliyor.`;}
 function tahsil(c){const T=TF(),k=T.kr[c];if(!k||k.borc<=0)return 'Alacak yok.';
- const oran=bag(c)>=1?0.15:0.35,al=Math.round(k.borc*oran);T.serm=(T.serm||0)+al;k.borc-=al;k.son=S.gun;T.soh=Math.min(10,T.soh+0.5);S.lordIliski[c]=Math.max(0,(S.lordIliski[c]||0)-8);
+ const oran=bag(c)>=1?0.15:0.35,al=Math.round(k.borc*oran);T.serm=(T.serm||0)+al;k.borc-=al;k.son=S.gun;T.soh=Math.min(10,T.soh+0.5);S.lordIliski[c]=Math.max(-100,(S.lordIliski[c]||0)-8);
  return `${CITY_EK[c].lord} zorla ${fk(al)} akçe ödedi. Kalan borç ${fk(k.borc)}; para bankadaki sermayene döndü. İlişki −8, tefeci şöhreti +0.5.`;}
-function hacizHaz(c){const T=TF(),k=T.kr[c];if(!k)return 'Bu lorda borç vermedin.';if(k.borc<cap(c))return 'Haciz için borç şehrin sınırına (%100) ulaşmalı.';if(S.gun-k.ilk<60)return `Borç yeterince eskimedi: ${60-(S.gun-k.ilk)} gün daha bekle (lord henüz sana muhtaç değil).`;
+function hacizHaz(c){if(sahipOf(c)==='oyuncu')return 'Bu şehir zaten senin.';const T=TF(),k=T.kr[c];if(!k)return 'Bu lorda borç vermedin.';if(k.borc<cap(c))return 'Haciz için borç şehrin sınırına (%100) ulaşmalı.';if(S.gun-k.ilk<60)return `Borç yeterince eskimedi: ${60-(S.gun-k.ilk)} gün daha bekle (lord henüz sana muhtaç değil).`;
  if(S.gun-T.sonHacz<90)return `Lordlar seni izliyor; son hacizden ${90-(S.gun-T.sonHacz)} gün geçmeli.`;if(typeof nam==='function'&&nam()<1)return 'Haciz için en az “Tanınan” nam gerek.';return null;}
 function haciz(c){const e=hacizHaz(c);if(e)return e;const T=TF(),eski=sahipOf(c),k=T.kr[c];
  S.sahip=S.sahip||{};S.mulk=S.mulk||{};S.sahip[c]='oyuncu';S.mulk[c]={garnizon:40,vergi:'orta',huzur:40,vali:null,alinan:S.gun,eski,eskiLord:CITY_EK[c].lord,tefeci:1};S.lordIliski[c]=60;
@@ -162,7 +162,7 @@ function haciz(c){const e=hacizHaz(c);if(e)return e;const T=TF(),eski=sahipOf(c)
 /* --- aylık işleyiş --- */
 const bankVar=()=>Object.keys((S.banka&&S.banka.bank)||{}).length>0;
 function mektup(){const T=TF();
- T.mek=T.mek.filter(m=>{if(S.gun<=m.bit&&sahipOf(m.c)!=='oyuncu')return true;S.lordIliski[m.c]=Math.max(0,(S.lordIliski[m.c]||0)-1);return false;});
+ T.mek=T.mek.filter(m=>{if(S.gun<=m.bit&&sahipOf(m.c)!=='oyuncu')return true;S.lordIliski[m.c]=Math.max(-100,(S.lordIliski[m.c]||0)-1);return false;});
  if(!bankVar()||!T.aktif||T.serm<2000||T.mek.length>=4||T.soh>=5||rnd1()>0.9)return;
  const var_=Object.keys(CITIES).filter(c=>sahipOf(c)!=='oyuncu'&&!T.kac[c]&&!T.mek.some(m=>m.c===c)&&!(S.mulk&&S.mulk[c]));
  const w=var_.map(c=>{const b=bag(c);return T.kr[c]?(b<1?3:0.2):1;});let t=w.reduce((a,x)=>a+x,0)*rnd1(),c=var_[var_.length-1];for(let i=0;i<var_.length;i++){t-=w[i];if(t<=0){c=var_[i];break;}}
@@ -177,7 +177,7 @@ function ay(){const T=TF();const f=FAIZ[zk()]||0.025;try{mektup();}catch(e){}
  Object.keys(T.kac).forEach(c=>{const K=T.kac[c];if(S.gun<K.bit)return;delete T.kac[c];const k=T.kr[c];if(!k||sahipOf(c)==='oyuncu')return;
   const kd=K.k;S.sahip=S.sahip||{};S.sahip[c]=kd;delete T.kr[c];haber(`🏃 ${CITY_EK[c].lord}, ${ekTR(CITIES[c].ad,'yi')} ${ekTR(KUL_AD[kd],'ye')} bağladı; ${fk(k.borc)} akçelik alacağın battı.`);});
  if(T.soh>0)T.soh=Math.max(0,T.soh-0.6);
- if(T.soh>=5){Object.keys(CITIES).forEach(c=>{if(sahipOf(c)!=='oyuncu')S.lordIliski[c]=Math.max(0,(S.lordIliski[c]||0)-1);});}
+ if(T.soh>=5){Object.keys(CITIES).forEach(c=>{if(sahipOf(c)!=='oyuncu'){const x=S.lordIliski[c]||0;if(x>0)S.lordIliski[c]=Math.max(-100,x-1);}});}
  if(T.soh>=3){try{const K=krl();K.fak.ulm=Math.max(0,K.fak.ulm-1);}catch(e){}}
  /* savunmasız şehir komşuların iştahını kabartır */
  try{Object.keys(S.mulk||{}).forEach(c=>{const M=S.mulk[c];if(!M||M.kusat)return;const sv=mulkSavunma(c),th=mulkTehdit(c),r=sv/Math.max(1,th);if(r>=0.8)return;
@@ -529,7 +529,7 @@ const _kt=krlTik;krlTik=function(a,b){if(a==='krl'&&b.dataset.t==='zs158'&&/^es[
   if(t==='esg'){if(k.son===S.gun)return true;sohbetAc(k.id);UI.sekme='harita';S.panel=null;S.mod='sehir';}
   else if(t==='esh'){const l=hed();if(!l.length||bek('hed'))return true;const g=k.hediye,ver=l.includes(g)?g:l[0];S.stok[ver]--;E().cd.hed=S.gun;sonuc(`${k.ad}, ${MALLAR[ver].ad.toLocaleLowerCase('tr')} armağanını ${ver===g?'çok sevdi':'memnuniyetle aldı'}.`,ver===g?9:6,ver===g?rnd(['Bunu nereden bildin? Tam da istediğim şeydi!','Yine aklında tutmuşsun… Seni nasıl sevmeyeyim?']):rnd(['Ne güzel düşünmüşsün, eline sağlık.','Sağ ol. Senin gönderdiğin her şey bana kıymetli.']));}
   else if(t==='ess'){if(S.para<50||bek('sofra'))return true;S.para-=50;E().cd.sofra=S.gun;itibarEkle(Math.max(1,Math.round(8/namBolen())));sonuc(`Evde aile sofrası kurdunuz; mumlar yandı, yemekler sıcak geldi.`,5,rnd(['Böyle akşamlar olsun hep. Sofrada sen olunca ev başka türlü ısınıyor.','Bugün pazarda ne duydum biliyor musun? Dur, anlatayım… Ama önce şu pilavdan bir kaşık daha al.',...((S.cocuklar||[]).length?['Çocuklar bütün gün seni sordu. Yine yollara düşmeden biraz otur bizimle.']:['Bütün gün seni bekledim. Yine yollara düşmeden biraz otur benimle.']),'Sofranın bereketi dirlikten gelir derdi annem. Haklıymış.']));}
-  else if(t==='esc'){if(bek('cocuk'))return true;E().cd.cocuk=S.gun;sonuc(`Çocuklarla avluda oynadın; ${k.ad} kapının eşiğinden sizi izledi.`,3,rnd(['Bak, sana nasıl benziyorlar. Küçüğü kılıç tutar gibi değnek sallıyor!','Seni görünce yüzleri nasıl aydınlanıyor, fark ettin mi?','Büyüyünce babaları gibi olacaklarmış. Ben de dua ediyorum.','Bunlar seni özlüyor. Daha sık eve uğra, olur mu?']));}
+  else if(t==='esc'){if(bek('cocuk'))return true;E().cd.cocuk=S.gun;sonuc(`Çocuklarla avluda oynadın; ${k.ad} kapının eşiğinden sizi izledi.`,3,rnd(['Bak, sana nasıl benziyorlar. Küçüğü kılıç tutar gibi değnek sallıyor!','Seni görünce yüzleri nasıl aydınlanıyor, fark ettin mi?','Büyüyünce tıpkı sana benzeyeceklermiş. Ben de dua ediyorum.','Bunlar seni özlüyor. Daha sık eve uğra, olur mu?']));}
   kaydet();render();return true;}
  return _kt.apply(this,arguments);};
 const _gi=gunIsle;gunIsle=function(){const r=_gi.apply(this,arguments);try{const k=es();if(k&&!S.olum){

@@ -10,7 +10,7 @@ var N=window.__zn67,DOM=!(typeof process!=='undefined'&&process.versions&&proces
 var D=function(){return S.uf84=S.uf84||{};},cl=function(v,a,b){return Math.max(a,Math.min(b,v));},bec=function(k){return Math.floor((S.beceri||{})[k]||0);},ek=function(a,b){return window.ekle(a,b);},cAd=function(c){return (CITIES[c]||{}).ad||'';};
 var ogr=function(){return !!(S.rp229z&&!S.rp229serbest);},benim=function(c){try{return sahipOf(c)==='oyuncu';}catch(e){return false;}},sehirSay=function(){try{return mulkler().length;}catch(e){return 0;}};
 var enLord=function(){var c0=null,e=0,L=S.lordIliski||{};Object.keys(L).forEach(function(c){if(CITIES[c]&&!benim(c)&&L[c]>e){e=L[c];c0=c;}});return [e,c0];};
-var il=function(c,n){var L=S.lordIliski=S.lordIliski||{};L[c]=cl((L[c]||0)+n,0,100);},bil=function(m){if(window.__sy79)window.__sy79.bil(m);};
+var il=function(c,n){var L=S.lordIliski=S.lordIliski||{};L[c]=cl((L[c]||0)+n,-100,100);},bil=function(m){if(window.__sy79)window.__sy79.bil(m);};
 var sokak=function(){return (S.sr187&&S.sr187.sp)||0;},reislik=function(){var y=S.yeralti&&S.yeralti.lider||{};return Object.keys(y).filter(function(c){return y[c];}).length;};
 /* beceri hedefi oyuncunun bugünkü yerine göredir: her zaman bir tık ötede */
 var hdf=function(n){return Math.max(20,Math.ceil((n+12)/10)*10);},DUNYA=22;

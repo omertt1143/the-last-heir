@@ -186,7 +186,7 @@ function sec(){const v0=esSec(),h=H(),A=[];L.filter(e=>!e.zincir&&S.gun-(h.gec[e
  if(!A.length)return null;const top=A.map(([e])=>e.cok?2:e.essiz?2:1);let x=Math.random()*top.reduce((a,b)=>a+b,0);const i=top.findIndex(w=>(x-=w)<0);return A[i<0?0:i];}
 function gun(){const h=H();if(S.rp229z&&!S.rp229serbest){h.son=S.gun;return;}
  (S.cocuklar||[]).forEach(c=>{const g=c.gor;if(!g||S.gun<g.bit)return;c.gor=null;const ok=hazir(c,g.t),p={para:S.para,it:S.itibar};let oz='';
-  if(g.t==='lord'){const n=ok?12:4;S.lordIliski[g.c]=cl((S.lordIliski[g.c]||0)+n,0,100);if(ok)itibarEkle(15);oz=`${sehirAd(g.c)} lorduyla ilişkin ${n} arttı.`;}
+  if(g.t==='lord'){const n=ok?12:4;S.lordIliski[g.c]=cl((S.lordIliski[g.c]||0)+n,-100,100);if(ok)itibarEkle(15);oz=`${sehirAd(g.c)} lorduyla ilişkin ${n} arttı.`;}
   else if(g.t==='kervan'){const n=ok?250+Math.min(5,c.puan||0)*50:60;S.para+=n;oz=`Heybesinde ${n} akçe var.`;}
   else if(ok){itibarEkle(30);oz='Adı sınır boyunda söyleniyor, namın arttı.';}else{c.yara=S.gun+30;itibarEkle(5);oz='Omzu sarılı, bir ay dinlenmesi gerek.';}
   c.puan=(c.puan||0)+1;if(!c.uzm)c.uzm=GOR[g.t][3];gunlukYaz(`${c.ad} görevden döndü. ${oz}`);h.kuy.push({id:'h_donus',gun:S.gun,v:{c:c.ad,t:g.t,ok,ozet:oz}});});

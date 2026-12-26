@@ -69,8 +69,8 @@ bagla('duelloBitir',f=>function(z){const d=S.duello;const r=f.apply(this,argumen
 const KARARLI=d=>d&&d.bitti&&d.zafer&&!['ogretici','ogrreis','turnuva','arena','meydan','saf'].includes(d.tip)&&!d.karar280;
 document.addEventListener('click',e=>{const b=e.target&&e.target.closest&&e.target.closest('[data-d280]');if(!b)return;e.preventDefault();e.stopPropagation();const d=S&&S.duello;if(!KARARLI(d))return;const k=b.getAttribute('data-d280');d.karar280=k;let t;
  try{if(k==='af'){itibarEkle(3);halkGonulEkle(S.sehir,4);t=`${d.ad} dizlerinin üstünde kaldı; onu bağışladın. Çevredekiler bunu konuşacak. (nam +3, halkın gönlü +4)`;}
- else if(k==='esir'){const f=Math.max(25,Math.round((d.odul||60)*0.8+20));S.para+=f;korkuEkle(3);t=`${d.ad}'ı esir aldın; adamları fidye olarak ${f} akçe gönderdi. (korku +3)`;}
- else{korkuEkle(8);halkGonulEkle(S.sehir,-4);t=`${d.ad}'ı öldürdün. Haber hızla yayıldı; seni görenler yol veriyor ama gözlerini kaçırıyor. (korku +8, halkın gönlü −4)`;}}catch(x){}
+ else if(k==='esir'){const f=Math.max(25,Math.round((d.odul||60)*0.8+20));S.para+=f;korkuEkle(3);t=`${ekTR(d.ad,'yi')} esir aldın; adamları fidye olarak ${f} akçe gönderdi. (korku +3)`;}
+ else{korkuEkle(8);halkGonulEkle(S.sehir,-4);t=`${ekTR(d.ad,'yi')} öldürdün. Haber hızla yayıldı; seni görenler yol veriyor ama gözlerini kaçırıyor. (korku +8, halkın gönlü −4)`;}}catch(x){}
  d.sonMetin+=' '+t;try{kaydet();}catch(x){}
  const ov=document.getElementById('s134');if(ov){const kr=ov.querySelector('.d280kr');if(kr)kr.remove();const p=ov.querySelector('.s134c p');if(p)p.textContent+=' '+t;const tb=ov.querySelector('#s134b');if(tb)tb.style.display='';}
  render();},true);

@@ -2,7 +2,7 @@
 (function(){
 'use strict';
 var N=typeof window!=='undefined'&&window.__zn67;if(!N)return;
-var D=N.D,dus=function(c){return adSec(SEHIR_KULTUR(c),'e');},lord=function(c,n){try{S.lordIliski[c]=Math.max(0,Math.min(100,(S.lordIliski[c]||0)+n));}catch(e){}};
+var D=N.D,dus=function(c){return adSec(SEHIR_KULTUR(c),'e');},lord=function(c,n){try{S.lordIliski[c]=Math.max(-100,Math.min(100,(S.lordIliski[c]||0)+n));}catch(e){}};
 var AT=function(){return D().at&&D().at.v.adi&&!D().at.v.oldu;},HD=function(){var z=D().harita;return z&&(z.d==='son3'||z.d==='son')&&!z.v.kus&&z.v.r;},RD=function(){return D().rakip&&D().rakip.v.dost;};
 /* ---- Kulağı kesik at ---- */
 N.ekle('at',{oran:80,bas:'iz',sart:function(){return S.gun>=15;},kur:function(){return {c:S.sehir,sahip:dus(S.sehir)};},ipucu:{sahip:['{ev} pazarına uğra, at orada','Kulağı kesik atın sahibi varmış.']},

@@ -140,7 +140,7 @@ const BSIRA=['cicek','tat','aile','hayal','ani','korku','sir'];
 /* ---------- çekirdek ---------- */
 function mzKey(k){if(!k)return 'sicak';if(!k.miz||!MZ[k.miz]){const L=KIS2MZ[k.kis]||Object.keys(MZ);k.miz=L[hs(k.id+'m')%L.length];}return k.miz;}
 let CINS='k';
-const KRE=/evlenen kadın|kızı|kız,|kızlar|deli kız|kına|yelpaze|saçının|saçlarımı|erkek olsaydım|kocacığım|kocam|süslendim|Nazlı yârin|güzel miyim|Güzel miyim|mendil işle/;
+const KRE=/evlenen kadın|bilmeyen adama|gibi bir adamla|kızı|kız,|kızlar|deli kız|kına|yelpaze|saçının|saçlarımı|erkek olsaydım|kocacığım|kocam|süslendim|Nazlı yârin|güzel miyim|Güzel miyim|mendil işle/;
 function mz(k){CINS=(k&&k.cins)||'k';const key=mzKey(k);if(CINS==='e'){if(!MZE[key])MZE[key]=birles(MZ[key],MZ_E[key]||{});return MZE[key];}return MZ[key];}
 function bilKur(k){if(k.bil162)return k.bil162;const b={};const diger=(S.kisiler||[]).filter(x=>x!==k&&x.bil162);
  BSIRA.forEach((c,ci)=>{const V=BL[c].v;let i=hs(k.id+c)%V.length;for(let t=0;t<V.length;t++){const j=(i+t)%V.length;if(!diger.some(x=>x.bil162[c]===j)){i=j;break;}}b[c]=i;});
@@ -151,7 +151,7 @@ function kisaSoz(k,c){const v=deger(k,c);return BL[c].i+' '+(Array.isArray(v)?v[
 function hatSoz(k,c){const v=deger(k,c);return Array.isArray(v)?v[2]:BL[c].hat.replace('{x}',v).replace('{X}',BUY(v));}
 function bilinen(k){bilKur(k);return k.ogr162||[];}
 function ogret(k){bilKur(k);const c=k.sira162.find(x=>!k.ogr162.includes(x));if(!c)return null;k.ogr162.push(c);
- if(k.ogr162.length===BSIRA.length&&!k.tam162){k.tam162=1;k.gonul=cl((k.gonul||0)+8,0,100);try{toast(`💞 ${k.ad}’i artık gerçekten tanıyorsun (+8 gönül)`);}catch(e){}}return c;}
+ if(k.ogr162.length===BSIRA.length&&!k.tam162){k.tam162=1;k.gonul=cl((k.gonul||0)+8,0,100);try{toast(`💞 ${ekTR(k.ad,'yi')} artık gerçekten tanıyorsun (+8 gönül)`);}catch(e){}}return c;}
 function asama(k){const g=k.gonul||0;return g>=65?'ask':g>=30?'yakin':'ilk';}
 /* aynı cümle kısa sürede iki kez (kimde olursa olsun) çıkmasın */
 function U(){S.soz162=S.soz162||[];return S.soz162;}

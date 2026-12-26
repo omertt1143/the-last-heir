@@ -7,7 +7,7 @@
 if(typeof window==='undefined'||window.__vz89||!window.__zn67)return;
 var DOM=!(typeof process!=='undefined'&&process.versions&&process.versions.node)&&typeof document!=='undefined'&&!!document.body,N=window.__zn67;
 var cl=function(v,a,b){return Math.max(a,Math.min(b,v));},cAd=function(c){return (CITIES[c]||{}).ad||'';},fm=function(n){return Math.round(n).toLocaleString('tr-TR');},es=function(x){return String(x==null?'':x).replace(/[&<>"]/g,'');},ek=function(a,b){return window.ekle(a,b);},bec=function(k){return Math.floor((S.beceri||{})[k]||0);};
-var D=function(){var d=S.vz89=S.vz89||{};d.il=d.il||{};d.h=d.h||{};return d;},ilL=function(c){return (S.lordIliski&&S.lordIliski[c])||0;},il=function(c,n){var L=S.lordIliski=S.lordIliski||{};L[c]=cl((L[c]||0)+n,0,100);};
+var D=function(){var d=S.vz89=S.vz89||{};d.il=d.il||{};d.h=d.h||{};return d;},ilL=function(c){return (S.lordIliski&&S.lordIliski[c])||0;},il=function(c,n){var L=S.lordIliski=S.lordIliski||{};L[c]=cl((L[c]||0)+n,-100,100);};
 var benim=function(c){try{return sahipOf(c)==='oyuncu';}catch(e){return false;}},bil=function(m){gunlukYaz(m);if(window.__sy79&&!(DOM&&document.getElementById('vz89')))window.__sy79.bil(m);};
 var UN={osm:'Vezir',saf:'Vekil',kir:'Kalgay',mos:'Boyar',ven:'Baş kâtip',ita:'Şansölye',alm:'Şansölye',fra:'Mühürdar',leh:'Kansler'},K=function(c){try{return SEHIR_KULTUR(c);}catch(e){return 'osm';}};
 var unvan=function(c){return ((CITY_EK[c]||{}).b||1)>=2?UN[K(c)]||'Vezir':'Kethüda';};

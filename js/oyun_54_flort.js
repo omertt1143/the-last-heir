@@ -45,7 +45,10 @@ const masada=()=>S.mod==='sehir'&&!S.aktif&&((S.ev2&&S.ev2.c===S.sehir)||(!S.ev2
 function ekPay(w,p,ad){const n=window.__bcV?window.__bcV(ad):0;if(!n||p<=0)return p;const t=T(w.key),x=(t.kus54||0)+p*.2*n,k=Math.floor(x+1e-6);t.kus54=x-k;return p+k;}
 function ode(w,p){const t=T(w.key);if(t.gk==null||t.gk.g!==S.gun)t.gk={g:S.gun,n:0};if(p>=3&&((S.beceri||{}).hitabet||0)>=150)p+=1;
  if(p>0)p=Math.min(p,Math.max(0,GUNLUK-t.gk.n));const o=gonul(w);w.k.gonul=cl(o+p,0,100);if(p>0)t.gk.n+=p;return w.k.gonul-o;}
-function yaz(s,w){let t=cevK(String(s||'')).replace(/\{ben\}/g,S.ad||'yolcu').replace(/\{ad\}/g,w.ad).replace(/\{sehir\}/g,(CITIES[w.c]||{}).ad||'');
+/* mektupta oyuncunun adına gelen ek ada uyar: Ayşe’ye, Kaya’m, Mehmet’ti */
+function benEk(k){const a=S.ad||'yolcu',L=a.toLocaleLowerCase('tr').match(/[aıoueiöü]/g)||['e'],v=L[L.length-1],i={a:'ı','ı':'ı',o:'u',u:'u',e:'i',i:'i','ö':'ü','ü':'ü'}[v],u=/[aıoueiöü]$/i.test(a.toLocaleLowerCase('tr'));
+ if(k==='e')return ekTR(a,'ye');if(k==='im')return a+'’'+(u?'':i)+'m';return a+'’'+(u?'y':'')+(/[çfhkpsşt]$/.test(a.toLocaleLowerCase('tr'))?'t':'d')+i;}
+function yaz(s,w){let t=cevK(String(s||'')).replace(/\{ben\}[’'](e|im|di)(?![a-zçğıöşü])/g,(m,k)=>benEk(k)).replace(/\{ben\}/g,S.ad||'yolcu').replace(/\{ad\}/g,w.ad).replace(/\{sehir\}/g,(CITIES[w.c]||{}).ad||'');
  try{const A=window.__ag166,kd=A.agizKod(w.p.kul);if(kd!=='osm'&&kd!=='arap')t=A.kulturle(t,kd);}catch(e){}return t;}
 const not=(t,b,m,o)=>{t.log.push(Object.assign({b,m,g:S.gun},o||{}));if(t.log.length>LOG)t.log.splice(0,t.log.length-LOG);};/* b: 0 o, 1 sen, 2 anlatım */
 
@@ -194,7 +197,7 @@ function sec(w,o){const t=T(w.key),s=t.sahne;not(t,1,yaz(o.t,w));let gy=0;try{gy
  t.sahne=null;return 'son';}
 
 const sozKaldi=w=>!!sirada(w,'y');
-window.__fl54={asama,mAsama,yuzAsama,onunMektubu,benimMektubum,sure0,Y,sozKaldi,haberVar,yazabilir,T,kim,tanidik,coz,havuz,sirada,sahneAc,bolumAc,bolum,secenek,sec,teslim,mekCevap,mekSec:m=>mekSec(m,kim(Object.keys(Y().th).find(k=>Y().th[k].mek===m))),yeniMektup,yeniTaslak,sure,gun,durumMektubu,yaninda,masada,kalan};
+window.__fl54={benEk,asama,mAsama,yuzAsama,onunMektubu,benimMektubum,sure0,Y,sozKaldi,haberVar,yazabilir,T,kim,tanidik,coz,havuz,sirada,sahneAc,bolumAc,bolum,secenek,sec,teslim,mekCevap,mekSec:m=>mekSec(m,kim(Object.keys(Y().th).find(k=>Y().th[k].mek===m))),yeniMektup,yeniTaslak,sure,gun,durumMektubu,yaninda,masada,kalan};
 if(!DOM)return;
 
 /* ================= EKRAN ================= */

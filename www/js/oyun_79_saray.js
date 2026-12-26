@@ -11,7 +11,7 @@ var DOM=!(typeof process!=='undefined'&&process.versions&&process.versions.node)
 var D=function(){var d=S.sy79=S.sy79||{};d.iz=d.iz||{};d.gg=d.gg||{};return d;},kac=function(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
 var cl=function(v,a,b){return Math.max(a,Math.min(b,v));},ek=function(a,b){return window.ekle(a,b);},cAd=function(c){return (CITIES[c]||{}).ad||'';},ruler=function(c){try{return window.__t152.rulerOf(c)||null;}catch(e){return null;}};
 var lKey=function(c){var R=ruler(c);return R?R.id:c;},ogr=function(){return !!(S.rp229z&&!S.rp229serbest);};
-var il=function(c,n){var L=S.lordIliski=S.lordIliski||{},o=L[c]||0;L[c]=cl(o+n,0,100);return L[c]-o;};
+var il=function(c,n){var L=S.lordIliski=S.lordIliski||{},o=L[c]||0;L[c]=cl(o+n,-100,100);return L[c]-o;};
 /* huzura kabul: nam yeter, bugünlük bahşiş verilmiş ya da görevle kazanılmış */
 function kabul(c){var R=ruler(c);if(D().iz[lKey(c)]||c===S.sehir&&emanet())return true;if(S.kabulIzin&&S.kabulIzin[c]===S.gun&&(!R||R.nam<=1))return true;return nam()>=(R?R.nam:1);}
 

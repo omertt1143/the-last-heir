@@ -413,12 +413,15 @@ function moralTavani(){const n=yemekCesit();return n>=3?85:n===2?75:70;}
 function moralArtis(){return 1;}
 function orduSay(){S.asker.sayi=Object.values(S.ordu).reduce((a,n)=>a+n,0);return S.asker.sayi;}
 function askerEkle(t,n){S.ordu[t]=(S.ordu[t]||0)+n;orduSay();}
-function askerKayip(n){n=Math.min(n,orduSay());for(let i=0;i<n;i++){const top=S.asker.sayi;let r=Math.random()*top;for(const t in S.ordu){r-=S.ordu[t];if(r<0){S.ordu[t]--;if(!S.ordu[t])delete S.ordu[t];break;}}orduSay();}return n;}
+/* ordudaki vassal askerleri kayıptan kendi payını alır (S.sf143.kont[c].sag); memleketine sağ kalanlar döner */
+function vasKayip(b,l){const k=S.sf143&&S.sf143.kont;if(!k||!(b>0)||!(l>0))return;for(const c in k)k[c].sag=(k[c].sag==null?k[c].n:k[c].sag)*Math.max(0,1-l/b);}
+/* nakil: ölüm değil, garnizona ya da başkasına verilen asker */
+function askerKayip(n,nakil){n=Math.min(n,orduSay());if(!nakil)vasKayip(S.asker.sayi,n);for(let i=0;i<n;i++){const top=S.asker.sayi;let r=Math.random()*top;for(const t in S.ordu){r-=S.ordu[t];if(r<0){S.ordu[t]--;if(!S.ordu[t])delete S.ordu[t];break;}}orduSay();}return n;}
 function orduGucHam(){return Object.keys(S.ordu).reduce((a,t)=>a+S.ordu[t]*ASKERLER[t].guc,0);}
 function orduUcret(){return Object.keys(S.ordu).reduce((a,t)=>a+S.ordu[t]*ASKERLER[t].ucret,0);}
 function orduOran(){const o={piyade:0,okcu:0,suvari:0},n=orduSay()||1;for(const t in S.ordu)o[ASKERLER[t].sinif]+=S.ordu[t]/n;return o;}
 function birimUcret(t){const vas=S.hizmet&&S.hizmet.tur!=='parali'&&S.hizmet.lord===S.sehir;return Math.round(ASKERLER[t].pesin*(S.askerCarpan||1)*(1-(S.lordIliski[S.sehir]||0)/250)*(vas?0.7:1));}
-function havuz(c){const H=S.havuz[c];if(!H||S.gun-H.gun>=7){const b=CITY_EK[c].b,il=(S.lordIliski[c]||0)/10;const kul=SEHIR_KULTUR(c);const n={};n[tk('acemi',kul)]=Math.round(b*6+il*1.5);if(RUMELI.includes(c)||kul==='kir')n[tk('akinci',kul)]=Math.round(b*2+il/3);n.sekban=2+Math.floor(Math.random()*4);S.havuz[c]={gun:S.gun,n};}return S.havuz[c].n;}
+function havuz(c){const H=S.havuz[c];if(!H||S.gun-H.gun>=7){const b=CITY_EK[c].b,il=Math.max(0,S.lordIliski[c]||0)/10;const kul=SEHIR_KULTUR(c);const n={};n[tk('acemi',kul)]=Math.round(b*6+il*1.5);if(RUMELI.includes(c)||kul==='kir')n[tk('akinci',kul)]=Math.round(b*2+il/3);n.sekban=2+Math.floor(Math.random()*4);S.havuz[c]={gun:S.gun,n};}return S.havuz[c].n;}
 function topla(t,n){const c=S.sehir,H=havuz(c);n=Math.min(n,H[t]||0,cap()-orduSay());if(n<=0)return null;const u=birimUcret(t);n=Math.min(n,Math.floor(S.para/u));if(n<=0)return 'Paran yetmiyor.';
  S.para-=u*n;H[t]-=n;askerEkle(t,n);return t==='sekban'?`${n} sekban pazarlığı bitirip sancağına geçti (${u*n} akçe).`:`${CITIES[c].ad} köylerinden ${n} ${ASKERLER[t].ad.toLocaleLowerCase('tr')} sancağına katıldı (${u*n} akçe). Onları beslemeyi unutma.`;}
 const terfiXP=u=>5*(ASKERLER[u].tier+1);
@@ -490,7 +493,7 @@ function sokYarat(){
 /* haritadayken parasızlık can ve asker götürür; şehirde ve öğretici sürerken götürmez */
 function yoldaDarlik(){return S.mod==='dunya'&&!(S.rp229z&&!S.rp229serbest);}
 /* Bir gün geçer: pazar, geçim, ordu ücreti ve erzak */
-function gunIsle(){if(S)enerjiYenile(12);akisGun();kervanGun();mulkGun();dunyaGun();yasGun();yoldasGun();emlakGun();iltizamGun();alacakGun();vakifGun();zaferKontrol();if((S.can??100)<100)S.can=Math.min(100,(S.can??100)+2);
+function gunIsle(){if(S)enerjiYenile(12);akisGun();kervanGun();mulkGun();dunyaGun();if(S.yasBaz&&!S.kardes)kardesAyir(0);yasGun();yoldasGun();emlakGun();iltizamGun();alacakGun();vakifGun();zaferKontrol();if((S.can??100)<100)S.can=Math.min(100,(S.can??100)+2);
  S.gun++;pazarGun();
  /* geçim */
  const esH=S.es&&(window.__a52&&window.__a52.hanEs()||S.kisiler.find(x=>x.id===S.es));const bedava=esH&&esH.tur==='han'&&esH.sehir===S.sehir&&S.mod==='sehir'&&!S.aktif;
@@ -513,7 +516,7 @@ function gunIsle(){if(S)enerjiYenile(12);akisGun();kervanGun();mulkGun();dunyaGu
   if(S.asker.sayi&&S.asker.moral<25){const kac=Math.max(1,Math.ceil(S.asker.sayi*0.1*(1-Math.min(0.6,(S.korku||0)/150))*(window.__bcM?window.__bcM('kacak'):1)));askerKayip(kac);gunlukYaz(kac+' asker gece kaçtı (moral düşük); adın lekelendi.');toast(kac+' asker kaçtı');}}
  gorevSure();cocukGun();tarihGun();
  if(S.hizmet&&S.hizmet.tur==='parali'){S.hizmetKesir+=6+0.8*S.asker.sayi;const o=Math.floor(S.hizmetKesir);S.para+=o;S.hizmetKesir-=o;
-  if((S.gun-S.hizmet.bas)%10===0){itibarEkle(5*(1));S.lordIliski[S.hizmet.lord]=clamp((S.lordIliski[S.hizmet.lord]||0)+1,0,100);}}
+  if((S.gun-S.hizmet.bas)%10===0){itibarEkle(5*(1));S.lordIliski[S.hizmet.lord]=clamp((S.lordIliski[S.hizmet.lord]||0)+1,-100,100);}}
  if(S.hizmet&&S.hizmet.tur!=='parali'&&(S.lordIliski[S.hizmet.lord]||0)<10){const l=CITY_EK[S.hizmet.lord];gunlukYaz(`${l.lord} sana güvenini yitirdi; tımarın geri alındı.`);toast('Tımarın elinden alındı');S.hizmet=null;}
  if(S.gun%7===0)haftalik();
 }

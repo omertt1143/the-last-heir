@@ -496,10 +496,10 @@ bagla('gunIsle',f=>function(){const r=f.apply(this,arguments);try{const a=lv('he
 window.__pkCap=()=>{try{return Math.round(NAM[nam()].cap*0.08*lv('taktik','B'))+5*lv('iase','B');}catch(e){return 0;}};
 /* ilişki ve gönül artışları: değişimi izleyip artışı büyüt */
 let iz=null;
-function iliskiIzle(){try{const a=lv('hitabet','A'),b=lv('hitabet','B');const L=S.lordIliski||{},G={};(S.kisiler||[]).forEach(k=>G[k.id]=k.gonul||0);
+function iliskiIzle(){try{const a=lv('hitabet','A'),b=lv('hitabet','B');const L=S.lordIliski||{};if(iz&&iz.S!==S)iz=null;/* başka kayıt açıldı */
  if(iz&&(a||b)){if(a)Object.keys(L).forEach(c=>{const d=(L[c]||0)-(iz.L[c]||0);if(d>=2)L[c]=Math.min(100,L[c]+Math.max(1,Math.round(d*0.15*a)));});
   if(b)(S.kisiler||[]).forEach(k=>{const d=(k.gonul||0)-(iz.G[k.id]||0);if(d>=2){k.gonul=Math.min(100,k.gonul+Math.max(1,Math.round(d*0.15*b)));}});}
- const L2={};Object.keys(S.lordIliski||{}).forEach(c=>L2[c]=S.lordIliski[c]);const G2={};(S.kisiler||[]).forEach(k=>G2[k.id]=k.gonul||0);iz={L:L2,G:G2};}catch(e){}}
+ const L2={};Object.keys(S.lordIliski||{}).forEach(c=>L2[c]=S.lordIliski[c]);const G2={};(S.kisiler||[]).forEach(k=>G2[k.id]=k.gonul||0);iz={S,L:L2,G:G2};}catch(e){}}
 /* ekranı kaplayan seçim kartı kalktı: seçim oyun_55 Beceriler ekranında yapılır */
 const _r=render;render=function(){const r=_r.apply(this,arguments);try{if(S&&S.ekran==='oyun')iliskiIzle();}catch(e){}return r;};
 window.__pk171={P,lv};
@@ -536,7 +536,7 @@ bagla('bitir',f=>function(){const a=S&&S.aktif;let g=null;try{g=kvGorev(a);}catc
  try{if(g&&(S.gorevler||[]).some(x=>x.id===g.id)){try{kazan('ticaret',8);kazan('taktik',4);}catch(e){}const m=gorevBitir(g,`Kervanı sağ salim ${ekle(CITIES[g.hedef].ad,'ye')} ulaştırdın; tüccarlar hakkını teslim etti.`);
   if(S.son&&S.son.metin)S.son.metin+=' '+m;else S.son={metin:m,chg:[]};render();}}catch(e){}return r;});
 /* baskında yenilirsen kervan yağmalanır, görev düşer */
-bagla('render',f=>function(){try{if(S&&S.kvSavas&&S.savas&&S.savas.sonuc){const id=S.kvSavas;S.kvSavas=null;if(['yenilgi','bozgun','kacis','cekilme'].includes(S.savas.sonuc)||S.savas.sonuc!=='zafer'){S.gorevler=(S.gorevler||[]).filter(x=>x.id!==id);try{itibarEkle(-5);gunlukYaz('Koruduğun kervan yağmalandı.');}catch(e){}setTimeout(()=>{try{toast('📜 Kervan yağmalandı; görev başarısız.');}catch(e){}},700);}}
+bagla('render',f=>function(){try{const kd=S&&S.kvSavas&&!S.savas&&S.duello&&S.duello.tip==='reis'&&S.duello.bitti;if(kd||S&&S.kvSavas&&S.savas&&S.savas.sonuc){const id=S.kvSavas;S.kvSavas=null;if(kd?!S.duello.zafer:S.savas.sonuc!=='zafer'){S.gorevler=(S.gorevler||[]).filter(x=>x.id!==id);try{itibarEkle(-5);gunlukYaz('Koruduğun kervan yağmalandı.');}catch(e){}setTimeout(()=>{try{toast('📜 Kervan yağmalandı; görev başarısız.');}catch(e){}},700);}}
  else if(S&&S.kvSavas&&!S.enc&&!S.savas&&!S.ikna&&!S.duello)S.kvSavas=null;}catch(e){}return f.apply(this,arguments);});
 /* görev metni */
 bagla('gorevMetni',f=>function(g){if(g&&g.tur==='kervan'){const kalan=g.son-S.gun;return `🐪 Kervanı ${ekle(CITIES[g.sehir].ad,'den')} ${ekle(CITIES[g.hedef].ad,'ye')} koru (${ekle(CITIES[g.sehir].ad,'den')} yola çık) · ödül ${g.odul} · <span style="color:${kalan<=3?'var(--red)':'var(--muted)'}">${kalan} gün kaldı</span>`;}

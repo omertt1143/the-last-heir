@@ -94,7 +94,7 @@ function yerSec(k){const O=S.yerOlay,Y=YER[O.id],a=S.aktif;if(!O||!a)return null
  if(k==='konus'&&Y.tur==='cete'){S.yerOlay=null;iknaBaslat({ad:Y.ad.replace(/ çetesi$/,''),sayi:Y.sayi,cete:Y.id});return undefined;}
  if(k==='gozetle'){kazan('izsurme',8);return bitti('Saatlerce çalıların arasından kampı izledin; kaç kişi olduklarını, nöbet sıralarını öğrendin. Sonra sessizce uzaklaştın.');}
  if(k==='al'){const n=O.n;if(S.asker.sayi+n>cap())return null;askerEkle('acemi',n);return bitti(`${n} kaçak sana katıldı. "Ekmek ve ad ver, kılıcımız senin" dediler.`);}
- if(k==='teslim'){const n=O.n;S.para+=n*5;S.lordIliski[c]=clamp((S.lordIliski[c]||0)+6,0,100);itibarEkle(-Math.round(5/namBolen()));return bitti(`Kaçakları bağlayıp ${ekle(CITY_EK[c].lord,'in')} adamlarına teslim ettin. ${n*5} akçe ödül aldın; lord seni andı, ama köylüler arkandan bakakaldı.`);}
+ if(k==='teslim'){const n=O.n;S.para+=n*5;S.lordIliski[c]=clamp((S.lordIliski[c]||0)+6,-100,100);itibarEkle(-Math.round(5/namBolen()));return bitti(`Kaçakları bağlayıp ${ekle(CITY_EK[c].lord,'in')} adamlarına teslim ettin. ${n*5} akçe ödül aldın; lord seni andı, ama köylüler arkandan bakakaldı.`);}
  if(k==='besle'){let n=Math.ceil(O.n/4);for(;n>0;n--){const g=YEMEKLER.filter(x=>(S.stok[x]||0)>0)[0];if(!g)break;S.stok[g]--;}itibarEkle(Math.max(2,Math.round(20/namBolen())));kazan('hitabet',6);return bitti('Erzağını paylaştın. Kaçaklar dualar ederek dağıldı; adın köylerde iyilikle anılacak.');}
  if(k==='ara'){const iz=S.beceri.izsurme,bi=S.beceri.bilgi,para=Math.round(25+iz*0.5+bi*0.35);S.para+=para;kazan('izsurme',6);kazan('bilgi',4);let m=`Taşların altını, mahzenleri aradın. ${para} akçelik eski sikke buldun.`;if(bi>=120){S.stok.mucevher=(S.stok.mucevher||0)+1;m+=' Bilgin sayesinde bir duvar kabartmasının ardındaki gizli oyuğu fark ettin: içinde bir mücevher!';}else m+=' Duvarlarda okuyamadığın yazılar vardı; bilgin artarsa belki fazlasını bulursun.';return bitti(m);}
  if(k==='gec'){if(S.asker.sayi)S.asker.moral=clamp(S.asker.moral+4,0,100);return bitti('Atından inip yıkıntılara saygıyla baktın. Askerlerin sessizce dua etti.');}
@@ -106,7 +106,7 @@ function yerSec(k){const O=S.yerOlay,Y=YER[O.id],a=S.aktif;if(!O||!a)return null
  return null;}
 function kampGanimet(){const a=S.aktif;if(!a||!a.kampSaldiri)return '';const Y=YER[a.kampSaldiri];a.kampSaldiri=null;if(!Y)return '';if(Y.tur==='cete'){const para=Y.sayi*4;S.para+=para;ceteSil(Y.id);return ` Çete dağıldı; geride bıraktıkları ${para} akçelik yağma senin oldu.`;}S.yerGun=S.yerGun||{};S.yerGun[Y.id]=S.gun;
  const para=Y.sayi*6,g=rnd(['kumas','ipek','kolye','sarap','deri']);S.para+=para;S.stok[g]=(S.stok[g]||0)+2;itibarEkle(5);/* savaşın namı savasBitir'de verildi */
- S.lordIliski[Y.c]=clamp((S.lordIliski[Y.c]||0)+5,0,100);return ` Kampı yaktın! Çadırlardan ${para} akçe ve 2 ${MALLAR[g].ad.toLocaleLowerCase('tr')} çıktı; ${ekle(CITY_EK[Y.c].lord,'in')} gözünde değerin arttı.`;}
+ S.lordIliski[Y.c]=clamp((S.lordIliski[Y.c]||0)+5,-100,100);return ` Kampı yaktın! Çadırlardan ${para} akçe ve 2 ${MALLAR[g].ad.toLocaleLowerCase('tr')} çıktı; ${ekle(CITY_EK[Y.c].lord,'in')} gözünde değerin arttı.`;}
 /* açlık ve can */
 function aclikGun(){S.can=Math.max(0,(S.can??100)-8);let m='Erzak bitti; açlık çekiyorsunuz.';
  if(S.asker.sayi){const n=Math.max(1,Math.ceil(S.asker.sayi*0.05));askerKayip(n);m+=` ${n} asker açlıktan düştü ya da kaçtı; adamlarını aç bıraktığın duyuldu.`;}
@@ -336,7 +336,7 @@ function koySec(k){const O=S.yerOlay,Y=YER[O.id],c=Y.c,H=koyHavuz(Y),a=S.aktif;
  if(k.startsWith('topla')){const t=tk('acemi',SEHIR_KULTUR(c)),u=koyBirim(Y);let n=k==='topla1'?1:k==='topla5'?5:H.n;n=Math.min(n,H.n,cap()-orduSay(),Math.floor(S.para/u));if(n<=0)return null;S.para-=n*u;H.n-=n;askerEkle(t,n);return `${Y.ad} köyünden ${n} ${ASKERLER[t].ad.toLocaleLowerCase('tr')} sancağına katıldı (${n*u} akçe). Anaları ağlayarak uğurladı.`;}
  if(k.startsWith('elit')){const E=ELIT[Y.elit][0][0],A=ASKERLER[E];let n=k==='elit2'?2:1;n=Math.min(n,H.e,cap()-orduSay(),Math.floor(S.para/A.pesin));if(n<=0)return null;S.para-=n*A.pesin;H.e-=n;askerEkle(E,n);return `${n} ${A.ad} sancağına katıldı (${n*A.pesin} akçe). Ocak ustası: "Onlara iyi bak; böylesi her gün yetişmez."`;}
  if(k==='mal'){const f=Math.ceil(alis1(c,Y.g)*0.7)*5;if(S.para<f)return null;S.para-=f;S.stok[Y.g]=(S.stok[Y.g]||0)+5;maliyetEkle(Y.g,5,f);return `Köylülerden 5 ${MALLAR[Y.g].ad.toLocaleLowerCase('tr')} aldın (${f} akçe).`;}
- if(k==='yardim'){S.koyYardim=S.koyYardim||{};if(S.koyYardim[Y.id]!=null&&S.gun-S.koyYardim[Y.id]<14)return null;S.koyYardim[Y.id]=S.gun;gunIsle();S.lordIliski[c]=clamp((S.lordIliski[c]||0)+3,0,100);itibarEkle(Math.max(1,Math.round(10/namBolen())));H.n+=3;return 'Bütün gün köylülerle çalıştın. Akşam sofrasında yer verdiler; üç delikanlı "seninle gelelim" dedi.';}
+ if(k==='yardim'){S.koyYardim=S.koyYardim||{};if(S.koyYardim[Y.id]!=null&&S.gun-S.koyYardim[Y.id]<14)return null;S.koyYardim[Y.id]=S.gun;gunIsle();S.lordIliski[c]=clamp((S.lordIliski[c]||0)+3,-100,100);itibarEkle(Math.max(1,Math.round(10/namBolen())));H.n+=3;return 'Bütün gün köylülerle çalıştın. Akşam sofrasında yer verdiler; üç delikanlı "seninle gelelim" dedi.';}
  return null;}
 
 /* ================= ADIM 27: SAĞLAM GÜNCELLEME ================= */
@@ -396,7 +396,7 @@ koySec=function(k){const O=S.yerOlay,Y=YER[O.id],c=Y.c,H=kaleHavuz(Y),a=S.aktif,
  if(k.startsWith('tp|')){const [,t,ns]=k.split('|');if(H.p[t]==null)return null;const u=kaleBirim(Y,t);let n=Math.min(+ns,Math.floor(H.p[t]),cap()-orduSay(),Math.floor(S.para/u));if(n<=0)return null;S.para-=n*u;H.p[t]-=n;askerEkle(t,n);return `${ekle(Y.ad,'den')} ${n} ${ASKERLER[t].ad.toLocaleLowerCase('tr')} sancağına katıldı (${n*u} akçe).`;}
  if(k.startsWith('elit')){const E=ELIT[Y.elit][0][0],A=ASKERLER[E];let n=k==='elit2'?2:1;n=Math.min(n,H.e,cap()-orduSay(),Math.floor(S.para/A.pesin));if(n<=0)return null;S.para-=n*A.pesin;H.e-=n;askerEkle(E,n);return `${n} ${A.ad} sancağına katıldı (${n*A.pesin} akçe).`;}
  if(k==='mal'&&T.mal){const f=Math.ceil(alis1(c,Y.g)*0.6)*5;if(S.para<f)return null;S.para-=f;S.stok[Y.g]=(S.stok[Y.g]||0)+5;maliyetEkle(Y.g,5,f);return `Kervan harcından 5 ${MALLAR[Y.g].ad.toLocaleLowerCase('tr')} aldın (${f} akçe).`;}
- if(k==='yardim'){S.koyYardim=S.koyYardim||{};if(S.koyYardim[Y.id]!=null&&S.gun-S.koyYardim[Y.id]<14)return null;S.koyYardim[Y.id]=S.gun;gunIsle();S.lordIliski[c]=clamp((S.lordIliski[c]||0)+3,0,100);itibarEkle(Math.max(4,Math.round(14/namBolen())));kazan(T.gorev.beceri,10);Object.keys(H.p).forEach(t=>{H.p[t]+=2;});return `Gün boyu kale halkıyla çalıştın. ${ekle(CITY_EK[c].lord,'in')} adamları seni andı; birkaç genç daha sancağa yazılmak istiyor.`;}
+ if(k==='yardim'){S.koyYardim=S.koyYardim||{};if(S.koyYardim[Y.id]!=null&&S.gun-S.koyYardim[Y.id]<14)return null;S.koyYardim[Y.id]=S.gun;gunIsle();S.lordIliski[c]=clamp((S.lordIliski[c]||0)+3,-100,100);itibarEkle(Math.max(4,Math.round(14/namBolen())));kazan(T.gorev.beceri,10);Object.keys(H.p).forEach(t=>{H.p[t]+=2;});return `Gün boyu kale halkıyla çalıştın. ${ekle(CITY_EK[c].lord,'in')} adamları seni andı; birkaç genç daha sancağa yazılmak istiyor.`;}
  return null;};
 koylerSVG=function(){let s='';Object.values(YER).filter(Y=>Y.tur==='koy').forEach(Y=>{const x=Y.x,y=Y.y,sec=S.hedefYer===Y.id,kul=SEHIR_KULTUR(Y.c),rk=KUL_RENK[kul]||'#8a6a3a';
  const kule=(dx,w,hh)=>`<rect x="${F2(x+dx)}" y="${F2(y-hh)}" width="${w}" height="${hh}" fill="#b9a98a" stroke="#4a3a24" stroke-width=".12"/><path d="M${F2(x+dx-.08)} ${F2(y-hh)}h${F2(w+.16)}l-.1 -.3h-.25v.2h-.3v-.2h-.3v.2h-.3v-.2h-.25z" fill="#8f7f62"/>`;
@@ -747,10 +747,10 @@ function kusatmaSartHTML(c){if(sahipOf(c)==='oyuncu'||!acik('fetih'))return '';c
  return `<button class="chip savasac" data-a="sehirKusat" ${engel||S.aktif?'disabled':''}>🏰 ${ekle(CITIES[c].ad,'yi')} kuşat<small>${engel||`≈${sehirGarnizon(c)} savunan. Kazanırsan şehir senin olur; ${KUL_AD[sahipOf(c)]} seninle düşman olur.`}</small></button>`;}
 function sehirKusatBas(){const c=S.sehir,G=sehirGarnizon(c);if(sahipOf(c)==='oyuncu'||nam()<2||orduSay()<50)return null;
  S.kusatma={id:'sehir_'+c,sehir:c,ad:CITIES[c].ad,garnizon:G,ilk:G,sur:100,moral:85,gun:0,kayit:[],sizdi:false,rusvet:false};S.panel=null;S.mod='dunya';
- Object.keys(CITIES).filter(k=>sahipOf(k)===sahipOf(c)).forEach(k=>S.lordIliski[k]=clamp((S.lordIliski[k]||0)-20,0,100));
+ Object.keys(CITIES).filter(k=>sahipOf(k)===sahipOf(c)).forEach(k=>S.lordIliski[k]=clamp((S.lordIliski[k]||0)-20,-100,100));
  akisEkle(`🏰 ${S.ad} ${ekle(CITIES[c].ad,'yi')} kuşattı! ${KUL_AD[sahipOf(c)]} öfkeli.`,'oyuncu');
  return `${CITIES[c].ad} surlarının önüne çadırlarını kurdun. ${G} savunan surlarda; ${CITY_EK[c].unvan} ${CITY_EK[c].lord} teslim olmayı reddetti.`;}
-function fethet(c){const eski=sahipOf(c);S.sahip=S.sahip||{};S.mulk=S.mulk||{};const n=Math.min(200,Math.round(orduSay()*0.25));askerKayip(n);
+function fethet(c){const eski=sahipOf(c);S.sahip=S.sahip||{};S.mulk=S.mulk||{};const n=Math.min(200,Math.round(orduSay()*0.25));askerKayip(n,1);
  S.sahip[c]='oyuncu';S.mulk[c]={garnizon:n+30,vergi:'orta',huzur:40,vali:null,alinan:S.gun,eski,eskiLord:CITY_EK[c].lord};S.lordIliski[c]=100;
  if(S.hizmet&&S.hizmet.lord===c)S.hizmet=null;itibarEkle(Math.round(150*CITY_EK[c].b/namBolen())+50);lordUygula();
  const m=`👑 ${S.ad}, ${ekle(CITIES[c].ad,'yi')} ${KUL_AD[eski]} elinden aldı!`;akisEkle(m,'oyuncu');gunlukYaz(m);toast(m);hikayeKontrol();
@@ -854,14 +854,20 @@ function rehberHTML(){S.rehber=S.rehber||{};const H=hikayeHedef();
 /* oyuncu 18 yaşında başlar; yasBaz yalnız miras devralan varistedir ve onun gerçek yaşıdır */
 const yas=()=>(S.yasBaz||18)+Math.floor((S.gun-(S.yasGun||0))/365);
 function yasGun(){const y=yas();if(y<58||S.olum)return;const p=(y-55)*0.000045;if(Math.random()<p){S.olum={yas:y,gun:S.gun};gunlukYaz(`${S.ad} ${y} yaşında hayata gözlerini yumdu.`);}}
-function varisler(){return (S.cocuklar||[]).filter(c=>Math.floor((S.gun-c.dogum)/365)>=16).concat(S.yoldas.filter(y=>y.cocuk&&!(S.cocuklar||[]).some(c=>c.ad===y.ad)).map(y=>({ad:y.ad,cins:y.cins||'e',dogum:y.dogum||S.gun-16*365,yoldas:true})));}
+/* miras geçince eski hükümdarın öteki çocukları yeni oyuncunun kardeşidir (S.kardes {ad,cins,dogum,yg yeğen}), çocuğu değil. miras=0: bu ayrım yokken miras geçmiş eski kayıt */
+function kardesAyir(miras){const t=S.yasGun||0,C=S.cocuklar||[],k=C.filter(c=>miras||(c.dogum<t&&!c.torun&&!c.disari161&&!c.asi&&!c.surg)),eski=S.kardes||[];S.cocuklar=C.filter(c=>!k.includes(c));
+ S.kardes=(eski.some(x=>x.ad===S.ad)?eski.filter(x=>x.ad!==S.ad):[]).concat(k.map(c=>({ad:c.ad,cins:c.cins,dogum:c.dogum,yg:c.torun?1:0})));
+ const say=y=>{if(y&&y.cocuk&&S.kardes.some(x=>x.ad===y.ad)){delete y.cocuk;y.kardes=1;}};S.yoldas.forEach(say);(S.kervanlar||[]).forEach(x=>say(x.yoldas));Object.values(S.mulk||{}).forEach(M=>{say(M.vali);if(M.vali&&M.vali.kardes&&M.vali.ad===S.ad)M.vali=null;});}
+const kardesHTML=()=>(S.kardes||[]).length?`<p class="note">Kardeşlerin: ${S.kardes.filter(x=>!x.yg).concat(S.kardes.filter(x=>x.yg)).map(x=>`${x.cins==='k'?'👧':'👦'} ${esc(x.ad)} (${Math.floor((S.gun-x.dogum)/365)} yaşında${x.yg?', yeğenin':''})`).join(' · ')}</p>`:'';
+const kardesVaris=()=>S.olum&&!(S.cocuklar||[]).length?(S.kardes||[]).filter(x=>{const y=Math.floor((S.gun-x.dogum)/365);return y>=16&&y<60;}).map(x=>({ad:x.ad,cins:x.cins,dogum:x.dogum,kardes:1})):[];
+function varisler(){return (S.cocuklar||[]).filter(c=>Math.floor((S.gun-c.dogum)/365)>=16).concat(S.yoldas.filter(y=>y.cocuk&&!(S.cocuklar||[]).some(c=>c.ad===y.ad)).map(y=>({ad:y.ad,cins:y.cins||'e',dogum:y.dogum||S.gun-16*365,yoldas:true}))).concat(kardesVaris());}
 function olumHTML(){const O=S.olum,V=varisler();
  return `<div class="win ruya"><h3>❖ Bir devrin sonu</h3>${scene('cami')}<div class="tx"><p class="rsatir" style="animation-delay:.4s">${esc(S.ad)}, ${O.yas} yaşında, ${tarih()} günü son nefesini verdi.</p><p class="rsatir" style="animation-delay:2s">${mulkler().length?`${mulkler().length} şehir yasa büründü. `:''}${S.itibar>=1500?'Adı destanlara geçti.':'Adını bilenler bir süre andı.'}</p>${V.length?'<p class="rsatir" style="animation-delay:3.6s">Ama soy sürüyor. Mirası kim devralacak?</p>':'<p class="rsatir" style="animation-delay:3.6s">Arkasında yolunu sürdürecek bir evlat kalmadı.</p>'}</div>
- <div class="chips">${V.map((c,i)=>`<button class="chip" data-a="varisSec" data-i="${i}">${c.cins==='k'?'👧':'👦'} ${esc(c.ad)} mirası devralsın<small>${Math.floor((S.gun-c.dogum)/365)} yaşında. Para, ordu, şehirler ve kervanlar ona geçer; beceriler ve nam bir miktar azalır.</small></button>`).join('')||`<button class="go" data-a="sifirla">↺ Yeni bir hayata başla</button>`}</div></div>`;}
+ <div class="chips">${V.map((c,i)=>`<button class="chip" data-a="varisSec" data-i="${i}">${c.cins==='k'?'👧':'👦'} ${esc(c.ad)} mirası devralsın<small>${c.kardes?'Kardeşin, ':''}${Math.floor((S.gun-c.dogum)/365)} yaşında. Para, ordu, şehirler ve kervanlar ona geçer; beceriler ve nam bir miktar azalır.</small></button>`).join('')||`<button class="go" data-a="sifirla">↺ Yeni bir hayata başla</button>`}</div></div>`;}
 function varisSec(i){const V=varisler(),c=V[i];if(!c)return null;const ad0=S.ad,ana=S.cins==='kadin',y=Math.floor((S.gun-c.dogum)/365);
- S.ad=c.ad;S.cins=c.cins==='k'?'kadin':'erkek';S.yasBaz=y;S.yasGun=S.gun;S.cocuklar=(S.cocuklar||[]).filter(x=>x.ad!==c.ad);S.yoldas=S.yoldas.filter(x=>x.ad!==c.ad);
+ S.ad=c.ad;S.cins=c.cins==='k'?'kadin':'erkek';S.yasBaz=y;S.yasGun=S.gun;S.cocuklar=(S.cocuklar||[]).filter(x=>x.ad!==c.ad);S.yoldas=S.yoldas.filter(x=>x.ad!==c.ad&&!x.es);
  Object.keys(S.beceri).forEach(k=>S.beceri[k]=Math.round(S.beceri[k]*0.6));S.itibar=Math.round(S.itibar*0.7);S.es=null;S.esGun=null;S.can=100;S.olum=null;S.ruyaGoruldu=true;lordUygula();
- const m=`${ad0} toprağa verildi. ${S.ad}, ${y} yaşında mirası devraldı.`;gunlukYaz(m);akisEkle('✝ '+m,'oyuncu');return m+(ana?' Ananın':' Babanın')+' sancağı artık senin elinde.';}
+ const m=`${ad0} toprağa verildi. ${S.ad}, ${y} yaşında mirası devraldı.`;gunlukYaz(m);akisEkle('✝ '+m,'oyuncu');return m+(c.kardes?' Kardeşinin':ana?' Ananın':' Babanın')+' sancağı artık senin elinde.';}
 function aileEkHTML(){const C=(S.cocuklar||[]).filter(c=>Math.floor((S.gun-c.dogum)/365)>=16);if(!C.length)return '';
  return `<div class="chips">${C.map(c=>{const yan=S.yoldas.some(y=>y.ad===c.ad);return `<button class="chip" data-a="cocukYoldas" data-ad="${esc(c.ad)}" ${yan||S.yoldas.length>=3+(window.__bcV?window.__bcV('Yoldaşlık'):0)?'disabled':''}>${c.cins==='k'?'👧':'👦'} ${esc(c.ad)}'${c.cins==='k'?'yı':'yu'} yanına al<small>${yan?'Zaten yanında.':S.yoldas.length>=3+(window.__bcV?window.__bcV('Yoldaşlık'):0)?'En çok 3 yoldaş.':'Ücretsiz yoldaş olur; seviye atlar, vali ya da kervanbaşı yapılabilir.'}</small></button>`;}).join('')}</div>`;}
 
@@ -1085,7 +1091,7 @@ function iltizamGun(){const L=S.iltizam||[];if(!L.length||S.gun%7)return;let top
 /* ---- sarraflık: lordlara faizle borç ---- */
 const faizOrani=()=>0.12+S.beceri.ticaret/2500;
 function borcVer(c,n){S.alacak=S.alacak||[];if(sahipOf(c)==='oyuncu'||S.para<n||S.alacak.some(a=>a.sehir===c)||(S.lordIliski[c]||0)<10)return null;
- S.para-=n;S.alacak.push({sehir:c,lord:CITY_EK[c].lord,ana:n,faiz:Math.round(n*faizOrani()),vade:S.gun+90});S.lordIliski[c]=clamp((S.lordIliski[c]||0)+6,0,100);kazan('ticaret',6);
+ S.para-=n;S.alacak.push({sehir:c,lord:CITY_EK[c].lord,ana:n,faiz:Math.round(n*faizOrani()),vade:S.gun+90});S.lordIliski[c]=clamp((S.lordIliski[c]||0)+6,-100,100);kazan('ticaret',6);
  return `${CITY_EK[c].unvan} ${CITY_EK[c].lord} ${n} akçeyi aldı; 90 gün sonra ${n+Math.round(n*faizOrani())} akçe olarak geri ödeyecek. "Bu iyiliği unutmam."`;}
 function alacakGun(){const L=S.alacak||[];for(let i=L.length-1;i>=0;i--){const A=L[i];if(S.gun<A.vade)continue;L.splice(i,1);
  const ayni=CITY_EK[A.sehir].lord===A.lord&&sahipOf(A.sehir)!=='oyuncu';
@@ -1100,7 +1106,7 @@ const VAKIF={cesme:{ad:'Çeşme',b:300,it:20,h:2},kopru:{ad:'Köprü',b:900,it:6
  /* 162: geç oyun için büyük hayır eserleri (100 yıllık simülasyonda paranın harcanacak yeri azdı) */
  hamam:{ad:'Hamam',b:15000,it:900,h:10},kervansaray:{ad:'Kervansaray',b:40000,it:2000,h:14},kulliye:{ad:'Külliye',b:120000,it:6000,h:30,sart:'cami'}};
 function vakifKur(c,k){S.vakif=S.vakif||{};const V=VAKIF[k];if(!V||S.para<V.b)return null;S.vakif[c]=S.vakif[c]||[];if(S.vakif[c].includes(k))return null;if(V.sart&&!S.vakif[c].includes(V.sart)){toast(`Önce bu şehirde ${VAKIF[V.sart].ad} yaptırmalısın.`);return null;}
- S.para-=V.b;S.vakif[c].push(k);itibarEkle(Math.round(V.it/Math.sqrt(namBolen())));if(S.mulk&&S.mulk[c])S.mulk[c].huzur=clamp(S.mulk[c].huzur+V.h*3,0,100);S.lordIliski[c]=clamp((S.lordIliski[c]||0)+V.h,0,100);
+ S.para-=V.b;S.vakif[c].push(k);itibarEkle(Math.round(V.it/Math.sqrt(namBolen())));if(S.mulk&&S.mulk[c])S.mulk[c].huzur=clamp(S.mulk[c].huzur+V.h*3,0,100);S.lordIliski[c]=clamp((S.lordIliski[c]||0)+V.h,-100,100);
  const m=`🏛 ${S.ad}, ${ekle(CITIES[c].ad,'da')} bir ${V.ad.toLowerCase()} yaptırdı; halk dualar ediyor.`;akisEkle(m,'oyuncu');gunlukYaz(m);hikayeKontrol();zaferKontrol();return m;}
 function vakifGun(){if(S.gun%30||!S.vakif)return;let n=0;Object.keys(S.vakif).forEach(c=>S.vakif[c].forEach(k=>{n+=VAKIF[k].h;if(S.mulk&&S.mulk[c])S.mulk[c].huzur=clamp(S.mulk[c].huzur+1,0,100);}));if(n)itibarEkle(Math.max(1,Math.round(n/namBolen())));}
 function vakifHTML(c){const mesgul=!!S.aktif,var_=(S.vakif&&S.vakif[c])||[];

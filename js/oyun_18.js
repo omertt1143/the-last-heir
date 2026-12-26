@@ -86,7 +86,7 @@ function hamle(k){const C=S.cephe;if(!C||C.bitti)return;hedefDuzelt(C);const e=C
 function bitir(n){const C=S.cephe;C.bitti=n;const sv=C.mod==='savas'?S.savas:null;let chg=[];
  if(C.mod==='cete'){try{const y=S.yeralti||{};const Ce=y.cete&&y.cete[C.c];const k0=S.can??100;S.can=cl(Math.round(C.can),5,100);
    if(n==='zafer'){kazan('dovus',10+C.olu*2);kazan('taktik',3);if(Ce)Ce.n=Math.max(5,Ce.n-2);y.kapi={c:C.c,rd:4,hp:Math.min(1,C.can/100+0.15)};chg.push([`☠ ${C.olu} adam düştü`,true]);}
-   else{if(Ce)Ce.il=Math.max(0,Ce.il-(n==='don'?10:15));if(n!=='don')S.para=Math.max(0,S.para-150);S.can=Math.max(5,S.can-(n==='don'?5:15));y.kapi=null;kazan('dovus',4+C.olu);chg.push([`☠ ${C.olu} adam düştü`,C.olu>0]);chg.push([`🏴 Çete ilişkisi −${n==='don'?10:15}`,false]);if(n!=='don')chg.push(['💰 −150 akçe',false]);}
+   else{if(Ce)Ce.il=Math.max(0,Ce.il-(n==='don'?10:15));const alp=n==='don'?0:Math.max(0,Math.min(S.para,150));S.para-=alp;S.can=Math.max(5,S.can-(n==='don'?5:15));y.kapi=null;kazan('dovus',4+C.olu);chg.push([`☠ ${C.olu} adam düştü`,C.olu>0]);chg.push([`🏴 Çete ilişkisi −${n==='don'?10:15}`,false]);if(alp)chg.push([`💰 −${alp} akçe`,false]);}
    if(S.can!==k0)chg.push([`❤ Can ${S.can-k0}`,S.can>=k0]);try{y.heat=Math.min(100,(y.heat||0)+4);}catch(e){}}catch(e){if(window.console)console.error('cp178 cete',e);}C.chg=chg;render();return;}
  try{if(sv){const k=Math.min(C.olu,sv.dusman.sayi);sv.dusman.sayi-=k;sv.benOldurdum=(sv.benOldurdum||0)+k;sv.dmoral=cl(sv.dmoral-3*k-(C.komOlu?20:0),0,100);S.asker.moral=cl(S.asker.moral+k+(C.komOlu?6:0),0,100);
   sv.kayit.push(n==='zafer'?`Saflara daldın; ${k} düşmanı kendi elinle düşürdün${C.komOlu?', komutanları da aralarında':''}.`:`Saflara daldın, ${k} düşman düşürdün ama geri çekilmek zorunda kaldın.`);}
@@ -298,8 +298,8 @@ function bitir(neden){const D=S.dal,sv=S.savas;S.dal=null;clearTimeout(ZT);bekle
   if(neden==='hepsi'){if(Ce)Ce.n=Math.max(5,Ce.n-2);y.kapi={c:D.c,rd:4,hp:Math.max(0.3,D.can)};try{kaydet();}catch(e){}
    S.son={metin:`Kapıdaki dört adam da yerde inliyor. ${D.reis||'Reis'} kılıcını çekip avluya çıktı: “Demek sensin…”`,chg:p?fark(p):[],_ks:true};render();
    setTimeout(()=>{try{S.son=null;window.__kapi154&&window.__kapi154.baslat(D.c,4);render();}catch(e){}},50);return;}
-  if(Ce)Ce.il=Math.max(0,Ce.il-(neden==='cekil'?10:15));if(neden!=='cekil')S.para=Math.max(0,S.para-150);y.kapi=null;
-  S.son={metin:neden==='cekil'?`Kapıdan geri çekildin; ${D.olu} adam düşürmüştün. Çete bunu unutmayacak.`:`Adamlar seni sokağa fırlattı; kapı arkandan çarpıldı. ${D.olu} kişiyi yere serdin ama reise ulaşamadın. −150 akçe.`,chg:p?fark(p):[],_ks:true};try{kaydet();}catch(e){}render();return;}
+  if(Ce)Ce.il=Math.max(0,Ce.il-(neden==='cekil'?10:15));const alp=neden==='cekil'?0:Math.max(0,Math.min(S.para,150));S.para-=alp;y.kapi=null;
+  S.son={metin:neden==='cekil'?`Kapıdan geri çekildin; ${D.olu} adam düşürmüştün. Çete bunu unutmayacak.`:`Adamlar seni sokağa fırlattı; kapı arkandan çarpıldı. ${D.olu} kişiyi yere serdin ama reise ulaşamadın.${alp?` −${alp} akçe.`:''}`,chg:p?fark(p):[],_ks:true};try{kaydet();}catch(e){}render();return;}
  try{if(sv){const k=Math.min(D.olu,sv.dusman.sayi);sv.dusman.sayi-=k;sv.benOldurdum=(sv.benOldurdum||0)+k;{/* manganın etkisi ordunun büyüklüğüne göre: 40 kişiye kadar tam, kalabalıkta az; her yeni dalışta azalır */
   const f=cl(Math.sqrt(40/Math.max(1,sv.ilk||sv.dusman.sayi)),0.2,1)/(1+(sv.dalis||0));if(k)sv.dalis=(sv.dalis||0)+1;const m0=sv.dmoral;sv.dmoral=cl(sv.dmoral-(3*k+(D.komOlu?20:0))*f,0,100);D.mDus=Math.round(m0-sv.dmoral);}S.asker.moral=cl(S.asker.moral+k+(D.komOlu?6:0),0,100);
   m=neden==='hepsi'?`Saflara daldın ve mangayı tek tek yere serdin: ${k} düşman${D.komOlu?', komutanları da aralarında':''}. Arkandan adamların haykırarak ilerliyor.`:neden==='yenildi'?`Saflara daldın; ${k} düşman düşürdün ama ağır yara alınca yoldaşların seni geri çekti.`:`Saflara daldın, ${k} düşman düşürdün ve saflarına geri çekildin.`;
@@ -317,6 +317,7 @@ bagla('meydanDuello',f=>function(){const sv=S.savas;if(Date.now()-tik>2000)retur
 bagla('krlTik',f=>function(a,b){const d=b&&b.dataset;if(a==='krl'&&d&&d.t==='y85'&&d.k==='meydan'&&window.__kapi154){const c=S.sehir,y=S.yeralti||{};
   const eks=(y.saygi||0)<40||(S.gun||0)<40||((S.beceri&&S.beceri.dovus)||0)<60;if(y.lider&&y.lider[c]||(S.can??100)<=30||eks||S.aktif||S.duello||S.dal||(S.yaraliGun&&S.gun<S.yaraliGun))return true;
   let Ce=y.cete&&y.cete[c];try{if(!Ce){y.cete=y.cete||{};const h=hsh('cete85'+c),L=kulIsim(c).h;Ce=y.cete[c]={lider:L[h%L.length],n:7+CITY_EK[c].b*5+(h>>>5)%8,il:0,tefeci:(h>>>9)%2===0,son:-9};}}catch(e){}
+  if(enerji()<ENERJI.cete)return true;S.enerji=Math.max(0,enerji()-ENERJI.cete);S.yorgunEv={e:enerji()};/* bir kez, girişte; reis düellosu bunu okur (oyun_12) */
   y.heat=Math.min(100,(y.heat||0)+6);S.son=null;
   const ck=window.__rs85?window.__rs85.cekilen(c):0;/* sana kayan adamlar kapıdan çekilir (oyun_85) */
   basla({mod:'cete',c,reis:Ce&&Ce.lider,dizi:['kalkan','mizrak','kalkan','komutan'].slice(ck),adlar:['Kapı bekçisi','Bıçaklı kolcu','Demirci kolu','Sağ kol'].slice(ck),img:['cp_c_bekci','cp_c_kolcu','cp_c_bekci','cp_c_sagkol'].slice(ck),set:'kabadayi',bg:'kart/cephe/cp_arka_sokak.jpg'});return true;}
