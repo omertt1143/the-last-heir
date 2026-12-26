@@ -16,7 +16,7 @@ async def main():
     pg.on('pageerror',lambda e: PE.append(str(e)[:160]))
     await pg.goto('file:///home/claude/tg.html');await pg.wait_for_timeout(800)
     # en sade, çok eski bir kayıt: yalnızca ilk sürümdeki alanlar
-    eski=await pg.evaluate("()=>{const o=JSON.parse(JSON.stringify(S));['yoldas','kart208','zn208','yg208','nr208','ih209','esir207','dv207','hk206','npc169','kupalar','turnuva','yol199'].forEach(k=>delete o[k]);return JSON.stringify(o);}")
+    eski=await pg.evaluate("()=>{S.civ=S.civ||CIVS[0];S.dogum=S.dogum||'bursa';S.cins=S.cins||'erkek';S.ad=S.ad||'Deneme';S.koken=S.koken||'savasci';pazarKur();kisilerKur();/* oyun başlamadan bunlar boştur; oynanmış kayıtta hep doludur */const o=JSON.parse(JSON.stringify(S));['yoldas','kart208','zn208','yg208','nr208','ih209','esir207','dv207','hk206','npc169','kupalar','turnuva','yol199'].forEach(k=>delete o[k]);return JSON.stringify(o);}")
     kotu=0;n=0
     for f in F+['ESKI']:
       d=eski if f=='ESKI' else open(f).read();PE.clear()

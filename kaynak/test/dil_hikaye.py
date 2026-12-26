@@ -4,7 +4,7 @@ Kullanım: dil_hikaye.py [zincir ...]  (boşsa çevrilmiş sayılanların hepsi:
 import os,sys
 os.environ['DIL']='en';sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from ortak70 import basla
-TAMAM=['hanci','harita','kefil','at','rakip','casus','nefer','anasi','yazma','alacak','reis','usta','ufortak','ufborc','ufcagri','ufsaray','reisis','reisad','ufreis','sancak','boru','sampiyon','terazi','posta','tuz','kopek','soz81','haritaci','dilsiz','ninni','oteki','miras','davut','hekim72','saatci','izci72','tepe','kuskanat','kopru','salgin','sahte','mezar','sandik','mendil','esirk','vezir','vezirlik']
+TAMAM=['hanci','harita','kefil','at','rakip','casus','nefer','anasi','yazma','alacak','reis','reisk','usta','ufortak','ufborc','ufcagri','ufsaray','reisis','reisad','ufreis','sancak','boru','sampiyon','terazi','posta','tuz','kopek','soz81','haritaci','dilsiz','ninni','oteki','miras','davut','hekim72','saatci','izci72','tepe','kuskanat','kopru','salgin','sahte','mezar','sandik','mendil','esirk','vezir','vezirlik']
 AL="""(L)=>{const c=[],h={};const Z=__zn67.ZN;['erkek','kadin'].forEach(cins=>{for(const a of (L.length?L:Object.keys(Z))){if(!Z[a]){h[a]='YOK';continue;}for(const d in Z[a].d){const N=Z[a].d[d];
  try{S.cins=cins;S.zn67={};for(const q of Object.keys(Z))if(q!==a&&['hanci','harita','rakip'].includes(q))try{__zn67.basla(q)}catch(e){}
   const z=__zn67.basla(a);z.d=d;z.v.adi=z.v.adi||'Rüzgâr';for(const [k,w] of [['kadin','Ayşe'],['vz','Ali Efendi'],['kd','Venedik'],['fi','500']])z.v[k]=z.v[k]||w;/* oyun bunları hikâye başlarken doldurur */const o=N.E.kur();const T=[o.kim,o.anlat,o.soz,__zn67.V(N.davet||'',z.v)];(o.sec||[]).forEach(s=>T.push(s[0]));

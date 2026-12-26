@@ -19,7 +19,7 @@ with basla('/tmp/reis85',W,H) as T:
     pg.evaluate("()=>{UI.sekme='harita';S.mod='sehir';S.panel='arka';UI.ak201=null;render()}");bek(1800);T.sh('kapilar')
     ac();T.sh('ilk');T.ol('sahne sığıyor',not T.sig(),T.sig());sec('Yanında yer var mı');sec('Sofrana bir şey');T.ol('sofra ilişki verir',pg.evaluate("()=>__rs85.cete('bursa').il")==10)
     pg.evaluate("()=>{__rs85.cete('bursa').il=25}");ac();sec('Senin adamın olmak');T.sh('ol');sec('İstiyorum');T.ol('adamı oldu',pg.evaluate("()=>__rs85.adami('bursa')"))
-    y1=pg.evaluate("()=>__zn67.ZN.reis.d.gor.E.kur().p.seed");T.ol('reisin yüzü her sahnede aynı',y1==pg.evaluate("()=>__zn67.ZN.reisad.d.soguk.E.kur().p.seed"),y1)
+    y1=pg.evaluate("()=>__zn67.ZN.reisk.d.gor.E.kur().p.seed");T.ol('reisin yüzü her sahnede aynı',y1==pg.evaluate("()=>__zn67.ZN.reisad.d.soguk.E.kur().p.seed"),y1)
     # atölye işi
     n0=pg.evaluate("()=>orduSay()");ac();sec('Bana bir iş ver');T.sh('is');T.ol('sahne sığıyor',not T.sig(),T.sig());sec('On adam yeter')
     c2=pg.evaluate("()=>S.rs85.is.c2");T.ol('on ödünç adam',pg.evaluate("()=>orduSay()")==n0+10);T.ol('iş atölye',pg.evaluate("()=>S.rs85.is.t")=='atolye')

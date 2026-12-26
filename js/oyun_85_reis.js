@@ -1,7 +1,7 @@
 /* ARKA SOKAK REİSİ (window.__rs85, durum S.rs85 {c şehir, g adamı olduğun gün, kay kayan adam 0–3, is {t,c2,ok}, sonis}).
    "Reisle konuş" artık tek düğmelik para işi değil, konuşmadır: adamı olursun, seni haritaya işe yollar, ünün onunkini geçtikçe adamları seyrek ve yavaş yavaş sana kayar.
    Kayan her adam meydan okurken kapıdan çekilir (oyun_18 zinciri __rs85.cekilen(c) kadar kısalır). Zar yoktur; adımların arasında en az 18 gün vardır, haberler oyun_67 kartıyla gelir.
-   Sahneler oyun_67 zinciridir: 'reis' (oyuncu açar, kendiliğinden tetiklenmez), 'reisis' (atölye baskını), 'reisad' (adamların kayması), 'ufreis' (sokak yolunun ufkundan gelen çağrı). */
+   Sahneler oyun_67 zinciridir: 'reisk' (oyuncu açar, kendiliğinden tetiklenmez), 'reisis' (atölye baskını), 'reisad' (adamların kayması), 'ufreis' (sokak yolunun ufkundan gelen çağrı). */
 (function(){
 'use strict';
 if(typeof window==='undefined'||window.__rs85||!window.__zn67||!window.__uf84)return;
@@ -25,7 +25,7 @@ function isSon(v){var r=R(),ok=isOldu(),t=r.is.t;r.is=null;r.g2=S.gun;if(!ok){il
 
 /* ================= REİSLE KONUŞMA (oyuncu açar) ================= */
 var F=function(v){return adami(v.c);};
-N.ekle('reis',{ana:1,isim:'Reis',oran:0,bas:'gor',sart:function(){return false;},kur:function(){return {c:S.sehir,reis:adR(S.sehir)};},
+N.ekle('reisk',{ana:1,isim:'Reis',oran:0,bas:'gor',sart:function(){return false;},kur:function(){return {c:S.sehir,reis:adR(S.sehir)};},
  d:{gor:{yer:'reis85',c:1,dogrudan:1,kim:'{reis}|{ev} sokaklarının reisi',tip:'haydut',yas:49,a:{
   bas:['{acan}','{acans}',[
    ['İş bitti, reis.','bitti',0,function(v){return F(v)&&isBitti()&&isOldu();}],
@@ -59,7 +59,10 @@ function hazirla(v){var c=v.c,C=cete(c),r=R(),f=adami(c),t=r.sonis==='atolye'?'c
    ['{r} yanındaki minderi eliyle düzeltti.','Gir gir, kapı vurma demedim mi sana? Anlat.'];
   v.acan=A[0].replace('{r}',v.reis);v.acans=A[1].replace('{ben}',S.ad);
   var h=YR().heat;v.soks=h>=60?'Senin adın konuşuluyor. Ama kötü yerde: subaşının defterinde. Birkaç gün pazarda görünme.':f&&unum()>onun(c)?'(Bir an durdu.) Seni konuşuyorlar. Beni sormayı unutup seni soruyorlar. ... İyi. İyi tabii.':C.tefeci?'Borç konuşuluyor. Kış yakın, herkes tefeciye gidiyor. Vadesini unutma, unutanın kapısı çalınır.':'Ekmek konuşuluyor. Başka bir şey konuşulmaya başlarsa haberim olur, sana da söylerim.';}
-function ac(){var c=S.sehir;if(!DOM||!CITY_EK[c]||benim(c)||S.aktif)return false;var z=N.D().reis;if(!z||z.v.c!==c)z=N.basla('reis');z.d='gor';hazirla(z.v);N.cagir(N.ZN.reis.d.gor.E,false,{dogrudan:1});kaydet();render();return true;}
+function ac(){var c=S.sehir;if(!DOM||!CITY_EK[c]||benim(c)||S.aktif)return false;var z=N.D().reisk;if(!z||z.v.c!==c)z=N.basla('reisk');z.d='gor';hazirla(z.v);N.cagir(N.ZN.reisk.d.gor.E,false,{dogrudan:1});kaydet();render();return true;}
+
+/* 26 Aralık: bu konuşmanın adı önce 'reis' idi ve oyun_70'teki "Komşu reis" hikâyesini eziyordu; eski kayıttaki konuşma yeni adına taşınır */
+{var _yk=yukle;yukle=function(){var s=_yk.apply(this,arguments);try{var d=s&&s.zn67,z=d&&d.reis;if(z&&z.d==='gor'){d.reisk=z;delete d.reis;if(s.olay161&&s.olay161.id==='zn_reis_gor')s.olay161.id='zn_reisk_gor';}}catch(e){if(window.console)console.error('rs85y',e);}return s;};}
 
 /* ================= ATÖLYE BASKINI ================= */
 var GIZ=function(){return bec('gizlilik')+bec('izsurme');};
@@ -109,12 +112,12 @@ N.ekle('ufreis',{ana:1,isim:'Reisin çağrısı',oran:0,bas:'cagri',sart:functio
  ipucu:{cagri:['{ev} arka sokağa uğra','{reis} seni sormuş.']},
  d:{cagri:{yer:'arka',c:1,davet:'Sekiz yaşında bir çocuk kolunu çekti: “Reis seni istiyor. Hemen dedi, ama yavaş söyle dedi.”',kim:'{reis}|{ev} sokaklarının reisi',tip:'haydut',yas:49,a:{
   bas:['Seni baştan aşağı süzdü, en çok ellerine baktı.','Geçen hafta benim sokağımda iş tuttun. Sormadan. Kızacaktım, baktım temiz iş. Kızamadım. Ya bir daha yapma, ya da benimle yap.',[['Seninle yaparım.','ol',0,function(v){return !R().c;}],['Kendi başıma iyiyim.','yok']]],
-  ol:['Tesbihi cebine koydu. Eli boş kalınca daha genç göründü.','Otur o zaman. Ayakta duranı misafir sayarım, oturanı adam.',0,{git:'son',is:function(v){ilR(v.c,20);var x=N.ZN.reis.d.gor.a.evet[3];x.is(v);}}],
+  ol:['Tesbihi cebine koydu. Eli boş kalınca daha genç göründü.','Otur o zaman. Ayakta duranı misafir sayarım, oturanı adam.',0,{git:'son',is:function(v){ilR(v.c,20);var x=N.ZN.reisk.d.gor.a.evet[3];x.is(v);}}],
   yok:['Başını salladı, kırılmadı.','Olur. Tek kurt da kurttur. Kışın gel, o zaman konuşuruz.',0,{git:'son',is:function(v){ilR(v.c,8);}}]}}}
 });
 
 /* reis üç zincirde de aynı yüzdür */
-[['reis','gor'],['reisad','soguk'],['ufreis','cagri']].forEach(function(x){var E=N.ZN[x[0]].d[x[1]].E,k=E.kur;E.kur=function(){var r=k.apply(this,arguments);if(r&&r.p)r.p.seed='rs85'+N.D()[x[0]].v.c;return r;};});
+[['reisk','gor'],['reisad','soguk'],['ufreis','cagri']].forEach(function(x){var E=N.ZN[x[0]].d[x[1]].E,k=E.kur;E.kur=function(){var r=k.apply(this,arguments);if(r&&r.p)r.p.seed='rs85'+N.D()[x[0]].v.c;return r;};});
 
 /* ================= BAĞLANTILAR ================= */
 /* meydan okurken kapıdan çekilenler (oyun_18 zinciri okur) */
