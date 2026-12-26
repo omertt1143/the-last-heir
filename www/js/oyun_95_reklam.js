@@ -66,7 +66,7 @@ function teklif(sv){var T=[];if(!sv||!sv.bitti||sv.rk95||sv.ogr||!hazir())return
  if(sv.sonuc==='zafer'){var g=Math.round((sv.ganimet||0)*GANIMET);if(g>0)T.push(['ganimet','Ganimet +%50','+'+g+' akçe']);}
  else{var d=donecek(sv);if(d>0)T.push(['asker','Yaralıları kurtar','+'+d+' asker']);}
  return T;}
-R.teklif=teklif;
+R.teklif=teklif;R.izle=izle;R.hazir=hazir;R.haber=haber;
 R.savas=function(k){var sv=S.savas,t=teklif(sv).find(function(x){return x[0]===k;});if(!t)return;
  izle(k==='yara'?'yaran hemen iyileşir':t[2],function(){if(S.savas!==sv||sv.rk95)return;sv.rk95=k;
   if(k==='yara')sv.yarali=false;
