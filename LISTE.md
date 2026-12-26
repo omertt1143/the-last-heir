@@ -58,8 +58,8 @@ Her maddede geçerli kurallar: zar yok, nam azalmaz, yeni açılır pencereler s
 1. ✅ Namın yüksek, askerin azsa (20–30) haydut çeteleri seni zengin ve korumasız sayar, yolunu keser. Ordunu büyütmek ya da korumayla gezmek bir anlam kazanır.
 
 ## 6. Paralı birlikler ve gizli tarikatlar
-1. Hiçbir krallığa bağlı olmayan paralı birlikler: parasını verirsin, yanında savaşırlar. Onlarla savaşmak kimseyle aranı bozmaz. Parası kesilirse ihanet edebilirler.
-2. Birkaç ayrı gizli tarikat. **Hikâyeleri Ömer'e anlatılmaz**, bu dosyaya da yazılmaz; oyunda kendisi keşfedecek.
+1. ✅ Hiçbir krallığa bağlı olmayan paralı birlikler: parasını verirsin, yanında savaşırlar. Onlarla savaşmak kimseyle aranı bozmaz. Parası kesilirse ihanet edebilirler.
+2. ✅ Birkaç ayrı gizli tarikat. **Hikâyeleri Ömer'e anlatılmaz**, bu dosyaya da yazılmaz; oyunda kendisi keşfedecek.
 
 ## 7. Dedikodu
 1. ✅ Yaptıklarından birkaçı aynı anda akılda kalır; yeni olay eskisini silmez.

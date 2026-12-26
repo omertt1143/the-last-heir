@@ -104,8 +104,8 @@ function lord(c){if(ogr())return null;var d=D(),X=LS[huyL(c)],h=d.hed[c];
   return {m:dol(X.sor,id),c:[{t:'Okudum.',n:okundu(id)?KITAPLAR[id].yazar:'okumadın, sallayacaksın',f:function(){return soruSor(c,id,0);}},{t:'Okumadım.',n:'anlatmasını dinle',f:function(){return {m:X.hayir+' '+KO[id].oz,c:[{t:'Bunu bilmiyordum.',f:function(){return {m:KITAPLAR[id].gercek,c:[{t:'Aklımda tutacağım.',f:function(){var v=verir(c,id);return v?{m:X.ver,an:'📖 '+KITAPLAR[id].ad+' sende. Görevler’de duruyor'}:{an:'💡 '+KITAPLAR[id].ad+' hakkında bir şey öğrendin'};}}]};}}]};}}]};}
 var GEC=75;
 function verir(c,id){var d=D();if(il(c)<30||d.kara[c]||d.hed[c]||var_(id)||okundu(id)||S.gun-(d.hg==null?-99:d.hg)<30)return false;d.hg=S.gun;d.hed[c]={id:id,g:S.gun};S.kitaplar.push(id);if(d.yan.length<2)d.yan.push(id);return true;}
-function soruSor(c,id,hed){var K=KITAPLAR[id],q=K.soru,ok=okundu(id),X=LS[huyL(c)],d=D(),S3=[1,2,3].sort(function(a,b){return hs(c+id+a)-hs(c+id+b);});
-  return {m:'O zaman söyle: '+q[0],c:S3.map(function(i){return {t:(ok&&i===1?'✓ ':'')+q[i],f:function(){
+function soruSor(c,id,hed){var K=KITAPLAR[id],q=K.soru,ok=okundu(id),kn=!!(window.__tr99&&window.__tr99.uye('k')),X=LS[huyL(c)],d=D(),S3=[1,2,3].sort(function(a,b){return hs(c+id+a)-hs(c+id+b);});
+  return {m:'O zaman söyle: '+q[0],c:S3.map(function(i){return {t:((ok||kn)&&i===1?'✓ ':'')+q[i],f:function(){
     if(i===1){try{kazan('hitabet',4);}catch(e){}defter(c,'Kitaptan konuştunuz, sözünü beğendi.',ok?5:3);return {m:ok?X.dogru:X.sans,an:ilE(c,ok?5:3)};}
     if(ok)return {m:{sert:'Okumuş, unutmuş. Olur.',hesap:'Okumuşsun ama not almamışsın.',bilge:'Orayı bir daha oku, olur mu?',sen:'Unutmuşsun! Bir daha okuyacaksın, bahane oldu.'}[huyL(c)],an:'💡 Doğrusu: '+q[1]};
     if(bec('hitabet')>=150&&!d.top[c]){d.top[c]=1;return {m:X.top,an:'🗣 Hitabetin yalanı toparladı, bu lordda bir daha olmaz'};}

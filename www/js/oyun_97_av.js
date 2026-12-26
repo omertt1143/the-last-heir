@@ -16,7 +16,7 @@ var gorevKul=function(){try{return S.hizmet&&S.hizmet.lord?sahipOf(S.hizmet.lord
 var dost=function(k){if(k==='oyuncu'||k===gorevKul())return true;try{var D=diplo(k);return !!(D.vasal||D.ittifak||D.akraba);}catch(e){return false;}};
 var N=function(){return S.npc169||{kv:[],or:[]};};
 function bul(tip,id){return (tip==='cete'?S.ceteler||[]:tip==='kv'?N().kv:N().or).find(function(p){return p.id===id&&!p.olu;})||null;}
-function adi(tip,p){return tip==='cete'?p.ad+(p.kar?' ve adamları':' çetesi'):tip==='kv'?KA(p.kul)+' kervanı':(p.lord?p.lord+' · ':'')+KA(p.kul)+' ordusu';}
+function adi(tip,p){return tip==='cete'?p.ad+(p.kar?' ve adamları':p.prl?'':' çetesi'):tip==='kv'?KA(p.kul)+' kervanı':(p.lord?p.lord+' · ':'')+KA(p.kul)+' ordusu';}
 
 /* ---------- hız ---------- */
 function hizO(){var n=asker(),sv=0;try{sv=n?orduOran().suvari||0:0;}catch(e){}return .92+((S.beceri&&S.beceri.binicilik)||0)/1000*.4+sv*.3+((S.stok&&S.stok.binek)>0?.06:0)-Math.min(.35,n/500);}
@@ -64,8 +64,8 @@ function dugme(tip,p){var e=engel(tip,p);if(e==='dost')return '';var g=e?null:ta
   return '<button data-av="bas" data-tip="'+tip+'" data-id="'+esc(p.id)+'"'+(e?' disabled':'')+'>'+bas+'<small>'+esc(alt+ek)+'</small></button>';}
 /* çeteye dokununca: peşine düş ya da konuşmak için yanaş */
 function kart(id){var p=bul('cete',id);if(!p||ogr())return false;var o=document.getElementById('np169k');if(o)o.remove();var say=p.sayi;try{say=ceteGoster(YER[id]);}catch(e){}
-  o=document.createElement('div');o.id='np169k';o.innerHTML='<div class="k av97k" data-g94="cete"><h4>🏴 '+esc(p.ad)+' çetesi</h4><p class="a">'+esc(say)+' haydut. Senin '+asker()+' askerin var.</p><div class="b">'+dugme('cete',p)+
-    '<button data-av="yak" data-id="'+esc(id)+'">🗣 Yanaş, konuş<small>söz dinler mi, bakarsın</small></button><button class="k2" data-np2="kapat">Kapat</button></div></div>';document.body.appendChild(o);return true;}
+  o=document.createElement('div');o.id='np169k';o.innerHTML='<div class="k av97k" data-g94="cete"><h4>'+(p.prl?'⚔ '+esc(p.ad):'🏴 '+esc(p.ad)+' çetesi')+'</h4><p class="a">'+esc(say)+(p.prl?' paralı asker, kimsenin sancağında değiller':' haydut')+'. Senin '+asker()+' askerin var.</p><div class="b">'+(p.prl&&window.__pr99&&window.__pr99.musait(p.prl)?'<button data-pr99="ac:'+p.prl+'">🤝 Konuş, tut<small style="display:block;margin-top:3px;opacity:.85">parasını verirsen yanında savaşırlar</small></button>':'')+dugme('cete',p)+
+    (p.prl?'':'<button data-av="yak" data-id="'+esc(id)+'">🗣 Yanaş, konuş<small>söz dinler mi, bakarsın</small></button>')+'<button class="k2" data-np2="kapat">Kapat</button></div></div>';document.body.appendChild(o);return true;}
 
 /* ---------- av ---------- */
 function basla(tip,id){var p=bul(tip,id);if(!p||engel(tip,p))return;if(S.av97)birak(1);
@@ -96,7 +96,7 @@ function avAdim(){var v=S.av97,p=bul(v.tip,v.id);if(!p||S.aktif){birak(0);return
     if(!v.kova)try{kazan('binicilik',3);kazan('izsurme',3);}catch(e){}
     if(v.g>=EN){birak(0,'🌫 Atlar yoruldu; '+adi(v.tip,p)+' izini kaybettirdi.');return;}kaydet();render();}
   serit();}
-function cateSavas(p){S.encCete=p.id;if(asker()>0){savasBaslat({ad:p.ad+' çetesi',sayi:p.sayi});if(S.savas)S.savas.av97=p.sayi;}
+function cateSavas(p){S.encCete=p.id;if(asker()>0){savasBaslat({ad:p.ad+(p.prl?'':' çetesi'),sayi:p.sayi});if(S.savas)S.savas.av97=p.sayi;}
   else duelloBaslat({tip:'reis',ad:p.ad,sayi:p.sayi,hasar:16+Math.round(p.sayi/3),sure:3.5,ek:Math.floor(p.sayi/12)});}
 function yakala(){var v=S.av97,p=bul(v.tip,v.id);S.av97=null;UI.hiz=1;sal(v.tip,v.id);if(!p)return;
   if(v.kova){yakGoster();S.kov218={id:p.id,ad:adi(v.tip,p),sayi:p.sayi,av:v.tip};kaydet();render();return;}
@@ -121,10 +121,11 @@ function kovala(a,tip,p,zorla){if(a.kv97||a.kv97n||S.av97||a.deniz||ogr())return
 function ara(a){if(a.kv97n||a.deniz||a.kvg||a.gun<3||a.p<.08||a.p>.7||ogr()||window.__yt78&&!window.__yt78.izin(2))return;var P=ben(),n=asker(),K=S.avk97;
   /* soyduğun kervanın sahibinin tuttuğu adamlar */
   if(K&&S.gun>=K.gun&&a.gun>=5&&a.p>.15){for(var i=0;i<14;i++){var g=i/14*6.283,x=P.x+Math.cos(g)*6,y=P.y+Math.sin(g)*6;if(su(x,y)||x<8||x>312||y<22||y>184)continue;S.avk97=null;
-      var C={id:'cete_k'+(S.ceteSay=(S.ceteSay||0)+1),c:yakinSehir(x,y),x:+x.toFixed(2),y:+y.toFixed(2),sayi:Math.max(8,Math.min(150,Math.round(n*(K.oran||.9)))),ad:K.kar?K.ad:rnd(haydutAdlar()),kar:K.kar,dog:S.gun,omur:20};S.ceteler.push(C);ceteSenkron();a.kv97n=1;a.kv97={tip:'cete',id:C.id,x:x,y:y,g:0};yaz('cete',C,x,y);
+      var C={id:'cete_k'+(S.ceteSay=(S.ceteSay||0)+1),c:yakinSehir(x,y),x:+x.toFixed(2),y:+y.toFixed(2),sayi:Math.max(8,Math.min(150,Math.round(n*(K.oran||.9)))),ad:K.kar||K.prl?K.ad:rnd(haydutAdlar()),kar:K.kar,prl:K.prl,dog:S.gun,omur:20};S.ceteler.push(C);ceteSenkron();a.kv97n=1;a.kv97={tip:'cete',id:C.id,x:x,y:y,g:0};yaz('cete',C,x,y);
       if(K.kar&&window.__ak99){window.__ak99.karBasladi(C.id);bil('⚔ '+K.ad+' seni buldu! Kaçırdığın kardeşinin hesabını soracak. Şehre varırsan kurtulursun.');return;}
+      if(K.prl){C.sayi=K.say||C.sayi;ceteSenkron();bil('⚔ '+K.ad+' alacağını tahsile geldi! Şehre varırsan kurtulursun.');return;}
       bil('🏴 '+KA(K.kul)+' lordları soyduğun kervanı unutmadı: '+C.ad+' çetesini peşine taktılar!');return;}}
-  var c=(S.ceteler||[]).find(function(c){if(c.olu||c.gorev||a.yer===c.id||(a.cg&&a.cg[c.id])||c.sayi<Math.max(4,n*.9))return false;var d=uz(yeri('cete',c),P);return d>3&&d<8;});if(c)kovala(a,'cete',c);}
+  var c=(S.ceteler||[]).find(function(c){if(c.olu||c.prl||c.gorev||a.yer===c.id||(a.cg&&a.cg[c.id])||c.sayi<Math.max(4,n*.9))return false;var d=uz(yeri('cete',c),P);return d>3&&d<8;});if(c)kovala(a,'cete',c);}
 var KV=null;/* son kovalanan yolculuk */
 function kvBitir(k,m,kaz){sal(k.tip,k.id);KV=null;if(m)bil(m);if(kaz)try{kazan('binicilik',8);}catch(e){}serit();}
 {var _a=adim;adim=function(){var a=S&&S.aktif;if(!a||a.tur!=='yol')return _a.apply(this,arguments);

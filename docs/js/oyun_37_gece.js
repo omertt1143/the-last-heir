@@ -24,7 +24,7 @@ window.__gece37=function(){var a=null;try{a=yolda();}catch(e){}if(!a)return {k:0
   return {k:z.f<.45?0:z.f<AKSAM?(z.f-.45)/(AKSAM-.45):z.f<.9?1:(1-z.f)/.1,kamp:0};};
 function denizde37(a){try{if(a.deniz)return true;var P=yolXY(a);return !!denizde(P.x,P.y);}catch(e){return false;}}
 /* pusu tehlikesi: iz sürme azaltır, yakındaki çete artırır */
-function tehlike(a){var iz=(S.beceri&&S.beceri.izsurme)||0,r=.30-.20*Math.min(1,iz/500);
+function tehlike(a){if(window.__tr99&&window.__tr99.uye('f'))return 0;var iz=(S.beceri&&S.beceri.izsurme)||0,r=.30-.20*Math.min(1,iz/500);
   try{var P=yolXY(a);if((S.ceteler||[]).some(function(c){return !c.olu&&Math.hypot(c.x-P.x,c.y-P.y)<8;}))r+=.12;}catch(e){}return kis(r,.08,.45);}
 function dur(a){a.durdu=true;clearInterval(TICK);UI.sekme='harita';kaydet();render();}
 function sor(a){a.geceSor=1;a.bekle218=true;dur(a);}

@@ -537,11 +537,11 @@ function ceteYeni(yakin,kucuk){const Ls=Object.keys(CITIES);for(let deneme=0;den
   const id='cete_'+(S.ceteSay=(S.ceteSay||0)+1);return {id,c,x:+x.toFixed(2),y:+y.toFixed(2),sayi:kucuk?5+Math.floor(Math.random()*6):ceteBoy(),ad:rnd(haydutAdlar()),dog:S.gun,omur:35+Math.floor(Math.random()*30)};}
  return null;}
 function ceteSenkron(){if(!S)return;S.ceteler=S.ceteler||[];Object.keys(YER).filter(k=>k.startsWith('cete_')&&!S.ceteler.some(c=>c.id===k)&&!(S.aktif&&S.aktif.yer===k)&&!(S.yerOlay&&S.yerOlay.id===k)).forEach(k=>delete YER[k]);
- S.ceteler.forEach(C=>{YER[C.id]={id:C.id,c:C.c,x:C.x,y:C.y,tur:'cete',ad:C.ad+' çetesi',sayi:C.sayi,olu:!!C.olu};});}
+ S.ceteler.forEach(C=>{YER[C.id]={id:C.id,c:C.c,x:C.x,y:C.y,tur:'cete',ad:C.ad+(C.prl?'':' çetesi'),sayi:C.sayi,olu:!!C.olu};});}
 function ceteGun(){if(!S||S.ekran!=='oyun')return;S.ceteler=S.ceteler||[];const hedefte=id=>(S.aktif&&S.aktif.yer===id)||S.hedefYer===id||(S.yerOlay&&S.yerOlay.id===id);
  if(!S.ceteIlk){S.ceteIlk=true;for(let i=0;i<3;i++){const C=ceteYeni(S.sehir,true);if(C)S.ceteler.push(C);}}
  S.ceteler=S.ceteler.filter(C=>hedefte(C.id)||(!C.olu&&S.gun-C.dog<C.omur));
- S.ceteler.forEach(C=>{if(hedefte(C.id))return;if(Math.random()<0.25){const a=Math.random()*6.283,nx=clamp(C.x+Math.cos(a)*1.2,8,312),ny=clamp(C.y+Math.sin(a)*1.2,22,184);if(!(typeof denizde==='function'&&denizde(nx,ny))){C.x=+nx.toFixed(2);C.y=+ny.toFixed(2);}}if(Math.random()<0.03&&C.sayi<60)C.sayi+=1+Math.floor(Math.random()*3);});
+ S.ceteler.forEach(C=>{if(hedefte(C.id)||C.prl)return;if(Math.random()<0.25){const a=Math.random()*6.283,nx=clamp(C.x+Math.cos(a)*1.2,8,312),ny=clamp(C.y+Math.sin(a)*1.2,22,184);if(!(typeof denizde==='function'&&denizde(nx,ny))){C.x=+nx.toFixed(2);C.y=+ny.toFixed(2);}}if(Math.random()<0.03&&C.sayi<60)C.sayi+=1+Math.floor(Math.random()*3);});
  S.ceteOl=(S.ceteOl||[]).filter(g=>S.gun-g<20);/* dağıtılan çetenin yerine 20 gün yenisi gelmez, 8 gün de yakına küçük çete doğmaz */
  const yeniOl=S.ceteOl.some(g=>S.gun-g<8);
  while(S.ceteler.filter(C=>!C.olu).length<110-Math.min(60,S.ceteOl.length)){const kucukYakin=!yeniOl&&S.ceteler.filter(C=>!C.olu&&C.sayi<=12&&Math.hypot(C.x-CITIES[S.sehir].x,C.y-CITIES[S.sehir].y)<16).length<2;const C=ceteYeni(kucukYakin?S.sehir:null,kucukYakin);if(!C)break;S.ceteler.push(C);}
