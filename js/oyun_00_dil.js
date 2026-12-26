@@ -46,7 +46,9 @@ let cevir=function(t){if(!t)return t;if(!/\p{L}/u.test(t))return /\d\.\d{3}(?!\d
  c=v===undefined?t:m[1]+v+m[3];if(OB.size>6000)OB.clear();OB.set(t,c);if(c!==t&&!TAM.has(c.trim()))OB.set(c,c);return c;};
 /* «she|he»: karşı cinsten kişi (oyuncu erkekse ilki, kadınsa ikincisi) */
 const CI=/«([^|»]*)\|([^»]*)»/g,cins=v=>v.indexOf('«')<0?v:v.replace(CI,(_,a,b)=>{let k=false;try{k=S.cins==='kadin';}catch(e){}return k?b:a;});
-const cevirHam=cevir;cevir=t=>cins(cevirHam(t));
+/* "1 days" → "1 day"; tek başına yazan "%85" → "85%" */
+const TEK=/(?<![\d.,/+-])1 (day|week|month|year|hour|night|ship|soldier|cart|gun|hit|galley|galiot|galleon|barge|point|level|child|wound|prisoner|defender|step|turn|arrow|convoy)(?:s)\b/g,tek=v=>v.indexOf('1 ')<0?v:v.replace(TEK,'1 $1');
+const cevirHam=cevir;cevir=t=>typeof t==='string'&&/^\s*%\d+\s*$/.test(t)?t.replace(/%(\d+)/,'$1%'):tek(cins(cevirHam(t)));
 D.cevir=t=>cevir(t);
 const NV=Object.getOwnPropertyDescriptor(CharacterData.prototype,'data');
 const GEC=/^(STYLE|SCRIPT|TEXTAREA|NOSCRIPT)$/i;
