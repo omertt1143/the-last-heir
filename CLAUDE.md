@@ -360,3 +360,7 @@ Node'da WebGL olmadığı için sim196 `cerr` içinde yalnız `gl29` satırları
 - `.drn98` tuvalindeki `opacity:.999` kaldırılmaz: tarayıcı opak tuvali kestirmeden basınca lordla konuşmada resmin yarısı siyah kalıyordu. Öndeki kişiler CSS `translate` ile kayar, `transform`'a dokunulmaz.
 - Düello aynı haritayı kendi tuvalinde kullanır (`oyun_31` `derKur`).
 - Test: `python3 kaynak/test/derinlik98.py [en boy]`.
+
+## Ayakta duran kişiler (Ömer istedi, 27 Aralık; yeni özellik)
+- `oyun_99_boydan.js` (`window.__bd99`): konuşma ekranında (`.boy68`) çerçeveli portre yerine kişi boydan durur. Resimler `por/boy/<portre adı>.webp`; listede olmayan ya da resmi inmeyen kişi eskisi gibi portredir. Yalnız görünümdür. Portreyi (480×560) büyütme kuralı sürüyor, bu figürler ayrı ve daha büyük çizimdir.
+- Yeni figür: dosyayı `docs/por/boy/`'a koy, `python3 kaynak/gorsel/boydan/liste.py`, sonra `yayin.py`. Kalanların listesi ve yapılış yolu `kaynak/gorsel/boydan/OKU.md`.

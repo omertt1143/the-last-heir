@@ -12,10 +12,10 @@ with basla('/tmp/rs76',W,H) as t:
     for z,d,r,f,e in L:
         t.kur()
         pg.evaluate("""([z,d])=>{const Z=__zn67,k={id:'krt',ad:'Deneme',sehir:S.sehir,cins:'k',yas:22,kul:'osm',tanis:1};S.kisiler=(S.kisiler||[]).filter(x=>x.id!=='krt').concat(k);S.zn67.hanci={d:'son',g:S.gun,v:{ad:'Deneme',baba:'Baba',kid:'krt',tip:'kiz',cins:'k',c:S.sehir}};const q=Z.basla(z);if(z==='yazma'){q.v.kid='krt';q.v.ad='Deneme';}q.d=d;const n=Z.ZN[z].d[d];q.v.yad=q.v.yad||'Deneme';Z.cagir(n.E,n.yer==='yol',{dogrudan:1});const e=document.getElementById('yr67');if(e)e.remove();render();}""",[z,d]);pg.wait_for_timeout(250)
-        b=pg.evaluate(BAK);ok=bool(b['por']) and (not r or b['por'].endswith('/z_'+r+'.jpg')) and (not f or b['fon'].endswith('/s_'+f+'.jpg'))
+        b=pg.evaluate(BAK);ok=bool(b['por']) and (not r or b['por'].endswith(('/z_'+r+'.jpg','/z_'+r+'.webp'))) and (not f or b['fon'].endswith('/s_'+f+'.jpg'))
         ok=ok and (not e or e in str(b['esy']));gor|=({'por/z_'+('tas' if e=='tas' else 'e_'+e)+'.jpg'} if e else set())
         bin=pg.evaluate("()=>{const a=document.querySelector('.boy68 .esy76'),b=document.querySelector('.tam68 .dad2');if(!a||!b)return false;const p=a.getBoundingClientRect(),g=document.createRange();g.selectNodeContents(b);const q=g.getBoundingClientRect();return p.bottom>q.top+1&&p.top<q.bottom&&p.right>q.left&&p.left<q.right;}");ok=ok and not bin
-        s=t.sig();t.ol(f'{z}.{d} {r} {f}',ok and not s,[b,s]);gor|={b['por'],b['fon']};t.sh(f'{z}_{d}')
+        s=t.sig();t.ol(f'{z}.{d} {r} {f}',ok and not s,[b,s]);gor|={b['por'].replace('por/boy/','por/').replace('.webp','.jpg'),b['fon']};t.sh(f'{z}_{d}')
     # yoldaşlar: işe alma, sonra ordudaki yüz; aynı uzmanlıktan ikinci kişi genel yüzde kalır
     for u in ('dovus','izsurme','binicilik','muhendis','hekimlik','iase'):
         t.kur()
