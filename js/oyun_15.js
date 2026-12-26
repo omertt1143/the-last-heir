@@ -804,7 +804,7 @@ function mesafe161(c){if(!c||c===S.sehir)return 1;try{return Math.max(1,yolBilgi
 function lordHTML(){const L=lordlar(),dis=S.aktif?'disabled':'';const sec=UI.ulakLord;
  if(sec&&CITIES[sec]){const x=L.find(x=>x.c===sec)||(lordBilgi(sec)?{c:sec,R:lordBilgi(sec),il:S.lordIliski[sec]||0}:null);if(!x)return '';const u=15+mesafe161(sec)*6;const yolda=UQ().find(m=>m.c===sec);
   return `<div class="lordalt"><button class="chip" data-a="krl" data-t="ul161" data-k="liste">←</button><b>👑 ${esc(x.R.ad)}</b></div><p class="note">${esc(x.R.unvan||'')} · ${esc(CITIES[sec].ad)} · 🤝 ilişki ${x.il}</p>`+
-   (yolda?`<p class="note">🕊 Ulağın yolda · cevap ~${Math.max(0,yolda.g-S.gun)} gün sonra</p>`:`<div class="chips tilegrid">${Object.entries(ULT).map(([k,t])=>{const top=u+t.ek;const eng=S.para<top?'paran yetmez':k==='hizmet'&&nam()<1?'Nam: Tanınan gerek':'';return `<button class="chip" data-a="krl" data-t="ul161" data-k="yaz" data-n="${sec}|${k}" ${dis||eng?'disabled':''}>${t.ad}<small>${eng||top+' akçe · '+t.s}</small></button>`;}).join('')}</div>`);}
+   (yolda?`<p class="note">🕊 Ulağın yolda · cevap ~${Math.max(0,yolda.g-S.gun)} gün sonra</p>`:`<div class="chips tilegrid">${Object.entries(ULT).map(([k,t])=>{const top=u+t.ek;const eng=S.para<top?'paran yetmez':k==='hizmet'&&nam()<1?'Nam: Tanınan gerek':'';return `<button class="chip" data-a="krl" data-t="ul161" data-k="yaz" data-n="${sec}|${k}" ${dis||eng?'disabled':''}>${t.ad}<small>${eng||top+' akçe · '+t.s}</small></button>`;}).join('')}</div>${window.__ak99?window.__ak99.siyasiNot(sec):''}`);}
  if(!L.length)return '<p class="note">👑 Henüz huzuruna çıktığın bir hükümdar yok. Lordun salonunda huzura çıktıkların burada görünür.</p>';
  return `<p class="note">🕊 Ulağın mektubunu hükümdara ulaştırır; cevap yol süresinin iki katı kadar sonra ${S.ev2?'evine':'handaki odana'} gelir.</p><div class="chips tilegrid">${L.slice(0,9).map(x=>{const yolda=UQ().some(m=>m.c===x.c);return `<button class="chip" data-a="krl" data-t="ul161" data-k="sec" data-n="${x.c}">👑 ${esc(x.R.ad)}<small>${esc(CITIES[x.c].ad)} · 🤝 ${x.il}${yolda?' · 🕊 yolda':''}</small></button>`;}).join('')}</div>`;}
 /* mektup menüsünün başına: Hanımlar / Lordlar */
@@ -819,13 +819,13 @@ const _kt2=krlTik;krlTik=function(a,b){const d=b&&b.dataset;if(a==='krl'&&d&&d.t
   if(d.k==='tab'){UI.ulak161=d.n;UI.ulakLord=null;}
   else if(d.k==='sec')UI.ulakLord=d.n;else if(d.k==='liste')UI.ulakLord=null;
   else if(d.k==='yaz'){const [c,k]=String(d.n).split('|');const t=ULT[k];if(!t||UQ().some(m=>m.c===c))return true;const top=15+mesafe161(c)*6+t.ek;if(S.para<top)return true;S.para-=top;if(k==='tehdit')korkuEkle(2);
-   UQ().push({c,k,g:S.gun+mesafe161(c)*2+1});toast(`🕊 Ulağın ${CITIES[c].ad} yoluna çıktı.`);kaydet();}
+   const q={c,k,g:S.gun+mesafe161(c)*2+1};UQ().push(q);if(window.__ak99)window.__ak99.siyasi(q);toast(`🕊 Ulağın ${CITIES[c].ad} yoluna çıktı.`);kaydet();}
   render();return true;}
  /* lord mektubu okununca ilişki değişimini göster */
  if(a==='krl'&&d&&d.t==='gl159'&&d.k==='oku'){const g=(S.gelen||[]).find(x=>x.no===+d.n);const r=_kt2.apply(this,arguments);try{if(g&&g.tur==='lord'&&S.konusma&&g.il){S.konusma.chg=(S.konusma.chg||[]).concat([[`🤝 İlişki ${g.il>0?'+':''}${g.il} (${S.lordIliski[g.id]||0})`,g.il>0]]);render();}}catch(e){}return r;}
  return _kt2.apply(this,arguments);};
 const CEVAP={hurmet:['Mektubunu aldık; hürmetine hürmetle karşılık veririz. Yolun açık olsun.','Sözlerin hoşumuza gitti. Divanımızda adın iyilikle anılıyor.'],hediye:['Armağanın hazinemize girdi; böyle cömert dostlar az bulunur.','Gönderdiğin hediye için teşekkür ederiz. Bir gün bu iyiliği öderiz.'],hizmet:['Kılıcını bize sunman makbule geçti. Huzuruma gel, konuşalım.','Teklifini divanda okuttum. Sana uygun bir iş bulunursa haber gönderirim.'],tehdit:['Bize gözdağı vermek ha? Ulağını sağ bıraktık; bir dahakine bırakmayız.','Mektubunu okuyunca güldük. Adın artık defterimizde kara mürekkeple yazılı.']};
-function ulakGun(){const Q=UQ();if(!Q.length)return;for(let i=Q.length-1;i>=0;i--){const m=Q[i];if(S.gun<m.g)continue;Q.splice(i,1);const R=lordBilgi(m.c);if(!R)continue;
+function ulakGun(){const Q=UQ();if(!Q.length)return;for(let i=Q.length-1;i>=0;i--){const m=Q[i];if(S.gun<m.g)continue;Q.splice(i,1);const R=lordBilgi(m.c);if(!R)continue;if(m.yak&&window.__ak99){window.__ak99.yakSiyasi(m);continue;}/* yolda yakalandı (oyun_99) */
  const t=ULT[m.k]||ULT.hurmet;let il=t.il;if(m.k==='hizmet'&&(S.lordIliski[m.c]||0)<20)il=1;S.lordIliski[m.c]=clamp((S.lordIliski[m.c]||0)+il,-100,100);
  const metin=m.k==='haber'?'İstediğin haberi yazıyorum: '+haberIpucu():rnd(CEVAP[m.k]||CEVAP.hurmet);
  try{window.__gl159.gelenEkle({tip:'lord',id:m.c,ad:R.ad,kim:R.unvan||'Hükümdar',c:m.c,metin,d:0,p:{tip:'lord',kul:kul(m.c),seed:m.c+'lord',ruh:il<0?'kizgin':'notr'},cevapGerek:false,tur:'lord',il});}catch(e){}}

@@ -447,7 +447,7 @@ function hedef(c,g){return Math.max(5,MALLAR[g].t*CITY_EK[c].b*25);}
 function sokBul(c,g){return S.sok.find(s=>s.c===c&&s.g===g);}
 /* Fiyat = taban × (hedef stok / mevcut stok)^0.5, en çok 2 kat, en az yarısı */
 function fiyat(c,g){const st=S.pazar[c][g],h=hedef(c,g);return MALLAR[g].b*Math.pow(clamp((h+2)/(st+2),0.25,4),0.5);}
-function marj(){const es=S.es&&S.kisiler&&S.kisiler.find(x=>x.id===S.es);return clamp(0.07-S.beceri.ticaret/4000-nam()*0.004-(es&&es.tur==='tuccar'?0.015:0),0.015,0.07);}
+function marj(){const es=S.es&&S.kisiler&&S.kisiler.find(x=>x.id===S.es);return clamp(0.07-S.beceri.ticaret/4000-nam()*0.004-(es&&es.tur==='tuccar'&&!es.kacti?0.015:0),0.015,0.07);}
 const tTop=()=>1+((S&&S.beceri&&S.beceri.ticaret)||0)/1000;
 const topSat=v=>Math.min(0.04,v/90000)*tTop(), topAl=v=>Math.min(0.02,v/150000)*tTop();
 function silahDeger(w){return SILAHLAR[w.t].b*(Math.pow(w.q/40,1.8)*0.8+0.45);}

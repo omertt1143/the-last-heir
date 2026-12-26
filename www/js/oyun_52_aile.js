@@ -32,10 +32,10 @@ function esler(){if(!S.es)return [];const A=A9();const L=A.hr.length?A.hr.map(w=
  return L.filter(e=>e.k).sort((a,b)=>(b.k.id===S.es)-(a.k.id===S.es));}
 const kadar=()=>esler().length;
 const H5=()=>window.__h53;/* orduya alma, çocuk gönderme, ev içi olaylar: oyun_53_hane.js */
-const hanEs=()=>{const e=esler().find(e=>e.k.tur==='han'&&e.k.sehir===S.sehir);return e?e.k:null;};
+const hanEs=()=>{const e=esler().find(e=>e.k.tur==='han'&&!e.k.kacti&&e.k.sehir===S.sehir);return e?e.k:null;};
 window.__a52={esler,esit,hanEs,EN_COK};
 /* tüccar aileden gelen eş kaçıncı eş olursa olsun al/sat farkını daraltır */
-{const f=marj;marj=function(){const m=f.apply(this,arguments);try{const a=kisi(S.es);if(a&&a.tur!=='tuccar'&&esler().some(e=>e.k.tur==='tuccar'))return Math.max(.015,m-.015);}catch(e){}return m;};}
+{const f=marj;marj=function(){const m=f.apply(this,arguments);try{const a=kisi(S.es);if(a&&a.tur!=='tuccar'&&esler().some(e=>e.k.tur==='tuccar'&&!e.k.kacti))return Math.max(.015,m-.015);}catch(e){}return m;};}
 
 /* ---------- eş görevleri ---------- */
 const GV={ticaret:['🧳','Ticaret','120–300 akçe','olmazsa −100 akçe'],dip:['🏛','Elçilik','lordla ilişki ya da nam','olmazsa gönül −2'],
@@ -89,7 +89,8 @@ function adayHTML(){const L=adaylar();if(!L.length)return '<p class="a52p">Henü
 
 /* evliliğin şu an verdikleri: yalnız gerçekten işleyen etkiler */
 function katkilar(k){const L=[],ana=k.id===S.es;
- if(k.tur==='lord'){const c=Object.keys(CITY_EK).find(c=>k.kim&&k.kim.indexOf(CITY_EK[c].lord)===0);L.push([1,'🏛',c?`${esc(CITY_EK[c].lord)} akraban · ilişki ${Math.round((S.lordIliski||{})[c]||0)}`:'Lord ailesiyle akrabasın']);}
+ if(k.kacti)L.push([0,'⚔','Kaçarak evlendiniz · ailesi sana düşman']);
+ else if(k.tur==='lord'){const c=Object.keys(CITY_EK).find(c=>k.kim&&k.kim.indexOf(CITY_EK[c].lord)===0);L.push([1,'🏛',c?`${esc(CITY_EK[c].lord)} akraban · ilişki ${Math.round((S.lordIliski||{})[c]||0)}`:'Lord ailesiyle akrabasın']);}
  else if(k.tur==='tuccar')L.push([1,'🧳','Al/sat farkın %1,5 dar']);
  else if(k.tur==='han')L.push([1,'🏚',`${esc(CITIES[k.sehir].ad)} hanı sana bedava`]);
  else L.push([1,'💰','Düğünde 200 akçe getirdi']);

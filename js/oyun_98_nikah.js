@@ -18,15 +18,18 @@ function sartlar(w){var k=w.k,L=[],n=nam(),il=Math.round((S.lordIliski||{})[k.se
   else L.push([!!(e&&e.harem),'Evinde haremlik olsun',e&&e.harem?'':'Evin sayfasından yaptırılır']);
   var g=Math.max(k.tur==='lord'?2:k.tur==='tuccar'?1:0,ilk()?0:2);if(g)L.push([n>=g,'Namın “'+NAM[g].ad+'” olsun',n>=g?'':'şimdi “'+NAM[n].ad+'”']);
   if(k.tur==='lord')L.push([il>=40,E.lord+' ile ilişkin 40 olsun','şimdi '+il+(il>=40?'':' · armağan, sohbet ve verdiği işler artırır')]);
+  if(k.tur!=='lord'&&window.__ak99&&window.__ak99.yasak(w))L.push([false,'Ailesinin rızası olsun','Görüşmenizi yasakladılar. 200 akçelik armağan gönüllerini alır']);
   L.push([S.para>=b,(ilk()?KD()?'Düğün ve çeyiz':'Mehir ve düğün':'Düğün')+' için '+b+' akçe','kesende '+Math.floor(S.para)]);return L;}
 var eksik=function(w){return sartlar(w).filter(function(x){return !x[0];}).length;};
 var SOR=[['Benimle evlenir misin?','Uzun uzun yüzüne baktı. Sonra gülümsedi: “Bunu sormanı bekliyordum. Evet.”'],
   ['Yolum uzun. Kalanını seninle yürümek istiyorum.','Elini uzattı, avucuna koydu: “Yürüyelim o zaman. Ben hızlı yürürüm, geride kalma.”'],
   ['Bir evim var ama ışığı yok. Gelir misin?','“Gelirim,” dedi, sesi titredi. “Ama ışığı ikimiz yakacağız.”']];
+var k_=function(w){return w.k.tur!=='lord'&&window.__ak99&&window.__ak99.yasak(w);};
 /* sayfa: g gövde, f düğmeler (oyun_54 #fl54 içinde çizilir) */
 function sayfa(w,dg,yan){var L=sartlar(w),e=eksik(w);
   var g='<div class="nk98"><h2>💍 '+kac(w.ad)+' ile evlenmek</h2>'+(ilk()?'':'<p>'+(kadar()+1)+'. eşin olur; ötekilerin kıskançlığı artar.</p>')+'<ul>'+L.map(function(x){return '<li class="'+(x[0]?'ok':'')+'"><i>'+(x[0]?'✓':'✗')+'</i><span>'+kac(x[1])+(x[2]?'<small>'+kac(x[2])+'</small>':'')+'</span></li>';}).join('')+'</ul></div>';
   var f=e?'<p class="nt">Kırmızı işaretliler tamamlanınca teklif edebilirsin. Gönlü bu yüzden düşmez.</p>':yan?'<p class="nt">Her şey hazır. Nasıl soracaksın?</p>'+SOR.map(function(x,i){return dg('evls',kac(x[0]),'op',0,'data-i="'+i+'"');}).join(''):'<p class="nt">Her şey hazır, ama bu söz mektupla söylenmez. '+kac((CITIES[w.c]||{}).ad||'')+' şehrine git, yüzüne sor.</p>'+(S.aktif?'':dg('git','Yanına yola çık','go'));
+  if(k_(w))f=dg('ailg','Ailesine armağan yolla · 200 akçe','go',S.para<200)+f;
   return {g:g,f:f+dg('evlk','‹ Geri','dz')};}
 /* döner: boş = evlendiniz, dolu = neden olmadığı */
 function sor(w,i){if(!var_(w)||eksik(w))return 'Şartlardan biri eksik.';var k=w.k,c=SOR[i]||SOR[0],n=kadar();

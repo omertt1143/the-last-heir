@@ -314,6 +314,9 @@ Node'da WebGL olmadığı için sim196 `cerr` içinde yalnız `gl29` satırları
 ## LISTE.md işleri (26 Aralık)
 - **Evlenme teklifi** `oyun_98_nikah.js` (`window.__nk98`): gönül 70 olunca `#fl54` altında "Evlenme teklif et" hep durur (`evlDg`, `oyun_54`), sayfası eksik şartı yazar. Zar ve ikna turu yok; kural `evlilikTeklif` ve `haremAl`'dadır. Yeni evlilik şartı eklenince `sartlar()`'a da yazılır. Test: `python3 kaynak/test/nikah98.py [en boy]`.
 - **Vassallık** `oyun_98_vasal.js` (`window.__vs98`, durum `S.vs98`): nam 3. basamakta (`nam()>=2`) en çok 4 şehirli krallık (`KUCUK`; bugün Venedik, İtalya, Fransa) ulakla çağırır, ilişki aranmaz. Ötekiler ilişki 40 ister (`HIZMET.timar.iliski`); hitabetle geçme yalnız hükümdar olmayan beylerde. Lordun işi `gorevIl(g)` ile +2…+5, kaçarsa −3; efendinin emri `EIL` (`oyun_23`), kaçarsa −4. Test: `python3 kaynak/test/vasal98.py [en boy]`.
+- **Âşık dili, görücü, kaçırma, yakalanan mektup** `oyun_99_ask.js` (`window.__ak99`, durum `S.ak99`), metinler `oyun_99_soz_ask.js`. Yeni pencere yoktur: aile sözü onun mektubunda (`t.ol={t:'ak'}`) ya da yüz yüze sohbetin başında (`ht|ak|…`) gelir. Sıra kişiye göre görücü/yasak, sonra "beni kaçır"; aynı anda tek kişide, en sık 45 günde bir. Hiçbir şey yapılmazsa başkasına verilir (`k.baska`; süresi Görevler'de yazar).
+  Kaçırma `kc_dev` oyunudur; `k.kacti` olan eşin ailesinin katkısı (lord akrabalığı, han, al/sat) işlemez. Kardeş `S.ak99.kar`, `S.avk97 {kar:1}` ile oyun_97'nin takibini kullanır, üç denemeden sonra ya da yenilince vazgeçer.
+  Mektup tehlikesi zar değildir: `t.tk` (aşk) ve `S.ak99.sy` (siyasi, `oyun_15` ulak) birikir, 100'e varan mektup yakalanır ve bu mühürden önce yazar. Test: `python3 kaynak/test/ask99.py [en boy]`.
 - Araya giren yeni pencere önce `!__sf78.dolu()` ve `__yt78.izin()` sorar.
 
 ## İngilizce (Ömer istedi, 26 Aralık)
