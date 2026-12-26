@@ -133,6 +133,7 @@ function kur(){
   var tuval=host;
   /* telefon arka planda ekran kartı belleğini silerse bir kez çizilen dokular (bayrak, halka, atlı) boş döner: harita baştan kurulur */
   app.view.addEventListener('webglcontextrestored',function(){setTimeout(function(){yenidenKur(app);},0);});
+  var DIL=function(x){return window.__dil?window.__dil.cevir(x):x;};
   var FONT=(function(){try{return getComputedStyle(document.body).fontFamily||'Georgia, serif';}catch(e){return 'Georgia, serif';}})();
   var world=new P.Container();app.stage.addChild(world);
   var cam={x:0,y:0,z:25,zmin:1,zmax:56};
@@ -350,7 +351,7 @@ function kur(){
     var s=new P.Sprite(t);s.anchor.set(.5);s.position.set(c.x,c.y);sehirKat.addChild(s);c.spr=s;c.px=c.big?146:108;/* kaleler haritayla birlikte büyür (Ömer) */c.tw=t.width;
     var b=bayrak(hex(KR[c.k].renk));b.position.set(t.__fx,t.__fy);s.addChild(b);c.bay=b;c.ph=(c.x*.37+c.y*.21)%6.28;
     var cont=new P.Container();
-    var yaz=new P.Text(c.ad,{fontFamily:FONT,fontSize:22,fontWeight:'700',fill:0xf4e6bd});yaz.resolution=2;
+    var yaz=new P.Text(DIL(c.ad),{fontFamily:FONT,fontSize:22,fontWeight:'700',fill:0xf4e6bd});yaz.resolution=2;
     var w=yaz.width+16,h=yaz.height+6;
     var bg=new P.Graphics();c.bg=bg;c.ew=w;c.eh=h;etiketBg(c);
     yaz.position.set(8,3);cont.addChild(bg,yaz);cont.pivot.set(w/2,0);cont.position.set(c.x,c.y);
@@ -400,7 +401,7 @@ function kur(){
     Ls.forEach(function(p,i){nehirG.lineStyle({width:(i<14?.38:.26)*.3,color:0xbfe2f0,alpha:.55,cap:cp.cap,join:cp.join});yolCiz(nehirG,p);});}catch(e){}})();
   /* bölge ve deniz adları */
   (function(){try{DUNYA_YAZI.forEach(function(r){var deniz=r[3].charAt(0)==='d',fs=r[4];
-    var tx=new P.Text(r[0],{fontFamily:'Cinzel, Georgia, serif',fontSize:48,fontStyle:'italic',fontWeight:'700',fill:deniz?0xd6ecf6:0x2e1c08,stroke:deniz?0x0f2e44:0xf2e6c4,strokeThickness:6,letterSpacing:deniz?5:3});
+    var tx=new P.Text(DIL(r[0]),{fontFamily:'Cinzel, Georgia, serif',fontSize:48,fontStyle:'italic',fontWeight:'700',fill:deniz?0xd6ecf6:0x2e1c08,stroke:deniz?0x0f2e44:0xf2e6c4,strokeThickness:6,letterSpacing:deniz?5:3});
     tx.anchor.set(.5);tx.resolution=2;tx.alpha=deniz?.8:.62;tx.__s=fs/48;tx.scale.set(tx.__s);tx.position.set(HX(r[1]),HY(r[2]));if(r[5])tx.rotation=r[5]*Math.PI/180;bolgeKat.addChild(tx);});}catch(e){}})();
 
   /* ---------- haydut kampları, özel yerler, köyler ---------- */

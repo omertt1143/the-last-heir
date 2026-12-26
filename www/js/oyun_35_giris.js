@@ -54,7 +54,12 @@ const AYAR={
  oyun:{ad:'Oyun',h:o=>`<p class="gy-not">Zorluk ${o?'bu oyun için':'yeni oyunlar için'} geçerli.</p><div class="gy-zor">${Object.keys(ZORLUK).map(k=>{const on=(o?(S.zorluk||'normal'):(CFG.zorluk||'normal'))===k;return `<button class="${on?'on':''}" aria-pressed="${on}" data-a="zorlukSet" data-k="${k}"><b>${ZORLUK[k].ad}</b><small>${ZORLUK[k].m}</small></button>`;}).join('')}</div>`}};
 const ozet={ses:()=>sesAcik()?`Müzik %${Math.round((CFG.vMuz!=null?CFG.vMuz:1)*100)}, titreşim ${CFG.tit===false?'kapalı':'açık'}`:'Kapalı',
  gor:()=>`Yazı ${['küçük','normal','büyük','en büyük'][CFG.fs==null?1:CFG.fs]}, efekt ${{y:'yüksek',o:'dengeli',d:'düşük'}[CFG.fx||'y']}`,oyun:o=>'Zorluk: '+zor(o?S.zorluk:CFG.zorluk)};
-const ayarAna=o=>['ses','gor','oyun'].map(k=>satir(k,AYAR[k].ad,ozet[k](o),`data-gy="${k}"`)).join('');
+/* dil: çeviri oyun_00_dil + dil_en'dedir; değişince oyun kaydedilip yeniden açılır */
+const DL=()=>window.__dil?window.__dil.k:'tr';
+const dilSec=()=>`<div class="gy-sec"><b>Dil / Language</b><div class="gy-dilim" role="group" aria-label="Dil / Language">${[['tr','Türkçe'],['en','English (beta)']].map(([v,t])=>`<button class="${DL()===v?'on':''}" aria-pressed="${DL()===v}" lang="${v}" data-dil="${v}">${t}</button>`).join('')}</div></div>`;
+window.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-dil]');if(!b)return;ev.preventDefault();ev.stopImmediatePropagation();if(!window.__dil||b.dataset.dil===DL())return;
+ try{if(S&&S.ekran==='oyun')kaydet();}catch(e){}window.__dil.sec(b.dataset.dil);},true);
+const ayarAna=o=>['ses','gor','oyun'].map(k=>satir(k,AYAR[k].ad,ozet[k](o),`data-gy="${k}"`)).join('')+dilSec();
 
 /* ---------- kayıtlar ---------- */
 function yuva(i,o){const r=oku('tg_slot_'+i),m=r&&r.m;
@@ -80,7 +85,7 @@ const hakkinda=()=>`<div class="gy-hak"><svg viewBox="176 6 448 548" role="img" 
 /* ---------- mod seçimi: Hikâye bu oyundur, Online ayrı sitededir (dosyaları, kayıtları ayrı) ---------- */
 const ONLINE='https://omertt1143.github.io/Heir-oda-/';let modSec=location.hash!=='#hikaye',modYok=false;
 const modKart=(k,r,ad,alt)=>`<button class="gy-mk" data-mod35="${k}"><img src="kart/arka/${r}.jpg" alt=""><span><b>${ad}</b><small>${alt}</small></span></button>`;
-const mod=()=>`<div class="gy mod"><svg class="gy-ml" viewBox="180 396 440 152" role="img" aria-label="The Last Heir">${AGAC.match(/<defs>[\s\S]*?<\/defs>/)[0]}${YAZI}</svg>${modKart('h','s_bozkir_yol','Hikâye modu','Tek başına oyna. İnternet gerekmez.')}${modKart('o','kale_top','Online modu',modYok?'<u>İnternet bağlantısı yok. Bağlanınca yeniden dokun.</u>':'Arkadaşlarınla aynı dünyada oyna.')}</div>`;
+const mod=()=>`<div class="gy mod"><svg class="gy-ml" viewBox="180 396 440 152" role="img" aria-label="The Last Heir">${AGAC.match(/<defs>[\s\S]*?<\/defs>/)[0]}${YAZI}</svg>${modKart('h','s_bozkir_yol','Hikâye modu','Tek başına oyna. İnternet gerekmez.')}${modKart('o','kale_top','Online modu',modYok?'<u>İnternet bağlantısı yok. Bağlanınca yeniden dokun.</u>':'Arkadaşlarınla aynı dünyada oyna.')}<button class="gy-dl" data-dil="${DL()==='en'?'tr':'en'}">${DL()==='en'?'Türkçe':'English (beta)'}</button></div>`;
 window.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-mod35]');if(!b)return;ev.preventDefault();ev.stopImmediatePropagation();const k=b.dataset.mod35;try{SFX.tik();}catch(e){}
  if(k==='o'){if(navigator.onLine===false){modYok=true;render();}else location.href=ONLINE;return;}
  modSec=k==='sec';modYok=false;render();},true);
@@ -147,6 +152,7 @@ const st=document.createElement('style');st.id='gy34css';st.textContent=`
 .gy-mk img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 38%}
 .gy-mk::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(8,7,6,.88))}
 .gy-mk span{position:absolute;z-index:1;left:18px;right:18px;bottom:16px;display:grid;gap:3px;color:#f6ecd4}.gy-mk b{font:700 27px/1.1 var(--k-f)}.gy-mk small{font-size:15.5px;line-height:1.35}.gy-mk u{text-decoration:none;color:#ffb3a2}
+.gy-dl{flex:none;min-height:44px;padding:6px 22px;border:1.5px solid var(--k-mk);border-radius:var(--k-r);background:var(--k-p2);font-size:15px}
 .gy-mk:active{filter:brightness(1.2)}
 .gy-ad{position:relative;z-index:4;text-align:center;margin-top:-6px;padding:0 20px}.gy-ad svg{display:block;width:min(56vw,30vh,250px);margin:0 auto}
 .gy-ad p{margin:4px 0 0;font-style:italic;color:var(--k-y);font-size:15px}

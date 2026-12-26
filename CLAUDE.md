@@ -303,3 +303,10 @@ Node'da WebGL olmadığı için sim196 `cerr` içinde yalnız `gl29` satırları
 - **Harita canlıdır, varış haritadadır** (Ömer'in videosu, 26 Aralık): çeteler yerlerinin çevresinde devriye yürür (`ceteYuru`, yalnız görünüm); kervan ve ordular günlük yolunu bütün güne yayar, oyuncu haritada dururken de yavaşça ilerler (`h.p.t`, en çok .95; varış yine gün geçince).
   Yolculuk bitince şehrin içi değil haritadaki şehir menüsü açılır (`oyun_36_sehirmenu` `bitir` sarması); "Varınca" bir yer seçildiyse orası, öğreticide şehir açılır. Şehrin dibinden dönüş beklemez (`kisalt`, `oyun_37_gece`).
   Asker resimleri 4096 px atlastan küçük parçaya kesilir (`hucre`, `oyun_34`), yoksa iPhone'da her alışta kararır. Test: `python3 kaynak/test/varis94.py [en boy]`.
+
+## İngilizce (Ömer istedi, 26 Aralık)
+- `oyun_00_dil.js` (`window.__dil`, seçim `localStorage.tlh_dil`) en başta yüklenir. **Kod, kayıt ve metinler Türkçe kalır**; İngilizce seçiliyse yazı ekrana basılırken sözlükten çevrilir (innerHTML, textContent, tuval; WebGL harita adları `DIL()`). Türkçede hiçbir şeye dokunmaz. Kod `textContent` okuyunca yine Türkçesini görür, o yüzden `/Pazar/.test(...)` gibi denetimler bozulmaz.
+- Sözlük `kaynak/dil/en_*.txt` (`Türkçe = English`; sayı `{n}`, değişen ad `{}`, virgüllü liste `{*}`, ad eki `'~`). Değişince `python3 kaynak/dil/uret.py`, sonra `yayin.py`. `js/dil_en.js` elle değiştirilmez.
+- Sözlükte olmayan yazı Türkçe görünür, hata vermez. Yeni menü yazısı eklenince karşılığı da eklenir. Eksikler: `window.__dil.eksik=new Map()` deyip gezince orada birikir; `dil.py` bunları `/tmp/dil_eksik.txt`'ye yazar.
+- Çevrilenler: açılış, ayarlar, karakter yaratma, menüler, mallar, askerler, şehirler, kısa açıklamalar. **Çevrilmeyenler: hikâyeler, konuşmalar, mektuplar, deniz sayfası (`deniz/`, ayrı sayfadır), çevrimiçi oyun.** Bu yüzden düğmede "beta" yazar.
+- Test: `python3 kaynak/test/dil.py [en boy]`.
