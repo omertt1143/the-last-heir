@@ -131,6 +131,8 @@ function kur(){
   var app=new P.Application({width:W,height:H,antialias:false,autoDensity:true,resolution:DPR,backgroundColor:0x0b1a24,powerPreference:'high-performance',autoStart:false});
   host.appendChild(app.view);app.view.style.cssText='display:block;width:100%;height:100%;touch-action:none';
   var tuval=host;
+  /* telefon arka planda ekran kartı belleğini silerse bir kez çizilen dokular (bayrak, halka, atlı) boş döner: harita baştan kurulur */
+  app.view.addEventListener('webglcontextrestored',function(){setTimeout(function(){yenidenKur(app);},0);});
   var FONT=(function(){try{return getComputedStyle(document.body).fontFamily||'Georgia, serif';}catch(e){return 'Georgia, serif';}})();
   var world=new P.Container();app.stage.addChild(world);
   var cam={x:0,y:0,z:25,zmin:1,zmax:56};
@@ -342,7 +344,7 @@ function kur(){
   var tCache={};
   function sehirT(kod,big){if(resT&&resT.sehir){var sk=STIL[kod]||'k';if(kod==='ita')sk='v';if(sk==='k'&&!big)sk='kk';return resT.sehir[sk];}var key=kod+(big?'B':'S');return tCache[key]||(tCache[key]=sehirDoku(kod,!!big));}
   function etiketBg(c){c.bg.clear().lineStyle(1.6,hex(KR[c.k].renk),.95).beginFill(0x100b06,.84).drawRoundedRect(0,0,c.ew,c.eh,6).endFill();}
-  sehirler.forEach(function(c){
+  sehirler.forEach(function(c){c.roz=c.rozK=null;/* harita yeniden kurulduysa eskisinin simgeleri kalmasın */
     var kk='osm';try{kk=krKod(sahipOf(c.id));}catch(e){}c.k=kk;
     var t=sehirT(c.k,c.big);
     var s=new P.Sprite(t);s.anchor.set(.5);s.position.set(c.x,c.y);sehirKat.addChild(s);c.spr=s;c.px=c.big?146:108;/* kaleler haritayla birlikte büyür (Ömer) */c.tw=t.width;
@@ -891,6 +893,7 @@ function kur(){
 /* ---------- kalıcı tuval ve oyuna bağlantı ---------- */
 var acik=false;
 function hostYap(){host=document.createElement('div');host.id='glm';host.style.cssText='position:absolute;left:0;top:0;right:0;bottom:0;overflow:hidden;touch-action:none;background:#0b1a24';}
+function yenidenKur(app){if(!G||G.app!==app)return;/* eski tuvalin gecikmiş haberi */G=null;acik=false;try{if(host&&host.parentNode)host.parentNode.removeChild(host);}catch(e){}host=null;try{app.destroy(true,{children:true});}catch(e){}baglan();}
 function baglan(){
   try{
     var kap=document.querySelector('.harkap');
