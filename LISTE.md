@@ -19,9 +19,9 @@ Her maddede geçerli kurallar: zar yok, nam azalmaz, yeni açılır pencereler s
 5. ✅ Ulakla giden gizli mektup yakalanabilir. Aşk mektubu yakalanırsa aile kızar, ilişki düşer. Siyasi mektup yakalanırsa krallıkla aran bozulur, iş savaşa varabilir.
 
 ## 3. Mektuplar
-1. "Anlayışlı ol, tatlı ol" düğmelerinin yanına "Bugün olanları anlat" gelir.
-2. Anlatılan şey gerçekten yaşadığındır: yol kesen haydut, kazandığın ya da kaybettiğin savaş, gezdiğin şehir.
-3. Doğruyu da yalanı da yazabilirsin. Yalan sonradan ortaya çıkabilir (7. madde).
+1. ✅ "Anlayışlı ol, tatlı ol" düğmelerinin yanına "Bugün olanları anlat" gelir.
+2. ✅ Anlatılan şey gerçekten yaşadığındır: yol kesen haydut, kazandığın ya da kaybettiğin savaş, gezdiğin şehir.
+3. ✅ Doğruyu da yalanı da yazabilirsin. Yalan sonradan ortaya çıkabilir (7. madde).
 
 ## 4. Kitaplar
 **Kitaplar ve sahaf**
@@ -62,8 +62,8 @@ Her maddede geçerli kurallar: zar yok, nam azalmaz, yeni açılır pencereler s
 2. Birkaç ayrı gizli tarikat. **Hikâyeleri Ömer'e anlatılmaz**, bu dosyaya da yazılmaz; oyunda kendisi keşfedecek.
 
 ## 7. Dedikodu
-1. Yaptıklarından birkaçı aynı anda akılda kalır; yeni olay eskisini silmez.
-2. Haber, olduğu yerden şehir şehir yayılır; uzağa geç varır.
-3. Lordlardan başka hancı, tüccar ve mektuplaştığın kişi de duyar.
-4. Mektupta yazdığın yalan, haber ona varınca yüzüne vurulur.
-5. Laflar çeşitlenir ve zaten yapılan sohbetin içinde geçer; yeni pencere açılmaz.
+1. ✅ Yaptıklarından birkaçı aynı anda akılda kalır; yeni olay eskisini silmez.
+2. ✅ Haber, olduğu yerden şehir şehir yayılır; uzağa geç varır.
+3. ✅ Lordlardan başka hancı, tüccar ve mektuplaştığın kişi de duyar.
+4. ✅ Mektupta yazdığın yalan, haber ona varınca yüzüne vurulur.
+5. ✅ Laflar çeşitlenir ve zaten yapılan sohbetin içinde geçer; yeni pencere açılmaz.

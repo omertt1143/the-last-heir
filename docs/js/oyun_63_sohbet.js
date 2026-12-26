@@ -37,7 +37,7 @@ const not=(h,b,m,d)=>{h.log.push({b,m,d:d||0});};
 const yeniMi=x=>!D().gl['s'+hs(x)],sec1=L=>{const A=(L||[]).filter(yeniMi);if(!A.length)return '';const x=A[Math.floor(Math.random()*A.length)];D().gl['s'+hs(x)]=1;return x;};
 function basla(w){const h=H(w),d=D();if(h.sahne)return true;const s=sirada(w);if(!s||s.dar||S.gun-h.son<ARA)return false;
  if(w.tip==='lord'){if(HAL.includes(s.g))h.hal=s.g;}else d.sah[w.tip]=w.c;
- d.gl[s.id]=1;h.gor=(h.gor||[]).concat(s.id);h.sahne={id:s.id,i:0,top:0};h.log=[];const a=sec1(window.SB_AC[w.tip][Math.min(2,h.n)]);if(a&&s.n[0].h[0][0]!==2)not(h,0,yaz(a,w));bolumAc(w);return true;}
+ d.gl[s.id]=1;h.gor=(h.gor||[]).concat(s.id);h.sahne={id:s.id,i:0,top:0};h.log=[];const a=sec1(window.SB_AC[w.tip][Math.min(2,h.n)]);if(a&&s.n[0].h[0][0]!==2)not(h,0,yaz(a,w));if(w.tip!=='lord'&&window.__dd99){const x=window.__dd99.soyle(w.tip==='hanci'?'h':'t',w.key,w.c);if(x)not(h,0,yaz(x.m,w));}bolumAc(w);return true;}
 const bolum=h=>{const s=h.sahne&&bul(h.sahne.id);return s?s.n[h.sahne.i]:null;};
 function bolumAc(w){const h=H(w),b=bolum(h);if(b)b.h.forEach(([a,m])=>not(h,a,yaz(m,w)));}
 function sec(w,i){const h=H(w),b=bolum(h),o=b&&b.o[i];if(!o)return null;const s=h.sahne,sn=bul(s.id);not(h,1,yaz(o.t,w));not(h,0,yaz(o.k,w),o.p);s.top+=o.p;s.i++;

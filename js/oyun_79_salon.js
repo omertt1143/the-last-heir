@@ -85,8 +85,10 @@ function konus(k){satir(Y79().konu(LW(),k));}
 function lordAc(kon){var c=S.sehir,E=CITY_EK[c];if(S.aktif||yab(c))return false;
   var izin=ogr()||!Y79()?gir(c):Y79().kabul(c);if(!izin&&!ogr()&&Y79()){Y79().katip(c);return true;}if(window.__gd71&&window.__gd71.kesti('l:'+c))return true;if(Y79())Y79().bitir();AC={c:c,log:[],op:[],ad:izin?E.lord:'Kapı kâtibi',un:(izin?E.unvan+' · ':'Lordun kapısında · ')+CITIES[c].ad,p:izin?{tip:'lord',kul:kul(c),seed:c+'lord',ruh:il(c)>=30?'mutlu':'notr'}:{tip:'tuccar',yas:45,kul:kul(c),seed:'ktp'+c,ruh:'notr',res:{d:'efe04',b:'baj01'}},sag:izin?function(){return '🤝 '+il(c);}:null};
   if(!izin){o_('Efendim, defterde adınız yok. Adı olmayanı içeri alamam. Tabii defteri başka türlü de tutabilirim.');kapi();}
-  else{o_(L_(il(c)<15?'sel0':il(c)<40?'sel1':'sel2'));if(kon==='hizmet')hizmet(1);else if(kon==='armagan')armagan(1);else kok();}
+  else{o_(L_(il(c)<15?'sel0':il(c)<40?'sel1':'sel2'));if(kon==='hizmet')hizmet(1);else if(kon==='armagan')armagan(1);else if(!duyum())kok();}
   AC.cik=izin?veda:null;ciz();return true;}
+/* senden duyduğu haber: söz arasında söyler, cevabın ilişkiyi değiştirir (oyun_99_dedi) */
+function duyum(){var c=AC.c,x=!ogr()&&window.__dd99&&window.__dd99.soyle('l','l:'+c,c);if(!x)return false;o_(x.m);AC.ik=0;AC.op=x.c.map(function(y){return {t:y[0],w:'duyum',f:function(){var I=S.lordIliski=S.lordIliski||{};ben(y[0]);o_(y[2]);I[c]=Math.max(-100,Math.min(100,(I[c]||0)+y[1]));an('🤝 İlişki '+(y[1]>0?'+':'−')+Math.abs(y[1]));try{window.__gd71.yaz('l:'+c,y[1]>0?'Hakkında duyduklarını konuştunuz, sözünü beğendi.':'Hakkında duyduklarını konuştunuz, sözün hoşuna gitmedi.',y[1]);window.__gd71.G().sn['l:'+c]=Math.max(0,I[c]);}catch(e){}kok();}};});return true;}
 function kapi(){AC.op=[{t:'(Avucuna bahşiş bırak.)',n:BAHSIS+' akçe · bugün içeri girersin',w:'bahsis',d:S.para<BAHSIS,f:function(){S.para-=BAHSIS;S.kabulIzin[AC.c]=S.gun;lordAc();}},{t:'Başka zaman gelirim.',f:kapat}];}
 function geri(){return {t:'Başka bir şey konuşalım.',tam:1,f:function(){kok();}};}
 var neden=function(k){return window.__lordEngel?window.__lordEngel(k):null;};

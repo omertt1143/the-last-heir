@@ -25,7 +25,7 @@ with sync_playwright() as p:
       for(let i=0;i<4000&&Object.keys(bul).length<8;i++){const k=Object.assign({},bas,{id:'tst'+i,ad:'Deneme'+i,tanis:true,gonul:30,konus:0,evli:false,sehir:'edirne'});k.miz=mzler[i%8];const m=M.mzKey(k);if(!bul[m]){bul[m]=k;S.kisiler.push(k);}}
       const bast=S.gun;let taze=[],eski=[];
       mzler.forEach(m=>{const k=bul[m];if(!k){kir.push('yok '+m);return;}S.gun=bast;S.yz54=null;const key='k:'+k.id;const T=[];k.gonul=30;
-        for(let i=0;i<22;i++){const w=F.kim(key),t=F.T(key);S.para=50000;k.gonul=Math.min(80,30+i*3);
+        for(let i=0;i<22;i++){const w=F.kim(key),t=F.T(key);S.para=50000;k.gonul=Math.min(80,30+i*3);t.tk=0;/* yakalanan mektup kısadır, burada metin sayılıyor */
           const as=F.asama(w);if(!t.mek){if(!t.yolda){const tur=['hal','gonul','saka','olcu'].find((x,j)=>j>=i%4&&F.yazabilir(w,x))||['hal','gonul','saka','olcu'].find(x=>F.yazabilir(w,x));if(!tur||!F.yeniMektup(w,tur,false)){kir.push(m+' yazamadi '+i);break;}}}
           else{const o=F.mekSec(t.mek);F.mekCevap(w,o[i%o.length]);}
           const son=t.mkt[t.mkt.length-1];T.push({as,b:1,p:son.p});

@@ -141,7 +141,7 @@ function yolda(w,q,gv){if(w.es)return;var t=F.T(w.key);t.tk=(t.tk||0)+artis(w,gv
 /* ulak vardığı gün aile öğrenir */
 {var _g2=gunIsle;gunIsle=function(){var r=_g2.apply(this,arguments);try{(S.yz54&&S.yz54.kuy||[]).forEach(function(q){if(!q.yak||q.yd||S.gun<(q.v||q.g))return;q.yd=1;var w=F.kim(q.key);if(!w)return;var m='';gon(w,-4);
    if(w.sv||w.k.tur==='lord'){var n=il(w.c,w.sv?-20:-12);m=CITY_EK[w.c].lord+' ile ilişkin '+Math.abs(n)+' düştü.';if(w.sv)w.k.risk=cl((w.k.risk||0)+25,0,100);}else m='Ailesi sana kızgın.';
-   if(!w.sv&&uygun(w)){var a=A(w);a.ys=1;}bil('📜 '+w.ad+' için yazdığın mektup yakalandı! '+m);});}catch(e){if(window.console)console.error('ak99y',e);}return r;};}
+   if(!w.sv&&uygun(w)){var a=A(w);a.ys=1;}if(window.__dd99)window.__dd99.olay('yak',{c:w.c,key:w.key,tur:w.sv?'lord':w.k.tur});bil('📜 '+w.ad+' için yazdığın mektup yakalandı! '+m);});}catch(e){if(window.console)console.error('ak99y',e);}return r;};}
 
 /* ---- siyasi mektuplar (oyun_15 ulak) ---- */
 var SY={hurmet:4,hediye:8,haber:24,hizmet:28,tehdit:20};
@@ -149,7 +149,7 @@ var SY={hurmet:4,hediye:8,haber:24,hizmet:28,tehdit:20};
 function gozcu(c,k){var kr=sahipOf(c),h=S.hizmet&&S.hizmet.lord,hk=h&&sahipOf(h);if(hk&&hk!==kr&&hk!=='oyuncu'&&/haber|hizmet/.test(k))return hk;try{return window.__vs227f.dusmanlar(kr).filter(function(x){return x!=='oyuncu'&&x!==hk;})[0]||null;}catch(e){return null;}}
 function syArtis(c,k,gv){return Math.max(1,Math.round(((SY[k]||5)+Math.min(10,yolG(c)*.6))*giz()*(gv?.35:1)));}
 function siyasi(q){var d=D(),x=gozcu(q.c,q.k);if(!x)return;var gv=UI.gv99&&S.para>=GVN;if(gv)S.para-=GVN;d.sy=(d.sy||0)+syArtis(q.c,q.k,gv);if(d.sy>=100){d.sy=35;q.yak=x;}}
-function yakSiyasi(m){var x=m.yak,h=S.hizmet&&S.hizmet.lord,kr=KUL_AD[x]||'',s='';if(!x||x==='oyuncu')return;var ihanet=h&&sahipOf(h)===x;S.lordIliski=S.lordIliski||{};
+function yakSiyasi(m){var x=m.yak,h=S.hizmet&&S.hizmet.lord,kr=KUL_AD[x]||'',s='';if(!x||x==='oyuncu')return;if(window.__dd99)window.__dd99.olay('yak',{});var ihanet=h&&sahipOf(h)===x;S.lordIliski=S.lordIliski||{};
   Object.keys(CITIES).forEach(function(c){if(sahipOf(c)===x)S.lordIliski[c]=cl((S.lordIliski[c]||0)-(c===h?25:8),-100,100);});var X=diplo(x);X.il=cl((X.il||0)-25,-100,100);
   if(!ihanet&&X.il<=-50&&X.d!=='savas'&&(S.devlet||mulkler().length)){X.d='savas';X.bas=S.gun;X.skor=0;X.ateskeBit=0;s=' '+kr+' sana savaş ilan etti!';}
   bil('📜 '+cAd(m.c)+' yolundaki mektubun '+(ihanet?'kendi efendinin':kr+' askerlerinin')+' eline geçti! '+(ihanet?CITY_EK[h].lord+' ile ilişkin 25 düştü.':kr+' ile aran bozuldu.')+s);}

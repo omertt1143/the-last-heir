@@ -166,9 +166,11 @@ function mekCevap(w,o){const t=T(w.key),M=t.taslak&&t.taslak.p?t.taslak:benimMek
 /* evden yeni mektup */
 const ucret=w=>10+yolGun(w.c)*4;
 function yeniTaslak(w,tur){const t=T(w.key),x=gist(w,tur);if(!x)return null;t.taslak=Object.assign({tur},benimMektubum(w,x,false));return t.taslak;}
-function yeniMektup(w,tur,hed){const t=T(w.key),u=ucret(w);if(!window.FL_BEN[tur]||!bosta(t)||S.para<u||!masada()||!yazabilir(w,tur))return false;const m=M5.mz(w.k);let p=turPuan(w,tur),k=tekSec([m.y[tur]]);
+/* bugün olanları anlat (oyun_99_dedi): d olduğu gibi, b büyüterek, y gizleyerek */
+function anlTaslak(w,id,h){const t=T(w.key),x=window.__dd99.metin(w,id,h);if(!x)return null;return t.taslak=Object.assign({anl:[id,h]},benimMektubum(w,x,!!t.mek));}
+function yeniMektup(w,tur,hed){const t=T(w.key),u=ucret(w),A=t.taslak&&t.taslak.anl;if(!A&&!window.FL_BEN[tur]||!bosta(t)||S.para<u||!masada()||!A&&!yazabilir(w,tur))return false;const m=M5.mz(w.k),z=A&&window.__dd99.yazildi(w,A[0],A[1],yolGun(w.c));let p=z?z.p:turPuan(w,tur),k=z?z.k:tekSec([m.y[tur]]);
  if(hed){const g=Object.keys(MALLAR).find(x=>MALLAR[x].kat==='hediye'&&(S.stok[x]||0)>0);if(!g)return false;S.stok[g]--;p+=ekPay(w,4,'Hediye bilir');k=[tekSec([m.y.hediye]),k].filter(Boolean).join(' ');}
- const M=t.taslak&&t.taslak.tur===tur?t.taslak:yeniTaslak(w,tur);S.para-=u;t.gs[tur]=null;t.par=null;mkt(t,{b:1,g:S.gun,y:nerede(),p:M.p.concat(hed?['(Yanına bir armağan koydun.)']:[]),im:M.im,sz:M.sz});t.htc=null;t.ol=null;sakla(t,'sz',M.sz);t.taslak=null;try{kazan('hitabet',2);}catch(e){}
+ const M=A||t.taslak&&t.taslak.tur===tur?t.taslak:yeniTaslak(w,tur);S.para-=u;if(!A)t.gs[tur]=null;t.par=null;mkt(t,{b:1,g:S.gun,y:nerede(),p:M.p.concat(hed?['(Yanına bir armağan koydun.)']:[]),im:M.im,sz:M.sz});t.htc=null;t.ol=null;sakla(t,'sz',M.sz);t.taslak=null;try{kazan('hitabet',2);}catch(e){}
  yolaVer(w,Object.assign({tepki:k,puan:p},siradakiEk(w)));return true;}
 
 /* ---------- yüz yüze ---------- */
@@ -199,7 +201,7 @@ function sec(w,o){const t=T(w.key),s=t.sahne;not(t,1,yaz(o.t,w));let gy=0;try{gy
  t.sahne=null;return 'son';}
 
 const sozKaldi=w=>!!sirada(w,'y');
-window.__fl54={benEk,asama,mAsama,yuzAsama,onunMektubu,benimMektubum,sure0,Y,sozKaldi,haberVar,yazabilir,T,kim,tanidik,coz,havuz,sirada,sahneAc,bolumAc,bolum,secenek,sec,teslim,mekCevap,mekSec:m=>mekSec(m,kim(Object.keys(Y().th).find(k=>Y().th[k].mek===m))),yeniMektup,yeniTaslak,sure,gun,durumMektubu,yaninda,masada,kalan};
+window.__fl54={benEk,asama,mAsama,yuzAsama,onunMektubu,benimMektubum,sure0,Y,sozKaldi,haberVar,yazabilir,T,kim,tanidik,coz,havuz,sirada,sahneAc,bolumAc,bolum,secenek,sec,teslim,mekCevap,mekSec:m=>mekSec(m,kim(Object.keys(Y().th).find(k=>Y().th[k].mek===m))),yeniMektup,yeniTaslak,anlTaslak,sure,gun,durumMektubu,yaninda,masada,kalan};
 if(!DOM)return;
 
 /* ================= EKRAN ================= */
@@ -228,18 +230,20 @@ function yolSerit(w){const q=yolQ(w);if(!q)return '';const o=S.gun<=q.v?(S.gun-q
 function yerSatir(w){if(yaninda(w)||w.es||w.k.baska||!CITIES[w.c]||S.kusatma)return '';let g=0;try{g=yolBilgi(w.c).g;}catch(e){}const D=Y().dav,c=D&&D.key===w.key?` · seni ${Math.max(0,D.son-S.gun)} gün bekliyor`:'';return S.sehir===w.c&&S.mod==='sehir'?'':`<p class="nt"><b>${esc(w.ad)} ${esc(CITIES[w.c].ad)} şehrinde</b>${g?` · ${g} gün yol`:''}${c}</p>${S.aktif?'':dg('git','Yanına yola çık','dz')}`;}
 /* evlenme teklifi: gönül 70 olunca hep altta durur, şartları oyun_98_nikah.js yazar */
 const NK=w=>!!(window.__nk98&&window.__nk98.var_(w)),evlDg=w=>{if(!NK(w))return AK()&&AK().kacVar(w)?dg('kac','🐎 Kaçır','evl'):'';const n=window.__nk98.eksik(w);const kv=AK()&&AK().kacVar(w);const e=dg('evl',`💍 Evlenme teklif et <small>· ${n?n+' şart eksik':'hazır'}</small>`,'evl');return kv?`<div class="ik">${e}${dg('kac','🐎 Kaçır','evl')}</div>`:e;};
+const anlDg=w=>window.__dd99&&window.__dd99.anlat(w).length?dg('anl','📖 Bugün olanları anlat','op'):'';
 function mektupCiz(w,t){const L=t.mkt,G=AC.i!=null&&L[AC.i]?L[AC.i]:L[L.length-1],ds=!AC.i&&AC.i!==0;let g='',f='';const eskiDg=dg('hatira',`Hatıra kutusu${L.length>1?` · ${L.length} mektup`:''}`,'dz');
  if(AC.hat&&HT())return {g:HT().sayfa(w),f:dg('sonm','Son mektuba dön','go')};
- if(t.taslak){return {g:kagit({b:1,g:S.gun,y:nerede(),p:t.taslak.p,im:t.taslak.im},w),f:`<p class="nt">${t.mek?`Ulak ${yolGun(w.c)} günde varır, cevabı ${sure(w)} gün sonra gelir.`:`Ulak ${ucret(w)} akçe. ${yolGun(w.c)} günde varır, cevabı ${sure(w)} gün sonra gelir.`}</p>${AK()?AK().tehlike(w,t.gv)+(w.es?'':dg('gvn',`${t.gv?'✓ ':''}Güvenilir ulak · +${AK().GVN} akçe`,'dz'+(t.gv?' on':''),!t.gv&&S.para<AK().GVN+(t.mek?0:ucret(w)))):''}<div class="ik">${dg('muhur','Mühürle, yolla','go')}${dg('bastan','Baştan yaz')}</div>`};}
+ if(t.taslak){return {g:kagit({b:1,g:S.gun,y:nerede(),p:t.taslak.p,im:t.taslak.im},w),f:`<p class="nt">${t.mek?`Ulak ${yolGun(w.c)} günde varır, cevabı ${sure(w)} gün sonra gelir.`:`Ulak ${ucret(w)} akçe. ${yolGun(w.c)} günde varır, cevabı ${sure(w)} gün sonra gelir.`}${t.taslak.anl?' '+window.__dd99.haber(w,t.taslak.anl[0],yolGun(w.c)):''}</p>${AK()?AK().tehlike(w,t.gv)+(w.es?'':dg('gvn',`${t.gv?'✓ ':''}Güvenilir ulak · +${AK().GVN} akçe`,'dz'+(t.gv?' on':''),!t.gv&&S.para<AK().GVN+(t.mek?0:ucret(w)))):''}<div class="ik">${dg('muhur','Mühürle, yolla','go')}${dg('bastan','Baştan yaz')}</div>`};}
  g=G?(HT()&&!G.b?(x=>x?`<p class="ha">${esc(x)}</p>`:'')(HT().sonSoz(w,L.indexOf(G))):'')+kagit(G,w)+(HT()&&!G.b?HT().altNot(G):'')+(G.d?`<p class="an">${G.d>0?`Son mektubun gönlünü aldı. ♥ +${G.d}`:G.b?'':`Kırgın. ♥ −${Math.abs(G.d)}`}</p>`:''):`<p class="an">${t.yolda?'':'Aranızda henüz mektup yok. İlkini sen yaz.'}</p>`;
  if(!ds)return {g,f:dg('hatira','‹ Hatıra kutusuna dön')};
+ if(AC.anl!=null&&window.__dd99&&(t.mek&&(t.mek.yer==='ulak'||masada())||!t.mek&&masada()&&bosta(t))){const DD=window.__dd99,o=AC.anl&&DD.bul(AC.anl);return {g,f:(o?`<p class="nt"><b>${esc(DD.ad(o,w))}</b><br>Nasıl yazacaksın?</p>`+DD.HAL.map(h=>dg('anh',h[1],'op',!DD.halVar(w,o.id,h[0]),`data-h="${h[0]}"`)).join(''):'<p class="nt">Hangisini anlatacaksın?</p>'+DD.anlat(w).map(o=>dg('ans',esc(DD.ad(o,w)),'op',0,`data-i="${o.id}"`)).join(''))+dg('anv','‹ Başka bir şey yaz','dz')};}
  if(t.mek){const kap=t.mek.yer!=='ulak'&&!masada();
   if(kap)f='<p class="nt">Bu mektuba artık evindeki odadan cevap yazabilirsin.</p>'+eskiDg;
   else if(t.ol&&HT())f='<p class="nt">Buna ne diyorsun?</p>'+HT().CVP[t.ol.t].map((c,i)=>dg('htc',esc(c[0]),'op',0,`data-i="${i}"`)).join('')+eskiDg;
-  else if(AC.yaz)f='<p class="nt">Mektubunda asıl ne demek istiyorsun?</p>'+mekSec(t.mek,w).map((o,i)=>({o,i})).sort((x,y)=>hs(w.key+x.o.t)-hs(w.key+y.o.t)).map(x=>dg('mc',esc(yaz(x.o.t,w)),'op',0,`data-i="${x.i}"`)).join('');
+  else if(AC.yaz)f='<p class="nt">Mektubunda asıl ne demek istiyorsun?</p>'+mekSec(t.mek,w).map((o,i)=>({o,i})).sort((x,y)=>hs(w.key+x.o.t)-hs(w.key+y.o.t)).map(x=>dg('mc',esc(yaz(x.o.t,w)),'op',0,`data-i="${x.i}"`)).join('')+anlDg(w);
   else f=`<div class="ik">${dg('yazb','Cevap yaz','go')}${dg('kapat',t.mek.yer==='ulak'?'Evden yazarım':'Sonra')}</div>${eskiDg}`;}
  else if(t.yolda&&yolQ(w))f=yolSerit(w)+(yaninda(w)?dg('yy','Yanına git, konuş','go'):'')+eskiDg;
- else if(masada()&&bosta(t)){const u=ucret(w),hd=Object.keys(MALLAR).some(x=>MALLAR[x].kat==='hediye'&&(S.stok[x]||0)>0);f=`<div class="ik">${Object.keys(window.FL_BEN).map(k=>dg('yeni',`${window.FL_BEN[k][1]} ${window.FL_BEN[k][0]}`,'',S.para<u||!yazabilir(w,k),`data-t="${k}"`)).join('')}</div>${hd?dg('hed',(AC.hed?'✓ ':'')+'Yanına armağan koy','dz'+(AC.hed?' on':'')):''}<p class="nt">Ulak ${u} akçe, ${yolGun(w.c)} günde varır.${yaninda(w)?' Aynı şehirdesiniz.':''}</p>${yaninda(w)?dg('yy','Yanına git, konuş','go'):''}${eskiDg}`;}
+ else if(masada()&&bosta(t)){const u=ucret(w),hd=Object.keys(MALLAR).some(x=>MALLAR[x].kat==='hediye'&&(S.stok[x]||0)>0);f=`<div class="ik">${Object.keys(window.FL_BEN).map(k=>dg('yeni',`${window.FL_BEN[k][1]} ${window.FL_BEN[k][0]}`,'',S.para<u||!yazabilir(w,k),`data-t="${k}"`)).join('')}</div>${S.para<u?'':anlDg(w)}${hd?dg('hed',(AC.hed?'✓ ':'')+'Yanına armağan koy','dz'+(AC.hed?' on':'')):''}<p class="nt">Ulak ${u} akçe, ${yolGun(w.c)} günde varır.${yaninda(w)?' Aynı şehirdesiniz.':''}</p>${yaninda(w)?dg('yy','Yanına git, konuş','go'):''}${eskiDg}`;}
  else if(masada())f='<p class="nt">Sana bir mektup yola çıkmış olmalı, ulağı bekle.</p>'+eskiDg;
  else f=`<p class="nt">Yeni mektup yazmak için evindeki odada olmalısın.</p>${yaninda(w)?dg('yy','Yanına git, konuş','go'):''}${eskiDg}`;
  return {g,f:f+yerSatir(w)+(t.mek&&t.mek.yer==='ulak'?'':evlDg(w))};}
@@ -288,9 +292,12 @@ el.addEventListener('click',ev=>{ev.stopPropagation();const b=ev.target.closest(
  if(f==='htc'){window.__sy79.bil(HT().cevapla(w,+b.dataset.i));AC.yaz=1;return ciz();}
  if(f==='sonm'){AC.hat=0;AC.i=null;return ciz();}
  if(f==='ac'){AC.hat=0;AC.i=+b.dataset.i;return ciz();}
+ if(f==='anl'||f==='anv'){AC.anl=f==='anl'?0:null;return ciz();}
+ if(f==='ans'){AC.anl=+b.dataset.i;return ciz();}
+ if(f==='anh'){if(!t.mek&&!(bosta(t)&&masada()&&S.para>=ucret(w)))return;anlTaslak(w,AC.anl,b.dataset.h);return ciz();}
  if(f==='bastan'){t.taslak=null;return ciz();}
  if(f==='mc'){const o=mekSec(t.mek,w)[+b.dataset.i];if(!o||(t.mek.yer!=='ulak'&&!masada()))return;t.taslak=Object.assign({i:+b.dataset.i},benimMektubum(w,o.tur?gist(w,o.tur):o.t,true));ciz();return;}
- if(f==='muhur'){const D=t.taslak;if(!D)return;let ok=true;if(t.mek)mekCevap(w,mekSec(t.mek,w)[D.i]);else ok=yeniMektup(w,D.tur,AC.hed);AC.yaz=0;AC.hed=false;if(ok){kaydet();bilx(`✉ Mektubun yola çıktı. ${yolGun(w.c)} gün sonra ${ekTR(w.ad,'ye')} varır.`);}ciz();return;}
+ if(f==='muhur'){const D=t.taslak;if(!D)return;let ok=true;if(t.mek){if(D.anl){const z=window.__dd99.yazildi(w,D.anl[0],D.anl[1],yolGun(w.c));mekCevap(w,{t:'',p:z.p,k:z.k});}else mekCevap(w,mekSec(t.mek,w)[D.i]);}else ok=yeniMektup(w,D.tur,AC.hed);AC.yaz=0;AC.hed=false;AC.anl=null;if(ok){kaydet();bilx(`✉ Mektubun yola çıktı. ${yolGun(w.c)} gün sonra ${ekTR(w.ad,'ye')} varır.`);}ciz();return;}
  if(f==='hed'){AC.hed=!AC.hed;ciz();return;}
  if(f==='yeni'){if(bosta(t)&&masada()&&S.para>=ucret(w))yeniTaslak(w,b.dataset.t);ciz();return;}
  if(f==='yy')return kisiAc(w,'y',AC.don);

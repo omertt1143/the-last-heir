@@ -113,7 +113,7 @@ O.OLAY.push({id:'g_laf',yer:[],w:0,sart:function(){return false;},kur:function()
 function kesti(key){if(!S||ogr()||S.olay161||S.konusma)return false;var g=G(),k=kim(key);if(!k)return false;
   if(g.ks[key]){if(g.bek&&g.bek[key]===S.gun){toast('💢 '+k.ad+' bugün yüzüne bakmıyor. Yarın yine dene.');return true;}g.ac=key;O.olayBaslat(O.OLAY.find(function(e){return e.id==='g_trip';}),false);kaydet();setTimeout(function(){render();},0);return true;}
   g.gor[key]=S.gun;g.yan[key]=0;
-  if(key[0]==='l'&&g.laf&&S.gun-g.laf.g<=40&&(g.laf.kim||[]).length<2&&(g.laf.kim||[]).indexOf(key)<0){g.ac=key;O.olayBaslat(O.OLAY.find(function(e){return e.id==='g_laf';}),false);kaydet();setTimeout(function(){render();},0);return true;}
+  if(key[0]==='l'&&g.laf&&!window.__dd99/* savaş lafı artık sohbetin içinde: oyun_99_dedi */&&S.gun-g.laf.g<=40&&(g.laf.kim||[]).length<2&&(g.laf.kim||[]).indexOf(key)<0){g.ac=key;O.olayBaslat(O.OLAY.find(function(e){return e.id==='g_laf';}),false);kaydet();setTimeout(function(){render();},0);return true;}
   return false;}
 {var _g=gunIsle;gunIsle=function(){var r=_g.apply(this,arguments);try{izle();gun();}catch(e){if(window.console)console.error('gd71',e);}return r;};}
 {var _r=render;render=function(){try{izle();}catch(e){if(window.console)console.error('gd71 izle',e);}return _r.apply(this,arguments);};}

@@ -9,7 +9,7 @@ with basla('/tmp/salon',W,H) as t:
     pg=t.pg;ol=t.ol;J=pg.evaluate;t.kur()
     pg.add_style_tag(content='#sr210,#fl54,#bl208,#nf193,#gv79,#vr79,#lh175ov,#yl199{display:none!important}')
     def hal(c='smolensk',nam=900,il=5,para=9000,ek=''):
-        J("([c,n,i,p,e])=>{"+SIF+"S.sehir=c;S.itibar=n;S.para=p;S.lordIliski={};S.lordIliski[c]=i;S.kabulIzin={};S.kabulGun={};S.lh203={};S.sir135=null;S.ask9=null;S.sl79=null;S.sy79=null;S.gorevler=[];S.stok={kumas:2};S.panel=null;render();eval(e);S.panel='lord';render()}",[c,nam,il,para,ek]);pg.wait_for_timeout(350);J("()=>{document.querySelectorAll('#tk191,#sonkart').forEach(e=>e.remove())}")
+        J("([c,n,i,p,e])=>{"+SIF+"S.sehir=c;S.itibar=n;S.para=p;S.lordIliski={};S.lordIliski[c]=i;S.kabulIzin={};S.kabulGun={};S.lh203={};S.sir135=null;S.ask9=null;S.sl79=null;S.sy79=null;S.gorevler=[];S.stok={kumas:2};S.panel=null;render();eval(e);S.dd99=null;S.panel='lord';render()}",[c,nam,il,para,ek]);pg.wait_for_timeout(350);J("()=>{document.querySelectorAll('#tk191,#sonkart').forEach(e=>e.remove())}")
     def bas(m):
         J("(m)=>{const b=[...document.querySelectorAll('#sl79 footer button')].find(b=>b.textContent.includes(m));if(!b)throw Error('yok: '+m+' | '+[...document.querySelectorAll('#sl79 footer button')].map(x=>x.textContent).join(' / '));if(b.disabled)throw Error('kapalı: '+m);b.click()}",m);pg.wait_for_timeout(120)
     yaz=lambda:J("()=>[...document.querySelectorAll('#sl79 main p')].map(p=>p.textContent).join(' | ')")
