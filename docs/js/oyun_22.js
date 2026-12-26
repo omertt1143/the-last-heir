@@ -277,7 +277,8 @@ function arayuz(){try{
  /* ordugâhtayken şehir ekranına ışınlanma olmasın */
  if(S&&S.poz218&&S.mod==='sehir'&&!S.aktif){S.mod='dunya';S.panel=null;S.hedef=S.sehir;tst('⛺ Önce şehre gitmelisin.');}
 }catch(e){if(window.console)console.error('sd218',e);}}
-const _r=render;render=function(){try{dovusSonu();}catch(e){}const x=_r.apply(this,arguments);arayuz();return x;};
+/* yolda mekân açık kalmaz: şehirde bir mekândayken yola çıkılınca S.panel kalıyor, harita görünüyor ama ⏸ ⏩ ⛺ düğmeleri çizilmiyordu (Ömer, 26 Aralık) */
+const _r=render;render=function(){try{dovusSonu();if(S&&S.panel&&S.mod==='dunya'&&S.aktif&&S.aktif.tur==='yol')S.panel=null;}catch(e){}const x=_r.apply(this,arguments);arayuz();return x;};
 document.addEventListener('click',ev=>{
  const b=ev.target.closest&&ev.target.closest('[data-sd],[data-kv]');
  if(b){ev.preventDefault();ev.stopPropagation();const k=b.dataset.sd,v=b.dataset.kv;if(v)return kovSec(v);const a=S.aktif;

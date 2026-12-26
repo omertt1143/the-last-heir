@@ -335,17 +335,28 @@ function katman(lv){kur();const D=N();let s='<g class="np169">';
 if(typeof ordularSVG==='function'){ordularSVG=function(){return '';};}
 const _dh=dunyaHTML;dunyaHTML=function(){let h=_dh.apply(this,arguments);try{const m=h.match(/harkap lv(\d)/);const lv=m?+m[1]:1;if(h.indexOf('<!--S1-->')>=0)h=h.replace('<!--S1-->',katman(lv)+'<!--S1-->');}catch(e){if(window.console)console.error('yh169',e);}return h;};
 if(typeof gunIsle==='function'){const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{gunluk();}catch(e){}return r;};}
-/* yolculukta: haritadaki çete yolunun üstündeyse seni durdurur; sen çok güçlüysen kaçar */
+/* yolculukta: haritadaki çete yolunun üstündeyse seni durdurur; sen çok güçlüysen kaçar.
+   Uzun yol boş geçmez (Ömer, 26 Aralık: "İstanbul'dan Varşova'ya gittim, tek bir haydut önümü kesmedi"): 10 gün ve üstü kara yolunda en az bir çete yol keser (yolCetesi), bir yolda en çok iki. */
 let kacmaUyari=0;
+const UZUN=10,yolSinir=a=>a.gun>=24?2:1;
+function yolCetesi(a,P,ord){if(a.gun<UZUN||a.hk||a.kvg||a.p<a.hkp||a.p>.92)return null;if(S.rp229z&&!S.rp229serbest)return null;/* öğretici */
+ if(typeof denizde==='function'&&denizde(P.x,P.y))return null;
+ /* büyük orduya küçük çete çatmaz: çeteler birleşip gelir */
+ const c=yakinSehir(P.x,P.y),sayi=ord<10?5+Math.floor(Math.random()*5):Math.max(8,Math.min(160,Math.round(ord*(.5+Math.random()*.25))));
+ const C={id:'cete_y'+(S.ceteSay=(S.ceteSay||0)+1),c,x:+P.x.toFixed(2),y:+P.y.toFixed(2),sayi,ad:rnd(haydutAdlar()),dog:S.gun,omur:25,yolda:ord>=40?2:1};
+ S.ceteler=S.ceteler||[];S.ceteler.push(C);if(typeof ceteSenkron==='function')ceteSenkron();return C;}
 if(typeof adim==='function'){const _a=adim;adim=function(){try{const a=S&&S.aktif;if(a&&a.tur==='yol'&&!a.durdu&&!a.deniz&&!S.enc&&typeof yolXY==='function'){const P=yolXY(a);a.cg=a.cg||{};
   const ord=(typeof orduSay==='function'?orduSay():0);
+  if(a.hkp==null)a.hkp=.35+Math.random()*.3;
+  const nefes=!window.__yt78||window.__yt78.izin(a.gun>=UZUN?.4:1.5);/* uzun yolda ara kısadır, yoksa yol nefes süresinde biter */
   const C=(S.ceteler||[]).find(C=>!C.olu&&!a.cg[C.id]&&a.yer!==C.id&&Math.hypot(C.x-P.x,C.y-P.y)<2.1*(window.__bcM?window.__bcM('cete'):1));
-  if(C&&window.__yt78&&!C.gorev&&!window.__yt78.izin(1.5))a.cg[C.id]=1;
-  else if(C){a.cg[C.id]=1;
-   if(ord>=10&&C.sayi<ord*0.45){if(Date.now()-kacmaUyari>4000){kacmaUyari=Date.now();try{toast(`🏴 ${C.ad} çetesi ordunu görünce dağlara kaçtı.`);}catch(e){}}}
-   else{S.enc={tip:'haydut',ad:C.ad,sayi:C.sayi,metin:`Haritada gördüğün ${C.ad} çetesi yolunu kesti; ${C.sayi} adam etrafını sardı. "Kesene bakalım yolcu!"`};S.encCete=C.id;try{izKazan();}catch(e){}
+  const K=C||(nefes?yolCetesi(a,P,ord):null);
+  if(K===C&&C&&!C.gorev&&(a.hk||0)>=yolSinir(a))a.cg[C.id]=1;
+  else if(K&&(nefes||K.gorev)){a.cg[K.id]=1;/* nefes dolmadıysa işaretlenmez: çete hâlâ yakındaysa birazdan keser */
+   if(!K.yolda&&ord>=10&&K.sayi<ord*0.45){if(Date.now()-kacmaUyari>20000){kacmaUyari=Date.now();try{const m=`🏴 ${K.ad} çetesi ordunu görünce dağlara kaçtı.`;if(window.__sy79&&window.__sy79.bil)window.__sy79.bil(m);else toast(m);}catch(e){}}}
+   else{S.enc={tip:'haydut',ad:K.ad,sayi:K.sayi,metin:K.yolda===2?`Çevredeki çeteler ordunu duyup birleşmiş. ${K.ad} başlarında, ${K.sayi} adam yolun iki yanından çıktı. "Bu yolun geçiş parası bizden sorulur!"`:K.yolda?`${K.ad} ve ${K.sayi} adamı kayaların ardından çıkıp yolunu kesti. "Kesene bakalım yolcu!"`:`Haritada gördüğün ${K.ad} çetesi yolunu kesti; ${K.sayi} adam etrafını sardı. "Kesene bakalım yolcu!"`};S.encCete=K.id;a.hk=(a.hk||0)+1;try{izKazan();}catch(e){}
     a.durdu=true;clearInterval(TICK);UI.sekme='harita';kaydet();render();return;}}}}catch(e){}
- return _a.apply(this,arguments);};}
+ const yo=S&&S.aktif,enc0=S&&S.enc,r=_a.apply(this,arguments);try{if(yo&&S.enc&&S.enc!==enc0&&S.enc.tip==='haydut')yo.hk=(yo.hk||0)+1;}catch(e){}return r;};}
 /* reisi düelloda yenilen çete de dağılır: haritadan silinir, aynı reis yolunu yine kesmez */
 if(typeof duelloBaslat==='function'){const _d=duelloBaslat;duelloBaslat=function(o){const c=S.encCete,r=_d.apply(this,arguments);if(c&&o&&o.tip==='reis'&&S.duello)S.duello.cete=c;return r;};}
 if(typeof duelloBitir==='function'){const _d=duelloBitir;duelloBitir=function(z){const c=z&&S.duello&&S.duello.cete;const r=_d.apply(this,arguments);if(c)ceteSil(c);return r;};}

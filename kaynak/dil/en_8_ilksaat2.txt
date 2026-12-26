@@ -253,3 +253,6 @@ Fransa kralı II. Henri bir mızrak turnuvasında gözünden yaralanıp öldü =
 Kanuni Sultan Süleyman, Zigetvar kuşatması sırasında otağında vefat etti = Suleiman the Magnificent has died in his tent during the siege of Szigetvár
 Konya önlerinde şehzadeler Selim ile Bayezid'in kuvvetleri çarpıştı = The forces of princes Selim and Bayezid have clashed before Konya
 Lublin Birliği: Lehistan ile Litvanya tek bir devlet oldu. = Union of Lublin: Poland and Lithuania have become one state.
+Çevredeki çeteler ordunu duyup birleşmiş. {} başlarında, {n} adam yolun iki yanından çıktı. = The gangs around here heard of your army and joined forces. With {} at their head, {n} men step out from both sides of the road.
+Bu yolun geçiş parası bizden sorulur!” = We collect the toll on this road!”
+{} ve {n} adamı kayaların ardından çıkıp yolunu kesti. = {} and {n} men came out from behind the rocks and blocked your way.

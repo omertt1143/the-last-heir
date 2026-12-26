@@ -303,6 +303,8 @@ Node'da WebGL olmadığı için sim196 `cerr` içinde yalnız `gl29` satırları
 - **Harita canlıdır, varış haritadadır** (Ömer'in videosu, 26 Aralık): çeteler yerlerinin çevresinde devriye yürür (`ceteYuru`, yalnız görünüm); kervan ve ordular günlük yolunu bütün güne yayar, oyuncu haritada dururken de yavaşça ilerler (`h.p.t`, en çok .95; varış yine gün geçince).
   Yolculuk bitince şehrin içi değil haritadaki şehir menüsü açılır (`oyun_36_sehirmenu` `bitir` sarması); "Varınca" bir yer seçildiyse orası, öğreticide şehir açılır. Şehrin dibinden dönüş beklemez (`kisalt`, `oyun_37_gece`).
   Asker resimleri 4096 px atlastan küçük parçaya kesilir (`hucre`, `oyun_34`), yoksa iPhone'da her alışta kararır. Test: `python3 kaynak/test/varis94.py [en boy]`.
+- **Uzun yol boş geçmez** (Ömer, 26 Aralık: "İstanbul'dan Varşova'ya gittim, tek bir haydut önümü kesmedi") `oyun_17` `adim` sarması: 10 gün ve üstü kara yolunda en az bir çete yol keser (`yolCetesi`), bir yolda en çok bir, 24 günden uzunda iki. Ordunun %45'inden küçük çete yine kaçar ama haberi `__sy79.bil` ile görünür; büyük orduya çeteler birleşip gelir (en çok 160). Kısa yollar ve hikâye sıklığı değişmedi.
+  Yolda `S.panel` boştur (`oyun_22` render sarması): mekân açıkken yola çıkılınca kalıyor, ⏸ ⏩ ⛺ düğmelerini gizliyordu. Test: `python3 kaynak/test/yol26.py [en boy]`.
 
 ## İngilizce (Ömer istedi, 26 Aralık)
 - `oyun_00_dil.js` (`window.__dil`, seçim `localStorage.tlh_dil`) en başta yüklenir. **Kod, kayıt ve metinler Türkçe kalır**; İngilizce seçiliyse yazı ekrana basılırken sözlükten çevrilir (innerHTML, textContent, tuval; WebGL harita adları `DIL()`). Türkçede hiçbir şeye dokunmaz. Kod `textContent` okuyunca yine Türkçesini görür, o yüzden `/Pazar/.test(...)` gibi denetimler bozulmaz.
