@@ -10,7 +10,7 @@ var iki=function(){var c=S.sehir,c2=N.komsu(c),c3=N.komsu(c2);if(c3===c)c3=c2;re
 var mor=function(n){if(S.asker&&S.asker.sayi)S.asker.moral=Math.max(5,Math.min(100,(S.asker.moral||0)+n));};
 var gir=function(k){return function(){D().u[k]=S.gun||1;};};
 
-N.ekle('kenar',{ana:1,isim:'Kenardaki yazı',oran:0,bas:'not',sart:function(){return false;},kur:function(){var v=iki();v.sh=ad(v.c);v.ad=ad(v.c2,'k');v.h=ad(v.c3);return v;},
+N.ekle('kenar',{ana:1,isim:'Kenardaki yazı',oran:0,bas:'not',sart:function(){return false;},kur:function(){var v=iki();v.yz='Yıldırım atlı geldi';v.sh=ad(v.c);v.ad=ad(v.c2,'k');v.h=ad(v.c3);return v;},
  ipucu:{usta:['{s2} pazara uğra','Tabelasında tek işaret olan arzuhalci.'],hattat:['{s3} pazara uğra','Hattat {h} geceleri de çalışıyor.'],iz:['Yola çık','Kaleminin izi uzun sürmez.'],uye:['{s2} pazara dön','{ad} iki tabure koymuş.']},
  d:{
  not:{yer:'pazar',davet:'Sahaf tezgâhın altından bir kitap çıkardı, sana doğru yarım açtı. Sayfanın kenarında senin adın yazıyor.',kim:'{sh}|Sahaf',tip:'tuccar',yas:61,a:{

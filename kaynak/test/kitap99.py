@@ -8,7 +8,7 @@ SIL="for(const k of ['hikayeKart','tanis','ruya','parsomen','aw','sohbet','enc',
 # taşan ya da kesilen yazı
 TAS="""()=>{const e=document.getElementById('kt99'),m=e.querySelector('main'),o=[];const R=e.getBoundingClientRect();if(m&&m.scrollHeight>m.clientHeight+1)o.push('main '+m.scrollHeight+'>'+m.clientHeight);e.querySelectorAll('button,p,h4,td').forEach(b=>{const r=b.getBoundingClientRect();if(r.width&&(r.right>R.right+1||r.bottom>R.bottom+1||r.top<-1))o.push(b.textContent.slice(0,30));const f=parseFloat(getComputedStyle(b).fontSize);if(f<13)o.push('küçük '+f+' '+b.textContent.slice(0,20));});return o;}"""
 with basla('/tmp/kt99',W,H) as T:
-    pg,ol,sh=T.pg,T.ol,T.sh;ev=pg.evaluate;pg.add_style_tag(content='#sr210,#bl208,#hd96{display:none!important}')
+    pg,ol,sh=T.pg,T.ol,T.sh;ev=pg.evaluate;pg.add_style_tag(content='#sr210,#bl208,#hd96,#dv67,#nf193{display:none!important}')
     def kur(c='istanbul',oku=0,ek=''):
         T.kur();ev("([c,n])=>{__kt99.kapat&&__kt99.P()&&__kt99.kapat();"+SIL+"S.kt99=null;S.kitaplar=[];S.okunan=[];S.kitapIl={};S.kitapVer={};S.sehir=c;S.mod='sehir';S.panel=null;S.aktif=null;S.kusatma=null;S.ev2=null;S.para=20000;S.itibar=1000;S.sl79=null;S.dd99=null;S.lordIliski={};S.gorevler=[];S.beceri.hitabet=20;S.beceri.cazibe=0;S.cins='erkek';__kt99.D();S.okunan=__kt99.TUM.slice(0,n);"+ek+"render();}",[c,oku]);pg.wait_for_timeout(150)
     def tas(ad):r=ev(TAS);ol('sığıyor: '+ad,not r,r[:5])

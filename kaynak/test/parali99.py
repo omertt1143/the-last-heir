@@ -6,7 +6,7 @@ from ortak70 import basla
 W,H=(int(sys.argv[1]),int(sys.argv[2])) if len(sys.argv)>2 else (414,736)
 SIL="for(const k of ['hikayeKart','tanis','ruya','parsomen','aw','sohbet','enc','esirSecim','esir207','son','olay161','konusma','olum','kr226','dv67','savas','duello','mola','yerOlay','kov218','hanciKonus'])S[k]=null;"
 with basla('/tmp/pr99',W,H) as T:
-    pg,ol,sh=T.pg,T.ol,T.sh;ev=pg.evaluate;pg.add_style_tag(content='#sr210,#bl208,#hd96{display:none!important}')
+    pg,ol,sh=T.pg,T.ol,T.sh;ev=pg.evaluate;pg.add_style_tag(content='#sr210,#bl208,#hd96,#dv67,#nf193,#fl54{display:none!important}')
     def kur(ek=''):T.kur();ev("()=>{"+SIL+"S.pr99=null;S.tr99=null;S.avk97=null;S.av97=null;S.aktif=null;S.poz218=null;S.gun=700;S.mod='sehir';S.panel=null;S.para=50000;S.itibar=1000;S.ordu={azap:20};orduSay();S.stok.bugday=5000;S.kusatma=null;S.yz54=null;S.ceteler=S.ceteler||[];document.querySelectorAll('#pr99,#np169k,#ul54,#fl54').forEach(e=>e.remove());"+ek+"}")
     kur();r=ev("()=>Object.keys(__pr99.BL).map(id=>[id,__pr99.yer(id),__pr99.pesinM(id),__pr99.haftaM(id),(S.gun+=50,__pr99.yer(id)),S.gun-=50])");ol('altı bölük, yerleri var, göçüyorlar',len(r)==6 and all(x[1] for x in r) and any(x[1]!=x[4] for x in r),r);print('  ',[(x[0],x[1],x[2],x[3]) for x in r])
     kur();ev("()=>{S.sehir=__pr99.yer('kusak');render();}");pg.wait_for_timeout(300);ol('şehirde haber',ev("(document.getElementById('bl79')||{textContent:''}).textContent").find('iş arıyor')>0)

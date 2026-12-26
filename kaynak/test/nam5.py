@@ -14,9 +14,9 @@ JS="""([ordu,iti,N])=>{__yt78.kapali=0;const D0=Date.now;let kay=0;Date.now=()=>
 with basla('/tmp/nam5',W,H) as T:
     pg,ol=T.pg,T.ol;T.kur();pg.evaluate("NAM.map(n=>n.i)")
     I=pg.evaluate("NAM.map(n=>n.i)");print(I)
-    r=pg.evaluate(JS,[25,I[3]+50,8]);print(r);ol('namlı ve az askerli: her kısa yolda bir kez kesilir',r['snl']==8 and all(x>=25 for x in r['say']),r)
+    r=pg.evaluate(JS,[25,I[3]+50,8]);print(r);ol('namlı ve az askerli: kısa yolda da kesilir (arada sıradan haydut da kesebilir)',r['snl']>=7 and all(x>=25 for x in r['say']),r)
     r=pg.evaluate(JS,[80,I[3]+50,8]);print(r);ol('ordusu büyükse kesilmez',r['snl']==0,r)
     r=pg.evaluate(JS,[25,I[1]+5,8]);print(r);ol('namı küçükse kesilmez',r['snl']==0,r)
     pg.evaluate("(i)=>{S.itibar=i;S.ordu={azap:20};orduSay();S.snl5u=null;S.sehir='istanbul';S.mod='sehir';S.panel=null;S.hedef='edirne';for(const k of ['enc','son','dv67','olay161','hikayeKart','konusma'])S[k]=null;render();}",I[3]+50)
     pg.evaluate("(h)=>{S.hedef=h;S.gun+=40;yolaBasla(true);}",r['hd']);pg.wait_for_timeout(500);T.sh('uyari');t=pg.evaluate("(document.getElementById('bl79')||{}).textContent");ol('yola çıkarken uyarıyor','korumasız' in (t or ''),t)
-    pg.evaluate("()=>{clearInterval(TICK);const a=S.aktif;S.snl5=null;a.p=.5;a.hk=0;a.cg={};S.yt78.so=0;S.ceteler=[];a.durdu=false;__yt78.kapali=1;adim();}");pg.wait_for_timeout(1000);T.sh('kesti');ol('ekran açık',pg.evaluate("!!(S.enc&&/hanlarda/.test(S.enc.metin))"),pg.evaluate("JSON.stringify(S.enc)"))
+    pg.evaluate("()=>{clearInterval(TICK);const a=S.aktif;S.snl5=null;a.p=.5;a.hkp=.4;a.hk=0;a.cg={};S.yt78.so=0;S.ceteler=[];a.durdu=false;__yt78.kapali=1;adim();}");pg.wait_for_timeout(1000);T.sh('kesti');ol('ekran açık',pg.evaluate("!!(S.enc&&/hanlarda/.test(S.enc.metin))"),pg.evaluate("JSON.stringify(S.enc)"))

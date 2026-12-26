@@ -37,6 +37,7 @@ def basla(kls,W=414,H=736):
         t.ol,t.kur,t.sig,t.yukle,t.sh=ol,kur,sig,yukle,lambda a:pg.screenshot(path=f'{kls}/{a}.png')
         yukle()
         try:yield t
+        except BaseException as e:t.sorun.append('YARIDA KALDI: '+str(e)[:120]);raise
         finally:
             if os.environ.get('DIL')=='en':
                 import json,sys;os.makedirs('/tmp/dil_topla',exist_ok=True)
