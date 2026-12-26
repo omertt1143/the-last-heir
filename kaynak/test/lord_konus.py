@@ -19,11 +19,11 @@ with basla('/tmp/salon',W,H) as t:
     ol('geçiş izni düğmesi salondan kalktı',J("()=>!document.querySelector('#app button[data-gm234]')"));t.sh('1salon')
     pg.locator('#app .m285g [data-t="sl79"]').click();pg.wait_for_timeout(300);sig('lordla konuşma');t.sh('2konus')
     # hizmet: red ve kabul
-    bas('Hizmetinize');sig('hizmet');t.sh('3hizmet');bas('Yemin edip');ol('ilişki yetmeyince lord reddeder, hizmete girilmez',J('()=>!S.hizmet') and 'İlişki: 30' in yaz(),yaz());sig('red');t.sh('4red')
+    bas('Hizmetinize');sig('hizmet');t.sh('3hizmet');bas('Yemin edip');ol('ilişki yetmeyince lord reddeder, hizmete girilmez',J('()=>!S.hizmet') and 'İlişki: 40' in yaz(),yaz());sig('red');t.sh('4red')
     bas('Başka bir şey');bas('Hizmetinize');bas('Kılıcımı');ol('paralı asker olunur',J("()=>S.hizmet&&S.hizmet.tur==='parali'&&S.para===9000-PARALI_HARC"),yaz());sig('kabul');t.sh('5kabul')
     bas('Hizmetim');bas('ayrılmak');bas('Düşündüm');ol('hizmetten ayrılınır',J('()=>!S.hizmet'))
-    hal(il=22,ek="S.beceri.hitabet=200");J("__sl79.ac('hizmet')");bas('Yemin edip');bas('sözümü tartın');ol('hitabeti yeten ikna eder',J("()=>S.hizmet&&S.hizmet.tur==='timar'&&S.lordIliski.smolensk>=22&&S.lordIliski.smolensk<30"),yaz())
-    hal(il=22,ek="S.beceri.hitabet=20");J("__sl79.ac('hizmet')");bas('Yemin edip');bas('sözümü tartın');ol('hitabeti yetmeyen edemez',J('()=>!S.hizmet'))
+    hal(il=32,ek="S.beceri.hitabet=200");J("__sl79.ac('hizmet')");bas('Yemin edip');bas('sözümü tartın');ol('hitabeti yeten ikna eder',J("()=>S.hizmet&&S.hizmet.tur==='timar'&&S.lordIliski.smolensk>=32&&S.lordIliski.smolensk<40"),yaz())
+    hal(il=32,ek="S.beceri.hitabet=20");J("__sl79.ac('hizmet')");bas('Yemin edip');bas('sözümü tartın');ol('hitabeti yetmeyen edemez',J('()=>!S.hizmet'))
     # başka lorda bağlı
     hal(ek="S.hizmet={tur:'parali',lord:'istanbul',bas:1}");J("__sl79.ac('hizmet')");bas('sözümü bitiriyorum');bas('Kılıcımı');ol('eski lorddan ayrılıp buna geçilir',J("()=>S.hizmet.lord==='smolensk'"))
     # armağan, rica

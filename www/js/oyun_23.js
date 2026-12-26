@@ -131,9 +131,10 @@ function emirUret(){const l=efendi(),k=devlet();if(!l||!k)return null;/* savaş 
  return {t:'akce',n:Math.round(150+(HIZMET[S.hizmet.tur].gelir||60)*1.5)};}
 function emirMetin(e){if(!e)return '';if(e.t==='nobet')return `${CA(e.c)} kalesinde ${e.gun} gün nöbet tut (${e.say||0}/${e.gun})`;if(e.t==='divan')return `${E(CA(e.c),'ye')} gel, divanda bulun`;
  if(e.t==='asker')return `Efendine ${e.n} asker gönder`;if(e.t==='akce')return `Hazineye ${e.n} akçe yardım et`;if(e.t==='savun')return `${CA(e.c)} kuşatmasını kır`;if(e.t==='sefer')return `${CA(e.c)} önünde ${KA(e.k)} ordusuyla savaş (${e.guc} kişi)`;return '';}
+const EIL={nobet:5,divan:2,asker:4,akce:3,savun:5,sefer:5};/* hükümdarın işi +2 ile +5 arası ilişki getirir */
 function emirBitti(e,ok){const v=V(),l=efendi();v.emir=null;v.sonEmir=S.gun;
- if(ok){const p=e.t==='nobet'?30:e.t==='divan'?20:e.t==='asker'?25:20;pEkle(p,'emir yerine geldi');if(l)ilEkle(l,6);nf(3,'efendinin emri');return `📜 Emir yerine geldi: ${emirMetin(e)}. ${LA(l)} memnun (hizmet +${p}, ilişki +6).`;}
- pEkle(-15);if(l)ilEkle(l,-10);try{gunlukYaz(`📜 Efendinin emrini yerine getirmedin: ${emirMetin(e)} (ilişki −10).`);toast('📜 Emir kaçtı: ilişki −10');}catch(x){}return '';}
+ if(ok){const p=e.t==='nobet'?30:e.t==='divan'?20:e.t==='asker'?25:20;pEkle(p,'emir yerine geldi');const y=EIL[e.t]||4;if(l)ilEkle(l,y);nf(3,'efendinin emri');return `📜 Emir yerine geldi: ${emirMetin(e)}. ${LA(l)} memnun (hizmet +${p}, ilişki +${y}).`;}
+ pEkle(-15);if(l)ilEkle(l,-4);try{gunlukYaz(`📜 Efendinin emrini yerine getirmedin: ${emirMetin(e)} (ilişki −4).`);toast('📜 Emir kaçtı: ilişki −4');}catch(x){}return '';}
 function emirKabul(e){const v=V();if(e.t==='asker'){if(orduSay()<e.n)return '';const n=e.n;try{askerKayip(n,1);}catch(x){}return emirBitti(e,true);}
  if(e.t==='akce'){if(S.para<e.n)return 'Kesende o kadar akçe yok.';S.para-=e.n;return emirBitti(e,true);}
  v.emir=e;return `📜 Emri kabul ettin: ${emirMetin(e)}. Son gün: ${e.son}. (📋 Görevler'de)`;}

@@ -369,7 +369,7 @@ const MAX_GOREV=3, SINIR_HARC=20;
 const BAHSIS=15, PARALI_HARC=30;
 const HIZMET={
  parali:{ad:'Paralı asker',nam:1,iliski:0,not:'Lordun sancağı altında ücretle savaşırsın. Günde 6 akçe + asker başına 0,8 akçe ödenir; lordla ilişkin ve itibarın yavaş yavaş artar; onun yol haydudu işlerinde ödül %50 fazla.'},
- timar:{ad:'Tımarlı sipahi (vasal)',nam:2,iliski:30,gelir:60,capEk:15,not:'Sadakat yemini edersin; lord sana bir köyün tımarını verir. Haftada 60 akçe gelir, ordu sınırı +15, lordun şehrinde asker %30 ucuz.'},
+ timar:{ad:'Tımarlı sipahi (vasal)',nam:2,iliski:40,gelir:60,capEk:15,not:'Sadakat yemini edersin; lord sana bir köyün tımarını verir. Haftada 60 akçe gelir, ordu sınırı +15, lordun şehrinde asker %30 ucuz.'},
  zeamet:{ad:'Zeamet sahibi (vasal)',nam:3,iliski:60,gelir:200,capEk:40,not:'Tımarın büyür: haftada 200 akçe, ordu sınırı +40. Lord seni sefere çağırabilir (sonraki adım).'}
 };
 

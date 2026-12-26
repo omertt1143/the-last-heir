@@ -407,7 +407,7 @@ if(typeof window==='undefined'||window.__nm170||typeof NAM==='undefined'||typeof
 const ACAR=[
  ['En fazla 10 adamlık bir ordu','Handa iş, arena, arka sokak'],
  ['Lord huzuruna çıkabilirsin','Bir beye paralı asker olabilirsin','Kervan kurabilirsin (2 kervan)','Banka hesabı','Ordu sınırı 25'],
- ['Tımarlı sipahi olabilirsin (lordla ilişki 30)','Şehir kuşatabilirsin (en az 50 asker)','Kendi bankanı açabilirsin','25+ askerin varsa küçük çeteler sana yaklaşmaz','Lord kızlarıyla evlilik ve haremlik','Ordu sınırı 50 · 3 kervan'],
+ ['Tımarlı sipahi olabilirsin (lordla ilişki 40)','Şehir kuşatabilirsin (en az 50 asker)','Kendi bankanı açabilirsin','25+ askerin varsa küçük çeteler sana yaklaşmaz','Lord kızlarıyla evlilik ve haremlik','Ordu sınırı 50 · 3 kervan'],
  ['Zeamet sahibi olabilirsin (lordla ilişki 60)','Yeniçeri ve seçkin asker alabilirsin','Ordu sınırı 100 · 4 kervan'],
  ['Sadrazamlık yolu açılır (siyaset 500, lordla ilişki 80, 3 vakıf)','Ordu sınırı 200 · 5 kervan'],
  ['Adın destan olur; ordu sınırı 500 · 6 kervan']];

@@ -17,14 +17,16 @@ function isListesi(c){const I=S.isler[c];if(!I||S.gun-I.gun>=7){S.isler[c]={gun:
 function gorevKabul(id){const c=S.sehir;const g=isListesi(c).find(x=>x.id===id);if(!g||S.gorevler.length>=MAX_GOREV)return null;
  const y=Object.assign({},g,{son:S.gun+g.sure,bas:S.gun});S.gorevler.push(y);S.isler[c].liste=S.isler[c].liste.filter(x=>x.id!==id);
  gunlukYaz('Görev aldın: '+y.metin);return `${y.veren} ile anlaştın: ${y.metin} Ödül ${y.odul} akçe, süre ${y.sure} gün.`;}
-function gorevBitir(g,m){if(g.tur==='haydut'&&S.hizmet&&S.hizmet.lord===g.sehir)g.odul=Math.round(g.odul*1.5);S.para+=g.odul;itibarEkle(g.itibar);if(g.tur==='haydut')S.lordIliski[g.sehir]=clamp((S.lordIliski[g.sehir]||0)+8,-100,100);
+/* lordun verdiği iş ilişki getirir: +2 ile +5, zorluğuna göre (oyun_79 g.il yazar); süresi geçerse −3 */
+function gorevIl(g){return g.il?g.il:g.tur==='kale'?5:g.tur==='haydut'?clamp(2+Math.floor((g.sayi||0)/12),2,5):0;}
+function gorevBitir(g,m){if(g.tur==='haydut'&&S.hizmet&&S.hizmet.lord===g.sehir)g.odul=Math.round(g.odul*1.5);S.para+=g.odul;itibarEkle(g.itibar);if(gorevIl(g)&&CITY_EK[g.sehir])S.lordIliski[g.sehir]=clamp((S.lordIliski[g.sehir]||0)+gorevIl(g),-100,100);
  S.gorevler=S.gorevler.filter(x=>x.id!==g.id);gunlukYaz('Görev tamam: '+g.metin);return m+` ${g.odul} akçe ödül aldın.`;}
 function teslimEdilebilir(){const c=S.sehir;return S.gorevler.filter(g=>(g.tur==='mal'&&g.sehir===c&&(S.stok[g.g]||0)>=g.n)||(g.tur==='mektup'&&g.hedef===c));}
 function gorevTeslim(id){const g=S.gorevler.find(x=>x.id===id);if(!g)return null;
  if(g.tur==='mal'){if((S.stok[g.g]||0)<g.n)return null;S.stok[g.g]-=g.n;const m=S.maliyet[g.g];if(m&&m.a>0){const o=m.t/m.a;m.a=Math.max(0,m.a-g.n);m.t=Math.max(0,m.t-o*g.n);}kazan('ticaret',10);return gorevBitir(g,`${g.veren} malları saydı, memnun kaldı.`);}
  if(g.tur==='mektup'){kazan('hitabet',5);return gorevBitir(g,'Mektubu ortağa teslim ettin; mührü sağlam.');}
  return null;}
-function gorevSure(){S.gorevler.filter(g=>S.gun>g.son).forEach(g=>{itibarEkle(5*(-2));gunlukYaz('Görev süresi doldu: '+g.metin);toast('Görev başarısız: süre doldu');});S.gorevler=S.gorevler.filter(g=>S.gun<=g.son);}
+function gorevSure(){S.gorevler.filter(g=>S.gun>g.son).forEach(g=>{itibarEkle(5*(-2));if(gorevIl(g)&&CITY_EK[g.sehir])S.lordIliski[g.sehir]=clamp((S.lordIliski[g.sehir]||0)-3,-100,100);gunlukYaz('Görev süresi doldu: '+g.metin);toast('Görev başarısız: süre doldu');});S.gorevler=S.gorevler.filter(g=>S.gun<=g.son);}
 function hayduttanZafer(){S.husumet=clamp((S.husumet||0)+(S.misillemeSavas?-12:4),0,100);S.misillemeSavas=false;S.say=S.say||{};S.say.haydut=(S.say.haydut||0)+1;yoldasXP(8);const a=S.aktif;if(!a)return '';const g=S.gorevler.find(x=>x.tur==='haydut'&&x.yol.includes(a.from)&&x.yol.includes(a.to));return (g?' '+gorevBitir(g,`${g.veren} için yolu temizledin.`):'')+intikamZafer()+kampGanimet();}
 function gorevMetni(g){const kalan=g.son-S.gun;let d='';
  if(g.tur==='mal')d=`${ik(g.g)} ${CITIES[g.sehir].ad} hanına ${g.n} ${MALLAR[g.g].ad.toLocaleLowerCase('tr')} getir (sende ${S.stok[g.g]||0})`;
@@ -46,9 +48,9 @@ function hizmetHTML(gir){const c=S.sehir,E=CITY_EK[c],t=nam(),il=S.lordIliski[c]
   if(sonra){const N=HIZMET[sonra],ok=t>=N.nam&&il>=N.iliski;h+=`<button class="chip" data-a="hizmet" data-k="${sonra}" ${ok&&gir&&!mesgul?'':'disabled'}>⚜ ${sonra==='timar'?'Sadakat yemini et, tımar iste':'Zeamet iste'}<small>${N.not} Gerekli: nam ${NAM[N.nam].ad} (sende ${NAM[t].ad}), ilişki ${N.iliski} (sende ${il}).</small></button>`;}
   h+=`<button class="chip exit" data-a="hizmetBirak" ${mesgul?'disabled':''}>Hizmetten ayrıl<small>${H.tur==='parali'?'Sözleşme biter, ilişki 5 düşer.':'Yeminini bozarsın: tımar gider, ilişki 25 düşer.'}</small></button></div>`;}
  else{const P=HIZMET.parali,T=HIZMET.timar;const pOk=t>=P.nam&&gir,tOk=t>=T.nam&&il>=T.iliski&&gir;
-  h+=`<p class="note">Hizmet dereceleri: Kimsesiz → bahşişle görüşme · ${NAM[1].ad} → paralı asker · ${NAM[2].ad} + ilişki 30 → tımarlı sipahi · ${NAM[3].ad} + ilişki 60 → zeamet.</p></div><div class="chips">
+  h+=`<p class="note">Hizmet dereceleri: Kimsesiz → bahşişle görüşme · ${NAM[1].ad} → paralı asker · ${NAM[2].ad} + ilişki ${HIZMET.timar.iliski} → tımarlı sipahi · ${NAM[3].ad} + ilişki 60 → zeamet.</p></div><div class="chips">
   <button class="chip" data-a="hizmet" data-k="parali" ${pOk&&S.para>=PARALI_HARC&&!mesgul?'':'disabled'}>⚔ Paralı asker olarak sancağına katıl · ${PARALI_HARC} akçe harç<small>${P.not}${t<P.nam?' Gerekli nam: '+NAM[1].ad+'.':''}</small></button>
-  <button class="chip" data-a="hizmet" data-k="timar" ${tOk&&!mesgul?'':'disabled'}>⚜ Sadakat yemini et, vasalı ol<small>${T.not} Gerekli: nam ${NAM[2].ad} (sende ${NAM[t].ad}), ilişki 30 (sende ${il}).</small></button></div>`;}
+  <button class="chip" data-a="hizmet" data-k="timar" ${tOk&&!mesgul?'':'disabled'}>⚜ Sadakat yemini et, vasalı ol<small>${T.not} Gerekli: nam ${NAM[2].ad} (sende ${NAM[t].ad}), ilişki ${T.iliski} (sende ${il}).</small></button></div>`;}
  return h;}
 function hizmetAl(k){const c=S.sehir,E=CITY_EK[c],N=HIZMET[k];if(nam()<N.nam||(S.lordIliski[c]||0)<N.iliski)return null;
  if(k==='parali'){if(S.para<PARALI_HARC)return null;S.para-=PARALI_HARC;S.hizmet={tur:'parali',lord:c,bas:S.gun};gunlukYaz(`${ekle(E.lord,'in')} sancağına paralı asker olarak katıldın.`);return `Kâtip adını deftere yazdı, ${PARALI_HARC} akçe harcı aldı. Artık ${E.unvan.toLocaleLowerCase('tr')} ${ekle(E.lord,'in')} paralı askerisin; her gün ücretin ödenecek.`;}

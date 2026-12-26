@@ -1,0 +1,41 @@
+/* EVLENME TEKLİFİ (window.__nk98; LISTE.md 2.1, 26 Aralık)
+   Gönül 70 olunca teklif düğmesi konuşma ve mektup ekranının altında hep durur; şartlar (ev, akçe, nam, lordla ilişki) tek tek yazar.
+   Zar ve ikna turu yoktur: şartlar tamamsa kabul eder. Kural yine oyun_03 evlilikTeklif / oyun_09 haremAl'dadır, burası yalnız gösterir ve çağırır.
+   Eski yol (konuşma bitince "Armağan…" ekranı, orada zarlı ikna) yüzünden gönlü 70-80 olan oyuncu evlenemiyordu. */
+(function(){
+'use strict';
+if(typeof window==='undefined'||window.__nk98)return;
+var ESIK=70,kac=function(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
+var KD=function(){return S.cins==='kadin';},ilk=function(){return !S.es;};
+var kadar=function(){try{return window.__a52.esler().length;}catch(e){return S.es?1:0;}},enCok=function(){return window.__a52?window.__a52.EN_COK:4;};
+function bedel(k){var m=MEHIR[k.tur]||300;return ilk()?m:Math.round(m*1.6);}
+/* bu kişiyle evlenmek söz konusu mu: saray hanımı (evli) ve eşin için değil */
+function var_(w){if(!w||w.sv||w.es||!w.k||w.k.evli||(typeof resit==='function'&&!resit()))return false;return (w.k.gonul||0)>=ESIK&&kadar()<enCok();}
+/* [tamam mı, şart, nasıl olur] */
+function sartlar(w){var k=w.k,L=[],n=nam(),il=Math.round((S.lordIliski||{})[k.sehir]||0),b=bedel(k),E=CITY_EK[k.sehir]||{},e=S.ev2;
+  L.push([k.gonul>=ESIK,'Gönlü 70 olsun','şimdi '+k.gonul]);
+  if(ilk())L.push([!!e,'Bir evin olsun',e?'':'Şehirde Mülkler’den al ya da kirala; küçük bir ev yeter']);
+  else L.push([!!(e&&e.harem),'Evinde haremlik olsun',e&&e.harem?'':'Evin sayfasından yaptırılır']);
+  var g=Math.max(k.tur==='lord'?2:k.tur==='tuccar'?1:0,ilk()?0:2);if(g)L.push([n>=g,'Namın “'+NAM[g].ad+'” olsun',n>=g?'':'şimdi “'+NAM[n].ad+'”']);
+  if(k.tur==='lord')L.push([il>=40,E.lord+' ile ilişkin 40 olsun','şimdi '+il+(il>=40?'':' · armağan, sohbet ve verdiği işler artırır')]);
+  L.push([S.para>=b,(ilk()?KD()?'Düğün ve çeyiz':'Mehir ve düğün':'Düğün')+' için '+b+' akçe','kesende '+Math.floor(S.para)]);return L;}
+var eksik=function(w){return sartlar(w).filter(function(x){return !x[0];}).length;};
+var SOR=[['Benimle evlenir misin?','Uzun uzun yüzüne baktı. Sonra gülümsedi: “Bunu sormanı bekliyordum. Evet.”'],
+  ['Yolum uzun. Kalanını seninle yürümek istiyorum.','Elini uzattı, avucuna koydu: “Yürüyelim o zaman. Ben hızlı yürürüm, geride kalma.”'],
+  ['Bir evim var ama ışığı yok. Gelir misin?','“Gelirim,” dedi, sesi titredi. “Ama ışığı ikimiz yakacağız.”']];
+/* sayfa: g gövde, f düğmeler (oyun_54 #fl54 içinde çizilir) */
+function sayfa(w,dg,yan){var L=sartlar(w),e=eksik(w);
+  var g='<div class="nk98"><h2>💍 '+kac(w.ad)+' ile evlenmek</h2>'+(ilk()?'':'<p>'+(kadar()+1)+'. eşin olur; ötekilerin kıskançlığı artar.</p>')+'<ul>'+L.map(function(x){return '<li class="'+(x[0]?'ok':'')+'"><i>'+(x[0]?'✓':'✗')+'</i><span>'+kac(x[1])+(x[2]?'<small>'+kac(x[2])+'</small>':'')+'</span></li>';}).join('')+'</ul></div>';
+  var f=e?'<p class="nt">Kırmızı işaretliler tamamlanınca teklif edebilirsin. Gönlü bu yüzden düşmez.</p>':yan?'<p class="nt">Her şey hazır. Nasıl soracaksın?</p>'+SOR.map(function(x,i){return dg('evls',kac(x[0]),'op',0,'data-i="'+i+'"');}).join(''):'<p class="nt">Her şey hazır, ama bu söz mektupla söylenmez. '+kac((CITIES[w.c]||{}).ad||'')+' şehrine git, yüzüne sor.</p>'+(S.aktif?'':dg('git','Yanına yola çık','go'));
+  return {g:g,f:f+dg('evlk','‹ Geri','dz')};}
+/* döner: boş = evlendiniz, dolu = neden olmadığı */
+function sor(w,i){if(!var_(w)||eksik(w))return 'Şartlardan biri eksik.';var k=w.k,c=SOR[i]||SOR[0],n=kadar();
+  if(ilk()){S.sohbet={id:k.id,konular:[],sonuc:null};evlilikTeklif(k);var m=S.sohbet&&S.sohbet.sonuc&&S.sohbet.sonuc.m;S.sohbet=null;if(S.es!==k.id)return m||'Bu iş bugün olmadı.';if(S.dugun)S.dugun.m=c[1]+' '+S.dugun.m;return '';}
+  window.__as9.haremAl(k.id);return kadar()>n?'':'Bu iş bugün olmadı.';}
+window.__nk98={ESIK:ESIK,var_:var_,sartlar:sartlar,eksik:eksik,sayfa:sayfa,sor:sor,SOR:SOR,bedel:bedel};
+if(typeof document==='undefined'||!document.head||!document.head.appendChild||typeof window.HTMLElement!=='function')return;
+/* eski sohbet ekranındaki "Evlenme teklif et" de aynı sayfaya gider (zarlı ikna turu kalktı) */
+if(window.__fl54&&window.__fl54.evlSayfa){var _ss=sohbetSec;sohbetSec=function(sec){var sh=S.sohbet;if(sec==='teklif'&&sh&&sh.iknaOk!=='teklif'){var w=window.__fl54.kim('k:'+sh.id);if(w&&var_(w)){S.sohbet=null;setTimeout(function(){window.__fl54.evlSayfa(w);},0);return null;}}return _ss.apply(this,arguments);};}
+var st=document.createElement('style');st.textContent='#fl54 .nk98{margin:auto 0!important;padding:18px 16px;border-radius:16px;background:#0c0f16d9;border:1px solid var(--fr)}#fl54 .nk98 h2{font-size:22px;line-height:1.2;margin:0 0 10px}#fl54 .nk98 ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:11px}#fl54 .nk98 li{display:flex;gap:11px;font-size:16.5px;line-height:1.3}#fl54 .nk98 li i{font-style:normal;flex:none;width:18px;font-weight:700;color:#ff9d8a}#fl54 .nk98 li.ok i{color:#8fe08a}#fl54 .nk98 small{display:block;font-size:14px;color:#cfc5b2;margin-top:2px}'+
+ '#fl54.yy:has(.nk98) main{flex:1}#fl54 .evl{border-color:#e07a94!important;font-weight:600}#fl54 .evl small{display:inline;font-weight:400;font-size:13.5px;color:#cfc5b2}';document.head.appendChild(st);
+})();

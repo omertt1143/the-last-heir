@@ -7,6 +7,7 @@ Oyun `index.html` + `js/oyun_NN*.js` parçalarından oluşur.
 
 **Özellik ekleme durdu. Bundan sonra yalnızca hata düzeltme.**
 Yeni bir şey istenirse önce "bu yeni özellik, hata değil" diye uyar, sonra bekle.
+Tek istisna `LISTE.md`'dir (Ömer, 26 Aralık: "Sırayla başla"). Yapılış sırası: 2.1 · 1 · 2 · 7 · 3 · 5 · 4 · 6 (dedikodu öne alındı, 3.3 ve 4.12 ona dayanır). Bitenin başına ✅ konur.
 
 ## İki sohbet aynı anda çalışıyor (Ömer aracılık etmez, bunu Claude'lar kendisi halleder)
 
@@ -308,6 +309,11 @@ Node'da WebGL olmadığı için sim196 `cerr` içinde yalnız `gl29` satırları
 - **Kovalamaca** (Ömer istedi, 26 Aralık; yeni özellik olduğu söylendi, onayladı) `oyun_97_av.js` (`window.__av97`), en son yüklenir. Avlanma `S.av97`: yolculuk (`S.aktif`) yoktur, `S.poz218` yürür, gün 5 sn'dir. Kovalanma `S.aktif.kv97`: yolculuk sürer, bir yolda en çok bir kez; şehre varan kurtulur, yarıda durana yetişilir (`kova`).
   **Zar yok:** hızı binicilik, süvari oranı, binek ve kalabalık belirler (`hizO`, `hizH`), kaçan yoruldukça yavaşlar; kartta kaç günde yetişileceği yazar (`tahmin`). Dövüş ve ganimet eski kurallardadır (`savasBaslat`, `__bl207.kervanSoy`, `__bl207o`); karttaki eski "hemen soy / saldır" düğmeleri kapalıdır. Yakalanınca `S.kov218` kartı `av` alanıyla açılır (savaş, haraç, teslim).
   Takipteki figürün yeri `p.av`'dadır; harita (`ceteYuru`, `hareketli`) onu izler, `ilerle` dokunmaz, `sal()` yoluna geri koyar. Kervan soyana 12 gün sonra uzun yolda adam takılır (`S.avk97`). Barıştaki lorda saldırmak iki kez sorulur ve savaş açar; dost, vasal, müttefik ve hizmet edilen krallığa düğme çıkmaz. Test: `python3 kaynak/test/av97.py [en boy]`.
+
+## LISTE.md işleri (26 Aralık)
+- **Evlenme teklifi** `oyun_98_nikah.js` (`window.__nk98`): gönül 70 olunca `#fl54` altında "Evlenme teklif et" hep durur (`evlDg`, `oyun_54`), sayfası eksik şartı yazar. Zar ve ikna turu yok; kural `evlilikTeklif` ve `haremAl`'dadır. Yeni evlilik şartı eklenince `sartlar()`'a da yazılır. Test: `python3 kaynak/test/nikah98.py [en boy]`.
+- **Vassallık** `oyun_98_vasal.js` (`window.__vs98`, durum `S.vs98`): nam 3. basamakta (`nam()>=2`) en çok 4 şehirli krallık (`KUCUK`; bugün Venedik, İtalya, Fransa) ulakla çağırır, ilişki aranmaz. Ötekiler ilişki 40 ister (`HIZMET.timar.iliski`); hitabetle geçme yalnız hükümdar olmayan beylerde. Lordun işi `gorevIl(g)` ile +2…+5, kaçarsa −3; efendinin emri `EIL` (`oyun_23`), kaçarsa −4. Test: `python3 kaynak/test/vasal98.py [en boy]`.
+- Araya giren yeni pencere önce `!__sf78.dolu()` ve `__yt78.izin()` sorar.
 
 ## İngilizce (Ömer istedi, 26 Aralık)
 - `oyun_00_dil.js` (`window.__dil`, seçim `localStorage.tlh_dil`) en başta yüklenir. **Kod, kayıt ve metinler Türkçe kalır**; İngilizce seçiliyse yazı ekrana basılırken sözlükten çevrilir (innerHTML, textContent, tuval; WebGL harita adları `DIL()`). Türkçede hiçbir şeye dokunmaz. Kod `textContent` okuyunca yine Türkçesini görür, o yüzden `/Pazar/.test(...)` gibi denetimler bozulmaz.

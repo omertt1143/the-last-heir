@@ -6,13 +6,13 @@
 Her maddede geçerli kurallar: zar yok, nam azalmaz, yeni açılır pencereler seyrek kalır, sayfa kaymaz, oyun internetsiz çalışır, eski kayıtlar açılır.
 
 ## 1. Vassallık
-1. Namın 3. basamağa çıkınca iki üç şehirli küçük krallıklar (Venedik gibi) ulak yollar: "Vassalımız olur musun?" Kabul, ret ve "düşüneyim" seçilebilir.
-2. Kanuni gibi büyük hükümdarlar kendileri çağırmaz; vassal olmak için ilişkin 40 olmalı.
-3. O ilişki üç yoldan artar: armağan (para), sohbet, hükümdarın kendi verdiği görev.
-4. Hükümdarın görevi +2 ile +5 arası ilişki getirir. Başaramazsan ilişki biraz düşer.
+1. ✅ Namın 3. basamağa çıkınca iki üç şehirli küçük krallıklar (Venedik gibi) ulak yollar: "Vassalımız olur musun?" Kabul, ret ve "düşüneyim" seçilebilir.
+2. ✅ Kanuni gibi büyük hükümdarlar kendileri çağırmaz; vassal olmak için ilişkin 40 olmalı.
+3. ✅ O ilişki üç yoldan artar: armağan (para), sohbet, hükümdarın kendi verdiği görev.
+4. ✅ Hükümdarın görevi +2 ile +5 arası ilişki getirir. Başaramazsan ilişki biraz düşer.
 
 ## 2. Aşk ve evlilik
-1. **Önce hata:** gönül 70–80 olduğu hâlde evlenilemiyor. Nedeni bulunup düzeltilir.
+1. ✅ **Önce hata:** gönül 70–80 olduğu hâlde evlenilemiyor. Nedeni bulunup düzeltilir.
 2. Gönül 70'i geçince kişi sana âşık gibi konuşur ("canım", "hayatım"); sohbet tekdüze kalmaz.
 3. Söz eyleme döner: "Görücü geldi", "Ailem görüşmemize izin vermiyor", "Beni kaçır". Oyuncu ister, kaçırır, bekletir ya da vazgeçer.
 4. Kaçırırsan evlenirsin; ailesi düşman olur, kardeşi haritada peşine düşer.

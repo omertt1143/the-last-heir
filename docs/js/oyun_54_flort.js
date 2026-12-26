@@ -224,6 +224,8 @@ function yolNe(w){const q=yolQ(w);if(!q)return '';const c=(CITIES[w.c]||{}).ad||
 function yolSerit(w){const q=yolQ(w);if(!q)return '';const o=S.gun<=q.v?(S.gun-q.g0)/Math.max(1,q.v-q.g0):S.gun<=q.yz?1:1-(S.gun-q.yz)/Math.max(1,q.g-q.yz);return `<div class="ys"><span>Sen</span><i><u style="left:${Math.round(cl(o,.05,.95)*100)}%"${S.gun<=q.v?' class="gt"':''}>${S.gun<=q.v?'🐎':'✉'}</u></i><span>${esc(w.ad)}</span></div><p class="nt">${esc(yolNe(w))}</p>`;}
 /* kadın nerede, oraya nasıl gidilir */
 function yerSatir(w){if(yaninda(w)||w.es||!CITIES[w.c]||S.kusatma)return '';let g=0;try{g=yolBilgi(w.c).g;}catch(e){}const D=Y().dav,c=D&&D.key===w.key?` · seni ${Math.max(0,D.son-S.gun)} gün bekliyor`:'';return S.sehir===w.c&&S.mod==='sehir'?'':`<p class="nt"><b>${esc(w.ad)} ${esc(CITIES[w.c].ad)} şehrinde</b>${g?` · ${g} gün yol`:''}${c}</p>${S.aktif?'':dg('git','Yanına yola çık','dz')}`;}
+/* evlenme teklifi: gönül 70 olunca hep altta durur, şartları oyun_98_nikah.js yazar */
+const NK=w=>!!(window.__nk98&&window.__nk98.var_(w)),evlDg=w=>{if(!NK(w))return '';const n=window.__nk98.eksik(w);return dg('evl',`💍 Evlenme teklif et <small>· ${n?n+' şart eksik':'hazır'}</small>`,'evl');};
 function mektupCiz(w,t){const L=t.mkt,G=AC.i!=null&&L[AC.i]?L[AC.i]:L[L.length-1],ds=!AC.i&&AC.i!==0;let g='',f='';const eskiDg=dg('hatira',`Hatıra kutusu${L.length>1?` · ${L.length} mektup`:''}`,'dz');
  if(AC.hat&&HT())return {g:HT().sayfa(w),f:dg('sonm','Son mektuba dön','go')};
  if(t.taslak){return {g:kagit({b:1,g:S.gun,y:nerede(),p:t.taslak.p,im:t.taslak.im},w),f:`<p class="nt">${t.mek?`Ulak ${yolGun(w.c)} günde varır, cevabı ${sure(w)} gün sonra gelir.`:`Ulak ${ucret(w)} akçe. ${yolGun(w.c)} günde varır, cevabı ${sure(w)} gün sonra gelir.`}</p><div class="ik">${dg('muhur','Mühürle, yolla','go')}${dg('bastan','Baştan yaz')}</div>`};}
@@ -238,7 +240,7 @@ function mektupCiz(w,t){const L=t.mkt,G=AC.i!=null&&L[AC.i]?L[AC.i]:L[L.length-1
  else if(masada()&&bosta(t)){const u=ucret(w),hd=Object.keys(MALLAR).some(x=>MALLAR[x].kat==='hediye'&&(S.stok[x]||0)>0);f=`<div class="ik">${Object.keys(window.FL_BEN).map(k=>dg('yeni',`${window.FL_BEN[k][1]} ${window.FL_BEN[k][0]}`,'',S.para<u||!yazabilir(w,k),`data-t="${k}"`)).join('')}</div>${hd?dg('hed',(AC.hed?'✓ ':'')+'Yanına armağan koy','dz'+(AC.hed?' on':'')):''}<p class="nt">Ulak ${u} akçe, ${yolGun(w.c)} günde varır.${yaninda(w)?' Aynı şehirdesiniz.':''}</p>${yaninda(w)?dg('yy','Yanına git, konuş','go'):''}${eskiDg}`;}
  else if(masada())f='<p class="nt">Sana bir mektup yola çıkmış olmalı, ulağı bekle.</p>'+eskiDg;
  else f=`<p class="nt">Yeni mektup yazmak için evindeki odada olmalısın.</p>${yaninda(w)?dg('yy','Yanına git, konuş','go'):''}${eskiDg}`;
- return {g,f:f+yerSatir(w)};}
+ return {g,f:f+yerSatir(w)+(t.mek&&t.mek.yer==='ulak'?'':evlDg(w))};}
 function ciz(opt){opt=opt||{};if(!AC)return;let h='';
  if(AC.m==='ulak'&&AC.cok){h=`<div class="fu"><small>${S.mod==='dunya'?'Yolda':'Şehirde'} bir ulak seni buldu</small><h2>${AC.cok.length} mektubun var</h2><div class="cok">${AC.cok.map((q,i)=>{const w=kim(q.key);return `<button data-f="oku" data-i="${i}"><span class="fy">${yuz(w)}</span><span><b>${esc(w.ad)} · ♥ ${gonul(w)}</b><small>${esc(HT()&&HT().sonSoz(w)||'İlk mektubu')}</small></span></button>`;}).join('')}</div>${dg('sonra','Hepsini eve bırak')}<p class="nt">Birini açarsan öteki ulağın elinde bekler, sonra onu da okursun.</p></div>`;el.className='ul';el.style.removeProperty('--fr');el.style.setProperty('--ff','url(kart/mekan/ordugah.jpg)');el.innerHTML=h;return;}
  if(AC.m==='ulak'){const w=kim(AC.q.key);if(!w){AC=null;el.hidden=true;devam();return;}const yer=S.kusatma?'Surların dibinde, kuşatmanın ortasında':S.mod==='dunya'?'Yolda, toz içinde':'Şehirde';
@@ -249,13 +251,13 @@ function ciz(opt){opt=opt||{};if(!AC)return;let h='';
  const w=kim(AC.key);if(!w){kapat();return;}const t=T(w.key),m=M5.mz(w.k),mk=M5.mzKey(w.k),bil=w.k.konus>=2||Object.keys(t.gor).length>0,yy=AC.yer==='y';t.okunmadi=0;
  const nb=w.sv?null:M5.bilinen(w.k).length;
  h=`<header>${dg(AC.don==='liste'?'liste':'kapat','‹','ge',0,'aria-label="Geri"')}<span class="fy">${yuz(w,opt.ruh)}</span><div><b>${esc(w.ad)}</b><small>${!yy&&t.ms>1?`${sure0(kacG(w))} · ${t.ms} mektup`:esc(w.kim)}</small><small>${bil?`${m.i} ${esc(m.ad)}`:'Henüz çözemedin'}${nb!=null?` · sır ${nb}/7`:''}</small><span class="gb"><i style="width:${gonul(w)}%"></i></span></div><strong>♥ ${gonul(w)}</strong></header>`;
- const mp=yy?null:mektupCiz(w,t);
+ const mp=AC.evl&&NK(w)?window.__nk98.sayfa(w,dg,yaninda(w)):yy?null:mektupCiz(w,t);
  const L=opt.gizle?t.log.slice(0,-opt.gizle):t.log;
  if(mp)h+=`<main>${mp.g}</main><footer>${mp.f}`;else h+=`${window.__fon68.html({})}<div class="boy68">${window.__boy68.tam(yuz(w,opt.ruh))}</div><main>${window.__boy68.son(L).map(x=>balon(x,w,1,[x,x])).join('')}${opt.bek?'<div class="b o yz"><span></span><span></span><span></span></div>':''}</main><footer>`;
  if(mp);else if(opt.bek)h+='<p class="nt">…</p>';
  else if(yy){const S1=t.sahne?secenek(w):[];
   if(S1.length)h+=S1.map(x=>dg('sec',(x.ik?x.ik+' ':'')+esc(yaz(x.o.t,w)),'op',0,`data-i="${x.i}"`)).join('');
-  else h+=t.kus===S.gun?`<p class="nt">Bugünlük bu kadar. Yarın gönlünü alırsın.</p>${dg('kapat','Yanından ayrıl','go')}`:`${sozKaldi(w)?`<div class="ik">${dg('dahasi','Biraz daha konuş','go')}${dg('kapat','Vedalaş')}</div>`:`<p class="nt">${kalan(w).length?`Konuşacakların şimdilik bitti. Gönlü arttıkça ${esc(w.ad)} sana yeni şeyler anlatacak.`:Object.keys(t.gor).length?'Birbirinize söyleyecek yeni bir şey kalmadı.':'Bugün aranızda yeni bir söz açılmadı.'}</p>${dg('kapat','Vedalaş','go')}`}${dg('eski','Armağan, evlilik ve öteki işler','dz',w.es)}`;}
+  else h+=t.kus===S.gun?`<p class="nt">Bugünlük bu kadar. Yarın gönlünü alırsın.</p>${dg('kapat','Yanından ayrıl','go')}`:`${sozKaldi(w)?`<div class="ik">${dg('dahasi','Biraz daha konuş','go')}${dg('kapat','Vedalaş')}</div>`:`<p class="nt">${kalan(w).length?`Konuşacakların şimdilik bitti. Gönlü arttıkça ${esc(w.ad)} sana yeni şeyler anlatacak.`:Object.keys(t.gor).length?'Birbirinize söyleyecek yeni bir şey kalmadı.':'Bugün aranızda yeni bir söz açılmadı.'}</p>${dg('kapat','Vedalaş','go')}`}${dg('eski','Armağan ve öteki işler','dz',w.es)}`;if(t.kus!==S.gun)h+=evlDg(w);}
  h+='</footer>';el.className=yy?'yy':'mm';el.style.setProperty('--fr',REN[mk]||'#c9a24a');el.style.setProperty('--ff',`url(kart/mekan/${yy?(w.es?'harem':FON[w.k.tur]||'gece'):S.mod==='dunya'?'ordugah':'kutuphane'}.jpg)`);el.innerHTML=h;
  const mn=el.querySelector('main');mn.scrollTop=yy?mn.scrollHeight:0;}
 /* karşılığı "yazıyor…" bekleyişiyle göster: gizle = henüz gösterilmeyen satır sayısı */
@@ -271,6 +273,8 @@ el.addEventListener('click',ev=>{ev.stopPropagation();const b=ev.target.closest(
  if(f==='sec'){const x=secenek(w).find(z=>String(z.i)===b.dataset.i);if(!x)return;const n0=t.log.length,p0=t.log[n0-1];const r=sec(w,x.o);if(r==='sur')bolumAc(w);kaydet();let n=0;for(let i=t.log.length-1;i>=0&&t.log[i].m!==yaz(x.o.t,w);i--)n++;akit(w,n,x.o.p>=3?'mutlu':x.o.p<0?'kizgin':'notr');return;}
  if(f==='dahasi'){const n0=t.log.length;sahneAc(w);kaydet();akit(w,Math.min(4,bolum(t)?bolum(t).h.length:0));return;}
  if(f==='yazb'){AC.yaz=1;return ciz();}
+ if(f==='evl'||f==='evlk'){clearTimeout(bekT);AC.evl=f==='evl'?1:0;return ciz();}
+ if(f==='evls'){const m=yaninda(w)?window.__nk98.sor(w,+b.dataset.i):'Bu söz yüz yüze söylenir.';if(m){bilx(m);AC.evl=0;return ciz();}T(w.key).sahne=null;return kapat();}
  if(f==='hatira'){AC.hat=1;AC.i=null;return ciz();}
  if(f==='htc'){window.__sy79.bil(HT().cevapla(w,+b.dataset.i));AC.yaz=1;return ciz();}
  if(f==='sonm'){AC.hat=0;AC.i=null;return ciz();}
@@ -301,7 +305,7 @@ if(window.__mk159){const f=window.__mk159.mektupHTML;window.__mk159.mektupHTML=f
 
 /* ---------- ulak seni bulur ---------- */
 const sakin=()=>S&&S.ekran==='oyun'&&!ogr()&&!acik()&&!(window.__sb63&&window.__sb63.acik())&&!(window.__sl79&&window.__sl79.acik())&&!(S.savas||S.duello||S.enc||S.konusma||S.sohbet||S.olay161||S.hikayeKart||S.huzur||S.tanis||S.hanciKonus||S.dugun||S.ruya||S.parsomen||S.ogretici||S.olum||S.yerOlay||S.mola||S.son||S.aw||S.esirSecim||S.esir207||S.kov218||S.kr226||S.cephe);
-const ustte=()=>['bl208','sr210','s134','o173ov'].some(i=>{const e=document.getElementById(i);return e&&e.offsetHeight>0;})||!!(window.__sv50&&window.__sv50.acik);
+const ustte=()=>['bl208','sr210','s134','o173ov','vs98'].some(i=>{const e=document.getElementById(i);return e&&e.offsetHeight>0;})||!!(window.__sv50&&window.__sv50.acik);
 function ulak(){if(kucuk()||!sakin()||ustte())return;if(S.aktif&&S.aktif.tur!=='yol')return;const y=Y(),YS=window.__yt78;/* ulak oyun gününe değil gerçek süreye bakar (oyun_78) */if(YS&&!y.hemen&&!YS.mektup())return;const q=y.kuy.find(x=>S.gun>=x.g);if(!q){y.hemen=0;return;}
  if(!kim(q.key)){Y().kuy=Y().kuy.filter(x=>x!==q);return;}
  /* söylenecek yeni metin yoksa kâğıt açılmaz, ulak yalnız selam getirir */
@@ -311,7 +315,7 @@ function ulak(){if(kucuk()||!sakin()||ustte())return;if(S.aktif&&S.aktif.tur!=='
  try{if(S&&S.ekran!=='oyun'&&acik()){AC=null;el.hidden=true;}else if(S&&S.yz54&&!S.kusatma)ulak();}catch(e){if(window.console)console.error('fl54r',e);}return r;};}
 /* yoldayken ekran yeniden çizilmez; ulak yürüyen sayaçta aranır */
 setInterval(()=>{try{if(typeof S!=='undefined'&&S&&S.yz54&&S.aktif&&!S.aktif.durdu&&!document.hidden)ulak();}catch(e){}},400);
-Object.assign(window.__fl54,{ac,kapat,kisiAc,ulak,acik});
+Object.assign(window.__fl54,{evlSayfa:w=>ac({m:'kisi',key:w.key,yer:'y',evl:1}),ac,kapat,kisiAc,ulak,acik});
 
 const st=document.createElement('style');st.textContent=`
 #fl54[hidden]{display:none}#fl54{--fr:#c9a24a;position:fixed;inset:0;z-index:99990;display:flex;flex-direction:column;color:#f3ead8;font-family:var(--k-f,Lora,Georgia,serif);font-size:16px;line-height:1.42;background:linear-gradient(#0c0f16d9,#0c0f16b8 30%,#0c0f16eb),var(--ff) center/cover #10141c;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
