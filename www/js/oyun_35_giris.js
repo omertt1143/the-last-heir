@@ -8,6 +8,7 @@ const E=x=>String(x==null?'':x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>
 const ik=(d,k)=>`<svg class="gy-ik${k?' '+k:''}" viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
 const IK={
  kayit:'<path d="M4 10V19H20V10M3 6H21V10H3ZM10 10V13.500H14V10"/>',
+ rk:'<rect x="3" y="5" width="18" height="13" rx="2"/><path d="M10 9L15 11.500L10 14ZM4 21L20 2"/>',
  ayar:'<circle cx="12" cy="12" r="3.200"/><path d="M12 3V6M12 18V21M3 12H6M18 12H21M5.600 5.600L7.800 7.800M16.200 16.200L18.400 18.400M18.400 5.600L16.200 7.800M7.800 16.200L5.600 18.400"/>',
  rehber:'<path d="M12 6C9.500 4.200 6.500 4 3.500 4.500V18.500C6.500 18 9.500 18.200 12 20C14.500 18.200 17.500 18 20.500 18.500V4.500C17.500 4 14.500 4.200 12 6ZM12 6V20"/>',
  hakkinda:'<circle cx="12" cy="9" r="5.500"/><path d="M8.500 13.500L7 21L12 18L17 21L15.500 13.500M12 6.500V11.500M9.500 9H14.500"/>',
@@ -53,13 +54,15 @@ const AYAR={
    +anahtar('Animasyonlar','Kapatınca pil daha uzun gider',!CFG.az,'azSet','0','1')+anahtar('Yüksek kontrast','Yazılar daha belirgin olur',!!CFG.kon,'konSet','1','0')+anahtar('Ekran açık kalsın','Oynarken telefon kararmaz',!!CFG.uyan,'uyanSet','1','0')},
  oyun:{ad:'Oyun',h:o=>`<p class="gy-not">Zorluk ${o?'bu oyun için':'yeni oyunlar için'} geçerli.</p><div class="gy-zor">${Object.keys(ZORLUK).map(k=>{const on=(o?(S.zorluk||'normal'):(CFG.zorluk||'normal'))===k;return `<button class="${on?'on':''}" aria-pressed="${on}" data-a="zorlukSet" data-k="${k}"><b>${ZORLUK[k].ad}</b><small>${ZORLUK[k].m}</small></button>`;}).join('')}</div>`}};
 const ozet={ses:()=>sesAcik()?`Müzik %${Math.round((CFG.vMuz!=null?CFG.vMuz:1)*100)}, titreşim ${CFG.tit===false?'kapalı':'açık'}`:'Kapalı',
- gor:()=>`Yazı ${['küçük','normal','büyük','en büyük'][CFG.fs==null?1:CFG.fs]}, efekt ${{y:'yüksek',o:'dengeli',d:'düşük'}[CFG.fx||'y']}`,oyun:o=>'Zorluk: '+zor(o?S.zorluk:CFG.zorluk)};
+ gor:()=>`Yazı ${['küçük','normal','büyük','en büyük'][CFG.fs==null?1:CFG.fs]}, efekt ${{y:'yüksek',o:'dengeli',d:'düşük'}[CFG.fx||'y']}`,oyun:o=>'Zorluk: '+zor(o?S.zorluk:CFG.zorluk),rk:()=>window.__rk95.satici.sahip()?'Açık':'Ödülleri izlemeden al'};
+/* satın alma sayfası oyun_95_reklam'dadır */
+AYAR.rk={ad:'Reklamsız sürüm',h:()=>window.__rk95.sayfa()};
 /* dil: çeviri oyun_00_dil + dil_en'dedir; değişince oyun kaydedilip yeniden açılır */
 const DL=()=>window.__dil?window.__dil.k:'tr';
 const dilSec=()=>`<div class="gy-sec"><b>Dil / Language</b><div class="gy-dilim" role="group" aria-label="Dil / Language">${[['tr','Türkçe'],['en','English (beta)']].map(([v,t])=>`<button class="${DL()===v?'on':''}" aria-pressed="${DL()===v}" lang="${v}" data-dil="${v}">${t}</button>`).join('')}</div></div>`;
 window.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-dil]');if(!b)return;ev.preventDefault();ev.stopImmediatePropagation();if(!window.__dil||b.dataset.dil===DL())return;
  try{if(S&&S.ekran==='oyun')kaydet();}catch(e){}window.__dil.sec(b.dataset.dil);},true);
-const ayarAna=o=>['ses','gor','oyun'].map(k=>satir(k,AYAR[k].ad,ozet[k](o),`data-gy="${k}"`)).join('')+dilSec();
+const ayarAna=o=>['ses','gor','oyun'].concat(window.__rk95?['rk']:[]).map(k=>satir(k,AYAR[k].ad,ozet[k](o),`data-gy="${k}"`)).join('')+dilSec();
 
 /* ---------- kayıtlar ---------- */
 function yuva(i,o){const r=oku('tg_slot_'+i),m=r&&r.m;
