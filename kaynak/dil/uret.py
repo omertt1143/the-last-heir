@@ -10,7 +10,7 @@ for f in sorted(K.glob('en_*.txt')):
         n=lambda x:x.replace('{n}','#')
         a,b=n(a.strip()),n(b.strip())
         for t in ('#','{}','{*}'):
-            if a.count(t)!=b.count(t):bozuk.append(f'{f.name}:{i} {t} sayısı tutmuyor: {s[:90]}')
+            if a.count(t)!=b.count(t) and not (t=='{}' and re.search(r'\{\d\}',b)):bozuk.append(f'{f.name}:{i} {t} sayısı tutmuyor: {s[:90]}')
         # sondaki nokta gibi işaretleri kod kendisi taşır
         ka=re.sub(r'(?<=[\w\)}”"\'’])[.!?…:]+$','',a);kb=re.sub(r'(?<=[\w\)}”"\'’])[.!?…:]+$','',b) if ka!=a else b
         if ka in D and D[ka]!=kb:iki.append(f'{f.name}:{i} {ka[:60]} → {D[ka][:40]} / {kb[:40]}')

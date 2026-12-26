@@ -32,16 +32,20 @@ function bul(s,d){d=d||0;let v=bir(s);if(v!==undefined)return v;const nk=/^([\s\
   for(const [a,b,c] of [['',m[1]+m[2],m[3]],[m[1],m[2]+m[3],''],[m[1],m[2],m[3]]]){v=bir(b);if(v!==undefined)return a+v+c;}}
  if(m&&!m[2])return s;
  const g=m?m[2]:s;if(/^[\d.,]+$/.test(g))return s.replace(SAY,say);
- if(s.length<900)for(const [r,en,,T] of KAL){let q=r.exec(s),o='',e='';if(!q&&m&&(m[1]||m[3])){q=r.exec(g);o=m[1];e=m[3];}if(!q&&nk){q=r.exec(nk[1]);o='';e=nk[2];}if(!q)continue;
+ if(s.length<900){const B=[[s,'','']];if(m&&(m[1]||m[3])){B.push([g,m[1],m[3]]);if(m[1])B.push([m[2]+m[3],m[1],'']);}if(nk)B.push([nk[1],'',nk[2]]);
+ for(const [r,en,,T] of KAL)for(const [b,o,e] of B){const q=r.exec(b);if(!q)continue;
   const K={'{}':[],'{*}':[],'#':[]};let ok=true;T.forEach((t,i)=>{const x=q[i+1],y=t==='#'?say(x):t==='{*}'?liste(x):ad(x);if(y===undefined)ok=false;K[t].push(y);});if(!ok)continue;
-  return o+en.replace(/\{\*?\}|#/g,t=>K[t].length?K[t].shift():'')+e;}
+  return o+en.replace(/\{(\d)\}/g,(_,i)=>K['{}'][i-1]||'').replace(/\{\*?\}|#/g,t=>K[t].length?K[t].shift():'')+e;}}
  if(d<4)for(const r of AYR){const P=s.split(r);if(P.length<2)continue;let tam=true,cv=0;const C=P.map((p,i)=>{if(i%2||!p)return p;const c=bul(p,d+1);if(c===undefined){if(r===AYR[0]&&OZEL.test(p))return p;tam=false;}else cv=1;return c;});if(tam&&cv)return C.join('');}
  return undefined;}
-function cevir(t){if(!t)return t;if(!/\p{L}/u.test(t))return /\d\.\d{3}(?!\d)/.test(t)?t.replace(SAY,say):t;let c=OB.get(t);if(c!==undefined)return c;if(!TAM&&!kur())return t;
+let cevir=function(t){if(!t)return t;if(!/\p{L}/u.test(t))return /\d\.\d{3}(?!\d)/.test(t)?t.replace(SAY,say):t;let c=OB.get(t);if(c!==undefined)return c;if(!TAM&&!kur())return t;
  const m=/^(\s*)([\s\S]*?)(\s*)$/.exec(t),i=m[2].replace(/\s+/g,' '),v=bul(i);
  if(v===undefined&&D.eksik)D.eksik.set(i,(D.eksik.get(i)||0)+1);
- c=v===undefined?t:m[1]+v+m[3];if(OB.size>6000)OB.clear();OB.set(t,c);if(c!==t&&!TAM.has(c.trim()))OB.set(c,c);return c;}
-D.cevir=cevir;
+ c=v===undefined?t:m[1]+v+m[3];if(OB.size>6000)OB.clear();OB.set(t,c);if(c!==t&&!TAM.has(c.trim()))OB.set(c,c);return c;};
+/* «she|he»: karşı cinsten kişi (oyuncu erkekse ilki, kadınsa ikincisi) */
+const CI=/«([^|»]*)\|([^»]*)»/g,cins=v=>v.indexOf('«')<0?v:v.replace(CI,(_,a,b)=>{let k=false;try{k=S.cins==='kadin';}catch(e){}return k?b:a;});
+const cevirHam=cevir;cevir=t=>cins(cevirHam(t));
+D.cevir=t=>cevir(t);
 const NV=Object.getOwnPropertyDescriptor(CharacterData.prototype,'data');
 const GEC=/^(STYLE|SCRIPT|TEXTAREA|NOSCRIPT)$/i;
 function dugum(n){const t=NV.get.call(n);if(n.__c===t)return;const p=n.parentNode;if(p&&GEC.test(p.nodeName))return;const c=cevir(t);if(c!==t){n.__o=t;n.__c=c;NV.set.call(n,c);}else if(n.__c!==undefined){n.__o=n.__c=undefined;}}
