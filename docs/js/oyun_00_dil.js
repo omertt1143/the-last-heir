@@ -22,7 +22,7 @@ const buyuk=(o,s)=>{const c=o[0];return c&&c!==c.toLocaleLowerCase('tr')?s[0].to
 function bir(s){let v=TAM.get(s);if(v!==undefined)return v;if(ING.has(s))return s;
  const N=s.match(SAY);if(N){const a=s.replace(SAY,'#');v=TAM.get(a);if(v===undefined){v=KUC.get(a.toLocaleLowerCase('tr'));if(v!==undefined)v=buyuk(a,v);}if(v!==undefined){let i=0;return v.replace(/#/g,()=>say(N[i++]||''));}}
  v=KUC.get(s.toLocaleLowerCase('tr'));return v===undefined?undefined:buyuk(s,v);}
-const OZEL=/^[^\p{L}]*(\p{Lu}[\p{L}.'’-]*\s?){1,4}$/u;
+const OZEL=/^[^\p{L}]*(\p{Lu}[\p{L}.'’-]*\s?((von|van|de|di|della|al)\s)?){1,4}$/u;
 /* {} içine giren: sözlükte varsa çevrilir, büyük harfle başlayan kısa ad olduğu gibi kalır, yoksa kalıp tutmaz */
 const ad=x=>{const y=bul(x,3);if(y!==undefined)return y;const m=/^(.+?)['’]\p{Ll}+$/u.exec(x);if(m)return ad(m[1]);return OZEL.test(x)?x:undefined;};
 const liste=x=>x.split(/(\s*[(),]\s*)/).map((p,i)=>{if(i%2||!p)return p;const y=bul(p,3);if(y!==undefined)return y;const w=p.split(' ');for(let i=w.length-1;i>0;i--){const z=bir(w.slice(0,i).join(' '));if(z!==undefined)return z+' '+w.slice(i).join(' ');}return p;}).join('');
