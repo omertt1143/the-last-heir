@@ -147,7 +147,7 @@ function kredi(c,n,mek){const T=TF(),il=S.lordIliski[c]||0;
  T.serm-=n;k.borc+=n;k.son=S.gun;S.lordIliski[c]=Math.min(100,il+(mek?6:4));try{kazan('ticaret',4);}catch(e){}
  return `${CITY_EK[c].unvan} ${CITY_EK[c].lord} ${fk(n)} akçeyi aldı. Toplam borcu ${fk(k.borc)} (sınırı %${Math.round(bag(c)*100)} doldu). Faiz her ay işliyor.`;}
 function tahsil(c){const T=TF(),k=T.kr[c];if(!k||k.borc<=0)return 'Alacak yok.';
- const oran=bag(c)>=1?0.15:0.35,al=Math.round(k.borc*oran);T.serm=(T.serm||0)+al;k.borc-=al;k.son=S.gun;T.soh=Math.min(10,T.soh+0.5);S.lordIliski[c]=Math.max(0,(S.lordIliski[c]||0)-8);
+ const oran=bag(c)>=1?0.15:0.35,al=Math.round(k.borc*oran);T.serm=(T.serm||0)+al;k.borc-=al;k.son=S.gun;T.soh=Math.min(10,T.soh+0.5);S.lordIliski[c]=Math.max(-100,(S.lordIliski[c]||0)-8);
  return `${CITY_EK[c].lord} zorla ${fk(al)} akçe ödedi. Kalan borç ${fk(k.borc)}; para bankadaki sermayene döndü. İlişki −8, tefeci şöhreti +0.5.`;}
 function hacizHaz(c){if(sahipOf(c)==='oyuncu')return 'Bu şehir zaten senin.';const T=TF(),k=T.kr[c];if(!k)return 'Bu lorda borç vermedin.';if(k.borc<cap(c))return 'Haciz için borç şehrin sınırına (%100) ulaşmalı.';if(S.gun-k.ilk<60)return `Borç yeterince eskimedi: ${60-(S.gun-k.ilk)} gün daha bekle (lord henüz sana muhtaç değil).`;
  if(S.gun-T.sonHacz<90)return `Lordlar seni izliyor; son hacizden ${90-(S.gun-T.sonHacz)} gün geçmeli.`;if(typeof nam==='function'&&nam()<1)return 'Haciz için en az “Tanınan” nam gerek.';return null;}
@@ -162,7 +162,7 @@ function haciz(c){const e=hacizHaz(c);if(e)return e;const T=TF(),eski=sahipOf(c)
 /* --- aylık işleyiş --- */
 const bankVar=()=>Object.keys((S.banka&&S.banka.bank)||{}).length>0;
 function mektup(){const T=TF();
- T.mek=T.mek.filter(m=>{if(S.gun<=m.bit&&sahipOf(m.c)!=='oyuncu')return true;S.lordIliski[m.c]=Math.max(0,(S.lordIliski[m.c]||0)-1);return false;});
+ T.mek=T.mek.filter(m=>{if(S.gun<=m.bit&&sahipOf(m.c)!=='oyuncu')return true;S.lordIliski[m.c]=Math.max(-100,(S.lordIliski[m.c]||0)-1);return false;});
  if(!bankVar()||!T.aktif||T.serm<2000||T.mek.length>=4||T.soh>=5||rnd1()>0.9)return;
  const var_=Object.keys(CITIES).filter(c=>sahipOf(c)!=='oyuncu'&&!T.kac[c]&&!T.mek.some(m=>m.c===c)&&!(S.mulk&&S.mulk[c]));
  const w=var_.map(c=>{const b=bag(c);return T.kr[c]?(b<1?3:0.2):1;});let t=w.reduce((a,x)=>a+x,0)*rnd1(),c=var_[var_.length-1];for(let i=0;i<var_.length;i++){t-=w[i];if(t<=0){c=var_[i];break;}}
@@ -177,7 +177,7 @@ function ay(){const T=TF();const f=FAIZ[zk()]||0.025;try{mektup();}catch(e){}
  Object.keys(T.kac).forEach(c=>{const K=T.kac[c];if(S.gun<K.bit)return;delete T.kac[c];const k=T.kr[c];if(!k||sahipOf(c)==='oyuncu')return;
   const kd=K.k;S.sahip=S.sahip||{};S.sahip[c]=kd;delete T.kr[c];haber(`🏃 ${CITY_EK[c].lord}, ${ekTR(CITIES[c].ad,'yi')} ${ekTR(KUL_AD[kd],'ye')} bağladı; ${fk(k.borc)} akçelik alacağın battı.`);});
  if(T.soh>0)T.soh=Math.max(0,T.soh-0.6);
- if(T.soh>=5){Object.keys(CITIES).forEach(c=>{if(sahipOf(c)!=='oyuncu')S.lordIliski[c]=Math.max(0,(S.lordIliski[c]||0)-1);});}
+ if(T.soh>=5){Object.keys(CITIES).forEach(c=>{if(sahipOf(c)!=='oyuncu'){const x=S.lordIliski[c]||0;if(x>0)S.lordIliski[c]=Math.max(-100,x-1);}});}
  if(T.soh>=3){try{const K=krl();K.fak.ulm=Math.max(0,K.fak.ulm-1);}catch(e){}}
  /* savunmasız şehir komşuların iştahını kabartır */
  try{Object.keys(S.mulk||{}).forEach(c=>{const M=S.mulk[c];if(!M||M.kusat)return;const sv=mulkSavunma(c),th=mulkTehdit(c),r=sv/Math.max(1,th);if(r>=0.8)return;

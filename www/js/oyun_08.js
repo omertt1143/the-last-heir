@@ -298,7 +298,7 @@ function evlilikHTML(c){const C=(S.cocuklar||[]).filter(x=>Math.floor((S.gun-x.d
 window.evlilikHTML=evlilikHTML; function evlen(d){const c=S.sehir,i=(S.cocuklar||[]).findIndex(x=>x.ad===d.ad);const A=AILE.find(a=>a[0]===d.g);if(i<0||!A||S.para<A[2]||Math.floor((S.gun-S.cocuklar[i].dogum)/365)<18)return null;
  const x=S.cocuklar[i];S.para-=A[2];S.cocuklar.splice(i,1);S.yoldas=S.yoldas.filter(y=>y.ad!==x.ad);const K=krl();if(K&&K.varis===x.ad){K.varis=null;K.edu=0;}
  let ek='';
- if(d.g==='lord'){S.lordIliski[c]=clamp((S.lordIliski[c]||0)+20,0,100);itibarEkle(25);ek=`${CITY_EK[c].lord} ile akraba oldun (ilişki +20, itibar +25).`;}
+ if(d.g==='lord'){S.lordIliski[c]=clamp((S.lordIliski[c]||0)+20,-100,100);itibarEkle(25);ek=`${CITY_EK[c].lord} ile akraba oldun (ilişki +20, itibar +25).`;}
  else if(d.g==='tuccar'){const k=700+Math.floor(Math.random()*1100);S.para+=k;kazan('ticaret',8);ek=`Gelin ailesi ${fmt(k)} akçe çeyiz gönderdi.`;}
  else{const C=cete(c);C.il=clamp(C.il+35,0,100);YR().saygi+=6;heatEkle(-12);ek='Mahalle çetesiyle kan bağı kuruldu; sokaklar sana daha güvenli.';}
  S.evlilik85=S.evlilik85||[];S.evlilik85.push({ad:x.ad,gun:gun(),aile:A[1].toLowerCase(),sehir:c,torun:0});

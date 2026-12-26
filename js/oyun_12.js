@@ -41,7 +41,7 @@ krlTik=function(a,b){const dd=b&&b.dataset;
   else if(dd.k==='topla'){const t=dd.u,A=ASKERLER[t];if(TT.indexOf(t)<0||mesgul())return true;const {h:H}=havuz(c),n=10,ucret=A.pesin*n,sa=own(c),il=(S.lordIliski&&S.lordIliski[c])||0;
    if(!(sa||(il>=10&&nam()>=1))||H.n<n||S.para<ucret||orduSay()+n>cap())return true;
    S.para-=ucret;H.n-=n;askerEkle(t,n);
-   if(sa){S.mulk[c].huzur=cl(S.mulk[c].huzur-1,0,100);chg.push(['Huzur −1',false]);}else if(il<60){S.lordIliski[c]=cl(il-1,0,100);chg.push(['Lord −1',false]);}
+   if(sa){S.mulk[c].huzur=cl(S.mulk[c].huzur-1,0,100);chg.push(['Huzur −1',false]);}else if(il<60){S.lordIliski[c]=cl(il-1,-100,100);chg.push(['Lord −1',false]);}
    m=`📯 ${CITIES[c].ad} halkından ${n} ${ad(c,t)} topladın (${ucret} akçe).`;chg.unshift(['Asker +'+n,true]);}
   else if(dd.k==='yolla'){const H=dd.sc,n=+dd.n;if(mesgul()||!own(H)||orduSay()<n+5)return true;let g=3;try{g=yolBilgi(H).g;}catch(e){}const comp=al(n);d.yol.push({c:H,comp,bit:S.gun+g});m=`📦 ${n} askerlik müfreze ${CITIES[H].ad} garnizonuna yola çıktı (${g} gün).`;chg=[['Müfreze yolda',true]];}
  }catch(e){if(window.console)console.error('dv139',e);}
@@ -52,7 +52,7 @@ try{const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{if(
  if(S.gun%7===6)Object.keys(d.pat).forEach(c=>{const p=d.pat[c],n=top(p.comp);if(!n){delete d.pat[c];return;}
   S.para=Math.max(0,S.para-n);
   if(own(c)){S.mulk[c].huzur=cl(S.mulk[c].huzur+Math.min(4,Math.ceil(n/12)),0,100);if(S.sokak130&&S.sokak130.k&&S.sokak130.k[c])S.sokak130.k[c]=Math.max(0,S.sokak130.k[c]-Math.ceil(n/4));}
-  else{S.lordIliski[c]=cl((S.lordIliski[c]||0)+Math.min(4,Math.ceil(n/12)),0,100);}
+  else{S.lordIliski[c]=cl((S.lordIliski[c]||0)+Math.min(4,Math.ceil(n/12)),-100,100);}
   S.halkSev=cl((S.halkSev==null?50:S.halkSev)+n/60,0,100);
   const o=Math.random();
   if(o<.12){const g=20+Math.floor(Math.random()*40);S.para+=g;const m=`🛡 ${CITIES[c].ad} devriyesi bir yankesiciyi yakaladı; esnaf ${g} akçe armağan etti.`;try{S.raporlar.unshift({gun:S.gun,m});}catch(e){}}
@@ -264,11 +264,11 @@ if(guvenli&&typeof document.addEventListener==='function')document.addEventListe
  const c=S.sehir;if(!(S.hediyeGun&&S.hediyeGun[c]===S.gun))return;
  const H=HD(),h=H[c]=H[c]||{l:[]};if(h.son===S.gun)return;h.son=S.gun;h.l=(h.l||[]).filter(g=>S.gun-g<30);h.l.push(S.gun);
  const g=b.dataset.g,deger=(MALLAR[g]&&MALLAR[g].b)||50,E=CITY_EK[c],ms=[];
- if(h.l.length>=4){S.lordIliski[c]=cl((S.lordIliski[c]||0)-3,0,100);ms.push(`🎁 ${E.lord} sürekli hediye getirmeni “yağcılık” saymaya başladı; saray adamları arkandan gülüyor. İlişki −3.`);}
+ if(h.l.length>=4){S.lordIliski[c]=cl((S.lordIliski[c]||0)-3,-100,100);ms.push(`🎁 ${E.lord} sürekli hediye getirmeni “yağcılık” saymaya başladı; saray adamları arkandan gülüyor. İlişki −3.`);}
  else if(h.l.length===3)ms.push(`🎁 ${E.lord} hediyelerin sıklaşınca bir şey beklediğini düşünüyor. Bir süre ara vermek akıllıca.`);
  if(deger>=300){itibarEkle(2);ms.push('💎 Hediyenin değeri sarayda konuşuldu; adın biraz duyuldu. Nam +2.');}
  const rakip=(typeof komsular==='function'?komsular(c):[]).filter(k=>{try{return sahipOf(k)!==sahipOf(c)&&(S.lordIliski[k]||0)>0;}catch(e){return false;}});
- if(rakip.length&&deger>=150){const k=rakip[Math.floor(Math.random()*rakip.length)];S.lordIliski[k]=cl((S.lordIliski[k]||0)-2,0,100);ms.push(`😒 ${CITY_EK[k].lord} komşusuna hediye götürdüğünü duydu ve kıskandı. ${CITIES[k].ad} ile ilişkin −2.`);}
+ if(rakip.length&&deger>=150){const k=rakip[Math.floor(Math.random()*rakip.length)];S.lordIliski[k]=cl((S.lordIliski[k]||0)-2,-100,100);ms.push(`😒 ${CITY_EK[k].lord} komşusuna hediye götürdüğünü duydu ve kıskandı. ${CITIES[k].ad} ile ilişkin −2.`);}
  if(ms.length){S.son=S.son||{metin:'',chg:[]};S.son.metin=(S.son.metin||'')+' '+ms.join(' ');try{toast(ms[0].slice(0,60));}catch(e){}kaydet();render();}
 }catch(e){}});
 /* ---------- 2) düello/turnuva sonuç ekranı ---------- */
@@ -385,7 +385,7 @@ krlTik=function(a,b){const d=b&&b.dataset;if(!(a==='krl'&&d&&(d.t==='vs143'||d.t
    if(t==='kale'){const K=Object.keys((S.kale141&&S.kale141.k)||{});if(!K.length)return true;if(ok)delete S.kale141.k[K[0]];}
    if(t==='kiz'){const kz=KIZ();if(!kz.length)return true;if(ok){const ad=kz[0].ad,K=krl();S.cocuklar=S.cocuklar.filter(x=>x!==kz[0]);S.yoldas=S.yoldas.filter(y=>!(y.cocuk&&y.ad===ad));if(K.varis===ad){K.varis=null;K.edu=0;}}}
    if(ok){vasOl(c,t);m=`🤝 ${E.lord} vassalın oldu.`;chg=[['Vassal +1',true]];}
-   else{S.lordIliski[c]=cl((S.lordIliski[c]||0)-8,0,100);f.red=f.red||{};f.red[c]=S.gun+15;m=`${E.lord} teklifini reddetti${t==='para'?'; altının yarısını yine de aldı':''}. İlişki −8.`;chg=[['İlişki −8',false]];}}
+   else{S.lordIliski[c]=cl((S.lordIliski[c]||0)-8,-100,100);f.red=f.red||{};f.red[c]=S.gun+15;m=`${E.lord} teklifini reddetti${t==='para'?'; altının yarısını yine de aldı':''}. İlişki −8.`;chg=[['İlişki −8',false]];}}
   else if(d.k==='sad'){if(S.para<150||!f.vas[d.c])return true;S.para-=150;f.vas[d.c].sad=cl(f.vas[d.c].sad+20,0,100);m='🎁 Vassalına hediye gönderdin; sadakati arttı.';chg=[['Sadakat +20',true]];}
   else if(d.k==='cagir'||d.k==='hepsi'){const L=d.k==='hepsi'?vasIds():[d.c];f.kont=f.kont||{};let top=0,cn=[];L.forEach(c=>{const v=f.vas[c];if(!v||f.kont[c]||v.sad<15)return;const n=bb(c)*40+15;if(orduSay()+n>cap())return;askerEkle('acemi',Math.round(n*.6));askerEkle('azap',n-Math.round(n*.6));f.kont[c]={n,gun:S.gun};v.sad=cl(v.sad-5,0,100);top+=n;cn.push(CITY_EK[c].lord);});
    if(!top)return true;m=`📯 ${cn.join(', ')} sancağını açtı: ${top} asker orduna katıldı.`;chg=[['Asker +'+top,true]];}
@@ -422,7 +422,7 @@ try{const _g=gunIsle;gunIsle=function(){const p0=S.para;const r=_g.apply(this,ar
  /* pasif mülk gelirini dengele */
  /* haftalık vassal */
  if(S.gun%7===6)vasIds().forEach(c=>{const v=f.vas[c];S.para+=Math.round((50+80*bb(c))*(OKB('pacioli')?1.15:1));const il=S.lordIliski[c]||0;v.sad=cl(v.sad+(il>=50?2:-1)+(Math.random()<(OKB('mukaddime')?.06:.12)?-15:0),0,100);
-  if(v.sad<=0){delete f.vas[c];S.lordIliski[c]=cl(il-35,0,100);const m=`⚠ ${CITY_EK[c].lord} biatını bozdu: ${ekTR(CITIES[c].ad,'de')} iç karışıklık çıktı, vassallığı bitti.`;try{gunlukYaz(m);S.raporlar.unshift({gun:S.gun,m});toast(m.slice(0,60));}catch(e){}}
+  if(v.sad<=0){delete f.vas[c];S.lordIliski[c]=cl(il-35,-100,100);const m=`⚠ ${CITY_EK[c].lord} biatını bozdu: ${ekTR(CITIES[c].ad,'de')} iç karışıklık çıktı, vassallığı bitti.`;try{gunlukYaz(m);S.raporlar.unshift({gun:S.gun,m});toast(m.slice(0,60));}catch(e){}}
   else if(v.sad<25&&Math.random()<.3){try{toast('⚠ '+CITY_EK[c].lord+' huzursuz; sadakati düşük.');}catch(e){}}});
  /* kriz: koalisyon saldırısı */
  const M=mulkler();if(M.length>=2&&S.gun%30===0&&!f.tehdit&&S.gun-f.sonT>=90&&Math.random()<.5){const c=rnd(M),n=Math.round((90+55*M.length)*faktor());f.tehdit={c,n,bit:S.gun+12};f.sonT=S.gun;const m=`⚔ Komşu lordlar koalisyon kurdu: ${n} kişilik ordu ${ekTR(CITIES[c].ad,'ye')} yürüyor! Krallık sekmesinden savunmaya geç.`;try{gunlukYaz(m);S.raporlar.unshift({gun:S.gun,m});toast(m.slice(0,60));}catch(e){}}
@@ -579,7 +579,7 @@ varisSec=function(i){
   /* vassallar: yeni hükümdara biat etmeli */
   const f=S.sf143;if(f&&f.vas){const L=Object.keys(f.vas);let gid=[];
    L.forEach(cc=>{const v=f.vas[cc];if(!v)return;v.sad=cl(v.sad-(mir?8+Math.round((3-Math.min(3,edu))*3):22),0,100);
-    if(v.sad<30&&Math.random()<.6){delete f.vas[cc];if(f.kont)delete f.kont[cc];try{S.lordIliski[cc]=Math.max(0,(S.lordIliski[cc]||0)-25);}catch(e){}gid.push((CITY_EK[cc]&&CITY_EK[cc].lord)||cc);}});
+    if(v.sad<30&&Math.random()<.6){delete f.vas[cc];if(f.kont)delete f.kont[cc];try{S.lordIliski[cc]=Math.max(-100,(S.lordIliski[cc]||0)-25);}catch(e){}gid.push((CITY_EK[cc]&&CITY_EK[cc].lord)||cc);}});
    if(L.length)log.push(gid.length?`Biat etmeyen vassallar: ${gid.join(', ')}`:'Vassallar yeniden biat etti');}
   /* kütüphane: kitaplar kalır, bilgi kısmen geçer */
   if(Array.isArray(S.okunan)&&S.okunan.length){const keep=Math.ceil(S.okunan.length*(0.35+0.1*Math.min(3,edu)+(mir?0.1:0)));const eski=S.okunan.length;S.okunan=S.okunan.slice(0,keep);if(eski>keep)log.push(`Kütüphane kaldı; ${eski-keep} kitabı yeniden okuman gerek`);}

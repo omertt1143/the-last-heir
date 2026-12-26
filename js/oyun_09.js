@@ -528,7 +528,7 @@ function ap(e,c){let m=[];const A=A9();
  ['a','b'].forEach(w=>{const d=e['k'+w];if(d&&c&&c[w]){c[w].kisk=cl(c[w].kisk+d,0,100);m.push(`💢 ${c[w].ad} kıskançlık ${d>0?'+':''}${d}`);}});
  if(e.kall){A.hr.forEach(w=>w.kisk=cl(w.kisk+e.kall,0,100));m.push(`💢 hanımlar ${e.kall>0?'+':''}${e.kall}`);}
  if(e.go){A.hr.forEach(w=>w.gonul=cl(w.gonul+e.go,0,100));}
- if(e.lord&&c&&c.c){S.lordIliski[c.c]=cl((S.lordIliski[c.c]||0)+e.lord,0,100);}
+ if(e.lord&&c&&c.c){S.lordIliski[c.c]=cl((S.lordIliski[c.c]||0)+e.lord,-100,100);}
  if(e.bk){kazan(e.bk,6);}
  if(e.sk){kazan(e.sk[0],e.sk[1]);m.push(`📈 ${e.sk[0]} +${e.sk[1]}`);}
  if(e.mor){S.asker.moral=cl(S.asker.moral+e.mor,0,100);m.push(`🛡 moral ${e.mor>0?'+':''}${e.mor}`);}
@@ -539,7 +539,7 @@ function ap(e,c){let m=[];const A=A9();
 X.ap=ap;
 /* ---------- düşmanlık ---------- */
 X.dusman=function(s,sert){const A=A9();if(!A.av||sert)A.av={c:s.c,lord:lordAd(s),kral:s.kral||null,bas:S.gun,sert:!!sert};
- S.lordIliski[s.c]=0;s.yakali=true;
+ S.lordIliski[s.c]=Math.min(0,S.lordIliski[s.c]||0);s.yakali=true;
  if(s.kral){const D=diplo(s.kral);D.d='savas';D.bas=S.gun;D.skor=0;D.il=-100;D.ateskeBit=0;D.vasal=false;D.ittifak=false;}
  gunlukYaz(`💢 ${lordAd(s)} aşkını öğrendi; sana düşman oldu.`);};
 X.barisKanParasi=function(){const A=A9();if(!A.av)return null;const bd=A.av.kral?3500:1500;if(S.para<bd)return `Kan parası için ${bd} akçe gerek.`;
@@ -596,7 +596,7 @@ X.yakalaSec=function(e){const A=A9();const aw=S.aw;const s=A.sv[aw&&aw.key];if(!
  if(e==='rusvet'){const c=kral?700:400;if(S.para<c){toast(`${c} akçe gerek`);return;}S.para-=c;const p=cl(.5+S.beceri.siyaset/400,.3,.85);
    if(Math.random()<p)bit(`${c} akçe cebe girdi, muhafızların dili düğümlendi. Bu gece olmamış sayılacak.`,true,0);else bit(`Muhafız parayı aldı ama yine de seni ele verdi. ${lord} öfkeden deliye döndü.`,false,kral?2:1);return;}
  if(e==='af'){if((S.lordIliski[s.c]||0)<50&&nam()<3){toast('Af için ilişki 50 ya da nam Nam salmış olmalı');return;}const p=.4;
-   if(Math.random()<p){S.lordIliski[s.c]=cl((S.lordIliski[s.c]||0)-40,0,100);bit(`${lord} seni dinledi. Çok sert sözler ettikten sonra "bir daha olmaz" diyerek bıraktı. Lordun gözünde küçük düştün.`,true,0);}
+   if(Math.random()<p){S.lordIliski[s.c]=cl((S.lordIliski[s.c]||0)-40,-100,100);bit(`${lord} seni dinledi. Çok sert sözler ettikten sonra "bir daha olmaz" diyerek bıraktı. Lordun gözünde küçük düştün.`,true,0);}
    else bit(`Af dilemen ${ekTR(lord,'yi')} daha da öfkelendirdi: "Ayağıma gelip şimdi mi saygı?"`,false,1);return;}
 };
 /* düello bitiş kancası */
@@ -617,7 +617,7 @@ X.haremAl=function(id){const A=A9();const k=S.kisiler.find(x=>x.id===id);if(!k||
  if(!A.hr.some(x=>x.id===S.es)){const e0=S.kisiler.find(x=>x.id===S.es);if(e0)A.hr.push({id:e0.id,ad:e0.ad,kim:e0.kim,sehir:e0.sehir,tur:e0.tur,gonul:70,kisk:10,bas:S.esGun||S.gun,cocuk:0,son:S.gun,ana:true,kul:e0.kul,cins:e0.cins});}
  S.para-=bd;k.evli=true;A.hr.push({id:k.id,ad:k.ad,kim:k.kim,sehir:k.sehir,tur:k.tur,gonul:60,kisk:25,bas:S.gun,cocuk:0,son:S.gun,kul:k.kul,cins:k.cins});
  A.hr.forEach(w=>{if(w.id!==k.id)w.kisk=cl(w.kisk+25,0,100);});
- if(k.tur==='lord'){S.lordIliski[k.sehir]=cl((S.lordIliski[k.sehir]||0)+25,0,100);itibarEkle(80);}
+ if(k.tur==='lord'){S.lordIliski[k.sehir]=cl((S.lordIliski[k.sehir]||0)+25,-100,100);itibarEkle(80);}
  gunlukYaz(`🏰 ${k.ad} ikinci eşin oldu (harem).`);S.sohbet=null;
  S.aw={tip:'sonuc',sahne:'harem',m:`💍 ${k.ad} ile evlendin; haremin büyüdü. ${A.hr.length>=2?'İlk eşin ve diğerleri bakışlarını kaçırmıyor. Entrika çıkacak gibi.':''}`,ba:'Harema bak',don:'hub',tab:'hr'};kaydet();render();window.scrollTo(0,0);};
 X.haremGun=function(){const A=A9();if(!A.hr.length)return;
@@ -691,11 +691,11 @@ X.varisSec=function(e,id){const A=A9();const g=A.gc.find(x=>x.id===id);if(!g)ret
    if(Math.random()<p){g.durum='hak';const b=g.c;S.sahip=S.sahip||{};S.mulk=S.mulk||{};const eski=sahipOf(b);S.sahip[b]='oyuncu';S.mulk[b]={garnizon:30,vergi:'orta',huzur:50,vali:null,alinan:S.gun,eski,eskiLord:CITY_EK[b].lord};S.lordIliski[b]=100;try{lordUygula();}catch(x){}
      itibarEkle(kral?800:400);S.cocuklar=(S.cocuklar||[]).concat([{ad:g.ad,cins:g.cins,dogum:g.dogum,anne:g.anne}]);if(kral){const D=diplo(g.kral);D.akraba=true;D.il=60;S.para+=2000;}
      S.aw={tip:'sonuc',sahne:'varis',m:`👑 Hakkını ilan ettin! ${ekTR(g.ad,'in')} babası olduğunu herkese açıkladın. ${CITIES[b].ad} senin oldu ve çocuk sofranda oturuyor.`,ba:'Devam'};}
-   else{A.av={c:g.c,lord:lord,kral:g.kral||null,bas:S.gun,sert:true};S.lordIliski[g.c]=0;g.bekle=S.gun+90;
+   else{A.av={c:g.c,lord:lord,kral:g.kral||null,bas:S.gun,sert:true};S.lordIliski[g.c]=Math.min(0,S.lordIliski[g.c]||0);g.bekle=S.gun+90;
      S.aw={tip:'sonuc',sahne:'yakala',m:`Hak iddian reddedildi. Divan, seni "gizlice yatak odasına sızan alçak" ilan etti. Lordun kapısı sana kapandı ve peşine adamlar düştü.`,ba:'Devam'};}}
  else if(e==='destek'){A.destek[g.c]=true;S.lordIliski[g.c]=100;S.para+=600;g.durum='destek';
    S.aw={tip:'sonuc',sahne:'varis',m:`🤝 Gizlice ${ekTR(g.ad,'yi')} destekledin. Tahtta senin kanın oturuyor; sana düzenli ihsan ve dostluk gönderecek. (haftalık +25 akçe)`,ba:'Devam'};}
- else if(e==='oldur'){g.durum='atildi';S.asker.moral=cl(S.asker.moral-8,0,100);S.lordIliski[g.c]=cl((S.lordIliski[g.c]||0)+10,0,100);A.ent.ic=cl(A.ent.ic+10,0,100);
+ else if(e==='oldur'){g.durum='atildi';S.asker.moral=cl(S.asker.moral-8,0,100);S.lordIliski[g.c]=cl((S.lordIliski[g.c]||0)+10,-100,100);A.ent.ic=cl(A.ent.ic+10,0,100);
    S.aw={tip:'sonuc',sahne:'casus',m:`🩸 Kimse bilmeyecek: ${g.ad} bir "ateşli hastalıktan" öldü. Sır seninle toprağa gömüldü; ama vicdanın ağır. (asker morali -8)`,ba:'Devam'};}
  else{g.bekle=S.gun+90;S.aw={tip:'sonuc',sahne:'varis',m:`Sustun. ${g.ad} tahtta senin kim olduğunu bilmeden oturuyor.`,ba:'Devam'};}
  kaydet();render();window.scrollTo(0,0);};

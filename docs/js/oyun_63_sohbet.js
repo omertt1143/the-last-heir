@@ -45,7 +45,7 @@ function sec(w,i){const h=H(w),b=bolum(h),o=b&&b.o[i];if(!o)return null;const s=
 function bitir(w){const h=H(w),top=h.sahne.top,kot=top<=-5,kademe=Math.min(2,h.n);h.sahne=null;h.n++;h.son=S.gun;let m='';
  if(kot)not(h,2,`${w.ad} konuşmayı kısa kesti.`);else{const v=sec1(window.SB_VEDA[kademe]);if(v)not(h,0,yaz(v,w));}
  try{kazan('hitabet',6);}catch(e){}
- if(w.tip==='lord'){const n=cl(Math.round(top/3),-4,8),L=S.lordIliski=S.lordIliski||{},o=L[w.c]||0;L[w.c]=cl(o+n,0,100);try{kazan('siyaset',4);if(!kot&&top>=12)itibarEkle(5);}catch(e){}const f=L[w.c]-o;m=f?`🤝 İlişki ${f>0?'+':'−'}${Math.abs(f)} (${Math.round(L[w.c])})`:'🤝 İlişki değişmedi';}
+ if(w.tip==='lord'){const n=cl(Math.round(top/3),-4,8),L=S.lordIliski=S.lordIliski||{},o=L[w.c]||0;L[w.c]=cl(o+n,-100,100);try{kazan('siyaset',4);if(!kot&&top>=12)itibarEkle(5);}catch(e){}const f=L[w.c]-o;m=f?`🤝 İlişki ${f>0?'+':'−'}${Math.abs(f)} (${Math.round(L[w.c])})`:'🤝 İlişki değişmedi';}
  else if(w.tip==='tuccar'){try{kazan('ticaret',5);}catch(e){}m='⚖ Ticaretin tecrübesini dinledin';}else m='🗣 Hitabetin gelişti';
  not(h,2,m);}
 

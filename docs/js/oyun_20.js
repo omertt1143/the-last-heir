@@ -54,7 +54,7 @@ function coz(s,benGuc){const D=SF();const g=garn(s.hedef)*1.25,a=seferGuc(s)+ben
  D.gec.unshift({g:gun(),m:`${kAd(s.k)} → ${shAd(s.hedef)}: ${z?'alındı':'püskürtüldü'}`});D.gec=D.gec.slice(0,6);if(D.ben===s.id)D.ben=null;return z;}
 
 /* ---- oyuncunun katılımı ---- */
-function katil(s){const D=SF();D.ben=s.id;s.katildi=1;try{S.lordIliski[s.kom]=cl((S.lordIliski[s.kom]||0)+3,0,100);}catch(e){}}
+function katil(s){const D=SF();D.ben=s.id;s.katildi=1;try{S.lordIliski[s.kom]=cl((S.lordIliski[s.kom]||0)+3,-100,100);}catch(e){}}
 function yuru(s){s.cagri=null;S.hedef=s.hedef;S.hedefYer=null;try{yolaBasla(true);}catch(e){}}
 function hucumBaslat(s){s.benVar=1;s.hucum=1;const benim=(typeof orduSay==='function'?orduSay():0);const pay=cl(benim/(benim+seferGuc(s)),0.15,0.6);
  const n=Math.max(30,Math.round(garn(s.hedef)*pay));try{savasBaslat({ad:`${shAd(s.hedef)} surları (${kAd(s.x)} garnizonu)`,sayi:n});S.savas.sf194=s.id;S.savas.bg179='kusatma';}catch(e){}
@@ -63,7 +63,7 @@ function hucumSonuc(sv){const D=SF(),s=D.L.find(x=>x.id===sv.sf194);if(!s||s.dur
  const kazandim=sv.sonuc==='zafer';const benGuc=kazandim?Math.round((typeof orduSay==='function'?orduSay():0)*2.2):0;
  if(!kazandim)s.guc=Math.round(s.guc*0.85);
  const z=coz(s,benGuc);let m;
- if(z){const gan=Math.round((CITY_EK[s.hedef]?CITY_EK[s.hedef].b:1)*(kazandim?380:150));S.para+=gan;try{nf()&&nf().nEkle(kazandim?14:5);}catch(e){}try{S.lordIliski[s.kom]=cl((S.lordIliski[s.kom]||0)+(kazandim?10:3),0,100);itibarEkle(kazandim?40:10);}catch(e){}
+ if(z){const gan=Math.round((CITY_EK[s.hedef]?CITY_EK[s.hedef].b:1)*(kazandim?380:150));S.para+=gan;try{nf()&&nf().nEkle(kazandim?14:5);}catch(e){}try{S.lordIliski[s.kom]=cl((S.lordIliski[s.kom]||0)+(kazandim?10:3),-100,100);itibarEkle(kazandim?40:10);}catch(e){}
   m=`🏰 ${shAd(s.hedef)} düştü! ${kazandim?'Senin kanadın surları ilk aşan oldu. ':''}${lAd(s.kom)} seni övüyor. Ganimetten payın: ${gan} akçe${kazandim?', nüfuz +14':''}. Divanda şehrin tımarı oylanacak.`;}
  else m=`🛡 ${shAd(s.hedef)} surları dayandı; ordu çekildi.${kazandim?' Senin kanadın iyi dövüştü ama yetmedi.':''}`;
  try{gunlukYaz(m);toast(m.slice(0,80));}catch(e){}SF().sonMesaj=m;}
@@ -104,7 +104,7 @@ if(typeof document!=='undefined'&&document.body&&document.addEventListener)docum
  if(a==='yardim'){yardimCagir();return kapatEl();}
  if(!s)return kapatEl();
  if(a==='katil'){katil(s);try{toast(`⚔ Sefere katıldın. ${E(shAd(s.top),'ye')} git; ordu ${Math.max(0,s.yola-gun())} gün sonra yola çıkıyor.`);}catch(e){}return kapatEl();}
- if(a==='red'){if(D.ben===s.id){D.ben=null;try{S.lordIliski[s.kom]=cl((S.lordIliski[s.kom]||0)-4,0,100);}catch(e){}}return kapatEl();}
+ if(a==='red'){if(D.ben===s.id){D.ben=null;try{S.lordIliski[s.kom]=cl((S.lordIliski[s.kom]||0)-4,-100,100);}catch(e){}}return kapatEl();}
  if(a==='yuru'){kapatEl();return yuru(s);}
  if(a==='hucum'){const el=document.getElementById('sf194');if(el)el.remove();return hucumBaslat(s);}
  if(a==='geri'){s.benVar=0;coz(s,Math.round((typeof orduSay==='function'?orduSay():0)*0.8));D.sonMesaj=`${shAd(s.hedef)} kuşatması sen geride beklerken ${s.sonuc==='zafer'?'kazanıldı; ganimetten küçük bir pay aldın.':'başarısız oldu.'}`;if(s.sonuc==='zafer')S.para+=60;return kapatEl();}},true);
@@ -196,7 +196,7 @@ function temizle(Y,ordu){const o=bilgi(Y),c=Y.c;o.temiz=S.gun||0;
  if(Math.random()<0.4){S.stok=S.stok||{};S.stok.mucevher=(S.stok.mucevher||0)+1;m+=' Bir kesede mücevher buldun.';}
  const esir=3+Math.floor(Math.random()*5);let kap=0;try{kap=Math.max(0,cap()-S.asker.sayi);}catch(e){}const al=Math.min(esir,kap);
  if(al>0){try{askerEkle('acemi',al);m+=` Zincirdeki ${esir} esiri çözdün; ${al} tanesi sana katıldı.`;}catch(e){}}else m+=` Zincirdeki ${esir} esiri çözdün; köylerine döndüler.`;
- try{itibarEkle(ordu?8:15);}catch(e){}try{S.lordIliski[c]=cl((S.lordIliski[c]||0)+8,0,100);}catch(e){}
+ try{itibarEkle(ordu?8:15);}catch(e){}try{S.lordIliski[c]=cl((S.lordIliski[c]||0)+8,-100,100);}catch(e){}
  try{const H=sh();if(H){H.etki(c,'guvenlik',15);H.etki(c,'refah',4);}}catch(e){}
  try{window.__nf193&&window.__nf193.nEkle(3);}catch(e){}
  try{akisEkle(`🏕 ${shAd(c)} yakınlarındaki eşkıya ini temizlendi; yollar rahatladı.`,'olay');}catch(e){}

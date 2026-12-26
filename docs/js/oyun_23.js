@@ -102,7 +102,7 @@ const E=(x,e)=>{try{return ekle(x,e);}catch(z){return x;}};
 const node=()=>typeof process!=='undefined'&&process.versions&&process.versions.node;
 const nf=(x,m)=>{try{window.__nf193&&window.__nf193.nEkle(x,m);}catch(e){}};
 const il=c=>{try{return (S.lordIliski&&S.lordIliski[c])||0;}catch(e){return 0;}};
-const ilEkle=(c,n)=>{try{S.lordIliski[c]=cl(il(c)+n,0,100);}catch(e){}};
+const ilEkle=(c,n)=>{try{S.lordIliski[c]=cl(il(c)+n,-100,100);}catch(e){}};
 const RUT=[{ad:'Sipahi',ik:'🐎',p:0,il:0,cap:0,gel:0,nf:0},{ad:'Alaybeyi',ik:'🚩',p:100,il:40,cap:10,gel:40,nf:1},{ad:'Sancakbeyi',ik:'🏳',p:250,il:60,cap:25,gel:120,nf:2},{ad:'Beylerbeyi',ik:'👑',p:500,il:80,cap:50,gel:300,nf:3}];
 const V=()=>{const v=S.vs227=S.vs227||{p:{},r:0,emir:null,sonEmir:0,ks:null};v.p=v.p||{};return v;};
 const vasal=()=>!!(S&&S.hizmet&&S.hizmet.tur!=='parali'&&S.hizmet.lord);

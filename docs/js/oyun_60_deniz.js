@@ -31,7 +31,7 @@ var api={
       if(o.korku<0)S.korku=kls((S.korku||0)+Math.round(o.korku/2),0,100);/* merhamet korkuyu azaltır */
       if(o.korku>0&&typeof korkuEkle==='function')korkuEkle(Math.round(o.korku/2));
       /* dost krallığın gemisine saldırdıysa liman beyleri soğur */
-      if(o.dost0&&S.lordIliski)LIM.forEach(function(c){if(CITIES[c]&&sahipOf(c)===o.kul)S.lordIliski[c]=kls((S.lordIliski[c]||0)-(o.tur==='bey'?10:6),0,100);});
+      if(o.dost0&&S.lordIliski)LIM.forEach(function(c){if(CITIES[c]&&sahipOf(c)===o.kul)S.lordIliski[c]=kls((S.lordIliski[c]||0)-(o.tur==='bey'?10:6),-100,100);});
       if(o.s==='zafer')gunlukYaz(o.kul==='kor'?'Denizde bir korsan filosunu yendin.':(KUL_AD[o.kul]||'Yabancı')+(o.tur==='yuk'?' tüccarını denizde soydun.':' filosunu denizde yendin.'));}
     catch(e){if(window.console)console.error('deniz savas',e);}},
   /* ana haritanın karası: parseller, şehirler, bölge adları; deniz haritası bunları aynı renklerle çizer */

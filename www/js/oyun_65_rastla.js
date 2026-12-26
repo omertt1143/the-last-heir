@@ -15,7 +15,7 @@ function var_(id,oran,ilk){S.rs65=S.rs65||{t:Math.floor(Math.random()*1e9),bas:S
 var gor=function(id){S.rs65=S.rs65||{t:1,bas:0,ad:S.ad};(S.rs65.g=S.rs65.g||{})[id]=S.gun||1;};
 var P=function(tip,id,yas_){return {tip:tip,kul:kul(),seed:'rs'+id+S.sehir,ruh:'notr',yas:yas_,cocuk:/^(tas1|savascocuk)/.test(id)?'e':undefined};};
 var V=function(x,v){return String(x||'').replace(/\{(\w+)\}/g,function(m,k){return v[k]!=null?v[k]:m;});};
-function etki(e){if(!e)return;if(e.para){var n=e.para;if(n<0)n=-Math.min(S.para,-n);S.para+=n;}if(e.nam)itibarEkle(e.nam);if(e.can)S.can=Math.max(5,Math.min(100,(S.can==null?100:S.can)+e.can));if(e.moral&&S.asker)S.asker.moral=Math.max(5,Math.min(100,(S.asker.moral||50)+e.moral));if(e.lord&&S.sehir){S.lordIliski=S.lordIliski||{};S.lordIliski[S.sehir]=Math.max(0,Math.min(100,(S.lordIliski[S.sehir]||0)+e.lord));}
+function etki(e){if(!e)return;if(e.para){var n=e.para;if(n<0)n=-Math.min(S.para,-n);S.para+=n;}if(e.nam)itibarEkle(e.nam);if(e.can)S.can=Math.max(5,Math.min(100,(S.can==null?100:S.can)+e.can));if(e.moral&&S.asker)S.asker.moral=Math.max(5,Math.min(100,(S.asker.moral||50)+e.moral));if(e.lord&&S.sehir){S.lordIliski=S.lordIliski||{};S.lordIliski[S.sehir]=Math.max(-100,Math.min(100,(S.lordIliski[S.sehir]||0)+e.lord));}
   if(e.k)Object.keys(e.k).forEach(function(b){try{kazan(b,e.k[b]);}catch(x){}});if(e.iz){S.rs65.iz=S.rs65.iz||{};Object.keys(e.iz).forEach(function(a){S.rs65.iz[a]=e.iz[a];});}}
 var IZ=function(a){return S.rs65&&S.rs65.iz&&S.rs65.iz[a];};
 

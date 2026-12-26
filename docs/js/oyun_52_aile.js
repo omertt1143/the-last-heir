@@ -139,7 +139,7 @@ const _an=ansikHTML;ansikHTML=function(){if(!S||UI.sekme!=='harem')return _an.ap
   if(s==='mektup'||s==='ev')return _an.apply(this,arguments);
   const ic=s==='cocuk'&&(S.cocuklar||[]).length?cocukHTML():s==='gonder'&&(S.cocuklar||[]).length?gonderHTML():s==='bilgi'?bilgiHTML():!evli||s==='yeni'?yeniHTML():s==='is'?isHTML():s==='daire'&&kadar()>1?daireHTML():anaHTML();
   const ek=!evli&&!s?`<div class="a52f">${(S.cocuklar||[]).length?dg('cocuk','🧒','Çocuklar',S.cocuklar.length+' çocuk'):''}${dg('bilgi','📖','Ne işe yarar?','evliliğin katkısı')}</div>`:'';
-  return `<div class="win a52w"><h3>${ust}</h3><div class="a52">${ic}${ek}</div></div>`;
+  return `<div class="win a52w"><h3>${ust}</h3><div class="a52">${ic}${ek}${s?'':kardesHTML().replace('class="note"','class="a52p"')}</div></div>`;
  }catch(e){if(window.console)console.error('a52',e);return _an.apply(this,arguments);}};
 
 /* ---------- tıklama ---------- */

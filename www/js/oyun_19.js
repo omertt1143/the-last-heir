@@ -368,7 +368,7 @@ function kapat(){const o=document.getElementById('sh192');if(o)o.remove();try{re
 if(typeof document!=='undefined'&&document.body&&document.addEventListener)document.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-sh]');if(!b||b.disabled)return;ev.preventDefault();ev.stopPropagation();
  const a=b.dataset.sh,c=S.sehir;if(a==='ac')return ac();if(a==='kapat')return kapat();
  if(a==='e'){const E=EYL[b.dataset.k],m=E.f(bOf(c)),d=D();if(S.para<m)return;S.para-=m;etki(c,E.k,E.n);if(E.ek)etki(c,E.ek[0],E.ek[1]);d.son[c]=d.son[c]||{};d.son[c][b.dataset.k]=S.gun||0;
-  if(b.dataset.k==='sadaka'){try{S.lordIliski[c]=cl((S.lordIliski[c]||0)+2,0,100);S.halkSev=cl((S.halkSev==null?50:S.halkSev)+2,0,100);}catch(e){}}
+  if(b.dataset.k==='sadaka'){try{S.lordIliski[c]=cl((S.lordIliski[c]||0)+2,-100,100);S.halkSev=cl((S.halkSev==null?50:S.halkSev)+2,0,100);}catch(e){}}
   try{toast(`${E.ik} ${E.ad}: ${CITIES[c].ad} ${E.k==='refah'?'refahı':E.k==='sadakat'?'sadakati':'güvenliği'} +${E.n}`);}catch(e){}ac();}},true);
 bagla('render',f=>function(){const r=f.apply(this,arguments);try{const k=document.querySelector('#app .ks-kim');if(k&&S.sehir&&!k.parentNode.querySelector('.sh-serit')){const d=document.createElement('div');d.innerHTML=serit(S.sehir);k.parentNode.insertBefore(d.firstChild,k);}}catch(e){}return r;});
 window.__sh192={H,etki,refahCarp,guv,ac};
@@ -472,10 +472,10 @@ function kapat(o,secim){const n=NF();let ev=0,ha=0,sayac={};
  let m='';
  if(o.tip==='timar'){if(kazanan==='BEN'){n.timar[o.c]=gun();nEkle(5);m=`🏰 Divan ${E(shAd(o.c),'in')} tımarını sana verdi! Şehrin gelirinden haftalık pay alacaksın.`;try{itibarEkle(30);}catch(e){}}
   else{m=`${shAd(o.c)} tımarı ${E(lAd(kazanan),'ye')} verildi.`;n.timar[o.c]=-1;}
-  o.oy.forEach(V=>{if(V.aday!=='BEN'&&kazanan==='BEN'){try{S.lordIliski[V.v]=cl((S.lordIliski[V.v]||0)-3,0,100);}catch(e){}}});}
+  o.oy.forEach(V=>{if(V.aday!=='BEN'&&kazanan==='BEN'){try{S.lordIliski[V.v]=cl((S.lordIliski[V.v]||0)-3,-100,100);}catch(e){}}});}
  else{const ben=secim==='evet'?1:secim==='hayir'?-1:0;
   if(gecti)m=uygula(o);else m=`Divan reddetti: ${o.baslik.replace(/ mı\?$/,'').replace(/sın$/,'madı').replace(/sun$/,'madı')}.`;
-  o.oy.forEach(V=>{if(!ben)return;const ayni=Math.sign(V.e)===ben;if(o.hukum){const K=krl();K.fak[V.v]=cl(K.fak[V.v]+(ayni?2:-4),0,100);}else try{S.lordIliski[V.v]=cl((S.lordIliski[V.v]||0)+(ayni?2:-3),0,100);}catch(e){}});
+  o.oy.forEach(V=>{if(!ben)return;const ayni=Math.sign(V.e)===ben;if(o.hukum){const K=krl();K.fak[V.v]=cl(K.fak[V.v]+(ayni?2:-4),0,100);}else try{S.lordIliski[V.v]=cl((S.lordIliski[V.v]||0)+(ayni?2:-3),-100,100);}catch(e){}});
   if(ben&&(gecti?ben>0:ben<0))nEkle(3);}
  n.gec.unshift({g:gun(),b:o.baslik,s:o.tip==='timar'?(kazanan==='BEN'?'sen':lAd(kazanan)):(gecti?'kabul':'ret')});n.gec=n.gec.slice(0,6);
  n.oy=null;n.son=gun();try{akisEkle('🏛 '+m,'oyuncu');gunlukYaz('🏛 '+m);}catch(e){}return m;}

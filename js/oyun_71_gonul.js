@@ -54,7 +54,7 @@ var SINIR={nazli:[2,30],hazir:[3,50],sicak:[3,40],sair:[3,40],gurur:[3,45],ketum
 function sonGor(k){var a=k.key,t=0,sb=(S.sb63&&S.sb63.k)||{};if(a[0]==='k'){t=k.k.son||0;var f=S.yz54&&S.yz54.th&&S.yz54.th['k:'+k.k.id];if(f){t=Math.max(t,f.son||0);(f.mkt||[]).forEach(function(m){if(m.b)t=Math.max(t,m.g);});if(k.es)t=Math.max(t,S.esGun||0);}}
   else if(a[0]==='l'){Object.keys(sb).forEach(function(x){if(x[0]==='l'){try{var w=window.__sb63.kim('lord',k.c);if(w.key===x)t=sb[x].son;}catch(e){}}});}else t=(sb[a]||{}).son||0;return Math.max(t,G().af[a]||0);}
 function gun(){if(!S||S.ekran!=='oyun'||ogr())return;var g=G(),bur=S.mod==='sehir'&&!S.aktif,sb=(S.sb63&&S.sb63.k)||{};
-  Object.keys(g.ks).forEach(function(a){var k=kim(a);if(!k){delete g.ks[a];return;}var q=g.ks[a];if((S.gun-q.g)%4===0&&S.gun>q.g){if(a[0]==='k'&&k.v>25)k.k.gonul-=2;else if(a[0]==='l'&&k.v>0)S.lordIliski[k.c]=Math.max(0,S.lordIliski[k.c]-1);else if(/[ht]/.test(a[0]))g.v[a]=cl(k.v-2,10,100);g.sn[a]=kim(a).v;}});
+  Object.keys(g.ks).forEach(function(a){var k=kim(a);if(!k){delete g.ks[a];return;}var q=g.ks[a];if((S.gun-q.g)%4===0&&S.gun>q.g){if(a[0]==='k'&&k.v>25)k.k.gonul-=2;else if(a[0]==='l'&&k.v>0)S.lordIliski[k.c]=Math.max(-100,S.lordIliski[k.c]-1);else if(/[ht]/.test(a[0]))g.v[a]=cl(k.v-2,10,100);g.sn[a]=kim(a).v;}});
   if(Object.keys(g.ks).length<4){var A=herkes().filter(function(a){return !g.ks[a]&&/^[klht]/.test(a);});
    for(var i=0;i<A.length;i++){var a=A[i],k=kim(a);if(!k||k.k&&k.k.sehir==null)continue;
     /* yalnız gerçekten yakın olan küser: eş, gönlü 35 üstü tanıdık, uzun uzun konuşulmuş lord ve hancı */
@@ -96,7 +96,7 @@ O.OLAY.push({id:'g_trip',yer:[],w:0,sart:function(){return false;},kur:function(
    if(v.top>=3||B[0]>=3){delete g.ks[v.key];g.af[v.key]=S.gun;g.gor[v.key]=S.gun;deg(k,4);yaz(v.key,'Küstü, gönlünü aldın.',4);g.sn[v.key]=kim(v.key).v;return {anlat:an,soz:soz,ruh:'mutlu',chg:[['💛 '+k.ad+' barıştı',true]]};}
    if(v.top<=-3||v.n>=3){deg(k,-4);yaz(v.key,kk==='ust'?'Küsken üstüne gittin.':'Gönlünü almaya çalıştın, olmadı.',-4);g.sn[v.key]=kim(v.key).v;g.bek=g.bek||{};g.bek[v.key]=S.gun;return {anlat:an,soz:soz,ruh:'kizgin',chg:[['💢 '+k.ad+' hâlâ küs, yarın yine dene',false]]};}
    return {devam:{anlat:an,soz:soz,sec:CEV().filter(function(x){return x[1]!==kk;})}};}});
-function deg(k,n){var a=k.key;if(a[0]==='k')k.k.gonul=cl((k.k.gonul||0)+n,0,100);else if(a[0]==='l')S.lordIliski[k.c]=cl((S.lordIliski[k.c]||0)+n,0,100);else G().v[a]=cl(k.v+n,0,100);}
+function deg(k,n){var a=k.key;if(a[0]==='k')k.k.gonul=cl((k.k.gonul||0)+n,0,100);else if(a[0]==='l')S.lordIliski[k.c]=cl((S.lordIliski[k.c]||0)+n,-100,100);else G().v[a]=cl(k.v+n,0,100);}
 
 /* ================= LAF: SAVAŞTAN KAÇTIN / AZ ASKERLE KAZANDIN ================= */
 var LAF={kac:[['Mührü bıraktı, parmaklarını birleştirdi.','{d} karşısında dağılmışsınız. Meydan boş kalmış, bayrağı bir çoban bulmuş. Hayırdır, ne oldu?',[['Adamlarımın kalanını kurtardım.','a',2,'Kalanını. (Başını salladı.) Bunu kaybedenlerin annelerine de böyle söyle, kelimesi kelimesine.'],['Öyle olmadı, yalan söylemişler.','b',-5,'Çoban bayrağı bana getirdi. Şu köşede duruyor. Dön, bak.'],['Haklısın. Yenildim.','c',4,'Bunu söyleyebilen bir daha aynı yerden yenilmez. Otur, haritayı aç, göster bana.']]],

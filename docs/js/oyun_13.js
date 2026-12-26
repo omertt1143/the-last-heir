@@ -249,12 +249,12 @@ function huzurIslem(d){const c=S.sehir,R=rulerOf(c);if(!R||S.aktif)return;const 
  if(k==='gundem'){if(sonKaldi(R,'gundem',3))return;const y=Y();const gec=R.gundem.map((x,i)=>[x,i]).filter(([x])=>y>=x[0]&&(x[1]==null||y<=x[1]));
   const gor=H.gdm[R.id]=H.gdm[R.id]||[];let ad=gec.filter(([x,i])=>!gor.includes(i));if(!ad.length){H.gdm[R.id]=[];ad=gec;}
   const sec=ad.length?ad[Math.floor(Math.random()*ad.length)]:null;let m;if(sec){H.gdm[R.id].push(sec[1]);m=sec[0][2];}else m=GEN_GUNDEM[Math.floor(Math.random()*GEN_GUNDEM.length)];
-  H.son[R.id+':gundem']=S.gun;L[c]=cl((L[c]||0)+3,0,100);kazan('bilgi',4);
+  H.son[R.id+':gundem']=S.gun;L[c]=cl((L[c]||0)+3,-100,100);kazan('bilgi',4);
   S.son={metin:`${R.ad} divanda şunu anlattı: ${m}`,chg:fark(p).concat([['🤝 İlişki +3',true]])};}
  else if(k==='hediye'){const g=d.n;if(!MALLAR[g]||(S.stok[g]||0)<2||sonKaldi(R,'hediye',7))return;S.stok[g]-=2;const ih=Math.round(MALLAR[g].b*2*3);S.para+=ih;
-  L[c]=cl((L[c]||0)+10,0,100);itibarEkle(18+R.nam*4);H.son[R.id+':hediye']=S.gun;
+  L[c]=cl((L[c]||0)+10,-100,100);itibarEkle(18+R.nam*4);H.son[R.id+':hediye']=S.gun;
   S.son={metin:`${R.ad} ${MALLAR[g].ad.toLocaleLowerCase('tr')} armağanını memnuniyetle kabul etti; karşılığında ${ih} akçelik bir ihsan verdirdi.`,chg:fark(p).concat([['🤝 İlişki +10',true]])};}
- else if(k==='ferman'){if(sonKaldi(R,'ferman',30)||(L[c]||0)<30)return;const ih=120*Math.max(1,R.nam);S.para+=ih;itibarEkle(30+R.nam*10);L[c]=cl((L[c]||0)+5,0,100);H.son[R.id+':ferman']=S.gun;
+ else if(k==='ferman'){if(sonKaldi(R,'ferman',30)||(L[c]||0)<30)return;const ih=120*Math.max(1,R.nam);S.para+=ih;itibarEkle(30+R.nam*10);L[c]=cl((L[c]||0)+5,-100,100);H.son[R.id+':ferman']=S.gun;
   S.son={metin:`${R.ad} seni himayesine aldığını duyurdu; ${ih} akçelik bir ihsan ve resmî bir yazı verdi. Adın artık saray çevrelerinde anılıyor.`,chg:fark(p).concat([['🤝 İlişki +5',true]])};gunlukYaz(`${R.ad} seni himayesine aldı (${CITIES[c].ad}).`);}
  kaydet();render();}
 PANEL_EK.push({k:'lord',yer:'son',f:()=>{if(!rulerOf(S.sehir))return '';const sk=UI.sarSek||'huzur';const gir=nam()>=1||(S.kabulIzin&&S.kabulIzin[S.sehir]===S.gun);return (sk==='huzur'&&gir)?huzurHTML(S.sehir):'';}});
@@ -472,7 +472,7 @@ function dene(kt,pid){const U=UI.yasak;if(!U||U.i==null)return;const c=U.c,L=esl
   m=`Kritik başarı! ${e.ad} bütün çekincelerini bıraktı; seni gizli bir dost olarak kabul etti. Kıymetli bir yüzük hediye etti (${odul} akçe değerinde) ve saraydaki sırları fısıldadı. Artık sana yardım edecek.`;}
  else if(r<s.bas){t='basari';const odul=50+e.sad;S.para+=odul;kazan('bilgi',3);
   m=`İkna ettin. ${e.ad} gizlice seni dinledi; vedalaşırken küçük bir armağan (${odul} akçe) bıraktı. Bu işin sonu iyi bitebilir; ama kimse bilmemeli.`;}
- else if(r>=100-s.fel){t='fel';const ceza=Math.min(S.para,100+e.sad*4),kayip=15+Math.round(e.sad/4);S.para-=ceza;L2[c]=cl((L2[c]||0)-kayip,0,100);ys.yasak[c]=S.gun+30;
+ else if(r>=100-s.fel){t='fel';const ceza=Math.min(S.para,100+e.sad*4),kayip=15+Math.round(e.sad/4);S.para-=ceza;L2[c]=cl((L2[c]||0)-kayip,-100,100);ys.yasak[c]=S.gun+30;
   m=`Yakalandın! ${e.ad} seni lorda ihbar etti; ${lord} öfkeyle seni saraydan kovdu. ${ceza} akçe ceza ödedin, lordla ilişkin −${kayip}, adın saray çevresinde lekelendi. Otuz gün saraya giremezsin.`;gunlukYaz(`${CITIES[c].ad} sarayında yakalandın; ceza ödedin.`);}
  else{t='ret';m=`${e.ad} nazikçe ama kesin biçimde reddetti. Bu sefer kimse bir şey öğrenmedi; ama tekrar denemek için birkaç gün beklemelisin.`;}
  const chg=fark(p);if(t==='fel'){}S.son={metin:m,chg};U.sonuc={t,m,roll:r};kaydet();render();}
@@ -1032,7 +1032,7 @@ function beyHTML(c){const d=D(),L=BEY.filter(b=>b.c===c);if(!L.length)return '';
  L.forEach(b=>{const s=d.bey[b.id];
   const durum=s.du==='bizde'?'🏳 Devletinde':s.du.startsWith('vasal:')?'⛓ '+KB(s.du.slice(6))+' hizmetinde':'🗡 Serbest';
   h+=`<div class="sec"><p class="note"><b>${esc2(b.ad)}</b> · ${esc2(b.tur)} · ${b.ask} atlı · ${durum}${s.uyar?' · ⚠ başka devlete geçmek üzere':''}</p>
-  <div class="sk"><span>İlişki</span><span class="bar"><i style="width:${s.il}%;background:${s.il>=60?'#6fd18a':s.il>=25?'#d4a84b':'#b3261e'}"></i></span><b>${s.il}</b></div>`;
+  <div class="sk"><span>İlişki</span><span class="bar"><i style="width:${Math.max(0,s.il)}%;background:${s.il>=60?'#6fd18a':s.il>=25?'#d4a84b':'#b3261e'}"></i></span><b>${s.il}</b></div>`;
   if(s.du==='serbest'){
    const hz=S.gun-s.son>=10,gz=!s.gor;
    h+=`<div class="chips"><button class="chip" data-a="krl" data-t="b155" data-k="hediye" data-n="${b.id}" ${mesgul||S.para<150||!hz?'disabled':''}>🎁 Hediye (150 akçe)<small>İlişki +8. ${hz?'':'10 günde bir.'}</small></button>

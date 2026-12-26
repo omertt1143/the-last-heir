@@ -74,7 +74,7 @@ const _mh=mekanHTML;mekanHTML=function(tur){let h=_mh.apply(this,arguments);try{
  if(ek)h=h.replace(/<\/div>$/,ek+'</div>');}catch(e){}return h;};
 const _ms=mekanSec;mekanSec=function(k){if(typeof k!=='string'||k.slice(0,2)!=='x_')return _ms.apply(this,arguments);
  const c=S.sehir;S.mekanGun=S.mekanGun||{};const gun=(a,b)=>{if(S.mekanGun[c+a]===S.gun)return false;S.mekanGun[c+a]=S.gun;return true;};
- if(k==='x_sadaka'){if(mekanHafta('sadaka')||S.para<80)return null;S.para-=80;mekanIsle('sadaka');itibarEkle(Math.max(2,Math.round(14/namBolen())));S.lordIliski[c]=cl((S.lordIliski[c]||0)+3,0,100);return '🍲 Fakirlere pilav ve ekmek dağıttın; halk adını hayırla anıyor.';}
+ if(k==='x_sadaka'){if(mekanHafta('sadaka')||S.para<80)return null;S.para-=80;mekanIsle('sadaka');itibarEkle(Math.max(2,Math.round(14/namBolen())));S.lordIliski[c]=cl((S.lordIliski[c]||0)+3,-100,100);return '🍲 Fakirlere pilav ve ekmek dağıttın; halk adını hayırla anıyor.';}
  if(k==='x_ilim'){if(!gun('ilim')||S.para<20)return null;S.para-=20;kazan('bilgi',6);kazan('hitabet',2);return '📚 Bir bilginle uzun uzun sohbet ettin; öğrendiklerin dilinde ve aklında.';}
  if(k==='x_fal'){if(!gun('fal')||S.para<20)return null;S.para-=20;const f=falGoster();const m=X.ap(f.e,{c});X.gen('🔮 Kahve falı',f.m,'fal',[{t:'Teşekkür et',ok:f.e,mo:'Falcı gülümsedi.'}]);S.aw=null;S.aw={tip:'sonuc',sahne:'fal',m:f.m+(m.length?'\n'+m.join(' · '):''),ba:'Devam'};return undefined;}
  if(k==='x_satranc'){const s=satranc();X.gen(s.b,s.m,s.sahne,s.o);return undefined;}
@@ -455,7 +455,7 @@ function cepYap(k){const c=S.sehir,y=Y(),h=HEDEF.find(x=>x.k===k);if(!h||!y.bilg
  if(Math.random()<p){const g=Math.round((window.__bcM?window.__bcM('kese'):1)*rr(h.od[0],h.od[1])*(0.7+bb(c)*0.3));S.para+=g;heat(h.hs);y.saygi++;kazan('izsurme',h===HEDEF[0]?2:4);
   return `${h.ik} ${h.ad}: kalabalıkta bir omuz, bir bıçak, bir an... Kese cebinde. +${fmt(g)} akçe. (aranma +${h.hs})`;}
  const ce=Math.min(S.para,Math.round(h.ce*(window.__bcM?window.__bcM('ceza'):1)));S.para-=ce;S.can=Math.max(5,(S.can??100)-h.dm);heat(h.hs*2);
- let ek='';if(h.lord){S.lordIliski[c]=clamp((S.lordIliski[c]||0)+h.lord,0,100);ek=` ${CITY_EK[c].lord} olayı duydu; ilişkiniz bozuldu.`;}
+ let ek='';if(h.lord){S.lordIliski[c]=clamp((S.lordIliski[c]||0)+h.lord,-100,100);ek=` ${CITY_EK[c].lord} olayı duydu; ilişkiniz bozuldu.`;}
  return `🚨 ${h.ad}: elin yakalandı! Dayak yedin (can −${h.dm}) ve ${fmt(ce)} akçe ceza ödedin. (aranma +${h.hs*2})${ek}`;}
 function cepHTML(){const c=S.sehir,y=Y(),mes=!!S.aktif;
  if(!y.bilgi.cep)return `<div class="sec"><h4>👛 Yankesicilik</h4><p class="note">Bu işi bilmiyorsun. Önce <b>📜 Yasak bilgi</b> sekmesinden Yankesicilik dersi almalısın (350 akçe).</p><div class="chips"><button class="chip" data-a="krl" data-t="y85" data-k="sek" data-v="bilgi">📜 Yasak bilgiye git</button></div></div>`;
@@ -482,10 +482,10 @@ function isyanYap(k){const c=S.sehir,y=Y(),C=cete(c),I=ISY(c);if(S.aktif||sahipO
  if(k==='baslat'){if(!y.lider[c]||C.n<10||I.ates<50||I.hazir<40||y.heat>80||(S.can??100)<=40)return null;
   const gs=isyanGuc(c),eski=sahipOf(c);
   if(Math.random()<gs.p){const kayip=Math.round(C.n*0.3);C.n=Math.max(5,C.n-kayip);y.saygi+=40;itibarEkle(60);heat(-Math.min(30,y.heat));
-   Object.keys(CITIES).filter(k2=>sahipOf(k2)===eski).forEach(k2=>S.lordIliski[k2]=clamp((S.lordIliski[k2]||0)-20,0,100));
+   Object.keys(CITIES).filter(k2=>sahipOf(k2)===eski).forEach(k2=>S.lordIliski[k2]=clamp((S.lordIliski[k2]||0)-20,-100,100));
    const m=fethet(c);try{if(S.mulk&&S.mulk[c])S.mulk[c].huzur=70;}catch(e){}delete S.isyan111[c];
    return `🔥 Gece yarısı fenerler aynı anda söndü. Sokaklardan çıkan kalabalık kapıları kırdı; garnizon içerden çöktü. ${m} (çeteden ${kayip} adam kaybettin; halk seni hâlâ destekliyor.)`;}
-  C.n=Math.max(3,Math.round(C.n*0.5));S.can=Math.max(5,(S.can??100)-30);const alp=Math.max(0,Math.min(S.para,500));S.para-=alp;heat(30);I.ates=0;I.hazir=Math.floor(I.hazir/2);S.lordIliski[c]=0;
+  C.n=Math.max(3,Math.round(C.n*0.5));S.can=Math.max(5,(S.can??100)-30);const alp=Math.max(0,Math.min(S.para,500));S.para-=alp;heat(30);I.ates=0;I.hazir=Math.floor(I.hazir/2);S.lordIliski[c]=Math.min(0,S.lordIliski[c]||0);
   let ek='';if(Math.random()<.5){delete y.lider[c];ek=' Çetenin başındaki yerini de kaybettin.';}
   return `💥 İsyan sönük başladı; garnizon önceden uyarılmıştı. Çetenin yarısı kırıldı, sen yaralı halde kaçtın (can −30${alp?`, ${alp} akçe kaybı`:''}, aranma +30).${ek}`;}
  return null;}
@@ -709,7 +709,7 @@ function cepMg(k,skor){const y=Y(),c=S.sehir;const H=(window.__HEDEF112||[]).fin
  if(skor>=1){const g=Math.round(rr(H.od[0],H.od[1])*(0.7+bb(c)*0.3)*(skor===2?1.4:1));S.para+=g;heat(H.hs);y.saygi++;kazan('izsurme',H.k==='halk'?2:4);
   return `${H.ik} ${H.ad}: ${skor===2?'tertemiz bir hamle! ':''}Kese cebinde. +${fmt(g)} akçe. (aranma +${H.hs})`;}
  const ce=Math.min(S.para,H.ce);S.para-=ce;S.can=Math.max(5,(S.can??100)-H.dm);heat(H.hs*2);let ek='';
- if(H.lord){S.lordIliski[c]=clamp((S.lordIliski[c]||0)+H.lord,0,100);ek=` ${CITY_EK[c].lord} olayı duydu; ilişkiniz bozuldu.`;}
+ if(H.lord){S.lordIliski[c]=clamp((S.lordIliski[c]||0)+H.lord,-100,100);ek=` ${CITY_EK[c].lord} olayı duydu; ilişkiniz bozuldu.`;}
  return `🚨 ${H.ad}: elin yakalandı! Dayak yedin (can −${H.dm}) ve ${fmt(ce)} akçe ceza ödedin. (aranma +${H.hs*2})${ek}`;}
 
 /* ---------------- KLİK YÖNLENDİRME ---------------- */

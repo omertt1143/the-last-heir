@@ -208,7 +208,7 @@ E0({id:'i_torun',sahne:'divan',sart:function(v){var c=cocuk(v.c);return !!(c&&c.
  kur:function(v){var kz=S.cins==='kadin';return KU(v,'{s} beyi · Oğlun','{sden} mühürlü bir mektup geldi. Mühür onun, ama kâğıdın kenarında bir at resmi var. Yanında bir de tay.','Bir '+(kz?'kızım':'oğlum')+' oldu. Gözü sana benziyor diyorlar, ben inadı benziyor diyorum. Adını {ben} koydum. Kızma. Yer ayırdık, gelirsen.',[['🐎 Atımı hazırlayın.','git'],['🎁 Beşik yolla, içine de o eski bayrağı ser (150 akçe)','bes',par(150)],['📜 Mektubu katla.','kat']]);},
  sec:function(k,v){var c=cocuk(v.c),kz=S.cins==='kadin';
   if(k==='kat')return SN(v,'Katladın. Akşam açıp bir daha baktın. Tayın bacakları fazla uzundu, çocukken de öyle çizerdi.','(Mektubun altında küçücük bir satır: “Dizin nasıl?”)',[]);
-  S.lordIliski[v.s]=cl(((S.lordIliski||{})[v.s]||0)+(k==='git'?35:25),0,100);
+  S.lordIliski[v.s]=cl(((S.lordIliski||{})[v.s]||0)+(k==='git'?35:25),-100,100);
   if(k==='git'&&!cocuk(S.ad))S.cocuklar.push({ad:S.ad,cins:kz?'k':'e',dogum:S.gun-120,torun:1,bag:70});
   return k==='git'?SN(v,'Kapıda beklemedin. Çocuk bir parmağını tuttu, bırakmadı, mührünün yerini. Boru bütün gün çaldı, hep aynı üç nota.','Tuttu mu? Ben de öyle tutarmışım. Anam söylerdi. Bak, bırakmıyor {b}. Bir yere gidemezsin artık.',B(v,25).concat([['👶 Torunun '+S.ad,true],['🤝 İlişki +35',true]]),'mutlu'):SN(v,'Beşik on günde vardı. Dönen ulak “bey beşiği kendi taşıdı” dedi, “üst kata kadar, kimseye vermedi.”','Bayrak altında uyuyor. Yere değmiyor, merak etme.',et({para:-150,bag:16},{c:v.c}).concat([['🤝 İlişki +25',true]]),'mutlu');}});
 E0({id:'i_baba',sahne:'ev',sart:function(){return true;},
@@ -246,7 +246,7 @@ function varis(){var I=S&&S.is70;if(!I||S.ekran!=='oyun'||S.savas||S.duello||S.o
 {var _dk=duelloKapat;duelloKapat=function(){var d=S.duello,o=d&&d.sonra161==='is70',z=d&&d.zafer,r=_dk.apply(this,arguments);if(o&&S.is70){S.son=null;S.is70.sn=z?'dz':'dy';kaydet();render();}return r;};}
 /* veraset: isyancı oğul mirası alırsa şehri kendiyle gelir; kardeşi alırsa şehir onda kalır */
 {var _vs=varisSec;varisSec=function(i){var I=S.is70,c=null;try{c=varisler()[i];}catch(e){}if(c){var k=cocuk(c.ad);if(I&&I.a==='asi'&&I.c===c.ad)geriAl(I,false);if(k)delete k.surg;}
-  var r=_vs.apply(this,arguments);if(r){var K=(S.cocuklar||[]).filter(function(x){return x.asi;});if(K.length){S.cocuklar=S.cocuklar.filter(function(x){return !x.asi;});K.forEach(function(x){gunlukYaz('Kardeşin '+x.ad+' cenazede en arkada durdu, tören bitmeden gitti. Kendi bayrağını indirmedi.');});}S.is70=null;S.is70son=S.gun;}return r;};}
+  var r=_vs.apply(this,arguments);if(r){var K=(S.cocuklar||[]).filter(function(x){return x.asi;});if(K.length){S.cocuklar=S.cocuklar.filter(function(x){return !x.asi;});K.forEach(function(x){gunlukYaz('Kardeşin '+x.ad+' cenazede en arkada durdu, tören bitmeden gitti. Kendi bayrağını indirmedi.');});}S.is70=null;S.is70son=S.gun;kardesAyir(1);}return r;};}
 /* hedef şeridi */
 {var _ah=aktifHedef;aktifHedef=function(){try{var I=S.is70,v=I&&{c:I.c,s:I.s};if(I&&I.a==='asker'&&I.haber&&!I.yz)return {i:'🔥',m:T('{sye} git, {c} ile yüz yüze konuş',v),ip:Math.max(0,I.bit-S.gun)+' gün sonra geç olabilir.'};if(I&&I.a==='asi')return {i:'🔥',m:T('{s} surlarına git',v),ip:T('{c} orada, '+I.sayi+' askerle.',v)};}catch(e){}return _ah.apply(this,arguments);};}
 window.__is70={KIN:KIN,IYI:IYI,kur:kur,aday:aday,asiOl:asiOl,geriAl:geriAl,gun:gun,dertler:dertler,T:T};

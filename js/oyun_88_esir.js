@@ -7,7 +7,7 @@ if(typeof window==='undefined'||window.__es88)return;
 var DOM=!(typeof process!=='undefined'&&process.versions&&process.versions.node)&&typeof document!=='undefined'&&!!document.body;
 var cl=function(v,a,b){return Math.max(a,Math.min(b,v));},cAd=function(c){return (CITIES[c]||{}).ad||'';},fm=function(n){return Math.round(n).toLocaleString('tr-TR');},es=function(x){return String(x==null?'':x).replace(/[&<>"]/g,'');},ek=function(a,b){return window.ekle(a,b);},bec=function(k){return Math.floor((S.beceri||{})[k]||0);};
 var D=function(){var d=S.es88=S.es88||{};d.n=d.n||0;d.kk=d.kk||0;d.is=d.is||{};d.bg=d.bg||{};d.km=d.km||[];return d;};
-var benim=function(c){try{return sahipOf(c)==='oyuncu';}catch(e){return false;}},il=function(c,n){var L=S.lordIliski=S.lordIliski||{};L[c]=cl((L[c]||0)+n,0,100);};
+var benim=function(c){try{return sahipOf(c)==='oyuncu';}catch(e){return false;}},il=function(c,n){var L=S.lordIliski=S.lordIliski||{};L[c]=cl((L[c]||0)+n,-100,100);};
 var haber=function(m){gunlukYaz(m);S.raporlar.unshift({gun:S.gun,m:m});S.raporlar=S.raporlar.slice(0,14);if(window.__sy79&&!(DOM&&document.getElementById('es88')))window.__sy79.bil(m);};
 var sinir=function(){return Math.max(4,Math.floor(orduSay()*(.2+.08*nam())));};
 var gunu=function(){return Math.max(0,S.gun-(D().g==null?S.gun:D().g));};
@@ -31,7 +31,7 @@ var fidye=function(k){return Math.round((300+((CITY_EK[k.c]||{}).b||1)*220+nam()
 /* ikna: hitabet, sana duyduğu saygı ve geçen gün; eşik beyine bağlılığıdır */
 var esik=function(k){return 70+(hsh('es88'+k.id)%4)*10;},ikna=function(k){return Math.round(bec('hitabet')*.5+k.gon+Math.min(20,S.gun-k.g)+nam()*4);};
 var savasMi=function(k){try{return typeof savasta==='function'&&savasta(k.kul)&&mulkler().length>0;}catch(e){return false;}};
-if(window.__zn67)(function(){var N=window.__zn67,K=function(v){return kmBul(v.id);};
+if(window.__zn67)(function(){var N=window.__zn67,K=function(v){return kmBul(v.id)||{gon:0,g:S.gun,sg:-9};/* komutan gitmişse sahne kırılmasın */};
  N.ekle('esirk',{ana:1,isim:'Esir komutan',oran:0,bas:'gor',sart:function(){return false;},kur:function(){return {c:S.sehir};},
  d:{gor:{yer:'es88',dogrudan:1,fon:'arka/s_kamp_gece.jpg',kim:'{ad}|{kd} komutanı, esirin',tip:'delikanli',yas:40,a:{
   bas:['{an}','{so}',[['Bir şeye ihtiyacın var mı?','su',0,function(v){return S.gun-K(v).sg>=3;}],['Benim sancağımda dövüş.','katil',0,function(v){return ikna(K(v))>=esik(K(v));}],['Benim sancağımda dövüş.','hayir',0,function(v){return ikna(K(v))<esik(K(v));}],['Beyine haber yollayacağım.','haber'],['Şimdilik bu kadar.','git']]],
@@ -44,7 +44,7 @@ if(window.__zn67)(function(){var N=window.__zn67,K=function(v){return kmBul(v.id
   baris:['Doğruldu. Artık bir esir değil, bir elçi gibi duruyordu.','Bunu götürürüm. Kabul ederler, çünkü ben oradayken kim kazandı biliyorlar.',0,{k:{siyaset:12},is:function(v){var k=K(v),X=diplo(k.kul);X.d='ateskes';X.ateskeBit=S.gun+90;kmSil(k);haber('🕊 '+KUL_AD[k.kul]+' ile doksan günlük ateşkes; '+k.ad+' haberi kendi götürdü.');}}],
   git:['Başıyla selam verdi.','Buradayım. Nereye gideceğim ki.',0]}}}});
  /* yüzü kendi diyarındandır ve değişmez */
- var E=N.ZN.esirk.d.gor.E,f=E.kur;E.kur=function(){var r=f.apply(this,arguments),k=K(N.D().esirk.v);if(k&&r.p){r.p.kul=k.kul;r.p.seed='es88'+k.id;}return r;};})();
+ var E=N.ZN.esirk.d.gor.E,f=E.kur;E.kur=function(){var r=f.apply(this,arguments),k=K(N.D().esirk.v);if(k.id&&r.p){r.p.kul=k.kul;r.p.seed='es88'+k.id;}return r;};})();
 function konus(id){var k=kmBul(id),N=window.__zn67;if(!k||!N)return;var z=N.basla('esirk');z.v={c:S.sehir,ch:S.sehir,id:id,ad:k.ad,kd:KUL_AD[k.kul],fi:fm(fidye(k))};var e=ikna(k),g=S.gun-k.g;
   z.v.an=g<=1?'Kılıcını kendi eliyle bırakmış, kınını hâlâ belinde taşıyor.':'Sen girince ayağa kalktı. Alışkanlık, saygı değil. Belki biraz saygı.';z.v.so=k.gon>=20?'Yine sen. Zindancı bile bu kadar sık gelmiyor.':g<=1?'Güzel dövüştün. Bunu söylemek zorunda değildim.':'Beyimden haber var mı? ... Anladım.';
   z.v.ne=e>=esik(k)-15?'Biraz daha zaman ver. Hayır demiyorum, dikkat et, hayır demiyorum.':bec('hitabet')<40?'Sözün güzel ama kısa kalıyor. Beni ikna edecek adam önce konuşmayı bilmeli.':'Beyimin ekmeğini yedim ben. Bir bardak suyla unutulmaz o ekmek.';
