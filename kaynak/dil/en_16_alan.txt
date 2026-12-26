@@ -1,0 +1,16 @@
+# üretilen savaş alanlarının adları (oyun_41_savas_uret)
+Açık ova = Open plain
+Orman içi = In the forest
+Tepelik = Hills
+Kuzey düzlüğü = Northern flats
+Çöl = Desert
+Nehir boyu = Riverside
+Dağ geçidi = Mountain pass
+Köy içi = In the village
+Deniz kıyısı = Seashore
+Dağlık kıyı = Rocky coast
+Kıyı ormanı = Coastal forest
+Çöl kıyısı = Desert coast
+Hisar önü = Before the fortress
+Derbent önü = Before the pass fort
+Konak önü = Before the manor
