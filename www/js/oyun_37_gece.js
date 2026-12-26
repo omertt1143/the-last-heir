@@ -35,7 +35,7 @@ function pusuKur(a){a.pusu=0;var ord=orduSay(),ad=rnd(haydutAdlar()),n=Math.max(
   if(S.asker&&S.asker.sayi)S.asker.moral=Math.max(5,S.asker.moral-8);
   S.enc={tip:'haydut',ad:ad,sayi:n,gece:1,metin:'🌙 Gece pususu! Karanlıkta oklar vızıldadı; '+ad+' ve '+n+' adamı yolun iki yanından çıktı.'+(ord?' Askerlerin hazırlıksız yakalandı (moral −8).':'')+' "Bu saatte yola çıkanın kesesi de canı da bizimdir!"'};dur(a);try{toast('🌙 Gece pususu!'+(ord?' Askerlerin hazırlıksız yakalandı: moral −8':''));}catch(e){}}
 /* yolun ortasından yakındaki şehre dönünce 1 gün yazar ama yol kısacıktır: atlı şehrin üstünde saniyelerce beklemesin (Ömer, 26 Aralık) */
-function kisalt(a){try{var A=a.fromXY||CITIES[a.from],B=hedefXY(a),o=Math.hypot(A.x-B.x,A.y-B.y)/(a.gun*4);if(o<1)a.sure=Math.max(1.2,a.sure*o);}catch(e){}}
+function kisalt(a){/* yalnız yol ortasından bir günlük dönüş; öteki yollarda gün hep 5 saniye */if(!a.fromXY||a.gun!==1)return;try{var A=a.fromXY||CITIES[a.from],B=hedefXY(a),o=Math.hypot(A.x-B.x,A.y-B.y)/(a.gun*4);if(o<1)a.sure=Math.max(1.2,a.sure*o);}catch(e){}}
 var _a=adim;adim=function(){var a=null;try{a=yolda();
   if(a&&!a.durdu&&!S.enc&&!S.savas){
     if(!a.hiz37){a.hiz37=1;UI.hiz=1;a.sure=Math.max(a.sure,Math.min(150,a.gun*5));kisalt(a);}   /* gün ile gece görülebilsin. Harita hızı her yolda aynı: kısa sınır (45 sn) uzun yolda atı uçuruyordu; ⏩ yalnız basıldığı yolculukta geçerli (Ömer, 25 Aralık: "haritada çok hızlıyım") */

@@ -19,6 +19,7 @@ with basla('/tmp/v94',*( (int(sys.argv[1]),int(sys.argv[2])) if len(sys.argv)>2 
     p.evaluate("()=>{const A=CITIES.halep;"+"("+yol+")(['halep',1,{x:A.x-.6,y:A.y-.5}]);}");z=p.evaluate("()=>new Promise(r=>{const t=performance.now(),i=setInterval(()=>{if(!S.aktif){clearInterval(i);r(performance.now()-t);}},30)})")
     t.ol('şehrin dibinden dönüş bekletmez',z<2600,str(z))
     p.evaluate("()=>{S.niyet211={c:'konya',p:'han'};S.mod='dunya';UI.sm36=null;}");p.evaluate(yol,['konya',1,None]);p.wait_for_timeout(200);p.evaluate("UI.hiz=6");p.wait_for_timeout(4000);p.wait_for_timeout(500)
-    t.ol('seçilen yer yine açılır',p.evaluate("S.mod==='sehir'&&S.panel==='han'"),str(p.evaluate("[S.mod,S.panel]")))
+    t.ol('seçilen yer yine açılır',p.evaluate("S.mod==='sehir'&&S.panel==='han'"),str(p.evaluate("JSON.stringify([S.mod,S.panel,S.sehir,S.niyet211,UI.hiz,S.aktif&&[S.aktif.p,S.aktif.sure,S.aktif.durdu],S.enc&&S.enc.tip,!!S.yerOlay,!!S.konusma,S.olay161&&1])")))
     p.evaluate("()=>{S.mod='sehir';S.panel='arena';UI.arenaSek='asker';UI.arenaAna284=false;S.para=5000;render();render();}");p.wait_for_timeout(500);t.sh('asker')
     t.ol('asker resmi küçük parça',p.evaluate("[...document.querySelectorAll('#app .ask34')].every(e=>/data:image/.test(e.style.backgroundImage))&&!!document.querySelector('#app .ask34')"))
+    u=p.evaluate("()=>{isBaslat({tur:'yol',from:'istanbul',to:'edirne',gun:6,sure:9,encBakildi:true,duraklar:[]});return new Promise(r=>setTimeout(()=>{const x=S.aktif.sure;S.aktif=null;render();r(x);},400));}");t.ol('normal yolda gün 5 saniye',u>=30,str(u))
