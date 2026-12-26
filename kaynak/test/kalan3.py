@@ -20,6 +20,8 @@ with basla('/tmp/kalan3',W,H) as t:
     sor('yazmacı: evliyken nikâh seçeneği çıkmaz',"const s=Object.values(__zn67.ZN).find(z=>z.d&&z.d.nikah&&z.d.kiskan).d.nikah.a.bas[2];const v={evli0:false};S.es='x';const a=[s[0][3](v),s[1][3](v)];S.es=null;const b=[s[0][3](v),s[1][3](v)];return !a[0]&&a[1]&&b[0]&&!b[1]||[a,b];")
     sor('aynı rütbenin namı bir kez',"const F=__vs227f;S.hizmet={tur:'timar',lord:'bursa',bas:0};S.lordIliski.bursa=100;S.vs227={p:{bursa:0},r:0,emir:null,sonEmir:0,ks:null};S.itibar=500;const i=()=>S.itibar;F.pEkle(120);const a=i();F.pEkle(-100);F.pEkle(100);const b=i();F.pEkle(200);const c=i();return a>500&&b===a&&c>b||[a,b,c];")
     sor('liman tüccarı limansız şehirde çıkmaz',"const e=__ol161.OLAY.find(x=>x.id==='h_gumruksuz');S.sehir='istanbul';const a=e.sart();S.sehir='konya';const b=e.sart();return a&&!b||[a,b];")
+    sor('kendi şehrindeki muhbir yakalanmaz',"const c=Object.keys(CITIES).find(x=>sahipOf(x)!=='oyuncu');S.is235={m:{[c]:S.gun-900},s:null};const a=__cs91.duser(c);S.mulk[c]={garnizon:20,huzur:60};S.sahip=S.sahip||{};S.sahip[c]='oyuncu';const b=__cs91.duser(c);return a&&!b||[a,b,sahipOf(c)];")
+    sor('mektupta ada gelen ek ada uyar',"const o=n=>{S.ad=n;return ['e','im','di'].map(__fl54.benEk).join(' ').replace(/['’]/g,'-');};const r=[o('Ayşe'),o('Kaya'),o('Mehmet'),o('Orhun')];return r.join('|')==='Ayşe-ye Ayşe-m Ayşe-ydi|Kaya-ya Kaya-m Kaya-ydı|Mehmet-e Mehmet-im Mehmet-ti|Orhun-a Orhun-um Orhun-du'||r;")
     r=pg.evaluate("""async()=>{S=JSON.parse(window.__S0);S.panel=null;const d=document.createElement('div');d.innerHTML='<div style="position:fixed;inset:0;z-index:99999"><button aria-label="Kapat">x</button></div>';document.body.appendChild(d);let n=0;d.querySelector('button').onclick=()=>{n=1;d.remove();};
       const h=await (await fetch('index.html')).text(),i=h.indexOf('function gorunur'),j=h.indexOf('var sonGeri');const f=new Function(h.slice(i,j)+';return geriBas;')();const r=f();d.remove();return [r,n];}""")
     ol('Android geri açık pencereyi kapatır',r==[True,1],r)
@@ -38,3 +40,9 @@ with basla('/tmp/kalan3',W,H) as t:
     pg.evaluate("(k)=>{window.__K0=k;const o=S;S=JSON.parse(JSON.stringify(o));S.kusatma=null;render();}",k);pg.wait_for_timeout(700)
     pg.evaluate("()=>{S.kusatma=window.__K0;render();}");pg.wait_for_timeout(1200);c=dov()
     ol('kalan atışlar kapatıp açınca durur',a!=b and b==c,[a,b,c])
+    pg.evaluate("""()=>{S=JSON.parse(window.__S0);S.ordu={acemi:200};orduSay();S.sf143={kont:{bursa:{n:100,sag:100}},vas:{},z:0};const c=S.sehir;S.mulk={[c]:{garnizon:0,huzur:60,kusat:{k:'ven',bit:S.gun+3,t:120}}};S.sahip=S.sahip||{};S.sahip[c]='oyuncu';S.mod='sehir';S.panel=null;gunIsle=()=>{};if(!__sv50.acik)__sv50.ac(c);}""");pg.wait_for_timeout(800)
+    pg.evaluate("()=>{const e=document.querySelector('#savun50 [data-e=kapat]');if(e)e.click();const K=__sv50.K;for(const r in K.sav)K.sav[r]=Math.floor(K.sav[r]/2);const b=document.createElement('button');b.dataset.e='s-duvar';document.getElementById('savun50').appendChild(b);b.click();b.remove();}")  # gece bitti, sabah işi: kayıp yazılır
+    for _ in range(24):
+        pg.wait_for_timeout(500);n,v=pg.evaluate("()=>[orduSay(),S.sf143.kont.bursa.sag]")
+        if n<200:break
+    ol('savunmada ölen askerin vassal payı düşer',n<200 and abs(v-n/2)<4,[n,v])
