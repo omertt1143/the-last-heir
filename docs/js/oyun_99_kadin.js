@@ -72,7 +72,7 @@ var KS={
  i:['Geldiniz! Sevdiğiniz yemeği bugün yapmıştım, içime doğmuş.','Siz yokken yatağınızı her sabah havalandırdım.','Bu ev siz girince ev oluyor.','Size bir tabak ayırdım. Her akşam ayırıyorum zaten.','Yorgunsunuz. Oturun, gerisini bana bırakın.'],
  k:['Geldiniz demek. Yemek ocakta.','İşlerim bitti. Bir emriniz yoksa odamdayım.','Söylediğiniz gibi yaptım. Yalnız söylediğiniz gibi.']};
 function kart(){if(!S||!DIL()||window.__kd99.kapali)return '';var k=evK(),d=D(),b,L,g=S.gun||0;if(!k||g%3===1)return '';b=d.b[k.id]||0;L=b<0?KS.k:b>=20?KS.i:KS.s;
- return '<div class="kar99 kd"><img alt="" src="por/boy/'+k.f[Math.floor(g/3)%k.f.length]+'.webp" onerror="this.parentNode.remove()"><div><b>'+esc(k.ad)+'</b><p>“'+esc(L[(Math.floor(g/3)*5+k.id.length)%L.length])+'”</p></div></div>';}
+ return '<div class="kar99"><span class="fg99"><img class="bdn99" alt="" decoding="sync" src="por/boy/'+k.f[Math.floor(g/3)%k.f.length]+'.webp" onerror="this.closest(\'.kar99\').remove()"></span><div><b>'+esc(k.ad)+'</b><p>“'+esc(L[(Math.floor(g/3)*5+k.id.length)%L.length])+'”</p></div></div>';}
 if(window.__evh99){var _k=window.__evh99.kars;window.__evh99.kars=function(){var h=_k.apply(this,arguments);if(h)return h;try{return kart();}catch(e){return '';}};}
 
 if(DOM){el=document.createElement('div');el.id='kd99';el.className='yy';el.hidden=true;document.body.appendChild(el);

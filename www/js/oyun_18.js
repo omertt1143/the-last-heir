@@ -439,7 +439,7 @@ if(typeof document!=='undefined'&&document.head&&document.body){const st=documen
   if(src)return `<div class="fsarka fs-${k}" aria-hidden="true"><div class="fsres" style="position:absolute;inset:0;background:url('${src}') center/cover"></div><div class="fskarart"></div></div>`;}catch(e){}return f.apply(this,arguments);});
  /* olay sahneleri (gizli işler, cami/hamam etkinlikleri, savaş sonucu kartları) */
  try{const X=window.__as9;if(X&&X.SAH){const SA=X.SAH;const im=(src,pos)=>`<img class="as9img" src="${src}" alt="" style="object-position:${pos||'50% 50%'}">`;
-  const M={gece:m=>m==='yakala'?'kart/mekan/yakala.jpg':/^(osm|saf|kir)$/.test(SEHIR_KULTUR(S.sehir))?'kart/mekan/gece.jpg':'kart/arka/bahce_gece.jpg',mektup:()=>'kart/sahne_kitaplik.jpg',harem:()=>'kart/mekan/harem.jpg',casus:()=>'kart/arka/muhbir_gece.jpg',varis:()=>'kart/mekan/divan.jpg',dogum:()=>'kart/mekan/dogum.jpg',
+  const M={gece:m=>m==='yakala'?'kart/mekan/yakala.jpg':/^(osm|saf|kir)$/.test(SEHIR_KULTUR(S.sehir))?'kart/arka/bahce_dogu_gece.jpg':'kart/arka/bahce_gece.jpg',mektup:()=>'kart/sahne_kitaplik.jpg',harem:()=>'kart/mekan/harem.jpg',casus:()=>'kart/arka/muhbir_gece.jpg',varis:()=>'kart/mekan/divan.jpg',dogum:()=>'kart/mekan/dogum.jpg',
    hamam:()=>'kart/mekan/hamam.jpg',cami:k=>k?'kart/mekan/kilise.jpg':'kart/mekan/cami.jpg',kilise:()=>'kart/mekan/kilise.jpg',fal:()=>'kart/mekan/fal.jpg',satranc:()=>'kart/mekan/satranc.jpg',yenilgi:()=>'kart/mekan/sonuc_yenilgi.jpg',zafer:()=>'kart/mekan/sonuc_zafer.jpg',
    yakala:()=>'kart/mekan/yakala.jpg'};
   Object.keys(M).forEach(k=>{const eski=SA[k];SA[k]=function(m){try{return im(M[k](m));}catch(e){return eski?eski.apply(this,arguments):'';}};});}}catch(e){}

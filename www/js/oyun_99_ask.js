@@ -108,7 +108,7 @@ function evlen(w){var k=w.k,c=w.c,n=0;try{n=window.__a52.esler().length;}catch(e
   try{gunlukYaz(k.ad+' ile kaçtın. '+(k.tur==='lord'?CITY_EK[c].lord+' bunu unutmayacak. ':'')+'Kardeşi '+D().kar.ad+' peşine düştü.');}catch(e){}return true;}
 function yakalandi(w){var a=A(w);a.kt=S.gun+6;if(a.bit)a.bit=Math.max(a.bit,S.gun+16);S.can=cl((S.can==null?100:S.can)-10,5,100);var n=w.k.tur==='lord'?il(w.c,-8):0;return 'Nöbetçiler seni bahçede gördü, duvardan zor atladın (can −10'+(n?', ilişki '+String(n).replace('-','−'):'')+'). 6 gün sonra yeniden dene.';}
 function kacir(w){if(!kacVar(w)||!F.yaninda(w)||(A(w).kt||0)>S.gun||S.aktif)return false;var son=function(z){if(z){if(evlen(w)){if(DOM&&window.__sy79)window.__sy79.bil('🐎 Kimse uyanmadan şehrin kapısından geçtiniz.');}}else bil('🌙 '+yakalandi(w));kaydet();render();};
-  var K=DOM&&window.__mk61;if(!K||!K.OYUN.kc_dev){son(1);return true;}if(K.acik())return false;K.OYUN.kc_dev.arka=/^(osm|saf|kir|arap)$/.test(w.p.kul)?'kart/mekan/gece.jpg':'kart/arka/gece_kale.jpg';K.ac('kc_dev',{ad:w.k.tur==='lord'?'saray nöbetçisi':'gece bekçisi'},son);return true;}
+  var K=DOM&&window.__mk61;if(!K||!K.OYUN.kc_dev){son(1);return true;}if(K.acik())return false;K.OYUN.kc_dev.arka=(function(d,l){return l?'kart/arka/'+(d?'bahce_dogu_gece':'bahce_gece')+'.jpg':d?'kart/mekan/gece.jpg':'kart/arka/gece_kale.jpg';})(/^(osm|saf|kir|arap)$/.test(w.p.kul),w.k.tur==='lord');K.ac('kc_dev',{ad:w.k.tur==='lord'?'saray nöbetçisi':'gece bekçisi'},son);return true;}
 
 /* talip: şehirde teke tek. Yenilirse çekilir, ailesi sana döner; yenersen sınav da aranmaz. Yenilirsen günler kısalır */
 var talip=function(w){var a=D().a[w.key];return !!(a&&a.tl&&!KD()&&uygun(w));};

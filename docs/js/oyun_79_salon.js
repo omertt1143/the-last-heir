@@ -153,21 +153,21 @@ function sofraVar(c){var d=D();return !d.sf['ilk_'+c]||Object.keys(L.sofra).some
 /* ================= GİZLİ BULUŞMA: önce saklanma oyunu, sonra sahne ================= */
 if(DOM&&X&&X.eylem){var _e=X.eylem;X.eylem=function(e,key){var s=X.A9().sv[key],t=this;if(e!=='bulus'||!s||X.zk!=null||S.sehir!==s.c||S.aktif||s.gonul<60||s.son===S.gun||!window.__mk61||!window.__mk61.OYUN.kc_dev)return _e.apply(this,arguments);
   if(s.risk>=80){toast('Nöbetçiler iki katına çıkmış. Birkaç gün bekle, risk düşsün.');return;}
-  if(window.__mk61.acik())return;yerSec(s,function(y){S.para-=y.f;var r0=s.risk;window.__mk61.OYUN.kc_dev.arka=dogu_(s.c)?'kart/mekan/gece.jpg':'kart/arka/bahce_gece.jpg';
+  if(window.__mk61.acik())return;yerSec(s,function(y){S.para-=y.f;var r0=s.risk;window.__mk61.OYUN.kc_dev.arka=dogu_(s.c)?'kart/arka/bahce_dogu_gece.jpg':'kart/arka/bahce_gece.jpg';
   window.__mk61.ac('kc_dev',{ad:'saray nöbetçisi'},function(z){X.zk=z?1:0;try{_e.call(t,e,key);}finally{X.zk=null;}var a=S.aw;if(z&&a&&a.tip==='sonuc'){s.risk=cl(r0+y.r,0,100);bulusma(s,String(a.m||''),y.k);}});});};}
 var dogu_=function(c){return /^(osm|saf|kir)$/.test(kul(c));};
 /* yer seçimi: [anahtar, ad, ücret, yakalanma riskine eklenen, gereken gönül]. 'o': hanımın seçtiği yerler (SAL.bulus), bitince düğme kalkar */
 var BY=[['bahce','🌳 Bahçe kapısı',0,16,60],['kervan','🐪 Kervansaray',40,12,60],['oda','🛏 Han odası',60,9,60],['samanlik','🌾 Köyün samanlığı',0,11,70],['kulube','🏚 Kimsesiz kulübe',0,6,80]];
 function kalanO(){var d=D();return L.bulus.findIndex(function(x,j){return j!==2&&!d.bl[j];});}
 function yerSec(s,f){var c=s.c,bitir=function(y){return function(){AC=null;el.hidden=true;el.innerHTML='';f(y);};};
-  AC={c:c,log:[],op:[],ik:1,ad:s.ad,un:s.kim,p:pH(s),fon:dogu_(c)?'mekan/gece.jpg':'arka/bahce_gece.jpg',sag:function(){return '💗 '+Math.round(s.gonul)+' · 👁 '+Math.round(s.risk);},cik:kapat};
+  AC={c:c,log:[],op:[],ik:1,ad:s.ad,un:s.kim,p:pH(s),fon:dogu_(c)?'arka/bahce_dogu_gece.jpg':'arka/bahce_gece.jpg',sag:function(){return '💗 '+Math.round(s.gonul)+' · 👁 '+Math.round(s.risk);},cik:kapat};
   an('Haberci kapıda bekliyor.');o_('Nerede buluşalım?');
   if(kalanO()>=0)AC.op.push({t:'🌹 Yeri sen seç',n:'risk +16',tam:1,f:bitir({k:'o',f:0,r:16})});
   BY.forEach(function(y){var g=s.gonul<y[4],p=S.para<y[2];AC.op.push({t:y[1],n:g?'gönül '+y[4]+' gerek':(y[2]?y[2]+' akçe · ':'')+'risk +'+y[3],d:g||p,f:bitir({k:y[0],f:y[2],r:y[3]})});});
   AC.op.push({t:'Bu gece olmaz',go:1,tam:1,f:kapat});ciz();}
 function bulusma(s,m,yk){var d=D(),c=s.c,K,ekM=m.replace(/^[^]*?buluştunuz\. ?/,''),i,by=d.by=d.by||{},n=by[yk]||0,y=L.byer[yk];
   if(!y){i=kalanO();if(i<0)return;d.bl[i]=1;K=L.bulus[i];}
-  else{by[yk]=n+1;var ilk=yk==='bahce'?(d.bl[2]?null:L.bulus[2].slice(1)):n?null:y[1];if(yk==='bahce')d.bl[2]=1;var t=y[2][n%y[2].length];K=[yk==='bahce'&&dogu_(c)?'mekan/gece.jpg':y[0]].concat(ilk||[t[0],t[1],null]);}
+  else{by[yk]=n+1;var ilk=n===2?y[3]:yk==='bahce'?(d.bl[2]?null:L.bulus[2].slice(1)):n?null:y[1];if(yk==='bahce')d.bl[2]=1;var t=y[2][n===1?0:(n+1)%y[2].length];K=[yk==='bahce'&&dogu_(c)?'arka/bahce_dogu_gece.jpg':y[0]].concat(ilk||[t[0],t[1],null]);}
   S.aw=null;var cik=function(){S.aw={tip:'kisi',key:s.key};kapat();},son=function(n){return (/^Sabaha karşı/.test(ekM)||!ekM?'':ekM+' ')+(n?'💗 Gönül +'+n:'');},git=[{t:'Kimse görmeden ayrıl',go:1,f:cik}];
   AC={c:c,log:[],op:[],ev:1,ad:s.ad,un:s.kim,p:pH(s),fon:K[0],sag:function(){return '💗 '+Math.round(s.gonul);},cik:cik};an(V(K[1],c));o_(V(K[2],c));
   if(K[3])AC.op=K[3].map(function(x){return {t:x[0],f:function(){var n=gon(s,x[1]);ben(x[0]);AC.p=pH(s,'mutlu');o_(V(x[2],c));an(son(n));AC.op=git;}};});else{var q=son(0).trim();if(q)an(q);AC.op=git;}render();ciz();}

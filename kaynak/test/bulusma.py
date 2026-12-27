@@ -19,7 +19,7 @@ with basla('/tmp/bulus',W,H) as t:
             ac('viyana',85);ok=bas(ad);pg.wait_for_timeout(900 if tur==0 else 250);x=d('viyana');g.append(x['m'])
             if tur==0:t.sh(re)
             t.ol('%s %d. geliş: resim, ücret, risk'%(ad,tur+1),ok and re in (x['f'] or '') and x['p']==5000-uc and x['r']==10+ri and '{' not in x['m'],x)
-            if tur==0:t.ol('%s ilk sahnede üç cevap'%ad,len(x['b'])==3,x['b']);J("()=>document.querySelector('#sl79 footer button').click()")
+            if tur!=1:t.ol('%s %d. gelişte üç cevap'%(ad,tur+1),len(x['b'])==3,x['b']);J("()=>document.querySelector('#sl79 footer button').click()")
             else:t.ol('%s sonraki gelişte yalnız ayrılma'%ad,len(x['b'])==1,x['b'])
             t.ol('ayrılınca kapanır',bas('Kimse görmeden') and J("()=>document.getElementById('sl79').hidden"))
         t.ol('%s üç gelişte üç ayrı söz'%ad,len(set(g))==3)
@@ -29,4 +29,4 @@ with basla('/tmp/bulus',W,H) as t:
         if not any('Yeri sen seç' in x for x in b):break
         bas('Yeri sen seç');pg.wait_for_timeout(60);J("()=>document.querySelector('#sl79 footer button').click()");bas('Kimse görmeden');n+=1
     t.ol('hanımın seçtiği yedi yer bitince düğme kalkar',n==7,n)
-    ac('istanbul',85);bas('Bahçe');pg.wait_for_timeout(300);t.ol('doğu şehrinde bahçe eski resimdir','mekan/gece' in d('istanbul')['f'],d('istanbul')['f'])
+    ac('istanbul',85);bas('Bahçe');pg.wait_for_timeout(300);t.ol('doğu şehrinde bahçe doğuludur','bahce_dogu_gece' in d('istanbul')['f'],d('istanbul')['f'])
