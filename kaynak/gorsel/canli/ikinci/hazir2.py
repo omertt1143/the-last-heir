@@ -3,7 +3,7 @@ import sys,re,json,os,cv2,numpy as np;sys.path.insert(0,'h')
 import hazirla
 K='/home/claude/oyun/';N=json.load(open('nok.json'));W,H=584,776;G=lambda a,s:cv2.GaussianBlur(a,(0,0),s);V={};Z={};AG={};ELLE=json.load(open('elle_ag.json')) if os.path.exists('elle_ag.json') else {};Nn=json.load(open('nok.json'));P=[]
 R=lambda v:[round(float(x),1) for x in v]
-for k in sorted(N):
+for k in sorted(N,key=lambda k:(k=='rol_saf_pehlivan',k)):
     hazirla.N[k]=(np.array(N[k])*2).tolist();o=hazirla.olc(k);im=cv2.imread(f'boy/{k}.webp',-1);assert im.shape==(H,W,4),(k,im.shape);r=o['r'];ex,ey=o['e'];an=o['an'];ag=o['ag'];u=r/2;g_=o['goz'];b_=max(g_[6],g_[14]);g_[6]=max(g_[6],b_-1);g_[14]=max(g_[14],b_-1);b_=max(g_[7],g_[15]);g_[7]=max(g_[7],b_-1);g_[15]=max(g_[15],b_-1);cx,cy=ex/2,ey/2
     a=im[...,:3].astype('f4');X,Y=np.meshgrid(np.arange(-40,41),np.arange(-34,35));qx=(ag[0]-478.5+X)*u;qy=(ag[3]-509+Y)*u;c,s=np.cos(an),np.sin(an)
     p=cv2.remap(a,(cx+qx*c-qy*s).astype('f4'),(cy+qx*s+qy*c).astype('f4'),cv2.INTER_CUBIC);p=cv2.GaussianBlur(p,(0,0),1.3);pr=np.median(p.mean(-1)[:,18:63],1);bant=np.convolve(np.pad(pr,10,'edge'),np.ones(21)/21,'valid')

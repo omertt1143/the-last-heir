@@ -1,7 +1,7 @@
-YAPILAN: 639
+YAPILAN: 640
 
-YAPILMAYAN KİŞİLER (1):
-rol_saf_pehlivan
+YAPILMAYAN KİŞİLER (0):
+
 
 BEBEKLER (18):
 bebek_alm_erkek
