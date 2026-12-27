@@ -101,7 +101,7 @@ function ac(kutu,o){o=o||{};var kok=o.kok||'por/',cv=document.createElement('can
   if(!uzat&&!S.v.oz){var al_=oy+((v[1]-b[0])/v[2])/960*sy;if(al_>-.7)oy-=Math.min(.6,al_+.7)}u('uz',uzat||S.v.oz?1:0);
   u('yer',sy*h/w,sy,0,oy);var aq=function(f){return 509+(oy-(1-2*f))/sy*960};u('ab',aq(altY[0]),aq(altY[1]))}
  cv.addEventListener('webglcontextlost',function(e){e.preventDefault();if(kapali)return;bitir();var ad=S.ad;kapali=true;if(ro)ro.disconnect();cv.remove();if(o.koptu)o.koptu(ad)});
- var ro=W.ResizeObserver?new ResizeObserver(yerles):null;if(ro)ro.observe(kutu);
+ /* boyut değişince tuval silinir: aynı karede yeniden çizilir, kişi bir an kaybolmaz */var ro=W.ResizeObserver?new ResizeObserver(function(){yerles();if(S.v&&!kapali)ciz(0);}):null;if(ro)ro.observe(kutu);
  function ciz(dt){if(!S.v)return;var f=1-Math.exp(-dt*5.5),k;for(k in su)su[k]+=((hedef[k]||0)*GUC-su[k])*f;soruS+=(soru-soruS)*f;
   kO+=(konus-kO)*(1-Math.exp(-dt*(konus>kO?26:18)));kY+=(yuvar-kY)*(1-Math.exp(-dt*16));vurgu*=Math.exp(-dt*3.2);var b=su.goz;
   kirpZ-=dt;if(kirpZ<0){kirp=.001;kirpZ=1.8+Math.random()*3.6;if(Math.random()<.15)kirpZ=.28}bakZ-=dt;if(bakZ<0){bakH=Math.random()<.62?[0,0]:[(Math.random()-.5)*8,(Math.random()-.4)*2.5];bakZ=1.6+Math.random()*3}
