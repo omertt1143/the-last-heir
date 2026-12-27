@@ -147,7 +147,7 @@ function kredi(c,n,mek){const T=TF(),il=S.lordIliski[c]||0;
  T.serm-=n;k.borc+=n;k.son=S.gun;S.lordIliski[c]=Math.min(100,il+(mek?6:4));try{kazan('ticaret',4);}catch(e){}
  return `${CITY_EK[c].unvan} ${CITY_EK[c].lord} ${fk(n)} akçeyi aldı. Toplam borcu ${fk(k.borc)} (sınırı %${Math.round(bag(c)*100)} doldu). Faiz her ay işliyor.`;}
 function tahsil(c){const T=TF(),k=T.kr[c];if(!k||k.borc<=0)return 'Alacak yok.';
- const oran=bag(c)>=1?0.15:0.35,al=Math.round(k.borc*oran);T.serm=(T.serm||0)+al;k.borc-=al;k.son=S.gun;T.soh=Math.min(10,T.soh+0.5);S.lordIliski[c]=Math.max(-100,(S.lordIliski[c]||0)-8);
+ const oran=bag(c)>=1?0.15:0.35,al=k.borc<=300?k.borc:Math.round(k.borc*oran);T.serm=(T.serm||0)+al;k.borc-=al;k.son=S.gun;T.soh=Math.min(10,T.soh+0.5);S.lordIliski[c]=Math.max(-100,(S.lordIliski[c]||0)-8);if(k.borc<=0){delete T.kr[c];delete T.kac[c];return `${CITY_EK[c].lord} son ${fk(al)} akçeyi de ödedi; borç kapandı.`;}
  return `${CITY_EK[c].lord} zorla ${fk(al)} akçe ödedi. Kalan borç ${fk(k.borc)}; para bankadaki sermayene döndü. İlişki −8, tefeci şöhreti +0.5.`;}
 function hacizHaz(c){if(sahipOf(c)==='oyuncu')return 'Bu şehir zaten senin.';const T=TF(),k=T.kr[c];if(!k)return 'Bu lorda borç vermedin.';if(k.borc<cap(c))return 'Haciz için borç şehrin sınırına (%100) ulaşmalı.';if(S.gun-k.ilk<60)return `Borç yeterince eskimedi: ${60-(S.gun-k.ilk)} gün daha bekle (lord henüz sana muhtaç değil).`;
  if(S.gun-T.sonHacz<90)return `Lordlar seni izliyor; son hacizden ${90-(S.gun-T.sonHacz)} gün geçmeli.`;if(typeof nam==='function'&&nam()<1)return 'Haciz için en az “Tanınan” nam gerek.';return null;}

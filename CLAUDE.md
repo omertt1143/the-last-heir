@@ -410,3 +410,9 @@ Node'da WebGL olmadığı için sim196 `cerr` içinde yalnız `gl29` satırları
 - Korsanın süresi en yakın limana yol + 4 gündür (en az 10; `yolSure`, `oyun_87`), son üç günde ikinci haber gelir.
 - Alman ordusu ölçüldü, bilerek değiştirilmedi: eşit güçte her taktikle yenilir, 1,6 kat güçlüyken piyade ağırlıklı ordu (atlısız, bekle sonra yüklen) yener. Atlı ağırlıklı ordu kaybeder.
 - Oyunun başı ölçüldü, değiştirilmedi: aklı başında tüccar ilk ay ~1.100, birinci yıl ~4.500, ikinci yıl ~10.000 akçeye varır; 10 acemi 10 haydudu yener.
+
+## Pazar ve banka düzeltmeleri (28 Aralık)
+- `topFiyat` (`oyun_02`) düğmede yazan toplamdır; `al()` ve `sat()` ile aynı fiyatı, toptan payını, yeteneği ve gümrüğü kullanır. Fiyat kuralı değişince burada ayrıca formül yazma.
+- Banka ekranını `bankaMenu` (`oyun_27_ek`) çizer: yatır, çek, kendi bankan, tefecilik (sermaye, mektuplar, borçlular), lorda borç, iltizam. **Menüye bağlanmayan düğme oyuncuya görünmez:** para çekme ve tefecilik bu yüzden bir süre hiç açılamadı. `oyun_08` ve `oyun_14`'e yeni banka işi eklenirse buraya da eklenir.
+- Kendi bankasının kârı `bankaKar`, büyütme bedeli `bankaBuyutBedel` (`oyun_08`, dışarıya `__bk85`). Şehri oyuncunun kendisi alırsa banka ve mevduat yerinde kalır.
+- Tefecilik sermayesi servete ve hazine masrafına sayılır.

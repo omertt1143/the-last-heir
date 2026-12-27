@@ -906,8 +906,13 @@ function atolyeTahmin(c,t){const T=ATOLYE_TUR[t],P=S.pazar[c],g0=P[T.g],c0=P[T.c
   for(let i=0,k=Math.floor(n*ATOLYE_CIKTI/ATOLYE_GIRDI);i<k;i++){sat+=fiyat(c,T.c);P[T.c]+=1;}
   if(q>1){top+=sat-al-ATOLYE_UCRET;say++;}}}finally{P[T.g]=g0;P[T.c]=c0;}
  return Math.round((window.__bcM?window.__bcM('atolye'):1)*top/say*ATOLYE_OLCEK*((typeof window!=='undefined'&&window.__sh192)?window.__sh192.refahCarp(c):1)/(1+0.08*Math.max(0,n0)));}
-function topFiyat(c,g,n,yon){let st=S.pazar[c][g],t=0,k=0;const h=hedef(c,g),m=marj();
- for(let i=0;i<n;i++){if(yon>0&&st<1)break;const f=MALLAR[g].b*Math.pow(clamp((h+2)/(st+2),0.25,4),0.5);const v=yon>0?Math.max(1,Math.ceil(f*(1+m))):Math.max(1,Math.floor(f*(1-m)));if(yon>0&&t+v>S.para)break;t+=v;k++;st+=yon>0?-1:1;}return [k,t];}
+/* düğmede yazan toplam, kesenden çıkan ya da kesene giren parayla aynıdır: al() ve sat() ile aynı fiyat, toptan payı, yetenek ve gümrük (28 Aralık) */
+function topFiyat(c,g,n,yon){const P=S.pazar[c],st=P[g],Y=(y)=>typeof window!=='undefined'&&window.__bcT?window.__bcT('ticaret',0,y)||0:0;let p=S.para,t=0,k=0;
+ try{for(;k<n;k++){if(yon>0){const f=alis1(c,g);if(P[g]<1||p<f)break;p-=f;t+=f;P[g]-=1;}else{t+=satis1(c,g);P[g]+=1;}}}finally{P[g]=st;}
+ if(!k)return [0,0];
+ if(yon>0){t-=Math.round(t*topAl(t));t-=Math.round(t*0.04*Y('A'));}
+ else{t+=Math.round(t*topSat(t));t+=Math.round(t*0.04*Y('B'));const G=typeof window!=='undefined'&&window.__gm234f,o=G?G.oran(c)*(window.__bcM?window.__bcM('gumruk'):1):0;if(o>0)t-=Math.max(1,Math.round(t*o));const b=S.al55&&S.al55[g];if(b&&b.c===c&&S.gun-b.gun<5&&b.n>0){const m=Math.min(k,b.n),fz=Math.ceil(t/k*m-b.t/b.n*m*.98);if(fz>0)t-=fz;}}
+ return [k,t];}
 function enIyiSatis(g){let en=null;for(const c in S.fiyatDefteri){if(c===S.sehir)continue;const f=S.fiyatDefteri[c].f[g];if(f&&(!en||f>en.f))en={c,f,gun:S.gun-S.fiyatDefteri[c].gun};}return en;}
 function pazarHTML(){const c=S.sehir,mesgul=!!S.aktif;pazarGor(c);const kat=UI.pazarKat||'yemek';const e=erzakGun();
  const satir=Object.keys(MALLAR).filter(g=>!MALLAR[g].ozel&&MALLAR[g].kat===kat).map(g=>{const sa=S.stok[g]||0,a=alis1(c,g),s=satis1(c,g),[bt,bc]=bolluk(c,g),koy=KOYLER[c].some(([k])=>k===g),sec=UI.malSec===g;

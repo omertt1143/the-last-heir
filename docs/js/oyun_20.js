@@ -641,10 +641,10 @@ const ESIK=20000;
 function masraf(p){const x=Math.max(0,p-ESIK);if(!x)return 0;const a=Math.min(x,100000),b=Math.min(Math.max(0,x-100000),900000),c=Math.min(Math.max(0,x-1000000),4000000),d=Math.max(0,x-5000000);
  return Math.round(a*0.004+b*0.012+c*0.03+d*0.06);}
 window.__masraf203=masraf;
-const mevTop=()=>Object.values((S.banka&&S.banka.mev)||{}).reduce((a,h)=>a+((h&&+h.t)||0),0);
+/* tefecilik sermayesi de sayılır: oraya konan para masraftan kaçıyordu */const mevTop=()=>Object.values((S.banka&&S.banka.mev)||{}).reduce((a,h)=>a+((h&&+h.t)||0),(S.tf156&&S.tf156.serm)||0);
 bagla('haftalik',f=>function(){const r=f.apply(this,arguments);try{
  const m=masraf(S.para+mevTop());if(m>0){const p=Math.min(Math.max(0,S.para),m);S.para-=p;let kal=m-p;/* kese yetmezse kalanı en dolu hesaptan */
-  if(kal>0)Object.values(S.banka.mev).sort((a,b)=>b.t-a.t).forEach(h=>{const x=Math.min(kal,h.t);h.t-=x;kal-=x;});S.m203=S.m203||{ay:0,top:0};S.m203.ay+=m;S.m203.top+=m;}
+  if(kal>0)Object.values((S.banka&&S.banka.mev)||{}).sort((a,b)=>b.t-a.t).forEach(h=>{const x=Math.min(kal,h.t);h.t-=x;kal-=x;});S.m203=S.m203||{ay:0,top:0};S.m203.ay+=m;S.m203.top+=m;}
  const A=atBilgi();if(A.bakim){const b=Math.min(S.para,A.bakim);S.para-=b;}
  if(A.nam&&S.sehir&&S.lordIliski){const c=S.sehir;const v=S.lordIliski[c]||0;if(v<30)S.lordIliski[c]=Math.min(30,v+A.nam*0.5);}
  if(S.gun%28===0&&S.m203&&S.m203.ay>0){gunlukYaz(`🏦 Hazine masrafı: bu ay ${fm(S.m203.ay)} akçe (kâhyalar, muhafızlar, rüşvet ve bahşiş). Kasada ve bankada toplam ${fm(ESIK)} akçe üstü para masraf getirir.`);S.m203.ay=0;}
@@ -1294,12 +1294,18 @@ ekle({id:'h_dul',yer:['banka'],w:3,kur:()=>({ad:'Dul kadın',kim:'Sarrafın kap�
  sec:[['🤲 Borcu öde (150 akçe)','ode',S.para<150?'paran yok':''],['⚖ Sarrafla pazarlık et','pazar'],['💰 Senedi sen satın al','senet',S.para<80?'paran yok':'']]}),
  sec:(k)=>{if(k==='ode'){para(-150);egEkle('comert',2);nm(4);return {anlat:'Borcu kapattın. Kadın elini öpmek istedi, izin vermedin.',soz:'Çocuklarım her gece senin için dua edecek.',ruh:'mutlu'};}
   if(k==='pazar'){if(sans(.4,'hitabet',600)){para(-60);nm(2);return {anlat:'Sarraf borcun yarısını sildi; kalanını sen ödedin.',soz:'Sözün yeter, efendi. Bu seferlik.'};}return {anlat:'Sarraf yumuşamadı.',soz:'Duygularla hesap kapanmaz.'};}
-  para(-80);egEkle('hirs');return {anlat:'Senedi ucuza aldın. Ev artık sana borçlu.',soz:'(Kadın ne olduğunu anlamadı bile.)',chg:[['📜 Bir borç senedi',true]]};}});
-ekle({id:'h_senet',yer:['banka'],w:2,kur:()=>({ad:'Şık giyimli adam',kim:'Sarrafta',p:P('tuccar','sn'+S.gun,'mutlu'),
+  para(-80);egEkle('hirs');kancaEkle({ik:'📜',m:'Dul kadının borç senedi sende',ip:'Bir ay sonra sarrafa uğra.',c:S.sehir,pn:'banka',ev:'h_dul2',v:{},erken:S.gun+30,son:S.gun+150});return {anlat:'Senedi ucuza aldın. Ev artık sana borçlu.',soz:'(Kadın ne olduğunu anlamadı bile.)',chg:[['📜 Bir borç senedi',true]]};}});
+ekle({id:'h_dul2',yer:[],w:0,sart:()=>false,kur:()=>({ad:'Dul kadın',kim:'Senedin borçlusu',p:P('kiz','dl2'+S.gun,'notr'),
+ anlat:'Siyahlı kadın sarrafın kapısında seni bekliyordu. Elinde küçük bir kese var.',soz:'Dikiş diktim, çamaşır yıkadım. Yüz elli akçe, hepsi burada.',
+ sec:[['💰 Parayı al','al'],['🤲 Senedi yırt','yirt']]}),
+ sec:(k)=>{if(k==='yirt'){egEkle('comert',2);nm(5);return {anlat:'Senedi gözünün önünde ikiye böldün. Kadın keseyi göğsüne bastırdı.',soz:'Evimin kapısı size hep açık.',ruh:'mutlu'};}
+  para(150);egEkle('hirs');return {anlat:'Keseyi aldın, senedi verdin. Hesap kapandı.',soz:'Bir borcum kalmadı. Kimseye.'};}});
+ekle({id:'h_senet',yer:['banka'],w:2,kur:()=>({ad:'Şık giyimli adam',kim:'Sarrafta',v:{g:R()<.5},p:P('tuccar','sn'+S.gun,'mutlu'),
  anlat:'Şık giyimli bir adam elinde mühürlü bir senet; acelesi var, yarı fiyatına bozdurmak istiyor.',soz:'Venedikli bir bankerin senedi. 400 akçe eder; 200’e senin.',
  sec:[['💰 Al (200 akçe)','al',S.para<200?'paran yok':''],['🔎 Mühre dikkatle bak','bak'],['🚶 Geç','uzak']]}),
- sec:(k)=>{if(k==='uzak')return uzak();if(k==='bak'){egEkle('kusku');if(eg().kusku>=2||sans(.3,'bilgi',500)){nm(2);ara(-3);return {anlat:'Mührün kenarı titrek; mum yeni dökülmüş. Sahte! Adam fark ettiği an kalabalığa karıştı.',soz:'(Sarraf sana minnetle baktı.)'};}return {anlat:'Mühür sana gerçek gibi geldi.',soz:'Gördün mü? Halis!'};}
-  para(-200);if(R()<.5){para(400);return {anlat:'Senet gerçekmiş! Ertesi gün 400 akçeye bozdurdun.',soz:'İyi iş!'};}nm(-1);return {anlat:'Ertesi gün senedin sahte olduğu anlaşıldı. 200 akçe havaya uçtu.',soz:'(Adamı bir daha gören olmadı.)',ruh:'kizgin'};}});
+ /* senedin gerçek olup olmadığı baştan bellidir; bakmasını bilen anlar */
+ sec:(k,o)=>{const g=!!(o&&o.v&&o.v.g),S2=[['💰 Al (200 akçe)','al',S.para<200?'paran yok':''],['🚶 Geç','uzak']];if(k==='uzak')return uzak();if(k==='bak'){egEkle('kusku');const bil=eg().kusku>=3||((S.beceri||{}).bilgi||0)>=60;if(bil&&g)return {devam:{anlat:'Mum eski, mührün kenarı düzgün. Senet gerçek.',soz:'Gördün mü? Halis!',sec:S2}};if(bil){nm(2);ara(-3);return {anlat:'Mührün kenarı titrek; mum yeni dökülmüş. Sahte! Adam fark ettiği an kalabalığa karıştı.',soz:'(Sarraf sana minnetle baktı.)'};}return {devam:{anlat:'Mührü çevirip baktın ama bir şey anlamadın.',soz:'Acele et, arabam bekliyor.',sec:S2}};}
+  para(-200);if(g){para(400);return {anlat:'Senet gerçekmiş! Ertesi gün 400 akçeye bozdurdun.',soz:'İyi iş!'};}nm(-1);return {anlat:'Ertesi gün senedin sahte olduğu anlaşıldı. 200 akçe havaya uçtu.',soz:'(Adamı bir daha gören olmadı.)',ruh:'kizgin'};}});
 ekle({id:'h_muhacir',yer:['kapi'],w:3,kur:()=>({ad:'Göçmen baba',kim:'Şehir kapısında',p:P('delikanli','mh'+S.gun,'korkmus'),
  anlat:'Kapıda yorgun bir aile: köyleri yanmış, şehre girmek istiyorlar. Muhafız geçiş ücreti istiyor.',soz:'Bir avuç akçemiz bile kalmadı… Çocuklar donacak.',
  sec:[['🤲 Geçiş ücretini öde (20)','ode',S.para<20?'paran yok':''],['🗣 Muhafızla konuş','konus'],['🚶 Geç','uzak']]}),
