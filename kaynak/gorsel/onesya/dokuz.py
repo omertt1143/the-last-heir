@@ -47,5 +47,5 @@ for n,(f,B,cx,ky,s) in Y.items():
   v=(o[...,:3]*A+np.array([200,0,200])*(1-A)).astype('u1');O.append(cv2.resize(v,(1000,int(1000*v.shape[0]/v.shape[1])),interpolation=cv2.INTER_AREA))
 h=max(v.shape[0] for v in O);O=[np.pad(v,((0,h-v.shape[0]),(0,10),(0,0))) for v in O];Image.fromarray(np.vstack([np.hstack(O[:2]),np.hstack(O[2:])])).save('dokuz.png');Z={k:[float(x) if not isinstance(x,str) else x for x in v] for k,v in Z.items()};json.dump(Z,open('dokuz.json','w'));print(Z)
 import os
-for f,n in(('d274e264','pazar_ita'),('5e9a5f28','pazar_mos'),('6037800f','pazar_leh'),('f1c94fcd','kapi_dogu'),('df515c0e','kapi_bati')):
+for f,n in(('d274e264','pazar_ita'),('5e9a5f28','pazar_mos'),('6037800f','pazar_leh'),('f1c94fcd','kapi_dogu'),('df515c0e','kapi_bati'),('6af1287b','kapi_saf'),('42f6c7da','kapi_mos'),('93783d81','kapi_ven')):
   i=Image.fromarray(ac(f)).resize((900,1600),Image.LANCZOS);i.save(n+'.jpg',quality=80,optimize=True,progressive=True);print(n,os.path.getsize(n+'.jpg')//1024,'KB')
