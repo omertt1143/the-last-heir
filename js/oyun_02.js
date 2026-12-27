@@ -896,11 +896,16 @@ function yeniSilahHTML(){const w=S.yeniSilah,T=SILAHLAR[w.t],st=silahStat(w);
  ${STATAD.map((a,i)=>`<div class="st" style="animation-delay:${(1.2+i*0.2).toFixed(1)}s"><span>${a}</span><span class="bar"><i style="width:${st[i]}%;background:${statRenk(st[i])}"></i></span><b style="color:${statRenk(st[i])}">${st[i]}</b></div>`).join('')}
  <div class="note">Silah gücü ${silahGucu(w)} · bu şehirde ≈ ${silahFiyat(S.sehir,w)} akçe</div></div></div>
  <div class="chips"><button class="chip" data-a="silahKusanYeni">🗡 Hemen kuşan</button><button class="go" data-a="silahTamam">Çantaya koy</button></div></div>`;}
-/* haftalik() ile aynı hesap: her alış fiyatı yükseltir, her satış düşürür; pazar sonra eski hâline döner */
-function atolyeTahmin(c,t){const T=ATOLYE_TUR[t],P=S.pazar[c],g0=P[T.g],c0=P[T.c],var_=S.atolyeler.some(a=>a.sehir===c),n0=S.atolyeler.length-(var_?1:0);let al=0,sat=0,n=0;
- try{for(let i=0;i<ATOLYE_GIRDI;i++){if(P[T.g]<1)break;al+=fiyat(c,T.g);P[T.g]-=1;n++;}
-  for(let i=0,k=Math.floor(n*ATOLYE_CIKTI/ATOLYE_GIRDI);i<k;i++){sat+=fiyat(c,T.c);P[T.c]+=1;}}finally{P[T.g]=g0;P[T.c]=c0;}
- return Math.round((sat-al-ATOLYE_UCRET)*ATOLYE_OLCEK*((typeof window!=='undefined'&&window.__sh192)?window.__sh192.refahCarp(c):1)/(1+0.08*Math.max(0,n0)));}
+/* yarım yılın haftalık ortalaması: haftalik() ile aynı hesap, pazarın o malı ne kadar yerine koyabildiği de sayılır (pazarGun). Yalnız ilk haftaya bakmak
+   ham maddesi yetmeyen atölyeyi kârlı gösteriyordu. İlk iki hafta (birikmiş stok) sayılmaz. Pazara dokunmaz. */
+function atolyeTahmin(c,t){const T=ATOLYE_TUR[t],P=S.pazar[c],g0=P[T.g],c0=P[T.c],var_=S.atolyeler.some(a=>a.sehir===c),n0=S.atolyeler.length-(var_?1:0);let top=0,say=0;
+ const akis=g=>{let hav=0,ek=0,dun=0;for(const x in CITIES){dun+=uretimi(x,g)-MALLAR[g].t*CITY_EK[x].b;const st=S.pazar[x][g],h=hedef(x,g);if(st>1.2*h)hav+=(st-1.2*h)*.12;else if(x!==c&&st<.9*h)ek+=.9*h-st;}
+  const h=hedef(c,g),u=uretimi(c,g),k=MALLAR[g].t*CITY_EK[c].b;return ()=>{let v=Math.min(h*4,Math.max(0,P[g]+u-k));if(v>1.2*h)v-=(v-1.2*h)*.12;else if(v<.9*h){const d=.9*h-v;v+=Math.min(d,hav*d/(ek+d));}if(dun>0)ek=Math.max(0,ek-hav*.1);/* dünyada mal yetiyorsa öteki şehirlerin açığı zamanla kapanır */P[g]=v;};};
+ try{const ag=akis(T.g),ac=akis(T.c);for(let q=0;q<26;q++){for(let d=0;d<7;d++){ag();ac();}
+  let al=0,sat=0,n=0;for(let i=0;i<ATOLYE_GIRDI;i++){if(P[T.g]<1)break;al+=fiyat(c,T.g);P[T.g]-=1;n++;}
+  for(let i=0,k=Math.floor(n*ATOLYE_CIKTI/ATOLYE_GIRDI);i<k;i++){sat+=fiyat(c,T.c);P[T.c]+=1;}
+  if(q>1){top+=sat-al-ATOLYE_UCRET;say++;}}}finally{P[T.g]=g0;P[T.c]=c0;}
+ return Math.round((window.__bcM?window.__bcM('atolye'):1)*top/say*ATOLYE_OLCEK*((typeof window!=='undefined'&&window.__sh192)?window.__sh192.refahCarp(c):1)/(1+0.08*Math.max(0,n0)));}
 function topFiyat(c,g,n,yon){let st=S.pazar[c][g],t=0,k=0;const h=hedef(c,g),m=marj();
  for(let i=0;i<n;i++){if(yon>0&&st<1)break;const f=MALLAR[g].b*Math.pow(clamp((h+2)/(st+2),0.25,4),0.5);const v=yon>0?Math.max(1,Math.ceil(f*(1+m))):Math.max(1,Math.floor(f*(1-m)));if(yon>0&&t+v>S.para)break;t+=v;k++;st+=yon>0?-1:1;}return [k,t];}
 function enIyiSatis(g){let en=null;for(const c in S.fiyatDefteri){if(c===S.sehir)continue;const f=S.fiyatDefteri[c].f[g];if(f&&(!en||f>en.f))en={c,f,gun:S.gun-S.fiyatDefteri[c].gun};}return en;}

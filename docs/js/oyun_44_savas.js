@@ -29,7 +29,8 @@ const DUVAR={ok:.1,del:.5,vur:.42,hiz:.6,ara:21,yuruyen:.45,siper:.45};/* yuruye
 const HUCUM_CARP=2.3;                          /* koşarak çarpan süvarinin ilk darbesi */
 const YUKSEK=1.28;/* yüksek yerdeki okçunun menzili */
 /* sahadaki hareketlerin bedeli ve ödülü */
-const TK={arka:1.45,dag:1.35,su:1.2,tepe:1.15,pusu:1.5,mOlum:4,mArka:7,mCarp:12,mPusu:14,mKomutan:26,mGeri:1.6,toparla:6};
+/* sap: hızını yitirip yayanın içine saplanan atlının vuruşu · sapy: yayanın ona vuruşu, sapm: uzun mızrakla · miz: mızrağa çarpan atlının yarası, mMiz: yitirdiği yürek · on: yayaya önden çarpmanın payı (yandan ve arkadan tamdır) */
+const TK={sap:.5,sapy:1.75,sapm:2.7,miz:85,mMiz:22,on:.62,arka:1.45,dag:1.35,su:1.2,tepe:1.15,pusu:1.5,mOlum:4,mArka:7,mCarp:12,mPusu:14,mKomutan:26,mGeri:1.6,toparla:6};
 const bilir=k=>!!(AYAR&&AYAR.kt&&AYAR.kt[k]);/* okunan savaş kitabı (KITAP_SAVAS) */
 /* medeniyetin ve kademenin birlik değerleri; aynı tür asker aynı nesneyi paylaşır */
 let TPK={};function birlikTip(md,r,el,dost){if(r==='k')return TIP.k;const a=md+r+(el?1:0)+(dost?1:0);if(TPK[a])return TPK[a];const c=(MED[md]||MED.yok)[r],US=MED_USTA[r],T=Object.assign({},TIP[r]);
@@ -135,6 +136,8 @@ function gizTara(ilk){for(const u of B){if(u.rol==='k')continue;const o=u.giz;u.
 function siperTara(){const D1=B.filter(u=>u.dv&&!u.yur);for(const u of B){u.sip=0;if(u.rol!=='o')continue;for(const v of D1){const dx=v.x-u.x,dy=v.y-u.y,d=dx*dx+dy*dy;if(d<17000&&dx*v.yx+dy*v.yy>Math.sqrt(d)*.55){u.sip=1;break;}}}
  const P=D.filter(u=>u.rol==='p'&&u.bekler>.5);for(const u of D){u.sip=0;if(u.rol!=='o')continue;for(const v of P)if(Math.abs(v.x-u.x)<34&&Math.abs(v.y-u.y)<120&&(v.x-u.x)*v.bx+(v.y-u.y)*v.by>0){u.sip=1;break;}}}
 function sars_(v,r,n){/* çevredeki silah arkadaşlarının morali düşer */const L=v.dost?B:D;for(const u of L)if(u!==v&&u.can>0&&Math.abs(u.x-v.x)<r&&Math.abs(u.y-v.y)<r)u.mor-=n;}
+/* süvari çarpınca çevre sarsılır; önden gelen yüz atlı aynı askeri yüz kez korkutmaz (2,5 saniyede bir), arkadan gelen her seferinde korkutur */
+function carpSars(v,arka){if(arka)return sars_(v,62,TK.mCarp*.88);const L=v.dost?B:D;for(const u of L)if(u!==v&&u.can>0&&!(u.crT>sure)&&Math.abs(u.x-v.x)<62&&Math.abs(u.y-v.y)<62){u.mor-=TK.mCarp*.4;u.crT=sure+2.5;}}
 function bozul(u){if(u.rol==='k'||u.boz>0||u.kac)return;u.bozN++;u.hedef=null;u.dag=0;u.bekler=0;u.giz=0;if(!u.dost&&u.bozN>1){u.kac=1;return;}u.boz=TK.toparla*(u.dost?bilir('topar')?.5:1:bilir('korku')?1.6:1);const s=u.dost?1:0;if(!u.dost)SAY.bozgun++;if(++bozS[s]>=6&&sure-bozT[s]>9){bozT[s]=sure;bozS[s]=0;const L=(u.dost?B:D).filter(q=>q.boz>0),x=L.reduce((a,q)=>a+q.x,0)/L.length,o=(u.dost?B:D).reduce((a,q)=>a+q.x,0)/(u.dost?B:D).length,k=x<o-60?'sol':x>o+60?'sağ':'';yazi(u.dost?(k?'Askerin '+k+'da bozuldu, yardım et!':'Askerin bozuldu, toparlanıyor'):(k?'Düşman '+k+'da bozuldu!':'Düşman ortadan yarıldı!'));if(!u.dost)ses('kalabalik_zafer',.3,4);}}
 function kacis(u,dt){u.boz-=dt;const t=yakin(u,u.dost?D:B,200),y=u.dost?1:-1;let hx=u.x,hy=u.y+y*120;if(t){const k=90/(uzak(u,t)||1);hx+=(u.x-t.x)*k;hy+=(u.y-t.y)*k*.5;}yuru(u,cl(hx,30,H.w-30),cl(hy,30,H.h-24),u.T.hiz*1.12,dt);
  if(u.boz<=0){u.mor=48;u.kos=0;if(u.dost&&u.mod!=='hucum')u.yur=1;}}
@@ -173,11 +176,11 @@ function hasar(v,n,a,okmu,del){const bc=AYAR.bc;n*=v.dost?bc.dem*(okmu&&v.rol===
  else if(v.mor<=0)bozul(v);
  if(v.can>0&&!okmu&&a&&R()<.35)FX.push({k:'vur',x:(v.x+a.x)/2,y:(v.y+a.y)/2-18,t:0,d:.3});}
 const liderVar=()=>B.some(u=>u.rol==='k');
-function darbe(u,v){const T=u.T;let n=T.vur*u.guc*(.95+R()*.1);if(u.dost&&u.lider)n*=1.15;if(u.dv&&!u.yur&&!(u.dost&&bilir('saf')))n*=.8;
+function darbe(u,v){const T=u.T;let carpti=0,n=T.vur*u.guc*(.95+R()*.1);if(u.dost&&u.lider)n*=1.15;if(u.dv&&!u.yur&&!(u.dost&&bilir('saf')))n*=.8;
  {const d=uzak(u,v)||1;u.fx=(v.x-u.x)/d;u.fy=(v.y-u.y)/d;}
  if(u.sur>0){n*=TK.pusu+(u.dost&&bilir('pusu')?.25:0);if(u.sur>0&&!u.surS){u.surS=1;sars_(v,95,TK.mPusu*.35);v.mor-=TK.mPusu;if(u.dost)SAY.pusu++;}}
- if(u.rol==='s'&&u.kos>(u.dost&&bilir('at')?.6:1)){const dv=korunur(v,u)&&!T.yar||mizrakli(v,u);if(dv){hasar(u,v.T.mizrak?52:32,v);FX.push({k:'kalkan',x:v.x,y:v.y-20,t:0,d:.4});}else{n*=HUCUM_CARP*(T.carp||1)*(u.dost?AYAR.bc.huc:1);sars_(v,62,TK.mCarp*.4*(arkadan(v,u)?2.2:1));v.mor-=TK.mCarp;if(korunur(v,u)){/* hüsar duvarı yardı */v.dv=false;}}FX.push({k:'toz',x:v.x,y:v.y,t:0,d:.5});u.kos=0;}
- if(v.rol==='s'&&u.rol==='p')n*=T.mizrak?1.55:1.25;hasar(v,n,u);u.vur=.38;u.cd=T.cd*(.95+R()*.1);if(v.x!==u.x)u.yon=v.x<u.x?-1:1;ses('kilic',.25,.13);}
+ if(u.rol==='s'&&u.kos>(u.dost&&bilir('at')?.6:1)){const dv=korunur(v,u)&&!T.yar||mizrakli(v,u);if(dv){hasar(u,v.T.mizrak?TK.miz:32,v);if(v.T.mizrak)u.mor-=TK.mMiz;FX.push({k:'kalkan',x:v.x,y:v.y-20,t:0,d:.4});}else{carpti=1;n*=HUCUM_CARP*(v.rol==='p'&&!T.yar&&!arkadan(v,u)&&(!v.dost||v.mod!=='hucum')?TK.on:1)*(T.carp||1)*(u.dost?AYAR.bc.huc:1);carpSars(v,arkadan(v,u));v.mor-=TK.mCarp;if(korunur(v,u)){/* hüsar duvarı yardı */v.dv=false;}}FX.push({k:'toz',x:v.x,y:v.y,t:0,d:.5});u.kos=0;}
+ if(v.rol==='s'&&u.rol==='p')n*=T.mizrak?TK.sapm:TK.sapy;else if(u.rol==='s'&&v.rol==='p'&&!carpti&&!arkadan(v,u))n*=TK.sap;/* atlının gücü hızındadır: vur, geri çek, yeniden sür */hasar(v,n,u);u.vur=.38;u.cd=T.cd*(.95+R()*.1);if(v.x!==u.x)u.yon=v.x<u.x?-1:1;ses('kilic',.25,.13);}
 /* çarpışmadan önceki tüfek ya da tabanca atışı */
 function tufekAt(u,v){const F=u.T.tuf,d=uzak(u,v);u.tfc=F.cd*(.95+R()*.1);u.vur=.45;u.yon=v.x<u.x?-1:1;u.fx=(v.x-u.x)/d;u.fy=(v.y-u.y)/d;OK.push({x0:u.x+u.fx*14,y0:u.y-26,x1:v.x,y1:v.y-10,t:0,d:.06+d/1700,n:F.n*u.guc*(.95+R()*.1),dost:u.dost,h:2,del:1,v});FX.push({k:'duman',x:u.x+u.fx*22,y:u.y-6,t:0,d:.9});ses('tufek',.3,.07);}
 function okAt(u,v){const T=u.T,d=uzak(u,v),t=T.del?.12+d/1100:.35+d/460,s=4+d*.04;u.fx=(v.x-u.x)/(d||1);u.fy=(v.y-u.y)/(d||1);OK.push({x0:u.x,y0:u.y-24,x1:v.x+(R()-.5)*s*2,y1:v.y-8+(R()-.5)*s*2,t:0,d:t,n:T.ok*u.guc*(.95+R()*.1),dost:u.dost,h:T.del?5:26+d*.16,del:T.del});if(T.del)FX.push({k:'duman',x:u.x+u.fx*20,y:u.y-6,t:0,d:.7});u.okcd=T.okcd*(.92+R()*.16)*(u.dost?AYAR.bc.okh*(sure<AYAR.bc.dol?.5:1):1);u.vur=.45;u.yon=v.x<u.x?-1:1;ses(T.del?'tufek':'ok',.22,.1);}

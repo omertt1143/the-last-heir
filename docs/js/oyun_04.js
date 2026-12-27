@@ -507,7 +507,8 @@ function krlGun(){if(!S||!mulkler().length)return;krl();Object.keys(S.diplo||{})
   return r;};})();
 /* arayüz */
 function krlAd(k){return `<b style="color:${KUL_RENK[k]||'#ddd'}">${KUL_AD[k]}</b>`;}
-function krlNet(){const L=mulkler();let n=0;L.forEach(c=>n+=mulkGelir(c)-Math.round(S.mulk[c].garnizon*0.7));Object.keys(krl().ferman).filter(f=>krl().ferman[f]).forEach(f=>n-=KRL_FERMAN[f].mal);Object.values(S.diplo||{}).forEach(X=>{if(X.haraci)n+=X.haraci;});return n;}
+/* kasaya gerçekten giren haftalık para: mulkGun + krlHaftalik + kazancın MULK_PAY kadarı (oyun_12) + valinin katkısı (oyun_13). Biri değişince burası da değişir */
+function krlNet(){const L=mulkler(),F=krl().ferman;let n=0;L.forEach(c=>{n+=mulkGelir(c)-sehirGider(c);if(F.sefer)n+=Math.round(S.mulk[c].garnizon*0.7*0.3);});Object.keys(F).filter(f=>F[f]).forEach(f=>n-=KRL_FERMAN[f].mal);Object.values(S.diplo||{}).forEach(X=>{if(X.haraci)n+=X.haraci;});if(n>0)n=Math.round(n*MULK_PAY);L.forEach(c=>{const v=S.mulk[c].vali;if(v)n+=Math.round(mulkGelir(c)*0.06*(v.lvl||1));});return n;}
 function krlOzet(){const K=krl(),L=mulkler(),mes=mesruiyet();
  return `<div class="sec"><h4>👑 ${S.devlet?esc(S.devlet.ad):'Topraklarım'} · ${unvanOyuncu()}${K.tac?' · taç giydi':''}</h4>
  ${statSatir('Meşruiyet',mes,100,mes<30?'#b3261e':'#6fd18a')}${Object.keys(KRL_FAK).map(x=>statSatir(KRL_FAK[x].i+' '+KRL_FAK[x].ad,Math.round(K.fak[x]),100,K.fak[x]<25?'#b3261e':'#d4a84b')).join('')}
@@ -759,25 +760,28 @@ const VERGI={dusuk:{ad:'Düşük',c:0.6,h:3},orta:{ad:'Orta',c:1,h:0},yuksek:{ad
 function mulkGelir(c){const M=S.mulk[c];return Math.round(CITY_EK[c].b*460*VERGI[M.vergi].c*(0.4+M.huzur/100*0.8)/(1+0.03*Math.max(0,Object.keys(S.mulk||{}).length-1)));}
 function mulkSavunma(c){const M=S.mulk[c];return Math.round(M.garnizon*1.6*(1+M.huzur/250)+(M.vali?40+(M.vali.lvl||1)*8:0)+(S.sehir===c&&!S.aktif?orduGucHam():0));}
 function mulkTehdit(c){return Math.round(Z().dusman*(120+CITY_EK[c].b*90+Math.max(0,yilNow()-(S.yil0||1550))*6)*(1+Math.min(3,0.05*Math.max(0,Object.keys(S.mulk||{}).length-2))));}
+/* şehrin haftalık gideri ve kazançtan kasaya giren pay */
+const MULK_PAY=.65;function sehirGider(c){return Math.round(S.mulk[c].garnizon*0.8)+150*CITY_EK[c].b;}
+function sehirNet(c){const n=mulkGelir(c)-sehirGider(c);return n>0?Math.round(n*MULK_PAY):n;}
 function mulkGun(){const L=mulkler();if(!L.length)return;const hafta=S.gun%7===0;let top=0;
  L.forEach(c=>{const M=S.mulk[c];
-  if(hafta){const g=mulkGelir(c),gid=Math.round(M.garnizon*0.8)+150*CITY_EK[c].b;top+=g-gid;let dh=VERGI[M.vergi].h+(M.vali?3:0)+(M.huzur<60?1:-1);M.huzur=clamp(M.huzur+dh,0,100);
+  if(hafta){const g=mulkGelir(c),gid=sehirGider(c);top+=g-gid;let dh=VERGI[M.vergi].h+(M.vali?3:0)+(M.huzur<60?1:-1);M.huzur=clamp(M.huzur+dh,0,100);
    if(M.huzur<15){mulkKaybet(c,'isyan');return;}}
   if(false){const t=mulkTehdit(c)+Math.floor(Math.random()*120),s=mulkSavunma(c);
    if(s>=t){M.garnizon=Math.max(10,Math.round(M.garnizon*0.9));const m=`🛡 ${KUL_AD[M.eski]} ordusu ${ekle(CITIES[c].ad,'yi')} geri almaya geldi; garnizonun surlarda püskürttü (savunma ${s} / saldırı ${t}).`;akisEkle(m,'oyuncu');gunlukYaz(m);toast('Şehrin saldırıya uğradı, savundun!');}
    else mulkKaybet(c,'saldiri',s,t);}});
- if(hafta&&L.length){S.para=Math.max(0,S.para+top);S.raporlar.unshift({gun:S.gun,m:`👑 Haftalık şehir geliri: ${isaret(top)} akçe (${L.map(c=>CITIES[c].ad).join(', ')}).`});S.raporlar=S.raporlar.slice(0,14);}}
+ if(hafta&&L.length){S.para=Math.max(0,S.para+top);S.raporlar.unshift({gun:S.gun,m:`👑 Haftalık şehir geliri: ${isaret(top>0?Math.round(top*MULK_PAY):top)} akçe (${L.map(c=>CITIES[c].ad).join(', ')}).`});S.raporlar=S.raporlar.slice(0,14);}}
 function mulkKaybet(c,neden,s,t){const M=S.mulk[c];S.sahip[c]=M.eski;if(M.vali)S.yoldas.push(M.vali);/* yer doluysa da vali yok olmaz */delete S.mulk[c];S.lordAd=S.lordAd||{};S.lordAd[c]=erkekAd(M.eski==='osm'?'osm':M.eski)+' '+({osm:'Bey',saf:'Han',kir:'Mirza',mos:'Knez',leh:'Pan',alm:'von '+CITIES[c].ad,fra:'de '+CITIES[c].ad,ita:'di '+CITIES[c].ad,ven:'Contarini'}[M.eski]||'');lordUygula();
  const m=neden==='isyan'?`🔥 ${CITIES[c].ad} halkı ağır vergiye ve huzursuzluğa dayanamayıp ayaklandı; şehir ${KUL_AD[M.eski]} saflarına geçti!`:`⚔ ${KUL_AD[M.eski]} ordusu ${ekle(CITIES[c].ad,'yi')} geri aldı! (savunma ${s} / saldırı ${t})`;
  akisEkle(m,'oyuncu');gunlukYaz(m);toast(m.slice(0,70));}
-function yonetimHTML(c){const M=S.mulk[c],mesgul=!!S.aktif,dis=mesgul?'disabled':'';const g=mulkGelir(c),gid=Math.round(M.garnizon*0.8)+150*CITY_EK[c].b,sv=mulkSavunma(c),th=mulkTehdit(c);
+function yonetimHTML(c){const M=S.mulk[c],mesgul=!!S.aktif,dis=mesgul?'disabled':'';const g=mulkGelir(c),gid=sehirGider(c),sv=mulkSavunma(c),th=mulkTehdit(c);
  const valiler=S.yoldas.filter(y=>!y.kervan);
  return `<div class="tx"><p>${M.vali?`Valin <b>${esc(M.vali.ad)}</b> seni sarayın kapısında karşıladı.`:'Sarayın senin. Kâtipler defterleri önüne koydu.'} ${CITIES[c].ad}, ${S.devlet?esc(S.devlet.ad)+'nin':'senin'} şehri.</p></div>
  <div class="sec"><h4>👑 Şehrin yönetimi</h4>
  ${statSatir('Huzur',M.huzur,100,M.huzur<30?'#b3261e':'#6fd18a')}${statSatir('Savunma',sv,Math.max(sv,th+120),'#4a8ad0')}
- <p class="note">Haftalık vergi ≈ <b>${g}</b> akçe · garnizon gideri ${gid} akçe · net ${isaret(g-gid)}. Eski sahibi ${KUL_AD[M.eski]} geri almak için zaman zaman ≈${th}–${th+120} güçle saldırır; savunman bunu geçerse şehir düşmez. Huzur 15'in altına düşerse halk ayaklanır.</p>
+ <p class="note">Haftalık vergi ≈ <b>${g}</b> akçe · garnizon ve şehir gideri ${gid} akçe · kasana giren ≈ <b>${isaret(sehirNet(c))}</b> akçe${g>gid?' (kazancın üçte biri tahsildarlara gider)':''}. Eski sahibi ${KUL_AD[M.eski]} geri almak için zaman zaman ≈${th}–${th+120} güçle saldırır; savunman bunu geçerse şehir düşmez. Huzur 15'in altına düşerse halk ayaklanır.</p>
  <h5 class="tgrup">Vergi</h5><div class="seg">${Object.keys(VERGI).map(k=>`<button class="${M.vergi===k?'on':''}" data-a="vergi" data-k="${k}">${VERGI[k].ad}<small> ${VERGI[k].h>0?'huzur +':VERGI[k].h<0?'huzur −':''}</small></button>`).join('')}</div>
- <h5 class="tgrup">Garnizon: ${M.garnizon} asker</h5><div class="chips"><button class="chip" data-a="garnizon" data-n="10" ${orduSay()>=10&&!mesgul?'':'disabled'}>🛡 Ordundan 10 asker bırak<small>Savunma artar; garnizon askeri haftada 0,7 akçe tutar.</small></button><button class="chip" data-a="garnizon" data-n="-10" ${M.garnizon>20&&orduSay()+10<=cap()&&!mesgul?'':'disabled'}>⚔ Garnizondan 10 asker al<small>Ordun büyür, şehir zayıflar.</small></button></div>
+ <h5 class="tgrup">Garnizon: ${M.garnizon} asker</h5><div class="chips"><button class="chip" data-a="garnizon" data-n="10" ${orduSay()>=10&&!mesgul?'':'disabled'}>🛡 Ordundan 10 asker bırak<small>Savunma artar; garnizon askeri haftada 0,8 akçe tutar.</small></button><button class="chip" data-a="garnizon" data-n="-10" ${M.garnizon>20&&orduSay()+10<=cap()&&!mesgul?'':'disabled'}>⚔ Garnizondan 10 asker al<small>Ordun büyür, şehir zayıflar.</small></button></div>
  <h5 class="tgrup">Vali</h5>${M.vali?`<p class="note">Valin ${esc(M.vali.ad)} (seviye ${M.vali.lvl||1}): huzur her hafta +3, savunma +${40+(M.vali.lvl||1)*8}.</p><button class="mini" data-a="valiCagir" ${S.yoldas.length<3+(window.__bcV?window.__bcV('Yoldaşlık'):0)&&!mesgul?'':'disabled'}>Valiyi yanına çağır</button>`:valiler.length?`<p class="note">Bir yoldaşını vali yaparsan şehirde kalır: huzur ve savunma artar.</p><div class="chips">${valiler.map(y=>`<button class="chip" data-a="valiAta" data-ad="${esc(y.ad)}" ${dis}>🏛 ${esc(y.ad)} vali olsun<small>${SKAD(y.uzm)} · seviye ${y.lvl||1}</small></button>`).join('')}</div>`:'<p class="note">Vali atamak için yanında bir yoldaş olmalı (handa bulunur; büyüyen çocukların da yoldaş olabilir).</p>'}
  </div>${toplaHTML([tk('acemi',SEHIR_KULTUR(c)),tk('akinci',SEHIR_KULTUR(c))],'🛡 Şehrinden asker topla','Kendi şehrinde asker en ucuz fiyata yazılır.')}`;}
 const DEVLET_AD=[s=>`${s.ad}oğulları Beyliği`,s=>`Devlet-i ${s.ad}`,s=>`${CITIES[s.dogum]?CITIES[s.dogum].ad:'Doğu'} Sultanlığı`];

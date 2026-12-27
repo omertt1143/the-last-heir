@@ -67,13 +67,15 @@ const css=document.createElement('style');css.textContent=`#kr226{position:fixed
 #kr226 .s{display:flex;justify-content:space-between;align-items:center;font-size:13px;opacity:.8;margin-top:8px}#kr226 .s button{background:none;border:none;color:inherit;font:inherit;text-decoration:underline;padding:4px}`;document.head.appendChild(css);
 function ov(h){let o=document.getElementById('kr226');if(!h){if(o)o.remove();return;}if(!o){o=document.createElement('div');o.id='kr226';document.body.appendChild(o);}o.innerHTML=h;}
 let SON=0,ID=null;
+/* savaşta, düelloda, kuşatmada, savunmada açılmaz: süresi de işlemez, iş bitince gelir */
+const mesgul226=()=>!!(S.savas||S.duello||S.kusatma||(window.__sv50&&window.__sv50.acik)||(window.__dnz&&S.dnz&&S.dnz.yolda&&document.getElementById('dnz')));
 function ciz(){const K=S.kr226,D=KR[K.tip];if(!D){S.kr226=null;return;}const L=D.sec(K.v);const kap=CFGK();
  ov(`<div class="k kt-${K.tip}">${kap?'':`<div class="t"><u style="width:${(K.kalan/K.toplam*100).toFixed(1)}%"></u></div>`}<h3>${D.baslik(K.v)}</h3><p>${D.metin(K.v)}</p><div class="b">${L.map((x,i)=>`<button data-kr="${i}">${x[0]}<small>${x[1]}</small></button>`).join('')}</div>
  <div class="s"><span>${kap?'⏸ Süresiz':`⏳ <b class="kr2n">${Math.ceil(K.kalan)}</b> sn`}</span><button data-kr="ayar">${kap?'⏱ Süreyi aç':'⏸ Süresiz yap'}</button></div></div>`);}
-function tik(){const K=S&&S.kr226;if(!K){clearInterval(ID);ID=null;return;}if(CFGK()||document.hidden)return;const now=Date.now();const dt=SON?(now-SON)/1000:0;SON=now;K.kalan=Math.max(0,K.kalan-dt);
+function tik(){const K=S&&S.kr226;if(!K){clearInterval(ID);ID=null;return;}if(mesgul226()){ov(null);SON=0;return;}if(!document.getElementById('kr226'))ciz();if(CFGK()||document.hidden)return;const now=Date.now();const dt=SON?(now-SON)/1000:0;SON=now;K.kalan=Math.max(0,K.kalan-dt);
  const u=document.querySelector('#kr226 .t u'),n=document.querySelector('#kr226 .kr2n');if(u)u.style.width=(K.kalan/K.toplam*100).toFixed(1)+'%';if(n)n.textContent=Math.ceil(K.kalan);
  if(K.kalan<=0){clearInterval(ID);ID=null;kapat('zaman');}}
-const _r=render;render=function(){const x=_r.apply(this,arguments);try{const K=S&&S.kr226;if(K&&S.ekran==='oyun'){if(!document.getElementById('kr226'))ciz();if(!ID){SON=Date.now();ID=setInterval(tik,250);}}else if(!K){ov(null);}}catch(e){}return x;};
+const _r=render;render=function(){const x=_r.apply(this,arguments);try{const K=S&&S.kr226;if(K&&S.ekran==='oyun'){if(mesgul226())ov(null);else if(!document.getElementById('kr226'))ciz();if(!ID){SON=Date.now();ID=setInterval(tik,250);}}else if(!K){ov(null);}}catch(e){}return x;};
 document.addEventListener('visibilitychange',()=>{SON=Date.now();});
 document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-kr]');if(!b)return;ev.preventDefault();ev.stopPropagation();
  if(b.dataset.kr==='ayar'){try{CFG.kriz226Kapali=!CFGK();cfgKaydet();}catch(e){}SON=Date.now();ciz();return;}

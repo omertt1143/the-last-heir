@@ -437,7 +437,7 @@ const CSS=`
 #nm170 .bs.kilit ul{color:#bfae8c}
 #nm170 .cub{height:6px;border-radius:3px;background:rgba(0,0,0,.45);margin:5px 0 2px;overflow:hidden}
 #nm170 .cub i{display:block;height:100%;background:linear-gradient(90deg,#c99a3c,#f6dc9a)}
-#nm170 .tm{margin-top:10px;width:100%;padding:11px;border:0;border-radius:10px;background:linear-gradient(180deg,#a82432,#5a0f18);color:#f8e9c4;font:inherit;font-size:15px;border:1px solid #c99a3c}
+#nm170 .k{padding-bottom:0}#nm170 .tm{position:sticky;bottom:0;border-bottom-width:1px;box-shadow:0 -8px 14px 6px #1c110a;margin-top:10px;width:100%;padding:11px;border:0;border-radius:10px;background:linear-gradient(180deg,#a82432,#5a0f18);color:#f8e9c4;font:inherit;font-size:15px;border:1px solid #c99a3c}
 #nm170 .yeni{text-align:center;padding:4px 0 6px}
 #nm170 .yeni .ik2{font-size:46px;line-height:1.1}
 #nm170 .yeni b{display:block;font-family:'Cinzel',Georgia,serif;font-size:19px;color:#f6dc9a;margin-top:4px}
@@ -451,7 +451,7 @@ function ac(ic){kapat();const d=document.createElement('div');d.id='nm170';d.inn
 function merdiven(){const P=ilerleme();let h=`<h4>⭐ NAM MERDİVENİ</h4>`;
  NAM.forEach((N,i)=>{const cls=i<P.t?'gecti':i===P.t?'simdi':'kilit';
   const alt=i<P.t?'geçtin':i===P.t?(P.son?'en yüksek basamak':`sıradaki basamağa ${fm(P.kalan)} nam`):`${fm(N.i)} nam gerekir`;
-  h+=`<div class="bs ${cls}"><span class="ik">${i<P.t?'✓':IK[i]}</span><div style="flex:1;min-width:0"><b>${esc(N.ad)}</b><small>${alt}</small>${i===P.t&&!P.son?`<div class="cub"><i style="width:${P.yuzde}%"></i></div>`:''}<ul>${(ACAR[i]||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>`;});
+  h+=`<div class="bs ${cls}"><span class="ik">${i<P.t?'✓':IK[i]}</span><div style="flex:1;min-width:0"><b>${esc(N.ad)}</b><small>${alt}</small>${i===P.t&&!P.son?`<div class="cub"><i style="width:${P.yuzde}%"></i></div>`:''}${i<P.t?'':`<ul>${(ACAR[i]||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`}</div></div>`;});
  h+=`<p style="font-size:13px;color:#cdb68a;margin:8px 4px 0">Nam; savaş kazanmak, turnuva, görev, cömertlik ve büyük işlerle artar. Hiç azalmaz.</p>`;
  ac(h);}
 function terfi(t){const N=NAM[t];ac(`<div class="yeni"><div class="ik2">${IK[t]}</div><b>Artık ${esc(N.ad)}${/[eiöü][^aeıioöuü]*$/i.test(N.ad)?'sin':'sın'}</b><p>Adın şehirlerde anılıyor. Bu basamakla açılanlar:</p></div><ul class="acilan">${(ACAR[t]||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`);}
@@ -665,19 +665,21 @@ if(typeof document!=='undefined'&&document.body&&document.addEventListener){
 .o173 h3{margin-bottom:6px}.o173 .sec{padding-top:8px}
 .o173sc{height:78px!important;min-height:0!important}.o173sc img{height:100%}.o173st{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin-bottom:8px}
 .o173s{background:rgba(0,0,0,.25);border:1px solid rgba(201,154,60,.45);border-radius:10px;padding:6px 2px;text-align:center;line-height:1.15}
-.o173s b{display:block;font-size:15px;color:#f3e6c6;white-space:nowrap}.o173s small{font-size:11px;color:#c9b48a}.o173s.kt{border-color:#c0392b;background:rgba(150,30,20,.3)}
+.o173s b{display:block;font-size:15px;color:#f3e6c6;white-space:nowrap}.o173s small{font-size:12px;color:#c9b48a}.o173s.kt{border-color:#c0392b;background:rgba(150,30,20,.3)}
 .o173h{margin:4px 0 6px!important}
 .o173r{display:grid;grid-template-columns:1fr 1fr;gap:7px}
 .o173t{display:grid;grid-template-columns:38px 1fr;grid-template-rows:auto auto auto;column-gap:6px;text-align:left;background:linear-gradient(180deg,#3a2418,#24160d);border:1.5px solid #c99a3c;border-radius:12px;padding:7px 8px;color:#f3e6c6;font-family:inherit;min-height:86px}
 .o173t.bos{border-style:dashed;opacity:.85}
 .o173t .ik{grid-row:1/4;font-size:28px;align-self:center;text-align:center}.o173t .ad{font-weight:bold;font-size:15px;color:#f2c75c}
-.o173t .kim{font-size:13px}.o173t small{font-size:11px;color:#c9b48a;line-height:1.2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.o173t .kim{font-size:13px}.o173t small{font-size:12px;color:#c9b48a;line-height:1.2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .o173b{display:flex;gap:8px;align-items:flex-start;margin:8px 0;padding:8px 10px;background:rgba(242,199,92,.1);border-left:3px solid #f2c75c;border-radius:8px;font-size:13px;line-height:1.3}
 .o173b .ik{font-size:19px}
 .o173u{border-top:1px solid rgba(201,154,60,.35)}
-.o173ur{display:grid;grid-template-columns:1fr auto 34px 34px;align-items:center;gap:6px;padding:6px 0;border-bottom:1px solid rgba(201,154,60,.2);font-size:15px}
-.o173ur small{font-size:11px;color:#c9b48a;white-space:nowrap}.o173ur b{text-align:right}
-.o173tf{width:32px;height:30px;border-radius:8px;border:1px solid rgba(201,154,60,.4);background:transparent;color:#8a7a5a;font-size:15px}.o173tf.on{background:#8b1d1d;color:#ffe9a8;border-color:#f2c75c}
+.yuva small{font-size:12px}.o173ur{display:grid;grid-template-columns:1fr auto 34px 46px;align-items:center;gap:6px;padding:6px 0;border-bottom:1px solid rgba(201,154,60,.2);font-size:15px}
+.o173ur small{font-size:12px;color:#c9b48a;white-space:nowrap}.o173ur b{text-align:right}
+.o173tf{width:46px;height:40px;border-radius:8px;border:1px solid rgba(201,154,60,.4);background:transparent;color:#8a7a5a;font-size:15px}.o173tf.on{background:#8b1d1d;color:#ffe9a8;border-color:#f2c75c}
+/* küçük ekran: yazıyı küçültmek yerine yinelenen öğüt kalkar, kutular sıkışır */.win.teky .o173b{display:none}.win.teky .o173t{min-height:0;padding:4px 7px}.win.teky .o173t .ik34{height:44px}.win.teky .o173h{margin:0 0 4px!important}.win.teky .o173ur{padding:1px 0!important}.win.teky .o173st{margin-bottom:3px}.win.teky .o173s{padding:3px 2px}.win.teky .o173r{gap:4px}.win.teky .o173t .kim{font-size:12px;line-height:1.1}.win.teky .o173i{margin-top:2px}
+#app .win.teky .yuva{height:50px}#app .win.teky .yuva .ybos,#app .win.teky .yuva .eemo{font-size:19px;line-height:1.1}#app .win.teky .yuva .eikon{width:27px;height:27px}#app .win.teky .yuva .u76{width:32px;height:32px}#app .win.teky .ysilah>.note{display:none}html body #app .win.teky .kk181inv.kk181inv{height:216px!important}#app .win.teky .at203c{margin:0 0 3px}#app .win.teky .at203k{padding-top:2px;padding-bottom:2px;min-height:0}
 .o173i{margin-top:8px;background:none;border:none;color:#c9b48a;font-size:13px;text-decoration:underline;font-family:inherit}
 #o173ov{position:fixed;inset:0;z-index:9500;background:rgba(0,0,0,.6);display:flex;align-items:flex-end;justify-content:center;padding:10px}
 #o173ov .k{width:100%;max-width:400px;max-height:82vh;overflow:auto;background:linear-gradient(180deg,#3a2418,#1c110a);border:1.5px solid #c99a3c;border-radius:16px;padding:12px 14px;color:#f3e6c6;box-shadow:0 -6px 22px rgba(0,0,0,.6)}

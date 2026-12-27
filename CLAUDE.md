@@ -130,6 +130,7 @@ Node'da WebGL olmadığı için sim196 `cerr` içinde yalnız `gl29` satırları
 - **Meydanda taktik ve medeniyet farkı** (Ömer, 27 Aralık; yeni özellik, "direkt oyuna ekle" dedi): taktik menüden seçilen bir güç DEĞİLDİR, sahada yapılan harekettir (Ömer: "seçenek değil"); taktik düğmesi ya da hazır bonus ekleme. Bedeller ve ödüller `oyun_44` `TK` tablosunda: arkadan vuruş, moral ve bozulma (`mor`, `bozul`), geri çekilenin peşine takılıp hattından kopan düşman (`u.dag`, turuncu nokta), ağaçlıkta saklanma (`u.giz`, `ormanKur`), duvarın ardındaki okçunun siperi (`u.sip`), yüksek yer, su. Emir askerin üstündedir (`u.mod`, `u.dv`), `İkiye böl` birliği iki ayrı kola ayırır (`u.kl`, `yar`), `Geri çek` = `geriCek`.
   Medeniyet tablosu `MED` (`oyun_43` başı): figür başına ordudaki gerçek türe göre (`turBilgi`, `birlikTip`); usta askerin fazlası `MED_USTA`. Düşmanınki `dusmanMed` ile adından, şehrinden bulunur ve `sv.dmed`'e yazılır. Kıyafetler atlastan boyanır (`birlikAtlasi`), yeni resim yoktur.
   Düşman komutanı zar atmaz, bir oyun seçer (`planSec`: hilal, yuklen, savun, sahte, pusu); dizilişte izci söyler. Tek formül her düşmana yetmemeli: denge değişince `python3 kaynak/test/taktik.py`.
+  **Atlı ve yaya** (Ömer, 27 Aralık; tek başına akıncı yığmak her düşmanı yeniyordu): atlının gücü hızındadır. Çarptıktan sonra yayanın içine saplanırsa az vurur, çok yer (`TK.sap/sapy`); uzun mızrağa önden çarpan yaralanır (`miz`, `mMiz`, `sapm`); önden çarpma yandan ve arkadan çarpmadan zayıftır (`on`); çarpma korkusu üst üste binmez (`carpSars`).
   **Savaş kitapları** `KITAP_SAVAS` (`oyun_43`): okunan her savaş kitabı meydanda bir şeyi değiştirir (`bilir(...)`, `oyun_44`); yeni savaş kitabı eklenince satırı da eklenir.
   Kuşatma hücumunda savunanlar senin yığıldığın yere kayar (`savunanKay`, `dk`), sura dayanmışken geri çekilen birliğin peşinden kapı açılabilir (`h.tz`, `CK.kes`); aynısı `kusatma3b/js/hucum.js`'tedir, ikisi birlikte değişir. Savunmada düşman kolu şaşırtma yapar (`k.sas`), yan baskın ya da ağır kayıp kolu dağıtır (`kolBoz`, `oyun_48`).
 - Kuşatma iki aşamalıdır, `S.kusatma.asama43`: `abluka` → `kamp`. Gün geçmiş ya da aleti olan eski kuşatmalar `kamp`tan açılır.
@@ -344,6 +345,13 @@ Node'da WebGL olmadığı için sim196 `cerr` içinde yalnız `gl29` satırları
 - **Paralı birlikler** `oyun_99_parali.js` (`window.__pr99`, durum `S.pr99`): altı bölük (`BL`) `GOC` günde bir şehir değiştirir (`yer`), handan, haritadaki figüründen (`cete_p_<id>`, `prl`) ve ordu sayfasından tutulur. Askerleri normal birliğe katılır; günlük aylıkları geri verilir, parası haftalıktır. Ödenmezse üç gün mühlet, sonra huyuna göre (hain · kötü · sadık) gider; hain olan 97'nin takibiyle peşe düşer. Zar yok, kartta huyu yazar. Onlarla savaş kimseyle ilişkiyi değiştirmez. Test: `python3 kaynak/test/parali99.py [en boy]`.
 - **Gizli hikâyeler** `oyun_99_sir.js`: içeriği Ömer'e ANLATILMAZ, buraya, `LISTE.md`'ye ve commit mesajına yazılmaz; oyunda kendisi keşfedecek. Yalnız çalışıp çalışmadığı söylenir. Test: `python3 kaynak/test/sir99.py [en boy]` (içerik yazdırmaz).
 - Araya giren yeni pencere önce `!__sf78.dolu()` ve `__yt78.izin()` sorar.
+
+## Net hatalar (27 Aralık gecesi, denge ve telefon taraması)
+- Şehir gideri `sehirGider(c)`, kasaya giren pay `MULK_PAY` (`oyun_04`): `mulkGun`, `krlNet`, şehir yönetimi ve `oyun_12` aynı yerden okur. Şehir gelirine yeni bir kesinti ya da ek gelirse `krlNet` de değişir.
+- `atolyeTahmin` yarım yılı hesaplar: pazarın ham maddeyi ne kadar yerine koyabildiği sayılır. Dünyada zeytin ve arpa az üretildiği için yağhane ve birahane gerçekten zarar eder.
+- Süreli olay (`S.kr226`) savaşta, düelloda, kuşatmada, savunmada, denizde ekrana gelmez ve süresi işlemez (`mesgul226`, `oyun_23`); iş bitince açılır.
+- Envanter ve Ordu küçük ekranda yazıyı küçültmek yerine sıkışır (`.win.teky` kuralları, `oyun_17`).
+- Sınama: `python3 kaynak/test/net_hata27.py`.
 
 ## İngilizce (Ömer istedi, 26 Aralık)
 - `oyun_00_dil.js` (`window.__dil`, seçim `localStorage.tlh_dil`) en başta yüklenir. **Kod, kayıt ve metinler Türkçe kalır**; İngilizce seçiliyse yazı ekrana basılırken sözlükten çevrilir (innerHTML, textContent, tuval; WebGL harita adları `DIL()`). Türkçede hiçbir şeye dokunmaz. Kod `textContent` okuyunca yine Türkçesini görür, o yüzden `/Pazar/.test(...)` gibi denetimler bozulmaz.
