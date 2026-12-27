@@ -20,6 +20,8 @@ with basla('/tmp/dr99',W,H) as T:
     r=ev("()=>{const r=__dr99.kut().getBoundingClientRect();return [r.x,r.y,r.width,r.height]}");x0=ev("()=>__dr99.O().cam.x")
     pg.mouse.move(r[0]+r[2]*.8,r[1]+80);pg.mouse.down();[pg.mouse.move(r[0]+r[2]*.8-i*10,r[1]+80) for i in range(18)];pg.mouse.up();pg.wait_for_timeout(600);T.ol('kayıyor',ev("()=>__dr99.O().cam.x")>x0+80);T.ol('kaydırma konuşma açmaz',ev("()=>!document.querySelector('#kt79')"))
     a=ev("()=>__dr99.O().cam.x");ev("()=>render()");pg.wait_for_timeout(200);T.ol('ekran yenilenince yerinde kalır',abs(ev("()=>__dr99.O().cam.x")-a)<40 and bekle())
+    ev("()=>gp('viyana','lord')");bekle();pg.wait_for_function("()=>{const x=__dr99.O().cam.x,d=x===window._sx;window._sx=x;return d}",polling=700,timeout=20000);ev("()=>{__dr99.O().cam.x=900}");pg.wait_for_timeout(400);r=ev("()=>{const r=__dr99.isaret()[0].b.getBoundingClientRect();return [r.x+r.width/2,r.y+r.height/2]}");x0=ev("()=>__dr99.O().cam.x")
+    pg.mouse.move(*r);pg.mouse.down();[pg.mouse.move(r[0]-i*8,r[1]) for i in range(16)];pg.mouse.up();pg.wait_for_timeout(500);T.ol('işaretin üstünden de kayar, açmaz',ev("()=>__dr99.O().cam.x")>x0+60 and ev("()=>!document.querySelector('#kt79')&&!__sl79.acik()"),[r,x0,ev("()=>[__dr99.O().cam.x,!!document.querySelector('#kt79'),__sl79.acik(),document.querySelector('#dv67')?.textContent,S.panel]")])
     # resimdeki işaretlere parmakla
     for i,k in((0,"()=>!!document.querySelector('#kt79')||__sl79.acik()"),(1,"()=>UI.lordSek==='kisi'||UI.m285.lord")):
         for c in SL:

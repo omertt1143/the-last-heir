@@ -53,10 +53,11 @@ var kut=null,tuv,O=null,ket,pr,bozuk=0,oda='',anahtar='',el=[],z0=.4,yuk={},son=
 function uygun(){try{return !bozuk&&S&&S.ekran==='oyun'&&S.mod==='sehir'&&S.panel==='lord'&&UI.sekme==='harita'&&!(UI.m285&&UI.m285.lord)&&!UI.lordSek&&sahipOf(S.sehir)!=='oyuncu'&&!!document.querySelector('#app .win .m285g [data-t="sl79"]');}catch(e){return false;}}
 function kur(){if(O)return true;kut=E('div','dr99');tuv=E('canvas');tuv.setAttribute('role','img');tuv.setAttribute('aria-label','Lordun salonu');O=window.ODA?window.ODA(tuv,{koptu:function(){yik();}}):null;if(!O){bozuk=1;kut=null;return false;}
  for(var a in ODALAR)O.kur(a,ODALAR[a]);ket=E('div');pr=E('div','pr');kut.append(tuv,ket,pr);
- tuv.addEventListener('pointerdown',function(e){if(tut)return;hedef=null;tut={id:e.pointerId,x:e.clientX,s:performance.now(),v:0};hiz=0;try{tuv.setPointerCapture(e.pointerId);}catch(x){}});
- tuv.addEventListener('pointermove',function(e){if(!tut||e.pointerId!==tut.id)return;var n=performance.now(),dt=Math.max(4,n-tut.s)/1000,dx=e.clientX-tut.x;tut.v+=(-dx/O.cam.z/dt-tut.v)*.45;tut.x=e.clientX;tut.s=n;O.cam.x=sx(O.cam.x-dx/O.cam.z);});
+ /* kaydırma işaretin üstünden de başlar; parmak 7 pikselden az oynarsa dokunuştur */
+ var oy=0;kut.addEventListener('pointerdown',function(e){oy=0;if(tut)return;hedef=null;tut={id:e.pointerId,x:e.clientX,b:e.clientX,s:performance.now(),v:0};hiz=0;});
+ kut.addEventListener('pointermove',function(e){if(!tut||e.pointerId!==tut.id)return;if(!e.buttons){tut=null;return;}if(!oy){if(Math.abs(e.clientX-tut.b)<7)return;oy=1;tut.x=e.clientX;tut.s=performance.now();try{kut.setPointerCapture(e.pointerId);}catch(x){}return;}var n=performance.now(),dt=Math.max(4,n-tut.s)/1000,dx=e.clientX-tut.x;tut.v+=(-dx/O.cam.z/dt-tut.v)*.45;tut.x=e.clientX;tut.s=n;O.cam.x=sx(O.cam.x-dx/O.cam.z);});
  var bit=function(e){if(!tut||e.pointerId!==tut.id)return;var t=tut;tut=null;if(e.type!=='pointercancel'&&performance.now()-t.s<90)hiz=kis(t.v,-2200,2200);};
- tuv.addEventListener('pointerup',bit);tuv.addEventListener('pointercancel',bit);return true;}
+ kut.addEventListener('pointerup',bit);kut.addEventListener('pointercancel',bit);kut.addEventListener('click',function(e){if(oy){oy=0;e.stopPropagation();e.preventDefault();}},true);return true;}
 /* ekran kartını bırak; dönünce yeniden kurulur */
 function yik(){if(!O)return;var o=O;O=null;cancelAnimationFrame(bekle);bekle=0;if(kut)kut.remove();kut=null;el=[];yuk={};anahtar='';oda='';o.boz();}
 /* kenardaki nokta en yakın (en hızlı kayan) derinlikte bile resmin dışına taşmaz */
@@ -80,7 +81,7 @@ function dongu(ms){bekle=0;if(!O||!kut||!kut.isConnected||!oda)return;bekle=requ
  if(atla&&++atla%10)return;
  if(g<.5&&!atla){ks++;ksn+=g;if(ksn>=1){var fp=ks/ksn;ks=ksn=0;yv=T>5&&fp<42?yv+1:0;if(yv>=4){yv=-9;O.kis();}}}
  var c=O.cam;if(hedef){hedef.t+=dt/2.2;var q=Math.min(1,hedef.t),u=q*q*(3-2*q);c.x=hedef.a+(hedef.x-hedef.a)*u;if(q>=1)hedef=null;}else if(!tut&&hiz){c.x=sx(c.x+hiz*dt);hiz*=Math.exp(-dt*3.4);if(Math.abs(hiz)<4)hiz=0;}
- var W=kut.clientWidth;el.forEach(function(e){var p=O.ekran(e.x,e.y,O.derin(e.x,e.y+90)),v=p[0]>24&&p[0]<W-24;e.b.style.visibility=v?'visible':'hidden';if(!v)return;if(!e.w)e.w=e.b.offsetWidth||60;e.b.style.transform='translate('+(kis(p[0],e.w/2+6,W-e.w/2-6)-e.w/2).toFixed(1)+'px,'+Math.max(2,p[1]-46).toFixed(1)+'px)';});
+ var W=kut.clientWidth;el.forEach(function(e){var p=O.ekran(e.x,e.y,O.derin(e.x,e.y+90)),v=p[0]>-24&&p[0]<W+24;e.b.style.visibility=v?'visible':'hidden';if(!v)return;if(!e.w)e.w=e.b.offsetWidth||60;e.b.style.transform='translate('+(kis(p[0],e.w/2+6,W-e.w/2-6)-e.w/2).toFixed(1)+'px,'+Math.max(2,p[1]-46).toFixed(1)+'px)';});
  O.ciz(T,[]);}
 /* davet kartı düğmeleri örtmesin: resmin üstüne, düğmelerin yukarısına */
 function davet(){var k=document.getElementById('dv67'),g=document.querySelector('#app .win .m285g');if(!k)return;if(!g){k.style.top=k.style.bottom='';return;}var r=g.getBoundingClientRect(),h=k.offsetHeight,u=r.top-h-8;if(u<50){k.style.top=k.style.bottom='';return;}k.style.bottom='auto';k.style.top=Math.round(u)+'px';}
