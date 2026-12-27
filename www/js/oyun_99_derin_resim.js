@@ -61,7 +61,7 @@ function kur(){if(O)return true;kut=E('div','dr99');tuv=E('canvas');tuv.setAttri
 /* ekran kartını bırak; dönünce yeniden kurulur */
 function yik(){if(!O)return;var o=O;O=null;cancelAnimationFrame(bekle);bekle=0;if(kut)kut.remove();kut=null;el=[];yuk={};anahtar='';oda='';o.boz();}
 /* kenardaki nokta en yakın (en hızlı kayan) derinlikte bile resmin dışına taşmaz */
-function sx(x){var y=kut.clientWidth/2/O.cam.z;return kis(x,y/.93,O.W-y/.93);}
+function sx(x){var y=kut.clientWidth/2/O.cam.z;return kis(x,y/.97,O.W-y/.97);}
 /* boş kalan yer resme verilir: düğmeler alttaki çubuğun hemen üstünde biter */
 function olc(){var w=kut.parentNode;if(!w)return;var alt=innerHeight;[].forEach.call(document.querySelectorAll('#app [data-a="sekme"]'),function(b){var r=b.getBoundingClientRect();if(r.height&&r.top>innerHeight*.7)alt=Math.min(alt,r.top);});
  var u=kut.getBoundingClientRect(),ust=u.top+(document.scrollingElement?document.scrollingElement.scrollTop:0),ka=w.getBoundingClientRect().bottom-u.bottom,h=Math.round(kis(alt-ust-ka-16,280,560));if(kut.offsetHeight!==h)kut.style.height=h+'px';

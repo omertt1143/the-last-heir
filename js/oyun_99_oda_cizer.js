@@ -2,13 +2,14 @@ if (typeof document !== 'undefined' && document.body && !(typeof process !== 'un
 /* ODA ÇİZİCİSİ (Ömer, 27 Aralık: derin, elle kaydırılan mekân): window.ODA(tuval,{koptu}). Yalnız çizer, kural içermez. Kullanan: oyun_99_han_oda.js.
    Oda değişebilir: O.kur(ad, {W, H, ufuk, orta, yan, isik, ates, pencere, ay, ana, masa}) ve O.gec(ad).
    ODA: tek resimden derin, kaydırılabilir mekân. Sıra: oda, arkadaki kişiler, onların masası, öndeki kişiler, onların masası.
-   Derinlik (derin) resmin yerinden hesaplanır; yakın olan kaydırınca daha hızlı kayar. Ölçü birimi 1980×1114 oda. */
+   Derinlik (derin) resmin ortasına uzaklıktan hesaplanır; yakın olan kaydırınca daha hızlı kayar. Ölçü birimi 1980×1114 oda. */
 window.ODA = function (tuval, o) {
   'use strict';
   const gl = tuval.getContext('webgl2', { antialias: false, alpha: false, powerPreference: 'high-performance' });
   if (!gl) return null;
-  const KAY = 0.3, odalar = {}; let A = null;
-  const derinlik = (q, x, y) => Math.min(1, Math.max(0, Math.max(Math.abs(y - q.ufuk) / (q.H * 0.557), Math.pow(Math.abs(x - q.orta) / (q.W * 0.495), 3) * q.yan))), derin = (x, y) => derinlik(A, x, y);
+  /* Derinlik yalnız x'e bağlıdır: y de katılınca kaydırdıkça sütunlar ve duvar çizgileri yana yatıyordu (Ömer: "eğik duruyor"). Dikey çizgi hep dik kalır. */
+  const KAY = 0.1, odalar = {}; let A = null;
+  const derinlik = (q, x) => Math.min(1, Math.pow((x - q.orta) / (q.W * 0.6), 2) * q.yan), derin = (x, y) => derinlik(A, x, y);
   const ORT = `#version 300 es
 precision highp float;uniform vec4 cam;uniform vec2 ek;
 vec4 izdus(vec2 p,float d){vec2 s=vec2((p.x-cam.x)*cam.z*(1.+${KAY}*(d-.3)),(p.y-cam.y)*cam.z);return vec4(s.x/ek.x*2.,-s.y/ek.y*2.,0.,1.);}`;

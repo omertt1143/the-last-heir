@@ -25,7 +25,7 @@ with basla('/tmp/dr99',W,H) as T:
     # resimdeki işaretlere parmakla
     for i,k in((0,"()=>!!document.querySelector('#kt79')||__sl79.acik()"),(1,"()=>UI.lordSek==='kisi'||UI.m285.lord")):
         for c in SL:
-            ev("c=>gp(c,'lord')",c);bekle("()=>__dr99.salon()==='salon_"+SL[c]+"'&&("+HZ+")()");pg.wait_for_timeout(2600);ev("i=>{const O=__dr99.O(),y=__dr99.kut().clientWidth/2/O.cam.z/.93;O.cam.x=Math.max(y,Math.min(1980-y,__dr99.isaret()[i].x))}",i);pg.wait_for_timeout(400)
+            ev("c=>gp(c,'lord')",c);bekle("()=>__dr99.salon()==='salon_"+SL[c]+"'&&("+HZ+")()");pg.wait_for_timeout(2600);ev("i=>{const O=__dr99.O(),y=__dr99.kut().clientWidth/2/O.cam.z/.97;O.cam.x=Math.max(y,Math.min(1980-y,__dr99.isaret()[i].x))}",i);pg.wait_for_timeout(400)
             p=ev("i=>{const r=__dr99.isaret()[i].b.getBoundingClientRect(),k=__dr99.kut().getBoundingClientRect();return [r.x+r.width/2,r.y+r.height/2,r.top>=k.top&&r.bottom<=k.bottom&&r.left>=k.left&&r.right<=k.right,r.width>=44&&r.height>=44]}",i);T.ol(c+f': işaret {i} resmin içinde, büyük',p[2] and p[3],p);pg.mouse.click(p[0],p[1]);pg.wait_for_timeout(500);T.ol(c+f': işaret {i} açar',bool(ev(k)),ev("()=>[S.panel,UI.lordSek,document.body.lastElementChild.id]"))
     # eski düğmeler
     for s,k in(('[data-t=lord159]',"()=>UI.lordSek==='kisi'||UI.m285.lord"),('[data-t=sl79]',"()=>!!document.querySelector('#kt79')||__sl79.acik()"),('[data-b=m_ibadet]',"()=>S.panel!=='lord'||!__dr99.acik()")):
