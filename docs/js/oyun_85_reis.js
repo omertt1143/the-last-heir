@@ -26,7 +26,7 @@ function isSon(v){var r=R(),ok=isOldu(),t=r.is.t;r.is=null;r.g2=S.gun;if(!ok){il
 /* ================= REİSLE KONUŞMA (oyuncu açar) ================= */
 var F=function(v){return adami(v.c);};
 N.ekle('reisk',{ana:1,isim:'Reis',oran:0,bas:'gor',sart:function(){return false;},kur:function(){return {c:S.sehir,reis:adR(S.sehir)};},
- d:{gor:{yer:'reis85',c:1,dogrudan:1,kim:'{reis}|{ev} sokaklarının reisi',tip:'haydut',yas:49,a:{
+ d:{gor:{fon:'arka/cete_ini.jpg',yer:'reis85',c:1,dogrudan:1,kim:'{reis}|{ev} sokaklarının reisi',tip:'haydut',yas:49,a:{
   bas:['{acan}','{acans}',[
    ['İş bitti, reis.','bitti',0,function(v){return F(v)&&isBitti()&&isOldu();}],
    ['Olmadı o iş.','olmadi',0,function(v){return F(v)&&isBitti()&&!isOldu();}],
@@ -94,7 +94,7 @@ N.ekle('reisad',{ana:1,isim:'Reisin adamları',oran:0,bas:'bir',sart:function(){
   nasil:['Ekmeği ikiye böldü, yarısını yedi, yarısı elinde kaldı.','İyi. Koşuyor. ... Biz birkaç kişiyiz. Bir gün bir şey olursa, hangi tarafa bakacağımızı biliyoruz. O kadar. Başka bir şey demedim.',0,{git:'soguk',is:function(v){R().kay=Math.min(3,(R().kay||0)+1);}}],
   iste:['Kızardı.','Hiç. Ekmek getirdim. ... Bir de şunu bil: seni sorarlarsa, bizim masada senin için kötü konuşan yok.',0,{git:'soguk',is:function(v){R().kay=Math.min(3,(R().kay||0)+1);}}],
   yuk:['Uzun uzun baktı sana.','Sen böyle konuştukça daha çok... Neyse. Söylemedim say.',0,{git:'soguk',is:function(v){ilR(v.c,4);}}]}},
- soguk:{yer:'arka',c:1,bek:18,kos:hazirMi(1.15),oz:['{ev} sokaklarında reisin adamları bir süredir sana yakın duruyordu. {reis} bunu görmüyor sanmıştın.','Otur. Eskiden ben demeden otururdun.'],davet:'{reis} seni yalnız istiyor. Kapıda her zamanki adamlar yok.',kim:'{reis}|{ev} sokaklarının reisi',tip:'haydut',yas:49,a:{
+ soguk:{yer:'arka',c:1,fon:'arka/cete_ini.jpg',bek:18,kos:hazirMi(1.15),oz:['{ev} sokaklarında reisin adamları bir süredir sana yakın duruyordu. {reis} bunu görmüyor sanmıştın.','Otur. Eskiden ben demeden otururdun.'],davet:'{reis} seni yalnız istiyor. Kapıda her zamanki adamlar yok.',kim:'{reis}|{ev} sokaklarının reisi',tip:'haydut',yas:49,a:{
   bas:['İki bardak vardı masada. Birini doldurdu, ötekini boş bıraktı.','Dün akşam saydım. Sofrada on dört kişi vardı, dokuzu sana bakıyordu. Ben de sana baktım. Hepimiz aynı yere bakınca insan üşüyor.',[['Ben senin adamınım, reis.','adam'],['Bakmalarını ben istemedim.','ben'],['Belki de bir sebebi vardır.','sebep']]],
   adam:['Boş bardağı da doldurdu. Uzun sürdü doldurması.','İnşallah. Ben de birinin adamıydım. Ona da böyle demiştim, aynı bu masada.',0,{git:'hazir',is:function(v){R().sog=1;ilR(v.c,-5);}}],
   ben:['Güldü, sesi çıkmadı.','İşte en kötüsü o ya. İstesen anlardım.',0,{git:'hazir',is:function(v){R().sog=1;ilR(v.c,-10);}}],
@@ -110,7 +110,7 @@ function haber(v){window.__sy79&&window.__sy79.bil('🗡 '+cAd(v.c)+' reisinin k
 /* ================= SOKAK YOLUNUN ÇAĞRISI (oyun_84 ufuk) ================= */
 N.ekle('ufreis',{ana:1,isim:'Reisin çağrısı',oran:0,bas:'cagri',sart:function(){return false;},kur:function(){var c=S.sehir;if(benim(c)){var L=Object.keys(CITIES).filter(function(x){return !benim(x);}).sort(function(a,b){return gunSayisi(c,a)-gunSayisi(c,b);});c=L[0]||c;}return {c:c,reis:adR(c)};},
  ipucu:{cagri:['{ev} arka sokağa uğra','{reis} seni sormuş.']},
- d:{cagri:{yer:'arka',c:1,davet:'Sekiz yaşında bir çocuk kolunu çekti: “Reis seni istiyor. Hemen dedi, ama yavaş söyle dedi.”',kim:'{reis}|{ev} sokaklarının reisi',tip:'haydut',yas:49,a:{
+ d:{cagri:{yer:'arka',c:1,fon:'arka/cete_ini.jpg',davet:'Sekiz yaşında bir çocuk kolunu çekti: “Reis seni istiyor. Hemen dedi, ama yavaş söyle dedi.”',kim:'{reis}|{ev} sokaklarının reisi',tip:'haydut',yas:49,a:{
   bas:['Seni baştan aşağı süzdü, en çok ellerine baktı.','Geçen hafta benim sokağımda iş tuttun. Sormadan. Kızacaktım, baktım temiz iş. Kızamadım. Ya bir daha yapma, ya da benimle yap.',[['Seninle yaparım.','ol',0,function(v){return !R().c;}],['Kendi başıma iyiyim.','yok']]],
   ol:['Tesbihi cebine koydu. Eli boş kalınca daha genç göründü.','Otur o zaman. Ayakta duranı misafir sayarım, oturanı adam.',0,{git:'son',is:function(v){ilR(v.c,20);var x=N.ZN.reisk.d.gor.a.evet[3];x.is(v);}}],
   yok:['Başını salladı, kırılmadı.','Olur. Tek kurt da kurttur. Kışın gel, o zaman konuşuruz.',0,{git:'son',is:function(v){ilR(v.c,8);}}]}}}
@@ -124,7 +124,7 @@ N.ekle('ufreis',{ana:1,isim:'Reisin çağrısı',oran:0,bas:'cagri',sart:functio
 function cekilen(c){var r=R();return r.c===c?cl(r.kay||0,0,3):0;}
 {var _kt=krlTik;krlTik=function(a,b){var d=b&&b.dataset;if(a==='krl'&&d&&d.t==='y85'&&d.k==='konus'&&DOM){if(!mesgulMu())ac();return true;}return _kt.apply(this,arguments);};}
 /* arka sokağın ilk ekranındaki kapı (oyun_20 uygula) */
-function kapi(){try{var c=S.sehir;if(!CITY_EK[c]||benim(c)||S.rp229z&&!S.rp229serbest)return '';var C=cete(c),r=R(),e=function(x){return String(x).replace(/[&<>"]/g,'');};return '<button class="ak201b" data-rs85="ac" '+(S.aktif?'disabled':'')+' style="background-image:linear-gradient(90deg,rgba(10,6,3,.92) 35%,rgba(10,6,3,.3)),url(kart/arka/sokak.jpg)"><i>🗡</i><span><b>'+e(adR(c))+'</b><small>'+(adami(c)?(isBitti()?'işi anlat, payını al':r.is?'verdiği iş sürüyor':'adamısın · iş iste'):r.c?'başka reisin adamısın':'konuş, adamı ol')+'</small></span><em>›</em></button>';}catch(e){return '';}}
+function kapi(){try{var c=S.sehir;if(!CITY_EK[c]||benim(c)||S.rp229z&&!S.rp229serbest)return '';var C=cete(c),r=R(),e=function(x){return String(x).replace(/[&<>"]/g,'');};return '<button class="ak201b" data-rs85="ac" '+(S.aktif?'disabled':'')+' style="background-image:linear-gradient(90deg,rgba(10,6,3,.92) 35%,rgba(10,6,3,.3)),url(kart/arka/cete_ini.jpg);background-position:50% 58%"><i>🗡</i><span><b>'+e(adR(c))+'</b><small>'+(adami(c)?(isBitti()?'işi anlat, payını al':r.is?'verdiği iş sürüyor':'adamısın · iş iste'):r.c?'başka reisin adamısın':'konuş, adamı ol')+'</small></span><em>›</em></button>';}catch(e){return '';}}
 if(DOM)document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('[data-rs85="ac"]');if(!b||!S)return;ev.preventDefault();ev.stopImmediatePropagation();if(!mesgulMu())ac();},true);
 function mesgulMu(){return !!(S.aktif||S.savas||S.duello||S.olay161||S.konusma);}
 /* reis olunca eski bağ biter, kapıdakiler adamın olur */

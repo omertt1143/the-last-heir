@@ -53,7 +53,7 @@ const IS=[
   nasil:[['💍','Yüzüğün hangi <b>fincanda</b> olduğunu gör'],['👀','Fincanlar karışırken <b>gözünü ayırma</b>'],['💰','Bilince al çık ya da <b>devam et</b>']]},
  {k:'konak',ad:'Konak soygunu',kd:0,r:1,ik:'🏚',img:'kart/cep/ev_tuccar.jpg',alt:'Karanlıkta sessizce gez',para:130,sp:10,ht:9,bc:'gizlilik',
   nasil:[['🕹','Parmağını <b>sürükle</b>: az çek sessiz, çok çek koşar'],['🏮','<b>Fenere girme</b>, perdeye saklan, mumları söndür'],['😴','Ev sahibini <b>uyandırmadan</b> topla, kapıdan çık']]},
- {k:'kayik',ad:'Kaçak kayığı',kd:1,r:1,ik:'🛶',img:'kart/cep/yol_su.jpg',alt:'Devriye ışıklarını atlat',para:260,sp:14,ht:9,bc:'denizcilik',
+ {k:'kayik',ad:'Kaçak kayığı',kd:1,r:1,ik:'🛶',img:'kart/arka/kacak_iskele_gece.jpg',alt:'Devriye ışıklarını atlat',para:260,sp:14,ht:9,bc:'denizcilik',
   nasil:[['👆','<b>Sürükle</b>: kürek çek. <b>Kaldır</b>: yavaşla'],['🔦','<b>Işıktan</b> kaç, <b>sazlığa</b> sokul, kimse görmez'],['🌅','<b>Gün ağarmadan</b> iskeleye var']]},
  {k:'ferman',get ad(){return FAD()[0];},kd:1,r:2,ik:'📜',img:'kart/mekan/kutuphane.jpg',get alt(){return FAD()[1];},para:350,sp:14,ht:8,bc:'zanaat',
   nasil:[['✒','Parlayan <b>noktadan başla</b>, armayı çiz'],['〰','Çizgiyi parmağınla <b>taşmadan</b> izle'],['⏳','Mum sönmeden <b>bitir</b>, mührü bas']]},

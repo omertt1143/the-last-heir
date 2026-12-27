@@ -23,6 +23,9 @@ with basla('/tmp/sh99',W,H) as t:
         pg.evaluate("g=>{S.gun=g;S.sehir='istanbul';S.panel='lord';render();__sb63.ac('lord','istanbul')}",g);pg.wait_for_timeout(900);o=pg.evaluate(OLC);B.add(o['b']);t.sh('lord%d'%g);t.ol('hükümdar gün %d: %s'%(g,o['b']),not o['bos'] and o['yuk'],o)
         pg.evaluate("()=>{['sl79','sb63'].forEach(i=>{const b=document.querySelector('#'+i+' [data-f=kapat]');b&&b.click()})}");pg.wait_for_timeout(200)
     t.ol('hükümdar üç ayrı yerde karşılar',len(B)==3,B)
+    for sv,kira,sek,kim,bek in((0,0,None,'Misafir','kucuk'),(1,0,None,'Misafir','yer/ev_'),(3,0,None,'Misafir','kosk'),(2,1,None,'Eşin','kucuk'),(2,0,None,'Eşin','yatak'),(1,0,'kabul','Elçi','calisma')):
+        for c,y in(('istanbul','dogu'),(SEH['alm'],'bati')):
+            r=pg.evaluate("a=>{const e=S.ev2,s=S.sehir;S.sehir=a[0];S.panel='evim';S.ev2={c:a[0],sv:a[1],kira:!!a[2],oda:9,calisma:true};UI.evSek=a[3];const r=__fon68.resim({kim:a[4]});S.ev2=e;S.sehir=s;UI.evSek=null;S.panel=null;return r}",[c,sv,kira,sek,kim]);t.ol('ev %s sv%d %s %s → %s'%(c,sv,'kira' if kira else '',kim,r),bek in r and (y in r or bek=='yer/ev_'),r)
     pg.evaluate("()=>{CFG.az=1;}");pg.evaluate(KS,['demirci','istanbul',None]);pg.wait_for_timeout(500);o=pg.evaluate(OLC);t.ol('animasyonlar kapalıyken eşya durur',o['on']=='ors_osm.webp' and not o['tuval'],o)
     pg.evaluate("()=>{CFG.az=0;__ks99.vakitSabit=null}")
     v=pg.evaluate("()=>{const g=S.gun,o=[];S.mod='sehir';S.aktif=null;for(let i=0;i<80;i++){S.gun=300+i;o.push(__ks99.vakit('arka/han'))}S.gun=g;return o}");t.ol('vakit günden güne değişir, çoğu gündüzdür',set(v)=={0,1,2} and v.count(0)>=v.count(2),v[:12])

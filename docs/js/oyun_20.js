@@ -1144,7 +1144,7 @@ yol({id:'h_define',w:40,sart:()=>K().some(k=>k.ev==='h_define'),kur:()=>({ad:'Y�
   yor(20);const m=150+Math.round(R()*250);para(m);kz('bilgi',2);return {anlat:`Taşın altında paslı bir sandık: içinde ${m} akçelik eski sikke!`,soz:'(Falcı haklıymış.)',chg:[['🗝 Define bulundu',true]]};}});
 
 /* ARKA SOKAK · kaçak tuz */
-ekle({id:'h_kacak',yer:['arka'],w:2,kur:()=>({ad:'Kaçakçı '+ad('e'),kim:'Arka sokakta',p:P('haydut','kc'+S.gun,'notr'),
+ekle({id:'h_kacak',yer:['arka'],w:2,kur:()=>({fon:'arka/mahzen.jpg',ad:'Kaçakçı '+ad('e'),kim:'Arka sokakta',p:P('haydut','kc'+S.gun,'notr'),
  anlat:'Bir kaçakçı, gümrüğe uğramamış tuz çuvallarını gizlice şehre sokmak için birini arıyor.',soz:tanindi()?'Senin gibi namlı biri yanımızda olursa nöbetçiler bakmaz bile.':'Gözün pekse kazancın büyük.',
  sec:[['🤝 Ortak ol','ortak'],['🏛 İhbar et','ihbar'],['🚶 Uzak dur','uzak']]}),
  sec:(k)=>{if(k==='uzak')return uzak();

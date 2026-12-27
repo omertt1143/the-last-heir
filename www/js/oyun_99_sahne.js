@@ -36,7 +36,7 @@ var IS={},bk=0;function isik(b){if(IS[b])return IS[b];var o=IS[b]={h:0},i=new Im
 /* ---- vakit (Ömer, 27 Aralık: "saate göre ışık") ----
    Oyunda saat yoktur; günün vakti gün sayısından çıkar, o gün her yerde aynıdır: yarısı gündüz, dörtte biri akşam, dörtte biri gece. Yolda vakti harita söyler (__gece37). Yalnız görünüştür.
    Resmin üstüne çarpma katmanı (.vk99) gelir; ocak, kandil ve mumun çevresi aydınlık kalır. Kendisi gece çizilmiş resimlere dokunulmaz. Pazar ve ibadethane gece açılmaz, orada en geç akşamdır. */
-var GECE=/gece|sokak|casus|kuyu|isyan|yakala|sonuc|yazma|mekan\/fal|kervan_kis|bozkir/,ACIK=/^arka\/(pazar_|kapi_|koy|orman|col|kar|harabe|avlu|carsi|han|kale|tersane|turnuva|arena|s_(pazar|ipli|kestane|kopru|dikili|gozcu|tasci))|^yer\/(kapi|liman|pazar|saray|dik_arena|arena)|^mekan\/(cami|liman|ordugah|sehir|kale)/;
+var GECE=/gece|mahzen|cete_ini|sokak|casus|kuyu|isyan|yakala|sonuc|yazma|mekan\/fal|kervan_kis|bozkir/,ACIK=/^arka\/(pazar_|kapi_|koy|orman|col|kar|harabe|avlu|carsi|han|kale|tersane|turnuva|arena|s_(pazar|ipli|kestane|kopru|dikili|gozcu|tasci))|^yer\/(kapi|liman|pazar|saray|dik_arena|arena)|^mekan\/(cami|liman|ordugah|sehir|kale)/;
 /* eşyanın üstündeki mum: [eşya, resimdeki x, y] */
 var MUM={kutuphane:[577,335],cadir:[491,310],tezgah:[482.4,207],ziyafet:[209,232]};
 function vakit(b){if(GECE.test(b)||typeof S==='undefined'||!S||typeof CFG!=='undefined'&&CFG.fx==='d')return 0;var v;if(S.aktif||S.mod==='dunya'){try{v=__gece37().k>.55?2:__gece37().k>.05?1:0;}catch(e){v=0;}}else{v=hs('vakit'+(S.gun||0))%8;v=v<4?0:v<6?1:2;}if(window.__ks99&&__ks99.vakitSabit!=null)v=__ks99.vakitSabit;return v===2&&/pazar|carsi|cami|kilise|ibadet/.test(b)?1:v;}
