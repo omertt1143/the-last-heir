@@ -17,12 +17,12 @@ var SOZ={
 function evde(){try{var A=window.__a52,IS=(S.evl&&S.evl.is)||{};return !A||S.aktif?[]:A.esler().map(function(e){return e.k;}).filter(function(k){return k&&k.cins!=='e'&&!IS[k.id]&&!(S.yoldas||[]).some(function(y){return y.es===k.id;});});}catch(e){return [];}}
 function yuz(k){return portre({tip:k.cins==='k'?(k.tur==='dul'?'dul':'kiz'):'delikanli',yas:k.yas,kul:k.kul||SEHIR_KULTUR(k.sehir),seed:k.id+k.ad,ruh:k.gonul>=60?'mutlu':'notr',uid:'evh'+k.id});}
 function kars(){var L=evde();if(!L.length||!window.__bd99)return '';var g=S.gun||0,k=L[g%L.length],y=yuz(k),p=window.__bd99.ad(y);if(!p)return '';var e=ad(p),h=HUY[p]||'u',D=k.gonul<35?SOZ.s:SOZ[h];
- return '<div class="kar99"><img alt="" src="por/boy/'+(e||p)+'.webp" onerror="var k=\''+p+'\';if(this.src.indexOf(k+\'.webp\')<0)this.src=\'por/boy/\'+k+\'.webp\';else this.parentNode.remove()"><div><b>'+esc(k.ad)+'</b><p>“'+esc(D[(g+topla(k.id+k.ad))%D.length])+'”</p><small>♥ '+Math.round(k.gonul)+'</small></div></div>';}
+ return '<div class="kar99"><span class="fg99"><img class="bdn99" alt="" decoding="sync" src="por/boy/'+(e||p)+'.webp" onerror="var k=\''+p+'\';if(this.src.indexOf(k+\'.webp\')<0)this.src=\'por/boy/\'+k+\'.webp\';else this.closest(\'.kar99\').remove()"></span><div><b>'+esc(k.ad)+'</b><p>“'+esc(D[(g+topla(k.id+k.ad))%D.length])+'”</p><small>♥ '+Math.round(k.gonul)+'</small></div></div>';}
 window.__evh99={V:V,HUY:HUY,ad:ad,kars:kars,evde:evde};
 if(typeof document==='undefined'||!document.head||!document.createElement)return;
 var st=document.createElement('style');st.textContent=
 '#app#app .kar99{position:relative;height:clamp(150px,25vh,204px);margin:8px 4px 2px;border-radius:14px;overflow:hidden;border:1px solid var(--accent,#e6bd62);background:linear-gradient(90deg,#0000 30%,#000b 62%),url(kart/mekan/harem.jpg) 50% 40%/cover}'+
-'#app#app .kar99 img{position:absolute;left:-14px;top:8px;height:178%;width:auto;max-width:none;max-height:none;filter:drop-shadow(0 4px 10px #000a);margin:0;border:0;border-radius:0}'+
-'#app#app .kar99 div{position:absolute;right:10px;top:0;bottom:0;width:49%;display:flex;flex-direction:column;justify-content:center;gap:5px;color:#fff;text-shadow:0 1px 3px #000}#app#app .kar99 b{font-size:18px;color:#f3d48a}#app#app .kar99 p{font-size:15.5px;line-height:1.35;margin:0;color:#fff}#app#app .kar99 small{font-size:14px;color:#ffb3b3}';
+'#app#app .kar99 .fg99{position:absolute;left:-14px;top:8px;height:178%;aspect-ratio:584/776;display:block}#app#app .kar99 .bdn99{position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;filter:drop-shadow(0 4px 10px #000a);margin:0;border:0;border-radius:0}'+
+'#app#app .kar99>div{position:absolute;right:10px;top:0;bottom:0;width:49%;display:flex;flex-direction:column;justify-content:center;gap:5px;color:#fff;text-shadow:0 1px 3px #000}#app#app .kar99 b{font-size:18px;color:#f3d48a}#app#app .kar99 p{font-size:15.5px;line-height:1.35;margin:0;color:#fff}#app#app .kar99 small{font-size:14px;color:#ffb3b3}';
 document.head.appendChild(st);
 })();
