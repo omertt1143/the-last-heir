@@ -12,3 +12,6 @@ Yeni kişi eklenince herkesin karesi yeniden dizilir: veri dosyasıyla `derin.we
 ## Sonradan gelen figürler (27 Aralık, 196 kişi): `ikinci/`
 Eskilere dokunmadan sona ekler: `nokta2.py` (ölçüsü olmayanları bulur; yüz noktaları npm `@mediapipe/face_mesh` + `yuz3.html`, GPU ve model indirmek gerekmez) → bulunamayanlara `tek2.py` ile elle merkez → gözü kayanlara `tek3/tek4.py` → `hazir2.py` (ölçü ve derinlik kareleri; `elle_ag.json` ağız çizgisi düzeltmesi) → `denetim.py` (hepsini ağzı açık, gözü kapalı çizer, gözle bak).
 Çıkan `veri.js` ile `derin.webp` birlikte kopyalanır. Derinlik ortak kafa kubbesidir. `x_alperen` ölçüsünü kendi dosyasında taşır, eklenmez.
+
+## Ev kıyafetleri (27 Aralık, 756 figür): `ev/`
+Ayrı dosyadadır, öteki ölçülere dokunmaz: `js/oyun_99_canli_veri_ev.js` + `por/boy/derin_ev.webp` (ikisi birlikte güncellenir). Sıra: `nokta_ev.py 0|1` → tutarsız çıkanlara ve büyük çizilmiş yüzlere `ince2.py 0|1` → `hazir_ev.py` → `denetim_ev.py`. Bir hanımın ev kıyafeti yeniden çizilirse ölçüsü de yenilenir; yoksa ağız ve göz kayar.
