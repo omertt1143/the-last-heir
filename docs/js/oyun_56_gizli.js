@@ -49,13 +49,13 @@ const FAD=()=>S.sehir==='roma'?['Sahte bulla','Papanın armasını kendin çiz']
 const IS=[
  {k:'kese',ad:'Kese kapma',kd:0,r:0,ik:'👛',img:'kart/cep/el_kes.jpg',alt:'Kalabalıkta el çabukluğu',para:50,sp:6,ht:5,bc:'gizlilik',
   nasil:[['👆','Birine <b>basılı tut</b>: elin keseye uzanır'],['🗡','Bıçak <b>altın bantta</b> iken bırak'],['🏮','<b>Bekçinin fenerinde</b> sakın kesme']]},
- {k:'yuzuk',ad:'Yüzük oyunu',kd:0,r:0,ik:'💍',img:'kart/cep/barbut_masa.jpg',alt:'Fincanı takip et, payını büyüt',para:0,sp:4,ht:2,bc:'hitabet',
+ {k:'yuzuk',ad:'Yüzük oyunu',kd:0,r:0,ik:'💍',img:'kart/arka/kumar_gece.jpg',alt:'Fincanı takip et, payını büyüt',para:0,sp:4,ht:2,bc:'hitabet',
   nasil:[['💍','Yüzüğün hangi <b>fincanda</b> olduğunu gör'],['👀','Fincanlar karışırken <b>gözünü ayırma</b>'],['💰','Bilince al çık ya da <b>devam et</b>']]},
  {k:'konak',ad:'Konak soygunu',kd:0,r:1,ik:'🏚',img:'kart/cep/ev_tuccar.jpg',alt:'Karanlıkta sessizce gez',para:130,sp:10,ht:9,bc:'gizlilik',
   nasil:[['🕹','Parmağını <b>sürükle</b>: az çek sessiz, çok çek koşar'],['🏮','<b>Fenere girme</b>, perdeye saklan, mumları söndür'],['😴','Ev sahibini <b>uyandırmadan</b> topla, kapıdan çık']]},
- {k:'kayik',ad:'Kaçak kayığı',kd:1,r:1,ik:'🛶',img:'kart/cep/yol_su.jpg',alt:'Devriye ışıklarını atlat',para:260,sp:14,ht:9,bc:'denizcilik',
+ {k:'kayik',ad:'Kaçak kayığı',kd:1,r:1,ik:'🛶',get img(){return 'kart/'+window.__fon68.ces('arka/kacak_iskele_gece.jpg');},alt:'Devriye ışıklarını atlat',para:260,sp:14,ht:9,bc:'denizcilik',
   nasil:[['👆','<b>Sürükle</b>: kürek çek. <b>Kaldır</b>: yavaşla'],['🔦','<b>Işıktan</b> kaç, <b>sazlığa</b> sokul, kimse görmez'],['🌅','<b>Gün ağarmadan</b> iskeleye var']]},
- {k:'ferman',get ad(){return FAD()[0];},kd:1,r:2,ik:'📜',img:'kart/mekan/kutuphane.jpg',get alt(){return FAD()[1];},para:350,sp:14,ht:8,bc:'zanaat',
+ {k:'ferman',get ad(){return FAD()[0];},kd:1,r:2,ik:'📜',img:'kart/arka/sahte_oda_gece.jpg',get alt(){return FAD()[1];},para:350,sp:14,ht:8,bc:'zanaat',
   nasil:[['✒','Parlayan <b>noktadan başla</b>, armayı çiz'],['〰','Çizgiyi parmağınla <b>taşmadan</b> izle'],['⏳','Mum sönmeden <b>bitir</b>, mührü bas']]},
  {k:'baskin',ad:'Çete baskını',kd:1,r:2,ik:'🗡',img:'kart/arka/gece_baskin.jpg',alt:'Rakip çetenin inini bas',para:700,sp:26,ht:14,bc:'taktik',
   nasil:[['🃏','Adam seç, <b>bir yola dokun</b>: oradan yürür'],['⚔','Kalkan <b>kurşunu keser</b>, bıçak <b>tüfekçiyi</b> biçer'],['🚪','İnin <b>kapısını kır</b>, reisi devir']]},
@@ -97,7 +97,7 @@ function hub(){try{if(!S||S.aktif||S.duello||S.savas)return;}catch(e){return;}du
 
 /* ---- hazırlık ---- */
 function hazirlik(k){dur();O=null;ekran='haz';sec52=k;const i=isB(k),b=ST().lv[k]||0;const kz=k==='yuzuk'?'Bahsin 10 katına kadar':`≈ ${fmt2(taban(k,LV)*pay(k))} akçe`,bk=bekle(k)||kovuk(),kv=kovuk(),yor=enj()<ENRJ[k];
- kutu().innerHTML=`<div class="gz-haz" style="background-image:linear-gradient(180deg,rgba(10,6,3,.15),rgba(10,6,3,.5) 34%,rgba(14,8,4,.97) 60%),url(${i.img})"><header><button class="gz-x" data-g="hub" aria-label="Geri">←</button></header>
+ kutu().innerHTML=`<div class="gz-haz${/arka\//.test(i.img)?' dk':''}" style="background-image:linear-gradient(180deg,rgba(10,6,3,.05),rgba(10,6,3,.22) 34%,rgba(14,8,4,.97) 60%),url(${i.img})"><header><button class="gz-x" data-g="hub" aria-label="Geri">←</button></header>
  <div class="gz-al"><h2>${i.ik} ${i.ad}</h2><ul>${i.nasil.map(n=>`<li><span>${n[0]}</span><p>${window.__dil?window.__dil.cevir(n[1]):n[1]}</p></li>`).join('')}</ul>
  ${k==='saray'?`<div class="gz-et">Yanına iki şey al</div><div class="gz-tk">${Object.entries(TK).map(([t,a])=>`<button data-g="tk" data-k="${t}" class="${tk.includes(t)?'on':''}"><span>${a[0]}</span><b>${a[1]}</b><small>${a[2]}</small></button>`).join('')}</div>`:''}
  <div class="gz-et">Zorluk <em>${kz}</em></div><div class="gz-lv">${[1,2,3,4,5].map(L=>`<button data-g="lv" data-k="${L}" class="${L===LV?'on':''}" ${lvAcik(k,L)?'':'disabled'}>${L}<small>${L<=b?'★':['Çırak','Kalfa','Usta','Belalı','Efsane'][L-1]}</small></button>`).join('')}</div>
@@ -138,7 +138,7 @@ function sonuc(){const o=O,i=isB(o.k),y=yer(),yk=o.zafer&&o.para>0&&o.k!=='yuzuk
  if(o.zafer&&(o.k==='baskin'||o.k==='konvoy'))c.push(['iyi','+'+(4+q),'korku']);
  if(o.zafer&&!bos&&o.k==='konak'&&window.__kt99){const g=window.__kt99.soygun(q);if(g){c.push(['iyi',g[0],q===4?'kaçak mal':'mühürlü']);o.m+=' '+g[1];}}
  const yl=bos?0:o.zafer?(o.oran>=1?3:o.oran>=.75?2:1):0;
- kutu().innerHTML=`<div class="gz-haz son" style="background-image:linear-gradient(180deg,rgba(10,6,3,.1),rgba(10,6,3,.45) 36%,rgba(14,8,4,.97) 60%),url(${bos?i.img:o.zafer?(i.kd===2?'kart/mekan/hazine.jpg':'kart/cep/yuk_teslim.jpg'):'kart/mekan/yakala.jpg'})"><div class="gz-al">
+ kutu().innerHTML=`<div class="gz-haz son${bos&&/arka\//.test(i.img)?' dk':''}" style="background-image:linear-gradient(180deg,rgba(10,6,3,.1),rgba(10,6,3,.45) 36%,rgba(14,8,4,.97) 60%),url(${bos?i.img:o.zafer?(i.kd===2?'kart/mekan/hazine.jpg':'kart/cep/yuk_teslim.jpg'):'kart/mekan/yakala.jpg'})"><div class="gz-al">
  <div class="gz-3y">${[1,2,3].map(n=>`<span class="${n<=yl?'on':''}">★</span>`).join('')}</div><h2>${bos?'Elin boş kaldı':o.zafer?'İş tamam':'Yakayı ele verdin'}</h2><p class="gz-m">${o.m}</p>
  <div class="gz-c">${c.map(a=>`<div class="${a[0]}"><b>${a[1]}</b><small>${a[2]}</small></div>`).join('')}</div>
  ${bekle(o.k)?`<button class="gz-bas" data-g="kapat">Arka sokağa dön</button>`:o.zafer&&!bos&&q<5&&lvAcik(o.k,q+1)?`<button class="gz-bas" data-g="ileri">Daha zoru: ${q+1}. seviye</button>`:`<button class="gz-bas" data-g="tekrar">↻ Bir daha</button>`}
@@ -171,7 +171,7 @@ html body #gz52 .gz-k{position:relative;display:flex;flex-direction:column;justi
 #gz52 .gz-k b{font-size:15px;line-height:1.12;color:#fff1cc}#gz52 .gz-k small{font-size:12px;line-height:1.2;color:#e6d6b0}#gz52 .gz-k.buyuk b{font-size:20px}#gz52 .gz-k.buyuk{border-color:#ffd66b!important;box-shadow:0 0 18px rgba(255,200,80,.35)!important}
 #gz52 .gz-k.kilit{filter:grayscale(.8) brightness(.7)}#gz52 .gz-ik{position:absolute;top:6px;left:8px;font-size:24px;filter:drop-shadow(0 2px 3px #000)}#gz52 .gz-yl{position:absolute;top:8px;right:7px;font-size:11px;color:#ffd24a;text-shadow:0 1px 2px #000}
 #gz52 .gz-haz{height:100%;display:flex;flex-direction:column;justify-content:space-between;background-size:auto 62%,auto 62%;background-position:top center;background-repeat:no-repeat;background-color:#0e0804}
-#gz52 .gz-haz{background-size:100% 100%,auto 62%}#gz52 .gz-haz.son{justify-content:flex-end}
+#gz52 .gz-haz{background-size:100% 100%,auto 62%}#gz52 .gz-haz.dk{background-size:100% 100%,cover}#gz52 .gz-haz.son{justify-content:flex-end}
 #gz52 .gz-haz header{padding:calc(10px + env(safe-area-inset-top,0px)) 12px}
 #gz52 .gz-al{width:100%;max-width:520px;margin:0 auto;padding:0 16px calc(16px + env(safe-area-inset-bottom,0px));display:grid;gap:11px}
 #gz52 .gz-al h2{font-size:30px;text-shadow:0 2px 8px #000}

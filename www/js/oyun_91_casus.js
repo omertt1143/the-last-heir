@@ -23,7 +23,7 @@ window.__cs91={D:D,saklan:saklan,duser:duser,kapiEngel:kapiEngel,kapiAl:kapiAl,b
 if(!DOM)return;
 var msj='';
 function ciz(){var o=document.getElementById('cs91');if(!o)return;var c=S.sehir,v=var_(c),g=gunu(c),d=function(k,i,a,s,x){return '<button type="button" data-cs91="'+k+'"'+(x?' disabled':'')+'><i>'+i+'</i><span><b>'+a+'</b><small>'+s+'</small></span></button>';},t=function(ok,m){return '<p>'+(ok?'✅ ':'▫️ ')+m+'</p>';};
-  var h='<div class="k"><header><b>🕵 '+es(cAd(c))+' muhbiri</b><button type="button" data-cs91="kapat" aria-label="Kapat">✕</button></header>'+(msj?'<p class="m">'+es(msj)+'</p>':'');
+  var h='<div class="k"><header><b>🕵 '+es(cAd(c))+' muhbiri</b><button type="button" data-cs91="kapat" aria-label="Kapat">✕</button></header><div style="height:118px;border-radius:12px;background:url(kart/arka/muhbir_gece.jpg) 50% 53%/cover"></div>'+(msj?'<p class="m">'+es(msj)+'</p>':'');
   if(!v)h+='<p>Hancının yeğeni kulağını kiraya veriyor. Buradan gelen haberler kesinleşir. Şehri bir gün kuşatırsan içeride adamın olur.</p>'+d('tut','🪙','Muhbir tut','15 akçe, sonra haftada 15',S.para<15);
   else{var sk=saklan(c)-g,en=kapiEngel(c),al=!!D()[c];h+='<p>'+(g?g+' gündür':'Bugünden beri')+' içeride. '+(kimin(c)?'Şehir senin, saklanmasına gerek yok.':sk>0?'Becerinle en çok <b>'+sk+' gün</b> daha saklanır.':'Her an yakalanabilir.')+'</p>'+t(true,'Şehrin haberleri kesin')+t(g>=HABER,g>=HABER?'Kuşatırsan ambarı ve yardım ordusunu bilirsin':HABER-g+' gün sonra ambarı ve yardım yolunu öğrenir');
     h+=al?t(true,'Kapı nöbetçisi senin: kuşatmada kapıyı açar'):kimin(c)?'':d('kapi','🗝','Kapı nöbetçisini satın al · '+fm(bedel(c))+' akçe',en||'kuşatmada kapıyı içeriden açar',!!en);h+=d('birak','🚪','Muhbiri geri çek','yakalanmadan çıksın');}

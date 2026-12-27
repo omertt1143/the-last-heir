@@ -16,7 +16,7 @@ var sakin=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').ma
 function acik(){try{return !BIT&&!sakin&&!(typeof CFG!=='undefined'&&(CFG.az||CFG.fx==='d'));}catch(e){return !BIT;}}
 /* ---- sahnenin huyu: adından ve haritasından çıkar ---- */
 function huy(ad,t){var g=t[3],ic=g<.06,gece=/gece|sokak|casus|yakala|sonuc_yenilgi|isyan/.test(ad)||t[4]<.26,o={hava:[],kay:[],gok:0,kip:null,ates:t[5].length?1:0,isik:null};
- if(/kar$|kar_|s_kervan_kis|arazi_kar|liman_mos|sokak_mos/.test(ad))o.hava.push(['kar',90]);
+ if(/kar$|kar_|s_kervan_kis|arazi_kar|liman_mos|sokak_mos|pazar_mos|arka\/kapi_mos/.test(ad))o.hava.push(['kar',90]);
  else if(/sonuc_yenilgi|bataklik/.test(ad))o.hava.push(['yagmur',70]);
  else if(/orman|kestane|ipli_koy|arka\/koy|arazi_(ova|tepe|koy|gecit)|sonuc_zafer|avlu|harabe|degirmen/.test(ad))o.hava.push(['yaprak',7],['toz',12,'255,244,200']);
  else if(/col|arena|turnuva|meydan|kusatma/.test(ad))o.hava.push(['toz',26,'255,214,160']);

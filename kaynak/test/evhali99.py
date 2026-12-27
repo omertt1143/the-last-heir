@@ -30,7 +30,7 @@ with basla('/tmp/eh99',W,H) as t:
     t.kur();ev("()=>{S.es=null;S.evl=null;S.ev2={c:S.sehir='istanbul',sv:1,oda:5};S.mod='sehir';S.aktif=null;S.panel='evim';UI.evSek=null;render();}");pg.wait_for_timeout(400);ol('bekârda karşılama yok',ev("()=>!document.querySelector('.kar99')&&!!document.querySelector('.ev83')"))
     r=None
     for c in('smolensk','venedik','istanbul','viyana'):
-        t.kur();ok=ev("(c)=>{if(!CITIES[c])return 0;S.mod='sehir';S.aktif=null;S.sehir=c;S.panel='lord';UI.lordSek='sec';render();const h=__sl79.hanim(c);if(!h)return 0;__sl79.tanis(c,20);const s=__as9.A9().sv['l:'+c];if(!s)return 0;s.gonul=70;s.risk=5;s.son=-9;s.hamile=null;S.gun+=3;S.aw={tip:'kisi',key:s.key};const a=__mk61.ac;__mk61.ac=(k,o,b)=>b(true);__as9.eylem('bulus',s.key);__mk61.ac=a;return 1;}",c)
+        t.kur();ok=ev("(c)=>{if(!CITIES[c])return 0;S.mod='sehir';S.aktif=null;S.sehir=c;S.panel='lord';UI.lordSek='sec';render();const h=__sl79.hanim(c);if(!h)return 0;__sl79.tanis(c,20);const s=__as9.A9().sv['l:'+c];if(!s)return 0;s.gonul=70;s.risk=5;s.son=-9;s.hamile=null;S.gun+=3;S.aw={tip:'kisi',key:s.key};const a=__mk61.ac;__mk61.ac=(k,o,b)=>b(true);__as9.eylem('bulus',s.key);document.querySelector('#sl79 footer button').click();__mk61.ac=a;return 1;}",c)
         pg.wait_for_timeout(1200);x=ev("()=>{const i=document.querySelector('#sl79 .bdn99');if(!i)return null;const s=i.getAttribute('src'),k=(s.match(/boy\\/(.+?)(?:_ev\\d)?\\.webp/)||[])[1];return [s,i.naturalWidth,!!__evh99.V[k]]}")
         if x and x[2]:r=x;t.sh('bulusma');break
     ol('lordun hanımı gizli buluşmaya ev kıyafetiyle gelir',bool(r) and '_ev' in r[0] and r[1]>0,r or x)
