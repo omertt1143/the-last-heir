@@ -4,14 +4,13 @@
    · OLAY: handa, pazarda ya da haritada, en sık ARA (21) günde bir. Biten bir daha çıkmaz; yarıda kapatılan sonra baştan gelir (etki yalnız sonda işler).
    · Başka yerde geçen konuşmaya önce haber gelir (cag), gitmek oyuncuya kalır; kimse oyuncuyu taşımaz.
    · Etki yazıları gerçek değişimdir (etki() döndürür). Zar yok: sıradaki uygun hikâye.
-   · İngilizcesi yok; dil Türkçe değilse hiç çıkmaz. Çevrilince DIL satırı kalkar.
+   · İngilizcesi kaynak/dil/en_z_kadin.txt; cümle değişince oradaki karşılığı da değişir (sınama en_kadin99.py).
    Metin oyun_99_soz_kadin.js, resimler por/boy/x_kd_*.webp. Sınama kaynak/test/kadin99.py */
 (function(){
 'use strict';
 if(typeof window==='undefined'||window.__kd99||!window.KD_SOZ)return;
 var NODE=typeof process!=='undefined'&&process.versions&&process.versions.node,DOM=!NODE&&typeof document!=='undefined'&&!!document.body;
 var EV=KD_SOZ.EV,OL=KD_SOZ.OLAY,ARA=21,EVARA=12,H={};EV.concat(OL).forEach(function(k){H[k.id]=k;});
-var DIL=function(){return !window.__dil||!window.__dil.k||window.__dil.k==='tr';};
 var D=function(){return S.kd99=S.kd99||{gl:{},b:{},iz:{},bek:[],son:S.gun-ARA+8,sonEv:S.gun-EVARA,git:{}};};
 var kul=function(){try{return SEHIR_KULTUR(S.sehir)||'osm';}catch(e){return 'osm';}},cl=function(x,a,b){return Math.max(a,Math.min(b,x));};
 var mulkS=function(){try{return mulkler();}catch(e){return [];}},kis=function(){return Math.floor((S.gun%365)/91.3)>=3;},asker=function(){return (S.asker&&S.asker.sayi)||0;};
@@ -41,7 +40,7 @@ var izin=function(dk){try{return window.__yt78.izin(dk);}catch(e){return true;}}
 function evK(){var e=S.ev2;if(!e||e.c!==S.sehir||e.kira||!(e.sv>=1))return null;try{if(window.__evh99&&window.__evh99.evde().length)return null;}catch(x){}var k=kul(),q=EV.find(function(x){return x.k===k;});return q&&!D().git[q.id]?q:null;}
 function yerler(){if(S.mod==='dunya')return S.panel?[]:['yol'];var p=S.panel,o=[];if(p==='han')o=['han','her'];else if(p==='pazar')o=['pazar','her'];else if(p==='evim'){var e=S.ev2;if(e&&e.c===S.sehir){o=['her','evim'];if(kul()==='osm'&&!e.kira)o.push('evosm');}}return o;}
 /* {k: kişi, z: hikâye sırası, n: düğüm, b: bekleyen devam mı} */
-function sec(){if(window.__kd99.kapali)return null;/* yalnız sınamalar için */var d=D(),Y=yerler(),i,k,q;if(!Y.length||!DIL()||!resit()||S.gun<20)return null;if(S.al99&&S.al99.son===S.gun||S.om99&&S.om99.son===S.gun)return null;
+function sec(){if(window.__kd99.kapali)return null;/* yalnız sınamalar için */var d=D(),Y=yerler(),i,k,q;if(!Y.length||!resit()||S.gun<20)return null;if(S.al99&&S.al99.son===S.gun||S.om99&&S.om99.son===S.gun)return null;
  if(S.gun-d.son>=4&&izin(8))for(i=0;i<d.bek.length;i++){q=d.bek[i];k=H[q.i];if(!k||S.gun<q.g)continue;if(q.y==='ev'?Y.indexOf('evim')>=0&&evK()===k:Y.indexOf(q.y)>=0)return {k:k,z:q.z,n:q.n,b:q};}
  if(Y.indexOf('evim')>=0){k=evK();if(k&&S.gun-d.sonEv>=EVARA&&S.gun-d.son>=4&&izin(8))for(i=0;i<k.z.length;i++)if(!d.gl[k.id+'.'+i]&&(!k.kis||!k.kis[i]||kis())&&!d.bek.some(function(b){return b.i===k.id;}))return {k:k,z:i,n:'bas'};return null;}
  if(S.gun-d.son<ARA||!izin(15))return null;var c=kul(),n=OL.length;
@@ -71,7 +70,7 @@ var KS={
  s:['Hoş geldiniz. Ocak yanıyor, su da ısındı.','Çizmeleri kapıda bırakın, yerleri yeni sildim.','Bugün gelen giden olmadı. Ev sizi bekledi.','Sofra hazır, bir haber verin yeter.','Pencereyi araladım, içerisi ferahlasın diye.','Yolunuz iyi geçmiş, yüzünüzden belli.'],
  i:['Geldiniz! Sevdiğiniz yemeği bugün yapmıştım, içime doğmuş.','Siz yokken yatağınızı her sabah havalandırdım.','Bu ev siz girince ev oluyor.','Size bir tabak ayırdım. Her akşam ayırıyorum zaten.','Yorgunsunuz. Oturun, gerisini bana bırakın.'],
  k:['Geldiniz demek. Yemek ocakta.','İşlerim bitti. Bir emriniz yoksa odamdayım.','Söylediğiniz gibi yaptım. Yalnız söylediğiniz gibi.']};
-function kart(){if(!S||!DIL()||window.__kd99.kapali)return '';var k=evK(),d=D(),b,L,g=S.gun||0;if(!k||g%3===1)return '';b=d.b[k.id]||0;L=b<0?KS.k:b>=20?KS.i:KS.s;
+function kart(){if(!S||window.__kd99.kapali)return '';var k=evK(),d=D(),b,L,g=S.gun||0;if(!k||g%3===1)return '';b=d.b[k.id]||0;L=b<0?KS.k:b>=20?KS.i:KS.s;
  return '<div class="kar99"><span class="fg99"><img class="bdn99" alt="" decoding="sync" src="por/boy/'+k.f[Math.floor(g/3)%k.f.length]+'.webp" onerror="this.closest(\'.kar99\').remove()"></span><div><b>'+esc(k.ad)+'</b><p>“'+esc(L[(Math.floor(g/3)*5+k.id.length)%L.length])+'”</p></div></div>';}
 if(window.__evh99){var _k=window.__evh99.kars;window.__evh99.kars=function(){var h=_k.apply(this,arguments);if(h)return h;try{return kart();}catch(e){return '';}};}
 

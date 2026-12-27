@@ -47,7 +47,7 @@ if(typeof window!=='undefined')window.KD_SOZ={EV:[
   cocuk:{d:"memnun",an:"Pencereden baktı, güldü.",s:"Kapıda. Portakalın kabuğunu şapkasına takmış, sizi bekliyor.",e:{"bag":4}},
   muhur:{d:"memnun",an:"Klara un küpünü masaya koydu, içinden iki kâğıt çıkardı.",s:"İkincisi de geldi efendim, aynı aslan, dili yine dışarıda. Getiren adamı oyaladım, bekçi aldı. Kuyumcu çırağıymış, Kont’un mührünü kopya edip satıyormuş.",e:{"nam":2,"bag":5}}},
 {
-  bas:{d:"memnun",an:"İki kadeh, bir sürahi. Ocak yeni yakılmış.",s:"Misafiriniz var efendim. Adını vermedi, ama sizin çocukken attan düştüğünüzü anlattı.",c:[["Neye benziyordu?","neye"],["Ben kimseyi beklemiyorum, gönder.","gonder"]]},
+  bas:{d:"memnun",an:"İki kadeh, bir sürahi. Ocak yeni yakılmış.",s:"Misafiriniz var efendim. Adını vermedi, ama sizin çocukken attan düştüğünüzü anlattı.",c:[["Nasıl biriydi?","neye"],["Ben kimseyi beklemiyorum, gönder.","gonder"]]},
   neye:{d:"supheli",s:"Sol eli eldivenli, sağı değil. Güldüğünde sizin gibi gülüyor. Bunu söylemesem mi bilemedim.",c:[["İçeri al.","al"],["Önce ben pencereden bakayım.","bak"]]},
   al:{d:"sakin",s:"Alıyorum. Kadehleri de değiştiririm, bunlar misafir kadehi. O, misafir gibi durmuyor.",c:[["Sen kimsin?","amca"]]},
   bak:{d:"supheli",an:"Perdeyi araladı. Avlu boş, kapı açık.",s:"Az önce buradaydı efendim. Masaya şunu bırakmış.",dv:[14,"ev","eldiven"]},
