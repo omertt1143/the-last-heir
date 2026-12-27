@@ -348,7 +348,7 @@ Node'da WebGL olmadığı için sim196 `cerr` içinde yalnız `gl29` satırları
 
 ## Net hatalar (27 Aralık gecesi, denge ve telefon taraması)
 - Şehir gideri `sehirGider(c)`, kasaya giren pay `MULK_PAY` (`oyun_04`): `mulkGun`, `krlNet`, şehir yönetimi ve `oyun_12` aynı yerden okur. Şehir gelirine yeni bir kesinti ya da ek gelirse `krlNet` de değişir.
-- `atolyeTahmin` yarım yılı hesaplar: pazarın ham maddeyi ne kadar yerine koyabildiği sayılır. Dünyada zeytin ve arpa az üretildiği için yağhane ve birahane gerçekten zarar eder.
+- `atolyeTahmin` yarım yılı hesaplar: pazarın ham maddeyi ne kadar yerine koyabildiği sayılır. Zeytin ve arpanın üretimi `BOL`'dadır (`oyun_51`, Ömer 28 Aralık: yağhane ve bira dükkânı hep zarar ediyordu, artık kâr eder).
 - Süreli olay (`S.kr226`) savaşta, düelloda, kuşatmada, savunmada, denizde ekrana gelmez ve süresi işlemez (`mesgul226`, `oyun_23`); iş bitince açılır.
 - Envanter ve Ordu küçük ekranda yazıyı küçültmek yerine sıkışır (`.win.teky` kuralları, `oyun_17`).
 - Sınama: `python3 kaynak/test/net_hata27.py`.
