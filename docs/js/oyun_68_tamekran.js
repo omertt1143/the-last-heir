@@ -14,13 +14,17 @@ function evR(kim){var e=S.ev2,k=ulke(S.sehir),y=DOGU[k]?'dogu':'bati',s=typeof U
  if(e.calisma&&/^(calisma|para|tapu|elci|kabul|yolla|gelen)$/.test(s))return 'arka/ev_calisma_'+y+'.jpg';
  if(e.kira||!e.sv)return 'arka/ev_kucuk_'+y+'.jpg';if(/^Eşin/.test(kim||'')||s==='oda')return 'arka/ev_yatak_'+y+'.jpg';
  return e.sv>2?'arka/ev_kosk_'+y+'.jpg':'yer/ev_'+k+'.jpg';}
-function resim(o){o=o||{};if(o.fon)return o.fon;var c=S.sehir,pn=o.yer68||S.panel||'',k=ulke(c),dg=DOGU[k];
+/* iki çizimi olan yerler: hangisinin çıkacağı şehre bağlıdır, aynı şehirde hep aynıdır */
+var IKI=/^arka\/(mahzen|cete_ini|kacak_iskele_gece|ev_kucuk_dogu|ev_kucuk_bati|ev_kosk_dogu|ev_yatak_dogu|ev_yatak_bati|ev_calisma_dogu|ev_calisma_bati)\.jpg$/;
+function ces(f){if(!IKI.test(f))return f;var c=String(S&&S.sehir||''),h=3,i;for(i=0;i<c.length;i++)h=(h*33+c.charCodeAt(i))>>>0;return (h>>>3)%2?f.replace('.jpg','2.jpg'):f;}
+function resim(o){return ces(resim0(o));}
+function resim0(o){o=o||{};if(o.fon)return o.fon;var c=S.sehir,pn=o.yer68||S.panel||'',k=ulke(c),dg=DOGU[k];
  if(!o.yer68&&(o.yol||S.mod==='dunya'||S.aktif)){if(o.yerAd==='Kampta')return 'arka/s_kamp_gece.jpg';var a=S.aktif,t=a&&a.to||c;if(KUM[t]&&KUM[a&&a.from||c])return 'arka/col.jpg';return Math.floor((S.gun%365)/91.3)>=3&&/^(mos|leh|alm|kir)$/.test(ulke(t))?'arka/s_kervan_kis.jpg':DOGU[ulke(t)]?'arka/s_bozkir_yol.jpg':'arka/orman.jpg';}
  if(pn==='han')return k==='osm'||k==='saf'?'arka/han.jpg':k==='kir'?'mekan/meyhane.jpg':'arka/s_han_bati.jpg';if(pn==='lord')return dg?'arka/s_saray_dogu.jpg':'arka/s_saray_bati.jpg';if(pn==='demirci')return 'arka/s_demirhane.jpg';if(pn==='pazar'&&/^(alm|fra|leh)$/.test(k))return 'arka/s_pazar_bati.jpg';if(pn==='pazar'&&k==='osm')return 'arka/carsi.jpg';if(pn==='m_ibadet')return dg?'mekan/cami.jpg':k==='mos'?'mekan/kilise_mos.jpg':'mekan/kilise.jpg';
  if(pn==='evim')return evR(o.kim);
  return YER[pn]?YER[pn]+k+'.jpg':SONK[pn]||(pn.indexOf('m_')===0?'mekan/eglence.jpg':'yer/kapi_'+k+'.jpg');}
 var GEC=null,kac=function(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
-window.__fon68={resim:resim,ev:evR,html:function(o){var f=resim(o);return '<div class="fon68'+(/^arka\/|dik_/.test(f)?' dik':'')+'" style="background-image:url(kart/'+f+')"></div>';},
+window.__fon68={resim:resim,ces:ces,ev:function(k){return ces(evR(k));},html:function(o){var f=resim(o);return '<div class="fon68'+(/^arka\/|dik_/.test(f)?' dik':'')+'" style="background-image:url(kart/'+f+')"></div>';},
  /* az önce ne denmişti: karşıdakinin sözü ve senin cevabın */
  gecen:function(o){if(!GEC||!S)return '';var ad=(S.konusma||S.olay161||{}).ad;if(GEC.ad!==ad||GEC.gun!==S.gun||o&&o.soz===GEC.soz)return '';return '<div class="gec68"><p>'+kac(GEC.soz)+'</p><p class="sn">'+kac(GEC.sen)+'</p></div>';},
  yaz:function(soz,sen,ad){GEC={soz:soz,sen:sen,ad:ad,gun:S.gun};}};
