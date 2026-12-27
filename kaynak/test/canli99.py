@@ -1,4 +1,4 @@
-"""Canlı portre (oyun_99_canli): boydan figürün yüzü canlanıyor mu, figürle aynı yerde mi, söz yavaş akıyor mu, yeniden çizimde sürüyor mu, hikâye ekranında kapalı mı.
+"""Canlı portre (oyun_99_canli): boydan figürün yüzü canlanıyor mu, figürle aynı yerde mi, söz yavaş akıyor mu, yeniden çizimde sürüyor mu, hikâye ekranında da canlı mı.
 python3 kaynak/test/canli99.py [en boy]   → TEMİZ bitmeli. Ekranlar /tmp/cp99/"""
 import sys
 sys.path.insert(0,__file__.rsplit('/',1)[0])
@@ -34,9 +34,9 @@ with basla('/tmp/cp99',W,H) as t:
     # resmi inmeyen: düz figür ve yazının tamamı
     pg.route('**/por/boy/x_mey01.webp',lambda r:r.abort());pg.evaluate(KS,'mey01');pg.wait_for_timeout(1500)
     t.ol('resim inmezse yazı tam görünür',pg.evaluate("()=>!document.querySelector('.cp99h')&&!(CSS.highlights&&CSS.highlights.has('cp99'))"),pg.evaluate(HAL));t.hata[:]=[x for x in t.hata if 'ERR_FAILED' not in x]
-    # hikâye ve olay ekranı bilerek kapalı
-    pg.evaluate("()=>{S.konusma=null;S.olay161={id:'yok',ad:'Demirci Yakup',kim:'Usta',anlat:'Bekliyor.',soz:'Hoş geldin.',p:{tip:'tuccar',kul:'osm',seed:'yakup',res:'mey00'},sec:[['Ustam gönderdi','a'],['Yanından ayrıl','c']]};render();}");pg.wait_for_timeout(2500);t.sh('olay')
-    t.ol('hikâye ekranında figür düz resimdir',pg.evaluate("()=>!!document.querySelector('.olfs .bdn99')&&!document.querySelector('#cp99')&&getComputedStyle(document.querySelector('.olfs .bdn99')).visibility==='visible'"))
+    # hikâye ve olay ekranı da canlıdır (Ömer, 27 Aralık)
+    pg.evaluate("()=>{S.konusma=null;S.olay161={id:'yok',ad:'Demirci Yakup',kim:'Usta',anlat:'Bekliyor.',soz:'Hoş geldin.',p:{tip:'tuccar',kul:'osm',seed:'yakup',res:'mey00'},sec:[['Ustam gönderdi','a'],['Yanından ayrıl','c']]};render();}")
+    t.ol('hikâye ekranında kişi canlanır',bekle("()=>__cp99.hal.hazir&&!!document.querySelector('.olfs.cp99h #cp99')"),pg.evaluate(HAL));pg.wait_for_timeout(900);t.sh('olay')
     pg.evaluate("()=>{S.olay161=null;render();UI.gy='oyun';menuAc&&menuAc();}");pg.wait_for_timeout(600);t.sh('ayar')
     t.ol('ayarlarda konuşma hızı var',pg.evaluate("()=>document.querySelectorAll('[data-a=khSet]').length===4"))
     if pg.evaluate("()=>!!document.querySelector('[data-a=khSet][data-v=yavas]')"):

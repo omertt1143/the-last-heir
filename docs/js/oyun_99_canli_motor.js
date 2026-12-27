@@ -60,7 +60,7 @@ var FS='precision highp float;uniform sampler2D t,h;uniform vec4 kas,agz,goz,l1,
 'else if(o>.3&&q.y>=yu){float v=(q.y-yu)/max(o,.01);ic=mix(vec3(.13,.05,.045),vec3(.42,.17,.15),smoothstep(.55,1.,v)*(1.-u*u));float dh=min(8.,o*.45),dis=smoothstep(3.,8.,o)*(1.-smoothstep(dh-1.5,dh+.8,q.y-yu))*(1.-smoothstep(.5,.82,abs(u)));'+
 'ic=mix(ic,vec3(.80,.72,.63)*(.62+.38*smoothstep(0.,4.,q.y-yu))*(1.-.45*u*u)*.92,dis);im=smoothstep(0.,1.6,q.y-yu)*smoothstep(0.,1.6,yl-q.y);q.y=q.y<mix(yu,yl,.5)?yc-1.:yc+1.5;}}}'+
 'vec2 P=geri(q,q0,p);vec4 c;if(oz>.5)c=texture2D(t,vec2((P.x+182.)/1320.,(P.y+16.)/1976.),.6*smoothstep(790.,900.,vY));else c=renk(P);'+
-'if(lw>0.){vec2 L=geri(lp,q0,p);vec3 k=oz>.5?texture2D(t,vec2((L.x+182.)/1320.,(L.y+16.)/1976.)).rgb:T(L,1.);c.rgb=mix(c.rgb,k*vec3(1.,.95,.92)*mix(.48,.66,sin(lv*3.14159)),lw);}'+
+'if(lw>0.){vec2 L=geri(lp,q0,p);vec3 k=oz>.5?texture2D(t,vec2((L.x+182.)/1320.,(L.y+16.)/1976.)).rgb:T(L,1.);c.rgb=mix(c.rgb,k*vec3(1.,.95,.9)*mix(.72,.88,sin(lv*3.14159)),lw);}'+
 /* ağız içi, resmin kendi ışığına uysun */
 'if(im>0.){float ls=oz>.5?1.:clamp(dot(T(geri(vec2(m1.x,m1.w+46.),q0,p),4.),vec3(.4))/.42,.35,1.1);c.rgb=mix(c.rgb,ic*ls,im);}'+
 'float s=yolu*6.2832-vP.y*.0011-vP.x*.0016,g1=mix(1.,smoothstep(-.35,.45,sin(s)),ayar.x),yn=smoothstep(-330.,400.,dot(q0-vec2(478.,760.),yon));c.rgb*=(1.+.5*vI)*mix(gl,mix(ia,ib,yn),g1);'+
@@ -101,7 +101,7 @@ function ac(kutu,o){o=o||{};var kok=o.kok||'por/',cv=document.createElement('can
   if(!uzat&&!S.v.oz){var al_=oy+((v[1]-b[0])/v[2])/960*sy;if(al_>-.7)oy-=Math.min(.6,al_+.7)}u('uz',uzat||S.v.oz?1:0);
   u('yer',sy*h/w,sy,0,oy);var aq=function(f){return 509+(oy-(1-2*f))/sy*960};u('ab',aq(altY[0]),aq(altY[1]))}
  cv.addEventListener('webglcontextlost',function(e){e.preventDefault();if(kapali)return;bitir();var ad=S.ad;kapali=true;if(ro)ro.disconnect();cv.remove();if(o.koptu)o.koptu(ad)});
- var ro=W.ResizeObserver?new ResizeObserver(yerles):null;if(ro)ro.observe(kutu);
+ /* boyut değişince tuval silinir: aynı karede yeniden çizilir, kişi bir an kaybolmaz */var ro=W.ResizeObserver?new ResizeObserver(function(){yerles();if(S.v&&!kapali)ciz(0);}):null;if(ro)ro.observe(kutu);
  function ciz(dt){if(!S.v)return;var f=1-Math.exp(-dt*5.5),k;for(k in su)su[k]+=((hedef[k]||0)*GUC-su[k])*f;soruS+=(soru-soruS)*f;
   kO+=(konus-kO)*(1-Math.exp(-dt*(konus>kO?26:18)));kY+=(yuvar-kY)*(1-Math.exp(-dt*16));vurgu*=Math.exp(-dt*3.2);var b=su.goz;
   kirpZ-=dt;if(kirpZ<0){kirp=.001;kirpZ=1.8+Math.random()*3.6;if(Math.random()<.15)kirpZ=.28}bakZ-=dt;if(bakZ<0){bakH=Math.random()<.62?[0,0]:[(Math.random()-.5)*8,(Math.random()-.4)*2.5];bakZ=1.6+Math.random()*3}
