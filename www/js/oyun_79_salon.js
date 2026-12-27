@@ -65,7 +65,7 @@ if(DOM){el=document.createElement('div');el.id='sl79';el.className='yy';el.hidde
 function kapat(){AC=null;if(el){el.hidden=true;el.innerHTML='';}kaydet();render();}
 var o_=function(m){if(AC.log.length)AC.log=AC.log.slice(-4);AC.log.push([0,m]);},ben=function(m){AC.log.push([1,m]);},an=function(m){AC.log.push([2,m]);};
 function ciz(){if(!AC||!el)return;bicim();var w=AC,y=portre(Object.assign({},w.p,{uid:'sl'}));el.hidden=false;
-  el.innerHTML='<header><button data-f="kapat" class="ge" aria-label="Geri">‹</button><div><b>'+esc(w.ad)+'</b><small>'+esc(w.un)+'</small></div>'+(w.sag?'<strong>'+w.sag()+'</strong>':'')+'</header>'+window.__fon68.html(w.fon?{fon:w.fon}:{yer68:'lord'})+'<div class="boy68">'+window.__boy68.tam(y)+'</div><main>'+window.__boy68.son(w.log).slice(-4).map(function(x){return x[0]===2?'<p class="an">'+esc(x[1])+'</p>':'<div class="b '+(x[0]?'sen':'o')+'"><p>'+esc(x[1])+'</p></div>';}).join('')+'</main><footer class="'+(w.ik?'ik':'')+'">'+w.op.map(function(o,i){return '<button data-f="op" data-i="'+i+'" data-w="'+(o.w||'')+'" class="'+(o.go?'go':'op')+(o.tam?' tam':'')+'" '+(o.d?'disabled':'')+'>'+esc(o.t)+(o.n?'<small>'+esc(o.n)+'</small>':'')+'</button>';}).join('')+'</footer>';
+  el.innerHTML='<header><button data-f="kapat" class="ge" aria-label="Geri">‹</button><div><b>'+esc(w.ad)+'</b><small>'+esc(w.un)+'</small></div>'+(w.sag?'<strong>'+w.sag()+'</strong>':'')+'</header>'+window.__fon68.html(w.fon?{fon:w.fon}:{yer68:'lord'})+'<div class="boy68">'+window.__boy68.tam(y,w.ev)+'</div><main>'+window.__boy68.son(w.log).slice(-4).map(function(x){return x[0]===2?'<p class="an">'+esc(x[1])+'</p>':'<div class="b '+(x[0]?'sen':'o')+'"><p>'+esc(x[1])+'</p></div>';}).join('')+'</main><footer class="'+(w.ik?'ik':'')+'">'+w.op.map(function(o,i){return '<button data-f="op" data-i="'+i+'" data-w="'+(o.w||'')+'" class="'+(o.go?'go':'op')+(o.tam?' tam':'')+'" '+(o.d?'disabled':'')+'>'+esc(o.t)+(o.n?'<small>'+esc(o.n)+'</small>':'')+'</button>';}).join('')+'</footer>';
   el.style.setProperty('--fr','#c9a24a');}
 
 /* ---- salonun eski bölümlerindeki gerçek düğmeler ---- */
@@ -169,7 +169,7 @@ function bulusma(s,m,yk){var d=D(),c=s.c,K,ekM=m.replace(/^[^]*?buluştunuz\. ?/
   if(!y){i=kalanO();if(i<0)return;d.bl[i]=1;K=L.bulus[i];}
   else{by[yk]=n+1;var ilk=yk==='bahce'?(d.bl[2]?null:L.bulus[2].slice(1)):n?null:y[1];if(yk==='bahce')d.bl[2]=1;var t=y[2][n%y[2].length];K=[yk==='bahce'&&dogu_(c)?'mekan/gece.jpg':y[0]].concat(ilk||[t[0],t[1],null]);}
   S.aw=null;var cik=function(){S.aw={tip:'kisi',key:s.key};kapat();},son=function(n){return (/^Sabaha karşı/.test(ekM)||!ekM?'':ekM+' ')+(n?'💗 Gönül +'+n:'');},git=[{t:'Kimse görmeden ayrıl',go:1,f:cik}];
-  AC={c:c,log:[],op:[],ad:s.ad,un:s.kim,p:pH(s),fon:K[0],sag:function(){return '💗 '+Math.round(s.gonul);},cik:cik};an(V(K[1],c));o_(V(K[2],c));
+  AC={c:c,log:[],op:[],ev:1,ad:s.ad,un:s.kim,p:pH(s),fon:K[0],sag:function(){return '💗 '+Math.round(s.gonul);},cik:cik};an(V(K[1],c));o_(V(K[2],c));
   if(K[3])AC.op=K[3].map(function(x){return {t:x[0],f:function(){var n=gon(s,x[1]);ben(x[0]);AC.p=pH(s,'mutlu');o_(V(x[2],c));an(son(n));AC.op=git;}};});else{var q=son(0).trim();if(q)an(q);AC.op=git;}render();ciz();}
 
 /* ================= SALON VE KİŞİLER ================= */
