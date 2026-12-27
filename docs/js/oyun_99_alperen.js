@@ -57,7 +57,7 @@ var SOZ=[
  yaz:['memnun','“Peynir bitti, ümit bitti, kiraya da zam geldi.” Okurken ağladım, efendim. Haklı fare.'],
  kom:['sakin','Değil zaten. Komik olmayanları gülerek söylüyorum ki sonuna kadar dinleyesin.']}},
 {id:'g_mutlu',yer:'gir',sart:mutlu,d:{
- bas:['memnun','Dur, saçında çiçek var. Yolda halk atmış. Senden öncekine lahana atarlardı, sevin.',[['Al, senin olsun.','al'],['Neden seviyorlar?','ned']]],
+ bas:['memnun','Dur, saçında çiçek var. Yolda halk atmış. Senden öncekine lahana atarlardı, sevin.',[['Bu çiçek senin olsun.','al'],['Neden seviyorlar?','ned']]],
  al:['memnun','Bana mı? Asamın kulağına takacağım. Bu gece sevinçten uyuyamaz artık.'],
  ned:['sakin',function(c){return cAd(c)+' geceleri kapısını kilitlemeden uyuyor. Kimse bunu destan yapmaz, ama herkes hatırlar.';}]}},
 {id:'g_kizgin',yer:'gir',sart:kizgin,d:{

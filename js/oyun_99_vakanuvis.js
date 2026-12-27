@@ -106,7 +106,7 @@ var OLUM={id:'olum',fon:'arka/s_dikili_tas.jpg',d:{
  c:['uzgun',function(v){return v.L[1]+' '+v.L[2];},[['Son satırda ne var?','d']]],
  d:['sakin',function(v){return 'Son satırı ben kendim için yazdım: “'+v.k+'”';},[['Defteri göster.','kg']]],
  kg:[0,'Defteri sana çevirdi. Mürekkebi daha kurumamış.',[['Defteri kapat.','e']],{an:1,kg:1}],
- e:['memnun',function(){return 'Sayfa bitti, defter bitmedi. Yeni sayfanın başına bir ad yazacağım: '+S.ad+'. Doğru mu yazdım?';},[['Doğru.','son']]],
+ e:['memnun',function(){return 'Sayfa bitti, defter bitmedi. Yeni sayfanın başına bir ad yazacağım: '+S.ad+'. Doğru mu yazdım?';},[['Evet, doğru yazdın.','son']]],
  son:[0,'Defteri koltuğunun altına aldı ve gitti. Bir gün yine bir handa karşına çıkacak.',0,AS]}};
 var OLUM2={id:'olum2',fon:function(){return window.__fon68.resim({yer68:'evim'});},d:{bas:[0,'Cenazeden sonra kapının altından bir kâğıt uzatıldı. El yazısını tanıyorsun.',[['Kâğıdı katla, sakla.','son']],{an:1,kg:1,yok:1}],son:[0,'Dışarı baktın, kimse yok. Eşikte bir mürekkep lekesi kalmış.',0,AS]}};
 
