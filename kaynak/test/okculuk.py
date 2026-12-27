@@ -14,6 +14,7 @@ HZ="()=>{S.hikayeKart=null;S.parsomen=false;S.ruya=null;S.ogretici=null;S.enc=nu
 with sync_playwright() as p:
     b=p.chromium.launch(args=['--use-gl=swiftshader','--enable-webgl','--ignore-gpu-blocklist','--enable-unsafe-swiftshader']);pg=b.new_context(viewport={'width':414,'height':736},has_touch=True,service_workers='block').new_page()
     pg.on('pageerror',lambda e:hata.append(str(e)[:300]));pg.on('console',lambda m:hata.append(m.text[:300]) if m.type=='error' else None)
+    pg.add_init_script('window.__k3yok=1')  # bu sınama eski 2B kuşatma ekranına göredir
     pg.goto(f'http://127.0.0.1:{sv.server_port}/index.html');pg.wait_for_timeout(2500);pg.evaluate(BAS,{})
     for _ in range(4):
         try:pg.get_by_text('Geç',exact=False).first.click(timeout=1200)

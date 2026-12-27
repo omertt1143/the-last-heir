@@ -8,18 +8,22 @@ L = re.findall(r'<script[^>]*src="(js/[^"?]+)', html)
 # deniz haritası ayrı bir sayfadır: kodu deniz/ içinde, resim ve sesleri docs/deniz ile www/deniz içindedir
 DN = [str(f.relative_to(kok/'deniz')) for f in sorted((kok/'deniz').rglob('*')) if f.is_file()]
 # panayırdaki tiyatro da ayrı sayfadır (üretimi: python3 kaynak/tiyatro/kur.py); resimleriyle birlikte kopyalanır
+# 3 boyutlu kuşatma da öyle: kodu kusatma3b/ içinde, resim ve sesleri docs/kusatma3b/r ile www/kusatma3b/r içindedir (three.js deniz/js'ten)
+KS = [str(f.relative_to(kok)) for f in sorted((kok/'kusatma3b').rglob('*')) if f.is_file()]
 TY = [str(f.relative_to(kok)) for f in sorted((kok/'tiyatro').rglob('*')) if f.is_file()]
 for k in ('docs', 'www'):
     (kok/k/'tiyatro').mkdir(exist_ok=True)
     for f in TY: shutil.copy2(kok/f, kok/k/f)
+    (kok/k/'kusatma3b'/'js').mkdir(parents=True, exist_ok=True)
+    for f in KS: shutil.copy2(kok/f, kok/k/f)
     for f in L: shutil.copy2(kok/f, kok/k/f)
     for f in DN: shutil.copy2(kok/'deniz'/f, kok/k/'deniz'/f)
 o = hashlib.sha256(html.encode())
-for f in L + ['deniz/' + x for x in DN] + TY: o.update((kok/f).read_bytes())
+for f in L + ['deniz/' + x for x in DN] + TY + KS: o.update((kok/f).read_bytes())
 surum = o.hexdigest()[:10]
 for k in ('docs', 'www'):
     p = kok/k/'sw.js'; s = p.read_text(encoding='utf-8')
-    eksik = [f for f in L + ['deniz/' + x for x in DN] + TY if './'+f not in s]
+    eksik = [f for f in L + ['deniz/' + x for x in DN] + TY + KS if './'+f not in s]
     assert not eksik, f'{k}/sw.js listesinde yok: {eksik}'
     s, n = re.subn(r"const AD = 'tlh-[0-9a-f]+'", f"const AD = 'tlh-{surum}'", s); assert n == 1
     p.write_text(s, encoding='utf-8')

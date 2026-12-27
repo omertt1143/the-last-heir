@@ -540,7 +540,7 @@ function sonucGoster(m){let el=document.getElementById('nf193');if(!el)return;el
 /* divan çağrısı: sakin anda haber kartı */
 let sonCagri=-1;
 setInterval(()=>{try{if(typeof S==='undefined'||!S||S.ekran!=='oyun')return;const n=NF();if(!n.oy||n.oy.gordu||document.getElementById('nf193'))return;
- if(S.aktif||S.duello||S.savas||S.sohbet||S.hikayeKart||document.querySelector('#sy185,#sr187,#gz52,#tk191,#sh192,#lh175ov'))return;
+ if(S.aktif||S.duello||S.savas||S.kusatma||S.sohbet||S.hikayeKart||(window.__sv50&&window.__sv50.acik)||document.querySelector('#sy185,#sr187,#gz52,#tk191,#sh192,#lh175ov'))return;
  if(sonCagri===gun())return;sonCagri=gun();
  let el=document.createElement('div');el.id='nf193';document.body.appendChild(el);
  el.innerHTML=`<div class="nf-cagri"><div class="nf-cres"></div><small>Ulak geldi</small><b>🏛 Divan toplanıyor</b><p>${esc2(n.oy.baslik)}</p><div class="sy-btn2"><button data-nf="ac">🏛 Divana git</button><button data-nf="sonra">⏳ Sonra</button></div></div>`;}catch(e){}},1200);

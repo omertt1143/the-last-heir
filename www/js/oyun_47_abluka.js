@@ -49,7 +49,7 @@ kok.addEventListener('click',ev=>{ev.stopPropagation();if(!K)return;const b=ev.t
  if(a==='kamp2'){kart('');return kampaGec(false);}
  if(a==='gir'){if(!acikMi(KC.C(K)))return mesaj('Önce lağımla suru ya da sızma ve rüşvetle kapıyı aç.',4);return kart(`<h3>Şehre gir</h3><p>${KC.C(K).kapi<=12?'Kapı açık.':'Surda gedik var.'} Alet kurmadan, elindeki askerle hücuma kalkarsın. İçeride ${K.garnizon} savunan var.</p><div class="a2"><button data-ab="kapat">Bekle</button><button data-ab="gir2" class="kamp">Hücum!</button></div>`);}
  if(a==='gir2'){kart('');return kampaGec(true);}});
-function bagla(){const k=typeof S!=='undefined'&&S&&S.kusatma,ac=!!(k&&!k.bitti&&!S.savas&&!S.duello&&!S.esirSecim&&asama(k)==='abluka'&&document.querySelector('#app .kf41y'));document.body.classList.toggle('ab43acik',ac);kok.hidden=!ac;if(!ac){K=null;kart('');if(raf){cancelAnimationFrame(raf);raf=0;}return;}
+function bagla(){const k=typeof S!=='undefined'&&S&&S.kusatma,ac=!!(k&&!k.bitti&&!S.savas&&!S.duello&&!S.esirSecim&&asama(k)==='abluka'&&!(window.__k3b&&window.__k3b.var()/* 3B ekran açık */)&&document.querySelector('#app .kf41y'));document.body.classList.toggle('ab43acik',ac);kok.hidden=!ac;if(!ac){K=null;kart('');if(raf){cancelAnimationFrame(raf);raf=0;}return;}
  if(K!==k){K=k;zk='';mesaj('Önce kaleyi zayıflat: yerlere dokun, işini seç.',8);try{kusGun(0);}catch(e){}}hud();if(!raf)raf=requestAnimationFrame(dongu);}
 const _r=render;render=function(){const x=_r.apply(this,arguments);try{bagla();}catch(e){if(window.console)console.error('ab43b',e);}return x;};
 const css=document.createElement('style');css.textContent=`body.ab43acik #nav,body.ab43acik #topbar{display:none!important}body.ab43acik #app{visibility:hidden}
