@@ -365,15 +365,16 @@ function kur(){
   });
   function sehirBoya(c){var t=sehirT(c.k,c.big);c.spr.texture=t;c.tw=t.width;if(resT)c.px=c.big?164:126;c.bay.texture=bayrakDoku(hex(KR[c.k].renk));c.bay.position.set(t.__fx,t.__fy);etiketBg(c);}
   /* kale simgeleri: taç büyük şehir, çapa liman, yıldız oyuncunun şehri. Kaleyle büyür, uzaktan bakınca gizlenir */
-  var rozT={};function rozDoku(t){if(rozT[t])return rozT[t];var g=new P.Graphics(),z=t==='tac'?0x7a1f2a:t==='capa'?0x1f4f7a:0x1f6a3a;
+  var rozT={};function rozDoku(t){if(rozT[t])return rozT[t];var g=new P.Graphics(),z=t==='tac'?0x7a1f2a:t==='capa'?0x1f4f7a:t==='cadir'?0xf4e6bd:0x1f6a3a;
     g.lineStyle(1,0x1a120a).beginFill(0xe8c25a).drawCircle(0,0,8).endFill();g.lineStyle(0).beginFill(z).drawCircle(0,0,6.6).endFill();
     if(t==='tac'){g.beginFill(0xffe08a).drawPolygon([-4.4,2.8,-4.8,-2.6,-2.2,-.2,0,-4,2.2,-.2,4.8,-2.6,4.4,2.8]).endFill();}
     else if(t==='capa'){g.lineStyle(1.3,0xf4f8ff).drawCircle(0,-3.6,1.1).moveTo(0,-2.4).lineTo(0,4.2).moveTo(-2.2,-1).lineTo(2.2,-1).moveTo(-4,.8).quadraticCurveTo(-3,4.2,0,4.3).quadraticCurveTo(3,4.2,4,.8);}
+    else if(t==='cadir'){g.beginFill(0xb3261e).drawPolygon([-4.8,3.6,-3.6,-.4,0,-4.4,3.6,-.4,4.8,3.6]).endFill().beginFill(0xf4e6bd).drawPolygon([-1.7,3.6,-1.1,-.6,0,-4,1.1,-.6,1.7,3.6]).endFill().beginFill(0x3a1a10).drawPolygon([-.9,3.6,0,.4,.9,3.6]).endFill();}
     else{var p=[];for(var i=0;i<10;i++){var r=i%2?2:4.8,a=-1.5708+i*.62832;p.push(Math.cos(a)*r,Math.sin(a)*r);}g.beginFill(0xffe08a).drawPolygon(p).endFill();}
     return rozT[t]=dokuYap(g,Math.max(3,Math.min(6,DPR*2)));}
-  function rozSenk(){sehirler.forEach(function(c){var L=[];try{if(S.mulk&&S.mulk[c.id])L.push('yildiz');}catch(e){}if(c.big)L.push('tac');try{if(window.__dnz&&__dnz.var&&__dnz.var(c.id))L.push('capa');}catch(e){}
+  function rozSenk(){sehirler.forEach(function(c){var L=[];try{if(S.mulk&&S.mulk[c.id])L.push('yildiz');}catch(e){}if(c.big)L.push('tac');try{if(window.__dnz&&__dnz.var&&__dnz.var(c.id))L.push('capa');}catch(e){}try{if(window.__pan99&&__pan99.haritada(c.id))L.push('cadir');}catch(e){}
     var k=L.join();if(c.rozK===k)return;c.rozK=k;(c.roz||[]).forEach(function(s){s.destroy();});var R=resT?33:c.big?35:27;
-    c.roz=L.map(function(t,i){var s=new P.Sprite(rozDoku(t)),a=[.1,.85,-.65][i];s.anchor.set(.5);s.position.set(Math.cos(a)*R,Math.sin(a)*R);s.scale.set(c.big?1:.85);s.visible=cam.z>=14;c.spr.addChild(s);return s;});});}
+    c.roz=L.map(function(t,i){var s=new P.Sprite(rozDoku(t)),a=t==='cadir'?-2.3:[.1,.85,-.65][i];s.anchor.set(.5);s.position.set(Math.cos(a)*R,Math.sin(a)*R);s.scale.set(c.big?1:.85);s.visible=cam.z>=14;c.spr.addChild(s);return s;});});}
   /* parseller: her şehir bir parsel, sahibinin renginde */
   function sezCiz(){var a=0;try{a=ayNo();}catch(e){}var col=0,al=0;
     if(a<=1||a===11){col=0xdfe9f5;al=.2;}else if(a>=5&&a<=7){col=0xffe9b0;al=.07;}else if(a>=8&&a<=10){col=0xd58a3a;al=.13;}else if(a>=2&&a<=4){col=0x7fbf5a;al=.06;}

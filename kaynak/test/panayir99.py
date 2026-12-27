@@ -19,12 +19,17 @@ with basla('/tmp/pan99',W,H) as t:
     t.ol('haber deftere düşer, kuşatılırsa yer değişir',E("""()=>{__pan0();let g=S.gun;while(!S.pan99.p){S.gun=++g;__pan99.gun()}const c=S.pan99.p.c;const h=/panayırı \\d+ gün sonra/.test(S.gunluk[0].m);S.mulk[c]={huzur:50,kusat:{k:'saf',bit:9e9}};S.gun=S.pan99.p.b;__pan99.gun();const y=S.pan99.p.c;S.mulk={};return h&&y!==c&&/kuşatma altında/.test(S.gunluk[0].m)}"""),E("()=>S.gunluk.slice(0,3)"))
     KURF="(o)=>{__pan0(o);S.mulk={istanbul:{huzur:60,garnizon:80,eski:'osm',alinan:1}};S.pan99.p={c:'istanbul',b:S.gun-1,s:S.gun+11,m:'bahar',h:2,i:0};__tz();S.panel=null;S.mod='sehir';render();__tz();S.mod='dunya';UI.sekme='harita';UI.sm36='istanbul';render()}"
     pg.evaluate(KURF,{});pg.wait_for_timeout(400);t.sh('harita');t.ol('harita menüsünde düğme',E("()=>!!document.querySelector('#sm36 .pan99b')"));t.ol('sığar',not t.sig('#sm36 button'),t.sig('#sm36 button'))
-    E("()=>{S.mod='sehir';S.panel=null;__tz();render()}");pg.wait_for_timeout(400);t.sh('sehir');t.ol('şehir menüsünde düğme',E("()=>document.querySelectorAll('#app .pan99b').length===1"));t.ol('şehir menüsü sığar',not t.sig('#app .sh200 button'),t.sig('#app .sh200 button'))
-    t.ol('başka şehirde düğme yok',E("()=>{S.sehir='bursa';render();const a=!document.querySelector('.pan99b');S.sehir='istanbul';render();return a}"))
+    E("()=>{S.mod='sehir';S.panel=null;__tz();render()}");pg.wait_for_timeout(400);t.sh('sehir');t.ol('şehir menüsünde düğme',E("()=>document.querySelectorAll('#app .pan99k').length===1&&document.querySelectorAll('#app .pan99b').length===2"));t.ol('şehir menüsü sığar',not t.sig('#app .sh200 button'),t.sig('#app .sh200 button'))
+    t.ol('başka şehirde düğme yok',E("()=>{S.sehir='bursa';render();const a=!document.querySelector('.pan99k');S.sehir='istanbul';render();return a}"))
+    y=E("""()=>{const f=()=>fiyat('istanbul',Object.keys(MALLAR)[0]),a=f(),p=S.pan99.p;S.pan99.p=null;const b=f();S.pan99.p=p;return [a/b,__pan99.haritada('istanbul'),__pan99.haritada('bursa')]}""")
+    t.ol('pazar onda bir ucuz, simge yalnız panayır şehrinde',abs(y[0]-.9)<.001 and y[1] and not y[2],y)
+    E("()=>document.querySelector('#app .pan99y').click()");pg.wait_for_timeout(900);t.sh('testi');t.ol('testi atışı açılır',E("()=>__mk61.acik()"))
+    y=E("""()=>{const o=[],p=S.pan99.p,s=()=>S.para;o.push(!__pan99.yarisVar());p.o=0;let a=s();__pan99.yarisBitti(0);o.push(s()===a&&!p.o);__pan99.yarisBitti(1);o.push(s()===a+100&&p.o===1);__pan99.yarisBitti(1);o.push(s()===a+100);S.gun++;o.push(__pan99.yarisVar());S.gun--;return o}""")
+    t.ol('günde bir kez, ödül panayırda bir kez',all(y),y);E("()=>{document.querySelectorAll('#mk61').forEach(e=>e.remove())}")
     sec=E("""()=>{const o=[];const s=(e)=>{Object.assign(S.pan99,{sv:null,ev:-1,gor:-1},e);return __pan99.oyunSec().oyun};o.push(s({}));o.push(s({sv:{g:390,r:'z',n:120,m:300}}));o.push(s({sv:{g:390,r:'y',n:120,m:300}}));S.es={ad:'X'};o.push(s({sv:{g:390,r:'z',n:1,m:300},ev:395}));o.push(s({sv:{g:390,r:'z',n:1,m:300},ev:395,gor:396}));S.es=null;return o}""")
     t.ol('en yeni olay oynanır',sec==['genel','zafer','yenilgi','dugun','genel'],sec)
     def oyna(ad,o,cins,yol):
-        pg.evaluate(KURF,o);E(f"()=>{{S.cins='{cins}';if({'true' if o.get('ev') else 'false'})S.es={{ad:'X'}};S.itibar=100;S.mod='sehir';S.panel=null;__tz();render();document.querySelector('.pan99b').click()}}")
+        pg.evaluate(KURF,o);E(f"()=>{{S.cins='{cins}';if({'true' if o.get('ev') else 'false'})S.es={{ad:'X'}};S.itibar=100;S.mod='sehir';S.panel=null;__tz();render();document.querySelector('.pan99b:not(.pan99y)').click()}}")
         pg.wait_for_function("()=>{const f=document.querySelector('#pan99 iframe');return f&&f.contentWindow.K_&&!document.querySelector('#pan99 .b')}",timeout=20000);f=[x for x in pg.frames if 'tiyatro' in x.url][0]
         pg.wait_for_timeout(500);t.sh(ad+'_0');f.click('#cev button.go');met=[];bek=0
         for i in range(700):
@@ -40,7 +45,7 @@ with basla('/tmp/pan99',W,H) as t:
         pg.wait_for_timeout(400);t.sh(ad+'_2');m=f.evaluate("()=>document.getElementById('son').textContent+document.getElementById('tab').textContent");T='\n'.join(met)+m
         t.ol(f'{ad}: sona varır',s[2],s);t.ol(f'{ad}: etki gerçek',('İtibar' in m or 'kazanç yok' in m) and 'öneri' not in m,m)
         i=E("()=>[S.itibar,S.mulk.istanbul.huzur,S.pan99.p.i,S.gunluk[0].m]");f.click('#son button')
-        t.ol(f'{ad}: çıkınca oyun sürer, düğme gider',E("()=>!__pan99.acik()&&!document.querySelector('.pan99b')&&!document.body.classList.contains('pan99v')"));return T,i
+        t.ol(f'{ad}: çıkınca oyun sürer, düğme gider',E("()=>!__pan99.acik()&&!document.querySelector('.pan99b:not(.pan99y)')&&!document.body.classList.contains('pan99v')"));return T,i
     T,i=oyna('zafer',{'sv':{'g':395,'r':'z','n':140,'m':320}},'erkek',0);t.ol('gerçek sayılar',('320 Kişiye Karşı' in T) and i[0]>100 and i[1]>60 and i[2]==1,(T[-300:],i))
     T,i=oyna('durdur',{'sv':{'g':395,'r':'y','n':140,'m':320}},'erkek',2);t.ol('durdurunca itibar 3 düşer',i[0]==97 and i[1]==60,i)
     T,i=oyna('kadin',{'ev':395},'kadin',0);t.ol('kadın karakterde gelin şaşırır, bey denmez',('Gelin Şaşırdı' in T) and not any(x in T for x in('beyimiz','Beyimiz','asıl bey','damat bey','Bıyığım o kadar')),T)
