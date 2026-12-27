@@ -30,6 +30,22 @@ function soyle(){var t=++sira,b=n,m=tam.slice(n);if(!m.trim())return hepsi();soy
  p.konus(m,{duygu:dr_&&CP.ifadeler.indexOf(dr_)>=0?dr_:r==='mutlu'?'memnun':r==='kizgin'?'kizgin':r==='korkmus'?'uzgun':'sakin',bekle:.25,yaz:function(x){if(t!==sira)return;var y=b+m.indexOf(m.trim())+x.length;if(y!==n){n=y;boya();}}}).then(function(){if(t!==sira)return;soyler=0;n=b+m.length;if(n<tam.length)soyle();else hepsi();});}
 /* sahnedeki son söz: olay ekranında .soz68, sohbette sondaki art arda balonlar */
 function sozler(s){var q=s.querySelector('.soz68');if(q)return /^\(/.test(q.textContent)?[]:[q];var L=[].slice.call(s.querySelectorAll('main>.b')),o=[];while(L.length){var e=L.pop();if(e.classList.contains('yz'))continue;if(!e.classList.contains('o'))break;var y=e.querySelector('p');if(y)o.unshift(y);}return o;}
+/* ---- mizaç (Ömer, 27 Aralık: "kişiye göre mimik"): kişinin dururkenki yüzü rolünden gelir. Sıra önemlidir, ilk uyan alınır. [ad, resim adı ya da unvan, ölçüler, konuşma temposu] ---- */
+var TIP={},MZ={
+ agir:[{kx:2.5,ki1:1.5,ki2:1.5,goz:.1,a1:1.2,a2:1.2,one:.012},1.16],sert:[{ki1:6,ki2:6,kd1:-2,kd2:-2,kx:3.5,a1:3,a2:3,ax:-1.5,goz:.1,kis:1.6,one:.028},.95],
+ gulec:[{ax:4.5,a1:-5.5,a2:-5.5,kis:2.4,ki1:-1.5,ki2:-1.5,kd1:-2.5,kd2:-2.5,egik:.012},.96],kurnaz:[{ax:2,a1:-5,a2:-1,ki1:-4,kd1:-6,ki2:1.5,kis:1.6,goz:.07,egik:-.02,yan:-.03},.98],
+ sarhos:[{goz:.32,ax:3,a1:-3.5,ki1:-3,kd1:-3,egik:.045,one:.02},1.22],dertli:[{ki1:-6,ki2:-6,kd1:2.5,kd2:2.5,kx:2,a1:3,a2:3,goz:.13,one:.025,by:1},1.12],
+ bilge:[{goz:.1,ax:1,a1:-2.2,a2:-2.2,ki1:-1.5,ki2:-1.5,kis:1,one:.012},1.14],dik:[{ki1:3,ki2:3,kx:1.2,a1:1,a2:1,goz:.04},1],
+ merak:[{ki1:-4,ki2:-4,kd1:-4,kd2:-4,ax:1.5,a1:-2,a2:-2,egik:.02},.93],sicak:[{ax:2.5,a1:-3.8,a2:-3.8,kis:1.5,kd1:-1.5,kd2:-1.5,egik:.018},1.02],
+ magrur:[{ki1:1,kd1:-3,kd2:-3,goz:.13,a1:.6,a2:.6,one:-.025},1.08],cekingen:[{ki1:-3.5,ki2:-3.5,ax:-1.5,a1:-1,a2:-1,by:1.6,one:.022,egik:.02},1.08],sade:[{},1]},
+ KUR=[['agir',/^(01_|16_|18_|19_|20_|21_|22_|47_|62_|69_|7[1-9]_|8\d_|9[0-7]_)/,/padişah|\bkral|şahı|\bçar\b|dojesi|\bpapa|\bhan\b|imparator|hükümdar/],['sarhos',/sarhos/,/sarhoş|ayyaş/],['dertli',/dertli|yarali|kimsesiz|siyah_ortulu/,/dertli|yetim|öksüz|yaslı/],
+ ['kurnaz',/yankesici|sahte|kuyumcu/,/sarraf|kuyumcu|tefeci|yankesici|dolandır|simsar|casus/],['sert',/haydut|kabadayi|korsan|komsu_reis|yd_davut/,/haydut|kabadayı|korsan|çete|\breis|eşkıya|cellat/],['gulec',/kervan|sandikli|yl_iase|sutnine|gezgin_ozan/,/hancı|meyhaneci|ozan|aşçı|soytarı|kervan/],
+ ['bilge',/dervis|kesis|alim|bilge|rahip|hekim|saatci|muhendis|katip|0[34]_|2[79]_|3[0-3]_|49_/,/şeyh|derviş|hoca|imam|rahip|keşiş|hekim|kâtip|müderris|molla|âlim|mimar|vakanüvis|kadı\b/],['dik',/asker|pehlivan|bekci|demirci|korucu|_dovus|_binicilik|izci|izsurme/,/asker|yeniçeri|muhafız|bekçi|pehlivan|demirci|usta|subaşı|komutan|paşa|\bbey\b|voyvoda/],['gulec',/^$/,/tüccar|bezirgân|pazarcı|esnaf/]];
+function mizacSec(k,un,tip){var v=VR[k],f=v&&v[8]||0,h=7,i,c;for(i=0;i<k.length;i++)h=(h*31+k.charCodeAt(i))>>>0;if(f&2)return 'merak';un=String(un||'').toLocaleLowerCase('tr');
+ for(i=0;i<KUR.length;i++)if(KUR[i][1].test(k)||un&&KUR[i][2].test(un))return KUR[i][0];
+ if(tip==='haydut'||tip==='cetelider')return 'sert';if(tip==='hanci')return 'gulec';if(tip==='padisah')return 'agir';if(f&1){c=['sicak','magrur','cekingen','gulec','sade'];return tip==='dul'&&h%3===0?'dertli':c[h%5];}
+ if(tip==='lord')return ['dik','magrur','bilge','kurnaz'][h%4];if(tip==='tuccar')return ['gulec','kurnaz','sicak'][h%3];return ['sade','sicak','dik','kurnaz'][h%4];}
+function mizac(k){var u=sahne&&(sahne.querySelector('.iktur')||sahne.querySelector('header small')),m=mizacSec(k,u&&u.textContent,TIP[k]),r=RUH[k];if(r==='mutlu'&&/sert|dertli|agir/.test(m))m='sicak';else if(r==='kizgin')m='sert';else if(r==='korkmus')m='dertli';mzAd=m;var q={},j;for(j in MZ[m][0])q[j]=MZ[m][0][j]*(/^(goz|one|egik|yan|by)$/.test(j)?1.25:1.9);p.mizac(q,MZ[m][1]);}var mzAd='';
 /* ---- hangi konuşma ekranda ---- */
 function bul(){var L=document.querySelectorAll('.boy68');for(var i=L.length-1;i>=0;i--){var s=L[i].parentElement;if(!s.getClientRects().length)continue;if(!HIKAYE&&s.classList.contains('olfs'))return null;var g=L[i].querySelector('.bdn99'),m=/por\/boy\/(\w+)\.webp/.exec(g&&g.getAttribute('src')||'');return m&&VR[m[1]]&&CP.var_mi(m[1])&&!bozuk[m[1]]?{s:s,y:L[i],ad:m[1]}:null;}return null;}
 function birak(){if(sahne)sahne.classList.remove('cp99v','cp99s','cp99h');sira++;soyler=0;if(!VUR&&tam){n=tam.length;boya();}tam='';es=[];n=0;ad='';hazir=0;sahne=yuva=null;if(VUR)CSS.highlights.delete('cp99');if(p){p.bitir();p.dur(true);}dis.remove();}
@@ -37,17 +53,17 @@ function tara(){var B=acik()?bul():null;if(!B||!motor()){if(sahne)birak();return
  if(sahne!==B.s||dis.parentElement!==B.y){if(sahne&&sahne!==B.s)sahne.classList.remove('cp99v','cp99s','cp99h');sahne=B.s;yuva=B.y;yuva.appendChild(dis);}
  sahne.classList.add('cp99v');sahne.classList.toggle('cp99h',!!hazir);sahne.classList.toggle('cp99s',!!soyler);p.dur(false);
  if(ad!==B.ad){var k=ad=B.ad;hazir=0;sahne.classList.remove('cp99h');hepsi();tam='';n=0;var son=setTimeout(function(){if(ad===k&&!hazir){bozuk[k]=1;setTimeout(function(){delete bozuk[k];},2e4);tara();}},6000);
-  p.goster(k).then(function(){clearTimeout(son);if(ad!==k||!sahne)return;otur(k);hazir=1;requestAnimationFrame(function(){requestAnimationFrame(function(){if(ad!==k||!sahne)return;sahne.classList.add('cp99h');if(tam&&!soyler)soyle();});});},function(){clearTimeout(son);if(ad!==k)return;bozuk[k]=1;setTimeout(function(){delete bozuk[k];},6e4);tara();});}
+  p.goster(k).then(function(){clearTimeout(son);if(ad!==k||!sahne)return;otur(k);mizac(k);hazir=1;requestAnimationFrame(function(){requestAnimationFrame(function(){if(ad!==k||!sahne)return;sahne.classList.add('cp99h');if(tam&&!soyler)soyle();});});},function(){clearTimeout(son);if(ad!==k)return;bozuk[k]=1;setTimeout(function(){delete bozuk[k];},6e4);tara();});}
  /* söz değişti mi */
  var L=sozler(sahne);if(L.length){es=dugumler(L);var y='';es.forEach(function(e){while(y.length<e.b)y+=' ';y+=e.t;});if(y!==tam){var ek=tam&&y.indexOf(tam+' ')===0;tam=y;if(!ek){sira++;soyler=0;n=0;}if(hazir&&!soyler)soyle();}boya();}
 }
 var bekle=0;function iste(){if(!bekle)bekle=requestAnimationFrame(function(){bekle=0;tara();});}
 /* kendi taşıdığımız düğümler sayılmaz; konuşma ekranı yoksa iş yapılmaz */
-function izle(L){if(!sahne&&!document.querySelector('.boy68'))return;for(var i=0;i<L.length;i++){var m=L[i];if(dis.contains(m.target))continue;var a=[].concat([].slice.call(m.addedNodes),[].slice.call(m.removedNodes));if(m.type==='attributes'||a.some(function(x){return x!==dis&&!/^(cp99g|drn98|on99)/.test(x.className||'')&&(x.nodeType===1);}))return tara();}}
+function izle(L){if(!sahne&&!document.querySelector('.boy68'))return;for(var i=0;i<L.length;i++){var m=L[i];if(dis.contains(m.target))continue;var a=[].concat([].slice.call(m.addedNodes),[].slice.call(m.removedNodes));if(m.type==='attributes'||a.some(function(x){return x!==dis&&!/^(cp99g|drn98|on99|vk99)/.test(x.className||'')&&(x.nodeType===1);}))return tara();}}
 var G=new MutationObserver(function(L){try{izle(L);}catch(e){console.error('cp99',e);yok=1;birak();}});
 [document.getElementById('app')].concat(['fl54','sb63','sl79','al99'].map(function(i){return document.getElementById(i);})).forEach(function(e){if(e)G.observe(e,{childList:true,subtree:e.id==='app',attributes:e.id!=='app',attributeFilter:e.id!=='app'?['hidden']:undefined});});
 /* yüzün duygusu: oyun portreyi çizerken söyler */
-if(typeof portre==='function'){var _p=portre;portre=function(o){var h=_p.apply(this,arguments);if(o&&typeof h==='string'){var m=/href="por\/(\w+)\.jpg/.exec(h);if(m)RUH[m[1]]=o.ruh||'';}return h;};}
+if(typeof portre==='function'){var _p=portre;portre=function(o){var h=_p.apply(this,arguments);if(o&&typeof h==='string'){var m=/href="por\/(\w+)\.jpg/.exec(h);if(m){RUH[m[1]]=o.ruh||'';TIP[m[1]]=o.tip||'';}}return h;};}
 document.addEventListener('click',function(e){if(soyler&&sahne&&sahne.contains(e.target)&&!e.target.closest('button,a,[data-a],[data-f]')&&p)p.bitir();},true);
 addEventListener('resize',iste);
 /* Ayarlar → Oyun: konuşma hızı (oyun_35 sayfayı çizer) */
@@ -55,5 +71,5 @@ window.addEventListener('click',function(ev){var b=ev.target&&ev.target.closest&
 var st=document.createElement('style');st.textContent='#cp99{position:absolute;z-index:1;top:-14%;height:114%;width:130%;pointer-events:none;visibility:hidden;-webkit-mask-image:linear-gradient(#000 82.5%,#0000 99.1%);mask-image:linear-gradient(#000 82.5%,#0000 99.1%)}#cp99>div{position:absolute;inset:0}html body .cp99h>.boy68>#cp99{visibility:visible}html body .cp99h>.boy68>.bdn99{visibility:hidden}'+
 '.cp99v footer button,.cp99v .olsec button,.cp99v .sfic>button{transition:opacity .3s}html body .cp99s footer .op,html body .cp99s footer .go,html body .cp99s .olsec button,html body .cp99s .sfic>button{opacity:.6}'+
 (VUR?'::highlight(cp99){color:transparent;-webkit-text-fill-color:transparent;text-shadow:none}':'.cp99g{visibility:hidden}');document.head.appendChild(st);
-window.__cp99={isik:function(o){isk=o;if(p)p.isik(o);},tara:tara,get p(){return p;},get hal(){return {ad:ad,hazir:hazir,soyler:soyler,n:n,tam:tam,sahne:!!sahne};}};
+window.__cp99={mizacSec:mizacSec,get mizac(){return mzAd;},isik:function(o){isk=o;if(p)p.isik(o);},tara:tara,get p(){return p;},get hal(){return {ad:ad,hazir:hazir,soyler:soyler,n:n,tam:tam,sahne:!!sahne};}};
 })();

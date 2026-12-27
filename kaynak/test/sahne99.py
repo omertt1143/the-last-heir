@@ -12,15 +12,19 @@ with basla('/tmp/sh99',W,H) as t:
     pg=t.pg;t.kur();pg.evaluate("()=>{UI.modal=null;S.mod='sehir';S.sehir='istanbul';S.panel=null;S.aktif=null;S.itibar=5000;S.namT170=99;S.ogretici=null;S.gun=300;render();}")
     SEH=pg.evaluate("()=>{const o={};Object.keys(CITY_EK).forEach(c=>{try{const k=SEHIR_KULTUR(c);if(!o[k])o[k]=c}catch(e){}});return o}")
     D=[('banka',c,None,'sarraf_%s.webp'%k) for k,c in SEH.items() if k in 'osm saf kir ven ita alm fra leh mos'.split()]
-    D+=[('demirci',SEH['osm'],None,'ors_osm.webp'),('demirci',SEH['alm'],None,'ors_alm.webp'),('han',SEH['osm'],None,'meyhane.webp'),('han',SEH['alm'],None,'meyhane.webp'),('han',SEH['kir'],None,'meyhane.webp'),('pazar',SEH['osm'],None,'pazar.webp'),('tuccar',SEH['osm'],None,'pazar.webp'),('pazar',SEH['alm'],None,'carsi.webp'),('tuccar',SEH['ven'],None,'carsi.webp'),('m_kutup',SEH['osm'],None,'kutuphane.webp')]
+    D+=[('demirci',SEH['osm'],None,'ors_osm.webp'),('demirci',SEH['alm'],None,'ors_alm.webp'),('han',SEH['osm'],None,'meyhane.webp'),('han',SEH['alm'],None,'meyhane.webp'),('han',SEH['kir'],None,'meyhane.webp'),('pazar',SEH['osm'],None,'pazar.webp'),('tuccar',SEH['osm'],None,'pazar.webp'),('pazar',SEH['alm'],None,'carsi.webp'),('tuccar',SEH['ven'],None,'pazar.webp'),('tuccar',SEH['ita'],None,'mazgal.webp'),('liman',SEH['osm'],None,'fici.webp'),('kapi',SEH['osm'],None,'mazgal.webp')]+[('evim',SEH[k],None,q+'.webp') for k,q in(('osm','ev_osm'),('alm','ev_alm'),('kir','sini'),('mos','ev_mos'),('leh','ev_leh'),('saf','sini'),('fra','ev_alm'))]+[('han',SEH['alm'],'mekan/salon_bati.jpg','ziyafet.webp'),('m_kutup',SEH['osm'],None,'kutuphane.webp')]
     D+=[('han',SEH['osm'],'mekan/%s.jpg'%k,k+'.webp') for k in('cadir','fal','satranc')]+[('han',SEH['osm'],'arka/s_isyan_cadiri.jpg','isyan.webp'),('han',SEH['osm'],'arka/koy.jpg','carsi.webp'),('han',SEH['osm'],'arka/s_bozkir_yol.jpg',''),('arka',SEH['osm'],None,'carsi.webp')]+[('han',SEH['osm'],'arka/%s.jpg'%f,k+'.webp') for k,f in(('kuyu','s_kuyu'),('degirmen','s_degirmen'),('kar','kar'),('orman','orman'),('harabe','harabe'))]
     for i,(p,c,f,bek) in enumerate(D):
         pg.evaluate(KS,[p,c,f]);pg.wait_for_timeout(700);o=pg.evaluate(OLC);t.sh('%02d_%s_%s'%(i,p,c))
         t.ol('%s %s %s → %s'%(p,c,f or '',bek or 'eşyasız'),o['on']==bek and o['yuk'] and o['onde'] and not o['bos'] and o['pay']<.12 and o['n']==(1 if bek else 0),o)
     pg.evaluate("()=>{S.konusma=null;render();}")
-    B=set()
+    B=set();pg.evaluate("()=>{__ks99.vakitSabit=0}")
     for g in range(300,309,3):
         pg.evaluate("g=>{S.gun=g;S.sehir='istanbul';S.panel='lord';render();__sb63.ac('lord','istanbul')}",g);pg.wait_for_timeout(900);o=pg.evaluate(OLC);B.add(o['b']);t.sh('lord%d'%g);t.ol('hükümdar gün %d: %s'%(g,o['b']),not o['bos'] and o['yuk'],o)
         pg.evaluate("()=>{['sl79','sb63'].forEach(i=>{const b=document.querySelector('#'+i+' [data-f=kapat]');b&&b.click()})}");pg.wait_for_timeout(200)
     t.ol('hükümdar üç ayrı yerde karşılar',len(B)==3,B)
     pg.evaluate("()=>{CFG.az=1;}");pg.evaluate(KS,['demirci','istanbul',None]);pg.wait_for_timeout(500);o=pg.evaluate(OLC);t.ol('animasyonlar kapalıyken eşya durur',o['on']=='ors_osm.webp' and not o['tuval'],o)
+    pg.evaluate("()=>{CFG.az=0;__ks99.vakitSabit=null}")
+    v=pg.evaluate("()=>{const g=S.gun,o=[];S.mod='sehir';S.aktif=null;for(let i=0;i<80;i++){S.gun=300+i;o.push(__ks99.vakit('arka/han'))}S.gun=g;return o}");t.ol('vakit günden güne değişir, çoğu gündüzdür',set(v)=={0,1,2} and v.count(0)>=v.count(2),v[:12])
+    t.ol('gece çizilmiş resme dokunulmaz, pazar gece açılmaz',pg.evaluate("()=>{__ks99.vakitSabit=2;const a=[__ks99.vakit('arka/s_kamp_gece'),__ks99.vakit('arka/carsi'),__ks99.vakit('arka/han')];__ks99.vakitSabit=null;return a.join()==='0,1,2'}"))
+    m=pg.evaluate("()=>[['01_kanuni_sultan_suleyman','Padişah'],['haydut_reis',''],['x_mey05','Hancı'],['rol_dertli_kadin',''],['x_Y10',''],['x_koy01','Tüccar']].map(a=>__cp99.mizacSec(a[0],a[1],''))");t.ol('mizaç role uyar',m==['agir','sert','gulec','dertli','merak','gulec'],m)
