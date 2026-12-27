@@ -106,3 +106,6 @@ Her gün bir hediye. Gün kaçırırsan sıran bozulmaz. = One gift a day. Missi
 🎁 Altın Varis Kılıcı al = 🎁 Get the Golden Heir Sword
 Ödülün: Altın Varis Kılıcı = Your reward: Golden Heir Sword
 Hediye kılıcı satılmaz. = The gift sword cannot be sold.
+Konuşma hızı = Speech speed
+Yavaş = Slow
+Anında = Instant

@@ -1,0 +1,6 @@
+<script src="fm/package/face_mesh.js"></script><script>
+let son=null;const F=new FaceMesh({locateFile:f=>'fm/package/'+f});F.setOptions({staticImageMode:true,maxNumFaces:1,refineLandmarks:true,minDetectionConfidence:.1});F.onResults(r=>{son=r.multiFaceLandmarks&&r.multiFaceLandmarks[0]||null});
+// x,y,s: yüz merkezi ve kenar (2x piksel), a: eğim
+async function bul(u,X,Y,S,a){const i=new Image();i.src=u;await i.decode();const c=document.createElement('canvas'),N=640,k=N/S;c.width=c.height=N;const x=c.getContext('2d');x.fillStyle='#665';x.fillRect(0,0,N,N);x.translate(N/2,N/2);x.rotate(-a);x.scale(k,k);x.translate(-X,-Y);x.imageSmoothingQuality='high';x.drawImage(i,0,0,i.width*2,i.height*2);son=null;await F.send({image:c});
+const C=Math.cos(a),D=Math.sin(a);return son&&son.map(q=>{const p=(q.x-.5)*S,r=(q.y-.5)*S;return[+(X+p*C-r*D).toFixed(1),+(Y+p*D+r*C).toFixed(1),+(q.z*S).toFixed(1)]})}
+</script>
