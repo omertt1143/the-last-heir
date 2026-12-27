@@ -7,30 +7,24 @@ W,H=(int(sys.argv[1]),int(sys.argv[2])) if len(sys.argv)>2 else (390,760)
 with basla('/tmp/dr99',W,H) as T:
     pg=T.pg;ev=pg.evaluate;T.kur()
     ev("""()=>{window.gp=(c,p)=>{const k=document.querySelector('#kt79');k&&k.remove();document.querySelectorAll('#al99').forEach(e=>e.remove());if(__sl79.acik())__sl79.kapat();['dv67','sohbet','tanis','olay161','konusma','huzur'].forEach(q=>S[q]=null);const d=document.querySelector('#dv67');d&&d.remove();S.sehir=c;S.mod='sehir';UI.sekme='harita';UI.lordSek=null;UI.m285={};S.panel=p;render();for(let i=0;i<6;i++){const b=[...document.querySelectorAll('#app button')].find(b=>/^Anladım/.test(b.textContent.trim()));if(!b)break;b.click()}S.panel=p;S.olay161=S.dv67=null;render()}}""")
-    HZ="()=>__dr99.acik()&&__dr99.L().length&&__dr99.L().every(e=>__dr99.O().var_(e.k))"
+    HZ="()=>__dr99.acik()&&__dr99.isaret().length===2&&__dr99.kut().classList.contains('hz')"
     def bekle(s=HZ,ms=9000):
         try:pg.wait_for_function(s,timeout=ms);return True
         except Exception:return False
-    for c in('istanbul','tebriz','kefe','viyana','paris','floransa','venedik','wilno','moskova'):
-        ev("c=>gp(c,'lord')",c);T.ol(c+': resim açıldı',bekle(),ev("()=>[S.panel,__dr99.uygun(),__dr99.L().map(e=>e.k)]"))
-        r=ev("""()=>{const L=__dr99.L().map(e=>e.id),P=__dr99.oku(),B=[...P.querySelectorAll('button')];return {L,ko:B.filter(b=>b.dataset.a==='sohbetAc').length,ta:B.filter(b=>b.dataset.a==='tanisAc').length,vz:B.some(b=>b.dataset.vz89==='konus'),bey:B.some(b=>b.dataset.k==='bey'),kart:!!P.querySelector('.kart79')}}""");i=r['L']
-        T.ol(c+': herkes resimde','lord' in i and (not r['vz'] or 'vezir' in i) and (not r['bey'] or 'bey' in i) and (not r['kart'] or 'hanim' in i) and sum(x[:2]=='k:' for x in i)==r['ko'] and sum(x[0]=='m' for x in i)>=r['ta']-1,r)
+    SL=dict(istanbul='dogu',tebriz='iran',bahcesaray='kirim',viyana='bati',paris='fransa',floransa='floransa',venedik='venedik',wilno='leh',moskova='rus')
+    for c in('istanbul','tebriz','bahcesaray','viyana','paris','floransa','venedik','wilno','moskova'):
+        ev("c=>gp(c,'lord')",c);y=SL[c];T.ol(c+': resim açıldı',bekle("()=>__dr99.salon()==='salon_"+y+"'&&("+HZ+")()"),ev("()=>[S.panel,__dr99.uygun(),__dr99.salon()]"))
         o=ev("""()=>{const g=[...document.querySelectorAll('#app .win .m285g button')],k=__dr99.kut().getBoundingClientRect(),n=Math.min(...[...document.querySelectorAll('#app [data-a=sekme]')].map(b=>b.getBoundingClientRect().top).filter(t=>t>innerHeight*.7));return {d:g.length,k:[k.width,k.height].map(Math.round),alt:Math.round(n-Math.max(...g.map(b=>b.getBoundingClientRect().bottom))),tas:g.filter(b=>b.scrollWidth>b.clientWidth+2||b.scrollHeight>b.clientHeight+1).map(b=>b.textContent),cak:g.filter(b=>b.querySelector('i').getBoundingClientRect().bottom>b.querySelector('b').getBoundingClientRect().top+1).map(b=>b.textContent),ic:[...document.querySelectorAll('.tbb button')].filter(b=>b.offsetWidth<44||b.offsetHeight<44).length,yan:document.documentElement.scrollWidth-innerWidth}}""")
         T.ol(c+': düğmeler yerinde, sığıyor',o['d']==3 and o['alt']>=0 and not o['tas'] and not o['cak'] and not o['ic'] and o['yan']<=0,o);pg.wait_for_timeout(1500);T.sh(c)
     ev("()=>gp('viyana','lord')");bekle();pg.wait_for_timeout(1500)
     r=ev("()=>{const r=__dr99.kut().getBoundingClientRect();return [r.x,r.y,r.width,r.height]}");x0=ev("()=>__dr99.O().cam.x")
-    pg.mouse.move(r[0]+r[2]*.8,r[1]+80);pg.mouse.down();[pg.mouse.move(r[0]+r[2]*.8-i*10,r[1]+80) for i in range(18)];pg.mouse.up();pg.wait_for_timeout(600);T.ol('kayıyor',ev("()=>__dr99.O().cam.x")>x0+80);T.ol('kaydırma konuşma açmaz',ev("()=>!document.querySelector('#kt79')&&!document.querySelector('.dr-k')"))
+    pg.mouse.move(r[0]+r[2]*.8,r[1]+80);pg.mouse.down();[pg.mouse.move(r[0]+r[2]*.8-i*10,r[1]+80) for i in range(18)];pg.mouse.up();pg.wait_for_timeout(600);T.ol('kayıyor',ev("()=>__dr99.O().cam.x")>x0+80);T.ol('kaydırma konuşma açmaz',ev("()=>!document.querySelector('#kt79')"))
     a=ev("()=>__dr99.O().cam.x");ev("()=>render()");pg.wait_for_timeout(200);T.ol('ekran yenilenince yerinde kalır',abs(ev("()=>__dr99.O().cam.x")-a)<40 and bekle())
-    # gerçek dokunuş: vezire parmakla
-    def dok(i):
-        ev("()=>gp('viyana','lord')");bekle();pg.wait_for_timeout(2200);ev("i=>{const e=__dr99.L().find(e=>e.id===i||i==='k'&&e.id.startsWith('k:'));__dr99.O().cam.x=e.x}",i);pg.wait_for_timeout(500);bekle("()=>!document.querySelector('#sl79')",3000)
-        p=ev("i=>{const e=__dr99.L().find(e=>e.id===i||i==='k'&&e.id.startsWith('k:')),q=__dr99.kutu(e),r=__dr99.kut().getBoundingClientRect();return [r.x+q.x,r.y+q.ust+(q.alt-q.ust)*.35]}",i);pg.mouse.click(*p);pg.wait_for_timeout(900);T.sh('d_'+i)
-    AC="()=>[...document.body.children].filter(e=>e.id!=='app'&&e.id!=='fxk'&&e.offsetHeight>200).map(e=>e.id||e.className)"
-    dok('lord');T.ol('lorda dokununca kâtip',ev("()=>!!document.querySelector('#kt79')"),ev(AC));ev("()=>{const L=[...document.querySelectorAll('#kt79 button')];L[L.length-1].click()}");T.ol('kâtipten sonra resim',bekle())
-    ev("()=>{window._kb=__sy79.kabul;__sy79.kabul=()=>true}");dok('lord');T.ol('izinliyle lord konuşur',ev("()=>__sl79.acik()"),ev(AC));ev("()=>__sl79.acik()&&__sl79.kapat()");T.ol('konuşma bitince resim',bekle())
-    dok('vezir');T.ol('vezir konuşur',ev("()=>!__dr99.acik()||!__dr99.kut().contains(document.elementFromPoint(innerWidth/2,innerHeight*.4))"),ev(AC));ev("()=>{document.querySelectorAll('#yr67').forEach(e=>e.remove())}")
-    dok('k');T.ol('kızla sohbet',ev("()=>!!S.sohbet"));ev("()=>{S.sohbet=null;render()}");T.ol('sohbetten sonra resim',bekle())
-    dok('bey');T.ol('komutan konuşur',ev("()=>__sl79.acik()"));dok('hanim');T.ol('hanım: not ya da seçenek',ev("()=>!!document.querySelector('.dr-l').textContent||!!document.querySelector('.dr-k')"),ev("()=>[document.querySelector('.dr-l')?.textContent,S.panel,__dr99.acik(),[...document.body.children].map(e=>e.id).join()]"));ev("()=>{__sy79.kabul=_kb}")
+    # resimdeki işaretlere parmakla
+    for i,k in((0,"()=>!!document.querySelector('#kt79')||__sl79.acik()"),(1,"()=>UI.lordSek==='kisi'||UI.m285.lord")):
+        for c in SL:
+            ev("c=>gp(c,'lord')",c);bekle("()=>__dr99.salon()==='salon_"+SL[c]+"'&&("+HZ+")()");pg.wait_for_timeout(2600);ev("i=>{const O=__dr99.O(),y=__dr99.kut().clientWidth/2/O.cam.z/.93;O.cam.x=Math.max(y,Math.min(1980-y,__dr99.isaret()[i].x))}",i);pg.wait_for_timeout(400)
+            p=ev("i=>{const r=__dr99.isaret()[i].b.getBoundingClientRect(),k=__dr99.kut().getBoundingClientRect();return [r.x+r.width/2,r.y+r.height/2,r.top>=k.top&&r.bottom<=k.bottom&&r.left>=k.left&&r.right<=k.right,r.width>=44&&r.height>=44]}",i);T.ol(c+f': işaret {i} resmin içinde, büyük',p[2] and p[3],p);pg.mouse.click(p[0],p[1]);pg.wait_for_timeout(500);T.ol(c+f': işaret {i} açar',bool(ev(k)),ev("()=>[S.panel,UI.lordSek,document.body.lastElementChild.id]"))
     # eski düğmeler
     for s,k in(('[data-t=lord159]',"()=>UI.lordSek==='kisi'||UI.m285.lord"),('[data-t=sl79]',"()=>!!document.querySelector('#kt79')||__sl79.acik()"),('[data-b=m_ibadet]',"()=>S.panel!=='lord'||!__dr99.acik()")):
         ev("()=>gp('viyana','lord')");bekle();pg.wait_for_timeout(300);pg.locator('#app .win .m285g '+s).click();pg.wait_for_timeout(600);T.ol('eski düğme '+s,bool(ev(k)))

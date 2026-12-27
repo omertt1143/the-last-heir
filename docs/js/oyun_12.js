@@ -430,7 +430,7 @@ try{const _g=gunIsle;gunIsle=function(){const p0=S.para;const r=_g.apply(this,ar
  /* iç karışıklık: vassallar ve çok şehir */
  S.raporlar=(S.raporlar||[]).slice(0,14);}catch(e){if(window.console)console.error('sf143g',e);}return r;};}catch(e){}
 /* mülk geliri %35 azalt */
-try{const _m=mulkGun;mulkGun=function(){const p0=S.para;const r=_m.apply(this,arguments);try{const d=S.para-p0;if(d>0)S.para=p0+Math.round(d*.65);}catch(e){}return r;};}catch(e){}
+try{const _m=mulkGun;mulkGun=function(){const p0=S.para;const r=_m.apply(this,arguments);try{const d=S.para-p0;if(d>0)S.para=p0+Math.round(d*MULK_PAY);}catch(e){}return r;};}catch(e){}
 })();
 
 /* ADIM 144: büyük savaş ekranı, vassal kanadı, rehber adımları, yeni ekran sesleri, harem erişimi */
