@@ -125,7 +125,7 @@ var kimlik=function(z,c){return z.tek?z.tek(c):z.id;};
 function sec(yer,c){if(!benim(c))return null;var d=D(),fark=S.gun-d.son;if(!d.gl.tanis)return SOZ[0];if(fark<ARA_ON)return null;
  for(var i=0;i<SOZ.length;i++){var z=SOZ[i];if(z.yer!=='her'&&z.yer!==yer||!z.on&&fark<ARA)continue;try{if(z.sart(c)&&!d.gl[kimlik(z,c)])return z;}catch(e){}}return null;}
 var ogr=function(){return !!(S.rp229z&&!S.rp229serbest);};
-var mesgul=function(){return !S||S.ekran!=='oyun'||ogr()||S.aktif||['konusma','sohbet','duello','savas','hikayeKart','huzur','tanis','hanciKonus','dugun','ruya','parsomen','olay161','ogretici','olum','yerOlay','mola','enc','dv67','kusatma','aw','son','esirSecim'].some(function(k){return S[k];})||!!(window.__sb63&&window.__sb63.acik())||!!(window.__om99&&window.__om99.acik())||!!AC;};
+var mesgul=function(){return !S||S.ekran!=='oyun'||ogr()||S.aktif||['konusma','sohbet','duello','savas','hikayeKart','huzur','tanis','hanciKonus','dugun','ruya','parsomen','olay161','ogretici','olum','yerOlay','mola','enc','dv67','kusatma','aw','son','esirSecim'].some(function(k){return S[k];})||!!(window.__sb63&&window.__sb63.acik())||!!(window.__om99&&window.__om99.acik())||!!(window.__kd99&&window.__kd99.acik())||!!AC;};
 
 /* ================= EKRAN ================= */
 var AC=null,el=null,bic=0;

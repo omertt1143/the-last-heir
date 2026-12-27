@@ -83,7 +83,7 @@ function ac(kutu,o){o=o||{};var kok=o.kok||'por/',cv=document.createElement('can
   var oz=v[8]&16?1:0;return(o.bul?o.bul(ad):Promise.all([resim(kok+(oz?'canli/'+ad+'_t.webp':ad+'.jpg')),resim(kok+'canli/'+ad+(oz?'_d.png':'.webp'))])).then(function(r){if(kapali)throw new Error('kapalı');var im=r[0],hr=r[1],w=oz?480:im.width,h=oz?560:im.height,d={ad:ad,v:v,oz:oz,bw:w*2,bh:h*2,vm:oz?1:h/hr.height};
    d.t=doku(0,im,true);d.h=doku(1,oz?im:hr,false);ag(d,hr,h);depo.push(d);if(depo.length>4){var x=depo.shift();if(x===S.v)depo.push(x);else{gl.deleteTexture(x.t);gl.deleteTexture(x.h);gl.deleteBuffer(x.b);gl.deleteBuffer(x.i)}}return d})}
  /* derinlikten yüzey */
- function ag(d,hr,h){var v=d.v,r=v[2],ex=v[0],ey=v[1],b=v[7],NX=100,NY=170,x0=ex-660*r,x1=ex+660*r,y0=Math.min(-10,ey-540*r),y1=ey+2050*r,z=new Float32Array(NX*NY),a,gw,gh;
+ function ag(d,hr,h){var v=d.v,r=v[2],ex=v[0],ey=v[1],b=v[7],NX=150,NY=170,x0=ex-1000*r,x1=ex+1000*r,y0=Math.min(-10,ey-540*r),y1=ey+2050*r,z=new Float32Array(NX*NY),a,gw,gh;
   if(d.oz){gw=hr.width;gh=hr.height;a=oku(hr,0,0,gw,gh);x0=-182;x1=1138;y0=-16;y1=1960}else{gw=120;gh=140;a=oku(hr,0,h,gw,gh);var A=new Float32Array(gw*gh),B;for(var i=0;i<gw*gh;i++)A[i]=a[i*4];for(var t=0;t<2;t++){B=A.slice();for(var y=1;y<gh-1;y++)for(var x=1;x<gw-1;x++){i=y*gw+x;A[i]=(B[i]*4+(B[i-1]+B[i+1]+B[i-gw]+B[i+gw])*2+B[i-gw-1]+B[i-gw+1]+B[i+gw-1]+B[i+gw+1])/16}}a=A}
   function al(X,Y){X=Math.max(0,Math.min(gw-1.001,X));Y=Math.max(0,Math.min(gh-1.001,Y));var i=X|0,j=Y|0,p=X-i,q=Y-j,g=d.oz?function(k){return(a[k*4]*256+a[k*4+1])/32767.5-1}:function(k){return a[k]/255*.7-.45},k=j*gw+i;return(g(k)*(1-p)+g(k+1)*p)*(1-q)+(g(k+gw)*(1-p)+g(k+gw+1)*p)*q}
   var P=new Float32Array(NX*NY*6),I=new Uint16Array((NX-1)*(NY-1)*6),n=0;

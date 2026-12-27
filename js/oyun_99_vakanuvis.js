@@ -112,8 +112,8 @@ var OLUM2={id:'olum2',fon:function(){return window.__fon68.resim({yer68:'evim'})
 
 /* ================= NE ZAMAN ================= */
 var ogr=function(){return !!(S.rp229z&&!S.rp229serbest);};
-var mesgul=function(){return !S||S.ekran!=='oyun'||ogr()||['konusma','sohbet','duello','savas','hikayeKart','huzur','tanis','hanciKonus','dugun','ruya','parsomen','olay161','ogretici','olum','yerOlay','mola','enc','dv67','kusatma','aw','son','esirSecim','esir207'].some(function(k){return S[k];})||!!(window.__sb63&&window.__sb63.acik())||!!(window.__sl79&&window.__sl79.acik())||!!(window.__al99&&window.__al99.acik())||!!AC;};
-function sec(yer){var d=D();if(S.gun-d.son<ARA||S.al99&&S.al99.son===S.gun)return null;if(!d.gl.tanis&&yer!=='han')return null;
+var mesgul=function(){return !S||S.ekran!=='oyun'||ogr()||['konusma','sohbet','duello','savas','hikayeKart','huzur','tanis','hanciKonus','dugun','ruya','parsomen','olay161','ogretici','olum','yerOlay','mola','enc','dv67','kusatma','aw','son','esirSecim','esir207'].some(function(k){return S[k];})||!!(window.__sb63&&window.__sb63.acik())||!!(window.__sl79&&window.__sl79.acik())||!!(window.__al99&&window.__al99.acik())||!!(window.__kd99&&window.__kd99.acik())||!!AC;};
+function sec(yer){var d=D();if(S.gun-d.son<ARA||S.al99&&S.al99.son===S.gun||S.kd99&&S.kd99.son===S.gun)return null;if(!d.gl.tanis&&yer!=='han')return null;
  for(var i=0;i<SAH.length;i++){var z=SAH[i];if(z.yer!==yer||d.gl[z.id])continue;try{if(z.sart())return z;}catch(e){}}return null;}
 
 /* ================= EKRAN ================= */
