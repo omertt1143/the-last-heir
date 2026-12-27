@@ -26,8 +26,8 @@ function dugumler(L){var o=[],b=0;L.forEach(function(e,i){if(i)b++;var w=documen
 function boya(){if(VUR){var R=[];es.forEach(function(e){var k=cl(n-e.b,0,e.t.length);if(k<e.t.length&&e.d.isConnected)try{var r=document.createRange();r.setStart(e.d,k);r.setEnd(e.d,e.t.length);R.push(r);}catch(x){}});if(R.length)CSS.highlights.set('cp99',new Highlight(...R));else CSS.highlights.delete('cp99');return;}
  if(window.__dil&&window.__dil.k!=='tr')return;es.forEach(function(e){var k=cl(n-e.b,0,e.t.length),g=e.d.nextSibling;if(!g||g.className!=='cp99g'){if(k>=e.t.length)return;g=document.createElement('span');g.className='cp99g';e.d.after(g);}e.d.__t=e.t;e.d.data=e.t.slice(0,k);g.textContent=e.t.slice(k);});}
 function hepsi(){sira++;soyler=0;n=tam.length;boya();if(sahne)sahne.classList.remove('cp99s');}
-function soyle(){var t=++sira,b=n,m=tam.slice(n);if(!m.trim())return hepsi();soyler=1;sahne.classList.add('cp99s');var r=RUH[ad];
- p.konus(m,{duygu:r==='mutlu'?'memnun':r==='kizgin'?'kizgin':r==='korkmus'?'uzgun':'sakin',bekle:.25,yaz:function(x){if(t!==sira)return;var y=b+m.indexOf(m.trim())+x.length;if(y!==n){n=y;boya();}}}).then(function(){if(t!==sira)return;soyler=0;n=b+m.length;if(n<tam.length)soyle();else hepsi();});}
+function soyle(){var t=++sira,b=n,m=tam.slice(n);if(!m.trim())return hepsi();soyler=1;sahne.classList.add('cp99s');var r=RUH[ad],q=sahne.querySelector('.bdn99'),dr_=q&&q.dataset.ruh;
+ p.konus(m,{duygu:dr_&&CP.ifadeler.indexOf(dr_)>=0?dr_:r==='mutlu'?'memnun':r==='kizgin'?'kizgin':r==='korkmus'?'uzgun':'sakin',bekle:.25,yaz:function(x){if(t!==sira)return;var y=b+m.indexOf(m.trim())+x.length;if(y!==n){n=y;boya();}}}).then(function(){if(t!==sira)return;soyler=0;n=b+m.length;if(n<tam.length)soyle();else hepsi();});}
 /* sahnedeki son söz: olay ekranında .soz68, sohbette sondaki art arda balonlar */
 function sozler(s){var q=s.querySelector('.soz68');if(q)return /^\(/.test(q.textContent)?[]:[q];var L=[].slice.call(s.querySelectorAll('main>.b')),o=[];while(L.length){var e=L.pop();if(e.classList.contains('yz'))continue;if(!e.classList.contains('o'))break;var y=e.querySelector('p');if(y)o.unshift(y);}return o;}
 /* ---- hangi konuşma ekranda ---- */
@@ -45,7 +45,7 @@ var bekle=0;function iste(){if(!bekle)bekle=requestAnimationFrame(function(){bek
 /* kendi taşıdığımız düğümler sayılmaz; konuşma ekranı yoksa iş yapılmaz */
 function izle(L){if(!sahne&&!document.querySelector('.boy68'))return;for(var i=0;i<L.length;i++){var m=L[i];if(dis.contains(m.target))continue;var a=[].concat([].slice.call(m.addedNodes),[].slice.call(m.removedNodes));if(m.type==='attributes'||a.some(function(x){return x!==dis&&!/^(cp99g|drn98|on99)/.test(x.className||'')&&(x.nodeType===1);}))return tara();}}
 var G=new MutationObserver(function(L){try{izle(L);}catch(e){console.error('cp99',e);yok=1;birak();}});
-[document.getElementById('app')].concat(['fl54','sb63','sl79'].map(function(i){return document.getElementById(i);})).forEach(function(e){if(e)G.observe(e,{childList:true,subtree:e.id==='app',attributes:e.id!=='app',attributeFilter:e.id!=='app'?['hidden']:undefined});});
+[document.getElementById('app')].concat(['fl54','sb63','sl79','al99'].map(function(i){return document.getElementById(i);})).forEach(function(e){if(e)G.observe(e,{childList:true,subtree:e.id==='app',attributes:e.id!=='app',attributeFilter:e.id!=='app'?['hidden']:undefined});});
 /* yüzün duygusu: oyun portreyi çizerken söyler */
 if(typeof portre==='function'){var _p=portre;portre=function(o){var h=_p.apply(this,arguments);if(o&&typeof h==='string'){var m=/href="por\/(\w+)\.jpg/.exec(h);if(m)RUH[m[1]]=o.ruh||'';}return h;};}
 document.addEventListener('click',function(e){if(soyler&&sahne&&sahne.contains(e.target)&&!e.target.closest('button,a,[data-a],[data-f]')&&p)p.bitir();},true);
