@@ -16,7 +16,7 @@ window.MED={
   p:{ad:'Mızraklı piyade',mizrak:1,hiz:.94},o:{ad:'Arbaletçi',ok:1.85,okcd:1.9,del:1},s:{ad:'Jandarm',can:1.28,vur:1.1,hiz:.96,zirh:.6,carp:1.22},
   soz:'Jandarm zırhlı şövalyedir: ok zor işler, koşarak çarpması hat dağıtır. Şövalye kaçanı kovalamaya dayanamaz.'},
  ven:{ad:'Venedik',dis:.8,inat:.95,plan:'savun',oran:[.45,.37],renk:'#9c2340',src:['e_p','v_o','e_s'],
-  p:{ad:'Zırhlı fanti',can:1.1,zirh:.6,hiz:.94},o:{ad:'Arbaletçi',ok:2.15,okm:1.1,okcd:1.95,del:1},s:{ad:'Stradiot',hiz:1.22,can:.88},
+  p:{ad:'Zırhlı fanti',can:1.2,vur:1.12,zirh:.6,hiz:.94},o:{ad:'Arbaletçi',ok:2.15,okm:1.1,okcd:1.95,del:1},s:{ad:'Stradiot',hiz:1.22,can:.88},
   soz:'Zırhlı fantiye ok az işler. Arbalet uzaktan kalkanı deler ama geç kurulur. Stradiot hafif ve çok hızlıdır, vur kaç için biçilmiş.'},
  ita:{ad:'İtalyan',dis:.65,inat:.9,plan:'pusu',oran:[.48,.27],renk:'#7a3f91',src:['e_p','v_o','e_s'],
   p:{ad:'Pikeli fante',mizrak:1},o:{ad:'Arkebüzcü',ok:2.4,okm:.86,okcd:2.2,del:1},s:{ad:'Kondotiyer',can:1.18,vur:1.1,zirh:.75,carp:1.12},

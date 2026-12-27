@@ -900,7 +900,7 @@ function yeniSilahHTML(){const w=S.yeniSilah,T=SILAHLAR[w.t],st=silahStat(w);
    ham maddesi yetmeyen atölyeyi kârlı gösteriyordu. İlk iki hafta (birikmiş stok) sayılmaz. Pazara dokunmaz. */
 function atolyeTahmin(c,t){const T=ATOLYE_TUR[t],P=S.pazar[c],g0=P[T.g],c0=P[T.c],var_=S.atolyeler.some(a=>a.sehir===c),n0=S.atolyeler.length-(var_?1:0);let top=0,say=0;
  const akis=g=>{let hav=0,ek=0,dun=0;for(const x in CITIES){dun+=uretimi(x,g)-MALLAR[g].t*CITY_EK[x].b;const st=S.pazar[x][g],h=hedef(x,g);if(st>1.2*h)hav+=(st-1.2*h)*.12;else if(x!==c&&st<.9*h)ek+=.9*h-st;}
-  const h=hedef(c,g),u=uretimi(c,g),k=MALLAR[g].t*CITY_EK[c].b;return ()=>{let v=Math.min(h*4,Math.max(0,P[g]+u-k));if(v>1.2*h)v-=(v-1.2*h)*.12;else if(v<.9*h){const d=.9*h-v;v+=Math.min(d,hav*d/(ek+d));}if(dun>0)ek=Math.max(0,ek-hav*.1);/* dünyada mal yetiyorsa öteki şehirlerin açığı zamanla kapanır */P[g]=v;};};
+  const h=hedef(c,g),u=uretimi(c,g),k=MALLAR[g].t*CITY_EK[c].b;return ()=>{let v=Math.min(h*4,Math.max(0,P[g]+u-k));if(v>1.2*h)v-=(v-1.2*h)*.12;else if(v<.9*h){const d=.9*h-v;v+=Math.min(d,hav*d/(ek+d));}if(dun>0)ek=Math.max(0,ek-hav*(g==='demir'?.05:.1));/* dünyada mal yetiyorsa öteki şehirlerin açığı zamanla kapanır; demirin fazlası az, daha yavaş */P[g]=v;};};
  try{const ag=akis(T.g),ac=akis(T.c);for(let q=0;q<26;q++){for(let d=0;d<7;d++){ag();ac();}
   let al=0,sat=0,n=0;for(let i=0;i<ATOLYE_GIRDI;i++){if(P[T.g]<1)break;al+=fiyat(c,T.g);P[T.g]-=1;n++;}
   for(let i=0,k=Math.floor(n*ATOLYE_CIKTI/ATOLYE_GIRDI);i<k;i++){sat+=fiyat(c,T.c);P[T.c]+=1;}

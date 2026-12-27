@@ -24,7 +24,7 @@ const URET={peksimet:['osm','ven','ita','fra','alm','mos'],pirinc:['saf','osm','
 function malEkle(){let d=false;for(const g in Y){if(!MALLAR[g]){MALLAR[g]=Y[g];d=true;}IKON[g]=IK[g];if(Y[g].kat==='yemek'&&!YEMEKLER.includes(g))YEMEKLER.push(g);}return d;}
 malEkle();
 const EKLE={kagit:['ita','ven','alm','fra'],havyar:['mos','kir','leh'],demir:['alm','leh','osm'],komur:['alm','leh','fra'],celik:['alm','osm','saf'],dimisk:['osm','saf'],boynuz:['kir','osm','leh'],katir:['osm','ita','fra'],binek:['osm','kir','saf'],cam:['ven','ita','alm'],hali:['saf','osm'],saat:['alm','fra','ita'],kurk:['mos','leh'],bira:['alm','leh','fra']};
-/* atölye ham maddesi: açığı kalan mal pazarda tükeniyor, bira dükkânı ile yağhane hep zarar ediyordu (Ömer, 28 Aralık) */const BOL={arpa:1.35,zeytin:1.12};
+/* atölye ham maddesi: açığı kalan mal pazarda tükeniyor, bira dükkânı ile yağhane hep zarar ediyordu (Ömer, 28 Aralık) */const BOL={demir:1.1,arpa:1.35,zeytin:1.12};
 const hs=s=>{let h=7;for(let i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))>>>0;return h;};
 let uretK='';function uretimKur(){const C=Object.keys(CITIES).filter(c=>CITY_EK[c]),k=C.length+'';const d=malEkle(),im=Object.values(SEHIR_URETIM).some(L=>L.some(x=>x[2]));if(uretK===k&&!d&&im)return;uretK=k;const top=C.reduce((a,c)=>a+CITY_EK[c].b,0);
  C.forEach(c=>{const L=SEHIR_URETIM[c];if(L)SEHIR_URETIM[c]=L.filter(x=>!x[2]);});
@@ -34,6 +34,7 @@ let uretK='';function uretimKur(){const C=Object.keys(CITIES).filter(c=>CITY_EK[
  /* eskiden beri tüketimi üretiminden çok olan mallar (kâğıt, havyar, demir, çelik, bira…) zamanla bütün şehirlerde bitiyordu: açık, üreten şehirlere bölünür */
  for(const g in MALLAR){const M=MALLAR[g];if(Y[g]===M||M.ozel)continue;const u=c=>uretimi0(c,g)/M.t,ac=(BOL[g]||.92)*top-C.reduce((a,c)=>a+u(c),0);if(ac<=0)continue;
   let L=C.filter(c=>u(c)>CITY_EK[c].b*.5+1);if(L.length<6)L=L.concat(C.filter(c=>!L.includes(c)&&(!EKLE[g]||EKLE[g].includes(CITY_EK[c].kul))).sort((a,b)=>hs(a+g)-hs(b+g)).slice(0,6-L.length));
+  if(g==='demir')L=L.concat(C.filter(c=>!L.includes(c)).sort((a,b)=>hs(a+g)-hs(b+g))).slice(0,20);/* demir altı şehirde kalıyor, öteki pazarlarda bitiyordu; nalbant yalnız Viyana'da kazandırıyordu (28 Aralık) */
   L.forEach(c=>{(SEHIR_URETIM[c]=SEHIR_URETIM[c]||[]).push([g,Math.round(ac/L.length*10)/10,1]);});}
  for(const o of [_UR,_HD,_PT])for(const x in o)delete o[x];}
 function tamamla(s){if(!s||!s.pazar)return;const c0=Object.keys(s.pazar)[0];if(!c0||Object.keys(Y).every(g=>typeof s.pazar[c0][g]==='number'))return;

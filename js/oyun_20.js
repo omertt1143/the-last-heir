@@ -649,8 +649,7 @@ bagla('haftalik',f=>function(){const r=f.apply(this,arguments);try{
  if(A.nam&&S.sehir&&S.lordIliski){const c=S.sehir;const v=S.lordIliski[c]||0;if(v<30)S.lordIliski[c]=Math.min(30,v+A.nam*0.5);}
  if(S.gun%28===0&&S.m203&&S.m203.ay>0){gunlukYaz(`🏦 Hazine masrafı: bu ay ${fm(S.m203.ay)} akçe (kâhyalar, muhafızlar, rüşvet ve bahşiş). Kasada ve bankada toplam ${fm(ESIK)} akçe üstü para masraf getirir.`);S.m203.ay=0;}
 }catch(e){}return r;});
-bagla('emlakGun',f=>function(){const p0=S.para;const r=f.apply(this,arguments);try{const n=(S.emlak||[]).length,d=S.para-p0;
- if(d>0&&n>4){const k=1/(1+0.12*(n-4));S.para=p0+Math.round(d*k);}}catch(e){}return r;});
+/* dörtten çok mülkün freni oyun_04 mulkFren'dedir: ekran da kese de onu okur */
 
 /* ---------- 5) AT ---------- */
 const AT={

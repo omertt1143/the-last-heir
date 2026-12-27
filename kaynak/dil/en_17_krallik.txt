@@ -899,6 +899,7 @@ kâhya var = has a steward
 {} haftada ≈{} {} (≈{} akçe) · işçi ücreti haftada {} = {} a week ≈{} {} (≈{} akçe) · workers' pay {} a week
 haftalık gümrük payı ortalama ≈{} akçe (haftadan haftaya değişir) = average weekly customs share ≈{} akçe (changes from week to week)
 haftalık gelir ortalama ≈{} akçe (haftadan haftaya değişir) · yoldaşlar %{n} ucuz = average weekly income ≈{} akçe (changes from week to week) · companions {n}% cheaper
+{n} mülkün var; dörtten sonra kâhya masrafı artar, her mülk %{n} az kazandırır. = You own {n} properties; beyond four, steward costs rise and each property earns {n}% less.
 her ay {} binek atı ve {} yük beygiri = {} riding horses and {} packhorses every month
 Ek · {} akçe = Sow · {} akçe
 Kâhya tut · {n} = Hire a steward · {n}

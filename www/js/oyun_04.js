@@ -757,7 +757,7 @@ function fethet(c){const eski=sahipOf(c);S.sahip=S.sahip||{};S.mulk=S.mulk||{};c
  const m=`👑 ${S.ad}, ${ekle(CITIES[c].ad,'yi')} ${KUL_AD[eski]} elinden aldı!`;akisEkle(m,'oyuncu');gunlukYaz(m);toast(m);hikayeKontrol();
  const yag=Math.round(CITY_EK[c].b*500*(0.8+Math.random()*0.5));S.para+=yag;return `Şehir artık senin! Hazineden ve ileri gelenlerden ${fmt(yag)} akçe ele geçirdin. ${n} askerini garnizon olarak bıraktın; 30 şehirli de nöbete yazıldı. Saraya gidip vergiyi, garnizonu ve valiyi ayarla.`;}
 const VERGI={dusuk:{ad:'Düşük',c:0.6,h:3},orta:{ad:'Orta',c:1,h:0},yuksek:{ad:'Yüksek',c:1.5,h:-4}};
-function mulkGelir(c){const M=S.mulk[c];return Math.round(CITY_EK[c].b*460*VERGI[M.vergi].c*(0.4+M.huzur/100*0.8)/(1+0.03*Math.max(0,Object.keys(S.mulk||{}).length-1)));}
+function mulkGelir(c){const M=S.mulk[c];return Math.round(CITY_EK[c].b*460*VERGI[M.vergi].c*(0.4+M.huzur/100*0.8)/(1+0.015*Math.max(0,Object.keys(S.mulk||{}).length-1)));}
 function mulkSavunma(c){const M=S.mulk[c];return Math.round(M.garnizon*1.6*(1+M.huzur/250)+(M.vali?40+(M.vali.lvl||1)*8:0)+(S.sehir===c&&!S.aktif?orduGucHam():0));}
 function mulkTehdit(c){return Math.round(Z().dusman*(120+CITY_EK[c].b*90+Math.max(0,yilNow()-(S.yil0||1550))*6)*(1+Math.min(3,0.05*Math.max(0,Object.keys(S.mulk||{}).length-2))));}
 /* şehrin haftalık gideri ve kazançtan kasaya giren pay */
@@ -888,7 +888,7 @@ function oyuncuGuc(tarz){const carpan=tarz==='hucum'?(S.beceri.dovus>=300?1.1:0.
 function gunNokta(A,B){let g=Math.hypot(A.x-B.x,A.y-B.y)/5.8;if(S&&S.ozel&&S.ozel.harita)g*=0.9;const bin=S&&S.yoldas.filter(y=>y.uzm==='binicilik');if(bin&&bin.length)g*=Math.max(0.72,0.85-Math.max(...bin.map(ylvl))*0.012);if(S&&(S.stok.binek||0)>0)g*=0.85;if(S)g*=yukCarpani();return Math.max(1,Math.round(g));}
 
 /* ---------- 9. ekonomi: yeni atölye türleri ---------- */
-Object.assign(MALLAR,{kagit:{ad:'Kâğıt',b:30,t:.3,br:'top',kat:'mamul',w:1},havyar:{ad:'Havyar ve tuzlama',b:22,t:.3,br:'fıçı',kat:'mamul',w:1},nal:{ad:'Nal ve çivi',b:64,t:.2,br:'sandık',kat:'mamul',w:1}});
+Object.assign(MALLAR,{kagit:{ad:'Kâğıt',b:30,t:.3,br:'top',kat:'mamul',w:1},havyar:{ad:'Havyar ve tuzlama',b:22,t:.3,br:'fıçı',kat:'mamul',w:1},nal:{ad:'Nal ve çivi',b:59,t:.2,br:'sandık',kat:'mamul',w:1}});
 Object.assign(IKON,{kagit:'📜',havyar:'🥫',nal:'🧲'});
 Object.assign(ATOLYE_TUR,{kagithane:{ad:'Kâğıthane',g:'kereste',c:'kagit'},tuzlama:{ad:'Tuzlama ve havyarhane',g:'balik',c:'havyar'},nalbant:{ad:'Nal ve çivi ocağı',g:'demir',c:'nal'}});
 
@@ -1039,16 +1039,18 @@ function emlakAl(t,c,urun){S.emlak=S.emlak||[];const T=EMLAK_TUR[t],f=emlakBedel
  gunlukYaz(`${CITIES[c].ad}: ${T.ad} satın aldın.`);akisEkle(`🏡 ${S.ad}, ${ekle(CITIES[c].ad,'da')} ${T.ad.toLowerCase()} satın aldı.`,'oyuncu');
  return `${T.ad} artık senin (${f} akçe). ${t==='ciftlik'?(mevsim()==='ilkbahar'?'Tam ekim zamanı!':'İlkbaharda ekmeyi unutma.'):''}`;}
 /* maden de han ve liman gibi: haftalık değer bedelin onda biri + ücret; dörtten çok mülkte aynı fren */
-function madenVerim(e){const n=(S.emlak||[]).length,k=n>4?1/(1+0.12*(n-4)):1,ust=(EMLAK_TUR.maden.b*(0.7+CITY_EK[e.sehir].b*0.15)*0.1+100)*e.lvl/MALLAR[e.urun].b;
+/* dörtten çok mülkte her birinin geliri azalır; ekrandaki yazı, rapor ve kese aynı payı kullanır */
+function mulkFren(){const n=(S.emlak||[]).length;return n>4?1/(1+0.12*(n-4)):1;}
+function madenVerim(e){const k=mulkFren(),ust=(EMLAK_TUR.maden.b*(0.7+CITY_EK[e.sehir].b*0.15)*0.1+100)*e.lvl/MALLAR[e.urun].b;
  return Math.max(1,Math.round(Math.min((6+e.lvl*5)*10,ust)*(1+S.beceri.zanaat/1000)*k));}
 function depoEkle(e,g,n){e.depo[g]=(e.depo[g]||0)+n;}
 function emlakGun(){const L=S.emlak||[];if(!L.length)return;const d=(S.gun+75)%365,hafta=S.gun%7===0,ay=S.gun%30===0;let gelir=0,rap=[];
  L.forEach(e=>{const c=e.sehir;if(e.tur==='ciftlik'){
    if(!e.ekildi&&e.kahya&&d>=59&&d<151){const t=Math.round(emlakTohum(e));if(S.para>=t){S.para-=t;e.ekildi=true;rap.push(`${CITIES[c].ad} çiftliğini kâhyan ekti (${t} akçe tohum)`);}}
    if(d===243&&e.ekildi){const n=Math.round(18000*e.lvl*(1+S.beceri.zanaat/2000)/MALLAR[e.urun].b);depoEkle(e,e.urun,n);e.ekildi=false;rap.push(`${CITIES[c].ad} çiftliğinde hasat: ${n} ${MALLAR[e.urun].ad.toLocaleLowerCase('tr')} ambara girdi`);toast(`🌾 Hasat: ${n} ${MALLAR[e.urun].ad.toLocaleLowerCase('tr')}`);}}
-  else if(hafta&&e.tur==='maden'){const n=madenVerim(e),u=Math.min(Math.max(0,S.para),100*e.lvl);S.para-=u;gelir-=u;depoEkle(e,e.urun,n);}
-  else if(hafta&&e.tur==='liman'){const g=Math.round(emlakBedel('liman',c)*0.1*e.lvl*(1+S.beceri.ticaret/1000)*ticSans());S.para+=g;gelir+=g;e.top+=g;}
-  else if(hafta&&e.tur==='han'){const g=Math.round(emlakBedel('han',c)*0.1*e.lvl*ticSans());S.para+=g;gelir+=g;e.top+=g;}
+  else if(hafta&&e.tur==='maden'){const n=madenVerim(e),u=Math.min(Math.max(0,S.para),Math.round(100*e.lvl*mulkFren()));S.para-=u;gelir-=u;depoEkle(e,e.urun,n);}
+  else if(hafta&&e.tur==='liman'){const g=Math.round(emlakBedel('liman',c)*0.1*e.lvl*(1+S.beceri.ticaret/1000)*mulkFren()*ticSans());S.para+=g;gelir+=g;e.top+=g;}
+  else if(hafta&&e.tur==='han'){const g=Math.round(emlakBedel('han',c)*0.1*e.lvl*mulkFren()*ticSans());S.para+=g;gelir+=g;e.top+=g;}
   else if(ay&&e.tur==='hara'){depoEkle(e,'binek',e.lvl*5);depoEkle(e,'at',e.lvl*5);rap.push(`${CITIES[c].ad} harasında ${e.lvl*5} tay büyüdü`);}});
  if(hafta&&(gelir||rap.length)){S.raporlar.unshift({gun:S.gun,m:`🏡 Mülkler: ${gelir?isaret(gelir)+' akçe':''}${rap.length?(gelir?' · ':'')+rap.join(' · '):''}`});S.raporlar=S.raporlar.slice(0,14);}
  else if(rap.length){S.raporlar.unshift({gun:S.gun,m:'🏡 '+rap.join(' · ')});S.raporlar=S.raporlar.slice(0,14);}}
@@ -1059,11 +1061,11 @@ function emlakSehirHTML(c){const mesgul=!!S.aktif,dis=mesgul?'disabled':'';S.eml
  const sahip=S.emlak.filter(e=>e.sehir===c);
  h+=sahip.map(e=>{const T=EMLAK_TUR[e.tur],dep=Object.keys(e.depo).filter(g=>e.depo[g]>0),mv=mevsim();
   let durum='';if(e.tur==='ciftlik')durum=`${ik(e.urun)} ${MALLAR[e.urun].ad} · ${e.ekildi?'🌱 ekili, sonbaharda hasat':mv==='ilkbahar'?'⚠ ekim zamanı!':'boş tarla; ilkbaharda ekilir'}${e.kahya?' · kâhya var':''}`;
-  else if(e.tur==='maden')durum=`${ik(e.urun)} haftada ≈${madenVerim(e)} ${MALLAR[e.urun].ad.toLocaleLowerCase('tr')} (≈${fmt(madenVerim(e)*satis1(c,e.urun))} akçe) · işçi ücreti haftada ${100*e.lvl}`;
-  else if(e.tur==='liman')durum=`haftalık gümrük payı ortalama ≈${Math.round(emlakBedel('liman',c)*0.1*e.lvl*(1+S.beceri.ticaret/1000))} akçe (haftadan haftaya değişir)`;
-  else if(e.tur==='han')durum=`haftalık gelir ortalama ≈${Math.round(emlakBedel('han',c)*0.1*e.lvl)} akçe (haftadan haftaya değişir) · yoldaşlar %30 ucuz`;
+  else if(e.tur==='maden')durum=`${ik(e.urun)} haftada ≈${madenVerim(e)} ${MALLAR[e.urun].ad.toLocaleLowerCase('tr')} (≈${fmt(madenVerim(e)*satis1(c,e.urun))} akçe) · işçi ücreti haftada ${Math.round(100*e.lvl*mulkFren())}`;
+  else if(e.tur==='liman')durum=`haftalık gümrük payı ortalama ≈${Math.round(emlakBedel('liman',c)*0.1*e.lvl*(1+S.beceri.ticaret/1000)*mulkFren())} akçe (haftadan haftaya değişir)`;
+  else if(e.tur==='han')durum=`haftalık gelir ortalama ≈${Math.round(emlakBedel('han',c)*0.1*e.lvl*mulkFren())} akçe (haftadan haftaya değişir) · yoldaşlar %30 ucuz`;
   else durum=`her ay ${e.lvl*5} binek atı ve ${e.lvl*5} yük beygiri`;
-  return `<div class="emlakkart"><div class="ekbas"><b>${T.i} ${T.ad}</b><span class="note">seviye ${e.lvl}/3 · toplam ${isaret(e.top)} akçe</span></div><p class="note">${durum}</p>
+  return `<div class="emlakkart"><div class="ekbas"><b>${T.i} ${T.ad}</b><span class="note">seviye ${e.lvl}/3 · toplam ${isaret(e.top)} akçe</span></div><p class="note">${durum}</p>${S.emlak.length>4&&e.tur!=='ciftlik'&&e.tur!=='hara'?`<p class="note">${S.emlak.length} mülkün var; dörtten sonra kâhya masrafı artar, her mülk %${Math.round(100-100*mulkFren())} az kazandırır.</p>`:''}
   ${dep.length?`<div class="depo">${dep.map(g=>`<span>${ik(g)} ${e.depo[g]} ${MALLAR[g].ad.toLocaleLowerCase('tr')} <button class="mini" data-a="emSat" data-id="${e.id}" data-g="${g}" ${dis}>Sat · ${satis1(c,g)*Math.min(e.depo[g],1)}/ad</button><button class="mini" data-a="emYukle" data-id="${e.id}" data-g="${g}" ${dis}>Yükle</button></span>`).join('')}</div>`:''}
   <div class="ebt">${e.tur==='ciftlik'&&!e.ekildi&&mv==='ilkbahar'?`<button class="mini" data-a="emEk" data-id="${e.id}" ${S.para>=emlakTohum(e)&&!mesgul?'':'disabled'}>🌱 Ek · ${emlakTohum(e)} akçe</button>`:''}${e.tur==='ciftlik'&&!e.kahya?`<button class="mini" data-a="emKahya" data-id="${e.id}" ${S.para>=150&&!mesgul?'':'disabled'}>Kâhya tut · 150</button>`:''}${e.tur==='ciftlik'&&!e.ekildi?EMLAK_TUR.ciftlik.urunler(c).filter(g=>g!==e.urun).map(g=>`<button class="mini" data-a="emUrun" data-id="${e.id}" data-g="${g}">${ik(g)} ${MALLAR[g].ad} ek</button>`).join(''):''}${e.lvl<3?`<button class="mini" data-a="emYuk" data-id="${e.id}" ${S.para>=emlakYukselt(e)&&!mesgul?'':'disabled'}>⬆ Geliştir · ${emlakYukselt(e)}</button>`:''}${e.tur==='liman'?`<button class="mini" data-a="gemiAl" ${S.para>=15000&&nam()>=1&&(S.kervanlar||[]).length<kervanMax()&&!mesgul?'':'disabled'}>⛵ Gemi al · 15000</button>`:''}<button class="mini" data-a="emSatis" data-id="${e.id}" ${dis}>Mülkü sat · ${Math.round(emlakBedel(e.tur,c)*0.6*e.lvl)}</button></div></div>`;}).join('');
  const al=Object.keys(EMLAK_TUR).filter(t=>EMLAK_TUR[t].uygun(c)&&!emlakBurada(c,t));

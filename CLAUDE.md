@@ -401,3 +401,13 @@ Node'da WebGL olmadığı için sim196 `cerr` içinde yalnız `gl29` satırları
 - **Panayır ve Gezgin Kumpanya** (Ömer, 27 Aralık) `oyun_99_panayir.js` (`window.__pan99`, durum `S.pan99`): yılda iki kez, bahar ve güz ortasında 12 gün; 30 gün önce duyurulur. Yeri en az kuşatılmış şehirlerden, oyuncuya yakın 12'sinden biridir; kuşatma altındaysa başka şehre kayar. Kuşatmalar `S.pan99.kus` içinde sayılır (sayım bu parçayla başladı, eski kayıtta sıfırdan gider). Yeni bir kuşatma yolu eklenirse `kusatmalar()`'a da konur.
   Sahne ayrı sayfadır: `tiyatro/index.html` elle düzenlenmez, kaynağı `kaynak/tiyatro/` (metinler `oyun.js`), üretimi `python3 kaynak/tiyatro/kur.py`, sonra `yayin.py`. Tek çizim motoru vardır, konuşana geçer (beş motor iPhone'da kişiyi kaybediyordu). Sınama: `python3 kaynak/test/panayir99.py [en boy]`.
   Alperen, Vakanüvis Ömer, panayır ve tiyatronun İngilizcesi `kaynak/dil/en_20_kumpanya.txt`'tedir; sınaması `python3 kaynak/test/en99.py` (her cümleyi iki cinsiyette dener). Tiyatro sayfası çeviriyi oyundan alır (`__pan99.sahne.cevir`). Portre motorundaki büzülme (`kY*1.25`) gerçek harf değerleriyle on yüzde denendi, bozulma yok, değiştirilmez.
+
+## Para ve birlik ayarı, ikinci tur (Ömer onayladı, 28 Aralık)
+- Dörtten çok mülkün freni tek yerdedir: `mulkFren()` (`oyun_04`). Mülk ekranı, mülkün toplamı, haftalık rapor ve kese aynı payı kullanır; başka yerde ikinci kez kırpma.
+- Demir 20 şehirde üretilir (`oyun_51`, `BOL.demir`), nalın değeri 59'dur. Mal bir şehirde tükenince fiyat tavanda kalır: yalnız üretimi artırmak işe yaramaz, üreten şehir sayısına bak.
+- Deniz kervanı zayıf değildir: korsanla ilgilenilirse yılda 27-34 bin (kara kervanı 18 bin), ilgilenilmezse gemi kaybedilir. Ölçerken `S.lm87.t` tehdidini hesaba kat.
+- Venedik zırhlı fantisi `can:1.2, vur:1.12` (`oyun_43`). 100 kişilik ölçüde Osmanlı ordusuna konunca en zayıf parçaydı.
+- Şehir gelirinin çokluk freni şehir başına %1,5'tir (`mulkGelir`, `oyun_04`; önce %3'tü). %3'te 12 şehirden sonra gelir düşüyor, 25 şehir 5 şehirden az kazandırıyordu.
+- Korsanın süresi en yakın limana yol + 4 gündür (en az 10; `yolSure`, `oyun_87`), son üç günde ikinci haber gelir.
+- Alman ordusu ölçüldü, bilerek değiştirilmedi: eşit güçte her taktikle yenilir, 1,6 kat güçlüyken piyade ağırlıklı ordu (atlısız, bekle sonra yüklen) yener. Atlı ağırlıklı ordu kaybeder.
+- Oyunun başı ölçüldü, değiştirilmedi: aklı başında tüccar ilk ay ~1.100, birinci yıl ~4.500, ikinci yıl ~10.000 akçeye varır; 10 acemi 10 haydudu yener.
