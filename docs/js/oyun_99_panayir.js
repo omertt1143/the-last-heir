@@ -48,7 +48,7 @@ function yarisBitti(z){var p=S.pan99.p||{},m;try{kazan('okculuk',z?4:1);}catch(e
 /* ---- ekran ---- */
 var KUTU=null,BEK=0;
 function ayril(){clearTimeout(BEK);var k=KUTU;KUTU=null;api.sahne=null;if(k)k.remove();document.body.classList.remove('pan99v');if(S){try{kaydet();}catch(e){}render();}}
-function ac(){if(KUTU||!burada()||burada().i)return;var v=oyunSec();v.bitti=bitti;v.ayril=ayril;api.sahne=v;
+function ac(){if(KUTU||!burada()||burada().i)return;var v=oyunSec();v.bitti=bitti;v.ayril=ayril;v.cevir=window.__dil&&window.__dil.k==='en'?window.__dil.cevir:null;api.sahne=v;
  var o=document.createElement('div');o.id='pan99';o.innerHTML='<div class="b"><b>Kumpanya hazırlanıyor…</b><button type="button" hidden>Vazgeç</button></div>';var f=document.createElement('iframe');f.title='Gezgin Kumpanya';f.setAttribute('allow','autoplay');
  f.addEventListener('load',function(){try{if(!f.contentWindow.K_)throw 0;var r=f.contentDocument.documentElement.style;r.setProperty('--ust','0px');r.setProperty('--alt','0px');clearTimeout(BEK);var b=o.querySelector('.b');if(b)b.remove();}catch(e){}});
  f.src='tiyatro/index.html';o.insertBefore(f,o.firstChild);document.body.appendChild(o);document.body.classList.add('pan99v');KUTU=o;var b=o.querySelector('button');b.onclick=ayril;BEK=setTimeout(function(){b.hidden=false;},6000);}
