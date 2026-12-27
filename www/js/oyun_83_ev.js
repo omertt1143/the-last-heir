@@ -11,7 +11,7 @@ var sayi=function(f,y){try{return f()||0;}catch(e){return y||0;}};
 function ana(e){var dis=!!S.aktif,GL=window.__gl159,yeni=sayi(function(){return GL.okunmamis();}),bek=sayi(function(){return GL.GL().filter(function(g){return g.cevapGerek&&!g.cevaplandi;}).length;}),
   mek=sayi(function(){return Object.keys(S.yz54.th).filter(function(k){return S.yz54.th[k].mek;}).length;}),kt=sayi(function(){return (S.kitaplar||[]).filter(function(x){return (S.okunan||[]).indexOf(x)<0;}).length;}),C=(S.cocuklar||[]).length,td=e.tadilat;
   var tapu=td?'tadilat · '+Math.max(0,td.bit-S.gun)+' gün kaldı':e.kira?(e.gecik?e.gecik+' gündür kira borcun var':'kiralık'):'oda ekle, büyüt';
-  return '<div class="ev83">'+d('evd159','data-n="1"','🛏','Dinlen','1 gün, iyileş',dis)+d('evd159','data-n="3"','🏠','Evde kal','3 gün'+(S.es?' · eşinle':''),dis)+
+  return (window.__evh99?window.__evh99.kars():'')+'<div class="ev83">'+d('evd159','data-n="1"','🛏','Dinlen','1 gün, iyileş',dis)+d('evd159','data-n="3"','🏠','Evde kal','3 gün'+(S.es?' · eşinle':''),dis)+
    d('fl54','','💌','Yazışmalar',mek?mek+' mektup bekliyor':'mektup yaz, oku')+d('evt160','data-k="harem"','💍','Aile',(S.es?'eşin':'evlen, yuva kur')+(C?' · '+C+' çocuk':''))+
    d('evs159','data-k="kabul"','🕊','Ulaklar',yeni?yeni+' yeni haber':bek?bek+' cevap bekliyor':'lordlara haber')+d('kt170','data-k="raf"','📚','Kitaplık',kt?kt+' okunacak kitap':'raflarına bak')+
    d('evt160','data-k="defter"','📜','Defter','gelir ve gider')+d('evs159','data-k="bina"','🔑','Evin tapusu',tapu)+
