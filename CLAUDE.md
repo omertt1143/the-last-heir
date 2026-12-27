@@ -272,7 +272,7 @@ Node'da WebGL olmadığı için sim196 `cerr` içinde yalnız `gl29` satırları
   Eski bölümün düğmesi kaybolmasın diye `topla(bölüm)` onları okur, `secB` gerçek düğmeye basar. Savaş beyi (`__d155`) lord değildir, Kişiler'dedir.
 - **Lordun hanımı lordla sohbette geçmez** (Ömer), Kişiler'dedir (`hanimKart`). Tek kişidir: `ask9.sv['l:'+şehir]`; sofradaki eş (`sir135`) ve saray hanımları listesinin başı ona eşitlenir (`hanim()`).
   Tanışma: ilişki 15 olunca lordun sofrası ya da `SAL.yol`'daki on iki yoldan biri (dadı, eldiven, at, kitap, satranç, papağan, arena, peçe, terzi, pusula, ozan, çuval). Önce haber kartı çıkar. Aynı yol bir hayatta iki kez çıkmaz, şehirlerin dörtte birinde hiç yoktur. Yeni yol `SAL.yol`'a aynı biçimde eklenir.
-  Buluşma yeri seçilir (`yerSec`, tablo `BY`: ücret, risk, gereken gönül; samanlık 70, kulübe 80). Her yerin bir ilk sahnesi, iki kısa sonraki gelişi var (`SAL.byer`, sayaç `d.by`); eski yedi sahne "Yeri sen seç"tedir ve bitince o düğme kalkar. Saray bahçesi resmi (`arka/bahce_gece`) batılıdır, doğu şehirlerinde `mekan/gece` durur.
+  Buluşma yeri seçilir (`yerSec`, tablo `BY`: ücret, risk, gereken gönül; samanlık 70, kulübe 80). Her yerin bir ilk sahnesi, iki kısa sonraki gelişi var (`SAL.byer`, sayaç `d.by`); eski yedi sahne "Yeri sen seç"tedir ve bitince o düğme kalkar. Saray bahçesi batıda `arka/bahce_gece`, doğuda `arka/bahce_dogu_gece`.
   Gizli buluşma gönül 60 ister, zar yoktur: saklanma oyunu (`kc_dev`, sonucu `__as9.zk`), sonra bir kez görülen sahne (`SAL.bulus`).
 - **Olaylar çeşitli girer** (Ömer: "bütün olayları böyle yap"): `oyun_80_cesit.js` tekrar gelebilen olaylara başka başlangıçlar verir; yeni tekrar eden olay yazınca oraya en az iki giriş ekle.
 - Test: `python3 kaynak/test/lord_konus.py [en boy]`.

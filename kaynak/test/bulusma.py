@@ -29,4 +29,4 @@ with basla('/tmp/bulus',W,H) as t:
         if not any('Yeri sen seç' in x for x in b):break
         bas('Yeri sen seç');pg.wait_for_timeout(60);J("()=>document.querySelector('#sl79 footer button').click()");bas('Kimse görmeden');n+=1
     t.ol('hanımın seçtiği yedi yer bitince düğme kalkar',n==7,n)
-    ac('istanbul',85);bas('Bahçe');pg.wait_for_timeout(300);t.ol('doğu şehrinde bahçe eski resimdir','mekan/gece' in d('istanbul')['f'],d('istanbul')['f'])
+    ac('istanbul',85);bas('Bahçe');pg.wait_for_timeout(300);t.ol('doğu şehrinde bahçe doğuludur','bahce_dogu_gece' in d('istanbul')['f'],d('istanbul')['f'])
