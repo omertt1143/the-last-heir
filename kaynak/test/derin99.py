@@ -23,19 +23,19 @@ with basla('/tmp/dr99',W,H) as T:
     a=ev("()=>__dr99.O().cam.x");ev("()=>render()");pg.wait_for_timeout(200);T.ol('ekran yenilenince yerinde kalır',abs(ev("()=>__dr99.O().cam.x")-a)<40 and bekle())
     # gerçek dokunuş: vezire parmakla
     def dok(i):
-        ev("()=>gp('viyana','lord')");bekle();pg.wait_for_timeout(2200);ev("i=>{const e=__dr99.L().find(e=>e.id===i||i==='k'&&e.id.startsWith('k:'));__dr99.O().cam.x=e.x}",i);pg.wait_for_timeout(500)
+        ev("()=>gp('viyana','lord')");bekle();pg.wait_for_timeout(2200);ev("i=>{const e=__dr99.L().find(e=>e.id===i||i==='k'&&e.id.startsWith('k:'));__dr99.O().cam.x=e.x}",i);pg.wait_for_timeout(500);bekle("()=>!document.querySelector('#sl79')",3000)
         p=ev("i=>{const e=__dr99.L().find(e=>e.id===i||i==='k'&&e.id.startsWith('k:')),q=__dr99.kutu(e),r=__dr99.kut().getBoundingClientRect();return [r.x+q.x,r.y+q.ust+(q.alt-q.ust)*.35]}",i);pg.mouse.click(*p);pg.wait_for_timeout(900);T.sh('d_'+i)
     AC="()=>[...document.body.children].filter(e=>e.id!=='app'&&e.id!=='fxk'&&e.offsetHeight>200).map(e=>e.id||e.className)"
     dok('lord');T.ol('lorda dokununca kâtip',ev("()=>!!document.querySelector('#kt79')"),ev(AC));ev("()=>{const L=[...document.querySelectorAll('#kt79 button')];L[L.length-1].click()}");T.ol('kâtipten sonra resim',bekle())
     ev("()=>{window._kb=__sy79.kabul;__sy79.kabul=()=>true}");dok('lord');T.ol('izinliyle lord konuşur',ev("()=>__sl79.acik()"),ev(AC));ev("()=>__sl79.acik()&&__sl79.kapat()");T.ol('konuşma bitince resim',bekle())
     dok('vezir');T.ol('vezir konuşur',ev("()=>!__dr99.acik()||!__dr99.kut().contains(document.elementFromPoint(innerWidth/2,innerHeight*.4))"),ev(AC));ev("()=>{document.querySelectorAll('#yr67').forEach(e=>e.remove())}")
     dok('k');T.ol('kızla sohbet',ev("()=>!!S.sohbet"));ev("()=>{S.sohbet=null;render()}");T.ol('sohbetten sonra resim',bekle())
-    dok('bey');T.ol('komutan konuşur',ev("()=>__sl79.acik()"));dok('hanim');T.ol('hanım: not ya da seçenek',ev("()=>!!document.querySelector('.dr-l').textContent||!!document.querySelector('.dr-k')"),ev(AC));ev("()=>{__sy79.kabul=_kb}")
+    dok('bey');T.ol('komutan konuşur',ev("()=>__sl79.acik()"));dok('hanim');T.ol('hanım: not ya da seçenek',ev("()=>!!document.querySelector('.dr-l').textContent||!!document.querySelector('.dr-k')"),ev("()=>[document.querySelector('.dr-l')?.textContent,S.panel,__dr99.acik(),[...document.body.children].map(e=>e.id).join()]"));ev("()=>{__sy79.kabul=_kb}")
     # eski düğmeler
     for s,k in(('[data-t=lord159]',"()=>UI.lordSek==='kisi'||UI.m285.lord"),('[data-t=sl79]',"()=>!!document.querySelector('#kt79')||__sl79.acik()"),('[data-b=m_ibadet]',"()=>S.panel!=='lord'||!__dr99.acik()")):
         ev("()=>gp('viyana','lord')");bekle();pg.wait_for_timeout(300);pg.locator('#app .win .m285g '+s).click();pg.wait_for_timeout(600);T.ol('eski düğme '+s,bool(ev(k)))
     # davet kartı düğmeleri örtmez
-    ev("()=>{gp('viyana','lord');const k=document.createElement('div');k.id='dv67';k.innerHTML='<span class=\"y\"></span><p>Bir delikanlı tahta kılıcının kabzasına senin adını kazımış.</p><div><button>Yanına git</button><button>Şimdi değil</button></div>';document.body.append(k)}");pg.wait_for_timeout(700);T.sh('davet')
+    ev("()=>{gp('viyana','lord');const k=document.createElement('div');k.id='dv67';k.innerHTML='<span class=\"y\"></span><p>Bir delikanlı tahta kılıcının kabzasına senin adını kazımış.</p><div><button>Yanına git</button><button>Şimdi değil</button></div>';document.body.append(k)}");pg.wait_for_timeout(1500);T.sh('davet')
     T.ol('davet düğmeleri örtmez',ev("()=>{const a=document.querySelector('#dv67')?.getBoundingClientRect(),g=document.querySelector('#app .win .m285g').getBoundingClientRect();return a?a.bottom<=g.top+1&&a.top>=40:'kart yok'}")==True,ev("()=>{const k=document.querySelector('#dv67'),a=k?.getBoundingClientRect(),g=document.querySelector('#app .win .m285g').getBoundingClientRect();return [k&&k.getAttribute('style'),a&&a.top,a&&a.bottom,g.top,__dr99.acik()]}"));ev("()=>document.querySelector('#dv67')?.remove()")
     ev("()=>gp('bursa','lord')");pg.wait_for_timeout(500);T.ol('kendi sarayında eski sahne',ev("()=>sahipOf('bursa')!=='oyuncu'||!__dr99.acik()"))
     ev("()=>gp('viyana','demirci')");pg.wait_for_timeout(300);T.ol('başka ekrana karışmaz',ev("()=>!__dr99.acik()&&!document.querySelector('.dr-w')"));T.ol('ekran kartı boşalır',bekle("()=>!__dr99.O()",26000));ev("()=>gp('viyana','lord')");T.ol('yeniden kurulur',bekle())
