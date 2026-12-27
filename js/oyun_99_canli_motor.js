@@ -60,7 +60,7 @@ var FS='precision highp float;uniform sampler2D t,h;uniform vec4 kas,agz,goz,l1,
 'else if(o>.3&&q.y>=yu){float v=(q.y-yu)/max(o,.01);ic=mix(vec3(.13,.05,.045),vec3(.42,.17,.15),smoothstep(.55,1.,v)*(1.-u*u));float dh=min(8.,o*.45),dis=smoothstep(3.,8.,o)*(1.-smoothstep(dh-1.5,dh+.8,q.y-yu))*(1.-smoothstep(.5,.82,abs(u)));'+
 'ic=mix(ic,vec3(.80,.72,.63)*(.62+.38*smoothstep(0.,4.,q.y-yu))*(1.-.45*u*u)*.92,dis);im=smoothstep(0.,1.6,q.y-yu)*smoothstep(0.,1.6,yl-q.y);q.y=q.y<mix(yu,yl,.5)?yc-1.:yc+1.5;}}}'+
 'vec2 P=geri(q,q0,p);vec4 c;if(oz>.5)c=texture2D(t,vec2((P.x+182.)/1320.,(P.y+16.)/1976.),.6*smoothstep(790.,900.,vY));else c=renk(P);'+
-'if(lw>0.){vec2 L=geri(lp,q0,p);vec3 k=oz>.5?texture2D(t,vec2((L.x+182.)/1320.,(L.y+16.)/1976.)).rgb:T(L,1.);c.rgb=mix(c.rgb,k*vec3(1.,.95,.92)*mix(.48,.66,sin(lv*3.14159)),lw);}'+
+'if(lw>0.){vec2 L=geri(lp,q0,p);vec3 k=oz>.5?texture2D(t,vec2((L.x+182.)/1320.,(L.y+16.)/1976.)).rgb:T(L,1.);c.rgb=mix(c.rgb,k*vec3(1.,.95,.9)*mix(.72,.88,sin(lv*3.14159)),lw);}'+
 /* ağız içi, resmin kendi ışığına uysun */
 'if(im>0.){float ls=oz>.5?1.:clamp(dot(T(geri(vec2(m1.x,m1.w+46.),q0,p),4.),vec3(.4))/.42,.35,1.1);c.rgb=mix(c.rgb,ic*ls,im);}'+
 'float s=yolu*6.2832-vP.y*.0011-vP.x*.0016,g1=mix(1.,smoothstep(-.35,.45,sin(s)),ayar.x),yn=smoothstep(-330.,400.,dot(q0-vec2(478.,760.),yon));c.rgb*=(1.+.5*vI)*mix(gl,mix(ia,ib,yn),g1);'+
