@@ -6,11 +6,11 @@
 'use strict';
 if(typeof window==='undefined'||window.__ok62||typeof SILAHLAR==='undefined')return;
 var YAY={
- kisayay:{ad:'Kısa yay',men:300,has:46,dol:1.5,f:155,not:'Hızlı atar, yakından vurur',kul:null,b:1,sil:{girdi:{kereste:2,boynuz:1},zor:60,gun:3,b:60,s:[0,60,0,85,60]}},
- yay:{men:390,has:60,dol:1.8,f:480,not:'At üstünde en rahatı',kul:['osm','kir','saf','mos','leh'],b:1},
- uzunyay:{ad:'Uzun yay',men:440,has:72,dol:2.4,f:560,not:'Uzağa atar, germesi zor',kul:['fra','alm','ita','ven','leh'],b:1,sil:{girdi:{kereste:4,deri:1},zor:180,gun:5,b:170,s:[0,88,0,45,100]}},
- arbalet:{ad:'Kundaklı yay',men:480,has:135,dol:4.4,f:950,not:'Yavaş dolar, sert vurur',kul:['ven','ita','alm','fra','leh','osm'],b:2,kundak:1},
- agirarbalet:{ad:'Çelik kundaklı yay',men:560,has:215,dol:6.4,f:2200,not:'En uzağı ve en serti',kul:['ven','ita','alm','fra','osm'],b:3,kundak:1,sil:{girdi:{kereste:3,celik:2,boynuz:1},zor:320,gun:7,b:520,s:[0,100,0,18,100]}}};
+ kisayay:{ad:'Kısa yay',men:440,has:46,dol:1.5,f:155,not:'Hızlı atar, yakından vurur',kul:null,b:1,sil:{girdi:{kereste:2,boynuz:1},zor:60,gun:3,b:60,s:[0,60,0,85,60]}},
+ yay:{men:570,has:60,dol:1.8,f:480,not:'At üstünde en rahatı',kul:['osm','kir','saf','mos','leh'],b:1},
+ uzunyay:{ad:'Uzun yay',men:640,has:72,dol:2.4,f:560,not:'Uzağa atar, germesi zor',kul:['fra','alm','ita','ven','leh'],b:1,sil:{girdi:{kereste:4,deri:1},zor:180,gun:5,b:170,s:[0,88,0,45,100]}},
+ arbalet:{ad:'Kundaklı yay',men:690,has:135,dol:4.4,f:950,not:'Yavaş dolar, sert vurur',kul:['ven','ita','alm','fra','leh','osm'],b:2,kundak:1},
+ agirarbalet:{ad:'Çelik kundaklı yay',men:800,has:215,dol:6.4,f:2200,not:'En uzağı ve en serti',kul:['ven','ita','alm','fra','osm'],b:3,kundak:1,sil:{girdi:{kereste:3,celik:2,boynuz:1},zor:320,gun:7,b:520,s:[0,100,0,18,100]}}};
 var SIRA=['kisayay','yay','uzunyay','arbalet','agirarbalet'],EN_OK=200;
 function kaydol(){for(var t in YAY){var Y=YAY[t];if(Y.sil&&!SILAHLAR[t])SILAHLAR[t]=Object.assign({ad:Y.ad},Y.sil);if(t==='arbalet'&&SILAHLAR.arbalet)SILAHLAR.arbalet.ad=Y.ad;if(typeof YAYLAR!=='undefined'&&YAYLAR.indexOf(t)<0)YAYLAR.push(t);}}
 kaydol();/* dönem verisi yüklenince SILAHLAR baştan yazılır, yaylar yine eklenir */try{window.DONEM.turet.push(kaydol);}catch(e){}
@@ -26,7 +26,7 @@ function esit(o){if(o&&S)S.oklar=Math.max(0,o.n);}
 function bitti(o){if(!o||!o.at)return;try{kazan('okculuk',Math.min(14,1+Math.round(o.at/3)));}catch(e){}o.at=0;esit(o);}
 /* nişan: dokunulan yerin yakınındaki düşman */
 function hedef(o,l,q,D,z,uygun){var v=null,m=40/Math.min(1,z||1);D.forEach(function(u){if(u.can<=0||uygun&&!uygun(u))return;var d=Math.hypot(u.x-q.x,u.y-20-q.y);if(d<m){m=d;v=u;}});
-  if(o.n<=0)return {err:'Okun kalmadı, pazardan al'};if(!v)return {err:'Vuracağın düşmana dokun'};if(Math.hypot(v.x-l.x,v.y-l.y)>o.men)return {err:'Menzil dışı, atını yaklaştır'};return {v:v};}
+  if(o.n<=0)return {err:'Okun kalmadı, pazardan al'};if(!v)return {err:'Vuracağın düşmana dokun'};if(Math.hypot(v.x-l.x,v.y-l.y)>o.men)return {err:'Menzil dışı'};return {v:v};}
 /* çizim (oyun_42 çizicisi): menzil halkası, dolum çubuğu, elde yay */
 var ALTIN=[1,.86,.45],TAHTA=[.36,.2,.09];
 function menzil(Z,x,y,r,t){var n=Math.round(r/6);for(var i=0;i<n;i++){var a=(i+t*1.2)/n*6.2832;Z.nokta(x+Math.cos(a)*r,y+Math.sin(a)*r,4.5,4.5,ALTIN,.85);}}

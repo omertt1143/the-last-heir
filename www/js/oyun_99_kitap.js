@@ -54,7 +54,9 @@ function engel(id){if(!var_(id))return 'Sende değil';if(okundu(id))return 'Okud
 function yanAl(id){var y=D().yan,i=y.indexOf(id);if(i>=0){y.splice(i,1);return;}if(y.length>=2)y.shift();y.push(id);}
 function oku(id){if(engel(id))return;isBaslat({tur:'okubol',gun:1,sure:1.3,kitap:id});}
 /* kitap bitti: hitabet her kitapla artar */
-function bitti(id){var d=D();d.yan=d.yan.filter(function(x){return x!==id;});try{beceriArt('hitabet',5);}catch(e){}
+/* savaş kitabı okununca meydanda işe yarar (tablo KITAP_SAVAS, oyun_43) */
+var SVK=function(id){var x=window.KITAP_SAVAS&&window.KITAP_SAVAS[id];return x?x[1]:'';};
+function bitti(id){var d=D();if(SVK(id))bil('⚔ Savaş dersi: '+SVK(id));d.yan=d.yan.filter(function(x){return x!==id;});try{beceriArt('hitabet',5);}catch(e){}
   if(!d.bs&&TUM.every(okundu)){d.bs=1;try{itibarEkle(150);gunlukYaz('🏆 Bilinen bütün kitapları okudun.');}catch(e){}bil('🏆 Bütün kitapları okudun! Âlimler adını duyunca ayağa kalkıyor.');}}
 var siradakiYan=function(){return D().yan.find(function(id){return var_(id)&&!okundu(id);});};
 /* kampta ve kuşatmada kandil ışığında bir bölüm */
@@ -203,7 +205,7 @@ var S_={
     if(S.ev2&&!ok)op+=dg('yan',y?'🏠 Evde bırak':'🎒 Yanına al',y?'yanında, kampta da okunur':'en çok iki kitap taşırsın','',0,id);if(sah)op+=dg('sat','💰 Sat · '+fm(satis(id,c))+' akçe',h?kac(E(lordu(h),'in'))+' armağanı, duyarsa darılır':d.mh[id]?'mühürlü, ucuza gider':'','',0,id);}
   else if(rafta){var f=fiyat(id,c);op+=dg('al','Satın al · '+fm(f)+' akçe',S.para<f?'keseni aşar':'','go',S.para<f||!!S.aktif,id);if(!ok)op+=dg('od','🪑 Burada ödünç oku · '+odF(id)+' akçe',n+' gün · ondan alıntı yapamazsın','',S.para<odF(id)||!!S.aktif,id);}
   else if(ok)op+=dg('bol','📖 Aklında kalanlar',n+' bölüm','',0,id);
-  return bas(K.ad,kac(K.yazar)+' · '+TUR[K.tur][0]+' · '+(K.bas?'basılı':'el yazması'),P.don||'kapat')+'<main><div class="ku">'+kapak(id)+'<p>'+kac(KO[id].oz)+'</p></div><p class="gr"><b>Gerçek bilgi</b>'+kac(K.gercek)+'</p>'+(d.mh[id]?'<p class="mu">Mühür: '+kac(d.mh[id])+'</p>':'')+'<p class="kz">'+(ok?'✓ Okudun'+(KO[id].soz?' · “'+kac(KO[id].soz)+'”':''):'Kazancı: '+beceriY(K))+'</p></main><footer>'+op+(P.not?'<p class="nt">'+kac(P.not)+'</p>':'')+'</footer>';},
+  return bas(K.ad,kac(K.yazar)+' · '+TUR[K.tur][0]+' · '+(K.bas?'basılı':'el yazması'),P.don||'kapat')+'<main><div class="ku">'+kapak(id)+'<p>'+kac(KO[id].oz)+'</p></div><p class="gr"><b>Gerçek bilgi</b>'+kac(K.gercek)+'</p>'+(SVK(id)?'<p class="gr"><b>Savaş dersi</b>'+kac(SVK(id))+'</p>':'')+(d.mh[id]?'<p class="mu">Mühür: '+kac(d.mh[id])+'</p>':'')+'<p class="kz">'+(ok?'✓ Okudun'+(KO[id].soz?' · “'+kac(KO[id].soz)+'”':''):'Kazancı: '+beceriY(K))+'</p></main><footer>'+op+(P.not?'<p class="nt">'+kac(P.not)+'</p>':'')+'</footer>';},
  raf:function(){var d=D(),A=S.kitaplar.concat(S.okunan.filter(function(x){return !var_(x);})).filter(function(x){return KITAPLAR[x];}),t=P.t,say_=function(q){return A.filter(function(x){return KITAPLAR[x].tur===q;});};
   if(!t){var oku_=S.kitaplar.filter(function(x){return KITAPLAR[x]&&!okundu(x);}).slice(0,4),ye=yazE();return bas('Kitapların',S.okunan.length+' / '+TUM.length+' okundu'+(d.bs?' · 🏆':''))+'<main class="or"><div class="tr">'+Object.keys(TUR).map(function(q){var L=say_(q);return dg('tur',TUR[q][1]+' '+TUR[q][0],L.length?L.length+' kitap':'yok','',!L.length,q);}).join('')+'</div>'+(oku_.length?'<h4>Okunacaklar</h4><div class="ls">'+oku_.map(satirK).join('')+'</div>':'')+'</main><footer>'+dg('yaz','✒ Kendi kitabını yaz',ye||'okuduklarına göre: '+KAL[kalite()][0],ye?'':'go',!!ye)+(d.es.length?dg('eserler','📜 Ailenin kitapları',d.es.length+' kitap'):'')+'</footer>';}
   var L=say_(t).sort(function(a,b){return okundu(a)-okundu(b);});return bas(TUR[t][0]+' kitapların',L.length+' kitap','raf0')+'<main class="or"><div class="ls'+(L.length>7?' ik':'')+'">'+L.map(satirK).join('')+'</div></main>';},

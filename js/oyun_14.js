@@ -171,7 +171,7 @@ function mektup(){const T=TF();
  T.mek.push({c,n,gun:S.gun,bit:S.gun+40});haber(`📨 ${CITY_EK[c].unvan} ${CITY_EK[c].lord} (${CITIES[c].ad}) bankana mektup yolladı: ${fk(n)} akçe borç istiyor. Bankanın Tefecilik bölümünde cevap ver.`);}
 function ay(){const T=TF();const f=FAIZ[zk()]||0.025;try{mektup();}catch(e){}
  Object.keys(T.kr).forEach(c=>{const k=T.kr[c];if(sahipOf(c)==='oyuncu'){delete T.kr[c];return;}
-  k.borc=Math.round(k.borc*(1+f));const b=bag(c);
+  /* faiz borç sınırının iki katında durur: ödenmeyen borç yıllar içinde milyonlara çıkıp serveti şişiriyordu */const ust=cap(c)*2;if(k.borc<ust)k.borc=Math.min(ust,Math.round(k.borc*(1+f)));const b=bag(c);
   if(b>=0.5)S.lordIliski[c]=Math.min(80,(S.lordIliski[c]||0)+1);
   if(b>=1.3&&!T.kac[c]&&rnd1()<0.25){const kd=komsuDevlet(c);if(kd){T.kac[c]={bit:S.gun+20,k:kd};haber(`⚠ ${CITY_EK[c].lord} borç altında eziliyor; ${KUL_AD[kd]} himayesine sığınmayı düşünüyor. 20 gün içinde haczetmezsen ${CITIES[c].ad} onlara geçer, alacağın batar.`);}}});
  Object.keys(T.kac).forEach(c=>{const K=T.kac[c];if(S.gun<K.bit)return;delete T.kac[c];const k=T.kr[c];if(!k||sahipOf(c)==='oyuncu')return;

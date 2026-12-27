@@ -65,7 +65,6 @@ son gayret = last effort
 {} · Şehre giriş %{} · {} = {} · Into the city {}% · {}
 günde = days
 Yardım ordusu {} = Relief army {}
-{}, {}. gün · Sur %{}{} = {}, day {} · Wall {}%{}
 Tutumlu marangoz = Thrifty carpenter
 mühendislik {n} = engineering {n}
 Yay = Bow
