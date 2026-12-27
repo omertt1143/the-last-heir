@@ -45,7 +45,7 @@ var bekle=0;function iste(){if(!bekle)bekle=requestAnimationFrame(function(){bek
 /* kendi taşıdığımız düğümler sayılmaz; konuşma ekranı yoksa iş yapılmaz */
 function izle(L){if(!sahne&&!document.querySelector('.boy68'))return;for(var i=0;i<L.length;i++){var m=L[i];if(dis.contains(m.target))continue;var a=[].concat([].slice.call(m.addedNodes),[].slice.call(m.removedNodes));if(m.type==='attributes'||a.some(function(x){return x!==dis&&!/^(cp99g|drn98)/.test(x.className||'')&&(x.nodeType===1);}))return tara();}}
 var G=new MutationObserver(function(L){try{izle(L);}catch(e){console.error('cp99',e);yok=1;birak();}});
-[document.getElementById('app')].concat(['fl54','sb63','sl79','al99'].map(function(i){return document.getElementById(i);})).forEach(function(e){if(e)G.observe(e,{childList:true,subtree:e.id==='app',attributes:e.id!=='app',attributeFilter:e.id!=='app'?['hidden']:undefined});});
+[document.getElementById('app')].concat(['fl54','sb63','sl79','al99','om99'].map(function(i){return document.getElementById(i);})).forEach(function(e){if(e)G.observe(e,{childList:true,subtree:e.id==='app',attributes:e.id!=='app',attributeFilter:e.id!=='app'?['hidden']:undefined});});
 /* yüzün duygusu: oyun portreyi çizerken söyler */
 if(typeof portre==='function'){var _p=portre;portre=function(o){var h=_p.apply(this,arguments);if(o&&typeof h==='string'){var m=/href="por\/(\w+)\.jpg/.exec(h);if(m)RUH[m[1]]=o.ruh||'';}return h;};}
 document.addEventListener('click',function(e){if(soyler&&sahne&&sahne.contains(e.target)&&!e.target.closest('button,a,[data-a],[data-f]')&&p)p.bitir();},true);
