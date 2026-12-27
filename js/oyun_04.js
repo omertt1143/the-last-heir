@@ -757,7 +757,7 @@ function fethet(c){const eski=sahipOf(c);S.sahip=S.sahip||{};S.mulk=S.mulk||{};c
  const m=`👑 ${S.ad}, ${ekle(CITIES[c].ad,'yi')} ${KUL_AD[eski]} elinden aldı!`;akisEkle(m,'oyuncu');gunlukYaz(m);toast(m);hikayeKontrol();
  const yag=Math.round(CITY_EK[c].b*500*(0.8+Math.random()*0.5));S.para+=yag;return `Şehir artık senin! Hazineden ve ileri gelenlerden ${fmt(yag)} akçe ele geçirdin. ${n} askerini garnizon olarak bıraktın; 30 şehirli de nöbete yazıldı. Saraya gidip vergiyi, garnizonu ve valiyi ayarla.`;}
 const VERGI={dusuk:{ad:'Düşük',c:0.6,h:3},orta:{ad:'Orta',c:1,h:0},yuksek:{ad:'Yüksek',c:1.5,h:-4}};
-function mulkGelir(c){const M=S.mulk[c];return Math.round(CITY_EK[c].b*460*VERGI[M.vergi].c*(0.4+M.huzur/100*0.8)/(1+0.03*Math.max(0,Object.keys(S.mulk||{}).length-1)));}
+function mulkGelir(c){const M=S.mulk[c];return Math.round(CITY_EK[c].b*460*VERGI[M.vergi].c*(0.4+M.huzur/100*0.8)/(1+0.015*Math.max(0,Object.keys(S.mulk||{}).length-1)));}
 function mulkSavunma(c){const M=S.mulk[c];return Math.round(M.garnizon*1.6*(1+M.huzur/250)+(M.vali?40+(M.vali.lvl||1)*8:0)+(S.sehir===c&&!S.aktif?orduGucHam():0));}
 function mulkTehdit(c){return Math.round(Z().dusman*(120+CITY_EK[c].b*90+Math.max(0,yilNow()-(S.yil0||1550))*6)*(1+Math.min(3,0.05*Math.max(0,Object.keys(S.mulk||{}).length-2))));}
 /* şehrin haftalık gideri ve kazançtan kasaya giren pay */

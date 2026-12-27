@@ -1260,6 +1260,10 @@ Kapı % = Gate %
 {} beyi yardımını unutmaz = The lord of {} will not forget your help
 {} adlı korsan, {}'~ gemisinin peşinde = The pirate named {} is after the ship of {}
 {n} günün var, bir limana uğra = You have {n} days, put in at a harbor
+Gemide {n} muhafız var, {n} olursa korsanı püskürtür = The ship has {n} guards; with {n} it will drive the pirate off
+Gemide {n} muhafız var = The ship has {n} guards
+{} yaklaştı: {n} gün sonra {}'~ gemisini alacak = {} is close: in {n} days he will take the ship of {}
+Bir limana uğra = Put in at a harbor
 # liman
 Yoldayken olmaz = Not while you are on the road
 Önce biraz nam kazan = First win some renown
