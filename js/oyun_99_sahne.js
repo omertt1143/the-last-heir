@@ -20,6 +20,7 @@ var cl=function(x,a,b){return Math.max(a,Math.min(b,x));},hs=function(s){var h=7
 /* kuşbakışı pazar resminin önünde kişi havada duruyordu: konuşmada pazarın içi görünür */
 var YERINE={'yer/pazar_osm':'mekan/pazar','yer/pazar_saf':'mekan/pazar','yer/pazar_kir':'mekan/pazar','yer/pazar_alm':'arka/s_pazar_bati','yer/pazar_fra':'arka/s_pazar_bati'};
 function sec(b,k,hik){var o={b:YERINE[b]||b,on:'',koy:null,taht:0};
+ if(hik&&HUK.test(k)&&/^arka\/s_saray_(dogu|bati)$/.test(b)){/* hikâyede sarayda hükümdar hep taht odasındadır */o.taht=1;o.b=/dogu/.test(b)?'mekan/harem':b;return o;}
  if(/^arka\/s_saray_(dogu|bati)$/.test(b)&&!hik){var g=0;try{g=Math.floor(S.gun/3);}catch(e){}var h=HUK.test(k),n=(hs(k)+g)%(h?3:2);
   if(h&&n===0){o.taht=1;o.b=/dogu/.test(b)?'mekan/harem':b;return o;}
   if(n===(h?1:0))o.b='mekan/kutuphane';else if(!h&&g%2)o.koy=['cadir',1,0];return o.b===b?o:tak(o);}
