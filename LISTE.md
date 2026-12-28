@@ -81,6 +81,6 @@ Sırayla yapılır; Ömer beğenmeden sonrakine geçilmez. Zar yok, yeni açıl�
 Kod ve görsel alınmaz, yalnız fikir; kuralı bizimdir. Biri beğenilmeden ötekine geçilmez. 8. bölümle çakışmaz.
 1. Büyüyen haydut reisleri (Bandit Militias): `oyun_99_haydutbas.js`. Denemede, Ömer'in onayını bekliyor.
 2. Savaş yorgunluğu (Diplomacy): `oyun_99_yorgun.js`. Denemede, Ömer'in onayını bekliyor.
-3. Çalışan garnizon (Improved Garrisons): talim, asker toplama, yol devriyesi.
+3. Çalışan garnizon (Improved Garrisons): `oyun_99_garnizon.js`. Denemede, Ömer'in onayını bekliyor.
 4. Esaret hikâyeleri (Captivity Events): bugün üç düğme ve zarlı kaçış var.
 5. Kendi köyünü kurma (Player Settlement).

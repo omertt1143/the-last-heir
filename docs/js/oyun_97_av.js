@@ -125,7 +125,7 @@ function ara(a){if(a.kv97n||a.deniz||a.kvg||a.gun<3||a.p<.08||a.p>.7||ogr()||win
       if(K.kar&&window.__ak99){window.__ak99.karBasladi(C.id);bil('⚔ '+K.ad+' seni buldu! Kaçırdığın kardeşinin hesabını soracak. Şehre varırsan kurtulursun.');return;}
       if(K.prl){C.sayi=K.say||C.sayi;ceteSenkron();bil('⚔ '+K.ad+' alacağını tahsile geldi! Şehre varırsan kurtulursun.');return;}
       bil('🏴 '+KA(K.kul)+' lordları soyduğun kervanı unutmadı: '+C.ad+' çetesini peşine taktılar!');return;}}
-  var c=(S.ceteler||[]).find(function(c){if(c.olu||c.prl||c.gorev||a.yer===c.id||(a.cg&&a.cg[c.id])||c.sayi<Math.max(4,n*.9))return false;var d=uz(yeri('cete',c),P);return d>3&&d<8;});if(c)kovala(a,'cete',c);}
+  var c=(S.ceteler||[]).find(function(c){if(c.olu||c.prl||c.gorev||window.__gr99&&window.__gr99.korur(P.x,P.y,c.sayi)||a.yer===c.id||(a.cg&&a.cg[c.id])||c.sayi<Math.max(4,n*.9))return false;var d=uz(yeri('cete',c),P);return d>3&&d<8;});if(c)kovala(a,'cete',c);}
 var KV=null;/* son kovalanan yolculuk */
 function kvBitir(k,m,kaz){sal(k.tip,k.id);KV=null;if(m)bil(m);if(kaz)try{kazan('binicilik',8);}catch(e){}serit();}
 {var _a=adim;adim=function(){var a=S&&S.aktif;if(!a||a.tur!=='yol')return _a.apply(this,arguments);
