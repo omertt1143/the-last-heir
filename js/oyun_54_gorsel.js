@@ -17,7 +17,7 @@ var saray=function(){return DOGU[kr()]?'kart/mekan/divan.jpg':'kart/mekan/salon_
 var R={esg:function(){return yer('ev');},vakit:'kart/sahne_dugun_dogu.jpg',gece:'kart/mekan/gece.jpg',esh:function(){return yer('pazar');},ess:'kart/mekan/eglence.jpg',is:'kart/mekan/ordugah.jpg',eveyolla:function(){return yer('kapi');},
  cocuk:'kart/sahne_cocukluk_5.jpg',daire:harem,bilgi:'kart/sahne_kitaplik.jpg',
  orduya:'kart/mekan/ordugah.jpg',i_ticaret:function(){return yer('pazar');},i_dip:saray,i_casus:'kart/mekan/casus.jpg',i_ev:harem,
- lv:function(){return yer('hamam');},aga:saray,agaKov:function(){return yer('kapi');},senlik:'kart/mekan/eglence.jpg',
+ lv:harem,aga:saray,agaKov:function(){return yer('kapi');},senlik:'kart/mekan/eglence.jpg',
  e_dovus:function(){return yer('arena');},e_bilgi:'kart/mekan/kutuphane.jpg',e_ticaret:function(){return yer('pazar');},e_siyaset:saray,
  edu:'kart/sahne_kitaplik.jpg',veliaht:function(){return yer('saray');},cvakit:function(){return yer('ev');},gonder:'kart/sahne_cocukluk_14.jpg',ccagir:function(){return yer('ev');},
  g_lord:function(){return yer('saray');},g_tuccar:function(){return yer('pazar');},g_yeralti:function(){return yer('sokak');},

@@ -43,7 +43,7 @@ try{const st=document.createElement('style');st.textContent='.ysilah{display:fle
 /* ================= ADIM 159u: KONUŞMA SAHNESİ — bir konuşma sonucu artık köşede yazı olarak değil, tam ekran sohbet olarak gelir ================= */
 (function(){
 const LORD_T=['k154','h152','b155','y152','sf143','vs143'];
-const ARKA={lord:'divan',banka:'divan',m_hamam:'hamam',han:'meyhane',arka:'meyhane',tuccar:'liman',pazar:'pazar',demirci:'demirhane',arena:'arena',kapi:'kapi',mulk:'koy',atolye:'pazar',m_ibadet:'cami'};
+const ARKA={lord:'divan',banka:'divan',han:'meyhane',arka:'meyhane',tuccar:'liman',pazar:'pazar',demirci:'demirhane',arena:'arena',kapi:'kapi',mulk:'koy',atolye:'pazar',m_ibadet:'cami'};
 function arka(){if(S.mod==='dunya'||S.aktif)return 'cadir';return ARKA[S.panel]||'eglence';}
 function ayir(m){/* "Kişi «konu» konusunu açtı: “söz”" → anlatım + söz */
  m=String(m).replace(/"([^"]{4,})"/g,'“$1”');
@@ -547,7 +547,7 @@ try{const _oh=olumHTML;olumHTML=function(){let h=_oh.apply(this,arguments);try{i
 /* 162b: hikâye zinciri — sıradaki kişi nerede bekliyorsa hedef şeridi orayı söyler; her şey handa tetiklenmesin */
 (function(){const Z0=window.__z149;if(!Z0)return;const ZN=Z0.ZINCIR,ZY=()=>S&&S.zincir;const pn=()=>S.panel||'';
  const bul=id=>ZN.find(s=>s.id===id)||{};
- const dinlenYeri=()=>{try{const L=mekanlar(S.sehir);return L.find(m=>m.tur!=='ibadet')||L[0];}catch(e){return {ad:'Mekân',tur:'hamam'};}};
+ const dinlenYeri=()=>{try{const L=mekanlar(S.sehir);return L.find(m=>m.tur!=='ibadet')||L[0];}catch(e){return {ad:'Mekân',tur:'ibadet'};}};
  const trnKatildi=()=>Object.keys(S.turnuvaKatil||{}).length>0||!!(S.turnuva&&S.turnuva.c);
  /* yerler */
  bul('han0').yer=()=> 'Han';bul('pazar').yer=()=>'Han';bul('arena').yer=()=>'Pazar';
@@ -588,7 +588,7 @@ const bec=k=>(S.beceri&&S.beceri[k])||0;
 const sans=(taban,bk,bol)=>Math.random()<Math.min(0.92,taban+bec(bk)/bol);
 const yerAd=()=>(CITIES[S.sehir]||{}).ad||'';
 const kisiP=(tip,seed,ruh,c)=>({tip,kul:kul(c),seed:String(seed),ruh:ruh||'notr'});
-const SAHNE={han:'meyhane',arka:'meyhane',pazar:'pazar',arena:'arena',m_hamam:'hamam',m_ibadet:'cami',yol:'cadir',tuccar:'liman',demirci:'demirhane'};
+const SAHNE={han:'meyhane',arka:'meyhane',pazar:'pazar',arena:'arena',m_ibadet:'cami',yol:'cadir',tuccar:'liman',demirci:'demirhane'};
 const OL=()=>S.ol161=S.ol161||{son:{},gun:-99};
 
 /* ---------- yeni tanış kişi ---------- */
@@ -641,7 +641,7 @@ ekle({id:'sarhos',yer:['han'],w:2,kur:()=>{const ad=adSec(kul(),'e');return {ad,
  }});
 
 /* HAN/MEKÂN · derviş */
-ekle({id:'dervis',yer:['han','m_hamam','m_ibadet'],w:1,kur:()=>({ad:'Gezgin derviş',kim:'Yolcu',p:kisiP('tuccar','dv'+S.gun,'notr'),anlat:'Yaşlı bir derviş yanına oturdu, avucuna uzun uzun baktı.',soz:'Senin yolun uzun evlat; ama sonunda bir taç gölgesi görüyorum. Bir lokma ekmek verirsen sana dua ederim.',
+ekle({id:'dervis',yer:['han','m_ibadet'],w:1,kur:()=>({ad:'Gezgin derviş',kim:'Yolcu',p:kisiP('tuccar','dv'+S.gun,'notr'),anlat:'Yaşlı bir derviş yanına oturdu, avucuna uzun uzun baktı.',soz:'Senin yolun uzun evlat; ama sonunda bir taç gölgesi görüyorum. Bir lokma ekmek verirsen sana dua ederim.',
   sec:[['🪙 Sadaka ver (5 akçe)','ver',S.para<5?'paran yok':''],['🙏 Ne gördüğünü sor','sor'],['🙅 Uzaklaş','git']]}),
  sec:(k)=>{if(k==='git')return {anlat:'Derviş arkandan gülümsedi.',soz:'Yol senin, nasip Allah’ın.'};
   if(k==='ver'){S.para-=5;itibarEkle(2);return {anlat:'Derviş sadakanı aldı, ellerini açıp dua etti. Handakiler bunu gördü.',soz:'Cömert ol; cömertlik insanın kalesidir.'};}
@@ -679,7 +679,7 @@ ekle({id:'toy',yer:['arena'],w:2,kur:()=>{const ad=adSec(kul(),'e');return {ad,k
   kazan('dovus',3);itibarEkle(3);return {anlat:`${ekTR(o.v.ad,'ye')} saatlerce gard ve hamle gösterdin. Arenada herkes izledi.`,soz:'Sağ ol usta! Adını herkese anlatacağım!',chg:[['🎖 Gençler adını anıyor',true]]};}});
 
 /* MEKÂN · dedikodu */
-ekle({id:'dedikodu',yer:['m_hamam','han'],w:2,kur:()=>({ad:'Geveze yolcu',kim:yerAd(),p:kisiP('tuccar','tl'+S.gun,'mutlu'),anlat:'Yanındaki adam sesini alçaltıp sana doğru eğildi.',soz:'Sana bir şey diyeceğim ama benden duymadın, tamam mı?',
+ekle({id:'dedikodu',yer:['han'],w:2,kur:()=>({ad:'Geveze yolcu',kim:yerAd(),p:kisiP('tuccar','tl'+S.gun,'mutlu'),anlat:'Yanındaki adam sesini alçaltıp sana doğru eğildi.',soz:'Sana bir şey diyeceğim ama benden duymadın, tamam mı?',
   sec:[['👂 Dinle','dinle'],['🙅 Dedikodu dinlemem','hayir']]}),
  sec:(k)=>{if(k==='hayir')return {anlat:'Adam omuz silkti.',soz:'Sen bilirsin, kazanacağın parayı kaçırıyorsun.'};return {anlat:'Adam etrafa bakınıp fısıldadı.',soz:haberIpucu()};}});
 
