@@ -880,6 +880,7 @@ function kur(){
       else if(g.tur==='kervan'){var yolda=S.aktif&&S.aktif.kvg===g.id;c=yolda?g.hedef:g.sehir;if(!CITIES[c])return;if(yolda){koy('g'+g.id,'isaret',CITIES[c].x,CITIES[c].y,null);var_.refakat=1;gorevYap('refakat','kervan',0,0,null);gorF.refakat.ref=1;}else{q=yan(c);koy('g'+g.id,'kervan',q[0],q[1],c);}}
       else if(g.tur==='kale'&&CITIES[g.sehir]){var A=CITIES[g.sehir];q=yan(g.sehir);koy('g'+g.id,'kale',A.x+(q[0]-A.x)*1.4,A.y+(q[1]-A.y)*1.4,g.sehir);}
       else if((g.hedef||g.sehir)&&CITIES[g.hedef||g.sehir]){c=g.hedef||g.sehir;q=yan(c);koy('g'+g.id,'bey',q[0],q[1],c);}}catch(e){}});
+    try{var ek=window.__er99&&window.__er99.haritada();if(ek){var_.er=1;gorevYap('er','kervan',0,0,null);gorF.er.ref=1;gorF.er.er=ek;}}catch(e){}
     try{var I=S.intikam;if(I&&!I.bitti&&I.asama===1&&I.yol){var p=yolOrta(I.yol);koy('intikam','cete',p[0],p[1],I.yol[1]);}}catch(e){}
     Object.keys(gorF).forEach(function(k){if(!var_[k]){gorF[k].spr.destroy({children:true});delete gorF[k];}});
     /* basılan kampın yıkıntısı üç gün durur; dokunulmaz */
@@ -890,7 +891,7 @@ function kur(){
   function gorevOlcek(k,kucuk){if(!resT)return;[gorF,yikF].forEach(function(M){Object.keys(M).forEach(function(i){var o=M[i];o.spr.scale.set(o.px*kucuk*k/o.tw);});});}
   function gorevCiz(){Object.keys(gorF).forEach(function(k){var o=gorF[k];
     if(o.iz){o.x=o.iz.x;o.y=o.iz.y;}
-    else if(o.ref){var yn=oy.__yon||1;o.x=oyuncu.x-yn*82/cam.z;o.y=oyuncu.y+6/cam.z;o.spr.visible=!oyuncu.gemi&&!oyuncu.gecis;o.un.visible=false;o.ic.scale.x=yn;o.ic.texture=kareSec(gorT.kervan,S.aktif&&!S.aktif.durdu,0);}
+    else if(o.ref){var yn=oy.__yon||1;o.x=oyuncu.x-yn*82/cam.z;o.y=oyuncu.y+6/cam.z;o.spr.visible=!oyuncu.gemi&&!oyuncu.gecis;o.un.visible=false;o.ic.scale.x=yn;o.ic.texture=kareSec(o.er&&ordT[krKod(o.er)]||gorT.kervan,S.aktif&&!S.aktif.durdu,0);}
     else if(o.ic&&!o.K){var w=(zaman*.16+o.ph)%2,ileri=w<1,u=ileri?w:2-w;/* yolun başında ve sonunda biraz bekler */var e=Math.max(0,Math.min(1,(u-.12)/.76)),yur=efekt&&e>0&&e<1;if(!efekt)e=.5;
       o.x=o.x0+(e-.5)*3.4;o.ic.scale.x=ileri?1:-1;o.ic.texture=kareSec(gorT[o.tip],yur,o.ph);}
     if(o.K&&efekt){o.K.bay.skew.y=Math.sin(zaman*5+o.ph)*.16;o.K.ates.alpha=.55+.4*Math.sin(zaman*9+o.ph);}
