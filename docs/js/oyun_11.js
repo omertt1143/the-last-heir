@@ -1094,7 +1094,7 @@ const ek=()=>led().length*12+nam()*15,harN=c=>{const h=B().har[c];return h===und
 window.__baron138={ok:()=>led().length>=1||(B().ilan>0),ek,guc:c=>guc(c),is:ISY,HAR,har:harN,harYaz:(c,n)=>{if(HAR[n])B().har[c]=n;}};
 /* menü kapısını aç: Krallık sekmesi baronlara da görünür */
 /* krallık ekranına Yeraltı sekmesi */
-function guc(c){const y=Y(),I=ISY(c);const P=cn(c)*5+I.ates*1.5+I.hazir*2+y.saygi*.5+(typeof orduSay==='function'?orduSay():0)*1.2+ek();const G=Math.round(sehirGarnizon(c)*.35)+40;return {P,G,p:cl(P/(P+G),.1,.88)};}
+function guc(c){return window.__isy111.guc(c);}/* oyun_10 ile tek hesap */
 function bar(l,v,c){return `<div class="sk"><span>${l}</span><span class="bar"><i style="width:${cl(v,0,100)}%;background:${c}"></i></span><b>${Math.round(v)}</b></div>`;}
 function yeraltiHTML(){const y=Y(),L=led(),b=B(),dis=mesgul()?'disabled':'';
  let h=`<div class="sec"><h4>🕳 Yeraltı Baronluğu · ${unvan(L.length)}</h4><p class="note">${L.length} şehrin arka sokaklarında sözün geçiyor. Haraç topla, öfkeyi ısıt; ya da bir şehri içeriden çökert. Üç şehir baronluk, beş şehir büyük baronluk, yedi şehir yeraltı krallığı demektir.</p>`;
@@ -1106,7 +1106,7 @@ function yeraltiHTML(){const y=Y(),L=led(),b=B(),dis=mesgul()?'disabled':'';
   const okI=sartI.every(s=>s[0]),sartM=[[nam()>=2,'nam ≥ Saygın'],[n>=12,'çete ≥12'],[y.saygi>=40,'saygı ≥40'],[(S.can??100)>50,'can >50']],okM=sartM.every(s=>s[0]);
   h+=`<div class="sec"><h4>🏴 ${esc(CITIES[c].ad)} <small>(${esc(E.unvan)} ${esc(E.lord)})</small></h4>${bar('Çete',n*4,'#8a7a5a')}${bar('Halkın öfkesi',I.ates,'#d8483a')}${bar('Silah hazırlığı',I.hazir,'#6a8fd8')}
   <div class="chips"><button class="chip" data-a="krl" data-t="br138" data-k="har" data-c="${c}">💰 ${HAR[har].ad} ↻<small>Haftalık ${fm(Math.round(n*HAR[har].m))} akçe; öfke ${HAR[har].at>0?'+':''}${HAR[har].at}/hafta.</small></button>
-  <button class="chip" data-a="krl" data-t="br138" data-k="isyan" data-c="${c}" ${(!aci||!okI||dis)?'disabled':''}>🔥 İç isyan başlat · şans ≈ %${Math.round(g.p*100)}<small>${aci?'':'Şehirde olmalısın. '}${sartI.filter(s=>!s[0]).map(s=>s[1]).join(', ')||'Hazırsın.'}</small></button>
+  <button class="chip" data-a="krl" data-t="br138" data-k="isyan" data-c="${c}" ${(!aci||!okI||dis)?'disabled':''}>🔥 İç isyan başlat<small>${aci?'':'Şehirde olmalısın. '}${sartI.filter(s=>!s[0]).map(s=>s[1]).join(', ')||'Hazırsın.'}</small></button>
   <button class="chip" data-a="krl" data-t="br138" data-k="meydan" data-c="${c}" ${(!aci||!okM||dis)?'disabled':''}>⚔ ${ekTR(esc(E.lord),'ye')} meydan oku<small>${aci?'':'Şehirde olmalısın. '}Teke tek dövüş. ${sartM.filter(s=>!s[0]).map(s=>s[1]).join(', ')||'Kazanırsan şehir senin.'}</small></button></div></div>`;});
  return h;}
 const _kh=krallikHTML;
@@ -1126,17 +1126,17 @@ krlTik=function(a,b){const d=b&&b.dataset;if(!(a==='krl'&&d&&d.t==='br138'))retu
  try{
   if(d.k==='har'){bb.har[c]=((bb.har[c]===undefined?1:bb.har[c])+1)%3;m=`💰 ${CITIES[c].ad}: ${HAR[bb.har[c]].ad} düzenine geçildi.`;}
   else if(d.k==='isyan'){if(mesgul()||S.sehir!==c||own(c))return true;const I=ISY(c),n=cn(c);
-   if(!(n>=10&&I.ates>=50&&I.hazir>=40&&y.heat<=80&&(S.can??100)>40))return true;
+   if(!(n>=10&&I.ates>=50&&I.hazir>=40&&y.heat<=80&&(S.can??100)>40&&window.__isy111.buyukOk(c)))return true;
    const g=guc(c),eski=sahipOf(c);
-   if(Math.random()<g.p){const kay=Math.round(n*.25);if(y.cete[c])y.cete[c].n=Math.max(5,n-kay);y.saygi+=40;itibarEkle(70);y.heat=Math.max(0,y.heat-Math.min(30,y.heat));
+   if(g.P>=g.ger){const kay=Math.round(n*.25);if(y.cete[c])y.cete[c].n=Math.max(5,n-kay);y.saygi+=40;itibarEkle(70);y.heat=Math.max(0,y.heat-Math.min(30,y.heat));
     Object.keys(CITIES).filter(k2=>sahipOf(k2)===eski).forEach(k2=>S.lordIliski[k2]=cl((S.lordIliski[k2]||0)-20,-100,100));
     const r=fethet(c);try{if(S.mulk&&S.mulk[c])S.mulk[c].huzur=70;}catch(e){}delete S.isyan111[c];
     S.hikayeKart={baslik:'Şehir içeriden çöktü',satir:[`${ekTR(esc(CITIES[c].ad),'de')} fenerler aynı anda söndü; garnizon içeriden çözüldü.`,'Barondan hükümdara giden yolun ilk kapısı açıldı.'],odul:`Şehir senin · çeteden ${kay} adam kayıp`,dugme:'Tamam'};
     m='🔥 İç isyan başarılı! '+r;}
    else{if(y.cete[c])y.cete[c].n=Math.max(3,Math.round(n*.5));S.can=Math.max(5,(S.can??100)-30);const alp=Math.max(0,Math.min(S.para,500));S.para-=alp;y.heat=cl(y.heat+30,0,100);I.ates=0;I.hazir=Math.floor(I.hazir/2);S.lordIliski[c]=Math.min(0,S.lordIliski[c]||0);
-    let ek='';if(Math.random()<.4){y.lider[c]=false;ek=' Çetenin başındaki yerini de kaybettin.';}
+    let ek='';if(cn(c)<8){y.lider[c]=false;ek=' Çetenin başındaki yerini de kaybettin.';}
     m=`💥 İç isyan bastırıldı: çetenin yarısı kırıldı, can −30${alp?`, ${alp} akçe kaybı`:''}, aranma +30.${ek}`;}}
-  else if(d.k==='meydan'){if(mesgul()||S.sehir!==c||own(c))return true;const n=cn(c);if(!(nam()>=2&&n>=12&&y.saygi>=40&&(S.can??100)>50))return true;
+  else if(d.k==='meydan'){if(mesgul()||S.sehir!==c||own(c))return true;const n=cn(c);if(!(nam()>=2&&n>=12&&y.saygi>=40&&(S.can??100)>50&&window.__isy111.buyukOk(c)))return true;
    const E=CITY_EK[c];duelloBaslat({tip:'lordmey',ad:E.unvan+' '+E.lord,hasar:16+(E.b||1),sure:2.7,ek:1+Math.floor((E.b||1)/2),c});kaydet();render();return true;}
  }catch(e){if(window.console)console.error('br138',e);}
  if(m)S.son={metin:m,chg};kaydet();render();return true;};
