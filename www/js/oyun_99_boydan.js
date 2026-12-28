@@ -13,6 +13,7 @@ if(typeof document==='undefined'||!document.head)return;
 var st=document.createElement('style'),B='html body .boy68:has(>.bdn99)',T='html body .tam68>.boy68:has(>.bdn99)';
 st.textContent=B+','+T+'{width:auto;height:clamp(200px,43vh,350px);aspect-ratio:584/776;flex:0 1 auto;min-height:150px;margin:0 auto -34px;border:0;border-radius:0;box-shadow:none;background:none;overflow:visible}'+
 B+'>svg.portre{display:none!important}'+
+'html body .boy68:empty{height:0!important;aspect-ratio:auto!important;border:0!important;box-shadow:none!important}'+/* kişi gittiyse ya da resmi gelmediyse boş çerçeve kalmaz */
 '.boy68>.bdn99{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:50% 100%;filter:drop-shadow(0 6px 14px #000a);-webkit-mask-image:linear-gradient(#000 80%,#0000 99%);mask-image:linear-gradient(#000 80%,#0000 99%)}.boy68>.bdn99.yeni{animation:bdn99 .3s ease-out}@keyframes bdn99{from{opacity:0;transform:translateY(8px)}}'+
 /* olay ve hikâye ekranında ad figürün solunda, altta durur */
 T+'{margin:0 2px -12px auto}html body .tam68:has(>.boy68>.bdn99) .dust{margin:-94px 0 0 18px!important;height:92px;max-width:calc(100% - 40px)}html body .tam68:has(>.boy68>.bdn99) .dust .dad2,html body .tam68:has(>.boy68>.bdn99) .dust .iktur{max-width:48%!important}';

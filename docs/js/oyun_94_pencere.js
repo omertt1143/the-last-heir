@@ -41,7 +41,7 @@ var css=document.createElement('style');css.textContent=
 ID.map(function(i){return '#'+i+' .r94';}).join(',')+'{padding-top:0!important;padding-left:0!important;padding-right:0!important;overflow:hidden}'+
 '.r94>*:not(.g94){margin-left:14px!important;margin-right:14px!important}.r94>button{width:calc(100% - 28px)!important}'+
 ID.map(function(i){return '#'+i+' .b button small,#'+i+'>.k>button small';}).join(',')+'{font-size:13px!important}';
-css.textContent+='body.sm36v #tk238{bottom:calc(env(safe-area-inset-bottom,0px) + 218px)}#topbar #tbinfo{padding-left:6px;letter-spacing:.2px}';/* haber balonu şehir menüsünün düğmelerini örtmesin */
+css.textContent+='#topbar #tbinfo{padding-left:6px;letter-spacing:.2px}';
 document.head.appendChild(css);
 function giydir(o){var k=o.querySelector('[data-g94]');if(!k||k.querySelector('.g94')||typeof S==='undefined'||!S)return;
  try{var p=k.dataset.g94.split(':'),s=sahne(p[0],p[1]);if(!s)return;var y=[];try{y=yuzler(p[0],p[1],p.slice(2).join(':')).filter(Boolean);}catch(e){}

@@ -58,7 +58,7 @@ const IS=[
  {k:'ferman',get ad(){return FAD()[0];},kd:1,r:2,ik:'📜',img:'kart/arka/sahte_oda_gece.jpg',get alt(){return FAD()[1];},para:350,sp:14,ht:8,bc:'zanaat',
   nasil:[['✒','Parlayan <b>noktadan başla</b>, armayı çiz'],['〰','Çizgiyi parmağınla <b>taşmadan</b> izle'],['⏳','Mum sönmeden <b>bitir</b>, mührü bas']]},
  {k:'baskin',ad:'Çete baskını',kd:1,r:2,ik:'🗡',img:'kart/arka/gece_baskin.jpg',alt:'Rakip çetenin inini bas',para:700,sp:26,ht:14,bc:'taktik',
-  nasil:[['🃏','Adam seç, <b>bir yola dokun</b>: oradan yürür'],['⚔','Kalkan <b>kurşunu keser</b>, bıçak <b>tüfekçiyi</b> biçer'],['🚪','İnin <b>kapısını kır</b>, reisi devir']]},
+  nasil:[['🃏','Adam seç, <b>bir yola dokun</b>: oradan yürür'],['⚔','Kalkan <b>kurşunu keser</b>, bıçak <b>tüfekçiyi</b> biçer'],['💀','Sokağın <b>sonuna yürü</b>, reisi devir']]},
  {k:'konvoy',ad:'Hazine konvoyu',kisa:'Pusu',kd:2,r:3,ik:'🐎',img:'kart/savas/arazi_orman.jpg',alt:'Ormanda pusu kur',para:1200,sp:34,ht:18,bc:'taktik',
   nasil:[['🌳','Çalılara dokun, <b>adamını gizle</b>'],['⬆','Vurdukça para gelir, <b>güçlendir</b>'],['💰','<b>Hazine arabaları</b> kaçmadan durdur']]},
  {k:'saray',ad:'Saray soygunu',kd:2,r:4,ik:'👑',img:'kart/mekan/hazine.jpg',alt:'Avlu, kasa, çatı: üç perde',para:2600,sp:60,ht:30,bc:'gizlilik',
