@@ -464,7 +464,7 @@ function cepHTML(){const c=S.sehir,y=Y(),mes=!!S.aktif;
  <div class="chips">${HEDEF.map(h=>{const p=Math.round(cepSans(h,c)*100),kil=h.nam&&nam()<h.nam;return `<button class="chip" data-a="mg112" data-g="cep" data-h="${h.k}" ${mes||kal<=0||kil||y.heat>=90?'disabled':''}>${h.ik} ${h.ad} · şans ≈ %${p}<small>${kil?'Nam '+NAM[h.nam].ad+' gerek.':`Kazanç ~${h.od[0]}–${h.od[1]} akçe · ${h.not}`}</small></button>`;}).join('')}</div></div>`;}
 
 /* ---------------- SOKAKTAN İSYAN ---------------- */
-function isyanGuc(c){const y=Y(),C=cete(c),I=ISY(c);const P=C.n*5+I.ates*1.5+I.hazir*2+y.saygi*0.5+orduSay()*1.2;const G=Math.round(sehirGarnizon(c)*0.35)+40;return {P,G,p:clamp(P/(P+G),.1,.88)};}
+function isyanGuc(c){const y=Y(),C=cete(c),I=ISY(c);const P=C.n*5+I.ates*1.5+I.hazir*2+y.saygi*0.5+orduSay()*1.2+(window.__baron138?window.__baron138.ek():0);const G=Math.round(sehirGarnizon(c)*0.35)+40;return {P,G,p:clamp(P/(P+G),.1,.88)};}
 function isyanHTML(){const c=S.sehir,y=Y(),C=cete(c),I=ISY(c),mes=!!S.aktif,sahip=sahipOf(c);
  if(sahip==='oyuncu')return `<div class="sec"><h4>🔥 Sokak isyanı</h4><p class="note">${CITIES[c].ad} zaten senin. Halk seni ayakta tutuyor.</p></div>`;
  const L=!!y.lider[c],gs=isyanGuc(c),sart=[[L,'Çetenin başındasın'],[C.n>=10,`En az 10 çete adamı (${C.n})`],[I.ates>=50,`Halkın öfkesi 50 (${Math.round(I.ates)})`],[I.hazir>=40,`Silah hazırlığı 40 (${Math.round(I.hazir)})`],[y.heat<=80,'Aranma 80 altında'],[(S.can??100)>40,'Canın 40 üstünde']];

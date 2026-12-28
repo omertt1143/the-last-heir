@@ -560,7 +560,7 @@ function uygula(){try{
  const goster=(e,v)=>{if(e)e.classList.toggle('ak201yok',!v);};
  if(!k){/* ana: rütbe şeridi + 3 kapı */
   [bant,alt,seg,icerik,ener].forEach(e=>goster(e,false));txs.forEach(e=>goster(e,false));goster(serit,true);
-  const h=`<div class="ak201">${Object.entries(KAPI).map(([id,K])=>`<button class="ak201b" data-ak201="${id}" style="background-image:linear-gradient(90deg,rgba(10,6,3,.92) 30%,rgba(10,6,3,.25)),url(${K.img})"><i>${K.ik}</i><span><b>${K.ad}</b><small>${K.alt}</small></span><em>›</em></button>`).join('')}${window.__rs85?window.__rs85.kapi():''}</div>`;
+  const h=`<div class="ak201">${Object.entries(KAPI).map(([id,K])=>`<button class="ak201b" data-ak201="${id}" style="background-image:linear-gradient(90deg,rgba(10,6,3,.92) 30%,rgba(10,6,3,.25)),url(${K.img})"><i>${K.ik}</i><span><b>${K.ad}</b><small>${K.alt}</small></span><em>›</em></button>`).join('')}${window.__rs85?window.__rs85.kapi():''}${window.__br99?window.__br99.kapi():''}</div>`;
   (serit||seg).insertAdjacentHTML('afterend',h);}
  else{const K=KAPI[k];if(!K){UI.ak201=null;return;}
   const on=(seg.querySelector('button.on')||{}).dataset||{};
@@ -612,6 +612,7 @@ const gfn=ad=>{try{return (0,eval)('typeof '+ad+'==="function"?'+ad+':null');}ca
 function bagla(ad,fab){const f=gfn(ad);if(!f)return;window.__sdTmp=fab(f);try{(0,eval)(ad+'=window.__sdTmp');}catch(e){}}
 const DOM=typeof document!=='undefined'&&!!document.body&&!!document.createElement;
 const fm=n=>{try{return fmt(n);}catch(e){return String(Math.round(n));}};
+const yerAlti=()=>{try{return !!(window.__br99&&window.__baron138.ok());}catch(e){return false;}};
 const sehrim=()=>{try{return mulkler().length>0;}catch(e){return false;}};
 
 /* ---------- 1) ÜST BAR ---------- */
@@ -752,7 +753,7 @@ function hediyeVer(p,v){const c=S.sehir;if(S.para<p)return null;S.lh203=S.lh203|
 
 /* ---------- açık pencere varken sekmede kalma (her ortamda) ---------- */
 function sekmeDuzelt(){try{if(S&&S.ekran==='oyun'){
-  if(UI.sekme==='krallik'&&!sehrim())UI.sekme='harita';
+  if(UI.sekme==='krallik'&&!sehrim()&&!yerAlti())UI.sekme='harita';
   if(UI.sekme!=='harita'&&(S.olum||S.konusma||S.sohbet||S.duello||S.savas||S.hikayeKart||S.enc||S.dugun||S.tanis||S.hanciKonus||S.ruya||S.kusatma||S.esirSecim||S.parsomen))UI.sekme='harita';}}catch(e){}}
 if(!DOM){const _rn=render;render=function(){sekmeDuzelt();return _rn.apply(this,arguments);};return;}
 const css=document.createElement('style');css.id='sd203css';css.textContent=`
@@ -959,8 +960,8 @@ window.__sayfala203=sayfala;
 /* --- render sonrası düzenlemeler --- */
 function sonra(){try{if(!S||S.ekran!=='oyun')return;
  const app=document.getElementById('app');
- /* Krallık yalnız şehir sahibine */
- const kb=document.querySelector('#nav [data-v="krallik"]');if(kb)kb.style.display=sehrim()?'':'none';
+ /* Krallık yalnız şehir sahibine; çetesi olana aynı yerde Yeraltı (oyun_99_baron) */
+ const kb=document.querySelector('#nav [data-v="krallik"]');if(kb)kb.style.display=sehrim()||yerAlti()?'':'none';
  /* Lord: üç ana düğme */
  const lk=app.querySelector('.lordkat');
  if(lk&&!app.querySelector('.lr203')){const has=k=>!!lk.querySelector(`[data-k="${k}"]`);UI.lh203ek=has('hediye');

@@ -1089,10 +1089,12 @@ const ISY=c=>{S.isyan111=S.isyan111||{};return S.isyan111[c]=S.isyan111[c]||{ate
 const HAR=[{ad:'Hafif haraç',m:2,at:-1,hh:0},{ad:'Orta haraç',m:3,at:1,hh:.5},{ad:'Ağır haraç',m:4.5,at:3,hh:1.5}];
 const mesgul=()=>S.aktif||S.savas||S.duello||S.enc;
 const unvan=n=>n>=7?'Yeraltı Kralı':n>=5?'Büyük Baron':n>=3?'Yeraltı Baronu':'Mahalle patronu';
-window.__baron138={ok:()=>led().length>=3||(B().ilan>0)};
+/* sekme ilk çeteyle açılır; "Baron" unvanı üç şehirdedir. İsyanın şartı ve gücü arka sokaktakiyle (oyun_10) aynıdır */
+const ek=()=>led().length*12+nam()*15,harN=c=>{const h=B().har[c];return h===undefined?1:h;};
+window.__baron138={ok:()=>led().length>=1||(B().ilan>0),ek,guc:c=>guc(c),is:ISY,HAR,har:harN,harYaz:(c,n)=>{if(HAR[n])B().har[c]=n;}};
 /* menü kapısını aç: Krallık sekmesi baronlara da görünür */
 /* krallık ekranına Yeraltı sekmesi */
-function guc(c){const y=Y(),I=ISY(c);const P=cn(c)*5+I.ates*1.5+I.hazir*2+y.saygi*.5+(typeof orduSay==='function'?orduSay():0)*1.2+led().length*12+nam()*15;const G=Math.round(sehirGarnizon(c)*.35)+40;return {P,G,p:cl(P/(P+G),.1,.9)};}
+function guc(c){const y=Y(),I=ISY(c);const P=cn(c)*5+I.ates*1.5+I.hazir*2+y.saygi*.5+(typeof orduSay==='function'?orduSay():0)*1.2+ek();const G=Math.round(sehirGarnizon(c)*.35)+40;return {P,G,p:cl(P/(P+G),.1,.88)};}
 function bar(l,v,c){return `<div class="sk"><span>${l}</span><span class="bar"><i style="width:${cl(v,0,100)}%;background:${c}"></i></span><b>${Math.round(v)}</b></div>`;}
 function yeraltiHTML(){const y=Y(),L=led(),b=B(),dis=mesgul()?'disabled':'';
  let h=`<div class="sec"><h4>🕳 Yeraltı Baronluğu · ${unvan(L.length)}</h4><p class="note">${L.length} şehrin arka sokaklarında sözün geçiyor. Haraç topla, öfkeyi ısıt; ya da bir şehri içeriden çökert. Üç şehir baronluk, beş şehir büyük baronluk, yedi şehir yeraltı krallığı demektir.</p>`;
@@ -1124,7 +1126,7 @@ krlTik=function(a,b){const d=b&&b.dataset;if(!(a==='krl'&&d&&d.t==='br138'))retu
  try{
   if(d.k==='har'){bb.har[c]=((bb.har[c]===undefined?1:bb.har[c])+1)%3;m=`💰 ${CITIES[c].ad}: ${HAR[bb.har[c]].ad} düzenine geçildi.`;}
   else if(d.k==='isyan'){if(mesgul()||S.sehir!==c||own(c))return true;const I=ISY(c),n=cn(c);
-   if(!(n>=8&&I.ates>=35&&I.hazir>=30&&y.heat<=85&&(S.can??100)>40&&nam()>=1))return true;
+   if(!(n>=10&&I.ates>=50&&I.hazir>=40&&y.heat<=80&&(S.can??100)>40))return true;
    const g=guc(c),eski=sahipOf(c);
    if(Math.random()<g.p){const kay=Math.round(n*.25);if(y.cete[c])y.cete[c].n=Math.max(5,n-kay);y.saygi+=40;itibarEkle(70);y.heat=Math.max(0,y.heat-Math.min(30,y.heat));
     Object.keys(CITIES).filter(k2=>sahipOf(k2)===eski).forEach(k2=>S.lordIliski[k2]=cl((S.lordIliski[k2]||0)-20,-100,100));
@@ -1150,7 +1152,7 @@ duelloBitir=function(z){const d=S.duello;if(!(d&&d.tip==='lordmey'))return _db.a
  d.chg=fark(p);};
 /* haftalık haraç, baronluk ilanı */
 try{const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{if(!S||S.ekran!=='oyun')return r;const L=led(),b=B(),y=Y();
- if(L.length>=3&&!b.ilan){b.ilan=S.gun;S.hikayeKart={baslik:'Yeraltı Baronu',satir:[`${L.length} şehrin arka sokaklarında adın fısıltıyla anılıyor.`,'Artık Krallık sekmesinde “🕳 Yeraltı” bölümünden haraç düzenini ve şehir ele geçirme planlarını yönetebilirsin.'],odul:'Krallık sekmesinde Yeraltı bölümü açıldı',dugme:'Tamam'};}
+ if(L.length>=3&&!b.ilan){b.ilan=S.gun;S.hikayeKart={baslik:'Yeraltı Baronu',satir:[`${L.length} şehrin arka sokaklarında adın fısıltıyla anılıyor.`,'Haraç düzenini, rakip baronları ve şehri içeriden alma planlarını “🕳 Yeraltı” ekranından yönetirsin.'],odul:'Unvanın: Yeraltı Baronu',dugme:'Tamam'};}
  if(S.gun%7===1&&L.length){let top=0;L.forEach(c=>{const hr=HAR[b.har[c]===undefined?1:b.har[c]],n=cn(c),I=ISY(c);top+=Math.round(n*hr.m);I.ates=cl(I.ates+hr.at,0,100);y.heat=cl(y.heat+hr.hh*.3,0,100);if(hr.at>=3&&Math.random()<.2){S.halkSev=cl((S.halkSev==null?50:S.halkSev)-1,0,100);}});
   if(top){S.para+=top;const m=`🕳 Yeraltı haracı: ${L.length} şehirden +${fm(top)} akçe.`;S.raporlar=S.raporlar||[];S.raporlar.unshift({gun:S.gun,m});S.raporlar=S.raporlar.slice(0,14);}}
  }catch(e){if(window.console)console.error('br138g',e);}return r;};}catch(e){}
