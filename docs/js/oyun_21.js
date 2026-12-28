@@ -159,21 +159,7 @@ bagla('savasBitir',f=>function(s){const sv=S.savas,para0=S.para||0;const r=f.app
   S.esir207={kim:(sv.dusman&&sv.dusman.ad)||'düşman',gun:S.gun,kayip,deneme:0};try{gunlukYaz(`⛓ ${S.esir207.kim} seni esir aldı. Kesendeki ${kayip} akçeyi aldılar.`);}catch(e){}}
 }catch(e){if(window.console)console.error('bl207',e);}return r;});
 function fidye(){const ust=Math.max(150,(S.para||0)*.6);return Math.round(Math.min(ust,150+(S.itibar||0)*.25)/10)*10;}
-function esirHTML(){const E=S.esir207;const g=S.gun-E.gun;const f=fidye();const kac=Math.round(kacSans()*100);
- return `<div class="es207"><h3>⛓ Esirsin</h3><p>${esc(E.kim)} seni zincire vurdu. ${g} gündür bir çadırın direğine bağlısın.${E.kayip?` Kesendeki ${fk(E.kayip)} akçeyi aldılar.`:''}</p>
- <div class="es207b"><button data-bl="kac">🔓 Kaçmaya çalış<small>şans ≈%${kac} · yakalanırsan dövülürsün</small></button>
- <button data-bl="fidye" ${S.para<f?'disabled':''}>💰 Fidyeni öde<small>${fk(f)} akçe</small></button>
- <button data-bl="bekle">⏳ Bekle<small>${g>=10?'bırakılman yakın':'günler geçer, ordun dağılabilir'}</small></button></div></div>`;}
-function kacSans(){const E=S.esir207||{deneme:0};return Math.max(.1,Math.min(.8,.18+((S.beceri.izsurme||0)+(S.beceri.dovus||0))/1500+(E.deneme||0)*.05+(window.__at203&&window.__at203().kac||0)*.3));}
-function esirBitir(m){S.esir207=null;S.son={metin:m,chg:[]};try{kaydet();}catch(e){}render();}
-function esirTik(k){const E=S.esir207;if(!E)return;
- if(k==='kac'){E.deneme++;try{kazan('izsurme',6);}catch(e){}if(R()<kacSans())return esirBitir('Gece nöbetçi uyuyakaldı. İplerini kemirip karanlığa karıştın. Özgürsün!');
-  try{S.can=Math.max(10,(S.can||100)-25);}catch(e){}try{gunIsle();gunIsle();}catch(e){}render();S.son={metin:'Yakalandın. Dövüldün, iplerini sıktılar. (can −25)',chg:[]};render();return;}
- if(k==='fidye'){const f=fidye();if(S.para<f)return;S.para-=f;return esirBitir(`${fk(f)} akçe fidye ödendi. Atını ve kılıcını geri verdiler.`);}
- if(k==='bekle'){const gun=3+Math.floor(R()*3);for(let i=0;i<gun;i++){try{gunIsle();}catch(e){}}
-  try{Object.keys(S.ordu||{}).forEach(t=>{S.ordu[t]=Math.floor(S.ordu[t]*.85);});orduSay();}catch(e){}
-  if(S.gun-E.gun>=10||R()<.3)return esirBitir(`${gun} gün daha geçti. Sonunda seni bir köy yolunda serbest bıraktılar; ordunun bir kısmı dağılmış.`);render();}}
-
+/* esaret ekranı: oyun_99_esaret.js */
 /* ---------- 3) YOLDAŞ DEVRİYESİ ---------- */
 function dvHTML(){const Y=(S.yoldas||[]);const a=asker();
  return `<div class="es207" data-g94="devriye"><h3>🧭 Devriyeye gönder</h3><p>Bir yoldaşına asker ver; yolları haydutlardan temizlesin. 7–12 gün sonra ganimetle ya da kayıpla döner.</p>
@@ -189,7 +175,7 @@ function dvDonus(){const D=S.dv207;if(!D||S.gun<D.don)return;const guc=D.n*(1+D.
  else{kayip=.06;const g=Math.round(D.n*12+60);S.para+=g;try{itibarEkle(Math.max(3,Math.round(D.n/5)));}catch(e){}m=`${D.ad} yolları temizledi! ${g} akçe ganimet getirdi; namın köylere yayıldı.`;}
  const don=orduyaVer(D.al,kayip);S.yoldas.push(D.y);try{kazan('taktik',3);}catch(e){}S.dv207=null;try{gunlukYaz('🧭 '+m);}catch(e){}
  S.dv207son={metin:m+` (${don} asker döndü)`};}
-bagla('gunIsle',f=>function(){const r=f.apply(this,arguments);try{dvDonus();if(S.esir207&&S.gun-S.esir207.gun>15){S.esir207=null;gunlukYaz('⛓ Seni sonunda serbest bıraktılar.');}}catch(e){}return r;});
+bagla('gunIsle',f=>function(){const r=f.apply(this,arguments);try{dvDonus();if(typeof document==='undefined'&&S.esir207&&S.gun-S.esir207.gun>15){S.esir207=null;gunlukYaz('⛓ Seni sonunda serbest bıraktılar.');}}catch(e){}return r;});
 
 /* ---------- arayüz ---------- */
 if(typeof document==='undefined'||!document.body)return;
@@ -216,21 +202,19 @@ try{new MutationObserver(()=>{if(window.__av97)return;/* saldırmak için peşin
 document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-bl]');if(!b||b.disabled)return;ev.preventDefault();ev.stopPropagation();const k=b.dataset.bl;
  if(k==='saldir'){const n=document.getElementById('np169k');if(n)n.remove();orduSaldir(b.dataset.id);return;}
  if(k==='soy'){const n=document.getElementById('np169k');if(n)n.remove();kervanSoy(b.dataset.id);return;}
- if(['kac','fidye','bekle'].includes(k)){esirTik(k);return;}
  if(k==='dvac'){UI.dv207=1;UI.dv207i=null;render();return;}
  if(k==='dvsec'){UI.dv207i=+b.dataset.i;render();return;}
  if(k==='dvgit'){dvGonder(+b.dataset.p);return;}
  if(k==='dvkapat'){UI.dv207=null;render();return;}},true);
 const _r=render;render=function(){const x=_r.apply(this,arguments);try{
- if(S&&S.ekran==='oyun'&&S.esir207&&!S.savas&&!S.son)ov(esirHTML());
- else if(S&&S.ekran==='oyun'&&UI.dv207&&!S.son)ov(dvHTML());else ov(null);
+ if(S&&S.ekran==='oyun'&&UI.dv207&&!S.son&&!S.esir207)ov(dvHTML());else ov(null);
  if(S&&S.dv207son&&!S.son&&!S.esir207){S.son={metin:S.dv207son.metin,chg:[]};S.dv207son=null;setTimeout(()=>render(),0);}
  /* ordu sekmesinde devriye düğmesi */
  if(UI.sekme==='ordu'&&!S.panel){const app=document.getElementById('app');if(app&&!app.querySelector('[data-bl="dvac"]')){const w=app.querySelector('.win .sec')||app.querySelector('.win');
   if(w){const d=document.createElement('button');d.className='chip';d.dataset.bl='dvac';if(S.dv207){d.disabled=true;d.innerHTML=`🧭 ${esc(S.dv207.ad)} devriyede<small>${Math.max(0,S.dv207.don-S.gun)} gün sonra döner · ${S.dv207.n} asker</small>`;}
    else{d.innerHTML=`🧭 Yoldaşı devriyeye gönder<small>${(S.yoldas||[]).length?'haydut avı · ganimet ve nam':'önce bir yoldaş edin'}</small>`;if(!(S.yoldas||[]).length||asker()<20)d.disabled=true;}w.appendChild(d);}}}
 }catch(e){if(window.console)console.error('bl207 ui',e);}return x;};
-window.__bl207={kervanSoy,esirTik,dvGonder,dvDonus,fidye};
+window.__bl207={kervanSoy,dvGonder,dvDonus,fidye};
 })();
 
 /* ================= ADIM 208: BANNERLORD'DAN KALANLAR =================

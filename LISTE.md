@@ -84,7 +84,7 @@ Kod ve görsel alınmaz, yalnız fikir; kuralı bizimdir. Biri beğenilmeden öt
 1. Büyüyen haydut reisleri (Bandit Militias): `oyun_99_haydutbas.js`. Yayında (28 Aralık 2026, Ömer onayladı).
 2. Savaş yorgunluğu (Diplomacy): `oyun_99_yorgun.js`. Yayında (28 Aralık 2026, Ömer onayladı).
 3. Çalışan garnizon (Improved Garrisons): `oyun_99_garnizon.js`. Yayında (28 Aralık 2026, Ömer onayladı).
-4. Esaret hikâyeleri (Captivity Events): bugün üç düğme ve zarlı kaçış var. Oynanabilir yapıtı yapıldı ("Esaret hikâyeleri"), oyuna girmesi Ömer'in sözünü bekliyor.
+4. Esaret (Captivity Events): `oyun_99_esaret.js`. Yayında (28 Aralık 2026, Ömer: "sadece süre geçirme olsun", "ekstra bir mekaniğe ihtiyacımız yok"). Üç düğmeli zarlı kaçış kalktı; esarete seçim, şans, çubuk eklenmez.
 5. Kendi köyünü kurma (Player Settlement): Ömer'in kararı (28 Aralık): oyunda yalnız BİR kez kurulur, şartı ağır olur, fetih yolundan zor olur; beylik olunca üç soruyla kendi töresi ve bayrağı (1. seçenek).
    - Birinci parça yayında (28 Aralık 2026, Ömer onayladı): köy kur, kasabaya kadar büyüt (`oyun_99_koykur.js`).
    - İkinci parça yapılmadı: şehir öteki şehirler gibi gerçek şehir olur (pazar, han, vergi, garnizon, kervan, kuşatma), beylik kendi devletini ilan eder.
