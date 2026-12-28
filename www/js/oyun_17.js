@@ -345,6 +345,7 @@ window.__snl5={sanli,KOR,SANA};
 if(typeof isBaslat==='function'){const _ib5=isBaslat;isBaslat=function(o){const r=_ib5.apply(this,arguments);try{const a=S.aktif;if(a&&a.tur==='yol'&&!a.deniz&&!a.kvg&&a.gun>=3&&sanli()&&S.gun-(S.snl5u==null?-99:S.snl5u)>=30){S.snl5u=S.gun;const n=orduSay(),m='🏴 Adını bilmeyen yok ama yanında '+(n?'yalnız '+n+' asker':'hiç asker')+' var. Haydutlar seni zengin ve korumasız sayar.';if(window.__sy79&&window.__sy79.bil)window.__sy79.bil(m);}}catch(e){}return r;};}
 function yolCetesi(a,P,ord){const sn=sanli()&&a.gun>=3&&S.gun-(S.snl5==null?-99:S.snl5)>=SANA;if(a.gun<UZUN&&!sn||a.hk||a.kvg||a.p<a.hkp||a.p>.92)return null;if(S.rp229z&&!S.rp229serbest)return null;/* öğretici */
  if(typeof denizde==='function'&&denizde(P.x,P.y))return null;
+ if(!sn&&window.__gr99&&window.__gr99.korur(P.x,P.y,Math.max(8,Math.round(ord*.6))))return null;/* kendi yol devriyen buradaysa */
  /* büyük orduya küçük çete çatmaz: çeteler birleşip gelir */
  const c=yakinSehir(P.x,P.y),sayi=sn?Math.max(6+nam()*2,Math.round(ord*1.15)+nam()*2):ord<10?5+Math.floor(Math.random()*5):Math.max(8,Math.min(160,Math.round(ord*(.5+Math.random()*.25))));
  const C={id:'cete_y'+(S.ceteSay=(S.ceteSay||0)+1),c,x:+P.x.toFixed(2),y:+P.y.toFixed(2),sayi,ad:rnd(haydutAdlar()),dog:S.gun,omur:25,yolda:sn?3:ord>=40?2:1};
@@ -353,12 +354,12 @@ if(typeof adim==='function'){const _a=adim;adim=function(){try{const a=S&&S.akti
   const ord=(typeof orduSay==='function'?orduSay():0);
   if(a.hkp==null)a.hkp=.35+Math.random()*.3;
   const nefes=!window.__yt78||window.__yt78.izin(a.gun>=UZUN||sanli()?.4:1.5);/* uzun yolda ara kısadır, yoksa yol nefes süresinde biter */
-  const C=(S.ceteler||[]).find(C=>!C.olu&&!C.av&&!C.prl&&!a.cg[C.id]&&a.yer!==C.id&&Math.hypot(C.x-P.x,C.y-P.y)<2.1*(window.__bcM?window.__bcM('cete'):1));
+  const C=(S.ceteler||[]).find(C=>!C.olu&&!C.av&&!C.prl&&!a.cg[C.id]&&a.yer!==C.id&&!(!C.gorev&&window.__gr99&&window.__gr99.korur(P.x,P.y,C.sayi))&&Math.hypot(C.x-P.x,C.y-P.y)<2.1*(window.__bcM?window.__bcM('cete'):1));
   const K=C||(nefes?yolCetesi(a,P,ord):null);
   if(K===C&&C&&!C.gorev&&(a.hk||0)>=yolSinir(a))a.cg[C.id]=1;
   else if(K&&(nefes||K.gorev)){a.cg[K.id]=1;/* nefes dolmadıysa işaretlenmez: çete hâlâ yakındaysa birazdan keser */
    if(!K.yolda&&ord>=10&&K.sayi<ord*0.45){if(Date.now()-kacmaUyari>20000){kacmaUyari=Date.now();try{const m=`🏴 ${K.ad} çetesi ordunu görünce dağlara kaçtı.`;if(window.__sy79&&window.__sy79.bil)window.__sy79.bil(m);else toast(m);}catch(e){}}}
-   else{S.enc={tip:'haydut',ad:K.ad,sayi:K.sayi,metin:K.yolda===3?`${K.ad} atını yolun ortasına sürdü, arkasından ${K.sayi} adam çıktı. "${S.ad||'Beyim'}! Adın bütün hanlarda, askerin nerede? Böyle zengin bir beyi yalnız bırakmak ayıp olurdu."`:K.yolda===2?`Çevredeki çeteler ordunu duyup birleşmiş. ${K.ad} başlarında, ${K.sayi} adam yolun iki yanından çıktı. "Bu yolun geçiş parası bizden sorulur!"`:K.yolda?`${K.ad} ve ${K.sayi} adamı kayaların ardından çıkıp yolunu kesti. "Kesene bakalım yolcu!"`:`Haritada gördüğün ${K.ad} çetesi yolunu kesti; ${K.sayi} adam etrafını sardı. "Kesene bakalım yolcu!"`};S.encCete=K.id;a.hk=(a.hk||0)+1;try{izKazan();}catch(e){}
+   else{S.enc={tip:'haydut',ad:K.ad,sayi:K.sayi,metin:K.yolda===3?`${K.ad} atını yolun ortasına sürdü, arkasından ${K.sayi} adam çıktı. "${S.ad||'Beyim'}! Adın bütün hanlarda, askerin nerede? Böyle zengin bir beyi yalnız bırakmak ayıp olurdu."`:K.yolda===2?`Çevredeki çeteler ordunu duyup birleşmiş. ${K.ad} başlarında, ${K.sayi} adam yolun iki yanından çıktı. "Bu yolun geçiş parası bizden sorulur!"`:K.yolda?`${K.ad} ve ${K.sayi} adamı kayaların ardından çıkıp yolunu kesti. "Kesene bakalım yolcu!"`:`Haritada gördüğün ${K.ad} çetesi yolunu kesti; ${K.sayi} adam etrafını sardı. "Kesene bakalım yolcu!"`};S.encCete=K.id;if(K.rs&&window.__hb99)window.__hb99.enc(S.enc,K);a.hk=(a.hk||0)+1;try{izKazan();}catch(e){}
     a.durdu=true;clearInterval(TICK);UI.sekme='harita';kaydet();render();return;}}}}catch(e){}
  const yo=S&&S.aktif,enc0=S&&S.enc,r=_a.apply(this,arguments);try{if(yo&&S.enc&&S.enc!==enc0&&S.enc.tip==='haydut')yo.hk=(yo.hk||0)+1;}catch(e){}return r;};}
 /* reisi düelloda yenilen çete de dağılır: haritadan silinir, aynı reis yolunu yine kesmez */
@@ -377,7 +378,7 @@ const CSS=`#np169k{position:fixed;inset:0;z-index:9500;display:flex;align-items:
 if(document.head){const st=document.createElement('style');st.textContent=CSS;document.head.appendChild(st);}
 const ben=()=>{const a=S.aktif;if(a&&a.tur==='yol'&&typeof yolXY==='function')return yolXY(a);return CITIES[S.sehir]||{x:0,y:0};};
 const yakinSehirAd=P=>{let en=null,d=1e9;Object.keys(CITIES).forEach(c=>{const q=CITIES[c],e=Math.hypot(q.x-P.x,q.y-P.y);if(e<d){d=e;en=c;}});return en;};
-function kartAc(id){const D=N();const p=D.kv.find(x=>x.id===id)||D.or.find(x=>x.id===id);if(!p)return;const ordu=id.startsWith('or');
+function kartAc(id){const D=N();const p=D.kv.find(x=>x.id===id)||D.or.find(x=>x.id===id);if(!p){if(window.__gr99&&String(id).startsWith('dv_'))window.__gr99.kart(id);return;}const ordu=id.startsWith('or');
  const P=xy(p),B=ben(),uz=Math.hypot(P.x-B.x,P.y-B.y),yakin=uz<=11&&!(S.aktif&&!S.aktif.durdu);
  const A=CITIES[p.from].ad,Bc=CITIES[p.to].ad,dev=KUL_AD[p.kul]||'';
  let bas,alt,btn='';

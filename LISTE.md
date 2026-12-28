@@ -77,3 +77,11 @@ Sırayla yapılır; Ömer beğenmeden sonrakine geçilmez. Zar yok, yeni açıl�
 5. ✅ Adamını işe yollama: sonucu adamın gücü belirler.
 6. ✅ Er olarak orduya yazılma: beş basamak, kamera orduyu izler, izin, istifa, firar.
 7. ✅ Kılıç yolu merdiveni: er, çavuş, sancaktar, paralı kaptan, tımar, zeamet. Ordudan ayrılınca silah arkadaşları gelir, kaptanın ücreti eski rütbesinden başlar.
+
+## 9. Sevilen Bannerlord modlarından fikirler (28 Aralık 2026, Ömer: "1 le başla")
+Kod ve görsel alınmaz, yalnız fikir; kuralı bizimdir. Biri beğenilmeden ötekine geçilmez. 8. bölümle çakışmaz.
+1. Büyüyen haydut reisleri (Bandit Militias): `oyun_99_haydutbas.js`. Denemede, Ömer'in onayını bekliyor.
+2. Savaş yorgunluğu (Diplomacy): `oyun_99_yorgun.js`. Denemede, Ömer'in onayını bekliyor.
+3. Çalışan garnizon (Improved Garrisons): `oyun_99_garnizon.js`. Denemede, Ömer'in onayını bekliyor.
+4. Esaret hikâyeleri (Captivity Events): bugün üç düğme ve zarlı kaçış var.
+5. Kendi köyünü kurma (Player Settlement).
