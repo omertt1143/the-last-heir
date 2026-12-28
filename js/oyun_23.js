@@ -344,7 +344,7 @@ if(typeof window==='undefined'||window.__rp229)return;window.__rp229=1;
 if(typeof document==='undefined'||!document.body)return;
 const $=s=>document.querySelector(s);
 const vis=e=>{if(!e)return false;const r=e.getBoundingClientRect();return r.width>4&&r.height>4&&r.bottom>0&&r.top<innerHeight&&r.right>0&&r.left<innerWidth;};
-const yaz=(re,kap)=>{const L=[...document.querySelectorAll((kap||'#app')+' button')].filter(b=>vis(b)&&!b.disabled&&re.test((b.textContent||'').replace(/\s+/g,' ')));return L[0]||null;};
+const yaz=(re,kap)=>{const L=[...document.querySelectorAll((kap||'#app')+' button')].filter(b=>vis(b)&&!b.disabled&&!b.classList.contains('dr-e')/* derin resmin yazısı asıl düğmeye basar, öğretici o basışı engellerdi */&&re.test((b.textContent||'').replace(/\s+/g,' ')));return L[0]||null;};
 const sehirde=()=>S.mod==='sehir'&&!S.panel&&!S.aktif;
 const haritada=()=>S.mod==='dunya';
 const bina=b=>$(`#app .sh200 [data-b="${b}"]`)||$(`#app .sd228t [data-b="${b}"]`);
