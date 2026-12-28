@@ -26,7 +26,7 @@ with basla('/tmp/hb99',W,H) as T:
     ol('söylenti yürüyor',js("return !!S.dd99&&S.dd99.o.some(o=>o.t==='reis99')"));g=js("S.gun+=30;const s=__dd99.soyle('h','h:x',S.sehir);return s&&s.m");ol('hancı adını anıyor',g and '{' not in g,g)
     # harita ve kart
     kur(90);js("const r=d.r[0];r.b=5;r.kv=3;r.ky=1;render();");W8(1500)
-    pg.evaluate("()=>{const G=__glHarita,k=G.yerS.cete_t;document.querySelectorAll('#bl79,#sm36').forEach(e=>e.remove());S.poz218={x:k.ex-1.6,y:k.ey+3.2};k.gz=true;G.cam.z=17;k.x=k.ex;k.y=k.ey;render();document.querySelectorAll('#sm36').forEach(e=>e.remove());}");W8(1200);W8(900);pg.mouse.move(350,420);pg.mouse.down();pg.mouse.move(240,400,steps=6);pg.mouse.move(150,380,steps=6);pg.mouse.up();W8(1200);T.sh('harita')
+    pg.evaluate("()=>{const G=__glHarita,k=G.yerS.cete_t;document.querySelectorAll('#bl79,#sm36').forEach(e=>e.remove());S.poz218={x:k.ex-1.6,y:k.ey+3.2};k.gz=true;G.cam.z=17;k.x=k.ex;k.y=k.ey;render();document.querySelectorAll('#sm36').forEach(e=>e.remove());}");W8(1200);W8(900);pg.mouse.move(340,400);pg.mouse.down();[(pg.mouse.move(340-i*9,400-i*2),W8(40)) for i in range(1,19)];W8(500);pg.mouse.up();W8(1200);T.sh('harita')
     ol('haritada adı yazıyor',pg.evaluate("__glHarita.yerS.cete_t.et.text.startsWith('👑')"),pg.evaluate("__glHarita.yerS.cete_t.et.text"))
     pg.evaluate("__av97.kart('cete_t')");W8(400);T.sh('kart');print('  ',pg.evaluate("document.querySelector('#np169k').innerText"));ol('kart sığıyor',not T.sig('#np169k .k,#np169k button,#np169k p'),T.sig('#np169k .k,#np169k button,#np169k p'));pg.evaluate("document.querySelector('#np169k').remove()")
     # meydanda ilk yenilgi: kaçar, döner
@@ -53,6 +53,9 @@ with basla('/tmp/hb99',W,H) as T:
     except Exception:pass
     g=pg.evaluate("()=>{const o=S.olay161;if(!o)return 'yok';const r=__zn67.ZN.reis99.d.tut.E.sec('olmaz',o);S.olay161=null;return r.devam}");ol('ikna yetmezse nedenini söylüyor, sahne sürüyor',g!='yok' and 'gereken' in g['soz'] and len(g['sec'])==3,g)
     js("d.sh=null;d.r=[];S.zn67={}")
+    # gerçek düello ve gerçek kovalamaca yolu
+    kur(20);js("duelloKapat;S.encCete='cete_t';duelloBaslat({tip:'reis',ad:S.ceteler[0].ad,sayi:20,hasar:10,sure:3.5,ek:0});duelloBitir(true);");g=js("return [d.r[0].du,!!d.sh,S.ceteler.some(c=>c.id==='cete_t'&&!c.olu)]");ol('düelloda yenilen reis yakalanıyor',g==['esir',True,False],g);js("d.sh=null;S.duello=null;S.encCete=null;")
+    kur(20,ordu={'akinci':60});g=js("S.beceri.binicilik=300;__av97.basla('cete','cete_t');let n=0;while(S.av97&&n++<4000){__av97.adim();['kr226','son','dv67','konusma'].forEach(k=>S[k]=null);}clearInterval(TICK);const s=!!S.savas,y=S.savas&&S.savas.av97y;if(s){savasBitir('zafer');render();}return [s,y,d.r[0].du]");ol('kovalayıp yenince yakalanıyor',g==[True,1,'esir'],g);js("d.sh=null;S.savas=null;S.esirSecim=null;S.encCete=null;")
     # yenerse büyür
     kur(40);js("S.encCete='cete_t';savasBaslat({ad:'x çetesi',sayi:40});savasBitir('yenilgi');");ol('yenerse kalabalıklaşır',js("return d.r[0].z===1&&H.cete(d.r[0]).sayi===48"),js("return JSON.stringify(d.r[0])"))
     # yolda
