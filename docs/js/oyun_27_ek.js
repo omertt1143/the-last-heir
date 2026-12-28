@@ -330,3 +330,23 @@ window.addEventListener('click',ev=>{try{const t=ev.target;if(!t||!t.closest||!S
  if(t.closest('#app .win [data-a="panelKapat"]')){ev.preventDefault();ev.stopImmediatePropagation();don();}}catch(e){}},true);
 const _r=render;render=function(){try{if(S&&UI.tic61&&S.panel!=='ticaret'&&!IC.includes(S.panel))UI.tic61=null;}catch(e){}return _r.apply(this,arguments);};
 })();
+
+/* ===== Menü ekranlarında kutular alttaki boşluğu doldurur (Ömer, 28 Aralık: Ticaret'teki gibi) =====
+   Karakter, Ansiklopedi menüsü, Mülkler. Yazı sayfalarına dokunmaz.
+   Boşluk yoksa hiçbir şey değişmez. Davet kartının (#dv67) yeri boş bırakılır. */
+;(function(){if(typeof document==='undefined'||!document.body||!document.head||window.__dol62||typeof render!=='function')return;window.__dol62=1;
+const YER=[[()=>UI.sekme==='karakter'&&!S.panel,'.m289g>button',150],[()=>UI.sekme==='ansik','.tilegrid>.chip[data-k="sek"]',130],[()=>S.panel==='mulk','.mlk>button',220]];
+const st=document.createElement('style');st.textContent=`html body #app#app#app .win .dol62{min-height:var(--dol)!important;justify-content:center!important}html body #app .win .dol62.iri b{font-size:16px!important}html body #app .win .dol62.iri>i:not(.bc54r),html body #app .win .dol62.iri>.ti{font-size:28px!important}html body #app .win .dol62.iri small{font-size:13px!important}`;document.head.appendChild(st);
+const sil=()=>document.querySelectorAll('#app .dol62').forEach(b=>b.classList.remove('dol62','iri'));
+const olc=()=>{const y=YER.find(q=>{try{return q[0]();}catch(e){return false;}});if(!y)return;const B=[...document.querySelectorAll('#app .win '+y[1])].filter(b=>b.offsetHeight||b.classList.contains('dol62'));if(!B.length)return;
+ sil();try{window.__resimGeri32&&__resimGeri32();}catch(e){}
+ const w=B[0].closest('.win'),sat=new Map();B.forEach(b=>{const r=b.getBoundingClientRect(),k=Math.round(r.top);sat.set(k,Math.max(sat.get(k)||0,r.height));});
+ let alt=innerHeight;document.querySelectorAll('#app [data-a="sekme"]').forEach(x=>{const r=x.getBoundingClientRect();if(r.height&&r.top>innerHeight*.7)alt=Math.min(alt,r.top);});
+ const d=document.getElementById('dv67');if(d&&d.offsetHeight)alt-=d.offsetHeight+10;
+ const bos=alt-16-w.getBoundingClientRect().bottom-(document.scrollingElement?document.scrollingElement.scrollTop:0);if(bos<8)return;
+ let top=0;sat.forEach(v=>top+=v);const en=Math.max(...sat.values()),h=Math.floor(Math.min(y[2],(top+bos)/sat.size));if(h<=Math.min(...sat.values()))return;
+ B.forEach(b=>{b.style.setProperty('--dol',h+'px');b.classList.add('dol62');if(h>=Math.max(92,en+14))b.classList.add('iri');});
+ if(w.getBoundingClientRect().bottom>alt-4)B.forEach(b=>b.classList.remove('iri'));};
+const g=()=>{try{if(S&&S.ekran==='oyun'&&!document.hidden)olc();}catch(e){}};window.__dol62={sil,yap:g};
+const _r=render;render=function(){const r=_r.apply(this,arguments);g();requestAnimationFrame(g);return r;};addEventListener('resize',g);setInterval(g,600);
+})();
