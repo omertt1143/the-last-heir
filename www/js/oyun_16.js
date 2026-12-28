@@ -463,13 +463,13 @@ const _ka=karsilasma;karsilasma=function(){const r=_ka.apply(this,arguments);try
 const KATIP={arap:['kâtib','kimsesizlerle görüşmez, yâ garîb.'],ven:['segretario','adı sanı olmayanla görüşmez, messer.'],ita:['segretario','tanınmayan yabancıları kabul etmez, signore.'],alm:['Schreiber','her yolcuyu huzura almaz, mein Herr.'],mos:['d’yak','her gezgini kabul etmez, batyuşka.'],kir:['bitikçi','tanımadığı yolcuyla görüşmez, mırza.'],saf:['münşî','nâmı olmayanı huzura kabul etmez, âğâ.'],fra:['secrétaire','her yabancıyı kabul etmez, monsieur.'],leh:['pisarz','tanımadığı kişilerle görüşmez, panie.']};
 const DUGUN={arap:['Zılgıtlar yükseliyor, def ve ud çalıyor; {sehir} sokaklarında kuzular çevriliyor.','Zılgıtlar yükseldi, kadı nikâhınızı kıydı!'],
  ven:['Gondollar çiçeklerle süslendi, kilise çanları çalıyor; {sehir} kanallarında şarap fıçıları açılıyor.','Kilise çanları çaldı, papaz nikâhınızı kıydı!'],
- ita:['Kilise çanları çalıyor, mandolinler susmuyor; {sehir} meydanında uzun masalar kuruldu.','Kilise çanları çaldı, papaz nikâhınızı kıydı!'],
+ ita:['Kilise çanları çalıyor, lavtaler susmuyor; {sehir} meydanında uzun masalar kuruldu.','Kilise çanları çaldı, papaz nikâhınızı kıydı!'],
  alm:['Kilise çanları çalıyor, kemanlar ve gaydalar inliyor; {sehir} meydanında bira fıçıları açılıyor.','Kilise çanları çaldı, papaz nikâhınızı kıydı!'],
  mos:['Kilise çanları çalıyor; {sehir} sokaklarında zilli kızaklar dolaşıyor, sofralarda börek ve bal.','Papaz taçları başınıza koydu; kilise çanları çaldı!'],
  kir:['Davullar ve kurailar çalıyor; {sehir} ovasında at yarışları var, kazanlarda et kaynıyor.','Davullar çaldı, molla nikâhınızı kıydı!'],
  saf:['Nakkareler ve neyler çalıyor; {sehir} bahçelerinde çırağan, kazanlarda zafranlı pilav.','Nakkareler çaldı, molla nikâhınızı kıydı!'],
  fra:['Kilise çanları çalıyor, kemanlar dans ettiriyor; {sehir} meydanında şarap su gibi akıyor.','Kilise çanları çaldı, papaz nikâhınızı kıydı!'],
- leh:['Kilise çanları çalıyor, kemanlar susmuyor; {sehir} karçmalarında bal şarabı akıyor, polonez başladı.','Kilise çanları çaldı, papaz nikâhınızı kıydı!']};
+ leh:['Kilise çanları çalıyor, kemanlar susmuyor; {sehir} karçmalarında bal şarabı akıyor, halka dansı başladı.','Kilise çanları çaldı, papaz nikâhınızı kıydı!']};
 const kodOf=c=>{let k=SEHIR_KULTUR(c);if(k==='osm'&&['halep','kahire','sam','kudus','bagdat'].includes(c))k='arap';return k;};
 PANEL_EK.push({k:'lord',yer:'donustur',f:(k,h)=>{try{const kod=kodOf(S.sehir);const K=KATIP[kod];if(!K)return h;return h.replace(/Kapıdaki kâtip seni süzüyor: "([^"]*?) kimsesizlerle görüşmez\."/,(m,a)=>`Kapıdaki ${K[0]} seni süzüyor: "${a} ${K[1]}"`);}catch(e){return h;}}});
 if(typeof dugunHTML==='function'){const _dg=dugunHTML;dugunHTML=function(){let h=_dg.apply(this,arguments);try{const D=S.dugun,k=D&&S.kisiler.find(x=>x.id===D.es);if(!k)return h;const kod=kodOf(k.sehir);if(['osm','arap','saf','kir'].includes(kod))h=h.replace('Herkes yeni çiftin mutluluğuna kadeh kaldırıyor.','Herkes yeni çiftin mutluluğu için dua ediyor.');const T=DUGUN[kod];if(!T)return h;const ad=(CITIES[k.sehir]||{}).ad||'';

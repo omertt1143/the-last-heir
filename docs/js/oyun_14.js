@@ -112,7 +112,7 @@ function dunyaAy(){const Pm=P();const n=Object.keys(CITIES).length;
  DK.forEach(k=>{const Q=Pm[k],s=sahipler(k).length;Q.t-=30;if(s/47>0.3&&Q.era!=='cok'&&rn()<0.3){Q.era='cok';Q.tm=-(0.5+rn()*0.4);Q.t=Math.round(365*(2+rn()*4));try{akisEkle('📉 '+ERA_YAZI.cok[k],'dunya');}catch(e){}}else if(s/47<0.1&&Q.era!=='yuk'&&rn()<0.3){Q.era='yuk';Q.tm=0.5+rn()*0.4;Q.t=Math.round(365*(2+rn()*4));try{akisEkle('📈 '+ERA_YAZI.yuk[k],'dunya');}catch(e){}}if(Q.t<=0)yeniEra(k,Q,s);Q.m=Math.max(-1,Math.min(1,Q.m+(Q.tm-Q.m)*0.12+(rn()-0.5)*0.12));});
  const sira=DK.slice().sort(()=>rn()-0.5);const dz=(typeof Z==='function'&&Z().dusman)||1;
  sira.forEach(k=>{const Q=Pm[k];if(!sahipler(k).length)return;const pay=sahipler(k).length/47,p=((0.02+0.06*Math.max(0,Q.m))*Math.min(1.3,dz)+(Q.zincir?0.5:0))*Math.max(0.08,1.6-4.2*pay);Q.zincir=0;if(rn()<p)saldiri(k,Pm);});}
-const _gi156=gunIsle;gunIsle=function(){const r=_gi156.apply(this,arguments);try{if(S&&S.gun%30===7)dunyaAy();}catch(e){if(window.console)console.error('dunya156',e);}return r;};
+const _gi156=gunIsle;gunIsle=function(){const r=_gi156.apply(this,arguments);try{if(S&&S.gun%30===7){if(window.__th99&&window.__th99.acik())window.__th99.dunyaAy();else dunyaAy();}}catch(e){if(window.console)console.error('dunya156',e);}return r;};
 /* yıkım: bir devletin elinde hiç şehir kalmayınca (oyuncu son şehri alınca) */
 window.__dn156={dunyaAy,P,guc,sahipler,DK,aktar};
 })();
@@ -121,7 +121,7 @@ window.__dn156={dunyaAy,P,guc,sahipler,DK,aktar};
 (function(){
 const DEVIR={alm:['budin','belgrad'],saf:['bagdat','erzurum'],kir:['kefe','azak'],ven:['selanik']};
 const SUF={saf:'Han',kir:'Mirza',alm:'von ',ven:'Contarini'};
-function dengele(){if(!S||S.denge156)return;S.denge156=1;S.sahip=S.sahip||{};S.lordAd=S.lordAd||{};
+function dengele(){if(!S||S.denge156)return;S.denge156=1;/* 1550 döneminde harita gerçek: devir yok (oyun_99_tarih.js) */if(window.__th99&&window.__th99.acik())return;S.sahip=S.sahip||{};S.lordAd=S.lordAd||{};
  Object.keys(DEVIR).forEach(k=>DEVIR[k].forEach(c=>{if(!CITIES[c]||CITY_EK[c].kul!=='osm')return;if(c===S.dogum||c===S.sehir)return;if(S.sahip[c]&&S.sahip[c]!=='osm')return;
   S.sahip[c]=k;try{S.lordAd[c]=erkekAd(k)+' '+(k==='alm'?SUF[k]+CITIES[c].ad:SUF[k]);}catch(e){}}));}
 const _r=render;render=function(){try{if(S&&S.ekran==='oyun'&&S.gun===0&&!S.denge156)dengele();}catch(e){if(window.console)console.error('denge156',e);}return _r.apply(this,arguments);};

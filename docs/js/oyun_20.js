@@ -47,7 +47,9 @@ function gunluk(){const D=SF();
     if(D.ben===s.id&&s.benVar)return; /* hücum sende */
     coz(s,0);}}});
  D.L=D.L.filter(s=>s.durum!=='bitti'||gun()-s.bas<60);}
-function coz(s,benGuc){const D=SF();const g=garn(s.hedef)*1.25,a=seferGuc(s)+benGuc;/* büyüyen devletin seferi yavaşlar; oyuncu ordudaysa dokunulmaz */const nk=Object.keys(CITIES).filter(c=>sah(c)===s.k).length;const p=cl(0.15+0.7*(a/(a+g)),0.1,0.92)*(benGuc?1:cl(1.4-2.8*nk/47,0.15,1));const z=rn()<p;
+function coz(s,benGuc){const D=SF();const g=garn(s.hedef)*1.25,a=seferGuc(s)+benGuc;/* büyüyen devletin seferi yavaşlar; oyuncu ordudaysa dokunulmaz */const nk=Object.keys(CITIES).filter(c=>sah(c)===s.k).length;const p=cl(0.15+0.7*(a/(a+g)),0.1,0.92)*(benGuc?1:cl(1.4-2.8*nk/47,0.15,1));let z=rn()<p;
+ /* tarih akışı: oyuncunun katılmadığı sefer haritayı değiştirmez, yalnız yağma olur (oyun_99_tarih.js) */
+ if(z&&!benGuc&&D.ben!==s.id&&window.__th99&&window.__th99.acik()){s.durum='bitti';s.sonuc='yagma';try{akisEkle(`🔥 ${kAd(s.k)} ordusu ${E(shAd(s.hedef),'in')} köylerini yağmalayıp çekildi.`,'savas');}catch(e){}try{window.__sh192&&window.__sh192.etki(s.hedef,'refah',-8);}catch(e){}D.gec.unshift({g:gun(),m:`${kAd(s.k)} → ${shAd(s.hedef)}: yağma`});D.gec=D.gec.slice(0,6);return false;}
  s.durum='bitti';s.sonuc=z?'zafer':'yenilgi';
  if(z){try{window.__dn156.aktar(s.k,s.x,s.hedef);}catch(e){try{S.sahip[s.hedef]=s.k;lordUygula();}catch(x){}}try{window.__sh192&&window.__sh192.etki(s.hedef,'refah',-8);}catch(e){}}
  else try{akisEkle(`🛡 ${shAd(s.hedef)} surları ${kAd(s.k)} ordusuna dayandı; kuşatma dağıldı.`,'savas');}catch(e){}

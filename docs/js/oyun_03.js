@@ -38,7 +38,7 @@ function gorevMetni(g){const kalan=g.son-S.gun;let d='';
 /* ================= ENVANTER, ZIRH, HEDİYE ================= */
 function toplaHTML(turler,baslik,not){const c=S.sehir,H=havuz(c),bos=cap()-orduSay(),mesgul=!!S.aktif;
  const l=turler.filter(t=>H[t]>0||t.startsWith('acemi')||t==='sekban').map(t=>{const A=ASKERLER[t],u=birimUcret(t),n=H[t]||0;
-  return `<tr><td>${A.ik} ${A.ad}<br><span class="note">${SINIFAD[A.sinif]} · güç ${A.guc} · günde ${A.ucret} akçe${A.ust?' · terfi: '+A.ust.map(u=>ASKERLER[u].ad).join(' / '):''}</span></td><td class="r note">${n} kişi<br>${u} akçe</td><td class="r"><button class="mini" data-a="topla" data-k="${t}" data-n="1" ${n>0&&bos>0&&S.para>=u&&!mesgul?'':'disabled'}>1</button><button class="mini" data-a="topla" data-k="${t}" data-n="5" ${n>0&&bos>0&&S.para>=u&&!mesgul?'':'disabled'}>5</button></td></tr>`;}).join('');
+  return `<tr><td>${A.ik} ${A.ad}<br><span class="note">${SINIFAD[A.sinif]} · güç ${A.guc} · ${ucretYaz(A)}${A.ust?' · terfi: '+A.ust.map(u=>ASKERLER[u].ad).join(' / '):''}</span></td><td class="r note">${n} kişi<br>${u} akçe</td><td class="r"><button class="mini" data-a="topla" data-k="${t}" data-n="1" ${n>0&&bos>0&&S.para>=u&&!mesgul?'':'disabled'}>1</button><button class="mini" data-a="topla" data-k="${t}" data-n="5" ${n>0&&bos>0&&S.para>=u&&!mesgul?'':'disabled'}>5</button></td></tr>`;}).join('');
  return `<div class="sec"><h4>${baslik}</h4><p class="note">${not} Ordu sınırında ${bos} yer var.</p><table>${l}</table></div>`;}
 function hizmetHTML(gir){const c=S.sehir,E=CITY_EK[c],t=nam(),il=S.lordIliski[c]||0,H=S.hizmet,mesgul=!!S.aktif;
  let h='<div class="sec"><h4>⚜ Lordun hizmeti</h4>';
@@ -756,7 +756,7 @@ const lordAd=c=>CITY_EK[c].unvan+' '+CITY_EK[c].lord;
 const erkekAd=k=>rnd((ADLAR.e[k]||ADLAR.e.osm||['Ali']));
 function akisEkle(m,t){S.akis=[{gun:S.gun,m,t:t||'dunya'}].concat(S.akis||[]).slice(0,60);}
 function akisUret(){const tur=rnd(['savas','savas','savas','kusatma','duello','duello','akin','korsan','dugun','olum','ticaret','isyan','salgin','zafer']);
- const [k1,k2]=rnd(DUSMANLAR),A=rnd(kulSehir(k1)),B=rnd(kulSehir(k2).sort((x,y)=>gunSayisi(A,x)-gunSayisi(A,y)).slice(0,2));if(!A||!B)return;
+ const [k1,k2]=rnd(DUSMANLAR),_u=x=>Math.min(...kulSehir(k2).map(y=>gunSayisi(x,y))),A=rnd(kulSehir(k1).map(x=>[x,_u(x)]).sort((x,y)=>x[1]-y[1]).slice(0,4).map(x=>x[0])),B=rnd(kulSehir(k2).sort((x,y)=>gunSayisi(A,x)-gunSayisi(A,y)).slice(0,2));if(!A||!B)return;
  const kaz=Math.random()<0.5?A:B,kay=kaz===A?B:A,koy=rnd(KOYLER[kay])[1],n=50+Math.floor(Math.random()*30)*20;
  let m;
  if(tur==='savas')m=`⚔ ${lordAd(A)} (${CITIES[A].ad}) ile ${lordAd(B)} (${CITIES[B].ad}) ${koy} yakınında çarpıştı. Meydan ${lordAd(kaz)} tarafında kaldı; ${n} kişi öldü.`;

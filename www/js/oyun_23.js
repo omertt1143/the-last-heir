@@ -23,7 +23,7 @@ KR.veba={sure:15,vars:2,baslik:v=>`☠ ${CA(v.c)} limanında veba gemisi`,
   ['⚓ Karantina','40 gün limanda iş durur · küçük sızma riski',()=>{H(v.c,'refah',-6);if(R()<.15){H(v.c,'sadakat',-8);H(v.c,'refah',-8);return 'Karantinaya rağmen birkaç fare kıyıya çıktı; mahallelerde öksürük başladı.';}return 'Gemi kırk gün açıkta bekletildi. Salgın içeri girmedi.';}],
   ['🤲 İçeri al','merhamet; yük ve tayfa kurtulur · %35 salgın',()=>{if(R()<.35){H(v.c,'refah',-20);H(v.c,'sadakat',-15);try{S.sok.push({c:v.c,g:'bugday',tip:'talep',son:S.gun+25,bas:S.gun,metin:`${CDE(v.c)} veba; pazarda ekmek kıt.`});}catch(e){}try{akisEkle(`☠ ${CDE(v.c)} veba çıktı.`,'oyuncu');}catch(e){}return 'Merhametin pahalıya patladı: veba şehre yayıldı.';}H(v.c,'refah',4);try{itibarEkle(15);}catch(e){}return 'Tayfanın çoğu iyileşti; yükleri pazara indi. Adın merhametle anılıyor.';}]]};
 KR.yangin={sure:12,vars:-1,baslik:v=>`🔥 ${CDE(v.c)} yangın`,
- metin:v=>`Ahşap evler arasında başlayan yangın rüzgârla çarşıya yürüyor. Tulumbacılar yetişemiyor.`,
+ metin:v=>`Ahşap evler arasında başlayan yangın rüzgârla çarşıya yürüyor. Baltacılar yetişemiyor.`,
  sec:v=>[['🪓 Mahalleyi yıktır','yangın durur · evleri yıkılan halk küser',()=>{H(v.c,'refah',-8);H(v.c,'sadakat',-5);return 'Baltacılar bir sokağı yerle bir etti; ateş boşlukta söndü.';}],
   ['🪣 Kova zincirine sen de gir','enerji −30 · başarı Dövüş ve şansa bağlı',()=>{S.enerji=Math.max(0,(S.enerji??100)-30);if(R()<.5+((S.beceri.dovus||0)/3000)){H(v.c,'sadakat',8);try{itibarEkle(25);}catch(e){}return 'Kolları sıvayıp halkla omuz omuza su taşıdın; yangın sabaha karşı söndü. Bunu unutmayacaklar.';}H(v.c,'refah',-18);return 'Çabana rağmen çarşının yarısı kül oldu.';}],
   ['💰 Hazineyi ve defterleri kurtar','paran güvende · çarşı yanar, halk kırgın',()=>{H(v.c,'refah',-20);H(v.c,'sadakat',-8);return 'Sandıklar ve defterler kurtuldu. Çarşı yanarken efendinin kendi malını taşıdığını herkes gördü.';}]],
@@ -151,6 +151,7 @@ function ksBitir(kazandi,neden){const q=V().ks;if(!q)return '';V().ks=null;const
  if(kazandi){const l=efendi();pEkle(q.ic||neden==='kir'?40:15,'şehir kurtuldu');if(l)ilEkle(l,10);ilEkle(q.c,20);nf(8,'kuşatma kırıldı');try{itibarEkle(q.ic||neden==='kir'?60:10);}catch(e){}
   if(V().emir&&V().emir.t==='savun')V().emir=null;try{akisEkle(`🛡 ${CA(q.c)} kuşatması kırıldı; ${KA(q.k)} ordusu çekildi.`,q.ic||neden==='kir'?'oyuncu':'dunya');}catch(e){}
   return `🛡 ${CA(q.c)} kurtuldu! ${LA(q.c)} ellerine sarıldı (ilişki +20); efendin de memnun.`;}
+ if(!q.ic&&!q.yardim&&window.__th99&&window.__th99.acik()){/* sen karışmadın: şehir tarihteki sahibinde kalır, ama efendin yokluğunu unutmaz */const l=efendi();pEkle(-15);if(l)ilEkle(l,-6);if(V().emir&&V().emir.t==='savun')V().emir=null;try{akisEkle(`🔥 ${KA(q.k)} ordusu ${E(CA(q.c),'in')} çevresini yakıp çekildi.`,'dunya');}catch(e){}return `🔥 ${CA(q.c)} dayandı ama çevresi yandı. ${l?LA(l):'Efendin'} seni surlarda göremedi (ilişki −6).`;}
  S.sahip=S.sahip||{};S.sahip[q.c]=q.k;try{akisEkle(`⚔ ${CA(q.c)} düştü: ${KA(q.k)} şehri ${E(KA(k0),'den')} aldı.`,'dunya');}catch(e){}
  if(S.hizmet&&S.hizmet.lord===q.c){try{gunlukYaz('Hizmetindeki lordun şehri düştü; hizmetin sona erdi.');}catch(e){}S.hizmet=null;}
  if(V().emir&&V().emir.t==='savun'){const e=V().emir;V().emir=null;if(!q.ic)emirBitti(e,false);}

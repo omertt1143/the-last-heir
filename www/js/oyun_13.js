@@ -220,7 +220,7 @@ const HUK={
 const SEEDMAP={henri2:'henri-ii',ferdinand:'ferdinand-i',sigismund2:'zygmunt-august',devlet:'devlet-giray',cosimo:'cosimo-medici'};
 Object.keys(HUK).forEach(c=>HUK[c].forEach(R=>{if(SEEDMAP[R.id])R.p=Object.assign({},R.p,{seed:SEEDMAP[R.id]});}));
 const HC={};Object.keys(HUK).forEach(c=>HC[c]=1);
-function rulerOf(c){const L=HUK[c];if(!L)return null;const y=Y();for(let i=0;i<L.length;i++)if(y>=L[i].b&&y<L[i].s)return L[i];return null;}
+function rulerOf(c){const L=HUK[c];if(!L)return null;const y=Y();for(let i=0;i<L.length;i++)if(y>=L[i].b&&y<L[i].s){/* şehir el değiştirdiyse eski hükümdar orada oturmaz */try{if(S&&S.sahip&&S.sahip[c]&&S.sahip[c]!==(L[i].k||CITY_EK[c].kul))return null;}catch(e){}return L[i];}return null;}
 /* CITY_EK: lord ve unvan artık yıla göre gerçek hükümdarı döndürür */
 const kurLord=()=>Object.keys(HUK).forEach(c=>{const E=CITY_EK[c];if(!E)return;
  ['lord','unvan'].forEach(f=>{const q=Object.getOwnPropertyDescriptor(E,f);if(q&&q.get)return;let base=E[f];Object.defineProperty(E,f,{get(){try{const R=rulerOf(c);if(R)return f==='lord'?R.ad:R.unvan;}catch(e){}return base;},set(v){base=v;},configurable:true,enumerable:true});});});
