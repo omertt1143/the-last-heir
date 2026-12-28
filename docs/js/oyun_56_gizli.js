@@ -70,10 +70,11 @@ const isB=k=>IS.find(i=>i.k===k);
 const carp=L=>[1,1.3,1.6,1.9,2.2][L-1];
 const taban=(k,L)=>Math.round(isB(k).para*carp(L));
 /* HER ŞEHİRDE BAŞTAN (Ömer, 28 Aralık): yeni şehirde kimse seni tanımaz, önce küçük işler. sh[şehir] orada biten iş sayısı, TNR o iş için gereken.
-   Sokak Ağası'nın (rütbe 3) ve o şehirde çetesi olanın ünü önden gider, baştan başlamaz. Rütbe, yıldız ve beceri hiç silinmez. */
-const TNR={konak:2,kayik:2,ferman:4,baskin:4};
+   Sokak Ağası da baştan başlar ama yarısı yeter (Ömer, 29 Aralık); yalnız o şehirde çetesi olan muaftır. Rütbe, yıldız ve beceri hiç silinmez. */
+const TNR={konak:2,kayik:2,ferman:4,baskin:4},TNA={konak:1,kayik:1,ferman:2,baskin:2,konvoy:2,saray:2};/* TNA: Sokak Ağası ve üstü */
 const sehirIs=()=>{const s=ST();if(!s.sh){s.sh={};if(Object.keys(s.lv).length&&S.sehir)s.sh[S.sehir]=4;/* eski kayıt: bulunduğu şehir onu tanır */}return s.sh[S.sehir]||0;};
-const tanin=k=>rutbe()>=3||((S.yeralti||{}).lider||{})[S.sehir]?0:Math.max(0,(TNR[k]||0)-sehirIs());
+const lidB=()=>!!((S.yeralti||{}).lider||{})[S.sehir],tamT=()=>rutbe()>=3?2:4,tnr=()=>lidB()?tamT():Math.min(tamT(),sehirIs());/* şehrin tanınırlığı */
+const tanin=k=>lidB()?0:Math.max(0,((rutbe()>=3?TNA:TNR)[k]||0)-sehirIs());
 const acikMi=i=>rutbe()>=i.r&&!tanin(i.k),lvAcik=(k,L)=>L<=(ST().lv[k]||0)+1;
 /* enerji: her iş yorar. Büyük işlerden sonra o iş soğuyana kadar beklenir (gün). Aynı iş bir günde ikiden çok yapılırsa çarşı uyanır, kazanç düşer. */
 const ENRJ={kese:10,yuzuk:8,konak:15,kayik:14,ferman:14,baskin:22,konvoy:28,saray:35},BEK={baskin:3,konvoy:7,saray:20};
@@ -97,7 +98,7 @@ function dur(){cancelAnimationFrame(raf);raf=0;}
 const BAHIS_EN=L=>[10,30,60,120,200][L-1];
 function hub(){try{if(!S||S.aktif||S.duello||S.savas)return;}catch(e){return;}dur();O=null;ekran='hub';const y=yer(),kart=i=>{const a=acikMi(i),l=ST().lv[i.k]||0;return `<button class="gz-k${a?'':' kilit'}${i.k==='saray'?' buyuk':''}" data-g="${a?'is':'kilit'}" data-k="${i.k}" style="background-image:linear-gradient(180deg,rgba(0,0,0,.06) 20%,rgba(8,4,2,.92)),url(${i.img})"><span class="gz-ik">${a?i.ik:'🔒'}</span>${l?`<span class="gz-yl">${'★'.repeat(l)}</span>`:''}<b>${i.ad}</b><small>${!a?(rutbe()<i.r?RAD[i.r]+' olunca':tanin(i.k)+' iş sonra'):bekle(i.k)?`⏳ ${bekle(i.k)} gün sonra`:i.alt}</small></button>`;};
  kutu().innerHTML=`<div class="gz-ic"><header><div><h2>🕶 Gizli işler</h2><p>${CITIES[S.sehir].ad} · ${RAD[rutbe()]} · 💰 ${fmt2(S.para)}</p></div><button class="gz-x" data-g="kapat" aria-label="Kapat">✕</button></header>
- <div class="gz-ar" title="Aranma"><span>${CITIES[S.sehir].ad} · aranma</span><i><u style="width:${cl(y.heat,0,100)}%"></u></i><b>${Math.round(y.heat)}</b>${y.heat>=25&&window.__ar99&&__ar99.sakinYaz()?`<div class="gz-sk">🌙 ${__ar99.sakinYaz()}</div>`:''}${window.__ar99&&__ar99.basladi()?`<div class="gz-dn"><span>Dünya</span><i><u style="width:${__ar99.dunya()}%"></u></i><b>${Math.round(__ar99.dunya())}</b></div>`:''}</div>
+ <div class="gz-ar" title="Aranma"><div class="gz-dn gz-tn"><span>Tanınırlık</span><i><u style="width:${tnr()/tamT()*100}%"></u></i><b>${tnr()}/${tamT()}</b></div><span>${CITIES[S.sehir].ad} · aranma</span><i><u style="width:${cl(y.heat,0,100)}%"></u></i><b>${Math.round(y.heat)}</b>${y.heat>=25&&window.__ar99&&__ar99.sakinYaz()?`<div class="gz-sk">🌙 ${__ar99.sakinYaz()}</div>`:''}${window.__ar99&&__ar99.basladi()?`<div class="gz-dn"><span>Dünya</span><i><u style="width:${__ar99.dunya()}%"></u></i><b>${Math.round(__ar99.dunya())}</b></div>`:''}</div>
  ${KD.map((d,n)=>`<h3>${d[0]} <small>${d[1]}</small></h3><div class="gz-sr s${n}">${IS.filter(i=>i.kd===n).map(kart).join('')}</div>`).join('')}</div>`;}
 
 /* ---- hazırlık ---- */
@@ -169,7 +170,7 @@ html body #gz52 .gz-x{flex:none;width:44px;height:44px;border-radius:50%;padding
 #gz52 .gz-ic{height:100%;max-width:560px;margin:auto;padding:calc(10px + env(safe-area-inset-top,0px)) 12px calc(12px + env(safe-area-inset-bottom,0px));display:grid;grid-template-rows:auto auto auto 1fr auto 1fr auto 1.15fr;gap:7px;background:linear-gradient(#120b06e0,#120b06f2),url(kart/arka/sokak.jpg) center/cover}
 #gz52 .gz-ic header{display:flex;justify-content:space-between;align-items:center;gap:10px}
 #gz52 h2{font-size:24px;line-height:1.1;color:#ffd987}#gz52 .gz-ic header p{font-size:14px;opacity:.85;margin-top:3px}
-#gz52 .gz-dn{width:100%;display:flex;align-items:center;gap:9px;margin-top:-4px;color:#d9c7a0}#gz52 .gz-dn i{height:4px}#gz52 .gz-dn u{background:linear-gradient(90deg,#8a5bc0,#d1331c)}#gz52 .gz-sk{width:100%;font-size:13px;color:#d9c7a0;margin-top:-5px}#gz52 .gz-ar{display:flex;flex-wrap:wrap;align-items:center;gap:9px;font-size:13px}#gz52 .gz-ar i{flex:1;height:7px;border-radius:9px;background:#0008;overflow:hidden}#gz52 .gz-ar u{display:block;height:100%;background:linear-gradient(90deg,#e0a63a,#d1331c)}
+#gz52 .gz-dn{width:100%;display:flex;align-items:center;gap:9px;margin-top:-4px;color:#d9c7a0}#gz52 .gz-ar .gz-dn i{height:4px}#gz52 .gz-ar .gz-dn u{background:linear-gradient(90deg,#8a5bc0,#d1331c)}#gz52 .gz-ar .gz-tn{margin:0 0 -4px}#gz52 .gz-ar .gz-tn u{background:linear-gradient(90deg,#4f8f5f,#8fd49a)}#gz52 .gz-sk{width:100%;font-size:13px;color:#d9c7a0;margin-top:-5px}#gz52 .gz-ar{display:flex;flex-wrap:wrap;align-items:center;gap:9px;font-size:13px}#gz52 .gz-ar i{flex:1;height:7px;border-radius:9px;background:#0008;overflow:hidden}#gz52 .gz-ar u{display:block;height:100%;background:linear-gradient(90deg,#e0a63a,#d1331c)}
 #gz52 h3{font-size:17px;color:#ffd987;line-height:1.2}#gz52 h3 small{font-size:13px;font-weight:400;color:#d9c7a0;margin-left:5px}
 #gz52 .gz-sr{display:grid;gap:8px;grid-template-columns:repeat(3,minmax(0,1fr));min-height:0}#gz52 .gz-sr.s2{grid-template-columns:1fr 1.45fr}
 html body #gz52 .gz-k{position:relative;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;text-align:left;padding:8px 9px 9px;background-size:cover;background-position:center;overflow:hidden;gap:2px}

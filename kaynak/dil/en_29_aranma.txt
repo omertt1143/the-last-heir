@@ -49,3 +49,4 @@ Sayfayı yırttım. Yenisini yazdırma bana = I tore out the page. Do not make m
 Mürekkep pahalıdır, silmek daha pahalı. Ödeştik = Ink is dear, erasing is dearer. We are even
 Defter unutur, insanlar geç unutur. Bir süre uslu dur = Ledgers forget, people take longer. Behave for a while
 Kâtibin üstüne mürekkep döktüm, tam senin sayfana. Ne talihsizlik! = I spilled ink on the clerk, right on your page. How unlucky!
+Tanınırlık = Known here
