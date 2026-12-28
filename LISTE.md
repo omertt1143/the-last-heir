@@ -71,8 +71,8 @@ Her maddede geçerli kurallar: zar yok, nam azalmaz, yeni açılır pencereler s
 ## 8. Hizip, sırlar ve orduya yazılma (28 Aralık 2026, plan Ömer'in onayıyla)
 Sırayla yapılır; Ömer beğenmeden sonrakine geçilmez. Zar yok, yeni açılır pencere seyrek.
 1. ✅ Yeraltı ve Krallığım resimleri, ortak hizip, çete içinde devirme.
-2. Sırlar ve haber kartları: görmezden gel, şantaj, ifşa. Hizipte sır sadakati bir kez −30 düşürür.
-3. Kralı devirme: beylerin krala desteği, hizip, ültimatom, iç savaş. Tahtı alınca başkent oyuncunun, beyler ona bağlı kalır ve haraç verir. `oyun_23` `ayril('isyan')` içindeki şans kalkar.
-4. Askerin yoldaş olması: savaş başına en çok bir aday, en az 60 gün arayla.
-5. Adamını işe yollama: sonucu adamın gücü belirler.
-6. Er olarak orduya yazılma: beş basamak, kamera orduyu izler, izin, istifa, firar.
+2. ✅ Sırlar ve haber kartları: görmezden gel, şantaj, ifşa. Hizipte sır sadakati bir kez −30 düşürür.
+3. ✅ Kralı devirme: beylerin krala desteği, hizip, ültimatom, iç savaş. Tahtı alınca başkent oyuncunun, beyler ona bağlı kalır ve haraç verir. `oyun_23` `ayril('isyan')` içindeki şans kalkar.
+4. ✅ Askerin yoldaş olması: savaş başına en çok bir aday, en az 60 gün arayla.
+5. ✅ Adamını işe yollama: sonucu adamın gücü belirler.
+6. ✅ Er olarak orduya yazılma: beş basamak, kamera orduyu izler, izin, istifa, firar.

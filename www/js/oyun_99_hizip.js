@@ -40,6 +40,9 @@ function boz(c,ok){if(engel(c,'boz'))return null;var h=dusur(c,'boz',null,ok?1:.
 /* reisin işini bitirmek adamların gözünde seni büyütür, şüphe çekmez (oyun_85 isSon çağırır) */
 function isBitti(c){if(!benim(c)){dusur(c,'is').gz=S.gun;}}
 
+/* bildiğin sır (oyun_99_sirlar) bir kez işe yarar */
+function sirla(c,i){if(engel(c,'cagir')||bak(c).y[i]||!window.__sr99||!window.__sr99.sir(c,i))return null;window.__sr99.kullan(c,i);var h=yaz(c);h.a[i]=cl(h.a[i]-30,0,100);h.nd[i]='sir';h.su=cl(h.su+4,0,100);h.gz=S.gun;return '🤫 '+adi(c,i)+' bembeyaz kesildi. “Bunu reis duymasın.” Sadakati −30.';}
+
 /* ---------- hizip ---------- */
 var kurEngel=function(c){return !R5.adami(c)?'Önce reisin adamı olmalısın.':!(R5.R().n||0)&&!agir(c)?'Önce reisin bir işini bitir ki adamlar seni tanısın.':'';};
 function kur(c){if(engel(c,'cagir')||kurEngel(c)||bak(c).kur)return null;var h=yaz(c);h.kur=h.gz=S.gun;h.su=cl(h.su+5,0,100);return '🤫 Hizbi kurdun. Şimdilik yalnız sen biliyorsun.';}
@@ -88,7 +91,7 @@ function gun(c){var h=D()[c];if(benim(c)){if(!h.al||S.gun-h.al>30)delete D()[c];
 {var _g=gunIsle;gunIsle=function(){var x=_g.apply(this,arguments);try{if(S&&S.ekran==='oyun'&&S.hz99)Object.keys(S.hz99).forEach(function(c){if(!CITY_EK[c])delete S.hz99[c];else gun(c);});}catch(e){if(window.console)console.error('hz99',e);}return x;};}
 /* miras geçince gizli iş mirasçıya kalmaz */
 if(typeof varisSec==='function'){var _v=varisSec;varisSec=function(){var x=_v.apply(this,arguments);if(x&&S.hz99)Object.keys(S.hz99).forEach(dagil);return x;};}
-window.__hz99={bak:bak,yaz:yaz,ort:ort,agir:agir,kapida:kapida,meydanOk:meydanOk,huy:huy,adi:adi,engel:engel,dedi:dedi,ayart:ayart,boz:boz,isBitti:isBitti,kur:kur,cagir:cagir,sonuc:sonuc,ultimatom:ultimatom,ayril:ayril,pes:pes,yenildi:yenildi,komsu:komsu,
+window.__hz99={bak:bak,yaz:yaz,ort:ort,agir:agir,kapida:kapida,meydanOk:meydanOk,huy:huy,adi:adi,engel:engel,dedi:dedi,ayart:ayart,sirla:sirla,boz:boz,isBitti:isBitti,kur:kur,cagir:cagir,sonuc:sonuc,ultimatom:ultimatom,ayril:ayril,pes:pes,yenildi:yenildi,komsu:komsu,
  yari:function(c){var h=(S.hz99||{})[c];return h&&h.al&&S.gun-h.al<=30?.5:1;},yasak:function(c){var h=(S.hz99||{})[c];return Math.max(0,((h&&h.ayr)||0)-S.gun);}};
 
 /* ================= EKRAN (arka sokağın içinde; UI.hz99 null · 'ana' · 'k0'…'k3' · 'ult') ================= */
@@ -100,7 +103,7 @@ var SOZ=[
  ['Sokakta gözüm var, kulağım var. Reisin haberi olmadan burada kedi bile doğurmaz.','Bu ay haracı ben topladım, payı başkası saydı. Saymayı bilirim aslında.','Reis eskiden köşeleri kendisi gezerdi. Şimdi bana soruyor. Ben de ona her şeyi söylemiyorum.','Bugün seni üç kişi sordu. Üçüne de başka sokak gösterdim.'],
  ['Demir ateşte eğilir, ben eğilmem. Reisin ekmeğini yedim.','Örsün başında düşünüyorum bazen. Bir alet kaç kere bilenirse biter, biliyor musun?','Kardeşim o depoda yandı. Reis “olur böyle şeyler” dedi. Olmaz böyle şeyler.','Bıçakların hepsini ben biledim. Seninkini iyi, onlarınkini öyle böyle.'],
  ['Reisle çocukluğumuz aynı avluda geçti. Ne söyleyeceksen iyi düşün, sonra söyleme.','O yaşlandı, ben de. Fark şu: ben biliyorum.','Sofrada onun sağında otururum. Otuz yıldır tabağına baktım, bir gün o benimkine bakmadı.','Bunu ben yapamazdım. Yapacak birini bekliyormuşum, haberim yokmuş.']];
-var ND={dedi:'Son duyduğu laf kafasını karıştırdı.',ayart:'Kesen cebinde ağır geliyor.',boz:'Reisin kendi malını koruyamadığını gördü.',is:'Reis için yaptığın işi beğendi.',pay:'Reisten para aldı, biraz yumuşadı.',yan:'Sana söz verdi.',hikaye:'Seninle yola çıktı, reisle değil.',ayr:'Komşu şehirde olanı duydu.'};
+var ND={dedi:'Son duyduğu laf kafasını karıştırdı.',ayart:'Kesen cebinde ağır geliyor.',boz:'Reisin kendi malını koruyamadığını gördü.',is:'Reis için yaptığın işi beğendi.',pay:'Reisten para aldı, biraz yumuşadı.',yan:'Sana söz verdi.',hikaye:'Seninle yola çıktı, reisle değil.',ayr:'Komşu şehirde olanı duydu.',sir:'Sırrını bildiğini biliyor.'};
 var renk=function(h,i){return h.y[i]?'#6fd18a':h.a[i]<50?'#e6b45a':'#c9553f';},bant=function(h,i){return h.y[i]?3:h.a[i]>=75?0:h.a[i]>=50?1:2;};
 var kare=function(L){return '<div class="m285g uc bn28g'+(L.length===2?' hz99i':'')+'">'+L.map(function(x){return '<button '+x[0]+(x[4]?' class="'+x[4]+'"':'')+'><i>'+x[1]+'</i><b>'+x[2]+'</b><small>'+x[3]+'</small></button>';}).join('')+'</div>';},yok=function(m){return 'data-hz99y="'+es(m)+'"';},not=function(x,k){return '<p class="note bn28 '+(k||'')+'">'+x+'</p>';},geri=function(v,a){return '<button class="m285b" data-hz99="'+v+'">‹ '+a+'</button>';};
 var bar=function(ad,v,r){return '<div class="br99b"><span>'+ad+'</span><i><u style="width:'+Math.max(2,Math.min(100,v))+'%;background:'+r+'"></u></i><b>'+R0(v)+'</b></div>';};
@@ -115,7 +118,7 @@ function ana(c){var h=bak(c),ad=R5.adami(c),g=agir(c),b=bekle(c),m=engel(c,'cagi
  else L.push(dug(meyEk(c),'data-hz99k="meydan"','⚔','Meydan oku',meyEk(c)?'sadakat '+ort(c)+' / 50':'kapıda '+kapida(c).length+' adam','kr99k'));
  return sahne(c,h)+bar('Sadakat',ort(c),ort(c)<50?'#6fd18a':'#c9553f')+bar('Reisin şüphesi',h.su,h.su>=70?'#d8483a':h.su>=40?'#e6b45a':'#6fd18a')+kare(L)+not(ad?(h.kur?'Adama dokun, konuş. Sadakati 50 altına inen hizbine gelir. Sağ kol iki adam ağırlığındadır.':'Reisin adamısın. Hizip kurarsan onu içeriden devirebilirsin.'):'Adama dokun, konuş. Reisin adamı olursan hizip kurup onu içeriden de devirebilirsin.');}
 function kisi(c,i){var h=bak(c),H=HUY[huy(c,i)],q=h.y[i]?'':cagirEngel(c,i),b=bekle(c),L=[];
- if(!h.y[i]){L.push(dug(engel(c,'ayart'),'data-hz99k="ayart" data-v="'+i+'"','💰','Para ver',b?b+' gün bekle':'150 akçe<br>sadakat −'+KAT.ayart[huy(c,i)]));if(R5.adami(c))L.push(dug(engel(c,'cagir')||q,'data-hz99k="cagir" data-v="'+i+'"','🤝','Hizbe çağır',q?(h.kur?'sadakat '+h.a[i]+' / 50':'önce hizip kur'):'şüphe +8','benim'));}
+ if(!h.y[i]){L.push(dug(engel(c,'ayart'),'data-hz99k="ayart" data-v="'+i+'"','💰','Para ver',b?b+' gün bekle':'150 akçe<br>sadakat −'+KAT.ayart[huy(c,i)]));if(window.__sr99&&window.__sr99.sir(c,i))L.push(dug(engel(c,'cagir'),'data-hz99k="sir" data-v="'+i+'"','🤫','Sırrını fısılda','sadakat −30','kr99k'));if(R5.adami(c))L.push(dug(engel(c,'cagir')||q,'data-hz99k="cagir" data-v="'+i+'"','🤝','Hizbe çağır',q?(h.kur?'sadakat '+h.a[i]+' / 50':'önce hizip kur'):'şüphe +8','benim'));}
  return geri('ana','Reisin adamları')+'<div class="hz99k"><img src="kart/cephe/'+F[i]+'.webp" alt=""><div><b>'+es(adi(c,i))+'</b><small>'+ROL[i]+' · ağırlık '+AG[i]+'</small><p>“'+SOZ[i][bant(h,i)]+'”</p></div></div>'+bar('Sadakat',h.a[i],renk(h,i))+not('<b>'+H[0]+'</b>: '+H[1]+'.'+(ND[h.nd[i]]?'<br>'+ND[h.nd[i]]:''))+(L.length?kare(L):'');}
 function ult(c){var s=sonuc(c),k=komsu(c),q=engel(c,'cagir'),t=tam(c),n=kapida(c).length;if(!s)return ana(c);
  return geri('ana','Reisin adamları')+not('<b>Ağırlık '+agir(c)+' / 5 senden yana.</b><br>'+(s==='cekilir'?'Reis karşı koyamaz, çete kansız senin olur.':'Reis direnir: '+(n?'önce kapıda '+n+' adamla, sonra ':'')+'onunla dövüşürsün. Kaybedersen kovulursun.'),'kr99o')+liste(sart(c))+kare([dug(q||(t?'':'Önce kırmızı şartları tamamla.'),'data-hz99k="ult"','👑','Reisi indir',s==='cekilir'?'çete senin olur':'dövüş başlar','kr99k'),dug(q,'data-hz99k="ayr"','🚪','Ayrıl','adamların tayfana geçer','benim')])+not('Ayrılırsan senden yana olanlar seninle gelir. Çete reiste kalır'+(k?', ama '+A(k)+' reisinin adamları baştan gevşek olur':'')+'.');}
@@ -135,7 +138,7 @@ window.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.
   UI.hz99=null;var e0=S.enerji;krlTik('krl',{dataset:{t:'y85',k:'meydan'}});if(!S.dal&&!S.duello&&!S.hikayeKart){yaz(c).ult=0;UI.hz99='ana';m=S.enerji===e0&&(S.can==null?100:S.can)>30&&tam(c)?'Yorgunsun. Kapıya dayanmak için '+ENERJI.cete+' enerji gerek.':'Henüz hazır değilsin: saygı 40, dövüş 60 ve 40. gün gerek.';}}
  else if(k==='ayr'){if(ayril(c))UI.hz99=null;}
  else if(k==='pes'||k==='pesp'){m=pes(c,k==='pesp'?'para':'');if(m==='dovus')m=null;}
- else m=k==='dedi'?dedi(c):k==='kur'?kur(c):k==='ayart'?ayart(c,i):k==='cagir'?cagir(c,i):null;
+ else m=k==='dedi'?dedi(c):k==='kur'?kur(c):k==='ayart'?ayart(c,i):k==='sir'?sirla(c,i):k==='cagir'?cagir(c,i):null;
  if(m)toast(m);kaydet();render();},true);
 {var _r=render;render=function(){if(S&&S.panel!=='arka')UI.hz99=null;var x=_r.apply(this,arguments);try{if(S&&UI.sekme==='krallik'){var kk=(S.civ&&S.civ.k)||SEHIR_KULTUR(mulkler()[0]);if(SALON[kk])document.documentElement.style.setProperty('--hz99t','linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(20,12,6,.7)),url('+new URL('kart/tablo/salon_'+SALON[kk]+'.webp',document.baseURI)+'),url('+new URL('kart/mekan/divan.jpg',document.baseURI)+')');}
  if(S&&UI.hz99&&!S.hikayeKart&&!S.duello&&!S.dal&&!S.savas&&!S.olay161)ciz();}catch(e){if(window.console)console.error('hz99ç',e);}return x;};}
