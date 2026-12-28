@@ -1982,3 +1982,4 @@ Onun atadığı Governatore ceza davalarına bakar, yakalamayı bargello yapar =
 Büyük ceza mahkemesi Vicaria’dır = The high criminal court is the Vicaria
 Şehri soylu aileler ve seçtikleri doge yönetir = Noble families and the doge they elect run the city
 Devletin borcunu ve gelirini San Giorgio kurumu tutar = The Bank of San Giorgio holds the state's debt and revenue
+Garnizon büyüdükçe asker gideri artar = As the garrison grows, so does its upkeep
