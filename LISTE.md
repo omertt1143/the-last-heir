@@ -77,6 +77,7 @@ Sırayla yapılır; Ömer beğenmeden sonrakine geçilmez. Zar yok, yeni açıl�
 5. ✅ Adamını işe yollama: sonucu adamın gücü belirler.
 6. ✅ Er olarak orduya yazılma: beş basamak, kamera orduyu izler, izin, istifa, firar.
 7. ✅ Kılıç yolu merdiveni: er, çavuş, sancaktar, paralı kaptan, tımar, zeamet. Ordudan ayrılınca silah arkadaşları gelir, kaptanın ücreti eski rütbesinden başlar.
+8. ✅ Orduda nöbet: sekiz olay, seçimlerin bir kısmı aylar sonra karşına döner.
 
 ## 9. Sevilen Bannerlord modlarından fikirler (28 Aralık 2026, Ömer: "1 le başla")
 Kod ve görsel alınmaz, yalnız fikir; kuralı bizimdir. Biri beğenilmeden ötekine geçilmez. 8. bölümle çakışmaz.
