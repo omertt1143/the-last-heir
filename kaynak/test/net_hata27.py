@@ -29,13 +29,6 @@ with basla('/tmp/net27',360,640) as T:
       sehir(5,{alinan:2395});const D=diplo('alm');D.d='savas';D.bas=2300;krlKusatBasla('alm','zara');o.yeni=!!S.mulk.zara.kusat;S.mulk.zara.alinan=S.mulk.roma.alinan=2000;krlKusatBasla('alm','zara');o.eski=!!S.mulk.zara.kusat;krlKusatBasla('alm','roma');o.iki=!!S.mulk.roma.kusat;const G=kusatGuc('zara');o.ust=S.mulk.zara.kusat.t<=G.cok+1;S=JSON.parse(B);return o;}""")
     T.ol('valinin indirdiği vergi oyunu bozmaz',not r.get('h') and r['g']==r['g'] and r['g']>0,r);T.ol('yeni şehir toparlanır, bir devlet aynı anda tek şehri kuşatır, yazan güç aşılmaz',not r['yeni'] and r['eski'] and not r['iki'] and r['ust'],r)
     T.kur();ev("()=>{"+KR+"sehir(3);S.sehir='kazan';S.mod='dunya';S.panel=null;UI.sekme='krallik';UI.krlSek='ozet';UI.krlSehir='zara';UI.kr99s='vali';render();}");W(400);ev("document.querySelector('[data-t=v155][data-k=ara]').click()");W(200);T.ol('haritadayken krallıktaki vali düğmesi çalışır',ev("!!(S.mulk.zara.ara155>S.gun)"))
-    # haritada bulunduğun şehri kuşatma düğmesi, yazan savunan sayısı ve kendi şehrindeki saray
-    T.kur();ev("()=>{S.mulk={};S.sahip={};S.itibar=9000;S.hizmet=null;S.ordu={azap:120,okcu:60};S.sehir='venedik';S.mod='dunya';S.panel=null;UI.sekme='harita';S.hikayeKart=null;S.rp229serbest=1;S.gorevler=[{id:'kl',tur:'kale',sehir:'venedik',kale:'Deneme',garnizon:60,odul:900,bitis:S.gun+60}];orduSay();UI.sm36='venedik';render();}");W(700)
-    ev("()=>{S.hikayeKart=null;S.konusma=null;UI.sm36='venedik';render()}");W(300);q="document.querySelector('#sm36 [data-a=sehirKusat]')"
-    m=ev(q+"&&"+q+".textContent");T.ol('şehir menüsünde kuşatma düğmesi var',bool(m) and ev("!!document.querySelector('#sm36 [data-a=kusatmaBas]')"),m)
-    if m:
-        import re;y=int(re.search(r'≈(\d+)',m).group(1));ev(q+".click()");W(150);T.ol('kuşatma önce sorar',not ev('!!S.kusatma'));ev(q+".click()");W(500);g=ev("S.kusatma&&S.kusatma.garnizon");T.ol('yazan savunan sayısı doğru',g==y,[y,g]);ev("()=>{S.kusatma=null;render()}")
-    T.kur();ev("()=>{"+KR+"sehir(3);S.sehir='zara';S.mod='sehir';S.panel='lord';UI.sekme='harita';S.hikayeKart=null;render();}");W(600);ev("()=>{const b=document.querySelector('.m285g [data-a=krlGit]');if(b)b.click()}");W(400);T.ol('kendi sarayından şehir yönetimine gidilir',ev("UI.sekme==='krallik'&&UI.krlSehir==='zara'&&!!document.querySelector('[data-kr99s=vergi]')"))
     T.kur()
     ev("()=>{S.kusatma={id:'x'};window.__kriz226('yangin',{c:'bursa'});}");W(900);k=ev("S.kr226&&S.kr226.kalan");T.ol('kuşatmada süreli olay açılmaz, süresi işlemez',not ev("!!document.getElementById('kr226')") and k==12,k)
     ev("()=>{S.kusatma=null;render();}");W(1200);T.ol('kuşatma bitince gelir, süre işler',ev("!!document.getElementById('kr226')&&S.kr226.kalan<12"));ev("()=>{S.kr226=null;render();}");W(400)
@@ -48,3 +41,10 @@ with basla('/tmp/net27',360,640) as T:
     J=r"""([o,ad,n,md])=>{const X=__canliSavas;S.savas=null;S.rp229z=0;S.rp229serbest=1;S.ordu=o;orduSay();S.asker.moral=85;S.oklar=0;S.okunan=[];savasBaslat({ad,sayi:n});Object.assign(S.savas,{hrt41:'ova',zg:1,dmed:md,dmoral:65});render();X.basla();let a=0;for(let i=0;i<30*200&&X.d.faz==='canli';i++){X.adim(1/30);if(!a&&X.d.sure>.5){a=1;X.hucum('all');}}const d=X.d,z=d.D.every(u=>u.kac)?1:0;X.kapat();S.savas=null;return z;}"""
     T.kur();z=sum(ev(J,[{'akinci':100},'Alman ordusu',100,'alm']) for _ in range(4));T.ol('uzun mızrak düz akıncı hücumunu durdurur',z<=2,z)
     z=sum(ev(J,[{'akinci':100},'Moskof ordusu',100,'mos']) for _ in range(4));T.ol('mızraksız orduya süvari yine iyi gider',z>=3,z)
+    # haritada bulunduğun şehri kuşatma düğmesi, yazan savunan sayısı ve kendi şehrindeki saray
+    T.kur();ev("()=>{S.mulk={};S.sahip={};S.itibar=9000;S.hizmet=null;S.ordu={azap:120,okcu:60};S.sehir='venedik';S.mod='dunya';S.panel=null;UI.sekme='harita';S.hikayeKart=null;S.rp229serbest=1;S.gorevler=[{id:'kl',tur:'kale',sehir:'venedik',kale:'Deneme',garnizon:60,odul:900,bitis:S.gun+60}];orduSay();UI.sm36='venedik';render();}");W(700)
+    ev("()=>{S.hikayeKart=null;S.konusma=null;UI.sm36='venedik';render()}");W(300);q="document.querySelector('#sm36 [data-a=sehirKusat]')"
+    m=ev(q+"&&"+q+".textContent");T.ol('şehir menüsünde kuşatma düğmesi var',bool(m) and ev("!!document.querySelector('#sm36 [data-a=kusatmaBas]')"),m)
+    if m:
+        import re;y=int(re.search(r'≈(\d+)',m).group(1));ev(q+".click()");W(150);T.ol('kuşatma önce sorar',not ev('!!S.kusatma'));ev(q+".click()");W(500);g=ev("S.kusatma&&S.kusatma.garnizon");T.ol('yazan savunan sayısı doğru',g==y,[y,g]);ev("()=>{S.kusatma=null;render()}")
+    T.kur();ev("()=>{"+KR+"sehir(3);S.sehir='zara';S.mod='sehir';S.panel='lord';UI.sekme='harita';S.hikayeKart=null;render();}");W(600);ev("()=>{const b=document.querySelector('.m285g [data-a=krlGit]');if(b)b.click()}");W(400);T.ol('kendi sarayından şehir yönetimine gidilir',ev("UI.sekme==='krallik'&&UI.krlSehir==='zara'&&!!document.querySelector('[data-kr99s=vergi]')"))
