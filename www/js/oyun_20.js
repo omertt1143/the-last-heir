@@ -919,7 +919,9 @@ window.addEventListener('click',ev=>{const t=ev.target;if(!t||!t.closest)return;
 {const st=document.createElement('style');st.textContent='#app .win .smyok.smyok.smyok{display:none!important}html body #app .win .smx.smmenu.smmenu{display:grid!important;grid-auto-flow:row!important;grid-template-columns:1fr 1fr!important;grid-auto-columns:unset!important;gap:10px!important;margin:12px 10px!important}html body #app .win .smx.smmenu.smmenu>button{min-height:88px!important;font-size:16px!important;font-weight:700;border-radius:14px!important;border:1.5px solid rgba(224,179,84,.65)!important;background:linear-gradient(160deg,rgba(60,38,14,.92),rgba(24,14,6,.95))!important;color:#f2dfae!important;flex-direction:column!important;display:flex!important;align-items:center;justify-content:center;gap:5px!important}html body #app .win .smx.smmenu.smmenu>button .ti{font-size:26px!important}html body #app .win .smx.smmenu.smmenu>button b{font-size:16px!important}html body #app .win .smx.smmenu>button:not(.smg).ak201yok{display:none!important}html body #app .win .smx.smalt{display:grid!important;grid-template-columns:1fr!important;grid-auto-flow:row!important;margin:6px 10px!important}html body #app .win.smic>.m285b,html body #app .win.smic .ak201g{display:none!important}';document.head.appendChild(st);}
 /* yalnız yazı ve tek düğmeden oluşan ekranlar: hikâye, rüya, biten kuşatma. Sığdırılır, yoksa düğme alt menünün altında kalır */
 const yaziEkrani=()=>!!(S.hikayeKart||S.ruya||S.kusatma&&S.kusatma.bitti);
-function sayfala(sadeceGoster){try{
+/* büyütülen menü kutuları (oyun_27 __dol62) önce doğal boyuna iner, sığdırma ona göre yapılır, sonra yeniden büyür */
+function sayfala(x){const d=window.__dol62;if(d&&d.sil)d.sil();sayfalaIc(x);if(d&&d.yap)d.yap();}
+function sayfalaIc(sadeceGoster){try{
  if(S){const k0=anahtar();if(UI.sekson!==k0){UI.sekson=k0;UI.sek291={};}if(S.ekran==='oyun'){const w0=document.querySelector('#app .win');if(w0)sekmeBar(w0);}}
  const app=document.getElementById('app');const P=pagerEl();
  app.querySelectorAll('.pg203h').forEach(e=>e.classList.remove('pg203h'));

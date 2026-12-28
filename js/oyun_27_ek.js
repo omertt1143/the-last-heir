@@ -343,12 +343,37 @@ const IC=['pazar','demirci','atolye','tuccar'];
 const BUY=[['pazar','⚖','Pazar','mal, yay, at, usta işi','kart/mekan/pazar.jpg'],['demirci','⚒','Demirci','silah, zırh, tamir','kart/mekan/demirhane.jpg'],['atolye','🏗','Atölye','üretim, gelir','kart/mekan/atolye.jpg'],['tuccar','🧳','Tüccar','kervan, terzi, kitap','kart/mekan/liman.jpg']];
 PANEL_YAP.ticaret=()=>`<div class="tic61"><div class="b">${BUY.map(([k,i,a,n,r])=>`<button class="sh200b" data-b="${k}" ${S.aktif?'disabled':''} style="background-image:linear-gradient(180deg,rgba(10,6,3,.05) 25%,rgba(10,6,3,.88)),url(${r})"><i>${i}</i><b>${a}</b><small>${n}</small></button>`).join('')}</div></div>`;
 if(typeof document==='undefined'||!document.body)return;
-const st=document.createElement('style');st.textContent=`.tic61{padding:10px 10px 6px}.tic61 .b{display:grid;grid-template-columns:1fr 1fr;gap:8px}html body #app .tic61 .b .sh200b{height:clamp(96px,19vh,150px)!important;margin:0}html body #app .tic61 .b .sh200b b{font-size:19px!important}html body #app .tic61 .b .sh200b small{font-size:13px!important}
+const st=document.createElement('style');st.textContent=`.tic61{padding:10px 10px 6px}.tic61 .b{display:grid;grid-template-columns:1fr 1fr;gap:8px}html body #app .tic61 .b .sh200b{height:var(--tich,clamp(96px,19vh,150px))!important;margin:0}html body #app .tic61 .b .sh200b b{font-size:19px!important}html body #app .tic61 .b .sh200b small{font-size:13px!important}html body #app .tic61.buyuk .b .sh200b{padding:10px 12px!important}html body #app .tic61.buyuk .b [data-b=demirci]{background-position:17% 50%!important}html body #app .tic61.buyuk .b .sh200b b{font-size:22px!important}html body #app .tic61.buyuk .b .sh200b small{font-size:14px!important;white-space:normal;line-height:1.2}html body #app .tic61.buyuk .b .sh200b i{width:40px;height:40px;font-size:23px}
 html body #app .win:has(.tic61) .asahne,html body #app .win:has(.tic61) .sfscene,html body #app .win:has(.tic61) .loc{display:none!important}.pz51 .p5a:not(:has([data-a="pd30ac"])){display:none}`;document.head.appendChild(st);
+/* kartlar alttaki boşluğu doldurur (Ömer, 28 Aralık). Davet kartı (#dv67) çıkarsa yeri boş bırakılır, kartların üstüne binmez */
+const boy=()=>{const k=document.querySelector('#app .tic61');if(!k)return;const w=k.closest('.win'),b=k.querySelector('.sh200b');if(!w||!b)return;let alt=innerHeight;document.querySelectorAll('#app [data-a="sekme"]').forEach(x=>{const r=x.getBoundingClientRect();if(r.height&&r.top>innerHeight*.7)alt=Math.min(alt,r.top);});
+ const d=document.getElementById('dv67'),u=w.getBoundingClientRect(),kay=document.scrollingElement?document.scrollingElement.scrollTop:0;if(d&&d.offsetHeight)alt-=d.offsetHeight+10;
+ const h=Math.round(Math.max(96,Math.min(330,b.offsetHeight+(alt-16-u.bottom-kay)/2)));if(Math.abs(h-b.offsetHeight)>1){k.style.setProperty('--tich',h+'px');k.classList.toggle('buyuk',h>170);}};
+{const _r=render;render=function(){const r=_r.apply(this,arguments);try{if(S&&S.panel==='ticaret'){boy();requestAnimationFrame(boy);}}catch(e){}return r;};addEventListener('resize',boy);setInterval(()=>{if(S&&S.panel==='ticaret'&&!document.hidden)boy();},400);}
 const don=()=>{UI.tic61=null;UI.pz51=null;UI.us71=null;S.panel='ticaret';S.son=null;try{kaydet();}catch(e){}render();try{window.scrollTo(0,0);}catch(e){}};
 window.addEventListener('click',ev=>{try{const t=ev.target;if(!t||!t.closest||!S||S.ekran!=='oyun')return;
  const b=t.closest('.tic61 [data-b]');if(b&&S.panel==='ticaret'){UI.tic61='ic';return;}
  if(!UI.tic61||!IC.includes(S.panel))return;
  if(t.closest('#app .win [data-a="panelKapat"]')){ev.preventDefault();ev.stopImmediatePropagation();don();}}catch(e){}},true);
 const _r=render;render=function(){try{if(S&&UI.tic61&&S.panel!=='ticaret'&&!IC.includes(S.panel))UI.tic61=null;}catch(e){}return _r.apply(this,arguments);};
+})();
+
+/* ===== Menü ekranlarında kutular alttaki boşluğu doldurur (Ömer, 28 Aralık: Ticaret'teki gibi) =====
+   Karakter, Ansiklopedi menüsü, Mülkler. Yazı sayfalarına dokunmaz.
+   Boşluk yoksa hiçbir şey değişmez. Davet kartının (#dv67) yeri boş bırakılır. */
+;(function(){if(typeof document==='undefined'||!document.body||!document.head||window.__dol62||typeof render!=='function')return;window.__dol62=1;
+const YER=[[()=>UI.sekme==='karakter'&&!S.panel,'.m289g>button',150],[()=>UI.sekme==='ansik','.tilegrid>.chip[data-k="sek"]',130],[()=>S.panel==='mulk','.mlk>button',220]];
+const st=document.createElement('style');st.textContent=`html body #app#app#app .win .dol62{min-height:var(--dol)!important;justify-content:center!important}html body #app .win .dol62.iri b{font-size:16px!important}html body #app .win .dol62.iri>i:not(.bc54r),html body #app .win .dol62.iri>.ti{font-size:28px!important}html body #app .win .dol62.iri small{font-size:13px!important}`;document.head.appendChild(st);
+const sil=()=>document.querySelectorAll('#app .dol62').forEach(b=>b.classList.remove('dol62','iri'));
+const olc=()=>{const y=YER.find(q=>{try{return q[0]();}catch(e){return false;}});if(!y)return;const B=[...document.querySelectorAll('#app .win '+y[1])].filter(b=>b.offsetHeight||b.classList.contains('dol62'));if(!B.length)return;
+ sil();try{window.__resimGeri32&&__resimGeri32();}catch(e){}
+ const w=B[0].closest('.win'),sat=new Map();B.forEach(b=>{const r=b.getBoundingClientRect(),k=Math.round(r.top);sat.set(k,Math.max(sat.get(k)||0,r.height));});
+ let alt=innerHeight;document.querySelectorAll('#app [data-a="sekme"]').forEach(x=>{const r=x.getBoundingClientRect();if(r.height&&r.top>innerHeight*.7)alt=Math.min(alt,r.top);});
+ const d=document.getElementById('dv67');if(d&&d.offsetHeight)alt-=d.offsetHeight+10;
+ const bos=alt-16-w.getBoundingClientRect().bottom-(document.scrollingElement?document.scrollingElement.scrollTop:0);if(bos<8)return;
+ let top=0;sat.forEach(v=>top+=v);const en=Math.max(...sat.values()),h=Math.floor(Math.min(y[2],(top+bos)/sat.size));if(h<=Math.min(...sat.values()))return;
+ B.forEach(b=>{b.style.setProperty('--dol',h+'px');b.classList.add('dol62');if(h>=Math.max(92,en+14))b.classList.add('iri');});
+ if(w.getBoundingClientRect().bottom>alt-4)B.forEach(b=>b.classList.remove('iri'));};
+const g=()=>{try{if(S&&S.ekran==='oyun'&&!document.hidden)olc();}catch(e){}};window.__dol62={sil,yap:g};
+const _r=render;render=function(){const r=_r.apply(this,arguments);g();requestAnimationFrame(g);return r;};addEventListener('resize',g);setInterval(g,600);
 })();

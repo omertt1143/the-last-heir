@@ -185,6 +185,7 @@ function resimler(){if(!S||S.ekran!=='oyun'||S.mod!=='sehir')return;
 function ibadet(){if(!BATI[son]||!S)return;var b=document.querySelector('#app .win button[data-b="m_ibadet"]'),m=mekanBina('m_ibadet');if(!b||!m)return;
  var i=b.querySelector('i'),y=b.querySelector('b'),k=b.querySelector('small');if(i)i.textContent=m.i;if(y)y.textContent=m.genel;if(k)k.textContent='ayin, vakıf';}
 /* sayfa sığsın diye kaldırılan mekân resmi (oyun_20 tekYap), altta yer kaldıysa kalan boya göre geri gelir */
+window.__resimGeri32=resimGeri;
 function resimGeri(){var w=document.querySelector('#app .win.tek1');if(!w||S.ekran!=='oyun')return;var a=w.querySelector(':scope>.asahne'),n=document.getElementById('nav');if(!a||!n||a.classList.contains('krg')||a.offsetHeight)return;
  var bos=n.getBoundingClientRect().top-18-w.getBoundingClientRect().bottom;if(bos<82)return;a.style.setProperty('--krg',Math.min(170,Math.floor(bos)-6)+'px');a.classList.add('krg');}
 function evResmi(){try{BINALAR.forEach(function(b){if(b.k==='evim'&&!b.sahne)b.sahne='ev';});}catch(e){}}   /* evin kendi resmi vardı, eski çizim çıkıyordu */
