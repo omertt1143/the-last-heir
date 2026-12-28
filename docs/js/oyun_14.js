@@ -181,7 +181,8 @@ function ay(){const T=TF();const f=FAIZ[zk()]||0.025;try{mektup();}catch(e){}
  if(T.soh>=3){try{const K=krl();K.fak.ulm=Math.max(0,K.fak.ulm-1);}catch(e){}}
  /* savunmasız şehir komşuların iştahını kabartır */
  try{Object.keys(S.mulk||{}).forEach(c=>{const M=S.mulk[c];if(!M||M.kusat)return;const sv=mulkSavunma(c),th=mulkTehdit(c),r=sv/Math.max(1,th);if(r>=0.8)return;
-  const p=Math.min(0.45,0.12+(0.8-r)*0.5);if(rnd1()<p){const kd=komsuDevlet(c);if(kd&&typeof krlKusatBasla==='function')krlKusatBasla(kd,c);}});}catch(e){}}
+  const p=Math.min(0.45,0.12+(0.8-r)*0.5);if(rnd1()<p){const kd=komsuDevlet(c);const X=kd&&typeof diplo==='function'?diplo(kd):null;if(!X)return;if(X.d==='savas'){krlKusatBasla(kd,c);return;}
+   /* barışta ordu kapıya dayanmaz: önce sınırda yığılır, ilişki bozulur */if(X.d==='baris'&&!X.vasal&&!X.ittifak&&!X.akraba){X.il=Math.max(-100,X.il-10);haber(`👁 ${CITIES[c].ad} zayıf görünüyor; ${KUL_AD[kd]} sınıra asker yığıyor. Garnizonu güçlendir ya da elçi gönder.`);}}});}catch(e){}}
 const _gi=gunIsle;gunIsle=function(){const r=_gi.apply(this,arguments);try{if(S&&S.ekran==='oyun'){if(S.gun%30===11)ay();else if(S.gun%7===3&&Math.random()<0.35)mektup();}}catch(e){if(window.console)console.error('tefeci156',e);}return r;};
 /* --- arayüz: sarraf bölümü --- */
 function tefHTML(c){if(sahipOf(c)==='oyuncu')return '';const T=TF(),k=T.kr[c],mes=!!S.aktif,il=S.lordIliski[c]||0;

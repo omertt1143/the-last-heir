@@ -340,6 +340,7 @@ const guc=()=>{let g=0;vasIds().forEach(c=>g+=bb(c)*10);try{g+=mulkler().length*
 const KIZ=()=>{const v=krl().varis;return (S.cocuklar||[]).filter(c=>c.cins==='k'&&Math.floor((S.gun-c.dogum)/365)>=18&&['ev','ordu'].includes(window.__h53.cYer(c).k)).sort((a,b)=>(a.ad===v)-(b.ad===v));};
 const OKB=id=>{try{return (S.okunan||[]).includes(id);}catch(e){return false;}};
 function sans(c,t){const il=S.lordIliski[c]||0;let p=.12+il/100*.35+nam()*.04+((S.beceri&&S.beceri.siyaset)||0)/800-bb(c)*.04+(OKB('siyasetname')?.05:0)+(OKB('kutadgu')?.03:0)+(OKB('mukaddime')?.05:0)+(OKB('prens')?.07:0)+(OKB('kabus')?.03:0)+(OKB('retorik')?.03:0);
+ /* bedava söz neredeyse her lordu bağlıyordu: söz zorlaştı, her yeni vassal sonrakini biraz zorlaştırır (28 Aralık) */p-=Math.min(.3,.03*vasIds().length);if(t==='soz')p-=.2;
  if(t==='para')p+=.3;else if(t==='kale')p+=.45;else if(t==='kiz')p+=.5;return cl(p,.05,.92);}
 const maliyet=c=>900*bb(c)+300;
 const kosul=c=>!own(c)&&!F().vas[c]&&mulkler().length>=1&&nam()>=2;

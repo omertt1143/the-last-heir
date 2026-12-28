@@ -416,3 +416,12 @@ Node'da WebGL olmadığı için sim196 `cerr` içinde yalnız `gl29` satırları
 - Banka ekranını `bankaMenu` (`oyun_27_ek`) çizer: yatır, çek, kendi bankan, tefecilik (sermaye, mektuplar, borçlular), lorda borç, iltizam. **Menüye bağlanmayan düğme oyuncuya görünmez:** para çekme ve tefecilik bu yüzden bir süre hiç açılamadı. `oyun_08` ve `oyun_14`'e yeni banka işi eklenirse buraya da eklenir.
 - Kendi bankasının kârı `bankaKar`, büyütme bedeli `bankaBuyutBedel` (`oyun_08`, dışarıya `__bk85`). Şehri oyuncunun kendisi alırsa banka ve mevduat yerinde kalır.
 - Tefecilik sermayesi servete ve hazine masrafına sayılır.
+
+## Krallık (28 Aralık)
+- Krallık › Özet ekranını `oyun_99_krallik.js` (`window.__kr99`) çizer; kural içermez, eski `krallikHTML` bölümlerini başlığına göre kutulara dağıtır. Yeni bölüm h4 ya da h5 başlıkla eklenirse kendi kutusu olur. Acil işler (kuşatma, koalisyon, komplo, talep) en üstte durur.
+- Kuşatma kuralı `krlKusatBasla` (`oyun_04`): yeni alınan şehre 45 gün gelinmez, bir devlet aynı anda tek şehri kuşatır, iki kuşatma arası en az 20 gün; tek ve iki şehirli beye gelen ordu küçüktür. Ekranda yazan güç `kusatGuc(c)`'dir, ordu bunu aşmaz. İki yıl başıboş ölçüm: 5 şehir, 180 garnizon, valili → 2-4 şehir kalır.
+- Vergi anahtarları `dusuk`, `orta`, `yuksek`'tir (`az` diye anahtar yoktur, oyunu bozuyordu).
+- `oyun_06`'daki harita tıklaması yalnız `data-a` taşımayan `[data-c]` ve `[data-y]` öğeleridir: `data-a` düğmesinde `data-c` olabilir.
+- Bulunduğun şehri kuşatma ve kale görevinin kuşatma düğmesi haritadaki şehir menüsündedir (`oyun_36` `kus()`); eski alt kâğıt (`.harsheet`) yalnız başka yer seçiliyken görünür, oraya tek başına düğme konmaz. Kuşatmadan önce yazılan savunan sayısı `kusSavunan()`'dan geçer (×1,4).
+- Kendi şehrinde Saray menüsünde "Konuş" yerine "Şehri yönet" durur (`oyun_27_ek`, `krlGit`).
+- Bina menüleri (`m285/m286/m288`) ham paneldeki düğmeleri gizler: panele yeni düğme eklenince menüden ulaşıldığı denenir.

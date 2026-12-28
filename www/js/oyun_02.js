@@ -14,7 +14,7 @@ function ekle(w,k){const l=w.toLocaleLowerCase('tr');const sesli='aeıioöuü';l
  const kalin='aıou'.includes(v),son=l[l.length-1],sert='çfhkpsşt'.includes(son),bv=sesli.includes(son);const de=(sert?'t':'d')+(kalin?'a':'e');
  const d4={a:'ı',ı:'ı',e:'i',i:'i',o:'u',u:'u',ö:'ü',ü:'ü'}[v];const sw=w.trim().split(/\s+/),iy=bv&&sw.length>1&&(/^[a-zçğıöşü]/.test(sw[sw.length-1])||/^(Kalesi|Derbendi|Konağı)$/.test(sw[sw.length-1]));if(iy&&k!=='in'&&k!=='dasın'){const g={yi:'n'+d4,ye:'n'+(kalin?'a':'e'),de:'nd'+(kalin?'a':'e'),da:'nd'+(kalin?'a':'e'),den:'nd'+(kalin?'an':'en'),deki:'nd'+(kalin?'aki':'eki')}[k];if(g)return w+"'"+g;}
  const f={yi:(bv?'y':'')+d4,in:(bv?'n':'')+d4+'n',ye:(bv?'y':'')+(kalin?'a':'e'),de,da:de,den:de+'n',deki:de+'ki',dasın:de+(kalin?'sın':'sin')}[k];return w+"'"+f;}
-const isaret=n=>(n>0?'+':'−')+fmt(Math.abs(n));
+const isaret=n=>(n>0?'+':n<0?'−':'')+fmt(Math.abs(n));
 
 /* ================= VERİ ================= */
 const SKILLS=[{k:'dovus',ad:'Dövüş'},{k:'binicilik',ad:'Binicilik'},{k:'ticaret',ad:'Ticaret'},{k:'zanaat',ad:'Zanaat'},{k:'bilgi',ad:'Bilgi'},{k:'hitabet',ad:'Hitabet'},{k:'izsurme',ad:'İz sürme'},{k:'siyaset',ad:'Siyaset'},{k:'taktik',ad:'Taktik'}];
@@ -796,7 +796,7 @@ function sehirMetni(){const c=S.sehir,E=CITY_EK[c];
  const koy=KOYLER[c].map(([g,k])=>`${k} (${MALLAR[g].ad.toLocaleLowerCase('tr')})`).join(', ');
  const sk=S.sok.filter(s=>s.c===c).map(s=>s.metin);
  return `<p>${CITIES[c].ad}, ${SEHIR_GORUNUM[c].yer}. ${E.not} Şehrin efendisi ${E.unvan.toLowerCase()} ${E.lord}.</p><p class="muted">Çevredeki köyler: ${koy}. Bugün çarşıda ${MALLAR[ucuz.g].ad.toLocaleLowerCase('tr')} ucuz, ${MALLAR[pah.g].ad.toLocaleLowerCase('tr')} pahalı.${sk.length?' '+sk.join(' '):''}</p>`;}
-function panelHTML(){const b=BINALAR.find(x=>x.k===S.panel)||mekanBina(S.panel)||BINALAR[0];const c=S.sehir;
+function panelHTML(){let b=BINALAR.find(x=>x.k===S.panel)||mekanBina(S.panel)||BINALAR[0];if(b.k==='lord'&&sahipOf(S.sehir)==='oyuncu')b=Object.assign({},b,{ad:'Sarayın'});const c=S.sehir;
  return `<div class="win"><h3 class="sabit"><button class="geri" data-a="panelKapat" aria-label="Geri">←</button>❖ ${b.ad} · ${CITIES[c].ad}</h3><div class="loc">📍 ${CITIES[c].ad} › ${b.ad}</div>${scene(b.k==='arena'&&window.arenaSahne181?window.arenaSahne181():b.sahne)}${sonHTML()}${panelIcerik(b.k)}<div class="chips"><button class="chip exit" data-a="panelKapat">🚪 ${b.k==='kapi'?'Şehre geri dön':'Dışarı çık · şehir meydanı'}</button></div></div>`;}
 /* KAYIT DEFTERİ (mekân içerikleri):
    PANEL_YAP[k]=()=>html  → mekânın tüm içeriğini üretir
@@ -815,7 +815,7 @@ function panelIcerikTemel(k){const c=S.sehir,mesgul=!!S.aktif,dis=mesgul?'disabl
   <button class="chip" data-a="kabul" ${kabulOk&&!mesgul?'':'disabled'}>🤝 Huzura çık, siyaset konuş<small>${!gir?'İtibar '+NAM[1].i+' ya da bahşiş gerekir.':kabulOk?'Halkın durumunu bilirsen ilişki ve siyaset artar; bilmezsen kaybedersin.':'Lord seni bu hafta zaten dinledi.'}</small></button>
   <button class="chip" data-a="hayir" ${(()=>{const n=nam(),f=400*(n+1)*(n+1);return S.para>=f&&!mesgul&&(!S.hayirGun||S.hayirGun[c]==null||S.gun-S.hayirGun[c]>=30)?'':'disabled';})()}>🕌 Hayır işi: aşevi, çeşme yaptır · ${400*(nam()+1)*(nam()+1)} akçe<small>Nam kazanmanın barışçıl yolu. Şehirde ayda bir.</small></button>
   ${hediyeHTML()}</div>`;})()}`;}
- if(k==='kapi')return `${S.gorevler.filter(g=>g.tur==='kale'&&g.sehir===c).map(g=>`<div class="chips"><button class="chip" data-a="kusatmaBas" data-id="${g.id}" ${dis}>🏰 Kuşatmaya çık: ${esc(g.kale)}<small>${g.garnizon} savunan · ödül ${g.odul} akçe · ordun ${orduSay()} kişi</small></button></div>`).join('')}<div class="tx"><p>Kapıda yolcular, kervanlar ve gümrük memurları. Yollarda haydutlar pusuda olabilir; uzun yolda her gün ${fmt(gunlukGider())} akçe gider ve ${partiSayi()?'erzak':'yiyecek'} gerekir.</p></div><div class="chips"><button class="chip" data-a="dunyayaCik" ${dis}>🧭 Dünya haritasına çık</button></div>`;
+ if(k==='kapi')return `${S.gorevler.filter(g=>g.tur==='kale'&&g.sehir===c).map(g=>`<div class="chips"><button class="chip" data-a="kusatmaBas" data-id="${g.id}" ${dis}>🏰 Kuşatmaya çık: ${esc(g.kale)}<small>${kusSavunan(g.garnizon)} savunan · ödül ${g.odul} akçe · ordun ${orduSay()} kişi</small></button></div>`).join('')}<div class="tx"><p>Kapıda yolcular, kervanlar ve gümrük memurları. Yollarda haydutlar pusuda olabilir; uzun yolda her gün ${fmt(gunlukGider())} akçe gider ve ${partiSayi()?'erzak':'yiyecek'} gerekir.</p></div><div class="chips"><button class="chip" data-a="dunyayaCik" ${dis}>🧭 Dünya haritasına çık</button></div>`;
  if(k==='tuccar'){const bugun=S.sohbetGun[c]===S.gun;const sk=UI.tucSek||'terzi';if(sk==='terzi')return tuccarSekHTML()+terziHTML();if(sk==='sahaf')return tuccarSekHTML()+sahafHTML();
   if(sk==='kervan'&&acik('kervan'))return tuccarSekHTML()+kervanHTML();
   return `${tuccarSekHTML()}<div class="tx"><p>İskele ve kervan yazıhanesinde tüccarlar mal ve haber değiş tokuş ediyor. Selamlaşıp sohbet edersen başka şehirlerin haberleri sana da ulaşır; ama her söylenti doğru değildir. Ticaret becerin arttıkça kime güveneceğini daha iyi bilirsin.</p></div>

@@ -6,7 +6,7 @@ const bOf=K=>{try{return K.sehir?CITY_EK[K.sehir].b:3;}catch(e){return 3;}};
 /* alet malzemesi; yağhanen orduya çalışıyorsa üçte biri azalır (oyun_90) */
 window.kusMalz=function(k){const M={koc:{kereste:6,demir:2},mancinik:{kereste:12,demir:4},top:{demir:10,komur:4}}[k],c=window.__at90?window.__at90.alet():1,o={};for(const x in M)o[x]=Math.max(1,Math.round(M[x]*c));return o;};const kusMalz=window.kusMalz;
 function kInit(K){if(K.v114)return K;K.v114=1;
- K.garnizon=Math.round(K.garnizon*1.4);K.ilk=K.garnizon;
+ K.garnizon=kusSavunan(K.garnizon);K.ilk=K.garnizon;
  K.yemek=26+bOf(K)*3;K.ablukaGun=0;K.hast=0;K.tahkim=false;K.kesif=false;K.dalga=0;
  K.yardimDurum='yok';K.yardimGun=rr(7,12);K.yardimSayi=Math.max(50,Math.round((K.ilk*0.35+orduSay()*0.35)*Z().dusman));K.tetik=null;K.sur=Math.max(K.sur,100);
  return K;}
