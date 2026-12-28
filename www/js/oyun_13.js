@@ -265,7 +265,7 @@ const _r=render;render=function(){try{varisKart();}catch(e){if(window.console)co
 function varisKart(){if(S.ekran!=='oyun'||S.gun<1||S.hikayeKart||S.aktif||S.sohbet||S.tanis||S.panel)return;
  if(typeof sakinMi==='function'&&!sakinMi())return;
  try{const Z=S.zincir;if(Z&&window.__z149&&Z.adim<window.__z149.ZINCIR.length)return;}catch(e){}
- const c=S.sehir,R=rulerOf(c);if(!R)return;const H=HY();const kz=c+':'+R.id;if(H.gor[kz])return;H.gor[kz]=S.gun;
+ const c=S.sehir,R=rulerOf(c);if(!R||sahipOf(c)==='oyuncu')return;const H=HY();const kz=c+':'+R.id;if(H.gor[kz])return;H.gor[kz]=S.gun;
  const yil=Math.floor(Y());
  S.hikayeKart={tanit:1,ikon:'👑',baslik:`${CITIES[c].ad}: ${R.unvan} ${R.ad}`,maddeler:[esc(R.bio),`Lordun salonunda onunla konuşabilirsin. Namın “${NAM[R.nam].ad}” değilse kapıdaki kâtip sana bir iş verir, bitirince kapı açılır.`,'Sohbet, siyaset, hizmet ve himaye hepsi aynı konuşmanın içinde.'],dugme:'Anladım'};}
 
@@ -794,14 +794,14 @@ window.__h154m={KOY,yerler};
 const bul=id=>{try{return isListesi(S.sehir).find(x=>x.id===id);}catch(e){return null;}};
 function risk(g){const o=(typeof orduSay==='function')?orduSay():0;let kg=0;try{kg=kisiselGuc();}catch(e){}
  if(g.tur==='haydut'){const f=(o*1+kg/6)/Math.max(1,g.sayi);return f>=1.3?['Düşük','#5aa36a','Ordun çeteden güçlü görünüyor.']:f>=0.8?['Orta','#d6a23a','Denk bir çatışma; hazırlıklı git.']:['Yüksek','#c0392b','Çete senden kalabalık; asker ya da zırh olmadan zor.'];}
- if(g.tur==='kale'){const f=o/Math.max(1,g.garnizon);return f>=1.3?['Orta','#d6a23a','Kuşatma için yeterli asker var.']:['Yüksek','#c0392b','Garnizon güçlü; kuşatma için daha çok asker gerekir.'];}
+ if(g.tur==='kale'){const f=o/Math.max(1,kusSavunan(g.garnizon));return f>=1.3?['Orta','#d6a23a','Kuşatma için yeterli asker var.']:['Yüksek','#c0392b','Garnizon güçlü; kuşatma için daha çok asker gerekir.'];}
  if(g.tur==='mal')return ['Düşük','#5aa36a','Parayla halledilir; fiyat çok oynarsa kâr azalır.'];
  return ['Düşük','#5aa36a','Yol uzadıkça haydut ihtimali artar.'];}
 function bilgi(g){let h='';const gs=g.tur==='mektup'?(()=>{try{return gunSayisi(g.sehir,g.hedef);}catch(e){return 0;}})():0;
  if(g.tur==='mal'){const var_=S.stok&&S.stok[g.g]||0;h=`<b>${g.n} ${MALLAR[g.g].br} ${MALLAR[g.g].ad.toLocaleLowerCase('tr')}</b> getireceksin. Bu şehirde bulunmuyor; başka bir pazardan alıp buraya taşı. Şu an sende <b>${var_}</b> var. Piyasa değeri ≈ ${Math.round(g.n*MALLAR[g.g].b)} akçe; ödül bunun üstünde.`;}
  else if(g.tur==='mektup'){h=`Mühürlü bir mektubu <b>${CITIES[g.hedef].ad}</b> şehrine götüreceksin. Yol yaklaşık <b>${gs} gün</b>. Mektup açılmaz; zamanında teslim edersen ödül ve itibar alırsın.`;}
  else if(g.tur==='haydut'){h=`<b>${CITIES[g.yol[0]].ad}–${CITIES[g.yol[1]].ad}</b> yolundaki çete yolu kesiyor. Yaklaşık <b>${g.sayi}</b> adam var. Yolda karşına çıkacaklar; savaşmak ya da asker yollamak sana kalmış. Lordun hoşnutluğu artar.`;}
- else if(g.tur==='kale'){h=`<b>${g.kale}</b> vergi vermiyor. İçeride yaklaşık <b>${g.garnizon}</b> kişilik garnizon var. Şehir kapısından kuşatmaya çıkılır; kuşatma için asker şart.`;}
+ else if(g.tur==='kale'){h=`<b>${g.kale}</b> vergi vermiyor. İçeride yaklaşık <b>${kusSavunan(g.garnizon)}</b> kişilik garnizon var. Şehir kapısından kuşatmaya çıkılır; kuşatma için asker şart.`;}
  else h=esc(g.metin||'');return h;}
 function kart(g){const r=risk(g),bit=S.gun+g.sure,dolu=(S.gorevler||[]).length>=MAX_GOREV,mesgul=!!S.aktif;
  const tur={mal:'📦 Mal getirme',mektup:'✉ Mektup taşıma',haydut:'🗡 Çete dağıtma',kale:'🏰 Kale kuşatma'}[g.tur]||'📜 İş';
@@ -985,7 +985,7 @@ function adayUret(c){const sm=(S.beceri&&S.beceri.siyaset)||0;const lvl=1+(sm>=1
  let ad;try{ad=erkekAd(S.civ&&S.civ.k?S.civ.k:'osm');}catch(e){ad='Ahmed';}
  return {ad:ad+' (kâtip)',uzm:'siyaset',ucret:0,lvl,xp:0,ozerk:true};}
 function valiHTML(c){const M=S.mulk&&S.mulk[c];if(!M)return '';const mesgul=!!S.aktif;
- let h='<h4>🏛 Özerk idare</h4>';
+ let h='<h5 class="tgrup">🏛 Özerk idare</h5>';
  if(M.vali){h+=`<p class="note"><b>${esc2(M.vali.ad)}</b> (seviye ${M.vali.lvl||1}) şehri kendi başına yönetiyor: huzuru 60 civarında tutar, garnizonu hazineden değil şehrin kendi gelirinden tamamlar, koalisyona karşı surları hazır tutar. Sen yokken de şehir ayakta kalır.</p>`;}
  else if(M.aday155){h+=`<p class="note">Aradığın vali geldi: <b>${esc2(M.aday155.ad)}</b>, seviye ${M.aday155.lvl}. Atarsan şehir kendini yönetmeye başlar.</p><div class="chips"><button class="chip" data-a="krl" data-t="v155" data-k="ata" data-c="${c}" ${mesgul?'disabled':''}>✅ ${esc2(M.aday155.ad)} valiliğe atansın<small>Şehir özerk olur: huzur, garnizon ve savunma kendiliğinden yürür.</small></button><button class="chip" data-a="krl" data-t="v155" data-k="red" data-c="${c}">↩ Başka vali ara<small>Bu adayı gönder.</small></button></div>`;}
  else if(M.ara155&&M.ara155>S.gun){h+=`<p class="note">🔎 Vali aranıyor; haberciler diyar diyar dolaşıyor. ${M.ara155-S.gun} gün sonra aday gelecek.</p>`;}
@@ -1003,7 +1003,7 @@ mulkGun=function(){
   if(hafta)Object.keys(S.mulk||{}).forEach(c=>{const M=S.mulk[c];if(!M||!M.vali)return;const lv=M.vali.lvl||1;
    if(M.huzur<60)M.huzur=cl(M.huzur+2+lv,0,100);else if(M.huzur>85)M.huzur=85;
    const hed=60+CITY_EK[c].b*45+lv*20;if(M.garnizon<hed)M.garnizon=Math.min(hed,M.garnizon+4+lv*3);
-   if(M.vergi!=='orta'&&M.huzur<40)M.vergi='az';
+   if(M.vergi!=='orta'&&M.huzur<40)M.vergi='dusuk';
    try{S.para+=Math.round(mulkGelir(c)*0.06*lv);}catch(e){}});
   Object.keys(S.mulk||{}).forEach(c=>{const M=S.mulk[c];if(M&&M.ara155&&!M.aday155&&S.gun>=M.ara155){M.aday155=adayUret(c);M.ara155=0;haber(`🔎 ${CITIES[c].ad} için aranan vali geldi: ${M.aday155.ad}. Saraydan atayabilirsin.`);}});
   gunBey();
@@ -1099,6 +1099,8 @@ const RIV=[
 const Z=()=>{const z=S.y155=S.y155||{};z.stat=z.stat||{puskur:0,basildi:0,elci:0,cevapsiz:0};z.kilit=z.kilit||{};z.kor=z.kor||{};z.rak=z.rak||{};z.sonE=z.sonE||0;z.kd=z.kd||[];z.esik=z.esik||0;RIV.forEach(r=>{z.rak[r.id]=z.rak[r.id]||{du:'yok',il:0,sonSal:-99,sal:0};});return z;};
 const own=c=>{try{return sahipOf(c)==='oyuncu';}catch(e){return false;}};
 const led=()=>Object.keys(Y().lider).filter(c=>Y().lider[c]&&CITIES[c]&&!own(c));
+const korB=()=>window.__bk99?window.__bk99.kor():500;/* Büyük Baron yarısını öder */
+const hepN=()=>Object.keys(Y().lider).filter(c=>Y().lider[c]&&CITIES[c]).length;/* unvanda kendi şehrindeki çete de sayılır */
 const unvan=n=>n>=7?'Yeraltı Kralı':n>=5?'Büyük Baron':n>=3?'Yeraltı Baronu':n>=1?'Mahalle patronu':'';
 function haber(m){try{gunlukYaz(m);}catch(e){}try{S.raporlar=S.raporlar||[];S.raporlar.unshift({gun:S.gun,m});}catch(e){}try{akisEkle(m,'dunya');}catch(e){}try{toast(m.slice(0,70));}catch(e){}}
 function sonKart(metin,chg){try{S.son={metin,chg:chg||[]};}catch(e){}}
@@ -1123,7 +1125,7 @@ function lordTutum(c){const il=(S.lordIliski&&S.lordIliski[c])||0,z=Z(),y=Y();
  return ['Hoşgörülü','#6fd18a',led().length>=3?'Mahallede düzeni sen sağlıyorsun; lord bunu işine geldiği için görmezden geliyor (haftada +1).':'Şimdilik sessizsin.'];}
 function lordBlok(c){const L=led();if(!L.length||own(c))return '';const t=lordTutum(c),z=Z(),kor=(z.kor[c]||0)>S.gun,mes=!!S.aktif;
  return `<div class="sec"><h4>🕯 Yeraltı ve ${esc2(CITY_EK[c].lord)}</h4><p class="note">Lordun sana tutumu: <b style="color:${t[1]}">${t[0]}</b>. ${t[2]}</p>
- <div class="chips"><button class="chip" data-a="krl" data-t="r155" data-k="koruma" data-c="${c}" ${mes||kor||S.para<500?'disabled':''}>🤫 Subaşıya koruma parası (500 akçe)<small>${kor?(z.kor[c]-S.gun)+' gün koruma var.':'30 gün lord ve subaşı sana dokunmaz; aranma −8.'}</small></button></div></div>`;}
+ <div class="chips"><button class="chip" data-a="krl" data-t="r155" data-k="koruma" data-c="${c}" ${mes||kor||S.para<korB()?'disabled':''}>🤫 Subaşıya koruma parası (${korB()} akçe)<small>${kor?(z.kor[c]-S.gun)+' gün koruma var.':'30 gün lord ve subaşı sana dokunmaz; aranma −8.'}</small></button></div></div>`;}
 
 /* ---------- 3) günlük döngü ---------- */
 const _mg=mulkGun;
@@ -1160,7 +1162,7 @@ mulkGun=function(){
   // elçiye cevap verilmediyse
   if(z.bek&&S.gun>=z.bek.bit){const r=RIV.find(x=>x.id===z.bek.r),R=z.rak[z.bek.r];z.stat.cevapsiz++;R.du='dusman';R.il=-30;z.bek=null;haber(`📨 ${r.ad} elçisine cevap alamadı; bunu hakaret saydı. Artık seni düşman biliyor.`);}
   // düşman baronların baskınları
-  if(S.gun%30===10)RIV.forEach(r=>{const R=z.rak[r.id];if(R.du==='dusman'&&L.length){const c=L[Math.floor(Math.random()*L.length)],C=y.cete[c]||{n:10};R.sal++;
+  if(S.gun%30===10)RIV.forEach(r=>{const R=z.rak[r.id];if(window.__bk99){window.__bk99.baskin(r,R);return;}if(R.du==='dusman'&&L.length){const c=L[Math.floor(Math.random()*L.length)],C=y.cete[c]||{n:10};R.sal++;
     if(C.n>=18+R.sal*2){z.stat.puskur++;y.saygi+=5;R.il=Math.min(50,R.il+15);if(Math.random()<.4){R.du='baris';R.sal=0;haber(`🛡 ${ekTR(r.ad,'in')} adamları ${ekTR(CITIES[c].ad,'de')} püskürtüldü; baron barış istedi.`);}else haber(`🛡 ${ekTR(r.ad,'in')} adamları ${ekTR(CITIES[c].ad,'ye')} saldırdı; çeten püskürttü (saygı +5).`);}
     else{z.stat.basildi++;if(y.cete[c])y.cete[c].n=Math.max(3,Math.round(C.n*.75));const ceza=Math.min(S.para,300);S.para-=ceza;y.heat=cl(y.heat+8,0,100);haber(`💥 ${ekTR(r.ad,'in')} adamları ${ekTR(CITIES[c].ad,'de')} çeteni bastı: adamların azaldı, ${ceza} akçe gitti.`);}}});
  }catch(e){console.error('mg155y',e);}
@@ -1177,7 +1179,7 @@ fethet=function(c){const r=_fe.apply(this,arguments);
 /* ---------- 4) arka sokak paneli: durum + elçi ---------- */
 function durumHTML(){const z=Z(),y=Y(),L=led(),n=L.length,mes=!!S.aktif;
  let h='<div class="sec"><h4>🕯 Yeraltı durumu</h4>';
- h+=`<p class="note">${n?`<b>${unvan(n)}</b> · ${n} şehirde çete lideri`:'Henüz bir çetenin başında değilsin.'} · aranma ${Math.round(y.heat)} · saygı ${y.saygi}</p>`;
+ h+=`<p class="note">${hepN()?`<b>${unvan(hepN())}</b> · ${hepN()} şehirde çete lideri`:'Henüz bir çetenin başında değilsin.'} · aranma ${Math.round(y.heat)} · saygı ${y.saygi}</p>`;
  const kad=n>=3&&y.heat<60;
  h+=`<p class="note">👩 Saray hanımlarının sana ilgisi: <b>${kad?'artıyor (baronluk onları etkiliyor)':n>=3?'korkuyorlar (aranman çok yüksek)':'yok (3 şehirde lider olunca başlar)'}</b>.</p>`;
  h+=`<p class="note">🏛 Han: <b>${hanKapali(S.sehir)?'iş vermiyor':'açık'}</b>.</p>`;
@@ -1202,7 +1204,7 @@ PANEL_EK.push({k:'*',yer:'donustur',f:(k,h)=>{
 const _kt=krlTik;
 krlTik=function(a,b){const d=b&&b.dataset;
  if(a==='krl'&&d&&d.t==='r155'){if(S.aktif)return true;const z=Z(),y=Y(),p=snap();let m=null,ch=[];
-  if(d.k==='koruma'){const c=d.c||S.sehir;if(S.para>=500&&!((z.kor[c]||0)>S.gun)){S.para-=500;z.kor[c]=S.gun+30;y.heat=Math.max(0,y.heat-8);m=`${CITY_EK[c].lord} adına subaşıya koruma parası gönderdin. 30 gün kimse sana dokunmayacak.`;ch=fark(p).concat([['🛡 Koruma 30 gün',true]]);}}
+  if(d.k==='koruma'){const c=d.c||S.sehir;if(S.para>=korB()&&!((z.kor[c]||0)>S.gun)){S.para-=korB();z.kor[c]=S.gun+30;y.heat=Math.max(0,y.heat-8);m=`${CITY_EK[c].lord} adına subaşıya koruma parası gönderdin. 30 gün kimse sana dokunmayacak.`;ch=fark(p).concat([['🛡 Koruma 30 gün',true]]);}}
   else if(d.k==='hanci'){const c=S.sehir;if(S.para>=400&&(z.kilit[c]||0)>S.gun){S.para-=400;z.kilit[c]=0;m='Hancının eline birkaç akçe sıkıştırdın; kan lekesi unutuldu. İşler yeniden açıldı.';ch=fark(p);}}
   else if(z.bek&&['ittifak','haracver','ret'].indexOf(d.k)>=0){const r=RIV.find(x=>x.id===z.bek.r),R=z.rak[r.id];
    if(d.k==='ittifak'&&S.para>=600){S.para-=600;R.du='dost';R.il=40;m=`${r.ad} ile ortaklık kurdun; adamları sokaklarda sana yol veriyor. Haftada 50 akçe pay gelecek.`;ch=fark(p).concat([['🤝 Ortaklık',true]]);}

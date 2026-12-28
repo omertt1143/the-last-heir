@@ -154,7 +154,6 @@ Devletin adı “{}” olarak kaydedildi; sancak yenilendi = Your state is now n
 Unvanın = Your title
 Garnizon ve devriye = Garrison and patrol
 · garnizon {n} = · garrison {n}
-Garnizonu daha kalabalık {n} şehrin daha var = You have {n} more cities with larger garrisons
 Asker toplamak için arenayı kullan = Use the arena to gather soldiers
 savunma {n} = defense {n}
 {} · savunma {n} = {} · defense {n}

@@ -6,7 +6,7 @@
    Resimler oyunda zaten var olanlardır; mekânlar krallığa göre değişir (kart/yer/<mekân>_<krallık>.jpg). */
 (function(){
 'use strict';
-if(typeof window==='undefined'||typeof document==='undefined'||!document.body||!document.querySelector||!document.createElement||window.__sim196||window.__g54||typeof render!=='function')return;window.__g54=1;
+if(typeof window==='undefined'||typeof document==='undefined'||!document.body||!document.querySelector||!document.createElement||window.__sim196||window.__g54||typeof render!=='function')return;window.__g54={res:function(k){return res(k);}};
 var K9={osm:1,saf:1,ven:1,alm:1,mos:1,kir:1,ita:1,fra:1,leh:1},DOGU={osm:1,saf:1,kir:1};
 function kr(){var k=null;try{k=S.ekran==='oyun'&&window.__krallik?window.__krallik.kod():S.civ&&S.civ.k;}catch(e){}return K9[k]?k:'osm';}
 var yer=function(a){return 'kart/yer/'+a+'_'+kr()+'.jpg';};
@@ -17,7 +17,7 @@ var saray=function(){return DOGU[kr()]?'kart/mekan/divan.jpg':'kart/mekan/salon_
 var R={esg:function(){return yer('ev');},vakit:'kart/sahne_dugun_dogu.jpg',gece:'kart/mekan/gece.jpg',esh:function(){return yer('pazar');},ess:'kart/mekan/eglence.jpg',is:'kart/mekan/ordugah.jpg',eveyolla:function(){return yer('kapi');},
  cocuk:'kart/sahne_cocukluk_5.jpg',daire:harem,bilgi:'kart/sahne_kitaplik.jpg',
  orduya:'kart/mekan/ordugah.jpg',i_ticaret:function(){return yer('pazar');},i_dip:saray,i_casus:'kart/mekan/casus.jpg',i_ev:harem,
- lv:function(){return yer('hamam');},aga:saray,agaKov:function(){return yer('kapi');},senlik:'kart/mekan/eglence.jpg',
+ lv:harem,aga:saray,agaKov:function(){return yer('kapi');},senlik:'kart/mekan/eglence.jpg',
  e_dovus:function(){return yer('arena');},e_bilgi:'kart/mekan/kutuphane.jpg',e_ticaret:function(){return yer('pazar');},e_siyaset:saray,
  edu:'kart/sahne_kitaplik.jpg',veliaht:function(){return yer('saray');},cvakit:function(){return yer('ev');},gonder:'kart/sahne_cocukluk_14.jpg',ccagir:function(){return yer('ev');},
  g_lord:function(){return yer('saray');},g_tuccar:function(){return yer('pazar');},g_yeralti:function(){return yer('sokak');},

@@ -294,9 +294,9 @@ document.addEventListener('input',ev=>{const t=ev.target;if(t&&t.id==='harAra'){
 document.addEventListener('click',ev=>{
  const ad=document.getElementById('ad');if(S&&ad)S.ad=ad.value.trim();
  const yy=ev.target.closest('[data-y]');
- if(yy&&S&&S.ekran==='oyun'&&S.mod==='dunya'&&!S.aktif&&!S.enc&&!S.savas){S.hedefYer=yy.dataset.y;S.hedef=null;UI.erzakUyari=null;kaydet();render();yolPaneleKaydir();return;}
+ if(yy&&!yy.dataset.a&&S&&S.ekran==='oyun'&&S.mod==='dunya'&&!S.aktif&&!S.enc&&!S.savas){S.hedefYer=yy.dataset.y;S.hedef=null;UI.erzakUyari=null;kaydet();render();yolPaneleKaydir();return;}
  const sh=ev.target.closest('[data-c]');
- if(sh&&S&&S.ekran==='oyun'&&S.mod==='dunya'&&!S.aktif&&!S.enc&&!S.savas){const k=sh.dataset.c;if(k!==S.sehir){S.hedef=k;S.hedefYer=null;UI.erzakUyari=null;kaydet();render();try{if(sh.classList&&sh.classList.contains('chip'))kameraTakip(CITIES[k],true);}catch(e){}yolPaneleKaydir();}return;}
+ /* data-a taşıyan düğme haritadaki şehir değildir: krallıktaki vali ve vassal düğmeleri haritadayken çalışmıyordu (28 Aralık) */if(sh&&!sh.dataset.a&&S&&S.ekran==='oyun'&&S.mod==='dunya'&&!S.aktif&&!S.enc&&!S.savas){const k=sh.dataset.c;if(k!==S.sehir){S.hedef=k;S.hedefYer=null;UI.erzakUyari=null;kaydet();render();try{if(sh.classList&&sh.classList.contains('chip'))kameraTakip(CITIES[k],true);}catch(e){}yolPaneleKaydir();}return;}
  const bn=ev.target.closest('[data-b]');
  if(bn&&S&&S.ekran==='oyun'&&S.mod==='sehir'&&!S.savas&&!S.aktif){const kid=binaKilit(bn.dataset.b);if(kid&&!acik(kid)){const K=KILIT.find(x=>x.id===kid);toast(`🔒 ${K.ad}: ${kilitKosul(K)}`);return;}S.panel=bn.dataset.b;S.son=null;kaydet();render();window.scrollTo(0,0);return;}
  const b=ev.target.closest('[data-a]');if(!b)return;const a=b.dataset.a;
@@ -395,7 +395,7 @@ document.addEventListener('click',ev=>{
 
  if(a==='sehirKusat'){yap(sehirKusatBas);window.scrollTo(0,0);return;}
  if(a==='vergi'){const M=(S.mulk||{})[S.sehir];if(M){M.vergi=b.dataset.k;kaydet();render();}return;}
- if(a==='garnizon'){yap(()=>{const M=S.mulk[S.sehir],n=+b.dataset.n;if(!M)return null;if(n>0){if(orduSay()<n)return null;askerKayip(n,1);M.garnizon+=n;return `${n} asker garnizona katıldı (${M.garnizon}).`;}if(M.garnizon<=20||orduSay()-n>cap())return null;M.garnizon+=n;askerEkle(tk('acemi',SEHIR_KULTUR(S.sehir)),-n);return `Garnizondan ${-n} asker ordunu katıldı.`;});return;}
+ if(a==='garnizon'){yap(()=>{const M=S.mulk[S.sehir],n=+b.dataset.n;if(!M)return null;if(n>0){if(orduSay()<n)return null;askerKayip(n,1);M.garnizon+=n;return `${n} asker garnizona katıldı (${M.garnizon}).`;}if(M.garnizon<=20||orduSay()-n>cap())return null;M.garnizon+=n;askerEkle(tk('acemi',SEHIR_KULTUR(S.sehir)),-n);return `Garnizondan ${-n} asker orduna katıldı.`;});return;}
  if(a==='valiAta'){yap(()=>{const M=S.mulk[S.sehir],i=S.yoldas.findIndex(y=>y.ad===b.dataset.ad);if(!M||M.vali||i<0)return null;M.vali=S.yoldas.splice(i,1)[0];lordUygula();return `${M.vali.ad} ${CITIES[S.sehir].ad} valisi oldu.`;});return;}
  if(a==='valiCagir'){yap(()=>{const M=S.mulk[S.sehir];if(!M||!M.vali||S.yoldas.length>=3+(window.__bcV?window.__bcV('Yoldaşlık'):0))return null;const v=M.vali;M.vali=null;S.yoldas.push(v);lordUygula();return `${v.ad} valilikten çekilip yanına döndü.`;});return;}
  if(a==='devletKur'){yap(()=>{if(S.devlet||mulkler().length<3)return null;S.devlet={ad:DEVLET_AD[+b.dataset.i](S),gun:S.gun};const m=`🏳 ${S.ad}, “${S.devlet.ad}” adıyla devletini ilan etti!`;akisEkle(m,'oyuncu');gunlukYaz(m);itibarEkle(Math.round(200/namBolen()));hikayeKontrol();return m;});return;}

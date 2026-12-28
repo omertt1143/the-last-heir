@@ -464,29 +464,34 @@ function cepHTML(){const c=S.sehir,y=Y(),mes=!!S.aktif;
  <div class="chips">${HEDEF.map(h=>{const p=Math.round(cepSans(h,c)*100),kil=h.nam&&nam()<h.nam;return `<button class="chip" data-a="mg112" data-g="cep" data-h="${h.k}" ${mes||kal<=0||kil||y.heat>=90?'disabled':''}>${h.ik} ${h.ad} · şans ≈ %${p}<small>${kil?'Nam '+NAM[h.nam].ad+' gerek.':`Kazanç ~${h.od[0]}–${h.od[1]} akçe · ${h.not}`}</small></button>`;}).join('')}</div></div>`;}
 
 /* ---------------- SOKAKTAN İSYAN ---------------- */
-function isyanGuc(c){const y=Y(),C=cete(c),I=ISY(c);const P=C.n*5+I.ates*1.5+I.hazir*2+y.saygi*0.5+orduSay()*1.2;const G=Math.round(sehirGarnizon(c)*0.35)+40;return {P,G,p:clamp(P/(P+G),.1,.88)};}
+/* isyan zarsızdır: savunmanın gerçeği şehirden ve aydan çıkar, ekranda aralığı yazar. Surlara gizlice en çok 40 askerin girer; büyük şehrin sarayı daha iyi korunur */
+const ISG=[0,2.4,2.5,2.6];
+function isyanGuc(c){const y=Y(),C=cete(c),I=ISY(c);const P=Math.round(C.n*5+I.ates*1.5+I.hazir*2+Math.min(60,y.saygi*0.3)+Math.min(40,orduSay())*1.2+(window.__baron138?window.__baron138.ek():0)),G=Math.round(sehirGarnizon(c)*ISG[CITY_EK[c].b]),az=Math.floor(G*.88),cok=Math.ceil(G*1.12),ger=G*(.88+.24*((hsh('isy'+c+'|'+Math.floor(S.gun/30))>>>3)%100)/99);
+ return {P,G,az,cok,ger,son:P>=cok?'y':P<az?'k':'o',p:P>=ger?1:0};}
+const buyukOk=c=>CITY_EK[c].b<3||!window.__bk99||window.__bk99.buyukOk(c);
+window.__isy111={guc:isyanGuc,buyukOk};
 function isyanHTML(){const c=S.sehir,y=Y(),C=cete(c),I=ISY(c),mes=!!S.aktif,sahip=sahipOf(c);
  if(sahip==='oyuncu')return `<div class="sec"><h4>🔥 Sokak isyanı</h4><p class="note">${CITIES[c].ad} zaten senin. Halk seni ayakta tutuyor.</p></div>`;
- const L=!!y.lider[c],gs=isyanGuc(c),sart=[[L,'Çetenin başındasın'],[C.n>=10,`En az 10 çete adamı (${C.n})`],[I.ates>=50,`Halkın öfkesi 50 (${Math.round(I.ates)})`],[I.hazir>=40,`Silah hazırlığı 40 (${Math.round(I.hazir)})`],[y.heat<=80,'Aranma 80 altında'],[(S.can??100)>40,'Canın 40 üstünde']];
+ const L=!!y.lider[c],gs=isyanGuc(c),sart=[[L,'Çetenin başındasın'],[C.n>=10,`En az 10 çete adamı (${C.n})`],[I.ates>=50,`Halkın öfkesi 50 (${Math.round(I.ates)})`],[I.hazir>=40,`Silah hazırlığı 40 (${Math.round(I.hazir)})`],[y.heat<=80,'Aranma 80 altında'],[(S.can??100)>40,'Canın 40 üstünde']];if(CITY_EK[c].b>=3)sart.push([buyukOk(c),'Büyük şehir: 5 şehirde sözün geçmeli']);
  const hazir=sart.every(s=>s[0]);
  return `<div class="sec"><h4>🔥 Sokak isyanı — ${CITIES[c].ad}</h4><p class="note">Surlar yerine sokaklar: halkı fısıltıyla ısıt, çetene silah dağıt, bir gece fenerleri aynı anda söndür. ${KUL_AD[sahip]} garnizonu içerden çökerse şehir senin olur. Başarısız olursan çete dağılır, sen de yaralanırsın.</p>
  ${bar(I.ates,'#d8483a','🔥 Halkın öfkesi')}${bar(I.hazir,'#6a8fd8','🗡 Silah hazırlığı')}${bar(clamp(C.n*4,0,100),'#8a7a5a',`🏴 Çete gücü (${C.n} adam)`)}
  <div class="chips"><button class="chip" data-a="sk111" data-k="ayak" ${mes||I.son===gn()||S.para<120?'disabled':''}>📣 Mahalleyi ayağa kaldır · 120 akçe<small>Meyhane ve hamam köşelerinde fısıltı. Öfke +12 civarı. Günde bir.</small></button>
  <button class="chip" data-a="sk111" data-k="silah" ${mes||!L||S.para<250||I.hazir>=100?'disabled':''}>🗡 Çeteye silah dağıt · 250 akçe<small>${L?'Hazırlık +15; aranma +8.':'Çetenin başında olmalısın.'}</small></button></div>
  <p class="muted">${sart.map(s=>`${s[0]?'✅':'⬜'} ${s[1]}`).join('<br>')}</p>
- <p class="note">Tahmini başarı şansı: <b>%${Math.round(gs.p*100)}</b> (senin gücün ${Math.round(gs.P)} / içerdeki savunma ${Math.round(gs.G)})</p>
- <div class="chips"><button class="chip savasac" data-a="sk111" data-k="baslat" ${mes||!hazir?'disabled':''}>🔥 İsyanı başlat<small>Şehri ele geçirme şansı. Kaybedersen çetenin yarısını ve canını yitirirsin.</small></button></div></div>`;}
+ <p class="note"><b>${{y:'Şehir düşer.',o:'Riskli: ikisi de olabilir.',k:'Şimdi başlarsan kaybedersin.'}[gs.son]}</b> Senin gücün ${gs.P}, içerideki savunma ≈${gs.az}–${gs.cok}.</p>
+ <div class="chips"><button class="chip savasac" data-a="sk111" data-k="baslat" ${mes||!hazir?'disabled':''}>🔥 İsyanı başlat<small>Gücün savunmayı geçerse şehir senin. Kaybedersen çetenin yarısını ve canını yitirirsin.</small></button></div></div>`;}
 function isyanYap(k){const c=S.sehir,y=Y(),C=cete(c),I=ISY(c);if(S.aktif||sahipOf(c)==='oyuncu')return null;
  if(k==='ayak'){if(I.son===gn()||S.para<120)return null;S.para-=120;I.son=gn();const g=Math.round(12+(S.beceri.hitabet||0)/80+Math.random()*4);I.ates=clamp(I.ates+g,0,100);heat(5);kazan('hitabet',3);return `📣 Meyhanelerde, hamam köşelerinde, çeşme başlarında fısıldadın. Halkın öfkesi arttı (+${g}). Aranma +5.`;}
  if(k==='silah'){if(!y.lider[c]||S.para<250||I.hazir>=100)return null;S.para-=250;I.hazir=clamp(I.hazir+15,0,100);heat(8);return `🗡 Çete adamlarına kılıç, pala ve hançer dağıttın. Hazırlık ${Math.round(I.hazir)}/100. Aranma +8.`;}
- if(k==='baslat'){if(!y.lider[c]||C.n<10||I.ates<50||I.hazir<40||y.heat>80||(S.can??100)<=40)return null;
+ if(k==='baslat'){if(!y.lider[c]||C.n<10||I.ates<50||I.hazir<40||y.heat>80||(S.can??100)<=40||!buyukOk(c))return null;
   const gs=isyanGuc(c),eski=sahipOf(c);
-  if(Math.random()<gs.p){const kayip=Math.round(C.n*0.3);C.n=Math.max(5,C.n-kayip);y.saygi+=40;itibarEkle(60);heat(-Math.min(30,y.heat));
+  if(gs.P>=gs.ger){const kayip=Math.round(C.n*0.3);C.n=Math.max(5,C.n-kayip);y.saygi+=40;itibarEkle(60);heat(-Math.min(30,y.heat));
    Object.keys(CITIES).filter(k2=>sahipOf(k2)===eski).forEach(k2=>S.lordIliski[k2]=clamp((S.lordIliski[k2]||0)-20,-100,100));
    const m=fethet(c);try{if(S.mulk&&S.mulk[c])S.mulk[c].huzur=70;}catch(e){}delete S.isyan111[c];
    return `🔥 Gece yarısı fenerler aynı anda söndü. Sokaklardan çıkan kalabalık kapıları kırdı; garnizon içerden çöktü. ${m} (çeteden ${kayip} adam kaybettin; halk seni hâlâ destekliyor.)`;}
   C.n=Math.max(3,Math.round(C.n*0.5));S.can=Math.max(5,(S.can??100)-30);const alp=Math.max(0,Math.min(S.para,500));S.para-=alp;heat(30);I.ates=0;I.hazir=Math.floor(I.hazir/2);S.lordIliski[c]=Math.min(0,S.lordIliski[c]||0);
-  let ek='';if(Math.random()<.5){delete y.lider[c];ek=' Çetenin başındaki yerini de kaybettin.';}
+  let ek='';if(C.n<8){delete y.lider[c];ek=' Çetenin başındaki yerini de kaybettin.';}
   return `💥 İsyan sönük başladı; garnizon önceden uyarılmıştı. Çetenin yarısı kırıldı, sen yaralı halde kaçtın (can −30${alp?`, ${alp} akçe kaybı`:''}, aranma +30).${ek}`;}
  return null;}
 

@@ -172,7 +172,7 @@ function haftalik(){inler().forEach(Y=>{if(!aktifMi(Y))return;const o=bilgi(Y);
 function adamSay(){return Math.min(12,(S.asker&&S.asker.sayi)||0);}
 function nobetSay(Y){const o=bilgi(Y);const n=o.sayi<=15?2:o.sayi<=30?3:4;return Math.max(1,n-Math.min(3,Math.floor(adamSay()/4)));}
 function inHTML(Y){const o=bilgi(Y),c=Y.c,reis=reisAd(Y,o);let g=null;try{g=sh()&&sh().H(c).guvenlik;}catch(e){}
- const bg=`background-image:linear-gradient(180deg,rgba(0,0,0,.05),rgba(10,6,3,.85)),url(kart/mekan/eskiya_ini.jpg),url(kart/savas/arazi_orman.jpg)`;
+ const bg=`background-image:linear-gradient(180deg,rgba(0,0,0,.05),rgba(10,6,3,.85)),url(kart/savas/arazi_orman.jpg)`;
  if(!aktifMi(Y)){const kal=BOS-((S.gun||0)-o.temiz);
   return `<div class="win in195"><div class="in-res" style="${bg}"><small>📍 ${esc2(shAd(c))} yakınları · Eşkıya ini</small><b>🏕 Boş in</b></div>
   <div class="tx"><p>Kül olmuş ocaklar, devrik çadır direkleri. Burayı sen temizledin; yollar şimdilik güvende. Yaklaşık ${Math.max(1,kal)} gün sonra başka bir reis yerleşebilir.</p></div>
@@ -512,6 +512,7 @@ function uygula(){try{
  if(w.querySelector('.sh200'))return;
  const var_=new Set([...w.querySelectorAll('.sehirtiles [data-b]')].map(b=>b.dataset.b));const v=k=>!var_.size||var_.has(k);
  let L=ANA.slice(0,5);/* ana yapılar her zaman görünür (kilit yok) */
+ let benimS=false;try{benimS=sahipOf(S.sehir)==='oyuncu';}catch(e){}if(benimS)L=L.map(x=>x[0]==='lord'?['lord','🏛','Sarayın','vergi, vali, garnizon',x[4]]:x);
  const h=`<div class="sh200">${L.map(([k,i,ad,alt,img])=>`<button class="sh200b" data-b="${k}" style="background-image:linear-gradient(180deg,rgba(10,6,3,.05) 25%,rgba(10,6,3,.88)),url(${img})"><i>${i}</i><b>${ad}</b><small>${alt}</small></button>`).join('')}
 </div>${(()=>{const K00=[...w.querySelectorAll('.sehirtiles [data-b],.sehirtiles [data-a="dunyayaCik"]')].filter(e=>!L.some(z=>z[0]===e.dataset.b));const PR=e=>/atölye|atolye|sarraf|banka|mülk|mulk|emlak|tapu/i.test(((e.querySelector('b,strong')||{}).textContent||'')+' '+(e.dataset.b||''));const KP=K00.filter(PR),K=K00.filter(e=>!PR(e));const mp=e=>{const ik=(e.querySelector('i,.ik,span')||{}).textContent||'';const ad=(e.querySelector('b,strong')||{}).textContent||e.dataset.b;return `<button ${e.dataset.b?`data-b="${e.dataset.b}"`:`data-a="${e.dataset.a}"`}><i>${ik.trim().slice(0,2)}</i><span>${ad.trim().replace(/[<>&"]/g,'')}</span></button>`;};const hb=K.find(e=>e.dataset.a==='dunyayaCik');
   return `<div class="sh200k">${hb?'':'<button data-a="dunyayaCik"><i>🗺</i><span>Harita</span></button>'}${[...K,...(KP.length?[null]:[])].map(e=>e?mp(e):'<button data-sh200="mulk"><i>🏠</i><span>Mülk'+(UI.sh200m?' ▴':' ▾')+'</span></button>').join('')}</div>${UI.sh200m&&KP.length?'<div class="sh200k sh200p">'+KP.map(mp).join('')+'</div>':''}`;})()}`;
@@ -559,7 +560,7 @@ function uygula(){try{
  const goster=(e,v)=>{if(e)e.classList.toggle('ak201yok',!v);};
  if(!k){/* ana: rütbe şeridi + 3 kapı */
   [bant,alt,seg,icerik,ener].forEach(e=>goster(e,false));txs.forEach(e=>goster(e,false));goster(serit,true);
-  const h=`<div class="ak201">${Object.entries(KAPI).map(([id,K])=>`<button class="ak201b" data-ak201="${id}" style="background-image:linear-gradient(90deg,rgba(10,6,3,.92) 30%,rgba(10,6,3,.25)),url(${K.img})"><i>${K.ik}</i><span><b>${K.ad}</b><small>${K.alt}</small></span><em>›</em></button>`).join('')}${window.__rs85?window.__rs85.kapi():''}</div>`;
+  const h=`<div class="ak201">${Object.entries(KAPI).map(([id,K])=>`<button class="ak201b" data-ak201="${id}" style="background-image:linear-gradient(90deg,rgba(10,6,3,.92) 30%,rgba(10,6,3,.25)),url(${K.img})"><i>${K.ik}</i><span><b>${K.ad}</b><small>${K.alt}</small></span><em>›</em></button>`).join('')}${window.__rs85?window.__rs85.kapi():''}${window.__br99?window.__br99.kapi():''}</div>`;
   (serit||seg).insertAdjacentHTML('afterend',h);}
  else{const K=KAPI[k];if(!K){UI.ak201=null;return;}
   const on=(seg.querySelector('button.on')||{}).dataset||{};
@@ -611,6 +612,7 @@ const gfn=ad=>{try{return (0,eval)('typeof '+ad+'==="function"?'+ad+':null');}ca
 function bagla(ad,fab){const f=gfn(ad);if(!f)return;window.__sdTmp=fab(f);try{(0,eval)(ad+'=window.__sdTmp');}catch(e){}}
 const DOM=typeof document!=='undefined'&&!!document.body&&!!document.createElement;
 const fm=n=>{try{return fmt(n);}catch(e){return String(Math.round(n));}};
+const yerAlti=()=>{try{return !!(window.__br99&&window.__baron138.ok());}catch(e){return false;}};
 const sehrim=()=>{try{return mulkler().length>0;}catch(e){return false;}};
 
 /* ---------- 1) ÜST BAR ---------- */
@@ -641,10 +643,10 @@ const ESIK=20000;
 function masraf(p){const x=Math.max(0,p-ESIK);if(!x)return 0;const a=Math.min(x,100000),b=Math.min(Math.max(0,x-100000),900000),c=Math.min(Math.max(0,x-1000000),4000000),d=Math.max(0,x-5000000);
  return Math.round(a*0.004+b*0.012+c*0.03+d*0.06);}
 window.__masraf203=masraf;
-const mevTop=()=>Object.values((S.banka&&S.banka.mev)||{}).reduce((a,h)=>a+((h&&+h.t)||0),0);
+/* tefecilik sermayesi de sayılır: oraya konan para masraftan kaçıyordu */const mevTop=()=>Object.values((S.banka&&S.banka.mev)||{}).reduce((a,h)=>a+((h&&+h.t)||0),(S.tf156&&S.tf156.serm)||0);
 bagla('haftalik',f=>function(){const r=f.apply(this,arguments);try{
  const m=masraf(S.para+mevTop());if(m>0){const p=Math.min(Math.max(0,S.para),m);S.para-=p;let kal=m-p;/* kese yetmezse kalanı en dolu hesaptan */
-  if(kal>0)Object.values(S.banka.mev).sort((a,b)=>b.t-a.t).forEach(h=>{const x=Math.min(kal,h.t);h.t-=x;kal-=x;});S.m203=S.m203||{ay:0,top:0};S.m203.ay+=m;S.m203.top+=m;}
+  if(kal>0)Object.values((S.banka&&S.banka.mev)||{}).sort((a,b)=>b.t-a.t).forEach(h=>{const x=Math.min(kal,h.t);h.t-=x;kal-=x;});S.m203=S.m203||{ay:0,top:0};S.m203.ay+=m;S.m203.top+=m;}
  const A=atBilgi();if(A.bakim){const b=Math.min(S.para,A.bakim);S.para-=b;}
  if(A.nam&&S.sehir&&S.lordIliski){const c=S.sehir;const v=S.lordIliski[c]||0;if(v<30)S.lordIliski[c]=Math.min(30,v+A.nam*0.5);}
  if(S.gun%28===0&&S.m203&&S.m203.ay>0){gunlukYaz(`🏦 Hazine masrafı: bu ay ${fm(S.m203.ay)} akçe (kâhyalar, muhafızlar, rüşvet ve bahşiş). Kasada ve bankada toplam ${fm(ESIK)} akçe üstü para masraf getirir.`);S.m203.ay=0;}
@@ -751,7 +753,7 @@ function hediyeVer(p,v){const c=S.sehir;if(S.para<p)return null;S.lh203=S.lh203|
 
 /* ---------- açık pencere varken sekmede kalma (her ortamda) ---------- */
 function sekmeDuzelt(){try{if(S&&S.ekran==='oyun'){
-  if(UI.sekme==='krallik'&&!sehrim())UI.sekme='harita';
+  if(UI.sekme==='krallik'&&!sehrim()&&!yerAlti())UI.sekme='harita';
   if(UI.sekme!=='harita'&&(S.olum||S.konusma||S.sohbet||S.duello||S.savas||S.hikayeKart||S.enc||S.dugun||S.tanis||S.hanciKonus||S.ruya||S.kusatma||S.esirSecim||S.parsomen))UI.sekme='harita';}}catch(e){}}
 if(!DOM){const _rn=render;render=function(){sekmeDuzelt();return _rn.apply(this,arguments);};return;}
 const css=document.createElement('style');css.id='sd203css';css.textContent=`
@@ -917,7 +919,9 @@ window.addEventListener('click',ev=>{const t=ev.target;if(!t||!t.closest)return;
 {const st=document.createElement('style');st.textContent='#app .win .smyok.smyok.smyok{display:none!important}html body #app .win .smx.smmenu.smmenu{display:grid!important;grid-auto-flow:row!important;grid-template-columns:1fr 1fr!important;grid-auto-columns:unset!important;gap:10px!important;margin:12px 10px!important}html body #app .win .smx.smmenu.smmenu>button{min-height:88px!important;font-size:16px!important;font-weight:700;border-radius:14px!important;border:1.5px solid rgba(224,179,84,.65)!important;background:linear-gradient(160deg,rgba(60,38,14,.92),rgba(24,14,6,.95))!important;color:#f2dfae!important;flex-direction:column!important;display:flex!important;align-items:center;justify-content:center;gap:5px!important}html body #app .win .smx.smmenu.smmenu>button .ti{font-size:26px!important}html body #app .win .smx.smmenu.smmenu>button b{font-size:16px!important}html body #app .win .smx.smmenu>button:not(.smg).ak201yok{display:none!important}html body #app .win .smx.smalt{display:grid!important;grid-template-columns:1fr!important;grid-auto-flow:row!important;margin:6px 10px!important}html body #app .win.smic>.m285b,html body #app .win.smic .ak201g{display:none!important}';document.head.appendChild(st);}
 /* yalnız yazı ve tek düğmeden oluşan ekranlar: hikâye, rüya, biten kuşatma. Sığdırılır, yoksa düğme alt menünün altında kalır */
 const yaziEkrani=()=>!!(S.hikayeKart||S.ruya||S.kusatma&&S.kusatma.bitti);
-function sayfala(sadeceGoster){try{
+/* büyütülen menü kutuları (oyun_27 __dol62) önce doğal boyuna iner, sığdırma ona göre yapılır, sonra yeniden büyür */
+function sayfala(x){const d=window.__dol62;if(d&&d.sil)d.sil();sayfalaIc(x);if(d&&d.yap)d.yap();}
+function sayfalaIc(sadeceGoster){try{
  if(S){const k0=anahtar();if(UI.sekson!==k0){UI.sekson=k0;UI.sek291={};}if(S.ekran==='oyun'){const w0=document.querySelector('#app .win');if(w0)sekmeBar(w0);}}
  const app=document.getElementById('app');const P=pagerEl();
  app.querySelectorAll('.pg203h').forEach(e=>e.classList.remove('pg203h'));
@@ -958,8 +962,8 @@ window.__sayfala203=sayfala;
 /* --- render sonrası düzenlemeler --- */
 function sonra(){try{if(!S||S.ekran!=='oyun')return;
  const app=document.getElementById('app');
- /* Krallık yalnız şehir sahibine */
- const kb=document.querySelector('#nav [data-v="krallik"]');if(kb)kb.style.display=sehrim()?'':'none';
+ /* Krallık yalnız şehir sahibine; çetesi olana aynı yerde Yeraltı (oyun_99_baron) */
+ const kb=document.querySelector('#nav [data-v="krallik"]');if(kb)kb.style.display=sehrim()||yerAlti()?'':'none';
  /* Lord: üç ana düğme */
  const lk=app.querySelector('.lordkat');
  if(lk&&!app.querySelector('.lr203')){const has=k=>!!lk.querySelector(`[data-k="${k}"]`);UI.lh203ek=has('hediye');
@@ -1294,12 +1298,18 @@ ekle({id:'h_dul',yer:['banka'],w:3,kur:()=>({ad:'Dul kadın',kim:'Sarrafın kap�
  sec:[['🤲 Borcu öde (150 akçe)','ode',S.para<150?'paran yok':''],['⚖ Sarrafla pazarlık et','pazar'],['💰 Senedi sen satın al','senet',S.para<80?'paran yok':'']]}),
  sec:(k)=>{if(k==='ode'){para(-150);egEkle('comert',2);nm(4);return {anlat:'Borcu kapattın. Kadın elini öpmek istedi, izin vermedin.',soz:'Çocuklarım her gece senin için dua edecek.',ruh:'mutlu'};}
   if(k==='pazar'){if(sans(.4,'hitabet',600)){para(-60);nm(2);return {anlat:'Sarraf borcun yarısını sildi; kalanını sen ödedin.',soz:'Sözün yeter, efendi. Bu seferlik.'};}return {anlat:'Sarraf yumuşamadı.',soz:'Duygularla hesap kapanmaz.'};}
-  para(-80);egEkle('hirs');return {anlat:'Senedi ucuza aldın. Ev artık sana borçlu.',soz:'(Kadın ne olduğunu anlamadı bile.)',chg:[['📜 Bir borç senedi',true]]};}});
-ekle({id:'h_senet',yer:['banka'],w:2,kur:()=>({ad:'Şık giyimli adam',kim:'Sarrafta',p:P('tuccar','sn'+S.gun,'mutlu'),
+  para(-80);egEkle('hirs');kancaEkle({ik:'📜',m:'Dul kadının borç senedi sende',ip:'Bir ay sonra sarrafa uğra.',c:S.sehir,pn:'banka',ev:'h_dul2',v:{},erken:S.gun+30,son:S.gun+150});return {anlat:'Senedi ucuza aldın. Ev artık sana borçlu.',soz:'(Kadın ne olduğunu anlamadı bile.)',chg:[['📜 Bir borç senedi',true]]};}});
+ekle({id:'h_dul2',yer:[],w:0,sart:()=>false,kur:()=>({ad:'Dul kadın',kim:'Senedin borçlusu',p:P('kiz','dl2'+S.gun,'notr'),
+ anlat:'Siyahlı kadın sarrafın kapısında seni bekliyordu. Elinde küçük bir kese var.',soz:'Dikiş diktim, çamaşır yıkadım. Yüz elli akçe, hepsi burada.',
+ sec:[['💰 Parayı al','al'],['🤲 Senedi yırt','yirt']]}),
+ sec:(k)=>{if(k==='yirt'){egEkle('comert',2);nm(5);return {anlat:'Senedi gözünün önünde ikiye böldün. Kadın keseyi göğsüne bastırdı.',soz:'Evimin kapısı size hep açık.',ruh:'mutlu'};}
+  para(150);egEkle('hirs');return {anlat:'Keseyi aldın, senedi verdin. Hesap kapandı.',soz:'Bir borcum kalmadı. Kimseye.'};}});
+ekle({id:'h_senet',yer:['banka'],w:2,kur:()=>({ad:'Şık giyimli adam',kim:'Sarrafta',v:{g:R()<.5},p:P('tuccar','sn'+S.gun,'mutlu'),
  anlat:'Şık giyimli bir adam elinde mühürlü bir senet; acelesi var, yarı fiyatına bozdurmak istiyor.',soz:'Venedikli bir bankerin senedi. 400 akçe eder; 200’e senin.',
  sec:[['💰 Al (200 akçe)','al',S.para<200?'paran yok':''],['🔎 Mühre dikkatle bak','bak'],['🚶 Geç','uzak']]}),
- sec:(k)=>{if(k==='uzak')return uzak();if(k==='bak'){egEkle('kusku');if(eg().kusku>=2||sans(.3,'bilgi',500)){nm(2);ara(-3);return {anlat:'Mührün kenarı titrek; mum yeni dökülmüş. Sahte! Adam fark ettiği an kalabalığa karıştı.',soz:'(Sarraf sana minnetle baktı.)'};}return {anlat:'Mühür sana gerçek gibi geldi.',soz:'Gördün mü? Halis!'};}
-  para(-200);if(R()<.5){para(400);return {anlat:'Senet gerçekmiş! Ertesi gün 400 akçeye bozdurdun.',soz:'İyi iş!'};}nm(-1);return {anlat:'Ertesi gün senedin sahte olduğu anlaşıldı. 200 akçe havaya uçtu.',soz:'(Adamı bir daha gören olmadı.)',ruh:'kizgin'};}});
+ /* senedin gerçek olup olmadığı baştan bellidir; bakmasını bilen anlar */
+ sec:(k,o)=>{const g=!!(o&&o.v&&o.v.g),S2=[['💰 Al (200 akçe)','al',S.para<200?'paran yok':''],['🚶 Geç','uzak']];if(k==='uzak')return uzak();if(k==='bak'){egEkle('kusku');const bil=eg().kusku>=3||((S.beceri||{}).bilgi||0)>=60;if(bil&&g)return {devam:{anlat:'Mum eski, mührün kenarı düzgün. Senet gerçek.',soz:'Gördün mü? Halis!',sec:S2}};if(bil){nm(2);ara(-3);return {anlat:'Mührün kenarı titrek; mum yeni dökülmüş. Sahte! Adam fark ettiği an kalabalığa karıştı.',soz:'(Sarraf sana minnetle baktı.)'};}return {devam:{anlat:'Mührü çevirip baktın ama bir şey anlamadın.',soz:'Acele et, arabam bekliyor.',sec:S2}};}
+  para(-200);if(g){para(400);return {anlat:'Senet gerçekmiş! Ertesi gün 400 akçeye bozdurdun.',soz:'İyi iş!'};}nm(-1);return {anlat:'Ertesi gün senedin sahte olduğu anlaşıldı. 200 akçe havaya uçtu.',soz:'(Adamı bir daha gören olmadı.)',ruh:'kizgin'};}});
 ekle({id:'h_muhacir',yer:['kapi'],w:3,kur:()=>({ad:'Göçmen baba',kim:'Şehir kapısında',p:P('delikanli','mh'+S.gun,'korkmus'),
  anlat:'Kapıda yorgun bir aile: köyleri yanmış, şehre girmek istiyorlar. Muhafız geçiş ücreti istiyor.',soz:'Bir avuç akçemiz bile kalmadı… Çocuklar donacak.',
  sec:[['🤲 Geçiş ücretini öde (20)','ode',S.para<20?'paran yok':''],['🗣 Muhafızla konuş','konus'],['🚶 Geç','uzak']]}),

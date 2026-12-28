@@ -562,8 +562,8 @@ X.islem=function(d){const A=A9();const k=d.k;
  if(k==='olay')return X.olaySec(+d.i);
  if(k==='varis')return X.varisSec(d.e,d.id);
  if(k==='hHediye'||k==='hVakit'){const w=A.hr.find(x=>x.id===d.id);if(!w)return;
-   if(k==='hHediye'){if(S.para<100){toast('100 akçe gerek');return;}S.para-=100;w.gonul=cl(w.gonul+10,0,100);w.kisk=cl(w.kisk-15,0,100);S.aw={tip:'sonuc',sahne:'harem',m:`🎁 ${w.ad} hediyeni kabul etti; kaşları gevşedi.`,ba:'Tamam',don:'hub'};}
-   else{w.gonul=cl(w.gonul+6,0,100);w.kisk=cl(w.kisk-8,0,100);S.aw={tip:'sonuc',sahne:'harem',m:`🕯 ${w.ad} ile akşamı baş başa geçirdin. Kıskançlığı yatıştı.`,ba:'Tamam',don:'hub'};}
+   if(k==='hHediye'){if(S.gun-(w.hh??-99)<3){toast(`${w.hh+3-S.gun} gün sonra yine hediye verebilirsin.`);return;}if(S.para<100){toast('100 akçe gerek');return;}S.para-=100;w.hh=S.gun;window.__a52.kiskandir(w.id,1);w.gonul=cl(w.gonul+10,0,100);w.kisk=cl(w.kisk-15,0,100);S.aw={tip:'sonuc',sahne:'harem',m:`🎁 ${w.ad} hediyeni kabul etti; kaşları gevşedi.`,ba:'Tamam',don:'hub'};}
+   else{if(!S.ev2||S.sehir!==S.ev2.c||S.aktif){toast('Bunun için evinin olduğu şehirde olmalısın.');return;}if(S.gun-(w.hv??-99)<2){toast(`${w.hv+2-S.gun} gün sonra yine vakit geçirebilirsin.`);return;}w.hv=S.gun;window.__a52.kiskandir(w.id);w.gonul=cl(w.gonul+6,0,100);w.kisk=cl(w.kisk-8,0,100);S.aw={tip:'sonuc',sahne:'harem',m:`🕯 ${w.ad} ile akşamı baş başa geçirdin. Kıskançlığı yatıştı.`,ba:'Tamam',don:'hub'};}
    kaydet();render();return;}
  if(k==='haremAl'){return X.haremAl(d.id);}
 };
@@ -611,20 +611,22 @@ X.duelloSon=function(d){const A=A9();const g=d.as9||{};const s=A.sv[g.key];
  else if(g.g==='suik'){if(d.zafer){itibarEkle(30);S.aw={tip:'sonuc',sahne:'casus',m:'Suikastçıyı yakaladın; kimin yolladığını itiraf ettirdin ve harem güvenliği arttı.',ba:'Tamam'};A.ent.dis=cl(A.ent.dis-20,0,100);}else{S.can=cl((S.can??100)-30,5,100);S.aw={tip:'sonuc',sahne:'casus',m:'Suikastçı seni hançerle yaraladı ve pencereden kaçtı.',ba:'Tamam'};A.ent.dis=cl(A.ent.dis+10,0,100);}}
  kaydet();render();window.scrollTo(0,0);};
 /* ---------- harem ---------- */
-X.haremAl=function(id){const A=A9();const k=S.kisiler.find(x=>x.id===id);if(!k||!S.es||k.evli||k.gonul<70||nam()<2){toast('Şart: evli, nam Saygın, gönül 70');return;}
- const bd=Math.round((MEHIR[k.tur]||300)*1.6);if(S.para<bd){toast(`${bd} akçe gerek`);return;}
+X.haremAl=function(id){const A=A9();const k=S.kisiler.find(x=>x.id===id);const HK=window.__a52.hukum();if(!k||!S.es||k.evli||k.gonul<70||(!HK&&nam()<2)){toast('Şart: evli, nam Saygın, gönül 70');return;}
+ const sars=window.__a52.sarsinti(),sbp=window.__a52.sebep();
+ const bd=window.__a52.bedel(k);if(S.para<bd){toast(`${bd} akçe gerek`);return;}
  if(k.tur==='lord'&&(S.lordIliski[k.sehir]||0)<40){toast('Lordla ilişki 40 olmalı');return;}
  if(!A.hr.some(x=>x.id===S.es)){const e0=S.kisiler.find(x=>x.id===S.es);if(e0)A.hr.push({id:e0.id,ad:e0.ad,kim:e0.kim,sehir:e0.sehir,tur:e0.tur,gonul:70,kisk:10,bas:S.esGun||S.gun,cocuk:0,son:S.gun,ana:true,kul:e0.kul,cins:e0.cins});}
- S.para-=bd;k.evli=true;A.hr.push({id:k.id,ad:k.ad,kim:k.kim,sehir:k.sehir,tur:k.tur,gonul:60,kisk:25,bas:S.gun,cocuk:0,son:S.gun,kul:k.kul,cins:k.cins});
- A.hr.forEach(w=>{if(w.id!==k.id)w.kisk=cl(w.kisk+25,0,100);});
+ S.para-=bd;k.evli=true;A.hr.push({id:k.id,ad:k.ad,kim:k.kim,sehir:k.sehir,tur:k.tur,gonul:k.gonul,/* evlenince gönlü 60'a düşüyordu */kisk:25,bas:S.gun,cocuk:0,son:S.gun,kul:k.kul,cins:k.cins});
+ A.hr.forEach(w=>{if(w.id!==k.id)w.kisk=cl(w.kisk+sars,0,100);});if(sbp==='keyfi'){const e0=S.kisiler.find(x=>x.id===S.es);if(e0)e0.gonul=cl(e0.gonul-8,0,100);}
  if(k.tur==='lord'){S.lordIliski[k.sehir]=cl((S.lordIliski[k.sehir]||0)+25,-100,100);itibarEkle(80);}
- gunlukYaz(`🏰 ${k.ad} ikinci eşin oldu (harem).`);S.sohbet=null;
- S.aw={tip:'sonuc',sahne:'harem',m:`💍 ${k.ad} ile evlendin; haremin büyüdü. ${A.hr.length>=2?'İlk eşin ve diğerleri bakışlarını kaçırmıyor. Entrika çıkacak gibi.':''}`,ba:'Harema bak',don:'hub',tab:'hr'};kaydet();render();window.scrollTo(0,0);};
+ gunlukYaz(`🏰 ${k.ad} ${['','','ikinci','üçüncü','dördüncü','beşinci','altıncı'][A.hr.length]||'yeni'} eşin oldu (harem).`);S.sohbet=null;
+ S.aw={tip:'sonuc',sahne:'harem',m:sbp==='varis'?`💍 ${k.ad} ile evlendin. Evdekiler sebebini biliyor: ocağın bir varis bekliyor.`:sbp==='saray'?`💍 ${k.ad} haremine girdi. Oğul doğuran haseki olur, veliahdın annesi haremi yönetir.`:`💍 ${k.ad} ile keyfince evlendin. İlk eşin bakışlarını kaçırmıyor; evde kavga çıkacak gibi.`,ba:'Hareme bak',don:'hub',tab:'hr'};kaydet();render();window.scrollTo(0,0);};
 X.haremGun=function(){const A=A9();if(!A.hr.length)return;
  if(S.gun%30===0){const n=A.hr.length,gid=n*35;if(S.para>=gid)S.para-=gid;else{A.hr.forEach(w=>w.kisk=cl(w.kisk+10,0,100));gunlukYaz('Harem harcamaları ödenemedi; hanımlar sızlanıyor.');}
-  A.hr.forEach(w=>{w.kisk=cl(w.kisk+(n-1)*2-(w.gonul>70?3:0),0,100);w.gonul=cl(w.gonul-(w.kisk>70?3:0)+(w.kisk<30?1:0),0,100);
-   if((S.gun-w.son)>=330&&S.evBirlik!=null&&S.gun-S.evBirlik<=30&&!(window.__ev159&&window.__ev159.odaDolu()>=window.__ev159.odaKap())&&Math.random()<.2&&w.cocuk<5){w.son=S.gun;w.cocuk++;const cins=Math.random()<.5?'k':'e';const ad=rnd((ADLAR[cins][w.kul||'osm']||ADLAR[cins].osm).filter(a=>!(S.cocuklar||[]).some(c=>c.ad===a))||['Yeni']);
-    S.cocuklar=(S.cocuklar||[]).concat([{ad:ad||'Yeni',cins,dogum:S.gun,anne:w.ad}]);gunlukYaz(`${w.ad} bir ${cins==='k'?'kız':'oğul'} doğurdu: ${ad}.`);toast(`👶 ${w.ad} ${cins==='k'?'kız':'oğul'} doğurdu`);}});
+  A.hr.forEach(w=>{w.kisk=cl(w.kisk+window.__a52.artis(n)-(w.gonul>70?3:0),0,100);w.gonul=cl(w.gonul-window.__a52.ihmal(w,n),0,100);w.gonul=cl(w.gonul-(w.kisk>70?3:0)+(w.kisk<30?1:0),0,100);
+   /* ilk eşin çocuğu oyun_03 aylık kuralındadır; ötekiler için o eşle gecelemiş olmak gerekir (w.gb, oyun_52) */
+   if(!w.ana&&!window.__a52.kisir(w.id)&&(S.gun-w.son)>=330&&w.gb!=null&&S.gun-w.gb<=30&&!(window.__ev159&&window.__ev159.odaDolu()>=window.__ev159.odaKap())&&Math.random()<.2&&w.cocuk<5){w.son=S.gun;w.cocuk++;const cins=Math.random()<.5?'k':'e';const ad=rnd((ADLAR[cins][w.kul||'osm']||ADLAR[cins].osm).filter(a=>!(S.cocuklar||[]).some(c=>c.ad===a))||['Yeni']);
+    S.cocuklar=(S.cocuklar||[]).concat([{ad:ad||'Yeni',cins,dogum:S.gun,anne:w.ad,anneId:w.id}]);gunlukYaz(`${w.ad} bir ${cins==='k'?'kız':'oğul'} doğurdu: ${ad}.`);toast(`👶 ${w.ad} ${cins==='k'?'kız':'oğul'} doğurdu`);}});
   const ort=A.hr.reduce((a,w)=>a+w.kisk,0)/n;A.ent.ic=cl(Math.round(n>1?ort*.9+n*3:ort*.3),0,100);
   if(A.ent.ic>=85&&Math.random()<.5){A.ent.ic-=20;const w=rnd(A.hr);S.can=cl((S.can??100)-18,5,100);gunlukYaz(`${w.ad} kıskançlıktan sana zehirli şerbet uzattı.`);A.bek.push({tip:'sonuc',sahne:'harem',m:`💀 ${w.ad}, kıskançlıktan çıldırıp şerbetine zehir kattı! Zamanında fark ettin ama çok kötü oldun. Haremdeki gerginlik sınırı aştı. (can -18)`,ba:'Tamam'});}
   if(A.hr.length>=2&&S.gun>A.olayGun&&Math.random()<.55){A.olayGun=S.gun+18;X.olayUret(true);}
@@ -659,9 +661,9 @@ const OL={
   {t:'💍 Kabul et',p:c=>1,ok:{it:60,kall:25,ic:15,lord:15},ko:{},mo:'İttifak imzalandı; hanımların suratı asık.',mk:''},
   {t:'🙏 Nezaketle reddet',p:c=>1,ok:{lord:-5,kall:-5},ko:{},mo:'Elçi kırgın ayrıldı ama düşman olmadı.',mk:''}]}
 };
-X.olayUret=function(ic){const A=A9();const ks=Object.keys(OL).filter(k=>!!OL[k].ic===!!ic);
+X.olayUret=function(ic){const A=A9();const ana=A.hr.filter(w=>(S.cocuklar||[]).some(c=>c.anneId?c.anneId===w.id:c.anne===w.ad)),ks=Object.keys(OL).filter(k=>!!OL[k].ic===!!ic&&(k!=='veliaht'||ana.length>1));
  const k=rnd(ks);const c={};
- if(ic){if(A.hr.length<2)return;const a=rnd(A.hr),b=rnd(A.hr.filter(x=>x!==a));c.a=a;c.b=b;}
+ if(ic){if(A.hr.length<2)return;const H=k==='veliaht'?ana:A.hr,a=rnd(H),b=rnd(H.filter(x=>x!==a));c.a=a;c.b=b;}
  const svs=Object.values(A.sv).filter(s=>s.gonul>=30);if(svs.length)c.s=rnd(svs);
  if((k==='santaj')&&!c.s)return;
  A.bek.push({tip:'olay',k,ctx:{a:c.a&&c.a.id,b:c.b&&c.b.id,s:c.s&&c.s.key}});};
@@ -809,7 +811,7 @@ const _r=render;render=function(){try{if(S&&S.ekran==='oyun'&&!S.aw&&S.ask9&&S.a
 /* şehir ekranında kapı döşemesi */
 SEHIR_EK.push(c=>{const A=A9();return (A&&A.hr&&A.hr.length)?`<button class="tile" data-a="as9" data-k="ac" ${S.aktif?'disabled':''}><span class="ti">💋</span><b>Gizli işler</b><small>aşk, harem, entrika</small></button>`:'';});
 /* harem: ikinci eş düğmesi */
-const _so=sohbetHTML;sohbetHTML=function(){let h=_so.apply(this,arguments);try{const sh=S.sohbet,k=S.kisiler.find(x=>x.id===sh.id);if(k&&S.es&&!k.evli&&k.tanis&&k.gonul>=70&&nam()>=2&&!sh.sonuc){const bd=Math.round((MEHIR[k.tur]||300)*1.6);h=h.replace(/<\/div><\/div>$/,`<button class="chip" data-a="as9" data-k="haremAl" data-id="${k.id}">🏰 İkinci eş olarak al (harem)<small>${bd} akçe · diğer eşlerin kıskançlığı artar</small></button></div></div>`);}}catch(e){}return h;};
+const _so=sohbetHTML;sohbetHTML=function(){let h=_so.apply(this,arguments);try{const sh=S.sohbet,k=S.kisiler.find(x=>x.id===sh.id);if(k&&S.es&&!k.evli&&k.tanis&&k.gonul>=70&&nam()>=2&&!sh.sonuc){const bd=window.__a52.bedel(k);h=h.replace(/<\/div><\/div>$/,`<button class="chip" data-a="as9" data-k="haremAl" data-id="${k.id}">🏰 Yeni eş olarak al (harem)<small>${bd} akçe · diğer eşlerin kıskançlığı artar</small></button></div></div>`);}}catch(e){}return h;};
 /* tıklama */
 if(typeof document!=='undefined'&&document.body&&document.addEventListener)document.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-a="as9"]');if(!b)return;ev.stopImmediatePropagation();ev.preventDefault();if(b.disabled)return;try{X.islem(b.dataset);}catch(e){console.error(e);}},true);
 /* stil */

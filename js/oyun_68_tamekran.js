@@ -6,7 +6,7 @@ if(typeof window==='undefined')return;
 /* son birkaç söz: önceki karşılıklı sözler soluk görünür */
 window.__boy68={son:function(L){return L.slice(-5);},tam:function(h){return String(h||'').replace('<svg ','<svg preserveAspectRatio="xMidYMin slice" ');}};
 /* konuşmanın geçtiği yer: şehrin krallığına göre mekân resmi. o.fon verilirse o resim (hikâye düğümünde fon:'yol/dosya.jpg') */
-var DOGU={osm:1,saf:1,kir:1},YER={pazar:'yer/pazar_',tuccar:'yer/pazar_',atolye:'yer/atolye_',arena:'yer/dik_arena_',arka:'yer/dik_sokak_',banka:'yer/sarraf_',m_hamam:'yer/hamam_',evim:'yer/ev_',kapi:'yer/kapi_',liman:'yer/liman_'},
+var DOGU={osm:1,saf:1,kir:1},YER={pazar:'yer/pazar_',tuccar:'yer/pazar_',atolye:'yer/atolye_',arena:'yer/dik_arena_',arka:'yer/dik_sokak_',banka:'yer/sarraf_',evim:'yer/ev_',kapi:'yer/kapi_',liman:'yer/liman_'},
  KUM={kahire:1,sam:1,kudus:1,bagdat:1,kazvin:1,isfahan:1,hemedan:1},SONK={mulk:'arka/koy.jpg',m_kutup:'mekan/kutuphane.jpg',m_tiyatro:'mekan/eglence.jpg',varis:'mekan/divan.jpg'};
 function ulke(c){var k='osm';try{k=SEHIR_KULTUR(c)||'osm';}catch(e){}return /^(osm|saf|ven|alm|mos|kir|ita|fra|leh)$/.test(k)?k:'osm';}
 /* evin içi (Ömer'in çizimleri, 27 Aralık): küçük ve kiralık ev, iki konak (eski dokuz resim), köşk; eşinle konuşurken yatak odası, çalışma odasında çalışma odası. Küçük ev tek göz odadır. */

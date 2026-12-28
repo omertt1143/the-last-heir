@@ -28,7 +28,6 @@ function krlBolum(){const d=D();let h='<div class="hargrup"><h4>🛡 Garnizon ve
  gos.forEach(c=>{let g=3;try{g=yolBilgi(c).g;}catch(e){}const gz=(S.mulk[c]&&S.mulk[c].garnizon)||0,p=d.pat[c];h+='<div class="gr139">';
   h+=`<p class="note"><b>${esc(CITIES[c].ad)}</b> · garnizon ${gz}${p?' · devriye '+top(p.comp||{})+' asker':''}</p>`;
   if(c!==S.sehir&&!S.aktif)h+=`<div class="chips">${[10,25].map(n=>`<button class="chip" data-a="krl" data-t="dv139" data-k="yolla" data-sc="${c}" data-n="${n}" ${orduSay()>=n+5?'':'disabled'}>${n} asker · ${g} gün</button>`).join('')}</div>`;h+='</div>';});
- if(L.length>gos.length)h+=`<p class="note">Garnizonu daha kalabalık ${L.length-gos.length} şehrin daha var.</p>`;
  if(d.yol.length)h+=d.yol.map(x=>`<p class="note">🚚 ${top(x.comp)} asker → ${esc(CITIES[x.c].ad)} · ${Math.max(0,x.bit-S.gun)} gün</p>`).join('');
  {const p=d.pat[S.sehir];if(p&&!S.aktif)h+=`<div class="chips"><button class="chip" data-a="krl" data-t="dv139" data-k="cek">📯 ${esc(CITIES[S.sehir].ad)} devriyesini geri çağır<small>${top(p.comp||{})} asker orduya döner</small></button></div>`;}
  return h+'<p class="note">Asker toplamak için arenayı kullan.</p></div>';}
@@ -290,6 +289,8 @@ try{const _db=duelloBitir;duelloBitir=function(z){const a0={para:S.para,can:S.ca
 const A9=()=>(window.__as9&&window.__as9.A9)?window.__as9.A9():null;
 const HR=()=>{S.harem142=S.harem142||{lv:0,aga:false};return S.harem142;};
 const LV=[['Mütevazı daire',0],['Süslü daire',600],['Hamamlı daire',1500],['Sultan dairesi',3000]];
+/* şenlik on beş günde bir: aynı gün üst üste yapılıp gönül 100'e çıkarılıyordu */
+const senB=()=>Math.max(0,(HR().sen??-99)+15-S.gun);
 const gid=()=>HR().lv*40+(HR().aga?60:0);
 function haremSVG(n){let s='<svg viewBox="0 0 320 120" style="width:100%;display:block;border-radius:10px;border:1px solid #6a4a3a"><defs><linearGradient id="hz1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1a30"/><stop offset="1" stop-color="#5a3040"/></linearGradient><radialGradient id="hz2"><stop offset="0" stop-color="#ffcf70" stop-opacity=".8"/><stop offset="1" stop-color="#ff9a30" stop-opacity="0"/></radialGradient></defs><rect width="320" height="120" fill="url(#hz1)"/>';
  for(let i=0;i<5;i++){const x=10+i*62;s+=`<path d="M${x} 82 V40 a24 24 0 0 1 48 0 V82Z" fill="#c9a96a" stroke="#4a2a1a" stroke-width="1.2"/><path d="M${x+6} 82 V42 a18 18 0 0 1 36 0 V82Z" fill="#3a1e2a"/><path d="M${x+24} 24 v-8" stroke="#e8c25a" stroke-width="1.4"/><circle cx="${x+24}" cy="14" r="2.4" fill="#e8c25a"/><circle cx="${x+24}" cy="52" r="14" fill="url(#hz2)"/><path d="M${x+22} 40 h4 l-1 10 h-2Z" fill="#ffd27a"/>`;}
@@ -302,16 +303,16 @@ function bolum(){const A=A9();if(!A||!A.hr||!A.hr.length)return '';const H=HR(),
  return `<div class="hargrup"><h5>🕌 Harem dairesi</h5>${haremSVG(n)}<p class="note"><b>${n}</b> hanım · ortalama kıskançlık <b>%${ort}</b> · entrika <b>%${(A.ent&&A.ent.ic)||0}</b> · ${LV[H.lv][0]}${H.aga?' · harem ağası görevde':''}. Aylık ek gider: ${gid()} akçe.</p><div class="chips">
  ${sonrakiL?`<button class="chip" data-a="krl" data-t="hr142" data-k="lv" ${(dis||S.para<sonrakiL[1])?'disabled':''}>🏛 ${sonrakiL[0]} · ${fm(sonrakiL[1])} akçe<small>Her ay kıskançlık −3, gönül +1 (kademe başına).</small></button>`:''}
  ${H.aga?`<button class="chip" data-a="krl" data-t="hr142" data-k="agaKov" ${dis}>🚪 Harem ağasını gönder<small>Aylık 60 akçe tasarruf.</small></button>`:`<button class="chip" data-a="krl" data-t="hr142" data-k="aga" ${(dis||S.para<300)?'disabled':''}>🗝 Harem ağası tut · 300 akçe<small>Aylık 60 akçe. Entrikayı ve zehir girişimini engeller.</small></button>`}
- <button class="chip" data-a="krl" data-t="hr142" data-k="senlik" ${(dis||S.para<250)?'disabled':''}>🎉 Harem şenliği · 250 akçe<small>Herkesin gönlü +8, kıskançlık −10, nam +3.</small></button></div>
+ <button class="chip" data-a="krl" data-t="hr142" data-k="senlik" ${(dis||S.para<window.__a52.senlik().f||senB())?'disabled':''}>🎉 Harem şenliği · ${window.__a52.senlik().f} akçe<small>${senB()?senB()+' gün sonra. ':''}Herkesin gönlü +${window.__a52.senlik().g}, kıskançlık −10, nam +3.</small></button></div>
  ${A.hr.map(w=>`<p class="note">${esc(w.ad)}${w.ana?' (ilk eş)':''}: gönül ${w.gonul} · kıskançlık ${w.kisk}${w.cocuk?' · '+w.cocuk+' çocuk':''}</p><div class="chips"><button class="chip" data-a="as9" data-k="hHediye" data-id="${w.id}">🎁 Hediye<small>100 akçe</small></button><button class="chip" data-a="as9" data-k="hVakit" data-id="${w.id}">🕯 Vakit geçir<small>bedava</small></button></div>`).join('')}</div>`;}
-window.__hrBolum=bolum;try{const _kk=krallikHTML;krallikHTML=function(){let h=_kk.apply(this,arguments);try{if((UI.krlSek||'ozet')==='dan'||(UI.krlSek||'ozet')==='hanedan'||(UI.krlSek||'ozet')==='ozet'){const b=bolum();if(b&&h.indexOf('<div class="win">')>=0){const i=h.lastIndexOf('</div>');h=h.slice(0,i)+b+h.slice(i);}}}catch(e){}return h;};}catch(e){}
+window.__hrBolum=bolum;try{const _kk=krallikHTML;krallikHTML=function(){let h=_kk.apply(this,arguments);try{if((UI.krlSek||'ozet')==='ozet'){/* Hanedan sekmesinde ikinci kez çizilmez */const b=bolum();if(b&&h.indexOf('<div class="win">')>=0){const i=h.lastIndexOf('</div>');h=h.slice(0,i)+b+h.slice(i);}}}catch(e){}return h;};}catch(e){}
 const _kt=krlTik;
 krlTik=function(a,b){const d=b&&b.dataset;if(!(a==='krl'&&d&&d.t==='hr142'))return _kt.apply(this,arguments);
  const A=A9(),H=HR();if(!A||!A.hr.length||S.aktif||S.savas||S.duello||S.enc)return true;let m=null,chg=[];
  if(d.k==='lv'){const n=LV[H.lv+1];if(!n||S.para<n[1])return true;S.para-=n[1];H.lv++;m=`🏛 Harem dairesi ${n[0].toLowerCase()} oldu; hanımlar memnun.`;chg=[['−'+fm(n[1])+' akçe',false]];}
  else if(d.k==='aga'){if(H.aga||S.para<300)return true;S.para-=300;H.aga=true;m='🗝 Harem ağası kapıda nöbete başladı; dedikodu ve zehir girişimleri ona takılacak.';chg=[['−300 akçe',false]];}
  else if(d.k==='agaKov'){H.aga=false;m='🚪 Harem ağası görevden alındı.';}
- else if(d.k==='senlik'){if(S.para<250)return true;S.para-=250;A.hr.forEach(w=>{w.gonul=cl(w.gonul+8,0,100);w.kisk=cl(w.kisk-10,0,100);});itibarEkle(3);m='🎉 Haremde şenlik düzenlendi; müzik, şerbet ve ikram. Herkes keyifli.';chg=[['Gönül +8',true],['Kıskançlık −10',true],['Nam +3',true]];}
+ else if(d.k==='senlik'){const sn=window.__a52.senlik();if(S.para<sn.f||senB())return true;S.para-=sn.f;H.sen=S.gun;A.hr.forEach(w=>{w.gonul=cl(w.gonul+sn.g,0,100);w.kisk=cl(w.kisk-10,0,100);});itibarEkle(3);m='🎉 Haremde şenlik düzenlendi; müzik, şerbet ve ikram. Herkes keyifli.';chg=[['Gönül +'+sn.g,true],['Kıskançlık −10',true],['Nam +3',true]];}
  if(m)S.son={metin:m,chg};kaydet();render();return true;};
 try{const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{if(!S||S.ekran!=='oyun'||S.gun%30!==0)return r;const A=A9(),H=HR();if(!A||!A.hr||!A.hr.length)return r;
  const g=gid();if(g){if(S.para>=g)S.para-=g;else{H.aga=false;H.lv=Math.max(0,H.lv-1);try{gunlukYaz('Harem dairesi giderleri ödenemedi; ağa ve süsler gitti.');}catch(e){}}}
@@ -343,6 +344,7 @@ const guc=()=>{let g=0;vasIds().forEach(c=>g+=bb(c)*10);try{g+=mulkler().length*
 const KIZ=()=>{const v=krl().varis;return (S.cocuklar||[]).filter(c=>c.cins==='k'&&Math.floor((S.gun-c.dogum)/365)>=18&&['ev','ordu'].includes(window.__h53.cYer(c).k)).sort((a,b)=>(a.ad===v)-(b.ad===v));};
 const OKB=id=>{try{return (S.okunan||[]).includes(id);}catch(e){return false;}};
 function sans(c,t){const il=S.lordIliski[c]||0;let p=.12+il/100*.35+nam()*.04+((S.beceri&&S.beceri.siyaset)||0)/800-bb(c)*.04+(OKB('siyasetname')?.05:0)+(OKB('kutadgu')?.03:0)+(OKB('mukaddime')?.05:0)+(OKB('prens')?.07:0)+(OKB('kabus')?.03:0)+(OKB('retorik')?.03:0);
+ /* bedava söz neredeyse her lordu bağlıyordu: söz zorlaştı, her yeni vassal sonrakini biraz zorlaştırır (28 Aralık) */p-=Math.min(.3,.03*vasIds().length);if(t==='soz')p-=.2;
  if(t==='para')p+=.3;else if(t==='kale')p+=.45;else if(t==='kiz')p+=.5;return cl(p,.05,.92);}
 const maliyet=c=>900*bb(c)+300;
 const kosul=c=>!own(c)&&!F().vas[c]&&mulkler().length>=1&&nam()>=2;

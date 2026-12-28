@@ -146,7 +146,7 @@ if(typeof render==='function'){const _r=render;let son='';render=function(){cons
 if(typeof window==='undefined'||window.__ss167||typeof render!=='function')return;window.__ss167=1;
 const SEMT=[
  {k:'carsi',ad:'Çarşı',ik:'⚖',b:['pazar','tuccar','demirci','atolye','banka','sahaf','sarraf','kuyumcu','terzi','lonca']},
- {k:'han',ad:'Han ve sokaklar',ik:'🏚',b:['han','arka','m_hamam','hamam','meyhane','kiralik']},
+ {k:'han',ad:'Han ve sokaklar',ik:'🏚',b:['han','arka','hamam','meyhane','kiralik']},
  {k:'saray',ad:'Saray',ik:'🏛',b:['lord','saray','m_ibadet','divan','kadi','medrese','m_medrese']},
  {k:'dis',ad:'Dış mahalle',ik:'🏟',b:['arena','mulk','emlak','harita','dunyayaCik','kapi','liman','m_liman']}];
 const semtOf=key=>{const s=SEMT.find(x=>x.b.includes(key));return s?s.k:(/^m_/.test(key)?'dis':'carsi');};

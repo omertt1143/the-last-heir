@@ -7,7 +7,7 @@ W,H=(int(sys.argv[1]),int(sys.argv[2])) if len(sys.argv)>2 else (414,736)
 AC="""(o)=>{if(__fl54.acik())__fl54.kapat();S.cins=o.cins||'erkek';const c0=S.cins==='kadin'?'e':'k';S.kisiler=[];S.yz54=null;S.ak99=null;S.ht78=null;S.avk97=null;kisilerKur();const k=S.kisiler.find(x=>x.tur===(o.tur||'han')&&x.cins===c0);if(o.miz)k.miz=o.miz;Object.assign(S,{es:null,esGun:null,ask9:null,evl:null,cocuklar:[],sehir:k.sehir,mod:'sehir',panel:null,aktif:null,itibar:500,para:5000,can:100,ev2:o.ev===0?null:{c:k.sehir,sv:0,oda:4,kira:true,gecik:0}});k.tanis=true;k.gonul=o.g||80;k.konus=5;k.son=S.gun-3;S.lordIliski={[k.sehir]:50};window.__kk=k.id;window.__w=()=>__fl54.kim('k:'+__kk);if(o.uz)S.sehir=Object.keys(CITIES).find(c=>c!==k.sehir&&c!=='bursa');}"""
 TMZ="['hikayeKart','tanis','ruya','parsomen','aw','sohbet','enc','esirSecim','esir207','son','olay161','konusma','olum','kr226','dv67','savas','duello','mola','yerOlay','kov218'].forEach(k=>{S[k]=null;});"
 with basla('/tmp/ak99',W,H) as T:
-    pg,ol,sh=T.pg,T.ol,T.sh;ev=pg.evaluate;pg.add_style_tag(content='#sr210,#bl208,#hd96{display:none!important}')
+    pg,ol,sh=T.pg,T.ol,T.sh;ev=pg.evaluate;pg.add_style_tag(content='#sr210,#bl208,#hd96,#al99{display:none!important}')
     def ac(**o):ev("()=>{if(__fl54.acik())__fl54.kapat();S.cins='erkek';S.kisiler=[];kisilerKur();}");T.kur();ev(AC,o);pg.wait_for_timeout(150)
     tik=lambda s:(pg.locator(s).first.click(),pg.wait_for_timeout(300))
     def yuz():ev("__fl54.kisiAc(__w(),'y')");pg.wait_for_timeout(200);pg.locator('#fl54 header').click(position={'x':200,'y':10});pg.wait_for_timeout(250)

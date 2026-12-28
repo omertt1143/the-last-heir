@@ -14,8 +14,11 @@ st.textContent='#sm36{position:fixed;left:0;right:0;bottom:0;z-index:29;display:
 '#sm36 .l{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}#sm36 .l button{display:flex;flex-direction:column;align-items:center;gap:1px;min-width:0;min-height:72px;justify-content:center;padding:7px 2px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:10px;color:var(--fg);font:inherit;line-height:1.2}'+
 '#sm36 .l4{grid-template-columns:repeat(4,1fr)}#sm36 .l4 b{font-size:13px}'+
 '#sm36 .l button:active{transform:scale(.97)}#sm36 .l i{font-style:normal;font-size:22px}#sm36 .l b{font-size:14px}#sm36 .l small{font-size:11px;color:var(--muted)}#sm36 .l .on{border-color:var(--accent)}'+
+'#sm36 .ks{display:flex;flex-direction:column;gap:6px;margin-top:6px}#sm36 .ks .chip{width:100%;min-height:48px;text-align:left;font-size:14px;padding:7px 10px}#sm36 .ks small{display:block;font-size:12px;white-space:normal}#sm36 .ks p,#sm36 .ks .note{margin:0;font-size:12px;color:var(--muted)}'+
 'body.sm36v .harsheet{display:none!important}';
 document.head.appendChild(st);
+/* kuşatma düğmeleri: haritadaki eski alt kâğıt yalnız başka şehir seçiliyken göründüğü için bulunduğun şehri kuşatma düğmesi kaybolmuştu (28 Aralık) */
+function kus(){var h='';try{h=kusatmaSartHTML(S.sehir)||'';}catch(e){}try{(S.gorevler||[]).forEach(function(g){if(g.tur==='kale'&&g.sehir===S.sehir)h+='<button class="chip savasac" data-a="kusatmaBas" data-id="'+kac(g.id)+'" '+(S.aktif?'disabled':'')+'>🏰 Kuşatmaya çık: '+kac(g.kale)+'<small>'+kusSavunan(g.garnizon)+' savunan · ödül '+g.odul+' akçe · ordun '+orduSay()+' kişi</small></button>';});}catch(e){}return h?'<div class="ks">'+h+'</div>':'';}
 function ciz(){var o=document.getElementById('sm36'),g=haritada()&&UI.sm36===S.sehir&&!S.hedef&&!S.hedefYer;document.body.classList.toggle('sm36v',!!g);
   if(!g){if(o)o.remove();return;}
   if(!o){o=document.createElement('div');o.id='sm36';document.body.appendChild(o);}
@@ -23,7 +26,7 @@ function ciz(){var o=document.getElementById('sm36'),g=haritada()&&UI.sm36===S.s
   var trn=false,un='',dnz=!!(window.__dnz&&window.__dnz.var(S.sehir));try{trn=!!turnuvaBurada(S.sehir);}catch(e){}try{un=CITY_EK[S.sehir].unvan||'';}catch(e){}
   var h='<div class="k" role="dialog" aria-label="'+kac(CITIES[S.sehir].ad)+' şehir menüsü"><div class="h"><span>🏙</span><b>'+kac(CITIES[S.sehir].ad)+'</b><small>'+kac(un)+'</small><button class="x" data-sm36="kapat" aria-label="Kapat">✕</button></div><div class="l'+(dnz?' l4':'')+'">'+
   '<button data-sm36="pazar"><i>⚖️</i><b>Pazar</b><small>al, sat</small></button><button data-sm36="asker"><i>🧑</i><b>Asker al</b><small>sancağa yazdır</small></button>'+
-  '<button data-a="sehreDon"'+(trn||hk?' class="on"':'')+'><i>'+(hk?'🗝':'🏰')+'</i><b>Şehre gir</b><small>'+(hk?kac(hk.ad):trn?'turnuva var!':'bütün yerler')+'</small></button>'+(dnz?'<button data-sm36="deniz"><i>⚓</i><b>Limana git</b><small>gemi, tersane</small></button>':'')+'</div></div>';
+  '<button data-a="sehreDon"'+(trn||hk?' class="on"':'')+'><i>'+(hk?'🗝':'🏰')+'</i><b>Şehre gir</b><small>'+(hk?kac(hk.ad):trn?'turnuva var!':'bütün yerler')+'</small></button>'+(dnz?'<button data-sm36="deniz"><i>⚓</i><b>Limana git</b><small>gemi, tersane</small></button>':'')+'</div>'+kus()+'</div>';
   if(o.__h!==h){o.__h=h;o.innerHTML=h;}}
 function ac(p){var kid=null;try{kid=binaKilit(p);if(kid&&!acik(kid)){var K=KILIT.find(function(x){return x.id===kid;});toast('🔒 '+K.ad+': '+kilitKosul(K));return;}}catch(e){}
   UI.sm36=null;UI.sm36don=1;S.hedef=S.hedefYer=null;S.mod='sehir';S.panel=p;S.son=null;kaydet();render();try{window.scrollTo(0,0);}catch(e){}}
@@ -47,6 +50,8 @@ document.addEventListener('click',function(ev){try{var t=ev.target;if(!t||!t.clo
     if(k==='kapat'){UI.sm36=null;render();return;}
     if(k==='asker'){UI.arenaSek='asker';UI.arenaAna284=false;ac('arena');return;}
     ac(k);return;}
+  /* şehir kuşatması savaş açar: ilk dokunuş sorar, ikincisi başlatır */
+  var ku=t.closest('#sm36 [data-a="sehirKusat"]');if(ku&&!ku.dataset.emin){ev.stopImmediatePropagation();ev.preventDefault();ku.dataset.emin=1;ku.style.borderColor='#d9534f';ku.firstChild.textContent='⚔ Emin misin? Bir daha dokun, kuşatma başlar';return;}
   if(t.closest('#sm36 [data-a="sehreDon"]')){UI.sm36=null;UI.sm36don=0;return;}
   var c=t.closest('[data-c]');
   if(c&&haritada()&&c.dataset.c===S.sehir&&t.closest('#app')){ev.stopImmediatePropagation();ev.preventDefault();S.hedef=S.hedefYer=null;UI.sm36=S.sehir;render();}

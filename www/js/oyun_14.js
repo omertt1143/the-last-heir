@@ -148,7 +148,7 @@ function kredi(c,n,mek){const T=TF(),il=S.lordIliski[c]||0;
  T.serm-=n;k.borc+=n;k.son=S.gun;S.lordIliski[c]=Math.min(100,il+(mek?6:4));try{kazan('ticaret',4);}catch(e){}
  return `${CITY_EK[c].unvan} ${CITY_EK[c].lord} ${fk(n)} akçeyi aldı. Toplam borcu ${fk(k.borc)} (sınırı %${Math.round(bag(c)*100)} doldu). Faiz her ay işliyor.`;}
 function tahsil(c){const T=TF(),k=T.kr[c];if(!k||k.borc<=0)return 'Alacak yok.';
- const oran=bag(c)>=1?0.15:0.35,al=Math.round(k.borc*oran);T.serm=(T.serm||0)+al;k.borc-=al;k.son=S.gun;T.soh=Math.min(10,T.soh+0.5);S.lordIliski[c]=Math.max(-100,(S.lordIliski[c]||0)-8);
+ const oran=bag(c)>=1?0.15:0.35,al=k.borc<=300?k.borc:Math.round(k.borc*oran);T.serm=(T.serm||0)+al;k.borc-=al;k.son=S.gun;T.soh=Math.min(10,T.soh+0.5);S.lordIliski[c]=Math.max(-100,(S.lordIliski[c]||0)-8);if(k.borc<=0){delete T.kr[c];delete T.kac[c];return `${CITY_EK[c].lord} son ${fk(al)} akçeyi de ödedi; borç kapandı.`;}
  return `${CITY_EK[c].lord} zorla ${fk(al)} akçe ödedi. Kalan borç ${fk(k.borc)}; para bankadaki sermayene döndü. İlişki −8, tefeci şöhreti +0.5.`;}
 function hacizHaz(c){if(sahipOf(c)==='oyuncu')return 'Bu şehir zaten senin.';const T=TF(),k=T.kr[c];if(!k)return 'Bu lorda borç vermedin.';if(k.borc<cap(c))return 'Haciz için borç şehrin sınırına (%100) ulaşmalı.';if(S.gun-k.ilk<60)return `Borç yeterince eskimedi: ${60-(S.gun-k.ilk)} gün daha bekle (lord henüz sana muhtaç değil).`;
  if(S.gun-T.sonHacz<90)return `Lordlar seni izliyor; son hacizden ${90-(S.gun-T.sonHacz)} gün geçmeli.`;if(typeof nam==='function'&&nam()<1)return 'Haciz için en az “Tanınan” nam gerek.';return null;}
@@ -182,7 +182,8 @@ function ay(){const T=TF();const f=FAIZ[zk()]||0.025;try{mektup();}catch(e){}
  if(T.soh>=3){try{const K=krl();K.fak.ulm=Math.max(0,K.fak.ulm-1);}catch(e){}}
  /* savunmasız şehir komşuların iştahını kabartır */
  try{Object.keys(S.mulk||{}).forEach(c=>{const M=S.mulk[c];if(!M||M.kusat)return;const sv=mulkSavunma(c),th=mulkTehdit(c),r=sv/Math.max(1,th);if(r>=0.8)return;
-  const p=Math.min(0.45,0.12+(0.8-r)*0.5);if(rnd1()<p){const kd=komsuDevlet(c);if(kd&&typeof krlKusatBasla==='function')krlKusatBasla(kd,c);}});}catch(e){}}
+  const p=Math.min(0.45,0.12+(0.8-r)*0.5);if(rnd1()<p){const kd=komsuDevlet(c);const X=kd&&typeof diplo==='function'?diplo(kd):null;if(!X)return;if(X.d==='savas'){krlKusatBasla(kd,c);return;}
+   /* barışta ordu kapıya dayanmaz: önce sınırda yığılır, ilişki bozulur */if(X.d==='baris'&&!X.vasal&&!X.ittifak&&!X.akraba){X.il=Math.max(-100,X.il-10);haber(`👁 ${CITIES[c].ad} zayıf görünüyor; ${KUL_AD[kd]} sınıra asker yığıyor. Garnizonu güçlendir ya da elçi gönder.`);}}});}catch(e){}}
 const _gi=gunIsle;gunIsle=function(){const r=_gi.apply(this,arguments);try{if(S&&S.ekran==='oyun'){if(S.gun%30===11)ay();else if(S.gun%7===3&&Math.random()<0.35)mektup();}}catch(e){if(window.console)console.error('tefeci156',e);}return r;};
 /* --- arayüz: sarraf bölümü --- */
 function tefHTML(c){if(sahipOf(c)==='oyuncu')return '';const T=TF(),k=T.kr[c],mes=!!S.aktif,il=S.lordIliski[c]||0;
@@ -608,7 +609,7 @@ const _gg158=gelirGiderHTML;gelirGiderHTML=function(){let h=_gg158.apply(this,ar
 (function(){const _p=panelIcerik;PANEL_EK.push({k:'*',yer:'donustur',f:(k,h)=>{try{if(typeof h!=='string')return h;const w=x=>x?`<div class="chips">${x}</div>`:'';const c=S.sehir;
  if(k==='banka'&&acik('sarraf'))h+=w(sarrafChipHTML(c)+vezirChipHTML(c));
  else if(k==='lord'&&acik('saray')&&UI.sarSek==='insan')h+=w(sahisChipHTML());
- else if(k==='m_hamam'&&acik('saray'))h+=w(sahisChipHTML());}catch(e){}return h;}});})();
+ }catch(e){}return h;}});})();
 
 /* 159: Han ekranı — üstte birkaç buton: Hancı, Dinlen, Kişiler (görev, tanışma, askerler, yoldaş), İnziva */
 (function(){
@@ -729,10 +730,10 @@ PANEL_YAP.mulk=()=>{const c=S.sehir;try{return `<div class="sec">${emlakSehirHTM
 /* 159m: normal sohbet ve tarihî kişi görüşmesi tam ekran; arka plan bulunulan yere göre */
 (function(){
  const arkaSec=yer=>{try{if(S.savas||S.kusatma)return 'savas';if(S.mod==='dunya'||S.aktif)return 'cadir';
-  const p=S.panel;const M={lord:'divan',m_hamam:'hamam',han:'meyhane',arka:'meyhane',tuccar:'liman',pazar:'pazar',demirci:'demirhane',arena:'arena',kapi:'kapi',mulk:'koy',banka:'divan',atolye:'pazar'};
+  const p=S.panel;const M={lord:'divan',han:'meyhane',arka:'meyhane',tuccar:'liman',pazar:'pazar',demirci:'demirhane',arena:'arena',kapi:'kapi',mulk:'koy',banka:'divan',atolye:'pazar'};
   if(p==='m_ibadet'){const kul=(typeof SEHIR_KULTUR==='function')?SEHIR_KULTUR(S.sehir):'';return /hris|katol|orto|lat|rum|ven/i.test(kul)?'kilise':'cami';}
   if(p&&M[p])return M[p];return {lord:'divan',han:'meyhane',tuccar:'liman',dul:'koy'}[yer]||'eglence';}catch(e){return 'meyhane';}};
- const YERAD={divan:'Saray divanı',hamam:'Hamam',meyhane:'Han',liman:'Liman',pazar:'Çarşı',demirhane:'Demirci',arena:'Arena',kapi:'Şehir kapısı',koy:'Köy',cami:'Cami avlusu',kilise:'Kilise avlusu',cadir:'Ordugâh çadırı',savas:'Savaş meydanı',eglence:'Şehir'};
+ const YERAD={divan:'Saray divanı',meyhane:'Han',liman:'Liman',pazar:'Çarşı',demirhane:'Demirci',arena:'Arena',kapi:'Şehir kapısı',koy:'Köy',cami:'Cami avlusu',kilise:'Kilise avlusu',cadir:'Ordugâh çadırı',savas:'Savaş meydanı',eglence:'Şehir'};
  function fsYap(h,yer,ad,ek){if(typeof document==='undefined'||!document.createElement||typeof h!=='string'||h.indexOf('iknafs')>=0)return h;
   const d=document.createElement('div');d.innerHTML=h;const w=d.querySelector('.win')||d;
   const dy=w.querySelector('.diyalog');const info=[...w.querySelectorAll('p.muted,p.note')].filter(p=>!p.closest('.diyalog')).slice(0,2).map(p=>`<p class="sfinfo">${p.innerHTML}</p>`).join('');
@@ -740,7 +741,7 @@ PANEL_YAP.mulk=()=>{const c=S.sehir;try{return `<div class="sec">${emlakSehirHTM
   const kap=bs.filter(b=>/sohbetKapat|tanisKapat/.test(b.dataset.a||'')||b.classList.contains('go'));const ops=bs.filter(b=>!kap.includes(b));
   ops.forEach(b=>{b.className='chip';});kap.forEach(b=>{b.className='go';});
   const a=arkaSec(yer);
-  if(ek&&ek.indexOf('sfbar')>=0&&dy&&S.sohbet&&!S.sohbet.sonuc){const k=S.kisiler.find(x=>x.id===S.sohbet.id);const bl=dy.querySelector('.balon,.bl2,[class*="balon"]');const ad=k&&k.tanis?k.ad:'Genç '+(k&&k.cins==='k'?'bir hanım':'bir delikanlı');const O={divan:`${ad} divanın köşesinde, perdelerin yanında duruyor. Seni görünce merakla bakıyor.`,hamam:`${ad} hamamın ılık mermer sekisinde oturuyor; buharın arasından sana dönüyor.`,meyhane:`${ad} handa ocağın başında; göz göze geliyorsunuz.`,liman:`${ad} iskelede, gemilerin yükünü izliyor.`,pazar:`${ad} çarşının kalabalığında, bir tezgâhın önünde duruyor.`,cadir:`${ad} ordugâhta çadırın önünde, ateşin yanında oturuyor.`,savas:`${ad} savaşın gürültüsü arasında sana sesleniyor.`,cami:`${ad} avluda, şadırvanın yanında bekliyor.`,kilise:`${ad} avluda, çan kulesinin gölgesinde bekliyor.`,koy:`${ad} köy yolunda, çeşmenin başında duruyor.`,arena:`${ad} arenanın kenarında, dövüşleri izliyor.`};if(bl&&O[a]){const t=bl.querySelector('p')||bl;t.textContent=O[a];}}
+  if(ek&&ek.indexOf('sfbar')>=0&&dy&&S.sohbet&&!S.sohbet.sonuc){const k=S.kisiler.find(x=>x.id===S.sohbet.id);const bl=dy.querySelector('.balon,.bl2,[class*="balon"]');const ad=k&&k.tanis?k.ad:'Genç '+(k&&k.cins==='k'?'bir hanım':'bir delikanlı');const O={divan:`${ad} divanın köşesinde, perdelerin yanında duruyor. Seni görünce merakla bakıyor.`,meyhane:`${ad} handa ocağın başında; göz göze geliyorsunuz.`,liman:`${ad} iskelede, gemilerin yükünü izliyor.`,pazar:`${ad} çarşının kalabalığında, bir tezgâhın önünde duruyor.`,cadir:`${ad} ordugâhta çadırın önünde, ateşin yanında oturuyor.`,savas:`${ad} savaşın gürültüsü arasında sana sesleniyor.`,cami:`${ad} avluda, şadırvanın yanında bekliyor.`,kilise:`${ad} avluda, çan kulesinin gölgesinde bekliyor.`,koy:`${ad} köy yolunda, çeşmenin başında duruyor.`,arena:`${ad} arenanın kenarında, dövüşleri izliyor.`};if(bl&&O[a]){const t=bl.querySelector('p')||bl;t.textContent=O[a];}}
   return `<div class="duelfs iknafs sohbetfs">${fsArka(a)}<div class="dust"><div class="dad2">💬 ${esc(ad||'')}</div><span class="iktur">📍 ${YERAD[a]||''}</span></div>${ek||''}<div class="sfic">${dy?dy.outerHTML:''}${info}${ops.length?`<div class="chips tilegrid">${ops.map(b=>b.outerHTML).join('')}</div>`:''}${kap.map(b=>b.outerHTML).join('')}</div></div>`;}
  const _sh=sohbetHTML;sohbetHTML=function(){const h=_sh.apply(this,arguments);try{const sh=S.sohbet;if(!sh||sh.tur!=null)return h;const k=S.kisiler.find(x=>x.id===sh.id);if(!k)return h;
   const bar=`<div class="sfbar">💗 Gönül <span class="bar"><i style="width:${k.gonul}%;background:#e88aa8"></i></span> <b>${k.gonul}</b></div>`;

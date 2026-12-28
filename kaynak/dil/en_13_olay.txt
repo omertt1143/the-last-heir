@@ -1226,3 +1226,19 @@ Define haritasındaki yeri bul (yolda) = Find the place on the treasure map (on 
 Yolculukta harita bir yeri gösterecek = As you travel the map will point to a place
 {}'~ kervanı dönünce payını al = Collect your share when the caravan of {} returns
 Bir ay sonra bu şehrin tüccarına uğra = Visit this city's merchant in a month
+# borç senedi ve sahte senet (28 Aralık)
+Senedin borçlusu = Debtor on the bond
+Siyahlı kadın sarrafın kapısında seni bekliyordu. Elinde küçük bir kese var = The woman in black was waiting for you at the moneychanger's door. She holds a small purse
+Dikiş diktim, çamaşır yıkadım. Yüz elli akçe, hepsi burada = I sewed, I washed clothes. A hundred and fifty akçe, it is all here
+Parayı al = Take the money
+Senedi yırt = Tear up the bond
+Senedi gözünün önünde ikiye böldün. Kadın keseyi göğsüne bastırdı = You tore the bond in two before her eyes. The woman pressed the purse to her chest
+Evimin kapısı size hep açık = The door of my house is always open to you
+Keseyi aldın, senedi verdin. Hesap kapandı = You took the purse and gave the bond. The account is closed
+Bir borcum kalmadı. Kimseye = I have no debt left. To anyone
+Dul kadının borç senedi sende = You hold the widow's bond
+Bir ay sonra sarrafa uğra = Visit the moneychanger in a month
+Mum eski, mührün kenarı düzgün. Senet gerçek = The wax is old, the edge of the seal is clean. The bond is real
+Mührü çevirip baktın ama bir şey anlamadın = You turned the seal and looked, but could make nothing of it
+Acele et, arabam bekliyor = Hurry, my carriage is waiting
+

@@ -9,7 +9,7 @@ if(typeof window==='undefined'||window.__nk98)return;
 var ESIK=70,kac=function(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
 var KD=function(){return S.cins==='kadin';},ilk=function(){return !S.es;};
 var kadar=function(){try{return window.__a52.esler().length;}catch(e){return S.es?1:0;}},enCok=function(){return window.__a52?window.__a52.EN_COK:4;};
-function ham(k){var m=MEHIR[k.tur]||300;return ilk()?m:Math.round(m*1.6);}
+function ham(k){var m=MEHIR[k.tur]||300;return ilk()?m:window.__a52.bedel(k);}
 var AY=function(w){return window.__ak99?window.__ak99.A(w):{};};
 function bedel(k){var a=S.ak99&&S.ak99.a&&S.ak99.a['k:'+k.id];return Math.round(ham(k)*(a&&a.ag||1));}
 /* babanın sınavı: [oyun, başlık, babanın sözü, kazanınca, kaybedince, arka] */
@@ -17,7 +17,7 @@ var SINAV={
  at:['r_at','Babasının atına bin','Ahırda bir at var, üç kişiyi yere vurdu. Üstünde duran, evladımı da taşır.','İndiğinde babası alkışladı: “At seni tuttu. Ben de tutarım.”','At seni otların içine bıraktı. Babası gülmedi: “Bir hafta sonra gel. At burada.”'],
  fincan:['r_fincan','Babasının üç fincanı','Ben mal satarım, göz bilirim. Üç fincan, bir nohut. Gözü kaçana evladımı vermem.','Nohudu buldun. Babası onu avucuna bıraktı: “Gözün malda değil, bendeydi. İyi.”','Fincanı kaldırdın, altı boştu. “Bir hafta sonra gel,” dedi babası. “Gözünü de getir.”'],
  bilek:['bilek','Babasıyla bilek güreşi','Bu masada kırk yıldır bilek tutarım. Otur karşıma. Kolunu gördükten sonra konuşuruz.','Babası bileğini ovuşturdu, sonra herkese çorba söyledi: “Benden! Aileye biri geldi!”','Elin masaya değdi. Babası omzuna vurdu: “Bir hafta sonra yine otur. Kolun dinlensin.”']};
-function sinav(w){var t=w.k.tur;if(t==='dul')return null;if(w.p&&w.p.kul==='kir')return SINAV.at;return {lord:SINAV.at,tuccar:SINAV.fincan,han:SINAV.bilek}[t]||SINAV.bilek;}
+function sinav(w){var t=w.k.tur;if(t==='dul'||(t!=='lord'&&!ilk()&&window.__a52&&window.__a52.hukum()))return null;/* ilk evlilikten sonra hükümdarı sınava çeken baba olmaz; lord yine sınar */if(w.p&&w.p.kul==='kir')return SINAV.at;return {lord:SINAV.at,tuccar:SINAV.fincan,han:SINAV.bilek}[t]||SINAV.bilek;}
 var riza=function(w){return !sinav(w)||!!AY(w).raz;};
 /* babanın huzurundan dönüş: kazanan %25 indirim alır */
 function huzur(w,z){var a=AY(w),x=sinav(w);if(!x)return '';if(z){a.raz=1;a.ag=.75;a.sb=null;}else a.sb=S.gun+7;return x[z?3:4];}
@@ -28,8 +28,8 @@ function var_(w){if(!w||w.sv||w.es||!w.k||w.k.evli||(typeof resit==='function'&&
 function sartlar(w){var k=w.k,L=[],n=nam(),il=Math.round((S.lordIliski||{})[k.sehir]||0),b=bedel(k),E=CITY_EK[k.sehir]||{},e=S.ev2;
   L.push([k.gonul>=ESIK,'Gönlü 70 olsun','şimdi '+k.gonul]);
   if(ilk())L.push([!!e,'Bir evin olsun',e?'':'Şehirde Mülkler’den al ya da kirala; küçük bir ev yeter']);
-  else L.push([!!(e&&e.harem),'Evinde haremlik olsun',e&&e.harem?'':'Evin sayfasından yaptırılır']);
-  var g=Math.max(k.tur==='lord'?2:k.tur==='tuccar'?1:0,ilk()?0:2);if(g)L.push([n>=g,'Namın “'+NAM[g].ad+'” olsun',n>=g?'':'şimdi “'+NAM[n].ad+'”']);
+  else if(!window.__a52.hukum())L.push([!!(e&&e.harem),'Evinde haremlik olsun',e&&e.harem?'':'Evin sayfasından yaptırılır']);
+  var g=Math.max(k.tur==='lord'?2:k.tur==='tuccar'?1:0,ilk()||window.__a52.hukum()?0:2);if(g)L.push([n>=g,'Namın “'+NAM[g].ad+'” olsun',n>=g?'':'şimdi “'+NAM[n].ad+'”']);
   if(k.tur==='lord')L.push([il>=40,E.lord+' ile ilişkin 40 olsun','şimdi '+il+(il>=40?'':' · armağan, sohbet ve verdiği işler artırır')]);
   if(k.tur!=='lord'&&window.__ak99&&window.__ak99.yasak(w))L.push([false,'Ailesinin rızası olsun','Görüşmenizi yasakladılar. 200 akçelik armağan gönüllerini alır']);
   var a=AY(w);L.push([S.para>=b,(ilk()?KD()?'Düğün ve çeyiz':'Mehir ve düğün':'Düğün')+' için '+b+' akçe','kesende '+Math.floor(S.para)+(a.ag===.75?' · babası ağırlığı indirdi':a.ag===1.5?' · ağırlığı artırdın':'')]);return L;}
@@ -42,7 +42,7 @@ function huzurHTML(w,dg){var x=sinav(w),a=AY(w),bk=Math.max(0,(a.sb||0)-S.gun),u
   return '<p class="nt baba">“'+kac(x[2])+'”</p>'+(bk?'<p class="nt">Babası '+bk+' gün sonra yeniden bekliyor.</p>':dg('huz',kac(x[1])+' <small>· geçersen ağırlık ucuzlar</small>','go'))+(a.sb?dg('agir','Ağırlığı artır <small>· '+u+' akçe, sınav aranmaz</small>','dz',S.para<u):'');}
 /* sayfa: g gövde, f düğmeler (oyun_54 #fl54 içinde çizilir) */
 function sayfa(w,dg,yan){var L=sartlar(w),e=eksik(w);
-  var g='<div class="nk98"><h2>💍 '+kac(w.ad)+' ile evlenmek</h2>'+(ilk()?'':'<p>'+(kadar()+1)+'. eşin olur; ötekilerin kıskançlığı artar.</p>')+'<ul>'+L.map(function(x){return '<li class="'+(x[0]?'ok':'')+'"><i>'+(x[0]?'✓':'✗')+'</i><span>'+kac(x[1])+(x[2]?'<small>'+kac(x[2])+'</small>':'')+'</span></li>';}).join('')+'</ul></div>';
+  var g='<div class="nk98"><h2>💍 '+kac(w.ad)+' ile evlenmek</h2>'+(ilk()?'':'<p>'+(kadar()+1)+'. eşin olur. '+window.__a52.sebepYazi()+'</p>')+'<ul>'+L.map(function(x){return '<li class="'+(x[0]?'ok':'')+'"><i>'+(x[0]?'✓':'✗')+'</i><span>'+kac(x[1])+(x[2]?'<small>'+kac(x[2])+'</small>':'')+'</span></li>';}).join('')+'</ul></div>';
   var f=e?'<p class="nt">Kırmızı işaretliler tamamlanınca teklif edebilirsin. Gönlü bu yüzden düşmez.</p>':yan&&!riza(w)?huzurHTML(w,dg):yan?'<p class="nt">Her şey hazır. Nasıl soracaksın?</p>'+SOR.map(function(x,i){return dg('evls',kac(x[0]),'op',0,'data-i="'+i+'"');}).join(''):'<p class="nt">Her şey hazır, ama bu söz mektupla söylenmez. '+kac((CITIES[w.c]||{}).ad||'')+' şehrine git, yüzüne sor.</p>'+(S.aktif?'':dg('git','Yanına yola çık','go'));
   if(yan&&window.__ak99&&window.__ak99.talip(w))f+=dg('tlp','⚔ '+kac(window.__ak99.adi(w,'talip'))+' ile dövüş <small>· öteki talibi</small>','dz');
   if(k_(w))f=dg('ailg','Ailesine armağan yolla · 200 akçe','go',S.para<200)+f;

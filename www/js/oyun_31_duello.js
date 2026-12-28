@@ -46,7 +46,7 @@ function fonSec(d){const t=d.tip,A=k=>`kart/arka/${k}.jpg`;
  if(t==='sokak')return [A(col?'col':kis?'kar':['sokak','carsi','han'][v%3]),.85,sey];
  if(t==='ogretici'||t==='ogrreis')return [A('koy'),.8,sey];
  if(t==='kale'||t==='kusatma')return [A(['kale_duel','kale_top'][v%2]),.7,sey];
- const oz={reis:'tersane',lordmey:'avlu',varis:'harabe',kavga:'han',meydan:'carsi'}[t];
+ const oz={reis:'tersane',lordmey:'avlu',baron99:'tersane',varis:'harabe',kavga:'han',meydan:'carsi'}[t];
  return [A(oz||(col?'col':kis?'kar':['koy','orman'][v%2])),.7,sey];}
 /* saflara dalınca arkada bekleyen manga: [resim, yatay %] */
 function mangaSec(d){const D=S.dal;if(d.tip!=='saf'||!D)return [];const L=D.dizi.map((t,i)=>i).filter(i=>i>D.i),P=[[],[82],[18,82],[12,30,82],[8,26,74,92]][Math.min(4,L.length)];return L.map((i,j)=>[`kart/cephe/${D.img[i]}.webp`,P[j]!=null?P[j]:50]);}
