@@ -191,7 +191,7 @@ function ayril(yol){const l=efendi(),k=devlet();if(!l||!k)return '';const n=(()=
   return `${LA(l)} seni kucakladı: "Sancağını kendin taşı artık." ${CA(c)} senin; efendinle dost ve müttefik kaldın. 3 şehre ulaşınca kendi devletini kurabilirsin.`;}
  /* isyan */
  S.hizmet=null;V().ks=null;let gelen=[];try{const D=diplo(k);D.d='savas';D.bas=S.gun;D.skor=0;D.il=-60;}catch(e){}ilEkle(l,-60);
- for(const c of sehirlerOf(k)){if(c===l||/Padişah|Sultan|Kral|Çar|Şah|Doj/.test(LA(c)))continue;if(il(c)>=50&&R()<.5){try{if(window.__sy220f)window.__sy220f.devredil(c,'isyana katıldı');else{S.sahip[c]='oyuncu';}gelen.push(CA(c));}catch(e){}}}
+ for(const c of sehirlerOf(k)){if(c===l||/Padişah|Sultan|Kral|Çar|Şah|Doj/.test(LA(c)))continue;if(il(c)>=50&&(!window.__kd99k||window.__kd99k.destek(c)<50)){try{if(window.__sy220f)window.__sy220f.devredil(c,'isyana katıldı');else{S.sahip[c]='oyuncu';}gelen.push(CA(c));}catch(e){}}}
  try{akisEkle(`⚔ ${S.ad} ${E(KA(k),'ye')} karşı isyan bayrağı açtı!`,'oyuncu');}catch(e){}
  return `İsyan bayrağını açtın! ${KA(k)} artık düşmanın.${gelen.length?` Sana katılan beyler: ${gelen.join(', ')}.`:' Hiçbir bey henüz sana katılmadı.'}`;}
 window.__vs227f={ekOy,ayril,kart:()=>KART,dusmanlar,sinirSehri,devlet,RUT,rutbe,puan,pEkle,emirUret,emirMetin,emirKabul,emirRet,ksBaslat,ksBitir,savunma,kir,gir,yolla,V};
@@ -228,7 +228,7 @@ const _r=render;render=function(){const x=_r.apply(this,arguments);try{if(!S||S.
  if(app&&S.panel==='lord'&&S.hizmet&&S.hizmet.lord===S.sehir&&!app.querySelector('.vs2d')){const w=app.querySelector('.win');const h=w&&w.querySelector('h3');if(h){const r=rutbe(),p=puan(),N=RUT[r+1];
   const e=V().emir;const bar=N?Math.min(100,p/N.p*100):100;
   h.insertAdjacentHTML('afterend',`<div class="vs2d"><b>${RUT[r].ik} ${vasal()?RUT[r].ad:'Paralı asker'}</b> · hizmet ${p}${N&&vasal()?` / ${N.p}`:''}<span class="bar"><u style="width:${bar}%"></u></span>${vasal()?(N?`<small>Sıradaki: ${N.ik} ${N.ad} — ${N.p} puan ve ilişki ${N.il} (sende ${il(S.sehir)})</small>`:'<small>En yüksek rütbedesin.</small>'):'<small>Sadakat yemini edince (tımar) rütbe yolu açılır.</small>'}
-  ${vasal()&&ekOy()?`<small>🗳 Divanda oyun ${1+ekOy()} sayılır.</small>`:''}${vasal()&&r>=3?`<button data-vs="ayr_baris">🤝 Barışla ayrıl: kendi sancağını iste (ilişki 80)</button><button data-vs="ayr_isyan" style="background:#5a160e;border-color:#e0604a">⚔ İsyan bayrağı aç</button>`:''}${e?`<small>📜 Emir: ${emirMetin(e)}${e.son?' · '+Math.max(0,e.son-S.gun)+' gün':''}</small>`:vasal()&&S.gun-(V().sonEmir||0)>=7?'<button data-vs="iste">📜 Efendiden emir iste</button>':''}</div>`);}}
+  ${vasal()&&ekOy()?`<small>🗳 Divanda oyun ${1+ekOy()} sayılır.</small>`:''}${vasal()&&r>=3?`<button data-vs="ayr_baris">🤝 Barışla ayrıl: kendi sancağını iste (ilişki 80)</button>`:''}${vasal()&&window.__kd99k?'<button data-kd99="ac" style="background:#5a160e;border-color:#e0604a">🤫 '+window.__kd99k.tr(devlet(),'Kralı devir')+'</button>':''}${e?`<small>📜 Emir: ${emirMetin(e)}${e.son?' · '+Math.max(0,e.son-S.gun)+' gün':''}</small>`:vasal()&&S.gun-(V().sonEmir||0)>=7?'<button data-vs="iste">📜 Efendiden emir iste</button>':''}</div>`);}}
  /* kuşatılmış dost şehirde */
  const q=v&&v.ks;if(app&&q&&S.sehir===q.c&&S.mod==='sehir'&&!S.panel&&!S.aktif&&!S.savas&&!app.querySelector('.vs2k')){const w=app.querySelector('.win');if(w){const rs=[...w.children].find(e=>e.tagName==='svg'||e.tagName==='IMG');/* şehir adı üstüne binmesin diye resmin altında durur */
   (rs||w).insertAdjacentHTML(rs?'afterend':'afterbegin',`<div class="vs2y"><div class="vs2k">🏰 <b>${CA(q.c)}</b> kuşatma altında · ${KA(q.k)} ~${q.guc} kişi · hücuma ${Math.max(0,q.bit-S.gun)} gün${q.ic?' · 🛡 içerdesin':''}<div class="r"><button data-vs="kir">⚔ Kuşatmayı kır</button>${q.ic?'':'<button data-vs="gir">🏃 Hattı yarıp gir</button>'}</div></div></div>`);}}
@@ -807,10 +807,12 @@ try{const _t=toast;toast=function(m){const r=_t.apply(this,arguments);try{if(m&&
 /* handa odasız dinlen → tek gece oda */
 try{const _k=krlTik;krlTik=function(a,b){try{if(a==='dinlen'&&S.panel==='han'&&!S.aktif&&!(S.kira&&S.kira.bit>S.gun&&S.kira.c===S.sehir)&&S.para>=2){S.para-=2;S.kira={c:S.sehir,bit:S.gun+1,uy:0};}}catch(e){}return _k.apply(this,arguments);};}catch(e){}
 const yorgun=()=>{try{return enerji()<10;}catch(e){return false;}};
+/* üstteki haber yazısına dokununca kapanır; dokunuş alttaki düğmeye geçmez */
+window.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('#tk238,#bl79');if(!b)return;ev.preventDefault();ev.stopImmediatePropagation();if(b.id==='bl79')b.remove();else{clearTimeout(b._t);b.classList.remove('g');}},true);
 window.__tk238f={balon,yorgun,kart:(a,b)=>kart(a,b)};
 if(typeof document==='undefined'||!document.body)return;
-const css=document.createElement('style');css.textContent=`#tk238{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 84px);transform:translate(-50%,20px);z-index:99990;max-width:88%;background:rgba(20,13,8,.95);color:#f6e7c2;border:1px solid #c99a3c;border-radius:14px;padding:9px 14px;font-size:15px;line-height:1.35;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
-#tk238.g{opacity:1;transform:translate(-50%,0)}#tk238.dl{bottom:auto;top:calc(env(safe-area-inset-top,0px) + 172px)}
+const css=document.createElement('style');css.textContent=`#tk238{position:fixed;left:50%;top:calc(env(safe-area-inset-top,0px) + 92px);width:max-content;box-sizing:border-box;cursor:pointer;transform:translate(-50%,-20px);z-index:99990;max-width:88%;background:rgba(20,13,8,.95);color:#f6e7c2;border:1px solid #c99a3c;border-radius:14px;padding:9px 14px;font-size:15px;line-height:1.35;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
+#tk238.g{opacity:1;pointer-events:auto;transform:translate(-50%,0)}#tk238.dl{top:calc(env(safe-area-inset-top,0px) + 172px)}
 .tk238y{position:absolute;top:8px;right:8px;z-index:3;background:rgba(120,30,20,.9);color:#fff;border-radius:9px;padding:2px 7px;font-size:13px;font-weight:800}
 #tk238k{position:fixed;inset:0;z-index:99980;background:rgba(8,5,2,.82);display:flex;align-items:center;justify-content:center;padding:16px}
 #tk238k .k{max-width:400px;width:100%;background:#241a10;border:1px solid #c9a227;border-radius:14px;padding:16px;color:#f3e2b8;text-align:center}
