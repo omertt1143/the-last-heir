@@ -636,7 +636,7 @@ function orduYeni(){const e=erzakGun(),T=rolDuzen(),gider=gunlukGider();
  const L=soz();if(L.length){const [r,m]=L[Math.floor((S.gun+(UI.o173s||0))%L.length)];h+=`<div class="o173b" data-o173="soz">${m?`<span class="ik">${ROL[r].ik}</span><span><b>${esc(T[r])}</b> · <i>“${m}”</i></span>`:`<span class="ik">${ROL[r].ik}</span><span><b>${ROL[r].ad} yok.</b> <i>${ROL[r].ef(0)}. Handa yoldaş arayanlara bak ya da görevi kendin üstlen.</i></span>`}</div>`;}
  const tur=Object.keys(ASKERLER).filter(t=>S.ordu[t]);
  if(tur.length){h+=`<div class="o173u">${tur.map(t=>{const A=ASKERLER[t],U0=A.ust||[],ter=U0.reduce((a,u)=>Math.max(a,terfiSayi(t,u)),0),hed=U0.length?Math.min(...U0.map(terfiXP)):0;return `<div class="o173ur"><span>${A.ik} ${A.ad}</span><small>${SINIFAD[A.sinif]} · tec. ${S.tecrube[t]||0}${hed&&(S.tecrube[t]||0)<hed?'/'+hed:''}</small><b>${S.ordu[t]}</b>${(A.ust||[]).length?`<button class="o173tf${ter&&!S.aktif?' on':''}" data-o173="terfi" data-t="${t}" aria-label="${A.ad}: ${ter?ter+' asker yükselebilir':'henüz yükselemez'}">⬆${ter&&!S.aktif?`<i class="o173tn">${ter}</i>`:''}</button>`:'<i></i>'}</div>`;}).join('')}</div>`;}
- else h+=`<p class="note">Ordun yok. Lordun salonunda köylerden asker, handa paralı sekban toplayabilirsin.</p>`;
+ else h+=`<p class="note">Ordun yok. Asker arenada yazılır, handa da paralı asker bulunur.</p>${S.aktif||S.poz218?'':'<button class="chip" data-o173="asker" style="width:100%;margin:6px 0 12px;justify-content:center;text-align:center">⚔ Asker al</button>'}`;
  h+=`<button class="o173i" data-o173="bilgi">ℹ Ordu nasıl işler?</button></div></div>`;return h;}
 orduHTML=function(){try{return orduYeni();}catch(e){return '<div class="win"><h3>❖ Ordu</h3><div class="sec"><p class="note">Ordu bilgisi açılamadı.</p></div></div>';}};
 /* ---- açılır pencereler ---- */
@@ -655,6 +655,7 @@ function bilgiHTML(){return `<h4>ℹ Ordu</h4><p class="o173n">Oran: ${Object.en
 if(typeof document!=='undefined'&&document.body&&document.addEventListener){
  document.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-o173]');if(!b)return;ev.stopPropagation();ev.preventDefault();const k=b.dataset.o173;
   try{if(k==='kapat')kapat();else if(k==='sec')ac(secHTML(b.dataset.r));else if(k==='terfi')ac(terfiHTML(b.dataset.t));else if(k==='bilgi')ac(bilgiHTML());
+  else if(k==='asker'){kapat();UI.arenaSek='asker';UI.arenaAna284=false;window.__yl199.git({panel:'arena'})();}
   else if(k==='talim'){kapat();window.__yl199.git({panel:'arena'})();}
   else if(k==='soz'){UI.o173s=(UI.o173s||0)+1;render();}
   else if(k==='ata'){const r=b.dataset.r,kim=b.dataset.k||null;const T=rolDuzen();if(kim)RK.forEach(q=>{if(q!==r&&T[q]===kim)T[q]=null;});T[r]=kim;S.rol173el[r]=!kim;if(kim)S.rol173el[r]=true;kapat();kaydet();render();

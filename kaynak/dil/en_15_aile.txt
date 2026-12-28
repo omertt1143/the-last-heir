@@ -1408,6 +1408,8 @@ Okuyun isterseniz. Olmayan bir bahçe anlatıyorum babama. Mutlu olduğumu sans�
 Başını eğdi, ama kapıda durdu = He bowed his head, but stopped at the door
 Emrin olur. Ben yine de köpekliğimi yaparım, sessizce = As you command. I will still do my dog's work, quietly
 {} ilk kez selam vermeden girdi. Elinde yanmış bir kervan mührü var = {} came in without a greeting for the first time. In his hand is a burned caravan seal
+{} ikinci mührü birincinin yanına koydu, ikisi de yanık = {} put the second seal next to the first, both burned
+Bir yol daha, yine aynı saat = Another road, the same hour again
 Yolu biliyorlardı. Saatini de. Bu yolu üç kişi biliyordu: ben, kâtip {}, bir de = They knew the road. The hour too. Three people knew this road: I, the scribe {}, and also
 karın = your «wife|husband»
 Üçümüzden biri konuşuyor. Kendimi de sayıyorum, saymazsan aptallık edersin = One of the three of us is talking. I count myself too, if you do not, you are a fool

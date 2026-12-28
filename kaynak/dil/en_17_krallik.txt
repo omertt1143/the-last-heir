@@ -2329,3 +2329,4 @@ Hanlık meclisi = Council of the khanate
 Juan de Zúñiga = Juan de Zúñiga
 Mondéjar’ın yerine gönderilen naip = The viceroy sent in Mondéjar's place
 Yeni naip kızgın soyluları yatıştırmaya çalışıyor = The new viceroy is trying to calm the angry nobles
+Ordun yok. Asker arenada yazılır, handa da paralı asker bulunur = You have no army. Soldiers enlist at the arena, and mercenaries can be found at the inn
