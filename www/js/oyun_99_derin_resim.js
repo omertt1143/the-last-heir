@@ -26,7 +26,7 @@ var I='!important;',st=document.createElement('style');st.textContent=
 'html body #app .win.dr-w .dr-g button b{max-width:100%;overflow-wrap:anywhere;font-size:15px'+I+'line-height:1.1;text-shadow:0 1px 3px #000}html body #app .win.dr-w .dr-g button small{font-size:12.5px'+I+'line-height:1.2;opacity:1'+I+'color:#ecdcb8'+I+'text-shadow:0 1px 2px #000}';
 st.textContent+='html body #app .win.dr-w .dr-g.dort{grid-template-columns:repeat(2,minmax(0,1fr))'+I+'}html body #app .win.dr-w .dr-g.dort button{min-height:78px'+I+'height:auto'+I+'padding:6px 8px 6px 46px'+I+'justify-content:center;background:linear-gradient(90deg,rgba(14,9,5,.9) 30%,rgba(14,9,5,.45)),var(--kr) center/cover'+I+'}html body #app .win.dr-w .dr-g.dort button i{left:8px;top:50%;translate:0 -50%}';
 st.textContent+='.dr99 .dr-e span{background:rgba(20,13,7,.62);border-radius:9px;padding:1px 8px 2px;margin-bottom:3px}';
-st.textContent+='.dr99.yok{height:0'+I+'min-height:0'+I+'border:0'+I+'overflow:hidden}html body #app .win.dr-w .chips.tilegrid{margin:4px 10px 8px'+I+'}'+
+st.textContent+='html body #app .win.dr-w [data-a="dunyayaCik"]{min-height:50px'+I+'}.dr99.yok{height:0'+I+'min-height:0'+I+'border:0'+I+'overflow:hidden}html body #app .win.dr-w .chips.tilegrid{margin:4px 10px 8px'+I+'}'+
 /* handaki sekiz düğme: üç sütun, alçak kart */
 'html body #app .win.dr-w .dr-g.sik button{min-height:66px'+I+'height:auto'+I+'padding:6px 7px'+I+'gap:0}html body #app .win.dr-w .dr-g.sik button i{left:auto;right:5px;top:5px;width:24px;height:24px;font-size:13px'+I+'}html body #app .win.dr-w .dr-g.sik button b{font-size:14px'+I+'}html[data-krl=ita] body #app .win.dr-w .dr-g.sik button b{font-size:12px'+I+'}html body #app .win.dr-w .dr-g.sik button small{font-size:12px'+I+'line-height:1.1}';
 document.head.append(st);
@@ -40,6 +40,7 @@ var SALON={osm:'dogu',saf:'iran',kir:'kirim',mos:'rus',leh:'leh',fra:'fransa',it
 var DEM=function(x,y,z){return {W:1980,H:1114,ufuk:600,orta:990,yan:1,ana:x,cy:640,ilk:z?[x+500,x+60]:[x+160,1330],ates:[x,y,1],pencere:[0,0,0],ay:[0,0,0],isik:[[x,y,330,.4]],masa:[]};},ARE=function(x){return {W:1980,H:1114,ufuk:500,orta:990,yan:1,ana:990,cy:590,ilk:x==null?[1400,990]:[x>990?x-380:x+380,x],ates:[0,0,0],pencere:[0,0,0],ay:[0,0,0],isik:[],masa:[]};};
 var DS='[data-a="demSek"][data-k="silah"]',DZ='[data-a="demSek"][data-k="zirh"]',DU='[data-us71="usta"]',AD='[data-k="dovus"]',AT='[data-k="turnuva"]',AA='[data-k="asker"]';
 var HH=['[data-a="hanci"]'],HO=['[data-sy79="oda"]'],HK=['[data-alt="tanis"]'],ID=['[data-a="mekanSec"][data-k="dua"]','Dua et'],IS=['[data-a="mekanSec"][data-k="x_sadaka"]','Sadaka'],SY=['[data-m286="0"]'],SB=['[data-m286="1"]'],AC=['[data-a="calis"]','Çalış'],LK=['[data-a="tucSek"][data-k="kervan"]'],LH=['[data-a="tucSek"][data-k="haber"]','Haber'];
+var KP=['[data-a="dunyayaCik"]','Yola çık'],ZC=['[data-a="mekanSec"][data-k="calis"]','Çalış'],ZG=['[data-a="mekanSec"][data-k="gosteri"]','Gösteri'],KM=['[data-a="mekanSec"][data-k="kimizask"]','Kımız ısmarla'];
 var ODALAR={
  salon_bati:{W:1980,H:1114,ufuk:675,orta:850,yan:1,ana:1500,cy:640,ilk:[1300,900],ates:[1493,800,1],pencere:[0,0,0],ay:[0,0,0],isik:[[1493,790,250,.42],[1701,610,110,.3],[1377,512,80,.3],[1620,483,90,.3],[973,696,90,.25]],masa:[]},
  salon_dogu:{W:1980,H:1114,ufuk:675,orta:790,yan:1,ana:1600,cy:640,ilk:[1350,860],ates:[1600,800,1],pencere:[0,0,0],ay:[0,0,0],isik:[[1600,790,250,.42],[1398,665,90,.28],[1703,735,90,.28],[1420,470,110,.25]],masa:[]},
@@ -112,7 +113,18 @@ var ODALAR={
  liman_mos:ARE(1185),
  liman_osm:ARE(1020),
  liman_saf:ARE(1065),
- liman_ven:ARE(1050)};
+ liman_ven:ARE(1050),
+ kapi_alm:ARE(900),
+ kapi_fra:ARE(840),
+ kapi_ita:ARE(750),
+ kapi_kir:ARE(795),
+ kapi_leh:ARE(540),
+ kapi_mos:ARE(525),
+ kapi_osm:ARE(960),
+ kapi_saf:ARE(945),
+ kapi_ven:ARE(774),
+ zurhane:ARE(967),
+ kimiz:ARE(1000)};
 var NOK={salon_bati:[['[data-t="sl79"]',812,420],['[data-t="lord159"]',1275,602]],salon_dogu:[['[data-t="sl79"]',790,428],['[data-t="lord159"]',1812,578]],
  salon_rus:[['[data-t="sl79"]',861,456],['[data-t="lord159"]',1344,615]],
  salon_iran:[['[data-t="sl79"]',888,576],['[data-t="lord159"]',1447,590]],
@@ -183,7 +195,18 @@ var NOK={salon_bati:[['[data-t="sl79"]',812,420],['[data-t="lord159"]',1275,602]
  liman_mos:[[LK[0],1185,810,LK[1]],[LH[0],1440,450,LH[1]]],
  liman_osm:[[LK[0],1020,810,LK[1]],[LH[0],1590,540,LH[1]]],
  liman_saf:[[LK[0],1065,810,LK[1]],[LH[0],540,570,LH[1]]],
- liman_ven:[[LK[0],1050,750,LK[1]],[LH[0],285,600,LH[1]]]};
+ liman_ven:[[LK[0],1050,750,LK[1]],[LH[0],285,600,LH[1]]],
+ kapi_alm:[[KP[0],900,645,KP[1]]],
+ kapi_fra:[[KP[0],840,705,KP[1]]],
+ kapi_ita:[[KP[0],750,600,KP[1]]],
+ kapi_kir:[[KP[0],795,450,KP[1]]],
+ kapi_leh:[[KP[0],540,735,KP[1]]],
+ kapi_mos:[[KP[0],525,900,KP[1]]],
+ kapi_osm:[[KP[0],960,735,KP[1]]],
+ kapi_saf:[[KP[0],945,600,KP[1]]],
+ kapi_ven:[[KP[0],774,645,KP[1]]],
+ zurhane:[[ZC[0],1045,760,ZC[1]],[ZG[0],449,510,ZG[1]]],
+ kimiz:[[KM[0],1000,660,KM[1]]]};
 /* ekranlar: resmin yeri, düğme ızgarası, ana sayfada olduğumuzu gösteren düğme, resim ve kart resimleri */
 var kulu=function(){try{return SEHIR_KULTUR(S.sehir);}catch(e){return 'osm';}},EKRAN={
  lord:{ad:'Lordun salonu',s:'.hy-s.sl',g:'.m285g',d:'[data-t="sl79"]',o:function(){return salonu(S.sehir);},ol:function(){return !(UI.m285&&UI.m285.lord)&&!UI.lordSek&&sahipOf(S.sehir)!=='oyuncu';},
@@ -194,7 +217,10 @@ var kulu=function(){try{return SEHIR_KULTUR(S.sehir);}catch(e){return 'osm';}},E
  m_ibadet:{ad:'İbadethane',s:':is(.asahne.s-cami,.asahne.s-kilise)',d:ID[0],en:170,o:function(){return 'ibadet_'+kulu();}},
  banka:{ad:'Sarraf',s:'.hy-s.sl',g:'.m285g',d:SY[0],en:170,o:function(){return 'sarraf_'+kulu();},k:function(b){return b.dataset.m286==='0'?'mekan/hazine':'arka/s_elci_salonu';}},
  atolye:{ad:'Atölye',s:'.asahne.s-atolye',d:AC[0],en:150,gizle:1,o:function(){return 'atolye_'+kulu();}},
- tuccar:{ad:'Tüccar',s:'.asahne.s-liman',g:'.m285g',d:LK[0],o:function(){return 'liman_'+kulu();},k:function(b){return {terzi:'mekan/pazar2',kervan:'arka/s_bozkir_yol',sahaf:'mekan/kutuphane',haber:'mekan/liman'}[b.dataset.k];}}},IZ='#app .win .m285g,#app .win .a284g,#app .win.dr-w .tilegrid',ek=null;
+ tuccar:{ad:'Tüccar',s:'.asahne.s-liman',g:'.m285g',d:LK[0],o:function(){return 'liman_'+kulu();},k:function(b){return {terzi:'mekan/pazar2',kervan:'arka/s_bozkir_yol',sahaf:'mekan/kutuphane',haber:'mekan/liman'}[b.dataset.k];}},
+ kapi:{ad:'Şehir kapısı',s:'.asahne.s-kapi',d:KP[0],en:170,o:function(){return 'kapi_'+kulu();}},
+ m_zurhane:{ad:'Zurhane',s:'.asahne',d:ZC[0],en:150,gizle:1,o:function(){return 'zurhane';}},
+ m_kimiz:{ad:'Kımız çadırı',s:'.asahne',d:KM[0],en:150,gizle:1,o:function(){return 'kimiz';}}},IZ='#app .win .m285g,#app .win .a284g,#app .win.dr-w .tilegrid,#app .win.dr-w [data-a="dunyayaCik"]',ek=null;
 var kurulu={},kut=null,tuv,O=null,ket,pr,bozuk=0,oda='',anahtar='',el=[],z0=.4,yuk={},son=0,T=0,hiz=0,hedef=null,tut=null,bekle=0,bosalt=0,az=false,ks=0,ksn=0,yv=0;
 function uygun(){try{var e=EKRAN[S&&S.panel];return !bozuk&&!!e&&S.ekran==='oyun'&&S.mod==='sehir'&&UI.sekme==='harita'&&(!e.ol||e.ol())&&!!ODALAR[e.o()]&&!!document.querySelector('#app .win '+(e.g||'')+' '+e.d)&&!!document.querySelector('#app .win '+e.s+',#app .win .dr99');}catch(x){return false;}}
 function kur(){if(O)return true;kut=E('div','dr99');tuv=E('canvas');tuv.setAttribute('role','img');O=window.ODA?window.ODA(tuv,{koptu:function(){yik();}}):null;if(!O){bozuk=1;kut=null;return false;}
@@ -236,6 +262,6 @@ var ro=typeof ResizeObserver==='function'?new ResizeObserver(davet):null,roK=nul
 new MutationObserver(function(){var k=document.getElementById('dv67');if(k!==roK){if(ro){ro.disconnect();if(k)ro.observe(k);}roK=k;}davet();}).observe(document.body,{childList:true});addEventListener('scroll',davet,{passive:true});addEventListener('resize',function(){if(O&&kut&&kut.isConnected&&oda){olc();O.cam.x=sx(O.cam.x);}davet();});
 /* ekranın boyu sonradan değişse de yeri doğru kalsın */
 setInterval(function(){if(document.getElementById('dv67'))davet();},400);
-var _r=render;render=function(){var r=_r.apply(this,arguments);try{if(uygun())tak();else if(O&&!bosalt)bosalt=setTimeout(function(){bosalt=0;if(O&&(!kut||!kut.isConnected))yik();},20000);davet();}catch(e){if(window.console)console.error('dr99',e);}return r;};
+var _r=render;render=function(){var r=_r.apply(this,arguments);try{/* zurhanede sarayın resmi çıkıyordu */if(S&&S.panel==='m_zurhane'){var zi=document.querySelector('#app .win .asahne img.m181img');if(zi)zi.src='kart/tablo/zurhane.webp';}if(uygun())tak();else if(O&&!bosalt)bosalt=setTimeout(function(){bosalt=0;if(O&&(!kut||!kut.isConnected))yik();},20000);davet();}catch(e){if(window.console)console.error('dr99',e);}return r;};
 window.__dr99={salon:function(){return oda;},acik:function(){return !!(kut&&kut.isConnected&&oda);},O:function(){return O;},kut:function(){return kut;},isaret:function(){return el;},uygun:uygun,yik:yik};
 })();
