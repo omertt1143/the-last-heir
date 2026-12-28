@@ -332,7 +332,7 @@ function devredil(c,neden){const eski=sahipOf(c);let b=2;try{b=CITY_EK[c].b||2;}
 /* ---------- haftalık siyaset ---------- */
 function haftalik(){
  /* AI krallıklar arası saf değiştirme */
- try{if(R()<.05){const savas=[];const K=krlKrallar();K.forEach(a=>K.forEach(b=>{if(a<b){try{if(window.__dn156&&window.__dn156.savas&&window.__dn156.savas(a,b))savas.push([a,b]);}catch(e){}}}));
+ try{if(R()<.05&&!(window.__th99&&window.__th99.acik())){const savas=[];const K=krlKrallar();K.forEach(a=>K.forEach(b=>{if(a<b){try{if(window.__dn156&&window.__dn156.savas&&window.__dn156.savas(a,b))savas.push([a,b]);}catch(e){}}}));
   if(!savas.length&&K.length>1){const a=K[Math.floor(R()*K.length)],b=K.filter(x=>x!==a)[Math.floor(R()*(K.length-1))];savas.push([a,b]);}
   const [a,b]=savas[Math.floor(R()*savas.length)];const La=Object.keys(CITIES).filter(c=>sahipOf(c)===a&&!HUKUMDAR(c));const Lb=Object.keys(CITIES).filter(c=>sahipOf(c)===b);
   if(La.length>=3&&Lb.length){const sinir=La.map(c=>[c,Math.min(...Lb.map(d=>Math.hypot(CITIES[c].x-CITIES[d].x,CITIES[c].y-CITIES[d].y)))]).sort((x,y)=>x[1]-y[1])[0];
