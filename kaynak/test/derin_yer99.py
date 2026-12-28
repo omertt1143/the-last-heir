@@ -18,7 +18,7 @@ with basla('/tmp/derin_yer',en,boy) as T:
             git();pg.wait_for_timeout(2500);ad,sec=ev("i=>[__dr99.isaret()[i].b.textContent,__dr99.isaret()[i].s]",i)
             ev("i=>{const O=__dr99.O(),y=__dr99.kut().clientWidth/2/O.cam.z/.97;O.cam.x=Math.max(y,Math.min(1980-y,__dr99.isaret()[i].x))}",i);pg.wait_for_timeout(400)
             ev("()=>{window._tk=[];window._tl||(window._tl=1,addEventListener('click',e=>{const b=e.target.closest('#app .win button:not(.dr-e)');if(b)_tk.push(b)},true))}")
-            q=ev("i=>{const r=__dr99.isaret()[i].b.getBoundingClientRect(),k=__dr99.kut().getBoundingClientRect();return [r.x+r.width/2,r.y+r.height/2,r.top>=k.top&&r.bottom<=k.bottom]}",i);ev("s=>{window._hd=document.querySelector('#app .win '+s)}",sec);pg.mouse.click(q[0],q[1]);pg.wait_for_timeout(300)
+            q=ev("i=>{const r=__dr99.isaret()[i].b.getBoundingClientRect(),k=__dr99.kut().getBoundingClientRect();return [r.x+r.width/2,r.y+r.height/2,r.top>=k.top&&r.bottom<=k.bottom]}",i);ev("s=>{window._hd=document.querySelector('#app .win '+s)}",sec);ev("()=>document.querySelectorAll('#nf193,#tk191').forEach(e=>e.remove())");pg.mouse.click(q[0],q[1]);pg.wait_for_timeout(300)
             tam=ev("()=>_tk.length===1&&_tk[0]===_hd")
             if not tam:   # oyun bazı düğmelerin tıklamasını kendi yakalar (han): açılan yer aynı mı
                 pg.wait_for_timeout(300);a=str(ev(IM));git();ev("s=>document.querySelector('#app .win '+s).click()",sec);pg.wait_for_timeout(600);tam=a==str(ev(IM)) and 'True' not in a
