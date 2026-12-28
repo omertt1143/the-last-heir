@@ -64,8 +64,9 @@ if(X()&&X().islem){const f=X().islem;X().islem=function(d){
 /* ---------- seçili eş adına eski eylemleri çalıştır (S.es ve bekleme süreleri o an için değişir) ---------- */
 function yerine(id,is){if(!id||id===S.es)return is();const e=S.es,ev=EVL();ev.d=ev.d||{};const g0=kisi(id).gonul;S.es=id;S.evl=ev.d[id]=ev.d[id]||{cd:{}};
  try{return is();}finally{S.es=e;S.evl=ev;const w=A9().hr.find(x=>x.id===id),f=kisi(id).gonul-g0;if(w&&f>0)w.kisk=cl(w.kisk-f,0,100);esit();}}
-{const f=bitir;bitir=function(){const a=S.aktif;if(!a||(a.tur!=='esvakit'&&a.tur!=='esgece'))return f.apply(this,arguments);
- const t=this,g=arguments,r=yerine(kisi(a.es52)?a.es52:S.es,()=>f.apply(t,g));
+{const f=bitir;bitir=function(){const a=S.aktif,eskiB=S.evBirlik;if(!a||(a.tur!=='esvakit'&&a.tur!=='esgece'))return f.apply(this,arguments);
+ const t=this,g=arguments,kid=kisi(a.es52)?a.es52:S.es,gc=a.tur==='esgece',r=yerine(kid,()=>f.apply(t,g));
+ if(gc){const w=A9().hr.find(x=>x.id===kid);if(w)w.gb=S.gun;if(kid!==S.es)S.evBirlik=eskiB;}
  kaydet();render();return r;};}
 const bek=(id,n,c)=>{const ev=EVL(),b=id===S.es?ev:((ev.d||{})[id]||{cd:{}});return Math.max(0,((b.cd[n]??-99)+c)-S.gun);};
 
@@ -117,11 +118,11 @@ function yeniHTML(){const e=S.ev2,n=kadar(),bek2=!n;let h=baslik(bek2?'💍 Evli
  return h+'<h5 class="a52b5">Adaylar</h5>'+adayHTML();}
 
 const KD=[['Mütevazı daire',0],['Süslü daire',600],['Hamamlı daire',1500],['Sultan dairesi',3000]];
-function daireHTML(){const E=esler(),A=A9(),H=S.harem142||{lv:0,aga:false},n=E.length,ort=Math.round(E.reduce((a,x)=>a+(x.w?x.w.kisk:0),0)/n),ic=Math.round((A.ent&&A.ent.ic)||0),y=KD[H.lv+1],dis=mesgul();
+function daireHTML(){const E=esler(),A=A9(),H=S.harem142||{lv:0,aga:false},n=E.length,ort=Math.round(E.reduce((a,x)=>a+(x.w?x.w.kisk:0),0)/n),ic=Math.round((A.ent&&A.ent.ic)||0),y=KD[H.lv+1],dis=mesgul(),sb=Math.max(0,(H.sen??-99)+15-S.gun);
  const b=(k,ik,ad,alt,kap)=>`<button class="a52b" data-a="krl" data-t="hr142" data-k="${k}" ${kap?'disabled':''}><i>${ik}</i><b>${ad}</b><em>${alt}</em></button>`;
  return baslik(`🏰 Harem · ${KD[H.lv][0]}`)+`<div class="a52d">${cubuk('Kıskançlık',ort,'r')}${cubuk('Entrika',ic,'r')}<p class="a52n">Aylık gider ${fm(n*35+H.lv*40+(H.aga?60:0))} akçe · entrika 85’i geçerse zehir tehlikesi</p></div>
  <div class="a52e">${E.map(x=>`<button data-a="krl" data-t="a52" data-k="es" data-id="${x.k.id}"><span class="a52y">${yuz(x.k)}</span><p><b>${esc(x.k.ad)}</b><small>${x.k.id===S.es?'ilk eş · ':''}${IS()[x.k.id]?'görevde':'evde'}</small></p><em>💗 ${x.k.gonul}</em><em class="r">🔥 ${x.w?x.w.kisk:0}</em></button>`).join('')}</div>
- <div class="a52g">${y?b('lv','🏛',y[0],fm(y[1])+' akçe · kıskançlık azalır',dis||S.para<y[1]):''}${H.aga?b('agaKov','🚪','Ağayı gönder','ayda 60 akçe kalır',dis):b('aga','🗝','Harem ağası','300 akçe · zehri önler',dis||S.para<300)}${b('senlik','🎉','Şenlik yap','250 akçe · gönül +8',dis||S.para<250)}</div>`;}
+ <div class="a52g">${y?b('lv','🏛',y[0],fm(y[1])+' akçe · kıskançlık azalır',dis||S.para<y[1]):''}${H.aga?b('agaKov','🚪','Ağayı gönder','ayda 60 akçe kalır',dis):b('aga','🗝','Harem ağası','300 akçe · zehri önler',dis||S.para<300)}${b('senlik','🎉','Şenlik yap',sb?sb+' gün sonra':'250 akçe · gönül +8',dis||S.para<250||sb)}</div>`;}
 
 const EG=[['dovus','⚔','Silah'],['bilgi','📚','İlim'],['ticaret','🧳','Ticaret'],['siyaset','🏛','Saray']];
 const AILE=[['lord','🏛','Lord ailesi',400,'ilişki +20'],['tuccar','🧳','Tüccar ailesi',200,'çeyiz 700+'],['yeralti','🗡','Mahalle ailesi',150,'çete +35']];

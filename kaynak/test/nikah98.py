@@ -7,6 +7,7 @@ W,H=(int(sys.argv[1]),int(sys.argv[2])) if len(sys.argv)>2 else (414,736)
 AC="""([tur,ev,cins,g,il])=>{S.cins=cins;const c0=cins==='kadin'?'e':'k';S.kisiler=[];S.yz54=null;S.ak99=null;kisilerKur();const k=S.kisiler.find(x=>x.tur===tur&&x.cins===c0);S.es=null;S.esGun=null;S.ask9=null;S.evl=null;S.cocuklar=[];S.sehir=k.sehir;S.mod='sehir';S.panel=null;S.itibar=500;S.ev2=ev?{c:k.sehir,sv:0,oda:4,kira:true,gecik:0}:null;k.tanis=true;k.gonul=g;k.konus=5;k.son=S.gun-3;S.para=5000;S.lordIliski[k.sehir]=il;window.__kk=k.id;sohbetAc(k.id);}"""
 with basla('/tmp/nk98',W,H) as T:
     pg,ol=T.pg,T.ol
+    pg.add_style_tag(content='#al99{display:none!important}')  # soytarı kendi şehrine girerken çıkar, düğmenin önünü keser
     def ac(tur,ev=1,cins='erkek',g=75,il=0):
         pg.evaluate("()=>{if(__fl54.acik())__fl54.kapat();S.cins='erkek';S.kisiler=[];kisilerKur();}");T.kur();pg.evaluate(AC,[tur,ev,cins,g,il]);pg.wait_for_timeout(500);pg.locator('#fl54 main').click(position={'x':5,'y':5});pg.wait_for_timeout(300)
     BIT=lambda z:(pg.evaluate('(z)=>{__mk61.D.son=z;}',z),pg.wait_for_timeout(1900))
