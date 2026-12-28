@@ -13,6 +13,9 @@ with basla('/tmp/kt99',W,H) as T:
         T.kur();ev("([c,n])=>{__kt99.kapat&&__kt99.P()&&__kt99.kapat();"+SIL+"S.kt99=null;S.kitaplar=[];S.okunan=[];S.kitapIl={};S.kitapVer={};S.sehir=c;S.mod='sehir';S.panel=null;S.aktif=null;S.kusatma=null;S.ev2=null;S.para=20000;S.itibar=1000;S.sl79=null;S.dd99=null;S.lordIliski={};S.gorevler=[];S.beceri.hitabet=20;S.beceri.cazibe=0;S.cins='erkek';__kt99.D();S.okunan=__kt99.TUM.slice(0,n);"+ek+"render();}",[c,oku]);pg.wait_for_timeout(150)
     def tas(ad):r=ev(TAS);ol('sığıyor: '+ad,not r,r[:5])
     tik=lambda s:(pg.locator(s).first.click(),pg.wait_for_timeout(250))
+    def bitir_():
+        while pg.locator('#kt99 [data-k99="sf"]').count():tik('#kt99 [data-k99="sf"]')
+        tik('#kt99 [data-k99="bit"]')
     kur()
     r=ev("()=>{const T=__kt99.TUM,o=[];T.forEach(id=>{const K=KITAPLAR[id],O=__kt170.KO[id];if(!K.tur||!K.f||!K.gercek||!K.soru||K.soru.length!==4||!O.oz||O.bol.length<2||O.bol.some(b=>!b[0]||!b[1])||!O.soz||Object.keys(K.b).some(b=>S.beceri[b]==null||!SKAD(b)))o.push(id);});return [T.length,T.filter(id=>/ask|siir/.test(KITAPLAR[id].tur)).length,o,T.filter(id=>K_(id)).length];function K_(id){return KITAPLAR[id].yer;}}");ol('en az 80 kitap, 30 aşk ve şiir, hepsi tam',r[0]>=80 and r[1]>=30 and not r[2],r)
     r=ev("()=>{const o={};let en=99;for(const g of [100,800,3000,8900]){S.gun=g;S.kt99.raf={};Object.keys(CITIES).forEach(c=>{const n=__kt99.raf(c).length;en=Math.min(en,n);if(n<4)o[c]=n;});}return [en,o];}");ol('her şehirde her zaman en az dört kitap',r[0]>=4,r)
@@ -31,7 +34,7 @@ with basla('/tmp/kt99',W,H) as T:
     for i in range(12):
         if pg.locator('#kt99 [data-k99="sf"]').count():tik('#kt99 [data-k99="sf"]');continue
         if pg.locator('#kt99 [data-k99="bit"]').count():
-            tik('#kt99 [data-k99="bit"]')
+            bitir_()
             for _ in range(20):
                 pg.wait_for_timeout(300)
                 if ev("__kt99.P()&&__kt99.P().s==='sonuc'"):break
@@ -56,7 +59,7 @@ with basla('/tmp/kt99',W,H) as T:
     # zorunlu mola
     r=ev("()=>[0,1].map(i=>['yol'].map(t=>[20,21,40,41,60].map(g=>__kt99.molaVar({tur:'yol',gun:g})))[0])[0]");ol('mola sayısı',r==[0,1,1,2,2],r)
     for bos in (0,1):
-        kur(ek="S.kitaplar=['kopernik','leyla'];S.kt99.yan=['kopernik','leyla'];S.ordu={azap:40};orduSay();S.stok.bugday=900;");ev("""(bos)=>{S.sehir='istanbul';let en=null;Object.keys(CITIES).forEach(c=>{if(c==='istanbul')return;S.hedef=c;try{const y=yolBilgi(c);if(!y.deniz&&y.g>20&&(!en||y.g<en.g))en={c,g:y.g};}catch(e){}});S.hedef=en.c;yolaBasla(true);clearInterval(TICK);const a=S.aktif;if(bos)a.fromXY={x:CITIES.istanbul.x,y:CITIES.istanbul.y};a.gece='kamp';window.__a=a;__yt78.kapali=0;S.yt78={t:1e7,so:1e7,um:0};}""",bos);r=ev("()=>{const a=__a;let n=0;while(n++<9000&&!S.kt99.mola&&S.aktif===a){a.durdu=false;adim();clearInterval(TICK);S.enc=null;S.dv67=null;S.mola=null;S.yerOlay=null;S.aktif=a;}return [a.gun,a.p,S.kt99.mola,S.gun];}");pg.wait_for_timeout(400);sh('mola'+str(bos));ol('yarı yolda '+('kamp' if bos else 'han')+' molası',r[2] and r[2]['h']==(0 if bos else 1) and .2<r[1]<.8,r);tas('mola');tik('#kt99 [data-k99="molaOku"][data-k="leyla"]');tik('#kt99 [data-k99="bit"]');sh('molasonuc');x=ev("[S.gun,__kt170.kac('leyla'),!!S.kt99.mola]");ol('molada okundu, gün geçti',x[0]>r[3] and x[1]>=1 and not x[2],x);tik('#kt99 [data-k99="tamam"]');ol('yola devam',ev("S.aktif===__a&&!S.aktif.durdu"));ev("()=>{clearInterval(TICK);S.aktif=null;}")
+        kur(ek="S.kitaplar=['kopernik','leyla'];S.kt99.yan=['kopernik','leyla'];S.ordu={azap:40};orduSay();S.stok.bugday=900;");ev("""(bos)=>{S.sehir='istanbul';let en=null;Object.keys(CITIES).forEach(c=>{if(c==='istanbul')return;S.hedef=c;try{const y=yolBilgi(c);if(!y.deniz&&y.g>20&&(!en||y.g<en.g))en={c,g:y.g};}catch(e){}});S.hedef=en.c;yolaBasla(true);clearInterval(TICK);const a=S.aktif;if(bos)a.fromXY={x:CITIES.istanbul.x,y:CITIES.istanbul.y};a.gece='kamp';window.__a=a;__yt78.kapali=0;S.yt78={t:1e7,so:1e7,um:0};}""",bos);r=ev("()=>{const a=__a;let n=0;while(n++<9000&&!S.kt99.mola&&S.aktif===a){a.durdu=false;adim();clearInterval(TICK);S.enc=null;S.dv67=null;S.mola=null;S.yerOlay=null;S.aktif=a;}return [a.gun,a.p,S.kt99.mola,S.gun];}");pg.wait_for_timeout(400);sh('mola'+str(bos));ol('yarı yolda '+('kamp' if bos else 'han')+' molası',r[2] and r[2]['h']==(0 if bos else 1) and .2<r[1]<.8,r);tas('mola');tik('#kt99 [data-k99="molaOku"][data-k="leyla"]');bitir_();sh('molasonuc');x=ev("[S.gun,__kt170.kac('leyla'),!!S.kt99.mola]");ol('molada okundu, gün geçti',x[0]>r[3] and x[1]>=1 and not x[2],x);tik('#kt99 [data-k99="tamam"]');ol('yola devam',ev("S.aktif===__a&&!S.aktif.durdu"));ev("()=>{clearInterval(TICK);S.aktif=null;}")
     # lord: sorular bütün hâllerde
     LB="""(o)=>{const c=o.c;S.sehir=c;S.lordIliski[c]=o.il;S.kabulIzin={[c]:S.gun};S.sy79=null;S.panel='lord';S.sl79=null;render();__sl79.ac();}"""
     c=ev("Object.keys(CITY_EK).filter(x=>sahipOf(x)!=='oyuncu'&&!__t152.rulerOf(x))[0]")

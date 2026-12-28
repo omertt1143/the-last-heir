@@ -845,7 +845,7 @@ const bn=c=>CITY_EK[c].b;
 const YR=()=>{const y=S.yeralti=S.yeralti||{};y.heat=y.heat||0;y.saygi=y.saygi||0;y.bilgi=y.bilgi||{};y.lider=y.lider||{};y.cete=y.cete||{};return y;};
 const heatEkle=n=>{const y=YR();y.heat=Math.max(0,Math.min(100,y.heat+n));};
 const cete=c=>{const y=YR();if(!y.cete[c]){const h=hsh('cete85'+c),L=kulIsim(c).h;y.cete[c]={lider:L[h%L.length],n:7+bn(c)*5+(h>>>5)%8,il:0,tefeci:(h>>>9)%2===0,son:-9};}return y.cete[c];};
-const meydanEksik=c=>{const y=YR();return (y.saygi||0)<40||(S.gun||0)<40||((S.beceri&&S.beceri.dovus)||0)<60;};
+const meydanEksik=c=>{const y=YR();return (y.saygi||0)<40||(S.gun||0)<40||((S.beceri&&S.beceri.dovus)||0)<60||!!(window.__hz99&&!window.__hz99.meydanOk(c));};
 const ROL=['Kapı bekçisi','Kolcu','Demirci kolu','Sağ kol'];
 const KAPI=()=>{const y=YR();return y.kapi||null;};
 function rakipAd(c,rd){const lider=cete(c).lider,L=kulIsim(c).h.filter(x=>x!==lider&&!/reis/i.test(x)),h=hsh('kapi'+c+rd);return ROL[rd]+' '+L[h%L.length];}
@@ -904,7 +904,7 @@ const _kt=krlTik;krlTik=function(a,b){const d=b&&b.dataset;
 /* tanıtım kartları: arka sokak maddeleri güncellenir, çete sekmesi ve meydan turnuvası için yeni kartlar */
 try{const T=window.__p150&&window.__p150.TANIT;if(T){
  T.arka.m=['<b>Yasak dövüşler:</b> saygı kazandırır, ama <b>aranma</b> (ısı) artar. Tek dövüş 30, turnuva 50 enerji alır; turnuvada enerji girişte bir kez gider.','<b>Dövüş turnuvası:</b> kapalı ahırda 3 tur. Dövüşten önce bir anlatıcı kuralları hatırlatır.','<b>Kaçak mal:</b> yasak mallar ucuz alınır, başka şehirde pahalı satılır. Yakalanırsan mal elden gider.','Saygın arttıkça yeni dövüşler ve çeteler açılır. Yorulmadan dövüş.'];
- T.arkaCete={ad:'Çete ve tefeci',i:'🏴',m:['Her şehrin bir çetesi ve reisi vardır. Reisle konuşup ilişki kurar, adam kiralayabilirsin.','<b>Reise meydan okumak:</b> önce kapıdaki 4 adamı sırayla yenmen, sonra reisle düello yapman gerekir. Çok zordur; canın turlar arasında tam dolmaz.','Gerekenler: saygı 40, dövüş becerisi 60, en az 40 gün. Giriş enerjisi 60, bir kez.','<b>Tefeci:</b> borç verir ama faizi ağırdır; vadesinde ödemezsen adamları gelir.']};
+ T.arkaCete={ad:'Çete ve tefeci',i:'🏴',m:['Her şehrin bir çetesi ve reisi vardır. Reisle konuşup ilişki kurar, adam kiralayabilirsin.','<b>Reise meydan okumak:</b> önce kapıdaki 4 adamı sırayla yenmen, sonra reisle düello yapman gerekir. Çok zordur; canın turlar arasında tam dolmaz.','Gerekenler: saygı 40, dövüş becerisi 60, en az 40 gün ve adamlarının reise sadakati 50 altında. Sadakati “Reisin adamları”ndan düşürürsün. Giriş enerjisi 60, bir kez.','<b>Tefeci:</b> borç verir ama faizi ağırdır; vadesinde ödemezsen adamları gelir.']};
  T.arenaTrn={ad:'Meydan turnuvası',i:'🏆',m:['Takvimde bir turnuva varsa giriş ücretini ödeyip yazılırsın; üç tur düello yaparsın.','<b>Enerji</b> girişte bir kez (45) gider; turlar arasında düşmez. Enerjin yoksa içeri alınmazsın.','Her galibiyette nam ve şehir eşrafından hediye gelir; finali alırsan kupa senindir.']};
  const _r=render;render=function(){try{if(S&&S.ekran==='oyun'&&S.mod==='sehir'&&!S.hikayeKart&&typeof sakinMi==='function'&&sakinMi()){let k=null;
    if(S.panel==='arka'&&UI.arkaSek==='cete')k='arkaCete';else if(S.panel==='arena'&&UI.arenaSek==='turnuva')k='arenaTrn';

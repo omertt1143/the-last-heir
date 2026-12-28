@@ -515,7 +515,7 @@ function krlOzet(){const K=krl(),L=mulkler(),mes=mesruiyet();
  <p class="note">${L.length} şehir · haftalık net ≈ <b>${isaret(krlNet())}</b> akçe. Meşruiyet 70'in üstünde gelir artar; 25'in altında şehirlerde huzur düşer, vasallar ayaklanır.</p></div>
  <div class="sec"><h4>🏰 Şehirlerim</h4>${L.map(c=>{const M=S.mulk[c];return `<p class="note"><b>${CITIES[c].ad}</b> · huzur ${M.huzur} · garnizon ${M.garnizon} · savunma ${mulkSavunma(c)} · vergi ${mulkGelir(c)}/hf</p>`;}).join('')}
  <p class="note">Vergiyi, garnizonu ve valiyi şehrin sarayından ayarlarsın.</p></div>
- <div class="sec">${devletHTML()}${S.devlet&&!K.tac&&L.length>=3?`<div class="chips"><button class="chip" data-a="krl" data-t="tac" ${S.para>=1200?'':'disabled'}>👑 Taç giy<small>1200 akçe. Meşruiyet +15, her lonca +10, nam kazanırsın.</small></button></div>`:''}</div>`;}
+ <div class="sec">${devletHTML()}</div>`;}
 function krlDivan(){const K=krl(),act=Object.keys(K.ferman).filter(f=>K.ferman[f]).length;let tl='';
  if(K.talep){const T=K.talep,F=KRL_FAK[T.f],tx={ord:'Ordu ağaları maaş ve ganimet payı istiyor.',tuc:'Esnaf, çarşıya yeni bir bedesten için avans bekliyor.',ulm:'Ulema, şehrin camisinin onarımı için bağış istiyor.'}[T.f];
   tl=`<div class="sec"><h4>🏛 Divanda talep</h4><p class="note">${F.i} <b>${F.ad}:</b> ${tx} (${Math.max(0,15-(S.gun-T.gun))} gün içinde yanıt ver)</p><div class="chips"><button class="chip" data-a="krl" data-t="talepOk" ${S.para>=T.para?'':'disabled'}>✔ Karşıla (${T.para} akçe)<small>Sadakat +15.</small></button><button class="chip" data-a="krl" data-t="talepRed">✖ Reddet<small>Sadakat −10.</small></button></div></div>`;}
@@ -600,7 +600,7 @@ krlOzet=function(){const K=krl(),L=mulkler(),mes=mesruiyet(),sev=v=>v<25?'kötü
  const T=[['⚖ Meşruiyet',mes,'Meşruiyet 70 üstünde gelir artar, 25 altında huzur düşer ve vasallar ayaklanır.']].concat(Object.keys(KRL_FAK).map(x=>[KRL_FAK[x].i+' '+KRL_FAK[x].ad,Math.round(K.fak[x]),'Sadakat 25 altına inerse ceza, 75 üstünde bonus var.']));
  return `<div class="sec"><h4>👑 ${S.devlet?esc(S.devlet.ad):'Topraklarım'} · ${unvanOyuncu()}${K.tac?' · taçlı':''}</h4><div class="chips">${T.map(t=>`<button class="chip" data-a="krl" data-t="bilgi" data-k="${esc(t[2])}">${t[0]} · ${sev(t[1])} ${t[1]}</button>`).join('')}<button class="chip" data-a="krl" data-t="bilgi" data-k="Şehir vergisi, haraç ve fermanlar dahil haftalık net gelir.">💰 Haftalık net · ${isaret(krlNet())} akçe</button></div></div>
  <div class="sec"><h4>🏰 Şehirlerim</h4><div class="chips">${L.map(c=>`<button class="chip" data-a="krl" data-t="sehir" data-k="${c}">🏰 ${CITIES[c].ad}${S.mulk[c].insaat?' 🏗':''} · savunma ${mulkSavunma(c)}<small>huzur ${S.mulk[c].huzur} · garnizon ${S.mulk[c].garnizon}</small></button>`).join('')}</div></div>
- <div class="sec">${devletHTML()}${S.devlet&&!K.tac&&L.length>=3?`<div class="chips"><button class="chip" data-a="krl" data-t="tac" ${S.para>=1200?'':'disabled'}>👑 Taç giy<small>1200 akçe. Meşruiyet +15.</small></button></div>`:''}</div>`;};
+ <div class="sec">${devletHTML()}</div>`;};
 (function(){const d=krlDis,ozet=krlOzet;
  krlDis=function(){const K=krl();if(!S.devlet)return d();
   if(!UI.krlKral){const ks=krlKrallar().sort((a,b)=>krlMesafe(a)-krlMesafe(b));return `<div class="sec"><h4>🌍 Krallıklar</h4><div class="chips">${ks.map(k=>{const X=diplo(k),du=X.vasal?'vasalın':X.ittifak?'müttefik':X.d==='savas'?'savaşta':X.d==='ateskes'?'ateşkes':'barış';return `<button class="chip" data-a="krl" data-t="kral" data-k="${k}">${X.d==='savas'?'⚔':X.vasal?'🏳':X.ittifak?'🤝':'🏴'} ${KUL_AD[k]} · ${du}<small>ilişki ${X.il>0?'+':''}${Math.round(X.il)} · ${krlSehirSay(k)} şehir</small></button>`;}).join('')}</div></div>`;}
@@ -796,7 +796,7 @@ function yonetimHTML(c){const M=S.mulk[c],mesgul=!!S.aktif,dis=mesgul?'disabled'
  </div>${toplaHTML([tk('acemi',SEHIR_KULTUR(c)),tk('akinci',SEHIR_KULTUR(c))],'🛡 Şehrinden asker topla','Kendi şehrinde asker en ucuz fiyata yazılır.')}`;}
 const DEVLET_AD=[s=>`${s.ad}oğulları Beyliği`,s=>`Devlet-i ${s.ad}`,s=>`${CITIES[s.dogum]?CITIES[s.dogum].ad:'Doğu'} Sultanlığı`];
 function devletHTML(){const L=mulkler(),mesgul=!!S.aktif;if(!L.length)return '';
- return `<h4>👑 ${S.devlet?esc(S.devlet.ad):'Topraklarım'} · ${unvanOyuncu()}</h4><p class="note">${L.length} şehir: ${L.map(c=>`${CITIES[c].ad} (huzur ${S.mulk[c].huzur}, garnizon ${S.mulk[c].garnizon})`).join(' · ')}</p><p class="note">Unvanlar: 1 şehir Bey · 3 Emir · 6 Melik · 12 Sultan · 22 Cihan Hükümdarı (rüyanın gerçekleştiği gün).</p>
+ return `<h4>🎖 Unvanın · ${unvanOyuncu()}</h4><p class="note">${L.length} şehir: ${L.map(c=>`${CITIES[c].ad} (huzur ${S.mulk[c].huzur}, garnizon ${S.mulk[c].garnizon})`).join(' · ')}</p><p class="note">Unvanlar: 1 şehir Bey · 3 Emir · 6 Melik · 12 Sultan · 22 Cihan Hükümdarı (rüyanın gerçekleştiği gün).</p>
  ${!S.devlet&&L.length>=3?`<div class="chips">${DEVLET_AD.map((f,i)=>`<button class="chip" data-a="devletKur" data-i="${i}" ${mesgul?'disabled':''}>🏳 “${f(S)}” adıyla devlet kur</button>`).join('')}</div>`:!S.devlet?'<p class="note">Üç şehrin olunca kendi devletini ilan edebilirsin.</p>':''}`;}
 
 /* ---------- 4. yaşayan dünya: lordlar ölür, şehirler el değiştirir ---------- */

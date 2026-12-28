@@ -562,7 +562,7 @@ function uygula(){try{
  const goster=(e,v)=>{if(e)e.classList.toggle('ak201yok',!v);};
  if(!k){/* ana: rütbe şeridi + 3 kapı */
   [bant,alt,seg,icerik,ener].forEach(e=>goster(e,false));txs.forEach(e=>goster(e,false));goster(serit,true);
-  const h=`<div class="ak201">${Object.entries(KAPI).map(([id,K])=>`<button class="ak201b" data-ak201="${id}" style="background-image:linear-gradient(90deg,rgba(10,6,3,.92) 30%,rgba(10,6,3,.25)),url(${K.img})"><i>${K.ik}</i><span><b>${K.ad}</b><small>${K.alt}</small></span><em>›</em></button>`).join('')}${window.__rs85?window.__rs85.kapi():''}${window.__br99?window.__br99.kapi():''}</div>`;
+  const h=`<div class="ak201">${Object.entries(KAPI).map(([id,K])=>`<button class="ak201b" data-ak201="${id}" style="background-image:linear-gradient(90deg,rgba(10,6,3,.92) 30%,rgba(10,6,3,.25)),url(${K.img})"><i>${K.ik}</i><span><b>${K.ad}</b><small>${K.alt}</small></span><em>›</em></button>`).join('')}${window.__rs85?window.__rs85.kapi():''}${window.__hz99&&window.__hz99.kapi?window.__hz99.kapi():''}${window.__br99?window.__br99.kapi():''}</div>`;
   (serit||seg).insertAdjacentHTML('afterend',h);}
  else{const K=KAPI[k];if(!K){UI.ak201=null;return;}
   const on=(seg.querySelector('button.on')||{}).dataset||{};

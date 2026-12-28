@@ -21,17 +21,17 @@ function isVer(v){var r=R(),t=r.sonis==='atolye'?'cete':'atolye',c2=v.c2n||U.kar
   if(t==='cete'){var B=U.D().bitti=U.D().bitti||{};B.reis=0;var g=U.gorevEkle({tur:'haydut',uf:'reis',veren:adR(v.c),sehir:v.c,yol:[v.c,c2],sayi:14,odul:0,itibar:12,sure:35,metin:cAd(v.c)+'–'+cAd(c2)+' yolunda reisin malına göz diken çeteyi dağıt.'});U.D().od.g=g.id;try{window.__dg172.ceteKur(g);}catch(e){}}
   else{delete N.D().reisis;var z=N.basla('reisis');z.v.c=v.c;z.v.c2=c2;z.v.reis=adR(v.c);z.v.lord=CITY_EK[c2].lord;}}
 function isSon(v){var r=R(),ok=isOldu(),t=r.is.t;r.is=null;r.g2=S.gun;if(!ok){ilR(v.c,-6);v.pay=0;return;}
-  var p=Math.round((t==='cete'?170:220)*(r.sog?.5:1)+CITY_EK[v.c].b*20);S.para+=p;v.pay=p;ilR(v.c,r.sog?3:10);YR().saygi+=6;puan(10);r.n=(r.n||0)+1;}
+  var p=Math.round((t==='cete'?170:220)*(r.sog?.5:1)+CITY_EK[v.c].b*20);S.para+=p;v.pay=p;ilR(v.c,r.sog?3:10);YR().saygi+=6;puan(10);r.n=(r.n||0)+1;try{window.__hz99.isBitti(v.c);}catch(e){}}
 
 /* ================= REİSLE KONUŞMA (oyuncu açar) ================= */
-var F=function(v){return adami(v.c);};
+var F=function(v){return adami(v.c);},yasak=function(c){return window.__hz99?window.__hz99.yasak(c):0;};/* kovulan ya da ayrılan bir süre dönemez */
 N.ekle('reisk',{ana:1,isim:'Reis',oran:0,bas:'gor',sart:function(){return false;},kur:function(){return {c:S.sehir,reis:adR(S.sehir)};},
  d:{gor:{fon:'arka/cete_ini.jpg',yer:'reis85',c:1,dogrudan:1,kim:'{reis}|{ev} sokaklarının reisi',tip:'haydut',yas:49,a:{
   bas:['{acan}','{acans}',[
    ['İş bitti, reis.','bitti',0,function(v){return F(v)&&isBitti()&&isOldu();}],
    ['Olmadı o iş.','olmadi',0,function(v){return F(v)&&isBitti()&&!isOldu();}],
    ['Bana bir iş ver.','is',0,function(v){return F(v)&&!R().is&&S.gun-(R().g2||-99)>=6;}],
-   ['Senin adamın olmak istiyorum.','ol',0,function(v){return !R().c&&!benim(v.c)&&cete(v.c).il>=20;}],
+   ['Senin adamın olmak istiyorum.','ol',0,function(v){return !R().c&&!yasak(v.c)&&!benim(v.c)&&cete(v.c).il>=20;}],
    ['Yanında yer var mı?','erken',0,function(v){return !R().c&&!benim(v.c)&&cete(v.c).il<20;}],
    ['Sofrana bir şey getirdim. (100 akçe)','sofra','100',function(v){return S.gun-(cete(v.c).son||-9)>=3;}],
    ['Sokakta ne konuşuluyor?','sokak'],
