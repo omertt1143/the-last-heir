@@ -436,7 +436,7 @@ function kur(){
   function ceteEtiket(o,Y){var t='';try{t=ceteGoster(Y);}catch(e){t=String(Y.sayi||'');}
     /* büyüyen haydut reisi (oyun_99_haydutbas): adı yazar, figürü iridir */
     var R='';try{R=window.__hb99?window.__hb99.ad(Y.id,'\n'):'';}catch(e){}if(R)t='👑 '+R+'\n'+t;
-    if(o.yz!==t){o.yz=t;o.et.text=t;if(!!R!==!!o.reis){o.reis=!!R;o.px=cetePx(o.boy)*(R?1.25:1);o.et.style.fill=R?0xffd75e:0xffe2b0;o.et.style.align='center';o.et.scale.set(R?.36:.5);}}}
+    if(o.yz!==t){o.yz=t;o.et.text=t;if(!!R!==!!o.reis){o.reis=!!R;o.px=cetePx(o.boy)*(R?1.25:1);o.et.style.fill=R?0xffd75e:0xffe2b0;o.et.style.align='center';o.et.scale.set(R?.23:.5);}}}
   function ceteYuru(k,dt){var V=window.__av97&&window.__av97.konum(k.id);if(V){/* kovalamacada: oyun_97 nereye götürürse */var vx=V.x-k.x,vy=V.y-k.y,vk=Math.min(1,dt*7);k.ex=V.x;k.ey=V.y;k.hx=V.x;k.hy=V.y;k.bek=0;k.x+=vx*vk;k.y+=vy*vk;return Math.hypot(vx,vy)>.03;}
     var d=Math.hypot(k.ex-k.x,k.ey-k.y),i,a,r;if(k.hx==null){k.hx=k.x;k.hy=k.y;}
     if(!efekt){k.x=k.ex;k.y=k.ey;return false;}

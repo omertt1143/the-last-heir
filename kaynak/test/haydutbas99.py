@@ -26,7 +26,8 @@ with basla('/tmp/hb99',W,H) as T:
     ol('söylenti yürüyor',js("return !!S.dd99&&S.dd99.o.some(o=>o.t==='reis99')"));g=js("S.gun+=30;const s=__dd99.soyle('h','h:x',S.sehir);return s&&s.m");ol('hancı adını anıyor',g and '{' not in g,g)
     # harita ve kart
     kur(90);js("const r=d.r[0];r.b=5;r.kv=3;r.ky=1;render();");W8(1500)
-    pg.evaluate("()=>{const G=__glHarita,k=G.yerS.cete_t;document.querySelectorAll('#bl79,#sm36').forEach(e=>e.remove());S.poz218={x:k.ex-1.6,y:k.ey+3.2};k.gz=true;G.cam.z=17;k.x=k.ex;k.y=k.ey;render();document.querySelectorAll('#sm36').forEach(e=>e.remove());}");W8(1200);W8(900);pg.mouse.move(340,400);pg.mouse.down();[(pg.mouse.move(340-i*9,400-i*2),W8(40)) for i in range(1,19)];W8(500);pg.mouse.up();W8(1200);T.sh('harita')
+    pg.evaluate("()=>{document.querySelectorAll('#bl79,#sm36').forEach(e=>e.remove());const G=__glHarita,k=G.yerS.cete_t,z=G.cam.z;k.gz=true;k.x=k.ex;k.y=k.ey;G.cam.x=200-k.x*z;G.cam.y=280-k.y*z;}")
+    pg.mouse.move(200,560);pg.mouse.down();[pg.mouse.move(200+i,560) for i in range(1,16)];W8(400);pg.mouse.up();W8(700);T.sh('harita')
     ol('haritada adı yazıyor',pg.evaluate("__glHarita.yerS.cete_t.et.text.startsWith('👑')"),pg.evaluate("__glHarita.yerS.cete_t.et.text"))
     pg.evaluate("__av97.kart('cete_t')");W8(400);T.sh('kart');print('  ',pg.evaluate("document.querySelector('#np169k').innerText"));ol('kart sığıyor',not T.sig('#np169k .k,#np169k button,#np169k p'),T.sig('#np169k .k,#np169k button,#np169k p'));pg.evaluate("document.querySelector('#np169k').remove()")
     # meydanda ilk yenilgi: kaçar, döner
