@@ -32,14 +32,14 @@ function devret(c){var i=isl(c);if(!i)return null;var p=devF(c);S.para+=p;delete
 function taban(c){var K=C(c),say=hep().length,h=R0((window.__bcM?window.__bcM('harac'):1)*K.n*2.1*(K.tefeci?1.3:1)*(1+b(c)*.1)/(1+.04*Math.max(0,say-1))*(window.__hz99?window.__hz99.yari(c):1))-R0(5*b(c));return h+(benim(c)?R0(K.n*3):R0(K.n*B8.HAR[B8.har(c)].m));}
 function ekG(c){var i=isl(c),m=reis(c),t=taban(c),is=i&&!(i.kap>S.gun)?islG(c,i.k,i.lv):0,br=t+is,un=R0(br*YUZ[sv()]),el=m?R0(br*.05*m.el):0,pay=m?R0(br*PAY[m.pay][1]):0;return {is:is,un:un,el:el,pay:pay,net:is+un+el-pay};}
 var gelir=function(c){return taban(c)+ekG(c).net;};
-function hafta(){var H=hep();if(!H.length)return;var top=0,h=-ISI[sv()];H.forEach(function(c){var e=ekG(c),i=isl(c),m=reis(c);top+=e.net;if(i&&!(i.kap>S.gun)){h+=ISL[i.k].isi*i.lv;if(!benim(c)){var I=B8.is(c);I.ates=cl(I.ates+ISL[i.k].at,0,100);}}
-  if(m){h-=m.kilit*.4;if(m.kol>=3)C(c).n=Math.min(50,C(c).n+1);sadakat(c,m);}});
- isi(h);if(top){S.para=Math.max(0,S.para+top);haber('🕳 Sokak kasası: işletmeler, unvan ve reis payları '+(top>0?'+':'−')+fm(Math.abs(top))+' akçe.');}}
-var degis=function(m){var h=huy(m),d=PAY[m.pay][2];if(h==='ac')d-=1;if(S.gun-m.zy<=7)d+=2;if(h==='kibir'&&S.gun-m.zy>30)d-=3;if(Y().heat>=70)d-=2;if(d<0&&h==='sadik')d=-Math.ceil(-d/2);return d;};
-function sadakat(c,m){m.sad=cl(m.sad+degis(m),0,100);if(m.sad<=10)return ihanet(c,m);if(m.sad<30&&!m.uy){m.uy=1;haber('👤 '+A(c)+' reisi sana küsüyor. Payını artır ya da gönlünü al, yoksa satar.');}if(m.sad>=40)m.uy=0;}
+function hafta(){var H=hep();if(!H.length)return;var top=0;H.forEach(function(c){var h=0,e=ekG(c),i=isl(c),m=reis(c);top+=e.net;if(i&&!(i.kap>S.gun)){h+=ISL[i.k].isi*i.lv;if(!benim(c)){var I=B8.is(c);I.ates=cl(I.ates+ISL[i.k].at,0,100);}}
+  if(m){h-=m.kilit*.4;if(m.kol>=3)C(c).n=Math.min(50,C(c).n+1);sadakat(c,m);}window.__ar99.cete(c,h);window.__ar99.ekle(c,-ISI[sv()]);});
+ if(top){S.para=Math.max(0,S.para+top);haber('🕳 Sokak kasası: işletmeler, unvan ve reis payları '+(top>0?'+':'−')+fm(Math.abs(top))+' akçe.');}}
+var degis=function(m,c){var h=huy(m),d=PAY[m.pay][2];if(h==='ac')d-=1;if(S.gun-m.zy<=7)d+=2;if(h==='kibir'&&S.gun-m.zy>30)d-=3;if(window.__ar99.oku(c)>=70)d-=2;if(d<0&&h==='sadik')d=-Math.ceil(-d/2);return d;};
+function sadakat(c,m){m.sad=cl(m.sad+degis(m,c),0,100);if(m.sad<=10)return ihanet(c,m);if(m.sad<30&&!m.uy){m.uy=1;haber('👤 '+A(c)+' reisi sana küsüyor. Payını artır ya da gönlünü al, yoksa satar.');}if(m.sad>=40)m.uy=0;}
 /* küsen reis: düşman baron varsa sokağı ona açar, yoksa subaşıya konuşur */
 function ihanet(c,m){var z=Y5.Z(),r=Y5.RIV.filter(function(x){return z.rak[x.id].du==='dusman'&&ter(x.id).length;})[0];delete D().reis[c];
- if(r&&!benim(c)){D().kol[r.id][c]=C(c).n;kaybet(c);haber('🐍 '+m.ad+' seni sattı. '+A(c)+' sokakları düştü. Artık '+r.ad+' adına çalışıyor.');}else{C(c).n=Math.max(3,R0(C(c).n*.6));isi(15);haber('🐍 '+m.ad+' seni sattı. '+A(c)+' çetesinden adamlar yakalandı, aranma +15.');}
+ if(r&&!benim(c)){D().kol[r.id][c]=C(c).n;kaybet(c);haber('🐍 '+m.ad+' seni sattı. '+A(c)+' sokakları düştü. Artık '+r.ad+' adına çalışıyor.');}else{C(c).n=Math.max(3,R0(C(c).n*.6));window.__ar99.ekle(c,15);haber('🐍 '+m.ad+' seni sattı. '+A(c)+' çetesinden adamlar yakalandı, aranma +15.');}
  kart('İhanet',[m.ad+' uzun süredir küskündü.',r&&!benim(c)?'Gece sokağın kapılarını '+r.ad+' adamlarına açtı.':'Bir gece subaşının kapısını çaldı ve bildiklerini anlattı.'],'Küsen reisin payını artır ya da gönlünü al.');}
 function kaybet(c){Y().lider[c]=false;delete D().isl[c];delete D().reis[c];}
 /* ---------- rakiplerin sokakları ---------- */
@@ -61,13 +61,13 @@ function var_(h){var z=Y5.Z(),r=Y5.RIV.filter(function(x){return x.id===h.r;})[0
  if(h.t==='tak'||h.t==='don'){var e=y.lider[h.c]?h.c:hep()[0];if(e)C(e).n=Math.min(50,C(e).n+h.n);if(h.t==='tak'&&e)haber('👥 '+h.n+' adam '+A(e)+' sokaklarına vardı.');return;}
  if(h.t==='gelen'){if(!y.lider[h.c]||R.du!=='dusman')return;var P=gercek(h.n,h.c),S0=savun(h.c),K=C(h.c);
   if(S0>=P){z.stat.puskur++;y.saygi+=5;R.pus=(R.pus||0)+1;K.n=Math.max(3,R0(K.n*(1-.2*P/S0)));try{SR.puan(8);}catch(e){}if(R.pus>=3){R.du='baris';R.sal=0;R.pus=0;haber('🛡 '+A(h.c)+' yine dayandı. '+r.ad+' barış istedi.');}else haber('🛡 '+A(h.c)+' baskını püskürttü. Saygı +5.');}
-  else{z.stat.basildi++;var i=isl(h.c),ceza=Math.min(S.para,300);S.para-=ceza;isi(8);if(P>S0*1.5){D().kol[r.id][h.c]=R0(h.n*.8);kaybet(h.c);haber('💥 '+A(h.c)+' sokakları düştü. Artık '+r.ad+' adına çalışıyor.');kart('Bir sokak düştü',[r.ad+' kalabalık geldi, adamların tutamadı.',A(h.c)+' artık onun.'],'Geri almak için Yeraltı › Rakip baronlar');}
+  else{z.stat.basildi++;var i=isl(h.c),ceza=Math.min(S.para,300);S.para-=ceza;window.__ar99.ekle(h.c,8);if(P>S0*1.5){D().kol[r.id][h.c]=R0(h.n*.8);kaybet(h.c);haber('💥 '+A(h.c)+' sokakları düştü. Artık '+r.ad+' adına çalışıyor.');kart('Bir sokak düştü',[r.ad+' kalabalık geldi, adamların tutamadı.',A(h.c)+' artık onun.'],'Geri almak için Yeraltı › Rakip baronlar');}
    else{K.n=Math.max(3,R0(K.n*.7));if(i){i.kap=S.gun+14;}haber('💥 '+A(h.c)+' sokakları basıldı. Adam kaybın var, −'+ceza+' akçe.'+(i?' İşletmen 14 gün kapalı.':''));}}return;}
  /* git: bizim saldırımız */
  var n=(D().kol[h.r]||{})[h.c];if(n==null||y.lider[h.c]||R.du!=='dusman'){D().har.push({t:'don',f:h.c,c:h.f,n:h.n,bit:S.gun+gunSayisi(h.c,h.f)});haber('👥 '+A(h.c)+' yolundaki adamların geri dönüyor.');return;}
  var Q=h.p+(S.sehir===h.c&&!S.aktif?8:0),G=gercek(n,h.c);
- if(Q>=G){var kal=Math.max(3,R0(h.n*(1-.45*G/Q)));delete D().kol[h.r][h.c];al(h.c,kal);y.saygi+=12;isi(6);try{SR.puan(15);itibarEkle(20);}catch(e){}haber('🏴 '+A(h.c)+' sokakları senin! '+(h.n-kal)+' adam kaybettin, saygı +12.');kart('Sokak el değiştirdi',[A(h.c)+' köşelerinde artık senin adamların duruyor.',ter(h.r).length===1?r.ad+' son sokağına çekildi. Oraya kendin git ve hesaplaş.':r.ad+' bunu unutmaz.'],kal+' adam '+A(h.c)+' sokaklarında kaldı');}
- else{var s=R0(h.n*.35);D().kol[h.r][h.c]=Math.max(6,R0(n*(1-.4*Q/G)));isi(6);if(s)D().har.push({t:'don',f:h.c,c:h.f,n:s,bit:S.gun+gunSayisi(h.c,h.f)});haber('💥 '+A(h.c)+' saldırısı kırıldı: '+(h.n-s)+' adam kaybettin.');}}
+ if(Q>=G){var kal=Math.max(3,R0(h.n*(1-.45*G/Q)));delete D().kol[h.r][h.c];al(h.c,kal);y.saygi+=12;window.__ar99.ekle(h.c,6);try{SR.puan(15);itibarEkle(20);}catch(e){}haber('🏴 '+A(h.c)+' sokakları senin! '+(h.n-kal)+' adam kaybettin, saygı +12.');kart('Sokak el değiştirdi',[A(h.c)+' köşelerinde artık senin adamların duruyor.',ter(h.r).length===1?r.ad+' son sokağına çekildi. Oraya kendin git ve hesaplaş.':r.ad+' bunu unutmaz.'],kal+' adam '+A(h.c)+' sokaklarında kaldı');}
+ else{var s=R0(h.n*.35);D().kol[h.r][h.c]=Math.max(6,R0(n*(1-.4*Q/G)));window.__ar99.ekle(h.c,6);if(s)D().har.push({t:'don',f:h.c,c:h.f,n:s,bit:S.gun+gunSayisi(h.c,h.f)});haber('💥 '+A(h.c)+' saldırısı kırıldı: '+(h.n-s)+' adam kaybettin.');}}
 /* ---------- son hesaplaşma: baronun tek sokağı kaldıysa orada teke tek ---------- */
 var sartH=function(id){var T=ter(id),c=T[0],can=S.can==null?100:S.can;return [[S.sehir===c&&!S.aktif,A(c)+' şehrinde ol',''],[can>50,'can 50 üstü',R0(can)],[Y().saygi>=60,'saygı 60',R0(Y().saygi)]];};
 function hesap(id){var T=ter(id),r=Y5.RIV.filter(function(x){return x.id===id;})[0];if(T.length!==1||S.aktif||S.savas||S.duello||S.enc||Y5.Z().rak[id].du==='dost'||!sartH(id).every(function(x){return x[0];}))return false;duelloBaslat({tip:'baron99',ad:r.ad,hasar:18,sure:2.7,ek:2,c:T[0],r:id});kaydet();render();return true;}
@@ -79,8 +79,8 @@ function baris(id){var R=Y5.Z().rak[id];if(R.du!=='dusman'||S.para<800)return nu
 function emir(c,k){var m=reis(c),I=B8.is(c);if(!m||S.aktif||S.sehir===c||!Y().lider[c])return null;
  if(k==='topla'){if(S.para<300||C(c).n>=50)return null;S.para-=300;C(c).n=Math.min(50,C(c).n+4);return '➕ '+A(c)+' reisi dört adam buldu.';}
  if(benim(c))return null;
- if(k==='ayak'){if(S.para<120||I.son===S.gun)return null;S.para-=120;I.son=S.gun;I.ates=cl(I.ates+8+m.el,0,100);isi(3);return '📣 '+A(c)+' reisi halkı kızdırıyor. Öfke +'+(8+m.el)+'.';}
- if(k==='silah'){if(S.para<250||I.hazir>=100)return null;S.para-=250;I.hazir=cl(I.hazir+15,0,100);isi(5);return '🗡 '+A(c)+' reisi çeteye silah dağıttı.';}return null;}
+ if(k==='ayak'){if(S.para<120||I.son===S.gun)return null;S.para-=120;I.son=S.gun;I.ates=cl(I.ates+8+m.el,0,100);window.__ar99.ekle(c,3);return '📣 '+A(c)+' reisi halkı kızdırıyor. Öfke +'+(8+m.el)+'.';}
+ if(k==='silah'){if(S.para<250||I.hazir>=100)return null;S.para-=250;I.hazir=cl(I.hazir+15,0,100);window.__ar99.ekle(c,5);return '🗡 '+A(c)+' reisi çeteye silah dağıttı.';}return null;}
 var _g=gunIsle;gunIsle=function(){var r=_g.apply(this,arguments);try{if(S&&S.ekran==='oyun'&&S.yeralti){var d=D();Object.keys(d.reis).forEach(function(c){if(!Y().lider[c])delete d.reis[c];else if(S.sehir===c)d.reis[c].zy=S.gun;});Object.keys(d.isl).forEach(function(c){if(!Y().lider[c])delete d.isl[c];});
  var V=d.har.filter(function(h){return S.gun>=h.bit;});if(V.length){d.har=d.har.filter(function(h){return S.gun<h.bit;});V.forEach(var_);}if(S.gun%7===2)hafta();}}catch(e){if(window.console)console.error('bk99',e);}return r;};
 window.__bk99={guc:guc,D:D,hep:hep,sv:sv,YUZ:YUZ,ISI:ISI,kor:kor,enSv:enSv,soz:soz,buyukOk:buyukOk,HUY:HUY,huy:huy,PAY:PAY,reis:reis,ata:ata,geriAl:geriAl,gonul:gonul,degis:degis,ISL:ISL,isl:isl,islF:islF,islG:islG,kur:kur,devret:devret,devF:devF,gelir:gelir,ekG:ekG,ter:ter,kimin:kimin,ara:ara,sonu:sonu,grup:grup,vur:vur,yolda:yolda,savun:savun,saldir:saldir,takviye:takviye,baskin:baskin,sartH:sartH,hesap:hesap,baris:baris,emir:emir,C:C};

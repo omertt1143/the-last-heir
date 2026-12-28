@@ -27,7 +27,7 @@ var il=function(c,n){var L=S.lordIliski=S.lordIliski||{};L[c]=cl((L[c]||0)+n,-10
 var sir=function(c,i){return D().L.filter(function(x){return x.c===c&&x.i===i&&S.gun-x.g<=OMUR;})[0]||null;};
 function kullan(c,i){var x=sir(c,i);if(!x)return null;D().L.splice(D().L.indexOf(x),1);return T[x.t][0];}
 function sakla(v){var d=D();if(!sir(v.h,v.i))d.L.push({c:v.h,i:v.i,t:v.t,g:S.gun});d.L=d.L.slice(-8);}
-function santaj(v){S.para+=v.pay;isi(6);if(v.i<0){il(v.h,-15);D().kin.push({c:v.h,g:S.gun+30});}else{var h=H.yaz(v.h);h.a[v.i]=cl(h.a[v.i]-10,0,100);h.su=cl(h.su+8,0,100);h.nd[v.i]='sir';}try{kazan('hitabet',6);}catch(e){}}
+function santaj(v){S.para+=v.pay;window.__ar99.ekle(v.h,6);if(v.i<0){il(v.h,-15);D().kin.push({c:v.h,g:S.gun+30});}else{var h=H.yaz(v.h);h.a[v.i]=cl(h.a[v.i]-10,0,100);h.su=cl(h.su+8,0,100);h.nd[v.i]='sir';}try{kazan('hitabet',6);}catch(e){}}
 function ifsa(v){if(v.i<0){il(v.h,-25);var r=rakip(v.h);v.rk=r;if(r)il(r,12);try{if(window.__kd99k)window.__kd99k.sars(v.h,-10);}catch(e){}}else{var h=H.yaz(v.h);h.y[v.i]=0;h.a=h.a.map(function(x,j){return j===v.i?x:cl(x-6,0,100);});h.nd[v.i]='sir';}try{itibarEkle(6);}catch(e){}}
 N.ekle('sir99',{ana:1,isim:'Fısıltı',oran:0,bas:'duy',sart:function(){return false;},kur:function(){return sec()||{};},
  d:{duy:{yer:'han',c:1,davet:'{kim_} sana bakıp başını kapıya çevirdi, sonra geri oturdu. Söyleyecek bir şeyi var.',kim:'{kim_}|{is_}',tip:'tuccar',tipv:0,yas:44,a:{
@@ -39,7 +39,7 @@ N.ekle('sir99',{ana:1,isim:'Fısıltı',oran:0,bas:'duy',sart:function(){return 
 {var E=N.ZN.sir99.d.duy.E,k0=E.kur,s0=E.sec;E.kur=function(){var r=k0.apply(this,arguments),v=N.D().sir99.v;if(r.p){r.p.tip=v.tip;r.p.yas=v.yas;r.p.seed='sr99'+v.kim_;}return r;};E.sec=function(k){var r=s0.apply(this,arguments),v=N.D().sir99&&N.D().sir99.v;if(r&&!r.devam&&v){D().son=S.gun;D().n=(D().n||0)+1;N.D().sir99.d='son';
   r.chg=k==='tut'?[['🤫 Sır aklında: '+v.k+' ('+v.tur+'), 60 gün',true]]:k==='santaj'?[['💰 +'+v.pay+' akçe',true],[v.i<0?'🤝 '+v.k+' ile ilişki −15':'👁 Reisin şüphesi +8',false],['🚨 Aranma +6',false]]:k==='ifsa'?[[v.i<0?'🤝 '+v.k+' ile ilişki −25':'👥 Reisin öteki adamları sarsıldı: sadakat −6',v.i>=0]].concat(v.rk?[['🤝 '+CITY_EK[v.rk].lord+' ile ilişki +12',true]]:[]):r.chg;}return r;};}
 function gun(){var d=D(),z=N.D().sir99;d.L=d.L.filter(function(x){return S.gun-x.g<=OMUR&&CITY_EK[x.c];});
- d.kin=d.kin.filter(function(k){if(S.gun<k.g)return true;if(CITY_EK[k.c]&&sahipOf(k.c)!=='oyuncu'){il(k.c,-8);isi(8);P.haber('🚨 '+CITY_EK[k.c].lord+' şantajı unutmadı. Adamları seni soruyor: aranma +8, ilişki −8.');}return false;});
+ d.kin=d.kin.filter(function(k){if(S.gun<k.g)return true;if(CITY_EK[k.c]&&sahipOf(k.c)!=='oyuncu'){il(k.c,-8);window.__ar99.ekle(k.c,8);P.haber('🚨 '+CITY_EK[k.c].lord+' şantajı unutmadı. Adamları seni soruyor: aranma +8, ilişki −8.');}return false;});
  if(z&&z.d!=='son'&&(S.gun-z.g>25||S.sehir!==z.v.c)){delete N.D().sir99;z=null;}
  if((!z||z.d==='son')&&S.gun>20&&S.gun-d.son>=ARA&&!S.aktif&&CITY_EK[S.sehir]){if(sec())N.basla('sir99');else{d.n=(d.n||0)+1;}}}
 {var _g=gunIsle;gunIsle=function(){var x=_g.apply(this,arguments);try{if(S&&S.ekran==='oyun'&&!(S.rp229z&&!S.rp229serbest))gun();}catch(e){if(window.console)console.error('sr99',e);}return x;};}

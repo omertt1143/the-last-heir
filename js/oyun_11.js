@@ -1054,13 +1054,13 @@ krlTik=function(a,b){const d=b&&b.dataset;if(!(a==='krl'&&d&&d.t==='oc137'))retu
  }catch(e){if(window.console)console.error('oc137',e);}
  if(m)S.son={metin:m,chg};kaydet();render();return true;};
 /* sonuçlandırma ve haftalık gelir */
-function bitir(c,o,a){const T=TUR[a.k],y=Y(),p=oran(o,T,y);const ok=Math.random()<p;let m='',chg=[];
- if(ok){S.para+=a.od;o.un+=T.un;o.say=(o.say||0)+1;o.tec=Math.min(60,o.tec+3);y.saygi+=T.un;y.heat=cl(y.heat+T.heat,0,100);
+function bitir(c,o,a){const T=TUR[a.k],y=Y(),p=oran(o,T,{heat:__ar99.oku(c)});const ok=Math.random()<p;let m='',chg=[];
+ if(ok){S.para+=a.od;o.un+=T.un;o.say=(o.say||0)+1;o.tec=Math.min(60,o.tec+3);y.saygi+=T.un;__ar99.ekle(c,T.heat);
   if(T.ko)S.korku=cl((S.korku||0)+T.ko,0,100);if(T.sv)S.halkSev=cl((S.halkSev==null?50:S.halkSev)+T.sv,0,100);if(T.hus)S.husumet=cl((S.husumet||0)+T.hus,0,100);
   if(T.lord&&S.lordIliski)S.lordIliski[c]=cl((S.lordIliski[c]||0)+T.lord,-100,100);
   if(T.lordz&&S.lordIliski&&Math.random()<.5)S.lordIliski[c]=cl((S.lordIliski[c]||0)+T.lordz,-100,100);
   m=`${T.ik} ${T.ad} tamam: ${a.hd?a.hd+' ile iş bitti. ':''}+${fm(a.od)} akçe, ün +${T.un}.`;}
- else{const kay=Math.max(1,Math.floor(a.gon*(a.k==='suikast'||a.k==='kacirma'?.6:.35)*(window.__bcM?window.__bcM('kiralik'):1)));o.n=Math.max(2,o.n-kay);y.heat=cl(y.heat+T.heat*1.5,0,100);const ceza=Math.min(S.para,Math.round(a.od*.3*(window.__bcM?window.__bcM('ceza'):1)));S.para-=ceza;
+ else{const kay=Math.max(1,Math.floor(a.gon*(a.k==='suikast'||a.k==='kacirma'?.6:.35)*(window.__bcM?window.__bcM('kiralik'):1)));o.n=Math.max(2,o.n-kay);__ar99.ekle(c,T.heat*1.5);const ceza=Math.min(S.para,Math.round(a.od*.3*(window.__bcM?window.__bcM('ceza'):1)));S.para-=ceza;
   if(T.ko)S.korku=cl((S.korku||0)+1,0,100);
   m=`${T.ik} ${T.ad} ters gitti! ${kay} kiralık geri dönmedi${ceza?`, ${fm(ceza)} akçe rüşvet ve ceza ödedin`:''}. Aranma +${Math.round(T.heat*1.5)}.`;}
  try{gunlukYaz(m);}catch(e){}try{S.raporlar=S.raporlar||[];S.raporlar.unshift({gun:S.gun,m});S.raporlar=S.raporlar.slice(0,14);}catch(e){}try{toast(m.slice(0,70));}catch(e){}
@@ -1069,7 +1069,7 @@ try{const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{if(
  Object.keys(O0.c).forEach(c=>{const o=O0.c[c];if(!o)return;
   const kalan=[];(o.akt||[]).forEach(a=>{if(S.gun>=a.bit)bitir(c,o,a);else kalan.push(a);});o.akt=kalan;
   if(S.gun%7===4){const gel=(own(c)?o.n*6+(CITY_EK[c].b||1)*30:o.n*3),gid=o.n*3,net=gel-gid;S.para=Math.max(0,S.para+net);
-   if(own(c)){const y=Y();y.heat=Math.max(0,y.heat-2);}
+   if(own(c))__ar99.ekle(c,-2);
    const m=`🗡 ${CITIES[c].ad} ocağı: himaye ${fm(gel)} − masraf ${fm(gid)} = ${net>=0?'+':''}${fm(net)} akçe.`;S.raporlar=S.raporlar||[];S.raporlar.unshift({gun:S.gun,m});S.raporlar=S.raporlar.slice(0,14);}});
  }catch(e){if(window.console)console.error('oc137g',e);}return r;};}catch(e){}
 })();
@@ -1153,7 +1153,7 @@ duelloBitir=function(z){const d=S.duello;if(!(d&&d.tip==='lordmey'))return _db.a
 /* haftalık haraç, baronluk ilanı */
 try{const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{if(!S||S.ekran!=='oyun')return r;const L=led(),b=B(),y=Y();
  if(L.length>=3&&!b.ilan){b.ilan=S.gun;S.hikayeKart={baslik:'Yeraltı Baronu',satir:[`${L.length} şehrin arka sokaklarında adın fısıltıyla anılıyor.`,'Haraç düzenini, rakip baronları ve şehri içeriden alma planlarını “🕳 Yeraltı” ekranından yönetirsin.'],odul:'Unvanın: Yeraltı Baronu',dugme:'Tamam'};}
- if(S.gun%7===1&&L.length){let top=0;L.forEach(c=>{const hr=HAR[b.har[c]===undefined?1:b.har[c]],n=cn(c),I=ISY(c);top+=Math.round(n*hr.m);I.ates=cl(I.ates+hr.at,0,100);y.heat=cl(y.heat+hr.hh*.3,0,100);if(hr.at>=3&&Math.random()<.2){S.halkSev=cl((S.halkSev==null?50:S.halkSev)-1,0,100);}});
+ if(S.gun%7===1&&L.length){let top=0;L.forEach(c=>{const hr=HAR[b.har[c]===undefined?1:b.har[c]],n=cn(c),I=ISY(c);top+=Math.round(n*hr.m);I.ates=cl(I.ates+hr.at,0,100);__ar99.cete(c,hr.hh*.3);if(hr.at>=3&&Math.random()<.2){S.halkSev=cl((S.halkSev==null?50:S.halkSev)-1,0,100);}});
   if(top){S.para+=top;const m=`🕳 Yeraltı haracı: ${L.length} şehirden +${fm(top)} akçe.`;S.raporlar=S.raporlar||[];S.raporlar.unshift({gun:S.gun,m});S.raporlar=S.raporlar.slice(0,14);}}
  }catch(e){if(window.console)console.error('br138g',e);}return r;};}catch(e){}
 })();

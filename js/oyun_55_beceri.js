@@ -197,10 +197,10 @@ bagla('gunIsle',f=>function(){const k0=S.korku||0,p0=(()=>{try{return partiSayi(
 
 /* değişimi izleyip büyüten ya da yumuşatan etkiler (ilişki, gönül, moral, aranma…) */
 let W=null;const yr=()=>S.yeralti||{},kopya=o=>Object.assign({},o||{});
-function izAl(){W={s:S,heat:yr().heat||0,halk:S.halkSev,lord:kopya(S.lordIliski),moral:S.asker?S.asker.moral:0,tec:kopya(S.tecrube),hus:S.husumet||0,ko:S.korku||0,yar:S.yaraliGun||0,tal:S.talimGun,g:{},d:{}};
+function izAl(){W={s:S,sehir:S.sehir,heat:yr().heat||0,halk:S.halkSev,lord:kopya(S.lordIliski),moral:S.asker?S.asker.moral:0,tec:kopya(S.tecrube),hus:S.husumet||0,ko:S.korku||0,yar:S.yaraliGun||0,tal:S.talimGun,g:{},d:{}};
  (S.kisiler||[]).forEach(k=>W.g[k.id]=k.gonul||0);for(const k in S.diplo||{})W.d[k]=S.diplo[k].il||0;}
 function izle(){if(!W||W.s!==S){izAl();return;}const y=S.yeralti;
- if(y){const d=(y.heat||0)-W.heat;if(d>0){y.heat=Math.max(0,y.heat-d*.15*v('Kılık değiştir'));if(d>=1)kazan('gizlilik',Math.min(12,d*2));}}
+ if(y&&W.sehir===S.sehir){/* şehir değişince aranma da değişir, iş sayılmaz */const d=(y.heat||0)-W.heat;if(d>0){y.heat=Math.max(0,y.heat-d*.15*v('Kılık değiştir'));if(d>=1)kazan('gizlilik',Math.min(12,d*2));}}
  if(S.halkSev!=null&&W.halk!=null){const d=S.halkSev-W.halk;if(d>0)S.halkSev=Math.min(100,S.halkSev+d*.15*v('Halk sesi'));}
  const L=S.lordIliski||{},so=v('Söz ustası'),db=v('Dil bilir');if(so||db)for(const c in L){const d=L[c]-(W.lord[c]||0);if(d<=-2&&so)L[c]=Math.round(L[c]-d*.25*so);else if(d>=2&&db&&S.civ&&CITY_EK[c]&&CITY_EK[c].kul!==S.civ.k)L[c]=Math.min(100,L[c]+Math.max(1,Math.round(d*.15*db)));}
  if(S.asker&&orduSay()){const d=S.asker.moral-W.moral;if(d<0){const m=.2*v('Baba komutan')+(S.savas?.25*v('Sancak'):0);if(m)S.asker.moral=Math.min(100,Math.round(S.asker.moral-d*Math.min(.8,m)));}}

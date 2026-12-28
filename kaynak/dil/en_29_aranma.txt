@@ -1,0 +1,15 @@
+# Şehir şehir aranma (oyun_99_aranma)
+{} · aranma = {} · wanted level
+Sakin yer: {} · aranma {n} · {n} gün = Quiet place: {} · wanted {n} · {n} days
+🌙 Sakin yer: {} · aranma {n} · {n} gün = 🌙 Quiet place: {} · wanted {n} · {n} days
+{} seni arıyor, hancı bile iş vermez = {} is hunting you, even the innkeeper has no work for you
+🚨 {} seni arıyor, hancı bile iş vermez = 🚨 {} is hunting you, even the innkeeper has no work for you
+{} seni tanıdı, işler tehlikeli = {} knows your face, jobs are dangerous now
+🚨 {} seni tanıdı, işler tehlikeli = 🚨 {} knows your face, jobs are dangerous now
+Başka şehre geç: {} sakin, {n} gün = Move to another city: {} is quiet, {n} days
+Haber bütün krallığa yayıldı: öteki şehirlerinde de aranma +{n} = Word spread through the whole realm: wanted +{n} in its other cities too
+Aranma her şehirde ayrıdır = Each city has its own wanted level
+Bıraktığın şehir günde 3 unutur, çetenin olduğu şehir daha yavaş = A city you leave forgets 3 a day, a city with your gang more slowly
+Öteki şehirler: {*} = Other cities: {*}
+Başka hiçbir şehirde aranmıyorsun = You are not wanted in any other city
+<b>Aranma</b> her şehirde ayrıdır. Şehir ısınınca başka şehre geç, uzakta kaldıkça unutulursun. = <b>Wanted level</b> is separate in each city. When a city gets hot, move on; it forgets you while you are away.

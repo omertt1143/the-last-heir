@@ -48,15 +48,15 @@ const ISLER={cep:{ad:'Yankesicilik',ik:'👛',gun:1,sk:'el',p:[25,80],r:0},ev:{a
 function gonder(id,is){const s=ST(),m=s.adam.find(x=>x.id===id),I=ISLER[is];if(!m||m.durum!=='bos'||rutbe()<I.r)return;
  m.durum='is';m.is={t:is,bit:gun()+I.gun,sh:S.sehir};try{toast(`${I.ik} ${m.ad} ${ekTR(shAd(S.sehir),'de')} işe çıktı (${I.gun} gün).`);}catch(e){}}
 function isSonuc(m){const s=ST(),I=ISLER[m.is.t],sh=m.is.sh,sk=m[I.sk];const y=YR();
- const p=Math.max(8,Math.min(92,30+sk*12+m.g*1.5-y.heat/3-(m.is.t==='ev'?5:0)));const r=R()*100;let msg;
+ const p=Math.max(8,Math.min(92,30+sk*12+m.g*1.5-__ar99.oku(sh)/3-(m.is.t==='ev'?5:0)));const r=R()*100;let msg;
  if(r<p){const brut=Math.round((I.p[0]+R()*(I.p[1]-I.p[0]))*(0.7+bOf(sh)*0.3)*(1+sk*0.08));
   if(m.sad<30&&R()<0.35){s.adam=s.adam.filter(x=>x!==m);msg=`🐍 ${m.ad} ${ekTR(shAd(sh),'de')}ki ${I.ad.toLocaleLowerCase('tr')} işinden ${brut} akçeyle döndü... sana değil. Ganimetle sırra kadem bastı.`;}
-  else if(m.is.t==='ev'){const pay=Math.round(brut*0.3),net=Math.round((brut-pay)*0.35);S.para+=net;const g=sec(['gumus','gumus','mucevher','kumas']),n=1+(sk>=3?1:0);try{const y=YR();y.kacak=y.kacak||{};y.kacak[g]=(y.kacak[g]||0)+n;}catch(e){}const K=(window.__y85&&window.__y85.KACAK[g])||{ik:'📦',ad:g};m.g++;m.sad=Math.min(100,m.sad+4);if(R()<0.25&&m[I.sk]<5)m[I.sk]++;heat(2);puan(1);
+  else if(m.is.t==='ev'){const pay=Math.round(brut*0.3),net=Math.round((brut-pay)*0.35);S.para+=net;const g=sec(['gumus','gumus','mucevher','kumas']),n=1+(sk>=3?1:0);try{const y=YR();y.kacak=y.kacak||{};y.kacak[g]=(y.kacak[g]||0)+n;}catch(e){}const K=(window.__y85&&window.__y85.KACAK[g])||{ik:'📦',ad:g};m.g++;m.sad=Math.min(100,m.sad+4);if(R()<0.25&&m[I.sk]<5)m[I.sk]++;__ar99.ekle(sh,2);puan(1);
    msg=`🔓 ${m.ad} ${ekTR(shAd(sh),'de')} bir ev soydu: ${K.ik} ${K.ad} ×${n} ve ${net} akçe getirdi (atölyede işle).`;m.durum='bos';m.is=null;}
-  else{const pay=Math.round(brut*0.3),net=brut-pay;S.para+=net;m.g++;m.sad=Math.min(100,m.sad+4);if(R()<0.25&&m[I.sk]<5)m[I.sk]++;heat(2);puan(1);
+  else{const pay=Math.round(brut*0.3),net=brut-pay;S.para+=net;m.g++;m.sad=Math.min(100,m.sad+4);if(R()<0.25&&m[I.sk]<5)m[I.sk]++;__ar99.ekle(sh,2);puan(1);
    msg=`${I.ik} ${m.ad} ${ekTR(shAd(sh),'den')} döndü: ${brut} akçe, payı ${pay}, sana ${net}.`;m.durum='bos';m.is=null;}}
  else if(r<p+(100-p)*0.55){m.durum='bos';m.is=null;m.sad=Math.max(0,m.sad-3);msg=`${I.ik} ${m.ad} ${ekTR(shAd(sh),'de')} eli boş döndü; iş kokmuş, vazgeçmiş.`;}
- else{m.durum='zindan';m.zb=gun()+10;m.is=null;m.sad=Math.max(0,m.sad-8);heat(4);msg=`⛓ ${m.ad} ${ekTR(shAd(sh),'de')} yakalandı, zindanda. Kefaletini ödemezsen 10 gün yatacak.`;}
+ else{m.durum='zindan';m.zb=gun()+10;m.is=null;m.sad=Math.max(0,m.sad-8);__ar99.ekle(sh,4);msg=`⛓ ${m.ad} ${ekTR(shAd(sh),'de')} yakalandı, zindanda. Kefaletini ödemezsen 10 gün yatacak.`;}
  try{S.raporlar.unshift({gun:gun(),m:msg});}catch(e){}try{gunlukYaz(msg);}catch(e){}try{toast(msg);}catch(e){}}
 function gunSR(){const s=ST();
  s.adam.slice().forEach(m=>{if(m.durum==='is'&&m.is&&gun()>=m.is.bit)isSonuc(m);else if(m.durum==='zindan'&&gun()>=m.zb){m.durum='bos';m.sad=Math.max(0,m.sad-10);try{toast(`🔓 ${m.ad} zindandan çıktı; sana biraz küs.`);}catch(e){}}});
@@ -338,7 +338,7 @@ function gunluk(){const d=D();
  /* el değişen şehirler */
  Object.keys(CITIES).forEach(c=>{let s='';try{s=sahipOf(c);}catch(e){}if(d.sahip[c]&&d.sahip[c]!==s){etki(c,'refah',-12);const h=H(c);if(!benim(c))h.sadakat=30;h.guvenlik=cl(h.guvenlik-20,0,100);}d.sahip[c]=s;});
  /* oyuncunun bulunduğu şehirde artan aranma = suç = güvenlik düşer */
- try{const y=(S.yeralti&&S.yeralti.heat)||0;if(y>d.heat&&S.sehir)etki(S.sehir,'guvenlik',-(y-d.heat)*0.6);d.heat=y;}catch(e){}
+ try{const y=(S.yeralti&&S.yeralti.heat)||0;if(d.hs===S.sehir&&y>d.heat&&S.sehir)etki(S.sehir,'guvenlik',-(y-d.heat)*0.6);d.heat=y;d.hs=S.sehir;}catch(e){}
  /* kuşatma altındaki şehir */
  try{if(S.kusatma&&S.kusatma.sehir)etki(S.kusatma.sehir,'refah',-1);}catch(e){}
  if(S.gun%7===0)haftalik();}

@@ -36,7 +36,7 @@ function engel(c,k){if(benim(c)||S.sehir!==c||S.aktif||S.savas||S.duello||S.dal)
 function dedi(c){if(engel(c,'dedi'))return null;var s=suDedi(),h;S.para-=40;h=dusur(c,'dedi');h.su=cl(h.su+s,0,100);h.son=h.gz=S.gun;try{kazan('hitabet',5);}catch(e){}return s>2?'📣 Laf yayıldı ama ağzın acemi, reis kaynağını merak etti. Şüphe +'+s+'.':'📣 Laf ağızdan ağıza yürüdü, kimse senden bilmedi.';}
 function ayart(c,i){if(engel(c,'ayart')||bak(c).y[i])return null;S.para-=150;var h=yaz(c),o=h.a[i];dusur(c,'ayart',[i]);h.su=cl(h.su+6,0,100);h.son=h.gz=S.gun;return '💰 '+adi(c,i)+' keseyi aldı. Sadakati −'+(o-h.a[i])+'.';}
 /* işini bozma: ekranda devriyeden saklanma oyunu oynanır, sonucu buraya gelir */
-function boz(c,ok){if(engel(c,'boz'))return null;var h=dusur(c,'boz',null,ok?1:.4);h.su=cl(h.su+(ok?12:22),0,100);h.son=h.gz=S.gun;isi(ok?10:16);try{kazan('gizlilik',ok?8:4);}catch(e){}return ok?'🔨 Reisin deposu bir gecede boşaldı. Adamları “bizi de koruyamaz” demeye başladı.':'🔨 Yarısını bozabildin, sonra düdük çaldı. Seni görenler oldu: şüphe +22.';}
+function boz(c,ok){if(engel(c,'boz'))return null;var h=dusur(c,'boz',null,ok?1:.4);h.su=cl(h.su+(ok?12:22),0,100);h.son=h.gz=S.gun;window.__ar99.ekle(c,ok?10:16);try{kazan('gizlilik',ok?8:4);}catch(e){}return ok?'🔨 Reisin deposu bir gecede boşaldı. Adamları “bizi de koruyamaz” demeye başladı.':'🔨 Yarısını bozabildin, sonra düdük çaldı. Seni görenler oldu: şüphe +22.';}
 /* reisin işini bitirmek adamların gözünde seni büyütür, şüphe çekmez (oyun_85 isSon çağırır) */
 function isBitti(c){if(!benim(c)){dusur(c,'is').gz=S.gun;}}
 
@@ -51,7 +51,7 @@ function cagir(c,i){if(engel(c,'cagir')||cagirEngel(c,i)||bak(c).y[i])return nul
 /* ültimatomun sonucu önceden bellidir */
 function sonuc(c){var g=agir(c);return g<3?null:g>=4?'cekilir':'direnir';}
 function alindi(c){D()[c]={al:S.gun};}
-function reisOl(c){var y=Y(),C=R5.cete(c);y.lider[c]=true;C.il=100;y.saygi+=20;isi(4);try{itibarEkle(30);window.__sr187.puan(20);}catch(e){}alindi(c);}
+function reisOl(c){var y=Y(),C=R5.cete(c);y.lider[c]=true;C.il=100;y.saygi+=20;window.__ar99.ekle(c,4);try{itibarEkle(30);window.__sr187.puan(20);}catch(e){}alindi(c);}
 function ultimatom(c){if(engel(c,'cagir')||!R5.adami(c)||!bak(c).kur||!sonuc(c)||!tam(c))return null;var r=reisAd(c);
  if(sonuc(c)==='cekilir'){reisOl(c);haber('🏴 '+r+' çekildi. '+A(c)+' sokakları artık senin.');kart('Reis çekildi',['Sofraya oturdun, arkana adamların dizildi. '+r+' tek tek yüzlerine baktı.','Tesbihini masaya bıraktı: “Ben de böyle oturmuştum bu sandalyeye. Hayırlı olsun.”'],A(c)+' çetesi senin. İlk 30 gün haracın yarısı gelir.');return 'ol';}
  var h=yaz(c);h.ult=S.gun;return 'dovus';}

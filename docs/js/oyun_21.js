@@ -144,7 +144,7 @@ function orduyaVer(al,kayip){let top=0;Object.keys(al).forEach(t=>{const n=Math.
 function kervanSoy(id){const D=S.npc169;const p=D&&D.kv.find(x=>x.id===id);if(!p)return;
  if(asker()<10){S.son={metin:'Kervanı basmak için en az 10 askerin olmalı.',chg:[]};render();return;}
  kulSehir(p.kul).forEach(c=>{S.lordIliski=S.lordIliski||{};S.lordIliski[c]=Math.max(-100,(S.lordIliski[c]||0)-6);});
- S.yeralti=S.yeralti||{};S.yeralti.heat=Math.min(100,(S.yeralti.heat||0)+15);
+ kulSehir(p.kul).forEach(c=>__ar99.ekle(c,8));/* yolda soyulan kervan, o ülkenin şehirlerinde aranma getirir */
  try{gunlukYaz(`🗡 ${KUL_AD[p.kul]||''} kervanına saldırdın. Bu, o ülkenin lordlarında unutulmayacak.`);}catch(e){}
  savasBaslat({ad:`${KUL_AD[p.kul]||'Yabancı'} kervan muhafızları`,sayi:p.sayi});
  if(S.savas)S.savas.bl207={kv:id,yuk:p.yuk,sayi:p.sayi};render();}

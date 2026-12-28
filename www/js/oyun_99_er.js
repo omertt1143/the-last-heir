@@ -25,7 +25,7 @@ var ark=function(r){return Math.max(0,ARK[r]+((S.nb99&&S.nb99.ily)||0));};
 function ayril(e,r){var n=ark(r),t=tk('azap',SEHIR_KULTUR(e.c));S.er99r=Math.max(S.er99r||0,r);if(n){var o=S.uf84&&S.uf84.od;if(o&&o.t===t)o.k+=n;/* ödünç askerle karışmasın */askerEkle(t,n);}var il=S.nb99&&S.nb99.ily===1;if(S.nb99)S.nb99.ily=0;return n?' '+n+' silah arkadaşın seninle geldi.'+(il?' Uzun İlyas da aralarında.':''):'';}
 var taban=function(){return Math.max(6,S&&S.er99r!=null?RB[S.er99r][2]:0);};
 function cik(k){var e=D();if(!e||S.savas||S.dal||S.duello)return null;var c=e.c,l=LA(c);if(k==='istifa'){if(S.gun-e.g<30)return null;var r0=rut();maas();S.er99=null;ilE(c,-3);P.haber('📜 Kâtip adını defterden sildi. '+E(l,'in')+' ordusundan ayrıldın.'+ayril(e,r0));return 'ok';}
- maas();S.er99=null;S.er99r=null;if(S.nb99)S.nb99.ily=0;ilE(c,-30);var y=S.yeralti=S.yeralti||{};y.heat=cl((y.heat||0)+25,0,100);P.haber('🌙 Ordudan kaçtın. '+l+' adını firariler defterine yazdırdı: aranma +25, ilişki −30.');return 'ok';}
+ maas();S.er99=null;S.er99r=null;if(S.nb99)S.nb99.ily=0;ilE(c,-30);__ar99.ekle(c,25);P.haber('🌙 Ordudan kaçtın. '+l+' adını firariler defterine yazdırdı: aranma +25, ilişki −30.');return 'ok';}
 var izE=function(){var e=D();return izinli()?'Zaten izindesin.':S.gun-e.g<15?'İlk izin 15 gün sonra.':S.gun-e.izS<30?(30-(S.gun-e.izS))+' gün sonra yine izin alabilirsin.':S.aktif?'Yürürken izin istenmez.':'';};
 function izin(){var e=D();if(izE())return null;e.izB=S.gun+15;e.izS=S.gun;e.hd.son+=20;return '🏕 On beş gün izinlisin. Dönmezsen firari yazılırsın.';}
 /* ---------- varış ---------- */

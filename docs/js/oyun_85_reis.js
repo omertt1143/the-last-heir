@@ -78,7 +78,7 @@ N.ekle('reisis',{ana:1,isim:'Susan tezgâhlar',oran:0,bas:'yap',sart:function(){
   usta:['Usta parayı aldı, kandili kendi üfledi. Anahtarı da kapının üstünde bıraktı.','(Omuz silkti.) Kolay oldu. Böyle kolay işten türkü çıkmaz, ama ekmek çıkar.',0,{para:-60,git:'son',is:function(v){son(v,1,-2,2);}}],
   don:['Adamlar birbirine baktı, kimse bir şey demedi.','Peki. Sen söylersin reise.',0,{git:'son',is:function(v){son(v,0,0,0);}}]}}}
 });
-function son(v,ok,lord,isi){var i=R().is;if(i){i.bit=1;i.ok=ok;}U.il(v.c2,lord);YR().heat=cl(YR().heat+isi,0,100);if(ok)try{korkuEkle(1);}catch(e){}try{U.iade();}catch(e){}}
+function son(v,ok,lord,isi){var i=R().is;if(i){i.bit=1;i.ok=ok;}U.il(v.c2,lord);__ar99.ekle(v.c2,isi);if(ok)try{korkuEkle(1);}catch(e){}try{U.iade();}catch(e){}}
 
 /* ================= ADAMLARIN KAYMASI ================= */
 var hazirMi=function(kat){return function(v){return adami(v.c)&&S.sehir===v.c&&(R().n||0)>=1&&unum()>onun(v.c)*kat;};};

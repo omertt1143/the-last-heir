@@ -59,7 +59,7 @@ with basla('/tmp/entrika99_%d'%W,W,H) as T:
     js("S.dal.olu=3;__sd180.bitir('hepsi')");T.ol('savaş puan ve pay verir, yeni yer çıkar',js("return S.er99.p>=29&&S.er99.hd.to!=='"+to+"'"),js("return JSON.stringify(S.er99)"));kap()
     T.ol('rütbe yükselir',js("__er99.puan(250);return __er99.rut()===4&&S.lordIliski[S.er99.c]>=HIZMET.timar.iliski"));kap()
     T.ol('izin',js("S.er99.g=S.gun-40;S.er99.izS=-99;return !!__er99.izin()&&__er99.izinli()&&__er99.izin()===null"))
-    T.ol('istifa',js("S.er99.izB=0;return __er99.cik('istifa')")=='ok' and js("return !S.er99"));js("__er99.yazil(S.sehir);S.er99.hd.son=S.gun-1;S.sehir=Object.keys(CITIES).find(c=>c!==S.er99.hd.to&&c!==S.sehir);gunIsle()");T.ol('yetişmeyen firari olur',js("return !S.er99&&S.yeralti.heat>=20"),js("return JSON.stringify([S.er99,S.yeralti.heat])"))
+    T.ol('istifa',js("S.er99.izB=0;return __er99.cik('istifa')")=='ok' and js("return !S.er99"));js("__er99.yazil(S.sehir);S.er99.hd.son=S.gun-1;S.sehir=Object.keys(CITIES).find(c=>c!==S.er99.hd.to&&c!==S.sehir);gunIsle()");T.ol('yetişmeyen firari olur',js("return !S.er99&&Object.values(S.yeralti.sehIsi).some(h=>h>=20)"),js("return JSON.stringify([S.er99,S.yeralti.heat])"))
     T.ol('kendi ordusu olan yazılamaz',js("S.lordIliski={};S.ordu={azap:50};orduSay();return !!__er99.engel('bursa')"))
     # --- YİĞİT
     print('— parlayan asker');bas("{ordu:{azap:40}}");T.ol('küçük savaş aday çıkarmaz',js("return __yg99.aday(5,100)===null&&__yg99.aday(40,10)===null"));T.ol('büyük savaş bir aday çıkarır',js("savasBaslat({ad:'Haydutlar',sayi:60});savasBitir('zafer');return !!S.yg99.a&&__yg99.aday(40,100)===null"));js("S.nf193={};document.querySelectorAll('.nf-cagri').forEach(e=>e.parentNode.remove())");kap();bek(1500);sh('yigit');sigar('yiğit')
