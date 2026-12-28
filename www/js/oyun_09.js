@@ -626,7 +626,7 @@ X.haremGun=function(){const A=A9();if(!A.hr.length)return;
   A.hr.forEach(w=>{w.kisk=cl(w.kisk+window.__a52.artis(n)-(w.gonul>70?3:0),0,100);w.gonul=cl(w.gonul-window.__a52.ihmal(w,n),0,100);w.gonul=cl(w.gonul-(w.kisk>70?3:0)+(w.kisk<30?1:0),0,100);
    /* ilk eşin çocuğu oyun_03 aylık kuralındadır; ötekiler için o eşle gecelemiş olmak gerekir (w.gb, oyun_52) */
    if(!w.ana&&!window.__a52.kisir(w.id)&&(S.gun-w.son)>=330&&w.gb!=null&&S.gun-w.gb<=30&&!(window.__ev159&&window.__ev159.odaDolu()>=window.__ev159.odaKap())&&Math.random()<.2&&w.cocuk<5){w.son=S.gun;w.cocuk++;const cins=Math.random()<.5?'k':'e';const ad=rnd((ADLAR[cins][w.kul||'osm']||ADLAR[cins].osm).filter(a=>!(S.cocuklar||[]).some(c=>c.ad===a))||['Yeni']);
-    S.cocuklar=(S.cocuklar||[]).concat([{ad:ad||'Yeni',cins,dogum:S.gun,anne:w.ad}]);gunlukYaz(`${w.ad} bir ${cins==='k'?'kız':'oğul'} doğurdu: ${ad}.`);toast(`👶 ${w.ad} ${cins==='k'?'kız':'oğul'} doğurdu`);}});
+    S.cocuklar=(S.cocuklar||[]).concat([{ad:ad||'Yeni',cins,dogum:S.gun,anne:w.ad,anneId:w.id}]);gunlukYaz(`${w.ad} bir ${cins==='k'?'kız':'oğul'} doğurdu: ${ad}.`);toast(`👶 ${w.ad} ${cins==='k'?'kız':'oğul'} doğurdu`);}});
   const ort=A.hr.reduce((a,w)=>a+w.kisk,0)/n;A.ent.ic=cl(Math.round(n>1?ort*.9+n*3:ort*.3),0,100);
   if(A.ent.ic>=85&&Math.random()<.5){A.ent.ic-=20;const w=rnd(A.hr);S.can=cl((S.can??100)-18,5,100);gunlukYaz(`${w.ad} kıskançlıktan sana zehirli şerbet uzattı.`);A.bek.push({tip:'sonuc',sahne:'harem',m:`💀 ${w.ad}, kıskançlıktan çıldırıp şerbetine zehir kattı! Zamanında fark ettin ama çok kötü oldun. Haremdeki gerginlik sınırı aştı. (can -18)`,ba:'Tamam'});}
   if(A.hr.length>=2&&S.gun>A.olayGun&&Math.random()<.55){A.olayGun=S.gun+18;X.olayUret(true);}
@@ -661,7 +661,7 @@ const OL={
   {t:'💍 Kabul et',p:c=>1,ok:{it:60,kall:25,ic:15,lord:15},ko:{},mo:'İttifak imzalandı; hanımların suratı asık.',mk:''},
   {t:'🙏 Nezaketle reddet',p:c=>1,ok:{lord:-5,kall:-5},ko:{},mo:'Elçi kırgın ayrıldı ama düşman olmadı.',mk:''}]}
 };
-X.olayUret=function(ic){const A=A9();const ana=A.hr.filter(w=>(S.cocuklar||[]).some(c=>c.anne===w.ad)),ks=Object.keys(OL).filter(k=>!!OL[k].ic===!!ic&&(k!=='veliaht'||ana.length>1));
+X.olayUret=function(ic){const A=A9();const ana=A.hr.filter(w=>(S.cocuklar||[]).some(c=>c.anneId?c.anneId===w.id:c.anne===w.ad)),ks=Object.keys(OL).filter(k=>!!OL[k].ic===!!ic&&(k!=='veliaht'||ana.length>1));
  const k=rnd(ks);const c={};
  if(ic){if(A.hr.length<2)return;const H=k==='veliaht'?ana:A.hr,a=rnd(H),b=rnd(H.filter(x=>x!==a));c.a=a;c.b=b;}
  const svs=Object.values(A.sv).filter(s=>s.gonul>=30);if(svs.length)c.s=rnd(svs);

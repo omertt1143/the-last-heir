@@ -37,7 +37,7 @@ const H5=()=>window.__h53;/* orduya alma, çocuk gönderme, ev içi olaylar: oyu
 const hanEs=()=>{const e=esler().find(e=>e.k.tur==='han'&&!e.k.kacti&&e.k.sehir===S.sehir);return e?e.k:null;};
 /* ---------- harem kuralları: zar yok, sınır yok, bedeli var ---------- */
 const hukum=()=>Object.keys((S&&S.mulk)||{}).length>0;
-const evlatlar=k=>(S.cocuklar||[]).filter(c=>c.anne===k.ad||(!c.anne&&k.id===S.es));
+const evlatlar=k=>(S.cocuklar||[]).filter(c=>c.anneId?c.anneId===k.id:c.anne===k.ad||(!c.anne&&k.id===S.es))/* aynı adlı eşler karışmasın */;
 /* her beş kişiden birinden çocuk olmaz; kişinin kendisine bağlıdır, değişmez. Çocuğu olmuş olan sayılmaz */
 const kisir=id=>{const k=kisi(id);if(!k||evlatlar(k).length)return false;let h=7;for(const c of k.id+k.ad)h=(h*31+c.charCodeAt(0))>>>0;return h%5===0;};
 const sebep=()=>hukum()?'saray':!(S.cocuklar||[]).length&&esler().some(e=>e.k.ks)?'varis':'keyfi';
