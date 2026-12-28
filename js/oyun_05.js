@@ -541,7 +541,7 @@ function ceteSenkron(){if(!S)return;S.ceteler=S.ceteler||[];Object.keys(YER).fil
 function ceteGun(){if(!S||S.ekran!=='oyun')return;S.ceteler=S.ceteler||[];const hedefte=id=>(S.aktif&&S.aktif.yer===id)||S.hedefYer===id||(S.yerOlay&&S.yerOlay.id===id);
  if(!S.ceteIlk){S.ceteIlk=true;for(let i=0;i<3;i++){const C=ceteYeni(S.sehir,true);if(C)S.ceteler.push(C);}}
  S.ceteler=S.ceteler.filter(C=>hedefte(C.id)||(!C.olu&&S.gun-C.dog<C.omur));
- S.ceteler.forEach(C=>{if(hedefte(C.id)||C.prl)return;if(Math.random()<0.25){const a=Math.random()*6.283,nx=clamp(C.x+Math.cos(a)*1.2,8,312),ny=clamp(C.y+Math.sin(a)*1.2,22,184);if(!(typeof denizde==='function'&&denizde(nx,ny))){C.x=+nx.toFixed(2);C.y=+ny.toFixed(2);}}if(Math.random()<0.03&&C.sayi<60)C.sayi+=1+Math.floor(Math.random()*3);});
+ S.ceteler.forEach(C=>{if(hedefte(C.id)||C.prl)return;if(Math.random()<0.25){const a=Math.random()*6.283,nx=clamp(C.x+Math.cos(a)*1.2,8,312),ny=clamp(C.y+Math.sin(a)*1.2,22,184);if(!(typeof denizde==='function'&&denizde(nx,ny))){C.x=+nx.toFixed(2);C.y=+ny.toFixed(2);}}if(Math.random()<0.03&&C.sayi<60&&!C.rs)C.sayi+=1+Math.floor(Math.random()*3);});
  S.ceteOl=(S.ceteOl||[]).filter(g=>S.gun-g<20);/* dağıtılan çetenin yerine 20 gün yenisi gelmez, 8 gün de yakına küçük çete doğmaz */
  const yeniOl=S.ceteOl.some(g=>S.gun-g<8);
  while(S.ceteler.filter(C=>!C.olu).length<110-Math.min(60,S.ceteOl.length)){const kucukYakin=!yeniOl&&S.ceteler.filter(C=>!C.olu&&C.sayi<=12&&Math.hypot(C.x-CITIES[S.sehir].x,C.y-CITIES[S.sehir].y)<16).length<2;const C=ceteYeni(kucukYakin?S.sehir:null,kucukYakin);if(!C)break;S.ceteler.push(C);}

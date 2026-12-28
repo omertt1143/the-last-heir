@@ -76,3 +76,11 @@ Sırayla yapılır; Ömer beğenmeden sonrakine geçilmez. Zar yok, yeni açıl�
 4. Askerin yoldaş olması: savaş başına en çok bir aday, en az 60 gün arayla.
 5. Adamını işe yollama: sonucu adamın gücü belirler.
 6. Er olarak orduya yazılma: beş basamak, kamera orduyu izler, izin, istifa, firar.
+
+## 9. Sevilen Bannerlord modlarından fikirler (28 Aralık 2026, Ömer: "1 le başla")
+Kod ve görsel alınmaz, yalnız fikir; kuralı bizimdir. Biri beğenilmeden ötekine geçilmez. 8. bölümle çakışmaz.
+1. Büyüyen haydut reisleri (Bandit Militias): `oyun_99_haydutbas.js`. Denemede, Ömer'in onayını bekliyor.
+2. Esaret hikâyeleri (Captivity Events): bugün üç düğme ve zarlı kaçış var.
+3. Savaş yorgunluğu (Diplomacy): kayıp ve kuşatma sayacı, dolunca barış.
+4. Çalışan garnizon (Improved Garrisons): talim, asker toplama, yol devriyesi.
+5. Kendi köyünü kurma (Player Settlement).

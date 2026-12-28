@@ -43,7 +43,7 @@ function kacYon(o,B,P){var en=B.a==null?Math.atan2(o.y-P.y,o.x-P.x):B.a,ep=-1e9;
 /* kaçan çete inine koşar (Ömer, 26 Aralık: "çok kovalarsan inine gidiyor, arı kovanı gibi"): bir gün kovalanınca en yakın dolu ini seçer; oyuncunun arkasında kalan ya da deniz aşırı olan seçilmez. Görevin çetesi ine girmez, yoksa görev bitmez. */
 var KOVAN=40;/* çete sığınan in kovan gibidir, en az bu kadar haydut */
 var IN=function(){return window.__in195&&window.__in195.inler?window.__in195:null;};
-function inBul(o,P,p){var I=IN(),en=null,ed=45;if(!I||p.gorev)return null;I.inler().forEach(function(Y){if(!I.aktifMi(Y))return;var d=uz(o,Y);if(d>=ed||uz(P,Y)<d*.55)return;for(var t=.1;t<1;t+=.1)if(su(o.x+(Y.x-o.x)*t,o.y+(Y.y-o.y)*t))return;ed=d;en=Y.id;});return en;}
+function inBul(o,P,p){var I=IN(),en=null,ed=45;if(!I||p.gorev||p.rs)return null;I.inler().forEach(function(Y){if(!I.aktifMi(Y))return;var d=uz(o,Y);if(d>=ed||uz(P,Y)<d*.55)return;for(var t=.1;t<1;t+=.1)if(su(o.x+(Y.x-o.x)*t,o.y+(Y.y-o.y)*t))return;ed=d;en=Y.id;});return en;}
 function ineGir(v,p){var I=IN(),Y=YER[v.ev],o=I.bilgi(Y),n=p.sayi,ad=p.ad;S.av97=null;UI.hiz=1;o.sayi=Math.max(KOVAN,o.sayi+n);S.ceteler=S.ceteler.filter(function(c){return c.id!==p.id;});ceteSenkron();
   try{window.__ss93.ac(Y.x,Y.y,8);}catch(e){}try{kazan('izsurme',12);gunlukYaz('🏕 '+ad+' çetesini inine kadar izledin: '+Y.ad+'.');}catch(e){}kaydet();render();inKart(Y,ad,n,o.sayi);}
 function inKart(Y,ad,n,top){var e=document.getElementById('np169k');if(e)e.remove();e=document.createElement('div');e.id='np169k';e.innerHTML='<div class="k av97k" data-g94="in"><h4>🏕 İnlerini buldun!</h4><p class="a">'+esc(ad)+' ve '+n+' adamı inine kaçtı: '+esc(Y.ad)+'. Burası arı kovanı gibi: '+top+' haydut. Senin '+asker()+' askerin var. '+(asker()<top?'Bu kadar askerle üstüne gitme.':'Askerin yeter, basabilirsin.')+'</p><div class="b">'+
@@ -64,7 +64,7 @@ function dugme(tip,p){var e=engel(tip,p);if(e==='dost')return '';var g=e?null:ta
   return '<button data-av="bas" data-tip="'+tip+'" data-id="'+esc(p.id)+'"'+(e?' disabled':'')+'>'+bas+'<small>'+esc(alt+ek)+'</small></button>';}
 /* çeteye dokununca: peşine düş ya da konuşmak için yanaş */
 function kart(id){var p=bul('cete',id);if(!p||ogr())return false;var o=document.getElementById('np169k');if(o)o.remove();var say=p.sayi;try{say=ceteGoster(YER[id]);}catch(e){}
-  o=document.createElement('div');o.id='np169k';o.innerHTML='<div class="k av97k" data-g94="cete"><h4>'+(p.prl?'⚔ '+esc(p.ad):'🏴 '+esc(p.ad)+' çetesi')+'</h4><p class="a">'+esc(say)+(p.prl?' paralı asker, kimsenin sancağında değiller':' haydut')+'. Senin '+asker()+' askerin var.</p><div class="b">'+(p.prl&&window.__pr99&&window.__pr99.musait(p.prl)?'<button data-pr99="ac:'+p.prl+'">🤝 Konuş, tut<small style="display:block;margin-top:3px;opacity:.85">parasını verirsen yanında savaşırlar</small></button>':'')+dugme('cete',p)+
+  o=document.createElement('div');o.id='np169k';o.innerHTML='<div class="k av97k" data-g94="cete"><h4>'+(p.prl?'⚔ '+esc(p.ad):p.rs&&window.__hb99&&window.__hb99.mi(p.id)?'👑 '+esc(window.__hb99.ad(p.id)):'🏴 '+esc(p.ad)+' çetesi')+'</h4><p class="a">'+esc(say)+(p.prl?' paralı asker, kimsenin sancağında değiller':' haydut')+'. Senin '+asker()+' askerin var.</p>'+(p.rs&&window.__hb99?window.__hb99.kart(p.id):'')+'<div class="b">'+(p.prl&&window.__pr99&&window.__pr99.musait(p.prl)?'<button data-pr99="ac:'+p.prl+'">🤝 Konuş, tut<small style="display:block;margin-top:3px;opacity:.85">parasını verirsen yanında savaşırlar</small></button>':'')+dugme('cete',p)+
     (p.prl?'':'<button data-av="yak" data-id="'+esc(id)+'">🗣 Yanaş, konuş<small>söz dinler mi, bakarsın</small></button>')+'<button class="k2" data-np2="kapat">Kapat</button></div></div>';document.body.appendChild(o);return true;}
 
 /* ---------- av ---------- */
@@ -101,7 +101,7 @@ function cateSavas(p){S.encCete=p.id;if(asker()>0){savasBaslat({ad:p.ad+(p.prl?'
 function yakala(){var v=S.av97,p=bul(v.tip,v.id);S.av97=null;UI.hiz=1;sal(v.tip,v.id);if(!p)return;
   if(v.kova){yakGoster();S.kov218={id:p.id,ad:adi(v.tip,p),sayi:p.sayi,av:v.tip};kaydet();render();return;}
   try{kazan('binicilik',6);}catch(e){}
-  if(v.tip==='cete')cateSavas(p);
+  if(v.tip==='cete'){cateSavas(p);if(S.savas)S.savas.av97y=1;/* sen yakaladın: reis kaçamaz (oyun_99_haydutbas) */}
   else if(v.tip==='kv'){window.__bl207.kervanSoy(p.id);if(S.savas){S.savas.av97k=p.kul;korkuEkle(3);}}
   else{if(!savasta(p.kul))savasAc(p.kul);window.__bl207o(p.id);}
   kaydet();render();}
