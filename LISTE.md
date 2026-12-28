@@ -80,7 +80,7 @@ Sırayla yapılır; Ömer beğenmeden sonrakine geçilmez. Zar yok, yeni açıl�
 ## 9. Sevilen Bannerlord modlarından fikirler (28 Aralık 2026, Ömer: "1 le başla")
 Kod ve görsel alınmaz, yalnız fikir; kuralı bizimdir. Biri beğenilmeden ötekine geçilmez. 8. bölümle çakışmaz.
 1. Büyüyen haydut reisleri (Bandit Militias): `oyun_99_haydutbas.js`. Denemede, Ömer'in onayını bekliyor.
-2. Esaret hikâyeleri (Captivity Events): bugün üç düğme ve zarlı kaçış var.
-3. Savaş yorgunluğu (Diplomacy): kayıp ve kuşatma sayacı, dolunca barış.
-4. Çalışan garnizon (Improved Garrisons): talim, asker toplama, yol devriyesi.
+2. Savaş yorgunluğu (Diplomacy): `oyun_99_yorgun.js`. Denemede, Ömer'in onayını bekliyor.
+3. Çalışan garnizon (Improved Garrisons): talim, asker toplama, yol devriyesi.
+4. Esaret hikâyeleri (Captivity Events): bugün üç düğme ve zarlı kaçış var.
 5. Kendi köyünü kurma (Player Settlement).

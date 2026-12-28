@@ -259,20 +259,22 @@ function haftalik(){const L=mulk();if(!L.length)return;let K=[];try{K=krlKrallar
    const korku=(L.length>=4?.03:0)+(L.length>=8?.04:0)+((S.itibar||0)>=3000?.02:0);if(yak<=8&&D.il<10&&R()<korku){D.d='savas';D.bas=S.gun;D.skor=0;D.il=Math.max(-100,D.il-20);
     try{krlHaber(`⚔ ${ad(k)} hızla büyümenden korktu ve sana savaş açtı!`);}catch(e){}kartEkle({tip:'ilan',k});}}
   /* barış teklifi */
-  if(D.d==='savas'&&S.gun-(D.bas||0)>=30&&S.gun-(D.teklif208||-99)>=45&&R()<.35){D.teklif208=S.gun;const sk=D.skor||0;
-   const tip=sk>=70?'sehir':sk>=30?'haracAl':sk<=-20?'haracVer':'esit';kartEkle({tip:'baris',k,y:tip,gun:S.gun});}});}
+  if(D.d==='savas'&&S.gun-(D.teklif208||-99)>=45&&(window.__yr99?window.__yr99.teklif(k,D):S.gun-(D.bas||0)>=60)){D.teklif208=S.gun;const sk=D.skor||0;
+   const tk=window.__yr99&&window.__yr99.o(k)>=100,tip=sk>=70?'sehir':sk>=30||tk?'haracAl':sk<=-20?'haracVer':'esit';kartEkle({tip:'baris',k,y:tip,gun:S.gun});}});}
+/* pazarlıkta zar yok: karşı taraf ne kadar yorgunsa o kadar az söz yeter */
+const hit=()=>Math.floor((S.beceri||{}).hitabet||0),ger=(k,t)=>window.__yr99?window.__yr99.gerek(k,t):60;
 function barisHTML(c){const k=c.k,D=diplo(k),A=ad(k),L=mulk();const har=Math.max(40,Math.round(L.length*35));
  if(c.tip==='ilan')return {b:`⚔ ${esc(A)} savaş açtı`,m:`Elçi kapıya bir mızrak saplayıp gitti. ${esc(A)} senin hızla büyümenden korkuyor. Sınır şehirlerini koru.`,s:[['Anlaşıldı','tamam']]};
  const T={sehir:`Savaşı kaybettiklerini biliyorlar. Barış karşılığında bir şehirlerini bırakmayı, üstüne haftalık ${har} akçe haraç ödemeyi teklif ediyorlar.`,
   haracAl:`Savaş onlar için kötü gidiyor. Barış için haftalık ${har} akçe haraç ödemeyi öneriyorlar.`,
   esit:'İki taraf da yoruldu. Hiçbir şey ödemeden barış öneriyorlar.',
   haracVer:`Savaş senin için kötü gidiyor. Barış için senden haftalık ${har} akçe haraç istiyorlar.`}[c.y];
- const s=[['🕊 Kabul et','kabul']];if(c.y!=='haracVer'&&c.y!=='esit')s.push(['🗣 Daha fazlasını iste','fazla']);else if(c.y==='haracVer')s.push(['🗣 Haracı indirmeye çalış','indir']);s.push(['⚔ Reddet, savaş sürsün','ret']);
+ const s=[['🕊 Kabul et','kabul']];if(c.y!=='haracVer'&&c.y!=='esit')s.push([`🗣 Daha fazlasını iste · hitabet ${ger(k,'fazla')} ister, sende ${hit()}`,'fazla']);else if(c.y==='haracVer')s.push([`🗣 Haracı indir · hitabet ${ger(k,'indir')} ister, sende ${hit()}`,'indir']);s.push(['⚔ Reddet, savaş sürsün','ret']);
  return {b:`🕊 ${esc(A)} elçisi: barış`,m:T,s};}
 function barisSec(c,k){const D=diplo(c.k),A=ad(c.k),L=mulk();let har=Math.max(40,Math.round(L.length*35));
  if(k==='ret'){D.il=Math.max(-100,D.il-5);return `${A} elçisini geri gönderdin. Savaş sürüyor.`;}
- if(k==='fazla'){if((S.beceri.hitabet||0)/900+.3>R()){har=Math.round(har*1.6);try{kazan('hitabet',6);}catch(e){}}else{D.il=Math.max(-100,D.il-8);return `Elçi bu küstahlığa kızdı ve döndü. Savaş sürüyor.`;}}
- if(k==='indir'){if((S.beceri.hitabet||0)/900+.25>R()){har=Math.round(har*.5);try{kazan('hitabet',6);}catch(e){}}}
+ if(k==='fazla'){if(hit()>=ger(c.k,'fazla')){har=Math.round(har*1.6);try{kazan('hitabet',6);}catch(e){}}else{D.il=Math.max(-100,D.il-8);return `Elçi bu küstahlığa kızdı ve döndü. Savaş sürüyor.`;}}
+ if(k==='indir'){if(hit()>=ger(c.k,'indir')){har=Math.round(har*.5);try{kazan('hitabet',6);}catch(e){}}}
  D.d='ateskes';D.ateskeBit=S.gun+120;D.bas=S.gun;D.il=cl(D.il+15,-100,100);
  let ek='';
  if(c.y==='sehir'){D.haraci=har;D.haraciBit=S.gun+240;let cs=[];try{cs=Object.keys(CITIES).filter(x=>sahipOf(x)===c.k).sort((a,b)=>(CITY_EK[a].b||1)-(CITY_EK[b].b||1));}catch(e){}

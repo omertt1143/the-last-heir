@@ -18,6 +18,7 @@ function guvenli(c){var G=kusatGuc(c);return {s:mulkSavunma(c),g:G,iyi:!G||mulkS
 function acil(){var h='',L=mulkler(),K=krl(),f=S.sf143||{},b=function(a,i,t,s){return '<button class="kr99u" '+a+'><i>'+i+'</i><span><b>'+t+'</b><small>'+s+'</small></span></button>';};
  L.forEach(function(c){var Q=S.mulk[c].kusat;if(Q)h+=b('data-kr99git="'+c+'"','⚔',es(CITIES[c].ad)+' kuşatma altında',Math.max(0,Q.bit-S.gun)+' gün · savunma '+fm(mulkSavunma(c)*(1+Q.ek))+' · saldırı ≈'+fm(Q.t));});
  if(f.tehdit&&S.mulk[f.tehdit.c])h+=b('data-a="krl" data-t="sf143" data-k="savun"','🛡',es(CITIES[f.tehdit.c].ad)+' üstüne koalisyon yürüyor',fm(f.tehdit.n)+' asker · '+Math.max(0,f.tehdit.bit-S.gun)+' gün · savunmaya geç');
+ if(window.__yr99)window.__yr99.acil().forEach(function(a){h+=b('data-a="krlSek" data-k="dis"','😮‍💨','Halk '+es(KUL_AD[a.k])+' savaşından bıktı',a.g+' gün sonra divan ateşkes imzalar');});
  if(K.komplo)h+=b('data-a="krlSek" data-k="divan"','🗡','Sarayda komplo var',Math.max(0,K.komplo.bit-S.gun)+' gün içinde Divan’da karar ver');
  else if(K.talep)h+=b('data-a="krlSek" data-k="divan"','🏛','Divanda bir talep var',KRL_FAK[K.talep.f].ad+' · '+fm(K.talep.para)+' akçe');
  return h;}
