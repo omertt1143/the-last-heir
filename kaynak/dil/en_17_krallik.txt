@@ -1854,3 +1854,5 @@ ilk eş · görevde = first spouse · on a task
 kıskançlık azalır = jealousy falls
 zehri önler = prevents poison
 {n} eş · huzur = {n} spouses · peace
+Diğer eşler = Other spouses
+{} için = For {}

@@ -62,7 +62,7 @@ function hekim(){if(S.gun%30)return;esler().forEach(({k,w})=>{if(k.ks||(k.gc||0)
  A9().bek.push({tip:'sonuc',sahne:'harem',m:`🩺 Aylardır çocuğunuz olmuyor. Hekim açık konuştu: ${k.ad} sana varis veremeyecek.`+((S.cocuklar||[]).length?'':'\nVaris için yeni bir eş alırsan evde daha az kıskançlık olur.'),ba:'Tamam'});gunlukYaz(`🩺 Hekim, ${k.ad} ile çocuğunuzun olmayacağını söyledi.`);});}
 /* hükümdarın mirasını devralan evladın annesi valide olur */
 {const f=varisSec;varisSec=function(i){let a=null;try{const c=varisler()[i];if(hukum()&&c&&c.anne)a=c.anne;}catch(e){}const r=f.apply(this,arguments);if(r){S.valide=a?{ad:a,g:S.gun}:null;if(a)gunlukYaz(`🏰 Annen ${a}, sarayın büyüğü oldu.`);}return r;};}
-window.__a52={esler,esit,hanEs,EN_COK,hukum,kisir,sebep,sebepYazi,sarsinti,bedel,senlik,unvan,valide,bas,artis,ihmal,osm,kiskan,kiskandir};
+window.__a52={esler,esit,hanEs,EN_COK,hukum,kisir,sebep,sebepYazi,sarsinti,bedel,senlik,unvan,valide,bas,artis,ihmal,osm,kiskan,kiskandir,kutular:(...a)=>kutular(...a),cevir:d=>cevir(d)};
 /* tüccar aileden gelen eş kaçıncı eş olursa olsun al/sat farkını daraltır */
 {const f=marj;marj=function(){const m=f.apply(this,arguments);try{const a=kisi(S.es);if(a&&a.tur!=='tuccar'&&esler().some(e=>e.k.tur==='tuccar'&&!e.k.kacti))return Math.max(.015,m-.015);}catch(e){}return m;};}
 
@@ -150,11 +150,16 @@ function yeniHTML(){const e=S.ev2,n=kadar(),bek2=!n;let h=baslik(bek2?'💍 Evli
  else h+=`<ul class="a52t">${sart(e&&e.sv>=2&&!e.kira,'Evin en az Taş konak olsun')}${sart(e&&e.harem,'Evde haremlik kur (12.000 akçe)')}${sart(nam()>=2,'Namın Saygın olsun')}${sart(adaylar().some(k=>k.gonul>=70),'Gönlü 70 olan bir aday')}</ul><p class="a52p">${sebepYazi()} Düğün ağırlığı her eşte artar. Her eşin aylık gideri 35 akçedir.</p>`;
  return h+'<h5 class="a52b5">Adaylar</h5>'+adayHTML();}
 
+/* harem kutuları: her eş yüzüyle bir kutu; altıdan çoksa son kutu sayfa çevirir. Krallık › Harem de bunu çizer */
+const kutuN=(n,dar)=>dar?(n>4?3:4):n>6?5:6;
+function kutular(oz,cev,sec,dar){const E=esler(),n=E.length,P=kutuN(n,dar),s=Math.ceil(n/P),y=Math.min(UI.a52k||0,s-1);
+ return `<div class="a52kt${dar&&n>3||n===4?' iki':''}">${E.slice(y*P,y*P+P).map(x=>{const q=x.w?x.w.kisk:0,u=unvan(x.k),g=IS()[x.k.id];return `<button ${oz(x)} class="${q>70?'k':q>40?'o':'y'}${sec===x.k.id?' sc':''}"><span class="a52y">${yuz(x.k)}</span>${g?`<i>${GV[g.t][0]}</i>`:''}<b>${esc(x.k.ad)}</b><small>${u||'&nbsp;'}</small><em>💗 ${x.k.gonul} · 🔥 ${q}</em></button>`;}).join('')}${s>1?`<button ${cev} class="cev"><span>›</span><b>Diğer eşler</b><em>${y+1}/${s}</em></button>`:''}</div>`;}
+const cevir=dar=>{const n=kadar();UI.a52k=((UI.a52k||0)+1)%Math.ceil(n/kutuN(n,dar));};
 const KD=[['Mütevazı daire',0],['Süslü daire',600],['Hamamlı daire',1500],['Sultan dairesi',3000]];
-function daireHTML(){const E=esler(),A=A9(),H=S.harem142||{lv:0,aga:false},n=E.length,ort=Math.round(E.reduce((a,x)=>a+(x.w?x.w.kisk:0),0)/n),ic=Math.round((A.ent&&A.ent.ic)||0),y=KD[H.lv+1],dis=mesgul(),sb=Math.max(0,(H.sen??-99)+15-S.gun),sn=senlik(),sy=Math.min(UI.a52p||0,Math.ceil(n/4)-1),V=valide();
+function daireHTML(){const E=esler(),A=A9(),H=S.harem142||{lv:0,aga:false},n=E.length,ort=Math.round(E.reduce((a,x)=>a+(x.w?x.w.kisk:0),0)/n),ic=Math.round((A.ent&&A.ent.ic)||0),y=KD[H.lv+1],dis=mesgul(),sb=Math.max(0,(H.sen??-99)+15-S.gun),sn=senlik(),V=valide();
  const b=(k,ik,ad,alt,kap)=>`<button class="a52b" data-a="krl" data-t="hr142" data-k="${k}" ${kap?'disabled':''}><i>${ik}</i><b>${ad}</b><em>${alt}</em></button>`;
  return baslik(`🏰 Harem · ${KD[H.lv][0]}`)+`<div class="a52d">${cubuk('Kıskançlık',ort,'r')}${cubuk('Entrika',ic,'r')}<p class="a52n">Aylık gider ${fm(n*35+H.lv*40+(H.aga?60:0))} akçe · entrika 85’i geçerse zehir tehlikesi${V?`<br>${osm()?'Valide':'Annen'} ${esc(V.ad)} haremi yatıştırıyor`:''}</p></div>
- <div class="a52e">${E.slice(sy*4,sy*4+4).map(x=>`<button data-a="krl" data-t="a52" data-k="es" data-id="${x.k.id}"><span class="a52y">${yuz(x.k)}</span><p><b>${esc(x.k.ad)}</b><small>${unvan(x.k)?unvan(x.k)+' · ':''}${IS()[x.k.id]?'görevde':'evde'}</small></p><em>💗 ${x.k.gonul}</em><em class="r">🔥 ${x.w?x.w.kisk:0}</em></button>`).join('')}</div>${n>4?dg('esp','','Diğer eşler ›',`${sy+1}/${Math.ceil(n/4)}`):''}
+ ${kutular(x=>`data-a="krl" data-t="a52" data-k="es" data-id="${x.k.id}"`,'data-a="krl" data-t="a52" data-k="esk"')}
  <div class="a52g">${y?b('lv','🏛',y[0],fm(y[1])+' akçe · kıskançlık azalır',dis||S.para<y[1]):''}${H.aga?b('agaKov','🚪','Ağayı gönder','ayda 60 akçe kalır',dis):b('aga','🗝','Harem ağası','300 akçe · zehri önler',dis||S.para<300)}${b('senlik','🎉','Şenlik yap',sb?sb+' gün sonra':sn.f+' akçe · gönül +'+sn.g,dis||S.para<sn.f||sb)}</div>`;}
 
 const EG=[['dovus','⚔','Silah'],['bilgi','📚','İlim'],['ticaret','🧳','Ticaret'],['siyaset','🏛','Saray']];
@@ -185,7 +190,8 @@ const _an=ansikHTML;ansikHTML=function(){if(!S||UI.sekme!=='harem')return _an.ap
  if(a==='krl'&&d&&d.t==='evg160'&&UI.sekme==='harem'&&UI.haremSek){UI.haremSek=UI.haremSek==='gonder'?'cocuk':null;render();try{window.scrollTo(0,0);}catch(e){}return true;}/* alt sayfadan geri: önce aileye */
  if(a!=='krl'||!d||d.t!=='a52')return f.apply(this,arguments);
  const k=d.k,t=this,sec=()=>{const L=esler();return (L.find(x=>x.k.id===UI.a52es)||L[0]||{k:{}}).k.id;};
- if(k==='esp')UI.a52p=((UI.a52p||0)+1)%Math.ceil(kadar()/4);
+ if(k==='esk')cevir();
+ else if(k==='esp')UI.a52p=((UI.a52p||0)+1)%Math.ceil(kadar()/4);
  else if(k==='es'){UI.a52es=d.id;UI.haremSek=null;}
  else if(k==='cc')UI.a52c=d.id;
  else if(['cocuk','daire','bilgi','yeni','is','gonder'].includes(k))UI.haremSek=k;
@@ -230,6 +236,13 @@ if(typeof document!=='undefined'&&document.createElement&&document.head&&documen
 .a52ad,.a52e{display:grid;gap:7px}.a52ad>div,.a52 .a52e button{display:flex;align-items:center;gap:10px;width:100%;padding:0;border:0;background:none;text-align:left;box-shadow:none}
 .a52ad .a52y,.a52e .a52y{width:46px;height:54px;flex:none}.a52ad p,.a52e p{flex:1;min-width:0}.a52ad small,.a52e small{display:block}
 .a52ad em,.a52e em{font-style:normal;font-size:13px;color:var(--k-s);font-variant-numeric:tabular-nums}.a52ad em.ok{color:#8fd08a}
+.a52kt{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.a52kt.iki{grid-template-columns:repeat(4,1fr)}
+html body #app .win .a52kt button{position:relative;display:flex;flex-direction:column;align-items:center;gap:0;min-width:0;min-height:0;margin:0;padding:0 0 5px;overflow:hidden;border:1.5px solid var(--k-mk);border-bottom:4px solid #6fd18a;border-radius:12px;background:linear-gradient(var(--k-b1),var(--k-b2));color:var(--k-y);font:inherit;text-align:center;box-shadow:none}
+html body #app .win .a52kt button.o{border-bottom-color:#e6b45a}html body #app .win .a52kt button.k{border-bottom-color:#d0604f}html body #app .win .a52kt button.sc{border-color:var(--k-m);box-shadow:0 0 0 2px var(--k-m)}
+.a52kt .a52y{width:100%;height:92px;border-radius:0}.a52kt .a52y svg,.a52kt .a52y img{display:block;width:100%;height:auto;margin-top:-3%}.a52kt i{position:absolute;top:4px;right:4px;font-style:normal;font-size:15px;background:#000a;border-radius:8px;padding:1px 4px}
+.a52kt b{max-width:100%;margin-top:3px;font-size:14px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.a52kt small{font-size:12px;line-height:1.2;color:var(--k-m)}.a52kt em{font-style:normal;font-size:12px;line-height:1.3;white-space:nowrap}
+html body #app .win .a52kt .cev{justify-content:center;border-bottom:1.5px solid var(--k-mk)}.a52kt .cev span{font-size:34px;line-height:1;color:var(--k-m)}
+@media(max-height:760px){.a52kt .a52y{height:78px}}
 .a52i dt{font-size:14px;font-weight:600;color:var(--k-m);margin-top:8px}.a52i dt:first-child{margin-top:0}.a52i dd{font-size:14px}
 @media(max-height:760px){.a52{gap:7px;padding:7px 12px 12px}.a52s:not(.cc) .a52y{aspect-ratio:1}.a52 .a52b{min-height:60px}.a52 .a52f .a52b{min-height:50px}}
 `;document.head.appendChild(st);}

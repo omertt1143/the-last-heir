@@ -6,7 +6,7 @@
    Resimler oyunda zaten var olanlardır; mekânlar krallığa göre değişir (kart/yer/<mekân>_<krallık>.jpg). */
 (function(){
 'use strict';
-if(typeof window==='undefined'||typeof document==='undefined'||!document.body||!document.querySelector||!document.createElement||window.__sim196||window.__g54||typeof render!=='function')return;window.__g54=1;
+if(typeof window==='undefined'||typeof document==='undefined'||!document.body||!document.querySelector||!document.createElement||window.__sim196||window.__g54||typeof render!=='function')return;window.__g54={res:function(k){return res(k);}};
 var K9={osm:1,saf:1,ven:1,alm:1,mos:1,kir:1,ita:1,fra:1,leh:1},DOGU={osm:1,saf:1,kir:1};
 function kr(){var k=null;try{k=S.ekran==='oyun'&&window.__krallik?window.__krallik.kod():S.civ&&S.civ.k;}catch(e){}return K9[k]?k:'osm';}
 var yer=function(a){return 'kart/yer/'+a+'_'+kr()+'.jpg';};
