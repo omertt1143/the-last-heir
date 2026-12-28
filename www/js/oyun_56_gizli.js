@@ -69,14 +69,19 @@ const isB=k=>IS.find(i=>i.k===k);
 /* Ömer, 24 Aralık: gizli işler kazançlı ama savaş gelirinin altında kalsın, abartı yok; riskli olsun, aynı iş üst üste yapılınca kazanç düşsün */
 const carp=L=>[1,1.3,1.6,1.9,2.2][L-1];
 const taban=(k,L)=>Math.round(isB(k).para*carp(L));
-const acikMi=i=>rutbe()>=i.r,lvAcik=(k,L)=>L<=(ST().lv[k]||0)+1;
+/* HER ŞEHİRDE BAŞTAN (Ömer, 28 Aralık): yeni şehirde kimse seni tanımaz, önce küçük işler. sh[şehir] orada biten iş sayısı, TNR o iş için gereken.
+   Sokak Ağası'nın (rütbe 3) ve o şehirde çetesi olanın ünü önden gider, baştan başlamaz. Rütbe, yıldız ve beceri hiç silinmez. */
+const TNR={konak:2,kayik:2,ferman:4,baskin:4};
+const sehirIs=()=>{const s=ST();if(!s.sh){s.sh={};if(Object.keys(s.lv).length&&S.sehir)s.sh[S.sehir]=4;/* eski kayıt: bulunduğu şehir onu tanır */}return s.sh[S.sehir]||0;};
+const tanin=k=>rutbe()>=3||((S.yeralti||{}).lider||{})[S.sehir]?0:Math.max(0,(TNR[k]||0)-sehirIs());
+const acikMi=i=>rutbe()>=i.r&&!tanin(i.k),lvAcik=(k,L)=>L<=(ST().lv[k]||0)+1;
 /* enerji: her iş yorar. Büyük işlerden sonra o iş soğuyana kadar beklenir (gün). Aynı iş bir günde ikiden çok yapılırsa çarşı uyanır, kazanç düşer. */
 const ENRJ={kese:10,yuzuk:8,konak:15,kayik:14,ferman:14,baskin:22,konvoy:28,saray:35},BEK={baskin:3,konvoy:7,saray:20};
 const enj=()=>{try{return enerji();}catch(e){return 100;}},gun=()=>S.gun||0;
 const bekle=k=>{const b=ST().bk&&ST().bk[k];return b?Math.max(0,b-gun()):0;};
-const kacinci=k=>{const s=ST(),g=s.gs=s.gs&&s.gs.g===gun()?s.gs:{g:gun(),n:{}};return g.n[k]||0;};
-/* son yedi günde aynı iş: çarşı tanır, kazanç düşer */
-const hafta=k=>{const s=ST();s.hf=(s.hf||[]).filter(x=>gun()-x[0]<7);return s.hf.filter(x=>x[1]===k).length;};
+const kacinci=k=>{const s=ST(),g=s.gs=s.gs&&s.gs.g===gun()?s.gs:{g:gun(),n:{}};return g.n[S.sehir+'|'+k]||0;};
+/* son yedi günde aynı şehirde aynı iş: çarşı tanır, kazanç düşer. Başka şehirde baştan başlar; büyük işin beklemesi (BEK) ise her yerde ortaktır */
+const hafta=k=>{const s=ST();s.hf=(s.hf||[]).filter(x=>gun()-x[0]<7);return s.hf.filter(x=>x[1]===k&&(x[2]||S.sehir)===S.sehir).length;};
 const haftaCarp=k=>[1,1,.85,.7,.55,.45][Math.min(5,hafta(k))];
 const pay=k=>k==='yuzuk'?1:[1,1,.7,.5,.35][Math.min(4,kacinci(k))]*haftaCarp(k);
 /* aranma yüksekken iş bitse bile subaşına yakalanabilirsin: ganimet gider, ceza ödenir, bu şehirde birkaç gün iş yok */
@@ -90,7 +95,7 @@ function dur(){cancelAnimationFrame(raf);raf=0;}
 
 /* ---- menü ---- */
 const BAHIS_EN=L=>[10,30,60,120,200][L-1];
-function hub(){try{if(!S||S.aktif||S.duello||S.savas)return;}catch(e){return;}dur();O=null;ekran='hub';const y=yer(),kart=i=>{const a=acikMi(i),l=ST().lv[i.k]||0;return `<button class="gz-k${a?'':' kilit'}${i.k==='saray'?' buyuk':''}" data-g="${a?'is':'kilit'}" data-k="${i.k}" style="background-image:linear-gradient(180deg,rgba(0,0,0,.06) 20%,rgba(8,4,2,.92)),url(${i.img})"><span class="gz-ik">${a?i.ik:'🔒'}</span>${l?`<span class="gz-yl">${'★'.repeat(l)}</span>`:''}<b>${i.ad}</b><small>${!a?RAD[i.r]+' olunca':bekle(i.k)?`⏳ ${bekle(i.k)} gün sonra`:i.alt}</small></button>`;};
+function hub(){try{if(!S||S.aktif||S.duello||S.savas)return;}catch(e){return;}dur();O=null;ekran='hub';const y=yer(),kart=i=>{const a=acikMi(i),l=ST().lv[i.k]||0;return `<button class="gz-k${a?'':' kilit'}${i.k==='saray'?' buyuk':''}" data-g="${a?'is':'kilit'}" data-k="${i.k}" style="background-image:linear-gradient(180deg,rgba(0,0,0,.06) 20%,rgba(8,4,2,.92)),url(${i.img})"><span class="gz-ik">${a?i.ik:'🔒'}</span>${l?`<span class="gz-yl">${'★'.repeat(l)}</span>`:''}<b>${i.ad}</b><small>${!a?(rutbe()<i.r?RAD[i.r]+' olunca':tanin(i.k)+' iş sonra'):bekle(i.k)?`⏳ ${bekle(i.k)} gün sonra`:i.alt}</small></button>`;};
  kutu().innerHTML=`<div class="gz-ic"><header><div><h2>🕶 Gizli işler</h2><p>${CITIES[S.sehir].ad} · ${RAD[rutbe()]} · 💰 ${fmt2(S.para)}</p></div><button class="gz-x" data-g="kapat" aria-label="Kapat">✕</button></header>
  <div class="gz-ar" title="Aranma"><span>${CITIES[S.sehir].ad} · aranma</span><i><u style="width:${cl(y.heat,0,100)}%"></u></i><b>${Math.round(y.heat)}</b>${y.heat>=25&&window.__ar99&&__ar99.sakinYaz()?`<div class="gz-sk">🌙 ${__ar99.sakinYaz()}</div>`:''}</div>
  ${KD.map((d,n)=>`<h3>${d[0]} <small>${d[1]}</small></h3><div class="gz-sr s${n}">${IS.filter(i=>i.kd===n).map(kart).join('')}</div>`).join('')}</div>`;}
@@ -105,7 +110,7 @@ function hazirlik(k){dur();O=null;ekran='haz';sec52=k;const i=isB(k),b=ST().lv[k
 
 /* ---- oyun ekranı ---- */
 function yorgunMu(k){if(enj()>=ENRJ[k])return false;const f=window.__tk238f;try{if(f&&f.kart)f.kart(isB(k).ad,ENRJ[k]);else toast('Çok yorgunsun; önce dinlen.');}catch(e){}return true;}
-function basla(k,L){dur();sec52=k;LV=L||LV;if(bekle(k)||kovuk()||!lvAcik(k,LV)||!acikMi(isB(k))||(k==='yuzuk'&&S.para<BAHIS_EN(LV)))return hazirlik(k);if(yorgunMu(k))return hazirlik(k);S.enerji=Math.max(0,enj()-ENRJ[k]);const kz=pay(k),n0=kacinci(k);ST().gs.n[k]=n0+1;(ST().hf=ST().hf||[]).push([gun(),k]);ekran='oyun';const i=isB(k);
+function basla(k,L){dur();sec52=k;LV=L||LV;if(bekle(k)||kovuk()||!lvAcik(k,LV)||!acikMi(isB(k))||(k==='yuzuk'&&S.para<BAHIS_EN(LV)))return hazirlik(k);if(yorgunMu(k))return hazirlik(k);S.enerji=Math.max(0,enj()-ENRJ[k]);const kz=pay(k),n0=kacinci(k);ST().gs.n[S.sehir+'|'+k]=n0+1;(ST().hf=ST().hf||[]).push([gun(),k,S.sehir]);ekran='oyun';const i=isB(k);
  kutu().innerHTML=`<div class="gz-oy"><header><b class="gz-ad">${i.ik} ${i.kisa||i.ad}</b><span class="gz-pr"></span><button class="gz-x" data-g="cik" aria-label="Çık">✕</button></header><div class="gz-sh"><canvas></canvas></div><footer class="gz-ft"></footer></div>`;
  cv=el.querySelector('canvas');g=cv.getContext('2d');
  O={k,L:LV,kc:n0,t:0,para:0,taban:Math.round(taban(k,LV)*kz),pr:[],yz:[],tk:tk.slice(),W:0,H:0,ust:1+Math.min(.3,bec(i.bc)/1000*.3),bitti:0};
@@ -131,7 +136,7 @@ function kaybetti(o,m){if(o.bitti)return;o.zafer=0;o.m=m;o.bitti=1.1;o.kizar=.5;
 const bm=a=>{try{return window.__bcM?window.__bcM(a):1;}catch(e){return 1;}},yet=k=>k==='kese'?bm('kese')*(1+(window.__bcP?window.__bcP('gizlilik')*.01:0)):k==='konak'||k==='saray'?bm('ev'):k==='yuzuk'?bm('barbut'):1;
 const yakala=()=>{const h=yer().heat;return h<40?0:cl((h-30)/140,0,.5);};
 function sonuc(){const o=O,i=isB(o.k),y=yer(),yk=o.zafer&&o.para>0&&o.k!=='yuzuk'&&R()<yakala();if(yk){o.zafer=0;o.yk=1;o.kayip=Math.min(S.para,Math.round(o.taban*.15*bm('ceza')));(ST().kov=ST().kov||{})[S.sehir]=gun()+4;try{const L=S.lordIliski||(S.lordIliski={});L[S.sehir]=cl((L[S.sehir]||0)-5,-100,100);}catch(e){}o.m='İşi bitirdin ama köşede subaşının adamları bekliyordu. Ganimet elinden alındı, ceza kesildi; birkaç gün bu şehirde kimse seninle iş yapmaz.';}dur();ekran='son';const c=[],q=o.L,bos=o.zafer&&!(o.para>0);/* eli boş dönen ne kazanır ne yakalanır */let p=0,sp=0,h=0;
- if(bos)o.oran=0;else if(o.zafer){if(BEK[o.k])(ST().bk=ST().bk||{})[o.k]=gun()+BEK[o.k];p=Math.round(o.para*yet(o.k));sp=Math.round(i.sp*(1+(q-1)*.35)*cl(o.oran,.4,1.3));h=i.ht;S.para+=p;ST().lv[o.k]=Math.max(ST().lv[o.k]||0,o.oran>=.6?q:0);y.saygi+=Math.max(1,Math.round(sp/6));try{kazan(i.bc,4+q*2);}catch(e){}try{window.__sr187.puan(sp);}catch(e){}ses(q>=4||i.kd===2?'zafer':'coin',0);}
+ if(bos)o.oran=0;else if(o.zafer){const kp=IS.filter(x=>rutbe()>=x.r&&tanin(x.k)),n0=sehirIs();ST().sh[S.sehir]=n0+1;const yn=kp.filter(x=>!tanin(x.k));if(yn.length)o.m+=` ${CITIES[S.sehir].ad} sokakları seni tanıdı. Yeni iş var: ${yn.map(x=>x.ad).join(', ')}.`;if(BEK[o.k])(ST().bk=ST().bk||{})[o.k]=gun()+BEK[o.k];p=Math.round(o.para*yet(o.k));sp=Math.round(i.sp*(1+(q-1)*.35)*cl(o.oran,.4,1.3));h=i.ht;S.para+=p;ST().lv[o.k]=Math.max(ST().lv[o.k]||0,o.oran>=.6?q:0);y.saygi+=Math.max(1,Math.round(sp/6));try{kazan(i.bc,4+q*2);}catch(e){}try{window.__sr187.puan(sp);}catch(e){}ses(q>=4||i.kd===2?'zafer':'coin',0);}
  else{h=Math.round(i.ht*1.6);const cz=o.kayip!=null?o.kayip:Math.min(S.para,Math.round(o.taban*.08*bm('ceza')));p=-Math.min(S.para,cz);S.para+=p;ses('yenilgi',0);}
  y.heat=cl(y.heat+h,0,100);if(window.__ar99&&h){const yy=[__ar99.yay(o.k,h),__ar99.uyari()].filter(Boolean).join(' ');if(yy)o.m+=' '+yy;}if(o.zafer&&!bos&&(o.k==='baskin'||o.k==='konvoy'))S.korku=cl((S.korku||0)+4+q,0,100);
  c.push([p>=0?'iyi':'kotu',(p>=0?'+':'−')+fmt2(Math.abs(p)),'akçe']);if(sp)c.push(['iyi','+'+sp,'sokak puanı']);if(h)c.push(['kotu','+'+h,'aranma']);
@@ -146,7 +151,7 @@ function sonuc(){const o=O,i=isB(o.k),y=yer(),yk=o.zafer&&o.para>0&&o.k!=='yuzuk
 
 function tikla(e){const b=e.target.closest('[data-g]');if(!b||b.disabled)return;const a=b.dataset.g,k=b.dataset.k;e.stopPropagation();
  if(a==='kapat')kapat();else if(a==='hub')hub();else if(a==='is'){LV=Math.min(5,(ST().lv[k]||0)+1);hazirlik(k);}
- else if(a==='kilit'){try{toast('🔒 Bu iş için rütben yetmiyor. Sokak puanı topla.');}catch(x){}}
+ else if(a==='kilit'){try{toast(tanin(k)&&rutbe()>=isB(k).r?`🔒 ${CITIES[S.sehir].ad} seni daha tanımıyor. Önce ${tanin(k)} iş daha bitir.`:'🔒 Bu iş için rütben yetmiyor. Sokak puanı topla.');}catch(x){}}
  else if(a==='lv'){LV=+k;hazirlik(sec52);}else if(a==='tk'){if(tk.includes(k))tk=tk.filter(x=>x!==k);else{tk.push(k);if(tk.length>2)tk.shift();}hazirlik(sec52);}
  else if(a==='yorgun')yorgunMu(sec52);else if(a==='basla')basla(sec52,LV);else if(a==='tekrar')basla(sec52,LV);else if(a==='ileri')basla(sec52,Math.min(5,LV+1));else if(a==='haz')hazirlik(sec52);
  else if(a==='cik'){if(O&&OY[O.k].cik&&OY[O.k].cik(O))return;hazirlik(sec52);}
