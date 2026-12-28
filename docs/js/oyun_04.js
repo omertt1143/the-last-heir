@@ -1428,7 +1428,7 @@ function duelloBitir(z){const d=S.duello,p=snap();d.bitti=true;d.zafer=z;let m;
  else if(d.tip==='ogrreis'){if(z){kazan('dovus',12);itibarEkle(5);S.say=S.say||{};S.say.haydut=(S.say.haydut||0)+1;m=`${d.ad} toza düştü; adamları dağılıp kaçtı.`;}else{kazan('dovus',6);m=`${d.ad} seni yere serdi; ama köylüler yetişince haydutlar kaçtı.`;}}
  else if(d.tip==='turnuva'){m=turnuvaSonuc(z);}
  else if(d.tip==='arena'){if(z){S.para+=d.odul;itibarEkle(d.nm);kazan('dovus',16);m=`${d.ad} yere serildi! ${d.odul} akçe ödül aldın.`;}else{kazan('dovus',8);m=`${d.ad} seni yendi. Ders aldın, giriş ücreti gitti.`;}S.arenaLog.unshift(m);S.arenaLog=S.arenaLog.slice(0,6);}
- else{if(z){kazan('dovus',18);itibarEkle(Math.max(2,Math.round(zaferNam(d.sayi)/namBolen())));m=`Reis ${d.ad} toza düştü; adamları dağılıp kaçtı.`+hayduttanZafer();}else{const k=Math.max(5,Math.round(S.para*0.15));S.para=Math.max(0,S.para-k);kazan('dovus',6);m=`Reise yenildin. Seni soyup bıraktılar: ${k} akçe gitti.`;}}
+ else{if(z){kazan('dovus',18);itibarEkle(Math.max(2,Math.round(zaferNam(d.sayi)/namBolen())));m=`${d.ad==="Ödül avcısı"?d.ad:"Reis "+d.ad} toza düştü; adamları dağılıp kaçtı.`+hayduttanZafer();}else{const k=Math.max(5,Math.round(S.para*0.15));S.para=Math.max(0,S.para-k);kazan('dovus',6);m=`Reise yenildin. Seni soyup bıraktılar: ${k} akçe gitti.`;}}
  d.sonMetin=m;d.chg=fark(p);}
 function duelloKapat(){const d=S.duello;clearTimeout(DUEL_T2);clearTimeout(DUEL_A);S.duello=null;
  if(d.tip==='ogretici'||d.tip==='ogrreis'){if(S.ogretici){S.ogretici.sonuc=d.sonMetin;if(d.tip==='ogretici')ogrIleri();}kaydet();render();window.scrollTo(0,0);return;}

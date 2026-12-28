@@ -354,7 +354,7 @@ if(typeof adim==='function'){const _a=adim;adim=function(){try{const a=S&&S.akti
   const ord=(typeof orduSay==='function'?orduSay():0);
   if(a.hkp==null)a.hkp=.35+Math.random()*.3;
   const nefes=!window.__yt78||window.__yt78.izin(a.gun>=UZUN||sanli()?.4:1.5);/* uzun yolda ara kısadır, yoksa yol nefes süresinde biter */
-  const C=(S.ceteler||[]).find(C=>!C.olu&&!C.av&&!C.prl&&!a.cg[C.id]&&a.yer!==C.id&&!(!C.gorev&&window.__gr99&&window.__gr99.korur(P.x,P.y,C.sayi))&&Math.hypot(C.x-P.x,C.y-P.y)<2.1*(window.__bcM?window.__bcM('cete'):1));
+  const C=(S.ceteler||[]).find(C=>!C.olu&&!C.av&&!C.prl&&!C.od&&!a.cg[C.id]&&a.yer!==C.id&&!(!C.gorev&&window.__gr99&&window.__gr99.korur(P.x,P.y,C.sayi))&&Math.hypot(C.x-P.x,C.y-P.y)<2.1*(window.__bcM?window.__bcM('cete'):1));
   const K=C||(nefes?yolCetesi(a,P,ord):null);
   if(K===C&&C&&!C.gorev&&(a.hk||0)>=yolSinir(a))a.cg[C.id]=1;
   else if(K&&(nefes||K.gorev)){a.cg[K.id]=1;/* nefes dolmadıysa işaretlenmez: çete hâlâ yakındaysa birazdan keser */
