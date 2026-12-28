@@ -230,7 +230,7 @@ huzurSoru=function(c){const r=Math.random();
 })();
 /* tarihî şahısların kişiye özel sohbetleri (anlatıcı sesiyle, uydurma alıntı yok) */
 (function(){const SON={zanaat:'Ustalık sırlarını öğrendin.',bilgi:'Bilgi dağarcığın genişledi.',siyaset:'Devlet işlerinin derinliğini kavradın.',hitabet:'Sözün gücünü yeniden keşfettin.',taktik:'Meydanı yeni bir gözle okudun.',ticaret:'Pazarın ince hesabını anladın.',izsurme:'Bozkırın ve yolun dilini öğrendin.',binicilik:'Atın ruhunu anladın.'};const OZEL={
- edirne:['Selimiye\'nin kubbesi nasıl ayakta duruyor?','Kubbenin sekiz büyük ayağa oturduğunu, yükün duvarlara değil ayaklara bindirildiğini anlattı. Ustası Sinan\'ın planını taş taş nasıl uyguladığını gösterirken gözleri parladı.'],
+ edirne:['Büyük bir kubbe nasıl ayakta durur?','Yükün duvarlara değil ayaklara bindirildiğini anlattı. Ustası Sinan\'ın Edirne için çizdiği sekiz ayaklı planı taş taş gösterirken gözleri parladı.'],
  selanik:['Selanik\'in cemaati nasıl bu kadar canlı?','Sürgünle gelen ailelerin dokuma atölyeleri, matbaalar ve ilim meclisleriyle şehri nasıl bir ticaret ve bilgi limanına çevirdiğini anlattı.'],
  belgrad:['Rumeli\'yi nasıl yönetirsiniz?','Yol, kale ve vergi işlerinin birbirine bağlı olduğunu anlattı: adaletle toplanan vergi orduyu doyurur, doyan ordu da sınırı korur.'],
  bursa:['Nefsimi nasıl terbiye ederim?','Sakin bir sesle gösterişin bir yük olduğunu, az ama sürekli çalışmanın kalbi yatıştırdığını anlattı. Sana bir kâse sıcak çorba ikram etti.'],
@@ -478,7 +478,7 @@ document.addEventListener('click',ev=>{
  if(a==='turnuvaTur'){if(S.yaraliGun&&S.gun<S.yaraliGun){toast('Yaraların iyileşmeden dövüşemezsin.');return;}if(!enerjiHarca('turnuva'))return;turnuvaTur();kaydet();render();window.scrollTo(0,0);return;}
  if(a==='turnuvaBirak'){yap(()=>{if(S.turnuva)S.turnuva.bitti=true;return 'Turnuvadan çekildin.';});return;}
  if(a==='turnuvaHedef'){const k=b.dataset.c;if(!CITIES[k])return;S.panel=null;S.mod='dunya';S.hedef=k;S.hedefYer=null;UI.sekme='harita';kaydet();render();yolPaneleKaydir();return;}
- if(a==='talim'){yap(()=>{const u=talimUcret();if(!orduSay()||S.talimGun===S.gun||S.para<u)return null;S.para-=u;S.talimGun=S.gun;for(const t in S.ordu)if(S.ordu[t]>0)S.tecrube[t]=(S.tecrube[t]||0)+S.ordu[t]*4;S.asker.moral=clamp(S.asker.moral+3,0,100);return `Askerlerin bütün gün talim yaptı: tecrübe arttı, moral +3.`;});return;}
+ if(a==='talim'){yap(()=>{const u=talimUcret();if(!orduSay()||S.talimGun===S.gun||S.para<u)return null;S.para-=u;S.talimGun=S.gun;for(const t in S.ordu)if(S.ordu[t]>0)S.tecrube[t]=(S.tecrube[t]||0)+S.ordu[t]*(4+(window.__th99?window.__th99.talim(t):0));S.asker.moral=clamp(S.asker.moral+3,0,100);return `Askerlerin bütün gün talim yaptı: tecrübe arttı, moral +3.`;});return;}
  if(a==='terfi'){yap(()=>terfi(b.dataset.k,b.dataset.u));return;}
  if(a==='asker'){yap(()=>{const u=askerUcret();if(cap()-S.asker.sayi<5||S.para<u)return null;S.para-=u;askerEkle('azap',5);return `${CITIES[S.sehir].ad} köylerinden 5 genç sancağına katıldı. Onları beslemek için pazardan buğday almayı unutma.`;});return;}
  if(a==='bahsis'){yap(()=>{if(S.para<BAHSIS)return null;S.para-=BAHSIS;S.kabulIzin[S.sehir]=S.gun;return 'Kâtip akçeleri avucunda tarttı, gülümsedi: "Bugün efendimin keyfi yerinde."';});return;}

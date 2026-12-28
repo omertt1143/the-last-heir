@@ -24,7 +24,7 @@ const CIVS=[
 {k:'saf',ad:'Safevi İran',bolge:'İran platosu',han:'Kervansaray hanı',merkez:'Ulu Çarşı',d:'Şii devlet, ipek yolu ve şah sarayı.'},
 {k:'ven',ad:'Venedik Cumhuriyeti',bolge:'Adriyatik kıyısı',han:'Yabancı tüccar hanı',merkez:'Rialto Meydanı',d:'Deniz ticareti, loncalar ve uzak liman hatları.'},
 {k:'alm',ad:'Alman İmparatorluğu',bolge:'Orta Avrupa',han:'Gasthof (han)',merkez:'Şehir meydanı',d:'Serbest imparatorluk kenti, demircilik ve yeni icatlar.'},
-{k:'mos',ad:'Moskova Büyük Dükalığı',bolge:'Doğu Avrupa ovası',han:'Kervansaray hanı',merkez:'Kremlin çevresi',d:'Yükselen dük, uzun kışlar ve geniş ormanlar.'},
+{k:'mos',ad:'Moskova Çarlığı',bolge:'Doğu Avrupa ovası',han:'Kervansaray hanı',merkez:'Kremlin çevresi',d:'Yükselen dük, uzun kışlar ve geniş ormanlar.'},
 {k:'kir',ad:'Kırım Hanlığı',bolge:'Kırım yarımadası',han:'Kervansaray hanı',merkez:'Çarşı',d:'Göçebe süvari, Karadeniz ticareti ve sarayın gölgesi.'},
 {k:'ita',ad:'İtalyan Devletleri',bolge:'İtalya yarımadası',han:'Osteria',merkez:'Piazza',d:'Rönesans şehirleri, bankerler, sanatçılar ve paralı kondotiyerler.'},
 {k:'fra',ad:'Fransa Krallığı',bolge:'Batı Avrupa',han:'Auberge',merkez:'Pazar meydanı',d:'Kalabalık krallık, şövalye geleneği ve Lyon’un ipek atölyeleri.'},
@@ -272,12 +272,12 @@ const ASKERLER={
 const SINIFAD={piyade:'Piyade',okcu:'Okçu',suvari:'Süvari'};
 const ASKER_KUL={
  osm:{acemi:'Acemi oğlan',azap:'Kalkanlı azap',okcu:'Azap okçusu',akinci:'Akıncı',yeniceri:'Yeniçeri',kemankes:'Kemankeş',sipahi:'Sipahi süvarisi'},
- ven:{acemi:'Popolano acemi',azap:'Schiavone piyadesi',okcu:'Arbaletçi',akinci:'Stradiot',yeniceri:'Zırhlı fanti',kemankes:'Ceneviz arbaletçisi',sipahi:'Ağır stradiot'},
+ ven:{acemi:'Popolano acemi',azap:'Schiavone piyadesi',okcu:'Arkebüzcü',akinci:'Stradiot',yeniceri:'Zırhlı fanti',kemankes:'Usta arkebüzcü',sipahi:'Ağır stradiot'},
  alm:{acemi:'Köylü acemi',azap:'Landsknecht mızrakçısı',okcu:'Arkebüzcü',akinci:'Hafif süvari',yeniceri:'Doppelsöldner',kemankes:'Usta arkebüzcü',sipahi:'Reiter süvarisi'},
  mos:{acemi:'Köylü acemi',azap:'Mızraklı piyade',okcu:'Okçu',akinci:'Hafif atlı',yeniceri:'Strelets tüfekçisi',kemankes:'Usta okçu',sipahi:'Boyar süvarisi'},
  kir:{acemi:'Genç Tatar',azap:'Tatar piyadesi',okcu:'Atlı okçu',akinci:'Nogay atlısı',yeniceri:'Kırım muhafızı',kemankes:'Usta atlı okçu',sipahi:'Mirza süvarisi'},
- ita:{acemi:'Contadino acemi',azap:'Pikeli fante',okcu:'Arbaletçi',akinci:'Hafif cavalleggero',yeniceri:'Kondotiyer piyadesi',kemankes:'Usta arkebüzcü',sipahi:'Kondotiyer süvarisi'},
- fra:{acemi:'Köylü acemi',azap:'Gascon piyadesi',okcu:'Arbaletçi',akinci:'Hafif süvari',yeniceri:'İsviçreli paralı',kemankes:'Arkebüzcü',sipahi:'Jandarm şövalyesi'},
+ ita:{acemi:'Contadino acemi',azap:'Pikeli fante',okcu:'Arkebüzcü',akinci:'Hafif cavalleggero',yeniceri:'Kondotiyer piyadesi',kemankes:'Usta arkebüzcü',sipahi:'Kondotiyer süvarisi'},
+ fra:{acemi:'Köylü acemi',azap:'Gascon piyadesi',okcu:'Arkebüzcü',akinci:'Hafif süvari',yeniceri:'Eski bant gazisi',kemankes:'Usta arkebüzcü',sipahi:'Jandarm şövalyesi'},
  leh:{acemi:'Köylü acemi',azap:'Hajduk piyadesi',okcu:'Kazak okçusu',akinci:'Kazak atlısı',yeniceri:'Piechota tüfekçisi',kemankes:'Usta kazak okçusu',sipahi:'Kanatlı hüsar'},
  saf:{acemi:'Köylü acemi',azap:'Safevi piyadesi',okcu:'Okçu',akinci:'Hafif atlı',yeniceri:'Tüfengçi',kemankes:'Kızılbaş okçusu',sipahi:'Kızılbaş süvarisi'}};
 const KUL_CARP={ven:{okcu:1.1},alm:{piyade:1.12},mos:{piyade:1.05},kir:{suvari:1.15,okcu:1.05},saf:{suvari:1.1}};
@@ -419,6 +419,8 @@ function vasKayip(b,l){const k=S.sf143&&S.sf143.kont;if(!k||!(b>0)||!(l>0))retur
 function askerKayip(n,nakil){n=Math.min(n,orduSay());if(!nakil)vasKayip(S.asker.sayi,n);for(let i=0;i<n;i++){const top=S.asker.sayi;let r=Math.random()*top;for(const t in S.ordu){r-=S.ordu[t];if(r<0){S.ordu[t]--;if(!S.ordu[t])delete S.ordu[t];break;}}orduSay();}return n;}
 function orduGucHam(){return Object.keys(S.ordu).reduce((a,t)=>a+S.ordu[t]*ASKERLER[t].guc,0);}
 function orduUcret(){return Object.keys(S.ordu).reduce((a,t)=>a+S.ordu[t]*ASKERLER[t].ucret,0);}
+/* ücret yazısı: akıncı maaş almaz, tımarlı toprağından geçinir (oyun_99_tarih.js) */
+function ucretYaz(A){return A.ode==='ganimet'?'maaşsız, ganimetle':`günde ${A.ucret} akçe${A.ode==='toprak'?', tımarlıysa 0':''}`;}
 function orduOran(){const o={piyade:0,okcu:0,suvari:0},n=orduSay()||1;for(const t in S.ordu)o[ASKERLER[t].sinif]+=S.ordu[t]/n;return o;}
 function birimUcret(t){const vas=S.hizmet&&S.hizmet.tur!=='parali'&&S.hizmet.lord===S.sehir;return Math.round(ASKERLER[t].pesin*(S.askerCarpan||1)*(1-(S.lordIliski[S.sehir]||0)/250)*(vas?0.7:1));}
 function havuz(c){const H=S.havuz[c];if(!H||S.gun-H.gun>=7){const b=CITY_EK[c].b,il=Math.max(0,S.lordIliski[c]||0)/10;const kul=SEHIR_KULTUR(c);const n={};n[tk('acemi',kul)]=Math.round(b*6+il*1.5);if(RUMELI.includes(c)||kul==='kir')n[tk('akinci',kul)]=Math.round(b*2+il/3);n.sekban=2+Math.floor(Math.random()*4);S.havuz[c]={gun:S.gun,n};}return S.havuz[c].n;}
@@ -501,7 +503,7 @@ function gunIsle(){if(S)enerjiYenile(12);akisGun();kervanGun();mulkGun();dunyaGu
   /* yolda beş parasız: ikinci günden sonra can düşer (20'nin altına inmez) */
   if(yoldaDarlik()&&S.acGun>=2&&(S.can??100)>20){S.can=Math.max(20,(S.can??100)-6);S.parasizGun=S.gun;}}
  /* ordu ve yoldaş ücreti (günlük) */
- const ucret=orduUcret()+S.yoldas.reduce((a,y)=>a+y.ucret,0);
+ const ucret=(window.__th99?window.__th99.gunUcret():orduUcret())+S.yoldas.reduce((a,y)=>a+y.ucret,0);
  S.ucretKesir+=ucret;const ode=Math.floor(S.ucretKesir);
  if(ode>0){if(S.para>=ode){S.para-=ode;S.ucretKesir-=ode;}
   else{S.ucretKesir=0;if(S.asker.sayi){S.asker.moral=clamp(S.asker.moral-6,0,100);gunlukYaz('Ücretler ödenemedi; askerler homurdanıyor.');

@@ -53,7 +53,23 @@ window.KITAP_SAVAS={
  korkut:['yurek','Askerin daha geç bozulur.'],
  sehname:['sancak','Sancağının askere verdiği yürek daha uzaktan duyulur.'],
  ilyada:['pusu','Ağaçların arasına sakladığın birlik daha geç görülür, çıkınca daha sert vurur.'],
- igor:['topar','Bozulan askerin yarı sürede toparlanıp döner.']};
+ igor:['topar','Bozulan askerin yarı sürede toparlanıp döner.'],
+ aelian:['kama','Atlın piyadeye önden çarpınca da hattı sarsar. Tek yere yığ, hattı oradan yar.'],
+ strategikon:['ikihat','Taktiğin 50 olmadan da yedek kuvvet ayırabilirsin. Geride tut, hat sallanınca sür.'],
+ tuhfe:['silahsor','Kendi kılıcın ve okun beşte bir daha sert işler.']};
+/* SAVAŞ DÜZENLERİ: kitaptan öğrenilen diziliş (oyun_44 duzenKur). Gizli güç VERMEZ (Ömer: taktik seçenek değil, sahada yapılan harekettir):
+   yalnız askeri o şekle dizer, üstünlük duruştan gelir (hangi yana bakan kalkan, siperdeki okçu, toplu atlı). k: kitaplardan biri yeter · n: ne işe yarar · y: nasıl oynanır */
+window.KITAP_DUZEN={
+ testudo:{k:['vegetius'],ad:'Kaplumbağa',n:'Üç yanı kalkan, okçu içeride',y:'Sıkı dur, okunu boşalttır. Arkan açıktır, atlın orayı beklesin.'},
+ falanks:{k:['anabasis','aelian'],ad:'Falanks',n:'Dar ve derin kalkan, yanında atlı',y:'Ön taraf zor yarılır. Yanlarını atlın korusun.'},
+ kalkanokcu:{k:['makyavel'],ad:'Kalkan ve ok hattı',n:'Uzun duvar, ardında siperde okçu',y:'Yerinde dur, okçun eritsin. Yaklaşanı duvar tutar.'},
+ cekic:{k:['furusiyye'],ad:'Çekiç ve örs',n:'Piyade tutar, atlı tek yanda toplu',y:'Piyaden tutarken atlını düşmanın arkasına sür.'},
+ hilal:{k:['taktika'],ad:'Hilâl',n:'Orta geride, iki kanat önde',y:'Düşman ortaya girince kanatlarla iki yandan kapat.'},
+ sahte:{k:['iskender','stratagemata'],ad:'Sahte çekilme',n:'Önde yem piyade, geride tuzak',y:'Çarpışınca piyadeni geri çek. Peşine takılanı atlın ve okçun karşılasın.'},
+ tabur:{k:['tevarih'],ad:'Tabur',n:'Dört yanı kalkan, okçu içeride',y:'Etrafın sarılsa da açık yanın yok. Sabret, okçun iş görsün.'},
+ kama:{k:['aelian'],ad:'Kama',n:'Atlı önde üçgen, piyade ardında',y:'Atlını tek yere hücum ettir, piyaden ardından gelsin. Uzun mızrağa sürme.'},
+ ikihat:{k:['strategikon'],ad:'İki hat',n:'Önde duvar, geride ikinci hat',y:'Ön hat sallanınca ikinci hat arkasını kapatır.'}};
+window.duzenKitap=id=>Object.keys(KITAP_DUZEN).filter(k=>KITAP_DUZEN[k].k.includes(id)).map(k=>KITAP_DUZEN[k].ad);
 /* ================= DÜŞMAN KOMUTANI =================
    Zar atmaz: medeniyetine, araziye ve senin ordunun dizilişine bakıp bir oyun seçer.
    hilal   atlısını iki kanada böler, piyadesi iki uçtan sarar

@@ -40,7 +40,7 @@ document.addEventListener('input',ev=>{const t=ev.target;if(t&&t.id==='dvAd')uiG
 const mirasEtiket=()=>{const m=(S.devlet&&S.devlet.miras)||[];return m.length?`<p class="note">✦ ${m.map(k=>KUL_AD[k]).join(' ve ')} mirasçısı</p>`:'';};
 const editor=()=>{const U=uiG(),kur=!S.devlet,val=U.dvAd!=null?U.dvAd:(S.devlet?S.devlet.ad:'');
  const oner=kur?`<div class="chips">${DEVLET_AD.slice(0,3).map((f,i)=>`<button class="chip" data-a="krl" data-t="n156" data-k="oner" data-i="${i}">💡 ${esc(f(S))}</button>`).join('')}</div>`:'';
- return `<div class="sec"><h4>🏳 ${kur?'Devletini ilan et':'Devlet adı ve sancak'}</h4>${sancakSVG()}<input type="text" id="dvAd" maxlength="24" placeholder="Devletin adı (örn. Karadeniz Hanlığı)" value="${esc(val)}" autocomplete="off">${oner}<div class="chips">${SR.map((c,i)=>`<button class="chip ${snc().r===i?'on':''}" data-a="krl" data-t="n156" data-k="renk" data-i="${i}" style="min-width:34px"><span style="display:inline-block;width:16px;height:16px;border-radius:4px;background:${c}"></span></button>`).join('')}</div><div class="chips">${SA.map((c,i)=>`<button class="chip ${snc().a===i?'on':''}" data-a="krl" data-t="n156" data-k="amb" data-i="${i}" style="min-width:34px">${c}</button>`).join('')}</div><div class="chips"><button class="chip" data-a="krl" data-t="n156" data-k="${kur?'kur':'ad'}">${kur?'🏳 Bu adla devleti kur':'✔ Adı ve sancağı kaydet'}</button></div></div>`;};
+ return `<div class="sec snc156"><h4>🏳 ${kur?'Devletini ilan et':'Devlet adı ve sancak'}</h4><div class="sn1">${sancakSVG()}<input type="text" id="dvAd" maxlength="24" placeholder="Devletin adı (örn. Karadeniz Hanlığı)" value="${esc(val)}" autocomplete="off"></div>${oner}<div class="chips sx">${SR.map((c,i)=>`<button class="chip ${snc().r===i?'on':''}" data-a="krl" data-t="n156" data-k="renk" data-i="${i}" style="min-width:34px"><span style="display:inline-block;width:16px;height:16px;border-radius:4px;background:${c}"></span></button>`).join('')}</div><div class="chips sx">${SA.map((c,i)=>`<button class="chip ${snc().a===i?'on':''}" data-a="krl" data-t="n156" data-k="amb" data-i="${i}" style="min-width:34px">${c}</button>`).join('')}</div><div class="chips"><button class="chip" data-a="krl" data-t="n156" data-k="${kur?'kur':'ad'}">${kur?'🏳 Bu adla devleti kur':'✔ Adı ve sancağı kaydet'}</button></div></div>`;};
 const _dv156=devletHTML;devletHTML=function(){let h=_dv156.apply(this,arguments);
  try{if(!h)return h;const L=mulkler();
   if(!S.devlet&&L.length>=3){h=h.replace(/<div class="chips"><button class="chip" data-a="devletKur"[\s\S]*?<\/div>/,'')+editor();}
@@ -67,10 +67,11 @@ function yik(k){S.yikik156=S.yikik156||{};if(S.yikik156[k]!=null)return;S.yikik1
  if(miras&&!S.devlet)S.devlet={ad:'Osmanlı Devleti',gun:S.gun};
  if(S.devlet){S.devlet.miras=(S.devlet.miras||[]).concat([k]);}
  const m=`☪ ${ad} devleti yıkıldı! Son şehri de senin; artık ${ad} adında bir hükümdar kalmadı.`;try{akisEkle(m,'oyuncu');gunlukYaz(m);}catch(e){}
- const kart={baslik:`${miras?'☪':'🏴'} ${ad} devleti yıkıldı`,satir:[`Son ${ad} sancağı da indi. Divan dağıldı, defterler senin kâtiplerinin eline geçti.`,S.devlet?`Bu topraklar artık senin devletin: “${S.devlet.ad}”. ${ad} mirasçısı olarak anılacaksın.`:`Topraklar boşta; adını ve sancağını sen koy.`,`Hazineden ${yag} akçe ele geçirdin. Devletin adını ve sancağını Saray › Devlet bölümünden değiştirebilirsin.`],dugme:'Hükmet'};
+ const kart={baslik:`${miras?'☪':'🏴'} ${ad} devleti yıkıldı`,satir:[`Son ${ad} sancağı da indi. Divan dağıldı, defterler senin kâtiplerinin eline geçti.`,S.devlet?`Bu topraklar artık senin devletin: “${S.devlet.ad}”. ${ad} mirasçısı olarak anılacaksın.`:`Topraklar boşta; adını ve sancağını sen koy.`,`Hazineden ${yag} akçe ele geçirdin. Devletin adını ve sancağını Krallık › Özet bölümünden değiştirebilirsin.`],dugme:'Hükmet'};
  (S.kuyruk156=S.kuyruk156||[]).push(kart);}
 function yikimKontrol(){S.yikik156=S.yikik156||{};YK.forEach(k=>{if(S.yikik156[k]!=null)return;const nk=Object.keys(CITIES).filter(c=>sahipOf(c)===k).length,aldi=Object.keys(S.mulk||{}).some(c=>S.mulk[c].eski===k);if(nk===0&&aldi)yik(k);});}
 const _ft156=fethet;fethet=function(c){const r=_ft156.apply(this,arguments);try{yikimKontrol();}catch(e){if(window.console)console.error('yik156',e);}return r;};
+if(document.head){const st=document.createElement('style');st.textContent='#app .win .snc156 .sn1{display:flex;align-items:center;gap:10px}#app .win .snc156 svg{flex:none;width:90px!important;height:59px!important;margin:2px auto!important}#app .win .snc156 input{width:100%;box-sizing:border-box;min-height:42px;margin:4px 0}#app .win .snc156 .chips.sx{display:grid!important;grid-template-columns:repeat(8,1fr)!important;gap:4px!important;margin:5px 0!important}#app .win .snc156 .chips.sx .chip{min-width:0!important;width:auto!important;min-height:40px!important;height:40px!important;padding:0!important;margin:0!important;display:flex!important;align-items:center;justify-content:center;font-size:19px}#app .win .snc156 .chips.sx .chip.on{outline:2px solid #ffe08a}';document.head.appendChild(st);}
 window.__z156={yikimKontrol,yik,sancakSVG,editor};
 })();
 
@@ -112,7 +113,7 @@ function dunyaAy(){const Pm=P();const n=Object.keys(CITIES).length;
  DK.forEach(k=>{const Q=Pm[k],s=sahipler(k).length;Q.t-=30;if(s/47>0.3&&Q.era!=='cok'&&rn()<0.3){Q.era='cok';Q.tm=-(0.5+rn()*0.4);Q.t=Math.round(365*(2+rn()*4));try{akisEkle('📉 '+ERA_YAZI.cok[k],'dunya');}catch(e){}}else if(s/47<0.1&&Q.era!=='yuk'&&rn()<0.3){Q.era='yuk';Q.tm=0.5+rn()*0.4;Q.t=Math.round(365*(2+rn()*4));try{akisEkle('📈 '+ERA_YAZI.yuk[k],'dunya');}catch(e){}}if(Q.t<=0)yeniEra(k,Q,s);Q.m=Math.max(-1,Math.min(1,Q.m+(Q.tm-Q.m)*0.12+(rn()-0.5)*0.12));});
  const sira=DK.slice().sort(()=>rn()-0.5);const dz=(typeof Z==='function'&&Z().dusman)||1;
  sira.forEach(k=>{const Q=Pm[k];if(!sahipler(k).length)return;const pay=sahipler(k).length/47,p=((0.02+0.06*Math.max(0,Q.m))*Math.min(1.3,dz)+(Q.zincir?0.5:0))*Math.max(0.08,1.6-4.2*pay);Q.zincir=0;if(rn()<p)saldiri(k,Pm);});}
-const _gi156=gunIsle;gunIsle=function(){const r=_gi156.apply(this,arguments);try{if(S&&S.gun%30===7)dunyaAy();}catch(e){if(window.console)console.error('dunya156',e);}return r;};
+const _gi156=gunIsle;gunIsle=function(){const r=_gi156.apply(this,arguments);try{if(S&&S.gun%30===7){if(window.__th99&&window.__th99.acik())window.__th99.dunyaAy();else dunyaAy();}}catch(e){if(window.console)console.error('dunya156',e);}return r;};
 /* yıkım: bir devletin elinde hiç şehir kalmayınca (oyuncu son şehri alınca) */
 window.__dn156={dunyaAy,P,guc,sahipler,DK,aktar};
 })();
@@ -121,7 +122,7 @@ window.__dn156={dunyaAy,P,guc,sahipler,DK,aktar};
 (function(){
 const DEVIR={alm:['budin','belgrad'],saf:['bagdat','erzurum'],kir:['kefe','azak'],ven:['selanik']};
 const SUF={saf:'Han',kir:'Mirza',alm:'von ',ven:'Contarini'};
-function dengele(){if(!S||S.denge156)return;S.denge156=1;S.sahip=S.sahip||{};S.lordAd=S.lordAd||{};
+function dengele(){if(!S||S.denge156)return;S.denge156=1;/* 1550 döneminde harita gerçek: devir yok (oyun_99_tarih.js) */if(window.__th99&&window.__th99.acik())return;S.sahip=S.sahip||{};S.lordAd=S.lordAd||{};
  Object.keys(DEVIR).forEach(k=>DEVIR[k].forEach(c=>{if(!CITIES[c]||CITY_EK[c].kul!=='osm')return;if(c===S.dogum||c===S.sehir)return;if(S.sahip[c]&&S.sahip[c]!=='osm')return;
   S.sahip[c]=k;try{S.lordAd[c]=erkekAd(k)+' '+(k==='alm'?SUF[k]+CITIES[c].ad:SUF[k]);}catch(e){}}));}
 const _r=render;render=function(){try{if(S&&S.ekran==='oyun'&&S.gun===0&&!S.denge156)dengele();}catch(e){if(window.console)console.error('denge156',e);}return _r.apply(this,arguments);};
