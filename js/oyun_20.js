@@ -172,7 +172,7 @@ function haftalik(){inler().forEach(Y=>{if(!aktifMi(Y))return;const o=bilgi(Y);
 function adamSay(){return Math.min(12,(S.asker&&S.asker.sayi)||0);}
 function nobetSay(Y){const o=bilgi(Y);const n=o.sayi<=15?2:o.sayi<=30?3:4;return Math.max(1,n-Math.min(3,Math.floor(adamSay()/4)));}
 function inHTML(Y){const o=bilgi(Y),c=Y.c,reis=reisAd(Y,o);let g=null;try{g=sh()&&sh().H(c).guvenlik;}catch(e){}
- const bg=`background-image:linear-gradient(180deg,rgba(0,0,0,.05),rgba(10,6,3,.85)),url(kart/mekan/eskiya_ini.jpg),url(kart/savas/arazi_orman.jpg)`;
+ const bg=`background-image:linear-gradient(180deg,rgba(0,0,0,.05),rgba(10,6,3,.85)),url(kart/savas/arazi_orman.jpg)`;
  if(!aktifMi(Y)){const kal=BOS-((S.gun||0)-o.temiz);
   return `<div class="win in195"><div class="in-res" style="${bg}"><small>📍 ${esc2(shAd(c))} yakınları · Eşkıya ini</small><b>🏕 Boş in</b></div>
   <div class="tx"><p>Kül olmuş ocaklar, devrik çadır direkleri. Burayı sen temizledin; yollar şimdilik güvende. Yaklaşık ${Math.max(1,kal)} gün sonra başka bir reis yerleşebilir.</p></div>

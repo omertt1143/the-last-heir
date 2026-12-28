@@ -268,7 +268,7 @@ Node'da WebGL olmadığı için sim196 `cerr` içinde yalnız `gl29` satırları
 - `#toast` gizlidir; oyuncunun görmesi gereken kısa haber `__sy79.bil(yazı)` ile verilir.
 - **Deniz**: gemi yoksa denize açılınmaz, "Limana git" harita şehir menüsündedir (şehrin içinde değil). Deniz haritası ana haritanın renk ve simgelerini kullanır (`oyun_29` `API.ikon`, `API.yazilar`).
 - `kaynak/test/hatira.py` bunları, `kaynak/test/erisim.py` menülerden varılamayan yapı kalıp kalmadığını sınar. Menü sadeleştirince `erisim.py` çalıştır: handaki oda ve evin düğmesi böyle kaybolmuştu.
-- Hamam, banya, kahvehane/eğlence mekânları ile camide vaaz, söylenti, tövbe ve derviş SİLİNDİ (Ömer, 25 Aralık), geri eklenmez. Hamam resimleri hikâye arka planı olarak durur. Handa inziva yalnız menüden kapalıdır.
+- Hamam, banya, kahvehane/eğlence mekânları ile camide vaaz, söylenti, tövbe ve derviş SİLİNDİ (Ömer, 25 Aralık), geri eklenmez. Hamamın resimleri de silindi (28 Aralık). Bunları yeni fikir diye önerme. Handa inziva yalnız menüden kapalıdır.
 
 ## Lordun savaş çağrısı, davetler (Ömer, 25 Aralık)
 - `oyun_78_sefer.js` (`window.__sf78`, durum `S.sf78`): hizmetindeki lord mektupla savaşa çağırır (`CAGRI`), arada kısa mektup yazar (`MEK`). Emir kaydı `S.vs227.emir` `t:'sefer'`'dir (kural ve puan `oyun_23`). Paralı askere 30–38 günde bir, tımarlıya öteki emirlerin arasında gelir. Düşman sayısı çağrı anındaki orduya göredir ve yazdığı sayıda gelir.
