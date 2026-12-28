@@ -96,7 +96,7 @@ void main(){
     if(!AT){if(!is){is='r';__at29.yukle().then(a=>{AT=a;is='a';}).catch(()=>{is=null;if(++hata>3)is='yok';});}return false;}
     if(!aTex){aTex=P.Texture.from(AT.tuval,{mipmap:P.MIPMAP_MODES.ON,scaleMode:P.SCALE_MODES.LINEAR});SH.forEach(s=>{s.uniforms.uA=aTex;});return false;}
     if(!arazi){if(is==='a'){const c=document.createElement('canvas');c.width=1280;c.height=760;const x=c.getContext('2d',{willReadFrequently:true});x.imageSmoothingQuality='high';const r=tex.baseTexture.resource&&tex.baseTexture.resource.source;if(!r||!(r.naturalWidth||r.width))return false;x.drawImage(r,0,0,1280,760);
-        is=URETIM.araziKur(x.getImageData(0,0,1280,760).data,{SU,kenar,sehirler,denizMi,nehir,yerler:Object.values(YER).filter(Y=>Y.x!==undefined&&!/^(koy|cete|kamp)$/.test(Y.tur)).map(Y=>({x:Y.x,y:Y.y,r:1.1}))});return false;}
+        is=URETIM.araziKur(x.getImageData(0,0,1280,760).data,{SU,kenar,sehirler,denizMi,nehir,yerler:Object.values(YER).filter(Y=>Y.x!==undefined&&!/^(koy|cete|kamp|kyum)$/.test(Y.tur)).map(Y=>({x:Y.x,y:Y.y,r:1.1}))});return false;}
       while(performance.now()-t<9){const q=is.next();if(q.done){arazi=q.value;is='tamam';break;}}return false;}
     return !!dunya();}
   function kareyap(dt,W,H){
@@ -113,6 +113,6 @@ void main(){
   function yol(g,z){if(!uret||z<=13){yolOn=false;return false;}if(yolOn)return true;yolOn=true;g.clear();const cp={cap:P.LINE_CAP.ROUND,join:P.LINE_JOIN.ROUND};
     [[.44,0x5a3d1c,.42],[.34,0xd9b87c,.96],[.09,0xa67c43,.5]].forEach(s=>{g.lineStyle({width:s[0],color:s[1],alpha:s[2],...cp});kenar.forEach(k=>{if(k.deniz)return;const p=k.pts;g.moveTo(p[0][0],p[0][1]);for(let i=1;i<p.length;i++)g.lineTo(p[i][0],p[i][1]);});});return true;}
   son={sifirla};
-  return{zemK,incK,nesK,koyK,kare:kareyap,yol,etiket,kaleKur,kaleOl,kaleHazir:()=>!!aTex,sahip(){KL.forEach(kaleBoya);},get hazir(){return !!uret;},durum:()=>({parca:PR.size,sade,is:typeof is==='string'?is:'arazi',kale:KL.length,kis})};}
+  return{zemK,incK,nesK,koyK,doku,kare:kareyap,yol,etiket,kaleKur,kaleOl,kaleHazir:()=>!!aTex,sahip(){KL.forEach(kaleBoya);},get hazir(){return !!uret;},durum:()=>({parca:PR.size,sade,is:typeof is==='string'?is:'arazi',kale:KL.length,kis})};}
 window.__ur29={kur,konum,dunya,get uret(){return dunya();},get arazi(){return arazi;}};
 })();
