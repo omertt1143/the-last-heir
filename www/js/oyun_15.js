@@ -74,7 +74,7 @@ const HAREMLIK_F=12000,CALISMA_F=4000,KIRA_G=4,KIRA_ODA=4;/* 162: kiralık ev �
 const evAd=e=>e.kira?'Kiralık ev':EVS[e.sv].ad;const TADAD={oda:'yeni oda',buyut:'büyütme',harem:'haremlik',calisma:'çalışma odası'};
 const fm=n=>Math.round(n).toLocaleString('tr-TR');
 function EV(){return S.ev2||null;}
-function odaKap(){const e=EV();if(!e)return 0;return Math.max(0,e.oda-2);} /* yatak odası + selamlık dışındaki odalar çocuklara */
+function odaKap(){const e=EV(),h=window.__a52&&window.__a52.hukum()?20:0;/* sarayda oda derdi yok */if(!e)return h;return Math.max(h,e.oda-2);} /* yatak odası + selamlık dışındaki odalar çocuklara */
 function odaDolu(){return (S.cocuklar||[]).length;}
 function odaMaks(){const e=EV();return e?(e.kira?e.oda:EVS[e.sv].oda+2):0;}
 window.__ev159={EVS,EV,odaKap,odaDolu};
@@ -124,7 +124,7 @@ PANEL_EK.push({k:'mulk',yer:'bas',f:()=>UI.mulkSek==='vakif'?'':evHTML(S.sehir)}
 /* ikinci eş için haremlik */
 if(window.__as9&&window.__as9.islem){const X=window.__as9,_is=X.islem;X.islem=function(d){
   if(d.k==='ac'||d.k==='geri'||d.k==='kapat'){S.aw=null;if(S.panel==='lord')UI.lordSek='kisi';kaydet();render();try{window.scrollTo(0,0);}catch(e){}return;}
-  if(d.k==='haremAl'){const e=EV();if(!e||!e.harem){toast('🏰 İkinci eş için evinde haremlik olmalı (Mülk → Evin).');return;}}
+  if(d.k==='haremAl'){const e=EV();if(!(window.__a52&&window.__a52.hukum())&&(!e||!e.harem)){toast('🏰 İkinci eş için evinde haremlik olmalı (Mülk → Evin).');return;}}
   const r=_is.apply(this,arguments);
   try{if(d.k==='eylem'&&d.key){const A=A9(),s=A&&A.sv[d.key];if(s)s.sonE={e:d.e,g:S.gun};}}catch(e){}return r;};}
 /* gizli işler şehir düğmesi kalksın */
