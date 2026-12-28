@@ -17,7 +17,7 @@ var SINAV={
  at:['r_at','Babasının atına bin','Ahırda bir at var, üç kişiyi yere vurdu. Üstünde duran, evladımı da taşır.','İndiğinde babası alkışladı: “At seni tuttu. Ben de tutarım.”','At seni otların içine bıraktı. Babası gülmedi: “Bir hafta sonra gel. At burada.”'],
  fincan:['r_fincan','Babasının üç fincanı','Ben mal satarım, göz bilirim. Üç fincan, bir nohut. Gözü kaçana evladımı vermem.','Nohudu buldun. Babası onu avucuna bıraktı: “Gözün malda değil, bendeydi. İyi.”','Fincanı kaldırdın, altı boştu. “Bir hafta sonra gel,” dedi babası. “Gözünü de getir.”'],
  bilek:['bilek','Babasıyla bilek güreşi','Bu masada kırk yıldır bilek tutarım. Otur karşıma. Kolunu gördükten sonra konuşuruz.','Babası bileğini ovuşturdu, sonra herkese çorba söyledi: “Benden! Aileye biri geldi!”','Elin masaya değdi. Babası omzuna vurdu: “Bir hafta sonra yine otur. Kolun dinlensin.”']};
-function sinav(w){var t=w.k.tur;if(t==='dul'||(t!=='lord'&&window.__a52&&window.__a52.hukum()))return null;/* hükümdarı sınava çeken baba olmaz; lord yine sınar */if(w.p&&w.p.kul==='kir')return SINAV.at;return {lord:SINAV.at,tuccar:SINAV.fincan,han:SINAV.bilek}[t]||SINAV.bilek;}
+function sinav(w){var t=w.k.tur;if(t==='dul'||(t!=='lord'&&!ilk()&&window.__a52&&window.__a52.hukum()))return null;/* ilk evlilikten sonra hükümdarı sınava çeken baba olmaz; lord yine sınar */if(w.p&&w.p.kul==='kir')return SINAV.at;return {lord:SINAV.at,tuccar:SINAV.fincan,han:SINAV.bilek}[t]||SINAV.bilek;}
 var riza=function(w){return !sinav(w)||!!AY(w).raz;};
 /* babanın huzurundan dönüş: kazanan %25 indirim alır */
 function huzur(w,z){var a=AY(w),x=sinav(w);if(!x)return '';if(z){a.raz=1;a.ag=.75;a.sb=null;}else a.sb=S.gun+7;return x[z?3:4];}
