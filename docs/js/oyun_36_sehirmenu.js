@@ -19,10 +19,11 @@ document.head.appendChild(st);
 function ciz(){var o=document.getElementById('sm36'),g=haritada()&&UI.sm36===S.sehir&&!S.hedef&&!S.hedefYer;document.body.classList.toggle('sm36v',!!g);
   if(!g){if(o)o.remove();return;}
   if(!o){o=document.createElement('div');o.id='sm36';document.body.appendChild(o);}
+  var hk=null;try{hk=window.__v88&&window.__v88.tile();}catch(e){}
   var trn=false,un='',dnz=!!(window.__dnz&&window.__dnz.var(S.sehir));try{trn=!!turnuvaBurada(S.sehir);}catch(e){}try{un=CITY_EK[S.sehir].unvan||'';}catch(e){}
   var h='<div class="k" role="dialog" aria-label="'+kac(CITIES[S.sehir].ad)+' şehir menüsü"><div class="h"><span>🏙</span><b>'+kac(CITIES[S.sehir].ad)+'</b><small>'+kac(un)+'</small><button class="x" data-sm36="kapat" aria-label="Kapat">✕</button></div><div class="l'+(dnz?' l4':'')+'">'+
   '<button data-sm36="pazar"><i>⚖️</i><b>Pazar</b><small>al, sat</small></button><button data-sm36="asker"><i>🧑</i><b>Asker al</b><small>sancağa yazdır</small></button>'+
-  '<button data-a="sehreDon"'+(trn?' class="on"':'')+'><i>🏰</i><b>Şehre gir</b><small>'+(trn?'turnuva var!':'bütün yerler')+'</small></button>'+(dnz?'<button data-sm36="deniz"><i>⚓</i><b>Limana git</b><small>gemi, tersane</small></button>':'')+'</div></div>';
+  '<button data-a="sehreDon"'+(trn||hk?' class="on"':'')+'><i>'+(hk?'🗝':'🏰')+'</i><b>Şehre gir</b><small>'+(hk?kac(hk.ad):trn?'turnuva var!':'bütün yerler')+'</small></button>'+(dnz?'<button data-sm36="deniz"><i>⚓</i><b>Limana git</b><small>gemi, tersane</small></button>':'')+'</div></div>';
   if(o.__h!==h){o.__h=h;o.innerHTML=h;}}
 function ac(p){var kid=null;try{kid=binaKilit(p);if(kid&&!acik(kid)){var K=KILIT.find(function(x){return x.id===kid;});toast('🔒 '+K.ad+': '+kilitKosul(K));return;}}catch(e){}
   UI.sm36=null;UI.sm36don=1;S.hedef=S.hedefYer=null;S.mod='sehir';S.panel=p;S.son=null;kaydet();render();try{window.scrollTo(0,0);}catch(e){}}

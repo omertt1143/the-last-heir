@@ -102,7 +102,11 @@ function kok(){var c=AC.c,H=topla('huzur'),kb=H.find(function(b){return b.datase
   op.push({t:'Size bir armağanım var',n:'gönlünü kazan',w:'armagan',f:function(){armagan();}});
   op.push({t:hz&&hz.lord===c?'Hizmetim hakkında':'Hizmetinize girmek istiyorum',n:hz&&hz.lord===c?HIZMET[hz.tur].ad:'asker ol, toprak al',w:'hizmet',f:function(){hizmet();}});
   if(!ogr()){op.push({t:'Bir ricam var',n:'emir, geçiş izni, hayır işi',w:'rica',f:rica});if(R)op.push({t:'Size bir şey sorayım',n:'sefer, hatıra, fıkra',w:'sor79',f:sor});}
+  if(!ogr()){var vd=document.createElement('div'),vs;try{vd.innerHTML=window.__vas143.html();}catch(e){}vs=[].slice.call(vd.querySelectorAll('[data-t="vs143"]'));if(vs.length)op.push({t:'Bana bağlanın',n:'vassalın olur, haraç ve asker verir',w:'vassal',tam:op.length%2===0,f:function(){vassal(vs);}});}
   op.push({t:'İzninizle',go:1,tam:1,f:veda});AC.op=op;}
+/* vassallığa ikna (kural oyun_12 vs143): eski Saray bölümündeki düğmeler menü sadeleşince kaybolmuştu */
+function vassal(vs){AC.ik=0;ben('Sancağımın altına girin. Şehriniz sizde kalsın.');o_({sert:'Büyük laf. Karşılığında ne koyuyorsun masaya?',hesap:'Rakamı duymadan cevap vermem.',bilge:'Söz ağırdır. Seninkinin yanında ne var?',sen:'Ben mi, sana mı? Anlat bakalım, neyin var?'}[Object.keys(L.lord).find(function(k){return L.lord[k]===agiz(AC.c);})]);
+  var AD={soz:'Sözümden başka bir şeyim yok.',para:'Altın.',kale:'Bir kale.',kiz:'Kızımın eli.'};AC.op=['soz','para','kale','kiz'].map(function(k){return vs.find(function(b){return b.dataset.k===k;});}).filter(Boolean).map(function(b){return secB(b,AD[b.dataset.k]);});AC.op.push(geri());}
 /* kalkarken: tanıdığı kişiyi sofrasına buyur eder */
 function veda(){var c=AC.c;if(AC.son){kapat();return;}if(gir(c)&&il(c)>=15&&!ogr()&&var_(c)&&!D().sf['ilk_'+c]&&!(D().dvt||{})[c+S.gun]){(D().dvt={})[c+S.gun]=1;AC.log=[];AC.ik=0;AC.son=1;o_(L_('sofra'));AC.op=[{t:'(Sofrasına otur.)',f:function(){sofraAc(c);}},{t:'Bu akşam olmaz, bağışlayın.',f:kapat}];ciz();return;}kapat();}
 function armagan(ilk){var c=AC.c,s=(S.lh203||{})[c],bek=s!=null&&S.gun-s<7;AC.ik=1;if(!ilk)ben('Size bir armağanım var.');
@@ -154,7 +158,7 @@ function sofraVar(c){var d=D();return !d.sf['ilk_'+c]||Object.keys(L.sofra).some
 if(DOM&&X&&X.eylem){var _e=X.eylem;X.eylem=function(e,key){var s=X.A9().sv[key],t=this;if(e!=='bulus'||!s||X.zk!=null||S.sehir!==s.c||S.aktif||s.gonul<60||s.son===S.gun||!window.__mk61||!window.__mk61.OYUN.kc_dev)return _e.apply(this,arguments);
   if(s.risk>=80){toast('Nöbetçiler iki katına çıkmış. Birkaç gün bekle, risk düşsün.');return;}
   if(window.__mk61.acik())return;yerSec(s,function(y){S.para-=y.f;var r0=s.risk;window.__mk61.OYUN.kc_dev.arka=dogu_(s.c)?'kart/arka/bahce_dogu_gece.jpg':'kart/arka/bahce_gece.jpg';
-  window.__mk61.ac('kc_dev',{ad:'saray nöbetçisi'},function(z){X.zk=z?1:0;try{_e.call(t,e,key);}finally{X.zk=null;}var a=S.aw;if(z&&a&&a.tip==='sonuc'){s.risk=cl(r0+y.r,0,100);bulusma(s,String(a.m||''),y.k);}});});};}
+  window.__mk61.ac('kc_dev',{ad:'saray nöbetçisi'},function(z){X.zk=z?1:0;try{_e.call(t,e,key);}finally{X.zk=null;}var a=S.aw;if(z&&a&&a.tip==='sonuc'){s.risk=cl(r0+(X.A9().casusBit>S.gun?Math.ceil(y.r/2):y.r),0,100);/* içerideki adam (oyun_71 Sırların) riski yarıya indirir */bulusma(s,String(a.m||''),y.k);}});});};}
 var dogu_=function(c){return /^(osm|saf|kir)$/.test(kul(c));};
 /* yer seçimi: [anahtar, ad, ücret, yakalanma riskine eklenen, gereken gönül]. 'o': hanımın seçtiği yerler (SAL.bulus), bitince düğme kalkar */
 var BY=[['bahce','🌳 Bahçe kapısı',0,16,60],['kervan','🐪 Kervansaray',40,12,60],['oda','🛏 Han odası',60,9,60],['samanlik','🌾 Köyün samanlığı',0,11,70],['kulube','🏚 Kimsesiz kulübe',0,6,80]];

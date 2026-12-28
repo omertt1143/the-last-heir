@@ -985,7 +985,7 @@ function adayUret(c){const sm=(S.beceri&&S.beceri.siyaset)||0;const lvl=1+(sm>=1
  let ad;try{ad=erkekAd(S.civ&&S.civ.k?S.civ.k:'osm');}catch(e){ad='Ahmed';}
  return {ad:ad+' (kâtip)',uzm:'siyaset',ucret:0,lvl,xp:0,ozerk:true};}
 function valiHTML(c){const M=S.mulk&&S.mulk[c];if(!M)return '';const mesgul=!!S.aktif;
- let h='<h5 class="tgrup">🏛 Özerk idare</h5>';
+ let h='<h4>🏛 Özerk idare</h4>';
  if(M.vali){h+=`<p class="note"><b>${esc2(M.vali.ad)}</b> (seviye ${M.vali.lvl||1}) şehri kendi başına yönetiyor: huzuru 60 civarında tutar, garnizonu hazineden değil şehrin kendi gelirinden tamamlar, koalisyona karşı surları hazır tutar. Sen yokken de şehir ayakta kalır.</p>`;}
  else if(M.aday155){h+=`<p class="note">Aradığın vali geldi: <b>${esc2(M.aday155.ad)}</b>, seviye ${M.aday155.lvl}. Atarsan şehir kendini yönetmeye başlar.</p><div class="chips"><button class="chip" data-a="krl" data-t="v155" data-k="ata" data-c="${c}" ${mesgul?'disabled':''}>✅ ${esc2(M.aday155.ad)} valiliğe atansın<small>Şehir özerk olur: huzur, garnizon ve savunma kendiliğinden yürür.</small></button><button class="chip" data-a="krl" data-t="v155" data-k="red" data-c="${c}">↩ Başka vali ara<small>Bu adayı gönder.</small></button></div>`;}
  else if(M.ara155&&M.ara155>S.gun){h+=`<p class="note">🔎 Vali aranıyor; haberciler diyar diyar dolaşıyor. ${M.ara155-S.gun} gün sonra aday gelecek.</p>`;}

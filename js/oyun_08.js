@@ -677,7 +677,12 @@ const _ah=aktifHedef;aktifHedef=function(){const b=_ah.apply(this,arguments);con
 const _rh=rehberHTML;rehberHTML=function(){let h=_rh.apply(this,arguments);try{const s=V();
   if(s&&s.kabul){h+=`<h4>🗝 The Last Heir · Tonyukuk’un mirası</h4>`+(s.bitti?`<p class="note">Tamamlandı. ${(s.sonuc||[]).join(' ')}</p>`:'')+listeHTML();}
   else if(s&&!s.kabul)h+=`<h4>🗝 Rüyanın sırrı</h4><p class="note">Rüyandaki yaşlı adamın Göktürk veziri Bilge Tonyukuk olduğunu ve senin onun uzak torunu olduğunu öğrenebilirsin. İsteğe bağlı bir görev; kabul etmeden de oynayabilirsin.</p><div class="chips"><button class="chip" data-a="krl" data-t="v88" data-k="kabul">⚔ Varisliği kabul et</button></div>`;}catch(e){}return h;};
-window.__v88={teklif,islem,ilerle};
+/* şehir menüsündeki düğme (oyun_27_ek __sh284, oyun_36) ve Görevler satırı (oyun_79_saray liste) buradan okur */
+function gorevSatir(){const s=V();if(!s||!s.kabul||s.bitti)return null;const h=aktifHedef();if(!h)return null;const barK=kalanK().filter(k=>diplo(k).d!=='savas');/* savaştığın hükümdar kabul etmez: önce ötekiler */const L=s.asama===1?(barK.length?barK:kalanK()).map(seatOf):s.asama===2?Object.keys(SITE).filter(z=>!s.parca[z]).map(z=>SITE[z].c):s.asama===3?Object.keys(CITIES).filter(c=>(CITY_EK[c].b||1)>=2):[];
+ let c=null,en=1e9;L.forEach(x=>{let g=99;try{g=x===S.sehir?0:gunSayisi(S.sehir,x);}catch(e){}if(g<en){en=g;c=x;}});
+ const ip=s.asama===1&&!barK.length?'Kalan hükümdarlarla savaştasın; önce ateşkes iste.':c===S.sehir||s.asama===4?'Şehir menüsündeki 🗝 düğmesine dokun.':c?`En yakını ${CITIES[c].ad}.`:h.ip;
+ return {ik:'🗝',b:'Tonyukuk’un mirası',m:{1:`${kalanK().length} hükümdara Tonyukuk’u sor`,2:'Kılıcın parçalarını bul: '+Object.keys(SITE).filter(z=>!s.parca[z]).map(z=>CITIES[SITE[z].c].ad).join(', '),3:'Kılıcı büyük bir şehirde demirle',4:'Mirasını ilan et'}[s.asama]||h.m,ip,c,k:65};}
+window.__v88={teklif,islem,ilerle,tile:tileBilgi,gorev:gorevSatir};
 })();
 /* ================= ADIM 92: AÇILIŞ SİNEMATİĞİ (Türkçe altyazı) ================= */
 (function(){

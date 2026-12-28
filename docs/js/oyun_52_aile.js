@@ -55,6 +55,19 @@ function don(){if(!UI.a52don||!S||S.ekran!=='oyun')return;if(S.mod==='dunya'||S.
  if(S.konusma||S.olay161||S.aktif||S.aw||S.sohbet||S.tanis||S.dugun||S.hikayeKart)return;UI.a52don=false;if(evde()){UI.sekme='harem';UI.haremSek=null;S.panel=null;}}
 {const f=render;render=function(){try{esit();don();}catch(e){}return f.apply(this,arguments);};}
 
+/* ---------- siyasi nikâh olayı (oyun_09 siyasiNikah): kabul edilince eş gerçekten gelir ---------- */
+const nikAday=()=>{const e=S.ev2;if(S.cins==='kadin'||!S.es||kadar()>=EN_COK||!e||!e.harem)return null;const L=(S.kisiler||[]).filter(k=>k.tur==='lord'&&k.cins==='k'&&!k.evli&&!k.baska&&k.id!==S.es&&k.yas>=RESIT);return L.length?L.sort((a,b)=>(a.tanis?1:0)-(b.tanis?1:0)||(a.id<b.id?-1:1))[Math.floor(S.gun/18)%L.length]:null;};
+if(X()&&X().olayUret){const x=X(),u=x.olayUret,sc=x.olaySec,cx=x.olayCtx,D=x.OL.siyasiNikah,m0=D.m;
+ x.olayUret=function(ic){const B=A9().bek,n=B.length,r=u.apply(this,arguments),o=B[B.length-1];if(B.length>n&&o.k==='siyasiNikah'){const k=nikAday();if(k)o.ctx.n=k.id;else o.k='dedikodu';}return r;};
+ x.olayCtx=function(aw){const c=cx.apply(this,arguments);if(aw&&aw.k==='siyasiNikah'){c.n=kisi((aw.ctx||{}).n);if(c.n)c.c=c.n.sehir;}return c;};
+ D.m=c=>c.n?`${CITIES[c.n.sehir].ad} elçisi kapında: ${c.n.kim} ${c.n.ad} ile evlenmeni öneriyor. Düğünü onlar yapar, senden mehir istemezler. Kabul edersen iki aile bağlanır ama haremde kıyamet kopar.`:m0(c);
+ x.olaySec=function(i){const aw=S.aw,k=aw&&aw.k==='siyasiNikah'&&i===0?kisi((aw.ctx||{}).n):null;if(!k||k.evli||kadar()>=EN_COK)return sc.apply(this,arguments);
+  const n=kadar(),s=[S.itibar,S.para,k.gonul,(S.lordIliski||{})[k.sehir]||0],r0=render;S.itibar=Math.max(S.itibar,NAM[2].i);S.para=1e6;k.gonul=70;k.tanis=true;S.lordIliski[k.sehir]=100;render=function(){};
+  try{x.haremAl(k.id);}finally{render=r0;S.itibar=s[0];S.para=s[1];S.lordIliski[k.sehir]=cl(s[3]+25,-100,100);}
+  if(kadar()<=n){k.gonul=s[2];S.lordIliski[k.sehir]=s[3];S.aw=aw;return sc.apply(this,arguments);}
+  itibarEkle(60);const A=A9(),w=A.hr.find(q=>q.id===k.id);A.ent.ic=cl(A.ent.ic+15,0,100);k.gonul=45;if(w){w.gonul=45;w._g=45;}
+  S.aw={tip:'sonuc',sahne:'harem',m:`${k.ad} gelin alayıyla geldi. Seni henüz tanımıyor, gönlü 45.\n⭐ +60 · 🤝 ${CITIES[k.sehir].ad} lorduyla ilişki +25 · 💢 öteki hanımların kıskançlığı +25`,ba:'Devam'};kaydet();render();try{window.scrollTo(0,0);}catch(e){}};}
+
 /* ---------- eski gizli menüye düşen sonuçlar artık bu ekrana döner; eş sınırı ---------- */
 if(X()&&X().islem){const f=X().islem;X().islem=function(d){
  if(d.k==='haremAl'&&kadar()>=EN_COK){toast(`💍 En çok ${EN_COK} eşin olabilir.`);return;}
