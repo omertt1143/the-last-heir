@@ -517,7 +517,7 @@ function gunIsle(){if(S)enerjiYenile(12);akisGun();kervanGun();mulkGun();dunyaGu
   else if(S.asker.sayi){const tavan=moralTavani();if(S.asker.moral<tavan)S.asker.moral=Math.min(tavan,S.asker.moral+moralArtis());}
   if(S.asker.sayi&&S.asker.moral<25){const kac=Math.max(1,Math.ceil(S.asker.sayi*0.1*(1-Math.min(0.6,(S.korku||0)/150))*(window.__bcM?window.__bcM('kacak'):1)));askerKayip(kac);gunlukYaz(kac+' asker gece kaçtı (moral düşük); adın lekelendi.');toast(kac+' asker kaçtı');}}
  gorevSure();cocukGun();tarihGun();
- if(S.hizmet&&S.hizmet.tur==='parali'){S.hizmetKesir+=6+0.8*S.asker.sayi;const o=Math.floor(S.hizmetKesir);S.para+=o;S.hizmetKesir-=o;
+ if(S.hizmet&&S.hizmet.tur==='parali'){S.hizmetKesir+=(typeof window!=='undefined'&&window.__er99?window.__er99.taban():6)+0.8*S.asker.sayi;const o=Math.floor(S.hizmetKesir);S.para+=o;S.hizmetKesir-=o;
   if((S.gun-S.hizmet.bas)%10===0){itibarEkle(5*(1));S.lordIliski[S.hizmet.lord]=clamp((S.lordIliski[S.hizmet.lord]||0)+1,-100,100);}}
  if(S.hizmet&&S.hizmet.tur!=='parali'&&(S.lordIliski[S.hizmet.lord]||0)<10){const l=CITY_EK[S.hizmet.lord];gunlukYaz(`${l.lord} sana güvenini yitirdi; tımarın geri alındı.`);toast('Tımarın elinden alındı');S.hizmet=null;}
  if(S.gun%7===0)haftalik();

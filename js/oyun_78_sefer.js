@@ -95,7 +95,7 @@ document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.clos
 
 /* ================= HİZMET EKRANI ================= */
 function hizmetEk(){const h=S.hizmet;if(!h)return `<div class="hz78"><p>Kimsenin hizmetinde değilsin. Bir şehirde lordun salonuna gir, paralı asker olarak sancağına katıl. Her gün ücret alırsın, savaşa çağrılırsın, güven kazandıkça tımar yolu açılır.</p></div>`;
- const l=h.lord,s=ST(),il=S.lordIliski[l]||0,e=S.vs227&&S.vs227.emir,sf=emir(),N=parali()?HIZMET.timar:null,uc=parali()?R0(6+.8*orduSay()):0,gn=Math.max(0,S.gun-h.bas),nm=nam();
+ const l=h.lord,s=ST(),il=S.lordIliski[l]||0,e=S.vs227&&S.vs227.emir,sf=emir(),N=parali()?HIZMET.timar:null,uc=parali()?R0((window.__er99?window.__er99.taban():6)+.8*orduSay()):0,gn=Math.max(0,S.gun-h.bas),nm=nam();
  const kutu=(a,b)=>`<span>${a}<b>${b}</b></span>`,sart=(ok,t)=>`<li class="${ok?'v':''}">${t}</li>`;
  return `<div class="hz78"><div class="bs"><i>${yuz(l,il>=30?'mutlu':'notr')}</i><div><b>${kac(LA(l))}</b><small>${kac(UN(l))}, ${kac(CA(l))}</small><em>${HIZMET[h.tur].ad}${h.koy?', tımar: '+kac(h.koy):''}</em></div></div>
  <div class="bl">${kutu('Hizmet',gn+' gün')}${uc?kutu('Günlük',uc+' akçe'):kutu('Haftalık',(HIZMET[h.tur].gelir||0)+' akçe')}${kutu('İlişki',il)}${kutu('Zafer',s.kz)}</div>

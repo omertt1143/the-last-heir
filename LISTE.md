@@ -76,3 +76,4 @@ Sırayla yapılır; Ömer beğenmeden sonrakine geçilmez. Zar yok, yeni açıl�
 4. ✅ Askerin yoldaş olması: savaş başına en çok bir aday, en az 60 gün arayla.
 5. ✅ Adamını işe yollama: sonucu adamın gücü belirler.
 6. ✅ Er olarak orduya yazılma: beş basamak, kamera orduyu izler, izin, istifa, firar.
+7. ✅ Kılıç yolu merdiveni: er, çavuş, sancaktar, paralı kaptan, tımar, zeamet. Ordudan ayrılınca silah arkadaşları gelir, kaptanın ücreti eski rütbesinden başlar.

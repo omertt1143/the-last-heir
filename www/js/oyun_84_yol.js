@@ -26,6 +26,14 @@ var YOL={
  saray:[Object.assign({},iliski,{zn:'ufsaray',h:'Sarayda sana güvenen biri var artık.'}),hizmet,sehirAl,dunya],
  sokak:[{m:function(b){return 'Sokak puanını '+b.sp+' yap';},ip:'Arka sokaklar › Gizli işler',ok:function(b){return sokak()>=b.sp;},st:function(b){return [sokak(),b.sp];},zn:'ufreis',h:'Reis seni sormuş.'},
   {m:'Bir şehrin sokaklarına reis ol',ip:'Arka sokaklar › Reis',ok:function(){return reislik()>=1;}},{m:'Üç şehrin sokaklarını al',ip:'Her şehrin reisi başka',ok:function(){return reislik()>=3;},st:function(){return [reislik(),3];}},sehirAl,dunya]};
+/* Kılıç yolunun merdiveni (Ömer, 28 Aralık): er › çavuş › sancaktar › paralı kaptan › tımar › zeamet, sonra şehir. Kayıttaki adım (u.i) kaymasın diye YOL'a eklenmez, satırın üstüne yazılır; asıl adımlar arkada ilerler. Er olmak istemeyen 10 askerle doğrudan kaptanlıktan başlar. */
+function merdiven(u){var R=window.__er99,H=S.hizmet,il0=function(c){return Math.round((S.lordIliski||{})[c]||0);};if(!R||u.k!=='kilic'||sehirSay()>0)return null;
+ var e=R.D(),T=HIZMET.timar,Z=HIZMET.zeamet;
+ if(e){var r=R.rut(),n=r<2?2:4;if(r<4)return {m:'Orduda '+R.RB[n][0]+' ol',ip:'Savaş, nöbet ve kamp puan verir',st:function(){return [e.p,R.RB[n][1],'puan'];}};return {m:'Beyinden tımar iste',ip:'Nam: '+NAM[T.nam].ad+' · Lordun salonu › Konuş',st:function(){return [il0(e.c),T.iliski,'ilişki'];}};}
+ if(!H){if(S.er99r==null&&orduSay()<10)return {m:'Bir beyin ordusuna er yazıl',ip:'Saray kapısındaki kâtip. İstemezsen 10 asker topla, kendi bayrağını aç'};return nam()>=HIZMET.parali.nam?{m:'Kılıcını bir beye kirala',ip:'Lordun salonu › Konuş › Hizmetine gir'}:null;}
+ if(H.tur==='parali')return {m:'Beyinden tımar iste',ip:'Nam: '+NAM[T.nam].ad+' · Lordun salonu › Konuş',st:function(){return [il0(H.lord),T.iliski,'ilişki'];}};
+ if(H.tur==='timar')return {m:'Tımarını zeamete çevir',ip:'Nam: '+NAM[Z.nam].ad+' · Lordun salonu › Konuş',st:function(){return [il0(H.lord),Z.iliski,'ilişki'];}};
+ return null;}
 var AD={kervan:['⚖','Ticaret'],kilic:['⚔','Kılıç'],saray:['🏛','Saray'],sokak:['🕯','Sokak']},SIRA=Object.keys(AD);
 var baz=function(){return {ticaret:hdf(bec('ticaret')),dovus:hdf(bec('dovus')),sp:Math.max(18,Math.ceil((sokak()+10)/5)*5)};};
 /* adıma girerken zaten tamam olanlar sessizce geçilir; kimse geriye dönük kapını çalmaz */
@@ -33,9 +41,9 @@ function yerlestir(u){u.b=baz();var L=YOL[u.k];while(u.i<L.length-1&&L[u.i].ok(u
 function sec(k,i){var u=D();u.k=YOL[k]?k:'kervan';u.i=i||0;yerlestir(u);}
 function adim(){if(!S||S.ekran!=='oyun'||ogr())return null;var u=D();if(!u.k)sec(window.__yl199&&window.__yl199.yolSec?window.__yl199.yolSec():'kervan');return YOL[u.k][u.i];}
 var yaz=function(A,b){return typeof A.m==='function'?A.m(b):A.m;};
-function kontrol(){var A=adim();if(!A)return;var u=D(),L=YOL[u.k];if(!A.ok(u.b)||u.i>=L.length-1)return;
+function kontrol(){var A=adim();if(!A)return;var u=D(),L=YOL[u.k];if(u.k==='kilic'&&S.er99)return;/* orduda sefer sürerken yolun hikâyesi (ufcagri) başlamaz, ayrılınca gelir */if(!A.ok(u.b)||u.i>=L.length-1)return;
   gunlukYaz('🌅 '+yaz(A,u.b)+': oldu.');bil('🌅 '+yaz(A,u.b)+': oldu. '+(A.h||''));u.i++;yerlestir(u);if(A.zn&&N.ZN[A.zn]&&!N.D()[A.zn])try{N.basla(A.zn);}catch(e){if(window.console)console.error('uf84',e);}}
-function satir(){var A=adim();if(!A)return null;var u=D();if(A===dunya&&A.ok())return null;var s=A.st&&A.st(u.b);return {ik:'🌅',b:'Ufuk · '+AD[u.k][1],m:yaz(A,u.b),ip:(s?s[0]+' / '+s[1]+(s[2]?' '+s[2]:'')+' · ':'')+(A.ip||''),ufuk:1,k:999,btn:'<button class="chip" data-uf84="deg">Başka yol</button>'};}
+function satir(){var A=adim();if(!A)return null;var u=D();if(A===dunya&&A.ok())return null;A=merdiven(u)||A;var s=A.st&&A.st(u.b);return {ik:'🌅',b:'Ufuk · '+AD[u.k][1],m:yaz(A,u.b),ip:(s?s[0]+' / '+s[1]+(s[2]?' '+s[2]:'')+' · ':'')+(A.ip||''),ufuk:1,k:999,btn:'<button class="chip" data-uf84="deg">Başka yol</button>'};}
 
 /* ================= ÖDÜNÇ ASKER ================= */
 function odunc(c,n,gid,kim){var u=D();if(u.od)iade();var t=tk('azap',SEHIR_KULTUR(c));u.od={c:c,n:n,t:t,kim:kim||'',k:(S.ordu||{})[t]||0,g:gid||null,bit:S.gun+45};askerEkle(t,n);return ASKERLER[t].ad;}
@@ -127,7 +135,7 @@ N.ekle('ufsaray',{ana:1,isim:'Söz götüren',oran:100,bas:'is',sart:function(){
   az:['Başını eğdi, sonra kaldırdı.','Selam da bir taştır. Köprü taşla başlar. Yolunu boşa yürümedin.',0,{nam:4,para:80,k:{siyaset:6},git:'son',is:function(v){il(v.c,4);}}]}}
  }});
 
-window.__uf84={D:D,adim:adim,satir:satir,sec:sec,kontrol:kontrol,odunc:odunc,iade:iade,yolda:yolda,denkle:denkle,karaKomsu:karaKomsu,yabanci:yabanci,gorevEkle:gorevEkle,oldu:oldu,il:il,enLord:enLord,YOL:YOL,AD:AD};
+window.__uf84={D:D,adim:adim,merdiven:merdiven,satir:satir,sec:sec,kontrol:kontrol,odunc:odunc,iade:iade,yolda:yolda,denkle:denkle,karaKomsu:karaKomsu,yabanci:yabanci,gorevEkle:gorevEkle,oldu:oldu,il:il,enLord:enLord,YOL:YOL,AD:AD};
 {var _gi=gunIsle;gunIsle=function(){var r=_gi.apply(this,arguments);try{if(S&&S.ekran==='oyun'){gun();kontrol();}}catch(e){if(window.console)console.error('uf84',e);}return r;};}
 {var _r=render;render=function(){try{if(S&&S.ekran==='oyun'){var u=D();if(ogr()){if(u.p0==null)u.p0=S.para;}else if(!S.aktif&&!S.savas&&!S.duello)kontrol();}}catch(e){if(window.console)console.error('uf84',e);}return _r.apply(this,arguments);};}
 if(!DOM)return;
