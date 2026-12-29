@@ -397,7 +397,7 @@ function tSec(n){const T=S.tanis;if(!T||T.faz!=='ikna')return;let [ik,bk]=ETKI[T
  const tep={iyi:['(Başını salladı) Seni dinlemeye değer.','(Gülümsedi) Akıllı bir yolcusun.'],orta:['Hımm.','(Dikkatle süzdü.)'],bos:['(Sessiz kaldı.)','Peki.'],kotu:['(Kaşlarını çattı) Bu yakışmadı.','Haddini aştın.']}[kat];
  T.son={soz:rnd(SEN2[n]),tepki:rnd(tep),ik,bk,kat,not:[not,st].filter(Boolean).join(' ')};T.faz='sonuc';kazan('hitabet',kat==='iyi'?3:1);}
 function tDevam(){const T=S.tanis;if(!T||T.faz!=='sonuc')return;if(T.bik>=6||T.tur>=T.max){T.faz='sec';T.carpan=T.gk>=7?1:T.gk>=3?0.7:0.4;T.bikti=T.bik>=6;if(T.bekle!=null){const i=T.bekle;T.bekle=null;try{const m=tanisSec(i);if(m)S.son=Object.assign({metin:m},S.son&&S.son.chg?{chg:S.son.chg}:{});}catch(e){}}}else tTur(T);}
-const _tH2=tanisHTML;tanisHTML=function(){const T=S.tanis;if(!T)return _tH2.apply(this,arguments);if(T.secildi==null&&T.tur!=null&&T.faz!=='sec')return tIknaHTML(T);
+const _tH2=tanisHTML;tanisHTML=function(){const T=S.tanis;if(!T)return _tH2.apply(this,arguments);/* eski kayıtta yarım kalmış ikna: kaldığı güvenle seçime geçer */if(T.secildi==null&&T.tur!=null&&T.faz!=='sec'){T.faz='sec';T.carpan=T.gk>=7?1:T.gk>=3?0.7:0.4;T.bekle=null;}
  let h=_tH2.apply(this,arguments);if(T.secildi==null&&T.carpan!=null){const m=T.carpan>=1?'🤝 Güvenini kazandın; ödül tam.':T.carpan>=0.7?'🙂 Fena izlenim bırakmadın; ödül %70.':'😐 Soğuk bir tanışma oldu; ödül %40.';h=h.replace('<div class="chips">',()=>`<p class="note" style="text-align:center">${m}</p><div class="chips">`);}return h;};
 function tIknaHTML(T){const P=SAHISLAR.find(x=>x.id===T.id);const por=portre(Object.assign({uid:'ts'},P.p,{ruh:T.son?(T.son.kat==='iyi'?'mutlu':T.son.kat==='kotu'?'kizgin':'notr'):'notr',konusuyor:true}));
  const bar=(v,m,c)=>`<span class="bar"><i style="width:${Math.min(100,v/m*100)}%;background:${c}"></i></span>`;const S2=T.son,H=HAL[T.hal],gor=S.beceri.hitabet>=60;const hl=hediyeler();
@@ -424,7 +424,7 @@ const _kt3=krlTik;krlTik=function(a,b){if(a==='krl'&&b.dataset.t==='zs158'){cons
  }
  return _kt3.apply(this,arguments);};
 /* tanisSec: güven çarpanı */
-const _ts=tanisSec;tanisSec=function(i){const T=S.tanis;if(T&&T.secildi==null&&T.carpan==null){T.bekle=i;tInit(T);return null;}if(!T||T.carpan==null||T.carpan>=1)return _ts.apply(this,arguments);const P=SAHISLAR.find(x=>x.id===T.id),C=P.sec[i];if(!C)return _ts.apply(this,arguments);const eo=C.e;
+const _ts=tanisSec;tanisSec=function(i){const T=S.tanis;/* zarlı ikna turları 29 Aralık'ta kalktı (HAL/ETKI silindi): ön görüşme açılmaz, ödül tamdır */if(T&&T.secildi==null&&T.carpan==null)T.carpan=1;if(!T||T.carpan==null||T.carpan>=1)return _ts.apply(this,arguments);const P=SAHISLAR.find(x=>x.id===T.id),C=P.sec[i];if(!C)return _ts.apply(this,arguments);const eo=C.e;
  if(eo){const e=Object.assign({},eo);if(e.para)e.para=Math.round(e.para*T.carpan);if(e.itibar)e.itibar=Math.max(1,Math.round(e.itibar*T.carpan));if(e.beceri){e.beceri=Object.assign({},e.beceri);Object.keys(e.beceri).forEach(x=>e.beceri[x]=Math.max(1,Math.round(e.beceri[x]*T.carpan)));}C.e=e;}
  try{return _ts.apply(this,arguments);}finally{C.e=eo;}};
 })();

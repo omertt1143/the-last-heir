@@ -631,7 +631,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Enter'&&S&&S.ekran==='kimlik
   const lst=KOKEN.filter(x=>YOLU[x.k]).map(x=>{const on=sec===x.k;return `<button class="chip kd200 ${on?'on':''}" data-a="koken" data-k="${x.k}">${x.ik} ${x.ad}<em>${YOLU[x.k]}</em><small>${x.tanim}</small></button>`;}).join('');
   let det='';
   if(K){if(!S.soy||S.soy.koken!==K.k||S.soy.civ170!==((S.civ&&S.civ.k)||'osm')+'|'+(S.dogum||''))soyKur();const U=S.soy.uyeler,para=K.oksuz?340:220+K.para;
-   det=`<div class="sec koden"><h4>${K.ik} ${K.ad}</h4>${K.oksuz?`<p class="note">Yanında kimse yok. Ama bir söz verdin: ailenin katillerini bulacaksın. Oyunda intikam görevi bu yüzden açılır.</p>`:`<p class="note">${esc(S.ad)}, ${ekle(CITIES[S.dogum].ad,'da')} doğdun. Ailen şu an hayatta ve seni bekliyor.</p><div class="ukizg">${U.map(u=>uKart(u,15)).join('')}</div>`}
+   det=`<div class="sec koden"><h4>${K.ik} ${K.ad}</h4>${K.oksuz?`<p class="note">Yanında kimse yok. Ama bir söz verdin: ailenin katillerini bulacaksın. Oyunda intikam görevi bu yüzden açılır.</p>`:`<p class="note">${esc(S.ad)}, ${ekle(CITIES[S.dogum].ad,'da')} doğdun. Ailen şu an hayatta ve seni bekliyor.</p><div class="ukizg">${U.map(u=>uKart(u,18)).join('')}</div>`}
    <p class="note"><b>Etkisi:</b> başlangıç parası ${para} akçe · ${Object.entries(K.beceri).map(([s,v])=>SKAD(s)+' +'+v).join(' · ')}${K.gelir?` · ailenden ayda yaklaşık ${K.gelir*3} akçe destek`:''}.</p></div>`;}
   return `${stepBar(1)}<div class="win"><h3>❖ Kaderini belirle</h3><div class="tx"><p>Hangi evde büyüdün? Doğduğun aile <b>yolunu</b> belirler: oyunun başında görevlerin ona göre gelir.</p></div><div class="chips">${lst}</div>${det}
   <div class="sec"><div class="err" id="hata"></div><button class="go" data-a="kokenIleri">İleri → çocukluğun</button><button class="link" data-a="kokenGeri">← Geri</button></div></div>`;};
@@ -650,7 +650,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Enter'&&S&&S.ekran==='kimlik
   let h,kb={};try{const K0=kokenOf(S.koken||'oksuz');if(K0&&!K0.oksuz&&!(S.soy&&S.soy.basladi))kb=K0.beceri||{};}catch(e){}
   for(const k in kb)S.beceri[k]=(S.beceri[k]||0)+kb[k];try{h=_eo.apply(this,arguments);}finally{for(const k in kb)S.beceri[k]-=kb[k];}
   try{const K=kokenOf(S.koken||'oksuz');const U=(S.soy&&S.soy.uyeler)||[];
-  const ek=`<div class="sec"><h4>${K.ik} ${K.ad}</h4>${U.length?`<div class="ukizg">${U.map(u=>uKart(u,15)).join('')}</div>`:'<p class="note">Ailen yok; yalnızsın.</p>'}<h4>Hayat çizgin</h4><div class="hayat">${(S.hayat||[]).map(x=>`<div><b>${x.yas}</b><span>${esc(x.m)}</span></div>`).join('')}</div></div>`;
+  const ek=`<div class="sec"><h4>${K.ik} ${K.ad}</h4>${U.length?`<div class="ukizg">${U.map(u=>uKart(u,18)).join('')}</div>`:'<p class="note">Ailen yok; yalnızsın.</p>'}<h4>Hayat çizgin</h4><div class="hayat">${(S.hayat||[]).map(x=>`<div><b>${x.yas}</b><span>${esc(x.m)}</span></div>`).join('')}</div></div>`;
   h=h.replace('<div class="sec"><h4>Başlangıç becerileri</h4>',ek+'<div class="sec"><h4>Başlangıç becerileri</h4>').replace('Para: 400 akçe',`Para: ${K.oksuz?340:220+K.para} akçe`);}catch(e){}return h;};
  /* eylemler (oluşturma ekranları): yakalama aşamasında */
  if(document.body)document.addEventListener('click',ev=>{try{const b=ev.target&&ev.target.closest?ev.target.closest('[data-a]'):null;if(!b)return;const a=b.dataset.a;
