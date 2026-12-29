@@ -18,7 +18,7 @@ def basla(kls,W=414,H=736):
     os.makedirs(kls,exist_ok=True);sv=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(S0,directory=K+'/docs'));threading.Thread(target=sv.serve_forever,daemon=True).start()
     t=T();t.hata=[];t.sorun=[]
     with sync_playwright() as p:
-        b=p.chromium.launch(executable_path='/usr/bin/google-chrome' if os.path.exists('/usr/bin/google-chrome') else None,args=['--use-gl=swiftshader','--enable-webgl','--ignore-gpu-blocklist','--enable-unsafe-swiftshader']);pg=t.pg=b.new_context(viewport={'width':W,'height':H},has_touch=True,service_workers='block').new_page();pg.set_default_timeout(5000)
+        b=p.chromium.launch(executable_path='/usr/bin/google-chrome' if os.path.exists('/usr/bin/google-chrome') else None,args=['--use-gl=swiftshader','--enable-webgl','--ignore-gpu-blocklist','--enable-unsafe-swiftshader']);pg=t.pg=b.new_context(viewport={'width':W,'height':H},has_touch=True,service_workers='block').new_page();pg.set_default_timeout(int(os.environ.get('SURE','5000')))
         if not os.environ.get('K3'):pg.add_init_script('window.__k3yok=1')  # kuşatma sınamaları eski 2B ekrana göredir; 3 boyutlu ekranın sınaması kusatma3b.py
         if os.environ.get('DIL')=='en':  # sınamayı İngilizce yürütür, çevrilmemiş yazıları /tmp/dil_topla/<sınama>.json'a biriktirir
             pg.add_init_script("localStorage.setItem('tlh_dil','en');setInterval(()=>{const D=window.__dil;if(!D)return;if(!D.eksik)D.eksik=new Map();let o={};try{o=JSON.parse(localStorage.getItem('__ek')||'{}')}catch(e){}for(const k of D.eksik.keys())o[k]=1;try{localStorage.setItem('__ek',JSON.stringify(o))}catch(e){}},250)")
