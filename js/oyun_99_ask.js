@@ -71,7 +71,7 @@ function basla(w){var a=A(w),d=w.k.tur==='dul',c=hs(w.key+'sr')%2;a.sr=d?['goruc
 function verildi(w){var k=w.k,a=A(w),t=F.T(w.key);k.baska=1;k.evli=true;a.is=null;a.bit=null;a.bek=null;a.ol=1;t.ol=null;t.mek=null;t.taslak=null;if(t.ht)t.ht.dv=null;
   F.Y().kuy=F.Y().kuy.filter(function(q){return q.key!==w.key;});F.Y().kuy.push({key:w.key,yz:S.gun,g:S.gun+6,tepki:yaz(window.AK_SON[/magrur|asi|ketum|hazir/.test(huy(w))?1:0],w),ak:'son'});bil('💔 '+E(w.ad,'yi')+' ailesi başkasına verdi.');}
 /* kendi mektup hikâyesi süren kadının ailesi araya girmez (oyun_99_dert) */
-var dert=function(w){return !!(window.__dt99&&window.__dt99.icinde(w));};
+var dert=function(w){return !!(window.__dt99&&(window.__dt99.icinde(w)||window.__dt99.bagli(w)));};
 function gun(){if(!S||S.ekran!=='oyun'||gun0()||typeof resit==='function'&&!resit())return;var d=D();
   Object.keys(d.a).forEach(function(key){var a=d.a[key],w=F.kim(key);if(!w){delete d.a[key];return;}if(w.k.baska||dert(w))return;if(!uygun(w)){if(w.es||w.k.evli){a.is=a.bek=a.bit=null;a.sr=null;a.sor=0;}return;}
     if(a.bit&&S.gun>a.bit){if(a.is==='son'){verildi(w);return;}var n=a.is;a.is=null;a.bit=null;gon(w,-8);bil('💔 '+w.ad+' seni bekledi, '+(n==='kac'?'onu almaya gelmedin':n==='mey'?'meydana çıkmadın':'ailesinin kapısını çalmadın')+'.');a.i=(a.i||0)+1;a.g=S.gun;if(a.i>=a.sr.length){a.is='son';a.bit=S.gun+SON;}return;}
@@ -93,7 +93,7 @@ var yolG=function(c){try{return yolBilgi(c).g||4;}catch(e){return 4;}};
 {var _gr=H.gorevler;H.gorevler=function(){var L=_gr.apply(this,arguments);try{var d=D();Object.keys(d.a).forEach(function(k){var a=d.a[k],w=a.bit&&F.kim(k);if(!w||w.k.evli)return;var n=Math.max(0,a.bit-S.gun);
    L.push({ik:'💍',b:(a.is==='iste'?'İstemeye git':a.is==='kac'?'Kaçırma sözü':a.is==='mey'?'Meydan okudun':'Son günler')+' · '+n+' gün',m:a.is==='mey'?adi(w,'talip')+' ile dövüş ('+cAd(w.c)+')':a.is==='kac'?E(w.ad,'yi')+' kaçır ('+cAd(w.c)+')':a.is==='iste'?E(w.ad,'yi')+' ailesinden iste ('+cAd(w.c)+')':w.ad+' başkasına verilecek ('+cAd(w.c)+')',ip:a.is==='mey'?w.ad+' ile konuş, “Evlenme teklif et” sayfasından talibini çağır.':a.is==='kac'?'Yanına git, “Kaçır” de.':'Yanına git, “Evlenme teklif et” ya da kaçır.',c:w.c,k:n});});}catch(e){}return L;};}
 /* ================= 3) KAÇIRMA ================= */
-var kacVar=function(w){if(!uygun(w)||(w.k.gonul||0)<60)return false;var a=D().a[w.key];return !!(a&&(a.is==='kac'||a.is==='son'||a.sr&&a.i>=1||a.ys));};
+var kacVar=function(w){if(!uygun(w)||window.__dt99&&window.__dt99.bagli(w)||(w.k.gonul||0)<60)return false;var a=D().a[w.key];return !!(a&&(a.is==='kac'||a.is==='son'||a.sr&&a.i>=1||a.ys));};
 var karN=function(w){var n=Math.floor((S.asker&&S.asker.sayi)||0),o={lord:.9,tuccar:.7,han:.5,dul:.4}[w.k.tur]||.6;return cl(Math.round(n*o),{lord:20,tuccar:14}[w.k.tur]||8,150);};
 /* fl54 içindeki sayfa */
 function sayfa(w,dg,yan){var a=A(w),lord=w.k.tur==='lord',bk=Math.max(0,(a.kt||0)-S.gun);

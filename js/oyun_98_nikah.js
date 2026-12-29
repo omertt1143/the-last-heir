@@ -30,6 +30,7 @@ function sartlar(w){var k=w.k,L=[],n=nam(),il=Math.round((S.lordIliski||{})[k.se
   if(ilk())L.push([!!e,'Bir evin olsun',e?'':'Şehirde Mülkler’den al ya da kirala; küçük bir ev yeter']);
   else if(!window.__a52.hukum())L.push([!!(e&&e.harem),'Evinde haremlik olsun',e&&e.harem?'':'Evin sayfasından yaptırılır']);
   var g=Math.max(k.tur==='lord'?2:k.tur==='tuccar'?1:0,ilk()||window.__a52.hukum()?0:2);if(g)L.push([n>=g,'Namın “'+NAM[g].ad+'” olsun',n>=g?'':'şimdi “'+NAM[n].ad+'”']);
+  if(window.__dt99&&window.__dt99.bagli(w))L.push([false,'Kocasından kâğıdı gelsin','Kocası kayıp, hâlâ nikâhlı. Derdini mektuplarında anlatıyor, sen başka şehirdeyken yazar']);
   if(k.tur==='lord')L.push([il>=40,E.lord+' ile ilişkin 40 olsun','şimdi '+il+(il>=40?'':' · armağan, sohbet ve verdiği işler artırır')]);
   if(k.tur!=='lord'&&window.__ak99&&window.__ak99.yasak(w))L.push([false,'Ailesinin rızası olsun','Görüşmenizi yasakladılar. 200 akçelik armağan gönüllerini alır']);
   var a=AY(w);L.push([S.para>=b,(ilk()?KD()?'Düğün ve çeyiz':'Mehir ve düğün':'Düğün')+' için '+b+' akçe','kesende '+Math.floor(S.para)+(a.ag===.75?' · babası ağırlığı indirdi':a.ag===1.5?' · ağırlığı artırdın':'')]);return L;}

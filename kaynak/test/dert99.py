@@ -47,6 +47,15 @@ with basla('/tmp/dt99',W,H) as T:
     for i in ('1','5','6','7','8b'):
         ev("(i)=>{if(__fl54.acik())__fl54.kapat();__fl54.teslim({key:__w().key,sid:'dert.istanbul.'+i,yz:S.gun},'ev');__fl54.kisiAc(__w(),'m');}",i);pg.wait_for_timeout(250);T.sh('i'+i);pg.locator('#fl54 [data-f=yazb]').click();pg.wait_for_timeout(250);s=T.sig('#fl54 footer button');ol('İ'+i+' cevaplar sığıyor',not s,s)
     ev("__fl54.kapat()");ev("()=>{__zn67.basla('istabip');S.sehir='istanbul';S.panel='han';S.mod='sehir';}");ol('hekim İstanbul’da',ev("__zn67.uygun('istabip')"));ev("__ol161.olayBaslat(__zn67.ZN.istabip.d.gel.E,false);render()");pg.wait_for_timeout(2600);T.sh('hekim');s=T.sig();ol('hekim sığıyor',not s,s);ev("S.olay161=null;S.panel=null")
+    HY=YUR.replace('edsahit','haldavud').replace("if(o.sr==='iyi')E.sec('soz',x);E.sec(o.sr==='iyi'?'gel':o.sr,x);","if(o.sr==='iyi')E.sec('dogru',x);E.sec(o.sr,x);").replace('S.dt99.edirne','S.dt99.halep')
+    for ad,c,sr,bk in [('iyi',[0]*7,'iyi','8a'),('para, gider',[1,1,1,1,1,0,1],'para','8b'),('korku',[0,1,1,1,0,0,0],'korku','8a'),('gitmedi',[0]*7,None,'8a'),('bırakan',[2]*7,None,'8c')]:
+        T.kur();q=ev(AC,{'a':'halep'});ol('Halep sahibi',q and q[:4]==['halep','dul','k','Kocası kayıp'] and q[4]>=25,q);r=ev(HY,{'c':c,'sr':sr});s=[x[0].replace('dert.halep.','') for x in r['L']];ol('H '+ad+' sırası',s==['1','2','3','4','5','6','7',bk],(s,r['gun']));ol('H '+ad+' metni',all(p and not any(y in p for y in('{','undefined','null')) for x in r['L'] for p in x[1]),r['L']);print('  ','gönül',r['g'],r['c'],'gün',r['gun'],'|',' '.join(r['L'][-2][1])[:110])
+        ol('H bitince bağı çözülür',not ev("__dt99.bagli(__w())"))
+        if bk=='8b':ol('Ankara’ya taşındı',r['c']=='ankara',r['c'])
+    T.kur();ev(AC,{'a':'halep'});ev("()=>{const w=__w();w.k.gonul=90;S.sehir='halep';__fl54.kisiAc(w,'m');}");pg.wait_for_timeout(300);ol('evliyken teklif olmaz',ev("__nk98.sor(__w(),0)")=='Şartlardan biri eksik.' and not ev("__ak99.kacVar(__w())"));pg.locator('#fl54 [data-f=evl]').first.click();pg.wait_for_timeout(300);T.sh('hevl');ol('nedeni yazıyor','Kocasından kâğıdı' in pg.locator('#fl54 main').inner_text());ev("()=>{__fl54.kapat();S.sehir='ankara';}")
+    for i in ('1','3','6','7','8a'):
+        ev("(i)=>{if(__fl54.acik())__fl54.kapat();__fl54.teslim({key:__w().key,sid:'dert.halep.'+i,yz:S.gun},'ev');__fl54.kisiAc(__w(),'m');}",i);pg.wait_for_timeout(250);T.sh('h'+i);pg.locator('#fl54 [data-f=yazb]').click();pg.wait_for_timeout(250);s=T.sig('#fl54 footer button');ol('H'+i+' cevaplar sığıyor',not s,s)
+    ev("__fl54.kapat()");ev("()=>{__zn67.basla('haldavud');S.sehir='konya';S.panel='han';S.mod='sehir';}");ol('Davud Konya’da',ev("__zn67.uygun('haldavud')"));ev("__ol161.olayBaslat(__zn67.ZN.haldavud.d.gel.E,false);render()");pg.wait_for_timeout(2600);T.sh('davud');s=T.sig();ol('Davud sığıyor',not s,s);ev("S.olay161=null;S.panel=null")
     # ekran: her bölümün kâğıdı ve cevapları
     T.kur();ev(AC,{})
     for i in ('1','2','5','6','7'):
