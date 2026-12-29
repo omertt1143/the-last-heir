@@ -8,8 +8,8 @@ AC="""(o)=>{if(__fl54.acik())__fl54.kapat();S.cins=o.cins||'erkek';S.kisiler=[];
  const d=S.dt99&&S.dt99[o.a||'edirne'];if(!d)return null;Object.keys(S.dt99).forEach(x=>{const k=S.kisiler.find(k=>k.id===S.dt99[x].id);k.tanis=false;});const k=S.kisiler.find(x=>x.id===d.id);k.tanis=true;k.gonul=30;k.konus=2;window.__w=()=>__fl54.kim('k:'+d.id);return [k.sehir,k.tur,k.cins,k.kim,k.yas];}"""
 # hikâyeyi motorun kendi yoluyla yürüt: mektup yola çıkar, teslim edilir, seçilen cevap yazılır
 YUR="""(o)=>{const F=__fl54,t=()=>F.T(__w().key),L=[];let g=0;while(L.length<o.c.length+1&&g++<400){S.gun++;F.gun();const q=S.yz54.kuy.find(q=>S.gun>=q.g);if(!q)continue;F.teslim(q,'ev');const m=t().mkt.slice(-1)[0],mk=t().mek;
-  if(!mk){if(q.sid){L.push([q.sid,m.p]);break;}if(o.sr&&S.zn67.edsahit&&S.zn67.edsahit.d!=='son'){const E=__zn67.ZN.edsahit.d.gel.E,x=E.kur();if(o.sr==='iyi')E.sec('soz',x);E.sec(o.sr==='iyi'?'gel':o.sr,x);}continue;}
-  L.push([mk.sid||'gen',m.p]);const c=o.c[L.length-1];if(c==null)break;F.mekCevap(__w(),F.mekSec(mk)[c]);}return {L:L,g:__w().k.gonul,c:__w().c,sus:!!S.dt99.edirne.sus,gun:g};}"""
+  if(!mk){if(/^dert/.test(q.sid||'')){L.push([q.sid,m.p]);break;}if(o.sr&&S.zn67.edsahit&&S.zn67.edsahit.d!=='son'){const E=__zn67.ZN.edsahit.d.gel.E,x=E.kur();if(o.sr==='iyi')E.sec('soz',x);E.sec(o.sr==='iyi'?'gel':o.sr,x);}continue;}
+  if(/\\.y\\d$/.test(mk.sid||'')||!/^dert/.test(mk.sid||'')&&!o.gen){if(/^dert/.test(mk.sid||''))F.mekCevap(__w(),F.mekSec(mk)[g%3]);else t().mek=null;continue;}L.push([mk.sid||'gen',m.p]);const c=o.c[L.length-1];if(c==null)break;F.mekCevap(__w(),F.mekSec(mk)[c]);}return {L:L,g:__w().k.gonul,c:__w().c,sus:!!S.dt99.edirne.sus,gun:g};}"""
 with basla('/tmp/dt99',W,H) as T:
     pg,ol,ev=T.pg,T.ol,T.pg.evaluate;pg.add_style_tag(content='#sr210,#bl208,#hd96,#al99{display:none!important}')
     _k=T.kur
@@ -26,7 +26,7 @@ with basla('/tmp/dt99',W,H) as T:
         if bk[-1]=='8c':
             ol('küstü, yazmaz',r['sus'] and ev("()=>{for(let i=0;i<60;i++){S.gun++;__fl54.gun();}return !S.yz54.kuy.some(q=>q.key===__w().key);}"))
             ev("__fl54.kisiAc(__w(),'m')");pg.wait_for_timeout(300);T.sh('kus');ol('küs yazısı','almıyor' in pg.locator('#fl54 footer').inner_text());ev("__fl54.kapat();S.sehir='edirne';__fl54.kisiAc(__w(),'y')");pg.wait_for_timeout(200);ol('yanına gidince barışır',not ev("__dt99.sus(__w())") and 'Geldin demek' in ev("__fl54.T(__w().key).log.map(x=>x.m).join(' ')"));ev("__fl54.kapat()")
-        if ad=='iyi, kal':ol('hikâye bitince olağan mektuplar döner',ev("()=>{const t=__fl54.T(__w().key);__fl54.mekCevap(__w(),__fl54.mekSec(t.mek)[0]);const q=S.yz54.kuy[0];return !!(q.sid&&!/^dert/.test(q.sid)||q.gen);}"))
+        if ad=='iyi, kal':ol('hikâye bitince olağan mektuplar döner',ev("()=>{const t=__fl54.T(__w().key);__fl54.mekCevap(__w(),__fl54.mekSec(t.mek)[0]);window.__q=S.yz54.kuy.find(q=>q.key===__w().key);const q=__q;return !!q&&!/^dert/.test(q.sid||'')&&__dt99.sira(__w())===undefined;}"),ev('()=>window.__q'))
     # Nürnberg: kâtip sahnesinin her cevabı, üç son
     NY=YUR.replace('edsahit','nurtanik').replace("if(o.sr==='iyi')E.sec('soz',x);E.sec(o.sr==='iyi'?'gel':o.sr,x);","E.sec(o.sr,x);").replace('S.dt99.edirne','S.dt99.nurnberg')
     for ad,c,sr,bk in [('iyi',[0,0,0,0,0,0,0],'iyi','8a'),('doğru, kaçar',[1,1,1,1,1,0,1],'dogru','8b'),('yanlış',[1,1,1,1,1,0,1],'yanlis','8b'),('gitmedi',[0]*7,None,'8a'),('bırakan',[2]*7,None,'8c')]:

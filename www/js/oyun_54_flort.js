@@ -269,12 +269,20 @@ function ciz(opt){opt=opt||{};if(!AC)return;let h='';
   else h+=t.kus===S.gun?`<p class="nt">Bugünlük bu kadar. Yarın gönlünü alırsın.</p>${dg('kapat','Yanından ayrıl','go')}`:`${sozKaldi(w)?`<div class="ik">${dg('dahasi','Biraz daha konuş','go')}${dg('kapat','Vedalaş')}</div>`:`<p class="nt">${kalan(w).length?`Konuşacakların şimdilik bitti. Gönlü arttıkça ${esc(w.ad)} sana yeni şeyler anlatacak.`:Object.keys(t.gor).length?'Birbirinize söyleyecek yeni bir şey kalmadı.':'Bugün aranızda yeni bir söz açılmadı.'}</p>${dg('kapat','Vedalaş','go')}`}${dg('eski','Armağan, tavsiye ve öteki işler','dz',w.es)}`;if(t.kus!==S.gun&&!S1.length){const KT=window.__kt99;if(KT&&KT.flortVar(w))h+=dg('flo',`😉 Flört et <small>· söz gücün ${KT.gucF()}, onu etkileyen ${KT.esikF(w)}</small>`,'evl');}if(t.kus!==S.gun)h+=evlDg(w);}
  h+='</footer>';el.className=yy?'yy':'mm';el.style.setProperty('--fr',REN[mk]||'#c9a24a');el.style.setProperty('--ff',`url(kart/mekan/${yy?(w.es?'harem':FON[w.k.tur]||'gece'):S.mod==='dunya'?'ordugah':'kutuphane'}.jpg)`);el.innerHTML=h;
  const mn=el.querySelector('main');if(!yy)sigdir54(mn);mn.scrollTop=yy?mn.scrollHeight:0;}
-/* uzun mektup kaydırma istemesin: yazı en çok 14,5 px'e kadar küçülür */
-function sigdir54(mn){const k=mn.querySelector('article.kg');if(!k||mn.querySelectorAll('article.kg').length>1)return;for(const [f,l] of [[15.8,1.48],[15.2,1.42],[14.5,1.38]]){if(mn.scrollHeight-mn.clientHeight<=2)return;k.querySelectorAll('p').forEach(p=>{p.style.fontSize=f+'px';p.style.lineHeight=l;p.style.marginBottom='8px';});k.style.padding='14px 18px 20px';}}
+/* uzun mektup kaydırma istemesin: yazı biraz küçülür, yine sığmazsa kâğıt arkasına çevrilir */
+function sigdir54(mn){const k=mn.querySelector('article.kg');if(!k||mn.querySelectorAll('article.kg').length>1)return;const tas=()=>mn.scrollHeight-mn.clientHeight>2,P=[...k.querySelectorAll('p')],boy=(f,l)=>{P.forEach(p=>{p.style.fontSize=f+'px';p.style.lineHeight=l;p.style.marginBottom='8px';});k.style.padding='14px 18px 20px';};
+ for(const [f,l] of [[15.8,1.48],[15.2,1.42]]){if(!tas())return;boy(f,l);}if(!tas())return;
+ /* yine sığmıyorsa kâğıdın arkasına geçer, kaydırma olmaz */
+ if(P.length>2){boy(15.8,1.46);const im=k.querySelector('.im'),mh=k.querySelector('.mh'),b=document.createElement('button');b.type='button';b.className='cv';b.dataset.f='cevir';b.style.cssText='display:block;position:relative;z-index:3;pointer-events:auto;width:100%;min-height:44px;margin:6px 0 0;padding:6px 0;background:none;border:0;border-top:1px dashed #7a5a3466;border-radius:0;color:#5b3a1c;font:italic 600 16px/1.2 inherit;font-family:inherit;text-align:right;box-shadow:none';
+  let n=P.length-1;const goster=a=>{P.forEach((p,i)=>{p.hidden=a?i<n:i>=n;p.style.display=p.hidden?'none':'';});im.style.display=mh.style.display=a?'':'none';mn.querySelectorAll(':scope>.ha,:scope>.an').forEach(x=>{x.style.display=a?'none':'';});b.textContent=a?'‹ Ön yüzü':'Arkasını çevir ›';b.style.textAlign=a?'left':'right';};
+  k.insertBefore(b,im);for(const [f,l] of [[15.8,1.46],[15.2,1.42],[14.5,1.38]]){boy(f,l);n=P.length-1;while(n>1){goster(false);if(!tas())break;n--;}goster(true);const y=tas();goster(false);if(!y)break;}
+  b.__cevir=()=>{goster(b.textContent[0]!=='‹');mn.scrollTop=0;};return;}
+ boy(14.5,1.38);}
 /* karşılığı "yazıyor…" bekleyişiyle göster: gizle = henüz gösterilmeyen satır sayısı */
 function akit(w,n,ruh){let g=n;const ad=()=>{if(!AC||AC.key!==w.key)return;if(g<=0){ciz({ruh});return;}ciz({gizle:g,bek:1,ruh});bekT=setTimeout(()=>{g--;ad();},Math.min(1500,500+String((T(w.key).log.slice(-g)[0]||{}).m||'').length*7));};ad();}
 function kisiAc(w,yer,don){if(kucuk()){toast('Bu işler 18 yaşından sonra açılır.');return;}if(yer==='y'&&window.__gd71&&!w.sv&&window.__gd71.kesti(w.key)){if(AC)kapat();return;}if(yer==='y'){davetGeldi(w);const t=T(w.key),n0=t.log.length;if(!t.sahne){t.log=[];if(t.kus!==S.gun)sahneAc(w);}const n=t.log.length-(n0&&t.sahne&&t.sahne.i?n0:0);ac({m:'kisi',key:w.key,yer,don});akit(w,Math.min(3,Math.max(0,n)));kaydet();}else ac({m:'kisi',key:w.key,yer:'m',don});}
 el.addEventListener('click',ev=>{ev.stopPropagation();const b=ev.target.closest('[data-f]');if(!b||!AC){if(AC&&AC.key&&bekT&&el.querySelector('.yz')){clearTimeout(bekT);ciz();}return;}if(b.disabled)return;const f=b.dataset.f,w=AC.key&&kim(AC.key);
+ if(f==='cevir')return b.__cevir&&b.__cevir();
  if(f==='kapat')return kapat();
  if(f==='liste')return ac({m:'liste'});
  if(f==='kisi'){const k=kim(b.dataset.k);return k&&kisiAc(k,'m','liste');}

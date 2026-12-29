@@ -10,7 +10,7 @@ KUR="""(a)=>{if(__fl54.acik())__fl54.kapat();const y=__dt99.YER[a],uz=y.c==='ank
 YUR="""(o)=>{const F=__fl54,Y=__dt99.YER[o.a],t=()=>F.T(__w().key),L=[],son=i=>{const x=DERT_SOZ[o.a].b.find(x=>x.id===i);return x.son||/^8/.test(i);};let g=0,h=o.t*7919+3;const zar=n=>{h=(h*1103515245+12345)%2147483648;return Math.floor(h/65536)%n;};
  while(g++<900){S.gun++;F.gun();const z=Y.zn&&S.zn67[Y.zn];if(z&&z.d!=='son'&&o.sr&&S.gun-z.g>8){z.v.r=o.sr;z.d='son';}const q=S.yz54.kuy.find(q=>S.gun>=q.g);if(!q)continue;F.teslim(q,'ev');const m=t().mkt.slice(-1)[0],mk=t().mek,s=q.sid||'';
   if(!/^dert/.test(s)){if(mk)t().mek=null;continue;}
-  const i=s.split('.')[2];L.push([i,m.p]);if(son(i)){if(mk)F.mekCevap(__w(),F.mekSec(mk)[0]);break;}if(!mk)continue;
+  const i=s.split('.')[2];let tas=0;if(o.olc){F.kisiAc(__w(),'m');const e=document.querySelector('#fl54 main');const olc=()=>e.scrollHeight-e.clientHeight;tas=olc();const cv=e.querySelector('.cv');if(cv){cv.__cevir();tas=Math.max(tas,olc());}F.kapat();}L.push([i,m.p,tas]);if(son(i)){if(mk)F.mekCevap(__w(),F.mekSec(mk)[0]);break;}if(!mk)continue;
   const O=F.mekSec(mk),b=o.c==null?zar(O.length):Math.min(o.c,O.length-1);F.mekCevap(__w(),O[b]);}
  return {L,g:__w().k.gonul,c:__w().c,kim:__w().k.kim,sus:__dt99.sus(__w()),gun:g};}"""
 with basla('/tmp/dh99',W,H) as T:
@@ -35,9 +35,9 @@ with basla('/tmp/dh99',W,H) as T:
         if y['zn']:R=ev("(z)=>{const a=__zn67.ZN[z].d.gel.a,r=[];Object.keys(a).forEach(k=>{const e=a[k][3];if(e&&e.is){const v={};e.is(v);r.push(v.r);}});return r;}",y['zn'])+[None]
         var=set();gor=set();T0=time.time()
         for t in range(40):
-            if t>7 and var>=set(son):break
+            if t>11 and var>=set(son):break
             if time.time()-T0>14:break
-            c=t%4 if t<4 else None;ev(KUR,a);r=ev(YUR,{'a':a,'c':c,'t':t,'sr':R[t%len(R)]});s=[x[0] for x in r['L']];gor|=set(s)
+            c=t%4 if t<4 else None;ev(KUR,a);r=ev(YUR,{'a':a,'c':c,'t':t,'sr':R[t%len(R)],'olc':1});ol(f'{a} yol {t} kâğıtları sığıyor',all(x[2]<=8 for x in r['L']),[(x[0],x[2]) for x in r['L'] if x[2]>8]);s=[x[0] for x in r['L']];gor|=set(s)
             ol(f'{a} yol {t} sonuna varır',s and s[-1] in son,(s,r['gun']))
             ol(f'{a} yol {t} metni',all(p and not re.search(r"[{}]|undefined|null|NaN|\||^[?!>]|  |[A-Za-zçğıöşü]'[a-zçğıöşü]",p) for x in r['L'] for p in x[1]),[p for x in r['L'] for p in x[1] if not p or re.search(r"[{}]|undefined|null|NaN|\||^[?!>]|  |'",p)][:3])
             ol(f'{a} yol {t} boş kâğıt yok',all(len(' '.join(x[1]))>60 for x in r['L']),[x for x in r['L'] if len(' '.join(x[1]))<=60])
@@ -48,9 +48,11 @@ with basla('/tmp/dh99',W,H) as T:
         # ekran: her bölümün kâğıdı (uzun bir karşılıkla birlikte), cevapları
         ev(KUR,a);TP=max([o[2] for x in y['b'] for o in x['o']],key=len)
         for x in y['b']:
-            g=ev("""(o)=>{if(__fl54.acik())__fl54.kapat();const t=__fl54.T(__w().key);t.mkt=[];t.mek=null;S.dt99[o.a].sus=0;S.para=5000;__fl54.teslim(Object.assign({key:__w().key,sid:'dert.'+o.a+'.'+o.i,yz:S.gun},o.t?{tepki:o.t}:{}),'ev');__fl54.kisiAc(__w(),'m');const m=document.querySelector('#fl54 main'),k=m.querySelector('article:last-of-type');return [m.scrollHeight-m.clientHeight,k?Math.round(k.getBoundingClientRect().height):0,m.clientHeight];}""",{'a':a,'i':x['id'],'t':TP if y['akis'] and x['id']!=ids[0] else ''})
+            g=ev("""(o)=>{if(__fl54.acik())__fl54.kapat();const t=__fl54.T(__w().key);t.mkt=[];t.mek=null;S.dt99[o.a].sus=0;S.para=5000;__fl54.teslim(Object.assign({key:__w().key,sid:'dert.'+o.a+'.'+o.i,yz:S.gun},o.t?{tepki:o.t}:{}),'ev');__fl54.kisiAc(__w(),'m');const m=document.querySelector('#fl54 main'),k=m.querySelector('article:last-of-type');let ta=m.scrollHeight-m.clientHeight;const cv=m.querySelector('.cv');if(cv){cv.__cevir();ta=Math.max(ta,m.scrollHeight-m.clientHeight);cv.__cevir();}return [ta,k?Math.round(k.getBoundingClientRect().height):0,m.clientHeight];}""",{'a':a,'i':x['id'],'t':TP if y['akis'] and x['id']!=ids[0] else ''})
             ol(f"{a}.{x['id']} kâğıdı sığıyor",g[0]<=8,g)
-            if a in AD:pg.wait_for_timeout(200);T.sh(a+'_'+x['id'])
+            if a in AD:
+                pg.wait_for_timeout(200);T.sh(a+'_'+x['id'])
+                if pg.locator('#fl54 .cv').count():pg.locator('#fl54 .cv').click();T.sh(a+'_'+x['id']+'_arka')
             if x['o']:
                 pg.locator('#fl54 [data-f=yazb]').click();s=T.sig('#fl54 footer button');ol(f"{a}.{x['id']} cevapları sığıyor",not s,s)
         ev("__fl54.kapat()");n[1]+=1

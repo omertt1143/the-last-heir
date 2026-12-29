@@ -49,31 +49,31 @@ Sıra: işi ya da evi · istediği · önündeki engel · nasıl ilerler · nas�
 
 ## Venedik
 - venedik_l ✓ borç veren soylu kız
-- venedik_s (tuccar) Murano boncukçusunun kızı · kaybolan mavinin tarifini korumak · ustanın adayı terk etmesi yasak, kuzeni kaçtı · casuslara yanlış tarif verir · renkle düşünür
-- zara_l valinin kızı · korsanların çaldığı klavsen · çalgısı için fidye mektubu gelir · fidyeci akort bilmez, pazarlık uzar · müzik terimleri, sızlanır
-- zara_s (dul) ıssız adada keçi güden dul · geceleri yanan ikinci feneri bulmak · sahte fener gemi batırıyor · akrabası çıkar · hava raporu gibi
-- kandiye_l duka konağının kızı, oyun yazıyor · oyunu oynatmak · oyundaki cimri babasına benziyor · provalar, gece · sahne notlarıyla
-- kandiye_s (han) dağ köyünden mâni söyleyen kız · bir atışmayı kazanmak · dayısının eski davası düğünü bozuyor · oyuncuyla karşılıklı mâni · ikiliklerle
+- venedik_s ✓ (tuccar) Murano boncukçusunun kızı · kaybolan mavinin tarifini korumak · ustanın adayı terk etmesi yasak, kuzeni kaçtı · casuslara yanlış tarif verir · renkle düşünür
+- zara_l ✓ valinin kızı · korsanların çaldığı klavsen · çalgısı için fidye mektubu gelir · fidyeci akort bilmez, pazarlık uzar · müzik terimleri, sızlanır
+- zara_s ✓ (dul) ıssız adada keçi güden dul · geceleri yanan ikinci feneri bulmak · sahte fener gemi batırıyor · akrabası çıkar · hava raporu gibi
+- kandiye_l ✓ duka konağının kızı, oyun yazıyor · oyunu oynatmak · oyundaki cimri babasına benziyor · provalar, gece · sahne notlarıyla
+- kandiye_s ✓ (han) dağ köyünden mâni söyleyen kız · bir atışmayı kazanmak · dayısının eski davası düğünü bozuyor · oyuncuyla karşılıklı mâni · ikiliklerle
 
 ## Alman
-- viyana_l saray nedimesi · yemek diye pişirilen lale soğanlarını kapatmak · bahar gelince boş saksı görünecek · yerine başka şey dikmek · telaşlı, terbiyeli
-- viyana_s (han) bira yapan hancı kızı · mührü kendi adına almak · lonca yalnız dula izin verir · seksenlik ustayla kâğıt üstünde evlilik · gür sesli
-- prag_l altın yapan adama inanmayan kız · hileyi göstermek · dayısı bütün parayı yatırdı · deney defteri · şüpheci, maddeler
-- prag_s (dul) saatçinin dulu · şehir saatini durdurmamak · meclis kadın eli değmesin diyor · bir gece saat durur · saatiyle yazar
-- nurnberg_l bebek evi yaptıran tüccar kızı · küçük evde fazla çıkan odayı bulmak · büyük evde o oda duvar · ölçü tutmuyor · minik ölçüler
+- viyana_l ✓ saray nedimesi · yemek diye pişirilen lale soğanlarını kapatmak · bahar gelince boş saksı görünecek · yerine başka şey dikmek · telaşlı, terbiyeli
+- viyana_s ✓ (han) bira yapan hancı kızı · mührü kendi adına almak · lonca yalnız dula izin verir · seksenlik ustayla kâğıt üstünde evlilik · gür sesli
+- prag_l ✓ altın yapan adama inanmayan kız · hileyi göstermek · dayısı bütün parayı yatırdı · deney defteri · şüpheci, maddeler
+- prag_s ✓ (dul) saatçinin dulu · şehir saatini durdurmamak · meclis kadın eli değmesin diyor · bir gece saat durur · saatiyle yazar
+- nurnberg_l ✓ bebek evi yaptıran tüccar kızı · küçük evde fazla çıkan odayı bulmak · büyük evde o oda duvar · ölçü tutmuyor · minik ölçüler
 - nurnberg_s ✓ (han) deftere yalan yazan kız
-- konigsberg_l dukalık sarayında büyüyen kız · geceleri sahilden kehribar toplamak · toplayanı asıyorlar · onu yakalayan yaşlı bekçi emekliliğine bir ay kala · suçunu eğlenceli bulur, sonra bulmaz
+- konigsberg_l ✓ dukalık sarayında büyüyen kız · geceleri sahilden kehribar toplamak · toplayanı asıyorlar · onu yakalayan yaşlı bekçi emekliliğine bir ay kala · suçunu eğlenceli bulur, sonra bulmaz
 - konigsberg_s ✓ (tuccar) uydurma tercüme
-- riga_l belediye başkanının kızı · şehrin mührünü bulmak · mührü ekmek hamurunda kaybetti · mühürsüz üç hafta · suçlu, komik
-- riga_s (dul) Alman sanılan Leton köylüsü · yakalanmadan yaşamak · annesi pazarda bal satıyor · tanımazdan gelir · dikkatli, sonra kayar
+- riga_l ✓ belediye başkanının kızı · şehrin mührünü bulmak · mührü ekmek hamurunda kaybetti · mühürsüz üç hafta · suçlu, komik
+- riga_s ✓ (dul) Alman sanılan Leton köylüsü · yakalanmadan yaşamak · annesi pazarda bal satıyor · tanımazdan gelir · dikkatli, sonra kayar
 
 ## Moskova
 - moskova_l ✓ yanağı izli boyar kızı
-- moskova_s (dul) ayı oynatan çalgıcı · ayısı Matvey’le kışı geçirmek · kilise çalgıyı yasakladı · ayı uyumuyor · tekerleme, şaka
-- novgorod_l gömülü çanın yerini bilen kız · çanı saklamak · bilenler birer birer ölüyor · şifreli konuşur · fısıltı
-- novgorod_s (tuccar) kilerde bulduğu ağaç kabuğu mektupları · iki yüz yıl önceki kıza cevap yazmak · sonunu bilmiyor · eski mektuplarla yeni mektup iç içe · saf merak
-- smolensk_l dokuz kız kardeşin en büyüğü · evlenmemek · o evlenmeden sıra kimseye gelmiyor · kardeşler mektubun kenarına yazar · bıkkın abla
-- smolensk_s (dul) gece kızakla tuz kaçıran dul · son sefer · her sefer son sefer · sınırdaki nöbetçi onu tanır · gece sesi, az laf
+- moskova_s ✓ (dul) ayı oynatan çalgıcı · ayısı Matvey’le kışı geçirmek · kilise çalgıyı yasakladı · ayı uyumuyor · tekerleme, şaka
+- novgorod_l ✓ gömülü çanın yerini bilen kız · çanı saklamak · bilenler birer birer ölüyor · şifreli konuşur · fısıltı
+- novgorod_s ✓ (tuccar) kilerde bulduğu ağaç kabuğu mektupları · iki yüz yıl önceki kıza cevap yazmak · sonunu bilmiyor · eski mektuplarla yeni mektup iç içe · saf merak
+- smolensk_l ✓ dokuz kız kardeşin en büyüğü · evlenmemek · o evlenmeden sıra kimseye gelmiyor · kardeşler mektubun kenarına yazar · bıkkın abla
+- smolensk_s ✓ (dul) gece kızakla tuz kaçıran dul · son sefer · her sefer son sefer · sınırdaki nöbetçi onu tanır · gece sesi, az laf
 - nijni_l beşikte değiştirilen kız · doğruyu söylemek · asıl boyar kızı mutfakta · iki kız bir odada · adını yazamaz
 - nijni_s (tuccar) iki bin kazı yürüterek Moskova’ya götüren kız · kaz eksiltmeden varmak · yağmur, tilki, köprü · kaz sayısı · kaba saba neşe
 - yaroslavl_l gizlice ikona boyayan kız · resmini kiliseye astırmak · azizenin yüzü çamaşırcıya benziyor · günah çıkarır gibi numaralı · mahcup
