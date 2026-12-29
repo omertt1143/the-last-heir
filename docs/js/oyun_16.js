@@ -282,7 +282,7 @@ function kulturle(t,kod){const A=AG[kod];if(kod==='osm')return t;
  t=hitapDegis(t,'[Ee]fendim',A.hE);t=hitapDegis(t,'[Ee]fendi',A.hE);t=hitapDegis(t,'[Hh]anımefendi(?=[,!?.…]|$)',A.hK);t=hitapDegis(t,'[Hh]anım(?=[,!?.…]|$)',A.hK);
  if(A.can){t=kelime(t,'canım',A.can);t=kelime(t,'Canım',BUY(A.can));}
  if(A.veda){t=kelime(t,'Hoşça kal',A.veda);t=kelime(t,'Güle güle',A.veda);t=kelime(t,'Selametle',A.veda);}
- const M=Object.assign({},A.icki||{},A.yer||{});Object.keys(M).forEach(f=>{t=kelime(t,f,M[f]);t=kelime(t,BUY(f),BUY(M[f]));});
+ const M=Object.assign({},A.icki||{},A.yer||{});Object.keys(M).forEach(f=>{t=kelime(t,f,M[f]);t=f==='han'?hitapDegis(t,'Han',BUY(M[f]))/* Rüstem Han unvandır, yer değil */:kelime(t,BUY(f),BUY(M[f]));});
  return t;}
 /* ana dönüştürücü: t düz metin (HTML kaçışlı olabilir), sp={kul,seed} */
 function agiz(t,sp,o){if(!t||typeof t!=='string')return t;o=o||{};sp=sp||{};const kod=agizKod(sp.kul);const A=AG[kod];
