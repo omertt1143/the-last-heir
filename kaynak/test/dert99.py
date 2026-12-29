@@ -5,7 +5,7 @@ sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from ortak70 import basla
 W,H=(int(sys.argv[1]),int(sys.argv[2])) if len(sys.argv)>2 else (414,736)
 AC="""(o)=>{if(__fl54.acik())__fl54.kapat();S.cins=o.cins||'erkek';S.kisiler=[];S.yz54=null;S.ak99=null;S.ht78=null;S.dt99=null;S.zn67={};S.ask9=null;S.es=null;kisilerKur();Object.assign(S,{sehir:'ankara',mod:'sehir',panel:null,aktif:null,para:5000,ev2:{c:'ankara',sv:0,oda:4,kira:true,gecik:0}});
- const d=S.dt99&&S.dt99.edirne;if(!d)return null;const k=S.kisiler.find(x=>x.id===d.id);k.tanis=true;k.gonul=30;k.konus=2;window.__w=()=>__fl54.kim('k:'+d.id);return [k.sehir,k.tur,k.cins,k.kim,k.yas];}"""
+ const d=S.dt99&&S.dt99[o.a||'edirne'];if(!d)return null;Object.keys(S.dt99).forEach(x=>{const k=S.kisiler.find(k=>k.id===S.dt99[x].id);k.tanis=false;});const k=S.kisiler.find(x=>x.id===d.id);k.tanis=true;k.gonul=30;k.konus=2;window.__w=()=>__fl54.kim('k:'+d.id);return [k.sehir,k.tur,k.cins,k.kim,k.yas];}"""
 # hikâyeyi motorun kendi yoluyla yürüt: mektup yola çıkar, teslim edilir, seçilen cevap yazılır
 YUR="""(o)=>{const F=__fl54,t=()=>F.T(__w().key),L=[];let g=0;while(L.length<o.c.length+1&&g++<400){S.gun++;F.gun();const q=S.yz54.kuy.find(q=>S.gun>=q.g);if(!q)continue;F.teslim(q,'ev');const m=t().mkt.slice(-1)[0],mk=t().mek;
   if(!mk){if(q.sid){L.push([q.sid,m.p]);break;}if(o.sr&&S.zn67.edsahit&&S.zn67.edsahit.d!=='son'){const E=__zn67.ZN.edsahit.d.gel.E,x=E.kur();if(o.sr==='iyi')E.sec('soz',x);E.sec(o.sr==='iyi'?'gel':o.sr,x);}continue;}
@@ -27,6 +27,15 @@ with basla('/tmp/dt99',W,H) as T:
             ol('küstü, yazmaz',r['sus'] and ev("()=>{for(let i=0;i<60;i++){S.gun++;__fl54.gun();}return !S.yz54.kuy.some(q=>q.key===__w().key);}"))
             ev("__fl54.kisiAc(__w(),'m')");pg.wait_for_timeout(300);T.sh('kus');ol('küs yazısı','almıyor' in pg.locator('#fl54 footer').inner_text());ev("__fl54.kapat();S.sehir='edirne';__fl54.kisiAc(__w(),'y')");pg.wait_for_timeout(200);ol('yanına gidince barışır',not ev("__dt99.sus(__w())") and 'Geldin demek' in ev("__fl54.T(__w().key).log.map(x=>x.m).join(' ')"));ev("__fl54.kapat()")
         if ad=='iyi, kal':ol('hikâye bitince olağan mektuplar döner',ev("()=>{const t=__fl54.T(__w().key);__fl54.mekCevap(__w(),__fl54.mekSec(t.mek)[0]);const q=S.yz54.kuy[0];return !!(q.sid&&!/^dert/.test(q.sid)||q.gen);}"))
+    # Nürnberg: kâtip sahnesinin her cevabı, üç son
+    NY=YUR.replace('edsahit','nurtanik').replace("if(o.sr==='iyi')E.sec('soz',x);E.sec(o.sr==='iyi'?'gel':o.sr,x);","E.sec(o.sr,x);").replace('S.dt99.edirne','S.dt99.nurnberg')
+    for ad,c,sr,bk in [('iyi',[0,0,0,0,0,0,0],'iyi','8a'),('doğru, kaçar',[1,1,1,1,1,0,1],'dogru','8b'),('yanlış',[1,1,1,1,1,0,1],'yanlis','8b'),('gitmedi',[0]*7,None,'8a'),('bırakan',[2]*7,None,'8c')]:
+        T.kur();q=ev(AC,{'a':'nurnberg'});ol('Nürnberg sahibi',q and q[:3]==['nurnberg','han','k'],q);r=ev(NY,{'c':c,'sr':sr});s=[x[0].replace('dert.nurnberg.','') for x in r['L']];ol('N '+ad+' sırası',s==['1','2','3','4','5','6','7',bk],(s,r['gun']));ol('N '+ad+' metni',all(p and not any(y in p for y in('{','undefined','null')) for x in r['L'] for p in x[1]),r['L']);print('  ','gönül',r['g'],'gün',r['gun'],'|',' '.join(r['L'][-2][1])[:110])
+        if bk=='8c':ol('N küstü',r['sus'])
+    T.kur();ev(AC,{'a':'nurnberg'})
+    for i in ('1','4','7','8b'):
+        ev("(i)=>{if(__fl54.acik())__fl54.kapat();__fl54.teslim({key:__w().key,sid:'dert.nurnberg.'+i,yz:S.gun},'ev');__fl54.kisiAc(__w(),'m');}",i);pg.wait_for_timeout(250);T.sh('n'+i);pg.locator('#fl54 [data-f=yazb]').click();pg.wait_for_timeout(250);s=T.sig('#fl54 footer button');ol('N'+i+' cevaplar sığıyor',not s,s)
+    ev("__fl54.kapat()");ev("()=>{__zn67.basla('nurtanik');S.sehir='nurnberg';S.panel='han';S.mod='sehir';}");ol('kâtip Nürnberg’de',ev("__zn67.uygun('nurtanik')"));ev("__ol161.olayBaslat(__zn67.ZN.nurtanik.d.gel.E,false);render()");pg.wait_for_timeout(2600);T.sh('katip');s=T.sig();ol('kâtip sığıyor',not s,s);ev("S.olay161=null;S.panel=null")
     # ekran: her bölümün kâğıdı ve cevapları
     T.kur();ev(AC,{})
     for i in ('1','2','5','6','7'):
