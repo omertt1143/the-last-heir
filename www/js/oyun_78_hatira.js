@@ -10,14 +10,15 @@ var NODE=typeof process!=='undefined'&&process.versions&&process.versions.node,D
 var YT=function(){return S.yt78=S.yt78||{t:0,so:0,um:-9e9};};
 var olayVar=function(){if(!S)return false;if(S.enc||S.dv67||S.olay161||S.konusma||S.kr226||S.kov218||S.savas||S.duello||S.mola||S.yerOlay||S.hikayeKart||S.esir207)return true;var F=window.__fl54,Q=window.__sf78;return !!(F&&F.acik&&F.acik()||Q&&Q.acik&&Q.acik()||window.__kd99&&window.__kd99.acik()||document.getElementById('lh175ov')||document.getElementById('vs227')||document.getElementById('sr210')||document.getElementById('vs98'));};
 var son=0;
-if(DOM)setInterval(function(){try{var n=Date.now(),d=Math.min(1000,n-(son||n));son=n;if(typeof S==='undefined'||!S||S.ekran!=='oyun'||document.hidden)return;var y=YT();y.t+=d;if(olayVar())y.so=y.t;}catch(e){}},400);
+if(DOM)setInterval(function(){try{var n=Date.now(),d=Math.min(1000,n-(son||n));son=n;if(typeof S==='undefined'||!S||S.ekran!=='oyun'||document.hidden)return;var y=YT();y.t+=d;if(olayVar())y.so=y.t;if(S.enc&&S.enc.tip==='haydut'){if(!y.hk){y.hk=1;y.ys=2;}}else y.hk=0;}catch(e){}},400);
 var izin=function(dk){if(!DOM||!S||window.__yt78.kapali)return true;/* kapali: yalnız sınamalar için */var y=YT();return y.t-y.so>=dk*6e4;};
-/* yolda karşılaşma: zorunlu olan (görev, intikam, süren hikâye) beklemez; gerisi 15 dakikada bir gelir ve süresi dolunca yol boyunca aranır */
+/* yolda karşılaşma: zorunlu olan (görev, intikam, süren hikâye) beklemez; DK artık yalnız mola için değil, yol kontrolü aşağıda sefer başınadır */
 var DK=15,dene=0;
 function zorunlu(a){try{if(window.__uf84&&window.__uf84.yolda(a))return true;if(typeof intikamYolda==='function'&&intikamYolda())return true;if((S.gorevler||[]).some(function(g){return g.tur==='haydut'&&g.yol.includes(a.from)&&g.yol.includes(a.to);}))return true;}catch(e){}
   try{var N=window.__zn67;return !a.deniz&&izin(8)&&Object.keys(N.ZN).some(function(k){return N.uygun(k,true);});}catch(e){return false;}}
-function yol(a){if(!DOM)return !a.encBakildi&&a.p>=a.encAt;if(!a.encBakildi&&a.p>=a.encAt){a.encBakildi=true;if(zorunlu(a))return true;}
-  if(a.p<.12||a.p>.92||!izin(DK)||Date.now()-dene<4000)return false;dene=Date.now();return true;}
+/* 29 Aralık denge (Ömer: yol hiç kesilmiyor): rastgele karşılaşma artık 15 gerçek dakikayı ve araya giren mektup, sohbet gibi her ekranı beklemiyor.
+   Tarayıcıda da düğümdeki gibi her seferde bir kez bakılır; haydut çıktıktan sonraki iki sefer temizdir (YT().ys), yol peş peşe kesilmez. */
+function yol(a){if(a.encBakildi||a.p<a.encAt)return false;a.encBakildi=true;if(!DOM)return true;if(zorunlu(a))return true;var y=YT();if((y.ys||0)>0){y.ys--;return false;}return true;}
 /* yol üstü han: son olaydan az zaman geçtiyse ve erzak yetiyorsa durdurmaz */
 function mola(a){if(!DOM||izin(8))return true;try{var e=erzakGun();return e!=null&&e<a.gun-a.gecen;}catch(x){return true;}}
 window.__yt78={izin:izin,yol:yol,mola:mola,YT:YT,DK:DK,mektup:function(){if(!DOM)return true;var y=YT();return y.t-y.um>=DK*6e4&&(izin(4)||y.um<0);},geldi:function(){var y=YT();y.um=y.t;}};
