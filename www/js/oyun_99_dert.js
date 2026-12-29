@@ -32,7 +32,7 @@ var uygunK=function(k,c){return k.sehir===c&&k.cins==='k'&&!k.evli&&!k.baska&&!/
 /* hikâyenin sahibi: o şehirdeki hancının kızı; yoksa henüz tanışılmamış kız hancının kızı olur, o da yoksa yeni biri eklenir */
 function kur(){if(!S||S.cins==='kadin'||!S.kisiler||!S.kisiler.length)return;Object.keys(YER).forEach(function(a){var y=YER[a],d=D()[a];if(d||!CITIES[y.c])return;
  var L=S.kisiler.filter(function(k){return uygunK(k,y.c)&&(k.tur==='lord')===(y.tur==='lord');}),k=L.find(function(k){return k.tur===y.tur&&!(y.bag&&k.tanis);}),kim=y.kim||(y.tur==='han'?'Hancı '+ekle(HANLAR[y.c][1],'in')+' kızı':'');
- if(k&&y.kim)k.kim=y.kim;/* gerçek hükümdarın kızı diye yazılmaz: hikâye uydurmadır */
+ if(k&&y.kim)k.kim=y.kim;if(k&&y.adlar&&!k.tanis&&!k.konus&&y.adlar.indexOf(k.ad)<0)k.ad=y.adlar[k.yas%y.adlar.length];/* gerçek hükümdarın kızı diye yazılmaz: hikâye uydurmadır */
  if(!k&&y.tur!=='lord'){k=L.find(function(k){return !k.tanis&&!k.konus&&!k.gonul;});if(k){k.tur=y.tur;k.yer=y.tur==='tuccar'?'tuccar':'han';if(y.adlar)k.ad=y.adlar[k.yas%y.adlar.length];k.kim=kim;if(y.tur==='dul')k.yas=Math.max(24,k.yas);else if(k.yas>25)k.yas=20+k.yas%5;}}
  if(!k&&y.tur!=='lord'&&window.kisiEkle){window.kisiEkle({cins:'k',tur:y.tur,sehir:y.c,kim:kim});k=S.kisiler[S.kisiler.length-1];if(!k||k.sehir!==y.c)return;k.tanis=false;if(y.tur==='tuccar')k.yer='tuccar';if(y.tur==='dul')k.yas=Math.max(24,k.yas);if(y.adlar)k.ad=y.adlar[k.yas%y.adlar.length];}
  if(k&&y.bag){k.kim=kim;k.yas=Math.max(25,k.yas);}
