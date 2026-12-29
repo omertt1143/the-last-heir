@@ -15,3 +15,10 @@ Eskilere dokunmadan sona ekler: `nokta2.py` (ölçüsü olmayanları bulur; yüz
 
 ## Ev kıyafetleri (27 Aralık, 756 figür): `ev/`
 Ayrı dosyadadır, öteki ölçülere dokunmaz: `js/oyun_99_canli_veri_ev.js` + `por/boy/derin_ev.webp` (ikisi birlikte güncellenir). Sıra: `nokta_ev.py 0|1` → tutarsız çıkanlara ve büyük çizilmiş yüzlere `ince2.py 0|1` → `hazir_ev.py` → `denetim_ev.py`. Bir hanımın ev kıyafeti yeniden çizilirse ölçüsü de yenilenir; yoksa ağız ve göz kayar.
+
+## Ağızlar yeniden modellendi (29 Aralık): `agiz/`
+Ömer bazı kişilerin ağız oynatmasını yapmacık buldu. Bütün yüzler (674 + 756 ev kıyafeti) konuşurken çizdirilip bakıldı. İki neden vardı: kesik çizgisi bazı yüzlerde dudak arasından geçmiyordu; motor da ağzı köşeden köşeye açıp hep düz beyaz diş gösteriyordu.
+- `iz.py [ev]` gerçek dudak arasını resimden izler (`iz.json`, `iz_ev.json`), `disler.py` resimde kendi dişi görünenleri bulur (`dis.json`; bayrak 128, motor ikinci diş sırası çizmez, çizgi dişin altındadır), `elle.json` yana dönük yüzler gibi elle ölçülenlerdir, `veriyaz.py` hepsini veri dosyasının ağız alanına yazar. Yalnız ağzın ilk beş sayısı değişir.
+- `iz`, `dis` ve `elle` sayıları **c7b3d9f'deki eski ağız çizgisine göredir**: bugünkü veri üstünde yeniden çalıştırma, iki kez kayar. Yeni figür eklenince önce eski yol (`hazir2.py`), sonra yalnız yeni kişiler için `iz.py`.
+- `ciz.py` herkesi, `yakin.py` seçilenleri ağzı kapalı / a / o pozunda çizer; bozuk var mı diye buna bakılır.
+- Motorda ağız açıldıkça yanlardan daralır, üst dudak da kalkar, diş yalnız yeterince açılınca görünür. `kaynak/tiyatro/motor.js` aynı motorun kopyasıdır, ağız kodu ikisinde birlikte değişir.

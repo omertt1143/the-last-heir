@@ -16,7 +16,7 @@ var DUYGU=[['kizgin',/liar|traitor|treason|shut up|get out|enemy|ambush|how dare
  ZIT={kizgin:'memnun',memnun:'kizgin',uzgun:'memnun'};
 function duygu(p,ana){var s=p.toLocaleLowerCase('tr'),b=DUYGU.filter(function(d){return d[1].test(s)&&ZIT[ana]!==d[0]}).map(function(d){return d[0]});return b.indexOf(ana)>=0||!b.length?ana:b[0]}
 function parcala(m,ana){var c=[];(m.match(/[^.!?…]+[.!?…]+["”’']?\s*|[^.!?…]+$/g)||[m]).forEach(function(cum){var p=cum.length>46?cum.match(/[^,:;]+[,:;]?\s*/g):[cum];p.forEach(function(x,i){c.push({y:duygu(x,ana),m:x,soru:/\?["”’']?\s*$/.test(cum),un:/!["”’']?\s*$/.test(cum),bas:i===0})})});return c}
-var HARF={a:[.95,0],e:[.62,-.08],'ı':[.34,-.04],i:[.28,-.12],o:[.62,.3],'ö':[.52,.32],u:[.3,.4],'ü':[.26,.42],m:[0,0],b:[0,0],p:[0,0],f:[.08,0],v:[.1,.05],w:[.16,.3],s:[.14,-.08],z:[.14,-.08],'ş':[.18,.2],'ç':[.2,.16],c:[.2,.14],j:[.2,.16],y:[.24,-.08]},
+var HARF={a:[.86,0],e:[.56,-.08],'ı':[.32,-.04],i:[.27,-.12],o:[.58,.3],'ö':[.48,.32],u:[.3,.4],'ü':[.26,.42],m:[0,0],b:[0,0],p:[0,0],f:[.08,0],v:[.1,.05],w:[.16,.3],s:[.14,-.08],z:[.14,-.08],'ş':[.18,.2],'ç':[.2,.16],c:[.2,.14],j:[.2,.16],y:[.24,-.08]},
  TEMPO={kizgin:.86,uzgun:1.28,supheli:1.1,memnun:.98,sakin:1.05},SES={kizgin:1.18,uzgun:.8,supheli:.9,memnun:1.06,sakin:1},KHIZ={yavas:1.5,normal:1,hizli:.62,aninda:0},hizAd='normal';
 try{var kh=localStorage.getItem('konusma-hizi');if(kh in KHIZ)hizAd=kh}catch(e){}
 /* ---- çizim ---- */
@@ -27,7 +27,7 @@ var VS='attribute vec2 a_p;attribute float a_z;attribute vec3 a_n;uniform vec4 y
 'mat3 T=don(vec3(0.,yur*sn*.026,yur*cos(faz)*.002));vec3 o=vec3(0.,-.92,0.);p=T*(p-o)+o;vec3 k=vec3(0.,-.287,-.12);vec3 a=bas*w+bas*.03*(1.-w)-vec3(0.,yur*sn*.026,0.)*w;mat3 M=don(a);p=M*(p-k)+k;'+
 'vec3 L=normalize(vec3(.8,.45,.6));vI=dot(M*(T*a_n),L)-dot(a_n,L);p.x+=yur*sn*.003;p.y+=yur*(cos(faz*2.)*.5+.5)*.005;'+
 'gl_Position=vec4(p.x*yer.x+yer.z,p.y*yer.y+yer.w,-p.z*.1,1.-p.z*.34);gl_Position.xy=vec2(p.x*yer.x,p.y*yer.y)+vec2(yer.z,yer.w)*gl_Position.w;}';
-var FS='precision highp float;uniform sampler2D t,h;uniform vec4 kas,agz,goz,l1,l2,r1,r2,m1,b1,b2;uniform vec4 b3;uniform vec3 m2,fr,gl,ia,ib;uniform vec2 ses,k0,k1,k2,k3,yon,ayar,ab,boy;uniform float kx,an,oz,vMask,yolu,uz;varying vec2 vP;varying float vI,vY;'+
+var FS='precision highp float;uniform sampler2D t,h;uniform vec4 kas,agz,goz,l1,l2,r1,r2,m1,b1,b2;uniform vec4 b3;uniform vec3 m2,fr,gl,ia,ib;uniform vec2 ses,k0,k1,k2,k3,yon,ayar,ab,boy;uniform float kx,an,oz,vMask,yolu,uz,dd;varying vec2 vP;varying float vI,vY;'+
 'float g(vec2 d,vec2 s){d/=s;return exp(-dot(d,d));}'+
 'vec3 T(vec2 p,float b){return texture2D(t,p/boy,b).rgb;}'+
 'float M(vec2 p){return texture2D(h,vec2(clamp(p.x/boy.x,.002,.998),clamp(p.y/boy.y,.002,.996)*vMask)).r;}'+
@@ -53,16 +53,15 @@ var FS='precision highp float;uniform sampler2D t,h;uniform vec4 kas,agz,goz,l1,
 'q.y+=smoothstep(ky,ky+10.,q.y)*goz.y*(g(q-vec2(l1.x,l2.x+12.),vec2(40.,14.))+g(q-vec2(r1.x,r2.x+12.),vec2(38.,14.)));'+
 'if(ayar.y<.5)q=kapak(q,l1,l2);q=kapak(q,r1,r2);'+
 'if(m2.z>0.){float X=m1.x,w=m1.y;vec2 s1=vec2(44.,34.)*clamp(w/59.,.7,1.2);q-=vec2(-agz.x,agz.y)*g(q-vec2(X-w-4.,m1.z-m2.x),s1)+vec2(agz.x,agz.z)*g(q-vec2(X+w+4.,m1.z+m2.x),s1);'+
-'float dar=ses.y*g(q-vec2(X,m1.w),vec2(90.,46.));q.x=X+(q.x-X)*(1.+dar);float u=(q.x-X)/w,a=max(0.,1.-u*u),pr=pow(a,.65),O=36.*w/59.*ses.x,o=O*pr,kk=clamp(o/4.,0.,1.);'+
-'float uc=clamp(u,-1.2,1.2),yc=m1.z+(m1.w-m1.z)*(1.-uc*uc)+m2.x*uc,yu=yc-.2*o,yl=yc+.8*o,bu=m2.y+4.,ce=m2.z-22.;'+
-'if(q.y>bu&&q.y<yu)q.y+=(.2*o-1.5*kk)*smoothstep(bu,yc,q.y);'+
-'else if(q.y>=yl){float gen=exp(-pow((q.x-X)/88.,2.)),d=.8*O*mix(pr,gen,smoothstep(yc+4.,yc+44.,q.y))*(1.-smoothstep(ce,ce+76.,q.y));q.y=q.y-d+2.5*kk*(1.-smoothstep(yl,yl+16.,q.y));}'+
-'else if(o>.3&&q.y>=yu){float v=(q.y-yu)/max(o,.01);ic=mix(vec3(.13,.05,.045),vec3(.42,.17,.15),smoothstep(.55,1.,v)*(1.-u*u));float dh=min(8.,o*.45),dis=smoothstep(3.,8.,o)*(1.-smoothstep(dh-1.5,dh+.8,q.y-yu))*(1.-smoothstep(.5,.82,abs(u)));'+
-'ic=mix(ic,vec3(.80,.72,.63)*(.62+.38*smoothstep(0.,4.,q.y-yu))*(1.-.45*u*u)*.92,dis);im=smoothstep(0.,1.6,q.y-yu)*smoothstep(0.,1.6,yl-q.y);q.y=q.y<mix(yu,yl,.5)?yc-1.:yc+1.5;}}}'+
+'float dar=ses.y*g(q-vec2(X,m1.w),vec2(90.,46.));q.x=X+(q.x-X)*(1.+dar);float u=(q.x-X)/w,uo=u/mix(.97,.78,smoothstep(.1,1.,ses.x)),a=max(0.,1.-uo*uo),pr=pow(a,.85),O=31.*clamp(w/59.,.82,1.08)*ses.x,o=O*pr,kk=clamp(o/4.,0.,1.);'+
+'float uc=clamp(u,-1.2,1.2),yc=m1.z+(m1.w-m1.z)*(1.-uc*uc)+m2.x*uc,yu=yc-.27*o,yl=yc+.73*o,bu=m2.y+4.,ce=m2.z-22.;'+
+'if(q.y>bu&&q.y<yu)q.y+=(.27*o-1.5*kk)*smoothstep(bu,yc,q.y);'+
+'else if(q.y>=yl){float gen=exp(-pow((q.x-X)/88.,2.)),d=.73*O*mix(pr,gen,smoothstep(yc+4.,yc+44.,q.y))*(1.-smoothstep(ce,ce+76.,q.y));q.y=q.y-d+2.5*kk*(1.-smoothstep(yl,yl+16.,q.y));}'+
+'else if(o>.3&&q.y>=yu){float v=(q.y-yu)/max(o,.01),y=q.y-yu;ic=mix(vec3(.13,.045,.04),vec3(.44,.17,.15),smoothstep(.35,1.,v)*(1.-uo*uo));float dh=min(8.,o*.42)*(1.-.4*uo*uo),dis=smoothstep(5.,15.,o)*smoothstep(0.,1.8,y)*(1.-smoothstep(dh-1.6,dh+1.4,y))*(1.-smoothstep(.3,.78,abs(uo)));ic=mix(ic,vec3(.70,.61,.52)*(.5+.5*smoothstep(0.,4.5,y))*(1.-.5*uo*uo),dis*.88*dd);im=smoothstep(0.,2.4,y)*smoothstep(0.,2.4,yl-q.y)*smoothstep(.3,3.,o);q.y=q.y<mix(yu,yl,.5)?yc-1.:yc+1.5;}}}'+
 'vec2 P=geri(q,q0,p);vec4 c;if(oz>.5)c=texture2D(t,vec2((P.x+182.)/1320.,(P.y+16.)/1976.),.6*smoothstep(790.,900.,vY));else c=renk(P);'+
 'if(lw>0.){vec2 L=geri(lp,q0,p);vec3 k=oz>.5?texture2D(t,vec2((L.x+182.)/1320.,(L.y+16.)/1976.)).rgb:T(L,1.);c.rgb=mix(c.rgb,k*vec3(1.,.95,.9)*mix(.72,.88,sin(lv*3.14159)),lw);}'+
 /* ağız içi, resmin kendi ışığına uysun */
-'if(im>0.){float ls=oz>.5?1.:clamp(dot(T(geri(vec2(m1.x,m1.w+46.),q0,p),4.),vec3(.4))/.42,.35,1.1);c.rgb=mix(c.rgb,ic*ls,im);}'+
+'if(im>0.){float ls=oz>.5?1.:clamp(dot(T(geri(vec2(m1.x,m1.w+46.),q0,p),4.),vec3(.4))/.42,.55,1.1);c.rgb=mix(c.rgb,ic*ls,im);}'+
 'float s=yolu*6.2832-vP.y*.0011-vP.x*.0016,g1=mix(1.,smoothstep(-.35,.45,sin(s)),ayar.x),yn=smoothstep(-330.,400.,dot(q0-vec2(478.,760.),yon));c.rgb*=(1.+.5*vI)*mix(gl,mix(ia,ib,yn),g1);'+
 'c.a*=1.-smoothstep(ab.x,ab.y,vY);if(c.a<.01)discard;gl_FragColor=vec4(c.rgb*c.a,c.a);}';
 var desteksiz=false;
@@ -94,7 +93,7 @@ function ac(kutu,o){o=o||{};var kok=o.kok||'por/',cv=document.createElement('can
  function tak(d){S.v=d;S.ad=d.ad;var v=d.v,b=v[7],g=v[4],k=v[5],a=v[6];gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,d.t);gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,d.h);gl.bindBuffer(gl.ARRAY_BUFFER,d.b);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,d.i);
   [['a_p',2,0],['a_z',1,8],['a_n',3,12]].forEach(function(x){var l=gl.getAttribLocation(pr,x[0]);if(l>=0){gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,x[1],gl.FLOAT,false,24,x[2])}});
   u('fr',v[0],v[1],v[2]);u('an',v[3]);u('l1',g[0],g[1],g[2],g[3]);u('l2',g[4],g[5],g[6],g[7]);u('r1',g[8],g[9],g[10],g[11]);u('r2',g[12],g[13],g[14],g[15]);u('k0',k[0],k[1]);u('k1',k[2],k[3]);u('k2',k[4],k[5]);u('k3',k[6],k[7]);
-  u('m1',a[0],a[1],a[2],a[3]);u('m2',a[4],a[5],v[8]&4?-1:a[6]);var kes=b[1]<=b[5]+6&&b[2]>=d.bw-b[5]-8;u('b1',b[0],b[1],b[2],kes?1:0);u('b2',b[3],b[4],b[5]+2,v[8]&32?-1:v[8]&64?1:0);u('b3',b[8],b[9],b[10],b[7]?0:b[11]);u('boy',d.bw,d.bh);u('oz',d.oz);u('vMask',d.vm);yerles()}
+  u('m1',a[0],a[1],a[2],a[3]);u('m2',a[4],a[5],v[8]&4?-1:a[6]);u('dd',v[8]&128?0:1);var kes=b[1]<=b[5]+6&&b[2]>=d.bw-b[5]-8;u('b1',b[0],b[1],b[2],kes?1:0);u('b2',b[3],b[4],b[5]+2,v[8]&32?-1:v[8]&64?1:0);u('b3',b[8],b[9],b[10],b[7]?0:b[11]);u('boy',d.bw,d.bh);u('oz',d.oz);u('vMask',d.vm);yerles()}
  function yerles(){var w=kutu.clientWidth,h=kutu.clientHeight;if(!w||!h)return;var W_=Math.round(w*oran),H_=Math.round(h*oran);if(cv.width!==W_||cv.height!==H_){cv.width=W_;cv.height=H_}gl.viewport(0,0,W_,H_);if(!S.v)return;
   var v=S.v.v,sy=.746*olcek,oy=1-2*gozY,b=v[7],ust=((v[1]-b[6])/v[2])/960*sy;
   if(b[7]&&!S.v.oz){var t=((v[1]-4)/v[2])/960*sy;if(oy+t<1.01)oy=1.01-t}else if(oy+ust>.97)oy=.97-ust;
@@ -103,7 +102,7 @@ function ac(kutu,o){o=o||{};var kok=o.kok||'por/',cv=document.createElement('can
  cv.addEventListener('webglcontextlost',function(e){e.preventDefault();if(kapali)return;bitir();var ad=S.ad;kapali=true;if(ro)ro.disconnect();cv.remove();if(o.koptu)o.koptu(ad)});
  /* boyut değişince tuval silinir: aynı karede yeniden çizilir, kişi bir an kaybolmaz */var ro=W.ResizeObserver?new ResizeObserver(function(){yerles();if(S.v&&!kapali)ciz(0);}):null;if(ro)ro.observe(kutu);
  function ciz(dt){if(!S.v)return;var f=1-Math.exp(-dt*5.5),k;for(k in su)su[k]+=((hedef[k]||0)*GUC-su[k])*f;soruS+=(soru-soruS)*f;
-  kO+=(konus-kO)*(1-Math.exp(-dt*(konus>kO?26:18)));kY+=(yuvar-kY)*(1-Math.exp(-dt*16));vurgu*=Math.exp(-dt*3.2);var b=su.goz;
+  kO+=(konus-kO)*(1-Math.exp(-dt*(konus>kO?19:konus<.02?24:13)));kY+=(yuvar-kY)*(1-Math.exp(-dt*16));vurgu*=Math.exp(-dt*3.2);var b=su.goz;
   kirpZ-=dt;if(kirpZ<0){kirp=.001;kirpZ=1.8+Math.random()*3.6;if(Math.random()<.15)kirpZ=.28}bakZ-=dt;if(bakZ<0){bakH=Math.random()<.62?[0,0]:[(Math.random()-.5)*8,(Math.random()-.4)*2.5];bakZ=1.6+Math.random()*3}
   if(kirp>0){kirp+=dt;var q=kirp/.24;b=Math.max(b,q<.35?q/.35:q<.5?1:Math.max(0,1-(q-.5)/.5));if(q>=1)kirp=0}
   for(var i=0;i<2;i++)bak[i]+=(bakH[i]-bak[i])*(1-Math.exp(-dt*22));yG+=(yH-yG)*(1-Math.exp(-dt*2.2));faz+=dt*4.9*yG;yolu+=dt*.92*yG/3.6;kare(b)}
@@ -115,7 +114,7 @@ function ac(kutu,o){o=o||{};var kok=o.kok||'por/',cv=document.createElement('can
   if(S.v&&g<.3){yav=g>.024?yav+g:Math.max(0,yav-g*1.5);if(yav>1.6&&oran>1.25){yav=0;oran=Math.max(1.25,oran*.8);yerles()}}akis(ort);ciz(ort);requestAnimationFrame(dongu)}
  if(!o.elle)requestAnimationFrame(dongu);
  /* konuşma */
- function agiz(h){var v=HARF[h.toLocaleLowerCase('tr')];if(v){konus=Math.min(1.12,v[0]*ses);yuvar=v[1]}else if(/\p{L}/u.test(h)){konus=.24*ses;yuvar=0}else if(h===' '){konus*=.45;yuvar*=.5}else konus=yuvar=0}
+ function agiz(h){var v=HARF[h.toLocaleLowerCase('tr')];if(v){konus=Math.min(1,(v[0]>.05&&v[0]<.25?Math.max(v[0],konus*.5):v[0])*ses);yuvar=v[1]}else if(/\p{L}/u.test(h)){konus=Math.max(.16*ses,konus*.55);yuvar*=.5}else if(h===' '){konus*=.45;yuvar*=.5}else konus=yuvar=0}
  function ifade(k){ifadeAd=IFADE[k]?k:'sakin';var x=IFADE[ifadeAd],y;for(y in hedef)hedef[y]=x[y]||0;if(o.ifadeOldu)o.ifadeOldu(ifadeAd)}
  function bitir(){if(!is)return;var i=is;is=null;konus=yuvar=soru=0;i.o.yaz&&i.o.yaz(i.m);ifade(i.p[i.p.length-1].y);i.ok()}
  function akis(dt){if(!is)return;if(!KHIZ[hizAd])return bitir();is.z-=dt/KHIZ[hizAd];while(is&&is.z<=0){var c=is.p[is.n];if(is.i>=c.m.length){if(++is.n>=is.p.length)return bitir();is.i=0;if(is.p[is.n].y!==ifadeAd)ifade(is.p[is.n].y);continue}
