@@ -98,36 +98,36 @@ Sıra: işi ya da evi · istediği · önündeki engel · nasıl ilerler · nas�
 - orkapi_s ✓ (dul) sahte akçeyle kandırılan terzi · akçenin nereden geldiğini bulmak · elden ele geriye gider · son el · akçeyi takip eden dedektif
 
 ## Safevî
-- tebriz_l barış halısı dokutan kız · halıya bilerek bir yanlış koymak · yanlışı gören ustanın başı belada · düğüm sayar
-- tebriz_s (dul) görmediği rakiple satranç oynayan dul · yenmek · hamleler şerbetçi çocukla gelir · her mektupta tahta · hamle hamle
+- tebriz_l ✓ barış halısı dokutan kız · halıya bilerek bir yanlış koymak · yanlışı gören ustanın başı belada · düğüm sayar
+- tebriz_s ✓ (dul) görmediği rakiple satranç oynayan dul · yenmek · hamleler şerbetçi çocukla gelir · her mektupta tahta · hamle hamle
 - kazvin_l ✓ kütüphanedeki MAHİ imzası
-- kazvin_s (han) çalgının yasak olduğu şehirde çalgıcının kızı · ses çıkarmadan öğrenmek · babası duvara gömdü · telsiz çalar · sessizlik, vuruş sayar
-- isfahan_l ayağı kırık, pencereden sokağı izleyen kız · nar hırsızını bulmak · yataktan kalkamaz · gözlem · sıkılmış, alaycı
-- isfahan_s (tuccar) çeşme yaptıran kız · taşa kendi adını yazdırmak · taşçı “filanın kızı” yazar der · üç taş bozulur · inatçı
-- erdebil_l doğunca türbeye adanan kız · çıkmak · ağırlığınca gümüş gerek · tartılır, aç kalır, sonra yemeyi seçer · iştahlı, şakacı
-- erdebil_s (dul) beş yüz kişilik kazanın aşçısı · çatlayan kazan · öteki aşçı suçu ona atıyor · tarif biçiminde · ölçü verir
-- hemedan_l babasının öldüğünü geçide kadar saklayan oymak kızı · göçü geçirmek · öğrenirlerse oymak bölünür · konak konak · ağır, dayanıklı
-- hemedan_s (tuccar) uydurduğu define lafı şehri delik deşik eden çömlekçi kız · lafı geri almak · kimse inanmıyor · çukurlar büyür · mahcup, komik
-- resht_l pirinç tarlasındaki kaplan izleri · kaplan mı insan mı · izlerin ayak sayısı tutmuyor · yağmur · sakin
-- resht_s (dul) ipek böceği yumurtasını koynunda ısıtan dul · on dört gün kimseye sarılmadan · yumurtayı satmak isteyenler · gün sayar
+- kazvin_s ✓ (han) çalgının yasak olduğu şehirde çalgıcının kızı · ses çıkarmadan öğrenmek · babası duvara gömdü · telsiz çalar · sessizlik, vuruş sayar
+- isfahan_l ✓ ayağı kırık, pencereden sokağı izleyen kız · nar hırsızını bulmak · yataktan kalkamaz · gözlem · sıkılmış, alaycı
+- isfahan_s ✓ (tuccar) çeşme yaptıran kız · taşa kendi adını yazdırmak · taşçı “filanın kızı” yazar der · üç taş bozulur · inatçı
+- erdebil_l ✓ doğunca türbeye adanan kız · çıkmak · ağırlığınca gümüş gerek, terazi hileli · teraziyi yakalar · iştahlı, şakacı (aç kalma yok)
+- erdebil_s ✓ (dul) beş yüz kişilik kazanın aşçısı · çatlayan kazan · öteki aşçı suçu ona atıyor · tarif biçiminde · ölçü verir
+- hemedan_l ✓ babasının öldüğünü geçide kadar saklayan oymak kızı · göçü geçirmek · öğrenirlerse oymak bölünür · konak konak · ağır, dayanıklı
+- hemedan_s ✓ (tuccar) uydurduğu define lafı şehri delik deşik eden çömlekçi kız · lafı geri almak · kimse inanmıyor · çukurlar büyür · mahcup, komik
+- resht_l ✓ pirinç tarlasındaki kaplan izleri · kaplan mı insan mı · izlerin ayak sayısı tutmuyor · yağmur · sakin
+- resht_s ✓ (dul) ipek böceği yumurtasını koynunda ısıtan dul · on dört gün kimseye sarılmadan · yumurtayı satmak isteyenler · gün sayar
 
 ## İtalya
-- roma_l bağın çöken köşesinden yer altına inen kız · duvardaki resimleri saklamak · üstünü kapatacaklar · kandille iniş · hayran, alçak ses
-- roma_s (han) tarifi ünlü aşçının kitabında çıkan hancı kızı · adını yazdırmak · aşçı onu tanımıyor · mutfak davası · öfkeli, iştahlı
-- floransa_l sarayda porselen deneyen kız · bir tane sağlam fincan · hepsi çatlıyor, usta adını yazmıyor · deneme numaraları · ısrarcı
+- roma_l ✓ bağın çöken köşesinden yer altına inen kız · duvardaki resimleri saklamak · üstünü kapatacaklar · kandille iniş · hayran, alçak ses
+- roma_s ✓ (han) tarifi ünlü aşçının kitabında çıkan hancı kızı · adını yazdırmak · aşçı onu tanımıyor · mutfak davası · öfkeli, iştahlı
+- floransa_l ✓ sarayda porselen deneyen kız · bir tane sağlam fincan · hepsi çatlıyor, usta adını yazmıyor · deneme numaraları · ısrarcı
 - floransa_s ✓ (dul) çeyizi verilmeyen dul
-- napoli_l nazarlı sayılan kız · uğursuzluğu işine yarıyor, sonra kendi de inanıyor · görücüler kaza geçiriyor · batıl
-- napoli_s (dul) paralı ağıtçı · kendi kocasına ağlayamıyor · cenaze cenaze · meslek ağzı, dürüst
-- cenova_l haritaya olmayan ada çizen kız · peşinden gemi gitti · itiraf etmek · dönüş beklenir · denizci sözleri, suçlu
-- cenova_s (tuccar) gemici pantolonu diken kız · ağabeyini bulmak · ceplere kâğıt koyar · yabancılardan cevap gelir · gelen cevaplar iç içe
+- napoli_l ✓ nazarlı sayılan kız · uğursuzluğu işine yarıyor, sonra kendi de inanıyor · görücüler kaza geçiriyor · batıl
+- napoli_s ✓ (dul) paralı ağıtçı · kendi kocasına ağlayamıyor · cenaze cenaze · meslek ağzı, dürüst
+- cenova_l ✓ haritaya olmayan ada çizen kız · peşinden gemi gitti · itiraf etmek · dönüş beklenir · denizci sözleri, suçlu
+- cenova_s ✓ (tuccar) gemici pantolonu diken kız · ağabeyini bulmak · ceplere kâğıt koyar · yabancılardan cevap gelir · gelen cevaplar iç içe
 
 ## Fransa
-- paris_l oyuncuyu gözlemekle görevli nedime · yazdığı raporları itiraf eder · her mektupta rapor · beceriksiz casus
-- paris_s (tuccar) matbaacı kızı · yasak kitabın harflerini saklamak · evde iki mezhep · harf harf · dizgici, tersten okur
-- lyon_l süpürge sapıyla kılıç öğrenen kız · korkak ağabeyinin yerine düelloya çıkmak · mektupla ders ister · hareket hareket
-- lyon_s (dul) ipek sarıcı kadınların sözcüsü · yevmiye · patron tek tek kandırıyor · “biz” diye yazar
-- marsilya_l portreyle nişanlanan kız · adamın gerçek yüzü · her portre başka · resimleri anlatır, güler
-- marsilya_s (han) üç nişanlısı aynı hafta limana giren kız · yakalanmamak · fars · hesap yapan yüzsüz
+- paris_l ✓ oyuncuyu gözlemekle görevli nedime · yazdığı raporları itiraf eder · her mektupta rapor · beceriksiz casus
+- paris_s ✓ (tuccar) matbaacı kızı · yasak kitabın harflerini saklamak · evde iki mezhep · harf harf · dizgici, tersten okur
+- lyon_l ✓ süpürge sapıyla kılıç öğrenen kız · korkak ağabeyinin yerine düelloya çıkmak · mektupla ders ister · hareket hareket
+- lyon_s ✓ (dul) ipek sarıcı kadınların sözcüsü · yevmiye · patron tek tek kandırıyor · “biz” diye yazar
+- marsilya_l ✓ portreyle nişanlanan kız · adamın gerçek yüzü · her portre başka · resimleri anlatır, güler
+- marsilya_s ✓ (han) üç nişanlısı aynı hafta limana giren kız · yakalanmamak · fars · hesap yapan yüzsüz
 
 ## Lehistan
 - krakow_l erkek kılığında derse giren kız · sınava girmek · yüzünden tanıyan biri var · Latince kırıntılar
