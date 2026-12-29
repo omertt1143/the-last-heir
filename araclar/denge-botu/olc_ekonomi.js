@@ -4,7 +4,7 @@
 'use strict';
 const {O,yeniOyun,gunGec,SAY}=require('./ortak.js');
 const SEN=process.argv[2]||'kontrol',TOH=+process.argv[3]||1,GUN=+process.argv[4]||744,PARA=+(process.env.PARA||40000);
-const S=yeniOyun(TOH);S.para=PARA;const t=d=>O.tikla(d);
+const S=yeniOyun(TOH);S.para=PARA;if(process.env.ITIBAR)S.itibar=+process.env.ITIBAR;const t=d=>O.tikla(d);
 const nakit=()=>{let n=S.para;Object.values((S.banka&&S.banka.mev)||{}).forEach(h=>n+=(h&&+h.t)||0);return Math.round(n);};
 let bedel=0,not='';const p0=S.para;
 function bina(b){S.panel=null;t({b});}
@@ -19,6 +19,8 @@ const KUR={
  han(){bina('mulk');t({a:'emAl',k:'han',u:''});emlakYonet();},
  hanBos(){bina('mulk');t({a:'emAl',k:'han',u:''});},
  han3(){bina('mulk');t({a:'emAl',k:'han',u:''});const e=S.emlak[0];for(let i=0;i<2;i++){bina('mulk');t({a:'emYuk',id:e.id});}emlakYonet();},
+ kervan(){bina('tuccar');t({a:'tucSek',k:'kervan'});t({a:'kervanKur'});not=(S.kervanlar||[]).length;},
+ kervan3(){for(let i=0;i<3;i++){bina('tuccar');t({a:'tucSek',k:'kervan'});t({a:'kervanKur'});}not=(S.kervanlar||[]).length;},
  atolye(){bina('atolye');const L=(O.cizer(),O.dugmeler()).filter(b=>b.d.a==='atolyeAc'&&!b.dis);const iyi=L.find(b=>!/yok/.test(b.txt))||L[0];not=iyi&&iyi.d.t;if(iyi)O.bas(iyi);},
  atolyeKotu(){bina('atolye');const L=(O.cizer(),O.dugmeler()).filter(b=>b.d.a==='atolyeAc'&&!b.dis);const k=L.find(b=>/yok/.test(b.txt));not=k&&k.d.t;if(k)O.bas(k);},
 };
