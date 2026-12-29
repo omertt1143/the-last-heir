@@ -74,28 +74,28 @@ Sıra: işi ya da evi · istediği · önündeki engel · nasıl ilerler · nas�
 - novgorod_s ✓ (tuccar) kilerde bulduğu ağaç kabuğu mektupları · iki yüz yıl önceki kıza cevap yazmak · sonunu bilmiyor · eski mektuplarla yeni mektup iç içe · saf merak
 - smolensk_l ✓ dokuz kız kardeşin en büyüğü · evlenmemek · o evlenmeden sıra kimseye gelmiyor · kardeşler mektubun kenarına yazar · bıkkın abla
 - smolensk_s ✓ (dul) gece kızakla tuz kaçıran dul · son sefer · her sefer son sefer · sınırdaki nöbetçi onu tanır · gece sesi, az laf
-- nijni_l beşikte değiştirilen kız · doğruyu söylemek · asıl boyar kızı mutfakta · iki kız bir odada · adını yazamaz
-- nijni_s (tuccar) iki bin kazı yürüterek Moskova’ya götüren kız · kaz eksiltmeden varmak · yağmur, tilki, köprü · kaz sayısı · kaba saba neşe
-- yaroslavl_l gizlice ikona boyayan kız · resmini kiliseye astırmak · azizenin yüzü çamaşırcıya benziyor · günah çıkarır gibi numaralı · mahcup
-- yaroslavl_s (han) İngiliz tüccarın bırakıp gittiği hancı kızı · kirayı almak · adam gemiyle döner mi · İngilizce kelimeler · alacaklı
-- pskov_l sur onarımını yürüten kız · çeyiz taşlarını surda kullanmak · amcası çeyize dokunmam der · taş taş · ustabaşı
-- pskov_s (tuccar) göl buzunu bilen kılavuz · buzda kaybolan adam için suçlanıyor · bir daha buza çıkmak · bahar yaklaşır · buz sözleri, susar
-- ryazan_l yıllar önce kaçırılan ablası Kırım’dan yazdı · ablasını geri istemek · abla dönmek istemiyor · üç mektupta kabullenir · kırgın
-- ryazan_s (han) arıcı · çan kulesine yerleşen oğul · papaz tütsülemek istiyor · arı dedikodusu · oyalanarak anlatır
-- vologda_l çarın gelin seçmesine çağrılan kız · elenmek · ne yapsa beğeniliyor · turlar · panik, gizli gizli güler
-- vologda_s (dul) ebe · bir doğumu saklamak · soran çok, söz verdi · geceler · açık sözlü
-- kazan_l iki adı olan Tatar bey kızı · ninesinin duasını okutmak · evde bile öteki adıyla çağrılıyor · iki imza · ikiye bölünmüş
-- kazan_s (tuccar) çizme işleyen kız · hep sol tek ısmarlayan müşteri kim · dört sol çizme oldu · iz sürer · meraklı, titiz
-- hacitarhan_l hanlıktan kalma kılıçla koyunu olan kız · kılıcı satmak · taht isteyenler kapıda · görücü değil kılıç isterler · düz yüzle alay
-- hacitarhan_s (tuccar) karantinadaki gemide babası var · onunla konuşmak · kırk gün yaklaşmak yasak · bayraklarla konuşma · bağırarak
-- saraycik_l kız kovala yarışında yenilmeyen Nogay kızı · yarışı bırakmak ama yenilmeden · kısrağı yaşlandı · bozkır atasözleri
-- saraycik_s (dul) töreyle kayınbiraderine verilecek dul · adamın gönlü başkasında, onun da hiç kimsede · ikisi birlikte töreyi kandırır · oyunbaz
+- nijni_l ✓ beşikte değiştirilen kız · doğruyu söylemek · asıl boyar kızı mutfakta · iki kız bir odada · adını yazamaz
+- nijni_s ✓ (tuccar) iki bin kazı yürüterek Moskova’ya götüren kız · kaz eksiltmeden varmak · yağmur, tilki, köprü · kaz sayısı · kaba saba neşe
+- yaroslavl_l ✓ gizlice ikona boyayan kız · resmini kiliseye astırmak · azizenin yüzü çamaşırcıya benziyor · günah çıkarır gibi numaralı · mahcup
+- yaroslavl_s ✓ (han) İngiliz tüccarın bırakıp gittiği hancı kızı · kirayı almak · adam gemiyle döner mi · İngilizce kelimeler · alacaklı
+- pskov_l ✓ sur onarımını yürüten kız · çeyiz taşlarını surda kullanmak · amcası çeyize dokunmam der · taş taş · ustabaşı
+- pskov_s ✓ (tuccar) göl buzunu bilen kılavuz · buzda kaybolan adam için suçlanıyor · bir daha buza çıkmak · bahar yaklaşır · buz sözleri, susar
+- ryazan_l ✓ yıllar önce kaçırılan ablası Kırım’dan yazdı · ablasını geri istemek · abla dönmek istemiyor · üç mektupta kabullenir · kırgın
+- ryazan_s ✓ (han) arıcı · çan kulesine yerleşen oğul · papaz tütsülemek istiyor · arı dedikodusu · oyalanarak anlatır
+- vologda_l ✓ çarın gelin seçmesine çağrılan kız · elenmek · ne yapsa beğeniliyor · turlar · panik, gizli gizli güler
+- vologda_s ✓ (dul) ebe · bir doğumu saklamak · soran çok, söz verdi · geceler · açık sözlü
+- kazan_l ✓ iki adı olan Tatar bey kızı · ninesinin duasını okutmak · evde bile öteki adıyla çağrılıyor · iki imza · ikiye bölünmüş
+- kazan_s ✓ (tuccar) çizme işleyen kız · hep sol tek ısmarlayan müşteri kim · dört sol çizme oldu · iz sürer · meraklı, titiz
+- hacitarhan_l ✓ hanlıktan kalma kılıçla koyunu olan kız · kılıcı satmak · taht isteyenler kapıda · görücü değil kılıç isterler · düz yüzle alay
+- hacitarhan_s ✓ (tuccar) karantinadaki gemide babası var · onunla konuşmak · kırk gün yaklaşmak yasak · bayraklarla konuşma · bağırarak
+- saraycik_l ✓ kız kovala yarışında yenilmeyen Nogay kızı · yarışı bırakmak ama yenilmeden · kısrağı yaşlandı · bozkır atasözleri
+- saraycik_s ✓ (dul) töreyle kayınbiraderine verilecek dul · adamın gönlü başkasında, onun da hiç kimsede · ikisi birlikte töreyi kandırır · oyunbaz
 
 ## Kırım
-- bahcesaray_l dağda, süt ailesinde büyüyüp saraya dönen kız · annesini tanımak · kendi evinde misafir · dağ âdetleriyle
-- bahcesaray_s (dul) boşanırken söz verilen kısrak · kısrağı almak · adam “eti yendi” diyor · dava, kısrak başka damgayla görünür · davacı
-- orkapi_l su bulan mirza kızı · kuyu kazmak · su öteki oymağın toprağında çıkıyor · üç kuyu · toprakla konuşur
-- orkapi_s (dul) sahte akçeyle kandırılan terzi · akçenin nereden geldiğini bulmak · elden ele geriye gider · son el · akçeyi takip eden dedektif
+- bahcesaray_l ✓ dağda, süt ailesinde büyüyüp saraya dönen kız · annesini tanımak · kendi evinde misafir · dağ âdetleriyle
+- bahcesaray_s ✓ (dul) boşanırken söz verilen kısrak · kısrağı almak · adam “eti yendi” diyor · dava, kısrak başka damgayla görünür · davacı
+- orkapi_l ✓ su bulan mirza kızı · kuyu kazmak · su öteki oymağın toprağında çıkıyor · üç kuyu · toprakla konuşur
+- orkapi_s ✓ (dul) sahte akçeyle kandırılan terzi · akçenin nereden geldiğini bulmak · elden ele geriye gider · son el · akçeyi takip eden dedektif
 
 ## Safevî
 - tebriz_l barış halısı dokutan kız · halıya bilerek bir yanlış koymak · yanlışı gören ustanın başı belada · düğüm sayar
