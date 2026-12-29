@@ -29,6 +29,11 @@ global.document={documentElement:{style:{setProperty(){}},dataset:{}},querySelec
 const yut=()=>{const h={style:{setProperty(){}},dataset:{},classList:{add(){},remove(){},toggle(){},contains(){return false}},children:[],innerHTML:'',textContent:'',querySelectorAll:()=>[],querySelector:()=>null,closest:()=>null,getAttribute:()=>null,getBoundingClientRect:()=>({left:0,top:0,right:0,bottom:0,width:0,height:0}),getContext:()=>null};
  return new Proxy(function(){},{get:(t,k)=>k in h?h[k]:typeof k==='symbol'?undefined:()=>undefined,set:(t,k,v)=>{h[k]=v;return true;},has:()=>true});};
 document.createElement=yut;document.documentElement.classList={add(){},remove(){},toggle(){},contains(){return false}};document.getElementsByClassName=document.getElementsByTagName=()=>[];document.createElementNS=yut;document.head=yut();document.removeEventListener=()=>{};
+if(process.env.BODY){document.body=yut();
+ /* köy dosyası için: ky_ ile başlayan öğeler ve tuval her çağrıya kendini döndüren boş bir nesnedir */
+ const bos=()=>{const f=function(){return P;};const P=new Proxy(f,{get:(t,k)=>k===Symbol.toPrimitive?(()=>0):k==='length'?0:k==='then'?undefined:P,set:()=>true,apply:()=>P,has:()=>true});return P;};
+ const _ce=document.createElement;document.createElement=t=>{const e=_ce?_ce.call(document,t):null;if(String(t).toLowerCase()==='canvas'){const P=bos();return P;}return e;};
+ const KY={};const _gb=document.getElementById;document.getElementById=id=>/^ky_/.test(String(id))?(KY[id]=KY[id]||bos()):_gb(id);}
 global.Image=function(){return yut();};global.Audio=function(){return yut();};global.addEventListener=()=>{};global.MutationObserver=global.ResizeObserver=function(){return {observe(){},disconnect(){}};};
 global.window=global;global.scrollTo=()=>{};global.matchMedia=()=>({matches:false,addEventListener(){}});
 const DEPO={};global.localStorage={getItem:k=>k in DEPO?DEPO[k]:null,setItem(k,v){DEPO[k]=String(v);},removeItem(k){delete DEPO[k];}};

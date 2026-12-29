@@ -26,10 +26,12 @@ function arena(){S.yaraliGun=S.yaraliGun||0;if(S.yaraliGun>S.gun){gun(1);return;
  if(S.duello){st.duello++;const r=duelloOyna(EL);if(r.zafer)st.duelloKazan++;duelloKapat();O.kuyrukTemizle();}gun(1);}
 function tasimaAl(g,n){const p=S.para;t({a:'al',t:g,n:String(n)});return p-S.para;}
 function tasimaSat(g,n){const p=S.para;t({a:'sat',t:g,n:String(n)});return S.para-p;}
+/* 30 Aralık: satılan şehrin gümrüğü (oyun_23: barışta %5, savaşta %15, kendi ya da hizmet edilen devlette 0) hesaba katılır; katmayan bot zararına ticaret yapıp yıllarca takılıyordu */
+const gumruk=c=>{try{return O.oy(`(function(){const k=sahipOf('${c}');if(k==='oyuncu')return 0;try{if(S.hizmet&&S.hizmet.lord&&sahipOf(S.hizmet.lord)===k)return 0;}catch(e){}try{const D=S.diplo&&S.diplo[k];if(D&&(D.vasal||D.ittifak))return 0;}catch(e){}try{if(diplo(k).d==='savas')return .15;}catch(e){}return .05;})()`);}catch(e){return .05;}};
 function ticaret(){/* fiyatlara bakar: yakın 6 şehirden en kârlı malı seçer, alır, götürür, satar */
  const cs=yakin(6);let en=null;const kap=Math.max(1,O.oy('kapasite()')-Object.values(S.stok||{}).reduce((a,b)=>a+(+b||0),0));
  for(const g of Object.keys(O.oy('MALLAR'))){const M=O.oy('MALLAR')[g];if(M.ozel||M.kat==='hayvan')continue;let a;try{a=O.oy(`alis1(S.sehir,'${g}')`);}catch(e){continue;}if(!a||a<=0)continue;const n=Math.min(kap,Math.floor((S.para-60)/a));if(n<3)continue;
-  for(const c of cs){let s=0,gn=4;try{s=O.oy(`satis1('${c}','${g}')`);gn=O.oy(`yolBilgi('${c}')`).g||4;}catch(e){continue;}const kar=(s*0.9-a)*n-gn*O.oy('gunlukGider()');if(!en||kar>en.kar)en={g,c,n,kar,gn};}}
+  for(const c of cs){let s=0,gn=4;try{s=O.oy(`satis1('${c}','${g}')`);gn=O.oy(`yolBilgi('${c}')`).g||4;}catch(e){continue;}const kar=(s*0.93*(1-gumruk(c))-a)*n-gn*O.oy('gunlukGider()');if(!en||kar>en.kar)en={g,c,n,kar,gn};}}
  if(!en||en.kar<=20){calis();return;}
  const p0=nakit();bina('pazar');tasimaAl(en.g,en.n);S.panel=null;git(en.c);bina('pazar');const n=S.stok[en.g]||0;if(n)tasimaSat(en.g,n);S.panel=null;st.ticaret++;st.ticKar+=nakit()-p0;}
 function emlakAl(){/* bir şehirde yoksa han al; para yeterse başka şehre git, orada da al (oyunun han sınırı varsa gözetir) */
@@ -76,6 +78,12 @@ function tefecilik(){const B=S.banka||{};if(!Object.keys(B.bank||{}).length){if(
  const kr=T.kr||{};for(const c of Object.keys(kr)){const r=O.oy(`(function(){try{return null;}catch(e){return null;}})()`);const p=S.para;S.panel=null;const sh=O.oy(`sahipOf('${c}')`);if(sh==='oyuncu')continue;const m0=Object.keys(S.mulk||{}).length;t({a:'krl',t:'t156',k:'haciz',c});if(Object.keys(S.mulk||{}).length>m0){st.bot.haciz++;}}
  const c=S.sehir;if(O.oy(`sahipOf('${c}')`)==='oyuncu'){git(yakin(1,x=>O.oy(`sahipOf('${x}')`)!=='oyuncu')[0]);return;}const il=(S.lordIliski||{})[c]||0;const n=il>=10?4000:500;if((T.serm||0)>=n){t({a:'krl',t:'t156',k:'kredi',c,n:String(n)});st.bot.kredi++;}
  if(R()<0.15){const d=yakin(5,x=>O.oy(`sahipOf('${x}')`)!=='oyuncu');git(d[Math.floor(R()*d.length)]);}}
+
+function kacakSefer(){const Y8=O.oy('window.__y85');const y=S.yeralti||{};if((y.heat||0)>=55)return false;const KC=Y8.KACAK;const cs=yakin(6);let en=null;
+ const cap=Y8.kacakCap()-((typeof Y8.kacakSay==='function')?Y8.kacakSay():0);if(cap<2)return false;
+ for(const g in KC){if(KC[g].soygun||KC[g].calinti)continue;let a;try{a=Y8.kfiyat(S.sehir,g);}catch(e){continue;}if(!a)continue;const n=Math.min(cap,Math.floor((S.para-80)/a));if(n<2)continue;
+  for(const c of cs){let s2=0,gn=4;try{s2=Math.round(Y8.kfiyat(c,g)*0.9);gn=O.oy(`yolBilgi('${c}')`).g||4;}catch(e){continue;}const kar=(s2-a)*n-gn*O.oy('gunlukGider()');if(!en||kar>en.kar)en={g,c,n,kar};}}
+ if(!en||en.kar<40)return false;const p0=nakit();bina('arka');t({a:'krl',t:'y85',k:'kal',g:en.g,n:String(en.n)});S.panel=null;const var_=((S.yeralti||{}).kacak||{})[en.g]||0;if(!var_)return false;git(en.c);bina('arka');t({a:'krl',t:'y85',k:'ksat',g:en.g,n:String(var_)});S.panel=null;st.bot.kacak=(st.bot.kacak||0)+1;st.bot.kacakKar=(st.bot.kacakKar||0)+nakit()-p0;return true;}
 /* --- tarzlar: her "tur" yaklaşık bir gün ya da bir iş --- */
 const TUR={
  gundelik(){calis();},
@@ -86,6 +94,7 @@ const TUR={
  seferci(){if(nm()<1){if(R()<0.75)arena();else calis();return;}paraliGir();if(O.oy('orduSay()')<(+process.env.ORDU_UST||9999))askerAl();if(R()<0.2)sehirSavun();if(fetih())return;haydutAvi();if(S.para>25000&&!process.env.MEVSIZ)mevduat();},
  yatirimci(){if(S.para<120){calis();return;}if(kervanAl())return;if(atolyeAl2())return;if(emlakAl())return;ticaret();if(S.para>40000&&R()<0.2)mevduat();},
  tefeci(){if(S.para<120){calis();return;}const bankam=S.banka&&Object.keys(S.banka.bank||{}).length;if(bankam||(nm()>=2&&S.para>=32000)){tefecilik();if(!(S.tf156&&S.tf156.aktif)&&bankam&&S.para<21000)ticaret();else gun(1);return;}if(nm()<2&&R()<0.3){arena();return;}ticaret();},
+ yeralti(){if(S.para<150){calis();return;}if(kacakSefer())return;ticaret();},
  aile(){if(!S.es){if(S.para<300){calis();return;}evlen();calis();return;}if(S.para<120)calis();else ticaret();}
 };
 const hedef=YIL*372;let tur=0;const T0=O.gercek();
