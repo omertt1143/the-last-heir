@@ -70,8 +70,10 @@ function soylendi(w){var a=A(w);if(a.bek==='yasak')a.ys=1;if(a.bek==='gorucu')a.
 function basla(w){var a=A(w),d=w.k.tur==='dul',c=hs(w.key+'sr')%2;a.sr=d?['gorucu','kac']:c?['gorucu','yasak','kac']:['yasak','gorucu','kac'];a.i=0;a.g=S.gun;a.bek=a.sr[0];a.sor=0;D().ak=w.key;}
 function verildi(w){var k=w.k,a=A(w),t=F.T(w.key);k.baska=1;k.evli=true;a.is=null;a.bit=null;a.bek=null;a.ol=1;t.ol=null;t.mek=null;t.taslak=null;if(t.ht)t.ht.dv=null;
   F.Y().kuy=F.Y().kuy.filter(function(q){return q.key!==w.key;});F.Y().kuy.push({key:w.key,yz:S.gun,g:S.gun+6,tepki:yaz(window.AK_SON[/magrur|asi|ketum|hazir/.test(huy(w))?1:0],w),ak:'son'});bil('💔 '+E(w.ad,'yi')+' ailesi başkasına verdi.');}
+/* kendi mektup hikâyesi süren kadının ailesi araya girmez (oyun_99_dert) */
+var dert=function(w){return !!(window.__dt99&&window.__dt99.icinde(w));};
 function gun(){if(!S||S.ekran!=='oyun'||gun0()||typeof resit==='function'&&!resit())return;var d=D();
-  Object.keys(d.a).forEach(function(key){var a=d.a[key],w=F.kim(key);if(!w){delete d.a[key];return;}if(w.k.baska)return;if(!uygun(w)){if(w.es||w.k.evli){a.is=a.bek=a.bit=null;a.sr=null;a.sor=0;}return;}
+  Object.keys(d.a).forEach(function(key){var a=d.a[key],w=F.kim(key);if(!w){delete d.a[key];return;}if(w.k.baska||dert(w))return;if(!uygun(w)){if(w.es||w.k.evli){a.is=a.bek=a.bit=null;a.sr=null;a.sor=0;}return;}
     if(a.bit&&S.gun>a.bit){if(a.is==='son'){verildi(w);return;}var n=a.is;a.is=null;a.bit=null;gon(w,-8);bil('💔 '+w.ad+' seni bekledi, '+(n==='kac'?'onu almaya gelmedin':n==='mey'?'meydana çıkmadın':'ailesinin kapısını çalmadın')+'.');a.i=(a.i||0)+1;a.g=S.gun;if(a.i>=a.sr.length){a.is='son';a.bit=S.gun+SON;}return;}
     if(!a.sr||a.is)return;
     /* cevapsız kalan söz de bekletmek sayılır */
@@ -83,7 +85,7 @@ function gun(){if(!S||S.ekran!=='oyun'||gun0()||typeof resit==='function'&&!resi
   /* yeni hikâye: aynı anda yalnız biri, en sık 45 günde bir */
   var s=d.ak&&d.a[d.ak];if(s&&s.sr&&!s.ol)return;if(d.sb!=null&&S.gun-d.sb<45)return;
   var L=F.tanidik().filter(function(w){return uygun(w)&&(w.k.gonul||0)>=ESIK&&!(D().a[w.key]&&(D().a[w.key].dn>S.gun||D().a[w.key].ol));});if(!L.length){d.ilk=null;return;}
-  if(d.ilk==null)d.ilk=S.gun;if(S.gun-d.ilk<10)return;L.sort(function(a,b){return b.k.gonul-a.k.gonul;});d.sb=S.gun;d.ilk=null;basla(L[0]);}
+  if(d.ilk==null)d.ilk=S.gun;if(S.gun-d.ilk<10)return;L=L.filter(function(w){return !dert(w);});if(!L.length)return;L.sort(function(a,b){return b.k.gonul-a.k.gonul;});d.sb=S.gun;d.ilk=null;basla(L[0]);}
 var yolG=function(c){try{return yolBilgi(c).g||4;}catch(e){return 4;}};
 {var _g=gunIsle;gunIsle=function(){var r=_g.apply(this,arguments);try{gun();tkGun();karGun();}catch(e){if(window.console)console.error('ak99',e);}return r;};}
 

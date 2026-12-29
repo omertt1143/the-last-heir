@@ -239,7 +239,7 @@ function mektupCiz(w,t){const L=t.mkt,G=AC.i!=null&&L[AC.i]?L[AC.i]:L[L.length-1
  g=G?(HT()&&!G.b?(x=>x?`<p class="ha">${esc(x)}</p>`:'')(HT().sonSoz(w,L.indexOf(G))):'')+kagit(G,w)+(HT()&&!G.b?HT().altNot(G):'')+(G.d?`<p class="an">${G.d>0?`Son mektubun gönlünü aldı. ♥ +${G.d}`:G.b?'':`Kırgın. ♥ −${Math.abs(G.d)}`}</p>`:''):`<p class="an">${t.yolda?'':'Aranızda henüz mektup yok. İlkini sen yaz.'}</p>`;
  if(!ds)return {g,f:dg('hatira','‹ Hatıra kutusuna dön')};
  if(AC.anl!=null&&window.__dd99&&!(DT()&&DT().sus(w))&&(t.mek&&(t.mek.yer==='ulak'||masada())||!t.mek&&masada()&&bosta(t))){const DD=window.__dd99,o=AC.anl&&DD.bul(AC.anl);return {g,f:(o?`<p class="nt"><b>${esc(DD.ad(o,w))}</b><br>Nasıl yazacaksın?</p>`+DD.HAL.map(h=>dg('anh',h[1],'op',!DD.halVar(w,o.id,h[0]),`data-h="${h[0]}"`)).join(''):'<p class="nt">Hangisini anlatacaksın?</p>'+DD.anlat(w).map(o=>dg('ans',esc(DD.ad(o,w)),'op',0,`data-i="${o.id}"`)).join(''))+dg('anv','‹ Başka bir şey yaz','dz')};}
- if(DT()&&DT().sus(w))f=`<p class="nt">${esc(w.ad)} artık mektuplarını almıyor. Söyleyeceğin varsa yanına gitmelisin.</p>${yaninda(w)?dg('yy','Yanına git, konuş','go'):''}${eskiDg}`;
+ if(DT()&&DT().sus(w))f=`<p class="nt">${w.k.baska?esc(w.ad)+' evlendi, artık mektuplarını almıyor.':esc(w.ad)+' artık mektuplarını almıyor. Söyleyeceğin varsa yanına gitmelisin.'}</p>${yaninda(w)?dg('yy','Yanına git, konuş','go'):''}${eskiDg}`;
  else if(t.mek){const kap=t.mek.yer!=='ulak'&&!masada();
   if(kap)f='<p class="nt">Bu mektuba artık evindeki odadan cevap yazabilirsin.</p>'+eskiDg;
   else if(t.ol&&HT())f='<p class="nt">Buna ne diyorsun?</p>'+HT().CVP[t.ol.t].map((c,i)=>dg('htc',esc(c[0]),'op',0,`data-i="${i}"`)).join('')+eskiDg;

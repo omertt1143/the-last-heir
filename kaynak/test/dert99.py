@@ -36,6 +36,17 @@ with basla('/tmp/dt99',W,H) as T:
     for i in ('1','4','7','8b'):
         ev("(i)=>{if(__fl54.acik())__fl54.kapat();__fl54.teslim({key:__w().key,sid:'dert.nurnberg.'+i,yz:S.gun},'ev');__fl54.kisiAc(__w(),'m');}",i);pg.wait_for_timeout(250);T.sh('n'+i);pg.locator('#fl54 [data-f=yazb]').click();pg.wait_for_timeout(250);s=T.sig('#fl54 footer button');ol('N'+i+' cevaplar sığıyor',not s,s)
     ev("__fl54.kapat()");ev("()=>{__zn67.basla('nurtanik');S.sehir='nurnberg';S.panel='han';S.mod='sehir';}");ol('kâtip Nürnberg’de',ev("__zn67.uygun('nurtanik')"));ev("__ol161.olayBaslat(__zn67.ZN.nurtanik.d.gel.E,false);render()");pg.wait_for_timeout(2600);T.sh('katip');s=T.sig();ol('kâtip sığıyor',not s,s);ev("S.olay161=null;S.panel=null")
+    IY=YUR.replace('edsahit','istabip').replace("if(o.sr==='iyi')E.sec('soz',x);E.sec(o.sr==='iyi'?'gel':o.sr,x);","if(o.sr==='iyi')E.sec('nigar',x);E.sec(o.sr,x);").replace('S.dt99.edirne','S.dt99.istanbul')
+    for ad,c,sr,bk in [('iyi',[0]*7,'iyi','8a'),('para, razı',[1,1,1,1,1,0,1],'para','8b'),('korku',[0,1,2,1,0,0,0],'korku','8a'),('ortaya çıkar',[0,0,0,0,0,1,1],None,'8b'),('gitmedi',[0]*7,None,'8a'),('bırakan',[2]*7,None,'8c')]:
+        T.kur();q=ev(AC,{'a':'istanbul'});ol('İstanbul sahibi',q and q[:4]==['istanbul','lord','k','Hanedan kızı'],q);r=ev(IY,{'c':c,'sr':sr});s=[x[0].replace('dert.istanbul.','') for x in r['L']];ol('İ '+ad+' sırası',s==['1','2','3','4','5','6','7',bk],(s,r['gun']));ol('İ '+ad+' metni',all(p and not any(y in p for y in('{','undefined','null')) for x in r['L'] for p in x[1]),r['L']);print('  ','gönül',r['g'],'gün',r['gun'],'|',' '.join(r['L'][-2][1])[:110])
+        if bk=='8c':
+            ol('İ evlendi',ev("!!__w().k.baska&&!__fl54.tanidik().some(w=>w.key===__w().key)"));ev("__fl54.kisiAc(__w(),'m')");pg.wait_for_timeout(300);T.sh('ievli');ol('İ evlendi yazıyor','evlendi' in pg.locator('#fl54 footer').inner_text());ev("__fl54.kapat()")
+        if bk!='8c':ol('İ son mektup 80 gün bekler',r['gun']>=120,r['gun'])
+        if bk=='8b':ol('İ dul',ev("__w().k.kim")=='Dul sultan')
+    T.kur();ev(AC,{'a':'istanbul'});ol('hikâye başlamadan görücü serbest, sürerken yok',ev("()=>{const a=__dt99.icinde(__w());__fl54.teslim({key:__w().key,sid:'dert.istanbul.1',yz:S.gun},'ev');return [a,__dt99.icinde(__w())];}")==[False,True])
+    for i in ('1','5','6','7','8b'):
+        ev("(i)=>{if(__fl54.acik())__fl54.kapat();__fl54.teslim({key:__w().key,sid:'dert.istanbul.'+i,yz:S.gun},'ev');__fl54.kisiAc(__w(),'m');}",i);pg.wait_for_timeout(250);T.sh('i'+i);pg.locator('#fl54 [data-f=yazb]').click();pg.wait_for_timeout(250);s=T.sig('#fl54 footer button');ol('İ'+i+' cevaplar sığıyor',not s,s)
+    ev("__fl54.kapat()");ev("()=>{__zn67.basla('istabip');S.sehir='istanbul';S.panel='han';S.mod='sehir';}");ol('hekim İstanbul’da',ev("__zn67.uygun('istabip')"));ev("__ol161.olayBaslat(__zn67.ZN.istabip.d.gel.E,false);render()");pg.wait_for_timeout(2600);T.sh('hekim');s=T.sig();ol('hekim sığıyor',not s,s);ev("S.olay161=null;S.panel=null")
     # ekran: her bölümün kâğıdı ve cevapları
     T.kur();ev(AC,{})
     for i in ('1','2','5','6','7'):
