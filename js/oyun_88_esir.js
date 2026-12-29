@@ -50,7 +50,7 @@ function konus(id){var k=kmBul(id),N=window.__zn67;if(!k||!N)return;var z=N.basl
   z.v.ne=e>=esik(k)-15?'Biraz daha zaman ver. Hayır demiyorum, dikkat et, hayır demiyorum.':bec('hitabet')<40?'Sözün güzel ama kısa kalıyor. Beni ikna edecek adam önce konuşmayı bilmeli.':'Beyimin ekmeğini yedim ben. Bir bardak suyla unutulmaz o ekmek.';
   kapa();N.cagir(N.ZN.esirk.d.gor.E,false,{dogrudan:1});kaydet();render();}
 /* ---------------- işler ---------------- */
-var fiyat1=function(){return 25+((CITY_EK[S.sehir]||{}).b||1)*5;}/* 29 Aralık savaş ekonomisi: 8+2b iken esir 12 akçeye gidiyordu */,mulkYer=function(e){return e.lvl*20;},burada=function(){return !S.aktif&&S.mod!==undefined&&!!CITIES[S.sehir]&&!S.kusatma;};
+var fiyat1=function(){return 75+((CITY_EK[S.sehir]||{}).b||1)*15;}/* 29 Aralık savaş ekonomisi: 8+2b iken esir 12 akçeye gidiyordu */,mulkYer=function(e){return e.lvl*20;},burada=function(){return !S.aktif&&S.mod!==undefined&&!!CITIES[S.sehir]&&!S.kusatma;};
 var tarlalar=function(){return (S.emlak||[]).filter(function(e){return e.sehir===S.sehir&&(e.tur==='ciftlik'||e.tur==='maden'||e.tur==='hara');});};
 function sat88(){var n=D().n,p=n*fiyat1();if(!n)return null;eksil(n);S.para+=p;S.halkSev=cl((S.halkSev==null?50:S.halkSev)-(n>=20?1:0),0,100);return '⛓ Handaki simsar '+n+' esiri '+fm(p)+' akçeye aldı.';}
 var bagisI=function(){return cl(Math.round(D().n/3),1,10);},bagisB=function(){var g=D().bg[S.sehir];return g==null?0:Math.max(0,10-(S.gun-g));};

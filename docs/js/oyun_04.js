@@ -155,7 +155,7 @@ function tuccarSekHTML(){const sk=UI.tucSek||'terzi';return `<div class="seg wra
 
 /* ---- oyuncu kervanları ---- */
 /* 29 Aralık ikinci tur: kervan yılda bedelinin ~%190'ını getiriyordu */
-const KERVAN_BEDEL=10000, KERVAN_OLCEK=0.35;
+const KERVAN_BEDEL=10000, KERVAN_OLCEK=1;
 function ticSans(){const r=Math.random();let m;if(r<.12)m=-.3-Math.random()*.4;else if(r<.42)m=.2+Math.random()*.6;else if(r<.82)m=.8+Math.random()*.8;else m=2+Math.random()*2;return m/1.1;}
 const kervanMax=()=>Math.min(6,1+nam());
 const hamGun=(a,b)=>Math.max(1,Math.round(Math.hypot(CITIES[a].x-CITIES[b].x,CITIES[a].y-CITIES[b].y)/5.8));
@@ -769,7 +769,7 @@ function fethet(c){const eski=sahipOf(c);S.sahip=S.sahip||{};S.mulk=S.mulk||{};c
  const yag=Math.round(CITY_EK[c].b*500*(0.8+Math.random()*0.5));S.para+=yag;return `Şehir artık senin! Hazineden ve ileri gelenlerden ${fmt(yag)} akçe ele geçirdin. ${n} askerini garnizon olarak bıraktın; 30 şehirli de nöbete yazıldı. Saraya gidip vergiyi, garnizonu ve valiyi ayarla.`;}
 const VERGI={dusuk:{ad:'Düşük',c:0.6,h:3},orta:{ad:'Orta',c:1,h:0},yuksek:{ad:'Yüksek',c:1.5,h:-4}};
 /* 29 Aralık savaş ekonomisi: fethedilen şehir günde 8-34 akçe kazandırıyor, bir handan azdı; vergi 460'tan 1400'e */
-function mulkGelir(c){const M=S.mulk[c];return Math.round(CITY_EK[c].b*1400*(VERGI[M.vergi]||VERGI.dusuk).c*(0.4+M.huzur/100*0.8)/(1+0.015*Math.max(0,Object.keys(S.mulk||{}).length-1)));}
+function mulkGelir(c){const M=S.mulk[c];return Math.round(CITY_EK[c].b*4200*(VERGI[M.vergi]||VERGI.dusuk).c*(0.4+M.huzur/100*0.8)/(1+0.015*Math.max(0,Object.keys(S.mulk||{}).length-1)));}
 function mulkSavunma(c){const M=S.mulk[c];return Math.round(M.garnizon*1.6*(1+M.huzur/250)+(M.vali?40+(M.vali.lvl||1)*8:0)+(S.sehir===c&&!S.aktif?orduGucHam():0));}
 function mulkTehdit(c){return Math.round(Z().dusman*(120+CITY_EK[c].b*90+Math.max(0,yilNow()-(S.yil0||1550))*6)*(1+Math.min(3,0.05*Math.max(0,Object.keys(S.mulk||{}).length-2)))*Math.min(1,.5+.17*Object.keys(S.mulk||{}).length));}/* tek ya da iki şehirli beye büyük ordu yürümez */
 /* şehrin haftalık gideri ve kazançtan kasaya giren pay */
@@ -1054,7 +1054,7 @@ function emlakAl(t,c,urun){S.emlak=S.emlak||[];const T=EMLAK_TUR[t],f=emlakBedel
  return `${T.ad} artık senin (${f} akçe). ${t==='ciftlik'?(mevsim()==='ilkbahar'?'Tam ekim zamanı!':'İlkbaharda ekmeyi unutma.'):''}`;}
 /* maden de han ve liman gibi: haftalık değer bedelin onda biri + ücret; dörtten çok mülkte aynı fren */
 /* han ve iskelenin haftalık getirisi, alış bedelinin payı (29 Aralık denge: 0.1 iken han 3 ayda kendini ödüyordu) */
-const EMLAK_HAFTA=0.009;/* 29 Aralık ikinci tur: 0.025'ti */
+const EMLAK_HAFTA=0.025;/* 29 Aralık ikinci tur: 0.025'ti */
 /* dörtten çok mülkte her birinin geliri azalır (29 Aralık denge: 0.12 iken 62 hanla sınırsız büyüyordu, 0.3); ekrandaki yazı, rapor ve kese aynı payı kullanır */
 function mulkFren(){const n=(S.emlak||[]).length;return n>4?1/(1+0.3*(n-4)):1;}
 function madenVerim(e){const k=mulkFren(),ust=(EMLAK_TUR.maden.b*(0.7+CITY_EK[e.sehir].b*0.15)*0.1+100)*e.lvl/MALLAR[e.urun].b;
@@ -1098,7 +1098,7 @@ function gemiAl(){const c=S.sehir;if(!emlakBurada(c,'liman')||S.para<15000||nam(
 const ZORLUK={kolay:{ad:'Kolay',i:'🌱',itibar:1.5,dusman:0.8,marj:0.7,risk:0.6,m:'İtibar hızlı gelir, düşmanlar zayıf, pazar dostça.'},normal:{ad:'Normal',i:'⚖',itibar:1,dusman:1,marj:1,risk:1,m:'Tasarlandığı gibi.'},zor:{ad:'Zor',i:'🔥',itibar:0.75,dusman:1.2,marj:1.25,risk:1.4,m:'İtibar yavaş, düşmanlar güçlü, tüccarlar açgözlü.'},efsane:{ad:'Efsane',i:'💀',itibar:0.55,dusman:1.4,marj:1.5,risk:1.8,m:'Gerçek bir 16. yüzyıl: acımasız ve yavaş.'}};
 const Z=()=>ZORLUK[(S&&S.zorluk)||'normal']||ZORLUK.normal;
 /* ---- iltizam: bir şehrin bir yıllık vergisini peşin satın al ---- */
-const iltizamBedel=c=>Math.round(CITY_EK[c].b*1400*(1+Math.max(0,yilNow()-(S.yil0||1550))/60));
+const iltizamBedel=c=>Math.round(CITY_EK[c].b*4200*(1+Math.max(0,yilNow()-(S.yil0||1550))/60));
 /* iltizamGun() ile aynı oran; kuraklık/isyan (≈%5,5) ve tahsildar kaçağı (bedelin ≈%18'i) düşülmüş */
 const iltizamBeklenen=f=>Math.round(f*(1.5*(0.98+S.beceri.siyaset/900+S.beceri.ticaret/2500)/Z().risk**0.25*0.945-0.18));
 function iltizamUygun(c){return ['osm','saf','kir'].includes(sahipOf(c))&&sahipOf(c)!=='oyuncu';}
