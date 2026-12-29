@@ -1,0 +1,21 @@
+/* Ortak yardımcılar: yeni oyun kurma, gün geçirme, servet ölçümü */
+'use strict';
+const O=require('./ortam.js');
+function yeniOyun(tohum,o={}){O.yukle(tohum);const t=d=>O.tikla(d);
+ t({a:'yeni'});O.oy('S').ad='Bot'+tohum;t({a:'civ',i:String(o.civ||0)});t({a:'dogum',k:o.dogum||'bursa'});t({a:'kimlikIleri'});
+ const sec=o.secim||[0,0,0];for(let i=0;i<3;i++)t({a:'secim',i:String(sec[i]||0)});t({a:'yer',y:o.yer||'han'});t({a:'basla'});
+ const S=O.oy('S');if(!S||S.ekran!=='oyun')throw new Error('oyun başlamadı');
+ /* öğretici: gerçek oyuncu öğreticiyi bir kez bitirir; ölçümlerde kolaylaştırmasın diye kapat */
+ if(o.ogreticiKapat!==false){try{O.oy('typeof ogrBitir==="function"&&ogrBitir()');}catch(e){}try{S.ogr=null;S.ogretici=null;S.og240=null;}catch(e){}}
+ return S;}
+function gunGec(n){const S=O.oy('S');for(let i=0;i<n&&!S.olum;i++){try{O.oy('gunIsle()');}catch(e){O.HATA['gunIsle → '+String(e.message).slice(0,80)]=(O.HATA['gunIsle → '+String(e.message).slice(0,80)]||0)+1;}
+  /* gün içinde açılan sahneleri kapat: ölçüm botu kararsız kalmasın (savaş/düello açılırsa ayrı sayılır) */
+  modalKapat();}}
+const MODAL_KEYS=['konusma','sohbet','hikayeKart','enc','mola','yerOlay','dugun','tanis','hanciKonus','ruya','parsomen','esirSecim','mg112','oyun112'];
+const SAY={};
+function modalKapat(){const S=O.oy('S');for(const k of MODAL_KEYS)if(S[k]){SAY[k]=(SAY[k]||0)+1;S[k]=null;}
+ if(S.duello){SAY.duello=(SAY.duello||0)+1;try{O.oy('duelloKapat()');}catch(e){S.duello=null;}}
+ if(S.savas){SAY.savas=(SAY.savas||0)+1;S.savas=null;}
+ if(S.aw&&S.aw.tip){SAY.aw=(SAY.aw||0)+1;S.aw=null;}}
+function servet(){try{return Math.round(O.oy('typeof servet==="function"?servet():S.para'));}catch(e){return Math.round(O.oy('S').para);}}
+module.exports={O,yeniOyun,gunGec,modalKapat,servet,SAY};
