@@ -50,6 +50,30 @@ Kitapların kendisi okunmadı; kitapları anlatan makaleler, yayımlanmış mekt
 ## 7. Oyunda ne değişti
 Ölçüm: evlenilebilen 124 kadının 51'inde **ilk mektuptaki** kur 5-6 puanla ödüllendiriliyor ve kadın hemen eriyordu. Onlarda ilk kur artık 1-4 puan, cevap kaçamak; asıl karşılığı `nz` bayrağıyla sonraki bir mektupta geliyor. Lord hanımlarında kur çoğunda ters teper, çoğu hiç yumuşamaz.
 
+## 8. Flört genel olarak nasıl işler, oyuna nasıl işlendi (29 Aralık, 17.00)
+Ömer: "flört olayını genel bir araştır oyuna nasıl işleyeceğini ayarla." Bugünkü araştırmalar çoğu Amerikalı üniversite öğrencileriyle, kısa deneylerdir; 16. yüzyıl mektubuna kural değil, yön verir.
+
+| Ne bulundu | Dayanağı, zayıf yanı | Oyunda |
+|---|---|---|
+| İnsanlar flörtü çoğu kez fark etmez: flört edilirken doğru bilen erkek %36, kadın %18 | 52 çift + 250 izleyici, öğrenciler [23] | Kadın ilgisini açık söylemez, bir hareketle belli eder; oyuncu okur |
+| Beş flört tarzı: bedenle, geleneksel, içten, oyuncu, kibar. En yaygını içten: soru sorar, dinler | Tanışma sitesi üyeleri, kendi beyanları [24] | Sekiz huya dağıldı (aşağıda) |
+| Bizden hoşlananı severiz; ama emin olamadığımızı daha çok düşünürüz | Bir üniversitenin kadın öğrencileri, uydurma erkek profilleri [25] | Naz belirsizlik verir, ilgisizlik değil |
+| Zor elde edilen, ilgi belliyken çekici; ilgisiz ya da kibirli görünürse geri teper | Üç laboratuvar deneyi [26] | Nazlanan kadın mutlaka bir işaret bırakır, karşılığı sonra verir |
+| Sırayla açılmak, tek taraflı anlatmaktan çok yaklaştırır; derinlik yavaş artar | Öğrenci çiftleri [27], birleşik inceleme [28] | Önce hâlini sorup sonra gönlünü açan kazanır |
+| Soru sormak beğeniyi artırır | İki sohbet deneyinde evet; hızlı tanışma verisi yeniden incelenince etki kayboldu: **tartışmalı** [29] | Yalnız küçük bir ek (+1) |
+| Takılma, oyun olduğu belli edilirse yaklaştırır; edilmezse saldırı olur | Derleme [30] | Kırgınken şaka işlemez |
+| Dolaylı söz iki tarafa da geri çekilme payı bırakır | Dil kuramı [31] | Kadınların kaçamak cevapları |
+| Özürde en önemlisi suçu üstlenmek, sonra düzeltmeyi önermek; af istemek en sonda | Yazılı senaryo, 755 kişi [32] | Kırgınken iltifat 0, dürüst söz ya da hâl sorma 3 |
+| Reddeden, reddedilenin sandığından çok daha rahatsızdır; duraksama ilgi sanılır | Yüksek lisans öğrencileri, 942 kişi [33] | İki kere kırılmışken ısrar −3; açık hayır naz değildir |
+
+**Oyunda ne vardı:** yüz yüze sahnelerde cevaplar zaten tek tek puanlı (ortalama 2,1; dörtte biri 0 ve altı), kadının mektupları hikâyeli. Zayıf yer oyuncunun **kendi yazdığı mektuptu**: "Gönlünü aç" her gün, ilk günde bile, küsken bile aynı puanı veriyordu.
+**Ne değişti** (`oyun_54` `ton()`, sözler `oyun_99_soz_flort.js`, sınama `kaynak/test/flort_duzen99.py`): erken söz 0-2 · üst üste aynı cins her seferinde 1 azalır · hâl sorduktan sonra gönül sözü +1 · kırgınken iltifat 0, dürüst söz 3 · iki kere kırılmışken ısrar −3 · nazlı, utangaç, mağrur, ketum gönül sözüne önce 1 verir, karşılığını (3-4) sonraki mektubunda · lordun hanımına kur −2 · buluşmaya çağrı huya göre (sıcak 25 gönül, mağrur ve ketum 45), kırgınken çağırmaz.
+14 mektupluk denemede hep iltifat eden −1…17, düşünen 34…38 gönül kazanıyor.
+
+**Huylar ve tarz:** cana yakın = içten · hazırcevap, asi = oyuncu · nazlı = oyuncu, geciktirir · şair = içten, sözle · utangaç = kibar, korkar · ketum = kibar, sınar · mağrur = geleneksel, saygı ister. Bedenle flört mektupta olmaz; buluşmada küçük işaretle geçer.
+
+**Öneri, yapılmadı:** (1) Oyuncunun kadının mektubuna küçük bir eşya iliştirip onun geri yollaması ya da saklaması. (2) Kadının hâlini gösteren küçük bir işaret: kırgın, bekliyor, karşılığını saklıyor.
+
 ## Kaynaklar
 1. M. Çelebi, Özverim'in *Mustafa Kemal, Corinne Lütfü: Bir Dostluğun Öyküsü* (1998) tanıtımı, Tarih İncelemeleri Dergisi 32/2, 2017: https://dergipark.org.tr/tr/download/article-file/401779
 2. Cumhuriyet Pazar, "Harf devriminin provası": https://www.cumhuriyet.com.tr/cumhuriyet-pazar/harf-devriminin-provasi-2409481
@@ -73,3 +97,15 @@ Kitapların kendisi okunmadı; kitapları anlatan makaleler, yayımlanmış mekt
 20. G. Alıcı, Nef'î'nin istiğna gazeli, 2023: https://dergipark.org.tr/tr/download/article-file/3214703
 21. M. Kaçar, "Nâz" kelimesi üzerine, 2024: https://dergipark.org.tr/tr/download/article-file/4331871
 22. E. Sevimli, şuhâne tarzda sevgili, 2022: https://dergipark.org.tr/tr/download/article-file/2228550
+23. J. Hall, flörtü fark etmek (KU, 2014): https://news.ku.edu/2014/06/03/flirting-hard-detect-study-finds
+24. J. Hall, beş flört tarzı (KU, 2013): https://news.ku.edu/2013/09/11/new-book-outlines-five-types-flirting-styles
+25. Whitchurch, Wilson, Gilbert 2011, APS özeti: https://www.psychologicalscience.org/news/were-only-human/he-loves-me-he-loves-me-not-the-thrill-of-uncertainty.html
+26. Birnbaum, Reis ve ark. 2020 (Rochester): https://www.rochester.edu/newscenter/why-playing-hard-to-get-may-work-435602/
+27. Sprecher ve ark. 2013, özet: https://www.psychologytoday.com/us/blog/fulfillment-at-any-age/201404/the-secret-to-revealing-your-secrets
+28. Collins, Miller 1994: https://pubmed.ncbi.nlm.nih.gov/7809308/
+29. Kluger, Malloy: Huang ve ark. 2017'nin yeniden incelemesi: https://pmc.ncbi.nlm.nih.gov/articles/PMC6857721
+30. Keltner ve ark., takılma derlemesi: https://esilab.berkeley.edu/wp-content/uploads/2017/12/Teasing-Review.pdf
+31. Pinker, Nowak, Lee, dolaylı söz: https://pmc.ncbi.nlm.nih.gov/articles/PMC2242675
+32. Lewicki ve ark. 2016, özür (OSU): https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science/
+33. Bohns, DeVincent 2018 (Cornell): https://news.cornell.edu/node/297901
+Açılmayanlar: "The New Flirting Game" (Psychology Today), T24'ün Osmanlı'da aşk yazısı, *European Women's Letter-writing*'in kur bölümü.

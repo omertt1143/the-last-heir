@@ -224,12 +224,12 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 - Adını söyleyin yalnız.|4|Söyledim. On yıl sonra. Kendi adını unutmuş gibi baktı. Sonra benimkini söyledi. İkimiz de o kadarla kaldık, bir akşam.|ses
 - Hiçbir şey. Bırakın kutu bir daha dolsun.|-1|Kutu dolmadı. Bir hafta. İkimiz de bakıyoruz ona. Belki yarın.
 #4 son
->?ses Konuşuyoruz. Az. Günde sekiz on kelime. Ama sesli. Kutu mutfakta duruyor, içinde kibrit var artık.
+>?ses Konuşuyoruz. Az. Günde sekiz on kelime. Ama sesli. Kutu mutfakta duruyor, içinde çakmak taşı var artık.
 >?!ses Hâlâ kâğıt. Ama kısalmıyor artık, uzuyor. Bugünkü: “Pencereden bir kuş geçti, gördün mü.” Gördüm. Gülümsemişim, o da gördü, gülümsediğimi.
 > Yazıya o kadar alışmışım ki size yazarken rahatım, ona konuşurken yorgun. Bu kendi başına bir şey. Geçer.
 >?gordu En alttaki kâğıdı çerçeveye koydum. “Biliyorum.” Misafirler soruyor, “ne biliyormuş” diye. “Her şeyi” diyorum. Yalan ama güzel.
 >?gonul>50 Bana hâlâ yazıyorsunuz. İyi. İki kişiye yazıyorum artık. Birine alıştım, öbürü sizsiniz.
->?kst “Boşa gitti” demiştiniz. Sizi kutuya koymadım. Masaya koymadım. Yaktım, kibritle.
+>?kst “Boşa gitti” demiştiniz. Sizi kutuya koymadım. Masaya koymadım. Yaktım, mumla.
 - Kısa: iyi ki.|4|Kısa: evet.
 - Bir gün bana da sesinizle yazın.|-1|Yazının sesi yok. Konuşma başka birinin. Onunki.|f+
 

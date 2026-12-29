@@ -8,7 +8,7 @@ AC="""(o)=>{if(__fl54.acik())__fl54.kapat();S.cins=o.cins||'erkek';const c0=S.ci
 TMZ="['hikayeKart','tanis','ruya','parsomen','aw','sohbet','enc','esirSecim','esir207','son','olay161','konusma','olum','kr226','dv67','savas','duello','mola','yerOlay','kov218','hanciKonus'].forEach(k=>{S[k]=null;});"
 with basla('/tmp/dd99',W,H) as T:
     pg,ol,sh=T.pg,T.ol,T.sh;ev=pg.evaluate;pg.add_style_tag(content='#sr210,#bl208,#hd96{display:none!important}')
-    def ac(**o):ev("()=>{if(__fl54.acik())__fl54.kapat();S.cins='erkek';S.kisiler=[];kisilerKur();}");T.kur();ev(AC,o);pg.wait_for_timeout(150)
+    def ac(**o):ev("()=>{if(__fl54.acik())__fl54.kapat();S.cins='erkek';S.kisiler=[];kisilerKur();}");T.kur();ev(AC,o);ev("()=>{for(const a in S.dt99||{})S.dt99[a].key='yok';}");pg.wait_for_timeout(150)
     tik=lambda s:(pg.locator(s).first.click(),pg.wait_for_timeout(300))
     bas=lambda i:(pg.locator(i+' header').click(position={'x':200,'y':10}),pg.wait_for_timeout(250))
     # metinler
