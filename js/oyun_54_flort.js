@@ -153,6 +153,8 @@ function gun(){if(!S||S.ekran!=='oyun'||ogr()||kucuk())return;const y=Y();
 /* savaş ve kuşatma: gönlü en yüksek olan, o hâle özel mektubunu yollar */
 function durumMektubu(d,bek){if(!S||ogr())return;const y0=Y();if(y0.dm!=null&&S.gun>=y0.dm&&S.gun-y0.dm<20)return;const L=tanidik().filter(w=>bosta(T(w.key))&&!w.sv).sort((a,b)=>gonul(b)-gonul(a));
  for(const w of L){const s=sirada(w,'m',d);if(s){y0.dm=S.gun;yolla(w,{sid:s.id,yz:S.gun,g:S.gun+bek});return;}}}
+/* eski ekrandaki armağan da günlük gönül sınırına (GUNLUK) sayılır. 29 Aralık denge botu: armağan sınırın üstüne +22 ekliyordu, gönül 70 iki üç güne iniyordu */
+{const f=sohbetSec;sohbetSec=function(sec){const sh=S.sohbet,k=sh&&sec==='hediye'&&(S.kisiler||[]).find(x=>x.id===sh.id),g0=k?(k.gonul||0):0;const r=f.apply(this,arguments);try{const d=k?(k.gonul||0)-g0:0;const w=d>0&&kim('k:'+k.id);if(w){const t=T(w.key);if(t.gk==null||t.gk.g!==S.gun)t.gk={g:S.gun,n:0};const ver=Math.min(d,Math.max(0,GUNLUK-t.gk.n));k.gonul=g0+ver;t.gk.n+=ver;if(sh.sonuc)sh.sonuc.d=ver;if(S.son&&S.son.chg)S.son.chg=S.son.chg.map(c=>/Gönül/.test(c[0])?[`💗 Gönül ${isaret(ver)} (${k.gonul}/100)${ver<d?' · bugünlük bu kadar':''}`,ver>0]:c);}}catch(e){}return r;};}
 {const f=gunIsle;gunIsle=function(){const r=f.apply(this,arguments);try{gun();}catch(e){if(window.console)console.error('fl54',e);}return r;};}
 {const f=savasBitir;savasBitir=function(s){const sv=S.savas,once=sv&&sv.bitti,r=f.apply(this,arguments);try{if(sv&&!once&&sv.dusman&&sv.dusman.sayi>=15&&!sv.ogr)durumMektubu(s==='zafer'?'zafer':'yenil',1);}catch(e){}return r;};}
 {const f=kusGun;kusGun=function(){const r=f.apply(this,arguments);try{const K=S.kusatma;if(K&&!K.bitti){if(!K.fl54){K.fl54=1;durumMektubu('kus',1);}if(DOM)setTimeout(()=>{try{ulak();}catch(e){}},700);}}catch(e){}return r;};}
@@ -191,7 +193,10 @@ function yeniMektup(w,tur,hed){const t=T(w.key),u=ucret(w),A=t.taslak&&t.taslak.
 
 /* ---------- yüz yüze ---------- */
 /* her sohbet temiz sayfa açar: biten konuşmanın satırları bir daha gösterilmez */
-function sahneAc(w){const t=T(w.key);if(t.sahne)return true;t.log=[];const s=sirada(w,'y');if(!s)return false;gordu(w,s);t.sahne={sid:s.id,i:0,top:0};{const x=window.__ht78&&window.__ht78.basBolum(w);if(x)t.sahne.ar=x;if(AK()&&!(x&&/^ht\|(ak|at|kus)/.test(x))){const a=AK().acilis(w);if(a)not(t,0,yaz(a,w));}}if(DT()){const a=DT().yuz(w);if(a)not(t,0,yaz(a,w));}
+function sahneAc(w){const t=T(w.key);if(t.sahne)return true;
+ /* günlük gönül sınırı dolduysa yeni sahne açılmaz: açılsa söz boşa harcanır, gönül artmaz ve yarın konuşacak söz kalmaz (29 Aralık denge botu: aynı gün üç sahne açan 16'da takılıyordu) */
+ if(!w.es&&!w.sv&&t.gk&&t.gk.g===S.gun&&t.gk.n>=GUNLUK)return false;
+t.log=[];const s=sirada(w,'y');if(!s)return false;gordu(w,s);t.sahne={sid:s.id,i:0,top:0};{const x=window.__ht78&&window.__ht78.basBolum(w);if(x)t.sahne.ar=x;if(AK()&&!(x&&/^ht\|(ak|at|kus)/.test(x))){const a=AK().acilis(w);if(a)not(t,0,yaz(a,w));}}if(DT()){const a=DT().yuz(w);if(a)not(t,0,yaz(a,w));}
  /* hatırladığın bir sırrı söyleme fırsatı: sahnede yalnız bir bölümde çıkar */
  if(!w.sv){const R=M5.mz(w.k).hat.filter(yeni_),h=M5.hatirlar(w.k).filter(c=>yeni_(M5.hatSoz(w.k,c)));if(h.length&&R.length){const c=pick(h);t.sahne.hc={c,t:goruldu(M5.hatSoz(w.k,c)),k:goruldu(R[0])};}}
  bolumAc(w);return true;}

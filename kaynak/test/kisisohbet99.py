@@ -17,5 +17,5 @@ with basla('/tmp/ks99',W,H) as T:
         if tur in('tuccar','lord'):ol(tur+' tavsiye',pg.locator('[data-k=tavsiye]').is_enabled()==(g>=60))
     pg.locator('[data-a=sohbetKapat]').click();pg.wait_for_timeout(300);ol('ayrılınca kapanır',ev('!S.sohbet'))
     ac(tur='tuccar',g=65,h=0);p=ev('S.para');pg.locator('[data-k=tavsiye]').click();pg.wait_for_timeout(500);T.sh('tavsiye');ol('tavsiye hemen işler, 200 akçe',ev('S.para')-p==200,ev('S.para')-p)
-    ac(tur='tuccar',g=40,h=1);pg.locator('[data-k=hediye]').click();pg.wait_for_timeout(500);T.sh('armagan');ol('armağan gönlü artırır',ev('__k().gonul')>=60,ev('__k().gonul'));ol('armağanda tarih dersi yok','📖' not in ev("S.son?S.son.metin:(S.konusma||{}).soz||''"))
+    ac(tur='tuccar',g=40,h=1);pg.locator('[data-k=hediye]').click();pg.wait_for_timeout(500);T.sh('armagan');ol('armağan gönlü artırır (günlük sınır 16)',ev('__k().gonul')>=56,ev('__k().gonul'));ol('armağanda tarih dersi yok','📖' not in ev("S.son?S.son.metin:(S.konusma||{}).soz||''"))
     T.kur();ev(AC,{'tur':'tuccar','g':50,'h':0});ev("()=>{__fl54.kapat();S.sohbet={id:__k().id,tur:2,max:4,faz:'sec',amac:'tavsiye',gk:3,bik:1,hal:'merak',soz:'x'};render();}");pg.wait_for_timeout(400);ol('yarıda kalmış eski kayıt açılır',pg.locator('[data-a=sohbetKapat]').count()==1)
