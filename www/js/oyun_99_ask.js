@@ -85,7 +85,7 @@ function gun(){if(!S||S.ekran!=='oyun'||gun0()||typeof resit==='function'&&!resi
   /* yeni hikâye: aynı anda yalnız biri, en sık 45 günde bir */
   var s=d.ak&&d.a[d.ak];if(s&&s.sr&&!s.ol)return;if(d.sb!=null&&S.gun-d.sb<45)return;
   var L=F.tanidik().filter(function(w){return uygun(w)&&(w.k.gonul||0)>=ESIK&&!(D().a[w.key]&&(D().a[w.key].dn>S.gun||D().a[w.key].ol));});if(!L.length){d.ilk=null;return;}
-  if(d.ilk==null)d.ilk=S.gun;if(S.gun-d.ilk<10)return;L=L.filter(function(w){return !dert(w);});if(!L.length)return;L.sort(function(a,b){return b.k.gonul-a.k.gonul;});d.sb=S.gun;d.ilk=null;basla(L[0]);}
+  if(d.ilk==null)d.ilk=S.gun;if(S.gun-d.ilk<10)return;L=L.filter(function(w){return !dert(w)&&!(window.__at99&&window.__at99.once(w));});if(!L.length)return;L.sort(function(a,b){return b.k.gonul-a.k.gonul;});d.sb=S.gun;d.ilk=null;basla(L[0]);}
 var yolG=function(c){try{return yolBilgi(c).g||4;}catch(e){return 4;}};
 {var _g=gunIsle;gunIsle=function(){var r=_g.apply(this,arguments);try{gun();tkGun();karGun();}catch(e){if(window.console)console.error('ak99',e);}return r;};}
 

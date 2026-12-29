@@ -69,6 +69,8 @@ var suruyor=function(w){var a=kimin(w);if(!a||w.es||S.dt99[a].sus)return false;v
 var devam=function(w){return suruyor(w)&&(!!sira(w)||nefes(kimin(w),F.T(w.key)));};
 /* kocası kayıp kadın: kâğıdı gelene, yani son mektuba kadar bağlıdır */
 var bagli=function(w){var a=kimin(w);if(!a||!YER[a].bag)return false;var g=F.T(w.key).gor;return !bitti(a,function(i){return g[sid(a,i)];});};
+/* son mektubun okunduğu gün; bitmediyse 0 (oyun_99_ates) */
+var biten=function(w){var a=kimin(w);if(!a)return 0;var g=F.T(w.key).gor;return S0[a].b.reduce(function(n,x){return x.son||/^8/.test(x.id)&&!S0[a].akis?Math.max(n,g[sid(a,x.id)]||0):n;},0);};
 /* hikâye sürerken ailesi ona ayrıca görücü getirmez (oyun_99_ask) */
 var icinde=suruyor;
 function ekleS(h){if(S&&S.cins==='kadin')return;Object.keys(S0).forEach(function(a){S0[a].b.forEach(function(x){h[sid(a,x.id)]={id:sid(a,x.id),g:'dert',dert:a,min:0,ad:x.id,et:['m'],n:[{h:[],o:x.o.map(function(o){return S0[a].akis?{t:o[0],p:o[1],k:o[2],b:null,bl:o[3]||'',para:o[4]||0}:{t:o[0],p:o[1],k:o[2],b:o[3]||null};})}]};});});}
@@ -114,5 +116,5 @@ if(N)N.ekle('istabip',{ana:1,isim:'Paşanın hekimi',oran:0,bas:'gel',sart:funct
 Object.keys(window.DERT_ZN||{}).forEach(function(z){if(N)N.ekle(z,window.DERT_ZN[z]);});
 {var _g=gunIsle;gunIsle=function(){var r=_g.apply(this,arguments);try{if(S&&S.ekran==='oyun')kur();}catch(e){if(window.console)console.error('dt99',e);}return r;};}
 {var _k=kisilerKur;kisilerKur=function(){var r=_k.apply(this,arguments);try{kur();}catch(e){}return r;};}
-window.__dt99={kur:kur,kimin:kimin,sira:sira,surer:surer,devam:devam,icinde:icinde,bagli:bagli,cevap:cevap,YER:YER,suren:suren,ekle:ekleS,kagit:kagit,once:once,yuz:yuz,bay:bay,sus:function(w){var a=kimin(w);return !!(a&&S.dt99[a].sus);}};
+window.__dt99={kur:kur,kimin:kimin,sira:sira,surer:surer,biten:biten,devam:devam,icinde:icinde,bagli:bagli,cevap:cevap,YER:YER,suren:suren,ekle:ekleS,kagit:kagit,once:once,yuz:yuz,bay:bay,sus:function(w){var a=kimin(w);return !!(a&&S.dt99[a].sus);}};
 })();

@@ -191,7 +191,7 @@ function yeniMektup(w,tur,hed){const t=T(w.key),u=ucret(w),A=t.taslak&&t.taslak.
 
 /* ---------- yüz yüze ---------- */
 /* her sohbet temiz sayfa açar: biten konuşmanın satırları bir daha gösterilmez */
-function sahneAc(w){const t=T(w.key);if(t.sahne)return true;t.log=[];const s=sirada(w,'y');if(!s)return false;gordu(w,s);t.sahne={sid:s.id,i:0,top:0};{const x=window.__ht78&&window.__ht78.basBolum(w);if(x)t.sahne.ar=x;if(AK()&&!(x&&/^ht\|ak/.test(x))){const a=AK().acilis(w);if(a)not(t,0,yaz(a,w));}}if(DT()){const a=DT().yuz(w);if(a)not(t,0,yaz(a,w));}
+function sahneAc(w){const t=T(w.key);if(t.sahne)return true;t.log=[];const s=sirada(w,'y');if(!s)return false;gordu(w,s);t.sahne={sid:s.id,i:0,top:0};{const x=window.__ht78&&window.__ht78.basBolum(w);if(x)t.sahne.ar=x;if(AK()&&!(x&&/^ht\|(ak|at|kus)/.test(x))){const a=AK().acilis(w);if(a)not(t,0,yaz(a,w));}}if(DT()){const a=DT().yuz(w);if(a)not(t,0,yaz(a,w));}
  /* hatırladığın bir sırrı söyleme fırsatı: sahnede yalnız bir bölümde çıkar */
  if(!w.sv){const R=M5.mz(w.k).hat.filter(yeni_),h=M5.hatirlar(w.k).filter(c=>yeni_(M5.hatSoz(w.k,c)));if(h.length&&R.length){const c=pick(h);t.sahne.hc={c,t:goruldu(M5.hatSoz(w.k,c)),k:goruldu(R[0])};}}
  bolumAc(w);return true;}
