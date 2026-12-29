@@ -202,8 +202,10 @@ function encSec(k){const e=S.enc;let m;
 /* ================= ÇADIRDAN MUHAREBE ================= */
 /* zaferin namı: ilk 60 kişi az, sonrası çok sayar; küçük haydut çeteleriyle nam atlanmaz */
 function zaferNam(n){return 0.3*Math.min(n,60)+0.6*Math.max(0,n-60);}
+/* 29 Aralık savaş ekonomisi (Ömer: savaş en kârlı yol olmalı): düşman başına ganimet 3 akçeydi, 60 askerle 15 haydut yenmek 45 akçe getiriyordu */
+const GANIMET_KISI=15;
 function savasBitir(s){const sv=S.savas;sv.bitti=true;sv.sonuc=s;
- if(s==='zafer'){const gm=hayduttanZafer();if(gm)sv.kayit.push(gm.trim());const esir=Math.floor(sv.ilk*0.2);sv.esir=esir;sv.ganimet=sv.ilk*3;S.para+=sv.ganimet;sv.itibar=Math.max(2,Math.round(zaferNam(sv.ilk)*clamp(sv.ilk/Math.max(1,sv.biz||1),0.2,1.5)/namBolen()));itibarEkle(sv.itibar);kazan('taktik',3);S.asker.moral=clamp(S.asker.moral+5,0,100);for(const t in S.ordu)S.tecrube[t]=(S.tecrube[t]||0)+Math.round(S.ordu[t]*Math.min(6,2+sv.ilk/10));sv.kayit.push('Askerlerin tecrübe kazandı; Ordu sekmesinden terfi ettirebilirsin.');if(esir)S.esirSecim={esir,kaynak:sv.dusman.ad};gunlukYaz(`${sv.dusman.ad} çetesini yendin.`);}
+ if(s==='zafer'){const gm=hayduttanZafer();if(gm)sv.kayit.push(gm.trim());const esir=Math.floor(sv.ilk*0.2);sv.esir=esir;sv.ganimet=sv.ilk*GANIMET_KISI;S.para+=sv.ganimet;sv.itibar=Math.max(2,Math.round(zaferNam(sv.ilk)*clamp(sv.ilk/Math.max(1,sv.biz||1),0.2,1.5)/namBolen()));itibarEkle(sv.itibar);kazan('taktik',3);S.asker.moral=clamp(S.asker.moral+5,0,100);for(const t in S.ordu)S.tecrube[t]=(S.tecrube[t]||0)+Math.round(S.ordu[t]*Math.min(6,2+sv.ilk/10));sv.kayit.push('Askerlerin tecrübe kazandı; Ordu sekmesinden terfi ettirebilirsin.');if(esir)S.esirSecim={esir,kaynak:sv.dusman.ad};gunlukYaz(`${sv.dusman.ad} çetesini yendin.`);}
  else if(s==='bozgun'){const k=askerKayipSv(Math.round(S.asker.sayi*0.35));const p=Math.round(S.para*0.1);S.para-=p;itibarEkle(-4);sv.kayit.push(`Ordun bozguna uğradı: ${k} asker kaçtı, ${p} akçe yağmalandı.`);gunlukYaz(sv.kus?'Yardım ordusu karşısında bozguna uğradın.':'Haydutlar karşısında bozguna uğradın.');}
  else if(s==='yenilgi'){itibarEkle(-8);const k=Math.round(S.para*0.2);S.para-=k;sv.kayit.push(`Ordun dağıldı; ${k} akçe yağmalandı.`);vasKayip(1,1);S.ordu={};orduSay();gunlukYaz(sv.kus?'Yardım ordusuna yenildin; kuşatma bozuldu.':'Haydutlara yenildin.');}
 }

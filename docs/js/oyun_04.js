@@ -767,7 +767,8 @@ function fethet(c){const eski=sahipOf(c);S.sahip=S.sahip||{};S.mulk=S.mulk||{};c
  const m=`👑 ${S.ad}, ${ekle(CITIES[c].ad,'yi')} ${KUL_AD[eski]} elinden aldı!`;akisEkle(m,'oyuncu');gunlukYaz(m);toast(m);hikayeKontrol();
  const yag=Math.round(CITY_EK[c].b*500*(0.8+Math.random()*0.5));S.para+=yag;return `Şehir artık senin! Hazineden ve ileri gelenlerden ${fmt(yag)} akçe ele geçirdin. ${n} askerini garnizon olarak bıraktın; 30 şehirli de nöbete yazıldı. Saraya gidip vergiyi, garnizonu ve valiyi ayarla.`;}
 const VERGI={dusuk:{ad:'Düşük',c:0.6,h:3},orta:{ad:'Orta',c:1,h:0},yuksek:{ad:'Yüksek',c:1.5,h:-4}};
-function mulkGelir(c){const M=S.mulk[c];return Math.round(CITY_EK[c].b*460*(VERGI[M.vergi]||VERGI.dusuk).c*(0.4+M.huzur/100*0.8)/(1+0.015*Math.max(0,Object.keys(S.mulk||{}).length-1)));}
+/* 29 Aralık savaş ekonomisi: fethedilen şehir günde 8-34 akçe kazandırıyor, bir handan azdı; vergi 460'tan 1400'e */
+function mulkGelir(c){const M=S.mulk[c];return Math.round(CITY_EK[c].b*1400*(VERGI[M.vergi]||VERGI.dusuk).c*(0.4+M.huzur/100*0.8)/(1+0.015*Math.max(0,Object.keys(S.mulk||{}).length-1)));}
 function mulkSavunma(c){const M=S.mulk[c];return Math.round(M.garnizon*1.6*(1+M.huzur/250)+(M.vali?40+(M.vali.lvl||1)*8:0)+(S.sehir===c&&!S.aktif?orduGucHam():0));}
 function mulkTehdit(c){return Math.round(Z().dusman*(120+CITY_EK[c].b*90+Math.max(0,yilNow()-(S.yil0||1550))*6)*(1+Math.min(3,0.05*Math.max(0,Object.keys(S.mulk||{}).length-2)))*Math.min(1,.5+.17*Object.keys(S.mulk||{}).length));}/* tek ya da iki şehirli beye büyük ordu yürümez */
 /* şehrin haftalık gideri ve kazançtan kasaya giren pay */
@@ -1043,7 +1044,9 @@ const EMLAK_TUR={
 const emlakBedel=(t,c)=>Math.round(EMLAK_TUR[t].b*(0.7+CITY_EK[c].b*0.15)*(sahipOf(c)==='oyuncu'?0.7:1));
 const emlakYukselt=e=>Math.round(EMLAK_TUR[e.tur].b*0.8*e.lvl);
 const emlakBurada=(c,t)=>(S.emlak||[]).find(e=>e.sehir===c&&e.tur===t);
-function emlakAl(t,c,urun){S.emlak=S.emlak||[];const T=EMLAK_TUR[t],f=emlakBedel(t,c);if(!T||!T.uygun(c)||emlakBurada(c,t)||S.para<f)return null;
+/* 29 Aralık savaş ekonomisi: han ve iskele sayısı nama bağlı (Kimsesiz 1 … Efsane 6); 62 şehirde han toplamak savaşı geride bırakıyordu */
+const hanSiniri=()=>Math.min(6,1+nam());
+function emlakAl(t,c,urun){S.emlak=S.emlak||[];const T=EMLAK_TUR[t],f=emlakBedel(t,c);if((t==='han'||t==='liman')&&T){const n=S.emlak.filter(e=>e.tur===t).length,ust=hanSiniri();if(n>=ust)return `${T.ad} için namın yetmiyor: “${NAM[Math.min(nam(),NAM.length-1)].ad}” biri en çok ${ust} ${T.ad.toLocaleLowerCase('tr')} işletebilir. Nam arttıkça bu sınır büyür.`;}if(!T||!T.uygun(c)||emlakBurada(c,t)||S.para<f)return null;
  if(t!=='liman'&&t!=='han'&&T.urunler&&!T.urunler(c).includes(urun))urun=T.urunler(c)[0];
  S.para-=f;const e={id:'em'+S.gun+'_'+Math.floor(Math.random()*1e5),tur:t,sehir:c,lvl:1,urun,depo:{},top:0,ekildi:false,kahya:false,bas:S.gun};S.emlak.push(e);
  gunlukYaz(`${CITIES[c].ad}: ${T.ad} satın aldın.`);akisEkle(`🏡 ${S.ad}, ${ekle(CITIES[c].ad,'da')} ${T.ad.toLowerCase()} satın aldı.`,'oyuncu');
