@@ -130,22 +130,22 @@ Sıra: işi ya da evi · istediği · önündeki engel · nasıl ilerler · nas�
 - marsilya_s ✓ (han) üç nişanlısı aynı hafta limana giren kız · yakalanmamak · fars · hesap yapan yüzsüz
 
 ## Lehistan
-- krakow_l erkek kılığında derse giren kız · sınava girmek · yüzünden tanıyan biri var · Latince kırıntılar
-- krakow_s (han) kuledeki borazancının kızı · babası hasta, geceleri o üflüyor · bir nota yanlış çıkınca şehir uyanır · nefes, saat
-- varsova_l seçimde bütün adaylardan hediye alan kız · babasını kimseye satmadan hediyeleri tutmak · hesap günü · kurnaz
-- varsova_s (dul) köprü açılınca işsiz kalacak salcı · köprüye el uzatmamak · öteki salcılar plan yapar · nehir ağzı
-- lviv_l hayaletmiş gibi yapan kız · odasında rahat bırakılmak · başka bir hayalet daha var · muzip
-- lviv_s (tuccar) çöpçatan · herkesi evlendirir, kendini edemez · oyuncuya kız bulmaya kalkar · sergi defteri gibi
-- wilno_l köylülerden türkü toplayan kız · babası ayıp sayar · türkünün eksik kıtası · sözler arasında
-- wilno_s (dul) evinde yılan besleyen dul · yılanı papazdan kurtarmak · yılan uğur sayılır · sakin, toprak
-- kiev_l küçük kardeşinin vasisi amcasının çaldığını sayan kız · malı korumak · sofrada nezaket savaşı · iğneli kibar
-- kiev_s (han) görücüye kabak veren hancı kızı · bahçede kabak bitti · âdet gereği reddedemez · bahçe hesabı
-- minsk_l çocukken çıkardığı yangını saklayan kız · suçu yüklenen adamın oğlu evde çalışıyor · itiraf · suçluluk, dolanır
-- minsk_s (dul) yeniden evlenirse çocuğunu alacaklar · sevmek ile oğlu arasında · kanunu okur · hesaplı, sıcak
-- danzig_l limandaki vinci hafifleten bir makine çizen kız · çizimini mühendis kendi adına yaptı · deneme günü · çizer, ölçer
-- danzig_s (tuccar) battığı sanılan gemisi görünen kız · sigorta parasını aldı · geri vermek · borsa ağzı
-- poznan_l hastalıkta saçları dökülen kız · peruksuz görünmek · her mektupta arpa boyu · açık, kendine güler
-- poznan_s (dul) mezarcı · boş çıkan mezar · kim çıktı, kim girdi · kuru mizah
+- krakow_l ✓ erkek kılığında derse giren kız · sınava girmek · yüzünden tanıyan biri var · Latince kırıntılar
+- krakow_s ✓ (han) kuledeki borazancının kızı · babası hasta, geceleri o üflüyor · bir nota yanlış çıkınca şehir uyanır · nefes, saat
+- varsova_l ✓ seçimde bütün adaylardan hediye alan kız · babasını kimseye satmadan hediyeleri tutmak · hesap günü · kurnaz
+- varsova_s ✓ (dul) köprü açılınca işsiz kalacak salcı · köprüye el uzatmamak · öteki salcılar plan yapar · nehir ağzı
+- lviv_l ✓ hayaletmiş gibi yapan kız · odasında rahat bırakılmak · başka bir hayalet daha var · muzip
+- lviv_s ✓ (tuccar) çöpçatan · herkesi evlendirir, kendini edemez · oyuncuya kız bulmaya kalkar · sergi defteri gibi
+- wilno_l ✓ köylülerden türkü toplayan kız · babası ayıp sayar · türkünün eksik kıtası · sözler arasında
+- wilno_s ✓ (dul) evinde yılan besleyen dul · yılanı papazdan kurtarmak · yılan uğur sayılır · sakin, toprak
+- kiev_l ✓ küçük kardeşinin vasisi amcasının çaldığını sayan kız · malı korumak · sofrada nezaket savaşı · iğneli kibar
+- kiev_s ✓ (han) görücüye kabak veren hancı kızı · bahçede kabak bitti · âdet gereği reddedemez · bahçe hesabı
+- minsk_l ✓ çocukken çıkardığı yangını saklayan kız · suçu yüklenen adamın oğlu evde çalışıyor · itiraf · suçluluk, dolanır
+- minsk_s ✓ (dul) yeniden evlenirse çocuğunu alacaklar · sevmek ile oğlu arasında · kanunu okur · hesaplı, sıcak
+- danzig_l ✓ limandaki vinci hafifleten bir makine çizen kız · çizimini mühendis kendi adına yaptı · deneme günü · çizer, ölçer
+- danzig_s ✓ (tuccar) battığı sanılan gemisi görünen kız · sigorta parasını aldı · geri vermek · borsa ağzı
+- poznan_l ✓ hastalıkta saçları dökülen kız · peruksuz görünmek · her mektupta arpa boyu · açık, kendine güler
+- poznan_s ✓ (dul) mezarcı · boş çıkan mezar · kim çıktı, kim girdi · kuru mizah
 
 ## Lordların hanımları (evli: gönlü zor kazanılır, hikâyesi aşk olmak zorunda değildir; Hürrem hep reddeder)
 - edirne_h · bey hanımı, ev defterini tutar · kocasının kumar borcunu kimse duymadan kapatmak · alacaklı kapıda · borç azalır, sır büyür · kısık sesli, tasarruflu
