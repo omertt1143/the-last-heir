@@ -255,9 +255,13 @@ const ATOLYE_TUR={
  tabakhane:{ad:'Tabakhane',g:'deri',c:'sahtiyan'},
  yag:{ad:'Yağhane',g:'zeytin',c:'zeytinyagi'}
 };
-const ATOLYE_BEDEL=16000, ATOLYE_GIRDI=15, ATOLYE_CIKTI=8, ATOLYE_UCRET=12, ATOLYE_OLCEK=5;
+/* 29 Aralık ikinci tur (Ömer: para akışı Bannerlord oranında, savaş en üstte): atölye ölçeği 5'ti, yılda bedelinin ~%110'unu getiriyordu */
+const ATOLYE_BEDEL=16000, ATOLYE_GIRDI=15, ATOLYE_CIKTI=8, ATOLYE_UCRET=12, ATOLYE_OLCEK=1.7;
+/* Bannerlord'da atölye sayısı klan seviyesi+1'dir; burada nam+1 (en çok 6) */
+const atolyeSiniri=()=>Math.min(6,1+nam());
 const GECIM=1;                 /* kişinin günlük yemek ve yatağı (akçe) */
-const ASKER_PESIN=10, ASKER_GUNLUK=0.5, ADAM_GUN_CUVAL=20;
+/* 29 Aralık ikinci tur: bir çuval 20 adam-gündü; erzak ordunun ücretine yakın tutuyordu (Bannerlord'da ücretin onda biri kadar) */
+const ASKER_PESIN=10, ASKER_GUNLUK=0.5, ADAM_GUN_CUVAL=60;
 /* Asker türleri (Osmanlı). guc = savaştaki kişi başı güç; ucret = günlük; ust = terfi edeceği tür */
 const ASKERLER={
  acemi:{ad:'Acemi oğlan',ik:'🧑',sinif:'piyade',tier:0,guc:0.6,pesin:6,ucret:0.3,ust:['azap','okcu','akinci']},
@@ -509,7 +513,7 @@ function gunIsle(){if(S)enerjiYenile(12);akisGun();kervanGun();mulkGun();dunyaGu
   else{S.ucretKesir=0;if(S.asker.sayi){S.asker.moral=clamp(S.asker.moral-6,0,100);gunlukYaz('Ücretler ödenemedi; askerler homurdanıyor.');
     if(yoldaDarlik()){const k=Math.max(1,Math.ceil(S.asker.sayi*0.04));askerKayip(k);S.parasizGun=S.gun;gunlukYaz(`💰 Ücretini alamayan ${k} asker yolda seni bıraktı.`);}}
    if(S.yoldas.length){const y=S.yoldas.pop();gunlukYaz(y.ad+' maaşını alamadığı için ayrıldı.');toast(y.ad+' ayrıldı: maaş ödenmedi');}}}
- /* erzak: 1 çuval buğday 20 adam-gün */
+ /* erzak: 1 çuval buğday ADAM_GUN_CUVAL adam-gün */
  const p=partiSayi();
  if(p){S.erzakKesir+=p/ADAM_GUN_CUVAL;let ac=false;
   while(S.erzakKesir>=1){const g=YEMEKLER.filter(x=>(S.stok[x]||0)>0).sort((x,y)=>S.stok[y]-S.stok[x])[0];if(g){S.stok[g]--;S.erzakKesir--;}else{ac=true;S.erzakKesir=0;break;}}
@@ -528,8 +532,8 @@ function haftalik(){
   for(let i=0;i<ATOLYE_GIRDI;i++){if(S.pazar[a.sehir][T.g]<1)break;alis+=fiyat(a.sehir,T.g);S.pazar[a.sehir][T.g]-=1;n++;}
   const cik=Math.floor(n*ATOLYE_CIKTI/ATOLYE_GIRDI);let satis=0;
   for(let i=0;i<cik;i++){satis+=fiyat(a.sehir,T.c);S.pazar[a.sehir][T.c]+=1;}
-  const sansA=ticSans()*((typeof window!=='undefined'&&window.__sh192)?window.__sh192.refahCarp(a.sehir):1),kar=Math.round((window.__bcM?window.__bcM('atolye'):1)*(satis-alis-ATOLYE_UCRET)*ATOLYE_OLCEK*sansA/(1+0.08*Math.max(0,S.atolyeler.length-1)));a.son={alis:Math.round(alis*ATOLYE_OLCEK),satis:Math.round(satis*ATOLYE_OLCEK),kar,n,cik,gun:S.gun};top+=kar;a.top=(a.top||0)+kar;a.ciro=(a.ciro||0)+a.son.satis;a.girdi=(a.girdi||0)+a.son.alis;a.hafta=(a.hafta||0)+1;
-  sat.push(`${T.ad} (${CITIES[a.sehir].ad}): ${isaret(kar)}`);});
+  const sansA=ticSans()*((typeof window!=='undefined'&&window.__sh192)?window.__sh192.refahCarp(a.sehir):1),sv=(()=>{try{return typeof savasta==='function'&&savasta(sahipOf(a.sehir));}catch(e){return false;}})(),kar=sv?0:Math.round((window.__bcM?window.__bcM('atolye'):1)*(satis-alis-ATOLYE_UCRET)*ATOLYE_OLCEK*sansA/(1+0.08*Math.max(0,S.atolyeler.length-1)));/* 29 Aralık: Bannerlord'daki gibi savaştığın beyin şehrindeki atölye işlemez */a.son={alis:Math.round(alis*ATOLYE_OLCEK),satis:Math.round(satis*ATOLYE_OLCEK),kar,n,cik,gun:S.gun};top+=kar;a.top=(a.top||0)+kar;a.ciro=(a.ciro||0)+a.son.satis;a.girdi=(a.girdi||0)+a.son.alis;a.hafta=(a.hafta||0)+1;
+  sat.push(`${T.ad} (${CITIES[a.sehir].ad}): ${sv?'savaş yüzünden kapalı':isaret(kar)}`);});
  if(S.hizmet&&HIZMET[S.hizmet.tur].gelir){const H=HIZMET[S.hizmet.tur];S.para+=H.gelir;S.raporlar.unshift({gun:S.gun,m:`${H.ad}: ${S.hizmet.koy} köyünden ${H.gelir} akçe tımar geliri.`});S.raporlar=S.raporlar.slice(0,12);if(S.gun%14===0)itibarEkle(5*(1));}
  if(S.atolyeler.length){S.para=Math.max(0,S.para+top);S.raporlar.unshift({gun:S.gun,m:'Haftalık atölye raporu: '+sat.join(' · ')});S.raporlar=S.raporlar.slice(0,12);toast('Atölyeler bu hafta: '+isaret(top)+' akçe');}
 }
@@ -849,8 +853,8 @@ function panelIcerikTemel(k){const c=S.sehir,mesgul=!!S.aktif,dis=mesgul?'disabl
    <div class="chips">${is}<button class="chip" data-a="atolyeSat" ${dis}>💰 Atölyeyi sat · ${ATOLYE_BEDEL/2} akçe</button></div>`;}
   if(!acik('atolye'))return `<div class="tx"><p>Ustaların yanında gündelik iş bulabilirsin: bir gün çalışır, akşam ücretini alırsın.</p><p class="muted">🔒 Kendi atölyeni kurmak ilerde açılacak.</p></div><div class="chips">${is}</div>`;
   const sec=Object.keys(ATOLYE_TUR).map(t=>{const T=ATOLYE_TUR[t];const koy=KOYLER[c].some(([g])=>g===T.g);const tah=atolyeTahmin(c,t);
-   return `<button class="chip" data-a="atolyeAc" data-t="${t}" ${S.para>=ATOLYE_BEDEL&&!mesgul?'':'disabled'}>${T.ad} · ${ATOLYE_BEDEL} akçe<small>${koy?'Çevrede '+MALLAR[T.g].ad.toLocaleLowerCase('tr')+' köyü var, girdi ucuz.':'Çevrede '+MALLAR[T.g].ad.toLocaleLowerCase('tr')+' köyü yok, girdi pahalı.'} Tahmini haftalık kâr: ${isaret(tah)} akçe.</small></button>`;}).join('');
-  return `<div class="tx"><p>Kiralık dükkânlar ve iş arayan ustalar. Bir atölyenin kârı çevredeki köylere bağlıdır: hammaddesi yakında üretilen atölye kazanır, uzaktan gelen hammaddeyle çalışan zarar edebilir.</p><p class="muted">Bir şehirde bir atölye açabilirsin. Kâr ya da zarar her hafta kasana işlenir.</p></div><div class="chips">${is}${sec}</div>`;}
+   return `<button class="chip" data-a="atolyeAc" data-t="${t}" ${S.para>=ATOLYE_BEDEL&&S.atolyeler.length<atolyeSiniri()&&!mesgul?'':'disabled'}>${T.ad} · ${ATOLYE_BEDEL} akçe<small>${koy?'Çevrede '+MALLAR[T.g].ad.toLocaleLowerCase('tr')+' köyü var, girdi ucuz.':'Çevrede '+MALLAR[T.g].ad.toLocaleLowerCase('tr')+' köyü yok, girdi pahalı.'} Tahmini haftalık kâr: ${isaret(tah)} akçe.</small></button>`;}).join('');
+  return `<div class="tx"><p>Kiralık dükkânlar ve iş arayan ustalar. Bir atölyenin kârı çevredeki köylere bağlıdır: hammaddesi yakında üretilen atölye kazanır, uzaktan gelen hammaddeyle çalışan zarar edebilir.</p><p class="muted">Bir şehirde bir atölye açabilirsin; namınla en çok ${atolyeSiniri()} atölye (şu an ${S.atolyeler.length}). Savaştığın beyin şehrindeki atölye o hafta işlemez. Kâr ya da zarar her hafta kasana işlenir.</p></div><div class="chips">${is}${sec}</div>`;}
  return '';
 }
 function hanHTML(){const c=S.sehir,mesgul=!!S.aktif,dis=mesgul?'disabled':'';const K=HAN_KULTUR[SEHIR_KULTUR(c)],[hn,hc]=HANLAR[c];
