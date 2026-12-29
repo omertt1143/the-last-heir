@@ -78,7 +78,7 @@ const say=t=>K.p.filter(q=>q&&q.t===t).length,sv=t=>K.p.reduce((a,q)=>a+(q&&q.t=
 const barin=()=>KADEME[K.kad].yer+14*sv('ev');
 function hesap(){let is=0;K.p.forEach(q=>{if(q&&!q.y)is+=YAPI[q.t].is;});const v=is?Math.min(1,K.halk*.8/is):1,m=K.huzur<30?.7:1,k=v*m;
   const ek=Math.round(20*sv('tarla')*Y().ek*k*(sv('degirmen')?1.5:1)*(K.kur>0?.5:1)),ye=Math.round(K.halk*.45);
-  return{is,v,ekmek:ek-ye,odun:Math.round((12*sv('odun')*Y().od+2)*k),tas:Math.round((9*sv('tas')*Y().ta+1)*k),akce:Math.round(K.halk*.55*m+45*sv('pazar')*Y().ti*k-10*sv('kisla')-(KADEME[K.kad].gi||0)),huzur:4*sv('mabet')+(K.halk>barin()?-6:1)-Math.floor(K.halk/40)+(K.huzur<45&&K.ekmek+ek-ye>=0?4:0)+(K.ekmek+ek-ye<0?-14:0),halk:0};}
+  return{is,v,ekmek:ek-ye,odun:Math.round((12*sv('odun')*Y().od+2)*k),tas:Math.round((9*sv('tas')*Y().ta+1)*k),akce:Math.round(K.halk*.75*m+60*sv('pazar')*Y().ti*k-10*sv('kisla')-(KADEME[K.kad].gi||0)),huzur:4*sv('mabet')+(K.halk>barin()?-6:1)-Math.floor(K.halk/40)+(K.huzur<45&&K.ekmek+ek-ye>=0?4:0)+(K.ekmek+ek-ye<0?-14:0),halk:0};}
 const ambar=()=>150+50*K.kad+100*sv('degirmen');
 const savun=()=>Math.round(KADEME[K.kad].sv+K.halk*.22+16*sv('kisla')+K.cit*10+16*(K.sur||0)+orduEk());
 const surB=()=>{const n=K.sur||0;return[140+60*n,0,35+12*n];};
@@ -189,7 +189,8 @@ function kahyaIs(){/* bir haftada en çok iki iş yapar. Dönüş: yaptığı i�
     if(say('pazar')&&K.halk>=H.k.ist.halk*.8){const f=H.k.b;if(K.emir==='kazan')return null;if(K.akce>f[0]*.6+60&&K.tas<f[2]){K.akce-=60;K.tas+=20;return 'taş aldı';}if(K.akce>f[0]*.6+40&&K.odun<f[1]){K.akce-=40;K.odun+=25;return 'odun aldı';}return null;}
     const son=['pazar','degirmen','kisla','mabet'].find(k=>!say(k));if(son)return kur(son);}
   if(!H&&say('pazar')&&K.akce>surB()[0]+60&&K.tas<surB()[2]){K.akce-=60;K.tas+=20;return 'taş aldı';}
-  return K.akce>300?(K.kad>=3?hendek():null)||buyut('ev')||buyut('tarla')||buyut('odun')||buyut('tas')||buyut('pazar')||hendek():null;}
+  /* 30 Aralık: kâhya artan parayı bitmeyen sura gömüyordu (10 yılda 19 kat); tehlike yokken sur kademenin iki katından fazla yükselmez */
+  return K.akce>300?(K.kad>=3&&(K.sur||0)<K.kad+2?hendek():null)||buyut('ev')||buyut('tarla')||buyut('odun')||buyut('tas')||buyut('pazar')||hendek():null;}
 function emirSec(){IS=[];sec=null;ust();yerler(false);const s=k=>()=>{K.emir=k;yazi=k?'“Baş üstüne” dedi kâhya, deftere yazdı.':'Kâhya defteri sana uzattı. Artık arsalara sen dokunacaksın.';olan=null;ana();};pan(`<div class="bs"><h2>Kâhyaya emir</h2>${dugme('Vazgeç',()=>ana())}</div><p>“Sen git, ben buradayım. Defteri de tutarım, tavuğu da.”</p><div class="dg ol">${Object.entries(EMIR).map(([k,e])=>dugme(e[0],s(k),{a:K.emir===k,s:e[1]})).join('')}${dugme('Ben yönetirim',s(null),{a:!K.emir,s:'kâhya yalnız bakar'})}</div>`);}
 function olay(o,bit){ust();yerler(false);IS=[];pan(`<div class="kisi"><s style="background-image:url(${R(o[0]+'.webp')})"></s><div><h2>${es(o[1])}</h2><p class="an">${es(o[2])}</p></div></div><p>“${es(o[3])}”</p><div class="dg ol">${o[4].map(([t,e,r])=>dugme(t,()=>{D().konu=null;olan=etki(e);yazi=r;ana();},{x:(e.odun||0)<0&&K.odun<-e.odun||(e.akce||0)<0&&K.akce<-e.akce||(e.tas||0)<0&&K.tas<-e.tas||(e.ekmek||0)<0&&K.ekmek<-e.ekmek,s:Object.entries(e).filter(([k])=>AD[k]&&k!=='huzur').map(([k,v])=>(v>0?'+':'−')+Math.abs(v)+' '+AD[k]).join(' · ')})).join('')}</div>`);kyKay();}
 function baskin(b){ust();yerler(false);atl=1;IS=[];const s=savun(),y=s>=b.g,hr=Math.round(b.g*3.2);
@@ -305,7 +306,9 @@ function haftaK(){const d=D();if(d.bsk){if(S.gun-d.bsk.gun<4)return false;const 
   if(K.emir)for(let i=0;i<2;i++)if(!kahyaIs())break;isle();if(K.ekmek<=0)yazK(K.ad+' köyünde ekmek bitti.');
   const b=sonrakiH();if(b&&K.h>=b.h){const ad=(b.d||DUS[1]).ad;if(savun()>=b.g){const p=Math.round(b.g*1.6);gecti(1);K.def=(K.def||0)+1;K.cas=0;etki({akce:p,huzur:14});yazK(ad+' '+K.ad+' önünden döndü, kasaya '+p+' akçe kaldı.');}else{d.bsk={h:b.h,g:b.g,di:b.d?DUS.indexOf(b.d):-1,gun:S.gun};yazK(ad+' '+K.ad+' üstüne geliyor, savunma yetmiyor!');}}
   else{const y=OLAY[K.h]&&!K.ol[K.h]?['o',K.h]:dertVar()?(K.dh=K.h+5,K.db=(K.db||0)+1,['d',(K.db-1)%DERT.length,K.kad-2]):null;if(d.konu&&(y||K.h-d.konuH>=3)){const o=konuAl(d.konu),q=sec1(o);d.konu=null;etki(q[1]);yazK(o[1]+': kâhya “'+q[0]+'” dedi.');}if(y){if(y[0]==='o')K.ol[K.h]=1;d.konu=y;d.konuH=K.h;yazK(K.ad+' köyünde seni bekleyen biri var: '+konuAl(y)[1]+'.');}}
-  if(K.emir)yukK();return true;}
+  ayK();if(K.emir)yukK();return true;}
+/* 30 Aralık (Ömer: "köy biraz sönük"): dört haftada bir köy ordaya delikanlı ve erzak yollar. Kışla ve kasaba olmak sayıyı artırır; halktan eksilir, köy yine doldurur. */
+function ayK(){if(K.h%4||!K.kad)return;const n=Math.min(4,sv('kisla')+(K.kad>=3?1:0)),bos=K.halk-Math.round(barin()*.6);const a=Math.max(0,Math.min(n,bos));if(a>0){K.halk-=a;try{askerEkle('azap',a);}catch(e){}}const c=K.ekmek>45?Math.min(20,Math.floor((K.ekmek-30)/3)):0;if(c>0){K.ekmek-=c*3;S.stok.bugday=(S.stok.bugday||0)+c;}if(a||c){const D2=D();D2.ayA=(D2.ayA||0)+a;D2.ayC=(D2.ayC||0)+c;yazK(K.ad+' köyünden ordaya '+[a&&a+' delikanlı',c&&c+' çuval buğday'].filter(Boolean).join(' ve ')+' geldi.');}}
 function gunluk(){senk();const d=D();if(!S||S.ekran!=='oyun')return;if(!d||!d.k){if(nam()>=SART.nam&&!(d&&d.duy)){S.ky99=Object.assign(S.ky99||{},{duy:1});gunlukYaz('🏡 Artık kendi köyünü kurabilecek kadar tanınıyorsun. Haritada boş bir yere git, ordugâh kur, oradan başla. Ömründe bir kez kurarsın.');}return;}
   let n=0;while(S.gun-d.g0>=7*K.h&&n++<8)if(!haftaK()){/* baskın beklerken köyün haftası da bekler */d.g0=S.gun-7*K.h+1;break;}senk();}
 {const _g=gunIsle;gunIsle=function(){const r=_g.apply(this,arguments);try{gunluk();}catch(e){if(window.console)console.error('ky99',e);}return r;};}

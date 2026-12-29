@@ -641,9 +641,11 @@ bagla('savasEmir2',f=>function(k){const sv=S.savas;
  return r;});
 
 /* ---------- 4) EKONOMİ ---------- */
-const ESIK=20000;
+/* 30 Aralık son ayar (Ömer): 20 binin üstünde yılda ~%21 kesiliyordu, mevduat ~%6 getirdiği için yalnız biriktiren eriyordu.
+   Eşik 40 bin; bir milyona kadar masraf mevduat faiziyle aşağı yukarı başa baş, onun üstü yine eritir */
+const ESIK=40000;
 function masraf(p){const x=Math.max(0,p-ESIK);if(!x)return 0;const a=Math.min(x,100000),b=Math.min(Math.max(0,x-100000),900000),c=Math.min(Math.max(0,x-1000000),4000000),d=Math.max(0,x-5000000);
- return Math.round(a*0.004+b*0.012+c*0.03+d*0.06);}
+ return Math.round(a*0.001+b*0.0015+c*0.004+d*0.008);}
 window.__masraf203=masraf;
 /* tefecilik sermayesi de sayılır: oraya konan para masraftan kaçıyordu */const mevTop=()=>Object.values((S.banka&&S.banka.mev)||{}).reduce((a,h)=>a+((h&&+h.t)||0),(S.tf156&&S.tf156.serm)||0);
 bagla('haftalik',f=>function(){const r=f.apply(this,arguments);try{

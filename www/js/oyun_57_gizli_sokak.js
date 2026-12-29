@@ -101,8 +101,8 @@ OY.kese={
 
 /* ================= 💍 YÜZÜK OYUNU (fincan oyunu) =================
    Resimler: cep/yz_arka (meyhane), yz_sofra (çuhalı masa, perspektif şeritlerle), yz_fincan, yz_yuzuk, yz_altin, fr_mum. Karışma sırası o.q: her adım aynı anda yapılan hamleler [a,b,aldatma]. */
-const BAHIS=[[10,30,80],[30,80,200],[60,200,500],[120,360,800],[200,600,1200]];
-/* n. elin çarpanı: yedi el üst üste ≈ 10 kat */const KATLA=[2,1.5,1.4,1.3,1.25,1.2,1.2],kat=o=>KATLA[Math.min(6,o.tur-1)];
+/* 30 Aralık: en büyük bahis 1.200 idi, yedi el bilen 12 bine çıkıyordu */const BAHIS=[[10,20,40],[20,40,70],[30,60,100],[40,80,130],[50,100,160]];
+/* n. elin çarpanı: yedi el üst üste ≈ 5 kat (eskiden 10) */const KATLA=[1.7,1.35,1.25,1.2,1.15,1.1,1.1],kat=o=>KATLA[Math.min(6,o.tur-1)];
 /* aynı gün üçüncü oyundan sonra masadakiler seni tanır, büyük bahsi kabul etmez */const izin=(o,i)=>i<=Math.max(0,3-Math.max(1,o.kc||0));
 OY.yuzuk={
  kur(o){o.faz='bahis';o.tur=0;o.n=o.L>=5?5:o.L>=3?4:3;o.adam=I('kart/cep/'+(DOGU()?'bezirgan':'tuccar')+'.webp');['yz_arka.jpg','yz_sofra.jpg','yz_fincan.webp','yz_yuzuk.webp','yz_altin.webp','fr_mum.webp'].forEach(a=>I('kart/cep/'+a));o.f=[];for(let i=0;i<o.n;i++)o.f.push({s:i,x:0,y:0,k:0,eg:0});o.yz2=0;o.soz=o.kc>=2?'Yine mi sen? Küçük oynayalım bugün.':'Yüzüğü bul, payını büyüt ağam!';},

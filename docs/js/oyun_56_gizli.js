@@ -47,21 +47,21 @@ const sars=(o,n)=>{o.sars=Math.max(o.sars||0,n);};
 const FAD=()=>S.sehir==='roma'?['Sahte bulla','Papanın armasını kendin çiz']:({osm:['Sahte ferman','Tuğrayı kendi elinle çek'],saf:['Sahte ferman','Şahın mührünü kendin çiz'],kir:['Sahte yarlık','Tarak tamgayı kendin çiz'],mos:['Sahte gramota','Çift başlı kartalı çiz'],leh:['Sahte berat','Taçlı kartalı kendin çiz'],alm:['Sahte berat','İmparator kartalını çiz'],fra:['Sahte mektup','Kralın zambağını çiz'],ven:['Sahte ferman','Kanatlı aslanı kendin çiz'],ita:['Sahte berat','Şehrin armasını kendin çiz']})[kul()]||['Sahte ferman','Tuğrayı kendi elinle çek'];
 /* ================= İŞLER ================= */
 const IS=[
- {k:'kese',ad:'Kese kapma',kd:0,r:0,ik:'👛',img:'kart/cep/el_kes.jpg',alt:'Kalabalıkta el çabukluğu',para:50,sp:6,ht:5,bc:'gizlilik',
+ {k:'kese',ad:'Kese kapma',kd:0,r:0,ik:'👛',img:'kart/cep/el_kes.jpg',alt:'Kalabalıkta el çabukluğu',para:20,sp:6,ht:5,bc:'gizlilik',
   nasil:[['👆','Birine <b>basılı tut</b>: elin keseye uzanır'],['🗡','Bıçak <b>altın bantta</b> iken bırak'],['🏮','<b>Bekçinin fenerinde</b> sakın kesme']]},
  {k:'yuzuk',ad:'Yüzük oyunu',kd:0,r:0,ik:'💍',img:'kart/arka/kumar_gece.jpg',alt:'Fincanı takip et, payını büyüt',para:0,sp:4,ht:2,bc:'hitabet',
   nasil:[['💍','Yüzüğün hangi <b>fincanda</b> olduğunu gör'],['👀','Fincanlar karışırken <b>gözünü ayırma</b>'],['💰','Bilince al çık ya da <b>devam et</b>']]},
- {k:'konak',ad:'Konak soygunu',kd:0,r:1,ik:'🏚',img:'kart/cep/ev_tuccar.jpg',alt:'Karanlıkta sessizce gez',para:130,sp:10,ht:9,bc:'gizlilik',
+ {k:'konak',ad:'Konak soygunu',kd:0,r:1,ik:'🏚',img:'kart/cep/ev_tuccar.jpg',alt:'Karanlıkta sessizce gez',para:40,sp:10,ht:9,bc:'gizlilik',
   nasil:[['🕹','Parmağını <b>sürükle</b>: az çek sessiz, çok çek koşar'],['🏮','<b>Fenere girme</b>, perdeye saklan, mumları söndür'],['😴','Ev sahibini <b>uyandırmadan</b> topla, kapıdan çık']]},
- {k:'kayik',ad:'Kaçak kayığı',kd:1,r:1,ik:'🛶',get img(){return 'kart/'+window.__fon68.ces('arka/kacak_iskele_gece.jpg');},alt:'Devriye ışıklarını atlat',para:260,sp:14,ht:9,bc:'denizcilik',
+ {k:'kayik',ad:'Kaçak kayığı',kd:1,r:1,ik:'🛶',get img(){return 'kart/'+window.__fon68.ces('arka/kacak_iskele_gece.jpg');},alt:'Devriye ışıklarını atlat',para:65,sp:14,ht:9,bc:'denizcilik',
   nasil:[['👆','<b>Sürükle</b>: kürek çek. <b>Kaldır</b>: yavaşla'],['🔦','<b>Işıktan</b> kaç, <b>sazlığa</b> sokul, kimse görmez'],['🌅','<b>Gün ağarmadan</b> iskeleye var']]},
- {k:'ferman',get ad(){return FAD()[0];},kd:1,r:2,ik:'📜',img:'kart/arka/sahte_oda_gece.jpg',get alt(){return FAD()[1];},para:350,sp:14,ht:8,bc:'zanaat',
+ {k:'ferman',get ad(){return FAD()[0];},kd:1,r:2,ik:'📜',img:'kart/arka/sahte_oda_gece.jpg',get alt(){return FAD()[1];},para:60,sp:14,ht:8,bc:'zanaat',
   nasil:[['✒','Parlayan <b>noktadan başla</b>, armayı çiz'],['〰','Çizgiyi parmağınla <b>taşmadan</b> izle'],['⏳','Mum sönmeden <b>bitir</b>, mührü bas']]},
- {k:'baskin',ad:'Çete baskını',kd:1,r:2,ik:'🗡',img:'kart/arka/gece_baskin.jpg',alt:'Rakip çetenin inini bas',para:700,sp:26,ht:14,bc:'taktik',
+ {k:'baskin',ad:'Çete baskını',kd:1,r:2,ik:'🗡',img:'kart/arka/gece_baskin.jpg',alt:'Rakip çetenin inini bas',para:160,sp:26,ht:14,bc:'taktik',
   nasil:[['🃏','Adam seç, <b>bir yola dokun</b>: oradan yürür'],['⚔','Kalkan <b>kurşunu keser</b>, bıçak <b>tüfekçiyi</b> biçer'],['💀','Sokağın <b>sonuna yürü</b>, reisi devir']]},
- {k:'konvoy',ad:'Hazine konvoyu',kisa:'Pusu',kd:2,r:3,ik:'🐎',img:'kart/savas/arazi_orman.jpg',alt:'Ormanda pusu kur',para:1200,sp:34,ht:18,bc:'taktik',
+ {k:'konvoy',ad:'Hazine konvoyu',kisa:'Pusu',kd:2,r:3,ik:'🐎',img:'kart/savas/arazi_orman.jpg',alt:'Ormanda pusu kur',para:260,sp:34,ht:18,bc:'taktik',
   nasil:[['🌳','Çalılara dokun, <b>adamını gizle</b>'],['⬆','Vurdukça para gelir, <b>güçlendir</b>'],['💰','<b>Hazine arabaları</b> kaçmadan durdur']]},
- {k:'saray',ad:'Saray soygunu',kd:2,r:4,ik:'👑',img:'kart/mekan/hazine.jpg',alt:'Avlu, kasa, çatı: üç perde',para:2600,sp:60,ht:30,bc:'gizlilik',
+ {k:'saray',ad:'Saray soygunu',kd:2,r:4,ik:'👑',img:'kart/mekan/hazine.jpg',alt:'Avlu, kasa, çatı: üç perde',para:700,sp:60,ht:30,bc:'gizlilik',
   nasil:[['🌙','<b>1.</b> Muhafızlara görünmeden hazineye var'],['🔐','<b>2.</b> Kasanın halkalarını tam yerinde durdur'],['🏃','<b>3.</b> Çatılardan <b>atlayarak</b> kaç']]}];
 const KD=[['Sokak','küçük işler, hızlı para'],['Çete','adam ve cesaret ister'],['Efsane','adı dilden dile dolaşır']];
 const TK={duman:['💨','Duman ×2','yakayı sıyır'],kilik:['🧥','Muhafız kılığı','geç fark ederler'],maymun:['🗝','Usta maymuncuk','kasa kolaylaşır'],ip:['🪢','İpli kanca','düşünce kurtarır']};
@@ -77,7 +77,9 @@ const lidB=()=>!!((S.yeralti||{}).lider||{})[S.sehir],tamT=()=>rutbe()>=3?2:4,tn
 const tanin=k=>lidB()?0:Math.max(0,((rutbe()>=3?TNA:TNR)[k]||0)-sehirIs());
 const acikMi=i=>rutbe()>=i.r&&!tanin(i.k),lvAcik=(k,L)=>L<=(ST().lv[k]||0)+1;
 /* enerji: her iş yorar. Büyük işlerden sonra o iş soğuyana kadar beklenir (gün). Aynı iş bir günde ikiden çok yapılırsa çarşı uyanır, kazanç düşer. */
-const ENRJ={kese:10,yuzuk:8,konak:15,kayik:14,ferman:14,baskin:22,konvoy:28,saray:35},BEK={baskin:3,konvoy:7,saray:20};
+/* 30 Aralık (Ömer: "gizli işler gereksiz para kazandırıyor, günde 3.000 akçe geldi"): bot sekiz oyunu da oynadı; boş bir şehirde iyi bir gün 6 bine çıkıyordu.
+   Kazançlar dörtte bire-beşte bire indi, ferman ve kayık da artık günde bir kez, büyük işlerin beklemesi uzadı. Hedef: usta bir gizli iş günü savaşın bir gününü geçmesin. */
+const ENRJ={kese:10,yuzuk:10,konak:18,kayik:18,ferman:20,baskin:28,konvoy:35,saray:45},BEK={ferman:1,kayik:1,baskin:4,konvoy:10,saray:30};
 const enj=()=>{try{return enerji();}catch(e){return 100;}},gun=()=>S.gun||0;
 const bekle=k=>{const b=ST().bk&&ST().bk[k];return b?Math.max(0,b-gun()):0;};
 const kacinci=k=>{const s=ST(),g=s.gs=s.gs&&s.gs.g===gun()?s.gs:{g:gun(),n:{}};return g.n[S.sehir+'|'+k]||0;};
@@ -102,7 +104,7 @@ function hub(){try{if(!S||S.aktif||S.duello||S.savas)return;}catch(e){return;}du
  ${KD.map((d,n)=>`<h3>${d[0]} <small>${d[1]}</small></h3><div class="gz-sr s${n}">${IS.filter(i=>i.kd===n).map(kart).join('')}</div>`).join('')}</div>`;}
 
 /* ---- hazırlık ---- */
-function hazirlik(k){dur();O=null;ekran='haz';sec52=k;const i=isB(k),b=ST().lv[k]||0;const kz=k==='yuzuk'?'Bahsin 10 katına kadar':`≈ ${fmt2(taban(k,LV)*pay(k))} akçe`,bk=bekle(k)||kovuk(),kv=kovuk(),yor=enj()<ENRJ[k];
+function hazirlik(k){dur();O=null;ekran='haz';sec52=k;const i=isB(k),b=ST().lv[k]||0;const kz=k==='yuzuk'?'Bahsin 5 katına kadar':`≈ ${fmt2(taban(k,LV)*pay(k))} akçe`,bk=bekle(k)||kovuk(),kv=kovuk(),yor=enj()<ENRJ[k];
  kutu().innerHTML=`<div class="gz-haz${/arka\//.test(i.img)?' dk':''}" style="background-image:linear-gradient(180deg,rgba(10,6,3,.05),rgba(10,6,3,.22) 34%,rgba(14,8,4,.97) 60%),url(${i.img})"><header><button class="gz-x" data-g="hub" aria-label="Geri">←</button></header>
  <div class="gz-al"><h2>${i.ik} ${i.ad}</h2><ul>${i.nasil.map(n=>`<li><span>${n[0]}</span><p>${window.__dil?window.__dil.cevir(n[1]):n[1]}</p></li>`).join('')}</ul>
  ${k==='saray'?`<div class="gz-et">Yanına iki şey al</div><div class="gz-tk">${Object.entries(TK).map(([t,a])=>`<button data-g="tk" data-k="${t}" class="${tk.includes(t)?'on':''}"><span>${a[0]}</span><b>${a[1]}</b><small>${a[2]}</small></button>`).join('')}</div>`:''}
@@ -199,6 +201,6 @@ html body #gz52 .gz-ft button{flex:1;min-height:58px;padding:5px 4px;font-size:1
 #gz52 .gz-kr i{display:block;height:50px;margin:-1px 0 3px;border-radius:8px;background:url(kart/cep/gd_kart.jpg) 0 0/400% auto;border:1px solid #0008}#gz52 .gz-kr i.f{background-position:100% 60%;position:relative;overflow:hidden}#gz52 .gz-kr i.f::after{content:'';position:absolute;inset:0 0 var(--d) 0;background:#0a040299}html body #gz52 .gz-kr button:disabled{opacity:.85}#gz52 .gz-kr .r,#gz52 .gz-kr button{padding:4px}#gz52 .gz-ft p{align-self:center;flex:2;font-size:15px;line-height:1.3}
 @media(max-height:700px){#gz52 .gz-al{gap:7px}#gz52 .gz-al h2{font-size:25px}#gz52 .gz-al li{font-size:15px;padding:0}#gz52 h3 small{display:none}}`;document.head.appendChild(st);
 
-window.__gz52={dur,OY,IS,hub,kapat,hazirlik,basla,kazandi,kaybetti,ses,titre,o:()=>O,ekran:()=>ekran,
+window.__gz52={C:{ENRJ,BEK},dur,OY,IS,hub,kapat,hazirlik,basla,kazandi,kaybetti,ses,titre,o:()=>O,ekran:()=>ekran,
  Y:{cl,R,ar,sec,TAU,fmt2,bec,kul,DOGU,I,hz,SP,N,kapla,golge,asker,kisi,simge,yaz,yuv,cubuk,patla,ucan,sars,ses,titre,kazandi,kaybetti,carp}};
 })();
