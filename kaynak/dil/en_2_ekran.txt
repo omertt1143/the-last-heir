@@ -470,3 +470,8 @@ Zara Podestà'sı = Podestà of Zara
 Şeyhülislam ({n}-{n}) = Shaykh al-Islam ({n}-{n})
 Muhlisî mahlasıyla şiir yazdığınızı duydum = I hear you write verse under the name Muhlisi
 Muhibbî mahlasıyla yazdığım şiirler = The poems I write as Muhibbi
+
+yanında armağan olacak mal yok = you carry nothing fit for a gift
+gönül 60 gerek = needs affection 60
+yakında tekrar sorulabilir = can be asked again soon
+200 akçe iş payı = 200 akçe share of a deal

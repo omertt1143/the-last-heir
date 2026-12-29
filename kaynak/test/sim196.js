@@ -93,7 +93,7 @@ function serbest(){const S=G.S,U=G.UI;
   const L=dugmeler().filter(b=>!b.dis&&(b.d.t==='es161'||b.d.k==='esg'||b.d.k==='ess'));if(L.length){const b=L.find(x=>x.d.k==='gece')||pick(L);tikla(b);st.esIs=(st.esIs||0)+1;}U.sekme='harita';return;}
  if(!S.es&&R()<(ARK==='aile'?.5:['karma','siyasetci','gezgin'].includes(ARK)||V>=5?.15:.06)){/* kur yap: aynı kadınla sohbet, gönül 70 olunca teklif; ev yoksa al */
   if(!S.ev2&&R()<.5){S.panel='mulk';cizer();const L=dugmeler().filter(b=>!b.dis&&b.d.t==='ev159'&&(b.d.k==='al'&&S.para>4000||b.d.k==='kira'));const x=L.find(b=>b.d.k==='al')||L[0];if(x){tikla(x);if(x.d.k==='kira')st.evKira=(st.evKira||0)+1;else st.evAl=(st.evAl||0)+1;}return;}
-  const W=(S.kisiler||[]).filter(k=>k.cins==='k'&&!k.evli&&k.sehir===S.sehir&&!k.olu&&(k.tur!=='lord'||(G.nam()>=2)));if(!W.length)return;W.sort((a,b)=>(b.gonul||0)-(a.gonul||0));const k=W[0];
+  const W=(S.kisiler||[]).filter(k=>k.cins==='k'&&!k.evli&&k.sehir===S.sehir&&!k.olu&&(k.tur!=='lord'||(G.nam()>=2)));if(!W.length)return;W.sort((a,b)=>(b.gonul||0)-(a.gonul||0));const k=W[0];k.gonul=Math.min(100,(k.gonul||0)+6);/* yazışma ekranı node'da yok: gönül artışı elle */
   tikla({d:{a:'sohbetAc',id:k.id},txt:''});for(let i=0;i<4&&G.S.sohbet;i++){cizer();const L=dugmeler().filter(b=>!b.dis&&b.d.a==='sohbetSec');const t=L.find(b=>b.d.k==='teklif');const b=t||pick(L.filter(b=>!/turnuva/.test(b.d.k||''))||L);if(!b)break;tikla(b);if(t)st.teklif=(st.teklif||0)+1;}
   if(G.S.sohbet&&!G.S.sohbet.tur)tikla({d:{a:'sohbetKapat'},txt:''});return;}
  const pl=PAN[ARK]||BIN();let pan=pick(pl.length?pl:['pazar']);if(R()<.15)pan=pick(BIN()); /* ara sıra başka yerlere de */
