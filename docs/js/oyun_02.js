@@ -256,7 +256,7 @@ const ATOLYE_TUR={
  yag:{ad:'Yağhane',g:'zeytin',c:'zeytinyagi'}
 };
 /* 29 Aralık ikinci tur (Ömer: para akışı Bannerlord oranında, savaş en üstte): atölye ölçeği 5'ti, yılda bedelinin ~%110'unu getiriyordu */
-const ATOLYE_BEDEL=16000, ATOLYE_GIRDI=15, ATOLYE_CIKTI=8, ATOLYE_UCRET=12, ATOLYE_OLCEK=1.7;
+const ATOLYE_BEDEL=16000, ATOLYE_GIRDI=15, ATOLYE_CIKTI=8, ATOLYE_UCRET=12, ATOLYE_OLCEK=2.5;
 /* Bannerlord'da atölye sayısı klan seviyesi+1'dir; burada nam+1 (en çok 6) */
 const atolyeSiniri=()=>Math.min(6,1+nam());
 const GECIM=1;                 /* kişinin günlük yemek ve yatağı (akçe) */
