@@ -2,7 +2,7 @@
    Bölüm: {id, m:(b,w,t)=>[paragraflar], o:[[cevap, puan, bir sonraki mektubun başı, bayrak]]}   b = verilen cevapların bayrakları.
    x1, x2… = onu yalnız bırakan cevaplar; x4 iki sayılır, toplam 3 olunca yazışmayı keser. */
 window.DERT_SOZ={
-edirne:{b:[
+edirne:{hat:'Yazmayalı çok oldu, baştan alayım. Köşe odadaki yolcu yatağını bırakıp gitmişti, babam da yatağın ağır olduğunu biliyordu.',b:[
 {id:'1',m:(b,w,t)=>[t.ms>0?'{ben}, bu sefer hâl hatır yazmayacağım. Bir şey soracağım.':'{ben}, yazımın kusuruna bakma. Harfleri han defterinden öğrendim, en iyi yazdığım kelimeler “arpa” ile “borç”.',
  'Sana soruyorum, çünkü burada kime sorsam akşama babam duyar. Kırk gün önce bir yolcu geldi, üst kattaki köşe odayı tuttu. Bir gece yatağını bıraktı, atını aldı, gitti. Parası vardı, borcu yoktu. İnsan yatağını niye bırakır?',
  'Babama “Yatağı havalandırayım” dedim. “Dokunma, ağırdır, belin incinir” dedi. Ben o yatağa hiç dokunmadım. Babam da dokunmadığını söylüyor. O zaman ağır olduğunu nereden biliyor?'],
@@ -78,7 +78,7 @@ edirne:{b:[
  yuz:{2:'Burada sorma. Duvarın arkasında babam var. Ben sana yazarım.',4:'Köşe odaya öyle bakma. Baktığını görürler.',5:'Elim iyi, sorma. Sabahtan beri herkes onu soruyor. Otur, başka şey anlat.',6:'Konuşacak yer değil burası. Yazdığımı okudun, yeter.'},
  bekle:'Mektubun geldi. Seyit’ten haber yok. Her cuma kadının kapısından geçiyorum.',
  don:'Geldin demek. Otur. Bu sefer ben konuşacağım, sen dinleyeceksin.'},
-nurnberg:{b:[
+nurnberg:{hat:'Uzun zaman oldu, hatırlatayım. Defterde orada olmayan bir adam yazılı, o adam da sensin.',b:[
 {id:'1',m:(b,w,t)=>[t.ms>0?'{ben}, bu sefer mektup değil, itiraf yazıyorum.':'{ben}, bunu buradan birine anlatamam. Sen uzaktasın, o yüzden sana yazıyorum.',
  'Bu şehirde handa kalan yabancının adı aynı gece deftere yazılır, sabah meclisin kâtibine verilir. Yazmayan hancı ceza öder, bir daha yaparsa kapısı kapanır. Defteri ben tutarım.',
  'Dün gece dört yabancı kaldı, deftere üç ad yazdım. Sabah kâtip geldi, masadaki tabakları saydı. Dört. Dördüncünün sen olduğunu söyledim. Geç geldin, mercimek çorbası içtin, bitirmeden kalktın, şafakta gittin. Sorarlarsa buradaydın.',
@@ -150,7 +150,7 @@ nurnberg:{b:[
  yuz:{2:'Alçak sesle konuş. Köşede yazı yazan adam var ya, kâtip o.',4:'Yukarıdan ses gelirse fare dersin. Burada herkes öyle diyor.',5:'Babam sana bakıyor. Bakma, ben de görmemiş gibi yapıyorum.',6:'Kâtip burada. Seni görünce kalemini çıkardı.'},
  bekle:'Mektubun geldi. Kâtip her akşam burada. Kapı açıldıkça ikimiz de bakıyoruz.',
  don:'Adınız? ... Tamam, yazdım. Otur. Mercimek var, başka bir şey yok.'},
-istanbul:{b:[
+istanbul:{hat:'Araya çok gün girdi. Beni Behzad Paşa’ya veriyorlardı, unuttuysan oradan başla.',b:[
 {id:'1',m:(b,w,t)=>[t.ms>0?'Bu mektup ötekiler gibi değil. Okuyunca yak.':'{ben}, mektubu getiren kadının adı Raşel, kumaş satar. Cevabını ona ver, başkasına değil.',
  'Bayramdan sonra evleniyormuşum. Bunu bana terzim söyledi. Kolumu ölçüyordu, “Bayrama yetişir” dedi. “Ne yetişir?” dedim. İğneyi elinden düşürdü.',
  'Kimse bana bir şey demedi. Ben de duyduğumu kimseye söylemedim. Nikâhta ben olmayacağım, yerime vekilim konuşacak. Biz de böyle olur.',
@@ -224,7 +224,7 @@ istanbul:{b:[
  yuz:{2:'Burada konuşulmaz. Şu perdenin arkasında en az iki kişi var. Raşel gelir sana.',4:'Kumaşa bakıyormuş gibi yap. Güzel. Şimdi de beğenmemiş gibi yap.',5:'Kapıdaki kıza selam verdin. Burada ona selam veren olmaz. Fark etti.',6:'Hekim falan sorma bana. Ben hekim tanımam. Anladın mı?'},
  bekle:'Mektubun geldi. Hekim hâlâ handa, Raşel’in de ağrıyan yeri kalmadı.',
  don:''},
-halep:{b:[
+halep:{hat:'Uzun zaman oldu. Kocam dört yıldır kayıp, duvara çizgi çekiyordum, oradan hatırlarsın.',b:[
 {id:'1',m:(b,w,t)=>[t.ms>0?'{ben}, sana baştan söylemem gereken bir şey vardı, geciktim. Ben dul değilim. Kocam kayıp.':'{ben}, sana açık yazayım, sonra başkasından duyma. Ben dul değilim. Kocam kayıp.',
  'Adı Davud. Beni Antep’ten buraya gelin getirdi, iki yıl sonra kervanla gitti. Giderken kapıda iki şahit önünde söz verdi. “Dört yıl içinde dönmez, nafaka da yollamazsam karım boş olsun.”',
  'Dört yılın dolmasına az kaldı. Duvara çizgi çekiyorum.',
