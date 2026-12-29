@@ -148,25 +148,25 @@ Sıra: işi ya da evi · istediği · önündeki engel · nasıl ilerler · nas�
 - poznan_s ✓ (dul) mezarcı · boş çıkan mezar · kim çıktı, kim girdi · kuru mizah
 
 ## Lordların hanımları (evli: gönlü zor kazanılır, hikâyesi aşk olmak zorunda değildir; Hürrem hep reddeder)
-- edirne_h · bey hanımı, ev defterini tutar · kocasının kumar borcunu kimse duymadan kapatmak · alacaklı kapıda · borç azalır, sır büyür · kısık sesli, tasarruflu
-- selanik_h · üstüne ikinci hanım geldi · ondan nefret etmek isterdi · kız on dokuzunda ve korkuyor · düşmanlık ortaklığa döner · alaycı, sonra yumuşak
-- belgrad_h · kocası dokuz aydır seferde · onsuz kurduğu düzeni kaybetmemek · dönüş haberi geldi · günler sayılır · rahat, suçlu
-- bursa_h · ipek tezgâhları kendisinin · kocasının borç istemesini durdurmak · geri vermiyor, mahkeme ayıp · senetli evlilik · iş kadını
-- izmir_h · denizden korkar, kocası liman beyi · bir kere kayığa binmek · küçükken boğulan kardeşi · kıyıdan adım adım · ürkek, ayrıntılı
-- ankara_h · beş kız anası · altıncıda oğlan beklenmesin · kaynana muska yazdırıyor · doğum · yorgun, şakacı
-- konya_h · kocasıyla aynı evde on yıldır yalnız kâğıtla konuşur · ilk sözü kim söyleyecek · küslüğün sebebini ikisi de unuttu · aradaki kâğıtlar · iki satırlık pusulalar
-- halep_h · on dokuzunda paşa hanımı · okuma öğrenmek · konak “ne lazım” der · yazısı mektuptan mektuba düzelir · başta yanlış yazar
-- budin_h · eski askerin karısı · gece bağıran kocasını saklamak · duyulursa görevden alırlar · geceler · uykusuz, sevgiyle
-- erzurum_h · kale ambarından köye battaniye kaçırır · yakalanmadan kışı çıkarmak · sayım var · battaniye sayısı · hırsız sevinci
-- trabzon_h · kaynanasıyla mutfak savaşı · ocağın başı kimin · kaynana hastalanır · yemekler · dik başlı
-- sofya_h · gençken sevdiği adam kervancıbaşı olmuş, kapıda · bir şey olmasın ister · kocasını da sever · tek karşılaşma · ölçülü, dürüst
-- kefe_h · bu eve esir olarak gelmişti · köyüne haber yollamak · kocası “artık buralısın” der · gelen cevap · iki dilli
-- amasya_h · okuma bilmeyen beye gizlice okuma öğretir · kimse duymasın · ferman gelir, herkesin önünde okuması gerek · dersler · öğretmen
-- azak_h · kaleyi asıl yöneten · emirleri kocasının ağzından vermek · o hastalanınca emir kimden · komutan · buyurgan
-- kahire_h · koku ustası · kaybettiği koku alma duyusunu saklamak · ünü kokularında · başkasının burnuyla çalışır · koku anlatır, yanılır
-- kudus_h · hacı yetimlerini toplar · on yedinci çocuğa yer · bey “konak han oldu” der · çocuk çocuk · gürültülü
-- bagdat_h · şehrin en güzeli diye bilinirdi · aynaya bakmak · herkes eskiyi anlatıyor · çiçek hastalığından kalkmış · dobra
-- sam_h · hacca kendi parasıyla gitmek isteyen hanım · izin belgesi kocasında · iğne işi satar · kuruş kuruş · niyetli
+- edirne_h ✓ · bey hanımı, ev defterini tutar · kocasının kumar borcunu kimse duymadan kapatmak · alacaklı kapıda · borç azalır, sır büyür · kısık sesli, tasarruflu
+- selanik_h ✓ · üstüne ikinci hanım geldi · ondan nefret etmek isterdi · kız on dokuzunda ve korkuyor · düşmanlık ortaklığa döner · alaycı, sonra yumuşak
+- belgrad_h ✓ · kocası dokuz aydır seferde · onsuz kurduğu düzeni kaybetmemek · dönüş haberi geldi · günler sayılır · rahat, suçlu
+- bursa_h ✓ · ipek tezgâhları kendisinin · kocasının borç istemesini durdurmak · geri vermiyor, mahkeme ayıp · senetli evlilik · iş kadını
+- izmir_h ✓ · denizden korkar, kocası liman beyi · bir kere kayığa binmek · küçükken boğulan kardeşi · kıyıdan adım adım · ürkek, ayrıntılı
+- ankara_h ✓ · beş kız anası · altıncıda oğlan beklenmesin · kaynana muska yazdırıyor · doğum · yorgun, şakacı
+- konya_h ✓ · kocasıyla aynı evde on yıldır yalnız kâğıtla konuşur · ilk sözü kim söyleyecek · küslüğün sebebini ikisi de unuttu · aradaki kâğıtlar · iki satırlık pusulalar
+- halep_h ✓ · on dokuzunda paşa hanımı · okuma öğrenmek · konak “ne lazım” der · yazısı mektuptan mektuba düzelir · başta yanlış yazar
+- budin_h ✓ · eski askerin karısı · gece bağıran kocasını saklamak · duyulursa görevden alırlar · geceler · uykusuz, sevgiyle
+- erzurum_h ✓ · kale ambarından köye battaniye kaçırır · yakalanmadan kışı çıkarmak · sayım var · battaniye sayısı · hırsız sevinci
+- trabzon_h ✓ · kaynanasıyla mutfak savaşı · ocağın başı kimin · kaynana hastalanır · yemekler · dik başlı
+- sofya_h ✓ · gençken sevdiği adam kervancıbaşı olmuş, kapıda · bir şey olmasın ister · kocasını da sever · tek karşılaşma · ölçülü, dürüst
+- kefe_h ✓ · bu eve esir olarak gelmişti · köyüne haber yollamak · kocası “artık buralısın” der · gelen cevap · iki dilli
+- amasya_h ✓ · okuma bilmeyen beye gizlice okuma öğretir · kimse duymasın · ferman gelir, herkesin önünde okuması gerek · dersler · öğretmen
+- azak_h ✓ · kaleyi asıl yöneten · emirleri kocasının ağzından vermek · o hastalanınca emir kimden · komutan · buyurgan
+- kahire_h ✓ · koku ustası · kaybettiği koku alma duyusunu saklamak · ünü kokularında · başkasının burnuyla çalışır · koku anlatır, yanılır
+- kudus_h ✓ · hacı yetimlerini toplar · on yedinci çocuğa yer · bey “konak han oldu” der · çocuk çocuk · gürültülü
+- bagdat_h ✓ · şehrin en güzeli diye bilinirdi · aynaya bakmak · herkes eskiyi anlatıyor · çiçek hastalığından kalkmış · dobra
+- sam_h ✓ · hacca kendi parasıyla gitmek isteyen hanım · izin belgesi kocasında · iğne işi satar · kuruş kuruş · niyetli
 - venedik_h · çatıda saç sarartıp kitap okuyan soylu · bir kitap bastırmak · kocası adıyla olmaz der · sansürcü · bilgili, kibirli
 - zara_h · iki yıllık görevin gününü sayan vali hanımı · Venedik’e dönmek · görev uzar · duvardaki günler sonra azalmaz · sıkılmış, sonra bağlanmış
 - kandiye_h · dağ köyünde sakladığı ilk çocuğu var · onu görmek · evlenirken söylemedi · uzaktan akraba diye çağırır · tedirgin

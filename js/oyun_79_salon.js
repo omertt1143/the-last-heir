@@ -23,7 +23,7 @@ var ruler=function(c){try{return window.__t152.rulerOf(c)||null;}catch(e){return
 /* bu şehirde hanımla gönül işi olur mu (Hürrem Sultan'a olmaz) */
 function var_(c){if(!X||!erk()||!yetiskin()||yab(c)||!lordu(c))return false;try{var E=window.__y152.esler(c);if(E[0]&&E[0].ozel)return false;}catch(e){}return !(X.A9().sv['l:'+c]||{}).kes;}
 function hanim(c){var A=X.A9(),k='l:'+c,s=A.sv[k],w=window.__sir135.es(c);if(!w)return null;
-  if(!s){var E=CITY_EK[c];s=A.sv[k]={key:k,id:'as'+(Object.keys(A.sv).length+1)+k.length,ad:w.ad,c:c,tur:'lord',kral:null,kim:ek(E.lord,'in')+' hanımı',yas:Math.max(19,w.yas),kul:kul(c),gonul:0,risk:0,tanis:false,son:-99,hamile:null,mek:0,buluste:0,yakali:false};}
+  if(!s){var E=CITY_EK[c],hy=window.__dt99&&__dt99.YER[c+'_h'];if(hy&&+hy.yas>w.yas)w.yas=+hy.yas;/* hikâyesi olan hanım, hikâyesinin yaşından genç olmaz */s=A.sv[k]={key:k,id:'as'+(Object.keys(A.sv).length+1)+k.length,ad:w.ad,c:c,tur:'lord',kral:null,kim:ek(E.lord,'in')+' hanımı',yas:Math.max(19,w.yas),kul:kul(c),gonul:0,risk:0,tanis:false,son:-99,hamile:null,mek:0,buluste:0,yakali:false};}
   if(!s.b79){s.b79=1;if(s.tanis)w.ad=s.ad;else s.ad=w.ad;if(w.asama>0&&!s.tanis){s.tanis=true;s.gonul=Math.max(s.gonul,Math.round(w.gonul));s.risk=Math.max(s.risk,Math.round(w.sup/2));}else if(s.tanis&&!w.asama){w.asama=1;w.gonul=Math.max(8,s.gonul);w.son=S.gun;}}
   return s;}
 function gon(s,n){var o=s.gonul;s.gonul=cl(o+n,0,100);return Math.round(s.gonul-o);}

@@ -17,7 +17,7 @@ var SART=function(x){var V=String(x||'').split('|');if(V.length>1){V=V.map(SART)
  return function(b){var v=+b[m[2]]||(b.sr===m[2]?1:0),t=m[3]==='>'?v>=+m[4]:m[3]==='<'?v<=+m[4]:v>0;return m[1]?!t:t;};});return function(b){return L.every(function(f){return f(b);});};};
 var SATIR=function(v){var m=/^\?(\S+) (.*)$/.exec(v);return m?{k:SART(m[1]),t:m[2]}:{t:v};};
 (function(){var K=null,B=null;String(window.DERT_KISA||'').split('\n').forEach(function(r){r=r.trim();if(!r||r.slice(0,2)==='//')return;var c=r[0],v=r.slice(1).trim(),h;
- if(c==='@'){h=v.split('|').map(function(x){return x.trim();});var ad=h[0]+'_'+(h[1]==='lord'?'l':'s');if(S0[ad]||YER[ad]){if(window.console)console.error('dert iki kez',ad);}
+ if(c==='@'){h=v.split('|').map(function(x){return x.trim();});var ad=h[0]+'_'+(h[1]==='lord'?'l':h[1]==='hanim'?'h':'s');if(S0[ad]||YER[ad]){if(window.console)console.error('dert iki kez',ad);}
   K=S0[ad]={akis:1,kisa:1,b:[],yuz:{},hat:'',don:'',bekle:'Mektubun geldi.'};K.y=YER[ad]={c:h[0],tur:h[1],kim:h[2]||'',adlar:h[3]?h[3].split(',').map(function(x){return x.trim();}):null,tas:{}};(h[4]||'').split(' ').filter(Boolean).forEach(function(x){var e=x.split('=');K.y[e[0]]=e[1]||1;});B=null;}
  else if(!K)return;
  else if(c==='=')K.hat=v;
@@ -30,14 +30,16 @@ var SATIR=function(v){var m=/^\?(\S+) (.*)$/.exec(v);return m?{k:SART(m[1]),t:m[
  else if(window.console)console.error('dert satırı',r);});})();
 var uygunK=function(k,c){return k.sehir===c&&k.cins==='k'&&!k.evli&&!k.baska&&!/^(zn|k161_)/.test(k.id);};
 /* hikâyenin sahibi: o şehirdeki hancının kızı; yoksa henüz tanışılmamış kız hancının kızı olur, o da yoksa yeni biri eklenir */
-function kur(){if(!S||S.cins==='kadin'||!S.kisiler||!S.kisiler.length)return;Object.keys(YER).forEach(function(a){var y=YER[a],d=D()[a];if(d||!CITIES[y.c])return;
+function kur(){if(!S||S.cins==='kadin'||!S.kisiler||!S.kisiler.length)return;Object.keys(YER).forEach(function(a){var y=YER[a],d=D()[a];if(d||!CITIES[y.c]||y.tur==='hanim')return;
  var L=S.kisiler.filter(function(k){return uygunK(k,y.c)&&(k.tur==='lord')===(y.tur==='lord');}),k=L.find(function(k){return k.tur===y.tur&&!(y.bag&&k.tanis);}),kim=y.kim||(y.tur==='han'?'Hancı '+ekle(HANLAR[y.c][1],'in')+' kızı':'');
  if(k&&y.kim)k.kim=y.kim;if(k&&y.adlar&&!k.tanis&&!k.konus&&y.adlar.indexOf(k.ad)<0)k.ad=y.adlar[k.yas%y.adlar.length];/* gerçek hükümdarın kızı diye yazılmaz: hikâye uydurmadır */
  if(!k&&y.tur!=='lord'){k=L.find(function(k){return !k.tanis&&!k.konus&&!k.gonul;});if(k){k.tur=y.tur;k.yer=y.tur==='tuccar'?'tuccar':'han';if(y.adlar)k.ad=y.adlar[k.yas%y.adlar.length];k.kim=kim;if(y.tur==='dul')k.yas=Math.max(24,k.yas);else if(k.yas>25)k.yas=20+k.yas%5;}}
  if(!k&&y.tur!=='lord'&&window.kisiEkle){window.kisiEkle({cins:'k',tur:y.tur,sehir:y.c,kim:kim});k=S.kisiler[S.kisiler.length-1];if(!k||k.sehir!==y.c)return;k.tanis=false;if(y.tur==='tuccar')k.yer='tuccar';if(y.tur==='dul')k.yas=Math.max(24,k.yas);if(y.adlar)k.ad=y.adlar[k.yas%y.adlar.length];}
  if(k&&y.bag){k.kim=kim;k.yas=Math.max(25,k.yas);}
  if(k)D()[a]={id:k.id,b:{}};});}
-function kimin(w){if(!w||w.sv||!S||S.cins==='kadin'||!S.dt99)return null;return Object.keys(S.dt99).find(function(a){return S0[a]&&S.dt99[a].id===w.k.id;})||null;}
+/* lordun hanımı (hanim): sahibi ask9.sv['l:'+şehir]dır, tanışılınca açılır; kaydında id yerine key durur */
+var kisiK=function(d){return d.key||'k:'+d.id;};
+function kimin(w){if(!w||!S||S.cins==='kadin')return null;if(w.sv){var h=/^sv:l:(\w+)$/.exec(w.key),ha=h&&h[1]+'_h';if(!ha||!S0[ha]||!YER[ha])return null;if(!D()[ha])D()[ha]={key:w.key,b:{}};return ha;}if(!S.dt99)return null;return Object.keys(S.dt99).find(function(a){return S0[a]&&!S.dt99[a].key&&S.dt99[a].id===w.k.id;})||null;}
 var ILK=function(a){return S0[a].b[0].id;},sid=function(a,i){return 'dert.'+a+'.'+i;},sah=function(a){return N&&N.D()[YER[a].zn];};
 /* cevapların bayrakları yazışmanın kendi t.bay'ındadır; şahidin sonucu zincirden gelir */
 function bay(a,w){var b=Object.assign({},F.T(w.key).bay),z=sah(a);if(b.bul)b.sr=z&&z.v.r||'';b.gonul=Math.round(w.k&&w.k.gonul||0);return b;}
@@ -53,7 +55,7 @@ function siraA(a,b,g,yedi,sonG){
  if(!g('7')){if(b.bul&&!b.sr){var z=sah(a);if(!z)z=N.basla(YER[a].zn);if(S.gun-z.g<BEK)return 'bekle';z.d='son';z.v.r='gec';}return '7';}
  return g('8a')||g('8b')||g('8c')?null:kotu(b)>=3?'8c':YER[a].ara&&S.gun-yedi<YER[a].ara?'bekle':YER[a].son(b);}
 /* şu an yürüyen öteki hikâyeler */
-var suren=function(a){return Object.keys(S.dt99||{}).filter(function(x){if(x===a||!S0[x]||S.dt99[x].sus)return false;var w=F.kim('k:'+S.dt99[x].id);if(!w||w.es||w.k.baska)return false;var t=S.yz54&&S.yz54.th&&S.yz54.th[w.key];
+var suren=function(a){return Object.keys(S.dt99||{}).filter(function(x){if(x===a||!S0[x]||S.dt99[x].sus)return false;var w=F.kim(kisiK(S.dt99[x]));if(!w||w.es||w.k.baska)return false;var t=S.yz54&&S.yz54.th&&S.yz54.th[w.key];
  if(!t||!t.gor||!t.gor[sid(x,ILK(x))]&&!S.yz54.kuy.some(function(q){return q.key===w.key&&/^dert\./.test(q.sid||'');}))return false;if(bitti(x,function(i){return t.gor[sid(x,i)];}))return false;
  var son=Math.max.apply(null,[0].concat((t.mkt||[]).map(function(m){return m.g||0;})));return S.gun-son<150;}).length;};
 /* nefes: hikâyenin her üç mektubundan sonra bir olağan mektup girer (flört, haber, buluşma çağrısı oyun_54/78'in kendi yolundan). Mektup sayısı artmaz, sıradaki gün aynıdır. Olağan mektup çıkmazsa 40 gün sonra hikâye sürer. Kocası kayıp kadında yoktur */
