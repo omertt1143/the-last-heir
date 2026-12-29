@@ -958,7 +958,7 @@ window.DERT_KISA+=`
 - Kapatırım gözümü, sen söylersin adını.|7|Hanımım bunu dinleyince güldü. Ben de güldüm, neden güldüğümüzü bilmiyorum.
 - Halil de gelsin, yanımızda dursun.|6|Dururum. Ama iki adım ötede. Hanımım öyle dedi. (Bir adım durdum.)
 - Senin sesin nasıl, bilmek isterim.|6|“Duyduğunda bilirsin” dedi. Sonra sesini alçalttı bana sormak için: Benim sesim nasıl Halil? Ben “ince” dedim.
-!1 Bir dakika, hanımım Halil’i arıyor. Ben buradayım! Yazmıyorum!
+!1 Az dur, hanımım Halil’i arıyor. Ben buradayım! Yazmıyorum!
 !3 Yanımda dur. Hayır, sesinden belli, soldasın.
 `;
 window.DERT_KISA+=`
@@ -1656,6 +1656,6 @@ window.DERT_KISA+=`
 >?f&!kst Çorba ocakta. Kimseye söylemedim kaç kişilik yaptığımı.
 - Sessiz söyle, ben duyarım.|7|Göreceğiz. Nakaratı senden bekliyorum.
 - Benim çoraplarım hep toplanır.|7|Bunu yazman lazımdı! Kâğıdı astım duvara. Kanıt.
-!1 Bir dakika, bu saatte başlar… Başladı işte.
+!1 Dur, şimdi başlar… Başladı işte.
 !3 Pencereyi kapat. Hayır aç. Kapat. Off.
 `;

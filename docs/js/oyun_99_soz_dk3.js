@@ -162,7 +162,7 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 #2
 > [Ahır. Prova. Bir at, üç oyuncu, bir süpürge.]
 > Üçüncü perde durdu. Âşık rolündeki berber, sevdiği kızın yüzüne bakınca gülüyor, çünkü kız fırıncının oğlu Yorgis, sakalı da çıkıyor.
-> İhtiyarın büyük sözü şu, kapanışta. Kızı evden kaçarken arkasından bağırıyor: “Mumu söndür de öyle git!” Herkes ölüyor gülmekten. Ben yazdım bunu. Babamın sözüydü zaten, annem ölürken doktora demişti.
+> İhtiyarın büyük sözü şu, kapanışta. Kızı evden kaçarken arkasından bağırıyor: “Mumu söndür de öyle git!” Herkes ölüyor gülmekten. Ben yazdım bunu. Babamın sözüydü zaten, annem ölürken hekime demişti.
 > [KIZ kalemi bırakır.]
 > O gece gülmedik. Şimdi bütün şehir gülecek. Doğru mu yaptığım, bilmiyorum, prova yarın sekizde.
 - Sözü bırak. Ama arkasına bir satır ekle.|6|Bir satır ekledim. İhtiyar mumu kendi söndürüyor sonra, karanlıkta oturuyor. Berber provada sustu, üç gündür ilk.|ek

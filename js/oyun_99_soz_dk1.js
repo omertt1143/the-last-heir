@@ -201,7 +201,7 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 #5
 >?!borc Evde para bitmiş. Babam çeyizin dört binini borçla kapatmış. Dün Zanetta’nın sepetinde bir kâğıt vardı, tanımadığı hanımdan, yani benden, sekiz yüz duka daha rica ediyor. Beni manastıra koymak için.
 >?borc Babamın kâğıdı yine geldi sepetle. Bu sefer rakam yok, yalnız “mümkün olan neyse” yazmış. Yazısı küçülmüş.
-> Başrahibe de bugün ikinci kere geldi. Dişlerime yine baktı. At alır gibi değil de, doktor gibi, haksızlık etmeyeyim. Sonra kilerin hesabı tutmuyormuş diye dert yandı anneme, yedi yıldır tutmuyormuş, zeytinyağı kayboluyormuş.
+> Başrahibe de bugün ikinci kere geldi. Dişlerime yine baktı. At alır gibi değil de, hekim gibi, haksızlık etmeyeyim. Sonra kilerin hesabı tutmuyormuş diye dert yandı anneme, yedi yıldır tutmuyormuş, zeytinyağı kayboluyormuş.
 > Paskalya’ya dokuz gün var. Söylersem babam çok utanacak, onu düşünüyorum daha çok. Utanınca kızmaz o, küçülür.
 - Sofrada değil, yalnızken söyle. Yüzüğü ver eline.|6|Öyle yaptım. Diş izine bastı parmağıyla. “Faizin kaçtan?” dedi.|soyle
 - Yazıyla söyle, sepetten çıksın.|5|Kâğıdı sepete koydum. Okudu, çamaşırhaneye indi, beni orada buldu, çarşafların arasında. Uzun süre çamaşır katladı.|soyle

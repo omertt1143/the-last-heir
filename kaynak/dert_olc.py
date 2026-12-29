@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Mektup hikâyelerinin dengesini ölçer: cevap puanları ve ünlem yoğunluğu.  python3 kaynak/dert_olc.py [ad ...]
-Ölçü (dk1-dk2 düzeyi): ortalama 4,3-5,0 · 7 puan en çok %12 · 3 ve altı en az %15. Lordun hanımları (dk5, dk6): ortalama 1-2,3 · en çok 4."""
+Ölçü (dk1-dk2 düzeyi): ortalama 4,3-5,0 · 7 puan en çok %12 · 3 ve altı en az %15. Lordun hanımları (dk5–dk7): ortalama 1-2,3 · en çok 4."""
 import re,sys,glob
 def oku():
     H={}

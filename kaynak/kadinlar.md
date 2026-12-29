@@ -167,45 +167,45 @@ Sıra: işi ya da evi · istediği · önündeki engel · nasıl ilerler · nas�
 - kudus_h ✓ · hacı yetimlerini toplar · on yedinci çocuğa yer · bey “konak han oldu” der · çocuk çocuk · gürültülü
 - bagdat_h ✓ · şehrin en güzeli diye bilinirdi · aynaya bakmak · herkes eskiyi anlatıyor · çiçek hastalığından kalkmış · dobra
 - sam_h ✓ · hacca kendi parasıyla gitmek isteyen hanım · izin belgesi kocasında · iğne işi satar · kuruş kuruş · niyetli
-- venedik_h · çatıda saç sarartıp kitap okuyan soylu · bir kitap bastırmak · kocası adıyla olmaz der · sansürcü · bilgili, kibirli
-- zara_h · iki yıllık görevin gününü sayan vali hanımı · Venedik’e dönmek · görev uzar · duvardaki günler sonra azalmaz · sıkılmış, sonra bağlanmış
-- kandiye_h · dağ köyünde sakladığı ilk çocuğu var · onu görmek · evlenirken söylemedi · uzaktan akraba diye çağırır · tedirgin
-- viyana_h · on altı çocuklu saray, süt analarını seçen hanım · bir gün uyumak · törenler bitmiyor · gün saatleri · dakik, bitkin
-- prag_h · kocasının ilk karılarının portreleri arasında oturur · dördüncü portre olmamak · hepsi genç ölmüş · evin suyundan şüphelenir · ürkütücü sakinlik
-- nurnberg_h · tüccar evinin muhasebecisi · aile meclisinde oy · kadına sandalye yok · bir hesap hatasını yalnız o bulur · kuru, haklı
-- konigsberg_h · yaşlı dükün genç bakıcı eşi · onu kandıran gözdeleri uzaklaştırmak · dük kimin kim olduğunu unutuyor · iyi günler, kötü günler · sabırlı
-- riga_h · başkan her yıl değişir, o hep başkan hanımıdır · bu yıl kaybetmek ister · oylar · yıllar · siyaset şakaları
-- moskova_h · terem penceresinden hiç inmeyen kadın · bir kere pazarda ekmek almak · yüzü görülmemeli · kılık · çocuk gibi heyecanlı
-- novgorod_h · yıkımdan kalan evleri besleyen hanım · mutfağı kapattırmamak · hangi ailelere yardım ettiği sorulur · ad vermez · ağır
-- smolensk_h · iki kardeşi sınırın iki yanında asker · ikisi de yaşasın · iki mektup alır, ikisine aynı cevabı yazar · ikiz mektuplar
-- nijni_h · yirmi yaşında, elli yaşındaki boyarın üçüncü hanımı · üvey kızı kendinden büyük · dost olmak · kapı çarpmalar · komik, yalnız
-- yaroslavl_h · oruç tutmaktan bayılan dindar hanım · kendine izin vermek · papaz daha fazlasını ister · yemek yemeyi değil acımayı öğrenir · tövbekâr
-- pskov_h · göçmen kuşları sayar · bu bahar kaç turna · kocası “boş iş” der · kuşlar şehrin suyunu anlatır · kuş defteri
-- ryazan_h · her yıl kaçmak için toplanan bohça · bu yıl açmak · akın haberi · bohçanın içindekiler · tetikte
-- vologda_h · düğün başlığına bin inci dizen hanım · başlık kızı için, kız evlenmek istemiyor · incileri söker · parmak sayar
-- kazan_h · kocası yeni inanca geçti, o susuyor · susmaya devam etmek · her pazar soru · sessiz direniş · az söz
-- hacitarhan_h · nehir taştığında evini at üstünde taşıyan hanım · bu yıl taş ev isteyen kocası · taş ev batar · göçebe gururu
-- saraycik_h · kımız ustası, kocasının elçilerini o ağırlar · bir barışı sofrada yapmak · iki oymak aynı kaptan içmez · sofra oyunu
-- bahcesaray_h · dört gelinli evin en büyüğü · düzeni bozmadan hakkını istemek · hanlık âdeti · tatlı dilli hakem
-- orkapi_h · hendekte ölen işçilerin adını tutar · adlar yazılsın · “kürek sayılır, adam sayılmaz” · liste · kısa, sert
-- tebriz_h · şehir üç kere el değiştirdi, evin kapısı hâlâ aynı · dördüncüsünde gitmemek · komşular göçüyor · eşyalar gömülür · inatçı, yaşlı ruhlu
-- kazvin_h · sarayda rüya tabircisi · gördüğü kötü rüyayı söylememek · şah sorar · rüyayı değiştirir · düş gibi
-- isfahan_h · bahçe planlayan hanım · kocasının kestirmek istediği çınar · yol çınardan geçecek · yolu büktürür · çizerek
-- erdebil_h · türbeye gelen sakatlara bakan hanım · kerametine inanılmasın · iyileşen bir çocuk yüzünden kapıda kuyruk · mahcup
-- hemedan_h · kocasıyla ata aynı günde binmişti, artık binemiyor · düşmeden önceki gibi olmak · dizinde ağrı · bir tepeye çıkmak · gururlu
-- resht_h · yağmur altında kütüphane kurutan hanım · küflenen kitapları kurtarmak · şömineye en yakın kim oturacak · nem · kitaplara söylenir
-- roma_h · kardinaller şehrinde yemek davetlerini yöneten dul görümce · davette kimin yanına kim oturur · iki düşman aynı masada · yerleştirme planı · kurnaz (gerçek papanın eşi olmaz; tanımı “Konsülün hanımı”)
-- floransa_h · uzaklardan gelin gelmiş, evde kendi dilini konuşan yok · bir kelimeyi paylaşmak · her mektupta bir kelime öğretir · sürgün
-- napoli_h · balkonunda oturup sokağın kavgalarını çözen hanım · kendi evindeki kavgayı çözememek · oğlu konuşmuyor · balkon hukuku
-- cenova_h · limana bakan evde kocasının dönmeyen kadırgasını bekler, ama döner diye korkar · kocası değişmiş dönmüş · yabancı gibi · gözlemci
-- paris_h · peruk ve makyajla yaşını saklayan nedime · yaş defteri ortaya çıkar · kendi doğum gününü ilk kez kutlar · parlak, kırılgan
-- lyon_h · kitap toplayan hanım, kocası okumadığını sanır · kitaplıkta çizili satırlar bulur · kocası da gizlice okuyormuş · satır altları
-- marsilya_h · fırtınada dua eden kadınlara ev açan vali hanımı · kendi oğlunun denize gitmesini engellemek · oğul kararlı · yarı bırakır · dalga dalga
-- krakow_h · yirmi yıldır aynı kürk için kocasıyla pazarlık · kürkü değil sözü ister · komik · bıkkın sevecen
-- varsova_h · meclis konuşmalarını kocasına yazan hanım · bir kere kendi adıyla okunsun · kürsüde kocası unutur, o fısıldar · hatip
-- lviv_h · genç ölen kocanın yerine geçen kardeşle evlendirildi · iki kardeşi ayırmak · evde iki hatıra · dürüst, dağınık
-- wilno_h · iki mezhepli evde çocukların vaftizi · evi bölmemek · her pazar iki sofra · arabulucu
-- kiev_h · kocasının Kazak düşmanlarına yara saran hanım · hangi taraf olduğunu sormadan · ahırda yaralılar · hekim
-- minsk_h · yirmi yaşında, ev işini sevmeyen, kürek çeken hanım · nehirde yarış · kadın olmaz · kocası bahse girmiş · haylaz
-- danzig_h · deniz kabuğu ve tuhaf eşya odası sahibi · tek boynuz sandığı balina dişi · doğruyu söyleyen genç bilgin · hayali kırılır, yenisi başlar · koleksiyoncu
-- poznan_h · çocuğu olmayan kontun hanımı, köyün bütün çocuklarının vaftiz anası · yetmiş üç ad gününü unutmamak · takvim · sıcak, telaşlı
+- venedik_h ✓ · çatıda saç sarartıp kitap okuyan soylu · bir kitap bastırmak · kocası adıyla olmaz der · sansürcü · bilgili, kibirli
+- zara_h ✓ · iki yıllık görevin gününü sayan vali hanımı · Venedik’e dönmek · görev uzar · duvardaki günler sonra azalmaz · sıkılmış, sonra bağlanmış
+- kandiye_h ✓ · dağ köyünde sakladığı ilk çocuğu var · onu görmek · evlenirken söylemedi · uzaktan akraba diye çağırır · tedirgin
+- viyana_h ✓ · on altı çocuklu saray, süt analarını seçen hanım · bir gün uyumak · törenler bitmiyor · gün saatleri · dakik, bitkin
+- prag_h ✓ · kocasının ilk karılarının portreleri arasında oturur · dördüncü portre olmamak · hepsi genç ölmüş · evin suyundan şüphelenir · ürkütücü sakinlik
+- nurnberg_h ✓ · tüccar evinin muhasebecisi · aile meclisinde oy · kadına sandalye yok · bir hesap hatasını yalnız o bulur · kuru, haklı
+- konigsberg_h ✓ · yaşlı dükün genç bakıcı eşi · onu kandıran gözdeleri uzaklaştırmak · dük kimin kim olduğunu unutuyor · iyi günler, kötü günler · sabırlı
+- riga_h ✓ · başkan her yıl değişir, o hep başkan hanımıdır · bu yıl kaybetmek ister · oylar · yıllar · siyaset şakaları
+- moskova_h ✓ · terem penceresinden hiç inmeyen kadın · bir kere pazarda ekmek almak · yüzü görülmemeli · kılık · çocuk gibi heyecanlı
+- novgorod_h ✓ · yıkımdan kalan evleri besleyen hanım · mutfağı kapattırmamak · hangi ailelere yardım ettiği sorulur · ad vermez · ağır
+- smolensk_h ✓ · iki kardeşi sınırın iki yanında asker · ikisi de yaşasın · iki mektup alır, ikisine aynı cevabı yazar · ikiz mektuplar
+- nijni_h ✓ · yirmi yaşında, elli yaşındaki boyarın üçüncü hanımı · üvey kızı kendinden büyük · dost olmak · kapı çarpmalar · komik, yalnız
+- yaroslavl_h ✓ · yirmi dört yıldır kendine hiçbir şey almayan dindar hanım · panayırdaki kırmızı kuşak · papaz daha fazlasını ister · verirken kızını kapıda bıraktığını görür · tövbekâr
+- pskov_h ✓ · göçmen kuşları sayar · bu bahar kaç turna · kocası “boş iş” der · kuşlar şehrin suyunu anlatır · kuş defteri
+- ryazan_h ✓ · her yıl kaçmak için toplanan bohça · bu yıl açmak · akın haberi · bohçanın içindekiler · tetikte
+- vologda_h ✓ · düğün başlığına bin inci dizen hanım · başlık kızı için, kız evlenmek istemiyor · incileri söker · parmak sayar
+- kazan_h ✓ · kocası yeni inanca geçti, o susuyor · susmaya devam etmek · her pazar soru · sessiz direniş · az söz
+- hacitarhan_h ✓ · nehir taştığında evini at üstünde taşıyan hanım · bu yıl taş ev isteyen kocası · taş ev batar · göçebe gururu
+- saraycik_h ✓ · kımız ustası, kocasının elçilerini o ağırlar · bir barışı sofrada yapmak · iki oymak aynı kaptan içmez · sofra oyunu
+- bahcesaray_h ✓ · dört gelinli evin en büyüğü · düzeni bozmadan hakkını istemek · hanlık âdeti · tatlı dilli hakem
+- orkapi_h ✓ · hendekte ölen işçilerin adını tutar · adlar yazılsın · “kürek sayılır, adam sayılmaz” · liste · kısa, sert
+- tebriz_h ✓ · şehir üç kere el değiştirdi, evin kapısı hâlâ aynı · dördüncüsünde gitmemek · komşular göçüyor · eşyalar gömülür · inatçı, yaşlı ruhlu
+- kazvin_h ✓ · sarayda rüya tabircisi · gördüğü kötü rüyayı söylememek · şah sorar · rüyayı değiştirir · düş gibi
+- isfahan_h ✓ · bahçe planlayan hanım · kocasının kestirmek istediği çınar · yol çınardan geçecek · yolu büktürür · çizerek
+- erdebil_h ✓ · türbeye gelen sakatlara bakan hanım · kerametine inanılmasın · iyileşen bir çocuk yüzünden kapıda kuyruk · mahcup
+- hemedan_h ✓ · kocasıyla ata aynı günde binmişti, artık binemiyor · düşmeden önceki gibi olmak · dizinde ağrı · bir tepeye çıkmak · gururlu
+- resht_h ✓ · yağmur altında kütüphane kurutan hanım · küflenen kitapları kurtarmak · şömineye en yakın kim oturacak · nem · kitaplara söylenir
+- roma_h ✓ · kardinaller şehrinde yemek davetlerini yöneten dul görümce · davette kimin yanına kim oturur · iki düşman aynı masada · yerleştirme planı · kurnaz (gerçek papanın eşi olmaz; tanımı “Konsülün hanımı”)
+- floransa_h ✓ · uzaklardan gelin gelmiş, evde kendi dilini konuşan yok · bir kelimeyi paylaşmak · her mektupta bir kelime öğretir · sürgün
+- napoli_h ✓ · balkonunda oturup sokağın kavgalarını çözen hanım · kendi evindeki kavgayı çözememek · oğlu konuşmuyor · balkon hukuku
+- cenova_h ✓ · limana bakan evde kocasının dönmeyen kadırgasını bekler, ama döner diye korkar · kocası değişmiş dönmüş · yabancı gibi · gözlemci
+- paris_h ✓ · peruk ve makyajla yaşını saklayan nedime · yaş defteri ortaya çıkar · kendi doğum gününü ilk kez kutlar · parlak, kırılgan
+- lyon_h ✓ · kitap toplayan hanım, kocası okumadığını sanır · kitaplıkta çizili satırlar bulur · kocası da gizlice okuyormuş · satır altları
+- marsilya_h ✓ · fırtınada dua eden kadınlara ev açan vali hanımı · kendi oğlunun denize gitmesini engellemek · oğul kararlı · yarı bırakır · dalga dalga
+- krakow_h ✓ · yirmi yıldır aynı kürk için kocasıyla pazarlık · kürkü değil sözü ister · komik · bıkkın sevecen
+- varsova_h ✓ · meclis konuşmalarını kocasına yazan hanım · bir kere kendi adıyla okunsun · kürsüde kocası unutur, o fısıldar · hatip
+- lviv_h ✓ · genç ölen kocanın yerine geçen kardeşle evlendirildi · iki kardeşi ayırmak · evde iki hatıra · dürüst, dağınık
+- wilno_h ✓ · iki mezhepli evde çocukların vaftizi · evi bölmemek · her pazar iki sofra · arabulucu
+- kiev_h ✓ · kocasının Kazak düşmanlarına yara saran hanım · hangi taraf olduğunu sormadan · ahırda yaralılar · hekim
+- minsk_h ✓ · yirmi yaşında, ev işini sevmeyen, kürek çeken hanım · nehirde yarış · kadın olmaz · kocası bahse girmiş · haylaz
+- danzig_h ✓ · deniz kabuğu ve tuhaf eşya odası sahibi · tek boynuz sandığı balina dişi · doğruyu söyleyen genç bilgin · hayali kırılır, yenisi başlar · koleksiyoncu
+- poznan_h ✓ · çocuğu olmayan kontun hanımı, köyün bütün çocuklarının vaftiz anası · yetmiş üç ad gününü unutmamak · takvim · sıcak, telaşlı
