@@ -795,7 +795,7 @@ const _db=duelloBaslat;duelloBaslat=function(o){const r=_db.apply(this,arguments
  try{const d=S.duello;if(d&&d.tip!=='ogretici'&&d.tip!=='ogrreis'&&!d.ogr&&!d.dv113){d.dv113=1;
   const A=arcOf(d);
   if(d.tip==='sokak'){if(d.arc==null)d.arc=Math.floor(Math.random()*ARC.length);const B=ARC[d.arc];d.ad=B.ad+' '+d.ad;d.hasar=Math.round(d.hasar*B.hs);d.sure=Math.max(2.4,Math.round((d.sure+B.su)*10)/10);d.kalan+=B.kal;d.gerek+=B.kal;}
-  const g=1+Math.min(.9,zirh()/70+(S.beceri.dovus||0)/800);d.hasar=Math.round((d.hasar||10)*g*1.3);d.sure=Math.max(2,Math.round(d.sure*0.9*10)/10);if(['sokak','arena','cetelider'].indexOf(d.tip)>=0){d.kalan+=1;d.gerek+=1;}
+  /* 30 Aralık: rakibin vuruşu senin dövüş becerinle birlikte büyüyordu (900 dövüşte neredeyse iki kat), beceri boşa gidiyordu; artık yalnız zırhla büyür */const g=1+Math.min(.9,zirh()/70);d.hasar=Math.round((d.hasar||10)*g*1.3);d.sure=Math.max(2,Math.round(d.sure*0.9*(1+Math.min(.45,(S.beceri.dovus||0)/2000))*10)/10);/* beceri tepki süresini uzatır: 900 dövüşte %45 */if(['sokak','arena','cetelider'].indexOf(d.tip)>=0){d.kalan+=1;d.gerek+=1;}
  }}catch(e){if(window.console)console.error('dv113 baslat',e);}return r;};
 
 /* ---------- ARKA SOKAK TURNUVASI (3 tur) ---------- */

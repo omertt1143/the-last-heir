@@ -118,7 +118,7 @@ const cBek=c=>S.es?bek(S.es,'cocuk',2):Math.max(0,(c.vk52??-99)+2-S.gun);
 
 /* ---------- görünüm ---------- */
 const TUR={lord:'Lord ailesi',tuccar:'Tüccar ailesi',han:'Hancı ailesi',dul:'Dul'};
-const KATKI={lord:'lordla ilişki +25 ve nam',tuccar:'al/sat farkı %1,5 daralır',han:'o şehrin hanı bedava',dul:'200 akçe getirir'};
+const KATKI={lord:'lordla ilişki +25 ve nam',tuccar:'al/sat farkı %1,5 daralır',han:'o şehrin hanı bedava',dul:'100 akçe getirir'};
 const yuz=k=>portre({tip:k.cins==='k'?(k.tur==='dul'?'dul':'kiz'):'delikanli',yas:k.yas,kul:k.kul||SEHIR_KULTUR(k.sehir),seed:k.id+k.ad,ruh:k.gonul>=60?'mutlu':'notr',uid:'a52'+k.id});
 const cYuz=c=>{const y=yil(c.dogum),kul=c.kul||(S.civ&&S.civ.k)||'osm',seed='c'+c.ad+c.dogum;
  return y<15&&window.__cocukImg?window.__cocukImg({yas:y,kul,cins:c.cins,seed}):portre({tip:c.cins==='k'?'kiz':'delikanli',kul,seed,yas:y,uid:'c52'+seed});};
@@ -137,7 +137,7 @@ function katkilar(k){const L=[],ana=k.id===S.es;
  else if(k.tur==='lord'){const c=Object.keys(CITY_EK).find(c=>k.kim&&k.kim.indexOf(CITY_EK[c].lord)===0);L.push([1,'🏛',c?`${esc(CITY_EK[c].lord)} akraban · ilişki ${Math.round((S.lordIliski||{})[c]||0)}`:'Lord ailesiyle akrabasın']);}
  else if(k.tur==='tuccar')L.push([1,'🧳','Al/sat farkın %1,5 dar']);
  else if(k.tur==='han')L.push([1,'🏚',`${esc(CITIES[k.sehir].ad)} hanı sana bedava`]);
- else L.push([1,'💰','Düğünde 200 akçe getirdi']);
+ else L.push([1,'💰','Düğünde 100 akçe getirdi']);
  if(ana){const u=S.gun-(k.son||-99)<=45;L.push([k.gonul>=70&&u,'🪙',k.gonul<70?'Ayda +80 akçe · gönül 70 olunca':u?'Ayda +80 akçe':'Ayda +80 akçe · önce sohbet et']);}
  if(k.ks)L.push([0,'🩺','Çocuğunuz olmuyor · hekim söyledi']);
  const g=IS()[k.id],yr=H5().esYer(k.id);if(yr==='ordu')L.push([1,'⚔',`Orduda · ${H5().ESU[k.tur][2]}`]);else if(yr)L.push([1,'🏛',yr==='kervan'?'Kervanının başında':`${esc(CITIES[yr].ad)} valisi`]);else L.push(g?[1,GV[g.t][0],`${GV[g.t][1]} · ${Math.max(0,g.bit-S.gun)} gün kaldı`]:[0,'📋','Evde · görev ver ya da orduya al']);

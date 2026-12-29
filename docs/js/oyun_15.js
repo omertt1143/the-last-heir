@@ -14,9 +14,9 @@ function kalkan(){const k=S.donanim&&S.donanim.sol;return k&&ZIRHLAR[k]&&ZIRHLAR
 function kalkanVar(){const w=S.donanim&&S.donanim.silah;return !!kalkan()&&!(w&&IKI_EL.includes(w.t));}
 /* bloğun tuttuğu süre oranı (zar değil, duelloGec ile karşılaştırılır): kalkan + güç (dövüş becerisi) − rakibin zorluğu */
 /* 162: blok kırılması dengelendi — kusursuz oynayan normal rakibi ~%85, güçlü finalisti ~%60 yener. Üst üste iki kez kırılmaz, bir düelloda en çok 4 kez kırılır */
-function blokTutar(d){if(d&&(d.sonKir||(d.blokKir||0)>=4))return 1;const K=kalkanVar()?kalkan():null,dv=(S.beceri&&S.beceri.dovus)||0;let p=(K?0.78+K.z/250:0.68)+Math.min(0.08,dv/1000*0.08)-((d&&d.ek)||0)*0.015-((d&&d.hasar||10)>18?0.03:0);return clamp(p,0.6,0.97);}
+function blokTutar(d){if(d&&(d.sonKir||(d.blokKir||0)>=4))return 1;const K=kalkanVar()?kalkan():null,dv=(S.beceri&&S.beceri.dovus)||0;let p=(K?0.78+K.z/250:0.68)+Math.min(0.12,dv/1000*0.12)-((d&&d.ek)||0)*0.015-((d&&d.hasar||10)>18?0.03:0);return clamp(p,0.6,0.97);}
 /* rakibin senin vuruşunu bloklama şansı: ezici silah (gürz, balta) kalkanı daha kolay deler */
-function rakipBlok(d){let p=0.16+((d&&d.ek)||0)*0.03+(d&&d.tip==='arena'?0.04:0);const w=S.donanim&&S.donanim.silah;if(w){try{p-=silahStat(w)[2]/600;}catch(e){}}p-=((S.beceri&&S.beceri.dovus)||0)/5000;return clamp(p,0.04,0.4);}
+function rakipBlok(d){let p=0.16+((d&&d.ek)||0)*0.03+(d&&d.tip==='arena'?0.04:0);const w=S.donanim&&S.donanim.silah;if(w){try{p-=silahStat(w)[2]/600;}catch(e){}}p-=((S.beceri&&S.beceri.dovus)||0)/2500;return clamp(p,0.04,0.4);}
 function silahYerles(w){if(yayMi(w)){if(S.donanim.sirt)S.kiliclar.push(S.donanim.sirt);S.donanim.sirt=w;return 'sirt';}if(S.donanim.silah)S.kiliclar.push(S.donanim.silah);S.donanim.silah=w;if(IKI_EL.includes(w.t)&&kalkan())toast('🛡 Bu silah iki elle tutulur; kalkan düelloda işe yaramaz.');return 'silah';}
 /* yay sırtta da sayılır */
 yayVar=function(){const w=S.donanim&&S.donanim.silah;return !!(yayMi(w)||yayMi(S.donanim&&S.donanim.sirt)||S.kiliclar.some(yayMi));};

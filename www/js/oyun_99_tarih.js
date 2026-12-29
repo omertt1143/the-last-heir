@@ -163,7 +163,9 @@ var KD=function(t){var A=ASKERLER[t],m=/_(ven|alm|mos|kir|ita|fra|leh|saf)$/.exe
 function birimKur(){var A=ASKERLER,q=function(t,o){if(A[t])Object.assign(A[t],o);};
  q('acemi',{ucret:.4,ust:['yeniceri','kemankes']});q('azap',{ust:['sekban']});q('sekban',{egitim:28});
  q('akinci',{ucret:0,ode:'ganimet'});q('sipahi',{ode:'toprak'});q('sipahi_mos',{ode:'toprak'});q('sipahi_saf',{ode:'toprak'});
- ['acemi','azap','okcu','akinci','kemankes','sipahi'].forEach(function(t){q(t+'_kir',{ucret:0,ode:'ganimet'});});q('akinci_saf',{ucret:.8});
+ ['acemi','azap','okcu','akinci','kemankes','sipahi'].forEach(function(t){q(t+'_kir',{ucret:0,ode:'ganimet'});});
+ /* 30 Aralık: Mirza süvarisi maaşsız olduğu hâlde sipahiden güçlüydü. Kırım'ın seçkinleri (Mirza, usta atlı okçu) yarım ulufe alır; ganimetçi değildir, savaşsızlıkta dağılmaz */
+ q('sipahi_kir',{ucret:1.3,ode:undefined});q('kemankes_kir',{ucret:ASKERLER.kemankes?Math.round(ASKERLER.kemankes.ucret*50)/100:.8,ode:undefined});q('akinci_saf',{ucret:.8});
  q('azap_alm',{ucret:1,guc:1.25});q('yeniceri_alm',{ucret:2});/* Doppelsöldner: tam iki kat */
  q('e_via1',{ucret:1.7});q('e_via2',{ucret:3.4});q('yeniceri_mos',{ucret:1.2});q('e_mos1',{ucret:1.4});q('e_mos2',{ucret:2.4});
  q('yeniceri_fra',{ust:undefined});}

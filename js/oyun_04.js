@@ -1176,6 +1176,8 @@ function ekranBaslangic(){const kay=yukle(),sk=UI.girisSek||'ana',yd=yedekBilgi(
 function menuAc(){const o=$('#ov');$('#ovt').textContent='Menü';const oyunda=S&&S.ekran==='oyun';
  $('#ovc').innerHTML=ayarlarHTML(oyunda)+(oyunda?`<label>Oyun</label><button class="alt" data-a="kaydetBtn">💾 Kaydet</button><button class="alt" data-a="ogrTekrar">🎓 Öğreticiyi yeniden oyna</button>${kayitPanelHTML()}<button class="alt" data-a="anaMenu">🏠 Ana menü</button><button class="alt" style="border-color:var(--red);color:var(--red)" data-a="sifirla">${UI.silOnay?'Emin misin? Kayıt silinir':'↺ Yeni hayat (kaydı sil)'}</button>`:'');
  o.hidden=false;}
+/* 30 Aralık: arena ünü üç yılda 28 bin itibara çıkıyordu (Efsane 7 bin). Arenanın ünü Nam salmış'a kadar tam, Şanlı'ya kadar yarım, sonra beşte bir sayılır */
+function arenaUn(n){const i=S.itibar||0;return n*(i<900?1:i<2500?.5:.2);}
 function itibarEkle(n){if(n<0)return;if(n>0)n=n*Z().itibar*(typeof ITIBAR_SERBEST!=='undefined'&&ITIBAR_SERBEST?1:1.15);S.itibar=Math.max(0,Math.round(S.itibar+n));if(n<0&&n<=-3&&typeof toast==='function'){try{toast('Nam kaybı: '+Math.round(-n));}catch(e){}}}
 
 /* ================= ADIM 33: MEVSİMLİ VE CANLI HARİTA, KATEGORİLİ DEMİRCİ ================= */
@@ -1435,7 +1437,7 @@ function duelloBitir(z){const d=S.duello,p=snap();d.bitti=true;d.zafer=z;let m;
  if(d.tip==='ogretici'){kazan('dovus',10);m=z?`${d.ad}: "Bileğin sağlam! Yolda bu hamleleri unutma."`:`${d.ad} seni yere indirdi ama elini uzattı: "Önce hamlesini oku, sonra karşılık ver."`;}
  else if(d.tip==='ogrreis'){if(z){kazan('dovus',12);itibarEkle(5);S.say=S.say||{};S.say.haydut=(S.say.haydut||0)+1;m=`${d.ad} toza düştü; adamları dağılıp kaçtı.`;}else{kazan('dovus',6);m=`${d.ad} seni yere serdi; ama köylüler yetişince haydutlar kaçtı.`;}}
  else if(d.tip==='turnuva'){m=turnuvaSonuc(z);}
- else if(d.tip==='arena'){if(z){S.para+=d.odul;itibarEkle(d.nm);kazan('dovus',16);m=`${d.ad} yere serildi! ${d.odul} akçe ödül aldın.`;}else{kazan('dovus',8);m=`${d.ad} seni yendi. Ders aldın, giriş ücreti gitti.`;}S.arenaLog.unshift(m);S.arenaLog=S.arenaLog.slice(0,6);}
+ else if(d.tip==='arena'){if(z){S.para+=d.odul;itibarEkle(arenaUn(d.nm));kazan('dovus',16);m=`${d.ad} yere serildi! ${d.odul} akçe ödül aldın.`;}else{kazan('dovus',8);m=`${d.ad} seni yendi. Ders aldın, giriş ücreti gitti.`;}S.arenaLog.unshift(m);S.arenaLog=S.arenaLog.slice(0,6);}
  else{if(z){kazan('dovus',18);itibarEkle(Math.max(2,Math.round(zaferNam(d.sayi)/namBolen())));m=`${d.ad==="Ödül avcısı"?d.ad:"Reis "+d.ad} toza düştü; adamları dağılıp kaçtı.`+hayduttanZafer();}else{const k=Math.max(5,Math.round(S.para*0.15));S.para=Math.max(0,S.para-k);kazan('dovus',6);m=`Reise yenildin. Seni soyup bıraktılar: ${k} akçe gitti.`;}}
  d.sonMetin=m;d.chg=fark(p);}
 function duelloKapat(){const d=S.duello;clearTimeout(DUEL_T2);clearTimeout(DUEL_A);S.duello=null;

@@ -81,7 +81,7 @@ function arenaDovus(i,tarz){const r=ARENA[i];
  if(S.itibar<r.itibar)return 'Bu rakip seninle dövüşmez: itibar '+r.itibar+' gerekir.';
  if(S.para<5)return 'Giriş ücretine paran yetmiyor.';
  S.para-=5;const g=oyuncuGuc(tarz);let m;
- if(g>=r.guc){S.para+=r.odul;itibarEkle(r.nm);kazan('dovus',16);m=`${r.ad} ile dövüştün ve yendin (güç ${g} / ${r.guc}). ${r.odul} akçe ödül aldın.`;}
+ if(g>=r.guc){S.para+=r.odul;itibarEkle(typeof arenaUn==='function'?arenaUn(r.nm):r.nm);kazan('dovus',16);m=`${r.ad} ile dövüştün ve yendin (güç ${g} / ${r.guc}). ${r.odul} akçe ödül aldın.`;}
  else{kazan('dovus',8);m=`${r.ad} seni yere serdi (güç ${g} / ${r.guc}). Ders aldın, ama giriş ücreti gitti.`;}
  S.arenaLog.unshift(m);S.arenaLog=S.arenaLog.slice(0,6);return m;}
 /* ================= DÜNYA HARİTASI ================= */
@@ -297,7 +297,7 @@ function evlilikTeklif(k){const E=CITY_EK[k.sehir];const meh=MEHIR[k.tur];const 
   if(k.tur==='lord'){S.lordIliski[k.sehir]=clamp((S.lordIliski[k.sehir]||0)+25,-100,100);itibarEkle(Math.round(150/namBolen()));bon=`${E.lord} artık akraban: ilişki +25.`;}
   else if(k.tur==='tuccar')bon='Eşinin ailesi tüccar: al/sat farkın %1,5 daralır.';
   else if(k.tur==='han')bon=`${CITIES[k.sehir].ad} hanında konaklamak artık bedava.`;
-  else{S.para+=200;bon='Eşin önceki evliliğinden 200 akçe getirdi.';}
+  else{/* 30 Aralık: mehir 150 iken 200 getirmesi evliliği kâra çeviriyordu */S.para+=100;bon='Eşin önceki evliliğinden 100 akçe getirdi.';}
   const ipek=S.donanim.kiyafet==='ipek';if(ipek)itibarEkle(Math.round(80/namBolen()));
   m=`Düğün davulları çaldı! ${k.ad} ile evlendin. ${bon}${ipek?' İpek düğün kıyafetin sayesinde itibarın da arttı.':''}`;gunlukYaz(`${k.ad} ile evlendin (${CITIES[k.sehir].ad}).`);S.dugun={es:k.id,ipek,m};S.sohbet=null;return;}
  S.sohbet.sonuc={m,d:0};S.son={metin:m,chg:fark(p)};}
