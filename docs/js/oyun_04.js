@@ -155,7 +155,7 @@ function tuccarSekHTML(){const sk=UI.tucSek||'terzi';return `<div class="seg wra
 
 /* ---- oyuncu kervanları ---- */
 /* 29 Aralık ikinci tur: kervan yılda bedelinin ~%190'ını getiriyordu */
-const KERVAN_BEDEL=10000, KERVAN_OLCEK=0.35;
+const KERVAN_BEDEL=10000, KERVAN_OLCEK=0.25;
 function ticSans(){const r=Math.random();let m;if(r<.12)m=-.3-Math.random()*.4;else if(r<.42)m=.2+Math.random()*.6;else if(r<.82)m=.8+Math.random()*.8;else m=2+Math.random()*2;return m/1.1;}
 const kervanMax=()=>Math.min(6,1+nam());
 const hamGun=(a,b)=>Math.max(1,Math.round(Math.hypot(CITIES[a].x-CITIES[b].x,CITIES[a].y-CITIES[b].y)/5.8));
@@ -1054,7 +1054,7 @@ function emlakAl(t,c,urun){S.emlak=S.emlak||[];const T=EMLAK_TUR[t],f=emlakBedel
  return `${T.ad} artık senin (${f} akçe). ${t==='ciftlik'?(mevsim()==='ilkbahar'?'Tam ekim zamanı!':'İlkbaharda ekmeyi unutma.'):''}`;}
 /* maden de han ve liman gibi: haftalık değer bedelin onda biri + ücret; dörtten çok mülkte aynı fren */
 /* han ve iskelenin haftalık getirisi, alış bedelinin payı (29 Aralık denge: 0.1 iken han 3 ayda kendini ödüyordu) */
-const EMLAK_HAFTA=0.009;/* 29 Aralık ikinci tur: 0.025'ti */
+const EMLAK_HAFTA=0.008;/* 29 Aralık ikinci tur: 0.025'ti */
 /* dörtten çok mülkte her birinin geliri azalır (29 Aralık denge: 0.12 iken 62 hanla sınırsız büyüyordu, 0.3); ekrandaki yazı, rapor ve kese aynı payı kullanır */
 function mulkFren(){const n=(S.emlak||[]).length;return n>4?1/(1+0.3*(n-4)):1;}
 function madenVerim(e){const k=mulkFren(),ust=(EMLAK_TUR.maden.b*(0.7+CITY_EK[e.sehir].b*0.15)*0.1+100)*e.lvl/MALLAR[e.urun].b;

@@ -132,7 +132,9 @@ window.__dg156={dengele,DEVIR};
 /* ===== ADIM 156d: tefecilik (açık kredi → bağımlılık → haciz), savunmasız şehir çekimi, Nizam paneli ===== */
 (function(){
 const TF=()=>{S.tf156=S.tf156||{kr:{},soh:0,sonHacz:-999,haczN:0,kac:{},log:[]};S.tf156.serm=S.tf156.serm||0;S.tf156.mek=S.tf156.mek||[];return S.tf156;};
-const CAPK={kolay:3000,normal:4000,zor:5500,efsane:7000},FAIZ={kolay:0.03,normal:0.025,zor:0.02,efsane:0.015};
+/* 29 Aralık yeni ekonomi: borçla şehir 4-12 bine geliyor, 1-3 ayda kendini çıkarıyordu; sınır üç kat. Bannerlord'da yerleşim takası Ticaret'in son yeteneğidir, burada ticaret 1000 */
+const HACIZ_TICARET=1000;
+const CAPK={kolay:9000,normal:12000,zor:16500,efsane:21000},FAIZ={kolay:0.03,normal:0.025,zor:0.02,efsane:0.015};
 const zk=()=>(S&&S.zorluk)||'normal';
 const cap=c=>CITY_EK[c].b*(CAPK[zk()]||4000);
 const bag=c=>{const k=TF().kr[c];return k?k.borc/cap(c):0;};
@@ -151,7 +153,7 @@ function tahsil(c){const T=TF(),k=T.kr[c];if(!k||k.borc<=0)return 'Alacak yok.';
  const oran=bag(c)>=1?0.15:0.35,al=k.borc<=300?k.borc:Math.round(k.borc*oran);T.serm=(T.serm||0)+al;k.borc-=al;k.son=S.gun;T.soh=Math.min(10,T.soh+0.5);S.lordIliski[c]=Math.max(-100,(S.lordIliski[c]||0)-8);if(k.borc<=0){delete T.kr[c];delete T.kac[c];return `${CITY_EK[c].lord} son ${fk(al)} akçeyi de ödedi; borç kapandı.`;}
  return `${CITY_EK[c].lord} zorla ${fk(al)} akçe ödedi. Kalan borç ${fk(k.borc)}; para bankadaki sermayene döndü. İlişki −8, tefeci şöhreti +0.5.`;}
 function hacizHaz(c){if(sahipOf(c)==='oyuncu')return 'Bu şehir zaten senin.';const T=TF(),k=T.kr[c];if(!k)return 'Bu lorda borç vermedin.';if(k.borc<cap(c))return 'Haciz için borç şehrin sınırına (%100) ulaşmalı.';if(S.gun-k.ilk<60)return `Borç yeterince eskimedi: ${60-(S.gun-k.ilk)} gün daha bekle (lord henüz sana muhtaç değil).`;
- if(S.gun-T.sonHacz<90)return `Lordlar seni izliyor; son hacizden ${90-(S.gun-T.sonHacz)} gün geçmeli.`;if(typeof nam==='function'&&nam()<1)return 'Haciz için en az “Tanınan” nam gerek.';return null;}
+ if(S.gun-T.sonHacz<90)return `Lordlar seni izliyor; son hacizden ${90-(S.gun-T.sonHacz)} gün geçmeli.`;if(typeof nam==='function'&&nam()<1)return 'Haciz için en az “Tanınan” nam gerek.';if(((S.beceri&&S.beceri.ticaret)||0)<HACIZ_TICARET)return `Kadı ancak ticarette ustalaşmış birinin (ticaret ${HACIZ_TICARET}) şehir haczine hükmeder; seninki ${Math.floor((S.beceri&&S.beceri.ticaret)||0)}.`;return null;}
 function haciz(c){const e=hacizHaz(c);if(e)return e;const T=TF(),eski=sahipOf(c),k=T.kr[c];
  S.sahip=S.sahip||{};S.mulk=S.mulk||{};S.sahip[c]='oyuncu';S.mulk[c]={garnizon:40,vergi:'orta',huzur:40,vali:null,alinan:S.gun,eski,eskiLord:CITY_EK[c].lord,tefeci:1};S.lordIliski[c]=60;
  try{lordUygula();}catch(e){}delete T.kr[c];delete T.kac[c];T.sonHacz=S.gun;T.haczN++;T.soh=Math.min(10,T.soh+2);
@@ -187,7 +189,7 @@ function ay(){const T=TF();const f=FAIZ[zk()]||0.025;try{mektup();}catch(e){}
 const _gi=gunIsle;gunIsle=function(){const r=_gi.apply(this,arguments);try{if(S&&S.ekran==='oyun'){if(S.gun%30===11)ay();else if(S.gun%7===3&&Math.random()<0.35)mektup();}}catch(e){if(window.console)console.error('tefeci156',e);}return r;};
 /* --- arayüz: sarraf bölümü --- */
 function tefHTML(c){if(sahipOf(c)==='oyuncu')return '';const T=TF(),k=T.kr[c],mes=!!S.aktif,il=S.lordIliski[c]||0;
- let h=`<div class="sec"><h4>🏦 Tefecilik · açık kredi</h4><p class="note">Lorda borç ver; faiz her ay işler (%${Math.round((FAIZ[zk()]||0.025)*1000)/10}). Borç şehrin sınırına varınca kadı hükmüyle şehri devralırsın: savaşsız, düşmansız. Ama şehir savunmasız gelir, lordlar “tefeci” der. Şöhretin: <b>${T.soh.toFixed(1)}/10</b>.</p>`;
+ let h=`<div class="sec"><h4>🏦 Tefecilik · açık kredi</h4><p class="note">Lorda borç ver; faiz her ay işler (%${Math.round((FAIZ[zk()]||0.025)*1000)/10}). Borç şehrin sınırına varınca kadı hükmüyle şehri devralırsın: savaşsız, düşmansız; ama kadı bunu yalnız ticarette ustalaşmış birine (ticaret ${HACIZ_TICARET}) verir. Ama şehir savunmasız gelir, lordlar “tefeci” der. Şöhretin: <b>${T.soh.toFixed(1)}/10</b>.</p>`;
  if(k){const b=bag(c),d=b<0.3?'rahat':b<0.7?'bağımlı':b<1?'sana muhtaç':'batık';
   h+=`<p class="note">${esc(CITY_EK[c].lord)}: borç <b>${fk(k.borc)}</b> / sınır ${fk(cap(c))} → <b>${d}</b> (%${Math.round(b*100)}).${T.kac[c]?` ⚠ Kaçıyor: ${T.kac[c].bit-S.gun} gün.`:''}</p><div class="chips"><button class="chip" data-a="krl" data-t="t156" data-k="tahsil" data-c="${c}" ${mes?'disabled':''}>💸 Borcu tahsil et<small>Borcun %${b>=1?15:35}'i nakit; ilişki −8, şöhret +0.5.</small></button><button class="chip" data-a="krl" data-t="t156" data-k="haciz" data-c="${c}" ${(mes||hacizHaz(c))?'disabled':''}>📜 Haciz: şehri devral<small>${hacizHaz(c)||'Borç sınıra ulaştı; savaşsız devralırsın (garnizon 25, huzur 35).'}</small></button></div>`;}
  h+=`<div class="chips">${[500,1500,4000].map(n=>`<button class="chip" data-a="krl" data-t="t156" data-k="kredi" data-c="${c}" data-n="${n}" ${(mes||S.para<n||(il<10&&n>500)||T.soh>=5)?'disabled':''}>🏦 ${n} akçe kredi<small>${(il<10&&n>500)?'Lord seni tanımıyor: önce 500’lük küçük kredi ver (ilişki 10 gerek).':T.soh>=5?'Şöhretin kötü; kapılar kapalı.':'Borç artar, bağımlılık büyür.'}</small></button>`).join('')}</div></div>`;return h;}
