@@ -568,7 +568,7 @@ try{const _oh=olumHTML;olumHTML=function(){let h=_oh.apply(this,arguments);try{i
  const _ah=aktifHedef;aktifHedef=function(){const Z=ZY();if(!Z||Z.adim<1||Z.adim>ZN.length)return _ah.apply(this,arguments);
   const s=ZN[Z.adim-1],N=ZN[Z.adim];
   try{if(N){let nc=false;try{nc=N.cond();}catch(e){}if(nc&&!N.loc()){const k=N.kisi();return {i:'📍',m:`Uğra: ${N.yer?N.yer():'Han'}`,ip:`${k.ad} (${k.rol}) seni orada bekliyor.`};}}
-   if(s&&s.tamam&&s.tamam()){const k=N?N.kisi():null;return {i:'⏳',m:(typeof s.bekle==='function'?s.bekle():s.bekle)||'Bu iş tamam.',ip:N?`Sonra ${N.yer?N.yer():'handa'} tarafında ${k.rol.toLowerCase()} biri seni arayacak.`:''};}}catch(e){}
+   if(s&&s.tamam&&s.tamam()){const k=N?N.kisi():null;return {i:'⏳',m:(typeof s.bekle==='function'?s.bekle():s.bekle)||'Bu iş tamam.',ip:N?`Sonra ${N.yer?N.yer():'handa'} tarafında ${k.rol.toLocaleLowerCase('tr')} biri seni arayacak.`:''};}}catch(e){}
   return _ah.apply(this,arguments);};
 })();
 /* 163: aile işleri yalnız evde — karakter ekranında aile yalnız bilgi olarak görünür */

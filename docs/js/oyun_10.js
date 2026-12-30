@@ -727,7 +727,7 @@ krlTik=function(a,b){if(a==='mg112'){const d=b.dataset||{},g=d.g;
    baslat(g,{d:Math.min(2,(S.beceri[IS[g].xp]||0)>300?0:1)},sk=>{yap(()=>{try{return isBitir(g,sk);}catch(e){if(window.console)console.error('isBitir',e);return null;}});});return true;}
   return true;}
  if(a==='salon112'){const c=S.sehir;yap(()=>{const A=A9();A.salon=A.salon||{};if(A.salon[c])return null;A.salon[c]=true;
-   return `🏰 Divan töreninin ardından ${CITY_EK[c].unvan.toLowerCase()} ${CITY_EK[c].lord} seni salonda eşiyle tanıştırdı. Kadın ince bir tebessümle başını eğdi; bu kapının ardında "Gizli işler" var. Şehir meydanında 💋 Gizli işler kapısı açıldı.`;});return true;}
+   return `🏰 Divan töreninin ardından ${CITY_EK[c].unvan.toLocaleLowerCase('tr')} ${CITY_EK[c].lord} seni salonda eşiyle tanıştırdı. Kadın ince bir tebessümle başını eğdi; bu kapının ardında "Gizli işler" var. Şehir meydanında 💋 Gizli işler kapısı açıldı.`;});return true;}
  return _kt.apply(this,arguments);};
 
 /* ---------------- ARKA SOKAK: Yasak bilgi sekmesine işler ---------------- */

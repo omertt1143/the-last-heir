@@ -663,7 +663,7 @@ if(typeof document!=='undefined'&&document.body&&document.addEventListener){
   else if(k==='talim'){kapat();window.__yl199.git({panel:'arena'})();}
   else if(k==='soz'){UI.o173s=(UI.o173s||0)+1;render();}
   else if(k==='ata'){const r=b.dataset.r,kim=b.dataset.k||null;const T=rolDuzen();if(kim)RK.forEach(q=>{if(q!==r&&T[q]===kim)T[q]=null;});T[r]=kim;S.rol173el[r]=!kim;if(kim)S.rol173el[r]=true;kapat();kaydet();render();
-   toast(kim?`${ROL[r].ik} ${kim==='ben'?'Görevi sen üstlendin':kim+' artık '+ROL[r].ad.toLowerCase()}.`:`${ROL[r].ik} ${ROL[r].ad} görevi boş.`);}}catch(e){}},true);
+   toast(kim?`${ROL[r].ik} ${kim==='ben'?'Görevi sen üstlendin':kim+' artık '+ROL[r].ad.toLocaleLowerCase('tr')}.`:`${ROL[r].ik} ${ROL[r].ad} görevi boş.`);}}catch(e){}},true);
  /* terfi düğmesi açılırda; işlem bitince pencereyi kapat */
  document.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('#o173ov [data-a="terfi"]');if(b)setTimeout(kapat,30);},true);
  const st=document.createElement('style');st.id='o173css';st.textContent=`

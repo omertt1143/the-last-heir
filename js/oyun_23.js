@@ -38,7 +38,7 @@ KR.pusu={sure:14,vars:1,baslik:()=>`🗡 Yolda pusu`,
 KR.isyan={sure:15,vars:2,baslik:v=>`🔥 ${CDE(v.c)} ekmek isyanı`,metin:()=>'Aç kalabalık fırınları basıyor, subaşının konağına taş atılıyor. Ne emredersin?',
  sec:v=>{const F=window.__nr225f;return [['🌾 Ambarları aç','akçe · isyan söner, sadakat +',()=>F.isyanSec(v.c,'ambar')],['⚔ Askerleri sal','korku + · sadakat −12',()=>F.isyanSec(v.c,'asker')],['⏳ Bekle, kendi söner','garnizon ve refah zarar görür',()=>F.isyanSec(v.c,'bekle')]];}};
 KR.yara={sure:18,vars:0,baslik:v=>`${window.__yr224f.T[v.t].ik} Ağır yara`,metin:v=>`${window.__yr224f.OLAY[v.t]} Cerrah bekliyor: "Ya sararız, iz kalır; ya da şansımızı deneriz. Çabuk karar ver, kan kaybediyorsun."`,
- sec:v=>{const F=window.__yr224f,t=F.T[v.t];return [['🩹 Bırak, sarsınlar',`${t.ad}: ${t.not}`,()=>{F.ekle(v.t);return `${t.ik} Yaran sarıldı; ${t.ad.toLowerCase()} artık senin bir parçan.`;}],['⚕ Riskli tedavi',`şans ≈%${F.sansY()} · tutmazsa yara kalır, travma +10`,()=>F.tedavi(v.t)]];}};
+ sec:v=>{const F=window.__yr224f,t=F.T[v.t];return [['🩹 Bırak, sarsınlar',`${t.ad}: ${t.not}`,()=>{F.ekle(v.t);return `${t.ik} Yaran sarıldı; ${t.ad.toLocaleLowerCase('tr')} artık senin bir parçan.`;}],['⚕ Riskli tedavi',`şans ≈%${F.sansY()} · tutmazsa yara kalır, travma +10`,()=>F.tedavi(v.t)]];}};
 /* ---------- motor ---------- */
 const CFGK=()=>{try{return !!(CFG&&CFG.kriz226Kapali);}catch(e){return false;}};
 function ac(tip,veri,def){if(def)KR[tip]=def;const D=KR[tip];if(!D||!S)return false;if(S.kr226)return false;

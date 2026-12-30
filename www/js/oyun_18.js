@@ -50,7 +50,7 @@ function hamle(k){const C=S.cephe;if(!C||C.bitti)return;hedefDuzelt(C);const e=C
   else{M.push(`${neden||'İsabet'} (−${n})`);fx(C,C.d.indexOf(x),'vur','💥 −'+n);}};
  if(k==='hizli'){const bitkin=C.en<0;if(bitkin)C.en=0;
   if(bitkin&&R()<0.5){M.push('Nefesin kesik; vuruşun boşa gitti.');fx(C,C.hedef,'blok','boşa');}
-  else if(e.t==='kalkan'&&e.kalkan&&!yanAcik(C,e)){M.push(`Kılıcın ${e.ad.toLowerCase()} kalkanına çarptı.`);fx(C,C.hedef,'blok','🛡 KALKAN');}
+  else if(e.t==='kalkan'&&e.kalkan&&!yanAcik(C,e)){M.push(`Kılıcın ${e.ad.toLocaleLowerCase('tr')} kalkanına çarptı.`);fx(C,C.hedef,'blok','🛡 KALKAN');}
   else if(e.t==='komutan'&&!e.dengesiz){M.push(`${e.ad} hızlı vuruşunu kolayca savuşturdu.`);fx(C,C.hedef,'blok','SAVUŞTURDU');}
   else if(e.t==='mizrak'&&e.sira===1){iptal=e;vur(e,2,'Menzili kapattın, mızrağın içine girdin!');}
   else vur(e,e.dengesiz?2:1,e.dengesiz?'Dengesi bozukken vurdun!':e.t==='kalkan'?'Yanından açık buldun!':'');}

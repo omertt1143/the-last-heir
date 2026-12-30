@@ -69,20 +69,22 @@ document.addEventListener('click',e=>{const b=e.target&&e.target.closest&&e.targ
 
 /* ---------- 5) erken ticaret (Ömer, 30 Aralık "hepsi"): küçük satıcı gümrüğü ve sınır harcı yumuşar ----------
    Satışın ilk 300 akçesi gümrüksüzdür (esnaf muafiyeti); büyük satışta oran eskisi gibi kalanın üstüne biner, geç oyun neredeyse değişmez.
-   Yükü 300 akçeden az olan yolcu sınırda 20 yerine 5 akçe öder. */
-T.MUAF=300;T.HARC_AZ=5;
+   Yükü 300 akçeden az olan yolcu sınırda 20 yerine 5 akçe öder.
+   Acemi tüccar: kesesi ve yükü birlikte 3.000 akçeyi bulmayan oyuncu gümrük ve sınır harcı ödemez (ilk saatlerde kâr yolda erimesin). */
+T.MUAF=300;T.HARC_AZ=5;T.ACEMI=3000;
+const acemi=()=>{try{return (S.para||0)+yukDeger()<T.ACEMI;}catch(e){return false;}};
 const sat0=gfn('sat');
-if(sat0){window.__tp99t=function(g,n){const p0=S.para||0;const G=S.gm234=S.gm234||{izin:{},top:0};const t0=G.top||0;const r=sat0.apply(this,arguments);
-  try{const v=(G.top||0)-t0;if(v>0){const kaz=(S.para||0)-p0+v;const geri=Math.min(v,Math.round(v*Math.min(1,T.MUAF/Math.max(1,kaz))));if(geri>0){S.para+=geri;G.top-=geri;const yeni=v-geri;
-   if(S.son&&S.son.metin)S.son.metin=String(S.son.metin).replace(/ · 🛃 Gümrük −\d+ akçe \(%(\d+)\)/,(m,o)=>yeni>0?` · 🛃 Gümrük −${yeni} akçe (%${o}, ilk ${T.MUAF} akçe muaf)`:` · 🛃 Gümrük yok: ilk ${T.MUAF} akçe muaf`);}}}catch(e){}return r;};
+if(sat0){window.__tp99t=function(g,n){const p0=S.para||0,ac0=acemi();const G=S.gm234=S.gm234||{izin:{},top:0};const t0=G.top||0;const r=sat0.apply(this,arguments);
+  try{const v=(G.top||0)-t0;if(v>0){const kaz=(S.para||0)-p0+v;const ac=ac0;const geri=ac?v:Math.min(v,Math.round(v*Math.min(1,T.MUAF/Math.max(1,kaz))));if(geri>0){S.para+=geri;G.top-=geri;const yeni=v-geri;
+   if(S.son&&S.son.metin)S.son.metin=String(S.son.metin).replace(/ · 🛃 Gümrük −\d+ akçe \(%(\d+)\)/,(m,o)=>ac?' · 🛃 Gümrük yok: acemi tüccarsın':yeni>0?` · 🛃 Gümrük −${yeni} akçe (%${o}, ilk ${T.MUAF} akçe muaf)`:` · 🛃 Gümrük yok: ilk ${T.MUAF} akçe muaf`);}}}catch(e){}return r;};
  yaz('sat');}
 const yukDeger=()=>{try{let t=0;for(const g in (S.stok||{})){const n=+S.stok[g]||0;if(n>0&&MALLAR[g]&&!MALLAR[g].ozel)t+=n*(MALLAR[g].b||0);}return t;}catch(e){return 999;}};
-T.harcAz=()=>yukDeger()<T.MUAF;
+T.harcAz=()=>yukDeger()<T.MUAF;T.harc=()=>acemi()?0:T.harcAz()?T.HARC_AZ:SINIR_HARC;
 const yB=gfn('yolBilgi');
-if(yB){window.__tp99t=function(){const r=yB.apply(this,arguments);try{if(r&&r.sinir&&T.harcAz())r.gider=Math.max(0,r.gider-(SINIR_HARC-T.HARC_AZ));}catch(e){}return r;};yaz('yolBilgi');}
+if(yB){window.__tp99t=function(){const r=yB.apply(this,arguments);try{if(r&&r.sinir)r.gider=Math.max(0,r.gider-(SINIR_HARC-T.harc()));}catch(e){}return r;};yaz('yolBilgi');}
 const yBas=gfn('yolaBasla');
-if(yBas){window.__tp99t=function(){const az=T.harcAz(),p0=S.para;const L0=(S.gunluk||[])[0];const r=yBas.apply(this,arguments);
-  try{const L=(S.gunluk||[])[0];if(az&&L&&L!==L0&&/sınırını geçtin \(\d+ akçe gümrük\)/.test(L.m)){S.para+=SINIR_HARC-T.HARC_AZ;L.m=L.m.replace(/\(\d+ akçe gümrük\)/,`(${T.HARC_AZ} akçe; yükün az)`);}}catch(e){}return r;};yaz('yolaBasla');}
+if(yBas){window.__tp99t=function(){const h=T.harc(),ac=acemi();const L0=(S.gunluk||[])[0];const r=yBas.apply(this,arguments);
+  try{const L=(S.gunluk||[])[0];if(h<SINIR_HARC&&L&&L!==L0&&/sınırını geçtin \(\d+ akçe gümrük\)/.test(L.m)){S.para+=SINIR_HARC-h;L.m=L.m.replace(/\(\d+ akçe gümrük\)/,ac?'(acemi tüccara harç yok)':`(${h} akçe; yükün az)`);}}catch(e){}return r;};yaz('yolaBasla');}
 
 /* ---------- 6) ilk saatte gün: şehirde üç dövüş ya da ders bir gün eder ----------
    Eskiden gün yalnız yolda ve uykuda akıyordu; öğretici boyunca takvim 0. günde kalıyordu. Arena, sokak ve eğitimde enerji harcayan her iş günün üçte biridir,
@@ -104,6 +106,19 @@ function vakifOneri(){try{if(S.para<10000||!window.VAKIF&&typeof VAKIF==='undefi
 T.hedef=function(){try{if(!S||ogr())return null;const v=vakifOneri();if(v)return Object.assign({ik:'🏛'},v);const s=window.__uf84&&window.__uf84.satir();if(!s||!s.m)return null;return {ik:'🌅',m:s.m,ip:s.ip||''};}catch(e){return null;}};
 const sH2=gfn('sehirHTML');
 if(sH2){window.__tp99t=function(){let h=sH2.apply(this,arguments);try{const x=T.hedef();if(x&&typeof h==='string'){const sat=`<div class="tp99h" style="margin:4px 10px 0;padding:5px 10px;border-radius:10px;background:rgba(20,12,4,.55);font-size:12.5px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${x.ik} <b>${esc(x.m)}</b>${x.ip?` <small style="opacity:.75">· ${esc(x.ip)}</small>`:''}</div>`;h=sat+h;}}catch(e){}return h;};yaz('sehirHTML');}
+
+/* ---------- 9) Türkçe ondalık virgül (30 Aralık cila) ----------
+   Ekranda "süre 3.2 sn", "güç 1.8", "günde 0.4 akçe", "Şöhretin 0.0/10" gibi noktalı ondalıklar çıkıyordu; binlik ayırıcı (2.000) dokunulmaz.
+   Yalnız görünen yazı düğümleri değişir (öznitelik, stil, SVG koordinatı değişmez); İngilizcede nokta kalır. */
+const ONDALIK=/(^|[^\d.,\w])(\d+)\.(\d{1,2})(?![\d.]|\w)/g;
+T.virgul=t=>String(t).replace(ONDALIK,'$1$2,$3');
+const ingilizce=()=>{try{return localStorage.getItem('tlh_dil')==='en';}catch(e){return false;}};
+function virgulle(kok){try{if(!kok||!document.createTreeWalker||ingilizce())return;const w=document.createTreeWalker(kok,4,null);let n;const L=[];while((n=w.nextNode())){const p=n.parentNode&&n.parentNode.nodeName;if(p==='STYLE'||p==='SCRIPT'||p==='TEXTAREA')continue;if(/\d\.\d/.test(n.nodeValue))L.push(n);}
+  L.forEach(n=>{const v=T.virgul(n.nodeValue);if(v!==n.nodeValue)n.nodeValue=v;});}catch(e){}}
+const rn=gfn('render');
+if(rn){window.__tp99t=function(){const r=rn.apply(this,arguments);try{virgulle(document.getElementById&&document.getElementById('app'));}catch(e){}return r;};yaz('render');}
+const ts=gfn('toast');
+if(ts){window.__tp99t=function(m){return ts.call(this,ingilizce()?m:T.virgul(m));};yaz('toast');}
 
 /* ---------- 4) ordu ekranında gider kalem kalem ---------- */
 const oH=gfn('orduHTML');

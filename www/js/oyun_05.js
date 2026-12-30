@@ -421,7 +421,7 @@ function savasEmir2(k){const sv=S.savas;if(!sv||sv.bitti)return;if(sv.faz==='son
  const iyi=m>=1.7,kotu=m<=0.7;
  sv.dmoral=clamp(sv.dmoral-(dk/Math.max(1,once))*90*(0.55+0.45*F)-(iyi?14:kotu?-4:3)*F,0,100);
  S.asker.moral=clamp(S.asker.moral+(iyi?8:kotu?-8:0)*F-(kb/Math.max(1,S.asker.sayi+kb))*60*(0.55+0.45*F),0,100);
- const metin=iyi?`${ad} tam yerinde! ${DNIYET[n].kisa} çöktü.`:kotu?`${ad} ters düştü: düşman ${DNIYET[n].kisa.toLowerCase()} yaptı.`:`${ad}: çetin bir çarpışma.`;
+ const metin=iyi?`${ad} tam yerinde! ${DNIYET[n].kisa} çöktü.`:kotu?`${ad} ters düştü: düşman ${DNIYET[n].kisa.toLocaleLowerCase('tr')} yaptı.`:`${ad}: çetin bir çarpışma.`;
  sv.son={k,n,dk,bk:kb,iyi,kotu,metin,id:(sv.son?sv.son.id:0)+1};sv.anim=k;sv.sonNiyet=n;sv.sonKayip=kb;sv.animN=(sv.animN||0)+1;
  sv.kayit.push(`${metin} Düşman −${dk}, sen −${kb}.`);sv.tur++;kazan('taktik',iyi?3:1);
  if(sv.kendin){S.asker.moral=clamp(S.asker.moral+3,0,100);kazan('dovus',8);if(kb>dk&&zirh()<20&&!sv.yarali){sv.yarali=true;sv.kayit.push('Göğüs göğüse çarpışmada yaralandın!');}}

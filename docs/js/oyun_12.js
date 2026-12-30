@@ -309,7 +309,7 @@ window.__hrBolum=bolum;try{const _kk=krallikHTML;krallikHTML=function(){let h=_k
 const _kt=krlTik;
 krlTik=function(a,b){const d=b&&b.dataset;if(!(a==='krl'&&d&&d.t==='hr142'))return _kt.apply(this,arguments);
  const A=A9(),H=HR();if(!A||!A.hr.length||S.aktif||S.savas||S.duello||S.enc)return true;let m=null,chg=[];
- if(d.k==='lv'){const n=LV[H.lv+1];if(!n||S.para<n[1])return true;S.para-=n[1];H.lv++;m=`🏛 Harem dairesi ${n[0].toLowerCase()} oldu; hanımlar memnun.`;chg=[['−'+fm(n[1])+' akçe',false]];}
+ if(d.k==='lv'){const n=LV[H.lv+1];if(!n||S.para<n[1])return true;S.para-=n[1];H.lv++;m=`🏛 Harem dairesi ${n[0].toLocaleLowerCase('tr')} oldu; hanımlar memnun.`;chg=[['−'+fm(n[1])+' akçe',false]];}
  else if(d.k==='aga'){if(H.aga||S.para<300)return true;S.para-=300;H.aga=true;m='🗝 Harem ağası kapıda nöbete başladı; dedikodu ve zehir girişimleri ona takılacak.';chg=[['−300 akçe',false]];}
  else if(d.k==='agaKov'){H.aga=false;m='🚪 Harem ağası görevden alındı.';}
  else if(d.k==='senlik'){const sn=window.__a52.senlik();if(S.para<sn.f||senB())return true;S.para-=sn.f;H.sen=S.gun;A.hr.forEach(w=>{w.gonul=cl(w.gonul+sn.g,0,100);w.kisk=cl(w.kisk-10,0,100);});itibarEkle(3);m='🎉 Haremde şenlik düzenlendi; müzik, şerbet ve ikram. Herkes keyifli.';chg=[['Gönül +'+sn.g,true],['Kıskançlık −10',true],['Nam +3',true]];}
@@ -406,7 +406,7 @@ krlTik=function(a,b){const d=b&&b.dataset;if(!(a==='krl'&&d&&(d.t==='vs143'||d.t
    savasBaslat({ad:A.ad,sayi:n});const sv=S.savas;sv.sf='yol';sv.sft=t;sv.sfz=f.z;
    if(t==='pusu'){sv.arazi='orman';sv.dmoral=Math.max(10,sv.dmoral-15);}if(t==='kusatma')sv.arazi='gecit';if(t==='baskin')sv.max=3;else if(n>=600)sv.max=8;else if(n>=400)sv.max=6;if(n>=400){sv.kayit.push(`⚔ Büyük savaş: iki ordu ${sv.max} tur boyunca çarpışacak.`);}
    const ko=Object.keys(f.kont||{});if(ko.length){S.asker.moral=Math.min(100,S.asker.moral+4*ko.length);sv.kayit.push('⚑ Vassal sancakları ordunda: '+ko.map(c=>CITY_EK[c].lord).join(', ')+'. Moral +'+(4*ko.length)+'.');}
-   try{S.son={metin:`📯 ${gun} günlük ${T[1].toLowerCase()} seferi sonunda düşmanla karşılaştın.${kay?` Yolda ${kay} asker hastalık ve firarla eridi.`:''}`,chg:[]};}catch(e){}
+   try{S.son={metin:`📯 ${gun} günlük ${T[1].toLocaleLowerCase('tr')} seferi sonunda düşmanla karşılaştın.${kay?` Yolda ${kay} asker hastalık ve firarla eridi.`:''}`,chg:[]};}catch(e){}
    kaydet();render();window.scrollTo(0,0);return true;}
  }catch(e){if(window.console)console.error('sf143',e);}
  if(m)S.son={metin:m,chg};kaydet();render();return true;};

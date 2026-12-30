@@ -390,8 +390,8 @@ function kenar(dt){if(!ciz||ciz.P.length<3)return;const v=330*dt/cam.z,m=26;let 
 
 /* ================= ARAYÜZ ================= */
 function yazi(s,buyuk){const y=$('yazi');y.textContent=s;y.className=buyuk?'b':'';void y.offsetWidth;y.classList.add('ac');}
-function ipucu(){const i=$('ipucu');let s='';if(faz==='konus')s=dzn&&!sec?KITAP_DUZEN[dzn].y:sec==='k'?'Durmak istediğin yere dokun':sec?'Alt yarıya çizgi çiz, '+(sec==='all'?'ordun':TIP[sec].ad.toLowerCase())+' oraya dizilsin':'Tek parmakla haritayı gezdir';
- else if(faz==='canli'&&OKB&&OKB.nis&&!dur)s='Vuracağın düşmana dokun';else if(faz==='canli')s=dur?'Durdu. Emirlerini ver, sonra devam et':sec==='k'?'Gideceğin yere dokun':sec?'Çizgi çiz, '+(sec==='all'?'ordu':TIP[sec].ad.toLowerCase())+' oraya geçsin':'Askerin üstünden başlayıp yolunu çiz';i.textContent=s;i.hidden=!s;i.style.marginBottom=OKB&&OKB.nis&&faz==='canli'&&!dur?Math.max(8,Y-altPay-236)+'px':'';/* nişanda yazı yukarı çıkar, karakterin üstünü örtmez */}
+function ipucu(){const i=$('ipucu');let s='';if(faz==='konus')s=dzn&&!sec?KITAP_DUZEN[dzn].y:sec==='k'?'Durmak istediğin yere dokun':sec?'Alt yarıya çizgi çiz, '+(sec==='all'?'ordun':TIP[sec].ad.toLocaleLowerCase('tr'))+' oraya dizilsin':'Tek parmakla haritayı gezdir';
+ else if(faz==='canli'&&OKB&&OKB.nis&&!dur)s='Vuracağın düşmana dokun';else if(faz==='canli')s=dur?'Durdu. Emirlerini ver, sonra devam et':sec==='k'?'Gideceğin yere dokun':sec?'Çizgi çiz, '+(sec==='all'?'ordu':TIP[sec].ad.toLocaleLowerCase('tr'))+' oraya geçsin':'Askerin üstünden başlayıp yolunu çiz';i.textContent=s;i.hidden=!s;i.style.marginBottom=OKB&&OKB.nis&&faz==='canli'&&!dur?Math.max(8,Y-altPay-236)+'px':'';/* nişanda yazı yukarı çıkar, karakterin üstünü örtmez */}
 const dg=(k,a,s,d)=>`<button data-cse="${k}"${s?' class="'+s+'"':''}${d?' disabled':''}>${a}</button>`;
 const kartYazi=(r,k)=>r==='k'?(k?'komutan':'yaralı'):(n=>n>99?n:n+' asker')(gercek(r));
 /* asker düştükçe düğmelerdeki sayı yerinde değişir (düğme yeniden kurulmaz, basılan parmak boşa gitmez) */

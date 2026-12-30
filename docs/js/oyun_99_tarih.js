@@ -203,7 +203,7 @@ if(typeof savasBitir==='function'){var _sb=savasBitir;savasBitir=function(s){var
 var TAL={osm:['okcu','Ok ve tüfek talimi'],saf:['suvari','At üstünde ok talimi'],ven:['okcu','Atış talimi'],alm:['piyade','Mızrak karesi talimi'],mos:['okcu','Tüfek talimi'],kir:['suvari','Sürek avı'],ita:['piyade','Mızrak talimi'],fra:['suvari','Kargı talimi'],leh:['suvari','Kargı talimi']};
 var evde=function(){var h={};Object.keys(S.ordu||{}).forEach(function(t){var k=KD(t);h[k]=(h[k]||0)+S.ordu[t];});return Object.keys(h).sort(function(a,b){return h[b]-h[a];})[0]||(S.civ&&S.civ.k)||'osm';};
 function talim(t){var q=TAL[KD(t)];return acik()&&q&&ASKERLER[t].sinif===q[0]?2:0;}
-function talimYaz(){var q=TAL[evde()];return acik()&&q?' ('+q[1].toLowerCase()+': '+SINIFAD[q[0]].toLowerCase()+' +6)':'';}
+function talimYaz(){var q=TAL[evde()];return acik()&&q?' ('+q[1].toLocaleLowerCase('tr')+': '+SINIFAD[q[0]].toLocaleLowerCase('tr')+' +6)':'';}
 
 /* ================= 5) GÜNLÜK ================= */
 /* oyuncunun açtığı yolla el değiştiren şehre düzgün adlı bir bey gelir */
