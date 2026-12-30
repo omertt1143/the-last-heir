@@ -76,7 +76,7 @@ function atolyeAl2(){const mx=sinirOku('atolyeSiniri',3);if((S.atolyeler||[]).le
 function tefecilik(){const B=S.banka||{};if(!Object.keys(B.bank||{}).length){if(nm()>=2&&S.para>=30000){bina('banka');t({a:'krl',t:'y85',k:'bankaAc'});S.panel=null;}return;}
  const T=S.tf156||{};if(!T.aktif||(T.serm||0)<5000){if(S.para>=21000){bina('banka');t({a:'krl',t:'t156',k:'serm',n:String(Math.floor((S.para-1000)/1000)*1000)});S.panel=null;}return;}
  const kr=T.kr||{};for(const c of Object.keys(kr)){const r=O.oy(`(function(){try{return null;}catch(e){return null;}})()`);const p=S.para;S.panel=null;const sh=O.oy(`sahipOf('${c}')`);if(sh==='oyuncu')continue;const m0=Object.keys(S.mulk||{}).length;t({a:'krl',t:'t156',k:'haciz',c});if(Object.keys(S.mulk||{}).length>m0){st.bot.haciz++;}}
- const c=S.sehir;if(O.oy(`sahipOf('${c}')`)==='oyuncu'){git(yakin(1,x=>O.oy(`sahipOf('${x}')`)!=='oyuncu')[0]);return;}const il=(S.lordIliski||{})[c]||0;const n=il>=10?4000:500;if((T.serm||0)>=n){t({a:'krl',t:'t156',k:'kredi',c,n:String(n)});st.bot.kredi++;}
+ const c=S.sehir;if(O.oy(`sahipOf('${c}')`)==='oyuncu'){git(yakin(1,x=>O.oy(`sahipOf('${x}')`)!=='oyuncu')[0]);return;}const il=(S.lordIliski||{})[c]||0;const n=il>=10?4000:500;const bg=O.oy(`window.__tf156.bag('${c}')`);if(bg>=1.2){t({a:'krl',t:'t156',k:'tahsil',c});}if(bg<0.45&&(T.serm||0)>=n){t({a:'krl',t:'t156',k:'kredi',c,n:String(n)});st.bot.kredi++;}
  if(R()<0.15){const d=yakin(5,x=>O.oy(`sahipOf('${x}')`)!=='oyuncu');git(d[Math.floor(R()*d.length)]);}}
 
 function kacakSefer(){const Y8=O.oy('window.__y85');const y=S.yeralti||{};if((y.heat||0)>=55)return false;const KC=Y8.KACAK;const cs=yakin(6);let en=null;
@@ -91,6 +91,11 @@ const TUR={
  tuccar(){if(S.para<120){calis();return;}ticaret();if(S.para>40000&&R()<0.2)mevduat2(30000);},
  emlakci(){if(emlakAl())return;if(atolyeAl())return;if(S.para<120){calis();return;}ticaret();},
  sarraf(){if(S.para<120){calis();return;}ticaret();if(S.para>2500)mevduat();},
+ /* 30 Aralık: sarrafın asıl yolu kendi bankası. Saygın olunca geçtiği şehirde banka açar, muhafız diker, büyütür */
+ banker(){if(S.para<120){calis();return;}ticaret();if(nm()<2)return;const c=S.sehir,B=(S.banka||{}).bank||{},b=O.oy(`CITY_EK['${c}'].b`);
+  if(!B[c]){if(S.para>=3500*b+1500){bina('banka');t({a:'krl',t:'y85',k:'bankaAc'});S.panel=null;}return;}
+  if(!B[c].muhafiz&&S.para>=800*b+1500){bina('banka');t({a:'krl',t:'y85',k:'bankaMuh'});S.panel=null;return;}
+  const mal=O.oy(`window.__bk85.buyut('${c}')`);if((B[c].sv||0)<10&&S.para>=mal+2000){bina('banka');t({a:'krl',t:'y85',k:'bankaBuyut'});S.panel=null;}},
  seferci(){if(nm()<1){if(R()<0.75)arena();else calis();return;}paraliGir();if(O.oy('orduSay()')<(+process.env.ORDU_UST||9999))askerAl();if(R()<0.2)sehirSavun();if(fetih())return;haydutAvi();if(S.para>25000&&!process.env.MEVSIZ)mevduat();},
  yatirimci(){if(S.para<120){calis();return;}if(kervanAl())return;if(atolyeAl2())return;if(emlakAl())return;ticaret();if(S.para>40000&&R()<0.2)mevduat();},
  tefeci(){if(S.para<120){calis();return;}const bankam=S.banka&&Object.keys(S.banka.bank||{}).length;if(bankam||(nm()>=2&&S.para>=32000)){tefecilik();if(!(S.tf156&&S.tf156.aktif)&&bankam&&S.para<21000)ticaret();else gun(1);return;}if(nm()<2&&R()<0.3){arena();return;}ticaret();},
