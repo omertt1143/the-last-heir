@@ -67,6 +67,7 @@ Node'da WebGL olmadığı için sim196 `cerr` içinde yalnız `gl29` satırları
 - İngilizce ekler kaynak/dil/en_30_elestirmen.txt'te. Fetih dengesi, gizli zarlar ve reklam Ömer'in kararı: dokunma.
 
 - Tempo (30 Aralık, ölçüm `araclar/deneyim-botu`): `oyun_99_tempo.js` kural değiştirmez, basış azaltır: haydutla konuşmada her sözden sonra Devam yoktur, tepki sonraki turun üstünde görünür (bitecek tur eskisi gibi); enerjisi yetmeyen atölye/arena/demircide yerinde "Dinlen" (bir gecelik oda 2 akçe, oyun_23 ile aynı); atölyede "Bir hafta çalış" (`tur:'calis7'`, 5 gündelik + 2 gece oda, sure 7); ordu ekranında gider geçim + asker diye yazar.
+- Tempo 2 (Ömer, 30 Aralık "hepsi"): aynı dosyada: kesesi ve yükü 3.000 akçeyi bulmayan acemi tüccar gümrük ve sınır harcı ödemez, sonra satışın ilk 300 akçesi gümrüksüz, yükü 300 akçeden az olana sınır harcı 5 (`T.ACEMI`, `T.MUAF`); şehirde enerji harcayan üç dövüş/ders bir gün eder (`S.tp99s`, akşam `gunIsle`); şehir ekranının üstünde tek satır sıradaki hedef (`__uf84.satir`), kese 10 bini geçince vakıf önerisi; ekranda ondalık virgül (render sonrası yalnız yazı düğümleri, İngilizcede nokta). Türkçe yazıda `toLocaleLowerCase('tr')` (eski `toLowerCase` "i̇lkbahar" yapıyordu). Yazı taraması: deneyim botu klasöründeki notlar.
 
 ## Mimari
 
