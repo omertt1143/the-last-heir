@@ -430,8 +430,9 @@ function ciz(){let o=document.getElementById('rp229');let t=null,yazi='';try{con
  b.querySelector('span').textContent=yazi;const bw=Math.min(240,innerWidth-20);let bl=Math.max(10,Math.min(innerWidth-bw-10,cx-bw/2));
  b.style.cssText=`left:${bl}px;width:${bw}px;top:${asagi?R.bottom+40:R.top-82}px`;
  /* 30 Aralık (eleştirmen: balon gösterdiği düğmenin ya da yanındakilerin üstüne biniyordu): balon, düğmelerle en az çakışan yere konur; parmak hedefin dibinde kalır */
- try{const bh=b.offsetHeight||40,D=[...document.querySelectorAll('#app button,#app [data-a],.duelfs button')].filter(x=>x!==t&&!t.contains(x)&&!x.contains(t)&&vis(x)).map(x=>x.getBoundingClientRect()).filter(r=>r.width>0&&r.height>0);
-  const kes=(y)=>{const r={l:bl,r:bl+bw,t:y,b:y+bh};let a=0;if(r.t<R.bottom+2&&r.b>R.top-2&&r.l<R.right&&r.r>R.left)a+=1e6;for(const q of D){const w=Math.min(r.r,q.right)-Math.max(r.l,q.left),h=Math.min(r.b,q.bottom)-Math.max(r.t,q.top);if(w>0&&h>0)a+=w*h;}return a;};
+ try{const bh=b.offsetHeight||40,al=x=>x!==t&&!t.contains(x)&&!x.contains(t)&&vis(x),D=[...document.querySelectorAll('#app button,#app [data-a],.duelfs button')].filter(al).map(x=>x.getBoundingClientRect()).filter(r=>r.width>0&&r.height>0),
+   /* yazı ve resim de örtülmesin (asker alırken askerin adı kapanıyordu); düğmeden az sayılır */DY=[...document.querySelectorAll('#app b,#app strong,#app h3,#app h4,#app p,#app small,#app img')].filter(x=>al(x)&&!x.closest('button')).map(x=>x.getBoundingClientRect()).filter(r=>r.width>0&&r.height>0);
+  const kes=(y)=>{const r={l:bl,r:bl+bw,t:y,b:y+bh};let a=0;if(r.t<R.bottom+2&&r.b>R.top-2&&r.l<R.right&&r.r>R.left)a+=1e6;for(const q of D){const w=Math.min(r.r,q.right)-Math.max(r.l,q.left),h=Math.min(r.b,q.bottom)-Math.max(r.t,q.top);if(w>0&&h>0)a+=w*h;}for(const q of DY){const w=Math.min(r.r,q.right)-Math.max(r.l,q.left),h=Math.min(r.b,q.bottom)-Math.max(r.t,q.top);if(w>0&&h>0)a+=w*h*.6;}return a;};
   const Y=[asagi?R.bottom+40:R.top-bh-40,asagi?R.top-bh-40:R.bottom+40,8,innerHeight-bh-8,R.bottom+6,R.top-bh-6].filter(y=>y>=4&&y+bh<=innerHeight-4);
   let en=null,ek=Infinity;Y.forEach((y,i)=>{const v=kes(y)+i;if(v<ek){ek=v;en=y;}});if(en!=null)b.style.top=en+'px';}catch(e){}
  /* düelloda balon düğmelerin ve can çubuklarının üstünde durur */

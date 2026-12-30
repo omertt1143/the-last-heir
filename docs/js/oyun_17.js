@@ -45,7 +45,7 @@ function sahneIle(fn,harita){return function(){const sc=scene;scene=k=>{const v=
 const cvk=()=>{const k=S.civ&&S.civ.k;return /^(osm|saf|ven|alm|mos|kir|ita|fra|leh)$/.test(k)?k:'osm';};
 const cEv=()=>!S.koken||S.koken==='oksuz'?'sahne_cocukluk_5':'aile_'+S.koken;
 window.__cocukResim=y=>'kart/'+(y<9?cEv():y<13?'yer/pazar_'+cvk():'yer/kapi_'+cvk())+'.jpg';
-if(typeof window.ekranCocuk==='function')window.ekranCocuk=sahneIle(window.ekranCocuk,{koy:cEv,pazar:()=>'yer/pazar_'+cvk(),kapi:()=>'yer/kapi_'+cvk()});
+if(typeof window.ekranCocuk==='function')window.ekranCocuk=sahneIle(window.ekranCocuk,{koy:cEv,pazar:()=>'yer/pazar_'+cvk(),han:()=>'yer/han_'+cvk(),kapi:()=>'yer/kapi_'+cvk()});
 if(typeof window.ekranHikaye==='function'){const _h1=sahneIle(window.ekranHikaye,{kapi:'aile_oksuz'}),_h2=sahneIle(window.ekranHikaye,{kapi:()=>'yer/kapi_'+cvk()});window.ekranHikaye=function(){return (!S.koken||S.koken==='oksuz'?_h1:_h2).apply(this,arguments);};}
 
 /* karakter yaratma: medeniyet ve aile kartları resimli */

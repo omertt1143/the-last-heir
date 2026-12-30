@@ -569,7 +569,8 @@ document.addEventListener('keydown',e=>{if(e.key==='Enter'&&S&&S.ekran==='kimlik
  const por=(u,a)=>{try{const L=(S.soy&&S.soy.uyeler)||[],i=L.indexOf(u),kul=new Set();
   for(let j=0;j<i;j++){const v=L[j];if(a!=null&&yasU(v,a)<0)continue;const h=porTek(v,a,kul);const y=yuzAd(h);if(y)kul.add(y);}
   return porTek(u,a,kul);}catch(e){return '';}};
- const porTek=(u,a,kul)=>{const {o,f}=por1(u,a);let h=f(o.seed),n=0;while(kul&&kul.has(yuzAd(h))&&n<8){n++;h=f(o.seed+'~'+n);}return h;};
+ const porTek=(u,a,kul)=>{const {o,f}=por1(u,a);let h=f(o.seed),n=0;while(kul&&kul.has(yuzAd(h))&&n<8){n++;h=f(o.seed+'~'+n);}
+  /* çocuk havuzu küçükse (tek delikanlı yüzü) yetişkin genç havuzuna geçilir */if(kul&&kul.has(yuzAd(h))&&o.yas>=13){n=0;h=portre(o);while(kul.has(yuzAd(h))&&n<8){n++;h=portre(Object.assign({},o,{seed:o.seed+'~'+n}));}}return h;};
  /* küçük kardeşin mesleği yaşına göre: bebek / çocuk, büyüyünce asıl işi */
  const isU=(u,y)=>y<4?'bebek':y<12?'çocuk':u.meslek;
  const uAd=(r)=>{const L=(S.soy&&S.soy.uyeler)||[];const u=L.find(x=>x.rol===r);return u?u.ad:null;};
