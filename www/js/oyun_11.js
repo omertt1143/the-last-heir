@@ -8,7 +8,7 @@ window.kusMalz=function(k){const M={koc:{kereste:6,demir:2},mancinik:{kereste:12
 function kInit(K){if(K.v114)return K;K.v114=1;
  K.garnizon=kusSavunan(K.garnizon);K.ilk=K.garnizon;
  K.yemek=26+bOf(K)*3;K.ablukaGun=0;K.hast=0;K.tahkim=false;K.kesif=false;K.dalga=0;
- K.yardimDurum='yok';K.yardimGun=rr(7,12);K.yardimSayi=Math.max(50,Math.round((K.ilk*0.35+orduSay()*0.35)*Z().dusman));K.tetik=null;K.sur=Math.max(K.sur,100);
+ /* 30 Aralık (Ömer: kuşatma biraz zorlaşabilir): kuşatmalar bir haftada bittiği için yardım ordusu hiç yetişmiyordu; artık 4-7 günde gelir */K.yardimDurum='yok';K.yardimGun=rr(4,7);K.yardimSayi=Math.max(50,Math.round((K.ilk*0.35+orduSay()*0.35)*Z().dusman));K.tetik=null;K.sur=Math.max(K.sur,100);
  return K;}
 const kesifVar=()=>S.beceri.izsurme>=100||S.yoldas.some(y=>y.uzm==='izsurme');
 function ekM(K,m){K.kayit.unshift(m);K.kayit=K.kayit.slice(0,8);}
@@ -57,8 +57,8 @@ kusZafer=function(){const K=S.kusatma,g=S.gorevler.find(x=>x.id===K.id);const ga
 
 /* ---- eylemler ---- */
 kusEylem=function(k){const K=kInit(S.kusatma);if(K.bitti)return null;let m;
- if(k==='hucum')return kusHucum();
- if(k==='koc'){{const m0=kusMalz('koc');if((S.stok.kereste||0)<m0.kereste||(S.stok.demir||0)<m0.demir)return `Koçbaşı için ${m0.kereste} kereste ve ${m0.demir} demir gerek.`;S.stok.kereste-=m0.kereste;S.stok.demir-=m0.demir;}K.sur=Math.max(0,K.sur-30);kazan('zanaat',8);kazan('muhendis',6);m='İki gün çalıştın; demir başlıklı koçbaşı kapıyı dövüyor. Surlar %30 zayıfladı.';kusGun(2);}
+ if(k==='hucum'){const r=kusHucum();/* ekrandaki kuşatma gibi: hücumdan sonra da gelen yardım ordusu savaşı açar */if(S.kusatma===K&&!K.bitti&&K.tetik==='yardim'){yardimSavas(K,false);return (r||'')+' 📯 Yardım ordusu geldi! Meydan savaşı başlıyor.';}return r;}
+ if(k==='koc'){{const m0=kusMalz('koc');if((S.stok.kereste||0)<m0.kereste||(S.stok.demir||0)<m0.demir)return `Koçbaşı için ${m0.kereste} kereste ve ${m0.demir} demir gerek.`;S.stok.kereste-=m0.kereste;S.stok.demir-=m0.demir;}K.sur=Math.max(0,K.sur-20);kazan('zanaat',8);kazan('muhendis',6);m='İki gün çalıştın; demir başlıklı koçbaşı kapıyı dövüyor. Surlar %20 zayıfladı.';kusGun(2);}
  else if(k==='mancinik'){if(muhEf()<100)return 'Mancınık kurmak için mühendislik 100 ya da bir mühendis yoldaş gerek.';const m0=kusMalz('mancinik');if((S.stok.kereste||0)<m0.kereste||(S.stok.demir||0)<m0.demir)return `Mancınık için ${m0.kereste} kereste ve ${m0.demir} demir gerek.`;const gn=Math.max(3,5-Math.floor(muhEf()/200)),az=Math.min(60,40+Math.floor(muhEf()/25));S.stok.kereste-=m0.kereste;S.stok.demir-=m0.demir;K.sur=Math.max(0,K.sur-az);kazan('zanaat',8);kazan('muhendis',14);m=`${gn} günde mancınığı kurdun; taşlar surları dövüyor. Surlar %${az} zayıfladı.`;kusGun(gn);}
  else if(k==='top'){if(muhEf()<300)return 'Top dökmek için mühendislik 300 ya da usta (seviye 8+) bir mühendis yoldaş gerek.';{const m0=kusMalz('top');if((S.stok.demir||0)<m0.demir||(S.stok.komur||0)<m0.komur)return `Top için ${m0.demir} demir ve ${m0.komur} kömür gerek.`;S.stok.demir-=m0.demir;S.stok.komur-=m0.komur;}K.sur=Math.max(0,K.sur-70);K.moral=clamp(K.moral-15,5,100);kazan('zanaat',10);kazan('muhendis',20);m='Altı günde bir balyemez döktün. Gürleyen gülleler surda büyük bir gedik açtı!';kusGun(Math.max(4,6-Math.floor(muhEf()/250)));}
  else if(k==='abluka'){if((erzakGun()||0)<6)return 'Abluka için en az 6 günlük erzak gerek.';K.ablukaGun=5;const y0=K.yemek;m=`Beş gün kaleyi sıkı kuşattın; yollar ve su yolları kapalı. Kalenin erzakı hızla eriyor (kalan ≈${Math.max(0,y0-10)} gün). Ama zaman senin lehine işlemiyor: yardım ordusu yaklaşıyor olabilir.`;K.moral=clamp(K.moral-6,5,100);kusGun(5);}
