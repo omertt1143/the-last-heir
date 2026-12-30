@@ -233,7 +233,8 @@ function sat(g,n){S.say=S.say||{};S.say.sat=(S.say.sat||0)+1;const c=S.sehir;let
   if(m&&m.a>0){const ort=m.t/m.a;kar+=f-ort;m.a--;m.t-=ort;}}
  if(!k)return null;const prim=Math.round(top*topSat(top));top+=prim;kar+=prim;S.para+=top;S.toptanPrim=prim;
  if(kar>0)kazan('ticaret',Math.min(30,Math.round(kar/3)+1));
- if(kar>=50){ITIBAR_SERBEST=true;itibarEkle(Math.min(12,Math.round(kar/60)));ITIBAR_SERBEST=false;}
+ /* 30 Aralık (Ömer: nam kazanmak zorlaşsın): Bannerlord'da ticaret nam getirmez; burada yalnız büyük kârlı satış az bir nam verir, namın yükseldikçe daha da az */
+ if(kar>=150){ITIBAR_SERBEST=true;itibarEkle(Math.min(4,Math.round(kar/250))/namBolen());ITIBAR_SERBEST=false;}
  const ay=S.alisYer&&S.alisYer[g],ort0=m&&k?Math.round((top-kar)/k):null;
  if(m){S.ticaret=S.ticaret||{kar:0,kayit:[]};S.ticaret.kar+=Math.round(kar);S.ticaret.kayit.unshift({gun:S.gun,g,n:k,a:ort0,s:Math.round(top/k),kar:Math.round(kar),c,n0:ay?ay.c:null});S.ticaret.kayit=S.ticaret.kayit.slice(0,40);}
  return `${k} ${MALLAR[g].br} ${MALLAR[g].ad.toLocaleLowerCase('tr')} sattın, ${top} akçe aldın${prim>0?` (toptan primi +${prim})`:''}.${m?` ${ay&&ay.c!==c?ekle(CITIES[ay.c].ad,'da'):'Tanesini'} ${ort0} akçeye almıştın, burada ${Math.round(top/k)} akçeye sattın: ${kar>=0?'kâr':'zarar'} ${isaret(Math.round(kar))} akçe.`:''}`;}

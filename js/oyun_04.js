@@ -1177,7 +1177,8 @@ function menuAc(){const o=$('#ov');$('#ovt').textContent='Menü';const oyunda=S&
  $('#ovc').innerHTML=ayarlarHTML(oyunda)+(oyunda?`<label>Oyun</label><button class="alt" data-a="kaydetBtn">💾 Kaydet</button><button class="alt" data-a="ogrTekrar">🎓 Öğreticiyi yeniden oyna</button>${kayitPanelHTML()}<button class="alt" data-a="anaMenu">🏠 Ana menü</button><button class="alt" style="border-color:var(--red);color:var(--red)" data-a="sifirla">${UI.silOnay?'Emin misin? Kayıt silinir':'↺ Yeni hayat (kaydı sil)'}</button>`:'');
  o.hidden=false;}
 /* 30 Aralık: arena ünü üç yılda 28 bin itibara çıkıyordu (Efsane 7 bin). Arenanın ünü Nam salmış'a kadar tam, Şanlı'ya kadar yarım, sonra beşte bir sayılır */
-function arenaUn(n){const i=S.itibar||0;return n*(i<900?1:i<2500?.5:.2);}
+/* 30 Aralık (Ömer: nam kazanmak zorlaşsın): Bannerlord'da turnuva namı küçüktür; arena yalnız ilk adımlarda nam getirir */
+function arenaUn(n){const i=S.itibar||0;return n*(i<300?1:i<900?.4:i<2500?.15:.05);}
 function itibarEkle(n){if(n<0)return;if(n>0)n=n*Z().itibar*(typeof ITIBAR_SERBEST!=='undefined'&&ITIBAR_SERBEST?1:1.15);S.itibar=Math.max(0,Math.round(S.itibar+n));if(n<0&&n<=-3&&typeof toast==='function'){try{toast('Nam kaybı: '+Math.round(-n));}catch(e){}}}
 
 /* ================= ADIM 33: MEVSİMLİ VE CANLI HARİTA, KATEGORİLİ DEMİRCİ ================= */

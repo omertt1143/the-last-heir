@@ -70,7 +70,7 @@ try{const st=document.createElement('style');st.textContent='.ksfs{z-index:120}.
 /* ================= ADIM 159y: EV ve ODALAR, ELÇİYLE MEKTUP, GECE BULUŞMASI, GİZLİ İŞLER KALKTI (lordun salonuna taşındı) ================= */
 (function(){
 const EVS=[{ad:'Küçük ev',oda:3,f:3000},{ad:'Ahşap konak',oda:5,f:9000},{ad:'Taş konak',oda:7,f:22000},{ad:'Köşk',oda:10,f:50000}];
-const HAREMLIK_F=12000,CALISMA_F=4000,KIRA_G=4,KIRA_ODA=4;/* 162: kiralık ev — evlenmek ve çocuk için yeter; tadilat için satın alınmalı */
+const HAREMLIK_F=12000,CALISMA_F=4000,KIRA_G=2,KIRA_ODA=4;/* 162: kiralık ev — evlenmek ve çocuk için yeter; tadilat için satın alınmalı */
 const evAd=e=>e.kira?'Kiralık ev':EVS[e.sv].ad;const TADAD={oda:'yeni oda',buyut:'büyütme',harem:'haremlik',calisma:'çalışma odası'};
 const fm=n=>Math.round(n).toLocaleString('tr-TR');
 function EV(){return S.ev2||null;}
