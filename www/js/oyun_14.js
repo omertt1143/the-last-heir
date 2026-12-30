@@ -174,11 +174,16 @@ function mektup(){const T=TF();
  T.mek.push({c,n,gun:S.gun,bit:S.gun+40});haber(`📨 ${CITY_EK[c].unvan} ${CITY_EK[c].lord} (${CITIES[c].ad}) bankana mektup yolladı: ${fk(n)} akçe borç istiyor. Bankanın Tefecilik bölümünde cevap ver.`);}
 function ay(){const T=TF();const f=FAIZ[zk()]||0.025;try{mektup();}catch(e){}
  Object.keys(T.kr).forEach(c=>{const k=T.kr[c];if(sahipOf(c)==='oyuncu'){delete T.kr[c];return;}
-  /* faiz borç sınırının iki katında durur: ödenmeyen borç yıllar içinde milyonlara çıkıp serveti şişiriyordu */const ust=cap(c)*2;if(k.borc<ust)k.borc=Math.min(ust,Math.round(k.borc*(1+f)));const b=bag(c);
+  /* faiz borç sınırının iki katında durur: ödenmeyen borç yıllar içinde milyonlara çıkıp serveti şişiriyordu */const ust=cap(c)*2;
+  /* 30 Aralık (Ömer: tefecilik kazandırmıyordu): borcu sınırının yarısına varmamış lord faizini çoğu ay kendisi öder, para tefecilik sermayene girer. Ödemediği ay faiz borca eklenir; sınıra yaklaşan lord ödemeyi keser ve haciz yolu açılır */
+  const il0=S.lordIliski[c]||0,ode=bag(c)<0.5&&il0>=0&&rnd1()<Math.min(0.9,0.6+il0/250);
+  if(ode){const p=Math.round(k.borc*f);T.serm=(T.serm||0)+p;T.faizTop=(T.faizTop||0)+p;T.faizAy=(T.faizAy||0)+p;}
+  else if(k.borc<ust)k.borc=Math.min(ust,Math.round(k.borc*(1+f)));const b=bag(c);
   if(b>=0.5)S.lordIliski[c]=Math.min(80,(S.lordIliski[c]||0)+1);
   if(b>=1.3&&!T.kac[c]&&rnd1()<0.25){const kd=komsuDevlet(c);if(kd){T.kac[c]={bit:S.gun+20,k:kd};haber(`⚠ ${CITY_EK[c].lord} borç altında eziliyor; ${KUL_AD[kd]} himayesine sığınmayı düşünüyor. 20 gün içinde haczetmezsen ${CITIES[c].ad} onlara geçer, alacağın batar.`);}}});
  Object.keys(T.kac).forEach(c=>{const K=T.kac[c];if(S.gun<K.bit)return;delete T.kac[c];const k=T.kr[c];if(!k||sahipOf(c)==='oyuncu')return;
   const kd=K.k;S.sahip=S.sahip||{};S.sahip[c]=kd;delete T.kr[c];haber(`🏃 ${CITY_EK[c].lord}, ${ekTR(CITIES[c].ad,'yi')} ${ekTR(KUL_AD[kd],'ye')} bağladı; ${fk(k.borc)} akçelik alacağın battı.`);});
+ if(T.faizAy){haber(`🏦 Lordlar bu ay ${fk(T.faizAy)} akçe faiz ödedi; para tefecilik sermayene girdi.`);T.faizAy=0;}
  if(T.soh>0)T.soh=Math.max(0,T.soh-0.6);
  if(T.soh>=5){Object.keys(CITIES).forEach(c=>{if(sahipOf(c)!=='oyuncu'){const x=S.lordIliski[c]||0;if(x>0)S.lordIliski[c]=Math.max(-100,x-1);}});}
  if(T.soh>=3){try{const K=krl();K.fak.ulm=Math.max(0,K.fak.ulm-1);}catch(e){}}
@@ -189,7 +194,7 @@ function ay(){const T=TF();const f=FAIZ[zk()]||0.025;try{mektup();}catch(e){}
 const _gi=gunIsle;gunIsle=function(){const r=_gi.apply(this,arguments);try{if(S&&S.ekran==='oyun'){if(S.gun%30===11)ay();else if(S.gun%7===3&&Math.random()<0.35)mektup();}}catch(e){if(window.console)console.error('tefeci156',e);}return r;};
 /* --- arayüz: sarraf bölümü --- */
 function tefHTML(c){if(sahipOf(c)==='oyuncu')return '';const T=TF(),k=T.kr[c],mes=!!S.aktif,il=S.lordIliski[c]||0;
- let h=`<div class="sec"><h4>🏦 Tefecilik · açık kredi</h4><p class="note">Lorda borç ver; faiz her ay işler (%${Math.round((FAIZ[zk()]||0.025)*1000)/10}). Borç şehrin sınırına varınca kadı hükmüyle şehri devralırsın: savaşsız, düşmansız; ama kadı bunu yalnız ticarette ustalaşmış birine (ticaret ${HACIZ_TICARET}) verir. Ama şehir savunmasız gelir, lordlar “tefeci” der. Şöhretin: <b>${T.soh.toFixed(1)}/10</b>.</p>`;
+ let h=`<div class="sec"><h4>🏦 Tefecilik · açık kredi</h4><p class="note">Lorda borç ver; faiz her ay işler (%${Math.round((FAIZ[zk()]||0.025)*1000)/10}). Borcu sınırının yarısını geçmemiş, seninle arası iyi lord faizini çoğu ay kendisi öder; ödemezse faiz borca eklenir.${T.faizTop?' Şimdiye dek gelen faiz: <b>'+fk(T.faizTop)+'</b> akçe.':''} Borç şehrin sınırına varınca kadı hükmüyle şehri devralırsın: savaşsız, düşmansız; ama kadı bunu yalnız ticarette ustalaşmış birine (ticaret ${HACIZ_TICARET}) verir. Ama şehir savunmasız gelir, lordlar “tefeci” der. Şöhretin: <b>${T.soh.toFixed(1)}/10</b>.</p>`;
  if(k){const b=bag(c),d=b<0.3?'rahat':b<0.7?'bağımlı':b<1?'sana muhtaç':'batık';
   h+=`<p class="note">${esc(CITY_EK[c].lord)}: borç <b>${fk(k.borc)}</b> / sınır ${fk(cap(c))} → <b>${d}</b> (%${Math.round(b*100)}).${T.kac[c]?` ⚠ Kaçıyor: ${T.kac[c].bit-S.gun} gün.`:''}</p><div class="chips"><button class="chip" data-a="krl" data-t="t156" data-k="tahsil" data-c="${c}" ${mes?'disabled':''}>💸 Borcu tahsil et<small>Borcun %${b>=1?15:35}'i nakit; ilişki −8, şöhret +0.5.</small></button><button class="chip" data-a="krl" data-t="t156" data-k="haciz" data-c="${c}" ${(mes||hacizHaz(c))?'disabled':''}>📜 Haciz: şehri devral<small>${hacizHaz(c)||'Borç sınıra ulaştı; savaşsız devralırsın (garnizon 25, huzur 35).'}</small></button></div>`;}
  h+=`<div class="chips">${[500,1500,4000].map(n=>`<button class="chip" data-a="krl" data-t="t156" data-k="kredi" data-c="${c}" data-n="${n}" ${(mes||S.para<n||(il<10&&n>500)||T.soh>=5)?'disabled':''}>🏦 ${n} akçe kredi<small>${(il<10&&n>500)?'Lord seni tanımıyor: önce 500’lük küçük kredi ver (ilişki 10 gerek).':T.soh>=5?'Şöhretin kötü; kapılar kapalı.':'Borç artar, bağımlılık büyür.'}</small></button>`).join('')}</div></div>`;return h;}
