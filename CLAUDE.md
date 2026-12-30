@@ -60,6 +60,12 @@ Node'da WebGL olmadığı için sim196 `cerr` içinde yalnız `gl29` satırları
 - Çocukluk ve hikâye özeti resimleri seçilen medeniyetin `kart/yer/{pazar,han,kapi}_<krallık>.jpg`'sidir, 5 yaş ailenin evi `kart/aile_<köken>.jpg` (`oyun_17` `sahneIle`, `oyun_54_gorsel`). Aile portrelerinde baba/dede orta yaş yüzleri, 18 altı erkek kardeş çocuk/delikanlı yüzleri alır; aynı ailede iki kişiye aynı yüz düşmez (`oyun_06` `por`). 13 yaşından küçüğe delikanlı yüzü verilmez (`oyun_34` `havuz1`).
 - WebGL açılmazsa ya da harita kurulamazsa **sade harita** (`oyun_29_harita` `yedekKur`, düz tuval): zemin, yollar, şehirler, oyuncu ve gidilen yol; şehre dokunmak WebGL haritadaki gibi `data-c` tıklamasıdır. `window.__glHarita.yedek` doğrudur.
 
+### Eleştirmen 2. tur (Ömer, 30 Aralık: "Açık hatalar"; aynı dal)
+- Ana menüde "Yeni hayat", kayıtlı oyun varsa önce sorar (oyun_35_giris, data-y35); __eskiYedekle artık 0. gündeki oyunu da yedekler (oyun_07).
+- Büyük olaylar (yağma, tımar, doğum, darbe, kuşatma…) oyun_23'teki ONEM listesine uyarsa altın çerçeveli haber balonunda 4,5 sn görünür, sırayla. Üst kırmızı toast kapalı kalır (Ömer'in eski isteği).
+- js/dil_en.js yalnız tlh_dil=en ise index.html'deki document.write ile yüklenir; sw.js peşin listesinde yok (yayin.py istisnası).
+- İngilizce ekler kaynak/dil/en_30_elestirmen.txt'te. Fetih dengesi, gizli zarlar ve reklam Ömer'in kararı: dokunma.
+
 ## Mimari
 
 - Parçalar sıralıdır (`index.html`'deki etiket sırası); birbirinin işlevlerini kullanır, sırayı değiştirme.

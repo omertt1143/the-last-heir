@@ -173,3 +173,24 @@ Kasabalı pehlivan = Town wrestler
 Yol kesen {} çetesi = {}'s highwaymen
 Bozkır haydudu {} çetesi = Steppe bandit {}'s gang
 Gök Mescid = The Blue Mosque
+# pazar ve demirci ekranı yazıları
+🧭 Tüccar tavsiyesi = 🧭 Merchant's advice
+🗡 Silah tezgâhı = 🗡 Weapon stall
+📰 Çarşı haberleri = 📰 Bazaar news
+En iyi bilinen satış: = Best known sale:
+her biri {n} yük = {n} load each
+Bir mala dokun: miktar seç, toplam fiyatı ve başka şehirde kaça satıldığını gör. ▼ ucuz, ▲ pahalı (taban fiyata göre). = Tap a good: choose an amount and see the total price and what it sells for in other cities. ▼ cheap, ▲ expensive (against the base price).
+Hazır silahlar, her on günde değişir. Büyük şehirlerde daha iyisi çıkar. Demirciden daha pahalı; ama dövmeyi bilmen gerekmez. = Ready-made weapons; the stock changes every ten days. Big cities have better ones. Dearer than the blacksmith, but you need not know how to forge.
+Fiyatlar günden güne oynar; tavsiye bir tahmindir. Hiç mal almadan gitmek yerine tek cins mal taşımak daha az risklidir. = Prices move from day to day; the advice is a guess. Carrying one kind of good is less risky than travelling with none.
+Fiyat her birimde değişir: aldıkça pahalanır, sattıkça ucuzlar. Gösterilen toplam bunu hesaba katar. = The price changes with every unit: it rises as you buy and falls as you sell. The total shown takes this into account.
+Bir şehirde bir atölye açabilirsin; namınla en çok {n} atölye (şu an {n}). Savaştığın beyin şehrindeki atölye o hafta işlemez. Kâr ya da zarar her hafta kasana işlenir. = You can open one workshop per city; your renown allows at most {n} workshops (now {n}). A workshop in the city of a lord you are at war with does not work that week. Profit or loss goes into your purse every week.
+Örsün başında usta seni süzüyor: "Malzemeni getir, ocağı kirala, silahını kendin döv." Neyin gerektiğini görmek için bir silaha dokun. = At the anvil the master looks you over: "Bring your materials, rent the forge, forge your own weapon." Tap a weapon to see what it needs.
+Nam gerekir: Saygın. Bu şehirde kendi bankanı açarsan halk sana para yatırır; haftalık kâr elde edersin, kendi mevduatına da +%{n} faiz verirsin. Şehir elinden giderse banka da gider. = Renown needed: Respected. If you open your own bank in this city, the people deposit money with you; you earn a weekly profit and pay +{n}% interest on your own deposits. If you lose the city, you lose the bank too.
+açmalısın (Nam: Saygın). Banka açınca buraya en az {n} akçe sermaye yatırarak lordlara borç vermeye başlarsın. = first (Renown: Respected). Once your bank is open, put in at least {n} akçe of capital here to start lending to lords.
+Tefecilik için önce = For moneylending you must open
+kendi bankanı = your own bank
+# dünya haberleri şeridi
+{} surları {} ordusuna dayandı; kuşatma dağıldı. = The walls of {} held against the army of {}; the siege broke up.
+{} ordusu ({n} kişi, {n} bey) {}'~ {}'~ yürüyor! = The army of {} ({n} men, {n} lords) is marching from {} to {}!
+{} ordusu {}'~ köylerini yağmalayıp çekildi. = The army of {} plundered the villages of {} and withdrew.
+{}, {}'~ {} ordusunu topluyor; hedef {} olabilir. = {1} is gathering the army of {3} at {2}; the target may be {4}.
