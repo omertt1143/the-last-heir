@@ -807,18 +807,25 @@ document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.clos
 if(typeof window==='undefined'||window.__tk238)return;window.__tk238=1;
 const RED=/yetm|iş verme|yorgun|bitmiş|tükendi|önce |olmadan|olmalı|kalamaz|ayrılamaz|bitmeden|gerek|lazım|yasak|kapalı|alamazsın|giremezsin|yapamazsın|edemezsin|olmaz|yok[.;! ]|yok$|dinlen|ister\.|18 yaş|bekle|🔒|zaten|tanımıyor|gün sonra|yarın yine|bakmıyor|konuşacak kimse|söz bitti|olunca açılır|en çok|kurulmaz|okunamadı|dolu|işaretlendi|varınca bak|yaraların/i;
 let son='',sonT=0;
-function balon(m){if(typeof document==='undefined'||!document.body)return;const t=Date.now();if(m===son&&t-sonT<1500)return;son=m;sonT=t;let b=document.getElementById('tk238');if(!b){b=document.createElement('div');b.id='tk238';document.body.appendChild(b);}
- b.textContent=String(m).replace(/<[^>]+>/g,'');b.classList.toggle('dl',!!(S&&S.duello&&!S.duello.bitti));b.classList.remove('g');void b.offsetWidth;b.classList.add('g');clearTimeout(b._t);b._t=setTimeout(()=>b.classList.remove('g'),2600);}
-try{const _t=toast;toast=function(m){const r=_t.apply(this,arguments);try{if(m&&RED.test(String(m)))balon(m);}catch(e){}return r;};}catch(e){}
+/* eleştirmen 2. tur: büyük kayıp ve kazançlar (kervan yağması, tımar, doğum, darbe, kuşatma…) yalnız günlüğe gidiyordu.
+   Artık aynı balonda, biraz daha uzun (4,5 sn) ve altın çerçeveli "haber" olarak görünür; üst üste gelirse sırayla. Dokununca kapanır. */
+const ONEM=/yağma|elinden alındı|bayıldın|başarısız|doğdu|doğurdu|darbe|komplo|yuvasında duruyor|saklandı|kuşatıldı|saldırıya|pusu|basıldı|kaybettin|kaybı|rütben düştü|öldü|ölümden döndün|tayfadan ayrıldı|tayfana katıldı|küsüp|küskün|hesap soracak|borcunu öde|cevap geldi|kirası bitti|kirayı soruyor|müttefik ordusu|zindandan çıktı|katillerin|yeminini|veliaht|hasat|inşaatı başladı|seviye \d+ oldu|yeni yetenek|efsane silah|divanda bir talep|onarıldı|savundun|okunmamış mektup|mektubun var|mühürsüz bir mektup/i;
+const Q=[];
+function balon(m,haber){if(typeof document==='undefined'||!document.body)return;const t=Date.now();if(m===son&&t-sonT<1500)return;
+ let b=document.getElementById('tk238');if(!b){b=document.createElement('div');b.id='tk238';document.body.appendChild(b);}
+ if(b.classList.contains('g')&&b.classList.contains('h')&&t<(b._bit||0)){if(Q.length<4&&Q.indexOf(m)<0)Q.push([m,haber]);return;}
+ son=m;sonT=t;b.textContent=String(m).replace(/<[^>]+>/g,'');b.classList.toggle('dl',!!(S&&S.duello&&!S.duello.bitti));b.classList.toggle('h',!!haber);b.classList.remove('g');void b.offsetWidth;b.classList.add('g');clearTimeout(b._t);
+ const sure=haber?4500:2600;b._bit=t+sure;b._t=setTimeout(()=>{b.classList.remove('g');b._bit=0;if(Q.length)setTimeout(()=>{const x=Q.shift();if(x)balon(x[0],x[1]);},250);},sure);}
+try{const _t=toast;toast=function(m){const r=_t.apply(this,arguments);try{if(m){const y=String(m);if(RED.test(y))balon(m);else if(ONEM.test(y))balon(m,1);}}catch(e){}return r;};}catch(e){}
 /* handa odasız dinlen → tek gece oda */
 try{const _k=krlTik;krlTik=function(a,b){try{if(a==='dinlen'&&S.panel==='han'&&!S.aktif&&!(S.kira&&S.kira.bit>S.gun&&S.kira.c===S.sehir)&&S.para>=2){S.para-=2;S.kira={c:S.sehir,bit:S.gun+1,uy:0};}}catch(e){}return _k.apply(this,arguments);};}catch(e){}
 const yorgun=()=>{try{return enerji()<10;}catch(e){return false;}};
 /* üstteki haber yazısına dokununca kapanır; dokunuş alttaki düğmeye geçmez */
-window.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('#tk238,#bl79');if(!b)return;ev.preventDefault();ev.stopImmediatePropagation();if(b.id==='bl79')b.remove();else{clearTimeout(b._t);b.classList.remove('g');}},true);
+window.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('#tk238,#bl79');if(!b)return;ev.preventDefault();ev.stopImmediatePropagation();if(b.id==='bl79')b.remove();else{clearTimeout(b._t);b.classList.remove('g');b._bit=0;if(Q.length)setTimeout(()=>{const x=Q.shift();if(x)balon(x[0],x[1]);},250);}},true);
 window.__tk238f={balon,yorgun,kart:(a,b)=>kart(a,b)};
 if(typeof document==='undefined'||!document.body)return;
 const css=document.createElement('style');css.textContent=`#tk238{position:fixed;left:50%;top:calc(env(safe-area-inset-top,0px) + 92px);width:max-content;box-sizing:border-box;cursor:pointer;transform:translate(-50%,-20px);z-index:99990;max-width:88%;background:rgba(20,13,8,.95);color:#f6e7c2;border:1px solid #c99a3c;border-radius:14px;padding:9px 14px;font-size:15px;line-height:1.35;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
-#tk238.g{opacity:1;pointer-events:auto;transform:translate(-50%,0)}#tk238.dl{top:calc(env(safe-area-inset-top,0px) + 172px)}
+#tk238.g{opacity:1;pointer-events:auto;transform:translate(-50%,0)}#tk238.h{border:2px solid #e6b858;background:rgba(48,28,10,.97);font-weight:600}#tk238.dl{top:calc(env(safe-area-inset-top,0px) + 172px)}
 .tk238y{position:absolute;top:8px;right:8px;z-index:3;background:rgba(120,30,20,.9);color:#fff;border-radius:9px;padding:2px 7px;font-size:13px;font-weight:800}
 #tk238k{position:fixed;inset:0;z-index:99980;background:rgba(8,5,2,.82);display:flex;align-items:center;justify-content:center;padding:16px}
 #tk238k .k{max-width:400px;width:100%;background:#241a10;border:1px solid #c9a227;border-radius:14px;padding:16px;color:#f3e2b8;text-align:center}

@@ -251,7 +251,7 @@
   buluttaYaz(i,rec);return true;}
  function buluttaYaz(){}
  /* 162: yeni hayata başlarken eski oyun kaybolmasın: otomatik kaydı boş bir yuvaya (yoksa önceki oyuna) yedekle */
- window.__eskiYedekle=function(){try{const j=localStorage.getItem(KAYIT);if(!j)return null;const k=JSON.parse(j);if(!k||k.ekran!=='oyun'||!(k.gun>0))return null;
+ window.__eskiYedekle=function(){try{const j=localStorage.getItem(KAYIT);if(!j)return null;const k=JSON.parse(j);if(!k||k.ekran!=='oyun')return null;/* eleştirmen 2. tur: 0. gündeki (öğreticideki) oyun da yedeklenir */
   for(let i=1;i<=SAY;i++){const r=yuvaOku(i);if(r&&r.m&&k._z&&r.m.z===k._z)return {yuva:i,ad:k.ad,zaten:true};}
   for(let i=1;i<=SAY;i++){if(!yuvaOku(i)){const rec={v:SURUM,z:k._z||Date.now(),m:meta(k),ham:j};localStorage.setItem(SLK+i,JSON.stringify(rec));try{buluttaYaz(i,rec);}catch(e){}return {yuva:i,ad:k.ad};}}
   localStorage.setItem(ONCEKI,j);return {yuva:0,ad:k.ad};}catch(e){return null;}};

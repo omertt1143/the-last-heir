@@ -23,7 +23,8 @@ for f in L + ['deniz/' + x for x in DN] + TY + KS: o.update((kok/f).read_bytes()
 surum = o.hexdigest()[:10]
 for k in ('docs', 'www'):
     p = kok/k/'sw.js'; s = p.read_text(encoding='utf-8')
-    eksik = [f for f in L + ['deniz/' + x for x in DN] + TY + KS if './'+f not in s]
+    # İngilizce sözlük önbelleğe peşin alınmaz: yalnız İngilizce oynayan indirir (ağdan geldiğinde sw zaten saklar)
+    eksik = [f for f in L + ['deniz/' + x for x in DN] + TY + KS if './'+f not in s and f != 'js/dil_en.js']
     assert not eksik, f'{k}/sw.js listesinde yok: {eksik}'
     s, n = re.subn(r"const AD = 'tlh-[0-9a-f]+'", f"const AD = 'tlh-{surum}'", s); assert n == 1
     p.write_text(s, encoding='utf-8')

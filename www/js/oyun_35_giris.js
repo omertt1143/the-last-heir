@@ -122,6 +122,15 @@ window.addEventListener('click',ev=>{const t=ev.target,b=t&&t.closest&&t.closest
  if(b.dataset.gy===undefined){UI.gy=null;UI.girisKod=false;if(b.dataset.a==='anaMenu')UI.girisSek='ana';return;}
  ev.preventDefault();ev.stopImmediatePropagation();UI.gy=b.dataset.gy||null;UI.girisKod=false;try{SFX.tik();}catch(e){}
  if(acikMi())menuAc();else render();},true);
+/* eleştirmen 2. tur: "Yeni hayat" eski oyunu sormadan ezmesin. Kayıtlı bir oyun varsa önce sorulur; onaylanınca
+   oyun_07'deki __eskiYedekle onu gününe bakmadan boş yuvaya (yoksa «önceki oyun»a) yedekler, sonra asıl işleyici yeni hayatı açar. */
+let yeniOnay=false;
+window.addEventListener('click',ev=>{const t=ev.target,b=t&&t.closest&&t.closest('[data-a="yeni"],[data-y35]');if(!b)return;
+ if(b.dataset.y35!==undefined){ev.preventDefault();ev.stopImmediatePropagation();const o=document.getElementById('ov');if(o)o.hidden=true;
+  if(b.dataset.y35==='evet'){yeniOnay=true;const d=document.createElement('button');d.dataset.a='yeni';d.hidden=true;document.body.appendChild(d);try{d.click();}finally{d.remove();yeniOnay=false;}}return;}
+ if(yeniOnay)return;let k=null;try{k=yukle();}catch(e){}if(!k||k.ekran!=='oyun')return;const m=oz(k);
+ ev.preventDefault();ev.stopImmediatePropagation();try{SFX.tik();}catch(e){}
+ ov('Yeni hayat',`<p class="gy-not">${E(m.ad)} adlı oyunun (${m.gun}. gün) silinmez: Kayıtlar'a yedeklenir, oradan yine yükleyebilirsin.</p><button class="gy-bas" data-y35="evet">Yedekle ve yeni hayata başla</button><button class="gy-iki" data-y35="hayir">Vazgeç</button>`);},true);
 /* küçük ekranda ya da büyük yazıda sayfa kaymasın: sığana kadar küçült */
 function sigdir(){const n=document.querySelector('.gy.ana');if(n){const o=n.querySelector('.gy-orta'),v=n.querySelector('.gy-nav'),tas=()=>v.getBoundingClientRect().bottom>n.getBoundingClientRect().bottom+1;n.classList.remove('dar');o.style.zoom='';if(tas()){n.classList.add('dar');for(const z of [.92,.84,.76,.68]){if(!tas())break;o.style.zoom=z;}}return;}
  const e=document.querySelector('.gy.sayfa .gy-ic');if(!e)return;e.style.zoom='';for(const z of [.94,.88,.82,.76,.7,.64,.58]){if(e.scrollHeight<=e.clientHeight+1)return;e.style.zoom=z;}}

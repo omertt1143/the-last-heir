@@ -523,7 +523,8 @@ if(z-son>4200){son=z;ip.style.opacity=0;setTimeout(function(){k=(k+1)%L.length;i
 <main id="app"></main>
 <div id="ov" hidden><div class="ovb"><div class="ovh"><b id="ovt"></b><button data-a="ovKapat" aria-label="Kapat">✕</button></div><div id="ovc"></div></div></div>
 <div id="toast" hidden></div>
-<script src="js/dil_en.js"></script>
+<!-- İngilizce sözlük (3 MB) yalnız İngilizce seçiliyse yüklenir; Türkçe oynayan indirmez (eleştirmen 2. tur) -->
+<script>try{if(localStorage.getItem('tlh_dil')==='en')document.write('<script src="js/dil_en.js"><\/script>');}catch(e){}</script>
 <script src="js/oyun_00_dil.js"></script>
 <script src="js/oyun_01.js"></script>
 <script src="js/oyun_02.js"></script>
