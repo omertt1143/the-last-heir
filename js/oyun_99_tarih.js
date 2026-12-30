@@ -188,7 +188,7 @@ function gunUcret(){if(!acik())return orduUcret();if(!kuruldu())return orduUcret
   var ver=Math.floor(Math.max(0,S.para-300));if(ver>0){S.para-=ver;d.b[k]-=ver;b-=ver;if(ver>=50)haber('💰 '+ad+' eksik ödendi: '+fmt(ver)+' akçe verildi, '+fmt(b)+' akçe borç kaldı.');}
   if(!bos&&b<=g[k].u*(GUN[k]||90)*.2)return;
   var n=d.ge[k]=(d.ge[k]||0)+1;
-  if(bos){if(n>=30){delete d.b[k];delete d.g[k];d.ge[k]=0;S.itibar=Math.max(0,(S.itibar||0)-20);haber('💰 Ölen askerlerinin hakkını ödeyemedin; adın lekelendi (itibar −20).');}return;}
+  if(bos){if(n>=30){delete d.b[k];delete d.g[k];d.ge[k]=0;S.itibar=Math.max(0,(S.itibar||0)-20);haber('💰 Ölen askerlerinin hakkını ödeyemedin; adın lekelendi (nam −20).');}return;}
   S.asker.moral=Math.max(0,S.asker.moral-5);
   if(n===1)haber('💰 '+ad+' günü geldi ama kasada '+fmt(b)+' akçe yok. Askerler homurdanıyor.');
   if(n===5)haber(k==='osm'?'🍲 Yeniçeriler kazanı devirdi: ulufe isteriz!':'📢 '+KUL_AD[k]+' askerleri talimi bıraktı: paramızı isteriz!');

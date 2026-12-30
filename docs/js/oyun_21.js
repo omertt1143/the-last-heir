@@ -87,7 +87,7 @@ const YENI={
  aile:{kos:()=>evli()&&cocuk(),hedef:'Bir aile kur: evlen ve bir çocuğun olsun.',kart:['Rüyada bir ocak başı. Yaşlı adam bir beşiği sallıyor.','“Kılıç bir ömür sürer; soy yüz yıl.”','“Bir yuva kur. Adını taşıyacak birini bırak.”'],odul:{itibar:120,para:400}},
  saray:{kos:()=>enIyiLord()>=70,hedef:'Bir hükümdarın ya da lordun yakın adamı ol (ilişki 70+).',kart:['Rüyada bir divan. Herkes eğilmiş, bir tek sen ayaktasın.','“Taht sahibinin kulağı, ordudan güçlüdür.”','“Bir lordun en güvendiği adamı ol.”'],odul:{itibar:250,para:800}},
  hazine:{kos:()=>sv()>=150000,hedef:'Servetini 150.000 akçeye çıkar.',kart:['Rüyada altın dolu bir mahzen. Yaşlı adam bir sikkeyi parmaklarında çeviriyor.','“Altın kılıçtan sessizdir ama daha çok kapı açar.”','“Hazineni doldur; devletini o taşıyacak.”'],odul:{itibar:500,para:0}},
- nam:{kos:()=>(S.itibar||0)>=5000,hedef:'Adın destanlara geçsin (itibar 5.000).',kart:['Rüyada çarşıda bir meddah senin hikâyeni anlatıyor.','“Halk seni anlatmaya başladıysa, artık ölümsüzsün.”'],odul:{itibar:0,para:2000}}};
+ nam:{kos:()=>(S.itibar||0)>=5000,hedef:'Adın destanlara geçsin (nam 5.000).',kart:['Rüyada çarşıda bir meddah senin hikâyeni anlatıyor.','“Halk seni anlatmaya başladıysa, artık ölümsüzsün.”'],odul:{itibar:0,para:2000}}};
 /* araya yerleştir: 0 ilk şehir · 1 aile · 2 üç şehir · 3 saray · 4 başkent · 5 hazine · 6 on iki şehir · 7 nam · 8 yirmi iki şehir */
 const ESKI=HIKAYE.slice();
 if(ESKI.length===5){HIKAYE.length=0;HIKAYE.push(ESKI[0],YENI.aile,ESKI[1],YENI.saray,ESKI[2],YENI.hazine,ESKI[3],YENI.nam,ESKI[4]);
@@ -103,7 +103,7 @@ bagla('hikayeKontrol',f=>function(){try{tasima();if(!S||!S.intikam||!S.intikam.b
  if(!(S.uyku149Gun!=null&&S.gun-S.uyku149Gun<=1))return;
  const H=HIKAYE[S.hikaye||0];if(!H)return;const ok=H.kos?H.kos():(H.alt&&H.alt());
  if(ok){S.para+=H.odul.para;try{itibarEkle(H.odul.itibar);}catch(e){}S.hikaye++;const N=HIKAYE[S.hikaye];gunlukYaz('🎯 Rüyanın hedefi tamamlandı: '+H.hedef);
-  S.hikayeKart={baslik:H.son?'Rüya gerçek oldu':'Rüya',satir:(N?N.kart:H.kart),odul:`Ödül: ${H.odul.para} akçe, itibar +${H.odul.itibar}.`,dugme:H.son?'Hükmetmeye devam et':'Uyan',son:!!H.son};return;}
+  S.hikayeKart={baslik:H.son?'Rüya gerçek oldu':'Rüya',satir:(N?N.kart:H.kart),odul:`Ödül: ${H.odul.para} akçe, nam +${H.odul.itibar}.`,dugme:H.son?'Hükmetmeye devam et':'Uyan',son:!!H.son};return;}
  if(H.kos)return;}catch(e){if(window.console)console.error('hu206',e);}return f.apply(this,arguments);});
 /* ---- ipuçları (Görevler listesinde, en çok 2) ---- */
 const yol=(k,o)=>({k,git:()=>window.__yl199.git(o)(),btn:`<button class="chip" data-sd203="ipgit" data-k="${k}">Git ›</button>`});
@@ -119,7 +119,7 @@ window.__ruyaDurum=function(H){try{const i=HIKAYE.indexOf(H),I=window.__yl199.il
  const rt=n=>[r>=n,(RT[n]?RT[n].ad:n+'.')+' rütbesi'],lord=n=>I('Lordla ilişki',enIyiLord(),n),srv=n=>I('Servet',sv(),n),sh=n=>I('Şehir',sehir,n);
  const D=[{ip:'Haritada bir şehrin kapısından “Kuşat”.',st:[[nam()>=2,'Nam '+NAM[2].ad],I('Asker',orduSay(),50)],ya:[srv(20000),rt(3),lord(60)]},
   {st:[[evli(),'Evlen'],[cocuk(),'Çocuk']]},{st:[sh(3),[!!S.devlet,'Devlet ilanı']],ya:[srv(60000),rt(4)]},{st:[lord(70)]},
-  {m:'Bir başkenti fethet',ip:'Büyük şehirler başkenttir.',ya:[lord(90)]},{st:[srv(150000)]},{st:[sh(12)]},{st:[I('İtibar',S.itibar,5000)]},{st:[sh(22)]}][i];
+  {m:'Bir başkenti fethet',ip:'Büyük şehirler başkenttir.',ya:[lord(90)]},{st:[srv(150000)]},{st:[sh(12)]},{st:[I('Nam',S.itibar,5000)]},{st:[sh(22)]}][i];
  if(!D)return null;const tamam=H.kos?H.kos():!!(H.alt&&H.alt());
  return Object.assign({m:H.hedef.replace(/ \(.*$/,'').replace(/\.$/,'')},D,tamam?{ip:'Şart tamam: bir gece uyu, rüya gerisini söyler.'}:{});}catch(e){return null;}};
 window.__ipucu206=ipuclari;

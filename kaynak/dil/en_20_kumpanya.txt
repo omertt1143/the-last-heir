@@ -69,7 +69,7 @@ Böyle: göğüs dışarıda, kaş yukarıda, kulak kapalı. Kaş kısmı çok b
 Ağaların seni çok özledi. Kapıda yan yana durup özlediler, elleri kılıçta = Your captains missed you terribly. They stood side by side at the door missing you, hands on their swords
 Neye küsmüşler = What upset them
 Bana bir şey yapamazlar = They can't touch me
-Asker ganimet ister, itibar ister. Sen ikisini de uzaktan gösteriyorsun. Ağaların gönlünü al, efendim = Soldiers want loot and respect. You show them both from a distance. Win your captains back, «my lord|my lady»
+Asker ganimet ister, nam ister. Sen ikisini de uzaktan gösteriyorsun. Ağaların gönlünü al, efendim = Soldiers want loot and respect. You show them both from a distance. Win your captains back, «my lord|my lady»
 Bunu söyleyen kaç kişi tanıdım. Hepsine şaka yapardım, şimdi mezarlarına yapıyorum = I've known plenty who said that. I used to tell them jokes. Now I tell their graves
 Surun üstünde yürüdüm. Bir taş oynadı, özür diledim. Çok nazik bir sur, herkese yol verir = I walked along the wall. A stone moved, so I apologised. Such a polite wall, it lets everyone through
 Ne kadar dayanır = How long would it hold
@@ -343,8 +343,8 @@ Bahar panayırı {n} gün sonra {} şehrinde kurulacak. Gezgin Kumpanya oynayaca
 Güz panayırı {n} gün sonra {} şehrinde kurulacak. Gezgin Kumpanya oynayacak, mallar ucuzlayacak (buradan {n} gün) = The autumn fair opens in {} in {n} days. The Travelling Players will perform and goods will be cheaper ({n} days from here)
 {} kuşatma altında. Panayır {} şehrinde kuruldu, {n} gün sürecek = {} is under siege. The fair has opened in {} and will last {n} days
 Panayır {} şehrinde kuruldu, {n} gün sürecek = The fair has opened in {} and will last {n} days
-İtibar +{n} = Renown +{n}
-İtibar −{n} = Renown −{n}
+Nam +{n} = Renown +{n}
+Nam −{n} = Renown −{n}
 {} huzuru +{n} = {} peace +{n}
 {} panayırında Gezgin Kumpanya seni oynadı = At the {} fair the Travelling Players performed a play about you
 Halkın dilinde kalan söz: “{}” = The line everyone repeats: “{}”

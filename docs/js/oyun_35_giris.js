@@ -72,7 +72,7 @@ function yuva(i,o){const r=oku('tg_slot_'+i),m=r&&r.m;
   ${sil?`<button class="gy-kd uyar" data-a="slotSil" data-i="${i}">Silinsin mi?</button>`:kay+`<button class="gy-kd${o?' ince':''}" data-a="slotYukle" data-i="${i}">Yükle</button>${o?'':`<button class="gy-kk" data-a="slotKod" data-i="${i}" aria-label="Yuva ${i} kodunu al">${ik(IK.kod)}</button>`}<button class="gy-kk" data-a="slotSil" data-i="${i}" aria-label="Yuva ${i} sil">${ik(IK.sil)}</button>`}</div>`;}
 function kayitlar(o){const m=oto();let yd=null;try{yd=yedekBilgi();}catch(e){}
  if(UI.girisKod)return `<p class="gy-not">Öteki cihazda aldığın kodu buraya yapıştır.</p><textarea id="kayitGir" class="gy-kodal" placeholder="TG1:..." aria-label="Kayıt kodu"></textarea><button class="gy-bas" data-a="kayitIceYukle">Kodu yükle</button><button class="gy-iki" data-a="girisKod2">Vazgeç</button>`;
- let h=m?`<div class="gy-oto"><img src="kart/sehir/${kul(m.sehir)}.jpg" alt=""><span class="gy-por">${yuz(m,'o')}</span><span class="gy-bil"><small>Otomatik, ${ne(m.z)||'güncel'}</small><b>${E(m.ad)}</b><small>${yer(m)}, ${m.gun}. gün</small><small>${para(m.para)} akçe, ${m.itibar} itibar</small></span><button class="gy-kd" data-a="otoYukle">${o?'Yükle':'Devam et'}</button></div>`
+ let h=m?`<div class="gy-oto"><img src="kart/sehir/${kul(m.sehir)}.jpg" alt=""><span class="gy-por">${yuz(m,'o')}</span><span class="gy-bil"><small>Otomatik, ${ne(m.z)||'güncel'}</small><b>${E(m.ad)}</b><small>${yer(m)}, ${m.gun}. gün</small><small>${para(m.para)} akçe, ${m.itibar} nam</small></span><button class="gy-kd" data-a="otoYukle">${o?'Yükle':'Devam et'}</button></div>`
   :`<div class="gy-oto bos"><span class="gy-bil"><b>Henüz kayıt yok</b><small>Oyun başlayınca kendiliğinden kaydedilir.</small></span></div>`;
  if(yd&&m&&yd.gun!==m.gun)h+=satir('donus','Otomatik yedeğe dön',`${yd.gun}. gün`,'data-a="yedekYukle"','kisa');
  for(let i=1;i<=5;i++)h+=yuva(i,o);
@@ -96,12 +96,12 @@ window.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.ta
 /* ---------- açılış ---------- */
 const TEPE='<svg class="gy-tepe" viewBox="0 0 400 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 62C60 52 120 26 200 24C280 26 340 52 400 62V90H0Z"/></svg>';
 function ana(){const m=oto(),k=tema();
- const orta=m?`<button class="gy-devam" data-a="devam"><span class="gy-por">${yuz(m,'d')}</span><span class="gy-bil"><b>${E(m.ad)}</b><small>${yer(m)}</small><small>${para(m.para)} akçe, ${m.itibar} itibar</small></span><span class="gy-cta">Devam et</span></button><button class="gy-iki yeni" data-a="yeni">Yeni hayat<small>${zor(CFG.zorluk)}</small></button>`
+ const orta=m?`<button class="gy-devam" data-a="devam"><span class="gy-por">${yuz(m,'d')}</span><span class="gy-bil"><b>${E(m.ad)}</b><small>${yer(m)}</small><small>${para(m.para)} akçe, ${m.itibar} nam</small></span><span class="gy-cta">Devam et</span></button><button class="gy-iki yeni" data-a="yeni">Yeni hayat<small>${zor(CFG.zorluk)}</small></button>`
   :`<button class="gy-bas" data-a="yeni">Yeni hayata başla<small>Zorluk: ${zor(CFG.zorluk)}</small></button>`;
  return `<div class="gy ana${m?' var':''}"><div class="gy-sahne"><img class="gy-sehir" src="kart/sehir/${k}.jpg" alt=""><i class="gy-isik"></i>${TEPE}<svg class="gy-agac" viewBox="206 4 388 372" aria-hidden="true">${AGAC}</svg>${[0,1,2,3].map(i=>`<i class="gy-yap y${i}"></i>`).join('')}</div>
  <button class="gy-modb" data-mod35="sec">${ik(IK.geri)}Mod seç</button>
  <button class="gy-sesb" data-a="sesHizli" aria-label="${sesAcik()?'Sesi kapat':'Sesi aç'}">${ik(sesAcik()?IK.ses:IK.sessiz)}</button>
- <div class="gy-ad"><svg viewBox="180 396 440 152" role="img" aria-label="The Last Heir">${YAZI}</svg><p>Yetimden tahta. Hiçlikten hükümdarlığa.</p></div>
+ <div class="gy-ad"><svg viewBox="180 396 440 152" role="img" aria-label="The Last Heir">${YAZI}</svg><p>Piyondan tahta. Hiçlikten hükümdarlığa.</p></div>
  <div class="gy-orta">${orta}</div>
  <nav class="gy-nav" aria-label="Ana menü">${[['kayit','Kayıtlar'],['ayar','Ayarlar'],['nasil','Rehber'],['hakkinda','Hakkında']].map(([s,a])=>`<button data-a="girisSek" data-k="${s}">${ik(IK[s==='nasil'?'rehber':s])}${a}</button>`).join('')}</nav></div>`;}
 const BAS={kayit:'Kayıtlar',ayar:'Ayarlar',nasil:'Rehber',hakkinda:'Hakkında'};

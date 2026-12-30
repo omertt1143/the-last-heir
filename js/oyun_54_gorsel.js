@@ -55,14 +55,14 @@ function kader(w){var L=[].slice.call(w.querySelectorAll('[data-a="koken"]'));if
  /* boş yer varsa kutular büyür; taşarsa geri küçülür */
  var h=Math.min(h0+56,h0+Math.floor(Math.max(0,bos(w))/sira));for(var n=0;n<6;n++){ver(h);var t=bos(w);if(t>=0||h<=52)break;h=Math.max(52,h+Math.floor(t/sira));}}
 function ozet(w){var tx=w.querySelector(':scope>.tx'),m=w.querySelector('.sk291');if(!tx)return;
- var kk=S.koken||'oksuz',D=['kart/aile_'+kk+'.jpg','kart/sahne_cocukluk_10.jpg',yer('arena')];
+ var kk=S.koken||'oksuz',D=['kart/aile_'+kk+'.jpg',yer('pazar'),yer('arena')];
  if(m)[].forEach.call(m.querySelectorAll('[data-sk291]'),function(b){var i=+b.dataset.sk291;if(D[i])kap(b,D[i]);});
  w.querySelectorAll('.sk').forEach(function(s){var a=s.firstElementChild;if(!a||a.dataset.g54)return;a.dataset.g54=1;var i=SK[a.textContent.trim()];if(i)a.innerHTML='<i class="g54i">'+i+'</i>'+a.innerHTML;});
  if(w.querySelector('.g54b'))return;
  var p='';try{p='<span class="g54p b">'+oyuncuPortre('notr','g54o')+'</span>';}catch(e){}
  bant(w,tx,'kart/sehir/'+kr()+'.jpg',p,200);}
 function cocukluk(w){var g=w.querySelector(':scope>.ukizg');if(!g||w.querySelector('.g54z'))return;var y=+((/(\d+) yaş/.exec(w.querySelector('h3').textContent)||[])[1]||5);
- g.classList.add('g54u');g.style.backgroundImage='linear-gradient(rgba(6,10,24,.12),rgba(6,10,24,.55)),url('+(y<9?'kart/sahne_cocukluk_5.jpg':y<13?'kart/sahne_cocukluk_10.jpg':'kart/sahne_cocukluk_14.jpg')+')';}
+ g.classList.add('g54u');g.style.backgroundImage='linear-gradient(rgba(6,10,24,.12),rgba(6,10,24,.55)),url('+(window.__cocukResim?window.__cocukResim(y):y<9?'kart/sahne_cocukluk_5.jpg':y<13?'kart/sahne_cocukluk_10.jpg':'kart/sahne_cocukluk_14.jpg')+')';}
 function giydir(){try{if(!S)return;var w=document.querySelector('#app .win');if(!w)return;
  if(S.ekran==='oyun'){if((UI.sekme||'')==='harem'&&w.classList.contains('a52w'))aile(w);return;}
  var h=(w.querySelector('h3')||{}).textContent||'';

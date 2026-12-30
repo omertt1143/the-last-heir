@@ -143,7 +143,7 @@ if(typeof document!=='undefined'&&document.head){const st=document.createElement
      🌙 Gece baskını: seçme adamlarınla sessizce girersin. Nöbetçilerle teke tek dövüşürsün, sonunda reis çıkar.
         Yanına aldığın her 4 asker bir nöbetçiyi sessizce halleder (en çok 3); en az bir nöbetçi ve reis sana kalır.
      ⚔ Ordunla saldır: eski meydan savaşı.
-   İn temizlenince: yağma, kurtarılan esirler (acemi asker olur), itibar, lordun gönlü, şehrin güvenliği.
+   İn temizlenince: yağma, kurtarılan esirler (acemi asker olur), nam, lordun gönlü, şehrin güvenliği.
    İn 50 gün boş kalır, sonra başka bir reis yerleşir. */
 (function(){
 if(typeof window==='undefined'||window.__in195||typeof YER==='undefined')return;window.__in195=1;
@@ -360,12 +360,12 @@ window.__hs198={uygula,araAc,araKapat};
 
 /* ================= ADIM 199: YOLUN — kökene göre görev zinciri =================
    Kullanıcı isteği: oyun baştan çok serbest bırakmasın; kökenine ve çocukluğuna göre görev versin, en az 1. nam kademesine
-   (Tanınan, itibar 60) kadar oyuncuyu yönlendirsin.
-   4 yol: 🕯 Sokak · ⚔ Kılıç · ⚖ Kervan · 🏛 Saray. Her yol 6 adım; her adım küçük ödül verir (akçe + itibar).
+   (Tanınan, nam 60) kadar oyuncuyu yönlendirsin.
+   4 yol: 🕯 Sokak · ⚔ Kılıç · ⚖ Kervan · 🏛 Saray. Her yol 6 adım; her adım küçük ödül verir (akçe + nam).
    · Üstteki hedef şeridi yolun adımını gösterir; dokununca doğrudan oraya götürür.
    · Adım bitince kart: ödül + sıradaki görev. Oyunun başında yolu anlatan giriş kartı.
    · Karakter sekmesinde "Senin yolun" kartı: adımlar, ilerleme, yolu değiştirme.
-   · Hazır kayıtlarda ve zaten tanınmış (itibar ≥ 60) eski oyunlarda kendiliğinden başlamaz; karakter sekmesinden açılabilir.
+   · Hazır kayıtlarda ve zaten tanınmış (nam ≥ 60) eski oyunlarda kendiliğinden başlamaz; karakter sekmesinden açılabilir.
    Hiçbir sistemi kilitlemez; yalnız yön gösterir. */
 (function(){
 if(typeof window==='undefined'||window.__yl199)return;window.__yl199=1;
@@ -439,7 +439,7 @@ function girisKart(){const y=Y(),T=YOL[y.k],A=adimObj();let kk='';try{const K=(w
  <div class="yl-b"><button data-yl="git">${T.ik} Yola koyul</button></div>`);}
 function tamamKart(){const y=Y(),T=YOL[y.k],s=y.son,A=adimObj();
  kart(`<div class="yl-res yl-${y.k} ok"><span>✔</span></div><small>${T.ik} ${T.ad} · görev ${s.i+1}/${T.A.length}</small><b>Görev tamam</b><p>${esc2(s.m)}</p>
- <div class="yl-od">${s.o.para?`<span>🪙 +${s.o.para} akçe</span>`:''}${s.o.itibar?`<span>⭐ +${s.o.itibar} itibar</span>`:''}</div>
+ <div class="yl-od">${s.o.para?`<span>🪙 +${s.o.para} akçe</span>`:''}${s.o.itibar?`<span>⭐ +${s.o.itibar} nam</span>`:''}</div>
  ${A?`<div class="yl-ilk">Sıradaki: <b>${esc2(A.m)}</b><em>${esc2(A.ip)}</em></div>`:`<div class="yl-ilk"><b>Yolu tamamladın!</b><em>Artık dünya senin; dilediğin gibi oyna.</em></div>`}
  <div class="yl-b">${A?`<button data-yl="git">➜ Görevin yerine git</button><button class="ikinci" data-yl="kapat">Sonra</button>`:`<button data-yl="kapat">Tamam</button>`}</div>`);}
 const mesgul=()=>!document.body||S.duello||S.savas||S.dal||S.sohbet||S.konusma||S.hikayeKart||S.olum||S.dugun||S.parsomen||S.enc||S.yerOlay||(S.aktif&&!S.aktif.durdu)||[...document.querySelectorAll('#sy185,#sr187,#gz52,#tk191,#sh192,#nf193,#sf194,#in195s,#hs198,#pk171,#nm170,#sinema')].some(e=>getComputedStyle(e).display!=='none'&&getComputedStyle(e).visibility!=='hidden');
@@ -606,7 +606,7 @@ window.__as201={uygula,KAPI};
    • Asker sayıları tam sayı.
    • Ekonomi: hazine masrafı (kademeli) + çok emlakte azalan getiri.
    • Soy tükenince: evlatlık / uzak akraba / sadık yoldaş.
-   • Oyuncunun atı: yol hızı, kaçış/kovalama, savaş-düello, itibar; haftalık bakım.
+   • Oyuncunun atı: yol hızı, kaçış/kovalama, savaş-düello, nam; haftalık bakım.
    • Uzun listeler kaydırma yerine sayfa sayfa (‹ 1/3 ›). */
 (function(){
 if(typeof window==='undefined'||window.__sd203)return;window.__sd203=1;
@@ -662,7 +662,7 @@ const AT={
  yabu:{ad:'Yaşlı beygir',ik:'🐴',b:0,hiz:1,kac:0,sav:0,nam:0,bakim:0,not:'Ayağının altında bir hayvan; o kadar.'},
  kir:{ad:'Kır at',ik:'🐎',b:450,hiz:0.9,kac:0.12,sav:0.04,nam:0,bakim:4,not:'Sağlam, yorulmaz. Yolları kısaltır.'},
  arap:{ad:'Arap atı',ik:'🐎',b:2600,hiz:0.8,kac:0.28,sav:0.07,nam:1,bakim:12,not:'Rüzgâr gibi; kaçan da kovalayan da sensin. Beyler gıptayla bakar.'},
- savas:{ad:'Küheylan savaş atı',ik:'🏇',b:6500,hiz:0.86,kac:0.18,sav:0.14,nam:2,bakim:25,not:'Zırhlı süvari atı: savaşta ve düelloda üstünlük, sarayda itibar.'}
+ savas:{ad:'Küheylan savaş atı',ik:'🏇',b:6500,hiz:0.86,kac:0.18,sav:0.14,nam:2,bakim:25,not:'Zırhlı süvari atı: savaşta ve düelloda üstünlük, sarayda nam.'}
 };
 window.AT203=AT;
 function atBilgi(){const k=(S&&S.at203&&AT[S.at203])?S.at203:'yabu';return Object.assign({k},AT[k]);}
@@ -689,7 +689,7 @@ function atKart(){const a=atBilgi();
  return `<div class="at203k"><span class="at203i">${a.ik}</span><div><b>${a.ad}</b><small>${a.hiz<1?`Yol −%${Math.round((1-a.hiz)*100)} · `:''}${a.kac?`Kaçış/kovalama +%${Math.round(a.kac*100)} · `:''}${a.sav?`Savaş +%${Math.round(a.sav*100)}`:'Henüz iyi bir atın yok.'}${a.bakim?` · bakım ${a.bakim}/hafta`:''}</small></div></div>`;}
 function atPazarHTML(){const a=atBilgi();const eski=AT[S.at203];const geri=eski?Math.round(eski.b*0.4):0;
  return `<div class="sd203p"><h3>🐎 At pazarı</h3>${atKart()}<div class="at203l">${['kir','arap','savas'].map(k=>{const T=AT[k],ben=a.k===k,yok=S.para+geri<T.b;
- return `<button class="at203b ${ben?'on':''}" data-sd203="atal" data-k="${k}" ${ben||yok?'disabled':''}><span class="at203i">${T.ik}</span><b>${T.ad}</b><small>${ben?'Senin atın':fm(T.b)+' akçe'}</small><em>Yol −%${Math.round((1-T.hiz)*100)} · Kaç +%${Math.round(T.kac*100)} · Savaş +%${Math.round(T.sav*100)}${T.nam?' · itibar':''}</em></button>`;}).join('')}</div>
+ return `<button class="at203b ${ben?'on':''}" data-sd203="atal" data-k="${k}" ${ben||yok?'disabled':''}><span class="at203i">${T.ik}</span><b>${T.ad}</b><small>${ben?'Senin atın':fm(T.b)+' akçe'}</small><em>Yol −%${Math.round((1-T.hiz)*100)} · Kaç +%${Math.round(T.kac*100)} · Savaş +%${Math.round(T.sav*100)}${T.nam?' · nam':''}</em></button>`;}).join('')}</div>
  ${geri?`<p class="sd203n">Yenisini alırsan eski atın ${fm(geri)} akçeye gider.</p>`:''}<button class="go sd203x" data-sd203="kapat">Tamam</button></div>`;}
 
 /* ---------- 6) SOY TÜKENİNCE ---------- */
@@ -1050,7 +1050,7 @@ ekle({id:'h_sahte',yer:['pazar'],w:3,kur:()=>{const a=ad('e');return {ad:a,kim:'
 ekle({id:'h_sahte2',yer:[],w:0,sart:()=>false,kur:()=>({ad:'Telaşlı alıcı',kim:'Pazarda',p:P('tuccar','al'+S.gun,'mutlu'),
  anlat:'Bir konağın kâhyası kumaşına gözünü dikti. Hanımının düğün sandığı için "Bursa ipeği" arıyormuş.',soz:'Bu gerçek Bursa ipeği mi? Ödeyeceğim paraya değsin!',
  sec:[['🤥 "Halis Bursa ipeği"','yalan'],['🙂 Doğrusunu söyle, ucuz ver','dogru']]}),
- sec:(k)=>{if(k==='yalan'){if(eg().kusku<3&&R()<0.3){ara(8);nm(-3);return {anlat:'Kâhya kumaşı ışığa tuttu, yüzü karardı. Bağırınca muhtesip geldi; malı ve itibarını kaybettin.',soz:'Dolandırıcı! Herkes duysun!',ruh:'kizgin'};}
+ sec:(k)=>{if(k==='yalan'){if(eg().kusku<3&&R()<0.3){ara(8);nm(-3);return {anlat:'Kâhya kumaşı ışığa tuttu, yüzü karardı. Bağırınca muhtesip geldi; malı ve namını kaybettin.',soz:'Dolandırıcı! Herkes duysun!',ruh:'kizgin'};}
   para(180);egEkle('hirs');return {anlat:'Kâhya 180 akçeyi saydı, topu koltuğuna alıp gitti.',soz:'Hanımım çok sevinecek!'};}
   para(70);egEkle('comert');nm(2);return {anlat:'Doğrusunu söyledin. Kâhya güldü, yine de 70 akçeye aldı.',soz:'Dürüst tüccar az bulunur. Konağa yolun düşerse kapımız açık.'};}});
 

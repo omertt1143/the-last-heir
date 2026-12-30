@@ -60,7 +60,7 @@ Yaşlı kaptan ve haritacı Pîrî Reis, Kahire'de idam edildi. = The old captai
 Şair Fuzûlî Kerbelâ'da vebadan öldü. = The poet Fuzuli has died of plague in Karbala.
 Adalet fermanı çıksın mı? = Shall a decree of justice be issued?
 # --- ilk karşılaşmalar
-{n} külçe {} getir; bu şehirde bulunmuyor. Ödül {n} akçe, itibar +{n}, süre {n} gün. = Bring {n} ingots of {}; there is none in this city. Reward {n} akçe, renown +{n}, {n} days.
+{n} külçe {} getir; bu şehirde bulunmuyor. Ödül {n} akçe, nam +{n}, süre {n} gün. = Bring {n} ingots of {}; there is none in this city. Reward {n} akçe, renown +{n}, {n} days.
 Kalabalığı yarıp yaklaşıyorsun… = You push through the crowd…
 Yoluna devam ettin. = You carried on.
 Hiçbir şey değişmez. = Nothing changes.

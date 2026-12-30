@@ -21,6 +21,8 @@ try{const _d=duelloBaslat;duelloBaslat=function(o){const r=_d.apply(this,argumen
 /* ölüm yok: yenilgide can 30'un altına düşmez */
 try{const _db=duelloBitir;duelloBitir=function(z){const r=_db.apply(this,arguments);try{if(ogr()&&(S.can??100)<30)S.can=30;if(ogr()&&S.olum)S.olum=null;}catch(e){}return r;};}catch(e){}
 /* al-sat: alırken %15 indirim, satarken en az %20 kâr */
+/* 30 Aralık (eleştirmen: pazarda yazan fiyat kesilenle tutmuyordu): acemi indirimi alıştan sonra iniyordu ama "Hepsini al" düğmesi indirimsiz toplamı yazıyordu. Düğme artık ödenecek tutarı yazar. */
+try{const _tf=topFiyat;topFiyat=function(c,g,n,yon){const r=_tf.apply(this,arguments);try{if(yon>0&&ogr()&&r&&r[1]>0)return [r[0],r[1]-Math.round(r[1]*.15)];}catch(e){}return r;};}catch(e){}
 try{const _a=al;al=function(g,n){if(!ogr())return _a.apply(this,arguments);const p0=S.para;let r=_a.apply(this,arguments);try{const har=p0-S.para;if(har>0){const ger=Math.round(har*.15);S.para+=ger;const m=S.maliyet&&S.maliyet[g];if(m)m.t=Math.max(0,m.t-ger);if(typeof r==='string')r+=` 🔰 Acemi indirimi −${ger}.`;}}catch(e){}return r;};}catch(e){}
 try{const _s=sat;sat=function(g,n){if(!ogr())return _s.apply(this,arguments);const p0=S.para,m=S.maliyet&&S.maliyet[g],ort=m&&m.a>0?m.t/m.a:0,st0=(S.stok||{})[g]||0;let r=_s.apply(this,arguments);
  try{const adet=st0-((S.stok||{})[g]||0),gel=S.para-p0,min=Math.round(ort*adet*1.2);if(adet>0&&ort>0&&gel<min){S.para+=min-gel;if(typeof r==='string')r+=` 🔰 Acemi tüccar desteği: +${min-gel} akçe, zarar etmedin.`;}}catch(e){}return r;};}catch(e){}

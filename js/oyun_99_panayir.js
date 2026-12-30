@@ -37,7 +37,7 @@ function burada(){if(!S||!S.pan99||ogr())return null;var p=S.pan99.p;return p&&p
 function oyunSec(){var d=D(),a=d.sv&&d.sv.g>d.gor?d.sv:null,b=d.ev>d.gor&&d.ev>=0&&esN()?d.ev:-1;var v={k:S.cins==='kadin'?1:0,n:0,m:0,oyun:'genel'};
  if(a&&a.g>=b){v.oyun=a.r==='z'?'zafer':'yenilgi';v.n=a.n;v.m=a.m;}else if(b>=0)v.oyun='dugun';return v;}
 function bitti(r){var p=burada()||D().p,d=D(),x=r.son==='dur'?-3:r.iyi?5:r.orta?2:0,h=r.son==='dur'?0:r.iyi?4:r.orta?2:1,L=[],i0=S.itibar||0,m=(S.mulk||{})[S.sehir];if(p)p.i=1;d.gor=S.gun;
- if(x>0)itibarEkle(x);else if(x<0)S.itibar=Math.max(0,i0+x);var f=Math.round((S.itibar||0)-i0);if(f)L.push('İtibar '+(f>0?'+':'−')+Math.abs(f));
+ if(x>0)itibarEkle(x);else if(x<0)S.itibar=Math.max(0,i0+x);var f=Math.round((S.itibar||0)-i0);if(f)L.push('Nam '+(f>0?'+':'−')+Math.abs(f));
  if(m&&typeof m.huzur==='number'&&h){var h0=m.huzur;m.huzur=Math.min(100,h0+h);if(m.huzur>h0)L.push(cAd(S.sehir)+' huzuru +'+Math.round(m.huzur-h0));}
  gunlukYaz('🎭 '+cAd(S.sehir)+' panayırında Gezgin Kumpanya seni oynadı.'+(r.laf?' Halkın dilinde kalan söz: “'+r.laf+'”':''));kaydet();return L.length?L.join(' · '):'Bu akşam kazanç yok, ama herkes yüzünü gördü.';}
 /* ---- testi atışı: günde bir kez; ödül panayır başına ilk kazançta ---- */

@@ -309,7 +309,7 @@ function silahStat(w){const T=SILAHLAR[w.t];return T.s.map(v=>Math.round(v*(0.4+
 function silahGucu(w){if(!w)return 0;const s=silahStat(w);return Math.round(Math.max(s[0],s[1],s[2])*0.7+s[3]*0.15+s[4]*0.15);}
 function silahAd(w){const on=w.m&&MADEN[w.m]?MADEN[w.m].on:'';return on+(on?SILAHLAR[w.t].ad.toLocaleLowerCase('tr'):SILAHLAR[w.t].ad)+' (kalite '+w.q+')';}
 /* Nam kademeleri (eski oyunun kuralı) */
-const NAM=[{ad:'Kimsesiz',i:0,cap:10},{ad:'Tanınan',i:60,cap:25},{ad:'Saygın',i:300,cap:50},{ad:'Nam salmış',i:900,cap:100},{ad:'Şanlı',i:2500,cap:200},{ad:'Efsane',i:7000,cap:500}];
+const NAM=[{ad:'Adsız',i:0,cap:10},{ad:'Tanınan',i:60,cap:25},{ad:'Saygın',i:300,cap:50},{ad:'Nam salmış',i:900,cap:100},{ad:'Şanlı',i:2500,cap:200},{ad:'Efsane',i:7000,cap:500}];
 const EMIRLER=[
  {k:'kanat',ad:'Süvariyle kanattan vur',not:'Süvarin çoksa ve taktik 200+ ise çok güçlü; süvarin yoksa ters teper.',f:(t,o)=>o.suvari<0.15?0.75:0.9+o.suvari*(t>=200?1.1:0.6)},
  {k:'okcu',ad:'Okçuları öne sür',not:'Okçu oranın kadar güç katar.',f:(t,o)=>0.85+o.okcu*0.9},
@@ -372,7 +372,7 @@ const MAX_GOREV=3, SINIR_HARC=20;
 /* Lord hizmeti dereceleri */
 const BAHSIS=15, PARALI_HARC=30;
 const HIZMET={
- parali:{ad:'Paralı asker',nam:1,iliski:0,not:'Lordun sancağı altında ücretle savaşırsın. Günde 6 akçe + asker başına 0,8 akçe ödenir; lordla ilişkin ve itibarın yavaş yavaş artar; onun yol haydudu işlerinde ödül %50 fazla.'},
+ parali:{ad:'Paralı asker',nam:1,iliski:0,not:'Lordun sancağı altında ücretle savaşırsın. Günde 6 akçe + asker başına 0,8 akçe ödenir; lordla ilişkin ve namın yavaş yavaş artar; onun yol haydudu işlerinde ödül %50 fazla.'},
  timar:{ad:'Tımarlı sipahi (vasal)',nam:2,iliski:40,gelir:60,capEk:15,not:'Sadakat yemini edersin; lord sana bir köyün tımarını verir. Haftada 60 akçe gelir, ordu sınırı +15, lordun şehrinde asker %30 ucuz.'},
  zeamet:{ad:'Zeamet sahibi (vasal)',nam:3,iliski:60,gelir:200,capEk:40,not:'Tımarın büyür: haftada 200 akçe, ordu sınırı +40. Lord seni sefere çağırabilir (sonraki adım).'}
 };
@@ -396,7 +396,7 @@ function sil(){try{const y=JSON.parse(localStorage.getItem(YEDEK)||'null'),k=S&&
 
 /* ================= YARDIMCILAR ================= */
 function tarih(){const y=S.yil0+Math.floor(S.gun/365);let m=null;try{m={ilkbahar:'İlkbahar',yaz:'Yaz',sonbahar:'Sonbahar',kis:'Kış'}[mevsim()];}catch(e){}return y+' '+(m||['İlkbahar','Yaz','Sonbahar','Kış'][Math.floor((S.gun%365)/91.25)%4]);}
-/* İtibar büyük bir ölçektir (Efsane = 10.000); kazanç namın yükseldikçe zorlaşır */
+/* Nam büyük bir ölçektir (Efsane = 10.000); kazanç namın yükseldikçe zorlaşır */
 const namBolen=()=>1+0.3*nam();
 function nam(){let t=0;NAM.forEach((x,i)=>{if(S.itibar>=x.i)t=i});return t;}
 const iaseEk=()=>Math.floor(((S&&S.beceri&&S.beceri.iase)||0)/25)+((typeof window!=='undefined'&&window.__pkCap)?window.__pkCap():0);
@@ -440,7 +440,7 @@ function erzakGun(){const p=partiSayi();if(!p)return null;return Math.floor(yeme
 function gunlukYaz(m){S.gunluk.unshift({gun:S.gun,m});S.gunluk=S.gunluk.slice(0,40);}
 function snap(){return{para:S.para,itibar:S.itibar,nam:nam(),b:{...S.beceri},asker:S.asker.sayi}}
 function fark(p){const o=[];const dp=Math.round(S.para-p.para);if(dp)o.push(['💰 '+isaret(dp)+' akçe',dp>0]);
- const di=S.itibar-p.itibar;if(di)o.push(['⭐ İtibar '+isaret(di),di>0]);
+ const di=S.itibar-p.itibar;if(di)o.push(['⭐ Nam '+isaret(di),di>0]);
  if(nam()!==p.nam)o.push(['⭐ '+NAM[nam()].ad,nam()>p.nam]);
  SKILLS.forEach(s=>{const d=S.beceri[s.k]-p.b[s.k];if(d)o.push(['⚔ '+s.ad+' '+isaret(d),d>0]);});
  const da=Math.round(S.asker.sayi-p.asker);if(da)o.push(['🛡 '+isaret(da)+' asker',da>0]);return o;}
@@ -731,7 +731,7 @@ function ekranHikaye(){const c=S.civ,sh=CITIES[S.dogum].ad;
  <button class="chip" data-a="yer" data-y="merkez">🏛 ${c.merkez} · ${sh}<small>Şehrin kalbi; pazar ve lordun salonu birkaç adım ötede.</small></button></div></div>`;}
 function ekranOzet(){const bon=bonusHarita();
  return `${adimlar(4)}<div class="win"><h3>❖ Hazır mısın?</h3><div class="tx"><p><b>${esc(S.ad)}</b> · ${S.cins==='erkek'?'Erkek':'Kadın'} · 18 yaşında · ${S.civ.ad}, ${CITIES[S.dogum].ad}</p>
- <p class="muted">Konum: ${esc(S.mekan)} · Para: 400 akçe · Nam: Kimsesiz</p></div><div class="sec"><h4>Başlangıç becerileri</h4>
+ <p class="muted">Konum: ${esc(S.mekan)} · Para: 400 akçe · Nam: Adsız</p></div><div class="sec"><h4>Başlangıç becerileri</h4>
  ${SKILLS.map(s=>{const v=(S.beceri[s.k]||0)+(bon[s.k]||0);return `<div class="sk"><span>${s.ad}</span><span class="bar"><i style="width:${v/10}%"></i></span><b>${v}${bon[s.k]?' <span class="dot">+'+bon[s.k]+'</span>':''}</b></div>`}).join('')}
  <p class="note">Altın renkli sayı medeniyet ve doğduğun şehirden gelir. Beceriler 0-1000 arasıdır; yaptıkça gelişir, ilk puanlar hızlı gelir.</p>
  <button class="go" data-a="basla">Hayata başla</button><button class="link" data-a="geriHikaye">← Geri</button></div></div>`;}
@@ -812,13 +812,13 @@ function panelIcerik(k){if(k!=='han'&&typeof UI!=='undefined'&&UI.hanSek)UI.hanS
  for(const e of PANEL_EK){if(e.k!==k&&e.k!=='*')continue;try{const x=e.f(k,h);if(e.yer==='donustur'){if(typeof x==='string')h=x;else if(x!==undefined)return x;continue;}if(!x)continue;h=e.yer==='bas'?x+h:h+x;}catch(err){if(window.console)console.error('PANEL_EK '+k,err);}}return h;}
 function panelIcerikTemel(k){const c=S.sehir,mesgul=!!S.aktif,dis=mesgul?'disabled':'';if(k==='arena')return arenaPanelHTML();if(k&&k.startsWith('m_'))return mekanHTML(k.slice(2));if(k==='lord'&&sahipOf(c)==='oyuncu')return yonetimHTML(c);
  if(k==='lord'){const E=CITY_EK[c],t=nam();const bos=Math.max(0,cap()-S.asker.sayi);  const izin=S.kabulIzin[c]===S.gun,gir=t>=1||izin;const kabulOk=gir&&(S.kabulGun[c]==null||S.gun-S.kabulGun[c]>=7);
-  return `${gir?diyalogHTML(portre({tip:'lord',kul:SEHIR_KULTUR(c),seed:c+'lord',ruh:(S.lordIliski[c]||0)>=30?'mutlu':'notr'}),E.lord,E.unvan+', '+CITIES[c].ad,(S.lordIliski[c]||0)>=30?'"Hoş geldin! Senin gibi yiğitlere her zaman ihtiyacım var."':'"Söyle bakalım, beni neden rahatsız ediyorsun?"','o'):''}<div class="tx"><p>${!gir?`Kapıdaki kâtip seni süzüyor: "${E.unvan} ${E.lord} kimsesizlerle görüşmez." İtibarın ${NAM[1].i} olmadan huzura çıkamazsın; ama kâtibin avucuna birkaç akçe sıkıştırırsan bugünlük kapı aralanır.`:izin&&t<1?`Kâtip bahşişi cebine attı ve seni içeri aldı. ${E.unvan} ${E.lord} kimsesiz birine birkaç dakika ayırıyor. İlişkiniz ${S.lordIliski[c]||0}/100.`:`${E.unvan} ${E.lord} seni ${t>=3?'saygıyla':'kısa bir süreliğine'} kabul ediyor. Aranızdaki ilişki ${S.lordIliski[c]||0}/100.`}</p>
+  return `${gir?diyalogHTML(portre({tip:'lord',kul:SEHIR_KULTUR(c),seed:c+'lord',ruh:(S.lordIliski[c]||0)>=30?'mutlu':'notr'}),E.lord,E.unvan+', '+CITIES[c].ad,(S.lordIliski[c]||0)>=30?'"Hoş geldin! Senin gibi yiğitlere her zaman ihtiyacım var."':'"Söyle bakalım, beni neden rahatsız ediyorsun?"','o'):''}<div class="tx"><p>${!gir?`Kapıdaki kâtip seni süzüyor: "${E.unvan} ${E.lord} kimsesizlerle görüşmez." Namın ${NAM[1].i} olmadan huzura çıkamazsın; ama kâtibin avucuna birkaç akçe sıkıştırırsan bugünlük kapı aralanır.`:izin&&t<1?`Kâtip bahşişi cebine attı ve seni içeri aldı. ${E.unvan} ${E.lord} kimsesiz birine birkaç dakika ayırıyor. İlişkiniz ${S.lordIliski[c]||0}/100.`:`${E.unvan} ${E.lord} seni ${t>=3?'saygıyla':'kısa bir süreliğine'} kabul ediyor. Aranızdaki ilişki ${S.lordIliski[c]||0}/100.`}</p>
   <p class="muted">Namın: <b>${NAM[t].ad}</b> · ordu sınırın ${cap()} asker (şu an ${Math.floor(S.asker.sayi)}). Askerler türüne göre günlük ücret ve erzak ister.${(S.lordIliski[c]||0)>0?` Lordla ilişkin sayesinde asker %${Math.round((S.lordIliski[c]||0)/2.5)} ucuz.`:''}</p></div>
   ${(()=>{const sk=UI.sarSek||'huzur';const tab=`<div class="seg sarsek">${[['huzur','🤝 Huzur'],['asker','⚔ Asker ve hizmet'],['insan','👥 İnsanlar']].map(([k,a])=>`<button class="${sk===k?'on':''}" data-a="sarSek" data-k="${k}">${a}</button>`).join('')}</div>`;
   if(sk==='asker')return tab+`<div class="chips">${acik('saray')?hizmetHTML(gir):''}<button class="chip" data-b="arena" ${dis}>🏟 Arena: asker al, turnuva, eğitim<small>Asker almak, turnuvalar ve ders.</small></button></div>`;
   if(sk==='insan')return tab+(kisilerHTML('lord')||'<p class="note">Burada konuşulacak kimse yok.</p>');
   return tab+`<div class="chips">${!gir?`<button class="chip" data-a="bahsis" ${S.para>=BAHSIS&&!mesgul?'':'disabled'}>🪙 Kâtibe bahşiş ver · ${BAHSIS} akçe<small>Bugünlük huzura çıkabilirsin.</small></button>`:''}
-  <button class="chip" data-a="kabul" ${kabulOk&&!mesgul?'':'disabled'}>🤝 Huzura çık, siyaset konuş<small>${!gir?'İtibar '+NAM[1].i+' ya da bahşiş gerekir.':kabulOk?'Halkın durumunu bilirsen ilişki ve siyaset artar; bilmezsen kaybedersin.':'Lord seni bu hafta zaten dinledi.'}</small></button>
+  <button class="chip" data-a="kabul" ${kabulOk&&!mesgul?'':'disabled'}>🤝 Huzura çık, siyaset konuş<small>${!gir?'Nam '+NAM[1].i+' ya da bahşiş gerekir.':kabulOk?'Halkın durumunu bilirsen ilişki ve siyaset artar; bilmezsen kaybedersin.':'Lord seni bu hafta zaten dinledi.'}</small></button>
   <button class="chip" data-a="hayir" ${(()=>{const n=nam(),f=400*(n+1)*(n+1);return S.para>=f&&!mesgul&&(!S.hayirGun||S.hayirGun[c]==null||S.gun-S.hayirGun[c]>=30)?'':'disabled';})()}>🕌 Hayır işi: aşevi, çeşme yaptır · ${400*(nam()+1)*(nam()+1)} akçe<small>Nam kazanmanın barışçıl yolu. Şehirde ayda bir.</small></button>
   ${hediyeHTML()}</div>`;})()}`;}
  if(k==='kapi')return `${S.gorevler.filter(g=>g.tur==='kale'&&g.sehir===c).map(g=>`<div class="chips"><button class="chip" data-a="kusatmaBas" data-id="${g.id}" ${dis}>🏰 Kuşatmaya çık: ${esc(g.kale)}<small>${kusSavunan(g.garnizon)} savunan · ödül ${g.odul} akçe · ordun ${orduSay()} kişi</small></button></div>`).join('')}<div class="tx"><p>Kapıda yolcular, kervanlar ve gümrük memurları. Yollarda haydutlar pusuda olabilir; uzun yolda her gün ${fmt(gunlukGider())} akçe gider ve ${partiSayi()?'erzak':'yiyecek'} gerekir.</p></div><div class="chips"><button class="chip" data-a="dunyayaCik" ${dis}>🧭 Dünya haritasına çık</button></div>`;
@@ -860,7 +860,7 @@ function panelIcerikTemel(k){const c=S.sehir,mesgul=!!S.aktif,dis=mesgul?'disabl
 function hanHTML(){const c=S.sehir,mesgul=!!S.aktif,dis=mesgul?'disabled':'';const K=HAN_KULTUR[SEHIR_KULTUR(c)],[hn,hc]=HANLAR[c];
  const ortam=K.ortam[(S.gun+Object.keys(CITIES).indexOf(c))%K.ortam.length];const konustu=S.hanciGun[c]===S.gun;
  const tes=teslimEdilebilir().map(g=>`<button class="chip" data-a="teslim" data-id="${g.id}" ${dis}>✅ Görevi teslim et<small>${gorevMetni(g)}</small></button>`).join('');
- const isler=isListesi(c).map(g=>`<button class="chip" data-a="gorevAl" data-id="${g.id}" ${S.gorevler.length<MAX_GOREV&&!mesgul?'':'disabled'}>📜 ${esc(g.veren)}<small>${g.metin} Ödül ${g.odul} akçe, itibar +${g.itibar}, süre ${g.sure} gün.</small></button>`).join('');
+ const isler=isListesi(c).map(g=>`<button class="chip" data-a="gorevAl" data-id="${g.id}" ${S.gorevler.length<MAX_GOREV&&!mesgul?'':'disabled'}>📜 ${esc(g.veren)}<small>${g.metin} Ödül ${g.odul} akçe, nam +${g.itibar}, süre ${g.sure} gün.</small></button>`).join('');
  return `<div class="tx"><p><b>${hn}</b> · ${K.tur.toLowerCase()}. Ocağın başında kervancılar, paralı askerler ve iş arayan yiğitler. Mutfaktan ${K.yemek} kokusu geliyor.</p><p class="muted"><i>${ortam}</i></p></div>
  <div class="chips">${tes}<button class="chip" data-a="hanci" ${konustu||mesgul?'disabled':''}>🗣 Hancı ${hc} ile sohbet et<small>${konustu?'Bugün hancıyla zaten konuştun.':'Şehrin pazarı, lordu ve başka şehirler hakkında ne duyduysa anlatır. Günde bir kez.'}</small></button>
  <button class="chip" data-a="dinlen" ${dis}>🛏 Bir gece kal, dinlen · 1 gün<small>Geçimin ${GECIM} akçe; askerlerin morali biraz yükselir, pazar fiyatları değişir.</small></button></div>

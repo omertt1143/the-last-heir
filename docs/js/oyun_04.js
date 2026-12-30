@@ -78,7 +78,7 @@ function yerHTML(){const O=S.yerOlay,Y=YER[O.id],a=S.aktif;if(Y.tur==='koy')retu
  else if(Y.tur==='kacak'){const n=6+(hsh(Y.id+Math.floor(S.gun/30))%8);O.n=n;tx=`Ormanın derinliğinde bir ateş. Etrafında ${n} kişi: kimi efendisinden kaçmış köylü, kimi sancağını bırakmış asker. Seni görünce kılıçlarına davrandılar, sonra yorgunlukla indirdiler.`;
   B('al',`🤝 Yanına al (${n} acemi)`,S.asker.sayi+n<=cap()?'Ücretsiz acemi asker; ordu sınırına sığarlar.':`Ordu sınırın ${cap()}; sığmazlar.`,S.asker.sayi+n>cap());
   B('teslim',`⛓ ${ekle(CITY_EK[c].lord,'ye')} teslim et`,`Ödül ${n*5} akçe ve lord ilişkisi +6.`);
-  B('besle','🍞 Erzak ver, yollarına gönder',`${Math.ceil(n/4)} çuval yemek gider; itibar ve hitabet kazanırsın.`,yemekToplam()<Math.ceil(n/4));}
+  B('besle','🍞 Erzak ver, yollarına gönder',`${Math.ceil(n/4)} çuval yemek gider; nam ve hitabet kazanırsın.`,yemekToplam()<Math.ceil(n/4));}
  else if(Y.tur==='harabe'){tx=`${Y.ad}. Yıkık duvarlar, sarmaşıklar, çökmüş bir kubbe. Köylüler buraya cin çarptığını söyler; ama yıkıntıların altında bir şeyler olabilir.`;
   B('ara','🔦 Kalıntıları ara',`Ne bulacağın iz sürme (${S.beceri.izsurme}) ve bilgi (${S.beceri.bilgi}) becerine bağlı.`);B('gec','🙏 Saygıyla geç','Ordunun morali biraz artar.');}
  else if(Y.tur==='oba'){const f1=Math.ceil(alis1(c,'yun')*0.6),f2=Math.ceil(alis1(c,'binek')*0.6);O.f1=f1;O.f2=f2;tx=`${Y.ad}. Keçe çadırlar, sürüler, köpekler. Çobanlar seni süt ve peynirle karşıladı; pazarlık yapmaya hazırlar.`;
@@ -198,8 +198,8 @@ function mekanHTML(tur){const c=S.sehir,mesgul=!!S.aktif,dis=mesgul?'disabled':'
  const ch=(k,ust,alt,ok)=>B.push(`<button class="chip" data-a="mekanSec" data-k="${k}" ${ok&&!mesgul?'':'disabled'}>${ust}<small>${alt}</small></button>`);
  let tx='';
  if(tur==='ibadet'){const cami=['osm','saf','kir'].includes(kul);tx=cami?`${m.ad}. Kubbenin altında yüzlerce kandil; minberden bir hatip sesleniyor. Cemaat saf tutmuş, avluda şadırvanın suyu şırıldıyor.`:`${m.ad}. Taş kemerlerin arasından renkli camlardan ışık süzülüyor; tütsü kokusu, org sesi, mumların titrek alevi.`;
-  const h=mekanHafta('dua');ch('dua',cami?'🙏 Namaza dur, dua et':'🕯 Ayine katıl, mum yak',h?'Bu hafta zaten geldin.':`Can +15${a?', ordu morali +6':''}, biraz itibar. Haftada bir.`,!h);
-  ch('bagis','💰 Bağış yap · 50 akçe',`İtibar +${Math.max(1,Math.round(25/namBolen()))}. ${cami?'Vakfın defterine adın yazılır.':'Rahipler adını dualarına katar.'}`,S.para>=50);}
+  const h=mekanHafta('dua');ch('dua',cami?'🙏 Namaza dur, dua et':'🕯 Ayine katıl, mum yak',h?'Bu hafta zaten geldin.':`Can +15${a?', ordu morali +6':''}, biraz nam. Haftada bir.`,!h);
+  ch('bagis','💰 Bağış yap · 50 akçe',`Nam +${Math.max(1,Math.round(25/namBolen()))}. ${cami?'Vakfın defterine adın yazılır.':'Rahipler adını dualarına katar.'}`,S.para>=50);}
  else if(tur==='zurhane'){tx=`${m.ad}. Kubbenin altında çukur bir meydan; mürşid zarbı çalıyor, pehlivanlar ağır mil sopalarını çeviriyor.`;
   ch('calis','🤼 Pehlivanlarla çalış · 1 gün','Dövüş +10, can −5.',(S.can??100)>20);
   const h=mekanHafta('gosteri');if(a)ch('gosteri',`🥁 Askerlere pehlivan gösterisi · ${Math.ceil(a*0.5)} akçe`,h?'Bu hafta izlediler.':'Moral +15, haftada bir.',!h&&S.para>=Math.ceil(a*0.5));}
@@ -330,7 +330,7 @@ function koyHTML(){const O=S.yerOlay,Y=YER[O.id],c=Y.c,kul=SEHIR_KULTUR(c),H=koy
  <div class="sec"><h4>🛡 Köyden asker topla</h4><p class="note">Köyde sancağa katılmaya hazır ${H.n} delikanlı var; şehirden az ama ucuz. Her üç günde bir yenisi çıkar; lordla ilişkin arttıkça köy daha çok asker verir. Ordunda ${bos} yer var.</p>
  <table><tr><td>${A.ik} ${A.ad}<br><span class="note">${SINIFAD[A.sinif]} · güç ${A.guc} · ${ucretYaz(A)}</span></td><td class="r note">${H.n} kişi<br>${u} akçe</td><td class="r"><button class="mini" data-a="yerSec" data-k="topla1" ${H.n>0&&bos>0&&S.para>=u?'':'disabled'}>1</button><button class="mini" data-a="yerSec" data-k="topla5" ${H.n>0&&bos>0&&S.para>=u?'':'disabled'}>5</button><button class="mini" data-a="yerSec" data-k="toplaHepsi" ${H.n>0&&bos>0&&S.para>=u?'':'disabled'}>Hepsi</button></td></tr></table></div>${el}
  <div class="chips"><button class="chip" data-a="yerSec" data-k="mal" ${S.para>=f*5?'':'disabled'}>${ik(Y.g)} 5 ${M.ad.toLowerCase()} al · ${f*5} akçe<small>Köyden doğrudan, şehirden %30 ucuz.</small></button>
- <button class="chip" data-a="yerSec" data-k="yardim" ${(S.koyYardim||{})[Y.id]!=null&&S.gun-(S.koyYardim||{})[Y.id]<14?'disabled':''}>🤝 Köylülere yardım et · 1 gün<small>Hasat, ark, ahır… Lord ilişkisi +3, itibar; köyde 3 delikanlı daha sancağına yazılmak ister. İki haftada bir.</small></button>
+ <button class="chip" data-a="yerSec" data-k="yardim" ${(S.koyYardim||{})[Y.id]!=null&&S.gun-(S.koyYardim||{})[Y.id]<14?'disabled':''}>🤝 Köylülere yardım et · 1 gün<small>Hasat, ark, ahır… Lord ilişkisi +3, nam; köyde 3 delikanlı daha sancağına yazılmak ister. İki haftada bir.</small></button>
  <button class="chip exit" data-a="yerSec" data-k="devam">🧭 ${ekle(CITIES[c].ad,'ye')} dön · ${geri} gün</button></div></div>`;}
 function koySec(k){const O=S.yerOlay,Y=YER[O.id],c=Y.c,H=koyHavuz(Y),a=S.aktif;
  if(k==='devam'){S.yerOlay=null;if(a)a.durdu=false;return null;}
@@ -841,7 +841,7 @@ function hikayeKontrol(){if(!S||!S.intikam||!S.intikam.bitti)return;S.hikaye=S.h
  const H=HIKAYE[S.hikaye];if(!H)return;const L=mulkler();
  const ok=H.cap?L.some(c=>CITY_EK[c].b>=3):H.n===3?L.length>=3&&!!S.devlet:L.length>=H.n;
  if(ok){S.para+=H.odul.para;itibarEkle(H.odul.itibar);S.hikaye++;const N=HIKAYE[S.hikaye];gunlukYaz('🎯 Rüyanın hedefi tamamlandı: '+H.hedef);
-  S.hikayeKart={baslik:H.son?'Rüya gerçek oldu':'Rüya',satir:(N?N.kart:H.kart),odul:`Ödül: ${H.odul.para} akçe, itibar +${H.odul.itibar}.`,dugme:H.son?'Hükmetmeye devam et':'Uyan',son:!!H.son};}}
+  S.hikayeKart={baslik:H.son?'Rüya gerçek oldu':'Rüya',satir:(N?N.kart:H.kart),odul:`Ödül: ${H.odul.para} akçe, nam +${H.odul.itibar}.`,dugme:H.son?'Hükmetmeye devam et':'Uyan',son:!!H.son};}}
 function hikayeKartHTML(){const K=S.hikayeKart;const yasli=portre({tip:'tuccar',kul:S.civ?S.civ.k:'osm',seed:'yasli-bilge',yas:82,ruh:'notr',konusuyor:true,uid:'hk'});
  const satir=K.satir.map((t,i)=>{const sen=/^—|^Sen:/.test(t);return `<div class="hksatir ${sen?'sen':''}" style="animation-delay:${(0.3+i*1.4).toFixed(1)}s"><p>${t}</p></div>`;}).join('');
  return `<div class="win ruya"><h3>❖ ${K.baslik}</h3><div class="hksohbet"><div class="hkpor">${yasli}<div class="dad">Yaşlı bilge<small>rüyalarda gelen</small></div></div><div class="hkbalonlar">${satir}</div></div><div class="tx">${K.odul?`<p class="note">${K.odul}</p>`:''}</div><div class="chips"><button class="go" data-a="hikayeKapat">${K.dugme}</button></div></div>`;}
@@ -853,7 +853,7 @@ const REHBER=[
  {id:'han',m:'Handa dinlen ya da hancıyla konuş',ip:'Şehir › Han.',k:()=>(S.say&&S.say.dinlen)>0||Object.keys(S.hanciGun||{}).length>0,o:{para:30}},
  {id:'silah',m:'Bir silah döv ya da kuşan',ip:'Şehir › Ticaret › Demirci › bir silah seç; malzemeler pazardan.',k:()=>S.kiliclar.length>0||!!(S.donanim.silah&&S.donanim.silah.t!=='sopa'),o:{para:60}},
  {id:'haydut',m:'Bir haydut çetesini yen',ip:'Yolda çıkan haydutlar ya da haritada ⛺ haydut kampı.',k:()=>(S.say&&S.say.haydut)>0,o:{para:80,itibar:20}},
- {id:'nam',m:'Nam: Tanınan ol (itibar 100)',ip:'Savaşlar, görevler, arena ve tarihî kişilerle tanışmak itibar verir.',k:()=>nam()>=1,o:{para:100}},
+ {id:'nam',m:'Nam: Tanınan ol (nam 100)',ip:'Savaşlar, görevler, arena ve tarihî kişilerle tanışmak nam verir.',k:()=>nam()>=1,o:{para:100}},
  {id:'gelir',m:'Bir kervan kur ya da atölye aç',ip:'Ticaret › Tüccar › Kervanlar ya da Ticaret › Atölye / dükkân.',k:()=>(S.kervanlar||[]).length>0||S.atolyeler.length>0,o:{para:150}},
  {id:'hizmet',m:'Bir lordun hizmetine gir',ip:'Lordun salonu › Lordun hizmeti (paralı askerlik, tımar, vasallık).',k:()=>!!S.hizmet,o:{para:100,itibar:30}}];
 function rehberKontrol(){return;/* rehber görevleri kaldırıldı (Ömer, 25 Aralık) */if(!S||S.ekran!=='oyun')return;S.rehber=S.rehber||{};REHBER.forEach(R=>{if(S.rehber[R.id]==null&&R.k()){S.rehber[R.id]=S.gun;S.para+=R.o.para||0;if(R.o.itibar)itibarEkle(R.o.itibar);toast(`📌 Rehber: “${R.m}” tamam! +${R.o.para} akçe`);}});}
@@ -1045,7 +1045,7 @@ const EMLAK_TUR={
 const emlakBedel=(t,c)=>Math.round(EMLAK_TUR[t].b*(0.7+CITY_EK[c].b*0.15)*(sahipOf(c)==='oyuncu'?0.7:1));
 const emlakYukselt=e=>Math.round(EMLAK_TUR[e.tur].b*0.8*e.lvl);
 const emlakBurada=(c,t)=>(S.emlak||[]).find(e=>e.sehir===c&&e.tur===t);
-/* 29 Aralık savaş ekonomisi: han ve iskele sayısı nama bağlı (Kimsesiz 1 … Efsane 6); 62 şehirde han toplamak savaşı geride bırakıyordu */
+/* 29 Aralık savaş ekonomisi: han ve iskele sayısı nama bağlı (Adsız 1 … Efsane 6); 62 şehirde han toplamak savaşı geride bırakıyordu */
 const hanSiniri=()=>Math.min(6,1+nam());
 function emlakAl(t,c,urun){S.emlak=S.emlak||[];const T=EMLAK_TUR[t],f=emlakBedel(t,c);if((t==='han'||t==='liman')&&T){const n=S.emlak.filter(e=>e.tur===t).length,ust=hanSiniri();if(n>=ust)return `${T.ad} için namın yetmiyor: “${NAM[Math.min(nam(),NAM.length-1)].ad}” biri en çok ${ust} ${T.ad.toLocaleLowerCase('tr')} işletebilir. Nam arttıkça bu sınır büyür.`;}if(!T||!T.uygun(c)||emlakBurada(c,t)||S.para<f)return null;
  if(t!=='liman'&&t!=='han'&&T.urunler&&!T.urunler(c).includes(urun))urun=T.urunler(c)[0];
@@ -1097,7 +1097,7 @@ function gemiAl(){const c=S.sehir;if(!emlakBurada(c,'liman')||S.para<15000||nam(
 
 /* ================= ADIM 30: İLTİZAM, SARRAFLIK, VAKIF, ZAFER YOLLARI, ZORLUK ================= */
 /* ---- zorluk ---- */
-const ZORLUK={kolay:{ad:'Kolay',i:'🌱',itibar:1.5,dusman:0.8,marj:0.7,risk:0.6,m:'İtibar hızlı gelir, düşmanlar zayıf, pazar dostça.'},normal:{ad:'Normal',i:'⚖',itibar:1,dusman:1,marj:1,risk:1,m:'Tasarlandığı gibi.'},zor:{ad:'Zor',i:'🔥',itibar:0.75,dusman:1.2,marj:1.25,risk:1.4,m:'İtibar yavaş, düşmanlar güçlü, tüccarlar açgözlü.'},efsane:{ad:'Efsane',i:'💀',itibar:0.55,dusman:1.4,marj:1.5,risk:1.8,m:'Gerçek bir 16. yüzyıl: acımasız ve yavaş.'}};
+const ZORLUK={kolay:{ad:'Kolay',i:'🌱',itibar:1.5,dusman:0.8,marj:0.7,risk:0.6,m:'Nam hızlı gelir, düşmanlar zayıf, pazar dostça.'},normal:{ad:'Normal',i:'⚖',itibar:1,dusman:1,marj:1,risk:1,m:'Tasarlandığı gibi.'},zor:{ad:'Zor',i:'🔥',itibar:0.75,dusman:1.2,marj:1.25,risk:1.4,m:'Nam yavaş, düşmanlar güçlü, tüccarlar açgözlü.'},efsane:{ad:'Efsane',i:'💀',itibar:0.55,dusman:1.4,marj:1.5,risk:1.8,m:'Gerçek bir 16. yüzyıl: acımasız ve yavaş.'}};
 const Z=()=>ZORLUK[(S&&S.zorluk)||'normal']||ZORLUK.normal;
 /* ---- iltizam: bir şehrin bir yıllık vergisini peşin satın al ---- */
 const iltizamBedel=c=>Math.round(CITY_EK[c].b*1400*(1+Math.max(0,yilNow()-(S.yil0||1550))/60));
@@ -1134,7 +1134,7 @@ function vakifKur(c,k){S.vakif=S.vakif||{};const V=VAKIF[k];if(!V||S.para<V.b)re
  const m=`🏛 ${S.ad}, ${ekle(CITIES[c].ad,'da')} bir ${V.ad.toLowerCase()} yaptırdı; halk dualar ediyor.`;akisEkle(m,'oyuncu');gunlukYaz(m);hikayeKontrol();zaferKontrol();return m;}
 function vakifGun(){if(S.gun%30||!S.vakif)return;let n=0;Object.keys(S.vakif).forEach(c=>S.vakif[c].forEach(k=>{n+=VAKIF[k].h;if(S.mulk&&S.mulk[c])S.mulk[c].huzur=clamp(S.mulk[c].huzur+1,0,100);}));if(n)itibarEkle(Math.max(1,Math.round(n/namBolen())));}
 function vakifHTML(c){const mesgul=!!S.aktif,var_=(S.vakif&&S.vakif[c])||[];
- return `<div class="sec"><h4>🏛 Vakıf eserleri</h4><p class="note">Hayır için yaptırdığın eserler kalıcıdır: bir kerelik büyük itibar, her ay biraz daha; şehrin huzuru ve lordla ilişkin artar. Şehir görünümünde de durur.${var_.length?' Burada yaptırdıkların: '+var_.map(k=>VAKIF[k].ad).join(', ')+'.':''}</p></div><div class="chips tilegrid">${Object.keys(VAKIF).filter(k=>!var_.includes(k)).map(k=>`<button class="chip" data-a="vakif" data-k="${k}" ${S.para>=VAKIF[k].b&&!mesgul&&!(VAKIF[k].sart&&!var_.includes(VAKIF[k].sart))?'':'disabled'}>🏛 ${VAKIF[k].ad} · ${fmt(VAKIF[k].b)}<small>${VAKIF[k].sart&&!var_.includes(VAKIF[k].sart)?'Önce '+VAKIF[VAKIF[k].sart].ad+' yaptır. ':''}İtibar +${Math.round(VAKIF[k].it/Math.sqrt(namBolen()))}, her ay +${VAKIF[k].h}.</small></button>`).join('')}</div>`;}
+ return `<div class="sec"><h4>🏛 Vakıf eserleri</h4><p class="note">Hayır için yaptırdığın eserler kalıcıdır: bir kerelik büyük nam, her ay biraz daha; şehrin huzuru ve lordla ilişkin artar. Şehir görünümünde de durur.${var_.length?' Burada yaptırdıkların: '+var_.map(k=>VAKIF[k].ad).join(', ')+'.':''}</p></div><div class="chips tilegrid">${Object.keys(VAKIF).filter(k=>!var_.includes(k)).map(k=>`<button class="chip" data-a="vakif" data-k="${k}" ${S.para>=VAKIF[k].b&&!mesgul&&!(VAKIF[k].sart&&!var_.includes(VAKIF[k].sart))?'':'disabled'}>🏛 ${VAKIF[k].ad} · ${fmt(VAKIF[k].b)}<small>${VAKIF[k].sart&&!var_.includes(VAKIF[k].sart)?'Önce '+VAKIF[VAKIF[k].sart].ad+' yaptır. ':''}Nam +${Math.round(VAKIF[k].it/Math.sqrt(namBolen()))}, her ay +${VAKIF[k].h}.</small></button>`).join('')}</div>`;}
 /* ---- servet ve zafer yolları ---- */
 function servet(){let t=S.para+((S.tf156&&S.tf156.serm)||0);Object.values((S.banka&&S.banka.mev)||{}).forEach(h=>t+=(h&&+h.t)||0);(S.emlak||[]).forEach(e=>t+=emlakBedel(e.tur,e.sehir)*e.lvl*0.6);(S.kervanlar||[]).forEach(k=>t+=KERVAN_BEDEL*0.6);S.atolyeler.forEach(()=>t+=400);Object.keys(S.vakif||{}).forEach(c=>S.vakif[c].forEach(k=>t+=VAKIF[k].b*0.5));(S.alacak||[]).forEach(a=>t+=a.ana);Object.values((S.tf156&&S.tf156.kr)||{}).forEach(k=>t+=k.borc*0.7);mulkler().forEach(c=>t+=CITY_EK[c].b*3000);return Math.round(t);}
 const ZAFER_SERVET_T={kolay:200000,normal:600000,zor:1000000,efsane:2000000};const ZS=()=>ZAFER_SERVET_T[(S&&S.zorluk)||'normal']||600000;
@@ -1162,7 +1162,7 @@ function ayarlarHTML(oyunda){return `<label>Yazı boyutu</label><div class="seg"
  <label>Hareket</label><div class="seg"><button class="${CFG.az?'':'on'}" data-a="azSet" data-v="0">Animasyonlar açık</button><button class="${CFG.az?'on':''}" data-a="azSet" data-v="1">Azalt (pil dostu)</button></div>
  <label>Özellikler</label><div class="seg"><button class="${CFG.hepsiAcik?'':'on'}" data-a="hepsiAcik" data-v="0">Kademeli açılsın (önerilen)</button><button class="${CFG.hepsiAcik?'on':''}" data-a="hepsiAcik" data-v="1">Hepsi baştan açık</button></div>`;}
 function ekranBaslangic(){const kay=yukle(),sk=UI.girisSek||'ana',yd=yedekBilgi();let ic='';
- if(sk==='ana')ic=`<p class="gslogan">1500'ler dünyası. Kimsesiz bir yetimden tahtın gölgesine.</p>
+ if(sk==='ana')ic=`<p class="gslogan">1500'ler dünyası. Adını kimsenin bilmediği bir piyondan tahtın gölgesine.</p>
   <button class="go" data-a="yeni">⚔ Yeni hayat <small>${ZORLUK[CFG.zorluk||'normal'].i} ${ZORLUK[CFG.zorluk||'normal'].ad}</small></button>
   ${kay?`<button class="alt" data-a="devam">⏵ Devam et · ${esc(kay.ad)}<small> ${kay.gun}. gün · ${ZORLUK[kay.zorluk||'normal'].ad}</small></button>`:''}<p class="note bulutnot">${bulutDurumHTML()}</p>
   ${yd&&(!kay||yd.gun!==kay.gun)?`<button class="alt" data-a="yedekYukle">♻ Otomatik yedekten dön · ${esc(yd.ad)}, ${yd.gun}. gün</button>`:''}
@@ -1176,7 +1176,7 @@ function ekranBaslangic(){const kay=yukle(),sk=UI.girisSek||'ana',yd=yedekBilgi(
 function menuAc(){const o=$('#ov');$('#ovt').textContent='Menü';const oyunda=S&&S.ekran==='oyun';
  $('#ovc').innerHTML=ayarlarHTML(oyunda)+(oyunda?`<label>Oyun</label><button class="alt" data-a="kaydetBtn">💾 Kaydet</button><button class="alt" data-a="ogrTekrar">🎓 Öğreticiyi yeniden oyna</button>${kayitPanelHTML()}<button class="alt" data-a="anaMenu">🏠 Ana menü</button><button class="alt" style="border-color:var(--red);color:var(--red)" data-a="sifirla">${UI.silOnay?'Emin misin? Kayıt silinir':'↺ Yeni hayat (kaydı sil)'}</button>`:'');
  o.hidden=false;}
-/* 30 Aralık: arena ünü üç yılda 28 bin itibara çıkıyordu (Efsane 7 bin). Arenanın ünü Nam salmış'a kadar tam, Şanlı'ya kadar yarım, sonra beşte bir sayılır */
+/* 30 Aralık: arena ünü üç yılda 28 bin nama çıkıyordu (Efsane 7 bin). Arenanın ünü Nam salmış'a kadar tam, Şanlı'ya kadar yarım, sonra beşte bir sayılır */
 /* 30 Aralık (Ömer: nam kazanmak zorlaşsın): Bannerlord'da turnuva namı küçüktür; arena yalnız ilk adımlarda nam getirir */
 function arenaUn(n){const i=S.itibar||0;return n*(i<300?1:i<900?.4:i<2500?.15:.05);}
 function itibarEkle(n){if(n<0)return;if(n>0)n=n*Z().itibar*(typeof ITIBAR_SERBEST!=='undefined'&&ITIBAR_SERBEST?1:1.15);S.itibar=Math.max(0,Math.round(S.itibar+n));if(n<0&&n<=-3&&typeof toast==='function'){try{toast('Nam kaybı: '+Math.round(-n));}catch(e){}}}
@@ -1262,8 +1262,8 @@ const KILIT=[
   s:['🕌 Mekânlar sekmesinde han dışında ibadethane açıldı.','İbadethane canını ve ordunun moralini yükseltir.'],git:{sehirSek:'mekan'}},
  {id:'demirci',i:'⚒',ad:'Demirci',kosul:'İlk yolculuğunu yap, 250 akçe biriktir ya da 7 gün geçir',k:()=>((S.say||{}).yol||0)>0||S.para>=250||S.gun>=7,
   s:['Çarşı › ⚒ Demirci: silahlar tek elli, çift elli, mızrak ve menzilli diye ayrılmış.','Malzemeyi (demir, kömür, kereste) pazardan al; eksik kalanı demirci parayla tamamlar.','Zanaatin arttıkça kalite yükselir. Dövdüğün silahı kuşan ya da sat. 🛡 Zırhçı sekmesinden zırh al.'],git:{sehirSek:'carsi',panel:'demirci'}},
- {id:'saray',i:'🏛',ad:'Saray kapıları',kosul:()=>`Nam: ${NAM[1].ad} ol (itibar ${NAM[1].i})`,k:()=>nam()>=1,
-  s:['Lordlar seni artık bahşişsiz kabul ediyor: 🏛 Saray › Lordun salonu.','Lord hizmetine girebilirsin: paralı askerlik, tımar, vasallık. Haftalık gelir ve daha büyük ordu sınırı.','Şehirlerdeki tarihî şahıslarla (⭐) tanışabilirsin; görev ve büyük itibar verirler.'],git:{sehirSek:'saray'}},
+ {id:'saray',i:'🏛',ad:'Saray kapıları',kosul:()=>`Nam: ${NAM[1].ad} ol (nam ${NAM[1].i})`,k:()=>nam()>=1,
+  s:['Lordlar seni artık bahşişsiz kabul ediyor: 🏛 Saray › Lordun salonu.','Lord hizmetine girebilirsin: paralı askerlik, tımar, vasallık. Haftalık gelir ve daha büyük ordu sınırı.','Şehirlerdeki tarihî şahıslarla (⭐) tanışabilirsin; görev ve büyük nam verirler.'],git:{sehirSek:'saray'}},
  {id:'atolye',i:'🏗',ad:'Atölye kurmak',kosul:()=>`${Math.round(ATOLYE_BEDEL*0.8)} akçe biriktir ya da 25 gün geçir`,k:()=>S.para>=ATOLYE_BEDEL*0.8||S.gun>=25,
   s:['Çarşı › 🏗 Atölye: bir atölye kur, her hafta kendiliğinden mal üretip satsın.','Çevresinde hammadde köyü olan şehirde atölye daha kârlı.','Sen yoldayken de para kazandırır.'],git:{sehirSek:'carsi',panel:'atolye'}},
  {id:'kervan',i:'🐪',ad:'Kervanlar',kosul:'1000 akçe biriktir ya da 40 gün geçir',k:()=>S.para>=1000||S.gun>=40||S.beceri.ticaret>=100,

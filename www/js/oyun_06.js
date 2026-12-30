@@ -560,7 +560,16 @@ document.addEventListener('keydown',e=>{if(e.key==='Enter'&&S&&S.ekran==='kimlik
  const yasU=(u,a)=>Math.floor(u.yas0+((a!=null?a-15:3+(S.gun||0)/365)));
  const yasUX=(u)=>Math.floor(u.yas0+(3+(S.ekran==='oyun'?(S.gun||0)/365:0)));
  const pg=u=>{const g=S.gorunum||{},aa=yasUX(u);const kad=u.cins==='k';return {tip:kad?(aa>=45?'dul':'kiz'):(aa>=62?'hanci':'delikanli'),kul:S.civ?S.civ.k:'osm',seed:'soy-'+S.ad+u.id,ten:g.ten,sac:u.rol==='dede'||aa>=55?undefined:(u.rol==='kardes'?g.sac:undefined),goz:u.rol==='kardes'?g.goz:undefined,yas:aa,uid:'sy'+u.id,ruh:'notr',sakal:undefined};};
- const por=(u,a)=>{try{const o=pg(u);if(a!=null)o.yas=yasU(u,a);if(o.yas<14&&window.__cocukImg){const c=window.__cocukImg({yas:o.yas,kul:o.kul,cins:u.cins,seed:o.seed});if(c)return c;}return portre(o);}catch(e){return '';}};
+ /* 30 Aralık (eleştirmen: baba ile kardeş aynı yüzdü, küçük kardeşler yetişkin yüzlüydü): baba ve dede orta yaşlı erkek yüzlerinden, 18'ine girmemiş erkek kardeş çocuk/delikanlı yüzlerinden seçilir; aynı ailede iki kişiye aynı yüz düşmez */
+ const yuzAd=h=>(/href="por\/([^"]+)\.jpg"/.exec(h||'')||[])[1]||null;
+ const por1=(u,a)=>{const o=pg(u);if(a!=null)o.yas=yasU(u,a);
+  if(u.cins==='e'&&(u.rol==='baba'||u.rol==='dede')&&o.yas>=35&&o.yas<62)o.tip='tuccar';
+  if(window.__cocukImg&&(o.yas<14||(u.rol==='kardes'&&u.cins==='e'&&o.yas<18&&/^(osm|ita|ven|fra|alm|leh)$/.test(o.kul)))){const f=sd=>window.__cocukImg({yas:o.yas,kul:o.kul,cins:u.cins,seed:sd});return {o,f};}
+  return {o,f:sd=>portre(Object.assign({},o,{seed:sd}))};};
+ const por=(u,a)=>{try{const L=(S.soy&&S.soy.uyeler)||[],i=L.indexOf(u),kul=new Set();
+  for(let j=0;j<i;j++){const v=L[j];if(a!=null&&yasU(v,a)<0)continue;const h=porTek(v,a,kul);const y=yuzAd(h);if(y)kul.add(y);}
+  return porTek(u,a,kul);}catch(e){return '';}};
+ const porTek=(u,a,kul)=>{const {o,f}=por1(u,a);let h=f(o.seed),n=0;while(kul&&kul.has(yuzAd(h))&&n<8){n++;h=f(o.seed+'~'+n);}return h;};
  /* küçük kardeşin mesleği yaşına göre: bebek / çocuk, büyüyünce asıl işi */
  const isU=(u,y)=>y<4?'bebek':y<12?'çocuk':u.meslek;
  const uAd=(r)=>{const L=(S.soy&&S.soy.uyeler)||[];const u=L.find(x=>x.rol===r);return u?u.ad:null;};
@@ -612,7 +621,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Enter'&&S&&S.ekran==='kimlik
   const mk=(yas,b,ig,ik)=>({yas,b:T(b),s:(hep?[]:ig).concat(ik)});
   const A=[mk(5,'Beş yaşındasın. '+(hep?'Annenle babanı kaybettiğin o gece hâlâ rüyalarında.':'{anne} seni kucağından indirdi; artık kendi ayakların üzerindesin.'),hep?[]:G5,OK[0]),
    mk(8,'Sekiz yaşındasın. '+(hep?'Sokaklar ev oldu.':U.length>2?'{k1} ile aranda bitmeyen bir yarış var.':'Evde senden başka çocuk yok.'),hep?[]:G8.slice(0,2),OK[1]),
-   mk(10,'On yaşındasın. '+(hep?'Birileri sana iş vermeye başladı.':'{baba} artık seni yetişkin gibi dinliyor.'),hep?[]:G10,OK[2]),
+   mk(10,'On yaşındasın. '+(hep?'Birileri sana iş vermeye başladı.':'Baban {baba} artık seni yetişkin gibi dinliyor.'),hep?[]:G10,OK[2]),
    mk(12,hep?'On iki yaşındasın. Kış çok sert.':U.some(u=>u.rol==='kardes')?'On iki yaşındasın. {k1} ağır hastalandı; evde herkes sessiz.':'On iki yaşındasın. {anne} ateşler içinde yatıyor.',hep?[]:G12,OK[3]),
    mk(18,'On sekiz yaşındasın. Hayat artık senin.',hep?[]:G15,OK[4])];
   A.forEach(a=>a.s.forEach(s=>{if(s.r==='h'){s.r=U.some(u=>u.rol==='kardes')?'kardes':'anne';}}));
@@ -627,7 +636,9 @@ document.addEventListener('keydown',e=>{if(e.key==='Enter'&&S&&S.ekran==='kimlik
  const stepBar=(n)=>`<div class="steps">${[0,1,2,3,4,5].map(i=>`<span class="${i<=n+1?'on':''}"></span>`).join('')}</div>`;
  function uKart(u,a){const yy=a!=null?yasU(u,a):yasUX(u);if(yy<0)return '';return `<div class="uk"><div class="up">${por(u,a)}</div><b>${esc(u.ad)}</b><span class="note">${rolAd[u.rol].replace('Baban','Baba').replace('Annen','Anne').replace('Kardeşin','Kardeş').replace('Dedenin',u.cins==='k'?'Nine':'Dede')} · ${yy}</span><small>${esc(isU(u,yy))}</small></div>`;}
  window.ekranKoken=function(){const sec=S.koken,K=kokenOf(sec);
-  const YOLU={esnaf:'⚖ Kervan yolu · ticaret, atölye',tuccar:'⚖ Kervan yolu · ticaret, kervan',asker:'⚔ Kılıç yolu · arena, asker, haydut',dusmus:'🏛 Saray yolu · lord, tımar',oksuz:'🕯 Sokak yolu · arka sokak, çete'};
+  const YOLU={esnaf:'⚖ Kervan yolu · ticaret, atölye',tuccar:'⚖ Kervan yolu · ticaret, kervan',asker:'⚔ Kılıç yolu · arena, asker, haydut',dusmus:'🏛 Saray yolu · lord, tımar',oksuz:'🕯 Sokak yolu · arka sokak, çete',
+   /* 30 Aralık (eleştirmen: tanıtım 7 aile diyor, oyunda 5 köken seçiliyordu): köylü ve ilim ailesi yeniden seçilebilir; yolları oyun_20 yolSec'te zaten vardır */
+   koylu:'⚔ Kılıç yolu · arena, asker, haydut',alim:'🏛 Saray yolu · lord, kitap'};
   const lst=KOKEN.filter(x=>YOLU[x.k]).map(x=>{const on=sec===x.k;return `<button class="chip kd200 ${on?'on':''}" data-a="koken" data-k="${x.k}">${x.ik} ${x.ad}<em>${YOLU[x.k]}</em><small>${x.tanim}</small></button>`;}).join('');
   let det='';
   if(K){if(!S.soy||S.soy.koken!==K.k||S.soy.civ170!==((S.civ&&S.civ.k)||'osm')+'|'+(S.dogum||''))soyKur();const U=S.soy.uyeler,para=K.oksuz?340:220+K.para;

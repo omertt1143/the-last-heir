@@ -268,6 +268,8 @@ function bak(){if(typeof S==='undefined'||!S||S.ekran!=='oyun')return;const k=ak
  if(!k){if(q)q.remove();son=null;return;}
  if(!q){q=document.createElement('button');q.id='tk191q';q.dataset.tk='q';q.textContent='❔';document.body.appendChild(q);}
  q.dataset.k=k;
+ /* 30 Aralık (eleştirmen: ilk iki dakikada beş "Nasıl oynanır" kartı): öğretici parmağı yol gösterirken kart kendiliğinden açılmaz; o yer öğreticiden sonra ilk girişte anlatılır. Düello kartı kalır (tur durur, okumayı o öğretir). */
+ if(k!==son&&k!=='duello'&&S.rp229z&&!S.rp229serbest)return;
  if(k!==son){son=k;S.tanit=S.tanit||{};const a='x191_'+k;if(S.tanit[a]==null){S.tanit[a]=S.gun||0;if(!S.ogretici&&!document.getElementById('tk191')){try{goster(k);}catch(e){}}}}}
 if(typeof document!=='undefined'&&document.body){setInterval(bak,350);
  document.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-tk]');if(!b)return;ev.preventDefault();ev.stopPropagation();if(b.dataset.tk==='ok')kapat();else if(b.dataset.tk==='q')goster(b.dataset.k);},true);}

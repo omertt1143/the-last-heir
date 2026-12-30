@@ -278,7 +278,7 @@ function rapor(sebep){
 function rapHTML(){const R=S.inzRapor,f=n=>(n>=0?'+':'')+Math.round(n).toLocaleString('tr-TR'),renk=n=>n>=0?'#7ccf8a':'#e8806a';
  const sure=`${R.y?R.y+' yıl ':''}${R.ay?R.ay+' ay ':''}${R.n<30?R.n+' gün':''}`.trim();
  return `<div class="win"><h3>🧘 İnziva sona erdi</h3><div class="loc">${sure} · yaş ${R.yas0} → ${R.yas1}</div><div class="tx">${R.sebep?`<p><b>⚠ ${esc(R.sebep)}</b></p>`:'<p>İnzivanı tamamladın.</p>'}<p class="muted">Akçen ${R.para0.toLocaleString('tr-TR')} → <b>${R.para1.toLocaleString('tr-TR')}</b> (<span style="color:${renk(R.dp)}">${f(R.dp)}</span>)</p></div>
- <div class="sec"><h4>💰 Ne kazandın, ne gitti</h4>${R.kalem.map(([a,b])=>`<p class="note" style="display:flex;justify-content:space-between;gap:8px"><span>${esc(a)}</span><b style="color:${renk(b)}">${f(b)}</b></p>`).join('')}${R.sat.map(m=>`<p class="note">${esc(m)}</p>`).join('')}${R.itibar?`<p class="note">İtibar ${R.itibar>0?'+':''}${R.itibar}</p>`:''}${R.mulk0!==R.mulk1?`<p class="note">Şehirlerin: ${R.mulk0} → ${R.mulk1}</p>`:''}</div>
+ <div class="sec"><h4>💰 Ne kazandın, ne gitti</h4>${R.kalem.map(([a,b])=>`<p class="note" style="display:flex;justify-content:space-between;gap:8px"><span>${esc(a)}</span><b style="color:${renk(b)}">${f(b)}</b></p>`).join('')}${R.sat.map(m=>`<p class="note">${esc(m)}</p>`).join('')}${R.itibar?`<p class="note">Nam ${R.itibar>0?'+':''}${R.itibar}</p>`:''}${R.mulk0!==R.mulk1?`<p class="note">Şehirlerin: ${R.mulk0} → ${R.mulk1}</p>`:''}</div>
  <div class="sec"><h4>🌍 Dünyada olanlar</h4><p class="note">${R.el} şehir el değiştirdi.</p>${R.dunya.length?`<div class="chg">${R.dunya.map(([a,x,z])=>`<span class="${z>=x?'up':'dn'}">${esc(a)} ${x}→${z}</span>`).join('')}</div>`:''}${R.son.map(m=>`<p class="note">${esc(m)}</p>`).join('')}</div>
  ${R.olay.length?`<div class="sec"><h4>📜 Defterine düşenler</h4>${R.olay.map(m=>`<p class="note">${esc(m)}</p>`).join('')}</div>`:''}
  <div class="chips"><button class="chip" data-a="krl" data-t="inz157" data-k="tamam">Tamam, devam et</button></div></div>`;}
@@ -472,7 +472,7 @@ const _a=aileHTML;aileHTML=function(){let h=_a.apply(this,arguments);const k=es(
  h+=`<div class="sec"><h4>💍 Evlilik · ${esc(k.ad)}</h4><p class="note">Durum: <b>${durum}</b> · gönül ${mut}/100. İlgilenmezsen zamanla soğur; mutlu evlilik arada destek ve huzur getirir.</p><span class="bar"><i style="width:${mut}%;background:linear-gradient(90deg,#c0508a,#ff8ab8)"></i></span><div class="chips">`+
  `<button class="chip" data-a="krl" data-t="zs158" data-k="esg" ${bos||k.son===S.gun?'disabled':''}>💬 Eşinle sohbet et<small>${k.son===S.gun?'Bugün konuştunuz':'Cilveli bir sohbet; gönül artar'}</small></button>`+
  `<button class="chip" data-a="krl" data-t="zs158" data-k="esh" ${bos||!hl.length||bek('hed')?'disabled':''}>🎁 Armağan ver<small>${!hl.length?'Elinde hediye yok':bek('hed')?bek('hed')+' gün sonra':'Gönül +6'}</small></button>`+
- `<button class="chip" data-a="krl" data-t="zs158" data-k="ess" ${bos||S.para<50||bek('sofra')?'disabled':''}>🍽 Aile sofrası kur · 50 akçe<small>${bek('sofra')?bek('sofra')+' gün sonra':'Gönül +5, itibar küçük artar'}</small></button>`+
+ `<button class="chip" data-a="krl" data-t="zs158" data-k="ess" ${bos||S.para<50||bek('sofra')?'disabled':''}>🍽 Aile sofrası kur · 50 akçe<small>${bek('sofra')?bek('sofra')+' gün sonra':'Gönül +5, nam küçük artar'}</small></button>`+
  (cocuk?`<button class="chip" data-a="krl" data-t="zs158" data-k="esc" ${bos||bek('cocuk')?'disabled':''}>👶 Çocuklarla vakit geçir<small>${bek('cocuk')?bek('cocuk')+' gün sonra':'Gönül +3'}</small></button>`:'')+`</div></div>`;
  return h;};
 function sonuc(m,d,soz){const k=es(),p=snap();k.gonul=clamp(k.gonul+d,0,100);const chg=fark(p).concat([[`💗 Gönül ${isaret(d)} (${k.gonul}/100)`,d>0]]);
@@ -551,7 +551,7 @@ const _gg158=gelirGiderHTML;gelirGiderHTML=function(){let h=_gg158.apply(this,ar
   if(em.length){ek+=`<p class="note"><b>🏠 Emlak:</b> ${em.length} mülk</p>`+em.map(e=>row(`${esc((EMLAK_TUR[e.tur]&&EMLAK_TUR[e.tur].ad)||e.tur)} (${esc(CITIES[e.sehir].ad)}) · seviye ${e.lvl||1}`,e.top||0)).join('')+row('Emlak toplamı (şimdiye dek)',em.reduce((a,e)=>a+(e.top||0),0));}
   if(il.length){ek+=`<p class="note"><b>📜 İltizam:</b></p>`+il.map(x=>row(`${esc(CITIES[x.sehir].ad)} · bedel ${x.bedel} · ${Math.max(0,364-(S.gun-x.bas))} gün kaldı`,(x.top||0)-x.bedel)).join('');}
   if(ml.length){ek+=`<p class="note"><b>🏰 Şehir vergileri:</b> ${ml.length} şehir (garnizon masrafı düşülmüş net)</p>`+row('Vergi geliri (net, şimdiye dek)',D.mulk||0);}
-  if(vk)ek+=`<p class="note"><b>🕌 Vakıflar:</b> ${vk} hayır eseri · para getirmez; itibar, huzur ve lord ilişkisi verir.</p>`;
+  if(vk)ek+=`<p class="note"><b>🕌 Vakıflar:</b> ${vk} hayır eseri · para getirmez; nam, huzur ve lord ilişkisi verir.</p>`;
   if(ek){h=h.replace(/<p class="note">Henüz kervan, atölye ya da alacağın yok[^<]*<\/p>/,'');const i=h.lastIndexOf('</div>');h=h.slice(0,i)+ek+h.slice(i);}
  }catch(e){}return h;};
 
@@ -592,7 +592,7 @@ try{const c=document.createElement('style');c.textContent='.hanhub{display:grid!
  /* sönük düğmelerin nedeni */
  function huzurNeden(){try{const L=[],c=S.sehir,n=nam(),R=window.__t152&&window.__t152.rulerOf(c),E=CITY_EK[c],g=window.__lordEngel&&window.__lordEngel('konus');
   if(S.aktif)L.push('Yoldayken huzura çıkılmaz.');else if(g)L.push(/gün/.test(g)?`${E.lord} seni bu hafta dinledi; ${g} yeniden konuşabilirsiniz.`:`${E.lord} seni henüz tanımıyor; önce nam kazan ya da kâtibe bahşiş ver.`);
-  if(R&&n<R.nam)L.push(`Divan sohbeti ve himaye için namın <b>${NAM[R.nam].ad}</b> olmalı: itibar ${Math.floor(S.itibar||0)}/${NAM[R.nam].i}.`);
+  if(R&&n<R.nam)L.push(`Divan sohbeti ve himaye için namın <b>${NAM[R.nam].ad}</b> olmalı: nam ${Math.floor(S.itibar||0)}/${NAM[R.nam].i}.`);
   const f=400*(n+1)*(n+1),h=S.hayirGun&&S.hayirGun[c];if(h!=null&&S.gun-h<30)L.push(`Hayır işi ${30-(S.gun-h)} gün sonra yine yapılır.`);else if(S.para<f)L.push(`Hayır işi için ${fmt(f)} akçe gerekir, sende ${fmt(Math.floor(S.para))} var.`);
   return L.map(x=>`<p class="note lordned">${x}</p>`).join('');}catch(e){return '';}}
  const KAT=[['huzur','🤝','Huzur'],['konu','💬','Sohbet'],['hediye','🎁','Hediye ve ferman'],['hizmet','⚔','Hizmet ve asker'],['kisi','👥','Kişiler']];

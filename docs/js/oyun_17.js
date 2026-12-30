@@ -40,9 +40,13 @@ const _e=encHTML;encHTML=function(){let h=_e.apply(this,arguments);try{const e=S
 window.__rol171={ROL,haydutRol,bolgeVar};
 /* resimli sahneler: çocukluk, hikâye, düğün, oda */
 const resimSahne=f=>`<div class="asahne resimli" style="background-image:url('kart/${f}.jpg')"></div>`;
-function sahneIle(fn,harita){return function(){const sc=scene;scene=k=>harita[k]?resimSahne(harita[k]):sc(k);try{return fn.apply(this,arguments);}finally{scene=sc;}};}
-if(typeof window.ekranCocuk==='function')window.ekranCocuk=sahneIle(window.ekranCocuk,{koy:'sahne_cocukluk_5',pazar:'sahne_cocukluk_10',kapi:'sahne_cocukluk_14'});
-if(typeof window.ekranHikaye==='function'){const _h1=sahneIle(window.ekranHikaye,{kapi:'aile_oksuz'}),_h2=sahneIle(window.ekranHikaye,{kapi:'sahne_cocukluk_14'});window.ekranHikaye=function(){return (!S.koken||S.koken==='oksuz'?_h1:_h2).apply(this,arguments);};}
+function sahneIle(fn,harita){return function(){const sc=scene;scene=k=>{const v=typeof harita[k]==='function'?harita[k]():harita[k];return v?resimSahne(v):sc(k);};try{return fn.apply(this,arguments);}finally{scene=sc;}};}
+/* 30 Aralık (eleştirmen: Venedikli çocuğun çocukluğunda sarıklı Osmanlı çarşısı, Bursa'nın özetinde Gotik kasaba çıkıyordu): çarşı ve şehir kapısı seçilen medeniyetin resmidir (kart/yer/<yer>_<krallık>.jpg), 5 yaş evin kendisidir */
+const cvk=()=>{const k=S.civ&&S.civ.k;return /^(osm|saf|ven|alm|mos|kir|ita|fra|leh)$/.test(k)?k:'osm';};
+const cEv=()=>!S.koken||S.koken==='oksuz'?'sahne_cocukluk_5':'aile_'+S.koken;
+window.__cocukResim=y=>'kart/'+(y<9?cEv():y<13?'yer/pazar_'+cvk():'yer/kapi_'+cvk())+'.jpg';
+if(typeof window.ekranCocuk==='function')window.ekranCocuk=sahneIle(window.ekranCocuk,{koy:cEv,pazar:()=>'yer/pazar_'+cvk(),kapi:()=>'yer/kapi_'+cvk()});
+if(typeof window.ekranHikaye==='function'){const _h1=sahneIle(window.ekranHikaye,{kapi:'aile_oksuz'}),_h2=sahneIle(window.ekranHikaye,{kapi:()=>'yer/kapi_'+cvk()});window.ekranHikaye=function(){return (!S.koken||S.koken==='oksuz'?_h1:_h2).apply(this,arguments);};}
 
 /* karakter yaratma: medeniyet ve aile kartları resimli */
 if(typeof window.ekranMedeniyet==='function'){const _m=window.ekranMedeniyet;window.ekranMedeniyet=function(){let h=_m.apply(this,arguments);try{h=h.replace(/<button class="chip ?(on)?" data-a="civ" data-i="(\d+)"/g,(m,on,i)=>{const c=CIVS[+i];return c?`<button class="chip kartli${on?' on':''}" style="--kr:url('kart/med_${c.k}.jpg')" data-a="civ" data-i="${i}"`:m;});}catch(e){}return h;};}
@@ -102,7 +106,7 @@ if(typeof ekranBaslangic==='function'){const _e=ekranBaslangic;
  ekranBaslangic=function(){let h=_e.apply(this,arguments);
   try{const i=h.indexOf('<div class="g2hero">'),j=h.indexOf('<div class="g2menu">');
    if(i>=0&&j>i){const eski=h.slice(i,j);const m=eski.match(/<div class="g2ust">[\s\S]*?<\/div>/);
-    const hero=`<div class="kt-hero">${m?m[0]:''}<img class="kt-logo" src="${LOGO}" alt="The Last Heir"><div class="kt-slogan">Yetimden tahta. Hiçlikten hükümdarlığa.</div></div>`;
+    const hero=`<div class="kt-hero">${m?m[0]:''}<img class="kt-logo" src="${LOGO}" alt="The Last Heir"><div class="kt-slogan">Piyondan tahta. Hiçlikten hükümdarlığa.</div></div>`;
     h=h.slice(0,i)+hero+h.slice(j);}
    h=h.replace('<div class="giris g2 ','<div class="giris g2 kt ');}catch(e){}
   return h;};}
@@ -838,7 +842,7 @@ function sec(k){const D=Q(),x=D.q.shift();kapat();if(!x)return;const c=x.c,ad=x.
   else{ilEkle(c,-3);try{korkuEkle(2);}catch(e){}hat(c,'Gözdağını umursamadı (−3)',-3);m='Ulağı eli boş gönderdin.';chg=[[`🤝 ${ad} −3`,false],['😨 Korku +2',true]];}}
  D.ls[c]=LI()[c]||0;S.son={metin:m,chg,_ks:true};try{kaydet();}catch(e){}render();}
 function ziyafet(c){const D=Q();delete D.dvt[c];const ad=lad(c);const com=huyVar(c,'comert'),sak=huyVar(c,'sakaci');
- ilEkle(c,8);try{kazan('hitabet',4);}catch(e){}let chg=[[`🤝 ${ad} +8`,true],['🗣 Hitabet +4',true]];if(com){S.para+=150;chg.push(['💰 +150 akçe armağan',true]);}else{try{itibarEkle(10);}catch(e){}chg.push(['⭐ İtibar +10',true]);}
+ ilEkle(c,8);try{kazan('hitabet',4);}catch(e){}let chg=[[`🤝 ${ad} +8`,true],['🗣 Hitabet +4',true]];if(com){S.para+=150;chg.push(['💰 +150 akçe armağan',true]);}else{try{itibarEkle(10);}catch(e){}chg.push(['⭐ Nam +10',true]);}
  hat(c,'Ziyafetine geldi, sofrasında oturdu (+8)',8);D.ls[c]=LI()[c]||0;
  S.son={metin:`${ad} seni sofranın başına oturttu. ${sak?'Gece boyu kahkahalar eksik olmadı; '+ad+' senin hikâyelerine katıla katıla güldü.':'Kuzu çevirme, pilav ve şerbet geldi; ileri gelenler seni merakla dinledi.'} ${com?'Kalkarken eline bir kese tutuşturdu.':'Adın sarayda konuşulur oldu.'}`,chg,_ks:true};try{kaydet();}catch(e){}render();}
 /* ziyafet: davetli şehre varınca */

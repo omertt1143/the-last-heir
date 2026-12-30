@@ -67,7 +67,7 @@ var SOZ=[
  tak:['memnun','Böyle: göğüs dışarıda, kaş yukarıda, kulak kapalı. Kaş kısmı çok beğenildi.']}},
 {id:'g_kusk',yer:'gir',sart:kusk,d:{
  bas:['supheli','Ağaların seni çok özledi. Kapıda yan yana durup özlediler, elleri kılıçta.',[['Neye küsmüşler?','kus'],['Bana bir şey yapamazlar.','yap']]],
- kus:['sakin','Asker ganimet ister, itibar ister. Sen ikisini de uzaktan gösteriyorsun. Ağaların gönlünü al, efendim.'],
+ kus:['sakin','Asker ganimet ister, nam ister. Sen ikisini de uzaktan gösteriyorsun. Ağaların gönlünü al, efendim.'],
  yap:['uzgun','Bunu söyleyen kaç kişi tanıdım. Hepsine şaka yapardım, şimdi mezarlarına yapıyorum.']}},
 {id:'g_sur',yer:'gir',sart:function(c){return !M(c).kusat&&mulkSavunma(c)<mulkTehdit(c);},d:{
  bas:['supheli','Surun üstünde yürüdüm. Bir taş oynadı, özür diledim. Çok nazik bir sur, herkese yol verir.',[['Ne kadar dayanır?','day'],['Sen surda ne arıyordun?','ne']]],

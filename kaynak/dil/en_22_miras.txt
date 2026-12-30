@@ -116,8 +116,8 @@ Ben de nice savaşı akılla kazandım. Kılıçsız da hükmedilirmiş, evlat. 
 {}, barış armağanı olarak {} şehrini sana bıraktı = {} gave you the city of {} as a gift of peace
 {} müttefik olarak mirasını tanıdı = {} recognized your legacy as an ally
 Savaşsız, yalnız elçi ve ittifakla hakkını kabul ettirdin = You had your right accepted without war, by envoy and alliance alone
-Ödül: itibar +{n} = Reward: renown +{n}
-Ödül: itibar +{n}, {n} akçe = Reward: renown +{n}, {n} akçe
+Ödül: nam +{n} = Reward: renown +{n}
+Ödül: nam +{n}, {n} akçe = Reward: renown +{n}, {n} akçe
 Hükmet = Rule
 Rüyanın sırrı = The secret of the dream
 Rüyandaki yaşlı adamın Göktürk veziri Bilge Tonyukuk olduğunu ve senin onun uzak torunu olduğunu öğrenebilirsin. İsteğe bağlı bir görev; kabul etmeden de oynayabilirsin = You can learn that the old man in your dream is the Göktürk vizier Bilge Tonyukuk, and that you are his distant descendant. This quest is optional; you can play without accepting it
