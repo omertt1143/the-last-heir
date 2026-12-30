@@ -66,6 +66,8 @@ Node'da WebGL olmadığı için sim196 `cerr` içinde yalnız `gl29` satırları
 - js/dil_en.js yalnız tlh_dil=en ise index.html'deki document.write ile yüklenir; sw.js peşin listesinde yok (yayin.py istisnası).
 - İngilizce ekler kaynak/dil/en_30_elestirmen.txt'te. Fetih dengesi, gizli zarlar ve reklam Ömer'in kararı: dokunma.
 
+- Tempo (30 Aralık, ölçüm `araclar/deneyim-botu`): `oyun_99_tempo.js` kural değiştirmez, basış azaltır: haydutla konuşmada her sözden sonra Devam yoktur, tepki sonraki turun üstünde görünür (bitecek tur eskisi gibi); enerjisi yetmeyen atölye/arena/demircide yerinde "Dinlen" (bir gecelik oda 2 akçe, oyun_23 ile aynı); atölyede "Bir hafta çalış" (`tur:'calis7'`, 5 gündelik + 2 gece oda, sure 7); ordu ekranında gider geçim + asker diye yazar.
+
 ## Mimari
 
 - Parçalar sıralıdır (`index.html`'deki etiket sırası); birbirinin işlevlerini kullanır, sırayı değiştirme.
