@@ -11,10 +11,10 @@ for(let i=0;i<N;i++){const S=yeniOyun(TOH);S.para=60000;S.itibar=1200;S.stok.bug
  let m;try{m=O.oy(`sehirKusatBas()`);}catch(e){r.son.push('hata '+String(e.message).slice(0,60));continue;}if(!S.kusatma){r.son.push('açılmadı: '+String(m).slice(0,60));continue;}
  const n0=O.oy('orduSay()'),p0=S.para,g0=S.gun;let adim=0,yard=0;
  while(S.kusatma&&!(S.kusatma.bitti)&&adim++<80&&S.gun-g0<120){const K=S.kusatma;let k='hucum';
-  if(S.savas&&!S.savas.bitti){/* yardım ordusu ya da iç savaş: oyunun emirli savaşı */yard=1;for(let q=0;q<60&&S.savas&&!S.savas.bitti;q++){O.cizer();const L=O.dugmeler().filter(b=>!b.dis&&/^(kendin|emir2)$/.test(b.d.a||''));const b=L.find(x=>x.d.k==='merkez')||L.find(x=>x.d.a==='kendin')||L.find(x=>x.d.k!=='cek');if(!b)break;O.bas(b);}try{O.tikla({a:'savasKapat'});}catch(e){}S.savas=null;modalKapat();continue;}
+  if(S.savas&&!S.savas.bitti){/* yardım ordusu ya da iç savaş: oyunun emirli savaşı */yard=1;for(let q=0;q<60&&S.savas&&!S.savas.bitti;q++){O.cizer();const L=O.dugmeler().filter(b=>!b.dis&&/^(kendin|emir2)$/.test(b.d.a||''));const b=L.find(x=>x.d.k==='merkez')||L.find(x=>x.d.a==='kendin')||L.find(x=>x.d.k!=='cek');if(!b)break;O.bas(b);}r.ysonuc=(r.ysonuc||'')+(S.savas&&S.savas.sonuc||'?')+' ';try{O.tikla({a:'savasKapat'});}catch(e){}S.savas=null;modalKapat();continue;}
   if(YOL==='K'&&K.sur>40&&(S.stok.kereste||0)>=20)k='koc';
   if(YOL==='A'){if(!K.abl2&&(K.ablukaN||0)<2){K.ablukaN=(K.ablukaN||0)+1;k='abluka';}else if(K.sur>40&&(S.stok.kereste||0)>=20)k='koc';}
-  try{m=O.oy(`kusEylem('${k}')`);}catch(e){m='hata '+e.message;}modalKapat();
+  try{m=O.oy(`kusEylem('${k}')`);}catch(e){m='hata '+e.message;}if(!S.savas)modalKapat();/* yardım ordusunun savaşı açık kalsın: kapatmak savaşı bedavaya atlatıyordu */
   if(typeof m==='string'&&/gerek/.test(m)&&k!=='hucum'){try{m=O.oy(`kusEylem('hucum')`);}catch(e){}}}
  const K=S.kusatma;r.n++;const z=!!(K&&K.zafer)||O.oy(`sahipOf('${C0}')`)==='oyuncu';if(z)r.zafer++;r.gun+=S.gun-g0;r.kayip+=n0-O.oy('orduSay()');r.para+=S.para-p0;r.yardim+=yard;if(r.son.length<3)r.son.push(String((K&&K.sonMetin)||m||'').slice(0,90));}
 const o=k=>Math.round(r[k]/Math.max(1,r.n));r.ort={gun:o('gun'),kayip:o('kayip'),para:o('para')};O.yaz(JSON.stringify(r));
