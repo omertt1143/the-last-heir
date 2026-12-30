@@ -18,7 +18,7 @@ y (Konuşuyordu, konuşuyordu, birden durdu. Bu kızın sustuğu görülmüş ş
 + Anladım. Ama topu bırak, kıskandım.|5|(Bıraktı. Elleri boşta kaldı, nereye koyacağını bilemedi, eteğine koydu.) Şimdi daha kötü oldu bak.
 @edirne_l
 m Otur. Kuş gibi değil, insan gibi. Şimdi dinle. // Avda beklemeyi öğrettiler bana. Kıpırdamazsın, bakmazsın, gelirse gelir. Bekledim. Bitti. Beklemeyi bilen kız gitti, yerine başka biri geldi, geceleri eldivenini ısırıyor. // İstiyorum seni. Kısa emir bu. Gel. Al beni. Nikâhla, atla, neyle gelirsen. Yalnız gel.
-- Emir alındı. Kapınıza geliyorum, seni istemeye.|6|İyi. Aferin. (Bunu kuşa derim ben, kusura bakma. Elim titredi, kuş anladı.)|i
+- Emir alındı. Kapına geliyorum, seni istemeye.|6|İyi. Aferin. (Bunu kuşa derim ben, kusura bakma. Elim titredi, kuş anladı.)|i
 - Isırma eldiveni. Bana sakla o dişleri.|5|Terbiyesiz. …Eldiveni çıkardım. Soğuktu elim, değil artık.
 - Avcı böyle acele etmez.|-5|Etmez. Doğru. Kuşu ürküttün.
 y (Doğan elinden havalandı, kirişe kondu. Boş kolunu indirmedi.) Bak bana. Yan yan değil. Dosdoğru. (Yaklaştı, nefesi nefesine geldi.) Kaçarsan arkandan gelmem. Kalırsan… bir daha uçurmam seni. Seç.
@@ -251,9 +251,9 @@ y (Kelime arıyordu, eli havada.) Sen… geldin… şey. (Kızdı, ayağını ye
 + (Aynı yolu sen de çiz, elinle.)|5|(Başını salladı, çok, çocuk gibi değil, bir şeyi nihayet anlatabilmiş kadın gibi.) Evet. O. O!
 @kahire_l
 m {ben}. // Muhterem yok, hürmet yok, masa yok. Nehir taşınca ölçü taşını örter, sayı görünmez olur. Ben bütün ömrüm o sayıyı okuyarak yaşadım: şu kadar duy, bu kadar söyle, şuraya kadar gel. Bu yıl taş kayboldu. Ne kadar yükseldiğimi bilmiyorum. // Seni istiyorum. Bu cümleyi kırk kere resmî yazdım, kırkında da yalan oldu. Gece terasta oturuyorum, taş sıcak, hava sıcak, ben ikisinden de sıcağım. Beni babamdan iste. Kelimelerini süsleme, ben süslemedim.
-- Süssüz geliyorum: kızınızı istiyorum diyeceğim.|6|Babama cümlenizi okudum. Senin cümleni. Uzun süre Nil’e baktı, “nihayet biri kısa konuşuyor” dedi.|i
+- Süssüz geliyorum: “Kızınızı istiyorum.” diyeceğim.|6|Babama cümlenizi okudum. Senin cümleni. Uzun süre Nil’e baktı, “nihayet biri kısa konuşuyor” dedi.|i
 - Taşma güzel. Bırak örtsün.|5|Bıraktım. Hizmetçim saçımı taramayı bitirdi, tarağı istedim, bir daha tarasın diye. Ellerim boş durmasın.
-- Bu üslup size yakışmıyor.|-6|Haklısınız. Muhterem {ben}, bu mektubu yazılmamış farz ediniz.
+- Bu üslup sana yakışmıyor.|-6|Haklısınız. Muhterem {ben}, bu mektubu yazılmamış farz ediniz.
 y (Hizmetçilerin önünde başıyla selam verdi, kusursuz. Kapı kapanınca omuzları indi.) On adım boyunca bir paşa kızıydım. Yoruldum. (Yüzüğünü çıkardı, masaya koydu, sonra masayı kenara itti, gerçekten itti, ayakları gıcırdadı.) Aramızda duruyordu hep. (Boşluğa baktı, geçti.) Artık durmuyor.
 + Bir daha koymayalım. Eşim olun. Ol.|6|“Ol.” (Gözünü kapattı.) Bu tek hece için kaç kapıdan geçtim, bilsen. Olurum.|i
 + Masa ağırmış. Yardım etseydim.|5|(Güldü, ilk defa eliyle ağzını kapatmadı.) Hayır. Bunu kendim itmeliydim.
@@ -313,10 +313,10 @@ y (Tezgâhın arkasından çıktı, hiç çıkmazdı.) Dur orada. (Burnunu boynu
 + Çalma. Nikâhla al, hepsi senin.|6|Hepsi mi? (Gözünü açtı.) Senet yaz. Yazma, yazma! Sözün yeter. Baba dostları şahit… Anne! ANNE!|i
 + (Boynunu biraz daha yaklaştır.)|5|(Uzun bir nefes aldı.) Müşteri gelirse öldük. Gelsin.
 @venedik_l
-m Muhasebeye son verdim. Defteri kapattım, üstüne oturdum. // Borcunuz: bir Ave Maria. Faizi işledi, işledi, bugün bütün bir ayin etti, orglu. Ödeyemezsiniz mektupla. Ben de bekleyemem, soylu bir hanım sabırlı olur derler, ben soylu değilim bu gece, ben pencerede geceliğiyle duran biriyim, kanaldan geçen her kayığa kalbi çıkan. // Teminat istiyorum: sizi. Bedeniniz, sesiniz, kötü şakalarınız dâhil. Evlenelim, borç aile içinde kalır. Halam bayılır, yelpazesi hazır.
-- Teminat yola çıktı. Babanıza kendim söylerim.|6|Babam sayarken durdu, bu sefer baştan başlamadı. “Kaç?” dedi. “Hepsi” dedim. Halam bayıldı, prova sayalım.|i
-- Geceliğin rengi neydi? Hesaba geçsin.|5|Ah! Bilgi ücretlidir! …Beyaz. Ücretini yüzünüze bakıp alırım.
-- Borcu taksite bağlasak?|-4|Taksit. Bir kadın yanarken taksit. Zanetta’ya anlattım, sizin yerinize utandı.
+m Muhasebeye son verdim. Defteri kapattım, üstüne oturdum. // Borcun: bir Ave Maria. Faizi işledi, işledi, bugün bütün bir ayin etti, orglu. Ödeyemezsin mektupla. Ben de bekleyemem, soylu bir hanım sabırlı olur derler, ben soylu değilim bu gece, ben pencerede geceliğiyle duran biriyim, kanaldan geçen her kayığa kalbi çıkan. // Teminat istiyorum: seni. Bedenin, sesin, kötü şakaların dâhil. Evlenelim, borç aile içinde kalır. Halam bayılır, yelpazesi hazır.
+- Teminat yola çıktı. Babana kendim söylerim.|6|Babam sayarken durdu, bu sefer baştan başlamadı. “Kaç?” dedi. “Hepsi” dedim. Halam bayıldı, prova sayalım.|i
+- Geceliğin rengi neydi? Hesaba geçsin.|5|Ah! Bilgi ücretlidir! …Beyaz. Ücretini yüzüne bakıp alırım.
+- Borcu taksite bağlasak?|-4|Taksit. Bir kadın yanarken taksit. Zanetta’ya anlattım, senin yerine utandı.
 y (Halası uyuyordu, yelpaze dizinde. Seni parmağıyla çağırdı.) Bir Ave Maria alacağım vardı. (Yüzüne baktı. Duayı dudaklarıyla sessiz okudu, sonuna geldi, gözünü çekmedi.) Bitti. Bir tane daha. (Sesi inceldi.) Bu faiz. Bu da… (Sustu, dua etmeyi unuttu.) Bakın, hesabı şaşırdım. Hiç şaşırmam.
 + Bir ömür bakayım, borç kapanmasın. Evet mi?|6|Evet! (Halası uyandı.) “Ne evet?” Hala, vadeli bir iş! Çok uzun vadeli!|i
 + Yarım yelken de ben alacaklıyım.|5|(Güldü, kirpiklerini indirdi, kaldırdı.) Alın. Tam yelken alın.

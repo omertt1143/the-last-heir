@@ -81,7 +81,7 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 > Oğlumun küçüğü babasının sesini unutmuş. “Baba nasıl konuşur” dedi. Kalın sesle taklit ettim, korktu, ben de güldüm, sonra gülmedim.
 > Nehre bu sabah ayakkabıyla indim. Prova.
 - Ayakkabıyı çıkarın yarın. Provaya gerek yok.|3|Çıkardım. Soğuktu, güzeldi. On bir gün, ayakkabısız.
-- Beye yaz: oğlun sesini unutmuş, gelirken söyle.|4|Yazdım. Cevabı at sırtında yazmış, yamuk: “Söylüyorum, bağırıyorum yolda, millet deli sanıyor.” Güldüm, bu sefer sonuna kadar.|ses
+- Beye yazın: “Oğlun sesini unutmuş, gelirken söyle.”|4|Yazdım. Cevabı at sırtında yazmış, yamuk: “Söylüyorum, bağırıyorum yolda, millet deli sanıyor.” Güldüm, bu sefer sonuna kadar.|ses
 - Ona söylemeden bir gün buraya gelin.|-4|Dokuz ayın sonunda bir kadına bu yazılmaz. On iki gün sonra kocam geliyor, siz de kendinize gelin.|f+,kst
 #3
 > Geldi. Zayıflamış, sakalı ağarmış bir yanından. Kapıda durduk. Ben ona “hoş geldin” dedim, o bana “dolapların yerini değiştirmişsin” dedi.
@@ -343,12 +343,12 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 > Dün sabah üç buçukta kalktım, ocak soğuk. Dörtte de soğuk. Beşte de. Kaynanam kalkmadı.
 > Odasına gittim. Yüzü sarı, eli ateş gibi. “Ocağı yakma” dedi bana, “sırayı bozma.” İnanır mısınız? Ateşi yok, ateşi var, hâlâ sırayı düşünüyor.
 > Ocağı yaktım. Çorba yaptım. Sarımsaklı, onun yaptığı gibi, benimki gibi değil. İçirdim kaşık kaşık. Üçüncü kaşıkta “tuzu az” dedi. Az değildi. Ağzı düzelmiş demek.
-- Tuzunu artır, bir daha içir.|4|Artırdım. “Şimdi oldu” dedi. Aynı çorbaydı, tuzu artırmamıştım. İkimiz de anladık, ikimiz de bozmadık.|corba
-- Mutfak şimdi bir süre senin.|-1|Benim değil. Tek kişilik savaşı kim kazanır. Ocağın önünde yalnız kaldım, bütün kaşıklar düzgün, çok sessiz.|
-- Doktor çağırdın mı?|3|Çağırdım. “Bir hafta yatsın” dedi. Doktora hamsi pilavı verdim. Üzümlü. Kaynanam kapıdan duydu, “hayır” diye bağırdı. Güçlü bir ses, sevindim.|uzum
+- Tuzunu artırın, bir daha içirin.|4|Artırdım. “Şimdi oldu” dedi. Aynı çorbaydı, tuzu artırmamıştım. İkimiz de anladık, ikimiz de bozmadık.|corba
+- Mutfak şimdi bir süre sizin.|-1|Benim değil. Tek kişilik savaşı kim kazanır. Ocağın önünde yalnız kaldım, bütün kaşıklar düzgün, çok sessiz.|
+- Hekim çağırdınız mı?|3|Çağırdım. “Bir hafta yatsın” dedi. Doktora hamsi pilavı verdim. Üzümlü. Kaynanam kapıdan duydu, “hayır” diye bağırdı. Güçlü bir ses, sevindim.|uzum
 #3
 > Bir hafta oldu. Kaynanam yatakta oturuyor, bana emir veriyor, duvardan. “Tencerenin altını kıs! Kokuyu duyuyorum!” Duyuyor da.
-> Akşam yanına oturdum. Elini tuttum, tutmam lazımdı, terlemişti. Bir şey söyledi bana, çok yavaş: “Annem de üzüm koyardı.” Dondum. “Sonra kaynanam kızdı. Ben de bıraktım. Sana da kızdım, bak.” Bir ömür, bir avuç kuş üzümü.
+> Akşam yanına oturdum. Elini tuttum, tutmam lazımdı, terlemişti. Bir şey söyledi bana, çok yavaş: “Annem de üzüm koyardı.” Dondum. “Sonra kaynanam kızdı. Ben de bıraktım. Size de kızdım, bakın.” Bir ömür, bir avuç kuş üzümü.
 > Yarın kalkıyor. Ne yapayım yarın, sabah, saat kaçta?
 - Aynı saatte. İkiniz birlikte yakın ocağı.|4|Üç buçukta ikimiz de kalktık, kapıda karşılaştık, gülüştük. Ateşi o yaktı, odunu ben verdim.|ocak
 - Pilavı yapın, üzümlü, ona sormadan.|4|Yaptım. Önüne koydum. Kaşığı kaldırdı, masaya vurmadı, ağzına götürdü. Bir üzüm bıraktı kenara, sonra onu da yedi.|ocak
@@ -485,7 +485,7 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 > Kılıcı duvarda. Kürkü sandalyede.
 - Kapıyı aç. Emri sen ver, yüzlerine.|4|Açtım. “Dizdar uyuyor. Kaleyi beş gündür ben tutuyorum. Kuzeye iki top, batıya kırk adam. Yürüyün.” Kimse kımıldamadı. Sonra kethüda yürüdü.|yuz
 - Kürkü giy, karanlıkta dur, kalın konuş.|2|Kürk ağırdı. “Yürüyün” dedim, kalın. Yürüdüler. Kethüda en son çıktı, kapıda durdu, “emredersiniz hanımım” dedi. Biliyormuş.|kurk
-- Sabahı bekleyin, belki balıkçıdır.|-3|Belki. “Belki” ile kale tutulmaz. Toplar kuruldu, balıkçıydı. Yine kurardım.
+- Sabahı bekle, belki balıkçıdır.|-3|Belki. “Belki” ile kale tutulmaz. Toplar kuruldu, balıkçıydı. Yine kurardım.
 #4 son
 >?yuz Kocam kalktı, on dört gün sonra, yirmi okka eksik. Subaylar rapor verdi. Ona değil, ona ve bana, ikimizin ortasına bakarak. O da kürkünü çıkardı, omzuma koydu, “haritayı sen tut” dedi.
 >?kurk Kocam kalktı. Kürkü kokladı, “bunu kim giydi” dedi. Kethüda “dizdar giydi” dedi, bana bakmadan. Bu adama bir kese verdim. Barutu yine kaşıkla ölçüyor.
@@ -557,7 +557,7 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 > Safiye bugün konuştu! Kafesin kapısını açtı, pencereye koydu. “Dönerse bulsun” dedi. On altı çocuk sustu. BEN sustum! Bu evde bir an ses olmadı, bunu kayda geçirin!
 > On sekizinci yatağın tahtaları kesilmiş duruyor ahırda. Bey bir şey demiyor. Ben de demiyorum.
 >?!kst Gelirsen bağırarak gel, yoksa duymayız! Yatak yok ama yer var, ikisi ayrı şey!
->?kst “Bir yerde durmak lazım” demiştin. Duruyoruz! Tam burada! Kapı açık!
+>?kst “Bir yerde durmak lazım” demiştiniz. Duruyoruz! Tam burada! Kapı açık!
 - Kafese bir de küçük çan asın.|4|Astık! Rüzgârda çalıyor, Safiye her seferinde bakıyor! Her seferinde! Yazarken gözüme toz kaçtı!
 - Beye selam, on sekizinci için.|3|Söyledim! Duymazdan geldi! Çok iyi duyar!
 

@@ -79,3 +79,164 @@ kir:['Gönül almadan söz yazılmaz, hele bu eve.'],israr:['Ulak bir daha bu ka
 al:['Haddinizi bilmişsiniz. Bunu bilen azdır, unutmam.','Özrünüz temiz geldi. Kapıyı kapatmıyorum, aralık da bırakmıyorum. Olduğu gibi duruyor.'],
 dinle:['Benim anlattığımı dinleyen bir siz varsınız bu ara. Bunu yazarken etrafıma baktım.'],naz:[],gec:[]}
 };
+
+/* SEN'Lİ SÖZÜN SİZ'Lİ HÂLİ (motor: oyun_54_flort.js sizle()). Oyuncunun mektubundaki selam, haber ve kapanış sen'li yazılır; karşısındaki kadın "siz" diyorsa buradan çevrilir.
+   Tırnak içi (başkasının sözü) çevrilmez. sen/sana/seni/senin... kelimeleri kendiliğinden döner; burada yalnız ekler var. Yeni sen'li çerçeve sözü eklenirse eki buraya yazılır, siz99.py eksik kalanı gösterir. */
+window.FL_SIZ=`beni hatırlar mısın|beni hatırlar mısınız
+Acemiliğimi gör, yüzüme vurma|Acemiliğimi görün, yüzüme vurmayın
+cevap yazmışsın|cevap yazmışsınız
+yazını katlanmış|yazınızı katlanmış
+cebinde sen varsın|cebinde siz varsınız
+açık bırakıyorsun|açık bırakıyorsunuz
+girmiş, sayma|girmiş, saymayın
+yine geldin|yine geldiniz
+Bunu biliyorsun belki|Bunu biliyorsunuz belki
+Seninle ettiğimiz|Sizinle ettiğimiz
+sen konuşurken ellerine|siz konuşurken ellerinize
+İstemezsen kâğıdı ocağa at|İstemezseniz kâğıdı ocağa atın
+İstersen bana bir şey sor|İsterseniz bana bir şey sorun
+Beni soracak olursan|Beni soracak olursanız
+Düşmanıma sorma|Düşmanıma sormayın
+Askerime de sorma|Askerime de sormayın
+Hangi mevsimi sevdiğini|Hangi mevsimi sevdiğinizi
+yersizse atla|yersizse atlayın
+Yazdıklarını bir daha|Yazdıklarınızı bir daha
+sen doldurursun|siz doldurursunuz
+Adını yazıp bırakıyorum, sen beğendiğini söylersin|Adınızı yazıp bırakıyorum, siz beğendiğinizi söylersiniz
+yanlışsa bil ki|yanlışsa bilin ki
+yazmıştın|yazmıştınız
+Mektuplarını heybenin|Mektuplarınızı heybenin
+hangi mektubunu nerede|hangi mektubunuzu nerede
+Bunu yazdığında|Bunu yazdığınızda
+Şimdi sen beni bana anlatıyorsun|Şimdi siz beni bana anlatıyorsunuz
+Birincisi sensin|Birincisi sizsiniz
+söyleyeceğim, kızma|söyleyeceğim, kızmayın
+zamanlar mektuplarını|zamanlar mektuplarınızı
+çünkü sesini duyuyorum|çünkü sesinizi duyuyorum
+zorunda değilsin. Yazarsan|zorunda değilsiniz. Yazarsanız
+soruya cevap verirsen|soruya cevap verirseniz
+ben de seninkine veririm|ben de sizinkine veririm
+Ne yazacağımı biliyorsun|Ne yazacağımı biliyorsunuz
+kendine iyi bak|kendinize iyi bakın
+Kendine iyi bak|Kendinize iyi bakın
+Sen gerisini sesimle tamamlarsın|Siz gerisini sesimle tamamlarsınız
+kusura bakma.|kusura bakmayın.
+mektubunu iki kere okudum. Birinde ne yazdığını, ötekinde nasıl yazdığını|mektubunuzu iki kere okudum. Birinde ne yazdığınızı, ötekinde nasıl yazdığınızı
+kâğıdın hâlâ temiz|kâğıdınız hâlâ temiz
+seninkinin bende|sizinkinin bende
+kimin aklını kurcaladığını|kimin aklınızı kurcaladığını
+korkunç biri olduğunu|korkunç biri olduğunuzu
+zormuş, bak,|zormuş, bakın,
+seninkini oturarak|sizinkini oturarak
+mektubun göğsümde|mektubunuz göğsümde
+adını yazarken elim|adınızı yazarken elim
+kapın. Oradan yazıyorum say|kapınız. Oradan yazıyorum sayın
+olduğumu sorma, yarım|olduğumu sormayın, yarım
+bir yerde sesini duydum|bir yerde sesinizi duydum
+Mektubunu okurken|Mektubunuzu okurken
+sakın unutma|sakın unutmayın
+bir de sen.|bir de siz.
+son satırını|son satırınızı
+Sen inanırsın|Siz inanırsınız
+parmağımla adını|parmağımla adınızı
+düşünebiliyor musun|düşünebiliyor musunuz
+sen haritadan anlarsın|siz haritadan anlarsınız
+buldu, mektubunu|buldu, mektubunuzu
+Seninkine çok benziyordu|Sizinkine çok benziyordu
+Seninki sonunda|Sizinki sonunda
+Cevabını bekliyorum|Cevabınızı bekliyorum
+ulağa sor, o|ulağa sorun, o
+Haberini bekliyorum|Haberinizi bekliyorum
+Beni bekle demiyorum|Beni bekleyin demiyorum
+kâğıda dokunduğun yer|kâğıda dokunduğunuz yer
+Oraya bak.|Oraya bakın.
+Gözlerinden öperim|Gözlerinizden öperim
+Işığını erken söndürme|Işığınızı erken söndürmeyin
+olduğunu biliyorsun|olduğunu biliyorsunuz
+haberin kısaldı. İyi misin? Pencerenin|haberiniz kısaldı. İyi misiniz? Pencerenizin
+şeyleri de yaz.|şeyleri de yazın.
+Orada üşüyor musun|Orada üşüyor musunuz
+yolluyorum, sen düşün|yolluyorum, siz düşünün
+şey diyecektin, sustun. O sustuğun|şey diyecektiniz, sustunuz. O sustuğunuz
+sen değildin|siz değildiniz
+ne okuyorsun, neye gülüyorsun, kime kızıyorsun? Üçünü de sırayla yaz, sırayı bozarsan|ne okuyorsunuz, neye gülüyorsunuz, kime kızıyorsunuz? Üçünü de sırayla yazın, sırayı bozarsanız
+Uykun nasıl|Uykunuz nasıl
+Adını yaz, ona|Adını yazın, ona
+Ellerin ne işle|Elleriniz ne işle
+en çok ellerinden|en çok ellerinizden
+Canını sıkan bir şey varsa yaz|Canınızı sıkan bir şey varsa yazın
+en çok neye baktın|en çok neye baktınız
+senin baktığın|sizin baktığınız
+sıradan bir gününü anlat|sıradan bir gününüzü anlatın
+kendine güzel bir şey yaptın mı? Yapmadıysan|kendinize güzel bir şey yaptınız mı? Yapmadıysanız
+okurken otur, ayaklarını uzat|okurken oturun, ayaklarınızı uzatın
+Beni sormana gerek yok|Beni sormanıza gerek yok
+Sen nasılsın|Siz nasılsınız
+yokluğun, varlığın|yokluğunuz, varlığınız
+Savaşta adını|Savaşta adınızı
+Senin karşında|Sizin karşınızda
+Sesini unutmaktan|Sesinizi unutmaktan
+bir şeye güldün|bir şeye güldünüz
+Senin yanında demeden|Sizin yanınızda demeden
+Adının geçtiği|Adınızın geçtiği
+senin bana ilk gülüşünü|sizin bana ilk gülüşünüzü
+Ucunda sen varsın|Ucunda siz varsınız
+senin yemeğini|sizin yemeğinizi
+çıkarsa sebebi sensin|çıkarsa sebebi sizsiniz
+haklı çıkar, para|haklı çıkarın, para
+Sen kaçmıyorsun değil mi? Yaz da|Siz kaçmıyorsunuz değil mi? Yazın da
+sen kapağı açıp|siz kapağı açıp
+“az koymuşsun” dedin|“az koymuşsunuz” dediniz
+Adını sen koydun say, çünkü sebebi sensin|Adını siz koydunuz sayın, çünkü sebebi sizsiniz
+Dilini hatırladım|Dilinizi hatırladım
+senin sandığa|sizin sandığa
+atımı yedin, sonra gerçekten yedin|atımı yediniz, sonra gerçekten yediniz
+hissettim. Yaz bana|hissettim. Yazın bana
+döndüğümü bilmeni|döndüğümü bilmenizi
+sen anlarsın|siz anlarsınız
+Hakkında iyi konuşuldu|Hakkınızda iyi konuşuldu
+yüzüne söylemek|yüzünüze söylemek
+Hâlini soran|Hâlinizi soran
+günün nasıl geçer? Sabah ilk ne yaparsın? Büyük şeyler değil, küçükleri yaz|gününüz nasıl geçer? Sabah ilk ne yaparsınız? Büyük şeyler değil, küçükleri yazın
+konuşmaktan mı hoşlanırsın|konuşmaktan mı hoşlanırsınız
+biraz dalgındın|biraz dalgındınız
+Şehrini bir de senin ağzından|Şehrinizi bir de sizin ağzınızdan
+Sen “iyiyim” yazınca|Siz “iyiyim” yazınca
+Bana ayrıntıları yaz. Pencerenin önünde ne duruyor, akşam ne yedin, kime kızdın|Bana ayrıntıları yazın. Pencerenizin önünde ne duruyor, akşam ne yediniz, kime kızdınız
+sen neyi sormamı istiyorsan onu anlat|siz neyi sormamı istiyorsanız onu anlatın
+Uykuların nasıl|Uykularınız nasıl
+Şunu bil yeter: yazdığım tek kişi sensin|Şunu bilin yeter: yazdığım tek kişi sizsiniz
+Yüzünü tam|Yüzünüzü tam
+yazsam inanmazdın, haklı olurdun|yazsam inanmazdınız, haklı olurdunuz
+Artık sebep sensin|Artık sebep sizsiniz
+senin yanındaki hâlimi|sizin yanınızdaki hâlimi
+adam sandıysan|adam sandıysanız
+Zorlanırsan kötü yerleri güzel say|Zorlanırsanız kötü yerleri güzel sayın
+Bana kızacağın|Bana kızacağınız
+Tahminlerini yolla|Tahminlerinizi yollayın
+galiba, mektubunu|galiba, mektubunuzu
+kapına uğramak|kapınıza uğramak
+Vaktini almak|Vaktinizi almak
+dileklerimi kabul et,|dileklerimi kabul edin,
+şey duyarsan önce bana sor|şey duyarsanız önce bana sorun
+yazılı bil.|yazılı bilin.
+sen benden iyi bilirsin|siz benden iyi bilirsiniz
+yazman bir güvendir|yazmanız bir güvendir
+kırk gün dolmadan kapındayım|kırk gün dolmadan kapınızdayım
+sen gel. Kapım|siz gelin. Kapım
+Yola çıkarsan|Yola çıkarsanız
+Kime yazdığımı soruyorsun|Kime yazdığımı soruyorsunuz
+ulağın çenesine bakma|ulağın çenesine bakmayın
+Bunu benden duy istedim|Bunu benden duyun istedim
+Kıskandın mı sen? Yakışmış. Bir daha kıskan|Kıskandınız mı siz? Yakışmış. Bir daha kıskanın
+sözlümsün. Soran olursa böyle söyle|sözlümsünüz. Soran olursa böyle söyleyin
+Seni ailenden usulünce|Sizi ailenizden usulünce
+Kırk gün ver bana|Kırk gün verin bana
+Hazır ol. Kırk|Hazır olun. Kırk
+sessizce. Kimseye söyleme|sessizce. Kimseye söylemeyin
+Biraz bekle beni|Biraz bekleyin beni
+Beni bekleme, kendine kıyma|Beni beklemeyin, kendinize kıymayın
+Talibine söyle, karşıma|Talibinize söyleyin, karşıma`;
+
+/* hikâyesinde oyuncuya "siz" diyen kadınlar; lordların hanımları (adı _h ile bitenler) da siz der, yalnız azak_h sen der. Hikâyede cevaplar da bu hitapla yazılır */
+window.DERT_SIZ=' amasya_l kahire_l prag_l riga_s ryazan_l kazan_s hacitarhan_l bahcesaray_l tebriz_l tebriz_s kazvin_s isfahan_l isfahan_s erdebil_l hemedan_l hemedan_s resht_l resht_s roma_l floransa_l napoli_l napoli_s cenova_l cenova_s paris_l paris_s lyon_l marsilya_l marsilya_s krakow_l varsova_l lviv_l lviv_s minsk_s danzig_l danzig_s poznan_l poznan_s kiev_l viyana_l ';

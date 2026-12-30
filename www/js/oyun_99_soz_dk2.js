@@ -129,7 +129,7 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 > Stana uyanınca köyün lehçesiyle konuştu. Hiç duymadığım bir sesi varmış. Bizim evde hep alçak konuşurdu, burada güldü, yaşlı bir adama laf attı.
 > Yirmi yıl yanımdaydı ve ben onun sesini bilmiyormuşum.
 > Yarın dere geçeceğiz. Buz tutar diyorlar, tutmaz diyorlar.
-- Dereyi gündüz geçin, önce boş arabayla.|5|Öyle yaptık. Mile önden boş geçti, sonra Stana’yı kızakla çektik. Buz çatladı ama tuttu.
+- Dereyi gündüz geç, önce boş arabayla.|5|Öyle yaptık. Mile önden boş geçti, sonra Stana’yı kızakla çektik. Buz çatladı ama tuttu.
 - Orada kal, köylüler baksın ona.|1|Sordum. Başını salladı, ceviz dedi. Ertesi sabah geçtik dereyi, buz tuttu.|x+,kst
 - Saman parasını ver o köylülere.|6|Bileziğimi verdim. Almadılar önce. Sonra kadınlardan biri aldı, bana kendi çorabını giydirdi. Dereyi o çorapla geçtim.|coz
 #3 bek=12
@@ -218,7 +218,7 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 > Nihânî öldü. Dün akşam, vebadan değil, aşktan. Arzuhâlciye bir kâğıt attık, son şiiri diye. Beni tanıyan çok kişi ağlamış kahvede, beni tanımadan yani.
 > Lütfi mersiye yazmış arkamdan. Kötü. Ama ağlayarak okumuş, süpürgeci gördü. Ona kızamıyorum artık, bu da can sıkıcı.
 > Bir şey hesaplamamışım. Yeni şiir yazdım, elimde kaldı. Ölü adam yenisini yazamaz.
-- Sandıktan çıktı dersiniz.|5|Üç tane çıktı şimdiden sandıktan. Bir ölüye göre çok çalışkan.
+- Sandıktan çıktı dersin.|5|Üç tane çıktı şimdiden sandıktan. Bir ölüye göre çok çalışkan.
 - Yeni bir ad bul kendine.|5|Buldum. Söylemiyorum. Kahvede duyarsan tanırsın.
 #4 son
 >?ben Senden sonra herkes Nihânî’yi gördü, uzun boylu, biraz utangaç, az konuşur diye anlatıyorlar. Adamı beğendiler. Kıskandım, komik ama doğru. İki kişi seni taklit ediyor, yürüyüşünü bile.
@@ -238,7 +238,7 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 @izmir|lord
 = Yazmayalı epey oldu. Depremden sonra bahçeden çıkan misafirimi anlatmıştım.
 #1
-> Geçen ay yer sallandı, bilmem size de geldi mi. Bizde bahçe duvarı yıkıldı, incir devrildi. İncirin kökünden bir kadın çıktı.
+> Geçen ay yer sallandı, bilmem sana da geldi mi. Bizde bahçe duvarı yıkıldı, incir devrildi. İncirin kökünden bir kadın çıktı.
 > Taştan. Bacakları yok, bir kolu yok, burnu yerinde. Saçı benden iyi yapılmış.
 > Bahçıvan görünce dua okudu. Babam bir baktı, kireç ocağına yollarız dedi, iyi mermer, iyi kireç olur. Yarın araba gelecekti.
 > Gece sardım çarşafa, sürükledim, ambara. Çok ağır. Belim tutuldu, kimseye niye olduğunu söyleyemiyorum.
@@ -286,7 +286,7 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 - Adama ne dedi baban?|5|Kireçten kurtardık birini, bunu da kurtarırız dedi. Şaka mı yaptı anlamadım.
 - Misafirin yanına ben de misafir olayım.|7|Ol. Ama havluyu sen tutacaksın.
 #v ?ver son
-> Dokuz ay sonra kâğıt geldi. Venedik’ten, tercüman yazmış. Misafiriniz sağ salim vardı, bir avluda duruyor, güneş görüyor, yanına bir kol yaptılar, efendi beğenmedi, söktürdü.
+> Dokuz ay sonra kâğıt geldi. Venedik’ten, tercüman yazmış. Misafirin sağ salim vardı, bir avluda duruyor, güneş görüyor, yanına bir kol yaptılar, efendi beğenmedi, söktürdü.
 > Söktürdüğüne sevindim. Kendi kolu yoksa yok.
 > Hamamda yeri boş, kurnanın dibinde yuvarlak bir iz var. Usta onu fırçalamış, çıkmamış. Oraya bir saksı koydum. Reyhan. Onunla da konuşuyorum, evet, biliyorum.
 >?kst Ona bir kere “bir taş” demiştin. Misafir duydu bence. Seni ona bir daha anlatmadım, ayıp olmasın diye. İkinize de.
@@ -696,15 +696,15 @@ window.DERT_KISA+=`
 > Size bir hesap göndermek istiyorum. Bir hocam vardı, şehzadelerin müneccimiydi, artık çok yaşlı, geceleri bana gökyüzünü okur gibi anlatırdı, gündüzleri ben ona ilaçlarını okurdum.
 > Hocam öldükten sonra kâğıtlarını bana bıraktı. İçinde ay tutulmaları vardı, son iki yüz yılın. Onlardan bir sıra buldum. On sekiz yıl, on bir gün, bir üçte bir. Bu sayıyı kendim bulmadım, kâğıtta gizliydi, ben gördüm yalnız.
 > Bu yıl, zilhicce ayında, ayın on dördünde, gece yarısından bir saat sonra ay tutulacak. Saraydaki müneccim on üçünde dedi. İkimizden birimiz yanılıyor.
-- Senin hesabın kaç kere doğru çıktı?|5|Geçmişte hep, çünkü geçmişe bakıp yazdım. Gelecekte hiç denemedim. Bu ilk.
-- Müneccime söyledin mi?|4|Söyledim. “Kadının gök ile işi, çamaşır ipine kadardır” dedi. Bunu da yazdım, hesabın kenarına.
+- Sizin hesabınız kaç kere doğru çıktı?|5|Geçmişte hep, çünkü geçmişe bakıp yazdım. Gelecekte hiç denemedim. Bu ilk.
+- Müneccime söylediniz mi?|4|Söyledim. “Kadının gök ile işi, çamaşır ipine kadardır” dedi. Bunu da yazdım, hesabın kenarına.
 - Bir gün fark ne değiştirir?|3|Bir gün, onun haklı olması ya da hocamın haklı olması. Biri ölü, öteki sarayda.
 #2
 > Müneccim şehre haber saldı. On üçünde ay kızaracak, dua edilsin. Annemin arkadaşları bana, sen on dördü demişsin, vah vah dediler. Vah vah dedikleri günden beri uyumuyorum, hesabı yedi kere yeniden yaptım. Yedisinde de on dört, bir saat.
 > Bir küçük şüphe var. Hocamın yazdığı bir gün ile benimki arasında çeyrek saat kayıyor. Belki on üçüncü gecenin sonunda olur, sabaha karşı. O zaman ikimiz de biraz haklı olacağız ve kimse bana inanmayacak.
 > Damda bir kum saati, bir de çıplak ayaklarım var. Sizin olduğunuz yerde ay daha erken mi doğar? Bunu da hesapladım. Doğar, yarım parmak.
 - Ben de o gece bakarım. Notunu düşerim.|7|Size saatini yazıyorum, on dördüncü gece, gece yarısından bir saat sonra. Unutmayın, sis olursa da yazın.|bak
-- İki geceyi de bekle, erken kızma.|5|İki gece uykusuz. Annem beni hasta sanıp şurup içirdi, tutulmadan önce uyuyakalırım diye korktum.
+- İki geceyi de bekleyin, erken kızmayın.|5|İki gece uykusuz. Annem beni hasta sanıp şurup içirdi, tutulmadan önce uyuyakalırım diye korktum.
 - Müneccim de insan, birlikte bakın.|1|Çağırdım. Gelmedi. Yalnız adamını yolladı, adam damda uyudu.|kst
 #ya ?!kst
 > Bugün gökyüzü kapalı, hesap yok. Size şahsi bir gözlem yazıyorum.
@@ -719,7 +719,7 @@ window.DERT_KISA+=`
 > On dördüncü gece damdaydım. Gece yarısı geçti. Bulut geldi. Ben o kadar saydım, o kadar yaptım, bir bulut geldi oturdu tam üstüne, saatlerce. Bir şey göremedim.
 > Annem yanıma geldi, hırkasını verdi. Belki oluyordur altında, dedi. O an anlamadım, sonra ağladım, çünkü evet, belki oluyordur, bulutun üstünde, kimse görmeden.
 - Ben gördüm! Burada bulut yoktu.|7|Gördünüz mü? Saati neydi? Lütfen saati yazın, dakikasıyla. Ellerim titriyor.|gor
-- Hesabını bulut bozamaz ki.|6|Bu cümleyi kâğıdın en üstüne yazdım. Yine de bir göz lazım, bir tek göz.
+- Hesabınızı bulut bozamaz ki.|6|Bu cümleyi kâğıdın en üstüne yazdım. Yine de bir göz lazım, bir tek göz.
 #4 son
 >?bak&gor Mektubunuz geldi, saatiyle: gece yarısından bir saat, bir çeyrek sonra başlamış, ayın bir kenarı bakır gibi olmuş. Çeyrek saat, hocamla aramdaki fark. O bilmiş, ben de bilmişim, bulut da bilmemiş.
 >?bak&!gor Kaçırdığınıza üzülmeyin. Sivas’tan bir kervancı geldi, o gece yolda, ayın bakıra döndüğünü görmüş, saatini develerin su içmesiyle hatırlıyor. Hesapladım, gece yarısından sonra bir saat, biraz fazla.
@@ -728,8 +728,8 @@ window.DERT_KISA+=`
 > Hocamın kâğıtlarının arkasına bir satır ekledim: Bu hesabı bir kız da tuttu.
 >?nz&!kst “Tekrarını bekliyorum” demiştim. Tekrarladınız, on bir kere. Hata payı bir güne indi. Sonuç: ben de.
 >?f&!kst Seyyarın adını koydum. Kâğıda yazmadım, mürekkep sıçrardı.
-- İlkbaharda damında bir yer ayır bana.|7|Ayırdım. Battaniye iki tane, kum saati bir.
-- Adını da yaz o satıra.|6|Yazdım. Küçük yazdım. Sonra biraz büyüttüm.
+- İlkbaharda damınızda bir yer ayırın bana.|7|Ayırdım. Battaniye iki tane, kum saati bir.
+- Adınızı da yazın o satıra.|6|Yazdım. Küçük yazdım. Sonra biraz büyüttüm.
 !1 Şu yıldıza bakın, hayır, sizin sağınıza düşen.
 !3 Bulut. Bir şey demeyin, bir tek bulut.
 
@@ -798,9 +798,9 @@ window.DERT_KISA+=`
 > Ertesi gün çocuğun kulağı morarmıştı.
 > Hayri Ağa ile babam her sabah birlikte otururlar. Bir sabah çorba içerken yanlarına oturdum. “On altı arşınla on dört arşın arasında kaç ekmek var?” dedim. Babam kaşığını indirmedi. Kâhya öksürdü.
 > Bunu niye yaptığımı bilmiyorum. Belki kimsenin söylemeyeceğini anladığım için.
-- Baban ne dedi?|5|“Sen çorbanı iç” dedi. Kaşığı indirmedi ama elinin rengi değişti.
-- Yusuf’u koru, önce o.|6|Annesine haber yolladım. Yusuf şimdi mutfağımızda, tahta kaşık yontuyor. Hiç konuşmuyor, sütuna bakan pencereye oturuyor.|yus
-- Bu iş büyür, kenara çekil biraz.|0|Çekilmedim. Bir gün çekildim aslında. O gün ekmek yarım akçe daha pahalandı.|x+,kst
+- Babanız ne dedi?|5|“Sen çorbanı iç” dedi. Kaşığı indirmedi ama elinin rengi değişti.
+- Yusuf’u koruyun, önce o.|6|Annesine haber yolladım. Yusuf şimdi mutfağımızda, tahta kaşık yontuyor. Hiç konuşmuyor, sütuna bakan pencereye oturuyor.|yus
+- Bu iş büyür, kenara çekilin biraz.|0|Çekilmedim. Bir gün çekildim aslında. O gün ekmek yarım akçe daha pahalandı.|x+,kst
 #ya ?!kst
 > Bu mektubu size ne paşa kızı ne de vicdan sahibi biri olarak yazıyorum, yalnız bir akşam vakti yazıyorum.
 > Hizmetçim saçımı tararken aynada bana baktı. “Mektup mu bekliyorsunuz küçük hanım, tarağı üçüncü keredir elimden alıyorsunuz” dedi. Hayır, dedim. Yalan söylemek konusunda bugünlerde ailece iyiyiz.
@@ -810,12 +810,12 @@ window.DERT_KISA+=`
 - Muhterem iyi, alıştım.|2|Peki. Muhterem o hâlde. Biraz üzüldüm, resmî şekilde.|u+
 #3
 > Bugün size doğrudan yazıyorum, şaşalı kelimeleri bırakıyorum.
-> Babam geldi odama. Biliyorum dedi. Kâhyadan haberim var, on yıldır var, bir sürü borcum var, ondan da var. Kızıma söylemek istemedim. Şimdi sen biliyorsun.
+> Babam geldi odama. Biliyorum dedi. Kâhyadan haberim var, on yıldır var, bir sürü borcum var, ondan da var. Kızıma söylemek istemedim. Şimdi siz biliyorsunuz.
 > Yani suç Hayri Ağa’dan ibaret değilmiş. Babamın yüzü çok yorgundu. Ben onu hiç böyle görmedim, ondan kaçmak istedim, aynı zamanda çorbasını ısıtmak da istedim.
 > Yarın cuma, cami avlusunda sayıcı bağıracak. Halk orada olacak. Ben de orada olacağım, kadınların tarafında.
-- Orada “on altı” diye bağır.|6|Bağırdım. Sesim incecik çıktı. Sonra Yusuf bağırdı, sonra bir kadın, sonra herkes.|bag
-- Babana bir gün daha ver, kendisi söylesin.|5|Verdim. Cuma sabahı babam sayıcının yanına gitti, kendisi. Gelip kâğıdı ondan aldı, “On altı” dedi, sesi titredi.|bab
-- Hayri Ağa’yı şikâyet et, babanı değil.|3|Öyle yaptım, yazılı. Hayri Ağa’yı götürdüler, giderken babama baktı. Babam ertesi sabah kendi gidip kadıya öteki yarısını anlattı.|bab
+- Orada “on altı” diye bağırın.|6|Bağırdım. Sesim incecik çıktı. Sonra Yusuf bağırdı, sonra bir kadın, sonra herkes.|bag
+- Babanıza bir gün daha verin, kendisi söylesin.|5|Verdim. Cuma sabahı babam sayıcının yanına gitti, kendisi. Gelip kâğıdı ondan aldı, “On altı” dedi, sesi titredi.|bab
+- Hayri Ağa’yı şikâyet edin, babanızı değil.|3|Öyle yaptım, yazılı. Hayri Ağa’yı götürdüler, giderken babama baktı. Babam ertesi sabah kendi gidip kadıya öteki yarısını anlattı.|bab
 #4 bek=20 son
 >?bag Babam o akşam odama gelmedi. Üç gün. Dördüncü gün geldi, bana bir kâğıt uzattı, istifasını yazmış, benim okumam için. Virgülünü düzelttim. Güldü, yıllardır gülmemişti.
 >?bab Babam paşalıktan ayrıldı. Vedada kimse gelmedi, yalnız ekmekçi geldi, bir sepet ekmekle. Babam bir tanesini kopardı, yedi, ağlıyordu, ben de.
@@ -827,8 +827,8 @@ window.DERT_KISA+=`
 >?nz&!kst Üstünü çizdiğim adınızı okumuşsunuz, söylemediniz. Bunu fark ettim. İnsan böyle bir nezakete “Muhterem” diyemiyor artık.
 >?f&!kst Adınızı artık başka kelimesiz yazıyorum, fark ettiniz mi? Sesli de alıştım.
 - On yedide oradayım. Bağırırsınız, duyarım.|7|Bağırmam artık. Ama bir mendil sallarım, pencereden.
-- Babana selam söyle, iyi yapmış.|6|Söyledim. “Geç yaptım” dedi. Sonra “ama yaptım” dedi.
-- Sen iyi misin?|5|Bunu soran olmadı bana. İyiyim. Bazen uykum kaçıyor, sayı duyar gibi oluyorum.
+- Babanıza selam söyleyin, iyi yapmış.|6|Söyledim. “Geç yaptım” dedi. Sonra “ama yaptım” dedi.
+- Siz iyi misiniz?|5|Bunu soran olmadı bana. İyiyim. Bazen uykum kaçıyor, sayı duyar gibi oluyorum.
 !1 Muhterem… Hayır, o kadar da resmî değil, oturun.
 !3 Avluya çıkalım. Burada duvarlar kâhyanın.
 
@@ -1233,15 +1233,15 @@ window.DERT_KISA+=`
 > Bizim kuyu. Avlunun ortasında. Suyu soğuk, güzel, herkes över. Ben de üç gündür içmiyorum.
 > Belki yanılıyorum. Umarım yanılıyorum.
 - Kuyuya ne karışmış olabilir?|5|Arkasında ahır var. Yağmur olunca oradan sızıyor olmalı. Bunu yazarken midem bulandı, benim de.
-- Kaynatın suyu, bir süre bakın.|4|Kaynattım, anneme çay için dedim. Kaynatınca hastalanan olmadı, bu daha kötü, çünkü demek ki doğru.|kayn
+- Kaynat suyu, bir süre bak.|4|Kaynattım, anneme çay için dedim. Kaynatınca hastalanan olmadı, bu daha kötü, çünkü demek ki doğru.|kayn
 - Belki yol yorgunluğudur, abartma.|1|Bir gün öyle dedim. O gün üç kişi daha.|x+
 #2
 > Dokuz oldu. Bir tanesi çocuk. Annesi ona su içiriyor, bizim kuyudan, benim verdiğim tastan, ben elimi uzattım, geri çektim, bir şey diyemedim kadının yüzüne karşı.
 > Babama söyledim. Uzun uzun sustu. Kuyuyu kapatırsak han kapanır, dedi, su başka yerden taşınmaz buraya, dört kişinin ekmeği bu han. Sonra bana baktı, söylediğime bakma, dedi, ama sen de haklısın.
 > Kimse kötü biri değil bizim evde, bunu yazayım. Kimse yanlış bir şey yapmak istemiyor. İki şey de doğru, üst üste gelmiş.
 - Çocuğun annesine gerçeği söyle, bugün.|6|Söyledim. Bana bağırmadı. Çocuğu kucağına aldı, suyu yere döktü, sonra “teşekkür ederim” dedi. Nasıl teşekkür ettiğini hiç anlamadım.|soy
-- Önce suyu dışarıdan taşıyın, birlikte.|5|Yarım fıçı bulduk komşudan. Taşıyoruz, sabah akşam, babamın sırtı, benim ellerim.|tas
-- Bir ay daha idare edin.|0|Bir hafta idare ettik. Sonra çocuk daha kötü oldu, bana bu cümleni hatırlattı, kimseyi suçlamıyorum.|x+,kst
+- Önce suyu dışarıdan taşı, komşularla.|5|Yarım fıçı bulduk komşudan. Taşıyoruz, sabah akşam, babamın sırtı, benim ellerim.|tas
+- Bir ay daha idare et.|0|Bir hafta idare ettik. Sonra çocuk daha kötü oldu, bana bu cümleni hatırlattı, kimseyi suçlamıyorum.|x+,kst
 #ya
 > Kusura bakma, bu mektupta kuyudan söz etmeyeceğim. Sana hep kötü bir şey yazıyorum, sonra ulağın ardından utanıyorum.
 > Bugün güneş vardı. Merdiveni sildim, üstüne oturdum, kurusun diye değil, oturmak istedim. Yoldan geçen bir yolcu selam verdi. Atı seninki gibi olabilir mi diye baktım, hiç görmedim ki atını. Gri mi?
@@ -1255,7 +1255,7 @@ window.DERT_KISA+=`
 > Kadıya haber verdik biz, başkası değil. Kadı şaşırdı. Suyu kötü olan bir hancının kendi gelip söylediğini ilk defa görüyormuş. Cezamızı yarıya indirdi, ama yarısı bile çok.
 - Kadı açık konuşuyor, güzel.|4|Güzel. Yarısı iki yüz akçe, ona rağmen güzel.
 - Başka yere kuyu kazılmaz mı?|5|Kazılırmış, ahırdan uzağa, tepeye. Kuyucu bakmaya geldi, dört yüz akçe dedi. Dört yüz.|kaz
-- Eski kuyuyu sessizce açın bir gece.|-1|Annem bir gece bunu söyledi, uykusunda gibi. Sabah özür diledi kuyudan. Kuyudan!|x+
+- Eski kuyuyu sessizce aç bir gece.|-1|Annem bir gece bunu söyledi, uykusunda gibi. Sabah özür diledi kuyudan. Kuyudan!|x+
 #4 bek=25 son
 >?kaz Kuyucuya yarısını ödedik, yarısını yolcular ödedi. İnanmayacaksın. O hasta olanlardan biri, çocuklu kadın, köyünden bir kese yolladı, içinde altmış akçe, üstünde kâğıt: “İyi su için.” Ondan sonra başkaları da.
 > Yeni kuyunun ilk suyunu çektik bugün. Bulanık, biraz çamurlu. Kuyucu bekleyin dedi, yarın berrak olur. Yarın. Bir gece bekleyeceğiz yalnız, bütün ev avluda, uyuyamadık.

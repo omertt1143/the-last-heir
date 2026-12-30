@@ -182,7 +182,7 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 > Ben sana hiç bakmadım, sen de bana. Yani ikimizin hesabı sıfırdan başlıyor. Faizi de işlemez.
 > Dürüst olayım, akşamları mumu söndürmeden mektubunu bir kere okuyorum, söndürdükten sonra bir kere daha. İkincisini ezberden.
 - Ezberindekini bana yaz, bakalım doğru mu.|6|Yazmıyorum. İki kelimesini değiştirmişim, daha tatlı olmuş, geri istersin.|f+
-- Yarım yelken bakan adam kimdi?|3|Müşteri kim diye sormaz, malın durumunu sorar. Cevap yok. Merakınız faize yazıldı.|f+,nz
+- Yarım yelken bakan adam kimdi?|3|Müşteri kim diye sormaz, malın durumunu sorar. Cevap yok. Merakın faize yazıldı.|f+,nz
 - Sıfırdan başlayalım, acele etmeden.|5|Acele etmeyen müşteriyi severim. Çoğu ilk gün faizi sorar.|c+
 #3
 > Zanetta bu hafta sepetten bir yüzük çıkardı, sahibi iki yüz duka istiyor. Armasını eğelemişler, belli olmasın diye. İçini parmağımla yokladım, iki küçük çukur var. Diş izi. Ben iki yaşındayken babamın yüzüğünü ısırmışım, her yortuda anlatırlar.
@@ -268,7 +268,7 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 #lapa im=Lapa
 > Kızıma mektup yazan efendi. Ben Lapa. Okurum da yazarım da, bu evde soran olmadığı için söylemedim, kırk bir yıl.
 > Gelinimin kâğıdını Bastiano çıraktan on florine aldı, masasının sol gözünde. Bastiano oğlumdur. Filippo da oğlumdu. Ben kendi kâğıdımı kullanmadım çünkü iki oğlan vardı, birini öbürüne kırdırmak istemedim. Şimdi biri öldü. Hesap değişti.
-> Mahkemede konuşurum. Ezberimde, baştan sona. Siz gelinime söyleyin, o gün çocuğa hırka giydirsin, orası taş, soğuk olur.
+> Mahkemede konuşurum. Ezberimde, baştan sona. Sen gelinime söyle, o gün çocuğa hırka giydirsin, orası taş, soğuk olur.
 - Monna Lapa, elinizi öperim.|6|Mektubunu iki kere okudu, birini yüksek sesle. Çorbana tuz koymuş gibi başını salladı. Mahkemeye çarşamba gittik.
 - Oğlunuza karşı zor olmaz mı?|5|“Zor” dedi, sonra hırkayı sordu yine. Mahkemeye çarşamba gittik.
 #5

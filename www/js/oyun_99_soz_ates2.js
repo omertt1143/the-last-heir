@@ -18,8 +18,8 @@ y (Fıçıyı omzuna almıştı, seni gördü, fıçı yere indi, yer sarsıldı
 + (Kulağına, gerçekten sessizce, adını söyle.)|5|(Koca kız ürperdi.) …Bir daha. Ama alçak. Bu benim olsun, onlar duymasın.
 @prag_l
 m Sonuç bölümü. Uzatmayacağım. // Hipotez: Aşk, kötü havalandırılmış odalarda görülen bir baş dönmesidir. Deney: Bütün pencereleri açtım. Sonuç: Hipotez çürüdü. Pencereler açık, kar içeri yağıyor, ben terliyorum. // Altın yapmanın yolu yok, dayıma söyledim. Ama bir şey başka bir şeye dönüyor, gördüm. Şüpheci bir kadın her gece birinin adını söyleyip yastığını ısırıyor. Kanıt: yastık. Birleşme öneriyorum. Kalıcı, geri dönüşsüz, kilisede. Yanıyorum, bunu da kaydettim.
-- Birleşmeyi onaylıyorum. Dayınıza geliyorum.|6|Kayıt: Denek zıpladı. Yaş yirmi küsur. Zıplama yüksekliği ölçülemedi. Cornelius gördü, not aldı.|i
-- Yastığı saklayın. Karşılaştırma için dişimi getiririm.|5|Bu cümle bilimsel değil. Üç kere okudum. Hiç bilimsel değil.
+- Birleşmeyi onaylıyorum. Dayına geliyorum.|6|Kayıt: Denek zıpladı. Yaş yirmi küsur. Zıplama yüksekliği ölçülemedi. Cornelius gördü, not aldı.|i
+- Yastığı sakla. Karşılaştırma için dişimi getiririm.|5|Bu cümle bilimsel değil. Üç kere okudum. Hiç bilimsel değil.
 - Kanıt yetersiz.|-6|Peki. Dosya kapandı. Yastığı değiştirdim.
 y (Önlüğünde yanık delikleri. İki mıknatısı uzattı.) Tutun birini. Ben ötekini tutacağım. (Yaklaştırdı, taşlar titredi, avucundan fırladı, şak diye yapıştı. Elleriniz de.) Görüyorsunuz. Benim suçum değil. Doğa kanunu. (Ayırmayı denemedi bile.) Şüphem kalmadı. Bende hep şüphe kalırdı.
 + Bende de kalmadı. Evlenin benimle.|6|Evet. (Bir an düşündü.) Tekrar sorun, sonuç tekrarlanıyor mu bakalım. Evet. Tekrarlanıyor.|i

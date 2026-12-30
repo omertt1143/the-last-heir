@@ -124,11 +124,23 @@ function onunMektubu(w,q){{const d=DT()&&DT().kagit(w,q);if(d)return {p:d.p.map(
  const hb=s&&(a===0||ara)&&!D?'':parca(R.h,x=>x[0]!=='!'||!w.es);
  if(q.tepki)P.push(q.tepki);if(D)P.push(...asil,hb);else P.push(ara,hb,...asil);P.push(sec_(A.k[0],A.k[1],R.k));sakla(t,'os',asil.join(' ')||hb);
  return {p:P.filter(Boolean).map(x=>yaz(x,w)),im:yaz(a===0?(w.sv?'':w.ad):parca(R.i)||(w.sv?'':w.ad),w)};}
+/* HİTAP: kadın "siz" diyorsa cevap mektubunun selamı, haberi ve kapanışı da siz'li olur; tek mektupta sen ile siz karışmaz (sözler: FL_SIZ, DERT_SIZ, oyun_99_soz_flort.js) */
+const KEL={sen:'siz',sana:'size',seni:'sizi',senin:'sizin',seninle:'sizinle',senden:'sizden',sende:'sizde'},SZ_=/(^|[^\p{L}])siz|[ıiuü]n[ıiuü]z(?!\p{L}*[ıi]ld)/giu,SN_=/(^|[^\p{L}])(sen|sana|seni|senin\p{L}*|senden|sende)(?!\p{L})|(yorsun|[mts][ıiuü]n|(?<!ka)d[ıiuü]n)(?!\p{L})/giu;
+let sizL=null;
+function sizle(x){if(!x)return x;sizL=sizL||window.FL_SIZ.split('\n').map(y=>y.split('|'));sizL.forEach(p=>{if(x.includes(p[0]))x=x.split(p[0]).join(p[1]);});
+ return x.split(/(“[^”]*”)/).map((y,i)=>i%2?y:y.replace(/(^|[^\p{L}])([Ss])(en|ana|eni|enin|eninle|enden|ende)(?!\p{L})/gu,(m,a,s,b)=>a+s+KEL['s'+b].slice(1))).join('');}
+const say_=(x,R)=>(String(x||'').replace(/“[^”]*”/g,'').match(R)||[]).length;
+/* t.mek'teki mektup hikâyeninse hikâyenin hitabı; ateş mektubunda ve ötekilerde kadının son mektubundaki hitap. Seçilen söz kendi hitabını taşıyorsa o kazanır */
+function hitapSiz(w,soz,tur,anl){const t=T(w.key),m=/^(dert|ates)\.([^.]+)/.exec(!tur&&!anl&&t.mek&&t.mek.sid||''),hik=a=>window.DERT_SIZ.includes(' '+a+' ')||/_h$/.test(a)&&a!=='azak_h';
+ if(m&&m[1]==='dert')return hik(m[2]);
+ const s=t.mkt.filter(x=>!x.b).slice(-1)[0],y=s?(s.p||[]).join(' '):'',a=say_(y,SZ_),b=say_(y,/(^|[^\p{L}])(sen|sana|seni|senin\p{L}*|senden|sende)(?!\p{L})|yorsun(?!\p{L})/giu);
+ if(m)return a>b||a===b&&hik(m[2]);
+ const o=a>b||!!w.sv&&w.key!=='sv:l:azak';return say_(soz,SZ_)>0||o&&(!!tur||!say_(soz,SN_));}
 /* selam, hâl ve kapanış bu mektup için bir kez seçilir (t.par); "Baştan yaz" yalnız asıl sözü değiştirir, metin harcamaz */
-function benimMektubum(w,soz,cevap){const t=T(w.key),R=window.FL_MEKB,B=window.FL_BENM,a=asama(w),la=mAsama(w),n=a<1?0:kat(w),yer=S.kusatma?'kus':masada()&&!cevapYolda(w)?'ev':S.mod==='dunya'||S.aktif?'yol':cevap?'sehir':'ev';
- if(!t.par||t.par.yer!==yer||t.par.c!==!!cevap||t.par.as!==a){const uy=x=>cevap||x[0]!=='@',L=(yeni,eski,orta)=>a===0?yeni.concat():a===1?orta[n]:eski.concat(n?orta[1]:[]),ilk=a===0&&!t.mkt.some(m=>m.b)&&!w.es;
-  t.par={yer,c:!!cevap,as:a,a:parca(L(B.a[0],B.a[1],R.a),uy)||parca(R.a[n],uy)||'{ad},',b:ilk?parca(B.ilk):la<a&&la===0?'':parcaA(w,B.b[la]),h:ilk?'':parca(R[yer]),k:parca(L(B.k[0],B.k[1],R.k))||parca(R.k[n])};}
- return {p:[t.par.a,t.htc,t.par.b,t.par.h,soz,t.par.k].filter(Boolean).map(x=>yaz(x,w)),im:S.ad||'',sz:yaz(soz,w)};}
+function benimMektubum(w,soz,cevap,tur,anl){const t=T(w.key),sz=hitapSiz(w,soz,tur,anl),cv=x=>sz?sizle(x):x,R=window.FL_MEKB,B=window.FL_BENM,a=asama(w),la=mAsama(w),n=a<1?0:kat(w),yer=S.kusatma?'kus':masada()&&!cevapYolda(w)?'ev':S.mod==='dunya'||S.aktif?'yol':cevap?'sehir':'ev';
+ if(!t.par||t.par.yer!==yer||t.par.c!==!!cevap||t.par.as!==a||!!t.par.sz!==sz){const uy=x=>cevap||x[0]!=='@',L=(yeni,eski,orta)=>a===0?yeni.concat():a===1?orta[n]:eski.concat(n?orta[1]:[]),ilk=a===0&&!t.mkt.some(m=>m.b)&&!w.es;
+  t.par={yer,c:!!cevap,as:a,sz,a:cv(parca(L(B.a[0],B.a[1],R.a),uy)||parca(R.a[n],uy)||'{ad},'),b:ilk?cv(parca(B.ilk)):la<a&&la===0?'':doldur(w,cv(parca(B.b[la],x=>uyar(w,x)))),h:ilk?'':cv(parca(R[yer])),k:cv(parca(L(B.k[0],B.k[1],R.k))||parca(R.k[n]))};}
+ if(tur)soz=cv(soz);return {p:[t.par.a,cv(t.htc),t.par.b,t.par.h,soz,t.par.k].filter(Boolean).map(x=>yaz(x,w)),im:S.ad||'',sz:yaz(soz,w)};}
 /* oyuncunun asıl sözü de yazışmanın yaşına uyar; o yaşa ait söz bitince ortak sözlerden seçilir */
 const sozler=(w,tur)=>{const B=window.FL_BENM.soz[tur],G=window.FL_BEN[tur][2],a=asama(w),L=!B?G:a===0?B[0]:a>=2?B[1].concat(G):G;return L.some(yeni_)?L:G;};
 function gist(w,tur){const t=T(w.key),K=t.gs=t.gs||{};if(t.gsa!==asama(w)){Object.keys(K).forEach(k=>{K[k]=null;});t.gsa=asama(w);}return K[tur]=K[tur]||tekSec(sozler(w,tur));}
@@ -179,13 +191,13 @@ const sure=w=>yolGun(w.c)*2+1;
 function yolaVer(w,ek){const y=yolGun(w.c),q=Object.assign({g0:S.gun,v:S.gun+y,yz:S.gun+y+1,g:S.gun+y*2+1},ek);if(AK()){AK().yolda(w,q,gvU(w));}T(w.key).gv=0;yolla(w,q);}
 /* yakalanma tehlikesi ve güvenilir ulak: oyun_99_ask.js. Parası mühürlenince kesilir */
 const AK=()=>window.__ak99,gvU=w=>{const t=T(w.key);if(!t.gv||S.para<AK().GVN)return false;S.para-=AK().GVN;return true;};
-function mekCevap(w,o){const t=T(w.key),X=o.tur?ton(w,o.tur):null;if(X){o=Object.assign({},o,{p:X.p,k:tonSoz(w,X.n)});tonYaz(w,o.tur);}else t.ft=null;const M=t.taslak&&t.taslak.p?t.taslak:benimMektubum(w,o.tur?gist(w,o.tur):o.t,true);if(o.tur&&t.gs)t.gs[o.tur]=null;mkt(t,{b:1,g:S.gun,y:nerede(),p:M.p,im:M.im,sz:M.sz});sakla(t,'sz',M.sz);t.taslak=null;t.par=null;t.mek=null;t.htc=null;t.ol=null;if(o.b)t.bay[o.b]=1;if(DT())DT().cevap(w,o);try{kazan('hitabet',3);}catch(e){}
+function mekCevap(w,o){const t=T(w.key),X=o.tur?ton(w,o.tur):null;if(X){o=Object.assign({},o,{p:X.p,k:tonSoz(w,X.n)});tonYaz(w,o.tur);}else t.ft=null;const M=t.taslak&&t.taslak.p?t.taslak:benimMektubum(w,o.tur?gist(w,o.tur):o.t,true,o.tur);if(o.tur&&t.gs)t.gs[o.tur]=null;mkt(t,{b:1,g:S.gun,y:nerede(),p:M.p,im:M.im,sz:M.sz});sakla(t,'sz',M.sz);t.taslak=null;t.par=null;t.mek=null;t.htc=null;t.ol=null;if(o.b)t.bay[o.b]=1;if(DT())DT().cevap(w,o);try{kazan('hitabet',3);}catch(e){}
  yolaVer(w,Object.assign({tepki:o.k,puan:o.p},X&&X.nz?{naz:X.nz}:{},o.p<0&&gonul(w)<20?{}:siradakiEk(w)));}
 /* evden yeni mektup */
 const ucret=w=>10+yolGun(w.c)*4;
-function yeniTaslak(w,tur){const t=T(w.key),x=gist(w,tur);if(!x)return null;t.taslak=Object.assign({tur},benimMektubum(w,x,false));return t.taslak;}
+function yeniTaslak(w,tur){const t=T(w.key),x=gist(w,tur);if(!x)return null;t.taslak=Object.assign({tur},benimMektubum(w,x,false,tur));return t.taslak;}
 /* bugün olanları anlat (oyun_99_dedi): d olduğu gibi, b büyüterek, y gizleyerek */
-function anlTaslak(w,id,h){const t=T(w.key),x=window.__dd99.metin(w,id,h);if(!x)return null;return t.taslak=Object.assign({anl:[id,h]},benimMektubum(w,x,!!t.mek));}
+function anlTaslak(w,id,h){const t=T(w.key),x=window.__dd99.metin(w,id,h);if(!x)return null;return t.taslak=Object.assign({anl:[id,h]},benimMektubum(w,x,!!t.mek,null,1));}
 function yeniMektup(w,tur,hed){const t=T(w.key),u=ucret(w),A=t.taslak&&t.taslak.anl;if(!A&&!window.FL_BEN[tur]||!bosta(t)||S.para<u||!masada()||!A&&!yazabilir(w,tur))return false;const m=M5.mz(w.k),z=A&&window.__dd99.yazildi(w,A[0],A[1],yolGun(w.c));const X=z?null:ton(w,tur);let p=z?z.p:X.p,k=z?z.k:tonSoz(w,X.n)||(X.n==='erken'||X.p<=0?'':tekSec([m.y[tur]]));if(X)tonYaz(w,tur);
  if(hed){const g=Object.keys(MALLAR).find(x=>MALLAR[x].kat==='hediye'&&(S.stok[x]||0)>0);if(!g)return false;S.stok[g]--;p+=ekPay(w,4,'Hediye bilir');k=[tekSec([m.y.hediye]),k].filter(Boolean).join(' ');}
  const M=A||t.taslak&&t.taslak.tur===tur?t.taslak:yeniTaslak(w,tur);S.para-=u;if(!A)t.gs[tur]=null;t.par=null;mkt(t,{b:1,g:S.gun,y:nerede(),p:M.p.concat(hed?['(Yanına bir armağan koydun.)']:[]),im:M.im,sz:M.sz});t.htc=null;t.ol=null;sakla(t,'sz',M.sz);t.taslak=null;try{kazan('hitabet',2);}catch(e){}
@@ -223,7 +235,7 @@ function sec(w,o){const t=T(w.key),s=t.sahne;not(t,1,yaz(o.t,w));let gy=0;try{gy
  t.sahne=null;return 'son';}
 
 const sozKaldi=w=>!!sirada(w,'y');
-window.__fl54={ton,benEk,asama,mAsama,yuzAsama,onunMektubu,benimMektubum,sure0,Y,sozKaldi,haberVar,yazabilir,T,kim,tanidik,coz,havuz,sirada,sahneAc,bolumAc,bolum,secenek,sec,teslim,mekCevap,mekSec:m=>mekSec(m,kim(Object.keys(Y().th).find(k=>Y().th[k].mek===m))),yeniMektup,yeniTaslak,anlTaslak,sure,gun,durumMektubu,yaninda,masada,kalan};
+window.__fl54={ton,sizle,benEk,asama,mAsama,yuzAsama,onunMektubu,benimMektubum,sure0,Y,sozKaldi,haberVar,yazabilir,T,kim,tanidik,coz,havuz,sirada,sahneAc,bolumAc,bolum,secenek,sec,teslim,mekCevap,mekSec:m=>mekSec(m,kim(Object.keys(Y().th).find(k=>Y().th[k].mek===m))),yeniMektup,yeniTaslak,anlTaslak,sure,gun,durumMektubu,yaninda,masada,kalan};
 if(!DOM)return;
 
 /* ================= EKRAN ================= */
@@ -329,7 +341,7 @@ el.addEventListener('click',ev=>{ev.stopPropagation();const b=ev.target.closest(
  if(f==='ans'){AC.anl=+b.dataset.i;return ciz();}
  if(f==='anh'){if(!t.mek&&!(bosta(t)&&masada()&&S.para>=ucret(w)))return;anlTaslak(w,AC.anl,b.dataset.h);return ciz();}
  if(f==='bastan'){AC.kt=0;t.taslak=null;return ciz();}
- if(f==='mc'){const o=mekSec(t.mek,w)[+b.dataset.i];if(!o||(t.mek.yer!=='ulak'&&!masada()))return;t.taslak=Object.assign({i:+b.dataset.i},benimMektubum(w,o.tur?gist(w,o.tur):o.t,true));ciz();return;}
+ if(f==='mc'){const o=mekSec(t.mek,w)[+b.dataset.i];if(!o||(t.mek.yer!=='ulak'&&!masada()))return;t.taslak=Object.assign({i:+b.dataset.i},benimMektubum(w,o.tur?gist(w,o.tur):o.t,true,o.tur));ciz();return;}
  if(f==='kta'){AC.kt=b.dataset.k||0;return ciz();}
  if(f==='ktu'){window.__kt99.mektupEk(w,b.dataset.t,b.dataset.k);AC.kt=0;return ciz();}
  if(f==='flo'){const r=window.__kt99.flort(w);t.log=[];not(t,1,yaz(r.sen,w));const d=ode(w,r.p);not(t,0,yaz(r.o,w),{d});kaydet();return akit(w,1,r.p>0?'mutlu':'notr');}

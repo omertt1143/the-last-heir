@@ -2,7 +2,7 @@
 window.ATES_KISA=(window.ATES_KISA||"")+`
 @tebriz_l
 m Bu mektupta düğüm sayacağım, saymazsam elim başka şey yapıyor. // Bir: Halı bitti. İki: Tezgâhın önünde yine de oturuyorum. Üç: Parmağım ipliğe değil dudağıma gidiyor. Dört: Sizi düşünüyorum. Beş, altı, yedi: sizi. Sekiz: Tenim ip gibi geriliyor. Dokuz: Sizi istiyorum, artık sen diyeceğim, seni. On: Yanıyorum. // Bir halıda bir yanlış bırakılır, kusursuzluk Tanrı’nındır derler. Benim yanlışım seni bu kadar sevmek olsun. Sökmem. Gel, bu ipi iki ucundan tutalım, nikâh düğümü çift atılır.
-- On bir: Geliyorum. On iki: Seni istemeye.|6|On üç: Usta tezgâhı kucakladı, ağladı. On dört: Annem kına yoğuruyor. Saymayı bıraktım, elim durdu, ilk defa.|i
+- On bir: Geliyorum. On iki: Sizi istemeye.|6|On üç: Usta tezgâhı kucakladı, ağladı. On dört: Annem kına yoğuruyor. Saymayı bıraktım, elim durdu, ilk defa.|i
 - O yanlışı ben de yaptım. Aynı düğümde.|5|Demek desen bu. İki yanlış yan yana gelince motif olur, bize öyle öğretirler.
 - Eğri bir ilmek için fazla heyecan.|-6|Söktüm. Yerini de belli etmedim.
 y (Yeni halının ortasında durdu, yalın ayak.) Çıkarın çarıklarınızı. (Çıkardın.) Şu yaprağa basın. (Bastın. Halının öteki ucundan yürüdü, saya saya, senin yaprağında durdu.) Burada iki ayak izi boş bırakmıştım. Doldu. (Parmaklarını parmaklarına geçirdi, atkı çözgüye geçer gibi.) Sök bakalım, sökebilirsen.
@@ -11,7 +11,7 @@ y (Yeni halının ortasında durdu, yalın ayak.) Çıkarın çarıklarınızı.
 @tebriz_s
 m Son taşı oynuyorum. Tahtayı çizmeyeceğim bu sefer, ezbere bilirsiniz. // Vezirimi ortaya sürdüm. Korumasız. Bütün taşlarımı da çektim, bilerek, yirmi yıllık oyuncuyum. Şimdi beni bir hamlede alırsınız. Rakibim kimdi hiç bilmedim eskiden, kimseyi görmek istemedim. Seni görmek istiyorum. Karşımda, tahtanın üstünden eğilmiş, taşları deviren. // Şah da mat da sensin. Bu yaşta yanmak hesapta yoktu, on hamle önceden gördüm, engellemedim. Al beni. Oyun bitti demek değil, ikinci oyun, aynı tahtada, aynı evde.
 - Veziri aldım. Aynı evde. Nikâhla.|6|Kabul. Şerbetçi çocuk hamleyi duyunca bardakları bıraktı, takla attı. Ona ilk defa akçe değil öpücük verdim, alnından.|i
-- Bir hamle beklerim. Seyretmek istiyorum seni.|5|Beklemek de bir hamledir. En ağırı. Yanaklarım tahtaya vurdu, taşlar kızardı.
+- Bir hamle beklerim. Seyretmek istiyorum sizi.|5|Beklemek de bir hamledir. En ağırı. Yanaklarım tahtaya vurdu, taşlar kızardı.
 - Bu tuzak olabilir.|-6|İhtiyatlı oyuncu. Kaybetmezsiniz. Kazanmazsınız da.
 y (Tahta hazır, tek sandalye. İkincisini yanına çekti, karşısına değil.) Karşımda oturmanızı istemiyorum. (Oturdun. Omuzlar değdi. Bir piyon sürdü, elini taşın üstünden çekmedi.) Sıra sende. (Elini uzattın, aynı taşa. Parmaklarınız üst üste kaldı.) Kural dışı bu. (Kımıldamadı.) Kuralı ben koydum yirmi yıldır. Kaldırdım.
 + O zaman şah çekiyorum: evlen benimle.|6|(Şahını kendi parmağıyla devirdi, yavaşça, gülümseyerek.) Mat. En güzel kaybım.|i
@@ -67,7 +67,7 @@ y (Buharın içinden çıktı, alnı ter, yanağı kor.) Uzak dur, kaynar. (Kaza
 @hemedan_l
 m Bir oymak beyi ağlamaz, acele etmez, istemez. Bana böyle öğrettiler. İki yüz çadır bakar yüzüme, yüzüm taştır. // Çadırıma girince taşı çıkarırım. Altında ne var biliyor musunuz? Bir kadın. Üşümeyen, üşüyemeyen. Keçeyi atıyorum, kürkü atıyorum, yaylanın rüzgârına açıyorum eteğini çadırın, kor gibi yatıyorum. Sizi istiyorum. Yanımda, altımda döşek, üstümde yıldız, sesiniz. // Bey olarak emretmem. Kadın olarak söylüyorum. Gelin. Oymağa “kocam” diyeyim. İki yüz çadır ayağa kalksın.
 - Kadın istedi, geliyorum. Bey de duysun.|6|İkisi de duydu. Oymağı topladım, taş yüzümle söyledim: “Evleniyorum.” İhtiyarlar şapkalarını attı. Taş yüzüm tutmadı.|i
-- Çadırda taşı çıkar, bana ver, ben taşıyayım.|6|Ağırdır. Babam taşıdı otuz yıl, ben bir kış. Bir gece siz tutun. Bir gece uyuyayım.
+- Çadırda taşı çıkarın, bana verin, ben taşıyayım.|6|Ağırdır. Babam taşıdı otuz yıl, ben bir kış. Bir gece siz tutun. Bir gece uyuyayım.
 - Bir bey kendine hâkim olmalı.|-6|Olurum. Taşı taktım. Oturur yerine, bozulmaz artık.
 y (İki yüz çadırın önünde ağır ağır yürüdü, başıyla selamladı seni. Çadırına girince perdeyi kendisi indirdi.) Şimdi kimse görmüyor. (Kuşağını, bıçağını, gümüş tokasını çıkardı, tek tek koydu yere.) Bunlar beyindi. (Yalın ayak geldi, elini yüzüne koydu.) Bunlar benim. Üç kelime konuşmak istiyorum, bey gibi değil: Çok özledim seni.
 + Beyin de kadının da kocası olayım.|6|(Alnını göğsüne bıraktı, uzun bir nefes.) Olun. İkimiz de razıyız. Çadırım geniş, gelin taşının.|i
@@ -138,9 +138,9 @@ y Bakmıyorum! (Eliyle gözünü kapatmıştı, parmaklarının arası açıktı
 + (Gözünü kırpma, sen de bak.)|5|(Dışarıda bir araba devrildi. İkiniz de duymadınız.)
 @napoli_s
 m Meslek sırrı: Ağıtçı gerçekten ağlarken işini yapamaz. Onun için hiçbir şey hissetmeden ağlarım, saatine göre. // Dün bir cenazede ölünün başında durdum, ağzımı açtım, ağıt yerine sizin adınız çıktı. Ev halkı sustu. Kutsal birinin adı sandılar, haç çıkardılar. Ben kızardım, ölünün başında, düşünün! Dul kadınım, siyah giyerim, siyah kumaş en çok güneşi tutar, bilir misiniz? Yanıyorum altında. // Bu siyahı siz çıkarın üstümden. Bana evlilik lazım, bedava bir gün, hiç kimse ölmemiş. Sizinle.
-- Siyahı ben çıkarırım. Sarı mı giyersin, kırmızı mı?|6|Kırmızı! Yirmi yıldır dolapta duruyor! Giydim, komşu “kim öldü” dedi. “Hiç kimse” dedim. “İlk defa!”|i
-- Bana ağlama. Gül, ücretsiz.|5|Güldüm, prova yapmadan. Meslek değiştirebilirim.
-- Bu da işinin bir parçası mı?|-6|Evet, efendim. Yarım saati iki akçe. Buyurun hesabı.
+- Siyahı ben çıkarırım. Sarı mı giyersiniz, kırmızı mı?|6|Kırmızı! Yirmi yıldır dolapta duruyor! Giydim, komşu “kim öldü” dedi. “Hiç kimse” dedim. “İlk defa!”|i
+- Bana ağlamayın. Gülün, ücretsiz.|5|Güldüm, prova yapmadan. Meslek değiştirebilirim.
+- Bu da işinizin bir parçası mı?|-6|Evet, efendim. Yarım saati iki akçe. Buyurun hesabı.
 y (Siyah tülünü kaldırdı, gözü kuru, yanağı kırmızıydı.) Bugün kimse ölmedi. (Bir an ne yapacağını bilemedi, elleri mendil aradı, bulamadı.) İnsanların en kötü günlerine giderim ben, hep onların yanında dururum. Kimse benim iyi günümde yanımda durmadı. (Tülü yere bıraktı.) Bugün iyi gün olabilir mi? Siz biraz durun, bakalım.
 + Hep dururum. İyi günümüz nikâhımız olsun.|6|(Bir hıçkırık. Şaşırdı, eliyle yakaladı.) Bu… bu gerçek. Bunun ücreti yok! Evet!|i
 + (Durma, sarıl.)|5|(Omzunda titredi, ağlıyor sandın, gülüyordu.) Siz ağlatırken güldürüyorsunuz beni. Tersten ağıt bu.
@@ -155,7 +155,7 @@ y (Masada koca bir harita, üstünde dört ağırlık: hançer, elma, şamdan, d
 @cenova_s
 m Bu mektup kâğıtta değil, cebinizde. Sol iç cep, düğmenin altı, bulursunuz diye dikmedim ağzını. // Beş yüz gemicinin cebine kâğıt koydum, kimse yanmadı. Sizinkine bir kâğıt koydum, ben yandım. İğneyi elime batırdım, kan geldi, ipliği ağzımla ıslatırken aklıma siz geldiniz, ipliği yuttum neredeyse! Tersane sıcağı değil bu, ocak ayı! // Kocasız kızın diktiği gömlek yarım derler. İçine siz girince tamam olur. Beni de giyin, ne olur. Üstünüze dikin, sökülmeyeyim. Evlenelim, ağabeyim bile uzaktan “tamam” yazmış.
 - Cebimdeki kâğıda cevap: evet, evlenelim.|6|Cebi geri istedim, okudum, öptüm, geri diktim! Annem “gömlek mi öpüyorsun kızım” dedi! Gömlek!|i
-- Sol cebimde bir de sıcaklık var. Senin mi?|5|Benim. Söylemeyin kimseye. Orası kalbinize yakın, dikerken ölçtüm.
+- Sol cebimde bir de sıcaklık var. Sizin mi?|5|Benim. Söylemeyin kimseye. Orası kalbinize yakın, dikerken ölçtüm.
 - Dikişte çok konuşuyorsunuz.|-6|Sustum. Ağzımda iğne varken susarım zaten.
 y (Gömleğin provasını yapıyordu, üstünde.) Kolunuzu kaldırın. İndirin. (İğneleri yakana dizdi, bir, iki, üç, dört.) Nefes almayın, batar. (Kendi nefesini de tuttu.) Alın şimdi. (Eli kalbinin üstündeki cepte kaldı, ağzı açık olan cepte.) İçine bir şey koyacaktım. (Elini koydu, avucunu, dümdüz.) Kâğıt değilmiş. Bu kadar.
 + Orada kalsın. Bu el benim karımın eli olsun.|6|(İğnelerden biri battı, sesini çıkarmadı.) Evet! Ay! İğne! Evet!|i
@@ -171,7 +171,7 @@ y (Sütunun arkasındaydı, şapkası aşağıda, ayakkabıları belliydi.) Sizi
 @paris_s
 m Dizgi hatası yapacağım, bilerek, usta kızsın. // S E N İ İ S T İ Y O R U M // On üç harf dizdim, her birini parmağımla ısıtarak, kurşun soğuktur, bugün değildi. Ters okurum ben, siz düz okuyun: Yanıyorum. Mürekkep ellerimde, dirseğimde, bir de dudağımda, kalemi ısırdığımdan. Yasak kitap sakladım evde, asıl yasak olan buymuş, sizi geceleri düşünmek, sıra sıra, harf harf. // İki sayfa yan yana durunca kitap olur, tek sayfa uçar. Bir ciltte duralım. Dikişi ben atarım, kapağı deri, nikâh önsöz olsun.
 - Önsözü yazmaya geliyorum. İmza: kocanız.|6|K O C A M. Dizdim, bastım, kırk nüsha, hepsini evin içine astım. İki mezhep de okudu, ikisi de amin dedi.|i
-- Dudağındaki mürekkebi bana bulaştırsana.|6|Kurumaz o mürekkep! Bir hafta çıkmaz! …Bir hafta bakarlar size, sonra bana. Olsun.
+- Dudağınızdaki mürekkebi bana bulaştırsanıza.|6|Kurumaz o mürekkep! Bir hafta çıkmaz! …Bir hafta bakarlar size, sonra bana. Olsun.
 - Bir harf eksik, düzeltin.|-6|Buldum. “Biz” yazmıştım. “İ” düşmüş, sonra ötekiler.
 y (Baskının kolunu çekiyordu, siyah önlük.) Çekin benimle, ağır. (Birlikte çektiniz, tahta gıcırdadı, elleriniz üst üste.) Bir daha. (Kâğıt kalktı, ıslak, siyah.) Okuyun, hayır, ters bu… (Kâğıda değil sana baktı.) Yüzünüzde bir harf var. (Parmağını dokundurdu, bir harf daha bıraktı, bir daha.) Şimdi bir kelimesiniz. Söylemem hangisi.
 + Ben söyleyeyim: “Kocam.” Doğru mu?|6|(Baktı, düzeltti, ters okudu, düz okudu.) Tam kelime. Basıma hazır. Evet.|i
@@ -194,7 +194,7 @@ y (On dokuz kadın tezgâh başındaydı. Seni gördü, makarayı durdurdu, on d
 + (Pembe parmaklarını öp, tek tek.)|5|(Beşinci parmakta on dokuz kadının iç çektiğini duydunuz.) Bakmayın kızlar. Bakın. Bakın!
 @marsilya_l
 m Kendi portremi çizdim, siz bana bakar gibi. // Yüzüm: kırmızı, yarısı gülüyor yarısı ağlıyor. Saçım: tarak görmemiş, uyumadım çünkü. Omzum: açık, sıcak vardı. Arka plan: yatak, buruşuk, kimsenin buruşturmadığı. Ressamlar yalan söyler, düzeltir, gölgeler. Ben hiçbir şey düzeltmedim, bakın, işte böyleyim, isteyen kadın böyle olur. // Bütün nişanlılarım çerçeveden geldi, içinden kimse çıkmadı. Siz çıkın! Yüzünüzü istiyorum, tuvalde değil avucumda. Benimle evlenin. Düğün resmini yan yana çizdirelim, birimiz mutlaka gözünü kırpsın.
-- Çerçeveyi kırıp geliyorum. Gözünü ben kırparım.|6|Bütün nişanlı portrelerini duvardan indirdim, on bir çivi deliği kaldı. Hepsini saydım, güldüm. Bir tanesi yeter bize.|i
+- Çerçeveyi kırıp geliyorum. Gözünüzü ben kırparım.|6|Bütün nişanlı portrelerini duvardan indirdim, on bir çivi deliği kaldı. Hepsini saydım, güldüm. Bir tanesi yeter bize.|i
 - O portreyi kimseye göstermeyin. Bana yollayın.|5|Yolladım! Rulo yaptım, bağladım, “açma” yazdım üstüne. Ulak açmışsa bir daha sokağa çıkmam, sizi de çıkarmam.
 - Omuz biraz kapalı olabilirdi.|-6|Olabilirdi. Tuvali ters çevirdim. Arkası bomboş.
 y Kıpırdamayın, çiziyorum. (Kâğıda bakmadan çiziyordu, gözü sende.) Burun: doğru. Ağız: … (Kömür durdu.) Ağız zor. Yaklaşın, ışık yok. (Yaklaştın.) Daha. (Kömürü dudağının kenarında gezdirdi, değdirmeden, kâğıtta değil havada.) Bu çizgiyi hiçbir ressam yakalayamadı. Yakaladım. Yakalayamadım, güldünüz.
@@ -203,7 +203,7 @@ y Kıpırdamayın, çiziyorum. (Kâğıda bakmadan çiziyordu, gözü sende.) Bu
 @marsilya_s
 m Takvim: PERŞEMBE. Altında: PERŞEMBE. Onun altında: PERŞEMBE. Haftada yedi perşembe var artık, ben karar verdim! // Üç nişanlım vardı, üçüne de “seni özledim” yazardım, aynı cümle, kopya, mürekkep bedava! Size yazamıyorum onu! Elim gitmiyor! Çünkü doğru! Yatıyorum yüzüstü, kalkıyorum, terliyorum, limana bakıyorum, bütün yelkenlerde siz varsınız, hepsi sahte, hepsine kızıyorum! // Yüzsüz kızdım, sayı bilirdim, kaç nişanlı, kaç yüzük. Şimdi bir. Yalnız bir. Hesap bitti, kasayı kapattım! Siz! Evlenelim! Bu perşembe!
 - Hangi perşembe? Yedisinde de geliyorum. Evlenelim.|6|YEDİSİNDE DE! Üç nişanlının yüzüğünü denize attım! Bir balık yuttu, balığa bile kızmadım!|i
-- Üç kopya yazdığın cümleyi bana el yazısıyla yaz.|5|Seni özledim. Titredi elim, bakın harf kaymış. Kopyalarda hiç kaymazdı.
+- Üç kopya yazdığınız cümleyi bana el yazısıyla yazın.|5|Seni özledim. Titredi elim, bakın harf kaymış. Kopyalarda hiç kaymazdı.
 - Dördüncü nişanlı mı olacağım?|-6|Hayır. Olmayacaktınız. Artık olmazsınız da. Yazdığım “bir”i sildim.
 y (Üç adam limandan yürüyordu, ikisi seni işaret etti, bir an bembeyaz oldu, sonra omzunu silkti.) Bırakın baksınlar! (Koluna girdi, önlerinden geçti, gözlerinin içine baka baka.) Bu benim kocam! (Yirmi adım sonra dizleri çözüldü.) Yani… olmadı daha. Dedim ama. Dedim, geri alamıyorum. Almak istemiyorum. Nefesim gitti, bir yere oturalım.
 + Doğru söyledin, erken söyledin. Evlenelim.|6|(Geri koştu, üç adama bağırdı.) DUYDUNUZ MU! DOĞRUYMUŞ! (Geri geldi, nefes nefese.) Ömrümde ilk doğru sözüm.|i
@@ -211,8 +211,8 @@ y (Üç adam limandan yürüyordu, ikisi seni işaret etti, bir an bembeyaz oldu
 @krakow_l
 m Quaestio: Utrum femina amare debeat, yani kadın sevmeli mi. Respondeo: Yandı bile. // Derste oturdum, erkek kılığında, terleyerek, hocanın sorusunu duymadım, “dominus?” dedi, ağzımdan sizin adınız çıktı. Sınıf güldü. Kürsünün üstünden bakan biri anladı, ben kızardım, ceketimin altında kadın kadar yandım. // Artık kılık istemiyorum. Sizinle kadın olmak istiyorum, saçım açık, sesim kendi sesim, bileğim sizin elinizde. Amo te. Uxor tua fieri volo: karın olmak istiyorum. Kopya çekin benden, izin var.
 - Volo. Evet. Sınavı birlikte geçelim, evlenelim.|6|“Volo” yazmışsınız, doğru çekim! Ayağa kalktım derste, “habeo!” diye bağırdım. Var! Benim! Hoca kürsüden düştü.|i
-- Bileğini bana ver. Sınavdan sonra ders veririm.|5|Hangi derste ne kadar ezber lazım? Hepsini ezberlerim. Siz konuyu seçin.
-- Dersin var, dikkatini dağıtma.|-6|Dağıtmadım. Ceketi ilikledim. Bene.
+- Bileğinizi bana verin. Sınavdan sonra ders veririm.|5|Hangi derste ne kadar ezber lazım? Hepsini ezberlerim. Siz konuyu seçin.
+- Dersiniz var, dikkatinizi dağıtmayın.|-6|Dağıtmadım. Ceketi ilikledim. Bene.
 y (Şapkasını indirdi, saçı omuzlarına aktı, cüppesinin düğmelerini açtı, altında kadın elbisesi.) Beni yalnız siz böyle gördünüz. (Ayaklarıyla cüppeyi kenara itti.) Bir kelime öğreneceğim, siz söyleyin, ben tekrar edeyim. (Senin dudağına baktı, dersten çok.) “Osculum.” (Yanağını uzattı, gözü kapalı.) Örnek cümle.
 + (Yanağını öp.) Uxor. Yani karım ol.|7|(Gözünü açtı.) Uxor! Tanım, örnek, alıştırma! Evet! Bunu asla unutmayacağım, hiç!|i
 + (Hocanın yazdığını düzelt: elini öp.)|5|(Elini geri çekmedi.) Yazım hatası yok. Bir satır daha okuyalım.
@@ -226,7 +226,7 @@ y (Kulenin tepesi, rüzgâr. Dudağı borazandan kızarmış.) Dudağıma bakma,
 + (Bir daha dene, yine yanlış.)|5|(Güldü, borazanın içine düştü gülüşü, bütün şehre yayıldı.) Kötü çalan adam. Benimki.
 @varsova_l
 m Bu mektup oydur. Tek oy. Kapalı zarf, açık yürek. // Bütün seçimlerde kazananı bilirdim, hediye getirenin yüzüne bakar, kaç para eder hesaplardım. Bu sefer hesap yok, çünkü siz hiçbir şey getirmediniz ve ben sizi istiyorum. Geceleri. Sabahları. Bir de öğle uykusunda, Bastion bile bana kötü bakıyor artık, sizin adınızı söylüyormuşum. // Yanıyorum, kürküm sırtımda ağır. Ömür boyu tek aday, sayım yok, itiraz yok: Kocam sizsiniz. Zarfı mühürledim, mührü öptüm. Bastion yaladı.
-- Seçildim mi? Göreve başlamaya geliyorum. Kocan olarak.|6|SEÇİLDİNİZ! Bastion oturdu, bastı pati, onaylandı. Babam “kim” dedi, “tek oy” dedim, “benimki yeter.”|i
+- Seçildim mi? Göreve başlamaya geliyorum. Kocanız olarak.|6|SEÇİLDİNİZ! Bastion oturdu, bastı pati, onaylandı. Babam “kim” dedi, “tek oy” dedim, “benimki yeter.”|i
 - Mührü ben de öptüm. Bastion’un yaladığı yeri değil.|5|Aynı yeri öpmüşsünüz! Bana sordu Bastion. Söylemedim.
 - Bu hediye mi, oy mu?|-6|Hediyeydi. Geri aldım. Seçim iptal.
 y (Bastion seni kokladı, bir kere, sonra uzaklaştı. İlk defa.) Bu iyi. (Bastion’u kapıdan dışarı saldı, kapıyı kapattı.) Kimse görmesin istiyorum. (Yüzüklerini çıkardı, tek tek, hepsi bir adaydan gelmiş, masaya dizdi.) Bunlar satıldı. (Boş parmaklarını uzattı.) Bunlar satılık değil. Hiç olmadı. Size.
@@ -243,7 +243,7 @@ y (Sal hafif sallanıyordu. Elini uzattı, bilekten tuttu, çekti.) Gel, düşer
 @lviv_l
 m Uuu! Hayır. Uuu yok, bitti hayalet, ben canlıyım, haddinden fazla! // Dün gece çarşafımı üstüme aldım, korkutmak için, içinde terledim, ter! Hayalet terlemez! Aynaya baktım, yanaklarım kan kırmızı, hayalet kızarmaz! Demek ki, {ben}, yaşıyorum, öyle çok yaşıyorum ki çarşaf tutmuyor beni! // Kapıma üç kere tıklatın demiştim. Tıklatmanız gerekmiyor, duvardan geçin, bacadan girin, pencere açık! Sizi istiyorum, saçım dağınık, ayağım çıplak, gülerek, yanarak! Evlenelim, evde bir hayalet daha var, tanıklık yapsın!
 - Üç tıklama. Dördüncüsünde evleniyoruz.|6|TIK! TIK! TIK! Hanna kendi kendine cevap verdi, “gir”! Hayalet mi Hanna mı bilmiyorum, bayıldık!|i
-- Çarşafı at. Üşümezsin yanımda.|5|Attım! Pencereye astım, komşu bayrak sandı, selam verdi! Selam aldım!
+- Çarşafı atın. Üşümezsiniz yanımda.|5|Attım! Pencereye astım, komşu bayrak sandı, selam verdi! Selam aldım!
 - Hayaletlere inanmam ben.|-6|İnanma. Ben de öyle oldum bak. Yokum. Uuu.
 y (Karanlık koridor, uçuşan bir beyazlık.) UUU! (Üstüne atladı, çarşafın altından elleri çıktı, seni yakaladı, bıraktı, yine yakaladı.) Korktun mu? Ben de! (Çarşaf ikinizin üstüne indi, içeride ikiniz, burun buruna.) Burası karanlık. (Güldü, gülüşü kesildi.) Bana dokunma, dokun. (Elini aldı, kendi kalbine koydu.) Bak, vuruyor. Uydurmuyorum. Hayalet değilim.
 + Çarşafı gelinlik yapalım.|6|(Çarşafı başına geçirdi, beyaz, uzun, düşüyor.) Gelin! Bak, gelin hayaleti! Hayalet gelin! EVET! UUU!|i
@@ -252,7 +252,7 @@ y (Karanlık koridor, uçuşan bir beyazlık.) UUU! (Üstüne atladı, çarşaf�
 m Doksan dokuz evlendirdim, yüzüncü ben. Boş satır duruyordu, senin adını yazdım, kendi adımı yazdım, altına “uygun” yazdım, mürekkep üç gün kurumadı. // Müşteriye derim ki: “Yüreğinizde bir şey var mı?” Bana kimse sormadı. Var. Yastığa sarılıp seni sayıyorum, boy, göz, el, burun, hepsi uygun! Yanıyorum desem çöpçatan abartıyor derler, onun için ölçtüm: Alnıma bez koydum, bez kurudu! // Kendi işimi kendim göreyim. Müşteri: ben. Aday: sen. Ücret almam, bahşiş kabul ederim: bir öpücük, kapıda. Evlenelim mi?
 - Uygun. İmzamı atmaya geliyorum, yanına.|6|YÜZ! YÜZ! Defteri havaya attım, üç sayfa horoz yedi! Bütün Lviv geldi, “Oldu mu?” OLDU!|i
 - Bahşiş peşin mi, sonra mı?|5|Her ikisi! Mesleğimde peşin alırım. Bu sefer iki kere, makbuzsuz.
-- Müşteriniz biraz aceleci.|-6|Aceleciydi. Dosyayı kapattım. “Uygun değil.”
+- Müşterin biraz aceleci.|-6|Aceleciydi. Dosyayı kapattım. “Uygun değil.”
 y (Defteri açık, karşısındaki sandalyeyi gösterdi.) Buyurun, oturun. Adınız? Yaşınız? Geceleri ne yaparsınız? (Yazdı, mürekkebe üfledi.) Beklentiniz? (Kalem kâğıda dokundu, dokundu, bir daha kalkmadı.) Ben de cevaplayayım: Geceleri sizi düşünürüm. Beklentim: siz. (Defteri kapattı, dirseğini üstüne koydu.) Bu kayda geçmesin. Geçsin!
 + Karar: evet. İmzala.|6|(Kalemi kapıp bütün sayfaya koca bir “EVET” yazdı.) YÜZ! Horozlara haber verin!|i
 + (Uzan, defteri yavaşça geri aç.)|5|(Elini tuttu sayfaların arasında.) Bu sayfaya bakma, orada senin için bir şey yazmıştım. (Baktın.) …Baktın.
@@ -276,7 +276,7 @@ y (Bahçede, yalın ayak, toprakta. Yılan ayaklarının arasından geçti, sana
 m Amcamın sofrasında bir kural vardı: İğneli konuşacaksan gülümse. Hiç gülümsemiyorum bugün, iğne yok, düz konuşuyorum, bakın nasıl kabayım. // Seni istiyorum. Kibarca değil. Amcama “ne hoş bir sofra” derken bıçağı masanın altında sıkardım, şimdi bütün bedenim öyle sıkılı, senin için, gevşesin istiyorum, sen gevşet. Yanaklarım, bileğim, boynumun arkası, hepsi. Bir daha kimseye iğneli gülümsemem, bir sana doğru gülümserim. // Hesap defterimi kapattım, amcamın değil kendimin. Bir borcum var yalnız: Bana bir hayat, sana bir hayat. Evlenelim, ödeşelim.
 - Hesap kapandı. Yeni bir defter: evimiz. Evlenelim.|6|Defteri amcama yolladım. İlk sayfasında “biz.” Gülümsedim, iğnesiz. Aynada gördüm, tanımadım.|i
 - Gevşet dediğin yerden başlayayım mı?|5|…Bileğim. Bileğimden başla. (Bu satır amcama yazılmadı, asla.)
-- Kaba yazınca size yakışmıyor.|-6|Haklısınız, ne incelik. (Bu iğneydi. Son iğnem. Sana.)
+- Kaba yazınca sana yakışmıyor.|-6|Haklısınız, ne incelik. (Bu iğneydi. Son iğnem. Sana.)
 y (Masada iki tabak. Çatalı düzeltti, bıçağı düzeltti, senin tabağını düzeltti, sonra ellerini dizine koydu.) Elimi nereye koyacağımı bilmiyorum. (Amcasının boş sandalyesine baktı.) Yıllarca masanın altında yumruk yaptım. (Elini masanın üstüne, tabakların arasına bıraktı, avucu yukarı.) İlk defa açık. Şaşırttı beni de.
 + (Elini avucuna koy:) Evlenelim.|6|(Parmakları kapandı, iğnesiz, titreyerek.) Evet. (Bir an.) Amca duyuyor mu? Duysun. EVET!|i
 + (Avucunun içine yavaşça bir çizgi çiz.)|5|(Gözü kapandı, omuzları indi, yıllardır ilk defa.) İğnesiz böyleymiş. Bunu bilmiyordum.
@@ -289,12 +289,12 @@ y (Kucağında bir kabak vardı, seni görünce arkasına sakladı.) Bu değil! 
 + Bağlandık. Kabak yok, düğün var.|6|(Havludaki horoz sana baktı, ikisi de baktı.) KOMŞULAR! KABAK YOK! HAVLU VAR! EVET!|i
 + (Havlunun ucunu çöz, sen ona bağla.)|5|(Bileğinde kırmızı, yanağında kırmızı.) Şimdi ikimiz de seçildik. Kabaksız.
 @minsk_l
-m Doğrudan söylemeyi öğrendim sizin sayenizde, hani, artık dolanmıyorum. Dolanmıyorum. Dolanıyorum. Tamam, şimdi. // Çocukken evi yaktım, biliyorsunuz. Ateşten korkarım, mumu bile uzakta yakarım. Dün gece mumu yatağın yanına koydum. İlk defa. Çünkü içimde yanan başka, bu ateşten korkmuyorum, bununla ısınıyorum. Siz bana ateşin iyi tarafını gösterdiniz, kimse gösteremedi. // Sizi istiyorum. Korkmadan. Kaçmadan. Bu cümleyi yedi kere yazdım, altısını sakladım, yedincisi bu. Evlenelim. Evimizde ocak hep yansın, ben başında oturayım, siz yanımda.
+m Doğrudan söylemeyi öğrendim senin sayende, hani, artık dolanmıyorum. Dolanmıyorum. Dolanıyorum. Tamam, şimdi. // Çocukken evi yaktım, biliyorsun. Ateşten korkarım, mumu bile uzakta yakarım. Dün gece mumu yatağın yanına koydum. İlk defa. Çünkü içimde yanan başka, bu ateşten korkmuyorum, bununla ısınıyorum. Sen bana ateşin iyi tarafını gösterdin, kimse gösteremedi. // Seni istiyorum. Korkmadan. Kaçmadan. Bu cümleyi yedi kere yazdım, altısını sakladım, yedincisi bu. Evlenelim. Evimizde ocak hep yansın, ben başında oturayım, sen yanımda.
 - Ocağı ben yakarım, korkunca ben tutarım. Evlenelim.|6|Bugün mumu kendim yaktım. Elim titremedi. Annem gördü, bir şey demedi, elini yanağıma koydu.|i
 - Altı saklı mektup nerede?|5|Göğsümde. Yanmıyorlar, yanıyorlar. Gelin alın, tek tek.
-- Ateşe dikkat edin, eski hikâye.|-6|Evet. Eski hikâye. Mumu söndürdüm. Çok iyi bilirim bunu.
-y (Ocağın yanında, uzakta, her zamanki yerinde.) Buraya kadar gelirim. (Bir adım attı. Alev yüzünü aydınlattı, kaçmadı.) Bakın, geldim. (Bir adım daha, senin yanına, ateşin yanına.) İçimde bir ateş vardı, yıllarca, kötü olanı. Onu söndürdünüz. (Elini elinin üstüne koydu, ikisi de sıcaktı.) Şimdi başka biri yanıyor. Bunu söndürmeyin.
-+ Söndürmem. Bu ocak bizim ocağımız olsun.|6|(Ateşe baktı, sana baktı, güldü, gözü yaşlı.) Olsun. Bana ateşi öğrettiniz. Evet, evet.|i
+- Ateşe dikkat et, eski hikâye.|-6|Evet. Eski hikâye. Mumu söndürdüm. Çok iyi bilirim bunu.
+y (Ocağın yanında, uzakta, her zamanki yerinde.) Buraya kadar gelirim. (Bir adım attı. Alev yüzünü aydınlattı, kaçmadı.) Bakın, geldim. (Bir adım daha, senin yanına, ateşin yanına.) İçimde bir ateş vardı, yıllarca, kötü olanı. Onu söndürdün. (Elini elinin üstüne koydu, ikisi de sıcaktı.) Şimdi başka biri yanıyor. Bunu söndürmeyin.
++ Söndürmem. Bu ocak bizim ocağımız olsun.|6|(Ateşe baktı, sana baktı, güldü, gözü yaşlı.) Olsun. Bana ateşi öğrettin. Evet, evet.|i
 + (Onunla ocağın önüne otur, konuşma.)|5|(Odun çıtırdadı, irkildi, sen elini sıktın, gevşedi.) İlk defa güzel bir ses bu.
 @minsk_s
 m Kanun maddesi bir: Dul kadın yeniden evlenirse çocuğunu alırlar. Madde iki, ben ekledim: Alamazlar, çünkü Janka da imzaladı, o balık çizdi. // Seni istiyorum. Bunu kanun kitabının kenarına yazdım, kimsenin bakmadığı sayfaya. Janka uyuyunca masaya otururum, hesap yapar gibi, yanaklarım yanar, mumu uzağa çekerim, sebep mum değil. Hesabım tam, tek bir şey eksik, sen. // Janka “ne zaman gelecek” diyor, ben “bilmem” diyorum, yalan. Biliyorum. Gelirse kendimi tutamam. Gel, oğlumla balık tut, benimle evlen. Kanunun altına üçümüz imza atalım.
@@ -306,7 +306,7 @@ y (Janka masanın altında, ayaklarını izliyordu. Annesi seni kapıda karşıl
 + (Janka’ya kapıyı aç, onu da al içeri.)|5|(Üçünüz kapıda sıkıştınız, bir an kimse kıpırdamadı.) İşte bu, kanunun yazmadığı.
 @danzig_l
 m Yeni çizim. Vinç değil. İki kişi, bir makine. // Bir kişinin yükü tek başına bir şey kaldıramaz, dişli tek dönmez, kasnak tek çekmez. İki kişi gerekir. Tek başıma yükü kaldırdım yıllarca, elim nasırlı, sırtım ağrıdı. Dişlilerin arasında yağ olmayınca kıvılcım çıkar, ısınır. Kıvılcım çıkarıyorum, {ben}, her yerimden, bakın bu mektup yandı kenarından. // Ölçtüm, hesapladım, iki kişilik. Siz öteki dişlisiniz. Gelin, dişleriniz dişlerime otursun, yağı ben sürerim, yavaş yavaş. Evlenelim, bu makine durmasın.
-- Dişim dişine otursun. Makineyi kurmaya geliyorum, eş olarak.|6|Çizimi mühendis gördü, “kim yaptı” dedi. İki imza attım, birisi sizin. İlk defa ortak bir çizimim var.|i
+- Dişim dişinize otursun. Makineyi kurmaya geliyorum, eş olarak.|6|Çizimi mühendis gördü, “kim yaptı” dedi. İki imza attım, birisi sizin. İlk defa ortak bir çizimim var.|i
 - Kıvılcımdan korkmam, yağını ben sürerim.|5|Buna cevap yazarken kalemin ucu ısındı, inanın. Kapağını kapattım, içi yansın.
 - Tek kişilik de çalışır belki.|-6|Çalışır. Çok gıcırdar. Alıştım.
 y (Vincin içinde, dişlilerin arasında, elinde yağ.) Uzak durun, dişleri keskin. (Gelmedin mi? Geldin.) Bakın. (Senin parmağını aldı, dişlinin dişleri arasına koydu, kendi parmağını yanına, döndürdü, yavaşça, parmaklarınız bir dişliden öbürüne geçti.) Böyle oturur iki parça. Boşluk kalmaz. (Yağlı eli bileğinde.) Böyle ısınır da.
@@ -315,14 +315,14 @@ y (Vincin içinde, dişlilerin arasında, elinde yağ.) Uzak durun, dişleri kes
 @danzig_s
 m Yeni defter açtım, ilk sayfa, sigorta poliçesi: // Sigorta edilen: Bir kalp. Değeri: Hesaplanamaz. Yangın riski: Yüksek, hâlihazırda yanıyor. Prim: Bir ömür. Bir geminin battığı sanıldı, para aldım, gemi döndü, geri verdim. Bu gemi döndü de, verecek para bulamıyorum size, kendimi veriyorum. // Sizi istiyorum. Borsa ağzıyla değil: Çok istiyorum, geceleri, limanda gemi sesine uyanınca, siz gelmişsiniz sanıp koşuyorum, soğuk, yalın ayak. Alın beni {ben}. Risksiz değil. Batarsak beraber, batmazsak evlenelim. Batmayalım.
 - Prim ödendi. Poliçe imzalandı, evleniyoruz.|6|Damgayı bastım, kendi elimle, iki kere. Rıhtımda adam “hangi gemi” dedi, “bu” dedim, elimi göğsüme koydum. Anlamadı.|i
-- Yalın ayak koşma. Ben gelirim, sen ayakkabını giy.|5|Giydim. İki farklı ayakkabı. Umurumda değil, koştum, gemi yoktu, siz yoktunuz. Geri yürüdüm, yavaşça, bir dahaki sefere.
+- Yalın ayak koşmayın. Ben gelirim, siz ayakkabınızı giyin.|5|Giydim. İki farklı ayakkabı. Umurumda değil, koştum, gemi yoktu, siz yoktunuz. Geri yürüdüm, yavaşça, bir dahaki sefere.
 - Batma riski yüksek, dikkat.|-6|Batmadı ama batacak dediniz. Sigortayı iptal ettim. Tüm yük sizde kaldı, kötü haber, size ait değil.
 y (Sayfaları karıştırdı, bir sayı buldu, sildi.) Değer biçemiyorum. (Sana baktı, burnunun ucundan ayağına, bir tüccar gibi, sonra bir kadın gibi.) Eksper lazım. Yok, ben bakarım. (Yakanı düzeltti, omzunu, kolunu yokladı.) Hepsi sağlam. Hasar yok. (Elini çekmedi.) Bir hasar var. Bende. Siz yaptınız.
 + Hasarı ben öderim: evlenelim.|6|(Defteri kapattı, kalemi kapattı, ağzını kapattı, açtı.) Tam hasar. Ödeme kabul. EVET!|i
 + (Sen de onun yakasını düzelt, hiç acele etmeden.)|5|(Bir şey saymaya başladı, ikide kaldı.) Saymayı unuttum. Borsada duyulmasın.
 @poznan_l
 m Yeni saçım bir parmak oldu, bir parmak yandı! Bugün mumun üstüne eğildim, mektubunuzu okurken, saçım tutuştu, kısacık saç! Kokusu evin içinde! // Güldüm! Kel kalırken ağlardım, şimdi yanarken güldüm! Çünkü bunu siz yaptınız, uzaktan. Aynaya bakıyorum, başımın yarısı kısa, yarısı yanık, dudağımın kenarı gülüyor ve düşünüyorum: Bu kadını isteyen biri var. Bu kadın birini istiyor. // Seni istiyorum. Peruk yok, yalan yok, bak nasıl çıplak yazıyorum! Evlenelim, düğünde saçım kısa olsun, ben sakladım yeterince.
-- Kısa saçın üstüne duvak tak. Geliyorum.|6|Duvağı denedim! Kısa saç duvağı tutmuyor, kayıyor, kaydı! Güldük, annem de güldü, ilk defa saçıma bakarak güldü.|i
+- Kısa saçın üstüne duvak takın. Geliyorum.|6|Duvağı denedim! Kısa saç duvağı tutmuyor, kayıyor, kaydı! Güldük, annem de güldü, ilk defa saçıma bakarak güldü.|i
 - Yanık yerden öpeceğim. Tam orada.|6|…Orası kulağımın üstü. Kimse oraya dokunmadı, hekim bile. Orada bekliyorum. Çok bekliyorum.
 - Saç uzayınca daha güzel olur.|-6|Uzayınca. Evet. Ben de öyle düşünürdüm. Peruğu taktım.
 y (Peruk masada, kendi kafasıyla karşınızdaydı.) Bakın. (Bakışını kaçırmadı.) Herkes bana bakınca gözünü kaçırırdı. Siz… (Elini aldı, başına koydu, kısa saçların üstünde gezdirdi, senin elini.) Kadife gibi. Uzarken. (Elin altında titredi.) Buraya dokunan ilk elsiniz. Bir daha. (Fısıldadı.) Bir daha.
