@@ -107,7 +107,7 @@ while(S.gun<hedef&&tur++<200000&&O.gercek()-T0<(+process.env.SURE||900000)){
  if(S.olum){st.olum++;try{const V=O.oy('varisler()');if(V.length){O.oy('varisSec(0)');S.olum=null;}else break;}catch(e){break;}}
  const g0=S.gun;try{TUR[TARZ]();}catch(e){O.HATA['tur → '+String(e.message).slice(0,70)]=(O.HATA['tur → '+String(e.message).slice(0,70)]||0)+1;}
  if(S.aktif)isYuru();modalKapat();if(S.gun===g0)gun(1);
- const y=Math.floor(S.gun/372);if(st.egri.length<=y&&S.gun%372<40){st.egri.push([y,nakit(),serv()]);if(process.env.YILDEFTER){st.yd=st.yd||[];st.yd.push([y,O.oy('orduSay()'),Object.keys(S.mulk||{}).length,defterOzet(12)]);}}}
+ const y=Math.floor(S.gun/372);if(st.egri.length<=y&&S.gun%372<40){st.egri.push([y,nakit(),serv(),S.itibar|0]);if(process.env.YILDEFTER){st.yd=st.yd||[];st.yd.push([y,O.oy('orduSay()'),Object.keys(S.mulk||{}).length,defterOzet(12)]);}}}
 st.yil=+(S.gun/372).toFixed(1);st.nakit=nakit();st.servet=serv();st.emlak=(S.emlak||[]).map(e=>e.tur+e.lvl).join(',');st.atolyeSay=(S.atolyeler||[]).length;st.itibar=S.itibar|0;
 try{st.nam=O.oy('nam()');}catch(e){}st.dovus=S.beceri.dovus;st.ticaretB=S.beceri.ticaret;st.es=(()=>{try{return O.oy('window.__a52.esler().length');}catch(e){return S.es?1:0;}})();st.cocuk=(S.cocuklar||[]).length;
 if(process.env.SEHIRLOG){st.kayip=(S.dunyaLog156||[]).filter(e=>e.B==='oyuncu').map(e=>[e.gun,e.c,e.A]);st.gunluk=O.oy('globalThis.__sl').slice(0,200);}st.kervan=(S.kervanlar||[]).length;st.mulk=Object.keys(S.mulk||{}).length;st.hizmet=S.hizmet&&S.hizmet.tur;st.ordu=(()=>{try{return O.oy('orduSay()');}catch(e){return 0;}})();st.modal=SAY;if(process.env.DEFTER)st.defter=defterOzet(+process.env.DEFTER>1?+process.env.DEFTER:40);st.hata=O.HATA;st.sn=Math.round((O.gercek()-T0)/1000);O.yaz(JSON.stringify(st));
