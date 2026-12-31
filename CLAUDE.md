@@ -69,6 +69,8 @@ Node'da WebGL olmadığı için sim196 `cerr` içinde yalnız `gl29` satırları
 - Tempo (30 Aralık, ölçüm `araclar/deneyim-botu`): `oyun_99_tempo.js` kural değiştirmez, basış azaltır: haydutla konuşmada her sözden sonra Devam yoktur, tepki sonraki turun üstünde görünür (bitecek tur eskisi gibi); enerjisi yetmeyen atölye/arena/demircide yerinde "Dinlen" (bir gecelik oda 2 akçe, oyun_23 ile aynı); atölyede "Bir hafta çalış" (`tur:'calis7'`, 5 gündelik + 2 gece oda, sure 7); ordu ekranında gider geçim + asker diye yazar.
 - Tempo 2 (Ömer, 30 Aralık "hepsi"): aynı dosyada: kesesi ve yükü 3.000 akçeyi bulmayan acemi tüccar gümrük ve sınır harcı ödemez, sonra satışın ilk 300 akçesi gümrüksüz, yükü 300 akçeden az olana sınır harcı 5 (`T.ACEMI`, `T.MUAF`); şehirde enerji harcayan üç dövüş/ders bir gün eder (`S.tp99s`, akşam `gunIsle`); şehir ekranının üstünde tek satır sıradaki hedef (`__uf84.satir`), kese 10 bini geçince vakıf önerisi; ekranda ondalık virgül (render sonrası yalnız yazı düğümleri, İngilizcede nokta). Türkçe yazıda `toLocaleLowerCase('tr')` (eski `toLowerCase` "i̇lkbahar" yapıyordu). Yazı taraması: deneyim botu klasöründeki notlar.
 
+- Kovalamaca (Ömer, 31 Aralık: "haydut takip etme işi yok gibi"; dal `duzeltme/haydut-kovalama-31ara`, ölçüm `araclar/kovala-botu`): yolda çetenin peşe düşme arası `ARA` 6 gün (15'ti), iki günlük yolda da olur; haritada dururken (ordugâh) görüşteki (`GOZ` 6) senden güçlü çete fark edip üstüne gelir (`gozcu`, oyun_97). Kaçış eskisi gibi: yola çık, şehre varan kurtulur.
+
 ## Mimari
 
 - Parçalar sıralıdır (`index.html`'deki etiket sırası); birbirinin işlevlerini kullanır, sırayı değiştirme.

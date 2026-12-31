@@ -44,7 +44,9 @@ const yaz=(...a)=>process.stdout.write(a.join(' ')+'\n');
 function yukle(tohum){
  tohumla(tohum);
  const js=[...fs.readFileSync(KOK+'/index.html','utf8').matchAll(/<script[^>]*src="(js\/[^"?]+)/g)].map(m=>[m[1],fs.readFileSync(KOK+'/'+m[1],'utf8')]);
- js.forEach(([ad,k])=>{try{vm.runInThisContext(k,{filename:ad});}catch(e){hataYaz('yükle '+ad,e);}});
+ /* AV97=1: haritadaki kovalamaca (oyun_97) tarayıcıdaymış gibi yüklenir (process gizli, document.body var); 100 ms döngüsü çalışmaz, bot adımları elle sürer */
+ const DB=process.env.AV97?Object.assign(Object.create(document),{body:yut(),elementFromPoint:()=>null}):null;
+ js.forEach(([ad,k])=>{try{if(DB&&/oyun_97_av\.js$/.test(ad)){global.__DB97=DB;k='(function(process,document){'+k+'\n})(undefined,globalThis.__DB97);';}vm.runInThisContext(k,{filename:ad});}catch(e){hataYaz('yükle '+ad,e);}});
  kuyrukTemizle();
 }
 const oy=c=>vm.runInThisContext(c);  /* oyunun genel kapsamından değer oku/çağır */
