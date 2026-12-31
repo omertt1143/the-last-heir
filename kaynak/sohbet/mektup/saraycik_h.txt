@@ -1,0 +1,8 @@
+sonra 3
+> Kuzeyden gelen elçinin karısı bana kendi dansını öğretti. Dans dediğim, yürüyorlar. İki adım ileri, bir baş selamı, bir dönüş. “Bu kadar mı” dedim. Yarım saat sonra terden kaftanım sırtıma yapışmıştı.
+> Kadın gidince mutfakta tek başıma çalıştım, eşim oklavaydı. Oklava iyi dans ediyor, ayağa basmıyor. Dönüşte aşçıyı gördüm, kapıda, elinde kaz. Bir süre bakıştık. Sonra kazla o da döndü. Bunu ikimiz de mezara götüreceğiz, size yazdım ya, siz sayılmazsınız.
+> Kocam yemekte “ayağın niye tempo tutuyor” diye sordu. “Karınca” dedim.
+> Dansın bir yerinde el ele verip birbirine bakmak varmış, sekiz adım boyunca, gözünü kaçıran yanıyormuş. Oklavayla orasını yapamadım. Boyunuz bana göre uygun, geçen sefer ölçtüm, belli etmeden.
+- Sekiz adım az, on altıya razıyım. Gözümü kaçırmam.|4|On altı dediniz ya, ben o gün salonu adımladım. On altı adımda duvara çarpıyoruz. Çarpalım.|f+
+- Oklavayı kıskandım. Aşçı sustu mu bari?|3|Sustu, ama öğle yemeğinde bana iki but koydu. Bizim mutfakta sır böyle ödenir. Siz oklavayı dert etmeyin, un içinde o.|f+
+- Dansı bırakın, ayağınız incinir.|-1|İncindi zaten, serçe parmağım. Dans ettim diye değil, ocağa çarptım. Ama bunu size söylemeyecektim, şimdi haklı çıktınız.|u+

@@ -1,0 +1,63 @@
+# gun | 0 | Üç mavi, bir kızıl | 
+~ Uzun bir tezgâhın önünde altı kız dokuyor. {ad} arkalarında, elinde çizim, renkleri şarkı gibi okuyor.
+> “Üç mavi, bir kızıl, geri dön, iki sarı…” Buyurun, girin. Ben söylerim, onlar düğümler. Durursam altı el havada kalır. “Dört mavi…” Şu mindere oturun, orası boş, Gülnar nişanlandı, bugün eli tutmaz.
+- Boş yere ben geçeyim, söyleyin. | 4 | Siz mi? (Kızlar kıkırdadı.) “Bir kızıl, beyimize, yavaşça…” O sarı. “Bir sarı, beyimize.” Çizimi size uyduruyorum artık.
+- Şarkıyı kim bestelemiş? | 2 | Desen besteler. Kenar suyu hep ağır gider, göbekte hızlanır. Dün kuş kanadına geldik, soluğum yetmedi, iki kız arkada bitirdi.
+- Kızlar çizime kendileri baksa ya. | -1 | Baksalar altı ayrı halı çıkar. Denedik. Birinin geyiği beş ayaklı, ötekinin geyiği at oldu.
+> (Yanına çömeldi, ipi parmağına doladı.) Çözgünün iki telini tutun. Dolayın, arasından geçirin, çekin, kesin. Benim kızlar günde sekiz bin atar. Siz şu an… bir. Yarım. Baştan alalım.
+- Parmağım ipe dolandı. Sizinki de. | 4 | Evet. İkisi aynı düğümde. (Kesmek için bıçağı aldı, yerini aradı, bıçağı bıraktı.) Ucundan çekin, belki kendiliğinden… Yavaş.
+- Sekiz bin mi? Yalan. | 2 | Sayıyorum efendim. Dün Zühre sekiz bin on iki attı, on ikisi esnerken. Onları söktük.
+- Bu iş bana göre değil. | 0 | Yarım düğümde anlaşılmaz. On birincide insan sıkılır, otuzda uyuşur, kırkta canı helva çeker. O zaman karar verin.
+~ Kızlar birden dokumayı kesti. {ad} hâlâ okuyor ama okuduğu çizim baş aşağı duruyor.
+> “İki mavi, bir… iki mavi, bir… iki…” (Baktı. Kızlara baktı. Kâğıdı çevirdi.) Ne gülüyorsunuz? Havuz iki türlü de havuzdur. Efendim, siz de tam çizimin önünde oturuyorsunuz, yani ışığın önünde.
+- Kalkayım mı, oturayım mı? | 4 | Oturun. (Kızlara dönüp hızlıca.) “Üç mavi, üç mavi, üç mavi!” (Alçak.) Bu onlara biraz yeter.
+- Nereye baktığınızı kızlar da gördü. | 3 | Kızlar on adımdan ip seçer, elbette gördü. Akşama anneme de göstermiş olurlar. Söyleyecek bir halı bahanesi bulun bana.
+- Baş aşağı daha güzel okudunuz. | 1 | Güzel okudum da kuşlar sırtüstü kaldı. Üç sıra sökülecek. (Bıçağı size uzattı, sapından.) Buyurun, ortağız.
+
+# nese | 12 | Kenarda bir keçi | 
+~ {ad} yere serili eski bir halıyı gösteriyor. Dışarıya, kapıya baktı, sonra kapıyı itti.
+> Bunu yedi yıl önce dokudum. Divanda yirmi iki kere gördüler, hiçbiri bulamadı. Kenar suyunda, dallar arasında biri var. Tanırsınız. Size bir ipucu: sakalı kıbleye bakmıyor.
+- (Dizlerinin üstünde ara.) | 4 | Soğuk. Soğuk. Ilık. (Yanınıza diz çöktü.) Eliniz değil efendim, gözünüz arasın. Eliniz benim eteğimde, orası hiç değil.
+- Keçi mi bu? Kavuklu keçi? | 4 | Şşş! (Elini ağzınıza kapadı, avucu gülmekten titriyor.) Mühürdar. Bana “kız kısmı hesap bilmez” demişti. Sakalı otuz bir düğüm.
+- Bu halıyı kirletmişsiniz. | -2 | Keçi temizdir. Geveler, konuşmaz. Mühürdardan iyidir yani. (Kenarı ayağıyla örttü.)
+> Bir de öteki var. Aşçıbaşı, armut oldu. Halam bir papağan, ağzı açık, şurada. Kendimi de koydum. Bulana şerbet. Doğrusunu isterseniz bulan olmadı, şerbeti yedi yıldır ben içiyorum.
+- Şu tek başına duran ceylan sizsiniz. | 1 | Çok naziksiniz. O ceylan, düz ceylan. Ben o kadar ince boyunlu olsam ip ağır gelir. Biraz daha aşağı.
+- Papağanın arkasına saklanan kirpi mi? | 5 | (Alkışladı, sonra kapıya baktı.) Kirpi! Kucağımda hep iğne vardı o yıl. Yedi yıl! Şerbet sizin. Bardak da. Ben de… neyse, şerbet.
+- Bulamadım, söyleyin. | 2 | Söylersem yedi yıl boşa gider. Size bir hafta. Her gün gelip bakabilirsiniz, bu saatte, kapı itilir, kilitli değil.
+~ Dışarıda ayak sesi duyuldu. {ad} halının kenarına, tam keçinin üstüne oturdu, seni de papağanın üstüne çekti.
+> Babamın kâtibi. Doğru durun. “Halının renk hesabını yapıyoruz” diyeceğim. (Kâtip başını uzattı, baktı, çıktı.) Gitti. Ama siz bunu papağanın üstünde nasıl becerdiniz, omzunuz omzumda.
+- Yer dar. Halam kanat açmış. | 4 | (Halı kadar kızardı, gülerken sırtını size verdi.) Halam olsa araya otururdu. Kıpırdamayın, keçi kaçar.
+- Beni ne yapardınız bu halıda? | 3 | Düşünmedim. Yani düşündüm, üç tanesini. Biri at. Biri kapı kolu, hep çabuk gidiyorsunuz. Üçüncüsünü bitince görürsünüz.
+- Yalan söylediniz adama. | 0 | Renk hesabı dedim, yalan değil. Siz kızıl, ben kızıl. İki etti. Hesap tuttu.
+
+# dert | 28 | Altmış bir “yani” | 
+~ Eyvanda oturuyorsunuz. Önünde bir tabak pilav var, yemiyor. Dudakları kıpırdıyor.
+> Dört yüz on… (Kaşığı bıraktı.) Affedersiniz. Pilavı sayıyorum. İstemeden. Tezgâhta başlıyor, akşam durmuyor. Dün babam divanı anlattı, bir saat. Sonunda “ne dersin” dedi. Ben dedim ki, “altmış bir kere yani dediniz.”
+- Babanız ne yaptı? | 3 | “Yani?” dedi. Altmış iki oldu. Söyledim. O akşam ayrı yedik.
+- Hesaba yarar, iyi huymuş. | 0 | Tezgâhta iyi. Annem ağlarken gözyaşını saymak iyi değil, efendim. Dokuzdu. Ona da söylememeliydim.
+- (Tabaktan bir kaşık al, ye.) | 4 | Hesabı bozdunuz! (Tabağa baktı, dudağının kenarı kıvrıldı.) Bozuldu gerçekten. Kaç aldınız? Söylemeyin. Bir kaşık daha alın.
+> Yatağa girince tavanın tahtaları kırk sekiz. Kırk sekiz çıkana kadar kalkıp bakıyorum, çünkü bir gece kırk yedi çıkmıştı. Meğer kedi oturuyormuş birinin üstünde. (Güldü, sonra gözlerini ovdu.) Uykum yok, inanır mısınız. Uyku sayılmıyor.
+- Sayılmayan bir şey bulalım size. | 4 | Yağmuru denedim, damla oluyor. Ateşi denedim, dört dil çıkardı. (Bakışı sizde kaldı.) Siz… bir kişisiniz. Bir deyip duruyorum. Hoş, bitiyor orada.
+- Tavana örtü gerin. | 2 | Gerdim. Örtünün üstünde nar var. Yüz on nar. Üçü ters.
+- Bunu dert mi ediyorsunuz? | -3 | Etmeyeyim öyleyse. (Kaşığı aldı, tek tek yemeye başladı. Pirinci değil, lokmayı değil, sizin susmanızı sayıyor.)
+~ Kedi gelip kucağına yattı. Sen parmağını kedinin sırtında gezdirdin, onunki de geldi, tüylerin arasında rastlaştınız.
+> Kediyi sayamıyorum işte. Kılı çok. (Parmağı parmağınıza dolandı, çözgüye dolanır gibi.) Konuşun biraz. Aynı sözü iki kere söylemeyin yalnız, hemen yakalarım.
+- Size bir masal anlatayım, sonu yok. | 5 | (Başını direğe dayadı. Kırk haramiler girdi, gözleri kapandı.) Kırk mı dediniz… hepsini saymayacağım… biri siz olun… (Uyudu.)
+- Eliniz sıcakmış. Eliniz sıcakmış. | 4 | İki. (Gözü kapalı gülümsedi.) Üçüncüsünü bekliyorum. Söylemezseniz uyuyamam, sizin suçunuz.
+- Hekime görünün. | -1 | Göründüm. “Günde üç kere şu kökten” dedi. Üç kere! Adama bakın, bana sayı verdi.
+
+# flort | 45 | Adı olmayan renk | f b
+~ {ad} seni pencerenin önüne oturttu. Yerde otuz yumak var. Birini aldı, yanağına, gözünün hizasına tuttu.
+> Boyacı bekliyor. Bir renk lazım, evde yok, çarşıda yok. Ceviz kabuğu dedim, olmadı. Nar kabuğu, olmadı. Güneşe bakın. Gözünüzü kırpmayın. Kırpabilirsiniz. Az kırpın.
+- Hangi renk bu, ne için? | 2 | Halı için. Kuşun gözü için. (İki yumağı birden düşürdü.) Bir kuş işte. Kuşların gözü olur. Çeneniz biraz yukarı.
+- Siz de güneşe bakın, eşitlik olsun. | 4 | Benimkine bakılmaz, ben ölçüyorum. (Baktı yine de.) Şimdi bir şey göremiyorum. Güneşten. Bir siz varsınız, etrafınız kara.
+- Ceviz rengi işte, düz ceviz. | -2 | Ceviz diyen boyacıyı geçen yıl kovdum. (Yumağı sepete attı.) Ceviz kabuğudur o. İçi başka.
+> (Bir yumak daha tuttu, bu kez elinin sırtı yüzünde kaldı.) Kenarı başka, ortası başka. Ortasında bir sarı var, gülünce açılıyor. Şimdi açıldı. Durun, öyle durun! Gülün. Yani kendi hâlinizde gülün, ben karışmıyorum.
+- Karışıyorsunuz. Eliniz yanağımda. | 5 | O yumağı tutuyor. (Yumak çoktan yerdeydi. İkiniz de aşağı baktınız.) …Tutmuyormuş. Yerini sevmiş demek. Çeksem ışık bozulur.
+- Gülecek bir şey söyleyin öyleyse. | 3 | Boyacıya sizi anlattım, yarım saat. Adam “kumaş getir hanımım” dedi. “Yürüyor” dedim. “Yürüyen kumaş mı” dedi.
+- Halıda kuşun gözüne kim bakar? | 0 | Ben bakarım. (Yumağın ucunu parmağına sardı.) Basan bilmez. Basmasınlar zaten, üstüne sehpa koydururum.
+~ Güneş çekildi. Otuz yumak dağınık, kucağında bir tek boş kâğıt var. Kâğıda bir şey yazıp senin görmeyeceğin yana çevirdi.
+> Renklerin adı olur. Karga kanadı, sarhoş nar, dul mavisi. Bunun adını yazdım. Boyacıya bunu vereceğim, bakalım bulacak mı. Bakmayın. Bakmayın dedim. Biraz bakın.
+- (Kâğıda uzan.) | 4 | (Arkasına sakladı, siz uzandınız, kâğıt iki bedenin arasında ezildi.) Buruştu. Okunmaz artık. İçinde sizin adınız var, bir de “yavaş kaynat” yazıyor.
+- Adını ben koyayım: {ad} bakışı. | 3 | O göz sizin, bakış benim, renk ikisinin arasında bir yerde. Boyacı istifa eder. (Yine de kâğıda ekledi.)
+- Bulamazsa ne olacak? | 4 | Her gün gelir oturursunuz, bir daha ölçerim. Bulamasın diye boyacıya yanlış kök söyledim zaten. Bunu duymadınız.

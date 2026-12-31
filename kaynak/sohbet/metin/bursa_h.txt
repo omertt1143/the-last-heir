@@ -1,0 +1,62 @@
+# sofra1 | 0 | Göz pahası | sofra
+~ {ad} seni eşikten sofraya kadar gözüyle takip etti. Yüzüne değil, kaftanına bakıyordu.
+> Hoş geldiniz. Kırk akçelik kumaş, altmış vermişsiniz. Terzi iyi, astar kötü. Sol kol sonradan takılmış. Buyurun, oturun, pilav demlendi.
+- Yetmiş verdim. | 3 | Yetmiş! (Kaşığını bıraktı, içi gerçekten acıdı.) Bir dahaki sefere önce bana uğrayın. Kumaş için.
+- Peki içindeki kaça gider? | 3 | Bir bakışta söyleyemem. Dokuması sıkı görünüyor. (Pilavı uzattı.) Numune isterim.
+- Sofrada para konuşmayalım. | -1 | Konuşmayalım. Pilavın pirinci de okkası dokuza, afiyet olsun.
+> Oyunum budur. Karşıdaki tüccar: kürkü kiralık. Yanındaki imam: cübbe eski ama iplik Halep, zenginden hediye. Şu gülen bey: çizmesi yeni, borcu da yeni.
+- Kürkün kiralık olduğunu nereden bildiniz? | 3 | Geçen hafta başka birinin sırtındaydı, bu sofrada. Aynı sirke lekesiyle. Ben dökmüştüm.
+- Kendinize de bir paha biçin. | 1 | Satılmayan malın narhı olmaz. (Bileğindeki kolluğu düzeltti.) Ama soruyu iyi sordunuz, eliniz pazarlığa yatkın.
+- İnsanlara etiket mi yapıştırıyorsunuz? | -2 | Kumaşlarına. İnsan altından çıkıyor, bazen etiketi tutmuyor. Sizinki de şu an düştü biraz.
+~ Tatlı tepsisi geldi. {ad} hepsine baktı, bir dilimi parmağıyla hafifçe dürttü, tepsiyi sana çevirdi.
+> Şu köşedeki. Ötekilerin şerbeti dibe çökmüş, bu iyi çekmiş. Bunu kimseye söylemem, herkes köşe ister. Size söylüyorum, karşılığını bir gün alırım.
+- Vadesi ne zaman? | 3 | Ben size haber veririm. (Gülümsedi. Alacaklı gülümsemesiydi, ama güzeldi.) Vadeyi uzatmayı da severim.
+- Yarısı sizin. | 2 | Ortaklık teklifi bu. Yarı yarıya… (Çatalıyla ince ince böldü.) Büyük taraf sermaye koyanındır. Köşeyi ben buldum.
+- Hepsi aynı tepsi, ne fark eder. | -1 | (Köşe dilimi aldı, kendi yedi.) Hiç fark etmez. Buyurun, ortadan.
+
+# sofra2 | 20 | On bin misafir | sofra
+~ {ad} bu akşam çok dik oturuyor. Eğilmiyor, öne uzanmıyor, tuza bile parmak ucuyla dokunuyor.
+> Bugün sofrada kaç kişiyiz, bilin bakalım? On dört mü? On bin on dört. İpekböceğinin tohumu bende, koynumda bir kesede. Isı ister. Üç gün, üç gece, gelin gibi taşınır. Güldürmeyin beni, sallanıyorlar.
+- Şanslı böcekler. | 3 | (Kahkaha geldi, iki eliyle göğsünü tuttu, geri yuttu.) Şimdi on bin kişi yerinden oynadı. Özür dileyin.
+- Soba kenarına koysanız olmaz mı? | 2 | Pişer. Soba nabız bilmez. Annem “öfkelenme, kızarlar” derdi. Üç gündür kimseye bağırmadım, tezgâhlar korkuyor.
+- Sofrada böcek mi? İştahım kaçtı. | -3 | Üstünüzdeki mintan onların tükürüğü. Buyurun, çorbanız soğumasın.
+> Çıkınca bir yemek yerler ki! Dut yaprağı. Gece yarısı böcekhaneye girin, kulak verin, yağmur yağıyor sanırsınız. Çıtır çıtır. Dünyada en sevdiğim ses. Para da değil hani. Biraz para.
+- Bir gece o yağmuru dinlemek isterdim. | 4 | Mum götürülmez, ses çıkarılmaz, el yordamıyla yürünür. (Tuza bakıyordu.) Eteğimi tutarsınız. Usulü öyle.
+- Kaç okka yaprak yerler? | 3 | Bin iki yüz! (Yüzü ışıdı.) Bunu soran misafir çıkmadı. Çorbayı bırakın, size yaprakların cinsini anlatacağım.
+- Biraz para, demek ki çok para. | 1 | Çok, evet. Yağmur sesi üstüne caba. Defterde caba hanem dolu.
+~ Bir çocuk koşarken sofraya çarptı, {ad} yana kaydı. Bir eli kesesini kavradı, öteki senin koluna geldi.
+> Tamam. Tamam, hepsi yerinde. (Eli hâlâ kolunuzdaydı.) Sizin ısınız iyiymiş. Bir gün hastalanırsam keseyi size devrederim.
+- Üç gün üç gece bağırmam, söz. | 3 | Bağırmazsınız, ama gülersiniz siz. Omzunuz oynar. Elenirsiniz. (Elini kolunuzdan ağır ağır çekti.)
+- Her akşam gelir, yoklarsınız artık. | 3 | Yoklarım. Böcekleri. Mal sahibinin hakkıdır bu, kimse de bir şey diyemez.
+- Bana güvenmeyin, düşürürüm. | -1 | Dürüst cevap. İşe almam, ama dürüst.
+
+# gizli1 | 60 | Dört şart | gizli
+~ {ad} eldivenlerini çıkardı, üst üste koydu. Kuşağından katlı bir kâğıt çekti, açtı, mumu yaklaştırdı.
+> Boş kâğıda güvenmem, başlayalım. Birinci şart: burada kimse bana hanımım demeyecek. İkinci şart: iplik, boya, gümrük konuşulmayacak. Bozan ceza öder. Kabul mü?
+- Kabul, {ad}. | 4 | (Adını duyunca kâğıda bakmaya devam etti, ama satırı kaybetmişti.) Bir daha söyleyin. Kayda geçmedi.
+- Ceza nedir? | 2 | Boş bıraktım orayı. Usta tüccar boşluk bırakır, sonra karşısındakinin yüzüne bakar, ona göre doldurur.
+- Kâğıtsız konuşsak daha iyi değil mi? | -1 | Kâğıtsız konuşanlardan alacağım var, dokuz kişi. (Yine de kâğıdı sizden yana çevirdi.)
+> Boyahaneye giriyorum, bir gülüşme var. Beni görüyorlar, kesiliyor. Geçen gün kapının arkasında durdum, sırf sonunu duymak için. Eşek diyorlardı, semer diyorlardı… Çırak beni gördü. Eşeğe ne oldu, bilmiyorum. Dört gündür düşünüyorum.
+- Eşek semeri satmış, borcunu ödemiş. | 4 | (Bir nefes baktı. Sonra omuzları sarsıldı.) Faiziyle mi? Kendi semerini mi? Çok kötü bu! Bir tane daha anlatın!
+- Patron olmak bunu gerektirir. | -2 | Gerektirir. Kendime de böyle diyorum. (Kâğıdı düzeltti, düzdü zaten.)
+- Çırağı çağırıp sorun, anlatsın. | 1 | Anlatır. Ayakta, elleri önünde, eşeğe “efendi” diyerek anlatır. O fıkra ölür orada.
+> Üçüncü şart şu: birimiz yalan söylerse öteki anlar ama yüzüne vurmaz. Dördüncüyü daha yazmadım. Kalemi size veriyorum. Dikkat edin, ben yazılı olana uyarım.
+- (Yaz.) Elini on nefes tutacak. | 4 | (Okudu. Elini uzattı.) Bir. İki. Üç… (Yediden sonra yeniden birden başladı. Üçüncü şart gereği yüzüne vurmadınız.)
+- (Yaz.) Bir dahaki sefere geç kalmayacak. | 3 | Bir dahaki sefer mi? Yani uzatma. (İmzasını attı, altına bir de ufacık çiçek çizdi, işi değildi.) Bunu görmediniz.
+- Şart koşmam, size bırakırım. | 0 | Boş imza veriyorsunuz bana. Tehlikeli adamsınız, ya da tembel. Hangisi, yazalım.
+
+# gizli2 | 72 | Hangi lacivert | gizli
+~ {ad} avucunu açtı. İçinde iki tutam ipek ipliği vardı. Muma çok yaklaştı, gözlerini kıstı.
+> Bana bakmayın, ipliğe bakın. Hangisi lacivert, hangisi mor? Çabuk söyleyin.
+- Soldaki lacivert. Neden soruyorsunuz? | 3 | Çünkü ben sağdaki demiştim. Dün. Ustaların önünde. (İki tutamı birbirine doladı.) Dört top kumaş yanlış boyandı.
+- İkisi de güzel. | -2 | Güzel mi? Biri otuz, öteki elli akçe! Ben size gözümü emanet ettim, siz bana komşu lafı ettiniz.
+- Sizin elinizde ikisi de siyah görünüyor. | 0 | Çekileyim o zaman, ışığı kapatıyormuşum. (Çekildi, bir daha baktı, dudağını ısırdı.) Yok. Benimki yine aynı.
+> Akşam olunca renkler karışıyor. Bir senedir. Kimseye demedim, usta duysa ertesi gün çarşı duyar. “Bursa’nın en iyi gözü” derler bana. Gözüm imzamdır benim. Şimdi rengi ipin kokusundan tahmin ediyorum. İndigo ekşi kokar, bakkam tatlı.
+- Rengi gündüz seçin, akşam burada bana sorun. | 4 | Burnunuz sağlam mı, gözünüz? Yevmiyeniz ne? (Şaka ediyordu, ama elinizi iki eliyle tutmuştu, kontrat gibi.)
+- Kokudan renk bilmek daha büyük marifet. | 3 | Öyle mi dersiniz? Burnum da altın eder yani. (Güldü, sonra burnunu mendile sildi.) İyi pazarlıkçısınız, zararı kâra yazdınız.
+- Bir gözlükçü bulmalı, Venedikli. | 1 | Burnumda camla mı gireyim boyahaneye? O gün eşek fıkrası da biter, ben başlarım. Ama… adı nedir o adamın?
+~ İplikleri kesesine koydu. Mumu kaldırdı, bu sefer senin yüzüne tuttu, yanağın ısındı.
+> Gözleriniz ne renk sizin? İki aydır “ela” diyorum. Emin değilim artık. Kıpırdamayın. Yaklaşmam lazım. Bu, mal muayenesidir.
+- Sabaha kadar muayene edin. | 4 | Sabah ışığı en doğrusudur, evet. (Mumu yana koydu, gözünüzden ayrılmadı.) Kahve. Hayır. İçinde yeşil bir atkı var, tek tel. Ela değilmiş!
+- Koklayarak bulun. | 4 | (Burnu yanağınıza değdi değecek.) At, deri, biraz da tarçın. Bunun rengi… bende böyle bir top yok. Olsa satmazdım.
+- Ne fark eder, göz gözdür. | -2 | Bezci lafı. (Mumu indirdi.) Ela yazıyorum, yanlışsa siz düşünün.

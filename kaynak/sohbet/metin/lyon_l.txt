@@ -1,0 +1,62 @@
+# gun | 0 | On iki mum | 
+~ Valinin uzun koridoru. {ad} elinde süpürge sapı, duvardaki on iki mumun karşısında, bir ayağı önde duruyor.
+> Yaklaşmayın, alan dar. Durum şu: akşam yemeği bitti, mumlar sönecek. Uşak üfler, ben dürterim. Kural bir, fitile değeceksiniz. Kural iki, muma değmeyeceksiniz. Dokuzuncu mumdan özür diledim, eğri kaldı.
+- On ikisini bir nefeste yapabilir misiniz? | 3 | Dün yedide nefesim bitti, sekizinciyi mosmor söndürdüm. Nefesimi sayın. Yüksek sesle değil, dadım matematikten şüphelenir.
+- Bu mum için mi, başka bir şey için mi? | 4 | Mum için. (Sapı arkasına sakladı, sap iki yandan çıktı.) Mumlar bu aralar çok azıttı, mösyö.
+- Uşağın işini elinden almayın. | -2 | Uşak şu kapının ardında uyuyor, bu iş için bana iki kurabiye verdi. Kim kimin elinden ne almış, hesap edin.
+~ Bir, iki, üç. Alevler tek tek söndü, koridorun yarısı karardı. Dördüncüde sapı sana uzattı.
+> Sıra sizde. Bileği gevşek tutun, dirseği kapatın. Yok, öyle değil. (Arkanıza geçti, dirseğinizi iki parmağıyla itti.) Şimdi oldu. Şimdi… niye kıpırdamıyorsunuz?
+- Parmaklarınız hâlâ dirseğimde. | 5 | Ölçü alıyorlar. (Çekti, sonra eksik kalmış gibi bir kez daha değdirdi.) Ölçü alındı. Devam, dördüncü mum.
+- (Dürt, mumu devir.) | 2 | Mum yerde, halı sağlam, tanık yok. Üstüne basın! Güzel. Bu evde artık bir suç ortağım var.
+- Ben üflesem daha çabuk biter. | 0 | Çabuk biter, evet. Merdivenden kaymak da çabuk iniştir. İkisinde de alkış yok.
+> Son mum. Bunu söndürürsek koridor zifiri olur, odamı bulmak için duvarı elle saymam gerekir. On bir kapı. Geçen hafta onuncuya girdim, yaşlı kont orada tıraş oluyordu.
+- Söndürmeyin o zaman. Biraz daha duralım. | 4 | Biraz. (Sapı duvara dayadı, mumun ışığına, yani size bir adım yanaştı.) Bir mumluk. Yandığı kadar.
+- Söndürün, kapıları ben sayarım. | 3 | Siz bu evi bilmiyorsunuz ki. (Yine de kolunuza girdi.) Olsun. Yanlış sayarsanız konta siz selam verirsiniz.
+- Kont ne dedi? | 2 | “Havlu” dedi. Verdim. Çok düzgün bir reveransla çıktım, sabaha beni yeni oda hizmetçisi sanıp bahşiş yollamış.
+
+# nese | 12 | Tart seferi | 
+~ Mutfak merdiveni, gece. {ad} terliklerini eline almış, sana iki parmağıyla “çök” işareti yapıyor.
+> Fısıldayın. Hedef: kayısılı tart, arka rafta, tel dolapta. Nöbetçi: aşçı Bertrand, sandalyede, horluyor. Horlama kesilirse donacağız. Lucien geçen sefer hapşırdı, üç gün soğan soydu.
+- Emir sizin. Ben hangi kanattanım? | 4 | Sol kanat. Ocağın yanından. Sıcaktır, fedakârlık bu. (Yakanızı düzeltti.) Dönmezseniz tartı tek başıma yer, sizi anarım.
+- Tartı sabah isteseniz verirler. | -1 | Verirler. Tabakta, çatalla, dadımın karşısında. Tarttan geriye ne kalır o zaman, hamur kalır.
+- Bertrand uyanırsa ne deriz? | 2 | “Yangın var mı diye baktık” deriz. Yıllardır yangın arıyorum bu mutfakta. Bertrand pek dikkatli buluyor beni.
+~ Tam dolabın önündeyken horlama kesildi. {ad} dondu. Sen de dondun. Eli senin ağzının üstünde kaldı.
+> (Yalnız gözleriyle konuşuyor. Bertrand “iki yumurta daha” diye mırıldandı, yeniden horladı.) …Geçti. Elim. Elimi alayım. Refleksti, hapşırırsınız sandım.
+- (Avucunun içine) Hapşırmayacağım. | 4 | (Elini çekti, avucunu yumdu, sanki içinde bir şey kalmış gibi.) Konuşurken… gıdıklanıyor. Bilginiz olsun. Taktik bilgi.
+- Bertrand rüyasında ne pişiriyor? | 3 | İki yumurta daha koyduğuna göre bizimkini. Rüyada bile cömert adam, vicdanım sızladı. Tartı yarım alalım. Yarım ve bir dilim.
+- Nefes alamıyordum, daha hafif bastırın. | 0 | Baskı dozunu not ettim. Lucien’e göre ayarlıydı, onun ağzı size göre iki kat gürültülüdür.
+> (Kilerde un çuvalına oturdunuz, tart dizlerinizde.) Söyleyeyim mi, bu evde en güzel hamlem bu. Bütün gün “otur, dik dur, gülme” derler. Burada kamburum, reçelliyim ve şu an fena hâlde gülmek istiyorum.
+- Dudağınızda reçel kaldı. | 4 | Nerede? (Yanlış yanı sildi. Bir daha yanlış yanı sildi, bu sefer size bakarak.) Bulamıyorum. Kör noktam galiba.
+- Gülün, Bertrand’a yangın çıktı deriz. | 3 | (Eteğini ağzına bastırıp güldü, un havalandı, ikiniz de hapşırdınız.) Geri çekilme! Tart! Tartı bırakmayın!
+- Çabuk yiyelim, yakalanacağız. | -1 | Telaşlı asker boğazına çekirdek kaçırır. Peki, siz merdiveni gözleyin. Son dilim benimle kaldı, haberiniz olsun.
+
+# dert | 45 | Eldiven | 
+~ Bir ressam sehpası, üstü örtülü. {ad} örtünün ucunu tutmuş, açmıyor.
+> Vaftiz babam portremi yaptırıyor, salona asılacak. Altı gün taburede oturdum. Boynum tutuldu, kedi bile sıkıldı gitti. Bugün bitti. Bakın, sonra fikrinizi söyleyin. Yalnız benden önce yüzünüzü oynatmayın.
+- (Örtüyü birlikte kaldırın.) | 3 | Bir, iki, üç. İşte. İnci, dantel, gül. Ve kendimi arıyorum altı günlük şu tabloda. Ellere bakın.
+- Eminim çok güzeldir. | 0 | Örtüye söylediniz bunu. Örtü teşekkür eder. Açıyorum şimdi, cümlenizi baştan kurarsınız.
+- Aslı burada, resme ne gerek. | 3 | (Örtü elinden kaydı.) Hile. Kafam karışıkken yapmayın bunu. Resmi soruyorum. Ellere bakın, ellere.
+> Bembeyaz iki eldiven. Oysa ben eldivensiz oturdum. Ressam dün dadıma fısıldamış: “Avuçları nasırlı, hanım kız için örteyim mi?” Dadım “iyi olur” demiş. O nasırlar benim. Tek tek yaptım onları.
+- Ressama söyleyin, eldivenleri silsin. | 4 | Söyleyeceğim. Cümleyi kurdum: “Mösyö, ellerimi geri istiyorum.” Aynada denedim, sesim titredi. Bir daha denerim. Siz ressam olun.
+- Göstersenize. Hangisi ilk? | 5 | (Avucunu açtı.) Bu. Bu patladı, ağladım. Bu geçen haftanın. (Parmağınız gezerken sesi inceldi.) Şu… şu gıdıklanıyor.
+- Salonda eldiven daha yakışık alır. | -3 | Dadım da kelimesi kelimesine bunu dedi. İkinizi yan yana asalım, altına “uyumlu çift” yazarız.
+~ Ressamın paleti kurumamış. {ad} en ince fırçayı aldı, sapını kılıç gibi tuttu, sonra güldü.
+> Sağ avuca küçük bir nasır koysam kim görür? Salonda herkes incilere bakar. Bir ben bilirim. Bir de siz. Yalnız elim titriyor, boyayla hiç vuruşmadım.
+- Bileğinizi tutayım, siz boyayın. | 4 | (Minicik bir nokta kondu.) Oldu. Bırakabilirsiniz. …Bırakabilirsiniz dedim, bırakın demedim, ikisi ayrı.
+- İki tane yapın. Biri simetri için. | 3 | Üç yaptım, birinden inciye bulaştı. Artık nasırlı bir incim var. Vaftiz babam çok pahalı sanacak.
+- Ressam fark ederse ayıp olur. | -1 | O benim ellerimi değiştirdi, ben onun eldivenini. Skor bir bir. Fırçayı yerine koyun, kaçıyoruz.
+
+# flort | 28 | El öpme dersi | f b
+~ Kabul salonu boş. {ad} ortada durmuş, elini uzatmış, hiç de memnun değil.
+> Dünkü davette elimi öptünüz. Üç hata saydım, uyku tutmadı. Lütfen baştan. Kapıdan girin, beni görün, yürüyün. Koşmayın, tabureyi devirmiştiniz.
+- (Kapıya dön, ağır ağır yürü.) | 4 | Yürüyüş düzgün. Bakış… bakış fazla düzgün. Biraz bozun onu, elimin yerini unuttum.
+- Hataları önce sayın, savunma hakkım var. | 3 | Bir, dudaktan önce burnunuz değdi. İki, “madam” dediniz, madam dadımdı. Üçüncüsünü sonda söylerim. Sonda.
+- El öpmek de ders mi olur? | -2 | Olmaz tabii. Elimi cebime koyayım. Cebim yok. İşte böyle zor durumda bıraktınız beni.
+> Şimdi eğilin. Elimi siz kaldırmayacaksınız, ben indirmeyeceğim, ortada buluşulacak. Buna mesafe denir. (Parmakları havada, sizinkilerden bir karış ötede.) İlk kim kımıldarsa kaybeder. Kımıldayın artık.
+- (Elini al, eldiveninin üstünden öp.) | 2 | Temiz. Burun yok. Yalnız eldivene denk geldi. Eldivenler mutlu, arkasındakiler bekliyor.
+- (Eldivenini parmak parmak çek, öyle öp.) | 5 | Bu… derste yoktu. (Elini geri almayı unuttu, tabureye tutundu, bu sefer tabureyi o devirdi.) Ses çıkmadı. Duymadınız.
+- Kaybetmeyi seçiyorum. Buyurun, yendiniz. | 3 | Teslim olan elini uzatır. Ben de uzatmıştım. Durun, şimdi kim kimi yendi? Çizerek anlatmam lazım.
+> Üçüncü hatayı söylüyorum. Dün elimi çok çabuk bıraktınız. Saydım, iki nefes. Kontun köpeği bile daha uzun oyalandı.
+- Kaç nefes olmalıydı? | 4 | Bilmiyorum, ölçülecek. Şimdi başlıyoruz. Bir. (Uzun uzun soludu, sustu.) İki demeyi unutursam uyarmayın.
+- Dadınız bakıyordu, çekindim. | 3 | Şimdi bakmıyor. Kapının ardında, dinliyor. (Sesini yükseltti.) Dersimiz görgü, dadı! (Alçalttı.) Bırakmayın.
+- Köpekle yarışacak değilim. | 0 | Yazık. Kazanırdınız, köpeğin nefesi sardalya kokuyor. Ders bitti, tabureyi kaldırırsınız çıkarken.

@@ -1,0 +1,8 @@
+sonra 2
+> Kır kısrak yavruladı. Gece. Ben tuttum. Tay ıslaktı, bacakları dört ayrı fikirdeydi. Kalktı, düştü, kalktı. Üçüncüde bana yürüdü. Anasını atladı. Anası küstü.
+> Ad koymak bana düştü. Bir hafta düşündüm. Rüzgâr dediler. Yıldız dediler. Her at Yıldız. Çayırda yirmi Yıldız var, birini çağırıyorsun, deprem oluyor.
+> Sizin adınızı koydum. Kızmayın. Geç geliyor, çağırınca. Sonra koşuyor. Yelesi dik. Uydu.
+> Kötü tarafı şu: Her sabah avluda adınızı bağırıyorum. Kocam “gene mi gelmedi” diyor. “Gelir” diyorum. Arpa hazır. İkinize de.
+- Arpayı ona verin. Bana siz seslenin, yeter.|4|Seslendim. İkiniz de duymadınız. O çayırdaydı, siz uzakta. Daha yüksek bağırırım yarın. Hendeğin öte yanı da duysun.|f+
+- Tay düşünce güldünüz mü?|3|Güldüm. Kısrak dönüp baktı. Ayıplamadı. Tay iyi, dört bacağı barıştı. Arpayı elimden yiyor, avucum huylanıyor.|c+
+- Ata insan adı konur mu?|-2|Konur. Değiştirmedim. Ama bugün alçak sesle çağırdım. Gelmedi.|u+

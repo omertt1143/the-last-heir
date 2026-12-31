@@ -1,0 +1,8 @@
+sonra 3
+> Tatlım, bu mektubu başımda bir örtüyle yazıyorum. Sebebi var. Gelinler dün bana kına yaktı, hamamda. “Yenge, bir türkü boyu dursun” dediler. Türkü güzelmiş, arkasından bir daha söylediler. Bir de ağıt. Örtüyü açtık, saçım havuç.
+> Havuç diyorum, süslemiyorum. En küçüğü “alev gibi” dedi, kavgacı olanı yere oturdu, gülmekten kalkamadı. Ben önce küstüm. Sonra aynaya bir daha baktım. Sonra bir daha. Fena da değil hani.
+> Beyim akşam geldi, baktı, kuşağını düzeltti, “ocak mı yandı” dedi. Horoz peşimden ayrılmıyor, onun da kendince sebebi var.
+> Geçmesi bir ay sürermiş. Yolunuz bu ay düşerse beni uzaktan tanırsınız, karanlıkta da. Örtüyü kimseye açmıyorum. Size açar mıyım, onu yolda düşünürsünüz, vakit çabuk geçer.
+- Bir ay dolmadan geliyorum. Örtüyü ben açarım.|4|Ben açarım diyor! Gelinlere okumadım orayı, katladım. Dün kınayı tazeletmişim, bilmeden. Bir ay baştan başladı tatlım.|f+
+- Alevden korkmam. Hangi türküydü o, uzun olan?|3|“Kırk düğmeli yelek.” Kırk düğmeyi de tek tek söylüyorlar, yavrum. Otuz ikincide anlamalıydım. Mutfakta hâlâ mırıldanıyoruz.|c+
+- Sirke sürün, rengi çabuk çıkar.|-2|Sürmüşler, salata gibi koktum. Çıkmadı. Ben de çıksın istemiyormuşum meğer, siz sirke deyince bildim.|u+

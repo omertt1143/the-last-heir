@@ -1,0 +1,64 @@
+# gun | 0 | Su lazım değil | 
+~ Bir evin avlusu, gece. İçeride doğum var. {ad} kolları sıvalı eşiğe çıktı, kocaya dördüncü kovayı ısmarladı.
+> Koş, sıcak olsun! (Adam gitti, sana döndü.) Su lazım değil. İlk kova yetti. Boş duran koca kapıyı tekmeler, dolu kova taşıyan tekmelemez. Sen de orada dikilme, sana da iş bulurum.
+- Bul. Odun mu, kova mı, koca mı? | 4 | Koca. Kapıya üç adımdan fazla yaklaşırsa tut kolundan, atlardan bahset. Kolun sağlam görünüyor, ona baktım.
+- Dört kovayı ne yapıyorsun? | 3 | Birinde çorba kaynıyor. Birinde ayağımı ısıttım. (Güldü, çabuk toparladı.) Adama söylersen seni de taşıtırım.
+- Yazık adama, doğrusunu söyle. | -1 | Doğrusu şu: karın bağırıyor, sen işe yaramıyorsun. Bunu mu söyleyeyim? Kova daha merhametli.
+~ İçeriden bir bağırtı geldi. Koca elinde kovayla olduğu yere yığıldı. {ad} kapıdan başını uzattı.
+> Hah, bu da gitti. Ayaklarını kaldır, şu kütüğe koy. Yüzüne su çarp, bol nasılsa. Karısı içeride “ne oldu” diye soruyor, ona ne diyeyim?
+- “Kocan dinleniyor” de. Yalan değil. | 4 | (İçeri seslendi. Kadının kahkahasını duydun, sonra bir bağırtı daha.) İyi geldi. Gülen kadın daha iyi iter. Aklında tut.
+- Nabzı iyi. Seninki nasıl? | 3 | Benimki mi? (Bileğine bakacak oldu.) Karşında bayılan adam varken bana mı bakıyorsun? Kütüğü biraz yükselt.
+- Ben de fena oldum, kan görmedim ama. | 0 | Sen de yatarsan üst üste koyarım. Otur, başını dizlerinin arasına al. Soluk ver. Aferin. Bebekten uslu çıktın.
+~ Tan yeri ağarırken incecik bir ses avluyu doldurdu. {ad} önlüksüz çıktı, yanına, kütüğe oturdu.
+> Kız. Saçlı. Baba öpüyor, sıra bize gelmez. (Kovalardan birinden iki kaşık çıkardı.) Çorba duruyor. Kaşığın biri benim, öteki de benim. Hangisini istersen al, ben ikisiyle de yerim.
+- Seninkinden. Hangisi daha çok seninse. | 4 | Sapı yanık olan. (Verdi, sen ağzına götürürken baktı, bakışını saklamadı.) Tuzu az, biliyorum. Sen konuş, tamam olsun.
+- Sen ye, gözün kapanıyor. | 3 | Kapanmıyor, dinleniyor. (Kaşık elinde kaldı, omzu omzuna dayandı.) Üç lokma say, sonra dürt. Dört say.
+- Gün doğdu, eve gideyim artık. | -1 | Git. Bana da bir koca kaldı ayıltacak. (Senin kaşığını kendi çorbasına daldırdı.) Kapıyı çekerken yavaş çek.
+
+# nese | 12 | Ayağından tuttum | 
+~ Pazar yeri. Devasa bir kasap {ad} yanına yaklaşınca küçüldü, et dolu tepsiyi önüne sürdü.
+> Şunu gördün mü? Üç kişilik adam. Doğduğunda bir turpa benziyordu, mordu, ben tuttum ayağından, bir şaplak, bağırdı. Hâlâ beni görünce arkasını duvara verir. Kaburga, Styopa, yağlı tarafından!
+- Bütün şehri böyle mi haraca bağladın? | 4 | Haraç değil, şaplak hakkı. Fırıncı, iki kayıkçı, bir de çan çalan. Tahsildarı da ben doğurttum, o ayrı güzel.
+- Tahsildarı niye geri itmedin? | 4 | İttim! Çıktı! (Pazarın ortasında öyle güldü ki tahsildar uzaktan yolunu değiştirdi.) Bak, bak, yürüyüşüne bak!
+- Adamı el içinde utandırma. | -1 | Utanan o değil, karşısındaki tezgâhtan bakan nişanlısı eğleniyor. Onu da ben tuttum. İkisi de kaburga verir.
+> Nasıl geldiği insanın yürüyüşünden belli olur. Acele gelen kapı çarpar. Naz edenin çizmesi hep temizdir. Dön bakayım. (Etrafında bir tur attı, kaşı kalktı.) Sen ters geldin. Ayakla.
+- Doğru! Annem hâlâ anlatır. | 3 | Bildim! (Parmağını şıklattı.) O kadına benden selam. Sen de fazla övünme, işin zorunu o yapmış.
+- O turu bir daha at, emin ol. | 4 | Eminim. (Yine de attı, bu sefer ağırdan, omzunda bir şey düzeltti, düzeltilecek bir şey yoktu.) Ayakla. Kesin.
+- Uyduruyorsun bunları, ebe masalı. | 0 | Yarısı uydurma. (Hiç gocunmadı.) Yarısı para getiriyor. Hangisi hangisi, onu söylersem kaburgayı da kendim alırım.
+~ Sepet doldu. Pazarın ucunda bir kadın, kucağında bebeğiyle {ad} için yolunu uzattı. Bebek onu görünce çığlığı bastı.
+> Bak, tanıdı! İki aylık, gördüğü ilk yüz benim, hiç affetmediler. Dört yüz kişinin gördüğü ilk yüz bu. (Çenesini sana doğru kaldırdı.) Ne varmış bu yüzde ağlayacak?
+- Hiçbir şey. İlk o yüzü görmek isterdim. | 5 | Ağlardın. (Dili sürçmez onun, bu sefer sürçtü.) Ağlardın sen de, mor mor. …Sepeti ver. Yok, sen taşı. Eve kadar.
+- Ağlayan haklı, sonra hep aranır o yüz. | 4 | Laf cambazı. (Bebeğe eğildi, bebek sustu.) Bak bu da sustu. Erkekler böyle küçükken kolay, büyüyünce sepet taşıtıyoruz.
+- Kaşlarını çatıyorsun, ondandır. | -2 | Çatmıyorum. Bu düz hâli. (Çattı.) Bu çatık hâli. Arada kıl kadar fark var, bebek görüyor, sen görmüyorsun.
+
+# flort | 28 | Doğum yok | f b
+~ Kaldığın hanın kapısı gece yarısı üç kere vuruldu. Hancı {ad} ile çantasını görünce “kim doğuruyor!” diye bağırdı.
+> Kimse! …Duymadı, bak, karısını uyandırıyor. (Çantadan bir turta çıkarıp masaya koydu.) Yirmi yıldır gece kapı vururum, hep başkası için. Bu gece evden çıktım, ayağım alışmış, vurdum. Seni soracaktım. Buldum.
+- Çanta niye geldi o zaman? | 3 | El boş duramıyor. Makasın yerine turta koymuşum, yolda fark ettim. Kendime sinsi demezdim, meğer öyleymişim.
+- Bir daha vur, bu sefer ben açayım. | 5 | (Çıktı, kapıyı çekti, üç kere vurdu. Açtın. Kar içinde, burnu kırmızı, ciddi ciddi:) Müsait miydiniz? Aceleniz yoksa içeri gireceğim.
+- Gece yarısı insanın yüreğine iner bu. | -2 | İndiyse çıkarırım, işim bu. (Turtayı geri alacak oldu, vazgeçti.) Yorgunum, bir dilimlik oturup giderim.
+> (Hancı iki kazan suyu ocağa koydu, karısı çarşaf yırtıyor.) Durdurma, sevap işliyorlar. Dinle, ben kur yapmayı bilmem, soru sormayı bilirim. Ne zamandır böylesin? Uykun nasıl? Yerinde duruyor musun, dolanıyor musun?
+- Seni göreli beri. Uyku yok. Dolanıyorum. | 4 | Sıklaşıyor mu? (Alnına elini koydu, bir ebe gibi başladı, bir ebe gibi bitirmedi.) Sıklaşıyor. Bende de öyle, merak etme.
+- Aynı soruları ben sana sorsam? | 4 | Sor. (Sandalyeyi çevirip tam karşına oturdu.) Üç hafta. Kötü. Dolanıyorum, komşu zemini gıcırdatma diye duvara vurdu. Sorabilirsin, cevap hazır.
+- Hasta değilim ben, bu ne sorgu? | -1 | Hasta demedim. (Dudağının kenarı kıpırdadı.) Bütün kocalar da böyle başlar, sonra kovayla düşerler.
+~ Su kaynadı. Han ayakta, herkes size bakıyor, elinde çarşafla hancının karısı bekliyor.
+> Şimdi bunlara bir şey demek lazım. (Döndü, bütün hana:) Yanlış haber! Oğlan sağlam, ortada kız yok! Herkes yatsın! (Sana, alçak sesle.) Sıcak su ziyan olacak. Ayaklarım buz. Ne dersin?
+- Leğeni ben tutarım. Çizmelerini ver. | 4 | (Verdi. Suya basınca gözünü yumdu, tabanın avucunda.) Yirmi yıldır su kaynattırırım. İlk bana yaradı. Konuşma şimdi.
+- Bir leğen, dört ayak. Sığarız. | 4 | Sığar mı? (Sığmadı, su taştı, ayağını ayağının üstüne koydu.) Benimki üstte duracak. Pazarlık etme, ayak işini bilirim.
+- Herkes bakıyor, bu gece git istersen. | -3 | Baksınlar, yarısını ben doğurttum. (Ama çantayı kapadı.) Peki. Turta sende kalsın. Tabağını kendin getirirsin.
+
+# dert | 45 | Kol boyu | 
+~ Evindesin. {ad} mumun dibinde iğneye iplik geçiriyor. Dört kere denedi, dördünde de iplik iğnenin yanından geçti.
+> Mum kötü. (Beşinciyi denedi.) Mum kötü değil. Gel buraya, şunu sen geçir, sonra da unut. Uzağı görüyorum, tepedeki karganın gagasını görüyorum, burnumun dibi un çuvalı. Bu kıştan beri.
+- (Geçir, düğümünü at, on iğne daha hazırla.) | 4 | On tane mi? (İğneleri yakasına dizdi, dokunarak saydı.) Bir ay gider bu bana. Kaşla göz arasında iş gördün, teşekkür uzun olur, geçeyim.
+- Uzağa tut, kolunu ger biraz. | 2 | Gerdim, kol bitti. Bir karış daha olsa görecektim. Annem beni kısa kollu doğurmuş, ebesi de annesiydi, şikâyet edecek yer yok.
+- Yaştandır, herkese olur. | -2 | Olur. Ekmekçiye olur, ekmek biraz yanar. Bana olunca ne yanar, onu düşünüyorum ben geceleri.
+> Göbek bağını parmağımla bağlıyorum, gözümle değil, onda korkum yok. Ama lohusanın rengini görmem lazım, dudağı soldu mu, bir bakışta. Geçen hafta eğildim, bulanık, geri çekildim baktım. Kadın “ebe kaçıyor” sandı, korktu.
+- Yanına bir kız al, o baksın, sen tut. | 4 | Komşunun kızı var, on dokuzunda, kana bakar, gözünü kırpmaz. (Parmağını masaya vurdu.) Çırak. Bunu ihtiyarlık diye değil, ustalık diye söylerim.
+- İngiliz tüccarlar gözlük camı satıyor. | 3 | Papazınkini gizlice denedim. İğneyi gördüm, bir de aynada kendimi. İkisini aynı gün görmesem iyiydi. Ama alacağım, çerçevesi çirkin olmasın.
+- Belki bırakma vakti gelmiştir. | -3 | (İğneyi iğneliğe sapladı, ilk seferde, bakmadan.) Bıraktığım gece kapı vurulursa sen mi kalkacaksın?
+~ Mum eridi. İpliğin ucunu keserken yüzünü iyice yaklaştırdı, sonra gözlerini kısıp sana baktı.
+> İşin kötüsü bu. Kapıdan girerken seni kirpiğine kadar görüyorum. Yanıma oturuyorsun, bulanıyorsun. Yaklaştıkça siliniyorsun. Ne yapacağız, sen hep kapıda mı duracaksın?
+- Parmağınla bak. Göbek bağı gibi. | 5 | (Baktı. Alın, kaş, burun, yavaş yavaş, işini bilen ellerle. Çenende durdu.) Tamam. Tıraş kötü. Gerisi aklımda.
+- Kapıda duramam. Bulanık idare et. | 4 | Ederim. (Yanağını yanağına koydu.) Bu kadar yakında zaten kimse kimseyi görmüyor. Gözü iyi olan da görmüyor.
+- Kapıda dururum, sen iyi gör yeter. | 1 | İyi niyetlisin. (İçini çekti.) İyi niyetli adam, gel otur şuraya, kapıdan cereyan yapıyor.

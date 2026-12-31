@@ -1,0 +1,59 @@
+# sofra1 | 0 | Yeni etek | sofra
+~ {ad} kapıda durdu. Eteği kapıdan geniş. Kenarında çemberler var, İspanya’dan yeni gelmiş.
+> Kimse kımıldamasın. Bunun bir usulü var. (Yan döndü, etek öbür yandan havaya kalktı.) Terzi “Madam, içinde yürümezsiniz, süzülürsünüz” dedi. Süzülüyorum. Şömineye doğru süzülüyorum, biri beni tutsun!
+- (Koş, elini ver.) | 4 | Ah, bir el! (Dengesini buldu, eli elinizde bir ölçü fazla durdu.) Uşaklarım üç kişi, üçü de etekten korkuyor. Siz korkmadınız.
+- Sağdan rüzgâr var, biraz sola! | 3 | Dümenci! (Sola kırdı, bir iskemle devrildi.) Sola çok. Paris’te modanın bedelini hep iskemleler öder.
+- Eski eteğiniz daha rahattı. | -2 | Rahat mı? Rahat şey yatakta olur dostum, sofrada olmaz. (Yelpazesini şak diye açtı.) Kim çağırdı bu adamı?
+~ Oturdu. Etek önünden havalandı, sofra örtüsünü, bir somunu ve lordun kaşığını da yanında kaldırdı.
+> Kocacığım, kaşığınız bende galiba, içeride bir yerde. Hayır, aramayın, terbiyeli olun. (Sonra yanındaki boş iskemlelere baktı.) Bu çemberler sağ olsun, bana en yakın oturan bile iki iskemle uzakta.
+- İki iskemle uzak ama manzarası iyi. | 4 | Tam bu uzaklık için boyandım zaten. (Çenesini ışığa doğru biraz kaldırdı.) Daha yakını için başka fırça gerekir.
+- Çemberi eğseniz biraz yaklaşırdım. | 3 | Eğilirse arkası kalkar, arkadaki piskopos tarikat değiştirir. Yerinizde kalın, sesinizi yaklaştırın.
+- Kumaş çok gitmiş buna. | -1 | On iki arşın! Siz bana bakıp arşın saydınız. (Kocasına döndü.) Tüccar mı bu bey?
+> Gelecek ay daha genişi çıkacakmış. Kapıları kırdırıyorlar. Kont Rochefort kırdırdı bile, karısı girdi, kont dışarıda kaldı, yer yokmuş.
+- Siz benim için kapıyı dar tutun. | 3 | (Yelpazenin arkasında bir gülüş, sesli olmayanından.) Dar kapıda biri ötekini beklemek zorundadır. Bakalım kim kimi bekleyecek.
+- Kont şimdi nerede yatıyor? | 3 | Ahırda diyorlar. Mutluymuş, atların modası değişmiyor diyormuş.
+- Sizinkini de lord kırdırır artık. | 0 | O mu? O duvarı bana yontturur. Kaşığını hâlâ istiyor, bakın, elini açtı.
+
+# sofra2 | 20 | Dirseğe övgü | sofra
+~ Sofrada şiir oyunu var. Herkes sırayla bir şeyi över. Lord, sakalını övdü. Kimse uyanık kalamadı.
+> Yeter kocacığım, sakal bile uzadı bu arada. Sıra konukta! Kaş övüldü, alın övüldü, el çoktan bitti. Kimsenin elinin değmediği bir konu verelim. Dirsek. Benimki. (Dirseğini masaya koydu.) Buyurun.
+- “Ey dirsek, köşesi güneş gören ev…” | 4 | Ev! (Dirseğine başka gözle baktı.) Yıllardır kapısını çalan olmamıştı. Devam edin, kiracı bulduk galiba.
+- “Ey dirsek, sen olmasan kol bir sopadır.” | 3 | Sopa! (Kahkahasını peçeteye bastırdı.) Kötü, ama doğru. Saray şairleri tam tersini yapar.
+- Dirseğin nesini öveyim ki? | -2 | Hiç mi bir şey bulamadınız? (Dirseğini geri çekti, yenini indirdi.) Demek o da pudra istiyormuş.
+~ Lord “Ben de överim,” dedi, “o dirsek yirmi yıldır kaburgama iner.” Sofra kahkahayı bastı.
+> En içtenini kocam söyledi, gördünüz mü! Kaburgası şahittir. (Kaş altından bir bakış attı, kocasına değil.) Şimdi sıra bende. Ben de sizin bir yerinizi öveceğim. Neresi olsun, kendiniz seçin, cesaret isterim.
+- Kulağım. Bütün akşam sizi dinledi. | 4 | “Ey kulak, zavallı, ağzına kadar dolmuş.” (Sustu, bir dize daha arandı.) Gerisini burada söylemem, kafiyesi uygunsuz çıktı.
+- Burnum. Kırıktır, idare edin. | 3 | “Ey burun, birine çok sokulmuşsun.” Kime sokuldunuz? Hayır, anlatmayın, dizem küçülür.
+- Beni karıştırmayın bu oyuna. | -3 | Karışmadan oturan konuğa biz tablo deriz. Duvarda yer var, çerçeveyi sonra buluruz.
+
+# gizli1 | 60 | Kadife maske | gizli
+~ {ad} yüzünde kara kadifeden bir maske, dimdik duruyor. Maskenin bağı yok. Konuşmuyor da.
+> Mm. Mmh mm mmm! (Maskeyi gösterdi, sonra ağzını. Maske, dişlerinin arasındaki bir boncukla duruyormuş. Konuşsa düşecek.) Mmm mm, mmh?
+- “Ne yakışıklısın” mı dediniz? | 4 | Mm! (Başını hayır diye salladı, omuzları sarsıldı, boncuk tıkırdadı.) Mm… mm. (Sonra elini şöyle böyle diye çevirdi.)
+- “Üşüdüm, yer açın” mı dediniz? | 3 | Mm-hm! (İki kere evet. Pelerininizin ucunu kaldırıp kendi kendini içeri davet etti.) Mmm.
+- Çıkarın şunu da insan gibi konuşalım. | -2 | (Maske öyle kaldı. Yalnız iki göz, uzun uzun baktı. O bakışta en az bir paragraf vardı.)
+> (Dayanamadı. Boncuğu tükürdü, maske eteğine düştü.) Yolda bir devriye selam verdi, “Mmm” dedim, adam “Emredersiniz Kontes” dedi! Hangi kontesim, bilmiyorum. Onun başına iş açtım galiba.
+- Kontes bu gece nerede acaba? | 3 | Umarım kendi buluşmasında, o da “ben Madam falancayım” diyordur. Paris’te ödeşiriz.
+- Maskesiz daha iyi görüyorum sizi. | 4 | Mumu biraz… Hayır, dursun. (Mumu itecekti, vazgeçti, elini kucağına koydu.) Görün bakalım, bu akşam cesurum.
+- Yolda konuşup tanınsaydınız! | -1 | Konuşmadım ki dostum, mırıldandım. Mırıltının adresi yoktur.
+~ Maskeyi eline aldın. İçi pudra olmuş, yanağının izi çıkmış. Kadife hâlâ ılık.
+> Takın. Hadi, takın! Boncuğu sildim. Yarı sildim. Ben bir şey söyleyeceğim, siz cevap veremeyeceksiniz. Yıllardır bir erkekle böyle konuşmak isterim.
+- (Tak, boncuğu dişine al.) Mm. | 4 | Yolda hep bu anı düşündüm. Üç kere geri döndüm, dört kere geldim. (Maskeye elini sürdü.) Şimdi çıkarın. Cevabı duymak istiyorum, hemen.
+- Takmam, sizi susturmanın yolu başka. | 3 | Öyle mi? (Yelpazesini aradı, evde kalmış, elini açıp yellendi.) Hangi yolmuş? Tane tane anlatın, geç anlarım bugün.
+- Üstünde pudra var, kaftan batar. | -3 | Batar. (Maskeyi aldı, içini kendine çevirdi.) Pudranın kabahati büyük, bir yanağa değmiş.
+
+# gizli2 | 72 | Galyard | gizli
+~ {ad} bir iki ses mırıldanıyor, ayağıyla tempo tutuyor. Seni görünce ayağını eteğinin altına sakladı.
+> Dün balo vardı. Kemancılar pavan çaldı, on iki kişi beni kaldırdı. Pavan yürümektir, biliyorsunuz, iki sıra hâlinde, cenaze gibi ama neşeli. Sonra galyard başladı. Zıplanır onda! On ikisi de bana bir iskemle getirdi.
+- On iki iskemleyi ne yaptınız? | 3 | Birine oturdum, on birine dargındım. (Güldü, sonra gülüşü ağzında biraz fazla kaldı.) En yumuşağını seçmişler bir de.
+- Ben sizi galyarda kaldırırdım. | 4 | “Kaldırırdım” kolay, dostum. Müzik uzakta, iskemle yok. (Ayağının ucu eteğin altından yeniden çıktı.) Nerede bu cesaret?
+- İnce düşünmüşler, yorulmayın diye. | -3 | İnceydi. Kadife minderliydi. (Eldivenini çekiştirdi.) Siz de getirmişsiniz bir tane bana, sesinizin içinde.
+> Ben o dansta şamdan söndürürdüm. Ayağımla! Bunu anlatsam “ah, ne zamanlardı” diyorlar. Zaman değildi, bendim o. Bacak da aynı bacak. Biraz gıcırdıyor, onun da ritmi var.
+- Şamdan burada. Söndürün bakalım. | 4 | (Muma baktı, size baktı, eteğini iki eliyle tuttu.) Tavan alçak mı? Neyse. Siz arkamda durun. Düşersem uşağa “sıçradım” deyin.
+- Bir şamdan için kendinizi incitmeyin. | -1 | Bakın, on üçüncü iskemle geldi. (Yine de güldü, iyi huyluydu bu akşam.) Kaldırın onu, ayağıma dolanıyor.
+- Hangi adımla başlanır, öğretin. | 4 | Sol, sağ, sol, sağ, havada bir ömür, sonra yere. (Elinizi beline koydu.) Bu el süs değildir, orada iş görür.
+~ Beş adım, bir sıçrayış. Terliği ayağından fırladı, karanlıkta bir yere çarptı. Nefes nefese sana tutundu.
+> Gördünüz mü! Yarım karış! Hayır, bir karış! (Saçından iğneler düşüyor, tokası omzunda.) Bakmayın, dağıldım. Bakın, bakın, neden bakmıyorsunuz? Kalbimi dinleyin, galyarda devam ediyor o.
+- (Terliği bul, ayağına giydir.) | 4 | (Bir eli omzunuzda, tek ayak üstünde sallandı.) On iki şövalye iskemle getirdi. Siz terlik getirdiniz. Paris bunu duymasın, moda olur.
+- Dağılmış hâliniz daha güzel. | 3 | Bunu söyleyen yatmadan önce aynaya bakmamış demek. (Tokasını size verdi.) Saklayın. Toplanmam uzun sürsün.
+- Dinlenin artık, soluğunuz kesildi. | -1 | Kesilmedi, bekliyor. (Saçını iki elle topladı.) Peki, pavan. Yanımda ağır ağır yürüyün öyleyse.

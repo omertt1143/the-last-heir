@@ -1,0 +1,8 @@
+sonra 3
+> Ek rapor. Lüzumsuz. Yine de yazıyorum.
+> Ateşler söndü, nöbetler normal. Kuzey kulesi, iki numaralı top, görev dışı. Sebep: leylek. Namlunun ağzına yuva yapmış. Bir gecede. Çavuş “atalım mı” dedi. “Topu mu, kuşu mu” dedim. Cevap veremedi. Kuşu deftere yazdım. Tayını günde üç kurbağa.
+> Askerler her sabah kuleye çıkıp selam duruyor. Kuş da gagasını takırdatıyor. Kaledeki en düzgün selam bu. Vaiz uğur dedi, topçu ağladı, kethüda yumurtaları saydı, iki kere saydı, dört.
+> Leylek tek geldi. Eşi beş gün sonra. Beş gün o yolun üstüne baktı, kımıldamadan. Emir vermedim, kendi bakıyor. Bir ara ben de baktım, aynı yola. Teftiş içindi. Seninle ilgisi olup olmadığını araştırıyorum.
+- Araştırma bitince haber ver, yoldayım.|4|Araştırma sürüyor. İlk bulgu: leylek takırdayınca kapıya baktım. İkinci bulgu yok. Sen geleceksin diye yol kumlandı. Yolun zaten kuma ihtiyacı vardı.|f+
+- Üç kurbağa az, dörde çıkar.|3|Dörde çıktı. Kuş kabul etti, kurbağacı çocuk iki akçe istedi. İkisini de onayladım. Levazımdan anlıyorsun.|c+
+- Topun içinde kuş olmaz, indir yuvayı.|-3|İndirmedim. Karşıdan gören boş top sanıyor, bu da bir hiledir. Dört yavru çıktı. Tekliflerini bundan sonra yazılı ver.|u+

@@ -1,0 +1,8 @@
+sonra 1
+> Bugün hakkınızda dava açıldı! Şaşırmayın, sessizce oturun ve okuyun. Son gelişinizde bizim sokaktan geçmişsiniz. On yedi kapının on dördü şikâyetçi.
+> Assunta’nın ifadesi: “Adam çabuk geçti, tencereyi ocaktan alana kadar sırtını gördüm.” Carmela’nın ifadesi: “Ben iki tane gördüm, ikisi de çabuktu.” Don Ciro’nun ifadesi: “Karım pencereden sarktı, çorba yandı, zararım bir tencere fasulye.”
+> Karşı tanık bir tek kocam oldu, “Adam yürümüş işte” dedi. Yuhaladılar. Uşak kaçırdı içeri.
+> Karar: Davalı aynı sokaktan bir daha geçecek, bu kez yavaş. Balkonun hizasında duracak, ayakkabısını bağlayacak. Bağı çözük değilse çözecek. Hâkim bu davada tarafsız mıydı? Hâkim o gün balkonda fesleğen suluyordu, saksıya koyduğu su aşağıya taştı, artık kimin ıslandığını ben söylemeyeyim.
+- Islanan bendim. İki ayakkabımı da çözerim.|4|İki ayakkabı! Sokak bayram etti, saat tutanlar var. Ben tarafsız kalmak için fesleğeni şimdiden suladım. Bol suladım, yine taşacak.|f+
+- Don Ciro’ya fasulyenin parasını yolluyorum.|3|Don Ciro paranızı aldı, fasulye almadı, karısına kurdele almış. Karısı pencereden hâlâ sarkıyor ama artık kurdeleyle.|c+
+- Karara uymuyorum, arka sokaktan geçerim.|-2|Arka sokakta kız kardeşim oturur. Onun da balkonu var. Kararları benden serttir, su yerine leğeni atar.|u+

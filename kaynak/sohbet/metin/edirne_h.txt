@@ -1,0 +1,63 @@
+# sofra1 | 0 | Tuzluk | sofra
+~ Sofranın ucunda {ad}. Dudağı kımıldıyor ama ses gelmiyor. Tabağının yanında avuç kadar bir defter var.
+> Tuzu istedim. Üç kere. Birincisinde siz öksürdünüz, ikincisinde bey güldü, üçüncüsünü ben de duymadım.
+- (Tuzluğu uzat.) Dudağınızdan okudum. | 3 | Dudağımdan mı? (Peçeteyi ağzına götürdü.) Demek bu sofrada ağzımdan çıkmayana da dikkat edeceğim.
+- Biraz yüksek söyleseniz duyardık. | -1 | Yüksek söyledim. Yükseği bu.
+- Dördüncüyü benim kulağıma isteseydiniz. | 2 | Kulağınız dört tabak uzakta. (Tuzluğa baktı.) Saydım da söylüyorum.
+> Misafirin ne yediğini yazarım. Kadı iki kepçe. Müderris bir kepçe, üstüne üç kere “az daha”. Size de satır açtım, boş duruyor. Tabağınıza bakmıyorsunuz ki yazayım.
+- Nereye bakıyormuşum? | 3 | Ciğerin biraz sağına. (Ciğerin sağında kendisi oturuyordu.)
+- Yazın: iki kepçe, bir tebessüm. | 2 | Tebessümün okkası kaça, hangi sütuna koyayım? (Kalem yine de oynadı.)
+- Misafirin lokması sayılır mı hiç? | -2 | Yarın aynı yemek önünüze gelmesin diye yazılır. (Defteri kapattı, üstüne ekmek sepetini koydu.)
+~ Ciğer tepsisi döndü dolaştı, ikinizin arasında durdu. İki dilim kalmış, biri açıkça daha büyük.
+> Büyüğü siz alın, küçüğü ben. Sonra “eşit bölündü” yazarım. Defter bende, kim itiraz edecek?
+- Ben ederim. Büyüğü size. | 3 | İtiraz kabul. (Aldı, böldü, yarısını tabağınıza bıraktı.) Şimdi hangisi kimin, ben bile karıştırdım.
+- Kura çekelim. | -1 | Kura olmaz! (İki baş döndü, sesi ilk kez duyulmuştu.) …Ciğer soğur, diyorum.
+- Defteriniz yalan da yazıyor demek. | 1 | Yuvarlıyor. Yalan başka, yuvarlamak başka. Dirhemle aralarında fark var.
+
+# sofra2 | 20 | Kumaşçının kulağı | sofra
+~ Üstünde nar kabuğu renginde yeni bir entari var. Kolunu tabaktan uzak tutuyor, sosa değmesin diye.
+> Bakmayın öyle, ucuza aldım. Bezzaz yüz yirmi dedi. Ben “çok” dedim, duymadı. “Yüz mü diyorsunuz hanım?” Bir daha “çok” dedim. “Doksan ha, insaf!” Yetmişte ağlayacaktı, ödedim.
+- Yani hiç pazarlık etmediniz. | 3 | Etmedim. Adam kendi kendine etti. Ben yalnız dudağımı oynattım. (Gözü parladı, çok övünüyordu.)
+- Yüz yirmi verseniz de yakışırdı. | 2 | Verseydim böyle yakışmazdı. Elli akçe var bu duruşta. (Kolunu bir parmak size doğru çevirdi.)
+- Zavallı bezzazın hakkı geçmiştir. | -1 | Kırk beşe almış, defterini gördüm. Zavallı değil o. Siz de ona bakmayın, çorbanıza bakın.
+~ Kapı yanındaki sazlar coştu. Herkes bağıra bağıra konuşuyor. {ad} rahat rahat arkasına yaslandı.
+> En sevdiğim yer burası. Saz çalarken ne söylesem kimse duymaz. Az önce size bir şey söyledim mesela.
+- Ne söylediniz? | 1 | “Sahan soğudu” dedim. (Sahandan duman çıkıyordu.)
+- Duydum. Ben de aynı fikirdeyim. | 4 | Duymadınız. …Duydunuz mu? (Entarisi nar kabuğuydu, boynu da ona uydu.) Şu saz niye sustu şimdi!
+- Sofrada fısıldamak hoş olmaz. | -2 | Fısıldamadım, konuştum. Benimkiler böyle. (Su istedi. Suyu da kimse duymadı.)
+> Sıra sizde. Saz bitmeden siz de bir şey söyleyin. Ama benim sesimle, onlar duymasın. Duyulursa kaybedersiniz.
+- (Dudağını oynat.) O renk aklımda kalacak. | 3 | (Kaşığını yanlış kâseye daldırdı.) Renk mi dediniz, ekmek mi? Ben renk sayıyorum. İki akşam sayarım.
+- Kaybedersem ne ödeyeceğim? | 2 | Bir ciğer dilimi. Büyüğünden. Alacağımı unutmam, bilen bilir.
+- Beyiniz bize bakıyor. | 0 | Kavuna bakıyor. Kavun arkamızda. (Yine de bir karış geriye çekildi.)
+
+# gizli1 | 60 | Üç adım geri | gizli
+~ {ad} pelerinini çözmedi. Elini boğazına götürdü, bir iki kere boşa yutkundu.
+> Yol boyu kendime söz verdim, burada kimse yok, bağıracağım diye. Şimdi bağırıyorum. İşitiyor musunuz? Bu, bağırmam.
+- Ben işitiyorum. Bana yetiyor. | 3 | Size yetiyor çünkü dibimdesiniz. Dört parmak var aramızda. (Ölçtü.) Üç.
+- Neden bağırasınız ki? | 1 | Evde odadan odaya “neredesin” diye sesleniyorlar. “Buradayım” diyorum. Bir daha sesleniyorlar. Akşama kadar buradayım ben.
+- Sesiniz işinize yarıyor, kumaş aldınız. | -1 | Bezzazda yarıyor. Merdivende yaramıyor. Dün iki hizmetçi odaya girdi, beni görünce çığlık attı. Kapıyı çalın demiştim, içeriden.
+> Şöyle yapalım. Siz üç adım geri gidin. Ben adınızı söyleyeceğim. Duyarsanız olduğunuz yerde kalın. Duymazsanız bir adım yaklaşın.
+- (Geri git, dinle, bir adım yaklaş.) | 3 | Duymadınız ha? İyi. Yani kötü. Bir daha söylüyorum. (Bu sefer daha da kısık söyledi, bile bile.)
+- Hiç duymadım. (Üç adım birden yaklaş.) | 4 | Oyunda hile var. Üç adım aldınız, bir hakkınız vardı. İkisini yazıyorum, borç. (Geri çekilmedi.)
+- Duydum. (Yerinde kal.) | 0 | Duydunuz mu gerçekten? Kulağınız ne iyiymiş. (Biraz bozuldu, eteğini düzeltti.) Keşke az iyi olsaydı.
+~ Dışarıda bir at kişnedi. {ad} kolunuza yapıştı. Sonra eline baktı, kolunuzda unuttu.
+> Korktum da ses çıkaramadım, gördünüz mü? Ağzım açıldı, boş. Biri beni kaçırsa “imdat” diyemem, adam “bir şey mi dediniz hanım” der.
+- O zaman kolumu sıkın, ben bağırırım. | 4 | (Sıktı.) Böyle mi? …Bağırmayın! Denedim yalnız. (Güldü, omzunuza doğru, nefesi duyuldu.) Bir daha deneyeyim.
+- Ben kaçırsam “bir şey mi dediniz” demem. | 3 | Demezsiniz, sizin kulağınız çalışıyor. İşinize gelmezse duymazsınız, onu da az önce gördük.
+- Size bir çıngırak almalı. | -2 | Kuzuya takarlar onu. (Elini kolunuzdan aldı.) Şakaydı, anladım. İkinci kere anlatmayın.
+
+# gizli2 | 72 | Dört yıllık şişe | gizli
+~ {ad} geldiğinde nefes nefeseydi. Kuşağından katlanmış bir kâğıt çıkardı, mumun altına tuttu.
+> Bu gecenin hesabını çıkardım. Dinleyin. Arabacıya iki akçe. Pelerinin ucu çiviye takıldı, bir akçe. Komşuya bir yalan, onu paraya çeviremedim. Gelir hanesi boş. Doldurun, buyurun.
+- Gelir: bir misafir, sabaha kadar düşünecek. | 4 | (Kalemi yoktu, tırnağıyla kâğıdı çizdi.) Yazdım. Alacak tarafına. Sizi alacaklı yazmak hoşuma gitti.
+- Pelerinin parasını ben vereyim. | -2 | Olmaz. O kâğıt şakaydı, para girince tadı kaçtı. (Katlayıp geri soktu.)
+- Yalanı kaça yazardınız? | 2 | Pahalıya. Komşum sevdiğim kadındır. “Başım ağrıyor” dedim, ıhlamur yolladı. Şimdi ıhlamur da borç.
+> Şu şişeye bakın. Gül yağı. Dört senedir mühürlü. İyi bir gün gelsin, açayım diyorum. Bayram geldi, “daha iyisi olur” dedim. Kuzenimin düğünü geldi, “kalabalıkta ziyan olur” dedim. Geçen hafta ışığa tuttum. Yarıya inmiş. Açmadan bitiyor.
+- Kapağı bozuktur, mumcuya gösterin. | -1 | Kapağı sağlam. (Şişeye baktı.) Ben ne anlatıyorum, siz ne tamir ediyorsunuz.
+- Bu akşam iyi bir gün mü? | 4 | Bilmem, daha bitmedi. (Tırnağını mührün kenarına koydu, size bakıyordu.) Şimdilik fena gitmiyor.
+- Ben de kilerde bir testi pekmez eskittim. | 2 | Ekşidi mi? Ekşimiştir! (Kısık kısık güldü.) Söylemeyin, benim kilerimde de iki tane var. Hâlâ bekliyorlar.
+~ Mühür çıt diye kırıldı. Koku ikinizin arasında durdu. {ad} şişeye telaşla baktı, sanki geri kapanacaktı.
+> Açtım. Açtım mı? Bir damlası bir akçe bunun. (Bileğine bir damla koydu, durdu, bir tane daha koydu.) İki. Bu gece müsrifim. Uzakta durmayın, uçup gidiyor, parasıyla.
+- (Eğil, bileğini kokla.) Ziyan etmeyelim. | 4 | (Bileği elinizde kaldı.) Nabzım hızlı, ona bakmayın. O masraf değil. …Bir damla daha koysam mı?
+- Bir damlası da benim olsun. | 3 | Yakanıza. (Parmağıyla sürdü, işi bittiği hâlde yakanızı bırakmadı.) Sabah biri sorarsa bahçeden geçtim deyin.
+- Kapatın da bir dahakine kalsın. | 0 | Bir dahakine. Tabii. Benim cümlem o. (Kapattı. Kırık mührü avucunda tuttu, atacak yer bulamadı.)

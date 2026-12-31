@@ -1,0 +1,7 @@
+sonra 3
+> Bugün kızgın değilim. Nereye gitti bilmiyorum, aradım, bulamadım, siz mi aldınız?
+> Kar yağdı, ilk kar. Annem “dışarı çıkma” dedi, çıktım. Kâhyanın köpeğine eldiven giydirdim, dört tane, hepsi ayrı renk, artan yünlerden. Avluda ayağını kaldıra kaldıra yürüdü, bir beyefendi gibi. Annem pencereden gördü, gülmemek için perdeyi kapattı. Perde sallanıyordu ama.
+> Elim boş durmuyor, bir çift daha başladım. Büyük. Köpeğe değil. Ölçüsünü bilmediğim için elimi iki kere yan yana koydum, bir adamın eli bu kadar olur mu? Sonra bir süre kendi elime baktım öyle, aptal gibi.
+- Benim elim kadarsa ölçüyü yerinde alın.|6|Yerinde ölçü… Mektubu ocağın başında okudum, yüzüm ondan yandı. Ateştendir.|f+
+- Köpek eldivenleri yedi mi?|4|İkisini yedi. Kırmızıyla yeşili. Mavileri saklıyor, onları sevdi demek.|c+
+- Yün pahalıdır, köpeğe yazık etmeyin.|1|Artan yündü. Yazmıştım artan yün diye.|u+

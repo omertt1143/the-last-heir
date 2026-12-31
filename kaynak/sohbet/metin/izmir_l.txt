@@ -1,0 +1,62 @@
+# gun | 0 | İncir çevirmek | 
+~ Damda hasırlar serili, üstlerinde yüzlerce incir. {ad} dizlerinin üstünde, her birini tek tek ters çeviriyor.
+> Kusura bakma, dönüyoruz. (Bunu incire söyledi. Sonra seni gördü.) Sana da merhaba. Günde iki kere çevrilir bunlar, yoksa bir yanları küsüyor. Deli deme, sen de bir hasır al.
+- Hangisi küsmüş, göster. | 4 | Şu, en baştaki. Dün unuttum onu, bak nasıl büzülmüş. Sen çevir, belki yabancıya nazlanmaz.
+- (Çömel, sırayla çevirmeye başla.) | 3 | Ne güzel elin var. Yani, incire göre güzel. Bastırmıyorsun. Çok kişi bastırır da çekirdeği ağlar.
+- İncirle konuşuyorsun, farkında mısın? | 0 | Farkındayım. O değil galiba, ondan rahat konuşuyorum ya.
+~ Bir eşekarısı geldi, incirleri dolaştı, sonra onun saçına kondu. {ad} kıpırdamayı kesti.
+> Orada mı hâlâ? Kovma, ayıp olur, belki yolunu şaşırdı. (Dudağını oynatmadan konuşuyor.) Yalnız biraz çabuk kovma. Yani kov ama kibarca.
+- (Eğil, saçına usulca üfle.) | 5 | (Arı gitti. O hâlâ kıpırdamıyor.) Gitti mi? Gitmediyse bir daha üfle. Gittiyse de… yok, neyse, gittiyse gitmiştir.
+- Kıpırdama, incir kokuyorsun, ondan geldi. | 3 | Akşama kadar koktum bugün. Sen de kokuyorsun artık. Bir arı da sana gelirse adil olur.
+- Bir arıdan ne olacak? | -1 | Sokarsa ölüyormuş zavallı, dadım derdi. Ben ondan korkuyordum, kendimden değil.
+> Deniz karardı, bak, yağmur geliyor. Hepsini içeri taşımamız lazım. Kırk tepsi. Annem misafire iş yaptırılmaz der ama annem şimdi aşağıda, ben yukarıdayım. Sen de iki kolluydun, değil mi?
+- İki kollu, sekiz tepsilik. | 4 | (Yığdıkça gülmeye başladı.) Yalnız gözlerin görünüyor artık. İyi yerin kaldı. Yürü, basamağı ben söylerim.
+- Önce şu küskünü kurtaralım. | 3 | Onu cebime koydum bile. Bu akşam yiyeceğim, helalleştik. Yarısı senin olsun, sen çevirdin.
+- Biraz ıslansalar ne olur? | -2 | Ekşir. Kurtlanır. Bir de sorarlar bana kışın, neredeydin diye. İncirin hafızası iyidir, benimki değil ama onunki iyi.
+
+# nese | 28 | Toprak kutusu | 
+> Sana hazinemi göstereyim mi? (Minderin altından tahta bir kutu çıkardı, kapağı bir iple bağlı.) Bahçeden, duvar dibinden, kuyudan çıkanlar. Annem çöp diyor. Bir şey seç, sahibini bulalım.
+- (Kırık bir tarak al.) | 3 | İyi seçtin. O kadının saçı çok gürmüş, dişini kırmış. Tarağı da kızıp kuyuya atmış. Akşama da pişman olmuş, bence.
+- Şu tek düğmeyi istiyorum. | 3 | Ötekiler ceketle gitmiş. Bir adam aceleyle soyunup yüzmeye girmiş. Çıkmıştır, çıkmıştır, ben onu hep çıkarıyorum.
+- Annen haklı, bunlar çöp. | -2 | Olabilir. (Kapağı yarıya kadar kapattı.) Ama çöpün de bir evi oluyor, bu kutu onların evi.
+~ Dipten yeşermiş bir sikke çıkardı, tükürüp koluna sildi. Üstünde kocaman burunlu bir adam yüzü var.
+> Buna çok gülüyorum. Şu burna bak! Adama “seni paraya basacağız” demişler, o da yan dönmüş, burnu sığsın diye. (Sikkeyi yüzünün yanına tuttu, bir ona bir sana baktı.) Yan dönsene bir.
+- (Yan dön, burnunu kaldır.) | 4 | (Kahkahasını iki eliyle bastırdı.) Aynı! Yok, seninki daha güzel. Ama aynı kibir! İkinizi yan yana cebimde taşıyabilirim.
+- Benimki kaç akçe eder? | 4 | Senin burnun mu? Bozdurmam ben onu. Bozdurulmaz yani, geçmez. (Kulağının ucu kızardı.) Sikkeyi diyorum.
+- Ben kimseye benzemem. | 0 | Herkes öyle der. Bu da öyle demiştir, sonra bin kişinin cebinde gezmiş.
+> Kutuya bugünden bir şey koyuyorum ben, her yaz. Sonra gömüyorum. Çok sonra biri kazsın, bir kız bulsun, “kiminmiş bu” desin. Geçen yıl bir çorap koydum. Kız ona ne uyduracak acaba! Bu yıl sen ver bir şey.
+- (Bir düğmeni koparıp ver.) | 4 | (Kutudaki eski düğmenin yanına dizdi.) Kız diyecek ki bu adam birinin yanında çok oturmuş. Doğru da diyecek. Otur biraz daha.
+- İkimizden birer tel saç koyalım. | 4 | Karışır onlar kutuda. (Çabucak bir telini çekti, “ah” dedi.) Seninkini ben çekeyim. Canını acıtmam. Biraz acıtırım.
+- Üstümde fazla bir şey yok. | 0 | Olsun. Ekmek kırıntısı varmış sakalında, onu koyarım. Kız da seni kuş sanır.
+
+# dert | 12 | Olur dedim | 
+~ {ad} kucağında üç kedi, önünde bozuk bir ud, elinde yarısı örülmüş kocaman bir çorapla oturuyor. Yüzü asık.
+> Hayır diyemiyorum ben. Bu kediler komşunun, “bir gece dursun” dedi, kış geçti. Udu halamın kızı bıraktı, öğret dedi. Ben ud bilmem ki! Çorap kâhyanın kayınbiraderine. Adamı hiç görmedim.
+- Ayağı bu kadar büyük müymüş? | 2 | Ölçü yolladılar, bir ip. İki ayağının toplamı mıydı sormadım. Sormaya da utandım. İkisini birden sokar artık.
+- Kedinin birini bana ver. | 3 | Sahiden mi? Yok, veremem, bu kız kardeşi, ötekiler ağlar. Gördün mü, kedilere de hayır diyemiyorum.
+- Hayır dersin, biter. | -1 | Sen der misin? Kolaydır sende. Benim ağzımda “ha” ile başlıyor, “hay hay” diye bitiyor.
+> Geçen gün annem sordu, “bu mavi kumaş sana yakışır mı” dedi. Hiç sevmem o maviyi. Yakışır dedim. Dört elbise kesildi! Dört! Şimdi dolabı açınca deniz görüyorum, içinde ben yokum.
+- Çalışalım. Ben isteyeyim, sen hayır de. | 5 | Olur. (Durdu.) Ah! Daha başlamadan. Hay… Baştan alalım, bu sayılmadı.
+- Maviyi kediler tırmalamış desen? | 3 | Üçü birden mi? (Kedilere eğildi, fısıldadı.) Duydunuz mu, size bir iş çıktı. Dört elbise, gece vakti.
+- Mavi de fena renk sayılmaz. | -1 | Güzel tabii. Evet, güzel. Bak yine oldu, sana da evet dedim. Sevmiyorum işte maviyi!
+~ Çorabı bıraktı, dik oturdu, bir sınava girer gibi ellerini dizine koydu.
+> Hadi sor bana bir şey. Zor olsun. Hayır diyeceğim. Kedi mırıldanınca bile. Bak, kaşımı da çattım, çatılmış mı?
+- Elini tutmayayım mı? | 4 | Hayır! (Gözleri büyüdü.) Dur, ben neye hayır dedim şimdi? …İlk hayırım bu benim. Geri almıyorum.
+- Bu çorabı bana da örer misin? | 2 | Ha… hayır. Hayır! Oldu! (Alkışladı.) Üşüyor musun peki? Üşüyorsan örerim. Yandı bizim iş.
+- Artık gideyim mi? | 3 | Hayır. (Çok çabuk söyledi. Kediler başını kaldırdı.) Bak bu kendiliğinden çıktı, hiç zorlanmadım. Tuhaf.
+
+# flort | 45 | Testiye söylemek | f b
+~ Masada bir su testisi duruyor. {ad} testinin kulpuna eğilmiş, sana bakmadan fısıldıyor.
+> Testi, şu adama söyle, bugün çok yakışıklı olmuş. Ben söyleyemem, dilim dolanıyor. Sen toprak yüzlüsün, kızarmazsın. (Testiyi masada sana doğru iki parmak itti.)
+- Testi, ona söyle, duymadım, yaklaşsın. | 5 | (Bir sandalye yakına geldi. Sonra bir tane daha.) Testi, de ki, geldi. Testi, de ki, sağır mıymış bu adam?
+- Testi, o da çok güzel, haberi var mı? | 4 | Yokmuş. Testi öyle diyor. Aynası söylememiş, annesi “doğru otur” demiş yalnız.
+- Bana söylesene, testi ne anlar? | 0 | (Doğruldu.) Bugün… hava açık. Bak, olmuyor. Testi alınmadıysa ona döneyim ben.
+> Testi, sor bakalım ona, yolda beni düşünüyor muymuş. Uzun uzun değil, arada. Eyer sıkarken meselâ. Ben onu düşünüyorum da, çorabımın tekini kuyuya düşürdüm bu yüzden.
+- Testi, eyeri unuttum, atla yan gittik. | 4 | (Testiye sarılıp güldü, suyun birazı koluna döküldü.) Düşmüş mü, sor! Yarası varsa göstersin, ötekine, yani bana.
+- Testi, gece olunca düşünüyorum onu. | 4 | (Parmağını testinin ağzında gezdirdi.) Testi, o sözü içine al, dök gitme. Ben sonra gelir içerim oradan.
+- Testi, bu soru biraz ağır oldu. | -1 | Ağır mı? Testi, sen de ağırsın zaten, dolusun. Peki, geri aldık. Ben suyu tazeleyeyim.
+~ Testiyi kaldırdı, içindeki suyu bardağa döktü, son damlasına kadar. Boş testiyi yere, masanın altına koydu.
+> Gitti arkadaş. (Aranızda artık bir şey yok, dizleriniz değiyor.) Şimdi doğrudan konuşacağız. Ne diyordum ben ona? Sana. Sana ne diyordum? Yüzünü bu kadar yakından görmemiştim, unuttum hepsini.
+- Yakışıklı diyordun. Oradan devam et. | 4 | Evet, o. Hâlâ öylesin. (Gözünü kırpmadı.) Dilim de dolanmadı. Testiye haber versek mi? Sonra. Sonra veririz.
+- (Bir şey deme, elini uzat.) | 4 | (Elini eline koydu, parmak parmak yerleştirdi.) Islak, testiden. Kurusun böyle. Acelemiz yok, İzmir’in havası geç kurutur.
+- Testiyi geri getireyim istersen. | 1 | Getirme! Dinler o. (Ayağıyla biraz daha uzağa itti.) Kulpu var, iki tane, ikisi de kulak.

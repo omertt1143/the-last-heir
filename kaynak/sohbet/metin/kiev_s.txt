@@ -1,0 +1,63 @@
+# gun | 0 | Korkuluk | 
+~ Bostanda {ad} iki sopayı çaprazlamış, bağlıyor. Yanında saman dolu bir gömlek, başsız. Üç karga çitte, seyrediyor.
+> Geçen yılkini kargalar sevdi. Omzunda uyudular. Yüzü iyi çıkmıştı ondan. Bu sefer suratsız olacak. Bir gel, karşıma geç, sana bakıp yapayım.
+- Suratsız mıyım ben? | 3 | Yoldan gelince öyle. Çorbadan sonra geçiyor. Çorbadan önce bitireyim şunu, dur.
+- (En kötü suratını yap.) | 4 | (Bir karga uçtu.) İşte! Tut onu, bozma! Kömür nerede… Bozma dedim, gülüyorsun, iki kaşın da gitti.
+- Karga da yesin canım, birkaç çekirdek. | -1 | Birkaç çekirdek on kök eder. Hesabı sana getireyim, kargaya getiremiyorum.
+> Şapka lazım. Handa unutulan var bir tane, ama temiz adamınmış, karga ondan korkmaz. Seninki olur. Ter kokuyor, uzaktan bile. Ver.
+- Al, senin olsun. | 4 | Benim değil, onun. (Korkuluğun başına koydu. Sonra aldı, kendi başına koydu, bir baktı, geri verdi.) Bana büyük. Sıcakmış içi.
+- Şapkamı vermem, güneşte kalırım. | 0 | Gölgede dur o zaman. Gölgede iş yok ama. İşi olmayan da şapkasını verir bizde.
+- Ter kokusunu uzaktan mı aldın? | 3 | Rüzgâr getirdi. Rüzgâr her şeyi getiriyor. Ben ne yapayım, burnumu mu kapatayım bütün gün.
+~ Korkuluk dikildi. Senin boyunda, senin şapkanla, bir omzu düşük. Kargalar gitti, {ad} gitmedi.
+> Omzunu da benzettim. Hangi omuzdu diye bakmadım, elim biliyormuş. (Yakasını düzeltti korkuluğun, düğmesini ilikledi.) Şimdi pencereden bakınca seni bostanda görürüm. Karga için iyi.
+- Sana da selam versin sabahları. | 4 | Kolunu kaldırırım, ip bağlarım, çekerim. (Durdu.) Deli derler. İpi ince alırım, görünmez.
+- Beni özlersen onunla konuş. | 3 | Özlemem. Konuşurum. İkisi ayrı şey. O cevap vermez, o bakımdan daha iyi senden.
+- Yarın şapkamı almaya gelirim. | 1 | Yarın alma, kargalar daha alışmadı. Öbür gün de alma. Şapka satan var çarşıda.
+
+# nese | 12 | Komşunun kavunu | 
+~ Gece. {ad} çitin dibinde çömelmiş, eteğinde çamur. Sana “eğil” diye işaret ediyor.
+> Mikola Dede’nin kavunu. Bizde de var kavun, on sekiz tane, evet, tatlı da. Çalınan başka oluyor. Her yaz bir tane alırım. Bir tane. Hesabı bellidir.
+- Hangisi? Göster. | 4 | Üçüncü sıra, sapı kurumuş olan. Vurunca tok ses verecek. Vurma ama, köpek duyar. Kokla.
+- Hancının kızı hırsız çıktı. | 2 | Hırsız sayan adamın kavununu sulamaz. Geçen ay sırtı tutuldu, ben suladım bunları. Bir kere daha söyle, sen girersin.
+- Parasını verip alalım gündüz. | -2 | Alalım. Gündüz bir de kaşık getirelim, tabak getirelim. Sen handa bekle istersen.
+~ Sıraların arasında sürünüyorsunuz. Kulübenin kapısı açıldı, bir fener, bir öksürük.
+> Yat! (Seni ensenden bastırdı, burnun kavun yaprağında, onun da yanında.) “Kim var orada?” der. Cevap verme. Her yıl cevap veresim gelir.
+- (Tavşan gibi eşele.) | 4 | (Dede bağırdı: “Tavşan, üçüncü sıradaki olgun!”) …Biliyor. Kaç yıldır biliyor bu adam? Ben ne sürünüyorum o zaman?
+- (Kulağına:) Saçında salyangoz var. | 3 | Kalsın. Kıpırdama. (Biraz bekledi.) Hangi tarafta? Al onu. Yavaş al. …Aldın mı? Elin orada duruyor daha.
+- (Kalk, kaç.) | 0 | (Köpek peşine düştü, senin peşine.) İyi oldu, ben rahat rahat seçtim. Paçan yırtılmış, dikerim. İğnem de var, kavunum da.
+> (Han duvarının dibinde kavunu dizine vurup kırdı.) Kaşık yok, el var. Suyu dirseğe akar, onu yalamak ayıp, onu herkes yapar. En ortası senin. Al, fikrimi değiştirmeden.
+- Ortasını bölüşelim. | 4 | Ortası bölünmez. (Uzattı, sen bir ucundan ısırdın, o öbür ucundan. Alnınız değdi.) Bölünüyormuş. Çekirdeğini yutma.
+- Çenen parlıyor kavundan. | 4 | Ay ışığıdır. (Elinin tersiyle sildi, daha çok bulaştı.) Gülme. Seninki de parlıyor. Silmem ama, sormadan silmem.
+- Bizim kavun daha tatlıydı. | -1 | Senin kavunun yok. Atın var, tozun var. Kabuğunu keçiye ver giderken.
+
+# flort | 28 | Bal ekmeği | f b
+~ Hanın ortasında tavandan bir ip sarkıyor, ucunda ballı yuvarlak bir ekmek. Gençler çevrede, {ad} elinde is dolu bir tabak tutuyor.
+> Oyun kolay. Fırın küreğine at gibi bineceksin, gelip ekmeği ısıracaksın. El yok. Gülersen yüzüne is sürerim. Gülmezsen ekmek senin. Kimse yiyemedi daha, ben başında durunca.
+- (Küreğe bin, kişne.) | 4 | (Gençler yıkıldı. O dudağını içeri çekti, tabağı iki eliyle tuttu.) Ben gülmem, ben sürenim. Koş, atın acıkmış.
+- Ne yapıyorsun da gülüyorlar? | 3 | Bir şey yapmıyorum. Bakıyorum. Kasap bir bakışta gitti. Sen bir gel, seninki iki bakış sürer belki.
+- Bu yaşta kürekle at mı olunur? | -2 | Olunmaz. Şurada dedelerin sırası var, ocağın yanı. Diz örtüsü de veriyorlar.
+> (Ekmeğin tam yanında duruyor, kaşını bile oynatmadan.) Atın topal. Eyerin eğri. Geçen gelen üç adım yaklaştı, balı görünce ağladı. Senin de burnun balın içinde şu an.
+- (Gülme. Gözünün içine bak.) | 4 | Gülmüyorsun. (Tabak biraz eğildi, is eteğine döküldü.) Niye gülmüyorsun? Gülmen lazımdı burada. Bana öyle bakma, sıra bende değil.
+- (Ekmeği bırak, onun kulağına kişne.) | 5 | (Koca bir kahkaha kaçtı ağzından, handa ses kesildi.) Yok! Olmadı! Ben sayılmam! Kim sayıyor! …Sürün, sürün, hadi, kural kural.
+- (Kahkahayı bas.) | 3 | Erken gittin! (Beş parmağını ise batırdı, ilk parmağı burnuna, ikincisi yanağına koydu, üçüncüde yavaşladı.) Bitmedi daha. Dur.
+~ İkinizin de yüzü is içinde. İp hâlâ sallanıyor, gençler başka oyuna geçti.
+> Ekmek duruyor. Yarısını al, oyunun hakkı. (İpi eliyle tutup durdurdu.) Bir de âdeti var bunun. Isı öpen… Isıran, yanındakine de ısırtır. Dilim sürçtü. İsten.
+- Sürçen yeri bir daha söyle. | 4 | Söylemem. (Ekmeği ağzına tıktı, sana sırtını döndü, sonra dolu ağızla döndü.) Zaten duydun. Bir kere duyulur o.
+- (İpin öbür yanından ısır.) | 4 | (İp sallandı, burun buruna geldiniz, balın içinde.) Yapıştı. Kıpırdama, saçım yapıştı. Kıpırdama diyorum, acelesi yok ki.
+- Yüzümüzü yıkayalım, kuyu nerede? | 1 | Avluda. Suyu soğuk. (Bir bez aldı, önce senin alnını sildi.) Şurada parmak izim kaldı. Onu bırakıyorum, çıkmıyor.
+
+# dert | 45 | Armut ağacı | 
+~ Han arkasında yaşlı bir armut ağacı. {ad} elinde baltayla önünde duruyor, yüzü asık.
+> Bunu babaannem dikmiş. Üç yıldır bir armut vermedi. Babam “odun” diyor, güze kesecek. Bir yolu var. Baltayla korkutursun, biri de ağacın yerine söz verir. Eskiden sözü babaannem verirdi.
+- Ağacın yerine ben konuşurum. | 4 | Arkasına geç. İnce konuşma, yaşlı ağaç o. (Baltayı kaldırdı, burnunu çekti.) Hazır ol, sert başlayacağım.
+- Sahiden inanıyor musun buna? | 0 | İnanmak başka. Balta elimde işte. İnanmayan gitsin, babama yardım etsin, o biliyor kesmeyi.
+- Yaşlandıysa bırak, yenisini dikeriz. | -1 | Yenisi on yılda verir. Gölgesi kırk yılda. Babaannem hiç vermez. Dikelim, dikelim de.
+> Ey armut! Üç yıl su verdim, gübre verdim, altında oturdum! Bir tane bile yok! Keseceğim seni! (Baltayı kaldırdı, sonra fısıldadı.) Şimdi sen. Kesme de.
+- (Kalın sesle:) Kesme! Seneye üç çuval! | 4 | Üç çuval mı! Ağaç, abartma! Bir sepet de, tutamayacağın söz verme! (Baltayı indirdi, gülüyordu, kızmaya çalışıyordu.)
+- (Kalın sesle:) Kesme, sırtın terli, otur gölgeme. | 5 | (Oturdu. Sırtını gövdeye verdi, sen öbür yandaydın.) O da böyle derdi. “Sırtın terli.” Aynı böyle. Sen bunu nereden… Neyse.
+- (Kalın sesle:) Kesme, içimde arı var. | 3 | Var mı sahi? (Kulağını dayadı.) Var! Vızıldıyor! Ağaç bana arıyı söylemedi, sana söyledi. Bak sen şuna.
+~ Balta otların arasında kaldı. Bir yaprak düştü, onun kucağına.
+> Hanın içinde iki nefes oturtmazlar. Kız su, kız ekmek, kız çorba. Burada kimse seslenmez, ağacın altı duyulmaz diye bilirler. Duyulur aslında. Duymazdan gelirim. Ağaç giderse ben nerede duymayacağım?
+- Seslensinler, bugün ben giderim. | 4 | Sen mi? Hangi testi su, hangisi kvas, bilmezsin. (Kalkmadı.) Yanlış götür. Bir gün de yanlış gitsin. Otur biraz, sonra git.
+- Bir dal alıp bahçeye aşılarız. | 4 | Aşı mı? Elin yatkın mı? (Avucunu açtı, baktı.) Yatkın gibi. Yan yana bağlarsın, sararsın, bir bahar beklersin. Tutar bazen.
+- Babana söylerim, kesmesin. | 2 | Sana “hangi sıfatla” der. (Yaprağı katladı, bir daha katladı.) Der. Ne diyeceksin o zaman? …Bir şey bulma hemen.

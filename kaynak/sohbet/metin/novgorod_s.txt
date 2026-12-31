@@ -1,0 +1,63 @@
+# gun | 0 | Kırk iki kuyruk | 
+~ Babasının deposu. {ad} sincap kürklerini kırkar kırkar bağlıyor, kulağının arkasında bir çivi, eteğinde kurumuş çamur.
+> Otuz sekiz, otuz dokuz… Bu sincap neden kızıl da ötekiler gri? Ayrı mı düşmüş? Kızmış mı? Sen kürk giyer misin? Ay, kaçta kaldım ben?
+- Otuz dokuzda. Kızıl olan da kırk. | 4 | SAYDIN! Beni dinlerken saydın! Babam ya sayar ya dinler, ikisini birden hiç görmedim! Bir daha yap! Otuz dokuz artı kaç?
+- Kızmış olsa daha kızıl olurdu. | 3 | Değil mi! O zaman utanmış. Neden utanmış? Dalda düşmüş, ötekiler görmüş. (Kızıl kürkü ayrı koydu.) Bu satılmaz, bu yaralı.
+- Önce işini bitir, sonra sor. | -1 | Bitirince soru kalmıyor ki aklımda. Uçuyor. (Yeniden başladı.) Bir. İki. Üç. Dört. Ne sıkıcı.
+> Bunu tutar mısın? Sicimi bağlayacağım, parmağını düğümün üstüne koy. Bastır. Sicim niye kendirden de yünden değil biliyor musun? Ben de bilmiyordum, babam “yeter” dedi, demek o da bilmiyor!
+- (Parmağını koy.) Beni de bağladın ama. | 4 | (Düğümü sıkmış, parmağın içinde kalmış.) AA! Acıyor mu? Ne kadar? İğne gibi mi, sıkma gibi mi? Çözeyim mi? Hemen mi çözeyim?
+- Yün esner, kendir esnemez. | 4 | Esnemez! Tabii ya! Kaç bezirgâna sordum bunu! (Sana bakakaldı, sicim yere indi.) Başka ne biliyorsun? Otur. Oturmaz mısın?
+- Bilmem, sicim sicimdir. | -1 | Babamın kardeşi misin sen? Aynı ses, aynı surat. Yalnız onun sakalında lahana olur.
+~ Deste bitti ama masada iki kürk fazla duruyor. {ad} kürklerden birini eline sardı, ağır ağır senin bileğine sürdü.
+> Alıcı buna bakar, tüyü ters yatınca soğuk mu gelir diye. Soğuk mu? Şimdi? Şimdi peki? Yüzün niye öyle oldu? Bu da soru, evet, bugün kaçıncı bilmiyorum.
+- Soğuk değil. Tam tersi oldu. | 4 | (Kürk elinde kaldı, sürmeyi unuttu.) Tersi ne demek? Yani sıcak mı? Kürkten mi, benden mi? Cevap verme! …Ver. Yok, yarın ver!
+- Bir de yanağıma sür, emin olayım. | 4 | Alıcılar yanağa sürmez! (Sürdü.) Belki sürseler daha çok alırlardı. Ben bunu babama önersem mi? Önermeyeyim mi?
+- Kürk iyi, tanesi kaça? | 0 | Kırkı üç rubleye, sana iki buçuk. (Kürkü masaya koyup tüyünü düzeltti.) Soruma fiyat soruldu ilk defa.
+
+# nese | 28 | Kıza kim su verdi | 
+~ {ad} seni köprünün altına çekti. Çömelmiş, köprünün üstündeki ayaklara bakıyor. Yanında yarısı yenmiş bir çavdar böreği.
+> Şş! Benim yerim burası! Yukarıda yürürler, konuşurlar, ben yalnız ORTASINI duyarım. Başı yok, sonu yok! Demin bir kadın “o keçi benim başlığımla ne geziyor” dedi ve gitti! GİTTİ!
+- Keçi evleniyor olmasın? | 4 | Kiminle? Koçla mı? Annesi razı mı? Başlık çalıntı ama! (Böreğin yarısını eline tutuşturdu.) Sen burada kalacaksın, sen tamamlıyorsun!
+- Koşup soralım kadına! | 3 | Sorma! Bir kere sordum, cevap “yanlış duydun kızım”dı. Haftam zehir oldu. Bilmeyince keçi hâlâ geziyor, anladın mı?
+- Kapı dinlemek gibi bu, ayıp. | -2 | Köprünün kapısı yok ki. (Böreği ısırdı.) Ayıp mı gerçekten? Az mı ayıp, çok mu? Neyse, bir tane daha dinleyip düşüneceğim bunu.
+> Bak, iki çizme geliyor! Biri yeni, biri yamalı! Dur… (Üstten kalın bir ses: “…sonra da kıza suyu ben verdim, o da bana gülmedi mi!”) AY! Hangi kız? Ne suyu? Hadi, sen bitir bunu!
+- Kız kuyudaydı, adam bilerek susamıştı. | 4 | Kuyudaysa suyu kız verir! Bu adam vermiş! Demek kız çok yürümüş, terlemiş… (Yanağını eline dayadı.) Gülmüş ama. Neye gülmüş?
+- Yamalı çizme yalan söylüyor, kız gülmedi. | 2 | Nereden bildin! Yamadan mı? Yeni çizme olsa inanır mıydın? Benim ayakkabım da yamalı, bak. Ben yalan söylüyor muyum sence?
+- Bana su verdiğin gün sen de gülmüştün. | 4 | Ben sana su mu verdim? Ne zaman? Vermedim! (Gözlerini kıstı.) Uyduruyorsun. Uydur. Üstümde ne vardı? Saçım nasıldı?
+~ Güneş suya vurdu, köprünün altı titrek ışıkla doldu. Yukarıda ayak sesleri azaldı. {ad} böreğin kırıntılarını balıklara attı.
+> Şimdi biz konuşsak, tepeden biri duysa, ortasını. Ne desek delirir? Tek cümle! En fenasından! Hadi, bağır, köprüde bir çift çizme duruyor, terlikli galiba!
+- “Öpücüğü geri ver, balıkçı görecek!” | 5 | (Yukarıda terlikler durdu. {ad} iki eliyle sana yapıştı, sessizce gülmekten gözünden yaş geldi.) Ver… vereyim mi? Balıkçı yok!
+- “Ayıyı kilere kilitledim, gelinliği giydi!” | 4 | GELİNLİK! (Terlikler koşarak uzaklaştı.) Bütün Novgorod bunu konuşacak, ortasını! Bana biri anlatırsa şaşırmış yapacağım! Nasıl yapayım? Böyle mi?
+- Boş ver, börek bitti, kalkalım. | 0 | Kalkalım. (Kalkmadı.) Şimdi terlikli eve gidip “iki kişi susuyordu” diyecek. Bu da fena değil aslında. Niye susuyorlardı?
+
+# dert | 12 | Yetmiş yedinci soru | 
+~ {ad} sobanın yanında, dudaklarını birbirine bastırmış oturuyor. Önünde bir kâse kuru bezelye, bir de boş kâse.
+> (Dolu kâseyi gösterdi, parmağını kaldırdı, dayanamadı.) Babamla iddiaya girdik! Sorduğum her soruya bir bezelye! Akşama kâse dolarsa bir ay susacakmışım! Yetmiş altı oldu! Daha öğle!
+- Bu ağır olmuş. Baban niye istedi bunu? | 1 | Çünkü dün alıcının… Dur, sen sordun! Senin bezelyen ayrı! (Cebinden bir tane çıkarıp önüne koydu.) Al. Bir oldun.
+- Soruları bana ver, ben sorayım yerine. | 5 | (Ağzı açık kaldı. Sonra kulağına eğilip arka arkaya dört şey fısıldadı, hepsi soruydu.) Çabuk, unutmadan sor, içim içimi yiyor!
+- Bir ay dinlenirsin işte. | -2 | (Bir bezelye daha attı, soru sormadığı hâlde.) Bu öfkeden. Sayılmaz. Sayılsın, ne olacak!
+> Alıcıya “karın seni özler mi” diye sormuşum. Adam ağladı. Kürkleri almadan gitti. Karısı yokmuş artık. Ben bilmiyordum. Bilmediğim için soruyorum zaten. Bilsem sormam ki!
+- Belki ağlaması iyi gelmiştir adama. | 3 | Çıkarken elimi sıktı. İki eliyle. Babam yalnız kürkleri saydı. Kırk kırk, hepsi duruyor. O sıkmayı saymadı kimse.
+- Her aklına gelen sorulmaz. | -2 | Biliyorum. Hangisi sorulmaz, onu nasıl anlayacağım? (Kâseye baktı.) Bak, bir tane daha. Bezelye bile bana gülüyor.
+- Bana sor. Benden kürk almak yok. | 4 | Her şeyi mi? Uykunda konuşur musun? Kimi görürsün? (İki bezelye birden attı.) Pahalıya patlıyorsun bana, farkında mısın? Üç!
+~ Akşam oldu. Kapıda babasının öksürüğü duyuldu. Kâsenin ağzına üç bezelyelik yer kalmış.
+> Üç tane kaldı ve ağzımın içi soru dolu. (Avucunu ağzına bastırdı, parmaklarının arasından konuştu.) Bir şey yap. Bana bir şey anlat, ama sonunu söyle, sonunu mutlaka söyle!
+- (Bezelyelerin yarısını cebine at.) | 4 | (Gözleri kocaman oldu.) HIRSIZ! (Kâseyi salladı, dibi göründü.) Kaç sorum oldu şimdi? Otuz mu? Kırk mı? Oh, hepsini sana soracağım!
+- Bir yolcu vardı, buraya geldi. Sonu bu. | 4 | Sonu bu mu? Yani yol bitti mi? (Bir bezelye.) Kalıyor mu? (İki.) Kimin yanında? (Üç. Kâse doldu, bakmadı bile.)
+- Sık dişini, az kaldı. | 1 | (Dişini sıktı, yüzü kızardı, babası girdi, “ne var ne yok” dedi.) BABAM SORDU! Bezelye onun! Ona yaz!
+
+# flort | 45 | Cevap çorbası | f b
+~ Kilerin merdiveninde yan yana oturuyorsunuz. {ad} küçük kabuk parçalarına bir şeyler çizip bir tencereye atıyor.
+> İçinde on iki soru var. Karıştır, çek, hangisi gelirse cevaplayacaksın. Atlamak yok! Yalan yok! Ben de cevaplarım, ama ben daha çok merak ediyorum, o yüzden önce sen!
+- (Elini tencereye daldır.) “Beni ilk neremden gördün?” | 4 | O mu çıktı! Dibe koymuştum onu! Neremden? Yüzümden mi? Çamurdan mı? Çabuk! Yok, yavaş söyle, iki kere söyle!
+- Kaçı benim hakkımda? | 4 | On ikisi. (Çok hızlı söyledi, sonra bir kabuğu avucuna sakladı.) On üç. Bunu sonradan attım, sen merdivenden inerken.
+- Sorular ağırsa ben kalkarım. | -2 | Ağır değil! Bir tanesi “lahana sever misin”! (Tencerenin kapağını kapattı.) Sevmiyorsun, belli. Lahana sevenler kalkmaz.
+> Sıra bende. Çektim! “Birinin elini tutmak için ne bahane bulursun?” Bunu sana yazmıştım ama bana çıktı, haksızlık! (Düşündü, sana doğru döndü.) Ben… elinde kıymık var derdim.
+- Elimde kıymık var. | 5 | (İki eliyle aldı, burnuna kadar yaklaştırdı.) Nerede? Göremiyorum. Şurada mı? Burada? Yok ki! …Olsun, aramaya devam edelim mi?
+- Bahane niye, uzatıver. | 3 | Öyle mi yapılıyor? Doğrudan mı? (Uzattı, havada durdu, sonra konacak yeri buldu.) Neden kimse bana bu kadar kolay olduğunu söylemedi?
+- Bahaneyle el tutulmaz. | -1 | Neyle tutulur peki? Hayır, gerçekten soruyorum, başka yolu varsa öğreneyim. (Kabuğu tencereye geri attı.)
+~ Merdivenin tepesinden annesi seslendi. {ad} avucunda sakladığı son kabuğu eteğinin altına itti.
+> Geliyorum anne! (Sana fısıldadı.) O sonuncuya bakma. Bakma dedim. Bakarsan ne yazdığını öğrenirsin, öğrenirsen cevap vermen lazım, verirsen ben ne yaparım bilmiyorum!
+- (Kabuğa bak: “Öper misin?”) Evet. | 4 | NE evet? Hangi soruya? Onun arkası da vardı, arkasını okudun mu? (Arkası boştu. Yanağını sana uzatıp gözlerini sıktı.) Çabuk, annem!
+- Bakmam. Kendin sorarsın bir gün. | 4 | Ben mi? Ben ki her şeyi soruyorum, bunu… (Ağzını açtı, kapadı.) Vay! Soramadım! İlk defa! Bak, yanıyor yüzüm!
+- Annen bekliyor, hadi. | 0 | Bekliyor, evet. (Kabuğu tencereye geri attı, karıştırdı, çok karıştırdı.) Kayboldu. Artık on üçte bir.

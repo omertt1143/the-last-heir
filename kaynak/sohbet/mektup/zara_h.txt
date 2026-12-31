@@ -1,0 +1,8 @@
+sonra 2
+> İki yüz kırk. Sayıyı âdet yerini bulsun diye yazıyorum, bugün başka haber var: Zara’nın tiyatrosu açıldı.
+> Yağ avlusunda, iki fıçı, bir yelken bezi. Kral rolünde keçi. Tacı ilk sahnede yedi, tahttan yine de inmedi. Kör terziye kör dilenciyi verdik, reddetti. “İnandırıcı olamam” dedi. Şövalye oldu, üç kere duvara saldırdı, en çok alkışı o aldı.
+> Kocam arka sırada oturuyordu, vergi defteriyle. İkinci perdede defteri ters tuttuğunu gördüm.
+> Âşık rolü boş kaldı. Kostümünü yine de kestirdim. Terzi omuz genişliğini sordu, düşünmeden söyledim. “Çok iyi biliyorsunuz bu omzu, gospa” dedi. Rüzgâr var, diye pencereye gittim. Yaprak kımıldamıyordu.
+- Kostüm bana olur. Rolü ezberliyorum.|4|Ezberleyecek bir şey yok, âşık yalnız bakıyor. Kostümü çiviye astım, geçerken omzunu düzeltiyorum.|f+
+- Keçi ikinci oyunda da kral mı?|3|Terfi etti, piskopos oldu. Asıl piskopos seyretmeye geldi, benzerliği hemen fark etti, kendisi söyledi.|c+
+- Vali hanımı keçiyle sahneye çıkar mı?|-2|Çıktı. Keçi sizden az şikâyet etti. Yerinize hâkimi oturttum ilk sıraya.|u+

@@ -1,0 +1,64 @@
+# gun | 0 | Fıçının içi | 
+~ Fıçıcı dükkânı. İnsan boyunda bir bira fıçısı yan yatmış. {ad} elinde mum, önlüğü kolalı, tek saçı bile dağınık değil.
+> Hoş geldiniz. Bir ricam olacak, reddedebilirsiniz. Çıraklarım bu fıçıya sığmıyor, büyüdüler. İçeriden bir tahta tıkırdıyor. Mumla girip hangisi olduğunu söyler misiniz? Başınızı eğiniz lütfen.
+- (Fıçıya gir.) Hanginizden geliyor ses? | 4 | Soldan altıncı olmalı. (Dışarıdan çekiçle iki kere vurdu.) Rahat mısınız? Kimse bana orası rahat demedi.
+- Bu iş için bir kedi yollasak? | 3 | Yolladık. Çıkmadı. İki gün orada oturdu, sonra yavruladı. Kaliteli meşedir, hayvan anlıyor.
+- Üstüm meşe kokar benim. | -1 | Haklısınız, davet etmem yersizdi. (Mumu kendi aldı, eteğini topladı, sığmadı.) Bunu görmediniz.
+> (Birden kapağı üstünüze çekti, sesi inceldi.) Lonca müfettişi geliyor. Dükkânda yabancı görmesin, üç kâğıt doldurtur. Lütfen nefes alın, ama kibarca. (Kapağın üstüne oturduğunu duydun.) Buyurun Herr Dreyer!
+- (Hiç ses çıkarma.) | 3 | (Yukarıdan konuşma, sonra bir kapı.) Gitti. Bir dua… hayır, koca bir ilahi boyu durdunuz. Terbiyenize hayran kaldım.
+- (Fıçının dibine tık tık vur.) | 4 | (Dışarıda sakin bir ses: “Meşe çalışıyor efendim, nemden.”) …Bunu bir daha yaparsanız çivilerim. Güldüğümü saklamak zor oldu.
+- (Fısılda.) Ayağım uyuştu. | 0 | Şşt. (Topuğuyla kapağa hafifçe vurdu.) Ötekini uyuşturun, sırayla.
+~ Müfettiş gitti. Kapak kalktı, mumun ardında {ad} göründü, elini sana uzattı. Senin saçında talaş var.
+> Çıkabilirsiniz. Kapağın üstünde müfettişle hava durumunu konuştum. Altımda siz varken. (Dudağının kenarı oynadı, hemen düzeldi.) On iki yıldır yaptığım en uygunsuz iş bu. Elimi alın, eşik yüksektir.
+- (Elini al, çıkınca bırakma.) | 5 | Eşiği geçtiniz. (Baktı, eliniz hâlâ elinde.) Bir eşik daha olabilir. Dükkân eskidir. Belki iki.
+- Siz de girin, içeride yer var. | 3 | Bir hanımefendi fıçıya girmez. (Kapıya baktı, sokak boştu, içeri başını uzattı.) …Sesiniz orada kalmış gibi.
+- Tıkırdayan on birinciydi. | 3 | On birinci. Altıncı değil. (Tebeşirle işaretledi, sonra işaretlediği yere bir an daha baktı.) Beni düzelttiniz. Teşekkür ederim. Sanırım.
+
+# nese | 12 | Başkanın sandalyesi | 
+~ {ad} seni lonca odasına soktu, kapıyı usulca kapadı. Uzun masa, çevresinde ağır meşe sandalyeler.
+> Size bir şey göstereceğim, gülmemenizi rica ederim. Şu baştaki sandalye Herr Dreyer’in kayınbabasının, loncanın başkanı. Geçen yıl bana “kadın aklı kısadır” dedi. O günden beri her ay ayaklarından bir parmak kesiyorum.
+- (Otur bak.) Dizim çeneme değiyor! | 4 | Beş ay oldu. Artık masaya alttan bakıyor. Geçen toplantıda “yaşlanıyoruz hanımefendi” dedi. “Geçmiş olsun” dedim.
+- Hiç mi fark etmedi? | 3 | Hekime gitmiş. Hekim balıkyağı vermiş. Boyunun uzaması için dua ediyorum, her pazar, yüksek sesle.
+- Yakalanırsanız loncadan atarlar. | 0 | Bir marangoz hatasıdır, efendim. Fıçıcı sandalyeden ne anlar? (Testereyi eteğinin ardına itti.) Hiç.
+> Bu ay kışlık oturum var. Bir parmak daha düşündüm, sonra vicdanım araya girdi. Yarım parmak yeter dedi. Vicdanım makul biridir. Siz ne dersiniz? Bir parmak mı, yarım mı? Yaz soruyorum, resmen soruyorum.
+- Yarım. Ama yalnız sol ayaklardan. | 4 | Sallansın… (Bir kahkaha kaçtı ağzından, kalın, sıcak, hiç kolalı değil. Eliyle tuttu.) Affedersiniz. Bu benden mi çıktı?
+- Bir parmak. Vicdan karışmasın. | 3 | Sertsiniz. (Testereyi iki eliyle, vakarla uzattı.) O hâlde siz kesiniz. Ben kapıda ilahi mırıldanırım, sesi örter.
+- Yeter artık, adam özür dilesin. | 1 | Dilemeyi öğrenirse ayaklarını geri yapıştırırım. Hepsini sakladım, çekmecede, sırasıyla.
+~ Talaşı süpürdünüz. {ad} masanın öbür ucundaki iki sandalyeyi gösterdi, yan yana duruyorlar.
+> Şu benimki. Yanındaki boştu, onu da geçen hafta ayarladım. Kesmedim. Bir takoz koydum altına, benimkiyle göz hizasında olsun diye. Kimin için olduğunu soracaksanız… sormanız beklenir, evet.
+- Kimin için? | 4 | Dik oturan, geç kalan, saçında talaş taşıyan biri için. (Peçetesini katladı, açtı, katladı.) Bir adım daha tarif etmem.
+- (Otur, gözlerine bak.) Tam hizada. | 4 | Ölçü doğruymuş. (Başka tarafa bakması gerekiyordu, bakmadı.) Usta olarak konuşuyorum. Yalnız usta olarak.
+- Ben ayakta dururum, sağ olun. | -2 | Nasıl arzu ederseniz. (Takozu ayağının ucuyla geri itti.) Öyleyse şamdanı oraya koyarız.
+
+# dert | 28 | Bir fıkra provası | 
+~ Dükkânın üst katı. {ad} aynanın karşısında, elinde bir kâğıt, aynaya “Ha, ha” diyor. Seni görünce kâğıdı katladı.
+> Prova ediyordum. Çıraklarım aşağıda gülüyorlar. Merdivene adımımı atıyorum, gülme kesiliyor. Üç çift göz, üç “buyurun hanımefendi”. Ben de bir fıkra öğrendim. Dinler misiniz? Dürüst olun, ama yavaş yavaş.
+- Buyurun, can kulağıyla. | 3 | “Bir papaz bir fıçıya girer. Fıçı boştur.” (Bekledi.) Bitti. Fıçının dolu olması gerekiyordu galiba.
+- Patronsunuz, gülmeseler de olur. | -2 | Olur elbette. Kocam da öyle derdi. (Kâğıdı küçülte küçülte katladı, avucunda kayboldu.) Olur.
+- “Ha, ha” olmadı, karnınızdan gelsin. | 4 | Karnımdan. (Elini kuşağının üstüne koydu, denedi.) Ho. …Bu, inek oldu. Şimdi siz niye gülüyorsunuz? Bu fıkra değildi.
+> Geçen ay fıkrayı akşam yemeğinde anlattım. Kusursuz anlattım, tek hata yapmadım. En küçükleri Jānis ayağa kalkıp “emredersiniz” dedi. Çorbasını bitirmeden dükkânı süpürdü. O gece merdivenin yedinci basamağında oturup onları dinledim. Orası iyi duyuluyor.
+- Yedinci basamakta yer varsa gelirim. | 5 | Dardır. (Eteğini bir yana çekti, aynanın önünde, sanki basamaktaymış gibi.) Böyle. Siz duvar tarafına. Duvar soğuktur, affedin.
+- Hatalı anlatın. Bir yerinde takılın. | 4 | Bile bile hata mı? (Bu fikir onu sahiden korkuttu.) Nerede takılayım? Lütfen yerini işaretleyin, kaleminiz var mı?
+- Jānis’e izin verin, dinlensin çocuk. | 0 | Verdim. İki gün. Hasta olduğunu sandı, anası çorbayla geldi. Daha beter oldu.
+~ Aşağı indiniz. Çıraklar sustu. {ad} boğazını temizledi, “Bir papaz bir fıçıya girer” dedi, sonra durdu kaldı.
+> Papaz girer… ve… (Kâğıt yok. Sana baktı, gözleri kocaman.) Ve sıkışır. Çıkamaz. Kapağın üstüne de… ben otururum. (Çıt yok. Sonra Jānis çorbasını püskürttü, arkasından hepsi.) Güldüler mi? Bana mı güldüler?
+- Size değil, sizinle. | 4 | Arada bir harf var. (Yanakları yanıyordu, sandalye çekip çırakların masasına oturdu.) Tuzu uzatır mısınız? Buradan yiyorum bu akşam.
+- O papaz bendim çocuklar. | 4 | (İkinci kahkahada o da güldü, eliyle örtmeden.) Evet, buydu. Hiç uslu durmadı. Dibe vurup duruyordu!
+- Fıkra değildi ki bu. | 1 | Değil miydi? (Jānis hâlâ öksürüyordu.) O zaman ne olduğunu bana sonra yazın. Tekrar edeceğim.
+
+# flort | 45 | Aradaki tahta | f b
+~ Ocağın karşısında bir sıra. {ad} oturdu, yanına bir fıçı tahtası dikti, tahtanın öbür yanını sana gösterdi.
+> Lütfen oturun. Tahta aramızda duracak. Lonca hanımları arasında bekâr bir beyle dul bir hanımın mesafesi bir tahta enidir. Bu, büyük şarap fıçısının tahtası. En geniş olanı. Tedbiren.
+- En darı hangisi, merak ettim. | 4 | Ringa fıçısınınki. İki parmaktır. (Sorudan sonra uzun süre ocağa baktı.) Yukarı raftadır. Merdiven gerekir. Bilgi olarak söylüyorum.
+- Tahtaya selam, güzel meşe. | 3 | Selamınızı aldı. (Tahtayı okşadı, eli kenarında kaldı, senin tarafında.) Damarı düzgündür. Hiç ses etmez. İyi bir refakatçi.
+- Tahta olmasa da edepliyim ben. | -1 | Buna kuşkum yok. (Tahtayı düzeltti.) Tahta sizin için konmadı belki. Bunu düşünmemişsiniz.
+~ Bir süre sonra kalktı, merdiveni sessizce rafa dayadı. Dönünce tahta değişmişti. Bu, çok daha inceydi.
+> Öteki çatlaktı. (Tahtada çatlak yoktu, ocağın yanında sapasağlam duruyor.) Bu bal fıçısından. Bu da kurala uygundur, kuralda hangi fıçı olduğu yazmaz. Üç kere okudum. Üçüncüsünde sizi düşünüyordum.
+- Çatlak onda değil, kuralda galiba. | 4 | Bir kuralın çatlağı fıçınınkine benzer. (Omzu tahtanın kenarını geçti.) İnce başlar. Sonra durduramazsınız.
+- Beni düşünürken ne okudunuz? | 5 | “Hanımlar ellerini…” (Durdu, dudağından anlamadığın kısa bir kelime çıktı.) Öksürdüm. Elleriyle ilgiliydi. Sizin ellerinizle değil.
+- Dedikodu olursa zararı size dokunur. | 0 | Doğru düşünüyorsunuz. Doğruluğunuz bazen… (Şalını çekti.) Perdeler kapalı. Demin kapattım. Cereyan için.
+~ Ocakta bir kütük çöktü, kıvılcım sıçradı. İkiniz birden eğildiniz, ince tahta sıradan kayıp yere düştü.
+> Düştü. (İkiniz de yere baktınız, kimse eğilmedi.) Kaldırmak misafirin işidir. Yahut ev sahibinin. Emin değilim, bunu yazmamışlar. (Elini boş yere, tam ortaya koydu.) Şimdilik burayı ben tutayım.
+- (Elini elinin üstüne koy.) Ben de tutayım. | 4 | İki kişi tutunca daha sağlam olur. (Sesi pürüzlendi.) Usta olarak… hayır. Bu sefer usta olarak söylemedim.
+- (Tahtayı ayağınla ocağa doğru it.) | 4 | O, iyi meşeydi. (Alev tahtanın ucunu tuttu, hiç davranmadı.) Çok iyi meşeydi. Ne güzel yanıyor, bakın.
+- (Tahtayı kaldır, yerine koy.) | -2 | Teşekkür ederim. Çok naziksiniz. (Tahtaya öyle bir baktı ki, tahta senin yerinde olsa kalkardı.) Şarap alır mıydınız?

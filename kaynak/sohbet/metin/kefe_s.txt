@@ -1,0 +1,63 @@
+# gun | 0 | Soylu kefal |
+~ Balık tezgâhının başı kalabalık. {ad} bir kefali kuyruğundan tutmuş, prens takdim eder gibi kaldırıyor.
+> Bu kefal üç deniz geçti, iki kralın ağından kaçtı, birinin yüzüğünü yuttu! Yüzük içinde mi, bilemem, alan bakar! Üç akçe! (Seni gördü.) İşte şahit! Sen oradaydın, söyle!
+- Oradaydım. Yüzük zümrüttü. | 4 | ZÜMRÜT! Ben yakut diyecektim, iyi ki sordum! Beş akçe oldu! Kasabın karısı aldı bile, gördün mü elini?
+- Yüzük çıkmazsa para geri mi? | 2 | Çıkmazsa daha iyi, yüzüğü başka balıkta demektir, yarın onu da alırlar! Buna ticaret denir. Babam başka şey diyor.
+- Dün tutulmuş bir kefal işte. | -2 | Şşş! Dün deme! Sabah! …Sabaha karşı. Tamam, dün akşam. Tezgâhın arkasına geç sen, orada az konuşulur.
+~ Seni tezgâhın arkasına aldı, beline kendi eliyle balık pulu dolu bir önlük bağladı.
+> Bağlarken bir düğüm attım, bunu Cenevizli bir amiral öğretti, ancak makasla açılır. Amiral yok. Düğüm var. Yani akşama kadar buradasın, çok üzüldüm senin için, bak ağlıyorum.
+- Makas nerede? | 1 | Denizde! Köpekbalığı… Önlüğün cebinde. Ama elini sokma, hamsi de var orada. Akşama kadar dursun ne olur.
+- Düğüm biraz gevşek, sıkılaştır. | 4 | Gev… (Arkana geçti, uzun uğraştı, hiç konuşmadı; kuyruktaki kadınlar birbirini dürttü.) Sıkıştı. Biraz da iki kere sıktım.
+- Şu levreğin hikâyesini ben satayım. | 4 | Sat! Ama ağlatma beni, geçen gün palamudu öyle anlattım ki veremedim kimseye, eve götürdüm, kedi yedi, kedi de üzgündü.
+> Bitti! Bütün tezgâh! (Avucundaki akçeleri saydı, yarısını sana itti, sonra geri aldı, tekrar itti.) Dur, saçına pul yapışmış. Bin tane! Bir tane. Kımıldama. Aldım. Bir tane daha varmış.
+- Yok bence, bir taneydi. | 3 | Vardı! Kaçtı şimdi, pul kaçar, bilmezsin! (Parmağı hâlâ saçındaydı.) Bak, orada bir… Yok. Tamam. Bir taneydi.
+- Ara bakalım, belki bin tanedir. | 5 | Bin olabilir, saymak lazım! (Üçe kadar saydı, dördüncüde sesi kısıldı.) Dört… beşi yarın sayarım, müşteri baktı.
+- Kokudan durulmuyor burada. | -1 | Balık değil o, misk! Hindistan’dan… Balık. Balık kokuyor. Git rüzgârın üstüne dur, orası temiz.
+
+# nese | 12 | Palavra kürsüsü |
+~ Rıhtımda ters çevrilmiş bir fıçı. Her ay sonu en büyük yalanı atan, bir tulum peynir alıyor. {ad} beş aydır peyniri kimseye vermemiş.
+> Kural şu: yalan atacaksın, gülersen yandın. Bugün karşımda babam var, bir de Trabzonlu kaptan. Kaptan iyidir. Geçen ay sakalında karabatak yuvası olduğunu söyledi. Vardı da! Hile sayıldı.
+- Peynire ortağım, kulağına bir yalan vereyim. | 4 | Ver! (Kulağını uzattı, dinledi, sırtını dikleştirdi.) Buna hayatta inanmazlar… Kulağım gıdıklandı, bir daha söyle, sonunu kaçırdım.
+- Ben de çıkayım o fıçıya. | 3 | Sen! Karşıma! (Kollarını kavuşturdu, göz ucuyla süzdü.) Ne anlatacaksın, dürüst suratınla? Çık, acırım sana, azıcık.
+- Beş ay peynir yemekten bıkmadın mı? | 1 | Bıktım! Satıyorum! Fare de bıktı, yemin ederim. Dur, bunu fıçıda kullanayım, boşa gitti.
+> (Fıçıya çıktı.) Dün gece ay denize düştü! Babamla ağ attık, çektik, silktik, yerine astık! Yamuk astık, bakın bu akşam! (Kaptan kıpırdamadı. Sana baktı, imdat ister gibi.) Şahidim var! Merdiveni o tuttu!
+- Tuttum. Ay ıslaktı, yenim hâlâ ıslak. | 4 | (Kaptanın bıyığı titredi, sonra koca gövdesiyle yere çöktü gülmekten.) YANDI! Yandı kaptan! Yenini göster herkese, yaş mı? Yaş de!
+- Merdiven değildi, omzuma bindin. | 4 | (Ağzı açık kaldı, kızardı, kendisi güldü.) Hay… Ben yandım! Sen beni yaktın! Babam aldı peyniri! Babam ömründe ilk kez aldı!
+- Ay yerinde duruyor, hanım kız. | -3 | (Rıhtım sustu.) Duruyor, evet. Astık ya. (Fıçıdan indi.) Neyse, peynir küflüydü zaten. Değildi.
+~ Kalabalık dağıldı. Fıçının üstünde yan yana oturuyorsunuz, tulumun ağzı açık, ay gerçekten biraz yamuk.
+> En büyük yalanımı hiç atmadım buraya. Saklıyorum. Diyorlar ki “şu yolcuya niye her geldiğinde yeni yazma takıyorsun”, ben de “tesadüf” diyorum. İşte o! Kimse gülmedi, demek iyi yalan.
+- (Yazmasına bak.) Bu da mı tesadüf? | 4 | Bu eski! On yıllık! (Kenarında satıcının ipi sallanıyordu, avucuna aldı.) Hayat kısa, ipler uzun, peynir ister misin?
+- Peyniri hak ettin o yalanla. | 3 | Yarısını! Öteki yarısı şahidin. Ağzını aç. Sana ben vereceğim, ellerin… ellerin kirli. Kirli değil. Aç işte.
+- Hangi yolcu, tanıyor muyum? | 0 | Uzun boylu, tahta bacaklı, papağanı var… (Peynire yumuldu.) Tanımazsın. Boş ver.
+
+# dert | 45 | Üç dişi eksik tarak |
+~ {ad} ağların üstünde oturuyor, saçı açık. Elinde bir tahta tarak, kenarına bir şey çizmeden, sessizce çeviriyor.
+> Bu anamın. Anam denizkızıydı, bir gün kuyruğunu buldu, gitti. Beğenmedin mi? Anam Trabzon beyinin kızıydı, kaçırdılar. O da var. Bir tane de kervanlı var, ağlatıyor. Seç, hangisini istersin?
+- Hangisi doğru olanı? | 3 | İşte orada dur. (Tarağın boş yerine tırnağını soktu.) Ben küçükken her sorana başkasını anlattım. Şimdi sıraya koydum, doğrusu aralarında yok.
+- Tarağı göster, tarak ne diyor? | 5 | Tarak mı? (Sana verdi, iki eliyle.) Kestane ağacı. Üç dişi kırık. Kalın saçlıymış demek! Bunu uydurmadım, bunu sen de gördün, bak.
+- Denizkızı olanı. En güzeli o. | -1 | Herkes onu seçer. (Güldü, işini yapar gibi.) Kuyruğu şöyle parlıyordu, derken… Boğazım kurudu bugün.
+> Babama soruyorum, o da benim gibi! “Anan bir gülerdi, Kırım titrerdi.” Titremedi, baba! Ben yalnız şunu istiyorum: hangi elle ekmek keserdi? Küçük bir şey. Onu bana biri söylesin, süslemesin.
+- Eski bir komşusu yok mu liman içinde? | 4 | Var! Ağcı Nine! Kulağı duymaz, süslemeyi de bilmez! (Kalktı, oturdu.) Yarın gidelim. Sen sor. Ben sorarsam hikâye sanır.
+- Sen hangi elle kesiyorsun? | 4 | Sol. (Eline baktı, yumdu.) Babam sağ keser. Demek ki… Demek ki sol! Bağırmıyorum. Bağıracaktım, kıyamadım.
+- Babanı üzme böyle sorularla. | -2 | Üzülmez o, anlatır. İki saat anlatır, sonunda anam at olur. Tamam, sormam.
+~ Tarağı saçına vurdu, eksik dişlerin olduğu yerde bir tutam takılıp kaldı.
+> Hep burada takılıyor! Anamın da takılıyordu herhâlde, aynı yerde. Uzanamıyorum. (Saçını omzundan önüne attı, sırtını sana döndü.) Çeker misin? Bağırırım biraz. Abartırım. Aldırma.
+- (Düğümü parmağınla aç, acele etmeden.) | 4 | (Bağırmadı.) Bitti mi? Bitmediyse söyleme. Hiç abartmıyorum bak, sırtım ısındı, iki satırlık bir şey bu, daha uzunu yok.
+- Bağır bakalım, liman duysun. | 3 | ÖLÜYORUM! Tarakla vurdular beni! (Uzaktan biri “geçmiş olsun” diye seslendi. Başını geri atıp omzuna güldü.) Alışıklar.
+- Makas getireyim, keselim o tutamı. | 0 | Bir tutam saçım için makas! …Olmaz. Takılsın. Takıldığı yeri seviyorum ben.
+
+# flort | 28 | Anlatılan masal | f b
+~ Kayıkhanenin önü. Üç çocuk masal istemiş, {ad} başlamış, çocuklar uyuyakalmış. O anlatmayı bırakmadı.
+> …Derken kız bir baktı, yanına bir yolcu oturmuş. Yolcu ejder gibi iri, üç kılıçlı, sakalında yıldırım… (Yan gözle ölçtü seni.) Bir kılıçlı. Ve sessizce kaydı kıza doğru, bir karış.
+- (Bir karış yaklaş.) | 4 | (Sesi inceldi.) Kaydı! Masal yürüyor arkadaşlar! Çocuklar uyuyor. Kendi kendime söylüyorum. Bir karış az mı, az, masalda hep az.
+- Sakalında yıldırım yoktu ama. | 3 | Yoktu ama kız öyle gördü! Kızın gözü bozuk. İki gözü ayrı ayrı bozuk. Sen dinleyicisin, dinleyici karışmaz.
+- Çocuklar uyudu, masal bitsin. | -2 | Bitsin mi? Peki. Gökten üç elma düştü, üçü de çürük. Bitti.
+> Yolcu dedi ki, “Ey güzel…” Hayır, öyle demedi, o böyle şeyler demez. Yolcu bir şey dedi, kız unuttu, çok heyecanlıydı. Ne dedi yolcu? Hadi, burada kaldım, vallahi kaldım!
+- “Saçın balık kokuyor ama iyi balık.” | 4 | HAH! (Çocuklardan biri kıpırdadı, ağzını kapattı.) Kız bayıldı! Mutluluktan! İyi balık dedi, levrek demek istedi! Yaz bunu bir yere!
+- “Masalı bırak, bana bak.” | 5 | (Baktı. Ejder de, kılıç da kayboldu.) Kız… kız baktı. Şey, bu masalda ne olduğunu hiç bilmiyorum artık, sen anlatsana azıcık.
+- “Balık kaça?” dedi. | 1 | Üç akçe! (Kahkahasını yenine gömdü.) Berbat yolcusun! Kız ona tezgâhı kapattı, bir hafta küstü. İki gün. Akşama barıştı.
+~ Rüzgâr kayıkların halatını gıcırdattı. {ad} şalını ikinizin dizine birden serdi, masal pek alçak sesle sürüyor.
+> Sonra yolcu elini uzattı. Kız elini vermedi, naz yaptı, kırk gün. Tamam, kırk değil. (Elini dizinin üstüne koydu, avucu yukarı.) Üç nefes naz yaptı. Bir. İki.
+- (Üçü beklemeden elini tut.) | 4 | Üç diyecektim! Masalı bozdun! (Parmaklarını parmaklarının arasına yerleştirdi.) Bozuk kalsın. Bozuğu daha güzelmiş.
+- Kırk gün de beklerim ben. | 3 | Beklemezsin! Beklersin sen. (Avucunu kendisi çevirdi, elinin üstüne kapattı.) Ben beklemem ki, kız sabırsız, balıkçı kızı.
+- Sonunu yarın anlatırsın, geç oldu. | 0 | Yarın başka masal olur. Bunun sonu şimdiydi. (Şalını topladı, çocuklara örttü.) Neyse, onlar üşüyordu.

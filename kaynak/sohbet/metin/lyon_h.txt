@@ -1,0 +1,59 @@
+# sofra1 | 0 | Kumaş körlüğü | sofra
+~ {ad} gözüne bir atkı bağlamış. Lord önüne sırayla kumaş koyuyor, o parmağıyla tanıyor. Sofra bahse girmiş.
+> Lucca kadifesi. Bu Tours, atkısı cimri. Bu… kocacığım, bu sofra bezi, üstünde ördek yağı var. (Elini uzattı, yanlışlıkla yanındaki konuğun yenini buldu.) Ah. Bunu tanımıyorum. Bu kimin malı?
+- (Sesini çıkarma, bekle.) | 4 | Yün. Yol görmüş. (Parmağı dikişi izledi, bir an oyalandı.) İçinde de biri var, sıcak. Dipnot: içindeki gülüyor.
+- Satılık değil efendim. | 3 | Sesinden anladım, etiketi üstünde değil. (Elini çekti.) Yazık, tüccar evindeyiz, her şeyin fiyatını sorarız.
+- Eliniz yağlı hanımefendi. | -2 | (Atkıyı kaldırdı, eline baktı.) Doğru. Ördek. Sofra bezine döneyim, o kusuruma alışık.
+~ Atkıyı çözdü. Kaşı bozulmuş, düzeltmedi. Lord kazandığı akçeleri topluyordu.
+> Kocam bir kumaşı dişiyle anlar, ben parmağımla. Evlenmeden önce yan yana durduk, ikimiz de aynı topun bir ucunu tutuyorduk. Dipnot: kavga ediyorduk. İkimiz de kendimizinki sanmıştık.
+- Kim kazandı topu? | 3 | Hâlâ duruyor. Kesmeye kıyamadık. Yirmi arşın barış, üst rafta.
+- O parmak başka neyi anlar? | 4 | (Parmağına baktı, ona yeni bir iş çıkmış gibi.) Nabzı. Ama sofrada kimse nabzını masaya koymaz. İyi ki koymaz.
+- Kumaş kumaştır, ne anlaşılacak? | -3 | Bu cümleyi Lyon’da yüksek sesle söylemeyin. Karşı evde dört dokumacı yemek yiyor, tezgâhları ağır.
+
+# sofra2 | 20 | Üç yüz diş sarımsak | sofra
+~ Tencere açıldı, sofradakilerin gözü yaşardı. Köşede bir matbaacı oturuyor, giderek küçülüyor.
+> Buyurun, tavuk! Tarif Messire Guillaume’un bastığı kitaptan. Üç diş sarımsak yazacakmış, üç yüz dizmiş. Aşçımız çok itaatli kadındır. Bütün gün soydu. İki komşudan yardım istedi.
+- (Koca bir kaşık al.) Nefis! | 4 | Cesur! (Kendi kaşığını da doldurdu.) Birlikte yanarsak birbirimizin kokusunu almayız. Dipnot: bu bir teselliydi, davet değil.
+- Usta, kitabı kaç tane bastınız? | 3 | Beş yüz! Şu an Lyon’da beş yüz sofra böyle. Pencereyi açın, şehri koklayın.
+- Yemeyelim, köpeğe verin. | -2 | Köpek kapıya oturdu, dışarı çıkmak istiyor. Matbaacıya bakın hele, elleriyle yüzünü örttü.
+> (Matbaacının omzuna dokundu.) Üzülmeyin usta. Geçen yıl bir dua kitabında “kocanı sev” yerine “kocanı say” çıkmıştı. Bir ay bütün kadınlar kocalarını saydı. Hep bir çıktı, sonuç iyiydi.
+- Siz hangi baskıyı okuyorsunuz? | 4 | Düzeltilmişini. (Kadehinin kenarında parmağını gezdirdi.) Ama kenarı boş bırakılmış bir baskı. Kenar boşluğu işe yarıyor.
+- Lord sayılmış mı, sevilmiş mi? | 2 | Kocam “ikisi de” diyor. Kocam “ikisi de fiyata dahil” diyor. Tüccar adam, toptan alıyor.
+- İki çıkan olmadı mı hiç? | 0 | Oldu diyorlar, fırıncı sokağında. O da dizgi hatasıymış. Kadın öyle söyledi, biz de inandık.
+~ Kalkarken {ad} eldiveninin arkasından gizlice kendi nefesini kokladı, sana yakalandı.
+> Görmediniz. (Eldiveni çabucak indirdi.) Üç gün kimseye yaklaşamam artık. Kendi yastığım bile sırtını döner. Messire Guillaume, bunu ikinci baskıda önsöze yazın!
+- Ben de yedim. Biz bize yaklaşabiliriz. | 4 | (Etrafına bakındı, sofra gülüyordu.) Mantığınız sağlam. Sağlam mantıktan çok çektim ben. Nane verin bana, çabuk.
+- Üç gün sonra yine uğrarım. | 3 | Dördüncü gün gelin. Üçüncü gün daha dizgi hatası olur. (Dört parmağını gösterdi, birini saklayıp yine açtı.)
+- Kokuyorsunuz, evet. | -4 | (Sofra sustu.) Teşekkür ederim. Kitaptaki hata üç yüzdü, sizinki bir tane. Daha acı.
+
+# gizli1 | 60 | Notlu buluşma | gizli
+~ {ad} geldiğinden beri avucuna bakıyor. Avucunda katlı küçük bir kâğıt var, mumdan saklamaya çalışıyor.
+> İyi akşamlar. Yol… (Kâğıda baktı.) Yol karanlıktı. Siz de… (Yine baktı.) Siz de iyi görünüyorsunuz. Hava. Hava konuşulacaktı burada. Bugün hava vardı.
+- O kâğıtta ne yazıyor? | 3 | Çamaşır listesi. (Arkasına sakladı.) İki gömlek, bir… (Sesi battı.) Sorularınızın sırası bu değildi, siz üçüncü maddede soracaktınız.
+- (Kâğıdı usulca elinden al.) | 4 | Hayır! O kenarı okumayın! (Okudunuz: “4. Eline dokun. Bahane: üşümek.” Yüzünü pelerinine gömdü.) Üşümek eylülde de olur!
+- Bu akşam pek dalgınsınız. | -1 | Dalgın değilim, geri kaldım. Yazdığım hâlim burada olsa çok daha hoştu, onu tanısaydınız.
+> Peki, oldu olacak. Ben konuşurken lafı kaçırırım, yazarken kaçırmam. O yüzden bütün akşamı yazdım, on iki madde. Üstünü de çizdim, düzelttim. Altıncı madde üç kere yazıldı, üçünde de silindi.
+- Altıncıyı sesli okur musunuz? | 4 | Silik, okunmuyor. (Kâğıdı mumun önüne tuttu, yazı arkasından göründü. İkiniz de gördünüz.) …İyi mürekkep bu. Çok iyi mürekkep.
+- Bu gece dördüncüden başlayalım. | 4 | Üşümek. (Elini uzattı, eli sımsıcaktı.) Bahanem çöktü. Dipnot: el geri alınmadı.
+- Bunca hazırlık fazla değil mi? | -3 | Fazla. (Kâğıdı dörde, sonra sekize katladı.) Kadife ölçüsü alır gibi sevinmişim. Havaya dönelim.
+~ Kâğıdı mumun alevine tuttu, sonra son anda geri çekti, kenarı biraz kararmış.
+> Kıyamadım. Son maddeye gelmemiştik. On ikincide “geç oldu” diyecektim, siz de “kalın” diyecektiniz. Sizin yerinize yazdım, ayıp olmasın diye altına “belki” ekledim.
+- Kalın. | 4 | (Kalemini çıkardı, “belki”nin üstünü çizdi, hem de iki kere.) Baskıya hazır. Artık değiştirilmez, usul budur.
+- Ezberimi bilmiyorum, siz fısıldayın. | 4 | (Kulağınıza eğildi.) “Kalın.” Hayır, siz diyeceksiniz. (Yine eğildi.) “Kalın…” İkimiz de aynı sözü söylüyoruz, kim cevap verecek?
+- Sahiden geç oldu ama. | -2 | Demek o satırı ben değil, siz söyleyecekmişsiniz. (Kâğıdı kesesine koydu.) Yazar yanılmış. İlk baskı böyle olur.
+
+# gizli2 | 72 | Kör Kumru | gizli
+~ {ad} küçük, ucuz bir şiir kitabı çıkardı. Kapağında “Kör Kumru” yazıyor. Kitabı bir masanın altından uzatır gibi verdi.
+> Lyon’da herkes bunu okuyor, yazanı bilen yok. Dün akşam sofrada noter Perrin öksürdü, gözünü yere indirdi, “bir gün konuşuruz” dedi. Hepsi ona döndü. Şiirler onun sanılıyor artık. Dipnot: onun değil.
+- Kör Kumru sizsiniz. | 4 | (Arkasına baktı, kimse yoktu, yine de baktı.) Yavaş. Kumru ürker. …Nereden anladınız? Hayır, kâğıda yazın. Hayır, yazmayın.
+- Kitap güzel mi bari? | 3 | On dördüncü sayfa zayıf. On dokuzuncu… on dokuzuncuyu bir kadın yazmış diyorum, noter ellerini hiç öyle anlatamaz.
+- Noter hassas adamdır, onundur. | -3 | Noter geçen hafta “ay” ile “çay” uydurdu, o derece hassas. (Kitabı geri aldı.) Boş verin, ucuz baskı.
+> Kendim koydum o adı, kimse bilmesin istedim. Bilinmedi. Bu kadar iyi bilinmeyeceğini düşünmemiştim! Perrin’e dün bir kadın mendil verdi. Benim yedinci dizem için! O mendil benim mendilim!
+- Notere bir dizeyi yanlış okutalım. | 4 | (Gözü parladı.) “Bu sözcük niye burada, üstat?” derim. On üçüncü sayfa. Orada kasten bir hata bıraktım. Terler, terler… Ah, ne kötü kadınım.
+- (Mendilini çıkar, ona ver.) Yedinci için. | 4 | (Mendili iki eliyle aldı, harfini aradı, yanağına sürdü.) Alkış bu kadar yumuşak bir şeymiş. Geri istemeyin.
+- Söyleyin o zaman, bağırın adınızı. | 0 | Kolay geliyor size. Dökmeciler Sokağı’nda bir kadın yazdı, adıyla bastı. Kapısının önünde bir yıl güldüler. Kitabı benden iyiydi.
+~ Mumu biraz çekti ki sen okuyasın, yüzü karanlıkta kalsın. Sonra kendisi okumaya başladı, ezberden.
+> “Kapıdan girince önce soğuğu girer, sonra o. Ben soğuğu bile oturturum.” Bu yenisi, kitapta yok. Kumru bunu geçen ay yazdı. Yağmurlu bir akşamdı, kaftan ıslaktı. Bir kaftan yani. Herhangi biri.
+- O kaftan hâlâ kurumadı. | 4 | (Karanlıkta güldü, eli yakanıza geldi, dokunup baktı.) Kupkuru. Yalancı. İkinci dörtlük buradan çıkar, kımıldamayın.
+- Sonu nasıl bitiyor? | 3 | Bitmedi. Şiiri son dizeden yazmazlar, son dize gelir kendi oturur. (Dizi dizinize değdi.) Bekliyoruz ikimiz de.
+- Kim bu adam, tanıyor muyum? | 1 | Tanımıyorsunuz. Hiç aynaya sormadınız galiba. (Kitabı kapattı, göğsüne bastırdı.) Yakışıklı da değil, zeki de değil. Ama ıslaktı.

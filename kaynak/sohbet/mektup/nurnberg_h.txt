@@ -1,0 +1,8 @@
+sonra 2
+> Konu: bira denetimi. Aciliyeti yok, zevki var.
+> Şehir meclisi bira denetçisinin hesabını bana yolladı. Usul şöyle: Banka bira dökülür, denetçi deri pantolonla üstüne oturur, bir kum saati bekler. Kalkarken bank da kalkarsa bira iyidir. Rakamlara inanmadım, yerinde gördüm.
+> Bank kalktı. Denetçi, bank ve ben aynı anda ayağa kalktık, biri fazlaydı. Kocam ikinci denemeyi kendisi istedi. Eve arkasında bir çıtayla döndü, çıkarmadı, amcaya gösterdi. Dokuz yıldır onu hiç bu kadar gururlu görmemiştim.
+> Denetim notu: Bank iki kişiliktir. Yanım boştu. İki kişi oturursa kalkma süresinin uzayacağını hesapladım. Deney yapılmadı, malzeme eksik. Malzeme sizsiniz.
+- Malzeme yola çıktı. Bira da alıyorum.|4|Teslim alınacaktır. Bankı cilalatmadım, tutuşu azalır.|f+
+- Banktaki kaç kuruşluk biraydı?|3|İki fenik. Çıta üç. Bu ürünün yan geliri var, kimse görmemiş, teklif yazıyorum.|c+
+- Hanım kısmı birahanede ne arar?|-2|İki yüz kırk gulden açık arar. Buldum da. Sizin sorunuz masrafını karşılamadı.|u+

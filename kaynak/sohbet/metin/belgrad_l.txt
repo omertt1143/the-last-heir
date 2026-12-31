@@ -1,0 +1,63 @@
+# gun | 0 | Kışlık elma | 
+~ Tavan arası saman kokuyor. {ad} yere diz çökmüş, elmaları tek tek samana diziyor. Yanında üç küfe daha var.
+> Hoş geldin. Başını eğ, kiriş alçak. (Kafanı vurdun.) Onu biraz geç söyledim. Elmalar birbirine değmeyecek. Değen çürür. Bir parmak ara.
+- (Yanına diz çök, dizmeye başla.) | 4 | Sapı yukarı gelsin. (Koyduğun elmayı aldı, baktı, yarım parmak öteye koydu.) Şimdi iyi. Yarım parmaktı.
+- Başım yarıldı, önce onu konuşalım. | 2 | (Soğuk bir elma seçti, alnına dayadı, tuttu.) Bununla konuşalım. Bunu ayrıca yerim sonra, israf olmasın.
+- Küfeyi dök gitsin, kim uğraşacak. | -2 | Bir yıl öyle yaptık. Martta çorba niyetine içtik. (Dizmeye devam etti, bu kez sana sırtı dönük.)
+> Ağabeyim bu işi bir solukta bitirir. Sonra hepsi çürür. Ben üç günde bitiririm. Şubatta elma yiyen ben olurum. O bakar. Ona vermem hemen. Biraz bakar.
+- Ne kadar baktırırsın? | 4 | Yarısı kadar. (Dudağı belli belirsiz kıpırdadı.) Yani elmanın yarısını yerim önünde. Sonra ötekini uzatırım. Tatlı tarafını yemiş olurum.
+- Bana da vermeden önce bakar mısın? | 3 | Sana bakmak için elma gerekmiyor. (Bunu söylediğini fark etti. Bir elmayı iki kere sildi.)
+- Üç gün bir küfe elma için çok. | -1 | Üç küfe. (Bir tane koydu.) Dört, bununla. Acelen varsa kiriş hâlâ orada, giderken eğil.
+~ Küfeler boşaldı. Dönüp çıkacaksınız ama iki yanınız elma, aranızda duracak tek karış yer kalmış.
+> Kendimizi köşeye dizmişiz. (Etrafa baktı, omzu omzuna değiyordu.) Bir parmak ara da yok. Kurala uymadı bu. Mile’yi çağırsam merdiveni getirir. Çağırsam.
+- Çağırma. Değen çürürmüş, bir bakalım. | 4 | (Uzun uzun düşündü. Çekilmedi.) Bir gecede belli olmaz. Elmada on gün sürüyor. On gün bekletmem seni burada. Biraz bekletirim.
+- (Elma alıp yer aç, böl, yarısını ver.) | 4 | (Aldı, tatlı tarafını sana çevirdi.) Bunu ağabeyime söyleme. Ona hep öteki tarafı veriyorum.
+- MİLE! Merdiven! | 0 | (Aşağıdan ses yok.) Duymadı. Duyar ama duymadı. İyi adamdır Mile, zam alacak bu ay.
+
+# nese | 12 | Mile’nin kulağı | 
+~ Avluda araba yıkanıyor. Mile sırtı dönük, fırça elinde. {ad} seni yanına çağırdı, parmağını dudağına koydu.
+> Mile duymuyor numarası yapar. On yıldır. “Atları koş” dersin, duymaz. Ben de her gün bir şey fısıldıyorum arkasından. Hangi lafa döneceğini arıyorum. Defterimde kırk yedi laf var.
+- Hiçbirine dönmedi mi? | 3 | “Pastırma”ya kulağı oynadı. Sol kulağı. Dönmedi. “Yangın”a da dönmedi, asıl ona şaştım. Biraz da gücendim.
+- (Fısılda:) “Aylığı iki katına çıkmış.” | 4 | (Fırça bir an durdu. Sonra daha hızlı yıkadı.) Gördün mü? Durdu. (Kolunu sıktı, sevincinden, bırakmayı unuttu.) Kırk sekiz.
+- Uğraşma adamla, işini yapıyor. | -1 | O da benimle uğraşıyor. Geçen gün “Mile, hava güzel” dedim, “yarın alırım” dedi. Neyi alacak? Eğleniyor adam.
+> Bugün iki kişiyiz. Aramızda konuşuyormuş gibi yapalım. Öyle bir şey uyduralım ki dönmeden duramasın. Ben böyle hızlı şey bulamam. Akşama bulurum. Sen bul.
+- “Arabayı satıp öküz alacaklarmış.” | 3 | (Başıyla ağırdan tasdik etti.) Öküz, evet. İkisi de topal. (Mile’nin ensesi kızardı.) Ense de sayılır bence. Yarım yazarım.
+- “Seni kaçırıyorum bu gece, Mile sürecek.” | 5 | (Cevabı bulamadı, ağzı aralık kaldı. Fırça kovaya düştü. Mile döndü.) …Döndü. Kırk dokuz. Yalan mıydı o? Mile soruyor. Mile.
+- “Mile duymuyor, zavallı.” | 1 | (Mile hiç oralı olmadı, ıslık çaldı.) Buna alışık. Bunu ayda bir kendisi söyler. Pazarda, borç istenince.
+~ Mile kovayı aldı, yanınızdan geçerken önüne bakarak konuştu: “Kırk yedi değil, elli iki. Beşini yazmadın.”
+> (Mile gözden kaybolana kadar kıpırdamadı. Sonra gülmesi geldi, yavaş yavaş, omuzlarından başladı, oturmak zorunda kaldı.) On yıl. Hepsini duymuş. Ben ona ne sırlar anlattım o ahırda, {ben}.
+- Benim hakkımda da anlattın mı? | 4 | (Gülmesi durdu, başka bir şey geldi yüzüne.) Bir akşam. Atı tımarlarken. O gün Mile atı üç kere tımarladı. Demek dinliyormuş.
+- (Yanına otur, gülmesini bekle.) | 4 | (Bitmesi epey sürdü. Bitince başı omzundaydı.) Geç güler, geç dururum. Böyle iyi mi? Biraz daha gülebilirim.
+- Uşak kısmına sır verilmez. | -3 | Mile uşak değil. Mile, Mile. (Kalktı, eteğindeki samanı silkeledi, kovayı onun ardından taşıdı.)
+
+# flort | 28 | Haftada bir hamle | f b
+~ Ocağın yanında bir dama tahtası var. Taşlar geçen gelişinde bıraktığın yerde duruyor, üstlerinde ince toz.
+> Dokunmadım. Tozunu bile almadım, yerleri kayar diye. Hizmetçi aldı bir kere, ağladı. Yok, ben ağlatmadım, taşları geri dizemeyince ağladı. Sıra bendeydi. Düşündüm bu arada.
+- Bunca zaman bir hamleyi mi düşündün? | 3 | Hamleyi ilk akşam buldum. Kalan zamanda seni düşündüm. Oynarken nereye bakarsın diye. Tahtaya bakmıyorsun.
+- Toz bana üç taş kazandırmış gibi. | 2 | (Eğildi, üfledi. Toz senin yüzüne geldi.) İki. (Mendilini verdi, sonra kendisi sildi.) Şimdi görüyor musun?
+- Yeniden başlayalım, unuttum ben. | -2 | Ben unutmadım. (Taşları kutuya koymaya başladı. Birini avucunda tuttu.) Olur, yeniden. Bu sefer uzun sürmesin istersen.
+> (Taşını tuttu, kaldırmadı.) Kural koyacağım. Taş alan bir soru sorar. Kaybeden doğru söyler. (Senin taşını aldı.) Soruyorum. Dur, sorayım. Acele etmiyorum, beni bekle.
+- Beklerim. Bekletişin de güzel. | 4 | Sorum buydu. Bekler mi diye. (Aldığı taşı kutuya değil kucağına koydu.) Cevabı önceden verdin. Bana bir soru daha doğdu.
+- Hadi sor artık, ne olacaksa olsun. | 0 | Kaçtı şimdi. Kuş gibi değil, kedi gibi kaçar bende laf. Dolabın altına girer. Akşama çıkar.
+- (Eline uzan, taşın üstünde tut.) | 5 | (Eli kımıldamadı. Ocak çıtırdadı. Soru uzadıkça uzadı.) …Bunu sormayacaktım. Ama cevap buysa soruyu değiştiririm.
+~ Vakit geç oldu. Tahtada senin bir taşın kaldı, onun üç. Kazanması için tek hamle yeter, o da görüyor.
+> Bitirebilirim. (Taşa dokundu, elini geri çekti.) Bitirmeyeceğim. Bitirirsem yeni oyun kurarız, kurmazsak gelmen için sebep kalmaz. Hesapsız iş yapmam ben. Bunu da hesapladım.
+- Oyun bitse de gelirim. | 4 | (Taşı oynattı, seni yendi. Rahat bir nefes aldı.) O zaman bitsin. Yendim. Yarın gelirsen çorba var, tahtasız.
+- Kaçayım o zaman, yıllarca kovala. | 4 | (Senin taşını kendi eliyle bir hane kaçırdı.) Şuraya git. Orada bulamam seni. Bulurum da, ararım biraz.
+- Yenil bari, erkenden yatayım. | -1 | Yat. (Tahtanın üstüne bir bez örttü, dört köşesini de düzeltti.) Toz almasın. Bu sefer uzun duracak galiba.
+
+# dert | 45 | Kaz budu | 
+~ Sofra dağılmış. {ad} tabağında duran koca kaz buduna bakıyor. Yemiyor, kaldırmıyor da.
+> Ben kaz sevmem. On yıl oldu, söyleyemedim. “Ben kazı…” dedim, ağabeyim “çok sever” dedi. Budu bana koydular. O günden beri but benim. Herkes kıskanır.
+- (Budu al, kendi tabağına koy.) | 4 | (Etrafına baktı, tabağını sana biraz daha itti.) On yılda ilk defa boş tabak görüyorum. Dibinde kuş resmi varmış.
+- Ağabeyine neden kızmadın? | 2 | Kızdım. Üç gün sonra. O zaman av anlatıyordu, araya girilmezdi. Ben hazır olunca laf hep başka yerde olur.
+- “Sevmiyorum” deseydin ya! | -2 | (Cevabını aradı. Sen suyunu bitirince buldu.) Deseydim. Evet. O kelimeyi ben de bulmuştum.
+> Cümlemi bitirirler benim. Yavaş söylüyorum, yardım ediyorlar. İyi niyetle. “Ben bahara…” “gitmek istersin!” Hayır. “Dün bir…” “rüya gördün!” Görmedim. Ne diyeceğimi en son ben öğreniyorum. Şimdi de sana…
+- (Bekle.) | 5 | (Bekledi. Sen de bekledin. Ocakta odun kaydı.) …teşekkür edecektim. Galiba. Sonuna gelmeye alışık değilim, yolu bilmiyorum.
+- …dert anlatıyorsun, anladım. | -3 | (Ağzını kapattı.) Öyle olsun. (Budun kemiğine baktı.) Güzel bitirdin. Bizim sofraya yakışırsın.
+- Ne diyecektin? Yanlış bitirmeyeyim. | 3 | Unuttum. (Düşündü.) Yok, unutmadım, sen sorunca arkaya saklandı. Güzel bir şeydi. Bir su iç, çıkar.
+~ Gece ilerlemiş. Kapıda pelerinini giydin. {ad} elinde kandille duruyor, bir şey söylemeye başladı.
+> {ben}. Ben senin gelmeni… (Durdu. Kandili öteki eline aldı. Sofadan ağabeyinin ayak sesi yaklaşıyor, gelirse mutlaka bitirecek.)
+- (Kapıyı ağabeyine kapat, bekle.) | 4 | (Kapının arkasından “ne oluyor?” sesi geldi.) …bekliyorum. Her seferinde. Bitti. (Şaşkın bir gülüş.) Kısaymış. Bu kadar kısaymış.
+- Sabah söylersin, sabah da buradayım. | 4 | Sabaha hazır olur. (Kandili yüzüne tuttu, baktı.) Sabah bütün cümle söylerim. Kahvaltıya kaz yok, onu da ayarlarım.
+- …istemiyorsun, anladım, gidiyorum. | -4 | (Başını salladı, yanlış yöne, sonra doğru yöne, sen eşikten çıkmıştın.) İstiyorum. (Kapıya söyledi. Kapı bitirmedi.)

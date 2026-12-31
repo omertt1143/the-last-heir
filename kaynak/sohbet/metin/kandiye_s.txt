@@ -1,0 +1,63 @@
+# gun | 0 | Boynuzlu beyler | 
+~ Yağmur yeni dindi. {ad} taş duvarın dibinde iki büklüm, kolunda kova, kovada bir yığın salyangoz.
+> Yağmur yağdı, taş güldü, çıktı boynuzlu beyler, / Hiçbirinin işi yok, ne söyler ne dinler! Akşama biberiyeli, sirkeli bunlar. Tut kovayı, kaçıyorlar!
+- Salyangoz nasıl kaçar? | 3 | Sen lafı bitirene kadar! Bak, bak, biri kovanın ağzında, el sallıyor! Geçen yıl bir kova bıraktım, sabah tavanda kırk tanesini saydık.
+- (Kovayı tut, en irisini göster.) | 3 | O dede! Dedeye dokunulmaz, tohumluk. Ama gözün iyiymiş, eğilmeyi de biliyorsun. Dizin çamur oldu, yakıştı.
+- Bunlar yenir mi? | -1 | Yenir mi! (Ellerini beline koydu.) Aç kal da gör yenir mi. Ekmekle suyunu da sıyırırız, sana sıyırmazlar, merak etme.
+> Bizde söz var, salyangoz toplarken yanındakine iki dize söylersin, söylemezsen kova dolmaz. Ben söyledim. Hadi, sıra sende. Topal olsun, bugün topalı da sayıyorum.
+- Yağmur dindi, çıktım yola, / Bir kız gördüm, elinde kova. | 5 | Kova! (Güldü, elindeki kova devrildi, beyler dört yana dağıldı.) Bak ne yaptın! Topla şimdi! Topla! “Elinde kova” ha!
+- Söz bilmem, iki kişilik toplarım. | 3 | Topla öyleyse, çift ayaklı değirmen gibi. (Bir iki eğildin.) Fena değil. Şu taşın altı benim ama, oraya karışma.
+- Salyangoz ne anlar şiirden? | 0 | Sen anlasan yeter. Anlamadın. Kova yarım kalacak şimdi, teyzem sorarsa seni söylerim.
+~ Kova doldu, ağzına ıslak bir bez bağladınız. Bezin düğümünde dört el birden vardı.
+> Sıkı bağla, yoksa gece yastığıma gelirler. (Bir salyangoz bileğinden yukarı yürümeye başlamış.) Dur, kıpırdama. Yolunu bulmuş. Nereye gidiyor bu böyle?
+- Senin elinin olduğu yere. | 4 | (Elini senin bileğine koydu, salyangoz ona tırmandı.) Yavaş geldi ama vardı! / Kapının ipi zaten… hay aksi, kafiye kaçtı. Baksana öteye.
+- Kolumdan alsana şunu, gıdıklıyor! | 3 | Koca adam! Sırtında kılıç, kolunda sümüklü! (Aldı, burnuna doğru uzattı, sen kaçtın, peşinden iki duvar koştu.)
+- Boş ver, silkelerim. | 0 | Silkeleme, evi var onun üstünde! Ev dediğin silkelenir mi? (Usulca topladı, kendi kovasına değil otların arasına koydu.)
+
+# nese | 12 | Küfür dersi | 
+~ Köy yolu. Bir katırcı {ad}’a yan baktı, yükü çamura değdirdi. O, sepeti yere bıraktı, kollarını sıvadı.
+> Dinle, böyle edilir: Eşeğinden borç almışsın iki kulak, bir de ses, / Eşek geri istiyormuş, ver de rahat etsin herkes! (Katırcı kulağını tuttu. Hakikaten tuttu.)
+- (Alkışla.) Bir daha! | 3 | Bir daha söylenmez, bayatlar! Yenisini yaparım. Bak nasıl düşünüyor adam, akşama kadar cevap arar, yolda katırına söyler.
+- Ben olsam yumruğu atardım. | 0 | Yumruğun kafiyesi yok. Bir de yarına kalmaz. Bunu torunu bile dinler, “bizim dedenin kulakları” diye.
+- Zavallı ne yaptı ki? | 1 | Etek ucuma çamur! Bak! (Gösterdi, bir nohut kadardı.) …Tamam, bir nohut. Bir nohuta iki dize, hesap doğru.
+> Şimdi sen beni söv. Söv, söv, ders bu! Önce ben göstereyim: Boyun selvi, aklın fidan, sulamayı unutmuşlar, / Seni tarlaya dikmişler, korkup kaçmış bütün kuşlar!
+- Dilin biber, yanağın bal, / Arı şaşırdı, ne yapsın bu hâl? | 4 | Bu küfür değil ki! (Yanağını tuttu, sanki arı konmuş.) Sövemiyorsun bile! Bir daha! Kötü kötü bak! Hayır, öyle bakma, öyle hiç bakma!
+- Kovandan salyangoz kaçmış, / Senin çenen ondan hızlıymış. | 4 | OOO! (Çenesini tuttu, gözü parladı.) Oturdu, tam oturdu! Teyzem duymalı bunu! TEYZE! Adam bana çene dedi!
+- Sana kötü söz söyleyemem. | 1 | Ders bitti, sıfır. Teyzem “kibar” diyecek, bizde bu sakatlık sayılır biliyor musun?
+~ Pencere açıldı. Teyzesi başını uzattı, ikinizi süzdü, elindeki tahta kaşığı kaldırıp hüküm verdi.
+> (Teyzesinin sesini taklit etti.) “Kız kazandı ama oğlan kızarttı, berabere!” Kızardım mı ben? Güneş vurdu! Gölgedeyiz diyecek şimdi, sakın sen de deme!
+- Gölgedeyiz. | 4 | (Sepetten bir incir aldı, ağzına tıktı ki sus.) Ye, konuşma! (Sen çiğnerken yan yan güldü.) İncir de senden yana, tatlı çıktı, hain.
+- Güneş fena vurmuş, şapkamı al. | 4 | (Aldı, taktı, gözüne kadar indi. Altından yalnız ağzı görünüyordu, gülüyordu.) Kaç para bu şapka? Geri vermeyeceğim de.
+- Berabereyi kabul etmem. | 2 | Ben de! Hadi teyze, içeri! İkinci tur var! (Teyzesi içeri girmedi, iskemle çekti.)
+
+# dert | 45 | Kırk yıllık söz | 
+~ Hanın önünde bir yolcu, eşeğini sularken şarkı söylüyor. {ad} kapının eşiğinde, elindeki süpürge havada kaldı.
+> Duydun mu? “İğne deldi, ip geçti, gömlek bana dar geldi.” Benim o! Marula’nın gömleğini dikerken söyledim, üç yıl önce, parmağıma iğne batmıştı! Adama sordum. “Ninemden” dedi.
+- Söyle ona, senin olduğunu. | 1 | Söyledim. “Nineme mi yalancı diyorsun” dedi. Ninesi ölmüş. Ölmüş nineye ne denir? Toprağı bol olsun, hırsız mı denir?
+- Güzelmiş ki ninesine yakıştırmış. | 4 | (Süpürgeyi indirdi.) Bir yanı öyle. O yanından bakınca göğsüm kabarıyor. Öteki yandan bakınca karnım ağrıyor. İkisi yan yana, ne yapayım?
+- Mâni bu, kimin olduğu belli olmaz. | -2 | Olmaz. (Süpürgeye sarıldı, eşiği sildi, temizdi.) Bana belli oluyor işte. Parmağımda hâlâ iğnenin yeri var.
+> Hep böyle. Düğünde biri ağlar, ben söylerim, ertesi yıl “eskiler der ki” diye geri gelir. Eskiler benim! Yirmi üç tane saydım. Bir tanesinde de adım geçsin istiyorum, çok mu, yarım dize yeter.
+- Adını bana söylet. Handan hana taşırım. | 4 | (Bir ayağını öteki ayağının üstüne koydu, düşündü.) Taşır mısın? “{ad} dedi ki” diye mi? Başına mı koyarsın, sonuna mı? Başına koy, sonu unutulur.
+- Bir dizenin içine sakla adını. | 3 | Saklarım! Çıkarınca kafiyesi bozulsun, atamasınlar! (Gözünü kıstı.) Bu fena akıl. Senden mi çıktı, yoksa sen de ninenden mi?
+- Yirmi üçünü de okusana. | 4 | Hepsini mi? Çorba taşar. …Taşsın. Otur. Birincisi kuzunun kaçtığı gün, ikincisi teyzemin dişi. (On dokuzda sesin çatlamış, su verdin.)
+~ Yolcu kalktı, eşeğini çekti, yine aynı şarkı. Tepeyi dönene kadar ses azaldı, son dizeyi yanlış söyledi.
+> “Bol geldi” dedi! Dar olacak! Dar! Hırsız bari düzgün çalsa! (Koluna yapıştı, ağlasa mı gülse mi, burnu ikisine birden hazırdı.) Tut beni, eşeğin peşinden koşacağım!
+- (Tut.) Tutuyorum. Bırakmam da. | 4 | Sıkı tut, kuvvetliyim! (Kuvvetli falan koşmuyordu, sırtını dayamıştı.) Daha koşacağım bak. Az sonra. Şimdi nefesleniyorum.
+- (Tepeye bağır:) DAR! DAR GELDİ! | 5 | DAR! (O da bağırdı, dağ üç kere geri verdi.) Duydun mu? Dağ bile doğrusunu biliyor! Dağa öğrettik! Teyzem görmesin, boynuna sarılacağım bir.
+- Yenisini yaparsın, daha iyisini. | 0 | Yaparım. Onu da çalarlar. Neyse, çorba var, süpürgeyi uzat, sen iyi niyetlisin.
+
+# flort | 28 | Yumurta cezası | f b
+~ {ad} hanın avlusunda, ağzını iki eliyle kapatmış. Yanında bir sepet yumurta, karşı pencerede teyzesi, elinde boş bir sepet.
+> Teyzemle iddiaya girdim. Akşama kadar kafiyesiz konuşacağım. Her kafiyeye bir yumurta. Sabahtan beri iki verdim, ikisini de keçiye söylerken. Sen git bugün, sen tehlikelisin.
+- Niye ben tehlikeliyim? | 4 | Çünkü sen gelince dilim… çözülüyor. (Durdu, içinden yokladı.) Çözülüyor, kafiye değil bu, teyze! Tek başına bir şey! Say hele!
+- Tamam, gideyim. | -2 | Git dedim diye gidilir mi! Bunu düz söylüyorum, dümdüz, yumurtasız: gidilmez.
+- Ben sana yardım ederim. Havadan konuşalım. | 3 | Hava iyi. Güneş var. Bulut yok. (Alnından ter indi.) Taş duruyor. Of, ne çirkin konuşuyormuş insanlar bütün gün!
+~ Sepetten bir yumurta aldı, avucunda çeviriyor. Yanına oturdun. Biraz öteye kaydı, sonra aynı yere geri kaydı.
+> Bana bakma. Bak ama… güzel bakma. Sıradan bak. Gözün gözümde kal… kal… kaldırım! Kaldırım dedim! Sayılmaz, kaldırım!
+- Kaldı mı diyecektin? | 4 | Demedim! (Pencereden “iki dize oldu” diye bir ses geldi.) Al teyze, al! (Yumurtayı attı, teyzesi havada tuttu. Alışıktı.)
+- Gözün gözümde kaldı, / Aklımı kuyu aldı. | 5 | (İki eliyle ağzını tuttu, omuzları titriyordu, gözleri cevap doluydu.) Mmm! Mmm mmm! (Kendi eliyle iki yumurta ayırdı, peşin.)
+- Sıradan bakmayı nasıl yapacağım? | 2 | Taşa bakar gibi! (Denedin.) O da olmadı. Sen taşa da böyle bakıyorsan bütün duvar evlenmek ister.
+> Güneş battı batacak. (Kulağına eğildi, nefesi saçını oynattı, sesi pencereye varmasın diye incecikti.) Dayanamayacağım, iki tane söyleyeceğim, yavaş. Kulağın kapı olsun, içeri alsın, dışarı salmasın.
+- Söyle, ben ödeyeyim yumurtasını. | 4 | Avluda bir misafir, omzu omzuma değer, / Bir sepet yumurta ne ki, bu akşam bütün kümes değer. (Teyzesi:) “DUYDUM! KÜMESİ ALDIM!”
+- Güneş batsın, sabret. İddiayı kazan. | 3 | (Bekledi. Parmaklarını senin parmaklarına vurarak saydı, güneş gitti.) KAZANDIM! Şimdi aç kulağını, bütün günün borcu var, hepsi sana!
+- Teyzen bakıyor, ayıp olur. | -1 | Teyzem on bir yıldır bakıyor, bir şey görmedi zavallı. (Doğruldu, saçını topladı.) Neyse. Güneş battı. Hava iyiydi.

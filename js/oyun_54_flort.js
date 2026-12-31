@@ -26,7 +26,7 @@ function coz(){const kd=KD();if(SOZ&&SOZK===kd)return SOZ;SOZK=kd;SOZ={hepsi:{}}
   else if(c==='>'||c==='~'){if(!n||n.o.length){n={h:[],o:[]};s.n.push(n);}n.h.push([c==='~'?1:0,v]);}
   else if(c==='-'){const [t,p,k,b]=v.split('|').map(x=>x.trim());n.o.push({t,p:+p||0,k:k||'',b:b&&b[0]==='^'?b.slice(1):null});}});
  if(kd)L=L.filter((s,i)=>L.findIndex(x=>x.id===s.id)===i&&(ozel.includes(s.id)||s.n.every(n=>n.h.every(h=>uyK(h[1]))&&n.o.every(o=>uyK(o.t)&&uyK(o.k))))||(delete SOZ.hepsi[s.id],false));
- SOZ[g]=L;});if(DT())DT().ekle(SOZ.hepsi);return SOZ;}
+ SOZ[g]=L;});if(DT())DT().ekle(SOZ.hepsi);if(OZ())OZ().ekle(SOZ.hepsi);return SOZ;}
 const var_=(s,e)=>s.et.includes(e),DURUM=['kus','zafer','yenil'];
 
 /* ---------- kişiler ---------- */
@@ -58,14 +58,16 @@ const gd=()=>Y().gd=Y().gd||{},ozu=x=>String(x).replace(/^[!@]/,''),yeni_=x=>!!x
 const tekSec=L=>{const A=(L||[]).filter(yeni_);return A.length?goruldu(pick(A)):'';};
 
 /* ---------- sıradaki sahne ---------- */
-function havuz(w){const s=coz();if(w.sv)return s.t_saray||[];return (w.es?s.t_es||[]:[]).concat(s[M5.mzKey(w.k)]||[],w.es?[]:s['t_'+w.k.tur]||[]);}
+/* kadının kendi sahneleri (oyun_99_ozel.js) ortak sahnelerden önce gelir */
+const OZ=()=>window.__ozl99;
+function havuz(w){const s=coz();if(w.sv)return s.t_saray||[];return (OZ()?OZ().sahneler(w):[]).concat(w.es?s.t_es||[]:[]).concat(s[M5.mzKey(w.k)]||[],w.es?[]:s['t_'+w.k.tur]||[]);}
 /* aynı karakterden ikinci bir kadınla da konuşacak söz kalsın: erken sahnelerin üçü ilk kadına açılmaz (eşin hariç) */
 const AYRL=g=>AYR[g]=AYR[g]||coz()[g].filter(x=>var_(x,'y')&&!var_(x,'r')).sort((a,b)=>a.min-b.min||(a.id<b.id?-1:1)).map(x=>x.id);function ayrik(w,s){if(w.sv||w.es||!var_(s,'y')||s.g!==M5.mzKey(w.k))return false;if(var_(s,'r'))return ilkMi(w);const L=AYRL(s.g);return L.indexOf(s.id)>=2&&L.indexOf(s.id)<=4&&[undefined,w.key].includes(Y().gl[L[0]]);}
 /* sırayla gelen kendi hikâyesi: oyun_99_dert.js */
 const DT=()=>window.__dt99;
 function sirada(w,mod,durum){if(mod==='m'&&DT()){const x=DT().sira(w,durum);if(x!==undefined)return x;}const t=T(w.key),gl=Y().gl,g=gonul(w);
  const L=havuz(w).filter(s=>var_(s,mod)&&!t.gor[s.id]&&!gl[s.id]&&s.min<=g&&!ayrik(w,s)&&(!var_(s,'b')||!w.es)&&(!var_(s,'e')||w.es)&&(durum?var_(s,durum):!DURUM.some(d=>var_(s,d))));
- const gec=s=>mod==='m'&&g>=60&&s.min<35?1:0;/* 60'tan sonra ilk günlerin mektubu öne geçmesin */if(!L.length)return null;return L.sort((a,b)=>gec(a)-gec(b)||a.min-b.min||hs(w.key+a.id)-hs(w.key+b.id))[0];}
+ const gec=s=>mod==='m'&&g>=60&&s.min<35?1:0;/* 60'tan sonra ilk günlerin mektubu öne geçmesin */if(!L.length)return null;const oz=s=>s.oz?0:1;return L.sort((a,b)=>oz(a)-oz(b)||gec(a)-gec(b)||a.min-b.min||hs(w.key+a.id)-hs(w.key+b.id))[0];}
 const gordu=(w,s)=>{T(w.key).gor[s.id]=S.gun||1;if(!Y().gl[s.id])Y().gl[s.id]=w.key;};
 /* yedek sahneler (r): aynı karakterden ilk konuşulan kadına değil, sonrakilere ve eşe ayrılır */
 const ilkMi=w=>{const L=AYRL(M5.mzKey(w.k)),s=Y().gl[L[0]];return s===undefined||s===w.key;};

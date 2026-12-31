@@ -147,13 +147,18 @@ function beyAc(c){var b=beyi(c);if(!b||S.aktif)return;var s=window.__d155.D().be
   [].forEach.call(H.querySelectorAll('button[data-t="b155"]'),function(x){var m=metin(x);AC.op.push(secB(x,/^📜 Görevde/.test(m[0])?m[0].slice(3):N[x.dataset.k],{hediye:'150 akçe · ilişki +8',ziyafet:'400 akçe · ilişki +15',cek:'2500 akçe · '+m[1]}[x.dataset.k]||m[1]));});
   AC.op.push({t:'Yolun açık olsun.',f:kapat});ciz();}
 /* ================= SOFRA ================= */
+/* hanımın kendi sahnesi (oyun_99_ozel): bölüm bölüm oynar, bitince bit(toplam gönül) */
+var OZ=function(){return window.__ozl99;};
+function ozelOyna(q,s,c,bit){var i=0,top=0,ac=function(){q.n[i].h.forEach(function(h){(h[0]?an:o_)(V(h[1],c));});AC.op=/* iyi cevap hep aynı yerde durmasın */q.n[i].o.slice().sort(function(x,y){return hs(x.t)%97-hs(y.t)%97;}).map(function(x){return {t:V(x.t,c),f:function(){var n=gon(s,x.p);top+=n;ben(V(x.t,c));AC.p=pH(s,x.p>=3?'mutlu':x.p<0?'kizgin':'notr');o_(V(x.k,c));i++;if(i<q.n.length)ac();else bit(top);}};});};OZ().gordu(q);ac();}
 function sofraAc(c){var s=hanim(c);if(!s||S.aktif)return;var w=window.__sir135.es(c),d=D(),ilk=!d.sf['ilk_'+c],K=ilk?(s.tanis?L.gizli:L.ilk):null,id=null;
+  var oq=!ilk&&OZ()&&OZ().hanim(c,'sofra',s.gonul);if(oq){AC={c:c,log:[],op:[],ad:s.ad,un:'Lordun sofrasında · '+CITIES[c].ad,p:pH(s),sag:function(){return '💗 '+Math.round(s.gonul);},cik:null};d.sg[c]=S.gun;s.risk=cl(s.risk+1,0,100);
+   ozelOyna(oq,s,c,function(n){kazan('hitabet',3);an(n?'💗 Gönül '+(n>0?'+':'−')+Math.abs(n):'💗 Gönül değişmedi');AC.op=[{t:'Sofradan kalk',go:1,f:kapat}];AC.cik=null;});ciz();return;}
   if(!ilk){var P=L.sofra[w.tip]||L.sofra.nese,g=d.sf;id=[0,1,2].map(function(i){return w.tip+i;}).find(function(x){return !g[x];});
     if(!id){Object.keys(L.sofra).some(function(t){for(var i=0;i<3;i++)if(!g[t+i]){id=t+i;return true;}return false;});}if(!id)return;K=L.sofra[id.replace(/\d$/,'')][+id.slice(-1)];}
   AC={c:c,log:[],op:[],ad:s.ad,un:'Lordun sofrasında · '+CITIES[c].ad,p:pH(s),sag:function(){return '💗 '+Math.round(s.gonul);}};
   an(V(K[0],c));o_(V(K[1],c));AC.op=K[2].map(function(x){return {t:x[0],f:function(){if(ilk){d.sf['ilk_'+c]=1;var n0=s.gonul;tanis(c,x[1]);w.kd.konus=S.gun;}else{d.sf[id]=1;}var n=ilk?Math.round(s.gonul-n0):gon(s,x[1]);d.sg[c]=S.gun;s.risk=cl(s.risk+1,0,100);kazan('hitabet',3);ben(x[0]);AC.p=pH(s,x[1]>=3?'mutlu':x[1]<0?'kizgin':'notr');o_(V(x[2],c));an((n?'💗 Gönül '+(n>0?'+':'−')+Math.abs(n):'💗 Gönül değişmedi')+(ilk?' · Onu artık Kişiler’de bulursun':''));AC.op=[{t:'Sofradan kalk',go:1,f:kapat}];AC.cik=null;}};});AC.cik=null;ciz();}
 /* sofrada konuşulacak söz: herkesle 3 kendi sahnesi, sonra ortak kalanlar */
-function sofraVar(c){var d=D();return !d.sf['ilk_'+c]||Object.keys(L.sofra).some(function(t){return [0,1,2].some(function(i){return !d.sf[t+i];});});}
+function sofraVar(c){var d=D(),hs_=hanim(c);return !d.sf['ilk_'+c]||!!(OZ()&&hs_&&OZ().hanim(c,'sofra',hs_.gonul))||Object.keys(L.sofra).some(function(t){return [0,1,2].some(function(i){return !d.sf[t+i];});});}
 
 /* ================= GİZLİ BULUŞMA: önce saklanma oyunu, sonra sahne ================= */
 if(DOM&&X&&X.eylem){var _e=X.eylem;X.eylem=function(e,key){var s=X.A9().sv[key],t=this;if(e!=='bulus'||!s||X.zk!=null||S.sehir!==s.c||S.aktif||s.gonul<60||s.son===S.gun||!window.__mk61||!window.__mk61.OYUN.kc_dev)return _e.apply(this,arguments);
@@ -170,11 +175,14 @@ function yerSec(s,f){var c=s.c,bitir=function(y){return function(){AC=null;el.hi
   if(kalanO()>=0)AC.op.push({t:'🌹 Yeri sen seç',n:'risk +16',tam:1,f:bitir({k:'o',f:0,r:16})});
   BY.forEach(function(y){var g=s.gonul<y[4],p=S.para<y[2];AC.op.push({t:y[1],n:g?'gönül '+y[4]+' gerek':(y[2]?y[2]+' akçe · ':'')+'risk +'+y[3],d:g||p,f:bitir({k:y[0],f:y[2],r:y[3]})});});
   AC.op.push({t:'Bu gece olmaz',go:1,tam:1,f:kapat});ciz();}
-function bulusma(s,m,yk){var d=D(),c=s.c,K,ekM=m.replace(/^[^]*?buluştunuz\. ?/,''),i,by=d.by=d.by||{},n=by[yk]||0,y=L.byer[yk];
-  if(!y){i=kalanO();if(i<0)return;d.bl[i]=1;K=L.bulus[i];}
+function bulusma(s,m,yk){var oq=yk!=='o'&&OZ()&&OZ().hanim(s.c,'gizli',s.gonul);var d=D(),c=s.c,K,ekM=m.replace(/^[^]*?buluştunuz\. ?/,''),i,by=d.by=d.by||{},n=by[yk]||0,y=L.byer[yk];
+  if(oq)K=[yk==='bahce'&&dogu_(c)?'arka/bahce_dogu_gece.jpg':y[0]];
+  else if(!y){i=kalanO();if(i<0)return;d.bl[i]=1;K=L.bulus[i];}
   else{by[yk]=n+1;var ilk=n===2?y[3]:yk==='bahce'?(d.bl[2]?null:L.bulus[2].slice(1)):n?null:y[1];if(yk==='bahce')d.bl[2]=1;var t=y[2][n===1?0:(n+1)%y[2].length];K=[yk==='bahce'&&dogu_(c)?'arka/bahce_dogu_gece.jpg':y[0]].concat(ilk||[t[0],t[1],null]);}
   S.aw=null;var cik=function(){S.aw={tip:'kisi',key:s.key};kapat();},son=function(n){return (/^Sabaha karşı/.test(ekM)||!ekM?'':ekM+' ')+(n?'💗 Gönül +'+n:'');},git=[{t:'Kimse görmeden ayrıl',go:1,f:cik}];
-  AC={c:c,log:[],op:[],ev:1,ad:s.ad,un:s.kim,p:pH(s),fon:K[0],sag:function(){return '💗 '+Math.round(s.gonul);},cik:cik};an(V(K[1],c));o_(V(K[2],c));
+  AC={c:c,log:[],op:[],ev:1,ad:s.ad,un:s.kim,p:pH(s),fon:K[0],sag:function(){return '💗 '+Math.round(s.gonul);},cik:cik};
+  if(oq){ozelOyna(oq,s,c,function(n){an(son(n));AC.op=git;});render();ciz();return;}
+  an(V(K[1],c));o_(V(K[2],c));
   if(K[3])AC.op=K[3].map(function(x){return {t:x[0],f:function(){var n=gon(s,x[1]);ben(x[0]);AC.p=pH(s,'mutlu');o_(V(x[2],c));an(son(n));AC.op=git;}};});else{var q=son(0).trim();if(q)an(q);AC.op=git;}render();ciz();}
 
 /* ================= SALON VE KİŞİLER ================= */
@@ -190,7 +198,7 @@ if(DOM){var st=document.createElement('style');st.textContent='.kart79{display:f
  var _pi=panelIcerik;panelIcerik=function(k){var h=_pi.apply(this,arguments);try{if(k==='lord'&&UI.lordSek==='kisi'&&UI.m285.lord==='sec'&&typeof h==='string'&&var_(S.sehir)&&!yab(S.sehir)){var t=document.createElement('template');t.innerHTML=h;t.content.querySelectorAll('.lordalt2 [data-t="sir135"],.lordalt2 [data-t="zs158"],.lordalt2 [data-a="as9"][data-key^="l:"]').forEach(function(e){e.remove();});var g=t.content.querySelector('.lordalt2'),y=g&&g.querySelector('[data-t="y152"]');if(y){y.innerHTML='🌙 Öteki hanımlar<small>sarayın gizli kapısı</small>';}
    var x=document.createElement('template');x.innerHTML=hanimKart(S.sehir);if(g)g.before(x.content);h=t.innerHTML;}}catch(e){console.error('sl79k',e);}return h;};}
 var _k=krlTik;krlTik=function(a,b){var d=b&&b.dataset;if(a==='krl'&&d&&d.t==='sl79'){var c=S.sehir;if(S.aktif)return true;if(d.k==='ac')lordAc(d.n);else if(d.k==='bey')beyAc(c);else if(d.k==='sofra'&&var_(c)&&il(c)>=15&&D().sg[c]!==S.gun)sofraAc(c);else if(d.k==='gizli'&&var_(c)&&hanim(c).tanis)X.islem({k:'sev',key:'l:'+c});return true;}return _k.apply(this,arguments);};
-window.__sl79={huy:function(c){var a=agiz(c);return Object.keys(L.lord).find(function(k){return L.lord[k]===a;})||'sert';},ac:lordAc,kapat:kapat,acik:function(){return !!AC;},el:el,sofra:sofraAc,hanim:hanim,tanis:tanis,ziyaret:ziyaret,tetik:yolTetik,var_:var_,D:D,durum:function(){return AC;},topla:topla,
+window.__sl79={huy:function(c){var a=agiz(c);return Object.keys(L.lord).find(function(k){return L.lord[k]===a;})||'sert';},ac:lordAc,kapat:kapat,acik:function(){return !!AC;},el:el,sofra:sofraAc,bulusma:bulusma,ciz:function(){ciz();},hanim:hanim,tanis:tanis,ziyaret:ziyaret,tetik:yolTetik,var_:var_,D:D,durum:function(){return AC;},topla:topla,
  /* öğretici parmağı: açık konuşmada istenen seçeneğin düğmesi */
  dugme:function(w){return AC&&el?el.querySelector('[data-w="'+w+'"]:not([disabled])'):null;}};
 })();

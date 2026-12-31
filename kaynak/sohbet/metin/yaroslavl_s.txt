@@ -1,0 +1,63 @@
+# gun | 0 | Horultu haritası | 
+~ Akşam, hanın kapısında dört yeni yolcu. {ad} anahtar halkasını parmağında çeviriyor, kimseye anahtar vermiyor.
+> Welcome! Bekleyin! Oda öyle verilmez! (Sana döndü, sesini alçalttı.) Kalın boyunlu olan horlar. Horlayanı horlayanın yanına koyarım, sağır tüccarı ortaya, duvar gibi. Haritası var!
+- Göster haritayı, altıncı odada ne yazıyor? | 3 | “Hırıltı yok, sayıklar.” Ne sayıkladığı yazmıyor, o ücretli bilgi! Ucuz da değil, içinde bir kaz geçiyor.
+- Şu ince uzun olan horlar, kalın değil. | 4 | İnce mi? Bahse var mısın! (Adama yaklaştı, burnunu inceledi.) Kemik eğri… Tüh! Haklısın. Al halkayı, sen dağıt!
+- Adamlar yorgun, ver anahtarı gitsinler. | -1 | Yorgunmuş! Geçen haftaki de yorgundu, sabaha kadar duvarı yumrukladılar. Duvarın parasını kim verdi? Ben!
+> Şimdi sınav. Haritada senin yerin boş. Otur şu sıraya, gözünü kapat, bana bir horla. Kötü niyetim yok, meslek!
+- (Gözünü kapat, gök gürültüsü gibi horla.) | 4 | Aaa! Çatı! (Güldüğünü duydun, sonra saçına bir şey değdi.) Saman vardı, aldım. Devam et, bakıyorum!
+- Uyurken yüzüme mi bakacaksın? | 3 | Kulağım bakacak! Kulak! (Durdu.) …Kirpikler uzunmuş. Bunu da yazıyorum, bedavaya.
+- Handa böyle şey mi olur, olmaz. | -1 | Gece sekiz kişi uyumazsa o hiç olmaz! Neyse. Boşluğa “nazlı” yazdım, silinmez.
+~ Herkes yattı. Merdivenin altında tek mumla oturmuş, yukarıyı dinliyorsunuz.
+> Şş! Geliyor. One… (Uzun bir horultu.) Two! Karşıdan cevap! Duydun mu, ikisi aynı havadan! Bunları yan yana dizmek sanattır, babam bile kıymetini bilmiyor.
+- Koro tamam. Aşağıdan biz de girelim. | 4 | (Seninle birlikte horladı. Yukarısı sustu.) Uyandılar! Mumu söndür! Mumu! (Mumu değil, elini tuttu.)
+- Sen bu gürültüde nasıl uyuyorsun? | 3 | Uyumam, dinlerim. Ses varsa müşteri var. Sessiz gecede kalkıp odaları sayıyorum, ayaklarım donuyor.
+- Bana sessiz bir oda ayır, yeter. | 0 | Sessiz oda iki kat! …Tek kat. Yarım yok! Pazarlık yapmadın, niye indim ben?
+
+# dert | 12 | Kızakçıların türküsü | 
+~ Ahırın önünde kızakçılar bir türkü tutturmuş. {ad} kapıda görününce hepsi birden atlarla ilgilendi.
+> Sustular! O benim türküm. “Hancının kızı suya da para yazdı.” On iki kıta! Suya bir kere para yazdım, kuyu donmuştu, adam üçüncü kata taşıttı!
+- Ezgisi güzelmiş, baştan söylesinler. | 1 | Güzel, evet! En kötüsü o! Sabahtan beri ben de mırıldanıyorum!
+- Kim başlattı? Gidip bir konuşayım. | 3 | Konuşma! Kızakçı küserse karda müşteriyi kim getirecek? …Ama kolunu sıvadın, gördüm. İyi kolmuş.
+- E, suya da para yazılmaz ama. | -2 | Taşıma parası! Su bedava! Al, sen de on üçüncü kıtayı yaz, yer var!
+> Babam ağlayana bedava oda verir, ağlamayana indirim. Herkes onu sever. Parayı istemek bana kalır. Dün bir çocuk beni görüp annesinin eteğine saklandı. Ballı ekmek getirmiştim ona. Elimde kaldı, ben yedim.
+- Bir gün yer değişin. Ağlayanı sen al. | 4 | Ben mi? (Suratını yumuşatmaya uğraştı.) “Vah zavallı…” Nasıl? …Korkunç, değil mi? Sen ağla, bir daha deneyeyim!
+- O ekmeği bana getir, ben saklanmam. | 4 | (Kilerin anahtarını buldu, durdu.) Bal ayrıca… Yok. Bal içinde. Kimseye deme, on dördüncü kıta olur!
+- Hesabı da biri tutacak, katlan. | -1 | Katlanıyorum ya! (Halkayı beline astı, gereğinden çok şıngırdattı.) On iki kıta boyu katlanıyorum!
+~ Kızakçılar yeniden başladı, bu kez alçak sesle. {ad} yanına, sıraya oturdu.
+> İyi bir kıta ekleseler yeter bana. Tek! İki satır! “Hancının kızı…” Sonrası? Kendime yazmaya kalktım, altından toplam çıktı.
+- “…kapıyı açtı, kar güneş doğdu sandı.” | 5 | (Ağzı açık kaldı.) Bunu kaça satarsın? Satma! Başkasına satma! Baştan söyle, yavaş, yazıyorum.
+- “…bir güldü, atlar yolu şaşırdı.” | 3 | At şaşırırsa kızak devrilir, kızak devrilirse dava! …Gülünce mi öyle oluyor? (Güldü.) Atlar bağlı, denedim!
+- “…haklıdır, borç borçtur.” | 1 | Doğru! Güzel değil ama doğru! Kızakçılar söylemez bunu. Merdivende ben söylerim, tek sesli.
+
+# nese | 28 | Unutulanlar rafı | 
+~ Yemek odasında sıralar dizilmiş. {ad} bir fıçının üstünde, elinde tahta kepçe, önünde acayip eşyalar.
+> Unutulan mal satışı! Bir yıl bekledim, sahibi gelmedi, kanun benim! (Kepçeyi vurdu.) Birinci mal: tahta diş! Az kullanılmış! Sahibi çorbaya başlamış, bitirememiş!
+- Bir kopek! Dişe acıdım. | 3 | Şu yufka yürekliden bir kopek! Artıran? Yok! Sattım! Gülümse, diş sana bakıyor!
+- Kimin dişi, önce onu söyle. | 2 | Kürkçü Savva’nın! Sordum, “benim değil” dedi. Nasıl dedi biliyor musun? Islık çalarak!
+- Bunlar çöp, kim para verir? | -2 | Çöp mü? (Kepçe sana döndü.) Geçen yıl tek çizme sattım! Tek! Topal bir adama! Adam bana hâlâ dua ediyor!
+> İkinci mal: içinden saç çıkan madalyon! Hikâyesiz satmam! Bir denizci… dur, uyduruyorum… bir denizci, üç karısı varmış, saç hiçbirinin değil. Atının!
+- Dört kopek. At kısmında ağladım. | 3 | Ağlayana indirim yok, babamı arıyorsan o ahırda! …Beş de, mendil de vereyim.
+- Uyduruyorsun, dudağının kenarı oynuyor. | 4 | Oynamıyor! (Eliyle kapattı, kepçe alnına çarptı.) Ah! Müşteri niye dudağımın kenarına bakıyor? Mala bak!
+- Param yok, birini bana ayırsana. | 0 | Paran yoksa sıraları topla! Sıra toplayana raftan bir parça, kural! Az önce koydum o kuralı.
+~ Kalabalık dağıldı. Rafta içi kürklü, tek bir eldiven duruyor. Onu satışa hiç çıkarmadı.
+> Bu satılık değil. Üç kış oldu. Gelin gidiyordu kız, kızaktan “eşini bulunca dönerim” diye bağırdı. Eldivenin eşini mi, kendinin mi, anlamadım. (Eline geçirdi, öteki eli çıplak kaldı.) Bak, sıcak.
+- (Çıplak elini avucuna al.) Eşi de bu olsun. | 5 | (Kepçe düştü.) …Free. Bedava demek. Bir tek bunun yanına rakam yazamadım, kalem elimde, el sende!
+- Dursun. Bir gün o kapıdan girer. | 3 | Girerse üç yıllık raf kirası… almam. Alırım. Yarısını alırım. (Eldiveni okşadı, yakalandı.) Tozunu aldım!
+- Üç kış yeter, onu da satıver. | -1 | Satmam! Defterim var diye yüreğim yok mu? (Fıçıdan indi.) O da var. Alt çekmecede!
+
+# flort | 45 | Sol mu sağ mı | f b
+~ Han kapandı. {ad} masaları duvara dayamış, sobanın önünde süpürgeyle hoplayıp duruyor. Seni görünce dondu.
+> Çalışıyordum! İngiliz dansı! Aşağıdaki tüccarlar gösterdi, iki kişilik. Süpürge fena değil ama dönüşte saçı dökülüyor. Gel. Ders peşin! …Veresiye. Gel işte!
+- Süpürgeyi kıskandım. Bırak onu. | 4 | (Süpürgeyi köşeye dayadı, yüzünü duvara çevirdi.) Bakmasın. Yıllardır beraberiz, gücenir.
+- Ayağına basarım, baştan söyleyeyim. | 3 | Basış başına bir kopek! Sol ayağım ucuz, çorabı kalın!
+- Ben oynamam, oturur seyrederim. | -2 | Seyir yeri dolu! (Masaları gürültüyle geri çekmeye başladı.) Good night! Merdiven arkanda!
+> Elini ver. Hayır, öbürü. Şimdi left! Left sol demek. Dur, sağ mıydı? (İkiniz aynı yana gittiniz, burunlarınız çarpıştı.) Solmuş! Doğruymuş! Sen niye sağa geliyorsun?
+- Sana doğru geldim, yönüne bakmadım. | 4 | (Saymayı unuttu.) Bu dansta öyle bir adım yok. …Olsun. Koyarız. Two, three, bana doğru!
+- Burnun kızardı, gel üfleyeyim. | 3 | Üfleme! (Üfledin.) …Naneli mi o? Kilerden mi aldın sen? Dur, neredeydik, left!
+- Sen önce sağını solunu öğren. | -2 | (Elini çekti.) Sağım solum karışır, hesabım karışmaz. Bu geceninki de eksiye döndü.
+~ Dans bitti, soba çıtırdıyor. {ad} elini omzundan indirmedi.
+> Oralarda dans bitince kadın adamı yanağından öpermiş. Selam niyetine! Âdet! Ben yapmıyorum tabii, bilgi veriyorum. (Yüzü çok yakındı.) Verdim işte. Bilgi buydu.
+- Âdeti yarım bırakmak olmaz. | 4 | Olmaz mı? (Yıldırım gibi öptü, süpürgeyi kaptı.) Selamdı! Yerleri süpürüyorum! Selamdı!
+- Dans bitmedi ki daha. | 4 | Bitmedi mi? (Alnını omzuna koydu.) Bitmedi. İyi. Soba sönene kadar. Odun da bol, onu duymadın!
+- O âdet buralarda yürümez. | 0 | Yürümez. Peki. (Elini indirdi, sonra yakandaki ipliği yine de aldı.) İplikti. O da âdet değil.

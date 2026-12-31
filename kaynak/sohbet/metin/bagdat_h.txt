@@ -1,0 +1,58 @@
+# sofra1 | 0 | Bitmeyen fıkra | sofra
+~ Dicle sazanı közde yarılmış, sofranın ortasında. {ad} hanım kaşığını yere koydu, ellerini boşalttı: anlatacak.
+> Bir adam kadıya gidiyor, kucağında kaz. “Kadı efendi” diyor, “bu kaz benim kaynanam.” Kadı kaza bakıyor… (Beyi araya girdi: “Kaz da kadının çıkıyor!”) …Buyurun. Nikâhlandığım adam bu. Sonunu söyledi.
+- Ben duymadım, baştan alın. | 3 | Kibarsınız, yalancısınız, soframa uygunsunuz. Baştan alıyorum. Bey, ağzına ekmek koy. Büyük lokma. Daha büyük.
+- Kaz ne dedi bu işe? | 4 | Kaz mı? (Boynunu uzattı, bir gözünü kısıp sizi süzdü, tıpkı kaz.) “Damat, sırtın açıkta” dedi. Bu yoktu fıkrada. Siz çıkardınız benden.
+- Güldüm sayılır, hoştu. | -1 | “Sayılır.” Bir terzi de bana “dikilmiş sayılır” demişti, etek çarşıda düştü. Sazandan alın, o tamam oldu.
+> Şimdi başka bir tane, bunu bey de bilmez. Bir kadın pencereden görüyor, sokakta bir yabancı, çizmesi çamurlu, kapıyı arıyor. Üç kere önünden geçiyor evin. Kadın gülmekten seslenemiyor. Sonu yok bunun. Demin oldu.
+- O yabancı kapıyı niye bulamamış? | 2 | Kapı nal kadar halkalı, kırmızı, iki de arslan var üstünde. Bilmem niye. Başını yukarı kaldırıp durmuş, pencereye doğru.
+- Dördüncüyü de geçseymiş keşke. | 4 | Kadın beklemiş zaten. (Balığın en iyi yerini ayırdı, beyine uzattı, yarı yolda sizin tabağa döndü.) Bey, sen kılçıktan anlarsın.
+- Gülünecek ne var, yol sordum. | -2 | Yol sorulmuş, doğru. Ciddi bir iş. (Sofraya taş gibi bir suratla baktı, beyi güldü, o gülmedi.) Pilav?
+
+# sofra2 | 20 | Küfe | sofra
+~ Beyi sofrada hurma ayıklıyor. {ad} hanım tepsiyi iki eliyle çevirmeye başladı, hurmalar döndü, beyi de peşinden.
+> Dicle’de kayık yuvarlaktır, bilirsiniz. Küfe. Geçen bahar tek başıma bindim, karşıya geçip kız kardeşimi görecektim. Tek kürek vurdum, döndü. Bir daha vurdum, yine döndü. İkindiye kadar suyun ortasında topaç oldum.
+- Kız kardeşinizi gördünüz mü? | 3 | Dört yüz kere! Her dönüşte! O kıyıdan el sallıyor, ben geçiyorum. Son turlarda sallamayı bıraktı, örgüsüne döndü.
+- Yanınızda olsam düz giderdi. | 4 | İki kişi iki yandan çeker, doğru, usulü o. (Tepsi durdu, sizin önünüzde.) Siz hangi yandan çekersiniz? Bey sağcı. Sol boş.
+- Kadın başına küreğe mi geçtiniz? | -2 | Kürek sormadı. Nehir de sormadı. Karşıdan bir manda baktı yalnız, onun bakışı da sizinkine benziyordu.
+> Asıl rezalet sonra. Balıkçılar kurtardı, biri “hanım, nereye gidiyordun” dedi. Başım dönmüş, adama “evet” dedim. Kıyıya bastım, yan yan yürüyüp bir hurmacının tezgâhına oturdum. Adam beni tarttı, on iki okka hurma parası istedi.
+- Verdiniz mi parayı? | 2 | Pazarlık ettim. Dokuza indi. Oturduğum hurmaları da aldık eve. Bey, elindekiler onlar. Ye, ye, yıkadım.
+- Baş dönmesi geçti mi bari? | 4 | Geçmişti. (Hurmanın çekirdeğini çıkardı, içine ceviz koydu, uzattı.) Arada yokluyor. Bu akşam mesela, kapı çalınınca.
+- Hurmacı haklı, mal ezilmiş. | 0 | Tüccardan yana çıktı! Tamam, siz de bir kere oturun hurmaya, sonra haktan konuşalım. Bey, sandalyesine iki tane koy.
+~ Beyi uyukladı, çenesinde bir hurma lifi. {ad} hanım lifi aldı, tepsiyi bir kere daha, yavaşça çevirdi.
+> Bahar gelince yine bineceğim. Akıllanmadım. Küreğin teki bende, ötekini kime vereceğimi düşünüyorum, kuvvetli olsun, dönünce midesi bulanmasın, bir de susmasını bilmesin. Suskun adamla suda durulmaz.
+- Kürek tutarım. Mideme söz veremem. | 3 | Dürüst mide. (Parmağını dudağına götürdü, beyi horladı.) Sizi listeye yazdım. Liste bir kişilik, kalabalık sanmayın.
+- Biz de dönüp dursak ikindiye kadar? | 4 | (Tepsi parmağından kaçtı, hurmalar halıya saçıldı.) Bakın ne yaptırdınız. Toplayın şimdi, siz oradan, ben buradan. Ortada buluşuruz.
+- Bahara daha çok var. | -1 | Var. Kayıkçıyla konuşurum o hâlde, seksen yaşında, sağır, iyi çeker.
+
+# gizli1 | 60 | Bir akçelik söz | gizli
+~ {ad} hanım mumun yanına boş bir kâse koydu, içine kendi eliyle bir akçe attı, çınlattı.
+> Kural var bu gece. “Güzel” diyen kâseye bir akçe atar. O kelimeyle bir ev döşedim ben, içinde oturulmuyor. Başka bir şey bulun. İlk akçe benden, siz geldiniz ya, ağzımdan “güzel” kaçtı gelirken.
+- Sesiniz un çuvalı düşmüş gibi. | 4 | Un… (Kahkahası gerçekten öyle patladı, eliyle bastırdı.) Al işte, bunu mezar taşıma yazdırırım! Devam edin, param bitmesin.
+- Param var, on akçe atsam olur mu? | 1 | On kere mi diyeceksiniz? Zenginsiniz, tembelsiniz. On akçeye Bağdat’ta bir şair tutarım, o da aynısını der.
+- Ama gerçekten güzelsiniz. | -3 | Çın. (Avucunu açıp bekledi, akçeyi aldı, kâseye bıraktı.) Sonraki. Yahut susun, susmak bedava.
+> Dert mi istiyorsunuz? Gülünç bir dert. Yazın damda yatarız biz. Bey sivrisinekten kaçıp aşağı serdaba indi, üç yazdır. Dam benim. Koca dam. Akşam bir laf geliyor aklıma, dönüyorum söyleyeceğim, yastık. Yastık hiç gülmüyor.
+- Lafları biriktirin, bana söyleyin. | 4 | Biriktirdim. On altı tane. En eskisi temmuzdan, biraz bayat. “Ay bu gece soyulmuş sarımsak gibi.” …Güldünüz. Yastık gülmemişti.
+- Sivrisinekle konuşsaydınız. | 3 | Konuştum! Kulağıma eğilip dinliyor, sonra ısırıyor. Bizim görümce de öyle. Cibinliğe aldım, bir gece kaldı, terk etti beni o da.
+- Siz de aşağı inin, serin olur. | -2 | Serdap mahzendir, beyefendi. Turşu gibi uyunur orada. Turşuya da kimse laf anlatmaz. Akıl için sağ olun.
+~ Kâsede üç akçe birikti. Üçünü de kendisi atmış. Dördüncüyü parmaklarında çeviriyor, atmıyor.
+> Söyleyeceğim şimdi, akçesi hazır. Yok, ben bu kelimeyi size niye harcayayım? Siz “iyi pişmiş”siniz. Siz “kapıdan girince köpek susuyor”sunuz. Elinizin de… elinizin bir kelimesi yok, tutmam lazım bulmak için.
+- (Elini uzat.) Aceleye gerek yok. | 4 | (Parmaklarını tek tek yokladı, avucunda oyalandı.) “Bırakılmaz.” Buldum, kötü oldu bu. Çın. Bunun da akçesi olmalıydı.
+- Köpek beni ısırmak için susuyor. | 3 | Isırsaydı ben de sustururdum onu! …Hayır, yalan, köpeğe hak verirdim. (Akçeyi yakanızdan içeri attı.) Soğuk mu? Oh.
+- Eli geçin, akçeleri sayalım. | -1 | Dört akçe. Saydık. Eğlence bu kadarmış. (Kâseyi ters çevirip üstüne oturdu.) Bir daha konu değiştirirseniz haber verin.
+
+# gizli2 | 72 | Taklit | gizli
+~ {ad} hanım seni görünce geri gitti, bir daha, bu sefer senin gibi yürüyerek geldi: omuzdan, başı önde, eli kabzada.
+> (Kalın sesle.) “Geç kaldım, yolda bir at vardı.” Bu sizsiniz! Hep bir at var! Sonra şöyle bakıyorsunuz, mumu suçlar gibi. Sonra gülüyorsunuz, önce sol yanınız gülüyor, sağ yanınız düşünüyor. Olmuş muyum?
+- Ben o kadar yakışıklı mıyım? | 3 | Taklidi biraz kayırdım. (Sol yanıyla güldü, sizin gülüşünüzdü, onda daha iyi durdu.) Aslı da fena değil, işçiliği kaba.
+- Bu kadar ezberlemeye kaç gün baktınız? | 4 | Bakmadım, ezber kendi oldu! (Kabzayı unuttu, eli havada kaldı.) Çarşıda yürürken de sizin gibi yürüyormuşum. Baharatçı bana “ağam” dedi.
+- Benimle alay mı ediyorsunuz? | -3 | Ediyordum. (Sırtını dikledi, kendi sesine döndü.) İnsan sevmediğinin yürüyüşünü ezberlemez, ama neyse. Alaydı, bitti.
+> Sıra sizde. Beni yapın. Çekinmeyin, beni on kişi taklit eder bu şehirde, hepsi elini sallar, bağırır, olur sanır. Bir tek görümcem iyi yapar, çünkü benden nefret eder, dikkatle bakmış.
+- “Beyefendi! Üç gün düşündünüz, bu mu yani!” | 4 | (Bir süre baktı, sonra duvara tutundu gülmekten.) Ben bu kadar çekilmez miyim! Eliniz tam oldu! Kaş eksik, kaşı kaldırın, ha şöyle!
+- (Sus, eline bak, sonra yavaşça gül.) | 4 | …Bu ben miyim? Ne zaman böyle yapıyorum? (Parmaklarını saçında dolaştırdı.) Size bakınca. Eyvah. Bunu görümceme göstermeyin.
+- Sizi yapamam, bozarım. | 0 | Bozun! Cam mıyım ben? Bir kere eliniz korkmasın benden. Bir kez daha soracağım, yarın, o zaman hazır olun.
+~ İkiniz de birbirinizin kılığından çıkamadınız. O senin gibi duruyor, sen onun gibi elini sallıyorsun.
+> Son taklit. İki kişi vedalaşıyor, kim olduklarını söylemem. (İki adım gitti, döndü, iki adım geldi, bir daha döndü.) Biri gidemiyor, ayağını suçluyor. Öteki hiçbir şey demiyor, kabza ile oynuyor. Buradan sonrasını çalışmadım.
+- (Kabzayı bırak, iki elini tut.) | 5 | (Sesi kendi sesiydi, kısık.) Bu hiçbir taklitte yoktu. Durun, ezberleyeyim. Sol el sıcak. Sağ el daha sıcak. Baştan alın.
+- O gidemeyenin ayağında ne var? | 3 | Pabuç var, sağlam pabuç, bahanesi yok kadının! (Pabucunun tekini çıkarıp arkasına sakladı.) Şimdi var. Tek pabuçla gidilmez.
+- Güzel oyundu, geç oldu. | -2 | Oyun ya, oyun. (Pelerinini aldı, giderken sizin gibi, omuzdan yürüdü.) “Yolda bir at vardı.” İyi geceler.

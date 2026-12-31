@@ -1,0 +1,8 @@
+sonra 2
+> Bugün denizden söz yok, gökten çamaşır yağdı, onu yazıyorum, mistral sabah bir esti ki bütün şehrin ipleri boşaldı, don gömlek çarşaf ne varsa kalktı, dönerek, martılar yol verdi
+> Kocamın geceliği kilisenin horozuna geçti, kollarını açmış duruyor, halkı selamlıyor, papaz “valimiz bizi gözetiyor” dedi, kocam iki gündür arka kapıdan çıkıyor, balıkçının karısı da Agathe’in çarşafıyla geziyor, üstünde A harfi var, “A mı, annemden” diyor
+> Sizin de payınız vardı, geçen gelişte bir mendil unutmuşsunuz, yıkadım, iki kere yıkadım, ipe astım, o da uçtu gitti, içim cız etti, bir mendil işte, niye cız ettiyse
+> Akşam pencereyi kapayacaktım, kancada bir şey, mendiliniz, bütün şehri dolaşmış, on yedi dam, biraz is olmuş, gelmiş benim pencereyi bulmuş, rüzgâr okuma bilir mi, harfiniz vardı köşesinde, yıkamadım bu sefer, isiyle katladım, çorba taşıyor kalkıyorum
+- Mendil yolu bulmuş. Ben de bulurum.|4|“Ben de bulurum” demişsiniz, pencerenin kancasını sağlamlaştırdım, mendil için değil artık, kocam ne o dedi, rüzgâr için dedim, ikisi de esiyor sonuçta|f+
+- Lordun geceliği indi mi horozdan?|3|Gecelik indi, bir çocuk tırmandı, ama papaz razı olmadı, bağış kutusu dolmuş o iki gün, kocam “eskisini vereyim, yine çıksın” diyor|c+
+- Mendili atın, bende çok var.|-3|Mendilde çok olan sizsiniz, bende bir tane, atmadım, Agathe burnunu sildi onunla, artık onun, A harfi de işletti üstüne|u+

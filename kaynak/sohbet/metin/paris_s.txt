@@ -1,0 +1,63 @@
+# gun | 0 | Mürekkep topu | 
+~ Matbaa isli, dar. {ad} iki elinde birer deri top, kurşun harflerin üstüne pat pat vuruyor.
+> Günaydın. Durmayayım, kurur. Şu topları görüyor musunuz: deri, içi yün, üstü is ile bezir. Vurursun, sürmezsin. Süren leke yapar. Bir de derinin neyle yumuşatıldığını sormayın.
+- Neyle yumuşatılıyor? | 3 | Sormayın dedim. (Pat pat.) Sidikle. (Pat.) Sordunuz. Babam çıraklara ilk gün söylemez, üçüncü gün söyler, elleri burunlarındayken.
+- Birini bana verin, ben de vurayım. | 4 | Sol topu alın. Benim solum yavaş zaten. Sağ, sol, sağ, siz, sağ, siz… Ah, tam arama denk geldiniz.
+- Bu koku elbiseye siner mi? | -1 | Siner. Üç gün. Annem koklayıp hangi kitabı bastığımızı bilir. Sizinkinde dua kitabı olur, kapıda durursanız.
+~ Tempo tuttu. İki top aynı anda indi, ikinizin kolu bir vuruş boyu birbirine yapıştı.
+> Üst üste geldik. Dizgide buna bindirme denir, hatadır. (Kolunu çekti ama yavaş.) Yani harflerde hatadır. Bir satır geriden alalım. Nerede kalmıştık?
+- Hatanın olduğu yerde kalmıştık. | 4 | (Topu ıska vurdu, masaya, masada kapkara bir yuvarlak.) Yeni noktalama. Bunun adı yok. Cümlenin ortasında, böyle, kocaman.
+- Sağ, sol, sağ, ben. | 3 | Evet. Siz ondan sonra geliyorsunuz. Hep ondan sonra mı gelirsiniz? Bir kere önden gelin, şaşırayım.
+- Ben bırakayım, işi bozuyorum. | 0 | Bozulan üç harf. Yenisini dizerim. Üç harf için kimse kovulmaz bu dükkândan, bir “ve” bir de yarım.
+> Kâğıdı kapatıyorum. Kaldırırken ucundan tutun, iki parmak, nefes yok. (Kâğıt kalktı, ıslak ve parlak.) Güzel. Siz okuyun, ben düz yazıyı yavaş okuyorum, işim olunca okur gibi yapıyorum.
+- (Oku.) “Turşu yapmanın yolları.” | 3 | Turşu mu bu? Üç gündür felsefe sanıyordum! “Sabırla bekletiniz, kapağı bastırınız.” Çok etkilenmiştim ben.
+- Yanağınız da basılmış, okuyayım mı? | 4 | Ne yazıyor? (Kımıldamadı, okunmayı bekler gibi durdu.) Tersse “n” sandığınız “u”dur. Aceleyle okumayın, yakından bakın.
+- Yazı biraz eğri çıkmış. | -2 | Eğri. (Göz ucuyla ölçtü.) Kıl payı. Gördünüz demek. Çöpe. Yeniden bağlayacağım, siz oturun, uzun sürer.
+
+# nese | 12 | Uydurma almanak | 
+~ {ad} bir almanağın son sayfasını diziyor, kendi kendine gülüyor. Yanına oturmanı işaret etti.
+> Almanak basıyoruz, gelecek yılın havası. Müneccim parayı aldı, hastalandı, haziranı yazmadı. Babam “bir şeyler diz” dedi. Üç gündür haziranı ben yönetiyorum. On ikisinde dolu yağdırdım.
+- On ikisine düğünüm var, yağmasın. | 4 | (Cımbız havada kaldı.) Kiminle? …Yani hangi saatte? Saatini söyleyin, doluyu ona göre… Şaka mıydı? Harf döktürdünüz bana.
+- Tutmazsa ne olacak? | 2 | Tutmaz. Geçen yılki de tutmadı, “kışın soğuk olur” dışında. Onun için teşekkür mektubu geldi, bir rahipten.
+- İnsanlar buna bakıp ekin ekiyor. | -2 | Ekinle ilgili gün koymadım. Baktım. (Dizdiği satırı bir daha saydı.) Yalnız berbere gitme günleri var. Dört tane.
+> Fal kısmı daha iyi. Okuyorum: “Balık burcu: ayağınıza bir şey düşecek.” Kime olsa düşer. “Terazi: komşunuz tencerenizi geri verecek.” Bunu bizim komşu okusun diye yazdım. Siz ne burcusunuz?
+- Siz hangisini boş bıraktınız? | 4 | Akrep. (Cımbızla kasadan bir harf aldı, geri koydu.) Akrebe ne yazsam sahiden olur diye korktum. Akrep benim de.
+- Akrep. Bana iyi bir şey yazın. | 4 | “Akrep: bir matbaada oturacak, kalkmayı unutacak.” (Dizdi, sonra baktı.) Çoktan olmuş. Gelecek yılın işi bu yıl çıktı.
+- Fala inanmam. | 0 | Ben de. Onu yazdım zaten, küçük harfle, en altta: “Yay burcu buna inanmaz.” Demek yaysınız.
+~ Bir satırlık boşluk kaldı. İki parmak. Babası içeriden “bitti mi?” diye seslendi.
+> Otuz haziran boş. Yirmi harf sığar, boşluklar dahil. Çabuk bir gün uydurun, babam gelince ciddi olmamız gerekiyor. Ben de ciddi olamıyorum, dudağım kendi kendine gidiyor.
+- “Aynı yerde yine buluşunuz.” | 5 | (Harfleri saymadan topladı, eli kasada kendi yolunu biliyordu.) Üç fazla. “Yine”yi atmam. Noktayı atarım. Noktası olmasın bunun.
+- “Dolu durur, güneş açar.” | 3 | On ikide yağdırdım, otuzda durdurdunuz! On sekiz gün dolu! Fransa kalmaz! (Babası girdi. İkiniz de tavana baktınız.)
+- Boş kalsın, sade olur. | -1 | Boş yere okur kendi derdini yazar. Peki. İki parmak kurşun koyarım, basmaz. Babama “sis” derim.
+
+# dert | 45 | Bir harf | 
+~ {ad} bir şiir kitabını masaya kapatmış, üstüne iki elini koymuş. Yanında kırk tane daha var.
+> Bunu ben dizdim. Bir şair, zayıf, saçlı. Sevgilisine yazmış, bütün parasını verdi. Dokuzuncu sayfa: “Saçları ipek sevgilim.” Ben ne dizmişim? Bir harf. Gözüm görmedi. Okuyun, sesli okumayın.
+- (Oku.) “Saçları inek…” Olamaz. | 4 | Sesli okumayın dedim! (Yüzünü önlüğe gömdü.) Oldu. Üç yüz tane oldu. Üç yüz inek, deri kapaklı.
+- Belki kimse fark etmez. | -1 | Kız fark etmiş. Kitabı pencereden atmış, şairin başına. Kapağı ben dikmiştim, sağlam dikmiştim.
+- Hangi harf yanlış? | 2 | “P”nin yerine “n”. Komşudurlar kasada, biri ötekinin gözüne düşmüş. Kimin düşürdüğünü de biliyorum. Aynı eller.
+> Şair bağırmadı. Bağırsa iyiydi. “Olur” dedi, bir tanesini cebine koydu, gitti. O günden beri her satırı üç kere yokluyorum. Dün “ve”yi yokladım. “Ve”de ne olabilir? Gece kalkıp mum yaktım, “ve”ye baktım.
+- “Ve” yerinde miydi? | 3 | Yerindeydi. İki harf, sapasağlam, birbirine bakıyordu. Ben üşümüştüm. Annem “kiminle konuşuyorsun” dedi, “ve ile” dedim.
+- Ben de sizinle kalkar bakardım. | 5 | İkimiz bir “ve”ye mi? (Kapattığı kitabı ilk kez açtı, kenarından.) Mumu siz tutardınız. Ben okurdum. Sabaha kadar dört harf ederdik.
+- Bir dahakine dikkat edersiniz artık. | -3 | Ederim. Edilir. Bunu babam da yazdı duvara, büyük harfle. Orada bir virgül eksik, söylemedim.
+~ Üç yüz kitabın kırkı geri gelmiş. {ad} sana ince bir kalem uzattı, birini de önüne itti.
+> Elle düzelteceğim. “N”nin bacağını kazıyıp karnını kapatınca “p” oluyor, biraz göbekli. Siz çizin, ben kuruturum. Eliniz titrerse durun. Benimki titriyor, onun için istedim.
+- (Çiz.) Bu sevgilinin saçı uzamış. | 4 | (Eğildi, çenesi neredeyse omzunuza değdi, üfledi.) İpek. Gerçekten ipek. Üflemeye devam ediyorum, mürekkep kuruyalı çok oldu ama.
+- Birini böyle bırakalım, ben alayım. | 4 | İnekli olanı mı? (Uzun seçti, kapağı en düzgününü verdi.) İçine adımı yazayım mı? Hayır. Dokuzuncu sayfada adım var zaten.
+- Kırk tane çok, şair kendi çizsin. | -2 | O da “olur” der. (Kalemi geri aldı, hokkaya batırdı.) Siz gidin, ben birinciyi bitireyim. Kapıyı çekin, kâğıt uçuyor.
+
+# flort | 28 | Tashih | f b
+~ Dükkân kapalı. Bir aşk mektubu yazmışsın, düzeltsin diye getirdin. Üstünde kimsenin adı yok.
+> (Kalemi kulağının arkasından aldı.) “Hanımefendi, sizi gördüğümden beri…” Uzun giriş. Kim olduğunu sormayacağım, tashihçi sormaz. Esmer mi? Harf seçimi için gerekiyor.
+- Parmakları hep mürekkepli. | 4 | (Ellerini masanın altına indirdi, sonra kalem yukarıda kaldı, geri çıkardı.) Kâtiptir. Kasaptır, mürekkep balığı satar. Olabilir. Devam ediyorum.
+- Bilmiyorum, siz nasıl isterseniz. | 3 | Ben mi? Ben istemem, düzeltirim. (İkinci satırı üç kere okudu, bir şey düzeltmedi.) Bu satır böyle kalabilir.
+- Adını yazarsam ayıp olur. | 0 | Yazmayın. Adsız mektubu ben sahibine göre dizemem ama. Orta boy harf kullanırım. Orta boy bir kadın alır.
+> Şurası: “Çok çok güzelsiniz.” Bir “çok” fazla. Atıyorum. (Çizdi.) “Güzelsiniz.” Durunca daha ağır oldu, gördünüz mü? Atılan “çok”u ne yapayım? Dizilmişi atmayız biz, saklarız.
+- Sizde kalsın o “çok”. | 5 | Bende mi? (Kâğıdın kenarını kesti, kelimeyi önlüğünün cebine koydu, cebi iki kere bastırdı.) Kaybolmaz. Orada iğne var, tutar.
+- İkisi de dursun, az bile yazdım. | 4 | Az mı? (Çizdiğini kazıdı, kâğıt inceldi, arkasından mum göründü.) Üçüncüyü yazacak yer yok. Kenara yazarsınız. Dar yazın.
+- Mektup soğudu böyle, bozdunuz. | -2 | Bozdum. (Kalemi yan çevirdi.) Müşteri ne isterse o. İki “çok”, üç “sizi”, bir de “ah” var. Hepsi yerinde. Buyurun.
+~ Son satıra geldi. Orada cümle yarım kalmıştı. Kalem kâğıdın üstünde, değmeden gezindi.
+> “Bir akşam gelip size şunu…” Sonrası yok. Neyi? Tashihçi eksik cümleyi tamamlayamaz, yazara sorar. Soruyorum. Mürekkep damlayacak, çabuk söyleyin. Çabuk söylemeyin. Doğru söyleyin.
+- “…okumak istedim.” Ve okudunuz. | 4 | (Damla düştü, tam oraya, kocaman.) Okudum. Tersinden okurum ben, sonundan başladım. İlk bakışta anlamıştım kime olduğunu. Çok sordum ama.
+- (Kalemi al, onun adını yaz.) | 4 | (Harf harf izledi, dudağı kıpırdadı.) Son harfin kuyruğu uzun. (Parmağıyla kuyruktan sizin elinize kadar geldi.) Böyle kalsın. Yanlışsız.
+- Bitmemiş işte, atın gitsin. | -1 | Atmam. Yarım kâğıdı çekmeceye koyarım. Üst çekmece, kilitli olan. İçinde başka bir şey yok, ondan dedim.

@@ -1,0 +1,8 @@
+sonra 2
+> Bugün yüz yok, ayna yok. Bugün kuş var. Bey bana bir papağan aldı, Basralı bir gemiciden, ucuza. Ucuzluğunun sebebi ilk gece anlaşıldı. İmam yemeğe gelmişti, kuş onun kaynanasından başladı, dedesine kadar indi. İmam kaşığını bırakıp “telaffuzu düzgün” dedi.
+> Örtüsünü örtüyoruz, örtünün altından daha rahat sövüyor. Beye “pinti” diyor. Bey alındı, gitti ona gümüş çan aldı, pinti olmadığını göstermek için. Kuş çanı çalıyor, sonra “pinti” diyor. Şimdi çanlı.
+> Ona iyi bir söz öğreteyim dedim. Üç gün “hoş geldiniz” dedim, hiç oralı olmadı. Dördüncü gün, ev halkının ortasında, sizin adınızı söyledi. Tane tane. Bir de iç çekti arkasından.
+> Ben öğretmedim. Yani kasten öğretmedim. İnsan mektup okurken kuşun yanında oturmamalıymış.
+- İç çekmeyi kimden öğrenmiş peki?|4|Gemiciden. Deniz adamı iç çeker, bilinen şey. Kuş bu cevabı duydu, “yalan” dedi. Bu kelimeyi de kim öğretti, hiç bilmiyorum.|f+
+- Kuşa benden bir küfür gönderiyorum.|3|Okudum, kulağını yan yatırdı, beğendi. Ertesi gün vergi memuruna söyledi. Memur üç gün gelmedi, bey size dua ediyor.|c+
+- Adımı söylüyorsa kuşu evden yollayın.|-1|Yollamam, evde bana cevap veren bir o var. Adınızın üstüne başka laf öğrettim, artık size “sirke” diyor. Çan da çalıyor.|u+

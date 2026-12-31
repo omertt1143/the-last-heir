@@ -1,0 +1,8 @@
+sonra 2
+> Bahçeye bir muziplik yaptım. Havuzun başında yedi yassı taş var, altıncısının altından ince bir boru geçiyor. Basan, ensesinden aşağı bir fiske su yiyor. Yerini yalnız ben biliyordum. Yani biliyordum sanıyordum.
+> İlk gün imam efendi geldi, altıya bastı, göğe baktı, “hayırlı yağmur” dedi, ellerini açtı. Bozamadım, ben de açtım. İkinci gün kocam beni gezdirdi, kolumda, pek nazik. Taşları tersten saymışım. İkimiz de sırılsıklam olduk, o kahkaha attı, ben çizime küstüm.
+> Şimdi bahçıvanın çocukları sıraya giriyor altıncı taş için. Tarhımın kenarı çamur oldu. İçimdeki mimar ağlıyor, kalanı pencereden seyrediyor.
+> Yerini size yazdım artık, basmazsınız. Basmazsınız, değil mi? Ben yine de o öğle havuzun karşısına, gölgeye bir minder ile kuru bir havlu koydururum. Her ihtimale karşı.
+- Altıncı taş demiştiniz, iki kere basarım.|4|İki kere! O hâlde havlu bir tane kalsın, ötekini kaldırttım. Suyun yönünü de biraz değiştirdim, güneş arkanızdan vuracak. Çizdim, güzel duruyor.|f+
+- Çizime küsmeyin. İmamın duası tuttu mu?|3|Barıştık çizimle. Dua da tuttu, akşam sahiden yağdı! İmam şimdi komşu köyden çağrılıyor. Boruyu söyleyemiyorum, köylü sevinçli.|c+
+- Borunun yeri yanlış, havuzdan uzak olmalı.|-2|Haklısınız, dört parmak. Düzelttirdim. Doğru olunca su sesini kaybetti, çocuklar da gelmiyor.|u+

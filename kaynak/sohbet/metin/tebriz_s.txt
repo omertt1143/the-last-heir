@@ -1,0 +1,63 @@
+# gun | 0 | Kasaba şah | 
+~ Kapalı çarşının girişinde {ad} sepetini koluna takmış, kasabın tezgâhını uzaktan süzüyor. Yanına varınca başını çevirmedi.
+> Durun. Oraya bakmayın. Kasap kuzunun budunu yirmiye asmış, on ikiye alacağım. Üç hamle. Siz de lazımsınız. Gidin, budu beğenin, sonra yüzünüzü ekşitin.
+- (Git, budu kokla, yüzünü ekşit.) | 4 | (Kasap on sekize indi. Döndüğünüzde başını bir parmak eğdi.) Fazla ekşittiniz, ciğeri de kötülediniz. Ama hamle hamledir.
+- Farkı ben vereyim, bitsin. | -2 | Verin. O zaman kasap kazanır, siz de kazanırsınız, bir ben oynamamış olurum.
+- Ben neyim bu oyunda, piyon mu? | 3 | Fil diyecektim. Çapraz yürüyorsunuz, demin gelirken baktım. Baktığımı da söylemiş oldum. Gidin hadi.
+> İkinci hamle. Ben geçerken hiç durmayacağım. Kasap “hanım, bakmadın bile” diyecek. (Geçti. Kasap aynen dedi.) Gördünüz mü. Adam dokuz yıldır aynı açılışı oynuyor.
+- Dokuz yıldır hep yeniyor musunuz? | 2 | Bir ramazan yenildim. Karnım açtı. Yirmi iki verdim. Hâlâ yüzüme vurur, bayramlarda.
+- Yazık, belki bile bile yeniliyor. | 4 | (Durdu. Kasaba baktı. Kasap satırını siliyordu, tavana bakarak.) Bunu düşünmemiştim. Sinirimi bozdunuz. Budu yine alacağım.
+- Çok hesaplısınız, yorucu olmalı. | 0 | Yorucu olan hesapsız eve gitmek. Et yok, soğan var, akşam uzun.
+~ Et on ikiye sepete girdi, üstüne bir de kemik. Sepetin öteki kulpunu sen tuttun, dar sokakta yan yana sığmıyorsunuz.
+> Üçüncü hamleyi sormadınız. Kasaba “yanımdaki bey de bundan sonra sizden alacak” dedim. Yani her hafta gelmeniz lazım artık. Verilmiş söz. Taşıyın, yamuk tutmayın, kemik sizden yana kayıyor.
+- Üçüncü hamle bana karşıymış. | 5 | (Yanağının içini ısırdı, yola baktı.) Kasap için kurulmuştu. Siz de o karede duruyordunuz. Kalkmadınız.
+- Ben yolcuyum, her hafta olmaz. | 0 | Olmazsa kasaba sizi hasta derim. Uzarsa ölü. Kemik sizin payınız, buyurun, şimdiden.
+- Sokak dar, önden siz geçin. | 2 | Önden geçersem arkam size kalır, sepet de. İkisini birden emanet etmem. Yan yürüyelim, yengeç gibi.
+
+# flort | 28 | Şekerden taşlar | f b
+~ Tahtada bu akşam bildiğin taşlar yok. Badem ezmesinden piyonlar, nebat şekerinden kaleler, şerbetçi çocuk dökmüş.
+> Kural kısa. Alan yer. Yediğiniz taş geri gelmez. Beyaz sizde, güllü. Bendeki tarçınlı. Buyurun, atı düşünmeden sürmeyin, onun ayağı kırık, çocuk bana gelirken düşürmüş.
+- (Hiç düşünmeden bir taşını al, ye.) | 4 | İkinci hamlede piyonumu yediniz. Üstelik çiğnemeden. (Not aldı aklına.) Aç mısınız, aceleci mi? İkisi ayrı savunma ister.
+- Yemeye kıyamam, güzel yapılmış. | 0 | O zaman kazanamazsınız. Kıyamayan tatlı da yiyemez. Karıncalar bizi bekliyor, onlar kıyar.
+- Yenilirsem aç mı kalırım? | 2 | Yenilirseniz ben tıka basa olurum. Yenilmeyin. Yatamam sonra.
+> (Bir filinizi aldı, ısırdı, yarısını parmağının ucunda tuttu.) Güllü. Sizinki daha güzelmiş. Bunu bölüşmek kurala uymaz. Kuralı bu sabah koydum. Taze daha, bükülür. Eğilin.
+- (Eğil, parmağından ye.) | 5 | (Parmağını çekmekte bir hamle gecikti, sonra eteğine sildi, sonra silmemiş gibi baktı.) Dişiniz değdi. Taş sayılmaz. Devam edin.
+- Benim taşımı bana ikram ediyorsunuz. | 3 | Ganimetin iyisi sahibine satılır. Bedeli var. Şu öndeki piyonu ileri sürmeyin, orada güzel duruyor. Siz de.
+- Kurala uyalım, siz yiyin. | 1 | Uyalım. (Yarısını kendi yedi, tane tane.) Ne uslu rakipsiniz. Parmağım havada kaldı, onu ne yapacağız.
+~ Tahtada iki şah kaldı. İkisi de badem ezmesinden, mumun sıcağından birbirlerine doğru eğilmişler.
+> Şah şahı alamaz. Yan yana da duramaz, arada bir kare olacak. (Mumu biraz daha yaklaştırdı. Şahların taçları birbirine yapıştı.) Bakın. Ben oynamadım. Sıcak oynadı.
+- Mumu siz ittiniz, gördüm. | 4 | Gördünüz. Ses çıkarmadınız. Suç ortağısınız. (Eli mumun dibinde duruyor, sizinki de oraya vardı.) Yanarız, çekin. Yahut kalsın.
+- Ayıralım, oyun bozuldu. | -2 | Ayıralım. (Bıçakla ayırdı, senin şahının burnu onunkinde kaldı.) Alın. Eksik biraz. Mum da bitiyordu.
+- Berabere. İkisini de kim yer? | 4 | Yarısını siz, yarısını ben. Hangi yarısı kimin, seçilmez artık. (Uzattı.) Önce siz ısırın. Sonra oradan ben.
+
+# nese | 12 | “At hangisiydi?” | 
+~ Pencerenin önünde yüzüklü bir tüccar, tahtanın başında böbürleniyor. Şerbetçi çocuk kapıda dudağını ısırıyor.
+> (Sana göz ucuyla baktı. Sesi incelmiş.) Bey, siz gelin, ben anlamıyorum. Bu at hangisiydi? Eşeğe benziyor. (Tüccar güldü. {ad} da güldü, elini ağzına kapayarak.)
+- L gibi gidiyor hanım, atlayarak. | 4 | Atlıyor mu! Ay, düşmesin. (Çocuk dışarı kaçtı, bardaklar şangırdadı.) Bey çok bilir. Bir akçesine oynasak ayıp olur mu?
+- Bu hanım sizi soyar beyim, kaçın. | -1 | (Tüccar daha çok güldü, kesesini açtı. {ad} ayağınıza masanın altından bastı.) Kuzenim. Şakacıdır. Kafasına küçükken nar düştü.
+- (Yanına otur, şaşkın kuzen ol.) | 3 | (Omzunu sizinkine verdi, fısıltıyla.) Ağzınızı biraz açık tutun. O kadar değil, sinek girer.
+> (Yedi hamle geçti. Tüccarın yüzü yüzüğünün taşına döndü, yeşil.) Beyim, bu küçük tacı şuraya koysam olur mu? Sizinki kıpırdamıyor da. (Kirpiğini indirdi.) Ona bir şey diyorlardı. Kuzen, ne diyorlardı?
+- Mat diyorlardı kuzen. | 4 | Mat! Ne sevimli söz. (Tüccarın elinden keseyi iki parmağıyla aldı.) Ben hep “hat” diye bilirdim.
+- Tesadüf beyim, acemi şansı. | 3 | Tesadüf. Dördüncü tüccar bu ay. (Yalnız sizin duyacağınız kadar alçak.) İyi yalan söylüyorsunuz, aklımda olsun.
+- Parayı geri verin, adam üzüldü. | -2 | Veririm. Bana “kadın tahtaya sini koyar” demişti, sini parasını kesip veririm.
+~ Tüccar kapıyı çarpıp gitti. Çocuk içeri yuvarlandı, gülmekten şerbeti dökmüş. {ad} sesini eski kalınlığına indirdi.
+> Oh. O ince ses boğazımı çizdi. (Akçeyi üçe böldü.) Çocuğa. Mahallenin çeşmesine. Sana da biri… size. Size diyecektim. Rolden kalmış, kuzene sen denir.
+- Kuzen kalayım, hoşuma gitti. | 4 | Kuzenle aynı mindere oturulur, bu doğru. Kuzene bu kadar bakılmaz, bu da doğru. Birini seçin.
+- Bana da öğretin o kirpik işini. | 3 | Kirpik kolay. İndirirsiniz, üçe kadar sayar, kaldırırsınız. (Gösterdi. Dörde kadar saydı.) …Uzun tuttum. Siz bakıyordunuz.
+- Ayıp ettik adama. | 0 | Ettik. Haftaya gelir, rövanş ister. O zaman eşeği tanırım, atı unuturum.
+
+# dert | 45 | İki kişilik tencere | 
+~ Ocakta kapağı aralık bir tencere, rafta dünden kalan üç tas daha. {ad} hepsine bakıyor, eli belinde.
+> Kötü oynuyorum burada. On iki kere denedim. Bir kişilik aş pişmiyor. Bir avuç pirinç koyuyorum, tencerede kayboluyor, acıyorum, bir avuç daha. Dört gün aynı pilav. Dördüncü gün pilav bana bakıyor.
+- Bana bir tabak koyun. | 4 | Bugünkü üçüncü gün. Yanında turşu var, ayıbını örter. (İki kaşık çıkardı, birinin sapını sildi, uzun uzun.) Kullanılmamış durmuş.
+- Küçük tencere alın. | 0 | Aldım. İçinde yumurta pişiriyorum. İki yumurta. Alışmış elim, tek yumurta kırmıyor.
+- Şerbetçi çocuğa verin. | 2 | Veriyorum. Annesi “çocuğu şişmanlattınız” diye geldi. Haklı, tepsiyle kapıdan yan giriyor.
+> Tuzu da iki kişilik atıyorum. Kocam tuzlu severdi. Ben sevmem. (Tattı, yüzünü buruşturdu, bir kaşık daha aldı.) İşte. Dört gün de bunu yiyorum. Söyleyince ne kadar aptalca duruyor, tahtada böyle bir hamle yapsam taşı elimden alırlar.
+- Bugün tuzu ben atayım. | 5 | (Tuzluğu uzattı, bırakması bir hayli sürdü.) Az atın. Az. Az daha. …Dur deyin bana, ben sizin elinizi izliyorum, tuzu değil.
+- Ben de tuzlu severim. | 1 | Seversiniz. (Kaşığı bıraktı.) O zaman bir ben sevmiyormuşum. Yiyin, kimse yarım bırakmasın.
+- Zamanla geçer. | -3 | Pilav da öyle diyor. Geçti dördüncü güne. Çocuk gelmiş mi, bir bakayım.
+~ Yeni bir tencere kondu. Az tuzlu. İkiniz ocağın başında dikilmiş, kapağın altından gelen sesi dinliyorsunuz.
+> Dökülmeyecek bu sefer. İki kişi, iki avuç. Elim ilk kez doğru saymış. (Bileğinizdeki una baktı, silmek için uzandı, bileği tuttu, silmedi.) Yarın da pişireceğim. Tencere bu boyda. Söylemiş olayım.
+- Yarın eti ben getiririm, on ikiye. | 4 | On ikiye mi? Kasap size on beş der. (Dudağı titredi, bu kez gülmekten.) On üçe razıyım. Pazarlığı size bırakıyorum, zor hamle.
+- Davet mi bu? | 3 | Tencere bilgisi. (Bileğinizi bıraktı, sonra yerini beğenmeyip yine tuttu.) Davet. Akşam ezanından sonra. Geç kalan dibini yer.
+- Dibi tutuyor galiba. | 2 | Tutsun, dibi severim. Bunu kocam bilmezdi, hep o yerdi. Bugün ikimize bölünecek, yarıyla yarı.

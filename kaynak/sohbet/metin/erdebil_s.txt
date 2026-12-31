@@ -1,0 +1,63 @@
+# gun | 0 | Mercimek ayıklama | 
+~ Yere bir örtü serili, üstünde tepe gibi mercimek. {ad} başını kaldırmadan karşısını gösterdi.
+> Otur. Üç çuval mercimek, bir tutam taş. Taşı bulan sağa atar. Bulamayan yarın bir ihtiyarın dişini kırar. Ölçü bu.
+- (Otur, ayıklamaya başla.) | 4 | Sağ. Sağ dedim. O sol. …Benim sağım mı, senin sağın mı? Karşı karşıya oturunca iş bozuldu. Yanıma geç.
+- Bir tutam taş için üç çuval mı bakılır? | 2 | Taş kendini tanıtmıyor. Tanıtsa çağırırdım, tek tek çıkardı.
+- Bunu yamaklar yapsa olmaz mı? | -1 | Yamakları denedim. Taşı ayırdılar, mercimeği attılar. Sen onlardan iyisindir diye düşündüm, yarım ölçek.
+> Elin hızlı ama gözün başka yerde. Bak, önüne iki taş geçti. (Uzandı, parmağıyla senin payından aldı.) Bir. İki. Üçüncüsü mercimekmiş, onu geri koyuyorum. Neye bakıyorsun?
+- Ellerine bakıyordum. | 4 | Yanık, kesik, sarımsak. Tarifi bu ellerin. (Yine de önlüğüne sildi, bir kere daha sildi.) Mercimeğe bak.
+- Taşa bakıyorum, taş yok. | 0 | Taş yok diyenin önünden bir avuç çıktı geçen hafta. Kadıydı. Dişi de kırıldı sonra.
+- Sen konuşurken gözün kapanıyor, ona. | 3 | Uykudan. Seherde kalktım, bir ölçek uyku kaldı içeride. Sen konuş, ben kapatayım, elim bilir işi.
+~ İkinci çuval bitti. Avucunda biriken taşları sana gösterdi: on dokuz tane.
+> On dokuz. Yalnız başıma yirmi beş bulurdum, sen geldin altısı kaçtı. Yarın altı kişi “tık” derse borç senin. Gelir, çorbayı sen dağıtırsın.
+- Gelirim. Altısına da ben özür dilerim. | 5 | (Taşlardan birini ayırdı, önlüğünün cebine koydu.) Bu yirminci değil. Bunu başka bir şeye saydım. Kepçeyi erken asarım, gecikme.
+- Üçüncü çuvalı da yapalım, borç düşsün. | 4 | Belim kırıldı. Beş yüz kişi bana “yapalım” demez, “ne var” der. Aç çuvalı. Ağzını iki kat kıvır, dökülmesin.
+- Altı taşın hepsi benden mi kaçtı? | 1 | Dördü senden. İkisi ben sana bakarken. Bunu tarife yazmam.
+
+# nese | 12 | Yanlış ölçü | 
+~ Ocağın önünde küçücük bir tava duruyor. {ad} başında, elinde kırk kişilik kepçe, yüzü asık.
+> Gülme. Komşu düğün evinden iki yumurta istemişler, iki kişilik omlet. İki! Ben iki kişilik bilmem. Benim en küçük tarifim seksen kişiden başlıyor. Tuzunu attım, tava tuz oldu.
+- Kaç yumurta gitti şimdiye kadar? | 2 | Otuz bir. Tavuklar bana küstü. Bir tanesi arkasını döndü, gördüm.
+- (Kepçeyi elinden al, kaşık ver.) | 4 | Bu ne? Bununla insan mı doyar? (Kaşığı evirdi çevirdi.) Oyuncak bu. Hoşuma gitti, vermem geri.
+- Küçük yemek zaten aşçılık sayılmaz. | 0 | Sayılır. Büyük kazanda hata kalabalığa karışır. İki yumurtada kaçacak yeri yok, oturur yüzüne bakar.
+> Tarif: Omlet, iki kişilik, otuz ikinci deneme. Tuzu sen at. Benim parmağım tutam bilmiyor, avuç biliyor. (Elini avucunun altına koydu, dökülürse tutacak.) At. Az. Daha az. O kadar az ki utandır beni.
+- (Üç tane at, sayarak.) | 4 | Bir. İki. Üç. Üç tuz! (Güldü, kepçeye vuran bir gülüşü var.) Benim üç tuzum bir okka gelir!
+- Elini çekme, elim titriyor. | 4 | Titreyen ben miyim sen mi, bakamadım. Alttan tutuyorum. Tuz düşmedi. Demek işe yarıyor.
+- Ver ben pişireyim, sen otur. | 0 | Otururum. (Oturdu. Kalktı. Bir daha oturdu, bir ölçek zor.) Çeviriyorsun, erken! Bir şey demedim. Dedim.
+~ Omlet tutmadı ama yanmadı da. Tavanın ortasında küçük, sarı, eğri bir şey.
+> Oldu. (Tavayı havaya kaldırıp bütün mutfağa gösterdi, yamaklar alkışladı.) Bakın! İki kişilik! İlk! Şimdi buna kıyıp düğün evine kim yollar? Ben yollamam. Çatal ver.
+- Demek iki kişilik, ikimize. | 5 | Tarifte kimin olduğunu yazmıyordu. Yazayım. (Kenarını sana böldü, büyük olanı.) Yazdım işte.
+- Düğün evi bekliyor ama. | -1 | Onlara seksen kişilik pilav yolladım sabah. Şikâyet eden olmaz. Olursa omlet yoktu, sen vardın, derim.
+- Eğri olmuş, gülen ağza benziyor. | 3 | Neresi gülüyor? (Tavayı çevirdi, başını eğdi.) Ha. Hakikaten. Hınzır yumurta. Ağzından başlayalım.
+
+# dert | 28 | Gözlük | 
+~ {ad} baharat rafının önünde. Bir kavanozu gözüne iyice yaklaştırdı, sonra kolunu uzatıp uzaktan baktı.
+> Kimyon mu bu, kişniş mi? Söyleme. Koklarım. …Kişniş. Dün kimyon diye koydum. Beş yüz tasa kişniş. İki kişi “değişik” dedi. Bizim mutfakta değişik, kötü demenin terbiyelisidir.
+- Gözün mü seçmiyor yakını? | 2 | Seçiyor. Kolum uzun olsa seçiyor. Kolum kısaldı bu yıl, ne hikmetse.
+- Bundan sonra kavanozları ben dizerim. | 3 | Dizersin, ben yine şaşırırım. Ama diz. Arkadan boyunun raflara yettiğini gördüm, bu da işe yarar bilgi.
+- Yaşlılıktır, herkesin başına gelir. | -3 | Bir ölçek sirke koydun bu söze. (Kavanozu rafa sertçe bıraktı.) Koydun, içtim.
+> Şişe camı satan bir Venedikli geçti, iki yuvarlak camı bir telle bağlamış, burnuna takıyorsun. Taktım. Her tuzu tane tane gördüm. Sonra Gaffar gördü beni. “Baykuş geldi” dedi. Çıkardım. Çekmecede duruyor.
+- Tak bakayım, bir de ben göreyim. | 4 | (Çekmeceyi açtı, kapattı, açtı, taktı.) Gülersen kepçe burada. (Gözleri camın arkasında kocaman.) …Gülmedin.
+- Baykuş geceleyin fareyi görür. Gaffar düşünsün. | 4 | (Omuzları sarsıldı.) Yarın ona bakıp “huu” diyeceğim. Bir kere. Ölçülü.
+- Boş ver camı, koklayarak yürütürsün. | 0 | Yürütürüm. Karabiberi koklayınca hapşırıyorum, hapşırınca kepçe düşüyor. Tarif uzuyor.
+~ Cam hâlâ burnunda. Kavanozlara baktı, ocağa baktı, sonra dönüp sana baktı ve öylece kaldı.
+> Dur. Kıpırdama. Ben seni şimdiye kadar iri doğranmış görüyormuşum. Kirpiğin varmış. Şuranda bir çizgi varmış, gülünce olmuş. Bunları bana niye haber vermedin?
+- Yaklaşsaydın görürdün. | 4 | Yaklaşınca bulanıyordu. Şimdi yaklaşınca da bulanmıyor. (Bir adım daha attı, denemek için.) Cam iyiymiş, parasını hak etti.
+- Ben de seninkileri gördüm: üç tane çizgi. | 4 | Biri kazandan, biri Gaffar’dan. Üçüncüsü yeni, onu saymamıştım. Sen buldun, sen bilirsin neden.
+- Beğenmediysen çıkar camı. | 1 | Çıkarmam. Beğenmedim demedim. Pişmiş dedim içimden, tam kıvamında. Dışımdan söylemeyecektim.
+
+# flort | 45 | Tadım kaşığı | f b
+~ Mutfak boşalmış, ocaklar kapaklı. {ad} bir tepsiye yedi küçük kaşık dizmiş, her birinde başka bir şey.
+> Tarif: Bir adamı öğrenmek, yedi kaşıkta. Beş yüz kişinin ne sevdiğini bilirim, seninkini bilmiyorum. Ayıp bana. Ağzını aç. Yüzüne bakacağım, sen konuşma, dilin yalan söyler.
+- (Ağzını aç.) | 4 | Nar ekşisi. Kaşın kalktı. Yazdım. Tuzlu tereyağı… Ha. Gözünü kapattın. Bunu iki kere yazdım.
+- Yüzüm de yalan söylerse? | 3 | Kulağın söylemez. Kulak pişince kızarır, pancar gibi. Şu an yarı pişmiş.
+- Yedi kaşık çok, birini seçeyim. | 0 | Seçemezsin. Sen seçince sevdiğini değil, terbiyeli olanı alıyorsun. Geçen sefer gördüm, çorbayı bitirdin, sevmedin.
+> Beşinci kaşık bal. (Uzattı, kaşık yarı yolda eğildi, bal çenene aktı.) Ben kaşık dökmem. Yirmi yıldır dökmedim. (Başparmağı çenende, silecek mi bırakacak mı karar veremiyor.) Bunu da mı yazayım?
+- Yaz: “Elim titredi.” | 4 | “Eli titredi, kaşık kabahatli.” Böyle yazdım. (Başparmağını yaladı, farkında değildi, sonra farkına vardı.) Bal. Balmış.
+- Silme, kalsın biraz. | 4 | Kalırsa yapışır. (Elini çekmedi.) Yapıştı. Dedim ben sana. Ilık su lazım. Kim kalkıp getirecek şimdi?
+- Mendil ver, ben silerim. | -1 | Al mendil. Temiz, katlı. (Ellerini önlüğüne bağladı âdeta.) Altıncı kaşık sirke. Tam sırası.
+~ Yedinci kaşık boş. Tepsiye bakıyorsun, o sana bakıyor. Bir kapak kendi kendine tıngırdadı.
+> Yedinciye bir şey koymadım. Koyacaktım, bulamadım. En son ne verilir, insan ondan sonra başka tat istemesin… Bilemedim. Aşçı bilemez mi? Bilemedi. Yardım et.
+- (Eğil, yanağından öp.) Bunu koy. | 5 | (Kaşığı tuttu, tepsiye bıraktı, yanlış yere.) Tuzu… tuzu tam. (Öteki yanağını çevirdi.) Bir kaşıkla karar verilmez, bilirsin.
+- Boş kalsın. Yarın yine deneriz. | 4 | Yarın mı? Yarın aşure var, kolum kalkmaz. Akşam gel. Boş kaşığı saklıyorum, başkasına uzatmam.
+- Su koy, ağzımız temizlensin. | -2 | Su. (Doldurdu, uzattı.) En doğru cevap buydu, aşçılık bakımından. Tepsiyi yıkayayım ben.

@@ -1,0 +1,63 @@
+# sofra1 | 0 | Şapkanın tepesi | sofra
+~ Hanım âdet üzere bir kadehlik indi sofraya. Gümüş tasla misafirleri dolaşıyor, sana gelince durdu.
+> Buyurun, ballı votka. (Yüzünüze değil, başınızın üstüne baktı.) A! Siz busunuz! Samur kenarlı, tepesinde mum lekesi olan şapka! Dün iki kere geçtiniz pencerenin altından.
+- Beni şapkamdan mı tanıdınız hanımım? | 3 | Herkesi tepeden tanırım. Vaiz kel, kasap kel değil ama saklıyor. Sizin önünüzü ilk defa görüyorum.
+- Mum lekesi mi? Yarın temizletirim. | -1 | Temizletmeyin! O lekeyi bir haftada öğrendim ben. Çıkarsa kalabalıkta kaybolursunuz.
+- Demek yukarıdan bakılıyormuşum. | 4 | (Tas elinde hafifçe eğildi, votka kenara geldi.) Pencere bu, önünden ne geçerse ona bakar. Çok geçerseniz çok bakar.
+~ Lord öbür uçta geyik budunu övüyor. Hanım tası doldurmayı uzattıkça uzatıyor.
+> Çabuk söyleyin, bir kadehlik vaktim var! Dün köprü başında bir arabanın tekeri çıktı, çatı görüşümü kapattı. Sonu ne oldu? İki gündür uyuyamıyorum meraktan!
+- Tekeri taktılar, sonra öbürü çıktı. | 4 | Öbürü de! (Gülmesini kol yenine sakladı, yen incili, tıkırdadı.) Ah, ben o sırada çatıya bakıyordum, düşünün!
+- Görmedim, ama yarın sorar öğrenirim. | 3 | Sorun! Bir de sarı köpeğin kimin olduğunu sorun. Defterimde “sahipsiz mi, küs mü” diye duruyor.
+- Bir araba işte, bunda ne var? | -2 | Siz sokakta yürüyorsunuz, sizin için araba. Benim için üç günlük masal. İçin, tas ağırlaştı.
+> (Tası geri aldı, dudağınızın değdiği yeri çevirip kendi tarafına getirdi, öyle taşıdı.) Yarın öğle çanında geçecek misiniz? Köpek için soruyorum.
+- Köpek için geçerim, iki kere. | 4 | İki kere geçen köpek görmedim hiç. (Kürkünü toplayıp merdivene yürüdü, dönüp şapkanıza baktı.) Eğmeyin onu öyle.
+- Söz vermeyeyim, işim çok. | 0 | Peki. O zaman yine keşişleri sayarım. Dün on dört taneydi, biri iki kere geçti galiba.
+- Geçersem yukarı bakayım mı? | 2 | Bakmayın, sokak görür! …Şapkanızı düzeltin sadece. Ben anlarım.
+
+# sofra2 | 20 | Buzlu köşe | sofra
+~ Sofrada balıklı börek var. Hanım bir dilim uzatırken parmağıyla tabağın kenarına çentik sayar gibi vuruyor.
+> Elli altı. Fırıncı köşesinde bu kış elli altı kişi kaydı. Kimi oturarak düşer, kimi uçarak. Siz elli beşincisiniz! Kollarınız değirmen gibi döndü, sonra hiçbir şey olmamış gibi ıslık çaldınız.
+- Kimse görmedi sanıyordum! | 4 | Sokak görmedi. Üçüncü kat gördü. Üçüncü kat alkışladı, eldivenle, duyulmasın diye.
+- Islık o an lazımdı, itibar meselesi. | 3 | Güzel ıslıktı! Akşam denedim. Dadı “rüzgâr giriyor” deyip pencereye keçe tıktı.
+- Düşen adama gülünür mü? | -2 | Gülünür! Kalkınca gülünür ama, kalkana kadar nefesimi tutuyorum. (Böreği yanınızdakine kaydırdı.)
+> Bir oyunum var, size öğreteyim mi? Birini seçersiniz, nereye gittiğini ayakkabısından bilirsiniz. Şu giden tüccar borçludur mesela, topuğu telaşlı. Siz geçen salı nereye gidiyordunuz, onu bulamadım.
+- Ayakkabım ne dedi salı günü? | 3 | “Acelem yok” dedi. Sonra köşede durdu, döndü, bir daha geçti. Böyle ayakkabıyı ilk defa görüyorum.
+- Doğrusu hiçbir yere. Dolanıyordum. | 4 | Hiçbir yere! Pencere altından! (Lorda börek uzattı, sesi hiç bozulmadı.) Bizim sokak hiçbir yere çok yakındır.
+- Salı günü lordun işi için geldim. | 0 | Aa. İş. (Hayal kırıklığını börekle örttü.) Ben daha iyisini uydurmuştum, kaçak bir kontla kılıç vardı.
+~ Lord “neye gülüyorsunuz” diye sordu. Hanım bir an kaldı, gözü sende.
+> Buza gülüyoruz efendim. Misafirimiz diyor ki buz insanı hep aynı pencerenin altında kaydırırmış.
+- Kül dökülmesin hanımım, alıştım ben. | 4 | Dökmeyecekler, söylerim. (Peçetesinin arkasında dudağını ısırdı.) Elli yedinci yeri boş tutuyorum.
+- Lordum, o köşeye kül döktürün. | 1 | Döktürsün tabii, doğrusu o. (Gözleri tabağa indi.) Eğlencem elli altıda kaldı, ne yapalım.
+- Bir daha o sokaktan geçmem. | -3 | Geçmeyin. (Dilimi ikiye böldü, küçüğünü size verdi.) Balığın kılçıklı yeri burası, dikkat edin.
+
+# gizli1 | 60 | Uzağa bakan gözler | gizli
+~ Kapalı arabayla gelmiş, arabacı onu halı sanıyormuş. Örtüyü indirdi, seni görünce gözlerini kısıp bir adım geri çekildi.
+> Durun. Yok, daha geri. Bir adım daha… Hah! Şimdi varsınız! Yakında bulanıksınız. Gözlerim yıllardır uzağa bakmaktan yakını unutmuş. Kaşlarınız ayrıymış, ben tek sanıyordum.
+- (Geri geri git.) Buradan nasılım? | 4 | Çok güzelsiniz oradan! Ama elim yetişmiyor. Bu ne iş böyle, ya göreceğim ya tutacağım!
+- Yaklaşın, görmeseniz de olur. | 4 | (Bir adım attı, bir daha.) Bulanıklaştınız. Sıcak bir bulanık. Kürk, burun, bir de göz galiba.
+- Bir gözlükçü bulalım size. | 0 | Var, sapsız bir cam. Takınca dadının bıyığı çıktı ortaya, bıraktım. Bazı şeyler uzakta iyi.
+> Size bir şey diyeceğim, gülmeyin. Nakış işleyemiyorum artık. Herkese “canım istemiyor” diyorum. Geçen gün geyik işledim, dadı “ne güzel sandalye” dedi. Elimden bir o gelirdi yukarıda.
+- O sandalyeyi bana verin. | 4 | Boynuzlu sandalye! (Kahkahası kaçtı, iki eliyle ağzını kapattı.) Vereceğim. İplikleri sallanıyor, siz de sallarsınız.
+- Bundan sonra kocaman şeyler işleyin. | 3 | Kocaman! Bir at! Bütün duvara! İpliği halat gibi alırım, iğneyi de… şişten yaptırırım. Ay, olur bu!
+- Yaş ilerleyince olur böyle şeyler. | -3 | Yaş değil o, pencere. (Örtüsünü yeniden omzuna çekti.) Siz beni bugün epey uzaktan gördünüz.
+~ Mum ikinizin arasında. Elini uzattı, yüzünü görmediği için parmaklarıyla arıyor, önce kulağını buldu.
+> Kulak. İyi. Bunu tepeden hep şapka kapatıyordu. Şimdi kıpırdamayın, kalanını da bulacağım. Burada bir çizik var, bunun hikâyesi ne?
+- (Hiç konuşma, bulsun.) | 5 | (Parmağı ağzınızın kenarında durdu.) Burada da hikâye var galiba. Bunu bu gece okumayayım. Yarısını okuyayım.
+- Çizik, sizin buzlu köşeden. | 3 | Elli beşinci düşüş! Bana aitmiş demek! (Çiziği başparmağıyla bir daha geçti, düzeltir gibi.)
+- Eliniz buz gibi hanımım. | 0 | Eldivenle gelsem kulağınızı burun sanırdım. (Elini geri çekti, avucuna üfledi.) Biraz bekleyin, ısınıyor.
+
+# gizli2 | 72 | Kocaman çizmeler | gizli
+~ Pelerininin altından ince ipek terlikler çıkıyor. Gözü ise senin çizmelerinde, epeydir.
+> Şunları çıkarsanıza. Çizmeleri! Bir kere giyeceğim. Bende hep terlik var, terlikle insan ancak odadan odaya gider. Bunlar Tver’i görmüş, çamur görmüş, bir de kim bilir kimin kapısını!
+- (Çizmeleri çıkar, önünde tut.) Buyurun. | 5 | (İki ayağını birden daldırdı, dizine kadar kayboldu.) İçi sıcak! Sizin sıcağınız bu! Çıkarmıyorum, geçti.
+- Kapıları saymam, çizmeler sır tutar. | 2 | Tutmaz! Çizmenin burnu içeri dönük, bir yerde çok beklemiş. Kimi beklediğini de söyletirim ben ona.
+- Olmaz, ayağım üşür. | -2 | Üşür tabii, haklısınız. (Terliğinin ucunu pelerinin altına çekti.) Ben de hep onu dinledim zaten, üşürsün diyeni.
+~ Çizmelerle iki tur attı, tak tak tak. Sonra durdu, birini ötekinin üstüne bastı.
+> Yürürken adımı da değiştiriyorum, bakın, şimdi postacıyım! Şimdi de siz! …Biliyor musunuz, evde bana herkes “hanımefendi” der. Adımı en son kim söyledi, dün hesapladım, bulamadım.
+- {ad}. | 4 | (Çizmelerin içinde küçüldü sanki.) Bir daha. Ama tepeden bağırır gibi değil, böyle, bu kadar yakından.
+- Postacı hanıma mektubum var. | 3 | Verin! Açar okurum, ben kötü postacıyım! İçinde adım yazıyor mu? Yazmıyorsa teslim almam.
+- Hanımefendi güzel unvandır, sevin onu. | -1 | Severim, severim. Sandıktaki kürk gibi, bayramda. Siz de her gün onu giyin bakalım.
+> (Çizmelerle ayaklarınızın üstüne çıktı, boyu yetişti.) Böyle bir pazar dansı görmüştüm yukarıdan. Ayakları göremedim, adam öndeydi. Kadın hep gülüyordu. Ayaklarını nereye koyuyordu, bana gösterin.
+- (Belinden tut, yavaşça dön.) | 4 | Çizme çıkıyor! Çıktı! Bırakın kalsın! (Tek çizmeyle döndü, saçından iğne düştü, aramadı.) Demek buna gülüyormuş.
+- Ayağıma basın, kalanını ben yaparım. | 4 | Basıyorum! Acıyor mu? Acımıyor deyin! (Başını omzunuza koydu, aşağı baktı.) Tepeden bakınca bile yakışıyormuş.
+- Dans bilmem, anlatayım size. | 1 | Anlatmayın! Bana yıllardır herkes anlatıyor. Bilmeyelim ikimiz de. Şu ayağı kaldırın, sonra bakarız.

@@ -1,0 +1,8 @@
+sonra 2
+> Bugün hesap yok. Şaşırmayın. Kayısı günüydü, iğneye el sürülmez, iplik yapışır.
+> Dama yirmi tepsi serdik. On dokuzu kurudu. Yirminciyi serçeler yedi, oturdum seyrettim. Kovalamadım. Komşu damdan “hanım, kuşlar!” diye bağırdı, “görüyorum” dedim. Meğer kovalamamak da varmış, bunca yaz boşuna koşmuşum.
+> Akşam bakırcılar çarşısından geçtim. Çekiçler hep bir ağızdan vururken birininki geç kalıyor. Durup onu dinledim. Aklıma siz geldiniz. Neden, bilmiyorum. Biliyorum.
+> Mektubun arasına bir kayısı koydum. Yolda ezilirse kâğıdı yalamayın, ayıptır. Kimse yoksa ayıp değildir.
+- Kimse yoktu. Kâğıt tatlıydı.|4|Kâğıdı yalamışsınız. Üç kere okudum orayı. Oruçluydum, bozulur mu diye düşündüm.|f+
+- Serçeler yirminciyi beğendi mi?|3|Beğendiler, ertesi gün akrabalarıyla geldiler. Yirmi birinciyi de serdim. Hesap dışı.|c+
+- Kayısı ezilmiş, mürekkep akmış.|0|Akmıştır. Mendille silin, yazdığım önemli değildi. Bir satırı önemliydi, o da akmıştır.|u+

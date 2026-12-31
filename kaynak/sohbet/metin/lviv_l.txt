@@ -1,0 +1,63 @@
+# gun | 0 | Dik durma dersi | 
+~ Uzun koridorda {ad} sana doğru yürüyor. Başında kalın bir kitap var, kolları iki yana açık.
+> Kıpırdamayın! Selam da vermeyin, eğilirsem düşer. Birinci teyze yandaki odada, kapısı açık. Kitap yere değdi mi baştan yürütüyor. Dördüncü turumdayım!
+- (Fısılda.) Düşerse ben tutarım. | 3 | Tutun, ama gürültüsüz. Birinci teyzem örgü örer, ilmeği düşürse duyar, kitabı mahalle duyar.
+- Ne kitabı bu? | 2 | “Genç Hanımlara Öğütler.” Okuyan olmadı, taşıyan çok. En çok öğüdü boynum aldı.
+- Teyzeniz haklı, duruşunuz iyi oldu. | -1 | Öyle mi? Dördüncü teyze de böyle söyler, tam bu sesle. Şalı da var, ister misiniz?
+> (Kitabı başından aldı, seninkine koydu, iki adım geri çekildi.) Şimdi siz. Pencereye kadar. Beylerin boynu daha kalın, hiç bahane dinlemem!
+- (Yürü, ona bakarak.) | 4 | Önünüze bakın, bana değil! …Bakın bakın, düşmüyor. Demek bana bakınca dik duruyorsunuz, not ettim bunu.
+- (Yürürken kitapla reverans yap.) | 5 | (Kitap kaydı, burnunun üstünde durdu.) Hih! (İki eliyle ağzını kapattı, gülmesi kulaklarından çıktı.) Teyzeme bunu öğretin!
+- Ben kitap taşımaya gelmedim. | -2 | Kimse taşımaya gelmiyor zaten, buraya hep otururken yakalanıp geliyorlar. Verin öğüdümü.
+~ GÜM. Kitap yerde. Yandaki odada şişler sustu, bir sandalye gıcırdadı.
+> Perde! Perdenin arkasına! (Kolundan çekti, ikiniz kadifenin içindesiniz, burnunda toz.) Hapşırırsanız sizi tanımam, “hırsız” diye bağırırım, haberiniz olsun.
+- Burada biraz daha kalsak fena olmaz. | 4 | Şşş! (Bir süre teyzeyi dinledi, teyze çoktan gitmişti.) Hâlâ gitmedi. Bence… bir süre daha gitmez.
+- (Burnunu tut, onunkini de tut.) | 3 | (Burundan konuşarak.) Çok kibarsınız. İki burun, bir perde. Görücü resimlerinde bunu hiç çizmiyorlar.
+- Çıkıp özür dileyelim teyzenizden. | 0 | Dileyin. O size oturacak yer gösterir, üç saat sonra ben sizi kurtarmaya gelirim. Belki gelirim.
+
+# nese | 12 | Yetmiş iki basamak | 
+~ {ad} seni büyük merdivenin dibinde bekliyor. Pabuçlarını çıkarmış, elinde tutuyor.
+> Size sarayın çalgısını göstereceğim. Yetmiş iki basamak, her biri başka gıcırdar. Dokuzuncu kediye benzer, on dördüncü öfkeli kaza. Üç kışta ezberledim!
+- Kazı dinleyelim! | 3 | (Zıpladı. GAAK.) Duydunuz mu! Geçen elçi buna bastı, özür diledi. Kime diledi, hâlâ bilmiyoruz.
+- Demek üç kış yalnız oynadınız. | 2 | Yalnız sayılmam, bir de basamaklar var. Yirmi birinci çok konuşur, onu ben de susturamadım.
+- Marangoz çağırsalar ya. | -2 | ÇAĞIRMAYIN! O adam bir gelir, bütün türkümü çiviler! Lütfen kimseye bundan söz etmeyin!
+> Şimdi en iyisi. Ben her teyzeyi basamaktan çalarım. (Yavaş, ağır, bir gıcırtı, bir of.) Bu kim? İpucu: dizleri de çalıyor.
+- Üçüncü teyze, dizinden bildim. | 3 | Üçüncü! Onun dizi iki kere çıtlar, birincide yağmur, ikincide görücü haberi. İyi kulağınız var, teyze kulağı.
+- Bir de bana gelirkenki adımınızı çalın. | 4 | (Dört basamağı birden atladı, son basamakta kaydı, tırabzana sarıldı.) Şey… Bu yanlış çıktı. Fazla hızlı çıktı.
+- Yaşlı kadınlarla eğlenmek ayıp değil mi? | 0 | Üçüncü teyzem beni taklit ederken görseydiniz! Çatalla. Sofrada. Ondan öğrendim ben bu kötülüğü.
+~ Yukarıda bir kapı açıldı. Kalın bir ses “Kim var orada?” dedi.
+> (Kulağına eğildi, nefesi güldüğü için kesik.) Ben ayrıldım mı kaz sesi çıkar. Siz ayrılırsanız öküz. İkimiz birden kıpırdamazsak hiçbir şey çıkmaz. Hesap bu.
+- Kıpırdamam. Sabaha kadar bile. | 5 | Sabaha kadar mı? (Pabuçlarının biri elinden düştü, on dört basamak gakladı.) …O bendim. Kabul, o bendim!
+- Üç deyince kaçalım, el ele. | 4 | Bir, iki… (Üçü beklemeden çekti seni.) Yetmiş iki basamağın hepsi bağırdı! Bir orkestra gibiydik, gördünüz mü!
+- (Yukarı seslen:) Kimse yok! | 2 | (Ses durdu, düşündü.) “İyi” dedi kapı, kapandı. İnandı! Ben bunu yıllardır çarşafla uğraşarak yapıyorum!
+
+# dert | 45 | Dört mum | 
+~ Akşam iniyor. {ad} sepetinden dört mum çıkarmış, pencere önüne boy boy dizmiş, yeniden ölçüyor.
+> Haftada dört mum verir dördüncü teyze. Defteri var. Ben beş gecede bitiriyorum. Neden bittiğini soruyor, “okuyorum” diyorum. Hangi kitabı diye sordu, “kalın” dedim.
+- Kalın kitapta ne yazıyormuş? | 1 | Bilmem ki. Resimlerine baktım, bir balık vardı. Dün teyzeme balıktan söz ettim, şüphelendi, dua kitabıymış.
+- Peki sahiden neden bitiyor? | 4 | Çünkü… (Fitili düzeltti, düzgündü.) Sönmesin diye bakıyorum. Bütün gece. Yani uyurken de bakıyorum. Bir gözle.
+- Dört mum yeter bir insana. | -2 | Yeter tabii. Bir de lahana yeter, bir de sandalye yeter. Defteri siz tutun isterseniz.
+> Güleceksiniz. Gülün, izin var. Bütün saraya koridorda uuu diyen ben, karanlıktan korkuyorum. Dolap kapağından da. Çarşafın içi bile karanlık, onu delik açarak hallettim.
+- O delikten gözünüz görünüyor, güzel. | 4 | Göz deliği o! Hava deliği yani! …Güzel mi? Teyzeler görünce bağırıyor, demek ki herkes sizin gibi bakmıyor.
+- (Gül, sonra elini uzat.) | 3 | Güldünüz! (Elini yine de tuttu, epey sıkı.) İzin verdim, geri alamam. Biraz da ben güleyim bari, komik zaten.
+- Hayaletten korkan hayalet! Herkese anlatırım. | 0 | Anlatırsanız yatağınızın altına girerim. Gerçi orası karanlık. Anlatmayın, ikimiz için de zor olur.
+~ Rüzgâr girdi, yanan tek mumu söndürdü. {ad} dondu kaldı, sonra kolunu yakaladı.
+> Bu siz misiniz? Konuşun. Bir şey deyin, ne olursa. Yemek sayın, at adı sayın. Ses olsun yeter.
+- Lahana. Pancar. Ördek. Buradayım. Turşu. | 4 | Turşudan sonra ördek olmaz, hazmı zor. (Eli gevşedi ama bırakmadı.) Bir daha sayın, tatlıları da koyun.
+- (Mumu yak, yüzüne tut.) | 3 | Ah. Siz. Burnunuz alttan ışıkla çok büyük. (Uzun uzun baktı.) Korkutucu değil, hayır. Söndürmeyin de yine de.
+- Yarın size bir sandık mum yollarım. | 4 | Bir sandık! Teyzem koklar, sayar, birini bana verir. Siz en iyisi birer birer, kendi elinizle getirin.
+
+# flort | 28 | Uyuyan teyze | f b
+~ Küçük salonda ikinci teyze koltukta nöbette. {ad} bir uçta oturuyor, sen öbür uçta. Aranızda altı boş sandalye.
+> (Dudağını oynatarak.) Teyze gözünü kapatınca “düşünüyorum” der. Horlarsa derin düşünüyordur. Kural benim: her horultuda bir sandalye. Bekleyin.
+- (İlk horultuda bir sandalye kay.) | 4 | (O da kaydı, aynı anda.) İkimiz birden oynuyoruz, ha? Böyle beş horultu sürmez bu iş. Üç sürer.
+- Teyzenizi uyandırıp izin istesem? | 0 | Asla uyandırmayın! İzin verirse oyun biter, vermezse siz bitersiniz. İkisi de kötü. Dinleyin horultuyu.
+- Altı sandalye az bile, burada iyiyim. | -2 | Rahatsınız demek. Teyzem sizi beğenir, yanına minder koyar. Üç hafta sonra çiçek suluyor olursunuz.
+~ Horrr. Bir sandalye daha. Teyze kıpırdadı, “dik otur” dedi, gözü kapalı.
+> (Dikildi, sen de dikildin. Dizleriniz arasında bir karış kaldı.) Uykusunda da söylüyor. Siz neden dikildiniz? Size demedi ki. …Yakıştı.
+- Size bakınca kendiliğinden dik oluyorum. | 3 | Boynunuz ağrımasın sonra. (Kitap koyar gibi başına elini koydu, indirmesi epey sürdü.) Düz. Tam düz.
+- Bir horultu daha lazım bana. | 4 | (Teyzeye eğildi, usulca, kalın sesle.) Horrr. (Sandalyesini kaydırdı.) Sayılır. Kimin horladığı kuralda yazmıyordu.
+- Bu işin sonu nereye varır? | 1 | Duvara. O tarafta sandalye bitiyor. Bitince ne olur, onu ben de düşünmedim, hep teyze uyanırdı bu yerde.
+> Son sandalye. (Omzu omzuna değiyor, ikisi de karşıya bakıyor.) Korkutma işi kolaydır, bilir misiniz. Arkadan yaklaşır, kulağa üflersiniz. (Kulağına üfledi.) …Bu öyle çıkmadı.
+- (Aynısını ona yap.) | 5 | (Saçı uçtu, gözü kapandı.) Uuu… (Kendi ağzından çıkmıştı, teyze “âmin” dedi uykuda.) Kaçın! Hayır kalın! Kalın!
+- Korktum. Bir daha yapın, emin olayım. | 4 | Emin olmak önemli. (Üfledi, bu sefer az kalsın değecekti.) Teyze horlamıyor! Ne zamandır horlamıyor? Bakmayın, bakmayın!
+- Teyze bir gözünü açtı galiba. | 2 | (Altı sandalye öteye uçtu, elinde bir örgü, şişler ters.) …O kapıymış. Kapı! Siz orada mı kaldınız? Benim yer soğudu.

@@ -1,0 +1,53 @@
+# sofra1 | 0 | Kırk el | sofra
+~ Riga’da başkanın ziyafeti. {ad} kapıda kırk kişinin elini sıktı, şimdi yanına oturup parmaklarını açıp kapıyor.
+> Kırk el, efendim. On biri ıslak, altısı mengene, biri eldivenini bana bırakıp gitti. Urgancıların başkanı elimi sıkmaz, düğümler. Bakın, serçe parmağım hâlâ ona oy veriyor.
+- Benimki hangi sınıfa girdi? | 4 | Sizinkini iki kere saydım, liste kırk bir çıktı. (Parmaklarını bir daha açtı.) Kocam “kim fazla” diye soruyor. Araştırıyoruz.
+- Sol elinizi uzatın bir dahaki sefere. | 3 | Denedim. Bütün şehir solak oldum sandı, bir hafta kepçeleri ters dizdiler. Nüfuz böyle bir şey.
+- Bir başkan hanımının vazifesi bu. | -1 | Güzel söylediniz, tam nutuk gibi. Ben nutuk sırasında tabak sayarım. Otuz sekiz.
+> Sağınızdaki ringa tüccarı, solunuzdaki de ringa tüccarı. Birbirlerine küsler, aynı ringa yüzünden. İkisi de size “ötekine söyleyin” diyecek. Tuzluğu bile siz taşırsınız.
+- (Tuzluğu uzat.) Beyefendi teşekkür ediyor. | 3 | Etmedi ki! (Ağzını peçeteyle kapattı.) Ama öteki inandı, bakın yumuşadı. Efendim, siz bu şehirde aday olmayın, kazanırsınız.
+- Beni ikisinin arasına siz mi oturttunuz? | 4 | Ben oturttum. Buradan yüzünüz mum ışığını iyi alıyor. Yani… barış için. Barışı iyi alıyor.
+- Yerimi değiştirebilir miyim? | -2 | Değişir. Şu uçta bir papaz var, ringayla küs değil, herkesle küs. Afiyet olsun.
+
+# sofra2 | 20 | Çorba oylaması | sofra
+~ Bir çorba kâsesi geldi, arkasından bir daha. Biri pancar, biri çavdar. {ad} kaşığını bardağa vurdu.
+> Efendiler, bu şehirde her şey oylanır, çorba da oylansın. Pancar diyenler sağ elini kaldırsın. Durun, siz iki elinizi kaldırdınız, siz geçen yıl da böyle yapmıştınız.
+- Oyum hangisiyse sizinki olsun. | 3 | Bu bir vekâlettir, kâğıt ister. (Kâsenize pancar koydu, üstüne kendi kaymağından bir kaşık.) İmzaladım.
+- Oyumu satıyorum. Ne veriyorsunuz? | 4 | Rüşvet mi! (Sesini indirdi, sepete baktı.) Ekmeğin köşesi. Kıtır tarafı. Bunu dün yargıca vermedim, haberiniz olsun.
+- Aç karnına oylama olmaz. | 0 | Bizde yalnız aç karnına olur. Tok adam çekimser kalıyor, tarihte görülmüştür.
+> Yirmi pancar, yirmi çavdar. Berabere! Kocam bıraktı kaşığı. Beraberlikte misafirin oyu sayılır, tüzük bu. Şu an kırk kişi sizin dudağınıza bakıyor. Ben de bakıyorum. Tüzük gereği.
+- Hanımefendi ne içiyorsa o. | 4 | (Kırmızı kaşığını saklamaya çalıştı, damladı.) Pancar! Karar verilmiştir. Lekeyi de tutanağa ekleyin, çıkacak gibi değil.
+- İkisini karıştırın. | 2 | (Bütün sofra sustu.) Biri bunu elli yıl önce teklif etmiş, efendim, sokağın adı hâlâ onunla anılır. Çıkmaz sokak.
+- Ben çekimserim. | -2 | Çekimser! Çorbalar soğudu, yirmi kişi öteki yirmiye sırtını döndü. Siz tam meclise göreymişsiniz.
+
+# gizli1 | 60 | Adayın konuşması | gizli
+~ {ad} mumu ikinizin ortasına koydu, pelerinini düzeltti, ellerini kavuşturup seçmen gibi oturdu.
+> Buyurun, aday. Bu gece tek seçmen var, zor biri, dedikoducu, üşümüş, çorabı da ıslak. Bana neden oy vermem gerektiğini anlatın. Kısa olsun. Uzun da olabilir.
+- Kürküm geniş, iki kişi alır. | 4 | İşte program dediğin bu! (Kürkün altına girdi, ayağını da çekti.) Somut, hemen uygulanıyor. Karşı adayı dinlemeyeceğim.
+- Vaadim yok, elim var. | 4 | Göreyim. (Avucunuzu açtı, içine üfledi, kapattı.) Islak değil, düğüm atmıyor. Kırk el içinden tanırım bunu.
+- Şehre su kemeri yaptırırım. | -1 | Dokuz yıldır her aday o kemeri yaptırır. Ben gece vakti kemer dinlemeye çıkmadım, efendim.
+> Geçen kış berbat bir şapka taktım, bile bile. Üstünde keklik vardı, tüneyen cinsten. Kimse bir şey demedi. Pazar günü kilisede on bir keklik saydım! On bir hanım aynısını yaptırmış. İnsan güzel miyim, komik miyim, kime sorar?
+- Bana sorun. Keklik çirkinmiş. | 4 | (Öyle güldü ki mum söndü, yakarken eli hâlâ sarsılıyordu.) Çirkindi! Gözü şaşıydı! Bir daha deyin, bir yıldır bekliyorum bunu.
+- Güzelsiniz. Kocanızdan işim de yok. | 3 | İşi olmayan! (Yüzünüzü ışığa çevirdi, evrak inceler gibi baktı.) Mührü sağlam. Peki, bu kadarını kabul ediyorum.
+- Size saygılarından takmışlardır. | -2 | On bir keklik saygı. Evde yerini gösteririm, sandıkta. Orada güve de çok saygılı.
+~ Uzakta bekçi geçti, “Uyuyun iyi insanlar” diye bağırdı. İkiniz de başınızı eğdiniz.
+> Bizi kastetmedi, iyi insanlar dedi. Sayıma geçiyorum. Seçmen bir, oy bir. Zarf kapalı. Sonucu şimdi mi açıklayalım, itiraz süresini mi bekleyelim?
+- Zarfı ben açarım. (Başlığını indir.) | 4 | Usulsüz… (Saçı yüzüne döküldü, düzeltmedi.) Oybirliğiyle. Ne güzel söz, oybirliği. Bir kişi olunca iyice güzel.
+- İtiraz ediyorum, yeniden sayılsın. | 4 | Baştan mı? Selamdan mı? (Pelerinini topladı, kapıya gitti, döndü, içeri girer gibi yaptı.) Üşümüş seçmen, çorabı ıslak…
+- Sonuç belli, bekçi uzaklaşınca gidin. | 0 | Doğru, giden kazanan ziyafete yetişir. Benim hiç yenilmiş bir gecem yoktu, sağ olun.
+
+# gizli2 | 72 | Sol elin oyu | gizli
+~ {ad} iki yumruğunu mumun önüne uzattı. İkisi de sıkı, ikisi de çakıl kokuyor.
+> Gelip gelmemeyi oyladım, efendim, evde, kilere girip. Ak çakıl gel, kara çakıl otur oturduğun yerde. İki elim var, iki oy. Sağ elim terbiyelidir. Sol elim pek güvenilir değil.
+- Sol eli açın. | 3 | (Açtı, bembeyaz bir çakıl.) Hiç düşünmedi bile! Ben daha torbayı uzatırken kapmıştı.
+- (Sağ yumruğunu öp.) Buna da sorun. | 4 | Seçmeni etkilemek suçtur! (Yumruk kendiliğinden gevşedi, kara çakıl yere düştü, yuvarlandı.) …Fikrini değiştirdi. Yazık, bunca yıl uslu durmuştu.
+- İki oydan beraberlik çıkar yalnız. | -2 | Çıktı da. Bir mum boyu çıktı. Sonra ayağım yürüdü. Siz de ayaklardan yana değilsiniz bakıyorum.
+> Fırıncı Marta’yla birlikte büyüdük. Birbirimizin saçını yolardık, öyle dosttuk. Kocam başkan olunca bana “hanımefendi” demeye başladı. Şaka sandım. Ekmeği iki eliyle veriyor. Ben de ona inat her sabah kendim gidiyorum, bir somun, bir hanımefendi.
+- Yarın gidin, saçını çekin. | 4 | (Gözü parladı, sonra ağzını tuttu.) Tezgâhın üstünden yetişirim! Un içinde… Bağırır, bir küfrü vardı onun, dokuz yıldır duymadım. Çekiyorum.
+- Ona siz ne diyorsunuz? | 3 | Ben mi? “Marta Hanım.” (Durdu, avucuyla alnına vurdu.) Ben de mi başlamışım! Kim başlattı bunu, biri tutanağa bakmalı.
+- Alışmıştır artık, büyütmeyin. | -3 | Alıştı, evet. Bütün şehir alıştı. Ekmek de iyi pişiyor. Mumu biraz öteye çekin, gözüme giriyor.
+~ Yerdeki kara çakılı buldun, avucuna aldın. {ad} geri istemek için elini uzattı ama elini senin avucunda bıraktı.
+> Şimdi buyurun, sıradaki madde. Kalkalım mı, bir mum boyu daha oturalım mı? Oylama açık. Hatırlatırım, sol elim sizde şu an. Oyunu orada kullanacak.
+- (Parmaklarını tek tek kapat.) Kaldı. | 4 | Beş oy, beşi de kabul. (Başını omzunuza koydu.) Muhalefet sağ kolum, o da uyuşmuş. Tutanak burada bitiyor, efendim.
+- Oyumu veriyorum. Bir de mum. | 4 | Mumluk bende! (Kuşağından ikinci mumu çıkardı, suçüstü yakalanmış gibi baktı.) Tesadüfen aldım. Üçüncüsü de tesadüf.
+- Kalkalım, meclis sabah toplanıyor. | -1 | Meclis! Onlar bensiz de çorbayı karıştırır. Peki, çakılımı verin. Kara olanı. Lazım oldu.

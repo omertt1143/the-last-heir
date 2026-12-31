@@ -1,0 +1,51 @@
+# sofra1 | 0 | Son börek davası | sofra
+~ Tepside tek çibörek kaldı. Hem kadı uzandı hem kalenin dizdarı. {ad} tepsiyi iki elinin arasından usulca çekti.
+> Yavaş, tatlılarım. Bu evde kaşık davası görülür, kız davası görülür, börek davası da görülür. Kadı efendi, siz kaç yediniz? Dizdar ağa, göğsünüzü içeri çekmeyin, saydım.
+- Ben de davacıyım, hiç yemedim. | 4 | Hiç mi? (Kaşını kaldırdı.) Çenenizde yağ var, yavrum. Ama yalanınız tatlı. Yarısı sizin.
+- Hakem yesin, kavga bitsin. | 3 | (Eli göğsüne gitti.) Ay. Bir şahit de benden yana çıktı. Yemem tabii. …Bir ısırık yerim.
+- İkiye bölün, olsun bitsin. | 0 | Bölersem ikisi de “öteki büyük” der. Otuz yıllık börek bu, tatlım, siz yeni geldiniz.
+> Hüküm! Kadı efendi “benimdir” diye üç kere bağırdı, dizdar içini çekti. İç çekene inanırım ben. (Böreği bölüp dizdara uzattı, öteki yarısını tepsinin altından senin eline tutuşturdu.)
+- Ben de içimi mi çekmiştim? | 4 | Çektiniz. Ama böreğe bakarken değil. (Kocasına döndü.) Beyim, şerbetiniz bitmiş, dalmışım ben.
+- Kadı efendi bana ters bakıyor. | 2 | Bakar. Ona baklava ayırdım mutfakta. Haksız çıkanın gönlü tatlıyla alınır, sır değil bu.
+- Rüşvet mi oluyor şimdi bu? | -1 | Rüşvetin börekten olanını da ilk kez duydum. Verin geri. Vermiyorsunuz, bak. Yiyin öyleyse.
+
+# sofra2 | 20 | Size bir gelin bakalım | sofra
+~ {ad} parmaklarıyla sayıyor, gelinler kıkırdıyor. Lord “yine başladı” deyip sırtını minderine verdi.
+> Sizi evlendireceğim, tatlım. İtiraz yok, bekâr misafir soframı eğri gösteriyor. Üç kız var. Biri çok güzel, uyurken konuşuyor. Biri zengin, anası da beraber geliyor.
+- Üçüncüsü nasıl? | 3 | Üçüncüsü ata iyi biner, bir binmiş, dönmedi daha. Bekliyoruz. Ailesi umutlu.
+- Uyurken ne konuşuyor? | 3 | Hesap yapıyormuş. “Dört soğan iki akçe.” Kocası rüyasında bile dükkânda kalır, yazık.
+- Ben aradığımı bu sofrada buldum bile. | 4 | (Gelinler sustu.) Çiböreği diyor, çiböreği! Gülün kızlar, gülünecek laf bu. (Yelpazesi hızlandı.)
+> Peki siz nasıl birini istersiniz? Tarif edin, çarşıya çıkar bulurum. Boyu, huyu, sesi. (Yelpazenin üstünden bakıyor.) Acele etmeyin, ben yavaş dinlerim.
+- Tatlı dilli olsun, yelpaze sallasın. | 4 | Yelpazeli mi… (Yelpazeyi kapattı, dizinin altına soktu.) Bu mevsim o cins az bulunur, tatlım. Olanı da verilmiş.
+- Az konuşan biri olsun. | -2 | Hah. Kızlar, misafirimize mezarlıktan bir taş beğenin. Yontulmuş olsun.
+- Aceleye getirmeyelim, daha gencim. | 1 | Herkes öyle der, sonra tek çorapla kalır. Çorabınızı gördüm. Biri ters.
+
+# gizli1 | 60 | Uzağı gören | gizli
+~ {ad} geldi, pelerinini açtı, etrafa bakındı. Mumun dibindeki mindere “tatlım” diye seslendi. Sen öteki yandaydın.
+> Ay, oradasınız! Mindere selam verdim. Gülmeyin. Yani gülün, sesinizden yerinizi bulayım. Bu mum da ne kötü yanıyor canım, hep mumun kabahati.
+- (Yanına gidip elini tut.) Buradayım. | 4 | Hah. (Eli elinizde, yüzünüze doğru yürüdü, bir karış kala durdu.) Şimdi oldu. Buradan pek netsiniz.
+- Minder size ne cevap verdi? | 3 | “Haklısın yenge” dedi. Bizim evin minderi belli. (Koluna girdiğiniz an rahatladı.)
+- Mum iyi yanıyor aslında. | 0 | Kötü yanıyor dedim, tatlım. Bir kadın mum kötü derse mum kötüdür.
+> Peki, söyleyeyim. Gözlerim yakını seçemez oldu, karanlıkta uzağı da. Mavi iplik diye yeşil iplik verdim geline. Venedikli bir tüccar cam sattı, burna oturuyor, çerçevesi kemik. Kuşağımda duruyor. Takamam! Baykuşa döndüm!
+- Takın bir, ben de baykuş görmüş olurum. | 4 | (Arkasını döndü, taktı, döndü.) …Aa. Sizin kaşınızda ben varmış. Nicedir bakıyorum, yoktu o.
+- Takmayın. Yakına gelin, öyle görün. | 5 | (Camı kuşağına geri itti.) Beylik bir çare. Doktoru da siz olursunuz, öyle mi? Gelin bakalım yakına.
+- Yaş işte, herkesin başına gelir. | -3 | Yaş. Bunu ben derim, siz demezsiniz. Kulağınız nerede sizin, çekecektim, onu da göremiyorum.
+> Sofrada karşıda oturunca yüzünüz bir aydınlık oluyor, kaşı gözü yok. Ben de güldüğünüzü sesinizden biliyorum. Bu gece yakından bir ezberleyeyim, sonra uzaktan doldururum. (İki eliyle yüzünü tuttu.) Kıpırdamayın.
+- (Gözünü kapat, bırak baksın.) | 4 | Açın gözünüzü, en çok orasını ezberleyeceğim. …Kahverengi. Yok, içinde sarı var. Yazık olmuş aylarca.
+- Bitince ben de sizi ezberleyeceğim. | 4 | Beni çabuk ezberlersiniz, çizgilerim yol gösterir. (Güldü, ama yüzünü kaçırmadı.) Buyurun, mumu yaklaştırın.
+- Resmimi yaptırıp yollayayım size. | 1 | Resim “tatlım” deyince kızarmıyor. Siz kızarıyorsunuz. Bu kadarını camsız görüyorum.
+
+# gizli2 | 72 | Akıl ile gönül davası | gizli
+~ {ad} mumu ortaya koydu, sırtını dikleştirdi, iki yanına birer eldiven bıraktı.
+> Bu gece mahkeme var. Sağdaki eldiven aklım, soldaki gönlüm. Yolda kavga ettiler, başım şişti. Hakem yorgun, siz bakacaksınız davaya. Akıl diyor ki: “Dört gelinin büyüğüsün, evine dön.”
+- Gönlün eldiveni ne diyor? | 4 | O konuşmuyor, arsız arsız size bakıyor. (Eldiveni ters çevirdi.) Utanmaz. Tam üç gündür böyle.
+- Akıl haklı gibi duruyor. | 0 | Haklısınız yavrum. (Hakem sesiyle söyledi bunu. Yavrumun tadı tuzu yoktu.)
+- Şahit dinleyelim. Ben şahidim. | 3 | Taraflısınız! Yazın, şahit taraflı. Ama ifadesini de alalım, madem o kadar yol geldi.
+> Şahide sorarım: Bu gönül denen, geçen sofrada ne halt etti? Doğru söyleyin. Tuzluğu devirdi, size bakarken. Kocam “nazar” dedi, omzunun üstünden tuz attı. Bir avuç daha. Aşçı ağlıyordu.
+- Suç ortağıyım. Tuzluğu ben kaydırdım. | 5 | Kaydırdınız mı! (Hakemliği unuttu, dizinize vurdu.) Ben de elimi suçluyordum. Kaç gündür o ele kızgınım!
+- Gönül beraat etsin, tuz ucuz. | 3 | Tuz ucuz da, aşçı pahalı tatlım. Yine de yazıyorum: Beraat. Mühür yok, yerine neyi basalım?
+- Bir daha yapmasın, uslu dursun. | -2 | Uslu. Otuz yıl uslu durdu o. (Sol eldiveni alıp giydi.) Dava düştü, üşüdüm.
+> Hüküm vakti. Ben hep “ikiniz de haklısınız” der, işin içinden sıyrılırım. Bu sefer olmaz diyorum kendime. (İki eldiveni de avucunuza koydu.) Siz seçin. Ama dürüst seçin, tatlım.
+- (Sol eldiveni öp, geri ver.) | 4 | (Eldiveni göğsüne bastırdı.) Kadı efendi duysa böreğini yer, istifa ederdi. Karar kesindir. İtiraz istemem.
+- Aklınız eve dönsün, gönlünüz bende kalsın. | 4 | (Gülümsedi, uzun uzun.) Bölüştürdünüz. Hani bölünmez demiştim ben o böreğe. Demek bölünürmüş.
+- İkiniz de haklısınız. | 1 | Ay, seni… sizi! (Kahkahasını eliyle kapattı.) Kendi hilemle vurdunuz. Otuz yılın hesabı bir lafta görüldü.

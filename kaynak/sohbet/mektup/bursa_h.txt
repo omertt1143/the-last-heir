@@ -1,0 +1,8 @@
+sonra 2
+> Bu sefer iş yazıyorum, ama iyi iş. Geçen hafta bir kazan boya tutmadı. Sarı olacaktı, yeşile kaçtı, yarı yolda pişman olmuş. On iki top. Usta başını duvara dayadı.
+> Topları dükkânın önüne dizdim. Üstüne bir ad yazdım: “Göl Kenarında Unutulmuş Akşam”. Öğlene kadar üç top gitti. Defterdarın hanımı “ben bu rengi yıllardır arıyorum” dedi. Kendisine baktım, ciddiydi. İki katını aldım.
+> Şimdi Edirne’den sipariş var, aynısından. Aynısını yapamıyoruz! Usta üç gündür bilerek yanlış yapmaya çalışıyor, hep doğru çıkıyor, ağlayacak.
+> Dün bir kırmızı çıktı, ne kırmızı ne değil. Mektubunuz masadaydı, yanaklarımı aynada gördüm, renk aynı renk. Adını koydum, ama satışa çıkarmadım. Tek top, dükkânda dolabın arkasında duruyor.
+- O kırmızının adını bana söyleyin.|3|“Cevap Gelince”. Söyledim, bitti. Siz bu satırı okuduktan sonra defterden sileceksiniz, ben de rafı kilitleyeceğim.|f+
+- Usta doğru yapmaktan vazgeçti mi?|3|Çırağa yaptırdık. İlk seferde bozdu, tam istediğimiz gibi. Çocuk terfi etti, sebebini anlamıyor.|c+
+- Bozuk malı iki katına satmak günah.|-1|Bozuk olduğunu söyledim. “Efendim, tutmadı bu” dedim. “İşte o tutmayan hâli” dedi. İki katı onun fikriydi.|u+

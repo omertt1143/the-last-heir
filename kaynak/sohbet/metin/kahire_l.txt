@@ -1,0 +1,63 @@
+# gun | 0 | Hurma sofrası | 
+~ Konağın serin odasında bakır bir tepsi duruyor. {ad} üstüne tek tek hurma ve badem diziyor.
+> Hoş geldiniz. Yarın akşam otuz iki misafirimiz var, oturma düzenini ben kuruyorum. Hurmalar beyler, bademler ulema. Şu ezik olan defterdar. Lütfen yemeyiniz, dün biri iki kadı yedi.
+- Defterdarı neden kapının yanına koydunuz? | 3 | Yemekten sonra şiir okuyor. Kapı açık olursa sesin yarısı avluya gidiyor. Bunu kendisine “serin yer” diye arz ettik.
+- (Bir badem alıp ağzına at.) | 1 | Şeyhülislam vekiliydi. Rahmet olsun. (Kâseden yenisini aldı, aynı yere, aynı ciddiyetle koydu.)
+- Bu kadar ince iş için uşağınız yok mu? | -1 | Var. Geçen sefer uşak dizdi, iki dargın amcazade aynı pilavdan yedi. Kaşıkla çarpıştılar beyefendi.
+> Şurada bir güçlük var. Kervanbaşı güneş tarafına oturmaz, İskenderiyeli tüccar da kervanbaşının soluna. Bir saattir aynı iki hurmayı çeviriyorum, ellerim şerbet oldu.
+- Tepsiyi çevirin, güneş yer değiştirsin. | 4 | (Tepsiyi yarım devir döndürdü, baktı.) Sofrayı pencerenin öteki yanına… Bir saat. Bunu hizmetçime anlatmayınız, rica ederim.
+- Elinize bir şey bulaşmış, mendilim var. | 3 | (Mendili aldı, parmaklarını sırayla sildi, geri vermedi.) Yıkatıp iade ederim. Usulü budur. Epey ağır yıkarlar bizde.
+- İkisini de çağırmayın, bitsin. | 0 | Çağırmazsam gelirler. Çağrılmadığı davete kervanbaşı kadar erken gelen yoktur.
+~ Son hurmayı koydu. Sen saydın: tepside otuz iki değil, otuz üç tane var.
+> Otuz üç. Evet. (Tepsiyi kendine doğru çekti.) Elimde fazla kalmış. Şu iri olan, benim kafesin tam karşısına düşen. Bir isim konmadı henüz.
+- O hurma yarın akşam boş mudur efendim? | 4 | Boştu. (Hurmayı bir parmak daha kafese yaklaştırdı.) Artık doludur. Vaktinde gelsin, yoksa yerine badem korum.
+- Fazlaysa yiyelim onu. | -1 | (Hurmayı uzattı, sonra vazgeçti.) Hayır. Bunu yemeyiniz. Bir sebebi var, sormayınız.
+- Kafesin ardından iyi görünür mü o hurma? | 4 | Delikler küçüktür. Fakat aynı delikten uzun bakınca insan alışıyor. Yani… sofrayı kontrol ediyorum ben.
+
+# nese | 12 | Fasulye hesabı | 
+~ {ad} seni kafesin arkasındaki dar odaya aldı. Avucunda kuru fasulye, yanında gülmemeye çalışan hizmetçisi var.
+> Yavaş konuşunuz. İçeride babamı bir muhtesip ziyaret ediyor. Her “naçizane” dediğinde ben tasa bir fasulye atarım. Hizmetçim on dedi, ben yirmi dedim. On dokuzdayız.
+- Ben yirmi beş diyorum, giriyorum bahse. | 4 | Bahis bir tabak kunefedir. Peki. (Eline bir fasulye bıraktı, parmağı biraz fazla kaldı.) Siz de sayınız.
+- Ayıp değil mi, adam işini yapıyor. | -1 | Ayıptır. (Fasulyeyi tasa bıraktı, çın dedi.) Bu bizim yirmincimiz. Kazandım ve utanıyorum, sırasıyla.
+- Bu ne zamandan beri sürüyor? | 3 | Dokuz yıldır. En yükseği bir kâtiptedir, elli dört. O gün tas doldu, ibriğe geçtik.
+> (İçeriden bir naçizane daha geldi. Omzu titredi, kolunun yenini ısırdı.) Aman. Bakmayınız bana. Bir kere gülersem sofada duyulur, sonra bütün hafta öksürük şurubu içirirler.
+- (Gözünün içine bak, kaşını kaldır.) | 4 | (Bir ses çıkardı, ördeğe benziyordu.) Gördünüz mü ne yaptınız! Şurup acı, üstelik mor. Yarısını siz içeceksiniz.
+- (Hizmetçiye su işaret et.) | 2 | Su iyi gelir, teşekkür ederim. Fakat hizmetçim sudan beter gülüyor, bakınız, perdeyi ağzına almış.
+- Gülün, ne olacak ki? | 1 | Muhtesip kendi haline güldük sanır, bütün çarşıya ceza yazar. Bir kahkahaya kırk turşucu harcayamam.
+~ Muhtesip gitti. Tastaki fasulyeleri saymaya başladı, sonra sana ters bir göz attı.
+> Yirmi altı. Kunefe sizin. Yalnız bir ikinci tasımız da var, bilginize. Bu sabahtan beri siz bana yedi kere “hanımefendi” dediniz, on bir kere de cümleyi yarım bırakıp yüzüme baktınız.
+- On bir az, eksik saymışsınız. | 5 | (Tasa bir fasulye daha attı, çok yavaş.) On iki. Bunu da şimdi yaptınız. Tas küçük beyefendi, insaf ediniz.
+- Peki siz bana kaç kere baktınız? | 4 | O tası hizmetçim tutuyor. (Arkadan bir tıkırtı geldi.) …Dolmuş. Meryem, dışarı.
+- Bundan sonra dikkat ederim, affedin. | 0 | Etmeyiniz. Yani, nasıl isterseniz. Fasulyemiz bol, onu söylemek istedim.
+
+# flort | 28 | Mühürlü evrak | f b
+~ {ad} masanın başında dimdik oturuyor. Önünde küçük bir akik mühür, bir mürekkepli keçe, bir de buruşuk kâğıt yığını var.
+> Kendi mührümü kazıttım. Yalnız hangi bastırışta temiz çıkıyor, bulamadım. Kâğıt pürüzlü, masa sert. Hakkâk dedi ki en iyisi canlı deriymiş. Keçi derisini kastetti sanıyorum. Keçimiz yok.
+- (Elinin sırtını uzat.) Buyurun, keçi. | 4 | Estağfurullah. (Yenini iki parmağıyla geriye katladı, bir kat, bir kat daha. İkincisi lüzumsuzdu.) Bu kadarı kâfi.
+- Hizmetçinizin eli de olur. | -1 | Olur elbette. (Mührü kutusuna koydu, kapağı kapanmadı.) Onun eli iştedir. Sizinki de işte midir? Pekâlâ.
+- Yıkayınca çıkar mı bu? | 2 | Üç günde. Has mürekkeptir. Ferman iki yüz yıl dayanıyor, siz üç gün dayanırsınız herhâlde.
+~ Mührü hohladı, elinin sırtına bastı ve ağır ağır kaldırdı. Kırmızı, pırıl pırıl bir {ad} yazısı kaldı.
+> Kusursuz. (Elini ışığa çevirdi, bırakmadı.) Yalnız bir mesele doğdu. Konak nizamına göre üstünde mühür olan her evrak konağın malıdır, izinsiz kapıdan çıkamaz. Bunu basmadan evvel düşünmeliydim.
+- Demek burada kalıyorum. | 4 | El kalıyor. Gerisi serbesttir. (Güldü, hemen toparlandı.) Gerisi elsiz gitmek istemezse, onu da nizama yazarız.
+- Evrak nerede muhafaza edilir? | 5 | Kilit altında. Yahut… (Elini iki avucunun arasına aldı.) Muvakkaten böyle. Rutubetten de korur.
+- İzin kâğıdı yazın, çıkayım. | -2 | Yazayım. (Yazdı, iki satırda bitirdi, mühür basmadı.) Buyurunuz. Mühürsüz izin kapıda geçmez, bunu da söylemiş olayım.
+~ Dışarıda uşak kapıyı tıklattı. {ad} elini bırakacak yerde yeninin içine sakladı, kendi eliyle beraber.
+> (Kapıya, buz gibi bir sesle.) Evrak tetkik ediyorum! (Ayak sesleri uzaklaştı. Sana döndü, yanakları mürekkep kadar kırmızı.) Yalan söylemedim. Tetkik ediyorum. Şurada bir yara izi var. Hangi senenin evrakıdır bu?
+- Eski bir kılıç. Yakından bakın. | 4 | (Eğildi, izin üstünden parmağıyla geçti, ucuna varınca geri döndü.) Baştan okuyacağım. Bir satır atladım gibi geldi.
+- Sıra bende, mührü verin. | 4 | Siz mi? Bana mı? (Uzun uzun düşündü, sonra bileğinin iç yanını çevirdi.) Buraya. Yenin altında kalır. Bastırırken acele etmeyiniz.
+- Uşak anladı bence. | 0 | Anlamıştır. O uşak her şeyi anlar, bir tek kapıyı ne zaman çalmayacağını anlamaz.
+
+# dert | 45 | Ud meclisi | 
+~ Avluya udun sesi yayılıyor. Eğer ud buysa. Bir kedi duvardan atlayıp sokağa kaçtı.
+> (Son teli çekti, mızrabı dizine koydu.) “Nil Kıyısında Sabah” idi. Geçen perşembe elli hanımın huzurunda çaldım. Ayakta alkışladılar. Siz ne buyurursunuz? Lütfen doğru söyleyiniz, kapı kapalı.
+- Kedi sizden önce söyledi efendim. | 4 | (Duvara baktı.) O kedi sekiz yıldır bizde. Demek alkışlayacak eli yok diye susuyormuş zavallı.
+- Çok güzeldi, elinize sağlık. | -3 | Siz de mi? (Udu kılıfına koymaya başladı.) Elli birinci hanım oldunuz. Tebrik ederim.
+- Üçüncü tel akortsuz, gerisi… de öyle. | 5 | (Yanağı kızardı, ama öne eğildi.) Gerisi de! Devam ediniz. Başka? Hepsini istiyorum, sıra ile, acele etmeden.
+> On iki yıl ders aldım. Hocam her derste “maşallah” derdi, bir gün kulağında pamuk gördüm. Paşa kızıyım diye bana kötü çaldığımı söylemediler. On iki yıl! Bu kadar vakitte nakış öğrenirdim, yüzme öğrenirdim.
+- Pamuğu görünce ne yaptınız? | 3 | Hiç. Bir sonraki derse ona daha iyi pamuk yolladım, Mansure pamuğu. Teşekkür etti. İkimiz de anlamamış gibi yaptık.
+- Çalmaktan hoşlanıyor musunuz peki? | 4 | (Düşündü, teli okşadı.) İşin fenası, evet. Çok. Çalarken iyi bir şey çalıyorum sanıyorum, kulağım bana da yalan söylüyor.
+- Paşa kızı olmak zor olmalı. | 0 | Zor değildir, minderi yumuşaktır. Ben uddan bahsediyordum beyefendi, udda kalalım.
+> Perşembe yine meclis var. “Hastayım” diyebilirim. Yahut çalarım, siz de en arkada durursunuz, fena yerde öksürürsünüz. En azından bir kişi bilir, ben de onun bildiğini bilirim.
+- Öksürürüm. Ama ciğerim yetmez korkarım. | 4 | (Kahkahası udun sesinden güzeldi, fark etti, sustu.) Ihlamur getirtirim. Bir tencere. İki.
+- Bana tek teli öğretin, birlikte kötü çalalım. | 4 | (Udu uzattı, elini tutup sapa yerleştirdi.) Buraya basınız. Korkunç. Bir daha. …Kediyi büsbütün kaybettik.
+- Hastayım deyin, kurtulun. | 0 | Hekim gelir, dilime bakar, sonra elli hanım çorba yollar. Elli çorba. Udu çalarım, daha az zahmet.

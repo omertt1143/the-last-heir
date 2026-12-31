@@ -1,0 +1,63 @@
+# gun | 0 | Horoz davası | 
+~ {ad} dar sokakta yürüyor. Koltuğunun altında kızıl bir horoz var, yüzü horozdan sakin.
+> İyi oldu geldiğin. Şunu tut. (Horozu kucağına bıraktı.) Fırıncı “benim” diyor, semerci “benim” diyor. İkisi de aynı ibiği tarif etti. Şimdi sokağın başında salacağız, hangi kapıya giderse.
+- Ya iki kapıya da gitmezse? | 3 | O zaman yalan söyleyen iki kişi olur. Olmuştur. Geçen ay bir keçi üçüncü bir adama gitti, adam da “tanımıyorum” dedi.
+- Ne güzel tutuyorum, bana kalsın. | 2 | Üçüncü davacı. Yazdım seni de. İbiği tarif et bakayım, gözünü kapat.
+- Bey kızı horozla mı uğraşır? | -1 | Uğraşmazsam akşama kürekle uğraşırlar. Horoz ucuz iş. Kanadını sıkma, gagalar.
+~ Horozu yere koydunuz. Bir adım attı, durdu, tek gözüyle ikinize baktı. Kıpırdamadı.
+> Düşünüyor. Acele ettirme. (Duvara yaslandı, yanında yer bıraktı.) Bu işin yarısı beklemektir. Bir defasında ikindiden akşama kadar bir eşeği bekledim. Eşek haklı çıktı.
+- (Bırakılan yere yaslan.) Beklerim ben de. | 4 | (Omzun omzuna değdi, çekilmedi.) Bekleyen adam az bulunur. Çoğu “hadi” der. Horoza da bana da.
+- Kışt! Yürü! | 0 | Baskı altında verilen ifade sayılmaz. (Horoz tersine, zeytinciye doğru koştu.) Bak, zeytinciyi de işe kattın.
+- Eşek neyi biliyordu? | 3 | Yemliğin yerini. Kimin yemi iyiyse onundu. Eşeğin hukuku budur, kadınınkine benzer biraz.
+> (Horoz ağır ağır gelip senin ayağının üstüne oturdu. O uzun uzun baktı.) Hüküm belli. Senin. Yahut çizmen sıcak. Bunu fırıncıya nasıl anlatacağımı düşünmem lazım.
+- Horozu sana bağışladım, dava kapandı. | 4 | Bey kızına horoz hediye eden ilk kişisin. Kumaş getirirler genelde. (Horozu alırken yüzü yumuşadı.) Kumaş ötmüyor.
+- Bir ona, bir öbürüne ötsün, gün aşırı. | 3 | Çift gün fırın, tek gün semer. Horoza da sorulmalı ama. (Horoza eğildi.) İtiraz yok. İyi buldun, yazacağım.
+- Kesip pilavını yapalım, bitsin. | -3 | Horoz duydu. Ben de duydum. (Horozu kulağından, varsa kulağı, elbisesine sakladı.) Pilavı kapıda ver sana, dışarıda ye.
+
+# nese | 12 | Çalınan taş | 
+~ Konağın avlusunda mangala tahtası kurulu. {ad} ile muhafız çavuşu karşı karşıya. Çavuş terliyor.
+> (Tahtadan gözünü kaldırmadan.) Otur. Çavuş on dört yıldır bana yenilir. Kendisine sorarsan taşlar uğursuz. Bana sorarsan da uğursuz.
+- Çavuş, bir elin altına bak derim. | 1 | (Sana yavaşça döndü. Dizinin altından bir taş yuvarlandı.) O oradaymış. Rüzgâr. Avluda rüzgâr olur.
+- (Dizinin altındaki taşı gör, sus.) | 4 | (Sen susunca kaşının teki kalktı.) Misafir iyi misafir. Çavuş, misafire bir şerbet söyle. Uzaktan bir şerbet.
+- On dört yıl mı? Yazık adama. | 2 | Ben de öyle düşündüm, iki kere yendirdim. Bütün kışlaya anlattı. Bir ay çekilmez oldu, vazgeçtim.
+> (Çavuş şerbete gidince avucunu açtı, içinde üç taş vardı.) Bütün gün hakkı hakkına dağıtıyorum. Ona bir karış, ona bir karış. Akşam olunca bir şey çalmazsam uyuyamıyorum. Mangaladan çalıyorum. Kimseye zararı yok, çavuştan başka.
+- Kudüs’ün en âdil kadını hırsız çıktı. | 4 | Alçak sesle. Bu duyulursa bütün davalar yeniden açılır. Kırk iki dava, bir keçi. Keçi temyize gider.
+- Bana da öğret, nasıl saklıyorsun? | 4 | Elini ver. (Taşı parmaklarının arasına yerleştirdi, tek tek kapattı.) Bileğini gevşet. Yüzünü de. Yüzün “çaldım” diye bağırıyor.
+- Çavuşa söylesen sevinirdi belki. | -1 | Sevinir. Sonra on dört yılı geri ister. Bende o kadar taş yok.
+~ Çavuş gitti, onun yerine sen oturdun. Oyunun ortasında bir çukurun boş olduğunu fark ettin. Boş olmamalıydı.
+> Ne bakıyorsun? Hamle sende. (Yüzü dümdüzdü, kulağının ardındaki şişlik hariç.) Çukurlar bazen boşalır. Hayat böyle.
+- (Uzan, kulağının ardındaki taşı al.) | 5 | (Kıpırdamadı. Parmağın saçında kalınca nefesini tuttu.) Yakalandım. On dört yıldır ilk. Taşı aldın, elin niye orada hâlâ?
+- Ben de iki taş çaldım, haberin yok. | 4 | Var. Biri çizmende, biri yeninde. (Dudağının kenarı oynadı.) Söylemedim, acemiliğini seyretmek hoşuma gitti.
+- Hile yapan oynamaz, kalkalım. | -2 | Kalkalım. (Taşları keseye doldurdu.) Çavuş hiç kalkmadı bak. Terledi, kalkmadı.
+
+# dert | 28 | İki pabuç | 
+~ {ad} sedirin ucunda oturuyor. Sağ ayağında kırmızı pabuç var, sol ayağında mavi.
+> Sabahtan beri böyleyim. Pabuççu iki çift getirdi, “hangisi?” dedi. Kırmızı haklı. Mavi de haklı. Adam kapıda bekliyor, ikinci yemeğini yedi.
+- İkisini de al, paran yok mu? | -1 | İkisini almak karar değil, kaçmaktır. Bunu davacılara ben söylerim. Kendi ayağıma gelince ağzım tutuluyor.
+- Böyle giy işte, bir o, bir bu. | 4 | (Kalktı, iki adım yürüdü, ayaklarına baktı.) Kırmızı önde gidiyor. Mavi yetişiyor. Aralarında anlaştılar, bir ben kaldım.
+- Kırmızı. | 3 | Neden? Hayır, söyleme. Mavinin de bir savunması var. …Ne kadar çabuk söyledin. Canın acımadı mı?
+> Bana bir şey soran çok. “Ne yapayım” derler, söylerim, giderler. Bana “sen ne istersin” deyince içeride kimse kalkmıyor. Dün aşçı “ne pişireyim” dedi. Aşçının annesi ne severdi, onu pişirttim.
+- Peki sen ne istersin, şu an, çabuk! | 5 | Limonlu… hayır. Pencere açılsın. (Şaşırdı.) Açılsın. Onu istiyormuşum. Bir de sen o eşikten kalk, yanıma gel. İki oldu.
+- Zamanla öğrenirsin. | 0 | Öğrenirim. Sabrım vardır. Pabuççunun yok ama, üçüncü yemeği istedi.
+- Ben de kararsızım, bilirim o hâli. | 2 | Sen de mi? O hâlde bir odada iki kişi, dört pabuç, sıfır karar. Meclis kursak böyle kurulur.
+~ Pencere açıldı. Aşağıdan pabuççunun horultusu geliyor. {ad} iki ayağını da öne uzattı.
+> Karar vereceğim. Sen karışma, yalnız otur. Bir işaret yapma. Kaşını oynatma. (Baktı.) Oynattın.
+- Kaş kendi oynadı, sana bakınca. | 4 | Şahidin tarafsızlığı kalmadı. (Mavi pabucu çıkardı, sana fırlattı.) Kırmızı. Kendim seçtim. Azıcık da kaşın seçti.
+- Çıplak ayak gez, ikisi de küssün. | 4 | (İkisini de çıkardı, taşa bastı.) Serin. Üçüncü yol. Yıllardır insanlara üçüncü yol bulurum, kendi ayağım hiç aklıma gelmedi.
+- Adam uyumuş, yarına bırak. | -1 | Yarına bırakılan dava büyür. Yarın sarı da getirir bu adam. Sus, seçiyorum.
+
+# flort | 45 | Mum boyu | f b
+~ {ad} avluya iki minder koydu, karşılıklı. Araya bir mum. Komşu tarafta bir tencere kapağı takırdadı.
+> Küsleri barıştırmanın yeni bir yolunu buldum. Karşı karşıya oturacaklar, mum bitene kadar konuşmadan bakışacaklar. Yarın iki kardeşe deneyeceğim. Önce sağlam mı, bir bakayım dedim. Seninle.
+- Biz küs değiliz ki. | 3 | Değiliz. Küs olmayanda ne yaptığını da bilmek gerekir. Tedbir. Otur.
+- Bu mum çok uzun. Neden bu kadar uzun? | 4 | Elime o geldi. (Yanında üç kısa mum daha duruyordu. Onları eteğiyle örttü.) Elime o geldi, dedim.
+- Komşuların görür, sonra dillerine düşeriz. | -2 | Görür. Zaten tencereyi boş çeviriyorlar, bir saattir. Kısa muma geçeyim istersen.
+~ Mum yandı. Gözlerini gözlerine dikti, kolunu bile oynatmadı. Tencere kapağı sustu, komşular da bakıyor olmalı.
+> (Uzun bir zaman sonra, dudağını kıpırdatmadan.) Konuşmuyorum. Bu konuşmak değil. Gözünün birinde sarı bir leke var, onu kayda geçiriyorum. Solda.
+- (Konuşma. Yalnız gülümse.) | 4 | Gülmek de… yok, gülmek yasak değildi. Koymayı unutmuşum. (Dudağı kendi kendine kıvrıldı.) Kötü bir usul bu. Çok kötü.
+- Kaybettin, konuştun. | 2 | Yarışma değildi. Yarışmaysa da itiraz ediyorum. (Gözünü kaçırmadı.) Boynuna kadar kızardın, bunu da kayda geçirdim.
+- Sıkıldım, üfleyeyim mi? | -3 | Üfle. (Mumu kendi üfledi.) Demek küs olmayanda işe yaramıyormuş. Öğrenmiş oldum.
+> İki kardeşe bunu yaptırmayacağım. (Dizini dizinden ayırmadan mumu parmağıyla düzeltti.) Bakınca insanın yaptığı kavga aklından çıkıyor, doğru. Ama ötekiler de çıkıyor. Yarın sabah pazara kim gidecekti, onu da unuttum.
+- Mum bitmedi daha, bakmaya devam edelim. | 5 | Bitmedi. (Eğildi, alnı neredeyse alnına değdi.) Buradan daha iyi görünüyor. Lekeyi yakından saymam lazım.
+- Mum bitince ne oluyor? | 4 | Barışan sarılır, usul öyle. Küs olmayan ne yapar, yazmadım oraya bir şey. Boş yer duruyor.
+- Pazara ben giderim, sen uyu. | 1 | Soğan da al. (Göz kırpmadan söyledi.) Bunu niye söyledim. Mum yanıyor, ben soğan diyorum.

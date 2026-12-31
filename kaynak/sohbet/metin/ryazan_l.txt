@@ -1,0 +1,63 @@
+# gun | 0 | Çile | 
+~ {ad} pencerenin önünde, kucağında koca bir yün çilesi, onu geçirecek bir şey arıyor. Gözü sana takıldı.
+> Kusura bakmayın. Kollarınızı ödünç alabilir miyim? Sandalyeye geçiriyordum, sandalye düştü. Siz dayanıklı görünüyorsunuz. İltifat değil bu. Yani, olabilir de. Kusura bakmayın.
+- (Kollarını uzat.) Buyurun, sizindir. | 4 | Benim mi? (Yünü bileklerine geçirdi, bir tur fazla doladı.) Öğleye kadar. Sonra geri veririm, galiba.
+- Kaçmak istersem ne olacak? | 3 | Kaçamazsınız, bağladım. (Eli ağzına gitti.) Kusura bakmayın. Ama bağladım.
+- Hizmetçi kızlar ne güne duruyor? | -2 | Durmuyorlar ki, çamaşırdalar. (Yünü geri topladı, topladıkça karıştırdı.) Yok, kızmadım. …Kızdım.
+> Bunu soğan kabuğuyla boyadım. Şu pancardı, ilk gün kırmızıydı, ikinci gün annemin burnu gibi oldu. (Yumağı sarmaya başladı.) Kolunuz sola. Sağa. Sola. Bakın, dans ediyoruz, haberiniz yok.
+- Ayağa kalkalım, tam olsun bari. | 5 | (Kalktınız. Bir adım o, bir adım sen. Aranızdaki ip kısaldıkça kısaldı.) Bitiyor bu… Yavaş sarayım.
+- Annenizin burnu ne renk ki? | 3 | Soğukta pembe, kızınca mor. Sesinizi alçaltın, içeride. (Kendisi kahkahayı bastı.) Duydu.
+- Kollarım uyuştu, uzun mu sürer? | 0 | Az kaldı. (Sepete baktı.) Kusura bakmayın, yalan söyledim, altı çile daha var.
+~ Son ip de sarıldı. Kâhyanın köpeği yumağı kaptı, masanın altına girdi.
+> Hayır! Onu değil! O yumak sizin… Yani o renk… (Masanın altına daldı, sesi oradan geliyor.) Bir şeye ayırmıştım, söylemeyecektim, köpek söyletti!
+- (Sen de masanın altına gir.) Neye ayırdınız? | 4 | (Burun buruna geldiniz, köpek ortada.) Elleri hep üşüyen birine. Köpek, bırak! Siz bırakmayın, siz ucundan tutun.
+- Köpek de üşüyordur belki. | 3 | Onun sandığı benimkinden dolu! (Çekiştiler, yün uzadı da uzadı.) Alın işte, şimdi iki kişilik oldu bu.
+- Bir yumak için bu telaş niye? | -1 | Telaş değil. (Masanın altından çıktı, saçı dağınık.) Telaştı. Niyesini söylemem, küstüm. Akşama geçer.
+
+# nese | 12 | Hamur teknesi | 
+~ Toprak surun kaygan yamacında {ad}, yanında koca bir hamur teknesi. Çevreyi kolluyor.
+> Geldiniz! Annem var mı arkanızda? Yok. İyi. Bununla aşağı kayılıyor. Bana her yaşımda ayrı ayrı yasaklandı. Kusura bakmayın, siz de suça girdiniz şimdi.
+- Önde kim oturuyor? | 4 | Öndeki çalıya çarpar. Arkadaki öndekine sarılır. (Hesapladı.) …Ben arkada oturayım.
+- Bu teknede sonra ekmek mi yoğruluyor? | 2 | Yoğruluyor. Ekmek çimen kokuyor, babam “bahar geldi” diyor. Güzün bile!
+- Koca hanım teknede kayar mı? | -2 | Kayar. Gerekirse ağlaya ağlaya kayar. Çekilin önümden, tek başıma ineceğim!
+> Tekneye tutunmayın, tekne bırakıyor! (Rüzgâr, çığlık, bir çalı.) Devrildik mi? Sağ mısınız? Kolunuz? Öteki? …Gülüyor musunuz siz? Ben burada kemik sayıyorum!
+- Sayın sayın, bir kolum daha var. | 4 | İki kolunuz var, ikisi de… (İkisi de onun belindeydi.) …yerinde. Kusura bakmayın. Yani bakmayın. Kalsınlar.
+- Çığlığınız Kırım’dan duyulmuştur! | -1 | (Gülmesi yarım kaldı.) Oraya gitmesin sesim. (Eteğini silkti, sonra senin dizini de.) Geçti. O sözü aşağıda bırakalım, çıkalım.
+- Bir daha kayalım! | 3 | Bir daha mı? (Tekneyi sırtına vurdu, yokuşa daldı.) İkinciye kimse gelmez! Kâhyanın oğlu ilkinde dişini bıraktı!
+~ Üçüncü inişte annesi yamacın dibindeydi, elleri belinde. Tekne ayağının ucunda durdu.
+> Anne. Tekne kaçtı, biz yakaladık. (Annesi saçınızdaki otlara baktı, döndü, omuzları sarsıla sarsıla gitti.) Gülüyor mu, ağlıyor mu? Bizim evde arkadan belli olmaz.
+- Gülüyor. Siz de arkadan öylesiniz. | 4 | Arkamdan mı bakıyorsunuz siz? (Hemen döndü, kıpkırmızı.) Önden bakın o zaman. Yok, önden de bakmayın, dilim çimen.
+- (Annesine seslen.) Fikir bendeydi hanımım! | 4 | (“O fikir beşikten” diye ses geldi uzaktan.) Benim için yalan söylediniz. Çok da kötü söylediniz. (Koluna girdi.)
+- Ben gideyim, siz konuşun. | -1 | Gidin. Herkes tam burada gider zaten. (Tekneyi çekti.) Kızmadım. Saçınızdaki otu alın bari.
+
+# dert | 28 | Eşikteki sıra | 
+~ Gece. Konağın kapısında {ad} mumla diz çökmüş, sıralı ayakkabıları sayıyor. Senin çizmelerin sırada yok.
+> Kusura bakmayın, görmeyecektiniz. Her gece sayarım. Tamamsa yatarım, eksikse bütün evi kaldırırım. Geçen ay aşçı bahçede aya bakıyormuş, biz onu kuyuda aradık. Çengelle.
+- Aşçı ne dedi buna? | 2 | Bir şey demedi. Ama artık bahçeye çıkarken tencereye kaşık vuruyor. Alay ediyor, biliyorum. Yine de vursun.
+- Peki benim çizmelerim nerede? | 4 | Bilmiyorum. (Ayağıyla bir şeyi karanlığa itti.) Sandığın arkasında değiller. Oraya bakmayın.
+- Herkes koca insan, saymaya ne gerek var? | -2 | Koca insan, evet. (Ayakkabıları hizaladı, parmakları acele ediyordu.) Koca insanlar da çıkıp gidiyor. Hatta daha uzağa.
+> Tamam, sakladım. Kusura bakmayın. Siz sabah erkenden, ses etmeden çıkıyorsunuz. Kalkıyorum, sırada bir boşluk. Tam bir çift çizme kadar. (Burnunu çekti.) Gülünç. Söylemeyin, biliyorum.
+- Bundan sonra sizi uyandırıp öyle giderim. | 4 | Kapıya vurun, cama vurun. (Serçe parmağını uzattı, sonra bütün elini.) Söversem aldırmayın, sabahları söverim.
+- Sandığın arkası iyi yermiş doğrusu. | 2 | Değil mi? Fırını da düşündüm. Pişerlerdi. (Güldü, gözünü koluna sildi.) Ağlarken güldürmeyin insanı!
+- Yolcuyum ben, zamanla alışırsınız. | -3 | Alışmam! Bunu herkes bana öğütlüyor, kimse kendi evinde denemiyor. Çizmeniz sandığın arkasında.
+~ Çizmeleri getirdi ama vermedi, kucağında tuttu. Sol tekinin içine yün astar dikilmiş.
+> Tabanı inceydi. Sayarken elim boş durmuyor. (Yanakları yandı.) Şimdi nereye koyayım bunları? Eşiğe mi, ayağınıza mı?
+- Sizinkilerin yanına koyun. | 5 | (Koydu. Kendi terliğini biraz kaydırdı, burunları değdi.) Sıra tamam. Yatabilirim artık. Yatmıyorum ama.
+- Ayağıma. Astarı bir deneyeyim. | 3 | (Kendi elleriyle giydirdi.) Sıcak mı? Oynatmayın ayağınızı. Yani, gitmek için oynatmayın.
+- Eşikte dursun, sabah lazım olacak. | 0 | Sabah. (Eşiğe koydu, burunlarını kapıya değil içeriye çevirdi.) Böyle dursunlar o zaman. Yolu şaşırırlar belki.
+
+# flort | 45 | Değirmencinin kızı | f b
+~ {ad} seni görünce selam vermedi. Şişleri hızlı hızlı oynuyor, tek kaşı havada.
+> Size kızgınım. Kusura bakmayın ama kızgınım. Rüyamda bir değirmencinin kızıyla dans ettiniz. Ben kenarda şapkanızı tutuyordum! Rüya olduğunu biliyorum, bana rüya demeyin!
+- Kız nasıldı bari? | 2 | Güzeldi! Ama dans bilmiyordu, ayağınıza bastı. Oh olsun dedim. Şapkanıza da biraz… oturdum.
+- Özür dilerim. Rüyanızda bir daha yapmam. | 4 | (Şişler durdu.) Söz mü? (Kaşı indi, sonra aklına geldi, geri kaldırdı.) Bitmedi daha, ikinci kısmı var!
+- Rüya için insana kızılır mı? | -2 | Kızılıyormuş, bakın! (İlmek kaçırdı.) Bu da oldu iki kabahat. Biri uyanıkken.
+> Sonra bana döndünüz, “yününüz bitti mi” dediniz. Öyle soğuk! Siz öyle demezsiniz. Şimdi deyin bakayım, doğrusu nasıl, kulağım düzelsin.
+- (Eğil, alçak sesle.) Yününüz bitti mi? | 5 | Bit… (Yumak kucağından yuvarlandı gitti, dönüp bakmadı.) Bitmedi. Bir daha söyleyin. Öbür kulağıma.
+- YÜNÜNÜZ! BİTTİ Mİ! Böyle miydi? | 3 | Kale kapısı mı burası! (Gülmesini tuttu, tutamadı.) Olmuyor, kızgınlığımı kaçırdınız, nereye gitti, daha lazımdı!
+- Rüyada dediğimi ben nereden bileyim? | -1 | Bilmeyin. Ben bilirim, siz rahat edin. (Bir sıra söktü. Söktüğü sıra sağlamdı.)
+~ Şişleri bıraktı, ayağa kalktı, kollarını sana doğru kaldırıp yarı yolda durdu.
+> Şimdi düzelteceksiniz. Değirmencinin kızıyla ne oynadıysanız aynısını. Şapkanızı da kimse tutmayacak. Kusura… Yok. Bu sefer kusura bakın. İstiyorum.
+- (Şapkanı fırlat, belinden tut.) | 4 | (Alnını omzuna vurdu, hafifçe.) Bu rüya içindi. (Bir daha vurmadı, orada bıraktı.) Bu da uyanığım diye.
+- Çalgısız mı oynayacağız? | 3 | Ben söylerim! (Mırıldandı, yarısında güldü, yarısında burnunu çekti.) Sözlerini bilmiyorum. Siz dönün, yeter.
+- Olmaz şimdi, anneniz içeride. | 0 | Annem de vardı rüyada, size el çırpıyordu! (Kollarını indirdi. Sonra birini geri kaldırdı.) Yarım tur. Sessizce.

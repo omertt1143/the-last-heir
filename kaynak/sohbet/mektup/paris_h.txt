@@ -1,0 +1,8 @@
+sonra 1
+> Dostum, Paris’i devirdim, kazayla! Salı sabahı acele giyindim, mum da sönüktü. Saraya vardım, merdivende ayağıma baktım: bir ayakkabım kırmızı, öteki yeşil. Dönmek için geç, saklamak için etek kısa.
+> Ne yapılır? Başı kaldırdım. Öyle bir yürüdüm ki ayakkabılar benden korktu. Bir düşes baktı, bir daha baktı, “Yeni mi?” diye sordu. “Floransa’dan” dedim. Kimse Floransa’ya sormaya gidemez, uzaktır.
+> Perşembe günü on dokuz kadın iki renk giydi. Cuma bir kont. Dün kunduracı geldi, elimi öptü, bana iki çift hediye etti. Tekleri bile isteye karışık.
+> Evde şimdi o ilk ikisinin eşleri duruyor, yan yana, bir kırmızı, bir yeşil, birbirine bakıyorlar. Hiç tanışmamışlardı. Dün gece birini biraz çevirdim, daha iyi görsün diye. Siz hangisi olurdunuz? Ben yeşilim, söyleyeyim de ona göre seçin.
+- Kırmızıyım. Beni de biraz çevirin.|4|Çevirdim. Kırmızının topuğu yeşile değiyor artık. Hizmetçim her sabah düzeltiyor, ben her akşam bozuyorum. Aramızda konuşmuyoruz bunu.|f+
+- Lord ne dedi bu modaya?|3|Kocam bir çizme, bir terlikle geldi yemeğe. “Floransa’dan” dedi. Yirmi yıldır evliyiz, adam beni böyle bir akşam yeniden kazanıyor.|c+
+- Yanlışınızı itiraf etseydiniz, güzel olurdu.|-2|İtiraf mı? Paris’te on dokuz kadını yalınayak bırakmak olur bu! Siz taşrada kaldınız biraz, hissediliyor.|u+

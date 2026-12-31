@@ -1,0 +1,63 @@
+# sofra1 | 0 | Tuz | sofra
+~ Balık çorbası önünüzde. Hanım kendi kaşığına dokunmadı, senin kaşığını izliyor.
+> İçin. (Kaşık ağzınıza gidene kadar gözünü ayırmadı.) Hm. Sol kaşınız kalktı. Tuz az.
+- Çorba çok güzel hanımım. | 0 | Kaşınız öyle demedi. (Tuzluğu parmağının ucuyla önünüze itti.) Ona inanırım ben.
+- Bir tutam eksik, haklısınız. | 4 | (Tuzu kendi eliyle attı, bir tutam, sonra durup yarım tutam daha.) Yarımı sizin için. Diğerleri fark etmez.
+- Kaşımı mı seyrediyorsunuz siz? | 3 | Yemek yiyen adamın yüzü okunur. Sizinki iri harfli.
+~ Lord ekmeğini çorbaya bandı, “bizim hanımın elinden” diye övdü. Hanım başıyla bir kere onayladı.
+> Kocam her şeyi beğenir. İyi huydur. Aşçıya faydası yoktur. Siz soğanı kenara ayırdınız. Üç parça.
+- Yakalandım. Soğanı sevmem. | 3 | Seversiniz. Benimkini henüz sevmiyorsunuz. (Parçaları kendi tabağına aldı, yedi.)
+- Soğan değil o, saygıdan ayırdım. | 2 | Soğana saygı. (Dudağının bir köşesi oynadı. Öteki köşesi lorda ayıp olmasın diye durdu.)
+- Lord övdü, ben de överim. | -1 | İki övgü oldu. Tencere yine aynı tencere.
+> Yarın mercimek var. Kaşlarınızı getirin. Gerisi de gelirse yer var, ocağa yakın.
+- Ocağa yakın mı, size yakın mı? | 4 | Ocağın başında ben dururum. (Peçetesini dörde katladı, bir daha katladı, yer kalmadı.)
+- Kaşım gelir, soğanı sormaz. | 3 | Doğramam. İri bırakırım. Kaçarken görürüm sizi.
+- Yarın yolcuyum, mercimek kalsın. | 0 | Mercimek beklemeyi bilir. Ben bilmem demedim. Yolunuz açık olsun.
+
+# sofra2 | 20 | Kabuktaki yazı | sofra
+~ Hanım kuşağından ince bir huş kabuğu çıkardı, peçeteye koyup önünüze sürdü. Üstünde çizik çizik harfler.
+> Bahçeyi kazarken çıktı. Bu şehrin çamurunda yazı biter, turp biter. Eskiler kâğıt bulamayınca buna çizermiş. Yüz yıllık belki. Okuyun.
+- “Bu hafta üç kere haber saldım.” | 3 | Devamı var. “Bana gelmedin, neden küstün?” Bir kadın yazmış. Harfleri bastırmış, kabuk yırtılmış.
+- Turpla beraber mi çıktı bu? | 4 | Turpun yanından. Turpu pişirdim. (Bir an düşündü.) Yazıyı pişirmedim.
+- Eski bir borç senedidir belki. | -2 | Borç, evet. Ödenmemiş bir şey. (Kabuğu peçeteye geri sardı, köşelerini düzeltti.)
+> Kocam der ki adam ölmüştür, ondan gitmemiştir. Papaz der ki kadın günahkârdır. Ben üç gündür tencere karıştırıp düşünüyorum. Siz ne dersiniz?
+- Adam çamurda yolunu kaybetti. | 3 | Bizim çamuru biliyorsunuz. (Lord güldü. O gülmedi, çünkü gözü sizin çizmenizdeydi, çamurluydu.)
+- Haber eline geç vardı, sonra koştu. | 4 | Koştu. (Kabuğun kenarına başparmağını bastı.) Bunu alıyorum. Papazınkini geri vereceğim.
+- Gelmek istemedi, bu kadar. | 0 | Olabilir. O zaman niye saklasın yüz yıl. (Tabağınızı aldı, daha dolu geri koydu.)
+~ Lord avcısını anlatmaya döndü. Hanım masanın altındaki sepetten boş, temiz bir kabuk çıkarmıştı bile.
+> Bir de bunu buldum. Boş. Üstüne bir şey yazan olursa çamur saklar. Yazmayan olursa ocak tutuştururum. Huş iyi yanar.
+- (Kabuğu al, koynuna koy.) | 4 | Rutubet görmesin. (Şarabı lorda doldurdu, size doldurdu, sesi hiç değişmedi.) Harfleri bastırın.
+- Ne yazmamı istersiniz? | 1 | Turp tarifi. (Uzun uzun baktı.) Turp tarifini çok merak ederim, kaç haftadır.
+- Ocağa verin, akşamlar soğuk. | -3 | Verdim. (Kabuk çıtırdadı, kıvrıldı. O kaşığını eline aldı, ilk defa kendisi yedi.)
+
+# gizli1 | 60 | Havluya sarılı tencere | gizli
+~ Pelerininin altında bir karaltı taşıyordu. Havluya sarılı, kapaklı, küçük bir tencereymiş.
+> Sıcak. Tutun, elim bitti. (Kapağı açtı, buhar yüzünüzün önünden geçti.) Geldim, konuşacağız. Ama önce yiyin. Aç adam yanlış söz verir.
+- Pelerinle çorba kaçıran bir hanım. | 4 | Mücevher kaçırsam kolaydı. Mücevher dökülmez. (Eteğindeki lekeyi gösterdi.) Üç kaşık oraya gitti.
+- Ben size aç geldim, çorbaya değil. | 3 | Belli. (Kaşığı elinize koydu, parmaklarınızı üstüne kapattı.) Sırayla.
+- Yemekten geldim, tokum. | -1 | Peki. (Kapağı kapattı, havluyu sardı, düğümü sıkı attı.) O zaman kucağımda dursun, beni ısıtsın.
+> Nasıl? Söyleyin, kaşınıza bakamıyorum, karanlık. (Bir an sustuğu için mum sesi duyuldu.) Kışın bir nezle geçirdim. O gitti, koku da gitti. Dereotunu göz karasıyla koyuyorum. Mutfakta kimse bilmiyor.
+- Demek sofrada yüzüme bunun için baktınız. | 4 | İlk akşam bunun için. (Havlunun ucunu parmağına doladı.) Sonraki akşamların tuzu tamamdı.
+- Bana sorun, ben koklarım sizin yerinize. | 4 | Şunu koklayın. (Bileğini uzattı.) Dereotu mu, is mi? …Uzun kokladınız. Zor bir bitki galiba.
+- Geçer, bahara açılır. | 1 | Bahar çok kokar burada. Buz çözülür, nehir çamur kokar. Onu bile özledim, düşünün.
+~ Tencere bitti. Yanınıza geçti, yakanıza eğildi, gözleri kapalı.
+> Kıpırdamayın. Bir şey deniyorum. Duman var. At var. …Yok, bunları biliyorum da ondan. Bir daha deneyeceğim.
+- (Başını omzuna çek.) Acele etmeyin. | 5 | (Epey kaldı orada.) Ardıç. Ardıç dumanı. Bunu bilmiyordum, kendim buldum. (Yakanızı bırakmadı.)
+- At değil o, benim. | 3 | Yakın akrabaymışsınız. (Gülüşü burnundan çıktı, kısa.) Bakın, burun bir işe yaradı.
+- Hamama gidecektim, vakit olmadı. | 0 | Gitmeyin. Sabun kokusu herkeste aynı derler, işime gelmez. Biraz daha durun.
+
+# gizli2 | 72 | Boş oturan kadın | gizli
+~ Bu akşam eli boş geldi. Oturdu, ellerini dizine koydu, yerlerini beğenmedi, kaldırdı, yine koydu.
+> Tencere getirmedim. İki elim var, ne yapılır bilmiyorum bunlarla. Evde boş görünce biri ya kepçe tutuşturur, ya çocuk. Siz bir şey tutuşturmayın. Bakalım ne olacak.
+- (Ellerini avucuna al.) | 4 | Tutuşturmayın dedim. (Çekmedi.) Bu sayılmaz. Bunun sapı yok.
+- Oturalım o zaman, ikimiz de işsiz. | 3 | İşsiz. (Sözü tadar gibi ağzında gezdirdi.) Sırtımı dayayacağım size. Sandalye niyetine. Kusura bakmayın.
+- Boş durmak size göre değil. | -3 | Herkes o kanıda. Kalkıp mumun fitilini düzelteyim bari. (Düzeltti. Mum zaten düzgündü.)
+> Ayakta yerim ben. Kaç kıştır bilmem. Bir kaşık tencereden, bir kaşık kapıya bakarken. Dün oturdum, bir tabak doldurdum kendime. İki lokmada kalktım, biri tuz istedi. Tuzu veren çoktu orada.
+- Yarın tuzu ben veririm, siz oturun. | 4 | Siz tuzun yerini bilmezsiniz. (Durdu.) Rafta, solda, mavi kapta. Bildiniz artık.
+- (Cebindeki çöreği böl, uzat.) Oturarak. | 4 | (Oturarak yedi, yavaş, kırıntısını eteğinden topladı.) Ötekini de verin. Bölüşmüyorum bu gece.
+- Kalkmasaydınız, istemesinler. | 0 | Kalkmasam eteğimden çekerlerdi. Ayaklarım benden önce kalkıyor. Onlarla konuşun.
+~ Mum yarıya indi. Saçındaki örtü gevşemiş, düzeltmeye elini kaldırdı, sonra kaldırdığı eli indirdi.
+> Bırakayım, dursun. Kimse görmez. Siz görürsünüz. (Yüzünüze döndü.) Bir şey diyecekseniz şimdi deyin, ellerim meşgul değil, iyi dinliyorum.
+- Çok güzelsiniz. Bu kadar. | 4 | Kısa söylediniz. (Örtü omzuna kaydı.) İyi. Uzun olsa inanacak yerini arardım.
+- Diyeceğimi kabuğa yazdım, çamura attım. | 3 | Hangi çamura? (Ayağa kalkacak oldu, eteğinden tuttunuz, oturdu.) Yarın bütün bahçeyi kazarım. Turp sanırlar.
+- Geç oldu, evde merak ederler. | -2 | Ederler. (Örtüyü sıkıca bağladı.) Bir akşam da edenler etsin demiştim. Neyse, ocak da söner şimdi.

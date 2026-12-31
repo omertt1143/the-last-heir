@@ -1,0 +1,8 @@
+sonra 1
+> Evde üç yüz konuğumuz var. Kocam ipek böceği aldırdı, “yalnız bir denemedir” dedi. Tavan arasında tepsilerde yatıyorlar. Gece gündüz dut yiyorlar. Üç yüz ağız birden, yağmur yağıyor sanırsınız. İki gece şemsiyesiz çıkmadım odadan.
+> Hizmetçimiz onlara ad koymaya başladı, kırkıncıda pes etti. Kocam her sabah çıkıp “nasılız beyler?” diyor. Dipnot: yarısı hanım, ben baktım, daha doğrusu öyle hissettim.
+> Bir kaza oldu ama. Mektubunuzu orada okuyordum, ışık iyiydi. Tepsinin kenarına koydum, dut yaprağına uzandım. Döndüm, bir tanesi üstünde yürüyor. Baştan okudu, ağır ağır. “Gelirim” yazdığınız yerde durdu. Başını kaldırdı. Oraya koza ördü!
+> Sökemiyorum. Mektubunuz tavan arasında, tam o sözün üstünde beyaz bir düğme gibi oturuyor. Kocama “numune” dedim. Kelebek çıkana kadar o kelimeyi okuyamam. Bu yüzden belki kendiniz gelip söylersiniz, bir kere.
+- Gelirim. Tekrar yazdım, böcekten saklayın.|4|İkinci “gelirim”i yastığımın altına sakladım, orada böcek yok. Sabah baktım, yine de bir köşesi kırışmış. Onu ben yaptım, suçu kimseye atmıyorum.|f+
+- Kelebek çıkınca bana haber verin.|3|Kelebek çıktı! Beyaz, tombul, uçmayı bilmiyor. Mektubunuzun üstünde yürüdü durdu. Kocam “ipek gitti” dedi, ben “iyi ki” dedim, içimden.|c+
+- Kozayı kaynatın, ipeği ziyan olmasın.|-3|Tam kocam gibi konuştunuz, o bile bunu söylerken fısıldadı. Kozaya dokundurtmadım. Tepsiyi başka odaya aldım.|u+

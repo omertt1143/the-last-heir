@@ -1,0 +1,63 @@
+# gun | 12 | Mercimek kadar ekmek | 
+~ Büyük mutfakta aşçı kadın söyleniyor. {ad} koca hamur tahtasının başında, elinde cımbız, burnunun ucunda un.
+> Yavaş gir, rüzgâr yapma, somunlar uçar! Bebek evinin kilerine kış ekmeği pişiriyorum. On iki somun. Bu şey sandığın kırıntı, o dördüncü somun. Kalk üstünden, dirseğinle.
+- (Dirseğini kaldır.) Galiba yapıştı. | 3 | Yapışmış! (Cımbızla kolundan aldı, üfledi, yerine koydu.) Bereketli kol. Bu somun biraz tüylü oldu.
+- Bir lokmada on ikisini yerim. | -1 | Yersen kışın açlıktan ölürler ama! Tahtadan olsalar da insan evi bu, vicdanın sızlamaz mı?
+- Ben ne yapayım, neyi yoğurayım? | 4 | Baş ve serçe parmağın var mı? İkisi yeter. Yıkadın mı? Göster. Çevir. Tamam, usta eli.
+> Asıl hüner fırında. Kapağı aç, bir nefes tut, kapağı kapa. O kadar. İki nefeste kömür. Sen nefes tut, ben kapağa bakarım. Ben tutarsam gülüyorum, geçen parti öyle yandı.
+- (Nefesini tut, gözünü ona dik.) | 4 | (Sana bakakaldı.) Kapak! Kapak! (Son anda çekti.) Biri kenarından yandı. Suratıma öyle bakılırsa yanar tabii.
+- Nefesim kısa, ekmek çiğ kalmasın. | 2 | Kısa nefes iyi, çıtır olmaz. Bizim aşçı tutsa Paskalya’ya kadar pişer, dev o.
+- Bunun için koca fırın mı yakıldı? | 0 | Aşçımız da bunu dedi. Kazan kadar bir odunla, hem de. Sonra o da gelip baktı, güldü ama.
+~ Somunlar bir yüksüğün içinde soğuyor. {ad} en yanık olanını parmağının ucunda uzattı.
+> Bu satılmaz, bu bize kalır. Yarı yarıya bölelim mi? Bölünmez ki, çok küçük. Sen ye. Yok ben. Aman dur, aç ağzını, düşürürsem bir daha bulamayız, halamın kedisi yer.
+- (Ağzını aç.) | 5 | (Parmağının ucu dudağına değdi. Ekmek çoktan gitmişti, parmak bir an kaldı.) Tadı… Tadı nasıl? Tuzu var mı?
+- Kedi yesin, onun da canı var. | 0 | Kedinin adı Şişman. Adı konduğunda şişman değildi. Buna bir somun daha verme sakın.
+- Sen ye, pişiren sensin. | 3 | (Yedi, gözlerini kapattı, uzun uzun çiğnedi.) Doydum. Yemin ederim doydum. Sofrayı kaldıralım mı?
+
+# nese | 0 | Tavan arasındaki talipler | 
+~ {ad} koca bir bebek evinin önünde yere oturmuş. Tavan arası kapağını tırnağıyla açıp sana gösterdi.
+> Buraya bak ama babama söyleme. Babamın bana uygun gördüğü beyler. Beşi de burada. Tahtadan oydum, birebir küçükleri. Tavan arasında oturuyorlar, akıyor orası. Şu burnu uzun olan Herr Tucher, damlaya denk geldi.
+- Suçları neydi bu adamların? | 3 | Şu, çorbayı üç kere üfledi, sonra yine soğuk dedi. Şu da bana “küçük hanım” dedi. Ona merdiven de yapmadım.
+- Yazık, adam üşütecek orada. | 2 | Üşütmez, kasketini yaptım. Ben kötü insan değilim. Yalnız tavanı aktarmıyorum.
+- Koca kadın bunlarla mı uğraşıyor? | -3 | Koca kadın, evet. Bu evin hesabını da tutuyorum. İki defter var, büyük olanı da bende.
+> Altıncısı pazar günü yemeğe gelecek. Geldi mi önce eline bakarım. Kaşığı nasıl tutuyor. Kaşığı kürek gibi tutanı oymak kolay oluyor, bir kesikte çıkıyor. (Gözü eline kaydı.) Sen nasıl tutuyorsun?
+- (Masadaki minik kaşığı iki parmağınla al.) | 4 | Aa! Düşürmedin! Beş talip denedi, biri yuttu. Yuttu derken, sahiden. Üç gün soramadık kimseye.
+- Kürek gibi. Askerlikten kalma. | 3 | Dürüstsün. Buna bir sandalye verilir. Tavan arasında değil, sofada bir sandalye.
+- Benden talip olmaz, rahat ol. | -1 | Rahatım zaten. (Bıçağını bir tahtaya bastı, talaş uçtu.) Kim dedi ki ol diye? Çok rahatım.
+~ Bir takırtı oldu. Küçük Herr Tucher tavan arasından yuvarlandı, küçük salona, küçük çorba kâsesinin yanına indi.
+> Kaçtı! (Kahkahası çıktı, eliyle ağzını kapadı.) Halam duyar! Yemeğe inmiş, utanmaz! Al onu oradan, senin parmakların uzun, ben sola yetişemiyorum. Avizeye dikkat, avizeye!
+- (Uzan, omzun omzuna gelsin.) Tuttum. | 4 | (Çekilmedi.) Avize sallanıyor. Dokunmadık ki. Biz mi salladık? Biraz daha dur, duruyor mu bakalım.
+- Bırak yesin, adam aç. | 3 | Peki, bir çorba. Üç kere üflerse yukarı! …Üfledi. Gördün, üfledi. Yukarı.
+- Avize kopar, ben karışmam. | 0 | Kopmaz, at kılıyla astım. Sen karışma, otur orada, koca elli bey.
+
+# dert | 45 | Yirmi dört peçete | 
+~ {ad} büyük salonun masasında oturmuş, önündeki küçük ipek bohçaya bakıyor. Sesi incecik çıkıyor.
+> Yarın babamın lonca yemeği var, yirmi dört bey gelecek. Dokumacıya peçete ısmarladım. Ölçüyü ben yazdım. Alışkanlıkla… küçüğünü yazmışım. Geldi. Hepsi işlemeli, hepsi ipek. Aç, bak.
+- (Aç.) Bunlar tırnağım kadar. | 2 | Yirmi dört tane! Kenarı dantelli! Dokumacının karısı gözünden olmuş, iki katı para aldı, haklı.
+- Yalnız bıyıklarını silerler. | 4 | (Ağlayacakken burnundan güldü.) Bir bıyığa üç tane düşer. Sakallıya yetmez. Sakallı on bir kişi.
+- Neden dikkat etmedin ki? | -2 | Bunu ben kendime sabahtan beri soruyorum. Senin sesinle de duymuş oldum, sağ ol.
+> Babam kızmadı bile. Başımı okşadı, “Sen küçük işlerine bak” dedi. Kızsa daha iyiydi. Geçen yıl biber hesabında kâtibin yüz florin açığını ben buldum. Onu hatırlamıyor. Bunu torunlarına anlatacak.
+- Yüz florini yarın sofrada ben anlatırım. | 4 | Sahi mi? Rakamı doğru söyle ama: yüz dört florin. Dördü de önemli. Dördünü ben üç gece aradım.
+- Baban şaka etmiştir. | -1 | Etmiştir. Hep şaka eder. Ben de hep gülerim. Yüzümün bu yanı yoruldu artık.
+- Şimdi yirmi dört büyük peçete nereden? | 3 | İşte bu! Bu soruyu seviyorum, işe yarıyor. Halamın çeyiz sandığı… Kilidi paslı, sen güçlüsün.
+~ Sandıktan otuz kalın keten peçete çıktı, sararmış ama sağlam. İkiniz karşılıklı katlıyorsunuz.
+> Küçüklerini de atmayacağım. Her büyüğün üstüne bir küçük koyacağım, ortasına. Bilerek yapmışız gibi. Sorarlarsa Venedik modası deriz. Der miyiz? Yüzüm kızarırsa sen lafa gir.
+- Kızarırsa ben de kızarırım, moda sanırlar. | 5 | (Peçetenin ucunda elleriniz üst üste geldi, katlamayı unuttu.) İkimiz birden. Olur. Bir kere deneyelim. Oldu bile.
+- Venedik’te öyle, bizzat gördüm derim. | 3 | Ne gördün, kimin sofrasında, ne yediler? Sorarlar! Balık de. Venedik’te herkes balık yer.
+- Doğruyu söyle, gülüp geçerler. | 1 | Gülüp geçmezler, gülüp kalırlar. Seneye de gülerler. Ama bunu düşüneceğim, gece uzun.
+
+# flort | 28 | Sana bir tahta lazım | f b
+~ {ad} kapıyı aralık bıraktı, boynunda düğümlü bir ip, ağzında iki toplu iğne. Eliyle seni ışığa çağırdı.
+> Dur orada, pencereye dön. Küçük evin bahçesine biri lazım, bahçıvan. Ihlamurdan oyacağım. Ölçü almadan olmaz, ben gözle iş yapmam. Kolunu aç. Öteki kolunu. İkisini birden, evet, öyle kal.
+- Bahçıvan mı? Elimden ot bile gelmez. | 3 | O da gelmesin. Küçük bahçe yosundan zaten. Durup duracak, pencereden görünecek, işi bu.
+- Ne kadar duracağım böyle? | 1 | Omuz bitene kadar. (İpi gerdi, düğüm attı, başını yana eğdi.) Omuz uzun sürecek, söyleyeyim.
+- Kapı niye aralık? | 4 | Edep için. Halam geçerse “ölçü alıyor” desin. (Ayağıyla biraz daha itti.) Rüzgâr kapattı.
+> Şimdi yüz. Burun iki parmak. Kaşın arası bir. Ağız… (İpi dudağının kenarına tuttu.) Gülme! Gülünce büyüyor, demin üçtü, şimdi dört. Hangisini oyayım ben? İkisini de yazdım, olmuyor böyle.
+- Bir parmak daha büyüyebilir, sen konuş. | 4 | Beş! Beş oldu! Bahçıvanın ağzı kulağına değecek. (O da gülüyordu.) Benimkine bakma, onu ölçen yok.
+- Ölçmeyi bırak, elinle bak. | 5 | (İp yere düştü. Parmakları çenende dolaştı, ağır ağır.) Bunu… bunu yazacak bir sayı bilmiyorum. Bekle, buluyorum.
+- Ciddi durayım, işin bitsin. | 0 | (Sen ciddileşince o da ciddileşti.) Böyle Herr Tucher’e benzedin. Onu istemem bahçede.
+~ Masada kâğıt ölçülerle dolmuş. Ortada tahtadan küçük bir kadın duruyor, eli havada, kimseye uzanmıyor.
+> Bir ölçü daha kaldı, o da el. O kadının eli boşta, görüyorsun. Tutacağı eli bilmezsem parmağı oturmaz, sırıtır. Ver sen elini. İpim yok ya, elimle ölçerim, avuç avuca. Meslekte vardır böyle.
+- (Avucunu avucuna koy.) | 4 | (Parmak uçlarına baktı.) Seninki bir boğum uzun. Yani kapanınca… (Kapattı.) Evet. Kapanınca oluyor.
+- Bahçıvanla hanım el ele mi tutuşur? | 4 | Yosun bahçede kim görecek! Hem duvar yüksek, duvarı da ben yaptım. İki kat yaptım.
+- Öteki elim daha düzgün, onu al. | 2 | Bunun nesi var? Şu yara izi mi? Onu da oyarım. İnce bıçağım var, tam bunluk.

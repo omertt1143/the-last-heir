@@ -1,0 +1,63 @@
+# gun | 0 | Çuval sırası | 
+~ Hanın avlusunda dört çuval un duruyor. {ad} kollarını sıvamış, birincinin kulağını tutuyor.
+> Geldin mi, iyi! Bunlar yukarı çıkacak. Yirmi basamak. Yavaş çıkanın önünden geçerim, ezilirsen karışmam!
+- Yarışalım. Kaybeden ahırı süpürür. | 4 | Hah! (Çuvalı sırtına attı, sen daha eğilirken üçüncü basamaktaydı.) Süpürge kapının arkasında, şimdiden göstereyim!
+- Ben kapıyı tutayım, sen taşı. | 2 | Kapı tutmak da iştir. Hafif iştir ama iştir!
+- Bunu uşaklar yapsın, sen yorulma. | -2 | Uşak dediğin iki kişi, ikisi de dün tek çuvalda yattı. Yorulma dedin de esnedim bak.
+> (Yukarıdan seslendi.) Üçüncü basamak oynuyor, sağından bas! Geçen kadı bastı, sarığı mutfağa kadar yuvarlandı. Biz de arkasından!
+- Kadı ne dedi? | 3 | “Görmediniz” dedi. Görmedik dedik. Mutfakta yedi kişi görmedi!
+- Basamağı çakayım, çekiç nerede? | 4 | Çakma! Hanın alacaklısı da oradan çıkıyor. …Şaka. Çekiç sofada. Şaka değil, alacaklı kısmı.
+- Senin arkandan baktım, basamağı görmedim. | 3 | Baktın demek. Ne gördün? Un gördün! Sırtım bembeyaz! Söylemiyorsun da!
+~ Dört çuval bitti. Merdivenin başına çöktünüz, ikinizin de saçı una bulanmış.
+> Babam şimdi görse ikimizi de tepsiye dizer, fırına verir. Dur, burnunda var. (Elini uzattı, avucu daha unluydu, bütün yüzün beyaz oldu.) Eyvah.
+- (Aynısını ona yap.) | 5 | (Bir an şaşırdı, sonra avluyu çınlattı kahkahası.) Kaç! Üçe kadar sayıyorum! İki! Birle başlamam ben!
+- Şimdi olduk işte. Birbirimize benzedik. | 4 | Sen daha çok benzedin. Bana yakışıyor, sende… sende de fena durmadı hadi.
+- Dikkat etsene, bu kaftan yeni. | -1 | Kaftanı çırparım, geçer. Suratını da çırpayım mı?
+
+# nese | 12 | Bilek masası | 
+~ Handa bir masanın çevresi kalabalık. Ortada {ad}, karşısında kan ter içinde bir deveci.
+> (Bileği dimdik, öteki eliyle leblebi yiyor.) Bitti mi arkadaşım? Bittiyse söyle, leblebi de bitiyor.
+- Devecinin tarafına üç akçe koyuyorum! | 3 | Bana karşı ha! (Güm. Devecinin eli masada.) Üç akçeni aldım, leblebi parası.
+- Acı adama, yarın deve çekecek. | 2 | Sol eliyle çeksin! Tamam tamam, yavaş yatırıyorum. Yatırdım.
+- Kız kısmına bu masa yakışıyor mu? | -3 | Masa bir şey demedi. Sandalye de demedi. Sen dedin, otur o zaman karşıma!
+> Sıra kimde? Sende! Gel otur. Kaçana bu handa nohutsuz pilav verilir, kural bu, ben koydum. Az önce.
+- (Otur, elini uzat.) Leblebiyi bırak ama. | 4 | (Kâseyi itti.) İlk defa bırakıyorum, kıymetini bil. Hazır mısın? Ben hazır mıyım? Dur, bir nefes.
+- Elini tutmak için bahane aramıyordum. | 4 | (Kulağı kızardı, kalabalık uğuldadı.) Susun siz! Bilek bu, el değil. El başka. Bastırıyorum!
+- Yenersem ne vereceksin? | 1 | Yenersen! Bak “yenersen” diyor! (Kalabalığa döndü.) Adama su getirin, ateşi var!
+~ İki bilek ortada kilitlendi. Uzun sürdü. Kimse leblebi yemiyordu artık.
+> Niye itmiyorsun? İtsene. (Gözünü elinizden ayırdı, sana baktı, bileği bir parmak yattı.) Hile bu! Bakmak yasak!
+- Ben bir şey yapmadım, sen baktın. | 4 | Ben kontrol ediyordum! Yüzün sağlam mı diye! (Güm.) Kazandım. Bir daha bak, bir daha kazanırım.
+- (Bileğini bırak, kendin yat.) | -1 | Bıraktın! Bile bile! Bana kimse güreş bağışlamasın, geri al onu. Yarın yine geleceksin.
+- Berabere diyelim mi? | 2 | Berabere ne demek, bizim handa o kelime yok! …Ama elimi de hemen çekme, ter soğusun.
+
+# dert | 45 | Küçük bilezik | 
+~ {ad} mutfağın arkasında, bir bakır bileziği eline geçirmeye uğraşıyor. Parmakları kızarmış.
+> Bakma! Yahut bak, ne yapayım, gördün. Teyzem yollamış. Bütün kızlara bir boy almış. Bir boy! Bende başparmakta kaldı.
+- Sabunlu su getireyim. | 3 | Denedim. Bilezik temizlendi, el aynı el.
+- Bileğin güzel, bilezik yanlış. | 3 | Güzel mi? (Bileğini çevirdi, baktı.) Halat gibi. Halatın iyisi gibi ama, orası doğru.
+- Küçük bir bilezik işte, üzülme. | -1 | Üzülmüyorum! Kim üzülüyor! Şu leğeni uzat, bir şey kırmam lazım, leğen kırılmaz.
+> Düğüne gidiyoruz, kadınlar oturuyor, ben kapıdan girince bir susuyorlar. Sonra biri “maşallah, sen şu kazanı alıver” diyor. Kazanı alıyorum. Güzel de alıyorum. Ama ben de oturmak istiyorum bazen, elim kucağımda.
+- Bir dahaki düğünde kazanı ben alırım. | 5 | Sen mi? O kazan altmış okka! (Durdu, burnunu çekti.) Birlikte alırız, sonra birlikte otururuz. Olur mu öyle?
+- Otur o zaman. Kazan yerinde dursun. | 3 | Pilav yanar! …Yansın mı? Yansın bir kere. Vay, bunu düşünmek bile fena oldu.
+- Sen güçlüsün, onlara aldırma. | 0 | Herkes öyle diyor. Güçlüye çorba soğuk gelir, çünkü en son ona koyarlar.
+~ Bilezik sonunda çıktı, tezgâhın altına yuvarlandı. İkiniz de eğildiniz, kafalarınız tokuştu.
+> Ah! Kafan da taşmış! (Alnını ovdu, sonra seninkini de ovdu, fazla sert.) Şunu ne yapacağım şimdi, teyzem sorar.
+- Kuşağına as, anahtar halkası olsun. | 4 | (Taktı, şıkır şıkır yürüdü.) Kilerin, ahırın, bir de… üçüncü anahtar boş dursun, sonra bulurum neyin olduğunu.
+- Bana ver, ben saklarım. | 3 | Neden? Neyse, al. Kaybedersen kolunu çeviririm. Kaybetmezsen de… o zaman bakarız.
+- Erit, çivi yap. | 1 | Üçüncü basamağa mı? Teyzemin bileziğine kadı basacak ha! Bunu düşüneceğim, kötü fikir değil!
+
+# flort | 28 | Kırk okka | f b
+~ {ad} seni baştan ayağa süzüyor, pazarda karpuz bakar gibi. Etrafında bir tur attı.
+> Bir şey merak ettim, akşamdan beri yatamadım. Sen kaç okka gelirsin? Söyleme! Söyleme, kendim bulacağım.
+- Nasıl bulacaksın? | 3 | Nasıl olacak, kaldırarak! Çuvalı bakarak tartan görülmüş mü?
+- Ağırım, belini incitirsin. | 1 | Belim mi? BELİM Mİ? Şimdi mecbur kaldırıyorum, onuruma dokundu.
+- Adam tartmak da nereden çıktı? | -2 | Hiç. Çıktı işte. İyi, çuval tartayım ben, çuval soru sormuyor.
+~ Kuşağını sıktı, avuçlarına tükürdü, sonra düşünüp ellerini eteğine sildi.
+> Kollarını boynuma koy. Yük bağlanır, bağlanmazsa kayar. Bu meslek bilgisi, başka bir şey sanma!
+- (Kollarını boynuna dola.) Böyle mi? | 5 | B… böyle. (Kaldırmadı. Kaldırmayı unuttu.) Dur, acele ettirme, dengeni… dengemi arıyorum.
+- Yüzün kızardı, daha kaldırmadın. | 3 | Güneşten! (Avluda gölgedeydiniz.) Gölgenin de güneşi var, sus, sayıyorum!
+- Ben de seni tartarım sonra, hakkımdır. | 4 | Beni mi? Beni kaldıran olmadı. Denedi iki kişi, biri topal gezdi. …Sen dene. Yavaş dene.
+> (Seni bir solukta havaya kaldırdı, sonra yere koydu ama ellerini çekmedi.) Hafifsin. Yani ağırsın. Rakam şey oldu, aklımdan çıktı. Baştan tartmam lazım, yarın.
+- Yarın da gelirim. Öbür gün de. | 4 | Her gün mü? İnsan bir gecede ağırlaşır mı! …Ağırlaşsın. Pilav yaparım, nohutlu, seninki bol.
+- Rakamı unutacak kadar ne düşündün? | 3 | Bunu dedem sorsa döverdim! Boynunu düşündüm, tamam mı! Sıcakmış! Git artık, hadi!
+- Kırk okka de, bitsin. | -1 | Kırk mı? Kırk koyundur, koyun! Ben iki saat… Neyse. Kırk. Yazdım.

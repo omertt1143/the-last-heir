@@ -1,0 +1,62 @@
+# nese | 0 | Ayak penceresi | 
+~ Atölye yarı bodrumdu. Tek penceresinden sokağın yalnız ayakları görünüyordu. {ad} sana dönmeden parmağını kaldırdı.
+> Susun, oturun, bakın. Şu geçen, sarı mestli: hamamcı. Şu telaşlı olan, borçlu, hızlanmasından belli. Şu ikisi de… durdu, döndü, durdu. Kavga etmişler! Barışacaklar. Üç, iki, bir.
+- Barıştılar! Nereden bildiniz? | 4 | Burnu ona dönüktü, çizmenin burnu! Ağız küser, ayak küsemez. Sizinki de şu an… neyse, sonra söylerim.
+- Belki yalnız yol soruyordur. | 2 | Yol soran topuğunu yere basar, bekler. Bu parmak ucundaydı. Ama itiraz etmenizi beğendim, devam edin.
+- Bütün gün bunu mu yapıyorsunuz? | -1 | Hayır efendim. Öğleden sonra çizme de dikiyorum. Arada. Ayak azalınca.
+~ Pencereden kocaman, çamurlu, tekiyle ötekisi farklı renk bir çift çizme geçti. İkiniz birden öne eğildiniz.
+> Gördünüz mü! Biri yeşil biri kara! Üç yıldır geçer, kim olduğunu bilmiyorum. Yüzünü görmek için dışarı fırlıyorum, ben basamağı çıkana kadar köşeyi dönüyor. Kız kardeşim ona “muradım” adını taktı.
+- Koşun, ben kapıyı tutuyorum! | 4 | (Fırladı, nefes nefese döndü.) Müezzin efendiymiş! Karanlıkta giyiniyormuş! Üç yıl! Muradıma erdim, müezzin çıktı.
+- Kıskanayım mı o çizmeleri? | 4 | Kıskanırsanız ne yaparsınız? Merakım meslekten. Şu an ayağınızı yere vurdunuz da.
+- Bir çizme için bu kadar koşulur mu? | 0 | Koşulmaz tabii. Bu kadar değil. İki kere daha fazla koştum ben, saklamayayım.
+> Şimdi en güzeli. Geçen salı biri geldi, kapının tam önünde bekledi. Girmedi. Bir ileri bir geri. Topukta ufak bir çentik vardı. (Başını yavaş yavaş senin çizmene indirdi.) Hım.
+- Hım… Çentikli çizme çoktur bu şehirde. | 2 | Çoktur. Yarım ay biçiminde olanı bir tane. Şu an tabureyi siper almış, saklanıyor.
+- Bendim. İçerde şarkı söylüyordunuz. | 5 | Şarkı… O şarkı mı?! Sözlerini kendim uyduruyorum onun! Kaçıncı kıtaya kadar durdunuz? Hayır, söylemeyin. Söyleyin.
+- Yanlış kapıydı, sonradan anladım. | 1 | Kırk adım kapının önünde yanlış anlaşılmaz. Saydım. Siz ileri gittikçe iğnem duruyordu.
+
+# gun | 12 | İpin öteki ucu | 
+~ {ad} dizine bir çizme koncu almış, iki yanından iki iğneyle dikiyordu. Kız kardeşi kapıdan çıkarken ipi senin eline tutuşturdu.
+> Siz tutun o zaman! Gergin. Çok gergin değil. “Çek” deyince çekin, “bırak” deyince bırakın. Yeşille sarı deri uç uca duruyor, arasına ipek geçiyor. İki parmak dikiş yarım sabah sürer. Çek!
+- (Çek.) Nasıl, usta oldum mu? | 3 | Çırak oldunuz. Üçüncü yılda usta olursunuz, dördüncüde “bırak” dediğimi de duyarsınız. Bırakın!
+- Neden iki iğne? | 3 | Biri gider biri gelir, delikte karşılaşırlar. Aynı delikte, günde bin kere. Bir selamları eksik.
+- Bu işe bir mengene daha uygun. | -1 | Mengenemiz var, efendim. Köşede, susuyor. İnsan ondan bir üstünlük bekliyor.
+> Ustalık deride değil, artıkta. Bakın şu kutuya: kırpıntılar. Lalenin göbeğinden bulut çıkar, bulutun kuyruğundan bir göz. Babam hesap sorar akşam. “Kaç kırpıntı?” Bugün bir tane eksik diyeceğim, sizin yüzünüzden.
+- Neden benim yüzümden? | 4 | Kırmızı, tırnak kadar. Avucunuza bakın. (Sen ipi tutarken bırakmış.) Hediye değil. Kayıp mal. Kaybolduğu yer hoşuma gitti.
+- Babanıza ben hesap veririm. | 2 | Verirsiniz! Önce kaşını kaldırır, sonra sizi kasnağa oturtur, akşama kadar taban döversiniz. Ağabeyim böyle bulundu… şaka, doğurduk onu.
+- Artıkla uğraşmak zor değil mi? | 0 | Zor, evet. Çizmenin güzel yeri de hep orası, artık olan. Neyse, çekin siz.
+~ Bitti deyip ipi dişiyle kopardı. Kalkmak istedin, kalkamadın. Kaftanının eteği koncun kenarına dikilmişti.
+> Ne oldu? Neden… AY. (İki eliyle ağzını tuttu.) Bir, iki, üç… kırk dikiş. Kırk dikiş dikmişim sizi! Fark etmedim. Yumuşak geldi, iyi deri dedim. Kıpırdamayın, sökeceğim!
+- Sökmeyin. Böyle de otururum. | 5 | Akşam yemeğine çizmeyle mi gideceksiniz? (Bıçağı aldı, eğildi, saçı dizine değdi, ilk dikişe bir türlü başlamadı.) Acelem yok zaten.
+- Dalgındınız. Neyi düşünüyordunuz? | 4 | Kulağınızı. (Dondu.) Kulak derisini! Kulak derisi diye bir deri var. İncedir. Yok öyle bir deri. Sökeyim ben.
+- Kaftanım! Bunun ustası var mı? | -1 | Usta burada, kaftanı diken de o. İki kat özür dilerim, kırk da delik kapatırım. İpeği bizden.
+
+# dert | 28 | Yüz ezberi | 
+~ {ad} atölyenin aynasını duvardan indirmiş, kendi yüzüne iki karıştan, bir kumaşa bakar gibi bakıyordu.
+> Komşu kız düğüne çağırmadı beni. Sebep? “Yüzüme hiç bakmıyor, burnu büyük” demiş. Ben ona dün selam verdim! Çizmesine verdim gerçi. Eğildim, “ne güzel parlatmışsın” dedim. Kendisi yukarıda bekliyormuş.
+- Gidip bir de yüzüne söyleyin. | 3 | Gittim! Kapıyı ablası açtı. Uzun uzun özür diledim ablasına. Yanlış yüz. İki kere rezil oldum, not ettim.
+- Çizmeye selam da selamdır. | 2 | Ben de öyle derim! Çizmesi memnundu. Ama sahibi alındı, düğün sahibinin, çizmenin değil.
+- Biraz burnunuz büyük duruyor doğrusu. | -2 | Ölçtüm az önce. İki parmak. Olağan burun bu. (Aynayı ters çevirdi.) Demek duruşu öyle.
+> Alışkanlık. Beş yaşımdan beri bu bodrumda insanı aşağıdan tanırım. Müşterinin nasırını bilirim, adını unuturum. Dün Kerim Ağa’ya “sol küçük parmak” diye seslenmişim çarşının ortasında. Döndü ama!
+- Döndüyse demek doğru adı buymuş. | 4 | (Kahkahasını elinin tersiyle bastırdı.) Karısı da döndü! O da “hangi sol küçük parmak” dedi. Oradan koşarak ayrıldım.
+- Benim adımı da unuttunuz mu? | 3 | {ben}. (Hemen söyledi, çok hemen.) Bunu tekrar ettiğimden bilirim. Deri keserken. Ne var, insan bir şey mırıldanır.
+- Not tutun, hepsini ezberleyin. | 0 | Tutuyorum. “Uzun, kaşlı.” On yedi kişi çıktı uzun ve kaşlı. Defter işe yaramadı.
+> Yüze bakmayı çalışmam gerek. Birinin üstünde. Kaçmayan birinin. (Tabureyi önüne çekti.) Yirmiye kadar sayacağım, gözümü indirmeyeceğim. İndirirsem çeneme vurun. Yavaş. Başlıyorum. Bir…
+- (Gözünü kaçırmadan sen de say.) | 4 | …on sekiz, on dokuz, on dokuz, on dokuz… (Yirmiyi hiç söylemedi.) Sayı bitti galiba. Bir daha mı baksak, emin olmak için?
+- Gözünüz yedide aşağı kaydı, gördüm. | 3 | Dudak da yüzdendir! Yüzün içinde! Ayağa inmedim ki, dudakta durdum. Bu ilerlemedir, kabul edin.
+- İçim sıkıldı, çabuk sayın. | -1 | On dokuz, yirmi. Çabuk oldu. Burnunuzu gördüm yalnız. Olağan burun, sizinki de.
+
+# flort | 45 | Eşikteki kül | f b
+~ Kapının önüne ince ince kül elenmişti. {ad} çömelmiş, senin geçtiğin yere burnu değecek kadar eğilmişti.
+> Tuzağıma bastınız! Durun, okuyorum. Sokağın başından buraya on dört adım. Uzun. Sonra kısalmış. Kapıda sola gitmişsiniz, geri dönmüşsünüz, bir daha sola. Burada parmak ucuna kalkmışsınız. Pencereden kime baktınız?
+- Size baktım. İğne ağzınızdaydı. | 4 | İğne ağzımdayken çirkin olurum ben! Dudağım yana gider! (Eli dudağına gitti.) Kaç nefes baktınız, külde o yazmıyor.
+- Sola niye gittiğimi de okuyun. | 4 | Orada derin basmışsınız. Durup düşünen derin basar. Ne düşündüğünüz ökçede yazmıyor, ağzınızda yazıyor. Onu söylemenizi istiyorum.
+- İçeri girmeden sorguya çekildim. | 1 | Sorgu değil, okuma. Sorguda insan korkar. Korktuysanız topuktan anlaşılırdı, topuk rahat.
+~ Kalktı, etekleri kül içinde. Seni kolundan alıp kendi çıplak ayak izinin yanına getirdi.
+> Bu da benim, sabahki. Kapıya bir, pencereye üç, kapıya bir daha. Kim bekliyormuş dersiniz bu kadın? Ben de okudum, şaşırdım. Kırk yerde iz var, hepsinin burnu sokağa.
+- Bekleyen kadını tanımak isterim. | 4 | Karşınızda. Ayağı üşümüş, terliğini bulamamış, çünkü terliği dışarıda, o da sizi bekliyordu.
+- (Ayağını onun izinin yanına bas.) | 5 | (Baktı, başını yana eğdi.) Bir büyük, bir küçük. Benimki sizinkine doğru dönmüş, ben döndürmedim. Süpürtmem bunu. Kimseye süpürtmem.
+- Müşteri bekliyordunuz herhalde. | -1 | Müşteri. Evet. Kırk adımlık müşteri. Kapıda çizmesi yok, elinde sipariş yok. Hım. Süpürgem neredeydi?
+> Şimdi en zor okuma. Geri geri yürüyün, ben de üstünüze yürüyeyim, bakalım iki kişilik iz nasıl çıkıyor. İş için! Yeni desen arıyorum. (İki elini koluna koydu, adım attı, ayağına bastı.) Pardon. Bu da desen.
+- (Belinden tut, bir tur döndür.) | 4 | Düz yürüyecektik! Külün ortasında koca bir gül çıktı. Bunu bir konca işlerim. Soran olursa “hesap hatası” derim.
+- Desen bitti mi? Elleriniz kolumda. | 3 | Bitmedi. Kenar suyu kaldı. Kenar suyu uzun sürer. Tavana bakın siz, ben halledeyim.
+- Üstüm başım kül oldu ama. | 0 | Benim de. Eve gidince sorarlar. Siz “baca” dersiniz. Ben zaten hep “baca” diyorum, sizin geldiğiniz günler.

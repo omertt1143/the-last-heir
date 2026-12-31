@@ -1,0 +1,8 @@
+sonra 2
+> Size bir kabahatimi yazacağım, gülün diye. Kocam ocak başında uyudu, ben yanında oturuyordum, ellerim boştu. Bir ara baktım, sakalını örmüşüm. İki örgü, uçlarına da kırmızı iplik bağlamışım. Ne zaman yaptım, bilmiyorum.
+> Söyleyecektim, sabah unuttum. Meclise öyle gitmiş! Tuz tüccarları iki saat pazarlık etmiş karşısında, hiçbiri bir şey diyememiş. En iyi fiyatı da almış. Şimdi pazarlık günleri kendi getiriyor sakalını, “ör” diyor.
+> Bugün parmaklarım yine kendi başına kaldı, bir baktım yastığın püskülünü örüyorum. Uzunluğu tanıdık geldi, düşündüm. Sizin ensenizdeki saç kadar. Tam oradaki kadar. Nasıl ölçmüşüm, uzaktan, masanın öbür ucundan, onu soracaksanız sormayın.
+> Berbere gitmeyin bir süre.
+- Berbere gitmedim. Kırmızı iplik de sizden.|4|İplik hazır, makarayı ayrı koydum. Kocam “bu kime” dedi, yastığa dedim. Yastığın saçı da epey uzamış, doğrusu.|f+
+- Tüccarlar sakala ne dedi sonra?|3|İkisi bıyığını ördürmüş gelmiş. Kocam anlaşma imzalamadan önce uzun uzun incelemiş, “bu iş gevşek” demiş.|c+
+- Dün tıraş oldum, geç kaldınız.|-2|Olsun, uzar. Püskülü söktüm, yine ördüm, yine söktüm. Yastık da biraz yoruldu bu işten.|u+

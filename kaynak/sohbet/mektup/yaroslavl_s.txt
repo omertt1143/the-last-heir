@@ -1,0 +1,7 @@
+sonra 2
+> Lovely weather! Yağmur yağıyor ama İngilizler yağmura da böyle diyormuş.
+> Bugün hiç borç yok, hesap yok. Üst odadaki tüccar gömleğini yıkattı, cebinde bir kâğıt kalmış, kendi kendine yazdığı sözler. Yeni kelime çıkar diye okudum. Çıktı! “Darling.” Sordum, sevgilim demekmiş. Bir de “dumpling” var, o hamurmuş. İkisini yan yana yazdım, bütün gün karıştırdım. Babama akşam “bir tabak darling ister misin” dedim!
+> Sonra mutfakta kendi kendime çalıştım, hangisini kime diyeceğimi. Tencereye dumpling dedim, tamam. Ötekini diyecek kimse yoktu, süpürgeye dedim. Süpürgede güzel durmadı.
+- Bana de. Yanlış söylersen düzeltirim.|5|Ders verecek adam önce ders alır! “Dar-ling.” Yazıyla söyledim. Sesle söylemek ayrı ücret.|f+
+- Ben iki tabak dumpling alırım.|4|Peşin mi? …Tamam, bir tabağı benden. Defterde “ikram” diye bir sayfa açtım, ilk satır sensin.|c+
+- Tüccarın cebini okuman doğru mu?|1|Gömleği ben yıkadım, cep gömleğin içinde. Doğru mu bilmem, temiz oldu.|u+

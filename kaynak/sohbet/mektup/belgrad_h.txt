@@ -1,0 +1,8 @@
+sonra 1
+> Size şerefimi ilgilendiren bir haber vereceğim. Nehirde bir kaz bana âşık oldu.
+> Pazartesi ayaklarım sudaydı, geldi yanıma durdu. Salı yine geldi. Çarşamba arkamdan yürüdü, köprüden, çarşıdan, kale kapısından geçti. Nöbetçi “hanımım, bu sizinle mi” dedi. “Bilmem, ona sorun” dedim. Sordu. Isırdı.
+> Şimdi avluda oturuyor. Oğlanlar adını Paşa koydu, ekmeğini paylaşıyorlar. Hesap yaparken masanın altına giriyor, ben yanlış toplayınca tıslıyor. Dün iki kere haklı çıktı.
+> Bir kusuru var, kıskanç. Mektubunuzu okurken geldi, kâğıdın köşesini kopardı. Tam da isminizin olduğu köşe. İsminizi yuttu, sabahtan beri göğsünü gere gere geziyor. Onun yerinde kim olsa öyle gezerdi, diyecektim, demedim.
+- Diyecek olduğunuzu ben duydum.|3|Duymuşsunuz. Paşa da duydu, bütün gün yüzüme bakmadı. Kaza mı anlatayım, size mi, ikinize birden yetişemiyorum.|f+
+- Paşa’nın tuttuğu hesaplara güvenin.|3|Güvendim, kethüdanın toplamına da tısladı. Baktık, on akçe eksik. Kaza bir tas arpa bağladım, aylık.|c+
+- Kaz iyi kızarır, bayrama saklayın.|-2|Bu satırı oğlanlara okumadım. Paşa’ya hiç okumadım. Siz de buraya gelirseniz ayak bileğinizi koruyun.|u+

@@ -1,0 +1,63 @@
+# nese | 0 | Aşık kemiği | 
+~ Çadırın önünde bağdaş kurmuş, kaynanasıyla koyun aşığı atıyordu. İkisi de ötekinin eline, bir şahin gibi bakıyordu.
+> Otur, sen hakemsin! Bak iyi bak, bu kadın hile yapıyor. Yetmiş yaşında, iki dişi var, üç tane de fazla aşığı var kolunun içinde! (Kaynanası sana masum masum gülümsedi, kolundan bir aşık düştü.)
+- Gördüm! Hile! | 3 | Hah! Şahidim var! (Coşup elini kaldırdı, kendi kolundan da iki aşık düştü.) …Şimdi, hakem dediğin her şeyi görmez.
+- Teyzeciğim, ben görmedim. | 4 | Satıldı! Bir gülüşe satıldı! Kaynanam sana kurut uzatıyor, al rüşvetini. Bana da yarısını ver.
+- Koca kadınlar kemik mi oynuyor? | -2 | Koca kadınlar kemikle oynar, koca adamlar kılıçla. Bizde ölen yok. Kaynanam bir kere bayıldı, o da numaraydı.
+> Şimdi sen at. Dört yüzü var bunun: at, eşek, koyun, keçi. At gelirse bir şey isteyebilirsin. Eşek gelirse eşeksin, bir tur anırırsın. Kural bu. (Aşığı avucuna koyarken bir üfledi, uğur diye.)
+- (At.) At geldi! Şimdi ne isteyeyim? | 4 | Dikine düştü ya, inanmıyorum! İste. Kaynanam duymasın ama. Duyar o. O zaman gözünle iste, ben okurum. …Yavaş, hepsini birden isteme!
+- Eşek geldi. A-iii! | 5 | (Yan yattı, yumruğuyla toprağı dövdü.) Bir daha! Kaynana, duydun mu? Uzaktan bir eşek cevap verdi! Kısmetin çıktı!
+- Eşek geldi ama anırmam ben. | -1 | Eşek anırmayınca ne olur biliyor musun? Yine eşek olur. Neyse, at bakalım, sıra bende.
+~ Kaynanası uyukladı, ya da öyle yaptı. {ad} aşıkları topladı, birini seninkinin yanına yavaşça itti.
+> Bu ikisi aynı koyundan. Sağ bacak, sol bacak. Ayrı atınca hep kavgalı düşerler. Birlikte atınca, bak. (Attı, ikisi yan yana, sırt sırta durdu.) Bunu ayarlamadım. Yemin ederim. Yani çoğunu ayarlamadım.
+- Bir daha at, yine öyle düşerse kalırım. | 4 | (Attı, düşmedi. Eliyle çevirdi, düzeltti.) Düştü! Gözünün önünde! Hakemsin, itiraz etme, kaynanam da tanık! (Uyuyan kaynanası “hı” dedi.)
+- Birini bana ver, öteki sende kalsın. | 4 | Sağ mı istersin sol mu? Al solu. Kaybedersen bir daha oynayamam ki. Yani kaybetme. Yani getir arada, eksiğini görsün.
+- Hangi numara bu, nasıl yaptın? | 1 | Kurşun döktüm birinin içine. Şaka. Yarısı şaka. Sen güzel şey görünce hep altını mı kaldırırsın?
+
+# flort | 12 | Soğuk, ılık, sıcak | f b
+~ Çadıra girer girmez kapı keçesini indirdi, parmağını dudağına koydu. Belinde küçük çanlar vardı, kıpırdadıkça ele veriyordu.
+> Bir mavi boncuk sakladım. Bulursan senin. Uzaklaşırsan soğuk derim, yaklaşırsan ılık, sıcak. Yanlış yeri karıştırırsan çadırı toplarsın. Haydi. (Kollarını kavuşturdu, çanlar şıngırdadı.) Bana bakma, çadıra bak!
+- (Kazana bak.) | 1 | Soğuk! Zemheri soğuğu! Orada dünkü çorba var, kaşığını da al bari, üşürsün.
+- (Ona doğru bir adım at.) | 4 | Ilı… şey, ılık. Dur canım, sen çadırı ara dedim! Bir adım da at bakayım, bir şey deneyeceğim. Ay. Sıcak.
+- Boncuk için mi çağırdın beni? | -2 | Boncuk için çağırdım tabii. Pek kıymetli. (Çanlar sustu.) Kapıda bir de odun var, istersen onu ara, saklı değil.
+> Nerede olabilir acaba? (Tavana baktı, ıslık çaldı, ıslığı yarısında gülmeye döndü.) İpucu vereyim: üstünde durmuyor, altında durmuyor, benimle geliyor, benimle gidiyor. Bu bilmece! Kaynanamın bilmecesi değil, benim.
+- Sen misin boncuk? | 4 | Hah! Hayır! Yani… Güzel dedin ama hayır! (İki eliyle yüzünü yelledi.) Bu odada ateş mi var? Var, ocak yanıyor. Tamam.
+- Eteğinin çanlarında. | 2 | Yakın! Çanda değil. Çan yalancı şahit, ben onu seni şaşırtayım diye taktım, sabahtan beri kediye döndüm.
+- Pes, söyle. | -1 | Hemen mi pes! Üç adım yer burası, bozkır değil! Bir daha dolan. Peki, bir ipucu daha: kulağıma yakın.
+~ Başını yana eğdi. Örgüsünün içinde, kulağının hemen arkasında, mavi bir şey parladı.
+> Buldun mu? Görmedim ben, arkamda. Kendin alacaksın. Saçı çekme. Çekme dedim, gıdıklama da demedim! (Gözlerini kapadı, omuzlarını kulağına çekti.) Sıcak. Çok sıcak. Yanıyor. Bunu ben oyun gereği söylüyorum!
+- (Boncuğu yavaşça çöz, saçını bırakma.) | 5 | Boncuk çıktı. (Gözünü açmadı.) Çıktı, hissettim. Hâlâ sıcak diyorsam oyundandır. Sıcak. Sıcak. Oyun uzun bizde.
+- Bulamıyorum, epey arayacağım galiba. | 4 | Yalancı! Gözünün önünde! (Yerinden de kıpırdamadı.) Ara, ara. İyice bak. Öteki örgüye de bak, belki yürümüştür.
+- (Boncuğu al, geri çekil.) Kazandım! | 1 | Kazandın. Çabuk kazandın. Tebrik ederim. Bir dahakine boncuğu kuyuya atacağım, uğraş biraz.
+
+# gun | 28 | Keçe tepme | 
+~ Yere hasır serilmiş, üstüne kat kat yün didilmişti. Beş kadın kollarını sıvamış bekliyordu, {ad} ıslak bir süpürge sallıyordu.
+> Geldi bizim altıncı ayak! Yünü yaydık, sıcak suyu serptik, şimdi hasırla sarıp tekmeleyeceğiz. Akşama keçe olacak. Tekme atarken birini düşün, iyi sıkışıyor. Ben hep geçen yılki vergiciyi düşünürüm.
+- Ben kimi düşüneyim? | 2 | Seçtiğin serbest. Beni düşünme ama, yumuşak vurursun, keçe gevşek olur. Yahut düşün. Keçe bir kere de gevşek olsun.
+- (Ayakkabını çıkar, sıraya gir.) | 4 | Kızlar, ayaklarına bakmayın, iş var! (Kendi baktı.) Hmm. İyi. Taban geniş, keçeye lazım olan bu. Tam keçe ayağı.
+- Kadın işi bu, ben kenarda dururum. | -2 | Dur. Kenar da bizim, orayı da biz ördük. Üstüne basma.
+> Bir türkü olmadan gitmez bu. Ben söylerim, siz “hey” dersiniz, her “hey”de bir tekme. (Başladı. Üçüncü kıtada uyduruk sözlerin içine senin burnunu, çizmeni, geç kalışını kattı, kadınlar kırıldı.)
+- Hey! Burnumda ne var? | 4 | “Burnu tepe, ardı ova, hey!” Kafiye öyle istedi! Kafiyenin suçu. Güzel burun ama, tepe dediğin yukarıdan bakar insana.
+- Ben de sana bir kıta söylerim. | 3 | Söyle! (Söyledin, kafiye tutmadı, beş kadın yine de “hey” dedi.) Berbat! Sonunda adım vardı ama. Orayı bir daha söyle.
+- Bu türkü eskiden de böyle miydi? | 0 | Yok canım, eskisi ağlamaklı, bir geyik ölüyor. Geyikle keçe mi tepilir? Kurtardım hayvanı.
+~ Hasır açıldı. Keçe sıcacıktı, buhar çıkıyordu. Ortasında, desenin tam göbeğinde, senin ayak izin duruyordu.
+> Eyvah, buraya basmışsın! Kurumadan düzelir… (Eğildi, ıslak yünü düzeltecekti, etrafı kollayıp yanına kendi ayağını bastı.) Oldu. Kaynanam sorarsa kuş deseni. Büyük kuş, küçük kuş.
+- Bu keçe nereye serilecek? | 4 | Bohçalık değil bu, yere… Aslında… (Kadınlardan biri “yatağın yanına” dedi.) SEN TEKMENE BAK! Kapı önüne! Kapının iç yanına.
+- Kuşlar yan yana güzel durmuş. | 4 | Kuş kısmı akıllıdır, soğukta sokulur. (Omzunu omzuna yanaştırdı.) Hava da serinledi. Güneş var ama serin. Bana öyle.
+- Bozulmuş işte, yenisini yaparsınız. | -1 | Beş kadın, bir gün, üç koyun. Yenisini yaparız elbet. Senin için bir tane daha tepelerim, vergicinin yerine düşünerek.
+
+# dert | 45 | Günde on bir “yazık” | 
+~ {ad} avucunda çakıl taşları sayıyordu. Yanından geçen bir kadın başını yana eğip içini çekti, o da kesesine bir taş daha attı.
+> On bir oldu! Her “yazık, genç dul” diyene bir taş. Dün dokuzdu. Geçen bayram kese yırtıldı! Bir de baş eğmeleri var, bak şöyle. (Başını omzuna yatırdı, gözünü süzdü.) Bütün oba tavuk gibi bakıyor bana.
+- Taşlarla ne yapacaksın? | 3 | Yol döşeyeceğim! Çadırdan dereye kadar geldi bile. “Yazık Yolu.” Üstünde koşuyorum sabahları, pek düzgün oldu.
+- (Başını eğ, tavuk gibi bak.) Gıt? | 4 | (Taşlar elinden döküldü, gülmekten hıçkırık tuttu.) Bir da-hık-ha yap! Tam o! Senin ibik eksik yalnız!
+- Acıyorlar işte, kötülükleri yok. | -1 | Yok, biliyorum. Kötülükleri olsa taşları kafalarına atardım, yol da kısa kalırdı.
+> Etin iyi yerini bana veriyorlar. Oyunda bana yeniliyorlar! Dün Ayım’la güreştik, kız kendini yere attı, daha dokunmadım! Bir insan kızmaz mı bana, bir “hile yaptın” demez mi? Kaynanam diyor bir, bir de sen.
+- Hile yaptın! Demin, taş sayarken. | 4 | YAPMADIM! …İki tane fazla attım. Nasıl gördün? (Yüzü aydınlandı, kollarını sıvadı.) Kavga et benimle! Devam et, bir şey daha de!
+- Güreşelim o zaman. Kendimi atmam. | 5 | Söz mü? (Beline yapıştı, çelme taktı, birlikte ota yuvarlandınız.) Sırtın yerde! Hayır, benimki! Kim yendi? Kalkma, daha sayılmadı!
+- Senin yerinde olsam eti yerdim. | 1 | Yiyorum tabii, deli miyim! Butun yanağı pek güzel. Ama boğazımda bir “yazık” kalıyor, onu yutamıyorum.
+~ Akşam bastı. Keseyi boşalttı, taşların arasından birini seçti, parmakları arasında çevirdi.
+> Bu düz olan ötekilerden değil. Bunu sen ilk geldiğin gün attım. Başını eğecek mi diye baktım, eğmedin, “kaynanan hile yapıyor” der gibi baktın bana. Kural bozulmasın diye yine de bir taş koydum. Neyin taşı, adını bulamadım.
+- Bulana kadar bende dursun. | 4 | Yok, sende durursa bulamam. İkimizde dursun. (Taşı avucuna koydu, elini de üstüne kapadı, taş ortada kaldı.) Kıpırdatma, ısınıyor.
+- Sen yazık değilsin, sen belasın. | 4 | (Elini kalbine götürdü.) Bela! Bana bela dedi! Kaynanaaa, duydun mu, bela dedi bana! Ne güzel şey bu, akşam yemeğine kal!
+- Bir çakıl taşı işte, at gitsin. | -2 | Atılmaz. Yola koyarım. (Baktı, koymadı, kuşağına geri soktu.) Senin gözün iyi değilmiş bugün, geçen gün iyiydi.

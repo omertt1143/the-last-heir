@@ -1,0 +1,63 @@
+# gun | 0 | Avludaki ip | 
+~ Dar avluda çamaşır günü. {ad} ıslak bir çarşafın bir ucunu tutmuş, öteki ucu arıyor.
+> Dur orada, sakın arkana basma, kız sepetin içinde. Kaplumbağaymış bugün. Şu ucu tutar mısın, ben sağa çevireceğim sen sola, yok ikimiz de sağa çevirirsek dolanıyoruz.
+- (Ucu tut, sola çevir.) Kaplumbağa ne yer? | 3 | Mandal yer, iki tane yuttu diyor, inşallah yutmamıştır. Sık, daha sık, ayağıma aksın, zararı yok, yazın ayağıma aksın.
+- Çamaşırcı kadın tutsan daha kolay olur. | -1 | Tuttum, o da sepete bakıp “bu yıkanacak mı” dedi kızı gösterip. Kız iki gün banyodan kaçtı ondan sonra.
+- Sen bırak, ben yalnız sıkarım. | 2 | Yalnız sıkılmaz ki, denedim, kendi etrafımda döndüm avluda, karşı komşu dans ediyorum sanıp selam verdi.
+> (Çarşafı ipe attılar, o bir yanda kaldı sen öteki yanda.) Sesin geliyor, sen neredesin? Ayaklarını görüyorum. Çizmen çamur olmuş, hem de yeni silmişsin, kime siliyorsun acaba.
+- Buraya geliyorum diye sildim. | 4 | Buraya mı? (Çarşafın öte yanında bir şey düştü.) Mandal o. Düşürmedim, attım. Yok düşürdüm, neyse, bulamıyorum.
+- (Çarşafı arala, bak.) | 4 | Aa. (Ağzında üç mandal vardı, çıkaramadan gülmeye başladı.) Hava alsın diye astık biz onu, bakasın diye değil.
+- Çizmeden anlar mısın? | 1 | Kirden anlarım. Senin çamur köprünün öbür yakasından, sarımsı. Uzaktan gelmişsin, bir su vereyim mi?
+~ Sepet kendi kendine yürüdü, çarşafın altından geçti, senin ayağında durdu.
+> (Fısıltıyla.) Seni taş sandı, yaprak sandı, bilmiyorum, bir şey de. Kaplumbağaya ne denir, ben sabahtan beri “afiyet olsun” diyorum.
+- “Buyurun hanımefendi, gölge burada.” | 4 | (Sepet oturdu.) Akşama kadar kalkmaz artık oradan. Sen de kalkamazsın yani, ayağının üstünde. İyi oldu bu, sofayı da silecektim.
+- Kaldırayım mı sepeti? | -1 | Kaldırma! Geçen hafta kaldırdım, evini yıktım diye ağladı, akşam bana da ev yaptı, sığmadım, yine ağladı.
+- Annen çok güzel bir kaplumbağa çobanı. | 3 | (Sepetten kıkırtı geldi.) Kız kısmı lafı tekrar eder, akşam sofrada söyler bunu, tam çorba geçerken. Neyse. Söylesin.
+
+# nese | 28 | Baklalar | 
+~ Akşam, mutfak masası. {ad} yağlı bir kâğıt destesi karıyor, önünde bir tepe kuru bakla.
+> Para yok, baklasına oynuyoruz, yas evinde kâğıt olmaz çünkü, bakla olur. Kaynanam da oynar, o hiç konuşmaz ama masanın altından tekme atar. Ben mi, ben dürüst oynarım.
+- Yenindeki kâğıt ne peki? | 4 | (Yenine baktı, çok şaşırmış gibi yaptı.) Kupa kralı! Ne işin var senin orada, üşümüş zavallı. (Desteye geri koydu, gülmekten kâğıtlar saçıldı.)
+- O zaman ben de dürüst oynarım. | 2 | İyi iyi, otur. (İki el sonra önünde üç baklan kalmıştı.) Dürüstlük pahalı şey, bakla cinsinden söylüyorum.
+- Çocuğun önünde kumar olmasın. | -3 | Çocuk uyuyor. Uyumasa o dağıtırdı, benden iyi dağıtıyor. Sen otur bakla ye.
+> (Elini kâğıtların üstünde tuttu.) Bende ne var bil bakalım. Yüzüme bak ama, gülersem kötü el, gülmezsem de kötü el, zaten kaç aydır iyi el gelmedi, bu gece hariç.
+- Gülüyorsun, demek elin çok iyi. | 3 | Elime gülmüyorum ki ben. (Kâğıdı burnuna kadar kaldırdı, yalnız gözleri kaldı.) Oyna hadi, sırası senin.
+- Bir saattir yüzüne bakıyorum, unuttum. | 5 | (Ayağını tekmelemek istedi, kaynanasınınkine denk geldi. Yaşlı kadın bakla istedi, o kadar.) Ay. Al, al bütün baklalar senin.
+- Kâğıda bakarım ben, yüze değil. | 0 | Kâğıdın yüzü de yağlı zaten. İyi, aç o zaman. (Maça üçlüsü. Kazandı yine de, nasıl olduğunu göremedin.)
+~ Baklaların hepsi onun önünde. Avuçlayıp senin cebine doldurmaya başladı.
+> Bunlar bizim borç defteri, cebinde taşıyacaksın, her geldiğinde bir tane geri vereceksin. Kaç tane var bilmiyorum. Yüz vardır. Eksik say istersen, ben de eksik sayarım.
+- Her gün bir tane. Yüz gün eder. | 4 | Yüz gün. (Cebine bir avuç daha attı, sessizce.) Yanlış saymışım, iki yüzmüş. Bunlar ufak bakla, çok sığıyor.
+- Hepsini şimdi ödesem? | -1 | Olur öyle de. (Tencerenin kapağını açtı.) Döküver, yarına çorba olur. Hesap da kapanır, tertemiz.
+- Birini ekerim, borç çoğalır. | 4 | Bakla borcunu eken adam! Pencerenin önüne ekelim, sırık isterler, sen uzunsun. Kız da sular, fazla sular, neyse, boğulmayanı büyür.
+
+# dert | 12 | Akan kara | 
+~ {ad} leğenin başında, boynu ve bilekleri kapkara. Bezle ovuyor, kara gitmiyor, yayılıyor.
+> Kara elbise bu, tek bir tane var, eskisini boyadım, terleyince akıyor. Pazarda kasap “hanım yağmur mu yağdı” dedi. Yağmamıştı. Boynumdan aşağı yas akıyor, düşünsene.
+- Ver bezi, ensene ben bakayım. | 4 | (Döndü, saçını topladı.) Kulağımın arkası da mı? Ah. Orası gıdıklanıyor. Yok, dur, devam et, orası çok kararmıştır kesin.
+- Boyaya sirke katsaydın tutardı. | 3 | Sirke! Şarap kattım ben. Kedi gelip eteğimi yaladı bütün gün, ben de sevdi beni diyordum.
+- Yas elbisesi böyle akmamalı, ayıp. | -3 | Biliyorum. İki kişi daha söyledi. Birinin kürkü vardı söylerken.
+> Asıl derdim o da değil. Dün sokakta bir eşek adamın şapkasını yedi. Bütün şapkayı, tüyüyle. Güldüm. Çok güldüm. Sonra karalar içinde olduğumu hatırladım, herkes bana bakıyordu, eşeğe değil.
+- Tüyü de mi yedi? | 5 | (Dayanamadı, bezi ağzına bastırdı.) Tüyü en son! Dudağından sarkıyordu, adam çekiyor, eşek çekiyor… Ay karnım. Ağzım kara oldu mu?
+- Kocan olsa o da gülerdi. | 3 | O şapkayı geri almaya giderdi, gürültüyle, eşekle kavga ederdi. Sonra akşam sofrada eşeği oynardı. İyi oynardı.
+- Yastayken dışarıda dikkat etmek lazım. | -2 | Ediyorum dikkat. Bir tek o eşeğe hazırlıksız yakalandım.
+~ Leğenin suyu mürekkep gibi oldu. Bezi sıktı, sonra kendi avucuna, sonra senin eline baktı.
+> Sana da bulaştırdım. Şimdi çıkınca herkes görecek, dulun evinden kara elle çıktı diyecekler. Gel buraya, sabun var, yoksa… ne diyecekler hakikaten?
+- Desinler. Yıkamadan çıkarım. | 4 | Deli. (Yine de elini leğene soktu, uzun uzun ovdu, çoktan çıkmıştı.) Bir parmak bırakayım o zaman. Küçük parmak. Kimse görmez.
+- Mürekkep derim, mektup yazdım derim. | 4 | Mektup mu? Kime yazmışsın? (Sabunu elinden kaçırdı, leğenin dibinde aradı, su bulanık olduğundan ikinizin eli de aradı.)
+- Hemen yıkayayım, haklısın. | 1 | Ben de öyle dedim zaten. Havlu kapıda. O havlu da kara, onu sakın kullanma, ötekini al.
+
+# flort | 45 | Makas | f b
+~ {ad} seni mutfak taburesine oturttu, boynuna sofra bezini bağladı. Elinde kumaş makası.
+> Alçak sesle konuş, kız yeni uyudu. Saçın gözüne giriyor diye kaç gündür içim içimi yiyor, sofrada tabağa bakacağıma ona bakıyorum. Kızın saçını ben kesiyorum. Kâküllü seversin umarım.
+- Kâkül kes, dışarı da çıkmam. | 4 | Çıkmazsan nerede durursun? (Makas havada kaldı.) Burada durursun yani. Kâkül kötü bir şey değil aslında, düşününce.
+- Kızın saçı biraz yamuk sanki. | 2 | Sus, hareketliydi! Sen hareket etme. Kediyi de kestim bir kere, o hiç şikâyet etmedi.
+- Berber keser, sen zahmet etme. | -2 | Berber diş de çekiyor aynı elle. Sen bilirsin. Bezi çözeyim mi? Düğüm oldu, bekle, çözülmüyor işte.
+~ Saçını ıslattı, parmaklarıyla geriye taradı. Bir kere yeterdi, dört kere taradı.
+> Ensende bir döngü var, saç orada kendi başına dönüyor. Bunu biliyor muydun? Nereden bileceksin, arkanda. Ben biliyorum şimdi. (Parmağını döngünün üstünde çevirdi.) Kesiyorum. Kesiyorum bak.
+- Makasın sesi hiç gelmiyor. | 5 | Gelmiyor değil mi. (Arkanda sessizce güldüğünü ensende duydun.) Makası çoktan bıraktım ben, tezgâhta. Söylemeyecektim.
+- Nefesin kulağıma geliyor. | 4 | Mutfak dar. Çekileyim mi? (Çekilmedi.) Çocuk uyuyor, uzaktan bağıramam ya, yakından söylüyorum ben de.
+- Kulağıma dikkat, tek kaldı bir tarafta. | 1 | İki tane var, saydım. Gerçi soldaki daha ağır, sıcak yani, elimi yaktı. Hasta olmayasın?
+> (Önüne geçti, saçları kaşından üfledi.) Yüzünü kaldır. Bir tel var kirpiğinde. Kapat gözünü, dilek tut, kız öyle yapıyor. Sesli söyleme ama. Yahut söyle, kız duymaz.
+- Dileğim beni hâlâ tutuyor. | 4 | (Elleri yanaklarındaydı, baktı, çekmedi.) Telden dolayı tutuyordum. Tel düştü. Biraz önce düştü, epey önce.
+- (Gözünü açma, bekle.) | 4 | (Alnına bir şey değdi, dudak kadar bir şey.) Üfledim. Üfledim diyorum. Soran olursa bez silktim.
+- Kız içeride kıpırdadı galiba. | -1 | (Bir koşu gitti, geldi.) Dönmüş öbür yana. İyi ettin söyledin. Neyse, kalanını yarın keseriz, bu taraf uzun kaldı, idare et.

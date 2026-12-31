@@ -1,0 +1,8 @@
+sonra 3
+> O sarhoş çobanın sürüsünden bize bir buzağı kalmış. Çitin dibinde, tek başına, ev sahibi gibi duruyordu. Çocuklar adını Toz koydu, çünkü tozdan çıktı. Yanlış ad, sonradan anladık.
+> Dün büyük oğlan avluda bağırdı: “Toz geliyor!” Aşçı ahıra koştu, kocam kılıcını taktı, noter sıranın altına girdi. Buzağı kapıdan başını uzatıp noterin kürkünü yaladı. Surdan dört adam indi, hepsi sırayla sevdi, geri çıktılar.
+> Akşam oturdum, ellerim boştu, dinledim. Kova. Zincir. Kocamın horlaması. Bir de çit boyundan bir yürüyüş, biri ayağını hafif sürüyor. Mumu alıp çıktım. Buzağıymış. Biraz kızdım ona, sebebini söylemedim, süt verdim.
+> Sizin ayağınız hâlâ öyle sürüyor mu?
+- Sürüyor. Geldiğimde mumla çıkın yine.|4|Mumu kapının yanına koydum, çakmağı da yanına. Buzağı her akşam deniyor, artık kanmıyorum. Sizinki daha uzun şş.|f+
+- Buzağının adını değiştirecek misiniz?|3|Değiştirdik, Bulut dedik. Bakmıyor. “Toz” deyince koşuyor, bütün kasaba da koşuyor.|c+
+- Buzağı masraftır, çobana yollayın.|-2|Çoban bulundu, “benim öyle bir hayvanım yok” dedi. Ayıkken de saymayı bilmiyormuş. Bizde kaldı.|u+

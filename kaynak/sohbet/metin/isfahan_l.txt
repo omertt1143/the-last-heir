@@ -1,0 +1,63 @@
+# gun | 0 | Sepet siyaseti | 
+~ Sokaktan geçerken önüne, ipin ucunda bir sepet indi. Yukarıdaki pencerede {ad}, çenesini avucuna dayamış bakıyor.
+> Siz, evet, kaşınan bey. Sepetin içinde iki akçe var, karşıdaki pişmaniyeciden bana pişmaniye alın. Ferruh’u yolladım, adama lafa daldı. Şu an evlilik anlatıyor. Dördüncü baştan.
+- (Pişmaniyeyi al, sepete koy.) | 3 | (Sepet yarı yolda durdu.) Bir köşesi eksik. Bıyığınızda da bir köşe var. Uzaktan ne güzel suç işliyorsunuz.
+- Kaşınmıyordum, saçımı düzelttim. | 3 | Pencerenin altında mı? Kimin için? Kedi içeride, geçmiş olsun, görmedi. Ben gördüm.
+- Ferruh’u beklesin pişmaniye. | -2 | Peki. Sepeti çekiyorum. (Çok yavaş çekti, gıcırdata gıcırdata, bütün sokak size baktı.)
+> Şimdi listeyi okuyorum: bir limon, bir de dedikodu. Limon beş adım sağda. Dedikodu solda, çeşmede, yeşil örtülü olan. O bugün iki kere ağzını kapatarak güldü. Neye güldüğünü öğrenmezsem ölürüm, vebali boynunuzda.
+- (Çeşmeye git, su içer gibi dinle.) | 4 | (Döndüğünüzde pencereden beline kadar sarkmıştı.) Eltisi yufkayı sabunla mı açmış? SABUNLA? Durun, tutunayım. Bir daha söyleyin, köpürerek.
+- Limonu sepete, kendimi de sepete. | 4 | İp sizi çekmez. Limonu çekerken bile inliyor. Merdiven diye bir icat var ama annem merdivende. Bugünlük limon gelsin.
+- Başkasının sözünü taşımam. | -1 | Taşımayın, asil adam. Limon taşıyın. Sonra yukarı bakmayın hiç, çok asil durun orada.
+~ Sepet bir daha indi. İçinde yarım limon, tuzlanmış, bir de katlanmış kâğıt var. Yukarıda pencerenin kanadı aralık kalmış.
+> Hamal hakkı. Limonu yiyin, yüzünüzü göreceğim, bütün gün eğlencem bu. Kâğıdı köşeyi dönünce açın. Şimdi açarsanız pencereden saksı düşer. Bizim saksılar çok düşer, mahallede bilinir.
+- (Limonu yüzünü hiç bozmadan ye.) | 4 | Gözünüz seğirdi. Sol. (Alkışladı.) İki dilenci, bir kadı bozuldu o limonda. Yarın narlı getiririm, siz de aynı yüzü getirin.
+- (Kâğıdı hemen aç.) | 3 | Saksı! (Yalnız bir yaprak düştü.) “Yarın sakalsız tarafınızdan geçin, ışık orada iyi” yazmışım. Okudunuz. Beni rezil ettiniz sokakta.
+- Kâğıtta borç mu yazıyor? | 2 | Borç yazsa altına mühür basardım. Merak edin. Üç adım atın, köşe orada. Üç. Koşmayın, yahut koşun, eğlenirim.
+
+# nese | 12 | Hasta ziyareti | 
+~ {ad} yorganı çenesine çekmiş, yanağına un sürmüş, inliyor. Seni görünce tek gözünü açtı.
+> Perdenin arkasına! Çabuk! Halalar geliyor, üçü birden. Hasta değilsem “niye evlenmiyorsun” diyorlar, hastaysam ayva reçeli. Ayva reçeli iyi. (Ferruh’a.) Limonlu bezi alnıma koy. Islak olsun dedim, çorba olmasın.
+- (Perdenin arkasına geç, ayağını sakla.) | 4 | Çizmeniz dışarıda. Öteki. O da dışarıda. Kaç çizmeniz var sizin! (Halının ucunu üstüne attı, yattı, öldü.) Ahh…
+- Yalan söylemek yoruyor mu sizi? | 1 | Çok. Bakın ne kadar solgunum. (Yanağından un döküldü.) Bu yalan değil, tiyatro. Bilet reçel.
+- Halalarınızı üzmeyin. | -1 | Üzülmüyorlar, bayılıyorlar. Üç günlük konu ettim onlara. Asıl iyi olursam üzülürler.
+> (Halalar oturdu. Biri kocakarı ilacı sayıyor, biri aday.) Ahh hala, o kadının oğlu mu? Dişsiz olan mı? Ne yazık, tam bu ara gözlerim de görmüyor… (Perde kıpırdadı. Gözü sana kaydı, inlemesi gülmeye karıştı, öksürük yaptı.)
+- (Perdeden bir hayalet gibi inle.) | 5 | Hüüü mü o? (Üç hala üç ayrı duvara yapıştı.) Bu evin cini hala… damada karşı! Dişsizi hiç sevmez! (Yorganı ısırıyor, yatak sallanıyor.)
+- (Nefesini tut, kıpırdama.) | 2 | Yel, hala, yel. Pencere eski. (Biri perdeye yürüdü.) Hala, ayağım! Ayağım gidiyor! (Hala döndü.) Gelmedi, geldi. Gitti diye korktum.
+- (Çık, saygıyla selam ver.) | -2 | (Sessizlik. Sonra üç hala aynı anda konuştu.) Çok teşekkür ederim. Artık dişsizi arar oldum. Yedi yıl anlatacaklar bunu.
+~ Halalar gitti. Yatağın başında yedi kâse reçel sıralı. {ad} fırladı, saçında un, elinde kaşık.
+> Ganimet! Ayva, ayva, gül, ayva, ne bu, turp mu? Turp reçeli. Büyük hala beni sevmiyor. (Kaşığı doldurdu, sana uzattı.) Suç ortağının payı. Ağzınızı açın, turp olanla başlıyoruz.
+- (Aç ağzını, turpu yut.) | 4 | (Dikkatle izledi.) Yuttu. Kaşını oynatmadı. İşte böyle adama ayva verilir. (İkinci kaşıkta parmağı dudağınıza değdi, “un” dedi, un yoktu.)
+- Yanağınızda un kaldı. (Sil.) | 4 | Bırakın, yarın da lazım o. (Çekilmedi.) Peki, birazını silin. Bu yanağı silin. Ötekini kendim… yok, onu da siz silin, simetri.
+- Halalarınız iyi kadınlar. | 0 | İyiler. Reçelden belli, turp hariç. Ama ellerinde bir liste var, kırk damatlı. Sizi bilmiyorlar. Kendilerine söylemedim yani.
+
+# dert | 28 | Şakasız bir cümle | 
+~ {ad} pencerenin önünde, dizinde bir kâğıt. Yerde sekiz tane buruşturulmuşu var, kedi biriyle oynuyor.
+> Kedi, edebiyat eleştirmeni. Hepsini beğenmedi. En yakın arkadaşım Şiraz’a gelin gitti, mektup yazıyorum. Üç cümle yazdım. Üçü de kocasının kulaklarıyla ilgili.
+- Kulakları nasıl? | 3 | Rüzgârda yön değiştirir. Bakın, siz de güldünüz. İşte dert bu, ben anlatacaktım, güldürdüm. Hep böyle oluyor.
+- Uzak yol, yazmazsanız da anlar. | -1 | Anlamaz. Ben de anlamazdım. (Kediye döndü.) Bu da beğenmediğin gibi, değil mi, dördüncü sınıf.
+- Ne yazmak istiyordunuz aslında? | 4 | “Aslında” sevimsiz söz. (Kalemi çevirdi.) Gittiği gün arabaya bindi, ağladı, “bir şey söyle” dedi. Ben de “arabanın tekeri yamuk” dedim.
+> Teker yamuktu, ayrı. Ama son sözüm teker oldu. Kötü bir gün geçirince Ferruh’a söylüyorum, “içim sıkıldı” diyorum, adam karnını tutuyor gülmekten. Yüzüm mü böyle? Bakın yüzüme. Ciddiyim şu an. Komik mi?
+- Hayır. Güzel. | 4 | Soru bu değildi. (Kâğıdı yüzüne tuttu, üstünden gözleri görünüyor.) Yazın şunu bir yere. Soruyu yanlış cevaplayıp iyi not alan bir siz varsınız.
+- Burnunuzda mürekkep var. | 4 | VAR MI! (Sildi, yaydı.) Ben burada ruhumu döküyorum, burnum karagöz. …Tamam. Güldüm. İyi oldu, bir taş indi mideden.
+- Şaka yapmayın siz de. | -2 | Olur. (Yapmadı. İkinizin arasına kedi oturdu, o da yapmadı. Uzunca bir vakit çok sıkıcıydı.)
+~ Dokuzuncu kâğıt. Kalemi eline aldı, sonra senin eline verdi.
+> Siz yazın, ben söyleyeyim. Kendi elim kaçıyor. “Sevgili Mahru. Sen gidince pencereden…” Yazdınız mı? “…pencereden senin evine bakmıyorum artık. Çünkü bakınca…” Of. Tekere geri dönsem?
+- “Çünkü bakınca özlüyorum.” Yazdım. | 5 | (Okudu. Kulak, teker, hiçbir şey eklemedi.) Bu kadarmış. Dört kelimeymiş. (Başını bir an kolunuza koydu, kediyi de çekti üstünüze.) Mühürleyin çabuk.
+- Teker kalsın, altına da özledim yazın. | 4 | İkisi birden mi? “Teker yamuktu, seni özledim.” …Bu benim cümlem. Tam benim! Neden sizin ağzınızdan çıkıyor, casus musunuz?
+- Bana da şakasız bir şey söyleyin. | 3 | Size mi? (Düşündü, ağzını açtı, kapadı, kulaklarınıza baktı.) Kulaklarınız düzgün. Bu şaka değil. Bugünlük verebildiğim bu, sıkıştırmayın.
+
+# flort | 45 | Karşı duvar | f b
+~ Akşam, odada tek lamba var. Işığın önündeki her şey sokağın karşı duvarına dev gibi vuruyor. {ad} iki eliyle bir deve yapmış.
+> Karşı komşu bekliyor, her akşam bakar, çekirdeğiyle oturur. Dün deve doğurdu, alkış aldım. Bugün oyuncu eksik. Şu yastığa oturun. Orada burnunuz iki arşın çıkıyor, muhteşem.
+- (Otur, burnunla kuş yap.) | 3 | Leylek! Hazır leylek! (Karşıdan bir alkış.) Burun için size akçe ödemem lazım. Devenin üstüne konun, kibarca.
+- Komşu bizi böyle görür ama. | 2 | Bizi görmüyor ki, gölgeyi görüyor. Gölge kimseye ait değil. Mahkemede böyle diyeceğim, prova ettim, Ferruh ikna oldu.
+- Bu yaşta el oyunu mu? | -3 | Bu yaşta. Yetişkin bir deve bu, bakın hörgücü nasıl vakur. (Lambayı kıstı, deve küçüldü.)
+> Bakın şimdi. (Kendi yerinden kıpırdamadı, siz de öyle. Aranızda bir halı boyu yer var. Ama duvarda iki gölgenin elleri birbirine değiyordu.) Görüyor musunuz? Ben burada oturuyorum. Terbiyeli. O kız ne yapıyor öyle?
+- O adam da az değil. (Elini kaldır.) | 5 | (Duvardaki el, duvardaki yanağı okşadı. {ad} buradaki yanağına dokundu.) Garip. Isındı burası. Üç arşın öteden. Bir daha yapsın o adam.
+- Biraz geri çekileyim, düzelsin. | 0 | Geri çekilince daha da büyüdünüz. Kızı yuttunuz. Komşu ayağa kalktı, bravo, facia oldu.
+- Kıskandım şu gölgeyi. | 4 | Ben de! Kızda hiç utanma yok, tanımasam şikâyet ederim. (Yastığını bir karış ileri itti.) Işığı düzeltiyorum. Işığı.
+~ Yastık bir karış, sonra bir karış daha geldi. Karşıda çekirdek sesi kesildi. Lambanın fitili titriyor.
+> (Fısıltıyla, gözü duvarda.) Şimdi komşu ne olacak diye bakıyor. Ben de bakıyorum. Siz niye duvara bakmıyorsunuz? Oyun orada. Bana bakınca gölgenin yandan çıkıyor, bütün mahalle neye baktığınızı görüyor.
+- Görsünler. (Bakmaya devam et.) | 4 | (Şaka yapacaktı, ağzını açtı, bulamadı.) …Hay Allah. Bitti. Hiç şakam kalmadı. Sokakta söyleyin, bir tane bulan getirsin.
+- (Eğil, lambayı üfle.) | 4 | (Karşıdan bir “aaa!” sesi. Karanlıkta kısık kısık gülüyor, çok yakında.) Zalimsiniz. Komşu uyuyamaz bu gece. Ben de. Yakmayın daha.
+- Perdeyi çekin de adam yatsın. | 1 | Perdeyi mi? Gelir kapıya, parasını ister. (Çekti yine de. Gölgeler perdeye geçti.) Bakın, bize kaldılar. Ne yapacağız bunları?

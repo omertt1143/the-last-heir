@@ -1,0 +1,8 @@
+sonra 2
+> Islık çalmayı öğrendim!!! Bizde evde ıslık çalan paranın uçmasına sebep olur derler, onun için ahırda öğrendim, atlar çok sabırlı. Üç gün tükürdüm, dördüncü gün ses çıktı, at kişnedi, ikimiz de korktuk.
+> Sonra bir sığırcık aldım pazardan, kafesli. Akşam sofrada, boyarın amcası, iki papaz, hepsi oturmuş, kuş benim ıslığı çaldı. Hani siz kapıdan girerken çaldığınız o hava var ya, burnunuzdan, farkında bile değilsiniz. O işte! Baştan sona! Boyar “bunu bir yerden biliyorum” dedi. Çorbaya düşecektim.
+> Şimdi günde kırk kere çalıyor. Susturmak için üstüne örtü örtüyorum, örtünün altından çalıyor. Ben de örtüyü biraz geç örtüyorum. Hani zavallı hava alsın diye.
+> Üç kapik kayboldu sandıktan. Kuşu suçladık. Ben o parayla kuşa darı aldım, yani doğru sayılır.
+- Kuşa bir hava daha öğretelim mi?|3|Yarısını öğrettim, ikinci yarısını bilmiyorum, gelip tamamlayın. Kuş tam ortasında durup kapıya bakıyor. Ben de bakıyorum, ayıp olmasın diye.|f+
+- Atlara da darı alsaydınız, hocalar onlar.|4|Aldım! Havuç aldım! At ıslığı duyunca başını kapıdan çıkarıyor şimdi, ahırda bir ailem var.|c+
+- Kuşu bir komşuya verin, duyulmasın.|-2|Komşuya verdim. İki ev öteden duyuluyor. Ben de pencereyi kapattım, oldu mu.|u+

@@ -1,0 +1,8 @@
+sonra 2
+> Efendiler! Hanımlar! Yılan balığı! Bu mektup böyle başlıyor, çünkü bu hafta pazarda ilk ücretimi aldım, tütsülü.
+> Balıkçı kadının sesi gür ama sözü yok, bütün gün “balık, balık” diye bağırıyordu. Kulağına bir cümle bıraktım. Şimdi “Turnam uyanık, kocam uyuyor!” diye bağırıyor, tezgâhı öğleye varmadan boşalıyor. Kocası da uyandı, yılan balığını o getirdi.
+> Ertesi sabah kapıya turpçu geldi, sonra bileyci, sonra kilisenin önünde mum satan kadın. Mumcuya “Karanlıkta herkes güzel, inanmayan mum alsın” yazdım. Rahip kaşlarını çattı, iki mum aldı.
+> Dün gece hepsinin arasına sizin için de bir satır yazdım. Pazarda bağırılacak söz değil, ancak kulağa söylenir. Buraya koymuyorum. Koyarsam gelip sormazsınız.
+- Sormaya geliyorum, kulağım hazır.|4|Kulağınız hazırmış! O satırı üç kere değiştirdim, her seferinde biraz daha kısaldı, biraz daha yakından söylenmesi gerekti.|f+
+- Bileyciye ne yazdınız?|3|Bileyciye “Bıçağınız kör, kaynananız değil” yazdım. Kaynanalar güldü, bıçaklar sıraya girdi. Turpçu kıskanıyor, onunki daha kafiyesiz.|c+
+- Bir hanıma pazar bağırtısı yakışır mı?|-2|Yakışıyormuş, balıkçı da öyle dedi. Size bir dilim yılan balığı ayırmıştım. Cevabınız gelince kediye söz hakkı verdim.|u+

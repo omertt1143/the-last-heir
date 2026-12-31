@@ -56,7 +56,7 @@ with basla('/tmp/salon',W,H) as t:
     for i in range(8):
         J("(i)=>{const A=__as9.A9(),s=A.sv['l:smolensk'];s.gonul=70;s.risk=5;s.son=-9;s.hamile=null;S.gun+=3;S.aw={tip:'kisi',key:s.key};const a=__mk61.ac;__mk61.ac=(k,o,b)=>b(true);__as9.eylem('bulus',s.key);const y=[...document.querySelectorAll('#sl79 footer button')];(i===7?y.find(b=>b.textContent.includes('Bahçe')):y[0]).click();__mk61.ac=a}",i);pg.wait_for_timeout(60);gor.append(yaz());kot+=J(SIGMA)
         if i==2:t.sh('15bulusma')
-        J("(i)=>document.querySelectorAll('#sl79 footer button')[i%3].click()",i);kot+=J(SIGMA);J("()=>document.querySelector('#sl79 footer button').click()")
+        J("(i)=>document.querySelectorAll('#sl79 footer button')[i%3].click()",i);kot+=J(SIGMA);J("()=>{for(let n=0;n<9;n++){const b=document.querySelectorAll('#sl79 footer button');if(!b.length)break;b[0].click()}}")
     ol('8 buluşma sahnesi, tekrarsız ve sığıyor',len(set(gor))==8 and not kot,kot[:5])
     ol('buluşma sonrası hanımın ekranına dönülür',J("()=>S.aw&&S.aw.tip==='kisi'"))
     J("()=>{const s=__as9.A9().sv['l:smolensk'];s.son=-9;s.gonul=70;const a=__mk61.ac;__mk61.ac=(k,o,b)=>b(false);__as9.eylem('bulus',s.key);[...document.querySelectorAll('#sl79 footer button')].find(b=>b.textContent.includes('Bahçe')).click();__mk61.ac=a}");ol('oyunu kaybeden yakalanır',J("()=>S.aw&&S.aw.tip==='yakala'"))

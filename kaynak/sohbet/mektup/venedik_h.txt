@@ -1,0 +1,8 @@
+sonra 2
+> Bugün edebiyat tarihine geçtim, gondolda.
+> Bizim gondolcu Ariosto söyler, herkes söyler, ama o ikinci kıtada bir mısrayı yutuyor. Üç yıl dayandım. Bu sabah düzelttim. “Signora, ben böyle öğrendim” dedi. “O zaman eksik öğrendin” dedim, mısrayı söyledim. Yalnız asıl mısra o an aklıma gelmedi. Kendim uydurdum.
+> Akşam oldu, bizim gondolcu ötekine öğretmiş, o da karşı kıyıya. Pencereden dinliyorum: bütün kanal benim mısramı söylüyor, Ariosto diye. Suçluyum ve hiç bu kadar mutlu olmadım.
+> Mısra şu: “Çizmesi ıslak geldi, halıma basıp gülümsedi.” Halımdaki izi hizmetçi sildi. Siz de o gün gülümsemiştiniz. Bunlar iki ayrı bilgidir, birleştirmek okura kalır.
+- Okur birleştirdi. Halıya yine basacağım.|4|Halıyı kaldırttım, taşa basın. Taş daha geç kuruyor.|f+
+- Ariosto duysa ne derdi?|3|Kıskanırdı, sonra çalardı. Usta olduğunu oradan anlarız.|c+
+- Gondolcuya doğrusunu söyleseydiniz.|-1|Söyledim. “Signora’nınki daha iyi” dedi. Gerçeği sevmem, bu sefer hariç.|u+

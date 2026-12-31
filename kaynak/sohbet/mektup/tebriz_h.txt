@@ -1,0 +1,8 @@
+sonra 2
+> Dama çıktım. Karı kürüyecektim, torunum merdiveni tutacaktı. Torunum bir kedi gördü. Merdiven bir yana, ben bir yana. Öğleden ikindiye kadar damda oturdum, kimseye seslenmedim, gururum var.
+> Fena da olmadı. Bütün Tebriz ayağımın altındaydı, kimin turşusu çok, kimin bacası eğri, hepsini gördüm. Sonra yolda bir atlı belirdi. Omuzlarından sizi sandım. Kalktım, örtümü salladım, iki kolumla. Öyle iki kere de zıpladım, dam kaymış, bereket.
+> Vergi memuruymuş. Adam da bana el salladı. O gün bugündür kapıdan geçerken eğilip selam veriyor, geçen ayın vergisini de eksik yazmış.
+> Kocam “memur niye bu kadar kibar” diyor. Siz bir an önce gelin de ben kimi salladığımı bileyim. Dama çıkmasını da artık öğrendim, inmesini değil.
+- Geliyorum. Damda kalın, ben indiririm sizi.|4|Merdiveni kendim devirdim sabahtan, haberiniz olsun. Kolay inmem. Kollarınızı da görmüş olurum, omuzlarınızda yanılmıştım bir kere.|f+
+- Üşümediniz mi o kadar vakit?|3|Üşüdüm. Akşam burnum nar gibiydi. Torunum özür diye kediyi yatağıma getirdi. Kedi de ısıttı doğrusu, şimdi ikisine de kızamıyorum.|c+
+- Vergi memurunu görünce ne yaptınız?|0|Ne yapacağım, sallamaya devam ettim. Yarısında bırakılır mı, ayıp olur. Siz de hiç kıskanmadınız, onu da not ettim.|u+

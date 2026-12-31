@@ -1,0 +1,7 @@
+sonra 4
+> Köyün birinde kızağın kızağı kırıldı! Ayağı yani! Mahsur kaldık, bir gün, bir gece, bir demircinin evinde, on bir kişi bir fırının üstünde yattık!
+> Demircinin karısı beni saraydan gelen hanım sandı, bana kaz tüyü yastık verdi, arabacıya çuval. Gece değiştirdim, sabah arabacı “bu ne güzel çuval” diye uyandı. Akşam herkes bir hüner gösterecekti. Ben ne yaptım bil! Sarayda dizilme nasıl olur, onu oynadım! Yüzüğü kürek verdi, çar olarak keçiyi seçtik. Keçi beni beğendi. Beğendi, eteğimi yedi!
+> Sonra “senin yavuklun var mı” diye sordular. Var desem yalan, yok desem… Ağzıma koca bir turta tıktım, uzun uzun çiğnedim. Hâlâ çiğniyorum sayılır.
+- Bir dahakine turtayı yut, adımı söyle.|6|Yuttum! Boğazımda kaldı! Arabacı sırtıma vurdu! Adını öksürerek söylemiş oldum, sayılır mı?|f+
+- Keçinin zevki çarınkinden iyiymiş.|5|Eteğimin yarısı onda. Çar bir mendil bile vermemişti!|f+
+- Eteği yamat, üşürsün.|3|Yamattım. Demircinin karısı yamaya çiçek işledi. Şimdi yama güzel, etek çirkin duruyor.|c+

@@ -1,0 +1,63 @@
+# gun | 0 | Üç tuz | 
+~ Gece. Ocak kısık. {ad} havanda kaya tuzu dövüyor. Atı Tiha yarım kapıdan başını sokmuş, dinliyor.
+> Otur. Gürültüye bakma, bitecek. Şurada üç çanak var. Üçü de tuz. Üçü de başka yer. Dilin iyiyse söyle, hangisi nereden.
+- (Birincinin tadına bak.) Bu acımtırak. | 3 | Göl tuzu. Güneşte kurur. Ucuz. Turşuya iyi, yaraya kötü. Bildin sayılır.
+- Hepsi tuz işte. | -2 | Hepsi at da dört ayak. (Havana döndü.) Tiha duydu bunu.
+- Senin parmağındakinden tadayım. | 4 | (Tokmağı tutan eli durdu. Parmağına baktı.) Bu kaya tuzu. Sert. …Çanaktan al. Şimdilik.
+~ Tokmak ağır, bileği yorulmuş. Bir an duvara dayandı. Alnına bir tuz tanesi yapışmış, ocakta parlıyor.
+> Kadınlar sorar, neden gece döversin diye. Gece ses az. Taşın çatladığını duyarım. Gündüz horoz var, komşu var, laf var. Al tokmağı. Yavaş vur. Dinle.
+- (Vur, kulağını havana eğ.) | 4 | Duydun mu? Çıt. O damar. Şimdi yanından. (Başı başına yaklaştı, aynı çıtı bekliyorsunuz.) Fena değil elin.
+- (Alnındaki tuzu al.) Bu kaçak kalmış. | 4 | (Gözünü kırpmadı.) Yerine koy. (Sonra dudağının kenarı oynadı.) Tane tane satıyorum ben onu.
+- Bir kerede kırarım. (Bütün gücünle indir.) | 0 | (Tuz ocağa, saçına, Tiha’nın burnuna sıçradı. Tiha aksırdı.) Kırdın. Şimdi yerden topla.
+> (Tozu eledi, küçük bir bezin içine bir avuç koyup bağladı.) Yol için. Ete bas, üç gün dayanır. Kuyruğunu uzun bıraktım düğümün. Eldivenle de çözülür.
+- Kaça bu? | 0 | Tuzcuya sorarsan üç kopek. (Bezi önüne itti.) Ben o an tuzcu değildim. Al.
+- Bitince yine gelirim. | 3 | Az koydum. (Ocağa bir odun attı, sırtı sana dönük.) Bilerek.
+- Düğümü çözerken seni düşünürüm. | 4 | Zor çözülür. (Düşündü, bezi geri aldı, bir düğüm daha attı.) Şimdi daha zor.
+
+# nese | 12 | Bardağın altı | 
+~ Tiha’nın ahırında ters çevrilmiş bir fıçı, üstünde bir tahta bardak, iki zar. {ad} karşına çöktü, yüzünde hiçbir şey yok.
+> Zarı atarım, ben bakarım, sen bakmazsın. Sayıyı söylerim. İnanırsan geçer, inanmazsan bardağı açarsın. Bahis kuru üzüm. Bende kırk tane var. Sabah yirmi idi.
+- Yirmisini kimden aldın? | 3 | Nalbanttan. Karısından da. Bir de papazdan. Papaz üzüme üzülmedi, yalan söylediğime üzüldü. Yedi zaten çoğunu.
+- Yüzünden anlarım ben. | 2 | Anla. (Yüzü duvar. Duvarda bir çivi olsa ondan daha çok şey anlatırdı.) On iki.
+- Zar günah değil mi? | -1 | Üzüm değil. (Bardağı kapattı.) İstersen sen Tiha’nın yanında dur. O da oynamaz.
+> On bir. (Bardağı parmağıyla sana doğru bir karış itti. Ocağa bakar gibi bakıyor sana.) Az önce de on bir dedim. Ondan önce de. İnanıyor musun?
+- İnanıyorum. Sen söyledin diye. | 4 | (Bardağı kendi açtı. Bir ile iki.) Üç. Böyle inanılmaz. (Üzümlerini almadı ama. Bir tane de kendinden ekledi.)
+- Aç! (Bardağı kaldır.) | 3 | (Beş ile altı.) On bir. Üçü de doğruydu. (Üzümleri tek tek önüne çekti, birini atının diline koydu.) Yalan pahalı. Az kullanırım.
+- Hile var bunda. | -3 | Zarları al. Senin olsun. (Ayağa kalktı, eteğinden samanı silkti.) Tart, bak, geri getirme.
+~ Üzümler bir o yana bir bu yana gitti. Mum yarıladı. Son elde fıçının ortasında tek üzüm kaldı.
+> Son. Zarsız. Ben bir şey söylerim, sen doğru mu yalan mı dersin. (Bardağı ters çevirip üstüne elini koydu.) Bu gece kapıda ses duydum, sen olmasan kızardım.
+- Doğru. | 4 | (Uzun durdu, üzümü önüne itti.) Aldın. (Sonra yüzü birden dağıldı, güldü, kısa, bir kere. Tiha başını kaldırdı.)
+- Yalan. Sen kızmazsın, tırpanı alırsın. | 4 | (Dişleri göründü. Kapının ardındaki tırpanı ayağıyla biraz daha geriye itti.) Bildin. Bunu bilen az.
+- Bilmem, yorumsuz. | -1 | Yorumsuza üzüm yok. (Üzümü ağzına attı, çiğnedi, sana bakarak.) Tatlıymış.
+
+# dert | 45 | İki kişilik lapa | 
+~ {ad} ocaktan bir tencere indirdi. Masada bir kaşık var. Tencerede bir kaşığa göre çok lapa var.
+> Hep böyle oluyor. Bir avuç koyuyorum. Elim ikinciyi de atıyor. Bakıyorum, iki kişilik. Atıyorum olmaz, yiyorum olmaz. Tiha’ya veriyorum. Şişti hayvan.
+- Bir kaşık daha koy, ben açım. | 4 | (Raftan bir kaşık aldı, eteğine sildi, bir daha sildi.) Tozluydu. (Masaya koydu, yerini düzeltti, yarım parmak.) Ye.
+- Ölçü kabı kullan. | -2 | Kullandım. Kabı da iki kere doldurdum. (Kapağı kapattı.) Kap değil iş.
+- Tiha da şikâyetçi değil hani. | 3 | Değil. Çanağı kendi getiriyor artık, dişiyle. Dün önüme bıraktı, vurdu yere. Han mı burası, dedim.
+> Kocam tuzsuz severdi. Düşün. Tuzcunun evinde. Ben de ayrı kaba tuzlardım kendiminkini. Şimdi hepsini tuzsuz pişiriyorum yine. Sonra oturup kendi evimde tuzluğu arıyorum. (Güldü sayılır.)
+- (Sus, tuzluğu önüne koy.) | 4 | (Bir tutam aldı, lapaya serpti, karıştırdı.) İyi yaptın. Laf koysan yutamazdım.
+- Bu lapaya bir de soğan ister. | 3 | Soğan mı? (Tencereye baktı, sonra kirişe asılı örgüden bir baş kopardı.) O sevmezdi. Ben severdim. Doğra bakayım.
+- Artık onu unutman gerek. | -4 | (Kaşığı bıraktı.) Gerek. Tuz da gerek, odun da. (Tencereyi Tiha’nın çanağına boşalttı, hepsini.)
+~ Yediniz. Soğan ikinizin de gözünü yaşartmış. Tencere bu sefer sıyrıldı, dibi göründü.
+> Boş. (Tencereyi eğip baktı, içine bir de parmağını sürdü.) Kaç zamandır dibini görmemiştim bunun. Çizik varmış. Tiha aç kaldı bu gece. (Tiha yarım kapıya bir tekme attı.) Duydun, sövüyor.
+- Yarın ölçüyü değiştirme, gelirim. | 5 | İki avuç yani. (Çanakları üst üste koydu, birbirinin içine.) Söz verme. Gel yeter. Gelmezsen de Tiha var, suratsızdır.
+- Bulaşığı ben yıkayayım. | 3 | Yıka. (Yanına geldi, bezle bekledi. Verdiğin her çanağı iki kere kuruladı, yavaş yavaş.) Üç çanak az oldu.
+- Afiyet oldu, geç oldu, kalkayım. | 0 | Kalk. (Senin kaşığını rafa koyacaktı, vazgeçti, ötekinin yanına bıraktı.) Yol kaygan, sağdan git.
+
+# flort | 28 | Mumu söndür | f b
+~ Konuşurken {ad} birden mumu üfledi. Oda kapkara. Yalnız Tiha’nın soluğu duyuluyor duvarın ardından.
+> Korkma. Bir şey göstereceğim. Yani göstermeyeceğim. Karanlıkta iyiyim ben. Herkes kör olur, ben açılırım. Olduğun yerde dur. Beni bul.
+- Yakala diyorsun yani. | 3 | Bul dedim. (Ses soldan geldi. Sonra sağdan.) Yakalamak gürültülü olur. Çizmen konuşuyor, çıkar onu.
+- (Kıpırdama. Dinle.) | 4 | Akıllı. (Çok yakından.) Çoğu kollarını açıp yürür, rafı devirir. Sen bekliyorsun. Bekleyen adam zor. Zor iyidir.
+- Yak şunu, bir yerimi kıracağım. | -2 | (Çakmak taşı, bir kıvılcım, mum.) Yandı. Sağlam mısın? Sağlam. İyi.
+> Dinle. Ocak nerede? Isısı yüzünde. Kapı nerede? Soğuk çizgi, ayak bileğinde. Ben neredeyim? (Durdu.) Benim kokum var. Söyle nasıl.
+- At, duman, biraz da tuz. | 4 | Doğru. Süslemedin. (Bir adım geldi, tahta çıt demedi.) Seninki yağmur. Yağmıyor bugün, yine de yağmur.
+- Ekmek kokuyorsun. | 1 | Ekmek masada. Masayla konuşuyorsun. (Karanlıkta kısacık bir gülüş, sağ yanında.) Buradayım ben. Dön.
+- Isıdan bildim: sol yanımdasın. | 4 | (Hiçbir şey demedi. Omzu omzuna değdi. Ne zamandır oradaydı, bilmiyorsun.) Ocak öbür yanda. Bilmişsin.
+~ Elin havada bir eldivene değdi. Eldiven kendi kendine geri çekildi, sonra aynı yere eldivensiz döndü.
+> Buldun. Oyun bitti. (Elini vermiş duruyor, mumu yakmaya davranan yok.) Yakayım mı? Mum pahalı. Az kaldı zaten. Yakmayalım bence.
+- (Yüzünü parmaklarınla ara.) | 5 | Alın. Kaş. O burun, soğuktur. (Parmağın dudağına gelince konuşmayı kesti. Sıcaktı, nefesi avucuna doldu.)
+- Mum almaya para yok, haklısın. | 4 | Yok. (Çekmecede bir kutu mum olduğunu ikiniz de biliyordunuz, akşam sen getirmiştin.) Hiç yok.
+- Yak, yüzünü göreyim. | 1 | (Yaktı. Gözünü kıstı ışıktan, yanakları kırmızıydı, soğuktan değil.) Gördün. Şimdi söndürüyorum. Bakması bana kalsın.

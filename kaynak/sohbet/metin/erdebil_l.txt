@@ -1,0 +1,63 @@
+# gun | 0 | Turşu küpü | 
+~ {ad} bir küpün başında, kolu dirseğe kadar sirkenin içinde. Seni görünce öteki eliyle çağırdı.
+> Tam vaktinde geldiniz! Eliniz temiz mi? Büyük mü? Gösterin. Oh, maşallah, ikisi de var. Turşunun üstüne taş koyacaktım, taşımı kediler devirdi, sirkenin dibinde. Şimdi taş siz olacaksınız.
+- (Kolunu sıva, küpe daldır.) Bastırıyorum. | 4 | Bastırın! Hıyarlar kaçar, uyanıktırlar. İyi taşsınız siz. Taşların çoğu geç kalır.
+- Ben gidip dereden temiz bir taş bulayım. | 2 | Gidin gelin, akşam olur, hıyar yüzer, ben ağlarım. Ağlamam da, bir tanesini yerim. İki.
+- Bu kaftanla mı? Kolum sirke kokar. | -1 | Kokar, evet. Güzel kokar. Kaftanınıza bir şey olmasın aman, ben öteki kolumu da sokarım.
+> (İki kol aynı küpün içinde, kafa kafaya.) Şimdi kımıldamayın. Ben sarımsak sayacağım. Dokuz, on… O sarımsak değil. O sizin parmağınız. (Yine de bir daha yokladı.) On bir.
+- Sayın bakalım, bende beş tane var. | 1 | Kafam karıştı, kaça geldiydik? Turşucuyla hesap edilmez, baştan alıyorum. Sarımsaktan başlıyorum bu sefer.
+- Bu parmak kalsın, sarımsak çıksın. | 4 | (Küp fokurdadı, gülmekten sallanıyordu.) Kalsın! Kırk gün kalırsa tadı da çıkar!
+- Sarımsağı biraz fazla koymadınız mı? | 0 | Fazla sarımsak diye bir şey yok. Az komşu diye bir şey var, onlar da kokudan taşındı.
+~ Taş dipten çıktı, yerine kondu. Kolların ikisi de pembeleşmiş, ikisi de aynı kokuyor.
+> Kırk gün kimse açmayacak bunu. Ben de açmayacağım. Bakın, ip bağladım, düğümü siz atın. Çünkü ben kendi düğümümü çözüyorum, geçen sene dokuzuncu gün çözdüm.
+- (Düğümü çok sıkı at.) Kırkıncı gün gelirim. | 5 | Gelin! Gelmezseniz dişimle açarım! (Düğüme baktı, sonra kokusunu içine çekip koluna baktı.) Yıkamayın o kolu, kaybolursanız kedi bulur.
+- Gevşek attım, belki dokuzuncu gün yine… | 3 | Siz var ya siz… Dokuzuncu gün iki kaşıkla bekliyorum. Kimseye demeyin. Kaşıklar da bilmesin.
+- Mahnaz atsın, o daha ciddidir. | 1 | Ciddidir, doğru. Bir düğüm attı üç yıl evvel, o küp hâlâ kapalı. İçinde ne var, unuttuk.
+
+# nese | 12 | Bağlı gözle | 
+~ Gözünde bir mutfak bezi var. Önünde altı küçük kâse, çevresinde yamaklar, her biri bir bakır para koymuş.
+> Kim o, yeni biri geldi! Ayağı ağır, çizmeli, bir de at terlemiş. Hoş geldiniz! Gözüm bağlıyken ne verirlerse biliyorum. Beşi bildim. Altıncıyı siz verin, paraya siz de girin!
+- (Cebinden kuru üzüm çıkar, ver.) | 3 | (Bir kere çiğnedi.) Üzüm. Yol üzümü. Üç gündür cebinizde, bir de anahtarla yatmış. Paralar bana!
+- (Boş kaşık uzat.) | 4 | (Yaladı, durdu.) Hiç. Ama tahta hiç, ceviz ağacı. Dün bununla ayran karıştırılmış! Hileci misafir, hoşuma gitti!
+- Yamaklarla çene yarıştırmak size düşer mi? | -2 | Yamaklar şikâyet etmedi, bir tek parasız kaldılar. Siz buyurun köşeye, orada bir minder var, o da sıkılıyor.
+> Sizi de kokudan bilirim artık. Bakın, sıraya girin hepiniz, ses yok! (Bezi düzeltti, elini öne uzattı, yamakları tek tek geçti, sonuncuda burnunu kırıştırdı.) Hah.
+- (Nefesini tut.) | 3 | Nefesini tutan bu! Yamak nefes tutmaz, yamak kıkırdar. Tuttunuz da kalbinizi duydum, onu da tutaydınız.
+- Ne kokuyorum? | 4 | Eyer kokuyorsunuz. Yağmur, biraz da… (Bir daha kokladı, bu sefer uzun.) Onu bulamadım. Karanfil değil. Bekleyin, bulacağım.
+- Kapıda pilavcı var diyeyim de kandırayım. | 1 | Olmaz! Pilavcı olsa ben daha evvel duyardım, o iş bende kulakla değil ruhla.
+~ Yamaklar paraları önüne yığdı, dağıldılar. Bezi hâlâ gözünde, eli hâlâ senin yakanda.
+> Gittiler mi? Gittiler. Bezi çözmem lazım. Lazım da, düğüm arkada, ellerim de… ellerim dolu. Yakanızla dolu yani.
+- (Bezi yavaşça çöz.) Buyurun, benim. | 4 | (Göz kırptı ışığa.) Sizmişsiniz. Biliyordum. Bilmesem bu kadar yanaşmazdım, ben onu bileyim, siz bilmeyin.
+- Biraz daha kalsın, kokuyu bulun önce. | 4 | (Burnu boynuna değdi, geri kaçtı.) Buldum! Söylemem! Söylersem herkes sizi koklar, sıraya giremem!
+- Kazandığınız paraları paylaşalım mı? | 0 | Paralar nohuda gidecek, sözüm var. Yakanızı da bırakıyorum, sanki o da nohutluymuş.
+
+# flort | 28 | Yarım tabak | f b
+~ {ad} bir tabak pilavın karşısında oturuyor. Pilav soğumuş, yarısı duruyor. Seni görünce ayağa fırladı.
+> Durun orada! Şu tabağı görüyor musunuz? Yarım! Ben yarım tabak bırakmam. Annem anlatır, memeden sonra da ağlarmışım. Mahnaz alnıma baktı, dilime baktı, sonra güldü, çıktı. Neye güldü?
+- Neye gülmüş olabilir ki? | 3 | Bilmiyorum! Bilmiyormuş gibi de bakmayın! “Dün kim geldiydi?” dedi, öyle güldü! Dün siz geldiydiniz!
+- Tuzu mu kaçmış? Bir bakayım. | 1 | Tuzu yerinde! Siz geldikten sonra kaşığı ağzıma değil kulağıma götürmüşüm. Tuzun bunda günahı yok.
+- Fena mı, biraz hafiflersiniz. | -4 | (Tabağı kendine çekti, kaşığı da.) Bitirdim sayın. İştahım geldi, sağ olun. Bir tek onu getirdiniz.
+> Hesap yaptım. Sabah börek yedim, iyiydim. Öğlen kapı çaldı, siz sandım, bir şey oldu şuramda. (Elini midesine koydu, sonra biraz yukarı kaydırdı.) Burası mide değil. Burada ne var?
+- (Elini elinin yanına koy.) Bakalım. | 4 | Çarpıyor, değil mi? Koştum ben, ondan. Nereye mi koştum? Otururken koştum işte, üstüme gelmeyin!
+- Orada bir misafir var galiba. | 4 | Misafir! Haber vermeden gelmiş, yerleşmiş, bir de iştahımı yemiş! Kaç gün kalacak, onu söyleyin!
+- Hazımsızlıktır. Rezene kaynatın. | 0 | Kaynattım, içtim, kapı çaldı, bardağı düşürdüm. Rezenenin yapacağı bu kadarmış.
+~ Tabağı ikinizin arasına itti. Tek kaşık var. İkiniz de kaşığa bakıyorsunuz.
+> Şöyle yapalım: bir kaşık siz, bir kaşık ben. Benimki geçerse hastalık sizdendir, ilacı da. Yalnız ben yerken bana öyle bakmayın. Bakın aslında, deney bu.
+- (Gözünü ayırmadan bir kaşık ye, uzat.) | 5 | (Yedi. Yanağı kıpkırmızı.) Geçti. Yani indi. Yani hastalık geçmedi! Sabah akşam bir kaşık, aç kapıyı çalın!
+- İlaçsam pahalıyım, bilesiniz. | 3 | Ne isterseniz! Yarısını veririm! Tabağın yarısı zaten ortada duruyor, neyi pazarlık ediyoruz biz?
+- İki kaşık bulalım, daha rahat. | -1 | Dolapta kırk kaşık var. Kırkı da görünmesin diye peşkirle örttüm az evvel. Getireyim de rahat edin.
+
+# dert | 45 | Badem şekeri | 
+~ Raftan bir kutu indirdi, yanına bir tane daha, sonra dört tane daha. Hepsi ağzına kadar badem şekeri.
+> Buyurun! Yiyin! Çok yiyin! Annem ayda bir gelir, her gelişinde bir kutu getirir. Ben badem şekerini sevmem. Dünyada sevmediğim tek yemek. Bir tek onu getirir kadın.
+- Neden söylemiyorsunuz ona? | 1 | İlk seferinde “çok severim” dedim. Karşımda öyle dik oturuyordu ki. O gün bugündür seviyorum işte, altı kutu!
+- (Bir avuç al, ağzına at.) | 4 | Hah! Bir de cebinize! Siz bana bu akşam rafın yarısını boşalttınız, kahramansınız, dişleriniz sağ mı?
+- Hediye ayıplanır mı, bir tane yiyiverin. | -1 | Yerim. Her seferinde yanında bir tane yerim, gözüne baka baka. Bir de siz yedirmeyin.
+> Tuhafı şu: Ben burada büyüdüm, o evde. Kız kardeşimin ne sevdiğini bilir, soğanı ayırır ona. Benimkini bilmez. Minderin ucuna oturur, yeleğini çıkarmaz. “İyi misin?” der. “İyiyim” derim. Sonra ikimiz de kutuya bakarız.
+- O da sizin neyi sevdiğinizi merak ediyordur. | 3 | Eder mi? (Bir şekeri tırnağıyla kazıdı.) Geçen sefer tabağıma çok baktıydı. Ben de saklıyor sandım kendini. Bakıyormuş demek.
+- Gelecek sefere yanınızda ben de otururum. | 4 | Siz mi? Annemle! (Güldü, sonra ciddi ciddi düşündü.) Yeleğini çıkarttırırsınız siz ona. Çok ısıtıyorsunuz ortalığı.
+- Aldırmayın, siz neşeli insansınız. | 0 | Neşeliyim ya. Onun yanında da neşeliyim. O gidince bir tencere bir şey yapıyorum, ne yaptığıma bakmadan.
+~ Boş bir kâğıt çıkardı, iki kere katladı, sonra bir şeker kutusunun kapağına bastırdı.
+> Karar verdim. Kutunun birini boş yollayacağım, içine de yazacağım: “Ekşi elma, anne.” O kadar. Çok mu kısa? Üç gündür bunu yazıyorum, iki tepsi baklava yedim yazarken.
+- Altına bir şey ekleyin: “Yeleğini de çıkar.” | 5 | (Kahkaha attı, bir yandan burnunu sildi.) Yazdım! Yazdım, geri alamam! Ah, bir de size sarılacaktım, elim mürekkep.
+- Kısa iyi. Ben götürürüm. | 4 | Götürür müsünüz? Kapıda sizi görünce ne sanacak… (Durdu.) Sansın. Ekşi elmayı sorarken onu da sorar, işimiz var.
+- Bir de “bademi sevmem” yazın, bilsin. | 1 | Yok, onu yazmam. O kadar yolu altı kere taşımış. Bademi siz yersiniz, bitti gitti, o sır mezara kadar cebinizde.

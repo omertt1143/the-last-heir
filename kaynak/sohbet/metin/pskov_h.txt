@@ -1,0 +1,63 @@
+# sofra1 | 0 | Hangi kuş | sofra
+~ Hanım tek kelime etmeden seni izliyor. Başı hafif yana eğik. Çorban bitti, o hâlâ bakıyor.
+> Kusura bakmayın. Alışkanlık. Yeni gelen olunca önce türünü bulurum. Otururken sırtınızı duvara verdiniz. Ekmeği iki kere kolladınız. Sık uçmuş, az konmuş bir şeysiniz.
+- Neymişim peki, buldunuz mu? | 3 | Leylek sandım, bacak uzun. Leylek bu kadar bakınmaz. Acele etmem, bir kış yanlış yazdım birini, hâlâ utanırım.
+- Siz hangi kuşsunuz hanımım? | 4 | Ben mi? (Elindeki kaşık durdu.) Ben hep yerden bakanım. Yazılmamışım. Bir tahmininiz olursa söylersiniz, alçak sesle.
+- Sofrada insana böyle bakılmaz. | -2 | Doğru. (Gözünü tuzluğa çevirdi, tuzluğa da aynı öyle baktı.) Kuş hiç söylemezdi, ondan alışmadım.
+~ Lord surun mazgallarını anlatıyor. Pencerede bir serçe var. Hanım ekmek kırıntısını masanın kenarına dizdi.
+> Serçe her akşam bu vakitte gelir. İçeri girmez. Bir karış yaklaşır, düşünür. Bugün iki karış uzakta durdu, sizin yüzünüzden. Kıpırdamazsanız gelir. Nefesi de yavaş alın.
+- (Kıpırdamadan otur.) | 4 | (İkiniz de taş gibi durdunuz. Serçe kondu, aldı, gitti.) İyi durdunuz. Lord kaç kıştır duramadı. (Sonra o da nefesini bıraktı.)
+- Nefesimi serçe için mi tutuyorum? | 3 | Serçe için başladınız. (Kırıntıları süpürdü, birini sizin önünüze bıraktı, yanlışlıkla olmayabilir.)
+- Kedi alın, serçe derdi kalmaz. | -3 | (Kırıntıları avucuna topladı. Pencereyi kapattı, mandalını indirdi.) Şimdi buldum türünüzü. Söylemeyeyim.
+> Bir şey sormam gerek, hepsine sorarım. Kışı nerede geçirirsiniz? Dönüşte aynı yoldan mı geçersiniz?
+- Geçen yıl başka yoldandı. Artık bu yoldan. | 4 | (Kuşağından küçük bir kurşun çıkardı, peçetenin kenarına bir çizik attı.) Not aldım. Yalnız göreve ait bir çizik bu.
+- Nerede ocak varsa orada. | 2 | Kırlangıç. Olabilir. Kırlangıç ahıra da yapar, saraya da. (Ocağa bir odun attı, hiç gereği yoktu.)
+- Yol nereye götürürse, bağlanmam. | -1 | O zaman yalnız geçişiniz yazılır. Bir satır. Altı boş kalır.
+
+# sofra2 | 20 | Baykuş kim | sofra
+~ Dışarıda bir baykuş öttü. Lord hemen sustu. “Uğursuz” dedi, mumu düzeltti. Hanım çorbasına gülümsedi.
+> Uğursuz değil efendim. Kulaklı orman baykuşu, erkek. Karısını çağırıyor. O da cevap verir, daha incedir. (Dudaklarını büzdü, hiç kıpırdamadan bir “huu” çıkardı.) Böyle.
+- Bu ses sizden mi çıktı? | 3 | Hangi ses? (Çorbasını içti, yüzü dümdüz.) Dışarıdaki sustu bakın. Düşünüyor. Yeni bir hanım sandı.
+- Ben de cevap vereyim. Huuu! | 4 | (Kaşığı tıkırdadı.) O ördek. (Lord gülerken size eğildi.) Dudak daha yuvarlak. Daha… öyle, evet. Oradan çalışın.
+- Lordum haklı, içime ürperti geldi. | 0 | Kocama iki kişi oldunuz. (Pencereyi araladı, baykuşa anlaşmış gibi baktı.) Biz de iki kişiyiz.
+> Sesle bulurlar birbirlerini. Karanlıkta yüzün faydası yok. İki uzun, bir kısa. Bizim koruda her erkek başka öter, dişisi kendininkini bilir. Ben on altısını ayırırım.
+- İki uzun, bir kısa. Aklımda. | 4 | Baykuşlar için söyledim. (Bardağını sizinkinin yanına, tam bir parmak aralıkla koydu.) Gece yarısından sonra öterler daha çok.
+- On yedinci öterse tanır mısınız? | 4 | İlk gece dinlerim. İkinci gece yazarım. (Kulağının arkasına bir tutam saç attı.) Üçüncüde pencereye çıkarım, bakmak için.
+- Bu kadar kuş bilgisi neye yarar? | -3 | Hiçbir şeye. (Kocası “ben de öyle derim” diye masaya vurdu. Hanım bir daha ötmedi o akşam.)
+~ Baykuş yeniden öttü, bu sefer çok yakından. Lord yerinden sıçradı, şarabı devirdi.
+> Pencerenin önünde. Bacada belki. (Peçeteyi lekenin üstüne kapattı, gözü sizde.) Ne istediğini bilen bir hayvan. Bu kadar yaklaşan azdır.
+- Cevap alan yaklaşır. | 4 | (Bir kızarma, kulağından başladı, not alınacak bir kızarmaydı.) Şarap lekesi çıkmaz böyle. Tuz lazım. Tuzu uzatın.
+- Taş atıp kovalayayım mı? | -2 | Hayır! (Lordla aynı anda söylediler, biri evet diyordu.) Kimse bir şey atmasın benim bacama.
+- Ben yarın gece de dinlerim onu. | 2 | Dinleyin. Üstünüzü kalın tutun, baykuş dinlemek uzun iştir. Ben hep iki şal alırım yanıma. İki.
+
+# gizli1 | 60 | Yanlış baykuş | gizli
+~ Pelerininde yaprak, saçında çam iğnesi var. Epey geç kaldı, ama seni görünce kızan o oldu.
+> Siz ötmediniz mi? İki uzun, bir kısa! Cevap verdim. Öttü, verdim. Ağacın altında dört mum boyu konuştum. Sonra uçtu! Baykuşmuş! Sahici! Bana yakınlık gösterdi, ben de ona, çok ayıp oldu.
+- Kıskandım. Ne konuştunuz o kadar? | 4 | Ben “geldim” dedim, o “fare var” dedi galiba. (Çam iğnesini çıkardı, size verdi, alacağınızı biliyordu.) Kısmen anlaştık.
+- Ben de öttüm. Bir köpek geldi. | 4 | (Durdu, sonra ağzını kapatıp iki büklüm güldü.) Sesiniz… sesiniz hâlâ ördek! Ona bir köpek gelmesi bile iyi!
+- Bir daha söz kesişelim, ötmeyelim. | 0 | Daha doğrusu o. Vakit, yer, iki kelime. (Yaprağı eteğinden silkti.) Baykuş daha çok özenmişti, haksızlık olmasın.
+> İnsanlarla böyle değilim. Kuşta susarsın, yaklaşır. İnsanda susarsın, “kibirli” derler. Kadınlar bana “Kuş Hanım” diyor, iyilikle değil. Dokuz kadın bir odada gülüyordu, ben girince kestiler.
+- Yanımda susun. Ben yaklaşırım. | 5 | (Sustu. Yaklaştınız. Bir karış kala o da yaklaştı.) …Bu oldu. Kuşta bile bu kadar çabuk olmaz.
+- Neye güldüklerini sorsaydınız. | 1 | Sordum. “Horoza” dediler. Bana yardım olsun diye kuş söylemişler herhalde. O daha da kötüydü.
+- Kuş Hanım güzel ad, ben sevdim. | 3 | Siz söyleyince kanadı var. (Omzunu oynattı, alışkın olmadığı bir giysi dener gibi.) Bir daha söyleyin bakayım.
+~ Bir şalını senin omzuna attı. Ötekini kendine almadı, senin şalının ucuna girdi.
+> Yer kalmamış orada. Kalmış. Kıpırdamayın, ürkerim. (Yanağı omzunuzda, gözü açık.) Kalbiniz hızlı. Serçede böyle olur, avuçta. Serçe korkudan yapar. Siz neden?
+- Korkudan değil. | 3 | Biliyordum. Yazmak için sordum. (Elini tam oraya koydu, saydı, sonra saymayı bıraktı, belli oldu.)
+- Avucunuza düştüm de ondan. | 4 | Avuç sıkılmaz. Yarım kapatılır, böyle. (Eliniz elinin içinde kaldı.) Kapatmadım bakın. İsterseniz uçarsınız.
+- Yürüdüm, yokuştu. | -1 | Yokuş. Peki. (Şalın ucundan çıktı, soğukmuş, belli etmedi.) Yokuşu da yazarım. Ayrı sayfaya.
+
+# gizli2 | 72 | Defterdeki kuş | gizli
+~ Kucağında bir defter, elinde kurşun. Seni mumun öbür yanına oturttu, çenenden tutup ışığa çevirdi.
+> Böyle kalın. Yeni tür geldi mi resmi çizilir. Boyun: kalın. Kaş: solda bir kesik. Göz… (Uzun baktı, yazmadı.) Göz rengini mum bozuyor. Yaklaşmam lazım. Yalnız doğru yazmak için.
+- (Yaklaşmasını bekle, göz kırpma.) | 4 | Yeşile çalan bir… yok, kestane. Yok. (Burnu burnunuza değdi.) Ne yazacağımı unuttum. Renk koyuyordu. Koyu yazayım.
+- Ben de sizi çizeyim, hakkımdır. | 4 | Siz mi? (Defteri verdi. Bitince baktı.) Bu tavuk. …Ama bana bakan bir tavuk. Koparmayın, kalsın.
+- Boynum tutuldu, bitmedi mi? | -2 | Bitti. (Resmin yarısı boştu.) Kuşların da en kötüsü poz vermez, uçar gider. Ona da kızmam hiç.
+> Üstte bir satır var, her kuşta doldururum: “Gidiş”. Güz gelince göl boşalıyor, bir sabah. Sesi kesiliyor, o sabah yataktan kalkamıyorum. Kocam üşüttüm sanıp ıhlamur getiriyor. Sizinkini yazmadım.
+- O satırı silin. | 4 | Silinmez, mürekkep. (Biraz düşündü.) Üstüne tüy yapıştırırım, görünmez. Sizden bir tel saç da olur. Verin.
+- “Dönüş” diye bir satır açın altına. | 4 | Yer dar. (Yazıyı küçülttü, sığdırdı.) “Dönüş: çok.” Ölçüye uymaz ama yazdım, defter benim.
+- Giderim elbet, yolcuyum ben. | 0 | Elbet. (Tarih kısmına bir nokta koydu yalnız.) Söyleyin de o sabah için ıhlamuru önceden kaynatsınlar.
+~ Defteri kapattı. Parmakları kurşundan kapkara. Kaşının ucuna sürmüş, haberi yok.
+> Neye bakıyorsunuz? Bir şey mi var yüzümde? Öyle uzun bakınca kaçasım geliyor. Demek kuşa ben bunu yapıyormuşum. Dokuz yıl. Vay hayvancıklar.
+- (Kaşındaki karayı parmağınla sil.) | 4 | (Göz kapakları indi, kaçmadı.) Yayıldı değil mi? Yayılsın. Bir de şu yanağa bakın, orada da vardır belki.
+- Türünüzü buldum sonunda. | 3 | Söyleyin. Hayır, söylemeyin! Yazın! (Defteri açıp en son sayfayı uzattı, gözünü kapattı.) Latincesi yoksa da olur.
+- Kara olmuş yüzünüz, komik. | -1 | Komik. (Eliyle sildi, öteki yanağı da karardı.) İşte, iki yan eşit oldu. Eve böyle giderim, baca derim.

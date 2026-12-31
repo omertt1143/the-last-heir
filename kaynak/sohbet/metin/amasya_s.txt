@@ -1,0 +1,63 @@
+# gun | 0 | Kırk baş soğan |
+~ Dükkânın önünde bir sele dolusu soğan. {ad} iki bıçak bilemiş, birini sana uzatıyor, gözleri şimdiden kırmızı.
+> Malzeme: kırk baş soğan, iki bıçak, bir enayi. Enayi geç kaldı, sen denk geldin. Kabuğu şuraya, soğanı buraya, gözyaşını nereye istersen. Çökme oraya, orası dumanın yolu!
+- Kaç tane soyarsam çıkarım? | 3 | Yirmisi senin. Üç tanesinde söversin, dokuzda rahmetli dedeni anarsın, on beşte huzur gelir. Tecrübeyle sabit.
+- (Yanına otur, soğanı al.) Dumana razıyım. | 4 | Dumanın yolu benim yanım çünkü. (Kaydı, yer açtı, az açtı.) Otur otur, bana değmeden soğan soyulmuyor bu tezgâhta.
+- Çırağın yapsın, senin elin değerli. | 0 | Çırak geçen hafta evlendi, soğana sabrı kalmamış. Onu da ben evlendirdim, kendi ayağıma sıktım.
+~ Onuncu soğanda ikiniz de hüngür hüngürsünüz. Yoldan geçen yaşlı bir kadın durdu, elini göğsüne koydu.
+> (Kadın: “Ah yavrum, başınız sağ olsun, kimdi?” {ad} burnunu çekti, bir an düşündü.) Şey… genç gitti teyzem. (Soğanı arkasına sakladı.) Kırk kardeştiler.
+- (Hıçkırarak.) En beyazıydı aralarında! | 5 | (Dizini ısırdı, omuzları zıpladı, kadın onu daha beter ağlıyor sandı.) Etme! Teyze sırtımı sıvazlıyor! Bak helva getireceğim diyor!
+- Teyzeciğim, soğan bu, soğan. | 1 | Ağzının tadı yok senin! Kadın bir güzel ağlayacaktı, helva da gelecekti. (Yine de bir soğan verdi kadına.)
+- (Kadının elini öp, başını eğ.) | 4 | Bir de elini öptü! (Kadın gidince seleye kapaklandı.) Akşama yedi komşu çorba getirir. Yarısını sana ayırırım, ortak yasımız bu.
+> Dur, gözünü ovma, soğanlı elle ovulur mu, kör olursun! (Kolunun tersini kaldırdı, kendi yeniyle gözlerini sildi, burnuna yaklaştı.) Aç. Kırp. Beni kaç tane görüyorsun?
+- Bir. Bir tane yetiyor zaten. | 4 | (Yeni havada kaldı.) Hah. Ben de iki tane der diye cevap hazırlamıştım, elimde kaldı. Soy soğanını!
+- Üç tane. Üçü de ağlıyor. | 3 | Ortadakine bak, akıllısı o. Soldaki borçlu, sağdaki aç. Üçüne de çorba geliyor, sıkma canını.
+- Bırak, kendim silerim. | -2 | Sil. O elle sil. (Bekledi. Bağırdığını duydu.) Kova arkada. Söylemiştim.
+
+# nese | 28 | Tutkun şurubu |
+~ Tezgâhta kulakları kızarmış genç bir nalbant. Eğilip fısıldadı. {ad} yüzünü hiç bozmadan rafa uzandı.
+> Tutkun şurubu istiyor! Var evladım, var. (Pekmezli suyu şişeye koydu.) Tarifi: Önce hamama gideceksin. Temiz gömlek. Kıza bir demet nane. Sonra içeceksin. Sırayı bozarsan zehirdir.
+- (Ciddi ol.) Tırnak da kesilecekti. | 4 | (Gözleri parladı.) Tırnak! Eksik söyledim az kalsın! Bak, beyefendi de kullanmış. Yüzüne bak, tutmuş mu, tutmamış mı, sen karar ver.
+- Pekmez kokuyor bu şişe. | -1 | (Topuğuyla ayağına bastı.) Şifa pekmez kokar evladım, zehir gül kokar. Hadi sen koş, hamam kapanmasın.
+- Tutmazsa ne olacak? | 3 | Yıkanmış, nane almış, tırnağı kesik bir nalbant kalır elinde. Onu ilk gören kapar, şuruba ne hacet.
+> (Nalbant gitti. {ad} tezgâhın altından bir çubuk çıkardı, üstünde bir sürü çentik.) Otuz üç! Otuz üç çift! Hepsi pekmezle, bir de sabunla! İmam bana bayramda koyun budu yolluyor, hakkım!
+- Bir şişe de bana ver. | 4 | Sana mı? (Şişeyi uzattı, bırakmadı, çekti, sen de çektin.) Kime içireceksin, onu bilmeden vermem. Hekim sorar bunu. Mesleki.
+- Hiç tutmayan oldu mu? | 3 | Bir tane. Adam şurubu içti, hamama gitmedi. Üç kız birden kaçtı, biri kasabayı terk etti!
+- Garibanları kandırıyorsun. | -2 | Kandırdığım nalbant yarın düğün helvası getirir, dürüst hekim bir avuç hap. Kararını ver, hangi tezgâhtan yersin.
+~ Çubuğu yerine koyarken durdu. Üstünü başını şöyle bir süzdü, burnunu yakana doğru uzatıp kokladı.
+> Hmm. Hamama gitmişsin. Gömlek yıkanmış. Tırnaklar… (Elini çevirdi, baktı.) Kesik. Sen bugün bir şişe mi içtin, yoksa evde mi unuttun, söyle bakayım?
+- (Arkandan bir demet nane çıkar.) | 5 | (Ağzı açıldı. Naneyi aldı, kokladı, çentik çubuğuna baktı.) Benim silahımla beni! Otuz üç kişi bunu yutmuştu… Suya koyayım, solmasın.
+- Şişesiz geldim, kendi hâlimle. | 4 | Hâlin fena değil. (Yakanı düzeltti, düzgündü zaten.) Pekmezin parasını ver yine de, dükkân bu, duyguyla dönmüyor.
+- Yolculuktan önce hep yıkanırım. | 0 | Ha, yolculuk. (Çubuğu dolabın altına itti.) Temiz temiz git o zaman. Nane mide bulantısına iyidir, dönersen.
+
+# dert | 12 | Silik satır |
+~ {ad} ocakta öksürük şurubu karıştırıyor. Önünde yağ lekeli eski bir kâğıt, bir satırın üstü kapkara.
+> Rahmetlinin yazısı. Bal, ayva çekirdeği, zencefil… sonra bu! Leke! Damlamış işte. Kaynanam her ay başı gelir, bir kaşık alır, “oğlumunki gibi değil” der, şişeyi de alır gider. Dört yıldır! Bedava!
+- Ver bir kaşık, ben tadayım. | 4 | (Üfledi, kaşığı ağzına kendi uzattı, altına avucunu tuttu.) Ne eksik? Yüzünü buruşturma, ekşi deme, ekşi olduğunu biliyorum!
+- Kaynanana şurup satma o zaman. | -2 | Ay başı kapıda onun bastonunu duymazsam uyuyamam. Çekilmez kadındır. Çok özlerim.
+- Lekeyi güneşe tut, belki okunur. | 3 | Tuttum. Muma tuttum, sirkeye tuttum. Bir “k” var, bir kuyruk. Karanfil koydum olmadı, kişniş koydum kedi ağladı.
+> Şurup dediğin yirmi türlü şey, birini koymayıver, ne olur? Ama o kadın kaşığı ağzına alınca bir an gözünü kapatıyor. Bir an! Sonra açıyor. Açınca bana bakıyor. O bakış var ya… tuz bassan daha az yakar.
+- K… Kocanın içtiği bir şey var mıydı? | 4 | İçtiği mi? (Karıştırmayı bıraktı.) Kızılcık şarabı! “Hastaya girer” derdi, yarısı kendine girerdi! Kepçeyi tut, mahzene iniyorum!
+- Onun yerine sen de bir şey koy, seninki olsun. | 3 | Benimki. (Düşündü, bir tutam nane attı, geri almaya çalıştı.) Oldu bir kere. Bu ay da “gelininki” desin bakalım, kıyamet kopsun.
+- Kadın şurubu değil oğlunu arıyor. | 1 | Biliyorum onu, sağ ol, hekimim ben. Ama ağzına oğlunu veremem ki, şurup verebilirim. Karıştır, dibi tutuyor!
+~ Kapıda bir baston sesi. Ay başı bugünmüş. {ad} saçını yazmasına tıktı, sana kaçacak yer gösterdi, sonra vazgeçti.
+> Kaçma, dur. Kim bu derse… ne diyeyim? Müşteri desem kepenk yarım. Çırak desem ellerin temiz. Hasta diyeceğim! Hasta ol! Neren ağrıyor, çabuk!
+- (Elini göğsünün soluna koy.) | 4 | Orayı deme, orayı kadın anlar! (Elini tutup karnına indirdi, baston kapıda, eli hâlâ üstünde.) Buyur anne! Fıtık bu! Fena fıtık!
+- Öksürük! (Öksür.) Kaşığı ver! | 4 | (İki kaşık birden doldurdu.) Biri sana, biri anneme. (Kaynana kaşığı aldı, gözünü kapattı, bu sefer açmadı bir süre. Sonra seni süzdü.)
+- Doğruyu söyle, dostum de. | 0 | Dostum mu diyeyim? Bizim buralarda o kelimeyi söyleyenin kapısına davul gelir! Hasta diyoruz, hasta!
+
+# flort | 45 | Sekiz arşın sargı | f b
+~ {ad} elinde upuzun bir bez rulosu, seni dükkânın ortasına dikti. Kollarını iki yana açtırdı.
+> Yeni bağ usulü deneyeceğim. Ölçü: sekiz arşın bez. Uygulama: bir ucunu göbeğine tutuyorsun, dönüyorsun. Ben durayım, sen dön. Dönerken konuşma, dilin de sarılır.
+- (Bezi tut, dön.) Hangi yöne? | 3 | Bana doğru! Öbür yön de bana doğru, düşününce. Dön, dön, topaç ağırsın! Bir okka soğan gibi yuvarlak dön!
+- Neremde ne var ki bağ? | 1 | Sende bir şey yok. Şimdilik. Sağlam adam bulmuşken deniyorum, hastada denenmez, günahtır.
+- Kedide denesen olmaz mı? | -1 | Kedide denedim. Kaşım bu yüzden yarık. Gel, uzatma, sen ondan yumuşaksındır.
+> Yok, böyle gevşek oldu. Ben döneyim, sen dur. (Bezin ucunu tutup etrafında dolanmaya başladı, her turda daha dar, eteği dizine çarpıyor.) Nefes ver. Daha ver. Şimdi almayı unutabilirsin.
+- Başım dönüyor, dönen de sensin. | 4 | Belirti bir: hastada baş dönmesi. (Bir tur daha.) Belirti iki: hekimde de. Bunu deftere hangi hastanın adıyla yazacağım ben?
+- Fazla sıktın, kolum içeride kaldı. | 3 | Kolun mu? (Baktı, güldü.) Kolun bende kalsın, bir şey yapmaz. İki kolun olsa daha tehlikeliydin.
+- Acelem var, çabuk bitirelim. | -3 | (Bezi iki turda söktü.) Bitti. Sekiz arşın bez, üç nefeslik adam. Hayırlı yolculuk.
+~ Bez bitti. {ad} çekilmek istedi, çekilemedi. Son turda kendini de senin yanına sarmıştı.
+> (Kurtulmaya uğraştı, burnu çenene geldi.) Uygulama hatası. Makas rafta. Raf üç adım ötede. Üç adımı ya birlikte zıplarız ya da… Güleceksen şimdi gül, sonra ciddi bir şey söyleyeceğim.
+- Zıplamayalım. Söyle. | 5 | Söyleyeceğim şey şu… (Unuttu, güldü, alnını omzuna koydu.) Tarif bu değildi. Bu daha iyi tuttu. Kaynatıp süzmeden, soğumadan bir dursun.
+- Zıplayalım. Bir, iki! | 4 | (Zıpladınız, iki çömlek devrildi, yere oturdunuz, hâlâ sarılı.) Nane yağıydı! En pahalısı! Off, ne güzel koktuk, kalkma!
+- Bağır da biri gelsin, kessin. | -2 | Kim gelecek, bütün mahalle gelir! Sonra on yıl anlatırlar! (Dişiyle düğümü çözdü.) Çözüldü. Kolay çözüldü, yazık.

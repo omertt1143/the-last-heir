@@ -1,0 +1,63 @@
+# gun | 0 | Yağlı yüzü | 
+~ Konağın yemek odası. {ad} iskemlenin üstüne çıkmış, elinde tereyağlı bir ekmek dilimi, kulağının arkasında tüy kalem.
+> Tam vaktinde. Aşçımızın iddiası şu: Ekmek hep yağlı yüzüne düşer. Ben iddia sevmem, sayı severim. On dört dilim attım. Siz yere bakacaksınız, ben atacağım. Köpeğe dikkat edin.
+- Köpeğin bu işteki görevi nedir? | 3 | Kanıtı yemek. Adı Belki. Dördüncü, beşinci ve dokuzuncu dilimin sonucunu yalnız o biliyor.
+- Ekmeğe yazık değil mi? | -1 | Belki’ye sorun. (Köpek kuyruk salladı.) Yazık diyen bir kişi, demeyen bir köpek. Berabere.
+- Ben atayım, siz inin. İskemle sallanıyor. | 2 | Sallanıyor, evet, sol arka ayağı kısa. Ölçtüm. İnmem, siz tutun. İskemleyi yani.
+> Hazır mısınız? On beşinci dilim. (Attı. Dilim omzunuza kondu, yağlı yüzüyle.) Hım. Yer demiştik. Omuz için defterde sütun yok.
+- Yeni bir sütun açın, başına adımı yazın. | 4 | (Çizgiyi çekti, yazdı.) Sütun açıldı. Şimdi tek kayıtla kalması ayıp olur. Yarın da gelin.
+- Tesadüftür. Bir daha atın. | 3 | (Gözleri parladı.) “Bir daha atın.” Bu evde bunu diyen ikinci kişisiniz. Birincisi de benim.
+- Kaftanım! Yağ lekesi çıkar mı? | 0 | Kül ve sabunla, on lekeden yedisi. Sizinki sekizinci gibi duruyor, saklamayayım.
+~ İskemle yana yattı, indi mi düştü mü belli olmadı. Belki son dilimi kaptı. {ad} kolunuza tutunmuş duruyor.
+> Şimdi, sayım: Sekiz yağlı, üç kuru, üç köpek, bir omuz. (Kolunuzu bırakmadan deftere bakıyor.) Aşçı kısmen haklı. Bunu ona söylemeyelim, bir hafta şarkı söyler.
+- Siz hangi yüzünüzün üstüne düştünüz? | 4 | (Kalem durdu.) Ben düşmedim. Tutuldum. Bu ayrı bir deney, ona hazırlığım yoktu.
+- Susarım. Ama susmanın bedeli bir dilim. | 3 | Tereyağlı mı, kuru mu? Dikkat edin, cevabınızı yazıyorum. Yağlı. Yazdım. Tahmin etmiştim.
+- Kolum da deftere girecek mi? | 4 | Hayır. (Bıraktı, sonra ne yapacağını bilemedi, köpeği sevdi.) Kol, kenar notu olur. Küçük harfle.
+
+# nese | 12 | Yedi kişiye bir yıldız falı | 
+~ {ad} sizi pencerenin içine çekti, perdeyi örttü. Omuzları titriyor, gülmemek için dudağını ısırıyor.
+> Alçak sesle! Dayımın yedi misafirine birer yıldız falı yazdım. Mühürlü, kurdeleli. Yedisi de “beni anlatıyor, aynen ben” dedi. Piskoposun kâtibi ağladı. Efendim, yedisi de aynı kâğıttı.
+- Harfi harfine aynı mı? | 4 | Virgülüne kadar! Biri mürekkep lekesini bile kendine yordu. “Kara bir gün gelecek” dedi. Damlaydı o.
+- İnsanlarla eğlenmek hoş mu? | -2 | Eğlenmiyorum, ölçüyorum. (Durdu.) Peki, eğleniyorum da. Ama ölçerek. Suratınızı düzeltin.
+- Bir tane de bana okuyun. | 3 | Zaten cebimde sekizinci kopya vardı. Sizin için getirdim. Tedbir diyelim.
+> (Kâğıdı açtı, sesini kalınlaştırdı.) “Dışınız sert, içiniz yumuşaktır. Sizi az kişi anlar. Yakında bir yola çıkacaksınız ve kalabalık içinde yalnızlık duyarsınız.” Eee? Kaçta kaçı tuttu?
+- Hepsi. Korkutucu. | 3 | Görüyor musunuz! Siz bile! Uyardığım hâlde! Bu, kâğıttaki en güzel sonuç, sekizde sekiz.
+- Hiçbiri. İçim de serttir. | 1 | Belki’ye peynir verirken gördüm sizi. Kabuğunu ayıklıyordunuz. Yalan beyan, siliyorum.
+- Sonunda bir satır daha var, okumadınız. | 5 | Nerede? (Kâğıdı arkasına sakladı, hızlı.) O satır öteki yedide yok. O satır… yazım yanlışı.
+~ Kâğıt elinden kaydı, yerde duruyor. En altta, başka mürekkeple: “Karşınızdaki pencere içinde fena görünmüyor.”
+> Bunu gece yazmıştım. Gece yazılanlar geçersizdir, ışık kötü. (Perdenin ucuyla yüzünü yelliyor.) Hem “fena görünmüyor” nedir, ne biçim cümle. Ölçüsü yok.
+- Ölçüsünü ben koyayım: hiç fena değil. | 4 | İki olumsuz söz bir övgü eder. Hesap doğru. Ben de teşekkür… Hesap doğru dedim ya.
+- Bu satır da mı herkese uyar? | 3 | Hayır. Denedim, piskoposun kâtibini pencereye koydum. Uymadı. Hiç uymadı.
+- Falcılığa başlayın, para getirir. | 0 | Bu konakta o tezgâhın sırası dolu. Dayım haftada iki kişi alıyor.
+
+# dert | 28 | Dört dans oturdum | 
+~ Boş salon. {ad} yerde tebeşirle ayak izleri çizmiş, içlerine numara yazmış, tek başına basa basa yürüyor.
+> Görmemiş olun. Hayır, gördünüz. Cumartesi dans var. Geçen kış Baron Lobkowicz’e dansın ortasında “bir adım geridesiniz” dedim. Haklıydım. Sonra dört dans duvar dibinde, haklı haklı oturdum.
+- Baron gerçekten geride miydi? | 3 | Bir buçuk adım! Kibarlık edip bir dedim. Kibarlığımı kimse yazmadı tabii.
+- Belki içinizden söyleseniz yeterdi. | 1 | Teyzem de bunu dedi. İçimden söyledim, yüzüm dışından söylemiş.
+- Kayıp onların. Dansın lüzumu yok. | -1 | Var. Ben de öyle deyip üç hafta inandım. Sonra kendimi burada tebeşirle buldum.
+> Kadınlar yelpazeyi açıp “şimdi seni de düzeltir” diye fısıldıyor. Doğru, düzeltirim. Elimde değil, eğri bir şey görünce elim gidiyor. Yakanız eğri. (Düzeltti.) Bakın işte. Fark etmedim bile.
+- Öteki tarafı da eğri. | 5 | (Baktı.) Değil. Dümdüz. (Eli yine de yakanızda kaldı.) Yanlış bilgi verdiniz. Şimdilik düzeltmiyorum.
+- Düzeltilmeyi seven biri de çıkar. | 4 | Olasılığı düşük. (Gözünüze bir an baktı.) Sıfır değil. Sıfır demedim.
+- Yelpazeleri de siz düzeltin. | 2 | Üçünün teli kırık, birinin kuşu iki sol kanatlı. Liste hazır, cesaretim yok.
+~ Koridorda birinin ayak sesi geçti gitti. {ad} tebeşiri size uzattı, sonra vazgeçip elini uzattı.
+> Bir tur. Müzik yok, sayarım. Yanlış basarsanız söylemeyeceğim. Bunu alıştırma sayıyorum: susma alıştırması. Bir, iki… (Ayağına bastınız.) …üç. Güzel. Çok güzel gidiyoruz.
+- Canınız yandı, söyleyin. | 3 | Yanmadı. Yandı. Bir şey demedim ama, gördünüz mü? Bu gece rekor kırıyorum.
+- (Bile bile bir daha basın.) | 4 | Dört! O bile bileydi! (Güldü, sayıyı kaybetti.) Kaçtaydık? Kaçta olduğumu ben hep bilirdim.
+- Cumartesi ilk dansı bana yazın. | 4 | İlkini, üçüncüsünü, bir de yavaş olanı. Kart elimde, boşluk çok. Hepsini yazmayayım, belli olur.
+
+# flort | 45 | Bozuk saat | f b
+~ Masada üç mum yan yana yanıyor. {ad} kapıyı kapadı, bileğinizi tuttu, iki parmağını nabzınıza koydu.
+> Kıpırdamayın. Üç mumcudan hangisi hile yapıyor, bakacağım. Kum saatim kırık, ben de nabız sayıyorum. Kendiminkini kullanırdım ama bugün güvenilir değil. Siz sakin birisiniz.
+- Sizinkinin nesi var? | 4 | Kapı çalınınca hızlandı. Kapıyı çalan sizdiniz. İkisini yan yana yazdım, arasına çizgi çekmedim daha.
+- Sakinim, buyurun sayın. | 2 | Yetmiş iki. Taş gibi. (Hoşuna gitmedi sanki.) Çok iyi. Gerçekten çok iyi.
+- Uşak dursaydı da sizi yormasaydık. | -2 | Uşak durabilirdi. (Parmağını çekti, geri koydu, bu kez daha hafif.) Mum yanıyor, susalım.
+> Seksen, seksen bir… Niye hızlandı? Ben bir şey yapmadım. Yalnız yaklaştım, sayıyı duymak için. (Bir karış daha yaklaştı.) Doksan. İlginç. (Geri çekildi.) Seksen dört. Çok ilginç.
+- Bir daha yaklaşın, emin olalım. | 5 | Yöntem bunu gerektiriyor, evet. (Yaklaştı.) Doksan altı. Yöntem… yöntem lavanta mı kokuyor, siz mi?
+- Mumdandır. Sıcak oldu burası. | 1 | Mumları söndürüp de bakabiliriz. (Dediğini duydu.) Yani… ölçü için. Söndürmüyorum.
+- Ya sizinki kaça çıktı? | 4 | Bakmayın ona. (Öteki elini arkasına sakladı.) Saat saate sorulmaz. Yüz iki.
+~ Üç mum da dibine kadar yanmış, kimse hangisinin önce söndüğünü görmemiş. Parmakları hâlâ bileğinizde.
+> Mumlar gitti. Bir satır yazmamışım. Mumculardan biri hilekâr ve onu kaçırdım, sizin yüzünüzden. (Karanlıkta güldüğü sesinden belli.) Tekrarı şart. Altı mum alırım. Uzun boy.
+- On iki alın. Acelemiz yok. | 4 | On iki uzun mum, bir gece eder. Hesapladım. Hesaplamamış gibi yapayım mı?
+- Hilekârı buldum: saatiniz. | 3 | Saatim hilekâr, saatçi suç ortağı. Dosya kabarık. İkinizi de alıkoyuyorum, biraz daha.
+- Bir fener bulayım, düşeceksiniz. | 0 | Mantıklı. Dürüst olayım, bu gece mantıklı olanın siz olmanızı beklemiyordum.

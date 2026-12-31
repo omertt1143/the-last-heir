@@ -1,0 +1,63 @@
+# sofra1 | 0 | On sekiz incir | sofra
+~ Sen otururken minder hışırdadı, {ad} irkildi, elindeki kaşık tabağa düştü. Önünde bir tepsi dolma incir var.
+> Affedersiniz, minderden korktum. Şey, incirler. On sekiz tane, ben doldurdum. Önce sapını kestim, sonra yanından ince bir yarık, sonra ceviz, sonra tarçın. Birine tarçın yerine… acı biber. Kaptan beye. Çok bağırıyor da.
+- Hangisi biberli? | 3 | İşte. Şey. Onu bir işaretle ayırmıştım. Sapı sola bakıyordu. (Tepsiye baktı.) Uşak tepsiyi çevirmiş.
+- Siz? Bunu siz yaptınız? | 3 | Ben. (Kulaklarına kadar kızardı ama gözü ışıl ışıldı.) Ellerim titredi, ondan çok kaçtı biber. Çok ama.
+- Kaptana ayıp olmaz mı? | -1 | Olur. Olsun istemiştim. Ama siz öyle bakınca olmasın istiyorum. (Tepsiyi kendine çekti.)
+~ Tepsi elden ele geçti. Herkes çiğniyor. {ad} tek tek yüzlere bakıyor, nefes almıyor.
+> Kadı efendi yuttu, bir şey yok. Hoca yuttu, bir şey yok. Kaptan iki tane yuttu, hâlâ bağırıyor. Tepside iki kaldı. Biri sizin, biri benim. Bana bir şey söyleyin, rica ederim, dizlerim gitti.
+- İkisini de ben yerim. | 4 | Olmaz! İkisini birden mi? (Elinizi durdurdu, dokunduğunu fark etti, çekmesi biraz sürdü.) Biri bende kalsın, korkuyu bölüşelim.
+- Aynı anda ısıralım. Üç deyince. | 3 | Üç mü? Ben üçten önce de korkarım. İkide yapalım. Bir. (Isırdı! Birde ısırdı, gözünü sımsıkı yummuştu.)
+- Yemeyelim, kaptana verelim. | 0 | Kaptan yemez, kemerini açtı bile. Kemerinde yedi delik var, yedincideydi.
+> (Gözünü araladı, yutkundu, yüzü güneş gibi açıldı.) Ceviz! Benimki ceviz! Demek ki sizinki… Şey. Sizin alnınızda şu an bir damla var. Şimdi iki oldu. Su mu istersiniz, ekmek mi?
+- Çok güzel olmuş. (Gözünden yaş gelsin.) | 4 | Yalan söylerken kulağınız oynuyor. (Bardağını size itti, dudağının izi olan taraf dönüktü, düzeltmeye vakit bulamadı.)
+- Kaptanın intikamı bana kaldı. | 3 | Ben size borçlandım. Bir dahaki tepside sizinki ballı olacak, sapı sağa bakacak. Uşağa da tepsiyi çevirme diyeceğim.
+- Bir daha böyle şaka yapmayın. | -2 | Yapmam. Zaten senede bir cesaret geliyor. (Tepsinin kırıntılarını tek tek topladı.)
+
+# sofra2 | 20 | Perdedeki efendi | sofra
+~ {ad} seninle konuşuyor ama gözü omzunda. Sonra öteki omzunda. Sonra başının üstünde.
+> Rica ederim ani dönmeyin. Omzunuzda biri var. Dört ayağı, bir kıvrık kuyruğu var, gözleri ayrı ayrı yere bakıyor. Bukalemun. Perdede oturur, adı Efendi. Sizden önce kimsenin omzuna inmemişti.
+- Efendi hoş gelmiş. Ne renk oldu? | 4 | Sizin kaftanın rengi. Yalnız kuyruğu daha perde. (Sandalyesini fark etmeden sizden yana çekmişti.) Sizi sevmiş, sevince acele etmez.
+- Isırır mı? | 1 | Isırmaz, çok ağır düşünür. Dilini görürseniz sinek vardır, yüzünüzde sinek yok, baktım. İki kere baktım.
+- Alın bunu üstümden! | -2 | Şşt! Korktu, bakın, karardı. (Efendi’yi iki avcuna aldı.) Ben de korkunca böyleyim, yalnız benim rengim belli oluyor.
+> Bir şeyden ürkse önce durur. Sonra bir ileri, bir geri sallanır, kendini yaprak sanırlar diye. Eve gelen her misafirde yaptık bunu. Yani yaptı. O yaptı.
+- Siz şu anda sallanıyor musunuz? | 4 | (Durdu. Gerçekten hafif hafif sallanıyordu.) Sandalyenin bir ayağı kısa. (Sandalye sapasağlamdı.)
+- Ben de yaprak gibi dururum, belki inersiniz. | 3 | İner. İner diyecektiniz. (Peçetesini dörde katladı, sonra sekize, sonra katlayacak yer kalmadı.)
+- Sinek bulmak zor oluyor mu? | 2 | Hiç zor değil! Mutfağın ikinci penceresi, ikindi. On bir tane saydım. Aşçı beni deli sanıyor, ama sinekler azaldı.
+~ Bey öte uçtan “yine mi o kertenkele” diye güldü. {ad} hayvanı kolunun içine sakladı.
+> Kertenkele değil. Kaç kere anlattım, kuyruğundan belli. Bir de üç gün aynı yerde durabilmesinden. Siz üç gün aynı yerde durabilir misiniz?
+- Yerine bağlı. Buradaki minder rahat. | 3 | Orası şey… rüzgâr almaz, hem perdeye de yakın. (Eliyle minderi düzeltti, kenarındaki ipi içeri soktu.) Rahattır, evet.
+- Beye kuyruğunu gösterin, anlasın. | 1 | Gösterdim, “güzel kertenkele” dedi. İyi niyetli adamdır. Efendi alındı, bir gün mor kaldı.
+- Hayır, bana yol gerek. | 0 | Doğru, sizin çizmeniz var. (Efendi’yi perdeye koydu, hayvan yukarı tırmandı, ikiniz de ona baktınız.)
+
+# gizli1 | 60 | Dokuzuncu korku | gizli
+~ {ad} içeri girince arkasına üç kere baktı. Peçesini yarıya kadar açtı, bekledi, sonra tamamen açtı.
+> Yolda on dört ses saydım. Köpek, köpek, bir kapı, bir öksürük, yine köpek. On birincisi kendi ayakkabımmış. Ondan kaçtım bir sokak boyu. Geldi arkamdan.
+- (Gülerek.) Yakaladı mı? | 3 | Kapıda yakaladı. (Eğilip ayakkabısına baktı, bir kıkırtı kaçırdı, elini ağzına kapattı.) Teslim oldum. İkisi birdendiler.
+- Gelin, eliniz buz olmuş. | 4 | On parmağım da mı? (Uzattı, siz tek tek ısıtırken içinden sayıyordu, dudağından belliydi.) Beşinciyi atladınız.
+- Bu kadar korkuyorsanız gelmeseydiniz. | -2 | Kapıda ben de öyle dedim kendime. (Peçesinin ucunu buldu, tutmaya devam etti.) Sonra geldim işte.
+> Korktuklarımın listesi var bende. Bir, kapının kendiliğinden çarpması. İki, atların arka tarafı. Üç, görümcem. Sepetime kurbağa koyuyor, sıçrayayım da gülsünler diye. Misafir çağırıp yapıyor. Otuz yaşında kadın o.
+- Sepete siz de bir şey koyun, ona. | 3 | Efendi’yi mi? Yazık hayvana, görümcemi görür. (Düşündü.) Boş sepet versem? Bütün gün açamaz. Ah, bu güzel.
+- Kurbağa zararsızdır ki. | -2 | Biliyorum. Kurbağayı severim ben. Sıçramayı sevmiyorum, seyredenleri sevmiyorum.
+- Sekizinciye kadar gelin, dinliyorum. | 3 | Dört, gece çalınan kapı. Beş, gülen kalabalık. Altı, yüksek raf. Yedi, sülük. Sekiz, sülükçü. Dokuz var bir de. Dokuz… sonra.
+~ Bir tahta çıtırdadı. Göz açıp kapayana kadar {ad} senin arkandaydı, kaftanına iki eliyle yapışmıştı.
+> Gitti mi? Gitmese de olur, burası iyi. (Sesi kürek kemiklerinizin arasından geliyordu.) Dokuzuncuyu yüzünüze söyleyemezdim, sırtınıza söyleyeyim. Dokuz, sizin gelmediğiniz akşam.
+- (Dön, yüzüne bak.) | 4 | Dönmeyin demiştim! Demedim mi? (Kaftanı bırakmamıştı, döndüğünüzde kollarının içindeydiniz.) Şey. Merhaba.
+- Bu korku kolay, her akşam geçer. | 3 | Her akşam mı? On, her akşam gelmeniz. Onu da yazarım. On bir, birinin görmesi. Liste uzadı, sebebi sizsiniz.
+- Beni korkularla bir mi tutuyorsunuz? | -1 | Sülükle değil, ayrı satırda. (Elleri gevşedi.) Güzel satırdı, okunaklı yazmıştım.
+
+# gizli2 | 72 | Kapı kilitli mi | gizli
+~ Geldiğinde içerisi boştu. Bir adım attın. Arkandan ince, titrek bir ses geldi.
+> Böö. …Korktunuz mu? Perde yoktu, pelerinimin altına çömeldim, uzun sürdü, bir bacağım uyuştu. Lütfen korkmuş olun. Hayatımda ilk defa ben birini korkutuyorum.
+- (Yere yıkıl, kalbini tut.) | 4 | Ay! Öldü mü? Şaka mı? (Üstünüze eğildi, saçı yüzünüze döküldü.) Gözünüz oynuyor! Çok iyi korktunuz, çok teşekkür ederim!
+- Bacağınızı uzatın, ovayım, açılır. | 2 | Karıncalanıyor, dokunmayın! Dokunun. Dokunmayın! (Gülmekten iki büklüm oldu, omzunuza tutundu.) Geçti galiba.
+- Pek korkmadım doğrusu. | -1 | Hiç mi? Azıcık? (Pelerinini silkeledi.) “Böö”yü mutfakta on kere çalıştım, kedi kaçmıştı.
+> Size aptalca bir şey söyleyeyim. Gece yatarım, kalkarım, kapıya bakarım. Kilitli. Yatarım. Acaba kilitli miydi? Bir daha. Dördüncüde halının yerini bile ezberledim. Bütün ev uyuyor, bir ben, bir de o sürgü.
+- Her gece bu saatte içimden “kilitli” derim. | 4 | Hangi saatte? Yatsıdan sonra, ikinci köpekten sonra. (Nefesini bıraktı.) Olur mu öyle? İkinci köpekte. Ben duyarım, sanırım duyarım.
+- Sürgüye bir ip bağlayın, ucu yastıkta. | 3 | Çekerim, gelmezse kilitlidir! Kalkmam bile! (Parmağıyla havada ipin yolunu çizdi, menteşeden dolaştırdı.) Yedi arşın ip ister.
+- Uşağa söyleyin, kapıya o baksın. | 0 | Uşağa da bakarım o zaman. Kapı bir, uşak iki. (Parmağını eteğinin dikişinde gezdirdi.)
+~ Rüzgâr kapıyı yokladı. İkiniz de sürgüye baktınız. {ad} ayağa kalkmadı, bu sefer yalnız elini uzattı.
+> Kalkıp bakmayacağım. Siz söyleyin bana. Ama yavaş söyleyin, yakından. Ayrıntısıyla. Ben ayrıntısız inanmam.
+- (Kulağına.) Sürgü demir, soğuk, sonuna kadar itili. | 4 | (Ensesindeki tüyler kalktı, gördünüz.) Sonuna kadar mı? Bir daha söyleyin. İnandım, ama bir daha söyleyin.
+- Kilitli. Ben de kapıyla sizin aranızdayım. | 3 | Orası iyi yer. (Başını göğsünüze koydu, dinledi.) Altmışa kadar saydım, hiç yavaşlamadı bu. Siz de mi korkuyorsunuz?
+- Kilitli olmasa ne olur ki? | -3 | (Kalktı baktı. Dört kere.) Kilitliydi. Kusura bakmayın, artık oturamıyorum.

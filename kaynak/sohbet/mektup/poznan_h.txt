@@ -1,0 +1,8 @@
+sonra 1
+> Ah, boya! Boyayı anlatacağım! Kırmızı bitti, sarının içine maviyi düşürdüm, oldu mu size bir kova yeşil! Gün o gün, çocuk bekliyor! Atı yeşile boyadım, verdim, kaçtım!
+> Zuzia ata baktı, “KURBAĞA!” dedi, boynuna sarıldı! Ertesi sabah kapıda dokuz çocuk, hepsi yeşil istiyor, biri kanatlı istiyor! Kocam artık kapıyı “at mı, kurbağa mı” diye açıyor!
+> Sizin gününüzü bilmiyorum, sormaya da utandım! Size günsüz bir at yonttum! Gözünüzün rengine boyayayım dedim, hangi renkti diye pencerede öyle dalmışım ki çorba taştı! Kocam “yine hangi çocuk” dedi, “büyüğü” dedim!
+> At boyasız bekliyor, burnu yola dönük! Gelin de rengi yanınızda getirin!
+- Geliyorum, rengi yakından seçin.|4|Fırçaları yıkadım, boyaları dizdim! Ah, yakından bakarken elim titrerse at çilli olur, baştan söyleyeyim! Siz yine de yakın durun!|f+
+- Kurbağalar şimdi ne âlemde?|3|On yedi oldular! Köyde at kalmadı! Kanatlıyı damdan uçurmuşlar, uçmamış, bacağını yapıştırdım, şimdi topal ama gururlu!|c+
+- Bana at gerekmez, bir çocuğa verin.|-1|Verdim! Nasıl sevindi! Ah, ama pencerede yeri belli oluyordu, oraya bir saksı koydum. Saksı da yola bakıyor.|u+

@@ -1,0 +1,8 @@
+sonra 2
+> Konakta canım sıkıldı, yarış kurdum. Atsız. Aşçı, kilerci, bahçıvan ve kocamın kâtibi, ellerinde birer tepsi, her tepside altı yumurta, avluyu üç kere dönecekler. Ben de damın kenarından bağırıyorum, kim önde, kim çamurda.
+> Kâtip hiç beklemediğim bir at çıktı. İkinci turda herkesi solladı, sonra kapıdan giren kadıya çarptı. On sekiz yumurta. Kadı efendi sakalından sarısını silerken “kim kazandı” diye sordu. Aşçı kazandı, iki yumurtayla. Birini de yolda yemiş.
+> O kadar bağırmışım ki sesim gitti. İki gündür fısıldıyorum. Kocam ne kadar yumuşadığımı anlatıp duruyor dostlarına. “Tuzu ver” diyorum, gözleri doluyor.
+> Şimdi gelseniz, ne dediğimi duymak için eğilmeniz gerekirdi. Epey eğilmeniz. Hekim ses üç güne döner diyor, ben acele etmesin dedim. Fısıldayarak.
+- Eğilirim. İki kulağımı da getiriyorum.|4|Bir kulak yeter, ötekiyle yolu dinlersiniz. Sesim döndü bu sabah, seyise bağırdım, cam titredi. Size yine fısıldarım, ikisi ayrı ses.|f+
+- Ballı süt için. Kâtibin hâli nasıl?|3|İçtim, boğazım kadife. Kâtip her sabah avluda gizli gizli koşuyor, elinde boş tepsi. Kadı da bir at yetiştiriyormuş, kendi mübaşirini. Baharda görürüz.|c+
+- Kadıya ayıp olmuş, özür dileyin.|-1|Diledim, fısıltıyla, duymadı. Bir daha dilemem. Yumurtasını da yıkadık, kaftanı şimdi eskisinden temiz.|u+

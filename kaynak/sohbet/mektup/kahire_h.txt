@@ -1,0 +1,8 @@
+sonra 2
+> Nil yükseldi, efendim! Bütün şehir kayıklarda. Bey bu sabah sakalına gülyağı sürdü, sel şerefine. Bir arı beğendi. Sonra arının akrabaları. Bey kayığın içinde ayağa kalktı, kayıkta ayağa kalkılmaz, kendisi bana hep öyle derdi.
+> Suya düştü. Arılar da kayıkta kaldı, bizimle. Selma bir arıya bakıp “bu misafir” dedi, ötekine “bu hala.” Beyi kıyıdaki karpuzcu çıkardı, yanında bir karpuz da verdi, geçmiş olsun diye.
+> Akşam mektuplarınızı okuyordum. Selma birini burnuna götürdü. “Yol” dedi. Sonra “at.” Sonra güldü, elini ağzına kapattı, sustu. Üçüncüsünü söyletemedim. Bir şeker verdim, iki şeker verdim. “Hanımım kızar” dedi. Kızmam, dedim. “Kızarırsın” dedi.
+> Bilmem ki efendim, ne sürdünüz siz o kâğıda? Yahut ne düşündünüz yazarken?
+- Selma’nın sustuğu şeyi düşündüm.|4|Cevabınızı Selma’ya okudum, “ben demiştim” dedi, üçüncü şekeri de aldı. Kızardım mı, bilmiyorum, aynaya bakmadım. Kapıcı bakmış, “hanım güneşte mi kaldı” diye sordu.|f+
+- Karpuz tatlı mıydı bari?|3|Balla yarışırdı! Bey bütününü yedi, ıslak kaftanıyla, kıyıda oturup. Bir arı geri geldi, karpuza kondu. Bey ona yer açtı.|c+
+- Sadece barut kokar benim kâğıdım.|0|Selma da onu söyledi sonunda, “barut” dedi, “ama altında bir şey daha var.” Altını siz söylemiyorsunuz. Peki.|u+

@@ -1,0 +1,8 @@
+sonra 2
+> Size acele yazıyorum çünkü gülmem geçmeden bitsin istiyorum. Dün Vardar esti. Bildiğiniz gibi değil, kapıları tanımadan içeri giriyor. Avluda çamaşır asılıydı.
+> Kocamın uzun donu havalandı. İki bacağı şişti, bir selam verdi, duvarı aştı. Kadı efendinin dut ağacına kondu, bacak bacak üstüne. Bütün mahalle aşağıdan baktı. Herkes kimin olduğunu biliyor, kimse söylemiyor. Kâhyayı yolladık, “bizim değil ama alalım” demiş.
+> Sabiha ile pencerenin altına oturduk, birbirimizin ağzını kapadık. Kanarya bile sustu, saygıdan.
+> Bir de benim mavi yemenim uçtu. O dut ağacına uğramadı. Limanı geçti, sizin yola saptı. Zevkli yemenidir, yakışıklı bir çit bulmadan inmez. Görürseniz selam verin. Koklamayın, kızarım. Kokladınızsa da yazın.
+- Yemeni burada. Kokladım, yazıyorum.|3|Yalancı! Yemeni dün komşunun kümesinden çıktı, tavuk altına sermiş. Siz neyi kokladınız, onu merak ettim şimdi.|f+
+- Don dutta kaldı mı, sonunu yazın.|3|Kaldı. Çocuklar taş attı, inmedi. Üçüncü gün kendi indi, imam efendinin önüne. İmam üstünden atladı, besmeleyle.|c+
+- Çamaşırı mandalla assaydınız keşke.|0|Mandallıydı. Mandallar da uçtu. Rüzgârla sizin gibi akıllı konuşan biri lazımdı bize, geç kaldınız.|u+

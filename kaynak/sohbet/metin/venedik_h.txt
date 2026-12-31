@@ -1,0 +1,58 @@
+# sofra1 | 0 | Üç dişli alet | sofra
+~ Venedik’te lordun sofrası. {ad} ağır ağır yürüyor, tahta tabanları bir karış, iki yanında birer hizmetçi.
+> Kalkmayın. Bu ayakkabılarla tavanla konuşuyorum, oturunca insanlara dönerim. Şu yanınızdaki de çatal. Diken değil, elinizi çekmeyin öyle.
+- Bizde bu iş parmakla görülür. | 2 | Parmak beştir, çatal üç dişli. Sayıca haklısınız. Sosu görünce tekrar konuşalım.
+- Nasıl tutulduğunu gösterin bari. | 4 | Tüy kalem gibi. (Parmağınızı bir diş aşağı itti.) Hayır, o kılıç. Kalem. …Şimdi mürekkep damlatmadan ısırın.
+- Süslü bir icat, karın doyurmaz. | -1 | Doğru, enginar doyurur. Çatal yalnız manşetinizi benden korur.
+> Karşınızdaki senatör yedi yıldır aynı nükteyi anlatıyor. Balık gelince başlar. Balık geliyor. Bakın, boğazını temizledi.
+- Sonunu siz söyleyin, kurtulalım. | 3 | Söyledim bir kere. Üzüldü, iki ay gelmedi. Kocam o iki ayı hâlâ özlemle anar.
+- Ben onu değil, sizi dinliyordum. | 3 | Yanlış yere bakan misafir, sofrada tehlikelidir. (Kadehini yüzüne kaldırdı.) Gülün, nükte bitti.
+- Yedi yıl gülmek sizi yormadı mı? | 4 | İki türlü gülüşüm var. Senatörünki birincisi. İkincisini az önce harcadım, çatalı ters tuttuğunuzda.
+~ Yemek kalktı. Çatalın ucunda bir enginar yaprağıyla baş başa kaldın.
+> Yaprağın dibini yiyorlar, ucunu bırakıyorlar. Siz ucundan başlamışsınız. Cesur adamsınız, yahut kimse uyarmadı.
+- Dibine varınca haber veririm. | 4 | Acele etmeyin. İyi kısmı en içte, tüylü bir yerin altında. (Bir an durdu.) Enginardan söz ediyorum. Çoğunlukla.
+- Uyarsaydınız ya. | 2 | Uyarmak eğlenceyi kısaltır. İkinci yaprakta uyaracaktım, vicdanım vardır.
+- Ben buna yemek demem. | -2 | O hâlde ne dersiniz? İsim koymak zahmetlidir, anlarım. Peynir geliyor, onun adı belli.
+
+# sofra2 | 20 | İnsan kütüphanesi | sofra
+~ {ad} sıkılmış, belli. Yelpazesinin arkasından sofradakileri birer birer süzüyor.
+> Bir oyunum var. Herkesi bir kitaba benzetirim. Amiral, seyahatname, yarısı uydurma. Karısı, dua kitabı, içine bir şiir saklanmış. Kocam da duyuyor, o hesap defteri. Alınmaz, ciltlidir.
+- Peki ben hangi kitabım? | 3 | Sayfaları kesilmemiş bir kitap. Bıçak ister. (Meyve bıçağını eline aldı, bir şeftali seçti.)
+- Şiir kimden, onu merak ettim. | 3 | Ben de. Üç yıldır amiralin karısının kütüphanesinden bir türlü davet alamıyorum.
+- Siz hangi kitapsınız? | 4 | Kendimi ben söylersem övmüş olurum. Övmezsem yalan. Siz söyleyin, çıkmazdan kurtulayım.
+> Okunmamış kitap kibirli durur, dikkat edin. Okunmuşu yumuşar, kendiliğinden açılır. Sevilen yerinden. Masaya koyarsınız, pat, on ikinci fasıl.
+- Benim de açılan bir yerim var. | 4 | Hangi fasıl? (Yelpaze durdu.) Söylemeyin. Sofrada son sayfa okunmaz, görgüsüzlüktür.
+- Kitabı bilmem, atın huyu da öyledir. | 1 | At da kitap yer, bilirsiniz. Benzetmeniz topallıyor ama şirin topallıyor.
+- Çok okuyan kadının gözü bozulur. | -3 | Gözüm sağlamdır. Şu an sizi küçülmüş görüyorum, demek ki uzaklaşıyorsunuz.
+
+# gizli1 | 60 | Gerçek boy | gizli
+~ {ad} pelerininin başlığını indirdi. Bir terslik var: her zamankinden bir karış kısa.
+> Bakmayın öyle. O tabanlarla sessiz gelinmez, takunyacı alayı gibi ses çıkar. Çıplak boyum bu. Beni böyle gören üç kişi var. Biri terzi.
+- Tam çeneme geliyorsunuz. | 4 | Yer olarak fena değil. (Yaklaştı, ölçtü, alnı çenenize değdi.) Boynunuzda kâfur kokusu var. Sandıktan yeni çıkmış kaftan. Benim için.
+- Yukarıdan bakmayı özlüyor musunuz? | 3 | Çok. İlk defa birinin burnunu alttan görüyorum. Sizinki iyi yapılmış, itiraf edeyim.
+- Küçükmüşsünüz meğer. | -2 | Kısayım. Küçük başka kelime. Bir harita çizerken karıştırmayın, gemi batar.
+~ Kolunu kaldırınca yeninden katlanmış bir kâğıt düştü. Üstünde sıralı, kısa cümleler.
+> Verin onu. …Görmüş oldunuz. Nüktelerim. Evde yazıp koluma koyuyorum. Herkes benden parlak laf bekliyor, bir gece beklediler, aklıma hiçbir şey gelmedi. Çorbaya baktım. O günden beri yazıyorum.
+- Çorbaya bakan hâlinizi görmek isterdim. | 4 | Korkunç değildi galiba. Çorba da iyiydi. (Kâğıdı dörde katladı, sonra sekize.) Size az önce kâğıtsız konuşuyordum, fark ettiniz mi?
+- Üçüncü madde kimin için? | 3 | “Eldiven unutan adama.” Size. Eldiveninizi unutmadınız ki hiç, üç haftadır taşıyorum bunu. Unutun birini.
+- Hepsi hazırlıktı demek, yazık. | -3 | Kılıç talimi de hazırlıktır. Savaşta size “yazık, çalışmış” diyen oluyor mu?
+> Kâğıdı muma tutuyorum. Bakın, yanıyor. Bundan sonra parlak bir şey çıkmazsa sorumlusu sizsiniz. (Uzun bir an geçti.) Aklıma… hiçbir şey gelmiyor. Ne güzel.
+- (Elini tut, sen de bir şey söyleme.) | 4 | (Parmaklarını parmaklarınıza geçirdi. Dudakları kıpırdadı, vazgeçti, güldü. İkinci gülüşüydü.)
+- Bana bir soru sorun, sıradan olsun. | 4 | Ne yediniz bugün? …Peynir mi? Hangi peynir? (Çenesini omzunuza dayadı.) Anlatın, vallahi merak ediyorum.
+- Bir nükte de ben yapayım mı? | 0 | Yapmayın. Rica ederim. Ben bıraktığım gün siz başlarsanız dünya denkleşir ama gece bozulur.
+
+# gizli2 | 72 | Ayağıma basma hakkı | gizli
+~ Mumun ışığında {ad} yere bakıyor, dudakları sayı sayıyor. Eteğini iki parmak kaldırmış.
+> Unus, duo, tres… Yakalandım. Kocamın balosunda sekiz kere oturdum, “düşünüyorum” dedim. Düşünmüyordum. Dans bilmiyorum. Dört dil bilen kadın üç adımı bilmiyor, bunu mezara götürecektim.
+- Gelin, müziksiz deneyelim. | 4 | Müziksiz olur mu? Olur, kimse yanlışı duymaz. (Elini omzunuza koydu, Latince saymayı sürdürdü.)
+- Sol ayağınız önce gidecek. | 3 | Neden sol? Kaynağı ne bunun? …Tamam, sol. Kaynaksız kabul ediyorum, gece hatırına.
+- Oturduğunuz da iyi olmuş, dans boş iştir. | -1 | Öğrenemeyen herkes böyle söyler. Dört yıldır ben de söylüyorum, siz bari yeni bir şey bulun.
+> Kız kardeşim öğretiyor. Manastırda, parmaklığın öbür yanında. Bir çeyize yetti para, büyüğe verildi, bana. O mırıldanıyor, ben bu yandan adım atıyorum. Benden iyi dans ederdi. Rahibelere de öğretmiş, gizlice.
+- Bir akşam üçümüz gidelim, ben eş olurum. | 3 | Parmaklıktan size bakar, üç kusur bulur, sonra sever. Bende de öyle yapmıştı. …Gidelim. Badem kurabiyesi alırız.
+- Siz istemediniz ki, çeyiz böyledir. | -2 | Öyledir. O cümleyi ben de çok iyi kurarım, virgülüne kadar. Bu yüzden inanmıyorum.
+- O ezgiyi mırıldanın bana. | 4 | Sesim kötüdür, bunu da mezara götürecektim. (Mırıldandı. Gerçekten kötüydü. Adımları ilk defa tuttu.)
+~ Döndünüz, ayağınıza bastı, bir daha döndünüz, bir daha bastı. Mum iki kere titredi.
+> Özür dilemiyorum. Bir iyi haberim var, saymayı unuttum. Bir de kötü: bitirmeyi göstermedi bana kardeşim. Bu dans nerede bitiyor?
+- Eş, eşini bırakmayınca bitmiyor. | 4 | Sağlam bir kural. Kim koymuş? Siz mi, şimdi mi? (Bırakmadı.) Dipnotsuz geçiyorum.
+- Selam verilir, ayrılınır. | 0 | Doğru cevap. Doğru cevaba ilk defa bu kadar kızıyorum. Verin selamınızı, yavaş verin.
+- Ayağımın üstünde, şu an. | 4 | Biliyorum. Çekmiyorum. Boyum bir parmak uzadı, buradan burnunuza daha kolay… bakılıyor.

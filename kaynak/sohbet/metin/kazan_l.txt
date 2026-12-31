@@ -1,0 +1,62 @@
+# gun | 0 | Ballı parmaklar | 
+~ {ad} kapıda seni sırtı dik, eli kuşağında karşıladı. Ama dirseğine kadar bal içindeydi, eli de kuşağa yapışmıştı.
+> Hoş geldin, evimiz şereflendi, yolculuğun… Of, olmuyor, elim çıkmıyor. Çekçek yapıyordum. Kapı çalınca kibar olacağım tuttu, balı yıkamayı unuttum.
+- (Kuşağı tut, bileğini yavaşça çek.) | 4 | (Şlop diye çıktı.) Teşekkür ederim, pek naziksin. Şimdi senin elin de bal oldu. Hah, hoş geldin asıl şimdi.
+- Kibar olmasan da olur. | 3 | Yukarıda olmaz, halı ayıplar. Mutfağa gel, orada halı yok, orada ben konuşurum.
+- Uşağın yok mu, kapıyı sen açıyorsun? | -1 | Üç tane var. Üçü de kazanın başında balın dibini bekliyor. Kapı kimin umurunda.
+~ Mutfakta kızarmış hamur parçaları tepeleme yığılıydı. Önüne bir tas soğuk su koydu, ellerini içine daldırttı.
+> Elini ıslat, balı öyle sıkıştır. Kule yapıyoruz. Geniş başla, yukarı daralsın. Geçen sefer ben yaptım, sofraya kadar dayandı, tam misafirin önünde secde etti.
+- Benimki kule değil, tümsek oldu. | 3 | Tümsek de Tatar bozkırında dağ sayılır. Dur, tepesine bir fındık koyayım, dağ olduğu anlaşılsın.
+- Kaç kişi yiyecek bunu? | 1 | Yukarıda altı kişi birer çimdik alacak, “ne hoş” diyecek. Gerisi gece aşağı iner, burada kaşıkla biter.
+- (Onun kulesinin altından bir parça çek.) | 4 | Çekme, temelini… (Kule yana yattı, ikiniz birden göğsünüzle tuttunuz.) Kıpırdama. Yüzün çok yakın. Yine de kıpırdama.
+> Yukarı çıkarma vakti. Ben önden giderim, yüzüm ağır olur, sakın güldürme. Tepsi iki kişilik. (Eşikte durdu, kulağının altına baktı.) Şurana bal bulaşmış. Söylesem mi, saklasam mı bilemedim.
+- Söyledin bile. Al o zaman. | 5 | (Parmağının ucuyla aldı, tepsiyi, yukarıdaki altı kişiyi unuttu, parmağını yaladı.) Tarçını az olmuş. Yürü, yürü!
+- Yukarı çıkınca bana göz kırp. | 3 | Yukarıda kirpiğim bile memurdur, izinsiz inmez. Tepsinin altından ayağına basarım, o sayılsın.
+- Silerim, ayıp olmasın misafire. | 0 | Sil. (Yüzü bir anda kapı yüzü oldu.) Yeterince temiz. Buyur, önden sen geç.
+
+# nese | 12 | Çizmem kabak | 
+~ Avludan şişman bir memur geçti, elini göğsüne koyup sana Tatarca uzun bir şey söyledi. {ad} yüzünü yakasına gömdü.
+> Güzel selam verdi, değil mi? Haftalarca çalıştı. Ben öğrettim. (Omuzları sarsılıyor.) “Çizmem kabak, içi dolu” dedi sana. Bunu herkese “günün aydın olsun” diye söylüyor.
+- Ne cevap vermeliyim, çizmesine? | 4 | “Benimki bal kabağı” dersin! Dur, onu da öğretmiştim, aşçıya söylüyor. Aşçı kepçeyi düşürüyor her sabah.
+- Adam bir gün öğrenecek. | 2 | Öğrendi sayılır, geçen gün “neden herkes çizmeme bakıyor” dedi. “Hayran kalıyorlar” dedim. Boyattı.
+- Ayıp ama, adam iyi niyetli. | -1 | İyi niyetle benim dilimi üç kelime sanıyor. Dördüncüsünü ben ekledim, kabak.
+> Yukarıda ağırbaşlı kızım ya, hiç kimse benden şüphelenmiyor. Şüphe hep çamaşırcıya gidiyor. O da şikâyetçi değil, ona ayda bir kavanoz bal veriyorum, suçu taşısın diye.
+- Beni de suça ortak et. | 4 | Ucuza mı? Sana kavanoz yetmez. Sana… ne verileceğini düşünürüm. Uzun düşünürüm, bakma öyle.
+- Peki o ağırbaşlı yüzü nasıl yapıyorsun? | 3 | Şöyle: kaş yukarı, ağız fındık kadar. (Yaptı, iki nefes dayandı.) Sen karşımdayken fındık çatlıyor.
+- Çamaşırcının başı yanmasın. | 1 | Yanarsa kendim çıkarım ortaya. İnanmazlar gerçi. “Siz mi hanımefendi” derler. En çok ona gülerim.
+> Sana da bir kelime öğreteyim. Söyle bakalım: “Sağındım.” Yumuşak söyle, burnundan değil. (Ağzına bakıyor, dikkatle, fazla dikkatle.)
+- Sağındım. Ne dedim ben şimdi, kabak mı? | 4 | Kabak… (Kızardı.) Kabak sayılır. Bir daha söylesene, iyi duyamadım. İkisini de duydum. Bir daha.
+- Anlamını söylemezsen söylemem. | 2 | Akıllısın, memurdan da kuşkucu. “Özledim” demek. Al, ben söylemiş oldum. Kurduğum kapana kendim bastım.
+- Bunu da gidip aşçıya söylerim. | 1 | Sakın! Aşçı duldur, ciddiye alır. O kelime bu avluda yalnız bir kişiye söylenir, yerini şaşırma.
+
+# flort | 28 | Kapıdan hangisi girecek | f b
+~ {ad} boş odada kapının önünde durdu, arkasında iki elini saklıyordu. Yüzü ciddi, ayak parmakları kıpır kıpırdı.
+> Bir oyunum var. Dışarı çıkıyorum, kapıyı çalıp giriyorum. Hangimiz girecek, bileceksin. Ağır hanım mı, mutfak kızı mı? Bilemezsen kuşağındaki şu püskülü alırım. Gözüm geldiğinden beri onda.
+- Mutfak kızı. Püskül de feda olsun. | 4 | Feda olsun diyen bilmek istemiyor demek. Oyunu bozuyorsun. İyi bozuyorsun ama.
+- Hanım girer. Sen beni şaşırtmak istersin. | 3 | Hesap yapıyor bir de! O zaman mutfak girsin. O zaman sen… Kapıda kaldım, kendi kendimi karıştırdım.
+- Oyunun sırası mı, işim var. | -2 | (Eli kapı kolunda kaldı.) Olsun. Hanım çıkar, işine yol gösterir. O bilir öyle şeyleri.
+~ Kapı üç kere, pek resmî çalındı. İçeri süzüldü, eteğini tuttu, çenesi havada, elini sana uzattı.
+> Tanıştığımıza memnun oldum. (Eli burnunun dibinde bekliyor.) Parmak uçlarına kadar öpülür, bileğe geçilmez. Kural kitabında var. Bileğe geçilirse öteki gelir.
+- (Bileğini öp.) | 5 | (Çenesi indi, saçının tokası da nasıl olduysa indi.) Geldi. Söyledim sana. Hiç yavaş gelmez o.
+- (Parmak ucunu öp, gözlerine bak.) | 4 | Kurala uydun. Kural kitabı bakışı yazmamış, büyük eksik. (Elini geri almayı hatırlayamadı.)
+- Kural kitabını kim yazdı? | 2 | Bir voyvoda karısı. Kocası uyurken yazmış, her sayfasından belli. Bileğim üşüyor bu arada.
+> Şimdi sen çık, sen çal. Senin içinde de iki kişi var mı, bakayım. Biri kapıda kılıçla duran, onu gördüm. Ötekini merak ediyorum. O nasıl girer odaya?
+- Çalmadan girer, doğru sana gelir. | 4 | Çalmadan ha. (Kapıya kendi gitti, aralık bıraktı.) Çok gıcırdar bu, komşu duyar. Aralık dursun, ne olur ne olmaz.
+- Ötekisi utangaçtır, kapıda bekler. | 4 | Bekletmem onu, kolundan tutar içeri alırım. Eline de bal veririm. Bala alışan gitmiyor, denenmiştir.
+- Ben tek kişiyim, neysem oyum. | 1 | Tek kişi… Ne rahat. Yatakta da yer kalır sana. (Dediğini duydu.) Yastık yeri! Yastık yeri demek istedim!
+
+# dert | 45 | Kedi yukarı çıkmıyor | 
+~ {ad} üst katın penceresinden sarkmış, avludaki turuncu kediye incecik sesle sesleniyordu. Kedi kıçını dönüp yalandı.
+> Gördün mü yaptığını? Çömlek! Çömlekçiğim! …Yok. Aşağıda peşimden ayrılmaz, eteğime tırmanır. Yukarıdan çağırıyorum, tanımıyor beni. Yabancı bir hanım sanıyor.
+- Aşağıdaki sesinle çağırsana. | 4 | O sesle buradan bağıramam, salonda misafir var. (Eğildi, neredeyse fısıldadı.) Geldi bile. Bak, kuyruğu direk gibi.
+- Balık at, gelir. | 1 | Balığa herkese gelir. Ben bana gelsin istiyorum. Balığa gelen kedim olmasın, gelsin de balık vereyim.
+- Kedidir, nankördür, takma. | -2 | Nankör değil. Kulağı iyi. Kimin konuştuğunu benden iyi biliyor, kızdığım o zaten.
+~ Kediyi almaya merdivenden indi. Kapı sesiyle konuşa konuşa indiği için kedi son basamakta tüylerini kabarttı.
+> Bir akşam yemek boyunca kibar durdum, sonra odamda kendi kendime konuşayım dedim. Kibar konuştum. Yalnızken! Kimse yoktu ki. Terliğime “rica ederim” dedim.
+- Terlik ne dedi? | 3 | (Burnundan güldü, gözü doluydu, ikisi karıştı.) “Estağfurullah” dedi. Terliğim bile benden iyi konuşuyor.
+- Bana bir kere kaba konuş, sesin açılsın. | 5 | Hödük! (Ağzını kapadı. Sonra açtı.) Hödük, koca ayak, geç kaldın yine! Of. Oh. Kedi geldi, bak, ayağının dibinde.
+- İnsan her yere göre konuşur, olağandır. | 0 | Sen de yerine göre konuşuyorsun. Şimdi de üst kat sesiyle konuştun, haberin yok.
+> Tut şunu bir, tırmalarsa kusura bakma. (Kediyi kucağına koydu, elini çekmedi, ikinizin eli kedinin altında kaldı.) Sana ilk seferinde mırladı. Bana iki yıl naz yaptı, hain.
+- Ben de mırlardım yerinde olsam. | 3 | Sen mi? (Kulağının arkasını kaşıdı, kediyi kaşıdığı gibi.) Hiç ses yok. Hah, kulağın kızardı, o da bir ses.
+- Beni hangi sesle çağırırsan çağır, gelirim. | 4 | Kedi kadar seçici değilsin demek. Kötü huy. …İyi huy. Balık da vermem ama, baştan söyleyeyim.
+- Kedi tüy döküyor, al bunu. | -1 | Ver, ver. Çömlek, gel, bey kaftanını düşünüyor. Hani rica ederim diyorduk ya, işte ona.

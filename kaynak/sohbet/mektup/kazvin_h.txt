@@ -1,0 +1,8 @@
+sonra 3
+> Rüyamda bir tatlı gördüm, bembeyaz, üstünde safran tüyleri, yiyen herkes bir parmak yerden yükseliyordu. Uyandım, tarifi elimin içindeydi sanki, unutmadan mutfağa koştum, terliksiz.
+> Aşçı “hanımım, sirke kaç ölçü” dedi, “rüyada ölçü olmaz” dedim. Pişirdik. Kocam bir kaşık aldı, gözünden yaş geldi, “yükseliyor muyum” diye sordu kibarca. Komşunun keçisi kokladı, bizimle selamı kesti.
+> Ertesi gece yine gördüm aynı tatlıyı, meğer sirke değilmiş, gülsuyuymuş, şişeleri karıştırmışım. Yeniden yaptık. Bu sefer tepsi yarım gün dayandı, onu da ben kapıya oturup korudum.
+> Size anlatmayı unuttuğum: İki rüyada da siz tadıyordunuz ilk kaşığı, dudağınızın kenarında bir safran teli kalıyordu, ben uzanıyordum almaya, her seferinde horoz ötüyordu. Horozu bu akşam kümesin öbür ucuna taşıttım.
+- Safran teli duruyor hâlâ, horoza kanmayın.|4|Duruyor mu? Dokunmayın sakın, silmeyin, ben geleyim. Bu gece erken yattım, üç yastıkla, belki üçüncüsü sizin tarafınızdır.|f+
+- Lord yükseldi mi sonunda?|2|Sandalyesinden, evet, su içmeye. İkinci tepside iki parmak yükseldi, kendi söyledi, eliyle gösterdi. Ben de ölçtüm, kemerinden.|c+
+- Rüyadan yemek olmaz, tarif sorun birine.|-2|Sordum, o da uyuyordu. Tatlı bitti zaten. Kokusu perdede kaldı, akşamları sallanıyor.|u+

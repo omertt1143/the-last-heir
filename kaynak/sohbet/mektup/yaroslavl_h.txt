@@ -1,0 +1,8 @@
+sonra 2
+> Bugünkü günahlarım, sırasıyla: Panayıra tuz almaya gittim, evde üç torba tuz var. Çalgıcıların ayısını seyrettim, kilise ayıya da çalgıya da yasak koymuş. Bir fıçının arkasından seyrettim ki yarım günah olsun.
+> Fıçının öbür yanında bir öksürük duydum. Baktım, bizim diyakon! Elinde ballı kestane. Birbirimize baktık. Bana bir kestane uzattı, ben ona tuz torbasını uzattım, konu kapandı. Yarın ikimiz de ikonun önünde çok meşgul olacağız.
+> Ayı kadınlara elini uzatıp eğiliyor, sonra elinizi alıp bırakmıyor. Bana da uzattı, fıçıdan görmüş. Verdim. Kocaman, sıcak, tırnağı kesik, biraz kaba bir el. Aklıma birinin selam verişi geldi. Kimin olduğunu yazmıyorum, siz de üstünüze alınmayın. Alınırsanız da bana yazmayın. Yahut yazın.
+> Toplam elli beş eğilme ediyor. Kestane çok güzeldi, onu saymadım.
+- Alındım. Tırnaklarımı da kestim.|4|Okurken fazladan on kere eğildim, doğrulurken de gülüyordum. Diyakon yandan baktı. Tırnak kısmı günah mı, onu soramadım.|f+
+- Diyakonla yine karşılaştınız mı?|3|Karşılaştık. Avucuma bir kestane sıkıştırdı ayinde, ikon öperken. Sıcaktı. İkimiz de çok dindar durduk.|c+
+- Yasak olan yere hiç gitmeyin.|-2|Gitmedim. Ayı da gitmiş zaten, başka şehre. Tuzum dört torba oldu.|u+

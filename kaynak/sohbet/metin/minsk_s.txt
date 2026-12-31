@@ -1,0 +1,63 @@
+# gun | 0 | Kimin yumurtası | 
+~ {ad} kapı önüne bir masa çıkarmış, çarşının hesabını tutuyor. Üç kişi sırada. Masada fasulyeler dizili, her biri bir borç.
+> Beyaz fasulye akçe, benekli olan soğan. Bana çoğunlukla soğanla ödüyorlar. Siz okuma yazma bilirsiniz, şu tabureyi alın. Janka fasulye yiyor, elini siz tutun, ben ikisine yetişemiyorum.
+- (Janka’ya:) Kaç borç yedin bakalım? | 4 | (“Dört,” dedi Janka, “kunduracınınkiler.”) Kunduracı bugün borçsuz çıkacak öyleyse. (Dudağının kenarı oynadı.) Yarın düzeltirim.
+- Benim elim de boş kalmasın, siz ne tutacaksınız? | 3 | Defteri. (Yine de tabureyi kendi yanına doğru çekti.) Işık buradan iyi geliyor, ondan.
+- Bu iş size az kazandırıyor. | -1 | Haftada dokuz soğan, bir yumurta. Az olduğunu biliyorum, toplayan benim. Sıradaki gelsin.
+~ İki komşu kadın kavgayla geldi. Birinin tavuğu ötekinin avlusuna yumurtlamış. Yumurta masaya kondu, sıcak.
+> Tavuk sizin, saman onun. On beşinci madde kaçan kazı anlatıyor, tavuğu anlatmıyor. (Kalemi yanağına dayadı, sana döndü.) Siz olsanız kime verirdiniz? Acele etmeyin, yumurta soğumaz hemen.
+- Pişirip ikisine bölün, tuzu sizden. | 4 | (Kadınlar bir birine, bir yumurtaya baktı, biri güldü.) Oldu. Yazıyorum: “Tava, bir. Tuz, bir tutam.” Kanunda böyle akıllıca madde yok.
+- Tavuğa soralım, nereyi seviyorsa. | 3 | (Janka tavuğu masaya koydu. Tavuk senin kucağına yürüdü.) Üçüncü taraf çıktı. Tavuk da işini biliyor, elleriniz sıcak demek.
+- Bir yumurta için kapınızı aşındırmasınlar. | 0 | Kışın bir yumurta, bir çocuğun akşamıdır. Kapım bunun için açık. Siz de oradan girdiniz.
+> Bitti. Soğanlar on bir, bir yumurta, bir de siz kaldınız. (Fasulyeleri torbaya süpürdü, birini masada bıraktı.) Yardımın karşılığı var bende, bedava iş yazmam. Ne isterseniz söyleyin, soğan hariç, onu Janka saydı.
+- Bir kâse çorbanızı içerim. | 3 | Soğan çorbası. Bu hafta her şey soğan. (İçeriden üçüncü kâseyi getirdi, çabucak, sanki önceden yıkanmıştı.) Kenarı çatlak, öbür yanından için.
+- Şu masada kalan fasulye benim olsun. | 5 | O… (Bakışını defterine indirdi.) O fasulyenin hanesi yok henüz. Alın. Kaybetmeyin ama, akşam sayarım, eksik çıkarsa kimde olduğunu bilirim.
+- Borcunuz olsun, sonra alırım. | 1 | Ben borçla uyuyamam. (Cebine iki soğan koydu, eli cepte bir an duraladı.) Sıcakmış kaftanınız. İşte, ödeştik.
+
+# nese | 12 | Çatlak tencere | 
+~ Pazarda {ad} kolunu koluna geçirdi, seni çömlekçinin önünden geçirip bir köşeye çekti. Yüzü çok ciddi.
+> Şu yeşil tencereyi üç haftadır istiyorum. Adam on iki akçe diyor, ben yedi. Bugün ortağım sizsiniz. Siz gidip tencereye bakacaksınız, dudak bükeceksiniz. Başka bir şey söylemeyin, bükün yeter.
+- Böyle mi? (Dudağını bük.) | 4 | (İnceledi, başını yana eğdi.) Daha az üzgün, daha çok zengin. …Bir daha. İşte o. Tencereyi değil, insanı da vazgeçirir bu dudak.
+- Bu dolandırıcılık değil mi? | 0 | Adam o tencereye “Krakov malı” diyor, dün arka bahçede pişirdi. Ben ona bir bük söylüyorum, o bana bir Krakov.
+- Aradaki beş akçeyi ben vereyim. | -2 | Vermeyin. Beş akçeye bugünün bütün keyfini satın alırdınız, elimde de yalnız tencere kalırdı.
+~ Dudağını büktün. Çömlekçi terledi. {ad} yoldan geçer gibi yanaştı, tencereye parmağıyla vurdu, sonra hiçbir şey demedi.
+> (Susuyor. Çömlekçi “on” dedi. Susuyor. “Dokuz.” Susarken sana göz ucuyla baktı, kirpiği titredi, gülmemek için yanağını ısırıyor.)
+- (Çömlekçiye:) Hanım böyle susunca korkun. | 4 | (“Sekiz!” dedi adam. Öksürdü o, uzun bir öksürük.) Tozdan. Tozu çok bu dükkânın. Sekiz mi dediniz?
+- (Tencereyi eline al, içine seslen.) | 3 | (Tencere kalın bir sesle uğuldadı, çömlekçi sıçradı.) Sesi de çatlak. (Omuzlarını tutamıyordu artık.) Sekiz. Sekiz buçuk da vermem.
+- Hanımefendi, adamın da çocukları var. | 1 | İki tane, ikisi de benden borç şeker yer. (Yine de bir akçe daha koydu tezgâha.) Şimdi vicdanınız da rahat, tencere de sekiz.
+> (Köşeyi döner dönmez durdu, tenceresine sarıldı, sessiz sessiz, gözünden yaş gelene kadar güldü.) Janka görse “anne hasta” der. Yılda dört kez böyle gülerim, üçü bu adam yüzünden.
+- Dördüncüsü ne içindi? | 4 | Geçen gelişinizde eşiğe takılıp kapıya “affedersiniz” dediniz. Siz gittikten sonra. Ayıp olmasın diye bekledim, sonra oturdum yere.
+- Tencereyi ben taşırım. Ücretim var. | 4 | Kaç? (Hemen pazarlık yüzünü takındı.) Kolum mu? Yalnız kol, o da köprüye kadar. …Peki, köprünün öbür başına. İyi pazarlık ettiniz.
+- Sekiz akçeye bu kadar sevinilir mi? | -1 | On ikiden indi. Dört akçe, iki haftalık mum demek. Karanlıkta oturan bilir bunu. Verin, ben taşırım.
+
+# dert | 28 | Havuçtan balık | 
+~ Avluda çamaşır teknesinin başında {ad} elinde bir olta tutuyor. Kancada havuç var. Seni görünce oltayı arkasına sakladı, kanca eteğine takıldı.
+> Çamaşır yıkıyorum. (Havuç eteğinin arkasından sallandı.) …Peki. Janka arkadaşlarına “annem balık tutmayı bilmez” demiş. Doğru, bilmem. Bir haftadır teknede çalışıyorum. Havuç da kaçıyor.
+- Kancayı çıkarayım, kıpırdamayın. | 4 | Kıpırdamıyorum. (Sen dizinin yanında uğraşırken göğe baktı, bulut saydı.) Üç bulut. Etek eskidir, yırtılırsa acele etmeyin. Yırtılmazsa da.
+- Havuç büyük balık, zor gelir. | 3 | Dün pancarla denedim, daha uysal. (Gülmemek için teknenin suyunu düzeltti.) Kimseye söylemeyin, soğana da baktım.
+- Balığı pazardan alın, o da olur. | -2 | Aldım bir kere. Janka balığa baktı, “bu tuzlu” dedi. Derede tuzlu balık tutmuşum.
+> Düğümü kitaptan öğrendim. “İki dola, bir geçir” yazıyor, kaç kere, hangi elle, yazmıyor. O kıyıda oğlanların yanında babaları duruyor. Benimki oltayı bana bağlatmıyor, “dursun anne” diyor. Beni utandırmamak için. Yedi yaşında.
+- Verin elinizi, düğüm böyle atılır. | 4 | (Parmaklarını senin parmaklarının altından geçirdi, ip ikinizi birden sardı.) Bu balığı değil bizi tuttu. Durun, çekmeyin. Öğreniyorum daha.
+- Ben Janka’yı balığa götüreyim. | 1 | Götürürsünüz, sevinir. (İpi yavaşça topladı.) Ben de dönünce balığı temizlerim. Yine temizleyen olurum. Neyse, düşünmüş olmanız güzel.
+- Janka’ya söyleyin, size o öğretsin. | 5 | O bana mı? (Kaldı öylece, havuç suda döndü.) Hiç aklıma gelmedi. Hep ben ona harf öğretiyorum. Bir de tersi… Yüzünü gördüm şimdi, daha söylemeden.
+~ Çitin üstünden bir baş uzandı: Janka. Kim bilir ne zamandır bakıyordu. “Anne, havuç oltası öyle tutulmaz,” dedi.
+> (Oltayı bir an saklamaya davrandı, sonra ona uzattı.) Nasıl tutulur peki, usta? (Janka çitten atladı, annesinin elini düzeltti, sonra seninkini gösterdi: “O da yanlış.” İkiniz de sıraya girdiniz.)
+- Ustam, ikimize birden bir olta yeter. | 4 | (Olta iki elinizin altında, Janka kaşlarını çatmış denetliyor.) “Yaklaşın,” diyor. Duydunuz, usta söyledi. Kabahat bende değil.
+- (Bilerek yanlış tut, azarı sen ye.) | 4 | (Janka seni azarlarken o derin bir soluk verdi, omzu omzuna değdi.) İki kere yanlış tuttunuz. Birini benim için yaptınız. Gördüm onu.
+- Siz konuşun, ben sonra gelirim. | 0 | (Janka “usta gitmeden çırak gitmez” dedi.) Kural böyleymiş. Kalmak isterseniz tekne geniş. İstemezseniz havucu alın, yolda yersiniz.
+
+# flort | 45 | Masraf listesi | f b
+~ Gece. Janka perdenin arkasında yatıyor. {ad} önüne düzgün yazılmış bir kâğıt koydu, mumu kâğıda yaklaştırdı.
+> (Fısıltıyla.) Bir hesap çıkardım. Bu eve gelişlerinizin masrafı. “Çorba, on dört kâse. Mum, altı.” Buraya kadar olağan. Gerisini siz okuyun, ama alçak sesle.
+- (Oku:) “Pencereye bakma, kırk üç.” | 4 | Kırk dört oldu bu akşam. (Kâğıdın ucunu düzeltti, düzgündü.) Gördüğünüz gibi masrafsız bir misafir değilsiniz. Devam edin.
+- Bunu hangi keseyle ödeyeceğim ben? | 3 | Daha yarısını okumadınız, pazarlığa kalktınız. (Kâğıdı önüne itti, parmağı parmağının üstünde kaldı.) Kalemler aşağıda ağırlaşıyor.
+- Her şeyi yazıyorsunuz, insan çekiniyor. | -1 | Yazmayınca kayboluyor. (Mumu biraz geri aldı.) Çorbaları silerim, onlar ikramdı. Ötekiler dursun.
+> “Saçı ikinci kez toplama, dokuz. Janka’ya yanlış ninni söyleme, bir. Sizin bardağınızı yıkamayıp rafa kaldırma…” Orayı okumayın. Onu silecektim. (Kâğıdı avucuyla kapattı, avucu titredi, mum da gördü.)
+- Bardağı neden yıkamadınız? | 4 | Su soğuktu. (Bir süre mumun ucuna baktı.) Ertesi gün ılıktı, yine yıkamadım. Bu bir itiraf değildir, bir satırdır. On birinci satır.
+- (Avucunu yavaşça kaldır, oku.) | 5 | (Bıraktı kaldırmana. Altında yalnız “2” yazıyordu.) Kâse sayısı değil o. Masada kaç kişi olmak istediğim. Janka uyuyunca. İşte, okudunuz.
+- Benim de masrafım var: üç at nalı. | 3 | Getirin, karşılıklı düşelim. (Nalları ciddi ciddi yazdı, yanına bir şey daha çizdi, eliyle örttü.) Yol uzunmuş. Bunca nal eskitmişsiniz.
+~ Perdenin arkasından bir ses: “Ben uyuyorum!” İkiniz de donup kaldınız. Mum yarıya inmişti.
+> (Sesini iyice kıstı, duyman için eğilmen gerekti, o da eğildi.) Uyuyormuş. Üç kere daha söyler, sonra sahiden uyur. O zamana kadar toplamı bulalım. Ben toplayamadım. İlk defa bir sütun elimde kaldı.
+- Birlikte toplayalım. Yaklaşın biraz. | 4 | Yaklaştım. (Saçı yanağına değdi, sayıları dudağıyla sayıyordu.) Elde var bir… Elde var… Elinizi çekmeyin, onu da sayıyordum.
+- Toplamı biliyorum: her akşam gelirim. | 4 | Her akşam. (Kalemi aldı, yazdı, altını iki kere çizdi.) Çorba artar o zaman. Mum da artar. Mum artmasın isterseniz, karanlıkta da konuşuluyor.
+- Janka duyarsa ayıp olur, ben kalkayım. | 0 | (Başını salladı, kâğıdı dörde katladı.) Doğru hesap. (Perdeden ses geldi: “Kalkmasın!”) …Uyuyan çocuğun oyu sayılmaz. Oturun yine de.

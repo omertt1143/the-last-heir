@@ -1,0 +1,63 @@
+# gun | 0 | Dört parmak | 
+~ Göl kıyısında bir kulübe. Duvardan duvara ağ gerilmiş. {ad} ortasında, köpek ayağının dibinde.
+> Şu ucu tut. (Tuttun.) Daha gergin. (Tahta mekik gitti geldi.) Turna yırttı. Büyük. Kaçtı.
+- Ne kadar büyüktü? | 3 | (Kollarını açtı. Köpeğe baktı. Kollarını biraz kapattı.) Bu kadar.
+- Tutuyorum. Ne zamana kadar? | 3 | Akşama. (Bir düğüm attı, yüzüne baktı.) Kaçma. Yarım akşam.
+- Yenisini alsan daha kolay. | -1 | Kolay. (Üç düğüm boyunca başka şey demedi.) Dedemin ağı bu.
+> Göz dört parmak olur. Dar olursa yavru da girer. (Parmaklarını deliğe soktu. Ağın öbür yanında seninkiler vardı.) Dört. Beş. Altı. …Altı olmaz.
+- (Parmağını çekme.) Yedi. | 5 | (Orada kaldı. Köpek bir ona baktı, bir sana.) Bu gözü bugün örmem. Dursun.
+- Fazla olanlar benim. | 3 | Biliyorum. Sıcak olanlar. (Mekiği yanlış yerden geçirdi, söktü.)
+- Hızlan biraz, karnım acıktı. | -1 | Köpeğin de. Sırada o var.
+~ Ağ bitti. {ad} küpten tütsülenmiş bir balık çıkardı, üçe böldü.
+> Kuyruk köpeğin. Baş benim. Orta… (Önüne itti.) Kılçığını ayıkladım. Kendime ayıklamam.
+- Başta ne buluyorsun ki? | 2 | Yanak. En iyi yer. (Düşündü. Bir yanağı senin avucuna koydu.) Öteki benim.
+- Kılçıksız balık. Bunun anlamı ne? | 4 | (Çiğnedi. Uzun çiğnedi.) Balık. (Kulakları kızarmıştı.) Ye.
+- Ekmek de olsa iyi olurdu. | 0 | Var. (Masaya koydu. Tak diye ses çıkardı.) Dünkü. Dünkünün dünkü.
+
+# nese | 12 | Dört ıslık | 
+~ Kıyıda {ad} iki parmağını ağzına götürdü. Kısa bir ıslık. Uzaktaki köpek yerine çakıldı.
+> Kısa, dur. Uzun, gel. İki kısa, sağa. (Çaldı. Köpek sağa gitti, bir kaz kovaladı.) Kaz kendi fikriydi.
+- (Parmağını ağzına götür, dene.) | 3 | (Yalnız hava çıktı.) Rüzgâr dedin. Rüzgârı biliyor o. Dudağını ger. Daha.
+- Konuşmaktan kolay, değil mi? | 3 | Evet. Köpek “nasıl yani” demiyor.
+- Hayvanı boşuna yoruyorsun. | -2 | (Uzun bir ıslık. Köpek geldi, ayağına yattı.) Yorulduk. Eve.
+> Bir tane daha var. Çalmam onu. Kendi öğrendi. (Köpek kulağını dikti.) Sus. Sana demedim.
+- Çal bakalım, ne olacak? | 4 | (Çaldı. Sonu yukarı kalkıyor. Köpek koştu, iki patisini senin göğsüne dayadı.) …Rastlantı.
+- Köpek bana niye öyle bakıyor? | 4 | Bakmıyor. (Bakıyordu. Kuyruğu da bakıyordu.) Sen karşısındasın, ondan.
+- Çalmayacaksan niye söyledin? | -1 | Bilmem. (Ellerini kuşağına soktu.) Söylemedim say.
+~ Köpek senin çizmenin üstüne oturdu. {ad} göle bir taş sektirdi, taş ilk değişte battı.
+> O senin ıslığın. Yol boşken çalıyorum. Köpek tepeye çıkar, bakar. Gelen varsa havlar. Yoksa yatar. (Omuz silkti.) Çok yattı.
+- Öğret, gelirken aşağıdan ben çalayım. | 5 | (Dudağını parmağıyla düzeltti.) Sonu yukarı. (Çaldın. Yarısı tükürüktü. Güldü, sesi de çıktı.) Bunu tanırım.
+- Köpeğin hatırı için sık gelirim. | 4 | Sevinir. (Yeni bir taş aldı, atmadı.) Sevinince uyumaz. İkimiz de uyumayız.
+- O kadar uzaktan ıslık duyulmaz. | 0 | Duyulmaz. Sana değildi. Tepeye çalıyordum.
+
+# dert | 28 | Üç düğüm | 
+~ Pazarın kenarında {ad} seni kolundan bir köşeye çekti. Avucunda üç düğümlü bir ip.
+> Laf hazırladım. Üç tane. (Birinci düğümü tuttu.) Un pahalandı. …Söyledim. Şimdi sen.
+- Pahalandı ya! Arpa daha beter. | 3 | Arpa. (Gözü parladı.) Arpayı düşünmemiştim. İyi gidiyor bu.
+- O düğümler ne için? | 2 | Unutmayayım diye. Kulübede çok laf var. Şehir kapısından geçince boğazımda kalıyor.
+- Unla işim yok, başka laf? | -1 | (İkinci düğüme baktı, üçüncüye baktı.) Başka az. Erken harcatma.
+> Göldeyken on gün ses etmem. Paslanır. Dün fırıncı “nasılsın” dedi. “İki” dedim. Ekmek soruyor sandım. (İpi sıktı.) Arkamdan güldüler. Komikti. Ama güldüler.
+- Nasılsın? | 5 | İki. (Ağzının kenarı oynadı. Tutamadı.) …Üç oldu.
+- Ben gülsem kızar mıydın? | 2 | Önümden gülersen kızmam. O zaman ben de gülerim.
+- Biraz konuşmayı öğrensen iyi olur. | -3 | Öğreniyorum. İpim var. (Kuşağına soktu.) Bugünlük bitti.
+~ Son düğüme geldi. Parmağı üstünde dolandı, açmadı.
+> Bu havaydı. Ama hava ortada, görünüyor. (İpi sana uzattı.) Bunu sen seç. Bana bir şey sor. Zor olmasın.
+- En sevdiğin ses hangisi? | 4 | Kürek sudan çıkınca. Damlalar. (Düşündü.) Bir de çizmen. Sol topuğu gevşek. Tak, tık. Uzaktan bilirim.
+- Sormayayım. Yan yana oturalım, yeter. | 4 | (Bütün yüzü gevşedi. Oturdunuz. İpin bir ucunu bileğine sardı, öbürünü senin bileğine.) Un pahalandı.
+- Bu lafları kim için hazırladın? | 3 | Un alan biri için. (Kulağını kaşıdı.) Sen un almıyorsun. Yine sendin.
+
+# flort | 45 | Sis | f b
+~ Kıyıda yürürken sis indi. İki adım ötesi yok. {ad} önündeydi, şimdi yalnız sesi var.
+> Dur. Siste yürünmez, seslenilir. Ben derim, sen cevap verirsin. Usul bu. (Bir süre ses gelmedi. Boğazını temizledi.) …{ben}.
+- Adımı söyledin. Bir daha söyle. | 4 | Duymadın mı? (Ses yaklaşmıştı.) {ben}. Siste iki kere gerekir. {ben}. Üç de olur.
+- Buradayım! Sen neredesin? | 3 | Sağında. Öteki sağında. (Köpek ikinizin arasından geçti, kimseyi seçmedi.)
+- Dümdüz yürüsek olmaz mı? | -2 | Göl de dümdüz. Yürü istersen. Köpek yüzme bilir, ben çıkarmam.
+> Elini uzat. İleri. Az aşağı. (Sisin içinden bir yün eldiven değdi. Sonra eldiven gitti, eli kaldı.) Buldum. Başkası değilsin, değil mi?
+- Başkasıyım. Ne yapacaksın? | 3 | (Parmaklarını tek tek yokladı.) Değilsin. Serçe parmağın eğri. Biliyorum onu.
+- Eldiveni niye çıkardın? | 4 | Yünle anlaşılmıyor. (Bekledi.) Soğuk değil zaten. (Soğuktu.)
+- Tamam, buldun. Şimdi yolu bul. | -1 | Bulurum. (Hızlı yürüdü. Kılavuz gibi, elini bırakıp.)
+~ Bir kayaya oturdunuz. Sis bir an açıldı, kulübe otuz adım ötedeymiş. {ad} ona baktı, sonra sana.
+> Kapandı yine. (Kapanmamıştı.) Görünmüyor. Beklenir. Uzun sürer bazen. Kılavuz ne derse o.
+- Ben de hiçbir şey göremiyorum. | 4 | İyi. (Omzunu omzuna yasladı.) Köpek görüyor. Söylemez.
+- Kulübe şurada, bacası tütüyor. | 0 | Öyle mi. (Kalktı, önden gitti, yüzünü göstermedi.) Gözün keskinmiş. Yazık.
+- Kılavuz yolu baştan biliyormuş. | 4 | Baştan. (Önüne baktı ama elini de çekmedi.) Bugün kötü kılavuzum.

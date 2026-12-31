@@ -1,0 +1,52 @@
+# sofra1 | 0 | Ceviz yarışı | sofra
+~ Sofrada bir sepet ceviz var. {ad} ile lord göz göze geldi, ikisi de kollarını sıvadı. Halayıklar sürahileri kaldırdı.
+> Avuçta kırılacak, taş yok, diş yok. İlk on ceviz. Yirmi yıldır berabereyiz. O “ben öndeyim” der, siz bakmayın. (Çat.) Bir!
+- Paramı size yatırıyorum, hanımım. | 3 | Aklınız başında. (Çat. Çat.) Üç! Beyim, misafir de anladı, siz hâlâ kabuk ayıklıyorsunuz.
+- Ben de girebilir miyim? | 4 | Üçüncü at mı? (Önünüze on ceviz yuvarladı, birini avucunda tutup bekledi.) Isıtın elinizi. Size beş solukluk avans. Kimseye vermem.
+- İkiniz de çocuk gibisiniz. | -2 | Çocuk dört cevizde ağlar. Ben sekizdeyim. (Çat.) Dokuz. Siz zeytinle oyalanın.
+> On! (Son ceviz fırladı, sofrayı boydan boya geçti, senin kucağına düştü. Bütün ve kırılmamış.) Sayılmaz! O sayılmaz, elimden kaçtı. Onu bana verir misiniz, usulca, beyim görmeden?
+- (Cevizi avucunda kırıp uzat.) | 4 | (İçini aldı, yarısını yedi, yarısını geri itti.) On. Ortak kırdık. Bunu tarihe nasıl yazacağım bilmiyorum.
+- Gelip alın. | 3 | (Sofranın boyuna baktı, kocasına baktı, size baktı.) Uzun parkur. Bu akşam koşmam. Akşamlar bitmedi.
+- Lord hazretleri, bir ceviz eksik! | -1 | Hain. (Lord kahkaha attı, kazandı. O size ziyafetin sonuna kadar yalnız profilini gösterdi.)
+
+# sofra2 | 20 | Yenilen hanım | sofra
+~ {ad} çorbasını düşmanıymış gibi karıştırıyor. Lord kulağına eğildi: “Sabah aşık oyununda yeğenine yenildi. Dokuz yaşında.”
+> Duydum. Yenilmedim. Halı eğriydi. Rüzgâr vardı. (Odada pencere yok.) Çocuk da her atıştan önce bana gülümsüyordu, bu hangi kitapta yazar? Terbiyesiz. Çok da güzel atıyor.
+- Rövanş isteyin. | 3 | İstedim. “Yengecim, uykum var” dedi. Uyudu! Zaferin üstüne uyunur mu? Ben olsam sokağa çıkarım.
+- Demek gülümseyince dağılıyorsunuz. | 4 | (Kaşık durdu.) Kim dedi onu? (Gülümsediğinizi gördü, tuzluğu devirdi.) Yapmayın şunu. Çorba içiyoruz burada.
+- Çocuk oyunu, üstünde durmayın. | -1 | Durmuyorum. Yatıyorum onunla, kalkıyorum onunla. Durmak hafif kalır.
+> (Kuşağından dört aşık kemiği çıkardı, ekmeğin yanına koydu.) Buyurun. Sizi yenersem bugünü kurtarırım. Kaybeden, kazananın eyerini sırtında taşır, avlunun ucuna kadar. Kocam üç kere taşıdı, iyi yürüyor.
+- (At. Bilerek kaybetme.) | 4 | (Üst üste iki attınız, sizinki kazandı.) …Rüzgâr yoktu bu sefer. Adilce yendiniz. Eyerim ağırdır, siz gelin, kapıya kadar birlikte taşıyalım.
+- Eyeri şimdiden taşısam, atmadan? | 3 | Koşmadan kupa istemem ben. Ama sırtınız uygun, orasını gördüm. Atın hadi, bakmıyorum gülüşünüze.
+- Bugün kumar havamda değilim. | 0 | Kumar değil, idman. (Kemikleri kendi kendine attı, kendini yendi, biraz neşelendi.)
+
+# gizli1 | 60 | On bir yastık | gizli
+~ {ad} kapıdan aksayarak girdi. Kolunu uzattın. Koluna baktı, sonra duvara yaslandı, sanki hep orada duracakmış gibi.
+> Duvar iyi. Severim duvarı. Yolda acele ettim, dizim söyleniyor, o kadar. Yardım isteseydim isterdim. (Duvardan kopmaya çalıştı, vazgeçti.) Hava da güzel buradan.
+- Koluma girin demedim, yarış mumun yanına. | 5 | Yarış mı? (Gözü parladı. Tek ayakla, sekerek, yarım boy önde vardı, kolunuza çarparak durdu.) Birinci! Şey… Kolunuz varış çizgisiymiş, bırakmam.
+- (Sen de duvara yaslan, yanına.) | 4 | Siz de mi seversiniz duvarı? (Omzu omzunuza değdi.) İki kişiyle daha sağlam duruyor. Duvar yani.
+- Oturun, dizinize iyi gelmez. | -2 | On iki oldu. Bugün on bir kişi dedi, siz on ikinci. (Oturmadı.)
+> Bakın bana ne yapıyorlar: Nereye girsem altıma yastık koyuyorlar. Hamamda yastık! Mezarlıkta teyzemin başındayım, biri dizimin altına yastık itti. Evde on bir tane saydım. İyilikle gömecekler beni, kuş tüyüne.
+- Mezarlıkta ne yaptınız yastığı? | 4 | Teyzemin mezarına koydum. O da sevmezdi. (Güldü, burnunu çekti.) Yanından geçen hoca Fatiha’yı ikiye katladı.
+- Yırtalım hepsini, tüyünü savuralım. | 4 | Hepsini mi? Damdan! Rüzgârlı bir gün! (Ellerini açtı, dizi aklından çıktı.) Kocam kar yağdı sanır, kürkünü giyer.
+- Sizi sevdiklerinden yapıyorlar. | 0 | Biliyorum. En kötüsü de o. Sevmeseler tekmelerdim.
+> Bir ay önce olsa bunu buraya anlatmaya gelmezdim. Gelirdim, sizi bir şeyde yenerdim, giderdim. (Kolunuzu hâlâ tutuyordu, fark etti, bir daha tutundu.) Bir şey isteyeceğim. İstemeyi bilmem, dişim gıcırdıyor.
+- İsteyin. Kimseye söylemem istediğinizi. | 4 | Dizimi biraz ovar mısınız? …Dedim! Çıktı ağzımdan! Hafif bastırın. Yok, hafif demedim, hafif yastık işi. Adam gibi bastırın.
+- (Elini dizine koy, sormadan.) | 1 | Durun! (Elinizi kaldırdı.) İsteyecektim, hevesimi çaldınız. (Biraz bekledi, geri koydu elinizi.) İsteyerek koydum. Bu benim.
+- Yastık getireyim mi? | 3 | (Yumruğu omzunuza indi, sonra alnı oraya indi, gülmekten.) Hınzır! Getirin, onunla döveceğim sizi! On ikincisi sizin olsun.
+
+# gizli2 | 72 | Dizginin dili | gizli
+~ {ad} bu gece kuşağını çözüp iki ucunu senin iki eline verdi, ortasını kendi avcunda tuttu.
+> Ders var. Dizgin tutmayı bilmiyorsunuz, avluda gördüm, hayvana bağırıyorsunuz elinizle. Dizgin iptir ama fısıltı taşır. Gözünüzü yumun. Ben ne diyorum, siz bulun. (Kuşak bir tüy kadar kıpırdadı.)
+- “Yavaş” dediniz. | 3 | Doğru. Bu adamdan binici olur belki. (Kuşak bir daha oynadı, sola.) Bu da “kaşınız yakışıklı” demek. At anlamaz bunu, siz anlayın.
+- “Yaklaş” dediniz. | 4 | Demedim. (Kuşak kısaldı, bir karış.) Şimdi dedim. Önce duydunuz, sonra söyledim. Böyle atı bulan satmaz.
+- Ben otuz yıldır at biniyorum. | -3 | At da otuz yıldır size katlanıyormuş. (Kuşağı gevşetti, ip yere değdi.)
+> Şimdi değişelim. Ben gözümü yumuyorum, siz söyleyin. (Yumdu. Alışkın değil, kaşı oynuyor.) Haberiniz olsun, benim ağzım serttir. Yirmi yıldır kimsenin çektiği yana gitmedim. Çekerseniz ısırırım.
+- (Hiç çekme, ipi gevşek tut.) | 5 | (Bekledi. Bekledi. İp boşta sallandı, o kendiliğinden bir adım geldi, bir adım daha.) …Kim öğretti size bunu? Çekmediniz. Geldim işte.
+- (Hafifçe kendine çağır.) | 4 | (Başını yana eğdi, dinledi.) “Gel” mi bu? Kibar bir gel. Arkasında soru var. Cevabı evet, ama yürüyerek vereceğim, sekerek değil.
+- (Sağa, sola, sağa.) Nereye gidiyoruz? | 1 | Sarhoş ata bindik galiba. (Gözünü araladı, güldüğünüzü gördü.) Oyun ederseniz sırtımdan atarım, haber vereyim.
+~ Kuşak ikinizin arasında kısala kısala bitti. Elleri senin ellerinin üstünde kaldı.
+> Bitiş çizgisi burasıymış demek. İlk defa kimin birinci geldiğine bakmadım. (Bir an sonra.) Ben geldim ama. Burun farkıyla. (Burnu burnuna değecek kadar yakındı, ispat ediyordu.)
+- İtiraz ediyorum, yeniden ölçelim. | 4 | (Ölçtü. Uzun sürdü.) Berabere. Bu kelimeyi beyime ömründe duyurmam, size iki kere söylerim: Berabere.
+- Kazandınız. Ödülünüz ne olsun? | 4 | Kuşağımı bağlayın. Üç kere dolanır, acele yok. (Kollarını iki yana açtı, tavana bakmaya çalıştı, bakamadı.)
+- Vakit geçti, yola çıkalım. | -1 | Bitişte durulmaz, evet, at soğur. (Kuşağını sarıp düğümledi, üç yerine bir kere.)

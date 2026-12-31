@@ -1,0 +1,8 @@
+sonra 3
+> Bugün mahkeme kurdum! Mutfakta. İki komşu, bir horoz. Matvey diyor ki yumurtayken benimdi, Glaşa diyor ki yemi benden yedi. İkisi de haklı! Horozu masaya koyduk, kendisine sorduk, tuzluğu devirdi.
+> Karar: öğleye kadar Matvey’in, öğleden sonra Glaşa’nın. Çitte bir delik açıldı, horoz geçsin diye. Şimdi iki bahçede iki ayrı sabah ötüyor, bütün sokak günde iki kere kalkıyor. Kocam bu öğlen ikinci kahvaltısını etti, itirazı yok.
+> Bir de kaftan bitirdim ona. Giydi, durdu, kollarına baktı. İki sol kol dikmişim. Ben hayatımda ölçü şaşırmam! O akşam siz karşımda oturmuş, sol elinizle kadeh çeviriyordunuz, aklım orada kalmış herhalde. Söylemedim tabii, “yeni moda” dedim. Komutanlardan ikisi aynısından istedi.
+> Sağ elinizi bir dahaki sefer masanın üstünde tutun, dengelensin.
+- İki elimi de koyarım, bütün gece.|4|İki el birden! O zaman kolsuz bir şey dikerim, yelek filan. Düşünürken parmağıma iğne battı, ikisine birden.|f+
+- Horoz hangi evi daha çok seviyor?|3|Çitteki deliği. Bütün gün orada duruyor, başı Matvey’de, kuyruğu Glaşa’da. Bana benzedi diyorlar.|c+
+- Kaftanı sökün, komutanı güldürmeyin.|-2|Söktüm, sağ kolu taktım. Haklısınız, düzgün oldu. Kocam üzüldü, sol kollara alışmıştı.|u+

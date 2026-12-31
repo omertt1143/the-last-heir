@@ -1,0 +1,57 @@
+# sofra1 | 0 | Rüzgârlı çorba | sofra
+~ Zara’da valinin sofrası. Örtünün dört köşesinde birer taş duruyor. Pencere uğulduyor.
+> Hoş geldiniz. Tuzluğu bırakmayın, uçar. Geçen hafta bir peruk uçtu, ay sonunda karşı adadan yolladılar. Yıkanmış, taranmış, bir de fatura.
+- Peruğun sahibi ne yaptı? | 3 | Ödedi ve taktı. Daha iyi durdu. Adadaki berber bizimkinden usta, artık herkes rüzgâra şapkasız çıkıyor.
+- Ben de bir şeyimi uçursam, siz mi yollarsınız? | 4 | Bulanındır burada. (Eldiveninize baktı, masanın kenarındaydı.) Kenara biraz daha itin, hevesim var.
+- Pencereyi kapatsanız ya. | -1 | Kapalı. (Perde o an yüzünüze çarptı.) Kapalı hâli bu.
+> Kaşığı şöyle tutun, sırtı pencereye. Bir yudum alıp örtersiniz elinizle. Buna Zara usulü denir. On ayda öğrendim, Venedik’te gösterdiğim gün beni bir odaya kapatırlar.
+- (Dediği gibi yap.) Oldu mu? | 3 | Oldu! Çorbanın yarısı kolunuzda ama ilk gün benimki tavandaydı. Yeteneklisiniz.
+- Sizin kaşığa ben siper olayım. | 4 | (Kısa bir an kaşığı indirmedi.) Rüzgâr öteki yandan geliyor. …Yine de öyle durun. İyi duruyorsunuz.
+- Bu iklimde nasıl yaşanır? | 0 | Yaşanmaz, tutunulur. Bakın kocam tabağını dizine almış. Yanındaki hâkim çoktan bitirdi, o yerli.
+~ Bir ıslıkla mumların üçü birden söndü. Karanlıkta herkes kendi bardağını yokladı.
+> Kımıldamayın, bu her akşam olur. Birinci mum rüzgârın, ikincisi uşağın hatası, üçüncüsüne ben üflüyorum. Ara oluyor işte, tiyatro yok ya.
+- Üçüncünün sırrı bende kalsın. | 4 | (Karanlıkta güldüğü duyuldu, yakındaydı.) Kalsın. Yoksa bilet keserler size.
+- Karanlıkta en çok kim konuşur? | 3 | Hâkim. Gündüz hiç konuşmaz. Dinleyin… “İyi ki söndü,” diyor bakın. Her akşam.
+- Ben mumu yakayım. | -1 | Yakın, perde açılsın. Siz de o seyircilerdensiniz, ara bitmeden yerine oturan.
+
+# sofra2 | 20 | Kiraz atışı | sofra
+~ Balkona vişne taşıdılar. Aşağısı deniz. {ad} çekirdekleri ayrı bir tabağa, boy boy diziyor.
+> Burada öğrendiğim bir marifet var. Annem duysa üç gün yatar. Şu şamandırayı görüyor musunuz? On beş adım. Vişne çekirdeğiyle. Ağızdan.
+- Göstermeden inanmam. | 4 | (Bir baktı, kocası valilerin derdini anlatıyordu. Yelpaze, bir “pıt”, aşağıda bir “tık”.) Duydunuz. Görmediniz.
+- Rüzgârı nasıl hesaplıyorsunuz? | 3 | Yanağımla. Soğuk olan yana iki parmak pay bırakılır. Topçu yüzbaşısına da öğrettim, topa uyguladı, bir kayık borçluyuz.
+- Bir hanıma yakışır mı bu? | -2 | Yakışmaz. Onun için çekirdeğin büyüğünü seçiyorum, küçüğü hiç yakışmıyor.
+> Sıra sizde. Buyurun, bu iyi bir çekirdek, yuvarlak. Dudaklarınızı büzmeyin öyle, öpecek gibi durdu. …Yani, kiraz yönünden yanlış.
+- Hangi yönden doğru? | 4 | (Yelpaze hızlandı.) Balkon rüzgârlı, işitmedim. Bir daha da sormayın, ikinci sefer işitirim.
+- (At.) Nereye gitti? | 3 | Piskoposun kayığına. Oturdu hem de, minderin üstüne. İçeri girelim. Yavaş. Gülmeden!
+- Ben yutmayı tercih ederim. | 0 | Yutarsanız karnınızda ağaç biter, derler burada. Yapraklanınca haber verin, gölgenize gelirim.
+
+# gizli1 | 60 | İki kişilik oyun | gizli
+~ {ad} mumu yere koymuş, önüne pelerinini perde gibi germiş. Arkasından sesi geliyor.
+> Üç perde. Yazan benim, oynayan ben, seyirci siz. Adı, Vali Hanımı Kapıyı Beklerken. Birinci perdede hiçbir şey olmuyor. Çok sahici.
+- Âşık hangi perdede giriyor? | 4 | İkincide girecekti. Kapıda erken göründü, bütün metin bozuldu. (Perdenin kenarından bir gözü baktı.) Oturun, siz oldunuz o.
+- (Alkışla.) Birinci perde güzeldi. | 3 | Bitmedi daha! Beklemek uzun sürer. …Peki, bitti. Seyirciyi yormayan yazar iyi yazardır.
+- Oyunu bırakın, vaktimiz az. | -2 | Az vakti olan uşak rolü oynar. Gelir, mektubu verir, çıkar. Mektup getirdiniz mi?
+> İkinci perde. Kadın, martı ve yabancı. Martı oynayacak kimse bulamadım. Ayağa kalkın. Kollarınızı açın. Yok, daha kibirli. Martılar vali gibi yürür.
+- (Kanat çırpıp bağır.) Gaak! | 4 | (Pelerin elinden düştü, iki büklüm oldu gülmekten.) Durun… biri duyacak… Bir daha yapın. Yavaş yapın.
+- Yabancıyı oynasam olmaz mı? | 3 | Yabancı susar, bakar, bir şeyi yanlış söyler. (Yakanızı düzeltti.) Prova istemiyor, çalışmışsınız.
+- Ben komutanım, martı olmam. | -1 | Komutan çoktu. Bütün ada komutan. Bir tek martı arıyordum.
+> Üçüncü perdeyi yazamadım. Kadın bir şey istiyor, kalemi oraya getiriyorum, duruyor. Venedik’te oyunlar öpüşmeden önce perde iner. Ben hep sinirlenirdim, yeri orası mı diye.
+- Perdeyi ben tutarım, inmesin. | 4 | Sıkı tutun. (Mumu eteğiyle gölgeledi, alnını alnınıza dayadı.) Yazarı da tutun, o da inecek gibi.
+- Kadın ne istiyor, söylesin. | 4 | Şu an mı? Üşümüş, elini istiyor adamın. (Elini uzattı.) Ucuz bir final. Seyirci bayılır.
+- Bırakın yarım kalsın, güzel. | 1 | Güzel olur, evet. Güzel şeylerden bıktım biraz. Yarın bir son uydururum, siz okursunuz.
+
+# gizli2 | 72 | Kısalan mektuplar | gizli
+~ {ad} bir tomar kâğıdı iki elinin arasında tartıyor. Seni görünce arkasına sakladı, sonra vazgeçti.
+> Arkadaşım Chiara’dan. İlk mektubu altı yaprak. Kim kiminle, hangi renk moda, köpeği ne yuttu. İkincisi üç. Bakın, bu dün geldi. “Hava güzel. Sen nasılsın?” Bitti. Köpek ne oldu, bilmiyorum.
+- Köpeği sorun, hemen yazalım. | 4 | Yazalım. Köpek kaldı aramızda, onu da kaybedersem… Adı Zecchino’ydu. Yüksük yutmuştu, düşünün altı aydır merak ediyorum.
+- Uzakta kalan unutulur, böyledir. | -3 | Böyledir. Bunu ben de biliyordum, buraya onu duymaya gelmedim. Pelerinim nerede?
+- Altı yaprak yazan, sizi özlemişti. | 2 | Özlemişti, evet. Şimdi iki satır özlüyor. İnsan ölçüsünü görünce tuhaf oluyor, terzi kâğıdı gibi.
+> Belki suç bende. Ben de ona “rüzgâr vardı” yazıyorum. Başka ne diyeyim? Burada tek haber sizsiniz, sizi de yazamıyorum.
+- Yazın. Benim adıma “rüzgâr” deyin. | 4 | “Bu hafta rüzgâr iki kere geldi. Çizmesini çıkarmadı.” (Güldü, kâğıda eğildi.) Chiara anlar. Üç yaprak cevap gelir, görürsünüz.
+- Balıkları yazın, zararsızdır. | 1 | Balık yazdım. Dört mektup, dört balık. Mektuplar o zaman kısaldı, şimdi aklıma geldi.
+- Benden söz etmeyin, tehlikeli. | 0 | Etmem. Etmediğim için mektup iki satır ya zaten. Kısır bir çember, kapısı yok.
+~ Mumun altında yazmaya başladınız. Kalem bir türlü ikinci satıra geçmiyor, sana bakıp duruyor.
+> “Rüzgârın bir kaşı ötekinden yüksek.” Yazdım bunu. Kımıldamayın, ağzınıza geldim, orası zor. Nasıl tarif edilir ki, vişne değil, değil…
+- Yakından bakın, uzaktan yanılırsınız. | 4 | (Kalem kâğıda bir leke bıraktı. Yüzü o kadar yakındı ki mum aranızda duramadı.) Bu satırı atlıyoruz.
+- “Ağzı bozuk” yazın geçin. | 3 | Chiara buna bayılır! Yazdım. Altına da “ama değil” ekledim, küçük harfle. Merak etsin.
+- Mektup uzadı, mum bitiyor. | -1 | Uzasın diye uğraşıyordum. (Kuma bastı kâğıdı.) Mumu bahane edenden iyi muhabir çıkmaz.

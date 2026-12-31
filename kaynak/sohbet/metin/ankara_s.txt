@@ -1,0 +1,62 @@
+# gun | 0 | Yalancı müşteri | 
+~ Pazar yerinde {ad} sof toplarının arkasında duruyor. Yandaki tezgâh kalabalık, onunki boş. Seni kolundan çekti.
+> Tam vaktinde! Şuraya geç, müşteri ol. Kumaşa bak, başını salla, içini çek. Kalabalık kalabalığı çağırır, boş tezgâha sinek bile konmaz. Ücretin bir simit.
+- (İçini çek.) Ömrümde böyle sof görmedim! | 4 | (Dişinin arasından.) Az abart, az! Ağlıyorsun neredeyse. Ama bak, iki kadın döndü. Bir daha çek, içini.
+- İki simit. | 3 | Oo, pazarlık! Bir simit, bir ayran. Son söz. Ayranı da ben yarılarım, susadım.
+- Yalan söylemek bana yakışmaz. | 0 | Yalan mı? Bak dedim, al demedim. Kumaş güzel, sen de bakıyorsun, neresi yalan? Bakmanın vergisi yok.
+~ Beş altı kişi birikti. Yaşlı bir hanım mor topu eline aldı, evirdi çevirdi, sana sordu.
+> Hanım teyze soruyor, “bu renk solar mı oğlum” diyor. (Topuğuyla ayağına bastı.) Söyle beyim, geçen yıl almıştınız ya hani. Hanımınıza. Elinizle giydirmiştiniz bile, öyle beğenmiş.
+- Hanımım hâlâ çıkarmıyor, gece bile. | 4 | (Teyze aldı, hem de iki arşın fazla.) Gece bile ha! O hanım terlemiyor mu? …Kimmiş o, sahi? Uydurdun, değil mi?
+- Hanımım yok ki, arıyorum daha. | 4 | (Teyze topu bıraktı, seni süzdü, “bu kız bekâr” dedi.) Teyze! Kumaş satıyoruz burada! …Beş arşın mı? Peki, sarıyorum.
+- Solar teyze, güneşe asma. | 2 | Bitirdin beni! (Teyze “doğru adam” dedi, üç arşın kestirdi.) Bak hele. Doğru laf da satıyormuş. Bunu hiç denememiştim.
+> Kapattık! (Tezgâhın altına çöktü, simidi ikiye böldü, büyüğünü tarttı elinde, sana uzattı, geri çekti, yine uzattı.) Hesap görelim. Yedi müşteri senin yüzünden durdu. Üçü kumaşa baktı, dördü sana.
+- Beşinci de tezgâhın arkasındaydı. | 5 | O… tezgâhtar sayılmaz! Mal sahibi bakar, teftiş eder. (Simidin susamını tek tek topladı.) Teftiş uzun sürdü biraz.
+- Dört kişinin payını isterim. | 3 | Oh, adam öğrenmiş! Al, susamlı kenarı senin. Pay dediğin zaten budur, kenardan yenir.
+- Bir daha beni böyle oynatma. | -2 | Peki. Oynatmam. Simit yine senin, ücret ücrettir. Ayranı ben içerim.
+
+# flort | 12 | Kaç akşam | f b
+> Otur karşıma. Mal ortada: sen. Süre konuşacağız. Bu şehirde kaç akşam kalıyorsun? Ben on diye açıyorum. Yüksek açılır, bilirsin, sonra inilir.
+- Bir akşam. | 3 | Bir mi! Hakaret bu! Bir akşama ben kandil yakmam, yağına yazık! …Dokuz. Bak indim, terbiyeliyim.
+- On beş. | 4 | (Ağzı açık kaldı.) Müşteri üstüne çıktı! Dur, bu işte bir çürük var. Çevir bakayım yüzünü, ateşin mi var senin?
+- Kalmak pazarlıkla olmaz ki. | -1 | Her şey pazarlıkla olur. Ekmek de, düğün de. Adam “kalırım” der, kız “kaç” demez, sonra kapı bekler. Beklemem ben.
+~ Araya bir tabak leblebi koydu. Her sözde bir tanesini senin tarafına, birini kendi tarafına itiyor.
+> Malın kusurunu da söyleyelim. Çok yolda geziyor, haber vermeden geliyor, gelince de insanın elindeki işi yarım bıraktırıyor. Bugün üç iplik kopardım. Bu kusurlu malı ben altı akşamdan aşağı almam.
+- Kopan ipliği düşelim fiyattan. | 3 | Düşelim. Üç iplik, yarım akşam eder. Kaldı… (Parmakları karıştı.) Hesabı da bozuyorsun! Onu da yaz kusura.
+- Sende de kusur var, çok konuşuyorsun. | 1 | O kusur değil, çeşni! Malın yanında bedava. Susarsam zam gelir, ona göre.
+- Kusurlu mal geri verilir. | 4 | Yok öyle! (Leblebi tabağını kendine çekti, kolunu üstüne koydu.) Bizim tezgâhta iade yok. Aldıksa aldık.
+> Tamam, yoruldum, son söz: ne kadar kalırsan kal, ama giderken arkanı dönüp bakacaksın. Bir kere. Köşede. Bunu istiyorum üstüne. El sıkışalım mı?
+- Üç kere bakarım. (Elini sık.) | 5 | (Elini sıktı. Bırakmadı. Pazarda el böyle uzun sıkılmaz.) Üç dedin. Mühürlüyorum. Mühür biraz sıcak tutulur, ondan.
+- Ya bakınca geri dönersem? | 4 | O zaman… dükkân açık. Kepenk yok bende zaten. (Elini eteğine kuruladı, bir daha uzattı.) Terlemiş. Baştan sıkalım.
+- Bakarım da sen orada olur musun? | 2 | Olur muyum! Ben oradaydım zaten geçen sefer. Sen bakmadın. Onun faizi bu, köşe parası.
+
+# nese | 28 | İğneden eşeğe | 
+~ {ad} sokağın ortasında, koltuğunda kocaman bir bakır kazan, içinde öfkeli bir horoz.
+> Sabah evden bir iğneyle çıktım! Tek iğne! İğneyi makaraya verdim, makarayı peynire, peyniri şapkaya, şapkayı horoza, kazan da üstüne geldi. Akşama eşek alacağım. Yürü, horozu sen tut!
+- (Horozu kucakla.) Eşeği ne yapacaksın? | 3 | Bilmem! Hiç düşünmedim! Eşeğe binip babamın önünden geçeceğim. “Neyle aldın?” diyecek. “İğneyle” diyeceğim. Bütün mesele o.
+- Şapkayı kim horoza değişti? | 3 | Kel Bekir. Horozu üşüyen başını gagalıyormuş. İkisi de mutlu ayrıldı. Bak, ticaret budur, herkes karşısındakini kazıkladım sanır.
+- İğne evde lazım olmaz mı? | -1 | Olur. Bir tane daha var. Senin de içinden bir amca çıkıyor bazen, haberin olsun.
+> Şu adamda eşek var. Ama horoza burun kıvırdı. Yanına bir şey istiyor. (Sana döndü, baştan aşağı baktı, dudağını büzdü.) Seni versem. Bir günlüğüne. Odun yararsın. Kuvvetli durdun gözüme.
+- Beni kaça sayıyorsun? | 4 | Yarım eşek! …Tamam, tamam, bir eşek. Bir eşek bir keçi. Bakma öyle, yükseliyor! Vermiyorum seni, vazgeçtim, eşek kalsın.
+- Razıyım, akşam gelip geri alırsan. | 4 | Akşam mı? Öğleyin alırım! (Durdu.) Alırken ne vereceğim peki? Elimde eşek var, eşeği veririm. Eee? Ne anladım ben bu işten!
+- Ben satılık değilim. | 1 | Kirayla dedim! Kira başka. Neyse, kolumdaki bileziği vereyim. İçinden bakır çıkarsa kaçarız, koşman iyi mi?
+~ Akşam çöktü. Eşek senin yanında yürüyor, {ad} üstünde, kazan başında miğfer gibi. Babası kapıda ağzı açık kaldı.
+> “İğneyle!” dedim, duydun mu? Yüzünü gördün mü? (Eşekten atladı, sana tutundu, tutunduğu yerde kaldı, nefes nefese.) Yarın eşekle çıkacağım. Akşama ne getireyim? Deve? Konak?
+- Eşeği iğneye değiş, eve dön. | 4 | (Kahkahadan kazan başından düştü.) Deli! Olur! Babam bayılır! Bunu benden başka düşünen adam varmış, vay başıma gelen!
+- Bugünlük beni götürdün, yeter. | 4 | Seni mi? Sen hesapta yoktun. (Parmağıyla saydı.) İğne, makara, peynir, şapka, horoz, kazan, eşek… Sen kârdasın. Halis kâr.
+- Eşeğin dişine baktın mı? | 0 | Dişine mi? (Baktı. Bir daha baktı.) Bu eşek babamdan yaşlı! Sus. Kimseye söyleme. Yarın erkenden çıkıyorum.
+
+# dert | 45 | Fiyatını söyleme | 
+~ {ad} elinde tek bir yün eldiven, çeviriyor. Arkadaşlarının güldüğü odadan yeni çıkmış, kapıyı ayağıyla örttü.
+> Ayşe’nin kızına herkes hediye getirdi. Bana dönüp dediler ki, “sana almadık, fiyatını söylersin.” Gülerek dediler. Ben de güldüm. Haklılar! Söylerim! Geçen yıl şala dört akçe dedim. Üçmüş.
+- Dört akçelik göstermiş, ne güzel işte. | 3 | Ben de onu dedim! Kız ağladı! Meğer övmek yerine tartmışım. Dilimde kantar asılı benim, çıkmıyor.
+- Hediyenin fiyatı söylenmez. | -1 | Biliyorum. Kapıdan çıkınca hep biliyorum. İçerideyken ağzım benden önce dükkânı açıyor.
+- Bu eldiven kimin? | 2 | Benim. Tekini Ayşe örmüştü eskiden, ötekini “fiyatını kes de öyle” dedi, örmedi. Bir elim beş yıldır sıcak.
+> En son ne zaman hediye aldım, düşündüm. Babam bayramda verir, ama yanında hesabını da verir. (Eldiveni taktı, çıkardı.) Ben insanlara hep iyi fiyat veriyorum. Onu iyilik sanıyordum. İyilik değil mi o?
+- Bana hep sağlam iskemleyi veriyorsun. | 5 | (Kaşı kalktı.) Onu gördün mü sen? Ötekinin ayağı oynak, evet! Bir de hiç söylememişim! Demek verebiliyorum. Yuh, söyledim şimdi.
+- İyiliktir. Bazısı anlamaz. | 2 | Anlamayana kızamıyorum da. Kızınca pahalıya geliyor. Bak, yine! Kızmanın bile fiyatını söyledim.
+- İyilikle ticaret ayrı şeyler. | 0 | Hesapta ayrı, ben de aynı deftere yazmışım. Sayfa yetmiyor diyelim.
+~ Avlu duvarından sarkan dalı kırdın, üstünde üç çiçek vardı, ona uzattın. {ad} aldı. Dudakları bir şey söylemek için açıldı.
+> (İki eliyle ağzını kapattı. Gözleri kocaman.) Mm. (Bir süre öyle durdu. Parmaklarının arasından.) Söylemiyorum. Bak, söylemiyorum. Yarım akçe bile etmez. Ay! Söyledim!
+- Doğru, etmez. Yine de sana kopardım. | 4 | (Çiçeği eldivenin içine koydu, eldiveni koynuna.) Etmez. Satmam da. Gel iki yüz akçe ver, satmam. Bu nasıl mal böyle!
+- Bir daha deneyelim. (Bir dal daha uzat.) | 4 | (Aldı. Yutkundu. Kulakları kızardı.) Teşekkür ederim. (Durdu.) Bu kadar mı? Bu kadarmış. Üstü boş kaldı ama güzel boş kaldı.
+- Alışkanlık, kolay geçmez. | -1 | Geçmez de insan bir “aferin” atar üstüne, kefe denk gelsin. Neyse. Çiçek güzel. Onu sana söyledim say.

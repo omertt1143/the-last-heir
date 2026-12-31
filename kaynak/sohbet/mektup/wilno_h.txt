@@ -1,0 +1,8 @@
+sonra 2
+> Mantara gittik! Bütün ev! Kocama bir sepet, kaynanama bir sepet, bana bir kütük! Eğilmem yasak, hakem oldum!
+> Kocam büyükleri topluyor, kaynanam küçükleri, “lezzet onda” diye! Öğleye varmadan üç sepet doldu, dördüncüyü sincap boşalttı! Tarttım: berabere! Bizde hep berabere çıkar ama bu kez elim terazide değildi, yemin ederim!
+> Sonra bir baktım, kütüğün dibinde, çizmemin yanında bir mantar! Kestane renginde, şapkası koca, hepsinden güzel! Oturduğum yerden buldum! Kimseye göstermedim, hakem mantar toplamaz çünkü, eteğimin altına sakladım!
+> Kuruttum, bu mektubun içine koydum. Yemeyin, koklayın! Ormanda sizi düşündüğüm yer böyle kokuyordu! Yazdım işte, silemem, mürekkep az!
+- Mantar yastığımın altında duruyor.|4|Yastığın altına mantar mı konur, kurtlanır! Kaç gecedir orada? Kaynanam “neye gülüyorsun” diyor, “mantara” diyorum, inanıyor!|f+
+- Sepeti boşaltan sincap ne oldu?|3|Peşimizden geldi, ahıra yerleşti! Kaynanam “komşu” diyor, kocam “hırsız”! Arayı bulmaya çalışıyorum, sincap hiç yanaşmıyor!|c+
+- Güzel mantarmış, çorbaya kattım.|-1|Çorbaya mı! İyi! Afiyet olsun! Tuzlu muydu bari? Benim gönlümde yastık vardı, saklamak vardı, neyse, kaşık da bir yer!|u+

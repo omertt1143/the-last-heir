@@ -1,0 +1,63 @@
+# gun | 0 | Kaçak yılanbalığı | 
+~ Mutfağa bir adım attın. Yerde ıslak, kara, kalın bir şey hızla ayağının arasından geçti.
+> KAPIYI KAPAT! KAPAT! Kaçtı! Fıçıdan çıktı, sabahtan beri peşindeyim! İki okkalık yılanbalığı! Tiber’in en şişmanı! Sağına geç! ÖTEKİ SAĞINA!
+- (Yere atla, yakala!) | 4 | TUTTUN! Tutamadın! Kuyruğuydu o! (Elini uzattı, seni yerden kaldırdı.) Üstün başın balık. Şimdi bizdensin!
+- Üstüne un serp, kaymaz! | 4 | UN! Niye benim aklıma gelmedi! (Bir çuval boşalttı. Mutfak bembeyaz.) Göremiyorum! Balık da göremiyor! Eşitlendik!
+- Ben dışarıda beklesem daha iyi. | -1 | Bekle! Sokakta bekle! Balık da öyle dedi, o da dışarı çıkmak istiyor! İkiniz bir yolluk alın bari!
+~ Yılanbalığı dolabın altına girdi. İkiniz de yüzüstü yattınız, yanak yanağa, karanlığa bakıyorsunuz.
+> (Fısıldamaya çalışıyor, beceremiyor.) Bak, gözü parlıyor. Sen soldan elini sok. Ben sağdan. Isırmaz. Az ısırır. Geçen ay babamın parmağını… onu sonra anlatırım! ÜÇ!
+- (Elini sok.) Tuttum! …Bu soğuk değil. | 4 | O BENİM ELİM! (Çekmedi. Balık aranızdan süzülüp çıktı.) Kaçtı! Niye bırakmıyorsun? Niye bırakmıyorum? BALIK KAÇTI DİYORUM!
+- Babanın parmağına ne oldu? | 3 | Yerinde! Biraz kısa! Şaka! (Dolabın altında güldü, tozdan aksırdı.) Yüzünü görecektin! Sok elini korkak!
+- Bir gün aç kalsa kendi çıkar. | 0 | Benim öğlene otuz müşterim var! Balığın keyfini mi bekleyeceğim? Şarap da vereyim, minder de koyayım!
+> (Yılanbalığı fıçıya kendi kendine geri atladı. Uzun bir sessizlik.) …Kendi girdi. SENİ GÖRDÜ, GERİ GİRDİ! İki kişi un içinde yerde yatıyoruz, balık fıçıda keyfinde! Babam gelse ne der?
+- “Hamur mu açıyorsunuz” der. | 4 | (Kahkahası tencereleri titretti, eğilip yanağındaki una parmağıyla bir çizgi çekti.) Kıvamın iyi! Yarım gün dinlenirsin, akşam gel!
+- Kalkalım, öğlene otuz kişi var. | 2 | Otuz kişi! UNUTTUM! (Kalktı, seni de önlüğünden değil elinden çekti.) Soğanları doğra! Ağlarsan benden bilirler, dikkat et!
+- O balığı pişirecek misin şimdi? | 3 | Kendi döndü, ayıp olur. (Fıçıya baktı.) Yarın bırakırım nehre. Bugün mercimek! Kimseye söyleme, beni yumuşak sanırlar!
+
+# nese | 12 | Pencereden pencereye | 
+~ Dar sokakta iki pencere karşı karşıya. Birinde {ad}, ötekinde balıkçı Nunzia. Sokak dolu, herkes yukarı bakıyor.
+> SENİN SOSUNU KEDİYE VERDİM, KEDİ BENDEN ÖZÜR DİLEDİ! (Nunzia: “SENİN EKMEĞİNLE BABAN DAM ONARDI!”) Hah, iyiydi bu! (Aşağıda seni gördü.) SEN! Çık yukarı! Hakem lazım!
+- (Koş, çık.) Kim önde? | 4 | Ben! Dört üç! O beş dört diyor, sayı bilmiyor! Yanıma dur, ama tarafsız! Tarafsız dur, benden yana!
+- Bu kadınla neden kavgalısınız? | 3 | KAVGALI MI? Nunzia benim vaftiz kardeşim! Her perşembe yaparız! Mübarek kadın, dün bana levrek yolladı! KOKMUŞTU LEVREĞİN NUNZİA!
+- Sokak ortasında ayıp olmuyor mu? | -2 | Ayıp mı? Bak aşağı, manav iskemle getirdi! İstemiyorsan sen de git kilisede otur, orası sessiz!
+> Sıra bende, aklıma bir şey gelmiyor! Çabuk! Balıkla ilgili! Kısa! Nunzia’nın kolunda bir altın bilezik var, onu da karıştırabilirsin! Hadi, bekliyorlar!
+- “Balığın o kadar eski ki Nuh’u tanıyor!” | 4 | BALIĞIN NUH’U TANIYORMUŞ! “AMCA” DİYORMUŞ ONA! (Sokak yıkıldı. Seni yakandan tuttu, sarstı, sevinçten.) Sende bu varmış da niye susuyorsun!
+- “Bileziğin solungaç yapmış, dikkat et!” | 4 | SOLUNGAÇ! (Nunzia bileğine baktı. Baktı! Sokak alkışladı.) BAKTI! BEŞ ÜÇ! Bir çorba kazandın, büyük kâseden!
+- “Senin gibi hanıma yakışmıyor bu” de. | -1 | …Bunu mu söyleyeyim? (Nunzia’ya döndü.) HAKEM HASTA! ARA VERİYORUZ! Otur şuraya, alnına bakayım, ateşin yok, neyin var?
+~ Nunzia ellerini beline koydu. Sana baktı, ona baktı. Bütün sokak sustu, bir güvercin bile oturdu.
+> (Nunzia: “O PENCEREDEKİ ADAM KİM, ÜÇ GÜNDÜR TUZU ONUN YÜZÜNDEN Mİ KAÇIRIYORSUN?”) …Sıra… sıra bende. Bir dakka. Bir şey diyecektim. KAPAT PENCERENİ NUNZİA!
+- (Pencereden eğil.) Tuzu ben severim öyle! | 5 | (Sokaktan bir “oooo” yükseldi. O perdenin arkasına kaçtı, perde titriyor.) KAYBETTİM! Senin yüzünden! Bir daha söyle, içeri girip söyle!
+- Bu sayı ona yazılır, kusura bakma. | 3 | YAZILIR! Dürüst hakem! (Kepçeyi göğsüne dayadı.) Dürüstlüğün başına geçsin! Yemeğe kal, ama tuzsuz vereceğim, inat olsun!
+- Yanlış anlamış, söyle ona. | -2 | YANLIŞ ANLAMIŞSIN NUNZİA! (Sesi ortasında çatladı, pencereyi çekti.) Duydun, söyledim. Çorba ocakta, kendin al.
+
+# dert | 28 | Kısık ses | 
+~ Osteria çok sessiz. {ad} ocağın başında kollarını sallıyor. Ağzı açılıyor, ses çıkmıyor. Yamak ağlamak üzere.
+> (Seni gördü, boğazını gösterdi, sonra kapıyı, sonra bir balık yaptı eliyle, sonra yumruğunu salladı. Fısıltı.) Kısıldı. Sesim. Dün Nunzia’yla. Sekiz dört. Kazandım ama bak.
+- (Yamağa dön, BAĞIR.) SOĞANLARI ÇEVİR! | 5 | (Gözleri parladı, kolunu tuttu, kulağına fısıldadı: “Eşek herif de.” Dedin. Yamak rahatladı, işine döndü.)
+- Bir gün de böyle dinlen işte. | 0 | (Tavayı gösterdi, kırk tabağı gösterdi, seni gösterdi, elini alnına vurdu.) Dinlen. Hah.
+- Ballı süt yapayım mı? | 4 | (Başını salladı. Sütü sen kaynattın, taşırdın, ona baktı, bağıramadı, gözünden yaş geldi gülmekten.) Taş… tı. Güzel taştı.
+> (Bir çuvala oturdu, yanını gösterdi. Fısıltı.) Bir şey fark ettim bugün. Evde beş oğlan vardı, bir ben. Bağırmazsam tabak bana gelmeden biterdi. Alıştım. Şimdi sesim yok, babam üç kere sordu: “Kızım evde mi?” Karşısındaydım.
+- Ben kapıdan girince ilk seni gördüm. | 4 | Sessizken mi? (Önlüğünün ucuyla burnunu sildi.) Sallanan iki kol gördün sen. Yel değirmeni. …Yine de iyi gördün.
+- Baban yaşlanmış, gözü seçmiyordur. | 3 | Seçmiyor, evet. Ben de ona bağırıyorum “duymuyor” diye. Kulağı sağlammış. Gözüymüş. (Sütten bir yudum aldı.) Bugün elinden tuttum, güldü.
+- Hiç bağırmasan daha hanım olursun. | -4 | (Çok yavaş ayağa kalktı, kepçeyi aldı, fısıldadı.) Sesim yarın gelir. İlk sana gelir. Kaç.
+~ Son müşteri de gitti. Ocak kısık. O hâlâ fısıldıyor, sen de duymak için iyice eğilmek zorundasın.
+> Fısıldayınca lafı geri alamıyorsun, fark ettin mi? Bağırınca “kızmıştım” dersin geçer. Bu öyle değil. Kulağın dibinde. (Eğildi.) Sana bağırdıklarımın yarısı… yani bağırmak değildi onlar. Anladın mı?
+- Anladım. Öteki yarısı neydi? | 4 | Yarısı gerçekten bağırmaktı, soğanı kalın doğruyorsun! (Sesi “soğan”da bir an geri geldi, cızırtılı.) Duydun mu? GELDİ… gitti.
+- Duymadım, bir daha söyle. | 4 | Yalancı. Duydun. (Yine de eğildi, bu sefer hiçbir şey söylemedi, burnu kulağında kaldı.) Söyledim işte. Bu kadar.
+- Konuşma, boğazın dinlensin. | 1 | Haklısın. (Eline ekmek tutuşturdu, bir de peynir, bir de sopa gibi bir sucuk.) Ye. Bunu söylemeye ses lazım değil.
+
+# flort | 45 | Üzüm teknesi | f b
+~ Avluda kocaman bir tekne, içi üzüm dolu. {ad} eteğini beline sokmuş, ortasında tepiniyor, bacakları mosmor.
+> NE BAKIYORSUN! Üzüm eziliyor! Dört yamak kaçtı, eşek inat etti, bir sen kaldın! Ayağını yıka, GİR! Üşürsen tepin! Üşümezsen de tepin!
+- (Çizmeyi fırlat, atla.) | 4 | HAH! Soğuk değil mi! (Üzüm dizlerine geldi, sen kaydın, seni belinden yakaladı.) Daha yeni girdin! Sarhoş olmana altı ay var!
+- Eşeğin yerine miyim ben şimdi? | 3 | Eşek daha terbiyeliydi! Ama kokusu… Senin kokun iyi. YANİ ÜZÜM İÇİN! Üzüm kokuyu alır! Gir diyorum!
+- Bunu ezen makineler, presler var. | -1 | Pres var! Çekirdeği kırar, şarap acı olur! Ayak kırmaz! Sana ayak lazım mı lazım değil mi, kenarda karar ver!
+> Yerinde sayma, dönmek lazım! Annemle babam bunda dönermiş. Tut ellerimi! Sol, sol, sağ! SOL DEDİM! (Ayağına bastı, sen onunkine.) Müzik yok, ben söylerim! Sesime gülersen kafanı da ezerim!
+- (Şarkıya katıl, yanlış yanlış.) | 4 | O sözler ne! “Limoncunun kızı” o, “limonlu pazı” değil! (Gülmekten söyleyemedi, ellerini de bırakmadı.) Limonlu pazı! Yarın yapıyorum onu!
+- Sol dedin, kendin sağa gittin. | 3 | BEN ŞEFİM! Ben nereye gidersem orası sol! (Bir tur, bir tur daha, başı döndü, omzuna tutundu.) Dur. Durma. Dönsün.
+- Biraz yavaş, kayacağız. | 0 | Kayalım! Şarabın en kötü yanı ne bilir misin? Kaymadan içilmesi! (Yine de yavaşladı, suratı asıldı.) Yavaşladım. Mutlu musun?
+~ Kaydınız. İkiniz de teknenin içine oturdunuz, üzüm çenenize kadar. Saçında bir salkım var, sapıyla.
+> (Hiç bağırmadı. Tuhaf bir sessizlik oldu.) Bu fıçı mahvoldu. İçinde sen varsın, ben varım. Kime satarım ben bunu? Gelecek bahar açılır. Kapağına ne yazayım, SÖYLE, benim aklım durdu.
+- “Satılık değil. İki kişilik.” | 5 | (Salkımı saçından çekti, bir tane senin ağzına attı, bir tane kendine.) Yazdım! Babam fıçıyı görünce anlar! ANLASIN!
+- Salkım çok yakıştı, çıkarma. | 4 | Yakıştı ha! (Yanakları üzümden mi, başka şeyden mi, belli değil.) Bununla servise çıkarım bak! Nunzia pencereden düşer! Bir daha de!
+- “Biraz ayak tadı var” yaz. | 2 | (Üzümü suratına bastırdı, sonra kahkahayla silmeye kalktı, daha beter yaydı.) Senin ayağın o! Benimki gül gibi! Kalk, ikinci tekne var!

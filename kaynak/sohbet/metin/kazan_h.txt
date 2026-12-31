@@ -1,0 +1,63 @@
+# sofra1 | 0 | Tabağın dili | sofra
+~ Masada altı kişi birden konuşuyor. Hanım hiç konuşmuyor. Önüne bir tabak koydu: tek zeytin, yanında ters çevrilmiş kaşık.
+> (Tabağa baktı. Size baktı. Kaşlarını bir parmak kaldırdı.) Okuyun.
+- “Bu kadar gürültü yeter” mi? | 4 | (Zeytinin yanına bir zeytin daha koydu.) Doğru cevaba bu veriliyormuş.
+- Acıktığımı mı düşündünüz? | 1 | Hayır. (Yine de ekmek uzattı. Ekmeğe söylenecek söz yok.)
+- Söyleseniz, daha çabuk anlarım. | -2 | Çabuk. (Kaşığı düzeltti, tabağı düz bir tabak oldu.)
+> (Lord bir av hikâyesinin üçüncü ayısındaydı. Hanım tuzluğu ayı gibi yürüttü, biberliğin arkasına sakladı.) Bir ayıydı. Geçen ay.
+- (Biberliği devir.) Vurdum! | 4 | (Dudakları içeri kaçtı, omzu bir kere sıçradı. Tuzluğu yan yatırdı. Ayı ölmüştü.)
+- (Bir tuzluk daha getir.) Bu da yavrusu. | 3 | (Yavruyu kendi tabağının arkasına aldı.) Bunu vuramaz.
+- Lordum duyarsa ayıp olur. | -1 | Duymaz. (Lord sahiden duymadı, dördüncü ayı çıkmıştı.) Siz duydunuz ama.
+~ Sofra kalktı. Herkes gürültüyle vedalaştı. Hanım kapıda herkese başını eğdi, sana gelince eğmedi.
+> (Avucunuza bir şey bıraktı. Bir zeytin çekirdeği.) Cevap bekler bu.
+- (Çekirdeği cebine koy, göğsüne vur.) | 4 | (Göz kapaklarını ağır ağır indirip kaldırdı. Koca bir cümleydi bu.)
+- Bunu dikersem zeytin olur mu? | 2 | Burada donar. (Biraz düşündü.) Cepte olur belki.
+- Teşekkür ederim, ne yapayım bunu? | 0 | Hiç. (Çekirdeği geri aldı, saksıya attı. Saksıda on beş çekirdek vardı.)
+
+# sofra2 | 20 | Ballı hamur | sofra
+~ Lordun halası gelmiş. Çorbadan beri susmadı. Hanım mutfaktan ballı çekçek getirdi, koca bir parça kesip halanın önüne koydu.
+> Buyurun. (Hala ısırdı. Çeneleri birbirine yapıştı. Sofraya bir sessizlik çöktü, saat başı çan gibi.) Balı üç gün kaynattım.
+- Üç gün az gelmiş, altı lazımdı. | 4 | (Peçetesini ağzına götürdü, orada uzun tuttu.) Altılığı da var. Kilerde. Bayramlık.
+- Halanız iyi mi, morarıyor. | 2 | Alışkındır. Her yaz gelir. (Halaya su verdi. Suyu biraz yavaş verdi.)
+- Büyüğe bu yapılır mı? | -3 | En sevdiği tatlıdır. (Bu doğruydu. Hala ikinci parçayı istiyordu, işaretle.)
+> (Size kestiği parça serçe kadardı.) Siz az yiyin.
+- Bana neden az? | 4 | Çeneniz lazım. (Kendi kestiğinin farkına vardı, bıçağın balını sildi, uzun uzun sildi.) Yani hikâye anlatın diye.
+- Ben de susayım isterseniz. | 1 | Siz başka susarsınız. Onu sonra. (Gözü sizin bardağınızdaydı, bardak doluydu, yine doldurdu.)
+- Tatlıyla aram yok zaten. | 0 | Tatlının da sizinle yok. (Parçayı tabağın öbür yanına itti. Bal ipi tabakta uzadı, kopmadı.)
+~ Halanın çenesi çözüldü, kaldığı kelimeden devam etti. Hanım bıçağı yine eline aldı, sana sorar gibi baktı.
+> (Parmaklarıyla küçük, orta, büyük diye gösterdi.) Siz söyleyin.
+- (İki kolunu yana aç.) | 4 | (Gülmesi burnundan kaçtı. Lord şaşırıp ona döndü, sonra size.) Hapşırdım.
+- Orta. Hanımefendi yolcu yarın. | 3 | Merhametlisiniz. (Ortanın biraz büyüğünü kesti.) Ben değilim.
+- Bırakın konuşsun, yaşlı kadın. | -1 | (Bıçağı bıraktı.) Otuz yıl konuştu. Bir otuz yıl daha var. Dinleyin öyleyse.
+
+# gizli1 | 60 | Düğümlü ip | gizli
+~ Karşına oturdu, cebinden bir ip çıkardı. Üstünde beş düğüm vardı. Mumun yanına, ikinizin arasına uzattı.
+> Gün boyu söz birikiyor. Akşama siliniyor. Unutmayayım diye bağladım. (Birinci düğümü çözdü.) Bu: Bugün kaz beni kovaladı. Gülerdiniz.
+- Kaz kazandı mı? | 4 | Kazandı. Ağaca çıktım. (Bir an durdu.) Yarım gün orada kaldım. Kimse beni aramadı, sustuğumu sandılar.
+- Bütün gün beni mi düşündünüz? | 3 | Kazı düşündüm. (İpi biraz kendine çekti.) Sizi ağaçta düşündüm. Vakit çoktu.
+- Asıl önemli olanı söyleyin. | -3 | (İpi topladı, avucuna sardı.) Bu önemliydi. Beş tane vardı, hepsi böyle şeylerdi.
+> (İkinci düğüm.) Bu ağır. Ben susunca herkes yerime konuşuyor. “Hanım üşüdü.” “Hanım kırıldı.” “Hanım balık sevmez.” Severim balığı. On yıldır yemedim.
+- Yarın balık getireceğim size. | 4 | Büyük olsun. (Elleriyle gösterdi, sonra biraz daha açtı.) Kılçığıyla. Kendim ayıklarım.
+- Ben yerinize konuşmam, sorarım. | 4 | Sorun. (Bekledi.) …Üşüdünüz mü deyin. (Sordunuz.) Üşümedim. Ama yaklaşın.
+- “Severim” deseydiniz o gün. | 0 | Dedim. Hala konuşuyordu. (Omzunu kaldırdı. Düğümün izi ipte kıvrık kaldı.)
+~ Üçüncü ile dördüncüyü çözdü, küçük şeylerdi: bir bulut, bir komşu keçi. Beşinciye gelince eli durdu.
+> Bunu sıkı bağlamışım. Çözülmüyor. (Çözmeye uğraşmıyordu.) Belki de biliyorum ne olduğunu.
+- (İpi al, düğümü dişinle gevşet.) | 5 | (Düğüm açıldı. Eğildi, sözü kulağınıza bıraktı, bir kelimeydi.) …Tekrarı yok. Sizde kalsın.
+- Bağlı kalsın. Yarın da sorarım. | 4 | Yarın da sıkı olur. (İpi bileğinize doladı, düğüm nabzınızın üstüne geldi.) Orada saklayın.
+- Hatırlamıyorsanız önemsizdir. | -2 | Olabilir. (İpi cebine koydu. O gece ondan sonra yalnız mum çıtırdadı.)
+
+# gizli2 | 72 | Ninemin sözleri | gizli
+~ Elini mumun ışığına tuttu, parmaklarını açtı. Uzun bir sessizlikten sonra tek bir kelime söyledi.
+> “Kul.” Ninem ele böyle derdi. Bizim ağız. Evde artık kullanan yok, dilime küf bağladı. Size öğreteceğim. Söyleyin: kul.
+- (Elini uzat.) Kulunuz. | 4 | (Bir an anlamadı. Sonra anladı, ve ses çıkararak güldü, kendi sesinden ürktü.) İkisi de oldu bu.
+- Kul. Kuul. Kuğl? | 3 | Kuğu değil. (Çenenizi iki parmağıyla tuttu, ağzınızı küçülttü.) Kısa. Kapı kapanır gibi. Kul.
+- Herkesin konuştuğu neye yetmiyor? | -4 | Yetiyor. Pazarda yetiyor. (Elini kucağına indirdi.) Mumu biraz öteye alır mısınız.
+> “Küz.” Göz. (Göz kapağınıza dokundu, tüy gibi.) “Kolak.” (Kulağınıza.) Sözler tek tek gidiyor. Geçen gün eşiğe ne denirdi, bulamadım. Kapıda durdum, geçemedim.
+- Bulana kadar birlikte duralım eşikte. | 4 | Soğuk gelir. (Pelerininin yarısını size verdi.) “Busaga.” Busaga’ydı! Bakın, siz durunca geldi.
+- Bir deftere yazalım hepsini. | 3 | Yazılınca ses gidiyor. (Biraz düşündü.) Siz yazın. Ben üstünden okurum. Yanlışınıza da gülerim.
+- Sözler eskir, olağan bu. | -1 | Eskir. (Parmağıyla mumun akan yağını itti.) Çizme de eskir. İnsan yine de atamaz.
+~ Sıra sana geldi. Parmağını göğsüne koydu, orada bıraktı. Kelimeyi söylemedi, bekledi.
+> Bunu bulun. Yardım etmem. (Avucunun altında atışı duyuyordu, başını hafifçe ona uydurdu.) Yakın bir söz. Çok yakın.
+- Yürek. | 4 | “Yörek.” (Düzeltti, ama gözü ıslandı, parlak parlak baktı.) İkinci seferde olur. Söyleyin bir daha.
+- Sizin. | 4 | (Hiç konuşmadı. Alnını alnınıza dayadı. Bir kelime daha öğrenmişti, yüzünden belliydi.)
+- Kaburga? | 2 | (Eliyle ağzını kapattı, geç kaldı, kahkahası mumu söndürdü.) Kaburga! (Karanlıkta.) Yakmayın. Böyle kalsın.

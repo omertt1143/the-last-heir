@@ -1,0 +1,64 @@
+# sofra1 | 0 | Ağızda su | sofra
+~ Lordun fıkrasına bütün sofra güldü. {ad} tabağına baktı. Sofra susunca tek başına kahkaha attı.
+> Affedersiniz. Şimdi vardı bana. Önce kelimeler gelir, sonra eşek gelir, eşeğin niye konuştuğu en son gelir. Yolda hep bir şey bekliyorum.
+- Ben de sizinle bir daha güldüm. | 4 | Duydum, yan taraftan geldi. (Kaşığıyla iki küçük vuruş yaptı.) İki kişi geç gülerse geç sayılmaz, ötekiler erken olur.
+- Eşek niye konuşuyordu, ben anlamadım. | 3 | Gerçekten mi? Ah! (Sandalyesini çekti, gözü parladı.) Durun, ben anlatırım. Birine Toskanaca bir şey anlatacağım, nasıl güzel!
+- Gülmeseniz de olurdu, fark etmezlerdi. | -2 | Olurdu. Kaşık gibi otururdum. Kaşıklar çok kibardır, hiç davet edilmezler ama hep sofradadırlar.
+> İlk ayımda görümcem bir sır verdi, “ağzında su dursun” dedi. Ben ağzıma su aldım. Bütün akşam yemeğinde! Yanaklarım böyle. Piskopos soru sordu, başımı salladım. Meğer “kimseye söyleme” demekmiş.
+- Suyu ne zaman yuttunuz? | 3 | Piskopos hapşırınca. Ben de güldüm. (Eliyle fıskiye yaptı.) Yutmadım yani. Piskopos aldı.
+- Sırrı gerçekten iyi tutmuşsunuz. | 3 | Şehrin en iyi sır tutanı benim! Kim bir şey söylese yarısını anlıyorum. Yarım sır işe yaramaz.
+- Piskoposa bu yapılır mı? | -1 | Yapılmaz. Ama o da vaazda çok serper, ön sıralar bilir.
+~ Sana eğilip “Fıkra kötüydü,” dedi usulca. Kocası tam o anda dönüp ne konuştuğunuzu sordu.
+> (Bardağını aldı, ağzını suyla doldurdu. Yanakları şişti, göz ucuyla yan tarafa bakıp bekliyor.)
+- (Bardağından ağzını doldur.) | 4 | (İki şişik yanak lorda baktı. Lord başını sallayıp döndü. {ad} yutarken az kalsın boğuluyordu.) Dilimizi buldunuz, ne kolaymış!
+- Yemeği övüyorduk efendim. | 2 | (Yuttu.) Çok düzgün bir yalan, hatasız. Bana da öğretin, benimkilerde hep fiil yanlış yerde.
+- Hanımınız fıkrayı beğenmemiş. | -4 | (Yutkundu. Kocası güldü, o gülmedi.) Ağzınızda hiç su durmuyor sizin.
+
+# sofra2 | 20 | Hamur topları | sofra
+~ Ortaya bir tencere geldi, içinde yumruk kadar hamur topları yüzüyor. Sofra tencereye, {ad} sofraya bakıyor.
+> Knödel! Mutfağa ben girdim. Aşçı arkamda dua etti, hamur içindi galiba, belki benim için. Tuna’da pazar günü yenir. Lütfen yiyin, bakmayın öyle, onlar da size bakıyor.
+- (En büyüğünü al.) | 4 | Onu mu! (Ellerini birbirine kenetledi.) O reisleri. Benim dayım bile onu yarım bırakmıştı. Kemerinizi şimdiden düşünün.
+- İçinde ne var bunların? | 2 | Ekmek, ciğer, bir de ekmek. Bizim orası kuzeydir, kışın ekmeği ekmekle yeriz ki yalnız kalmasın.
+- Bunu topçular mı döktü hanımefendi? | -1 | Aşçı da dedi. Kocam da dedi. Noter de dedi. Siz dördüncüsünüz, beşinciye bir tane atacağım.
+~ Noterin çatalı kaydı. Hamur topu tabaktan fırladı, masa boyunca yuvarlandı, sana doğru geliyor.
+> Tutun! Tutun onu! Bizde yere düşen knödel kaynanayı çağırır. Kaynanam şu kapının arkasında oturuyor, kulağı da iyidir!
+- (Peçetenle havada yakala.) | 4 | Bravo! (Ayağa kalktı, oturması gerektiğini sonra hatırladı.) Tuna’da böyle tutanı o akşam eve bırakmazlar. …Yemeğe alıkoyarlar, onu diyorum.
+- (Bırak, köpek kapsın.) | 2 | Köpek aldı. Çiğnemeden! (Köpeğe sevgiyle baktı.) Bu evde beni ilk günden anlayan odur.
+- Kaynananız duysun, ne olacak? | -1 | Ne olacağını size o anlatır. Uzun anlatır. Ben daha başını çeviriyorum, dört yıldır.
+~ Tabağın bitti. {ad} çenesini eline dayamış, son lokmana kadar seni izlemiş.
+> Yedi tane. Saydım. (Bir an şaşırdı, parmaklarına baktı.) Kendi dilimde saymışım. Yalnız çok sevindiğim şeyi öyle sayarım, şimdi fark ettim.
+- Yarın yine sayın diye yine yerim. | 4 | Yarına hamur yok. (Tencerenin kapağını kapattı, elini üstünde unuttu.) Bayat ekmek biriktireyim. Siz de biraz biriktirin… iştah yani.
+- Sevindiğiniz hamur mu, yenmesi mi? | 3 | Dil bilgisi sormayın bana, şimdi yanlış bir şey söylerim. (Kulağını saçıyla örttü.) Doğru bir şey söylersem daha kötü.
+- Lord hiç yemedi, gördünüz mü? | -2 | Gördüm. Yarımını yedi, yarımını saksıya verdi. Saksı da bizdendir. Siz masaya bakın.
+
+# gizli1 | 60 | Sincap | gizli
+~ {ad} yanına bir fındık getirmiş. Mumun yanına koydu, çok önemli bir şeymiş gibi.
+> Yolda düşündüm, konuşacak şey bulamam, elim ayağıma dolaşır. Onun için ders hazırladım. Fındığı yiyen hayvan. “Eichhörnchen.” Buyurun. Kocamın noteri denedi, iki gün boğazına bal sürdü.
+- (Dene.) “Ayhornken.” | 3 | (Gözlerini sıkıca yumdu.) Sincap düştü ağaçtan. Ama canı acımadı, yaprakların üstüne düştü. Bir daha.
+- Önce siz yavaşça söyleyin, bakayım. | 4 | (Söyledi. Dudağına baktığınızı görünce ortasında durdu.) Kulakla dinlenir bu. …İyi, bakarak da dinlenir. Baştan alıyorum.
+- Ne lüzum var, sincap deyip geçelim. | -2 | Geçelim. (Fındığı kesesine geri koydu.) Dersi yolda üç kere çalışmıştım, eldivenle konuştum.
+> Zor olan ortadaki ses. Gırtlaktan değil, dilin üstünden, sessiz. Avucunuzu verin. (Avucunu ağzının önüne tuttu.) Doğru söylenince elde serin bir şey olur. “Ch.” Oldu mu?
+- Serin değil, sıcak oldu. | 4 | Sıcaksa yanlış söyledim. (Yine denedi, daha yavaş.) Yine mi? Bu gece bütün sesler bende bozuk, suç mumun olabilir.
+- Bir daha yapın, kaçırdım. | 3 | Kaçırmadınız, yüzünüz söylüyor. (Yine de yaptı. İki kere.) Üçüncüsü paralı.
+- Elim üşüdü, çeksem mi? | -1 | Çekin çekin. (Kendi avucuna üfledi.) Kendime de öğretirim, en sadık talebem benim zaten.
+~ Sıra sende. Avucunu bu sefer o uzattı, senin ağzına kadar getirdi.
+> Hadi. Doğru söylerseniz fındık sizin. Yanlış söylerseniz de… (Kelimeyi aradı, bulamadı, kendi dilinde bir şey mırıldandı.) Onun cezasını daha düşünmedim.
+- (Kelimeyi avucuna fısılda.) | 4 | (Parmakları kapandı, sesi yakalamış gibi.) Oldu. Oldu ama vermiyorum fındığı. Eve bunu götüreceğim, avucumda.
+- Bilerek yanlış söylüyorum. | 4 | Cezayı merak ettiniz! (Fındığı avucunuza bastırdı, elinizi iki eliyle yumdu.) Ceza bu: elinizi ben açana kadar açmayacaksınız.
+- Ağzım kurudu, bu kadar yeter. | -1 | Yeter. İlk ders için noterden ilerisiniz. Noterin sincabı ölmüştü.
+
+# gizli2 | 72 | Öteki dilde | gizli
+~ {ad} bu gece az konuşuyor. Eldiveninin bir teki kucağında, öteki teki yere düşmüş, almadı.
+> Bugün misafirler çıkarken beni övdüler. “Ne sessiz, ne uslu hanım” dediler. Uslu! Ben Tuna’da papazı kürsüde susturan kızdım. Dilim makastı. Burada makası kınından çıkaramıyorum, sözü bulana kadar konu gidiyor.
+- Papaza ne demiştiniz? | 3 | (Canlandı.) “Cehennemi iyi tarif ettiniz, kirası kaça?” Bizde çok komikti. Burada… Siz güldünüz! Çeviride ölmedi demek!
+- Uslu olmadığınızı ben biliyorum. | 4 | (Göz ucuyla baktı, ilk kez kıpırdadı.) Kimseye yazmayın. Bir kişi bilsin, o da siz olun, şimdilik bana yeter.
+- Övmüşler işte, ne güzel. | -3 | Güzel. Perdeleri de övdüler. İkimiz aynı cümledeydik.
+> Bazen gece içimden bir kavga kurarım, kendi dilimde, öyle güzel laf sokarım ki! Sonra uyanık kalırım, çünkü laf sokacak kimse yok. Bu akşam size bir tane saklamıştım, onu da çeviremedim.
+- Çevirmeyin. Kendi dilinizde söyleyin. | 4 | Anlamazsınız ki. (Sonra oturduğu yerde dikleşti, sesi yarım ton indi, kaşı kalktı. Karşınızda bambaşka bir kadın vardı.) Hazır mısınız?
+- Ben susarım, siz sözü arayın. | 3 | Uzun sürebilir. (Eldiveni aldı, giydi, çıkardı.) Beklerken böyle bakmayın ama, bulduğum sözü de düşürüyorum.
+- Bana laf sokmayın, yorgunum. | -2 | Peki. (Dudağını büktü.) Onu da perdeye söylerim, o yorulmaz.
+~ Kendi dilinde konuştu. Uzun, hızlı, alçak sesle, gözünü senden ayırmadan. Bitince yanakları alev alevdi.
+> Oh! Ne iyi geldi! Dört yıldır böyle cümle kurmamıştım. (Elini yüzüne sürdü.) Ne dediğimi sormayın. Şey dedim, çorba tarifi. Lahanalı.
+- O lahana çok yakından baktı bana. | 4 | (Kahkahası boğazında kaldı.) Kuzey lahanası öyledir, başını dik tutar. İçinde iki kere adınız geçti, onu duymuş olamazsınız.
+- Bir daha söyleyin, yemeği öğreneyim. | 4 | Bir daha söylersem cesaretim soğur. (Yaklaştı, yalnız son cümleyi kulağınıza söyledi.) Bu kısmı kısık ateşte.
+- Çevirin, hakkım var bilmeye. | 0 | Var. Bir de benim çevirmeme hakkım var. İkisi yan yana otursun, bakışsınlar.
