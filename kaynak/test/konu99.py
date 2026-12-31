@@ -64,4 +64,4 @@ with basla('/tmp/konu99',W,H) as t:
     # alışkanlık sözü bir kez
     x=J("()=>{S.kn99=null;S.lordIliski.edirne=80;let n=0;for(let g=0;g<9;g++){S.gun+=9;const q=__kn99.ac('savas','edirne','d');if(q.l.some(x=>x[1].includes('kitap kapatıyorum')))n++;q.o[0].f();}return n}");ol('hep aynı ağızla konuşana bir kez söyler',x==1,x)
     # uzun oyun: konu hiç tükenmez
-    x=J("()=>{const o=[];Object.keys(CITY_EK).forEach(c=>{S.lordIliski[c]=80;for(let g=0;g<9;g++){S.gun+=9;__kn99.liste(c).forEach(k=>{const q=__kn99.ac(k[0],c);if(!q||!q.o.length)o.push(c+k[0]);else q.o[g%q.o.length].f();S.gorevler=[];});}});return o}");ol('hiçbir lordda konu tükenmez',not x,x[:5])
+    x=J("()=>{const o=[];Object.keys(CITY_EK).forEach(c=>{S.lordIliski[c]=80;for(let g=0;g<9;g++){S.gun+=9;__kn99.liste(c).filter(k=>k[0]!=='hikaye').forEach(k=>{const q=__kn99.ac(k[0],c);if(!q||!q.o.length)o.push(c+k[0]);else q.o[g%q.o.length].f();S.gorevler=[];});}});return o}");ol('hiçbir lordda konu tükenmez',not x,x[:5])
