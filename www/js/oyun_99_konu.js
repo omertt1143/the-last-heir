@@ -47,18 +47,36 @@ function sirada(k,c){var d=D(c),gl=S.kn99.gl,a=window.__sl79.huy(c),bey=k==='ail
 var kalan=function(k,c){var g=D(c).g[k];return g==null?0:Math.max(0,ARA-(S.gun-g));};
 /* düğmeler: [konu, yazı, alt yazı, kapalı mı] */
 function liste(c){return KONU.filter(function(x){return (x[0]!=='komsu'||komsu(c))&&(x[0]!=='aile'||!meclis(c));}).map(function(x){var q=kalan(x[0],c);return [x[0],x[0]==='komsu'?'🏰 '+CITY_EK[komsu(c)].lord:x[1],q?q+' gün sonra yine açılır':{savas:dusman(c)?dusman(c)+' ile':'sınırın hâli',vergi:'halk ve hazine',komsu:cAd(komsu(c)),aile:'evi, geçmişi',ben:'seni nasıl görüyor'}[x[0]],!!q];});}
-/* konuyu açar: {l:[[kim,söz]…], o:[cevaplar]} */
-function ac(k,c){if(kalan(k,c))return null;var s=sirada(k,c),d=D(c);if(!s)return null;var K=KONU.find(function(x){return x[0]===k;}),L=[[1,yaz(K[2],c)]];
+/* ---- üslup (2. adım) ----
+   Zar yok. Saygılı: sert ve şakacı lord sıkılır, hükümdar sever. İğneli: aranız IGNE'yi geçmişse hoşuna gider, geçmemişse kızar, aranız eksiyse konuşma biter. Dürüst: herkeste iyidir, seni tanımayan hükümdar hariç. Kurnaz: siyasetin KURNAZ'a yetiyorsa en çok kazandıran, yetmiyorsa yakalanırsın.
+   Puan, sahnenin cevabına eklenir (haftalık sınır ikisini birden sayar). */
+var IGNE={sert:30,hesap:30,bilge:20,sen:0},KURNAZ={sert:80,hesap:120,bilge:100,sen:40},TON=[['s','🎩 Saygılı'],['i','🪡 İğneli'],['d','🤝 Dürüst'],['k','🦊 Kurnaz']];
+function tonNot(t,c){var a=window.__sl79.huy(c),R=!!ruler(c),r=il(c);
+  if(t==='s')return R?[2,'i']:a==='sert'?[0,'k']:a==='sen'?[-1,'k']:[1,'i'];
+  if(t==='i')return r<0&&(a!=='sen'||R)?[-3,'kes']:r>=(R?45:IGNE[a])?[2,'i']:[-2,'k'];
+  if(t==='d')return R&&r<15?[-1,'k']:[a==='sert'||a==='bilge'?2:1,'i'];
+  return ((S.beceri||{}).siyaset||0)>=KURNAZ[a]?[3,'i']:[-2,'k'];}
+/* düğmeler: [üslup, ad, söyleyeceğin söz] */
+function tonlar(k,c){var n=D(c).n||0,sy=Math.floor((S.beceri||{}).siyaset||0),g=KURNAZ[window.__sl79.huy(c)];return TON.map(function(x){var A=window.KONU_AC[k][x[0]];return [x[0],x[1]+(x[0]==='k'?' · siyaset '+sy+'/'+g:''),yaz(A[n%A.length],c)];});}
+function tepki(t,c,h){var gl=S.kn99.gl,a=window.__sl79.huy(c),T=window.KONU_TEPKI,B=ruler(c)&&T.R[t]&&T.R[t][h]?T.R[t][h]:(T[a][t]||{})[h]||[],k=a+(B===((T.R[t]||{})[h])?'R':'')+t+h,i=B.findIndex(function(x,j){return !gl['t.'+k+j];});if(i<0)return '';gl['t.'+k+i]=1;return yaz(B[i],c);}
+/* hep aynı ağızla konuşana bir kez söyler */
+function alisti(t,d,c){d.u=d.u||{};d.u[t]=(d.u[t]||0)+1;var top=Object.keys(d.u).reduce(function(a,x){return a+d.u[x];},0);if(d.al||d.u[t]<4||d.u[t]*10<top*7)return '';d.al=1;return yaz(window.KONU_ALISTI[window.__sl79.huy(c)][t],c);}
+/* konuyu açar: {l:[[kim,söz]…], o:[cevaplar], ruh}; t üslup (yoksa düz soru) */
+function ac(k,c,t){if(kalan(k,c))return null;var s=sirada(k,c),d=D(c);if(!s)return null;var K=KONU.find(function(x){return x[0]===k;}),N=t?tonNot(t,c):[0,''],on='',L=[[1,t?tonlar(k,c).find(function(x){return x[0]===t;})[2]:yaz(K[2],c)]];
+  if(t){d.n=(d.n||0)+1;if(N[1]==='kes'){d.g[k]=S.gun;var r=puan(N[0],c);L.push([0,window.KONU_KES[window.__sl79.huy(c)]]);if(r)L.push([2,'🤝 İlişki −'+Math.abs(r)]);return {id:'kes',l:L,o:[],ruh:'kizgin'};}
+    on=alisti(t,d,c)||tepki(t,c,N[1]);try{kazan(t==='k'?'siyaset':'hitabet',N[0]>0?2:1);}catch(e){}}
   if(d.iz.yalan!=null&&S.gun-d.iz.yalan>=IZGUN){delete d.iz.yalan;L.push([0,window.KONU_HAT.yalan[window.__sl79.huy(c)]||window.KONU_HAT.yalan.sert]);}
   d.g[k]=S.gun;if(s.a!=null){d.r.push(s.id);S.kn99.gl[s.id]=1;}if(s.iz)delete d.iz[s.iz];
-  L.push([0,yaz(il(c)>=ILIK&&s.h[1]||s.h[0],c)]);
-  return {id:s.id,l:L,o:s.o.filter(function(o){return !o.is||isVar(c,o.is);}).map(function(o){return {t:yaz(o.t,c),is:o.is,f:function(){return cevap(o,c);}};})};}
-function cevap(o,c){var d=D(c),L=[[1,yaz(o.t,c)],[0,yaz(o.k,c)]],n=o.p;d.p=d.p.filter(function(x){return S.gun-x[0]<HAFTA;});
+  L.push([0,(on?on+' ':'')+yaz(il(c)>=ILIK&&s.h[1]||s.h[0],c)]);
+  return {id:s.id,ruh:N[0]<0?'kizgin':N[0]>1?'mutlu':'notr',l:L,o:s.o.filter(function(o){return !o.is||isVar(c,o.is);}).map(function(o){return {t:yaz(o.t,c),is:o.is,f:function(){return cevap(o,c,N[0]);}};})};}
+/* ilişkiye yazar, gerçekten değişeni döndürür; artıda haftalık sınır vardır */
+function puan(n,c){var d=D(c);d.p=d.p.filter(function(x){return S.gun-x[0]<HAFTA;});
   if(n>0){n=Math.min(n,Math.max(0,SINIR-d.p.reduce(function(a,x){return a+x[1];},0)));if(n)d.p.push([S.gun,n]);}
-  if(o.iz)d.iz[o.iz]=S.gun;var I=S.lordIliski=S.lordIliski||{},e=I[c]||0;I[c]=cl(e+n,-100,100);n=Math.round(I[c]-e);
+  var I=S.lordIliski=S.lordIliski||{},e=I[c]||0;I[c]=cl(e+n,-100,100);n=Math.round(I[c]-e);
+  try{if(n&&window.__gd71){window.__gd71.yaz('l:'+c,n>0?'Konuştunuz, sözünü beğendi.':'Konuştunuz, sözün hoşuna gitmedi.',n);window.__gd71.G().sn['l:'+c]=Math.max(0,I[c]);}}catch(x){}return n;}
+function cevap(o,c,ek_){var d=D(c),L=[[1,yaz(o.t,c)],[0,yaz(o.k,c)]],h=o.p+(ek_||0),n=puan(h,c);if(o.iz)d.iz[o.iz]=S.gun;
   try{kazan('hitabet',2);if(o.p>=3)kazan('siyaset',2);}catch(x){}
-  try{if(n&&window.__gd71){window.__gd71.yaz('l:'+c,n>0?'Konuştunuz, sözünü beğendi.':'Konuştunuz, sözün hoşuna gitmedi.',n);window.__gd71.G().sn['l:'+c]=Math.max(0,I[c]);}}catch(x){}
-  var m=o.is?isVer(c,o.is):null,b=n?'🤝 İlişki '+(n>0?'+':'−')+Math.abs(n):o.p>0?'Sözün hoşuna gitti. Bu hafta seni yeterince dinledi, ilişki artmaz.':'';if(m)b=m+(n?' '+b:'');if(b)L.push([2,b]);
+  var m=o.is?isVer(c,o.is):null,b=n?'🤝 İlişki '+(n>0?'+':'−')+Math.abs(n):h>0?'Sözün hoşuna gitti. Bu hafta seni yeterince dinledi, ilişki artmaz.':'';if(m)b=m+(n?' '+b:'');if(b)L.push([2,b]);
   return {l:L,p:o.p};}
-window.__kn99={liste:liste,ac:ac,coz:coz,D:D,sirada:sirada,dusman:dusman,komsu:komsu,hal:hal,KONU:KONU,ARA:ARA};
+window.__kn99={liste:liste,ac:ac,tonlar:tonlar,tonNot:tonNot,coz:coz,D:D,sirada:sirada,dusman:dusman,komsu:komsu,hal:hal,KONU:KONU,ARA:ARA};
 })();

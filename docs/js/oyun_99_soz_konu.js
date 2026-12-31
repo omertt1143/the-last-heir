@@ -509,3 +509,51 @@ window.KONU_SOZ=`
 - Öbür gün gelirim. | 1 | Gelirsin, biliyorum. O gün de başka konu bulurum.
 - Anladım efendim. | 1 | Anlayan azdır. Söz açılmışken: sen nasılsın?
 `;
+/* ÜSLUP (2. adım): konuyu hangi ağızla açtığın. s saygılı, i iğneli, d dürüst, k kurnaz.
+   KONU_AC[konu][üslup]: oyuncunun sözü, sırayla değişir. KONU_TEPKI[ağız][üslup] = {i: hoşuna giderse, k: gitmezse}: lordun kısa tepkisi, asıl sözünün önüne gelir; her biri bir hayatta bir kez.
+   KONU_KES: aranız eksiyken iğnelersen konuşmayı keser. KONU_ALISTI: hep aynı ağızla konuşana bir kez söylediği. */
+window.KONU_AC={
+savas:{s:['İzin verirseniz savaşın gidişini sizden dinlemek isterim.','Bu işin ehli sizsiniz. Savaş nasıl gidiyor efendim?'],
+ i:['Savaş nasıl gidiyor? Haritada güzel duruyor da.','Herkes kazandığımızı söylüyor. O zaman neden bitmiyor?'],
+ d:['Savaştan korkuyorum. Siz ne görüyorsunuz?','Açık sorayım: savaşta durumumuz iyi mi, kötü mü?'],
+ k:['Yolda savaş hakkında bir şeyler duydum. Siz söyleyin, sonra ben.','Biri savaş bu kış biter dedi. Doğru söylemiş mi acaba?']},
+vergi:{s:['Sakıncası yoksa vergi düzenini sizden öğrenmek isterim.','Vergi işini iyi yürüttüğünüz söylenir. Nasıl yapıyorsunuz?'],
+ i:['Kapınızdan girerken vergi istemediler. Bir yanlışlık olmasın?','Vergiler nereye gidiyor diye sorsam, yol masrafı alır mısınız?'],
+ d:['Vergi ağır. Bunu yüzünüze söylemek istedim.','Vergiden anlamam. Bana olduğu gibi anlatır mısınız?'],
+ k:['Bir tüccar verginizi komşularla kıyaslıyordu. İlginç sayılar söyledi.','Vergi artacak diyorlar. Ben inanmadım tabii.']},
+komsu:{s:['Uygun görürseniz {k:yi} sizden dinlemek isterim.','{ks} yolum üstünde. {k:ye} nasıl davranmalıyım, öğüt verir misiniz?'],
+ i:['{k} sizi övüyordu. Bir işi mi düştü dersiniz?','{k} ile dostsunuz diyorlar. Kim uyduruyor bunları?'],
+ d:['{k:ye} güvenmeli miyim? Açık konuşun lütfen.','{k:yi} tanımıyorum. Yanılmak da istemiyorum.'],
+ k:['{k} sizin için bir şey söyledi. Önce siz onun için söyleyin.','{ks:de} bir hazırlık var gibi. Bilmediğiniz bir şey değildir.']},
+aile:{s:['Haddimi aşmıyorsam, aileniz nasıllar?','Evinizdekilerin iyi olduğunu umarım efendim.'],
+ i:['Burada bu kadar oturduğunuza göre evde sizi özlemiyorlar galiba?','Evde de böyle emir verebiliyor musunuz?'],
+ d:['Bugün evimi özledim. Siz de özler misiniz?','Hep iş konuşuyoruz. Aileniz var mı, onu bile bilmiyorum.'],
+ k:['Bir yüz gördüm, size çok benziyordu. Akrabanız var mı buralarda?','İnsan kime benzediğini yaşlanınca anlarmış. Siz kime benziyorsunuz?']},
+ben:{s:['Hakkımdaki kanaatinizi öğrenmek benim için şereftir.','Bir kusurum varsa sizden duymak isterim.'],
+ i:['Beni hâlâ kapıdan çevirmediğinize göre beğendiniz sayılır mı?','Beni konuşurken görmüşler sizi. Umarım kötü konuşmuşsunuzdur, iyisine inanmam.'],
+ d:['Benim için ne düşünüyorsunuz? Kötüyse de söyleyin.','Bana güveniyor musunuz? Bilmek istiyorum.'],
+ k:['Birisi benim için size bir şey söylemiş olmalı. Ne dediler?','Yerimde başkası olsa ona ne derdiniz?']}};
+window.KONU_TEPKI={
+sert:{s:{k:['Kısalt. Süslü laf kapının dışında kalır.','Eğilme o kadar, belin tutulur.','Efendimi bir kere de, yeter.']},
+ i:{i:['(Kaşı kalktı.) Dilin kılıcından keskinmiş.','Hah. Bunu askerim söylese koştururdum.','Bir gün o dil başını yer. Bugün değil.'],k:['O tonu dışarıda bırak.','Benimle şakalaşacak kadar tanışmıyoruz.','(Sustu, sen gözünü indirene kadar baktı.)']},
+ d:{i:['Düz soru. Severim.','İşte böyle konuş.','Lafı dolandırmadın. İyi.']},
+ k:{i:['Ağzımdan laf alıyorsun. Fark ettim, yine de hoşuma gitti.','Kurnazsın. Karşı tarafta olmadığına sevindim.'],k:['Oltanı topla. Ben balık değilim.','Ne biliyorsan söyle, bilmiyorsan sus.','Bu numarayı bana on kişi denedi, dokuzu işsiz.']}},
+hesap:{s:{i:['Nezaket bedava, yine de kimse vermiyor. Sağ ol.','Saygıyı artı yazdım.','Güzel başladın. Karşılığını al.']},
+ i:{i:['(Kalemin arkasıyla dudağını kaşıdı.) Güldüm say.','Bu laf iki akçe ederdi, veresiye yazdım.','İğnen ince. Kumaşa zarar vermiyor.'],k:['Şakanın masrafı bana kalıyor, farkında mısın?','Bunu eksiye yazıyorum.','Komik olması için önce hesabımızın kapanması lazım.']},
+ d:{i:['Açık soru, kısa hesap. Vakit kazandık.','Dürüstlük ucuz görünür, pahalıdır. Kıymetini bilirim.','Peki, ben de yuvarlamadan söyleyeyim.']},
+ k:{i:['Dur. Az kalsın söylüyordum. Çok iyiydi bu.','(Kalemi bıraktı.) Seni karşıma alıp pazarlık etmek istemem.'],k:['Açık arttırma mı bu? İlk teklifi sen ver.','Bu cümlenin altında ne var, gördüm. Kapatabilirsin.','Bende laf ağızdan değil, defterden çıkar.']}},
+bilge:{s:{i:['Güzel sordun, güzel cevap vermeye çalışayım.','Bu incelik sana kimden kaldıysa ona selam.','Rahat ol. Ama teşekkür ederim.']},
+ i:{i:['(Güldü.) Haklı bir iğneydi.','İğne batırınca uyanıyor insan. Dinle o hâlde.','Bunu gençken ben de sorardım, dayak yerdim.'],k:['İğnenin ucunu gördüm, ipliği yok. Ne dikeceksin onunla?','Seni kıran biri olmuş. Ben değilim.','Gülmek isterdim. Biraz daha tanışalım.']},
+ d:{i:['Böyle sorunca saklanacak yer kalmıyor. İyi.','Cesaret bu. Kılıçtan zor olanı.','Açık kapıdan girdin. Buyur.']},
+ k:{i:['Bana bir ip uzattın, ben de tuttum. Bile bile.','(Uzun uzun güldü.) Satranç oynar mısın?'],k:['Merak ettiğini söylesen yeterdi.','Yolu uzattın. Kısası da vardı.','O sorunun arkasında bir soru daha duruyor, ayakta kalmış.']}},
+sen:{s:{k:['Efendim mi? Arkama baktım, kimse yok.','Bu kadar kibar konuşma, aşçıyı kovuyorum sanıyorlar.','Resmî konuşunca omzum tutuluyor, bırak.']},
+ i:{i:['(Masaya vurdu.) Bunu ben söyleyecektim!','Kâtip! Bunu yaz! Benim lafım diye yaz!','Oo, iğne var, iplik de bende. Başlayalım.'],k:['Bugün güldürmedi. Ben bile gülmediysem düşün.','Şaka da kalp kırar, bak kırdı. Küçük bir çatlak.']},
+ d:{i:['Pat diye sordun, sevdim.','Dur, şaka yok mu? Peki, ciddi yüzümü bulayım.','Doğru söze ne denir? Ben bir şey bulurum ama.']},
+ k:{i:['Hop! Az kalsın düşüyordum o kuyuya. Bir daha yap!','Seni hazinedarın karşısına oturtmam lazım.'],k:['Ağzımı arıyorsun, içinde diş var, dikkat.','Çok kötü yalan söylüyorsun, bana da öğret.','Kurnazlık bu mu? Kaz bile anladı.']}}};
+window.KONU_TEPKI.R={i:{k:['Bu salonda o sesle konuşan az oldu. Kapıcı hepsini hatırlar.','İğneyi tahta doğru tutma. Uzaktan mızrak gibi görünür.','Söz döner, sahibini bulur. Dikkat et.']},d:{k:['Açık sözün yeri var. Önce yerini öğren.','Doğruyu herkes söyler, vaktini bilen azdır.']},s:{i:['Usul bilen biriyle konuşmak dinlendiriyor.','Adabı unutmamışsın. Dinliyorum.','Kapıdan içeri böyle girilir.']}};
+window.KONU_KES={sert:'Bitti. Kapı arkanda.',hesap:'Bugün sana ayırdığım vakit doldu. Eksiye doğru doldu.',bilge:'Aramızda bir kırık var, sen de üstüne basıyorsun. Başka gün gel.',sen:'Yok, bugün gülemiyorum sana. Tuhaf, değil mi? Git de ikimiz de şaşıralım.'};
+window.KONU_ALISTI={
+sert:{s:'Her gelişinde eğiliyorsun. Yüzünü görmek için ben mi eğileyim?',i:'Muhafızlar sen gelince kapıyı aralık bırakıyor, ne laf edeceksin diye.',d:'Sen bana hiç süslü bir şey söylemedin. Bunu yeni fark ettim. Böyle kal.',k:'Sen konuşurken ellerine bakıyorum artık. Ağzın başka şey söylüyor.'},
+hesap:{s:'Saygını topladım, epey etti. Bir gün bozdurmak istersen gel.',i:'İğnelerin için ayrı sayfa açtım. En çok üçüncüye güldüm.',d:'Senin sözünü artık saymadan alıyorum. Başka kimseninkini almam.',k:'Seninle konuşunca akşam dönüp ne söyledim diye bakıyorum. Yorucu, ama öğretici.'},
+bilge:{s:'Bana hep basamaktan sesleniyorsun. Bir gün yanıma otur.',i:'Senin iğnelerin olmasa bu salonda uyurum. Batırmaya devam et.',d:'Sen gelince kitap kapatıyorum. Dürüst insan kitaptan hızlı okunuyor.',k:'Sorularının hep iki dibi var. İkincisini bulunca seviniyorum, çocuk gibi.'},
+sen:{s:'Beni ciddiye alan tek kişi sensin. Biraz korkutuyor.',i:'Seninle konuşmadan önce ayna karşısında çalışıyorum. Yine yeniliyorum.',d:'Sen gelince şakalarım bitiyor. Fena da olmuyor, kimseye söyleme.',k:'Senden bir şey saklamak için kendime de söylemiyorum artık.'}};
