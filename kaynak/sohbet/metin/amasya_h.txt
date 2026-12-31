@@ -1,0 +1,59 @@
+# sofra1 | 0 | Elma imtihanı | sofra
+~ {ad} hanım önüne bir misket elması, bir de küçük bıçak koydu. Oğlu, beyi, kendisi, herkes elini kucağına aldı, bekliyor.
+> Amasya’ya gelen her misafir elma soyar. Kabuk tek parça çıkacak, kopan kabuk nottan düşer. Geçen ay bir kervancı on bir parçada soydu, hâlâ adını ibret diye anarız. Başlayın, süre var.
+- Bıçağı ters tutuyorsam söyleyin. | 3 | Ters tutuyorsunuz. (Uzandı, vazgeçti, kendi bıçağıyla gösterdi.) Başparmak kabukta, göz elmada. Göz elmada dedim.
+- Kopya çekebilir miyim oğlunuzdan? | 2 | Oğlum da kopar kabuğu, kopyanın iyisi iyiden çekilir. Bey, gülme, senin geçen haftaki elman köşeliydi.
+- Elmayı kabuğuyla yerim ben. | -1 | O da bir yöntem. İmtihana girmedi yazarım. Buyurun, dişleriniz sağlamsa mesele yok.
+~ Kabuk bir yerde inceldi, son dönüşte koptu. Oğlan “ah” dedi. {ad} hanım parçaları tabağa dizip inceledi.
+> İki parça. İlk yarısı pek düzgün, ikinci yarısında aklınız dağılmış. Tam şuradan başlamış, bakın, bıçak titremiş. O sırada ben ne yapıyordum? Tuzu uzatıyordum galiba.
+- Tuzu siz uzattınız, not sizden gitsin. | 4 | Öğretmenin kusuruymuş! (Kendi kabuğundan ince bir şerit koparıp tabağa koydu.) Eşitlendik. Bunu ilk defa yapıyorum, oğlum görmedi sayın.
+- Bıçak kör, ondan. | -2 | Bıçağı bu sabah bilettim. Mazeret bahsi ayrı bir derstir, onda da kalmış oldunuz.
+- Kaç alıyorum, hocam? | 3 | On üzerinden altı. Bir de kenarına yazarım: “istidadı var, dikkati kaçıyor.” Nereye kaçtığını yazmam, sofradayız.
+
+# sofra2 | 20 | Kim bildi | sofra
+~ Yemekten sonra bilmece faslı. Oğlu iki, beyi bir puanda. {ad} hanım fındıkları puan diye önüne dizmiş.
+> Sıra misafirde. Dinleyin: Gündüz kapalı durur, akşam açılır. Kimi okur, kimi yalnız kenarına bakar. Kenarına bakanı da affetmem. Nedir? Üç nefeslik vaktiniz var, birini harcadınız bile.
+- Kitap. Sizin elinizde akşam açılıyor. | 3 | Bir fındık. (Önünüze sürdü.) “Kitap” yeterdi, geri kalanı için ayrıca puan yok. Olsaydı verirdim, onu da bilin.
+- Hanımlardan biri mi yoksa? | 4 | (Oğlu gülmekten sandalyeden düştü.) Yanlış. Çok yanlış. Bey, duydun mu, yanlış cevaplar içinde en… en yanlışı bu.
+- Çocuk oyunu bu, beni saymayın. | -2 | Saymam. Çocuk da saymaz sizi artık. Oğlum, misafirin fındığını ye, kendisi büyükmüş.
+> Şimdi siz sorun. Ben otuz iki kişiyi yendim bu sofrada, bir de müderrisi. Müderris iki gün selam vermedi. Kolay sormayın, gücenirim. Çok zor da sormayın, uyuyamam.
+- Kaşı çatık, gözü gülen nedir? | 4 | Kaşı çatık, gözü… (Kaşını hemen düzeltti.) Bunu bilemedim. Bilemedim yazalım. Oğlum, sen hiç ses etme.
+- Ağzı var dili yok, nedir? | 1 | Kuyu, testi, kese, bir de kilercimiz. Dört cevap verdim, dördü de doğru. Biraz çalışın da gelin.
+- Ben bilmece bilmem. | 0 | Bilmece bilmeyen bulunmaz, tembel bulunur. Bir dahaki gelişinize üç tane ezberleyin, sözlü yaparım.
+~ Fındıklar sayıldı, birinci {ad} hanım çıktı. Kazandıklarını avucunda şöyle bir tarttı, sana baktı.
+> Kazanan fındığı istediğine verir, kuralımız bu. Oğlum obur, bey de diş ağrısı çekiyor. Geriye kim kaldı, sayıyorum… Sayılacak pek kimse yokmuş. Avucunuzu açın.
+- Hak ederek alsaydım daha iyiydi. | 3 | Güzel söz. (Fındıklardan birini geri aldı.) Bunu hak edene kadar ben saklarım. Demek gelmeniz lazım.
+- Açtım. Yedisi de sizin elinizle mi? | 3 | Birer birer koyayım, sayı öğrenin. Bir… iki… (Yedincide parmağı avucunuzda biraz oyalandı.) Yedi. Toplam doğru.
+- Teşekkürler, tokum. | -1 | Not kırılmaz tokluktan, ama teşekkür yarım kaldı. Oğlum, aç ağzını.
+
+# gizli1 | 60 | Avuçtaki harf | gizli
+~ {ad} hanım mumu masa niyetine bir taşa dikti. Kuşağından ince bir kamış kalem çıkardı, hokkasız.
+> Yoklama. Bir talebe, tamam. Geç gelmiş, sebebi sorulacak. Mürekkep getirmedim, iz bırakır. Bu gece yazı havaya, yahut avuca yazılır. Havaya yazınca okunmuyor. Hangisini seçersiniz?
+- Avuca. Sınıfta kalmayı göze aldım. | 4 | Sağ el. (Kalemin kuru ucuyla bir çizgi çekti.) Elif. Gıdıklandınız. Elif kimseyi gıdıklamaz, siz bahane arıyorsunuz.
+- Havaya yazın, gözüm keskindir. | 2 | (Mumun üstüne koca bir şey yazdı, alev yattı.) Okudunuz mu? Okuyamadınız. İyi ki okuyamadınız. Avucunuzu verin hadi.
+- Ders için mi geldik buraya? | -1 | Başka türlü nasıl geleceğimi bilemedim. (Kalemi kulağının arkasına taktı.) Peki, teneffüs o zaman. Oturun.
+> Bir kitap yazdım geçen kış. Kopya yani, dört yüz yaprak, altın cetvelli. Müderris eline aldı, “hangi üstadın kalemi” dedi, öptü. Kâtibin adını yazmışlar altına. Kitap şimdi medresede. Kendi harflerime kapıdan bakıyorum, içeri kadın almıyorlar.
+- Yarın gider, hangisi sizinse bulurum. | 4 | Nasıl bulacaksınız? (Avucunuza bir vav çizdi, kuyruğu uzun.) Benim vavım böyle, biraz kibirlidir. Görürseniz yanına bir nokta koyun.
+- Kibirli bir yerine gizlice imza atın. | 3 | Attım. (Sesi iyice alçaldı.) İki yüz on birinci yaprak, süsün içinde. Müderris orayı da öptü. Üç gün güldüm.
+- Kitap okunuyor ya, önemli olan o. | -2 | Bunu bana kâtip de söyledi, kaftanı yeniydi. Kalemi nereye koymuştum? Kulağımda. Tamam.
+~ Kalem elinden düştü. İkiniz de almadınız. Bu sefer parmağının ucuyla yazıyor, avucunun ortasına, ağır ağır.
+> Son kelime. Dört harfli. Bileni geçiririm, bilemeyen baştan alır. Acele etmeyin, bitmesin diye uğraşıyorum… Öğrenmesi için yavaş yazıyorum, onu demek istedim.
+- Bilemedim. Baştan alalım. | 4 | Bilerek bilemediniz. (Avucunuzu silgiyle siler gibi okşadı.) Tembel talebeye kızmam gerekir. Birinci harf. Dikkat edin.
+- “Kaldı” mı? | 3 | Beş harf o. “Kal” yazdım, sonra bir harf daha ekledim ki emir gibi durmasın. Yarı yarıya geçtiniz.
+- (Elini çek.) El yazınız okunaklı değil. | -4 | Müderris öpmüştü. (Mumu eline aldı.) Sınıf dağıldı. Kalemimi de verin.
+
+# gizli2 | 72 | Kötü şiir | gizli
+~ {ad} hanım dört kere katlanmış bir kâğıdı uzattı, sonra geri aldı, sonra bir daha uzattı.
+> Ben herkesin yazısını düzeltirim. Mezar taşındaki yanlışı bile söylemişliğim var, cenazede. O yüzden kimse bana şiir yazmaz, korkarlar. Ben de oturdum kendim yazdım. Kötü. Baştan söylüyorum, ders notu olsun diye söylüyorum: kötü.
+- Okuyun, cenazede değiliz. | 3 | (Boğazını temizledi, sesi inceldi.) “Ey gelen yolcu, atın yorulmuş, benim de elmam kurulmuş.” Elma kurulmaz! Kafiye bulamadım!
+- Verin, ben okuyayım size. | 4 | Yüksek sesle mi? Hayır! …“Atın yorulmuş, elmam kurulmuş.” Sizin ağzınızda biraz düzeldi. Durun, bir daha okuyun, elmada durmadan.
+- Kötüyse niye sakladınız? | 0 | Kötü talebe de saklanır, atılmaz. (Kâğıdı bir daha katladı, beş oldu.) Siz okumadan ben söyleyeyim: elma var içinde.
+> İkinci beyit daha beter. “Gözlerin sanki iki hokka, düştüm içine, okka okka.” Ben altmış okka değilim! Kendime sıfır verdim, kenarına da “hayal gücü mübalağalı” yazdım. Gülün, gülün, izin veriyorum.
+- (Gül, sonra onu da güldür.) | 4 | (Alnını omzunuza dayadı, omuzları sarsılıyor.) Okka okka! Müderris duysa kitabını geri verir! Ah, karnım.
+- Hokka dediğiniz benim gözüm mü? | 4 | Hokka genel bir hokkadır. (Bir göz kaldırıp baktı.) Kara mürekkepli. İçine düşülebilen cinsten. Genel yani.
+- “Sanki” fazla olmuş, vezin bozuk. | 1 | (Kâğıdı kapıp baktı.) Fazla! Haklısınız! Demek düzeltilmek böyle bir şey. Hiç hoş değilmiş, kimseye demeyin ama iyi yakaladınız.
+~ Kâğıdı mumun üstüne tuttu, yakmak için. Ucu kararınca parmakları yavaşladı.
+> Üçüncü beyit yok. Orası boş duruyor, iki satır yer. Orada ne olacağını biliyorum da yazınca düzeltmeye başlarım, düzelte düzelte ölür. Siz söyleyin, ben karışmayacağım. Söz. Noktasına bile.
+- (Kâğıdı alevden kurtar.) Boş kalsın. | 4 | Boş mu? (Külünü üfledi, kâğıdı yeninize soktu.) Oraya bakınca bilirsiniz siz ne olduğunu. Bakın arada. Haftada iki kere, ödev.
+- “Yolcu durdu, elma gülmüş.” | 3 | Elma güler mi hiç! …Karışmayacaktım. (Dudağını ısırdı.) Elma gülmüş. Gülsün. On üzerinden, dur, dilim tutuldu, on.
+- Yaksın gitsin, iz kalmasın. | -2 | Doğru tedbir. (Alev kâğıdı bir solukta aldı.) “Okka” en son yandı. Yolunuza dikkat edin, taşlar oynak.

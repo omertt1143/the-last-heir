@@ -1,0 +1,62 @@
+# gun | 0 | Güneş saatinin mili |
+~ Avlunun taşlarına tebeşirle bir yarım daire çizilmiş. {ad} ortasına bakıyor, elinde kırık bir sırık.
+> Güneş saatimin mili kırıldı, kedi tırmanmış. Yenisi ikindiye gelecek, ama öğle çizgisi beklemez. Boyunuz uygun. Şu işarete basar mısınız? Kıpırdamamak kaydıyla.
+- Ben mil mi olacağım? | 4 | Mil olacaksınız. Görevi ağırdır, kendisi hiçbir şey yapmaz. Sol ayağınız işaretin iki parmak dışında. Bir buçuk. Tamam.
+- Gölgem uzun gelirse hesap bozulmaz mı? | 3 | Bozulmaz, uzunluk değil yön önemli. (Durdu.) İyi soruydu. Tebeşirin temizini size ayırıyorum.
+- Kediyi dikin, o kırmış. | 1 | Denedim. On iki kere ağırlık merkezini değiştirdi, sonra uyudu. Kedi gece saatidir.
+> (Taşa çömeldi, gölgenin tepesini işaretledi, sonra tebeşir omuz çizgisi boyunca biraz daha gitti.) Omuz gerekli değildi. Bir öğle çizgisi için baş yeter. Yazmayın bunu.
+- Yazan sizsiniz, bende tebeşir yok. | 4 | Doğru. (Çizdiği omza baktı, silmek için elini uzattı, elini geri aldı.) Yağmur silsin. Üç gün yağmur görünmüyor.
+- Kollarımı da açayım mı? | 3 | Açarsanız avlunun yarısı siz olursunuz. (Avluyu ölçer gibi baktı.) Bir gün boş vaktimde deneriz.
+- Ayağım uyuştu, bitti mi? | -1 | Kırılan mil bir yıl şikâyet etmemişti. Oturun, kediyi uyandırayım.
+~ Öğle çizgisi bitti. Taşların üstünde, başı ve omuzları olan, bir hayli insana benzeyen bir saat var.
+> Demirci mili getirince sizi azat edeceğim. Yalnız şu var: çizgi sizin yerinize göre çizildi. Yarın öğleyi doğru gösterebilmesi için mil değil, siz lazımsınız.
+- Her öğle uğrarım o zaman. | 5 | Her öğle. (Parmağıyla çizginin ucuna küçük bir tırnak ekledi.) Bulutlu günde saat işlemez. Bulutlu günde de gelirseniz, ona başka bir sebep buluruz.
+- Demirci bunu çok kıskanacak. | 3 | Akşam demir ona da soğur. Siz soğumuyorsunuz, güneşte ısınmışsınız. (Koluna değdi, çekti.) Ölçüm için.
+- Mili dikip çizgiyi yeniden çizseniz? | -2 | Mümkün. Bir öğle alır. (Tebeşiri kutusuna koydu, kapağını yokladı.) Haklısınız, doğrusu o.
+
+# nese | 12 | Aksırık defteri |
+~ {ad} sofada küçük, kareli bir defterle oturuyor. Parmağını kaldırdı, sana beklemeni işaret etti.
+> Şimdi halam aksıracak. (İçeriden kocaman bir aksırık geldi.) İki kere. (Bir daha.) Geldiniz mi, hoş geldiniz. Evin düzenli olaylarını tutuyorum. Gökyüzü gündüz kapalı olunca elim boş kalıyor.
+- Bir de aşçıyı bilin, ne yapacak? | 4 | Tencere kapağını düşürecek, ikindiden önce, sonra “kim koydu bunu buraya” diyecek. (Çangır. “Kim koydu bunu buraya!”) Teşekkür ederim.
+- Halanız biliyor mu bu defteri? | 3 | Biliyor. Bir gün inadına aksırmadı. Gözleri yaşardı, akşama kadar yedi kere aksırdı. O günün sayfasına çiçek yapıştırdım.
+- Böyle işlerle uğraşmak tuhaf değil mi? | -2 | Tuhaf. (Sayfayı çevirdi.) Babam da öyle dedi, dün, yemekten sonra. Her perşembe der. Yazılı.
+> (Dayanamadı, ağzının kenarı oynadı.) Annemin sayfası en güzeli. Babama kızınca minderi kabartıyor. Hafif kızgınlık bir vuruş, bayram öncesi on dört. Babam sayıyı duyunca bahçeye çıkıyor.
+- Siz kızınca ne yapıyorsunuz? | 4 | Ben kızmam. (Hesaplar gibi yaptı.) Kalem açarım. Geçen hafta mektubunuz gecikti, evde açılmadık kalem kalmadı. Bunu… bir örnek olarak veriyorum.
+- Şu an kaç vuruş geliyor içeriden? | 3 | Dinleyelim. Pat, pat, pat. Üç. Babam çorabını yine sedirde bırakmış. (Gülüşünü defterle örttü, defter ters duruyordu.)
+- Annenizi alaya almak hoş mu? | -1 | Alay değil, kayıt. O defteri annem de okuyor, yanlışlarımı düzeltiyor. On dörde “on beşti” yazmış.
+> Defterin sonunda bir sayfa daha var, orası kapalı. (Eliyle bastırdı, ama parmaklarının arasından senin adın görünüyordu.) Orada yalnız bir satır doldu. Henüz düzenli bir olay sayılmaz.
+- (Adını göster.) {ben} ne yapıyormuş? | 4 | Kapıdan girerken başını eğiyor. Kapı yüksek, gerek yok. Her seferinde eğiyor. (Sesini düzeltti.) Bunun hiçbir işe yaramadığını biliyorum.
+- Ben sayfaya bir satır ekleyeyim mi? | 4 | Kendi sayfanıza siz yazamazsınız, usul değil. (Kalemi yine de sana uzattı.) Küçük harfle. Kenara. Kurşunla yazın, silinebilir. Silinmez ama.
+- Kapalıysa bakmam. | 2 | Bakmadınız. (Yarım nefes bekledi, elini sayfadan kaldırdı.) Kapalı derken kilitli demek istememiştim. Neyse, aksırık vakti.
+
+# dert | 45 | Süha yıldızı |
+~ Gece, dam. {ad} başını geriye atmış, gözlerini kısıyor, sonra elinin tersiyle ovuşturuyor.
+> Şu kuyruktaki ikinci yıldızı görüyor musunuz? Yanında küçücük bir tane daha olmalı. Süha. Eskiden askerin gözünü onunla sınarlarmış. Lütfen doğrusunu söyleyin: orada mı?
+- Orada. Tam üstünde, sönük. | 4 | Orada. (Başını indirdi.) Üç aydır ben göremiyorum. Yıldıza bir şey oldu sanmıştım. Ne mutlu, yalnız benim gözümmüş.
+- Siz görmüyor musunuz? | 3 | Bir leke görüyorum. Lekenin iki kişilik olduğunu biliyorum, sevdiğim yıldızı hafızadan görüyorum. Bu ölçüm değildir.
+- Bulut vardır, yarın görürsünüz. | -1 | Bulut yok. Yetmiş iki yıldız saydım, eskiden aynı köşede doksan birdi. Havayı ben sizden önce kontrol ettim.
+> Pazarda bir Venedikli gözlük satıyor. Üç kere önünden geçtim, dördüncüde bir çift aldım. (Mendilden iki yuvarlak cam çıkardı.) Komşu hanımın oğlu takıyor, ona “baykuş” diyorlar. O altmış yaşında, ben değilim.
+- Takın, bir bakayım. | 4 | (Burnuna oturttu, önce gökyüzüne değil sana baktı.) Kirpiğiniz varmış. Tek tek. (Aceleyle göğe döndü.) Süha da orada, evet.
+- Baykuş geceleri en iyi görendir. | 4 | Bunu komşunun oğluna da söyleyin, sevinir. (Camların ardında gözleri kocamandı.) Ben de sevindim. Bir miktar. Ölçülebilir bir miktar.
+- Gözlük size yakışmaz ki. | -4 | (Camları mendile sardı, dört kat.) Yakışmasını beklemiyordum. Süha’yı görmeyi bekliyordum.
+~ Yan damdan bir baş uzandı, komşu hanım çamaşır topluyormuş, gece yarısı. {ad} gözlüğü çıkarmak için elini kaldırdı.
+> Yarın hamamda söyler. Öbür gün halam bilir, salı günü bütün mahalle. (Eli gözlüğün sapında kaldı.) Çıkarırsam komşuyu göremem, çıkarmazsam o beni görür. İkisi de aynı komşu.
+- (El salla.) Hayırlı geceler teyze! | 4 | (Komşu şaşırdı, çamaşırı düşürdü, el salladı.) Dört çorap, bir gömlek düştü. Gözlükle sayılıyor bunlar! Sizin elinizi de indirebilirsiniz artık.
+- Ben takayım, benim sansın. | 5 | (Gözlüğü senin burnuna kendi koydu, geri çekilip baktı, dudağını ısırdı.) Bir baykuş daha. Siz bulanıksınız şimdi, ama nerede durduğunuzu biliyorum.
+- Çıkarın, dedikodu olmasın. | -2 | (Çıkardı.) Olmadı. Doksan bir yıldızın on dokuzu da gitti. Dedikodudan ucuz değilmiş.
+
+# flort | 28 | Göz kırpma gözlemi | f b
+~ {ad} seni masanın karşı ucuna oturttu. Araya kum saatini koydu, kâğıdını düzeltti, yüzü son derece ciddi.
+> Bir insan bir kum boyunca kaç kere göz kırpar, kimse yazmamış. Siz bana bakacaksınız, ben size bakacağım ve sayacağım. Konuşmak serbest, başını çevirmek yasak. Usul böyle, ben koydum.
+- Kaç kişiye yaptınız bu gözlemi? | 3 | Kediye. Sonuç vermedi, on yedide kalktı gitti. Siz kediden sabırlı görünüyorsunuz. (Kum saatini çevirdi.) Bir.
+- Usulü sevdim, başlayalım. | 4 | Başladık. Siz “sevdim” derken bir kırptınız, onu saydım. (Yazdı.) Kelimenin yanına da işaret koydum.
+- Bundan ne çıkar ki? | -1 | Bir sayı çıkar. Sayıdan ne çıkar, onu sayı çıkınca söylerim. Çıkmazsa söylemem.
+> Yirmi iki. Ortalamanız gayet iyi. (Bakışını ayırmadan yazıyor, satırlar kâğıttan taşmış, masaya geçmiş.) Otuzdan sonra gözleriniz biraz kısıldı. Yirmi altıda güldünüz. Sebep?
+- Masaya yazıyorsunuz. | 4 | (Bakmadı aşağı, başını çeviremezdi.) Masanın da yüzeyi düzgündür. Silinir. (Kulaklarına renk yürüdü.) Yirmi dokuz.
+- Siz hiç kırpmadınız henüz. | 4 | Gözleyen kırpmaz, kaçırır. (Gözleri yaşarmıştı.) Rica ederim bakmaya devam edin. Bu yaş dumandan. Ocak yanmıyor, biliyorum.
+- Bakmaktan sıkıldım, su alacağım. | -3 | Gözlem yarıda kaldı. (Kum saatini yan yatırdı.) Suyu siz için, ben masayı sileceğim.
+~ Kum bitti. İkiniz de yerinizden oynamadınız. Kâğıdın altında, çizginin altında bir sayı duruyor.
+> Otuz sekiz sizin. Bana ait olan bir. Bir kere kırptım, siz “başlayalım” dediğiniz anda değil, şimdi. Netice: kum bittiğinde gözlemci bakmayı kesmedi. Bunu hangi sütuna yazacağımı bilemiyorum.
+- Saati çevirin, bir kum daha bakalım. | 5 | (Çevirdi, kâğıdı öteye itti.) İkinci kumda sayı tutulmaz. Bunu da usule ekliyorum. Siz yalnız… öyle durun.
+- Bana verin, ben yazayım o sütunu. | 4 | (Kalemi verdi, eliyle sütunu gösterdi, eli kâğıtta kaldı, senin elin yolda ona rastladı.) Adını koymayın. Yalnız altını çizin. İki kere.
+- Yanlışlar sütununa yazın. | -1 | Yanlış değil. (İnce bir çizgi çekti, düzgün, cetvelsiz.) Yanlış olsaydı bu kadar uzun sürmezdi. Masayı silelim.

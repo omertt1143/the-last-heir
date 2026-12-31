@@ -1,0 +1,63 @@
+# gun | 0 | Azizin burnu | 
+~ {ad} kasnağın başında, kiliseye örtü işliyor. Köşede dadısı uyuyor, ağzı açık. İğnenin ucunda altın iplik parlıyor.
+> Çizmen çamurlu, silkeleme, halı dadımın. Yavaş gel, dadım uyanırsa seni süpürgeyle, beni duayla kovalar. Bak, bu Aziz Nikola. Sabahtan beri burnunu işliyorum. Burnu bitmiyor.
+- Burnu biraz… uzun olmuş. | 3 | Biraz mı! Marfa “aziz karga görmüş gibi” dedi. Ben de papaza “rüzgâra dönük” diyeceğim, rüzgârda burun uzar.
+- Çok güzel, hiç kusuru yok. | 0 | Var ama. İki parmak kusuru var, bak, şurada. Sen kibar birisin, kibarlara nakış sorulmuyor demek.
+- Atıma da sağlık diledin, atım duysa sevinir. | 4 | Adı ne? Söyleme, söylersen her gece duaya onu da eklerim, liste uzadı. Marfa’nın kedisi bile var içinde.
+> Şu çileyi iki eline tak, ben yumak yapayım. Ellerini kaldır. Daha yukarı. Oldu, şimdi esir düştün, burnunu kaşıyamazsın.
+- Kaşınıyor ama. Şimdi, şu anda. | 4 | Tam ben söyleyince! (Etrafa baktı, yumağın ucuyla burnuna dokundu, geri kaçtı.) Dadım horladı mı? Horladı. İyi.
+- Bu esirliğin fidyesi kaç? | 3 | Bir kürek dolusu dünya haberi. Pazarda ne var, balık kaça, kim kiminle küs? Ben dört duvar biliyorum, duvarlar küs değil.
+- Kollarım ağrıdı, çok sürer mi? | -1 | Bitti sayılır. Agafya’nın kolları ağrımaz, o hiç söylemez. Tamam, indir, düğümü yarın ben çözerim.
+~ İplik kısaldı. Son arşında yumak ile ellerinin arasında bir karış kaldı, {ad} sarmayı bıraktı.
+> Bitince elini indireceksin, değil mi? Ben de iğneye döneceğim. (İpliği bir tur geri çözdü, yavaşça.) Aa, gevşek sarmışım. Baştan.
+- Çok gevşek. Ben olsam üç kere baştan sarardım. | 4 | Üç olmaz, dadım en çok iki horultu boyu… Neyse, üç. (Sarmaya başladı, gözü iplikte değildi.) Azizin burnu beklesin.
+- (Çileyi bileğine bir tur fazla dola.) | 4 | Düğüm oldu! Şimdi bizi makasla ayırırlar. Makas Agafya’da. Agafya da öğle uykusunda. Ne yapalım, oturacağız.
+- Ben gideyim, işini böldüm. | -1 | Kapının üst sürgüsü gıcırdar, alttan aç. Tanrı sağlık versin. …İşim bölünmemişti, iki kişilikti bugün.
+
+# nese | 12 | Bulaşan esneme | 
+~ Kilisenin yan kapısındasın. {ad} mendilini ağzına tutmuş, omuzları sarsılıyor. İçeriden ilahi yerine bir uğultu geliyor.
+> Sus, sus, güldürme. Diyakoz esnedi! En uzun yerinde, “âmin” derken, ağzı açık kaldı! Ben yaptım. Yani ben başlattım, ta kadınlar tarafından.
+- Esnemeyi oraya nasıl yolladın? | 4 | Önce mumcu kadına baktım, esnedim. O şamdancıya. Şamdancı koroya. Koronun sonunda diyakoz duruyor. Dokuz kişi! Rekorum yediydi!
+- Kilisede ayıp değil mi? | -2 | Ayıp. Kırk secdesi var, ben önceden yaptım bu sabah, kırk iki. İkisi yedekte.
+- Agafya da esnedi mi? | 3 | Agafya’ya işlemiyor. Üç yıldır deniyorum. Çenesini sıkıyor, gözünden yaş geliyor, yine açmıyor. Hayranım ben ona.
+> Sana da bulaştırayım mı? Dur, karşıma geç. Kaçırma gözünü. Şimdi ben… (Ağzını açtı, kapadı.) Olmuyor. Bir daha. (Yine olmadı.) Bu hiç başıma gelmemişti.
+- Belki bana bakınca uykun kaçıyor. | 5 | Uykum mu? (Mendili indirmeyi unuttu, sonra indirdiğini fark edip kaldırdı.) Diyakoza bakınca çok kolay oluyordu. Ona bakarım.
+- (Kocaman esne.) | 4 | Aaa! Benden önce! (O da esnedi, hem de sesli, sonra dehşetle ağzını kapattı.) Beni yendin! Marfa’ya söylemem bunu, söylersem ölür.
+- Bu çocuk oyunu, işim var. | -3 | Senin işin var, dışarıda. Bizim iki iş var, nakış ve dua, ikisinde de esnenir. Hadi git, geç kalma.
+~ Kapı açıldı, cemaat çıkmaya başladı. Hepsinin gözü sulu, çenesi yorgun. {ad} birden çok dindar bir yüz takındı.
+> Bana bakma. Bakarsan gülerim, gülersem kırk secde daha. Yere bak. Yerde ne var? (Fısıldadı.) Çizmen çözülmüş. Eğil bağla, ben de mendilimi düşüreyim, kimse görmez iki kelime ederiz.
+- (Eğil.) İki kelime: yarın yine esne. | 4 | O üç oldu! Yarın akşam ayininde, sol direğin yanında. Uykulu gel. Yani uykusuz gel. Ay, sen gel de nasıl gelirsen.
+- Mendili geri vermeyeyim mi? | 3 | Ver, ucunda adım işli, bulunursa bana değil sana sorarlar. (Bir düşündü.) Öbür cebimde işsizi var. Onu düşüreyim.
+- Çizmem çözük değil ki. | 1 | Biliyorum! Çöz diye söylüyorum! Tanrım, sana her şeyi baştan mı anlatacağım? Eğil!
+
+# dert | 28 | Yepyeni taban | 
+~ {ad} basamağa oturmuş, bir çift kırmızı çizmeyi yan yana koymuş. Birini ters çevirip sana uzattı.
+> Şunun altına bak. Ne görüyorsun? Hiç! Çizik yok, çamur yok. Üç yıllık çizme bu. Kunduracı dün bakıp “hanım bunu saklıyor mu” dedi. Saklamıyorum. Her gün giyiyorum.
+- Demek hafif basıyorsun. | 1 | Marfa da öyle dedi, kibarlık etti. Hafif değil, az basıyorum. Yataktan kasnağa on bir adım, kasnaktan ikonaya dokuz.
+- Benimkine bak. (Kendi tabanını göster.) | 4 | Delik var! (Parmağını deliğin kenarına değdirdi, sevindi.) Bu taş mı yaptı? Hangi yolda? Ne güzel delik, kıskandım.
+- İyi ya, yenisini almak gerekmez. | -2 | Babam da sevindi, masraf çıkmamış. Tamam, koyayım bunları dolaba. Oraya da dört adım.
+> Saydım ben, en uzun gittiğim yol kilise yolu. Kızakla ama. Kızaktan kapıya altmış iki adım, onu da iki kolumdan tutup götürüyorlar. Tek başıma en çok kırk üç. Kırk dördüncüde duvar var.
+- Avluyu dönelim. Duvara gelince dön, say. | 5 | Dönünce de sayılır mı? (Durdu, hesapladı.) O zaman bitmez ki! Bitmez! Kalk, dadımın horultusu düzgünken, çabuk!
+- Kırk dördüncü adımı sana ben getiririm. | 3 | Adım getirilir mi, çuval mı bu? (Güldü.) Getir ama. Pazardan getir, orası çok adımlıymış.
+- Dışarısı da çamur, bir şey kaçırmıyorsun. | -1 | Çamuru da görmedim ki doğru dürüst. Kızağın kenarından bir kere sıçradı, dadım hemen sildi. Kuruyana kadar bekleseydi bari.
+~ Avluda yan yana dolanıyorsunuz. Tavuklar önce kaçtı, sonra alıştı. {ad} dudaklarını oynatarak sayıyor.
+> Yüz altı, yüz yedi. Nefesim kesildi, çok hoş. (Eteğini kaldırıp tabana baktı.) Çizik! Bak, çizik! Tuğladan oldu! Yüz sekiz. Sen konuşma, şaşırıyorum.
+- Konuşmam. (Kolunu uzat, tutunsun.) | 4 | Tutmam, tutunca sayılmıyor. (On adım sonra tuttu.) Bu… nefes için. Yüz… kaçtaydık? Eyvah. Baştan başlamak lazım.
+- Yüz on iki. Yüz dokuz. Yüz elli. | 3 | Yapma! Hainlik bu! (Koluna vurdu, sonra vurduğu eline baktı.) Şimdi kaç olduğunu bilmiyoruz, demek çok yürüdük.
+- Yeter, dadın uyanacak. | 0 | Haklısın. Hep haklı olunuyor bizim evde. (Çizgiye bir daha baktı.) Bunu yağlatmam, böyle kalsın.
+
+# flort | 45 | Kadeh sunma dersi | f b
+~ {ad} elinde gümüş kadeh, tepside iki kürdan. Eğilme çalışıyor, başlığı durmadan öne kayıyor.
+> Bizde evin hanımı misafire kadeh sunar, yere kadar eğilir, misafir içer, sonra yanağından öper. Âdet bu, ben uydurmadım. Bir gün ben de sunacakmışım. Marfa ile çalışıyoruz ama Marfa bıyıksız.
+- Misafir lazımsa buradayım. | 4 | Lazım! Yani ders için. Kapıya git, baştan gir. Üstünü silk, haç çıkar, “Hane bereketli olsun” de. Yavaş söyle, zevkle dinleyeyim.
+- Benim de bıyığım seyrek, olur mu? | 3 | (Eğilip dikkatle baktı, çok yakından, uzun uzun.) İdare eder. Marfa’dan iyi. Marfa öğleyin soğan yemişti.
+- Kocanla çalışırsın bunu. | -3 | Tabii. Kocamla. (Kadehi tepsiye koydu, tıngırdadı.) Bu kadeh de pek hafifmiş, gümüş değil galiba.
+~ Eğildi, kalkarken başlığı gözüne indi. Kadehi sana değil direğe uzatıyor.
+> Buyurun aziz misafir, evimiz… Neredesin? Karanlık oldu. Direk misin sen? Elim dolu, düzeltemiyorum.
+- (Başlığını iki parmakla kaldır.) | 5 | (Gözleri çıktı ortaya, senden bir karış ötede.) Aa, buradaymışsın. Eğilmem bitti mi benim? Ben nerede kalmıştım? Kadehte.
+- Buradayım, sesime gel. | 4 | “Sesime gel” deme öyle, bal döker gibi. (Geldi, kadeh göğsüne dayandı, yarısı döküldü.) Bereket, bereket. Dökülen berekettir.
+- Direk benden iyi misafir, dökmez. | 2 | Konuşmaz da! Ama direği öpünce insanın dudağına kıymık batıyor. Marfa denedi. Ders içindi o da.
+> İçtin. Şimdi… âdetin sonu kaldı. (Tepsiyi göğsüne siper etti, sağ yanağını azıcık uzattı.) Sağdan ama. Çabuk olsun. Yani çok da çabuk olmasın, misafir kaçmış gibi olur.
+- (Yanağından öp, usulca.) | 4 | (Tepsideki iki kürdan da yere düştü.) Tanrı sana… atına… Ben ne diyordum? Ders bitti. Dersi anlamadım, yarın yine olsun.
+- Âdeti nikâha saklayalım, ev bizim olunca. | 4 | Bizim mi dedin? Hangi ev, kaç basamaklı? (Tepsiyi başına örttü.) Marfa! Marfa, buraya gel, yok, gelme! Gelme daha!
+- Kadeh iyiydi, eline sağlık. | -1 | Afiyet olsun. (Yanağı bir an daha öyle durdu.) Boynum tutulmuş, ondan. Hep eğilmekten.

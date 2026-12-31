@@ -1,0 +1,7 @@
+sonra 2
+> Bugün evde ben çocuktum. Kızların oyunu. Büyüğüm “anne” oldu, ikincisi “baba”, bıyığı kömürden. Üçüncüsü kaynana olmak istedi, kavga çıktı, herkes istedi.
+> Ellerimi yıkattılar. İki kere, çünkü arkasını yıkamamışım. Çorbada ses çıkardım, azar işittim. “Büyüyünce anlarsın” dediler, tam benim sesimle, ensem ürperdi. Sonra ceza olarak öğle uykusuna yatırdılar beni. Kapıyı kapattılar. İki saat! Yarın gene yaramazlık edeceğim, dolaba reçel sakladım, üstüme dökeceğim.
+> Uyanınca annem, yani on iki yaşındaki, mektubunuzu elinde tutuyordu. “Kim bu” dedi. “Arkadaşım” dedim. “Seni güldürüyor mu” dedi. Kızardım. “Bir gün mektup yok sana” dedi. Akşamı zor ettim, haberiniz olsun.
+- Kızarmanız cezaya değmiş mi?|3|Annem yine sordu, yine kızarmışım. Bu sefer cezayı iki güne çıkardı. Mektubu döşeğin altında, mumla okudum.|f+
+- Reçel planı tuttu mu?|3|Tuttu. Kayısı. Saçıma kadar. Üç saat uyku cezası aldım, hayatımın en güzel cezasıydı. Yarına vişne var.|c+
+- Çocuklara bu kadar yüz vermeyin.|-2|Yüzümü onlar yıkadı bugün, vermesem de alıyorlar. Büyüğüme okudum bunu, “bu amca oyun bilmiyor” dedi.|u+

@@ -1,0 +1,62 @@
+# gun | 0 | Burun avı | 
+~ Kahire çarşısı. {ad} yaşmağını burnuna kadar çekmiş, koluna sepet takmış, ama sepete bir şey koymuyor.
+> Şşt, yanımda yürü, kocaman bakma öyle. Alışverişe çıkmadım, vezir arıyorum. Akşamki masalda bir vezir var, yüzü yok daha. Şu soğancının burnuna bak hele. O burunla insan neler çevirir!
+- O burunla vezir değil, padişah olur. | 3 | Padişahı geçen ay fırıncıdan yaptım, dolu orası. Sen iyi görüyorsun ama, kal yanımda, gözün işime yarar.
+- Adamın burnuyla eğlenmek hoş mu? | -1 | Eğlenmiyorum, ödünç alıyorum. Sabaha geri veririm, haberi bile olmaz. Sen hiç mi kimseye benzetmedin kimseyi?
+- Benden ne çıkar, bir bak. | 4 | (Durdu, seni soğan tartar gibi baştan aşağı süzdü.) Çıkar bir şey. Uzun masal çıkar senden. Kısa masala sığmaz bu omuz.
+> Dinle, bu en sevdiğim. (Bir kapının önünde yavaşladı. İçeride karı koca bir hasır için kavga ediyordu.) Kadın “hasır” diyor ama dert hasır değil. Hah, “kız kardeşin” dedi! Dedim ben sana, cinli kuyunun ikinci gecesi geldi!
+- Kapı mı dinliyoruz şimdi biz? | 2 | Kapı dinlemiyoruz, yavaş yürüyoruz. Çok yavaş. İnsanın pabucuna taş kaçar, eğilir, bir müddet çıkaramaz.
+- Kocaya da bir laf koy, adam hiç konuşmadı. | 4 | Doğru! (Kolunu sıktı.) Susan koca. Cin zannederler, meğer koca. Ah, bu gece şerbeti benden içersin.
+- Gidelim, ayıp olacak. | 0 | Gidelim. (Üç adım gitti, geri döndü.) Hasırın parasını kim vermiş, bir onu duysaydım. İçimde kaldı bak.
+~ Köşede bir hamal yük indirdi, doğrulurken inledi. {ad} aynı inlemeyi tıpkısıyla yaptı. Hamal arkasına baktı.
+> Aldım. Yorgun dev. (Sonra sana döndü.) Senden de bir şey aldım bugün, söyleyeyim mi? Gülmeden önce ağzının solu kalkıyor, bir nefeslik. Onu kaptana verdim. Kadınlar tarafı bu gece şerbetini dökecek.
+- Geri isterim, o bana lazım. | 4 | Veririm. Gel bu gece, perdenin dibine otur, tam o yerde ben susarım, sen gülersin. Beraber kullanırız.
+- Kaptan olmak istemem, sonunda boğulur. | 3 | Boğulmaz! Boğacaktım, vazgeçtim, az önce, sen konuşurken. Bir ağız kenarına bir gemi kurtardın.
+- Yüzüme bu kadar dikkat etme. | -2 | Etmem. Kulağım da var benim. Kaptan sakallı olsun o zaman, ağzı görünmesin.
+
+# dert | 12 | Damın masalı | 
+~ {ad} evinin ortasında, bir sofra bezinin altında oturuyor. Başının üstünden şıp diye bir su geliyor. Bir daha.
+> Buyur, kuru yer şurası, tek kişilik. Damım akıyor. Ev sahibine üç kere gittim. “Damdan su iniyor, sofada göl oldu” dedim. Adam gözünü yumdu, “sonra?” dedi. Sonra ne! Sonra yastığım yüzdü!
+- Ben de duydum şıp sesini, şahidim. | 4 | Şahidin var! (Kolundan çekip bezin altına aldı.) Yanaş, ıslanma. Şahit lazım bana, kuru şahit.
+- Biraz da süslemişsindir belki. | -2 | Bir ördek kattım. Bir tane! Göl deyince ördek kendiliğinden geliyor. (Suratını astı.) Sen de ötekilere benzedin şimdi.
+- Kahire’ye yağmur yağar mı hiç? | 2 | Yağmaz! Yukarıdaki kadın her gün saksı suluyor, ağaç yetiştiriyor sanki. Bunu da söyledim, “ağaç göğe değiyor muymuş” dediler.
+> Herkes böyle. Kasaba “bu et kokuyor” dedim, etrafıma çocuk toplandı. Geçen kış ateşim çıktı, hekim başucumda ağzı açık dinledi, ilaç yazmayı unuttu. Bir derdimi anlatıyorum, alkışlıyorlar. Alkışla dam kapanmıyor.
+- Alkışlamıyorum bak, dam nerede akıyor? | 4 | (Yutkundu, parmağıyla gösterdi.) Orada. İki yerden. O kadar. Ördek yok. …Ne kısa oldu, içim boşaldı birden.
+- Düz anlat o zaman, süssüz. | 1 | Denedim. “Dam akıyor” dedim, durdum. Adam “ne kadar esrarlı” dedi. Daha beter meraklandı!
+- Peki hekim ne oldu? | 3 | Bak, sen de! (Çimdikledi.) Hekim iki gün sonra geldi, “prensesin ateşi düştü mü” dedi. Düştü dedim. Prenses de kalktı çorba yaptı.
+~ Bir damla tam ikinizin arasına düştü. Sonra bir tane senin ensene. O kahkahasını tutamadı.
+> Yarın ev sahibine sen git, ne olur. Sana inanırlar, sende masal yüzü yok. Yani var ama başka cins, inandıran cins. (Ensendeki suyu yeninin ucuyla sildi, iki kere sildi.) Bir damla mıydı, iki miydi?
+- Üç. Silmeye devam et. | 5 | Yalancı! (Sildi yine de.) Bak ben şimdi sana inandım, gördün mü? Demek insan isteyince inanıyormuş.
+- Merdiven bul, damı bu gece ben kapatırım. | 4 | Şimdi mi? Karanlıkta? (Lambayı kaptı, gözleri parladı.) Masala koyarım bunu. Yok, koymam. İnanmazlar zaten!
+- Başka eve taşınsan ya. | 0 | Taşınırım da perdeye iki sokak burası, gece geç çıkıyorum. Yukarıdaki kadının ağacını da merak ediyorum, doğrusu.
+
+# nese | 28 | Gök gürültüsü | 
+~ Perdenin arkası daracık. Yerde bakır sini, iki tahta kâse, bir testi, bir torba kuru nohut duruyor.
+> Çırağım evlendi, bu gece sesleri sen yapacaksın! Kâseler at. Sini gök gürültüsü. Testiye üflersen gemi. Nohut yağmur. Ben elimi kaldırınca başla, indirince dur. Kolay. Son çırak ağladı ama o hassastı.
+- Nohudu yersem yağmur diner mi? | 4 | Yağmur yiyenin sülalesine kuraklık gelir! (Ağzına bir nohut attı.) Ben masalcıyım, bana gelmez.
+- Ya karıştırırsam? | 2 | Karıştırırsan masal değişir. Ben arkandan koşarım. Bir kere gelin nal sesiyle girdi, ayağına demir pabuç giydirdim, kurtuldu.
+- Bana göre iş değil bu. | -2 | Peki. Otur, nohudu tut bari. Bak, tutarken bile ses çıkarıyorsun, istidat bu, yazık ediyorsun.
+> (Salona, tatlı tatlı.) “…ve gelin, gecenin içinde usulca yürümüş…” (Elini kaldırdı. Sen kâselere vurdun. Dört nala.) (Sana döndü, gözleri fal taşı.) Usulca dedim, usulca! (Salona.) “…ki meğer gelin at üstündeymiş!”
+- (Paniğe kapıl, siniye çarp.) | 4 | (Gümbürtüyü duyunca dudağını ısırdı.) “…at da gökten ürkmüş!” Seni boğacağım. Ellerin ne güzel batırıyor her şeyi, devam et.
+- (Hemen dur, özür dile.) | 0 | Durma! At havada kaldı! (Salondan biri “ne oldu ata?” diye bağırdı.) Bak, merak ettiler. İndir şu hayvanı.
+- (Testiye üfle, belki kurtarır.) | 3 | Gemi! “…at gemiye binmiş!” (Omzuna yaslandı, sessizce sarsıla sarsıla gülüyordu.) Gelin nereye gidiyor, ben de bilmiyorum artık!
+~ Alkış uzun sürdü. O nohutların üstüne çöktü, gözünden yaş gelmişti.
+> On yıldır anlattığım gelin, ilk defa denize açıldı. Şerbetçi gemili hâlini istiyormuş yarın. Gemili! (Elinde hâlâ tuttuğun kâseyi parmağıyla tıklattı.) Tık tık. Kim o?
+- (Öteki kâseyle cevap ver.) Tık tık tık. | 4 | (Dinledi, başını eğdi.) Anladım. Ne dediğini söylemem, masalcı ağzı sıkıdır. Güzel dedin ama.
+- Çırağın geri gelirse ben ne olurum? | 3 | Çırak evlendi, gemiye binmez artık. Yer senin. Dar yer, dirsek dirseğe, biliyorum. Şikâyetin var mı?
+- Yarın başkasını bul. | -1 | Bulurum. Kâseye doğru vuran birini. (Yüzü asıldı.) Ne sıkıcı olacak o at, hep yolunda gidecek.
+
+# flort | 45 | Prensin lafları | f b
+~ Dinleyiciler dağılmış. {ad} perdenin arkasındaki mindere vurdu, otur demek. Tek lamba yanıyor.
+> Bana bir erkek lazım. Yanlış anlama, yahut anla, acelem yok. Yarınki masalda prens, kadının kapısına geliyor. Kadının sözlerini bilirim. Prensinkiler hep tahta gibi oluyor. Sen söyle, ben düzelteyim. Haydi, kapıdasın.
+- “Aç kapıyı, yolum uzundu.” | 4 | Hm. (Gözünü kapattı.) “Uzundu”da biraz dur. Bir daha. …Yok, durma, öyle de oluyor. Fena oluyor hatta.
+- “Ey ay yüzlü, ey servi boylu…” | -1 | Uyudum. Kadın da uyudu. Prens kapıda kaldı, köpek geldi, paçasını yedi. Süssüz söyle, süsü bende var.
+- Kapıyı niye çalsın, pencere yok mu? | 3 | Pencereden giren hırsız masalıdır o, perşembe günü. Ama aklımda tuttum. Sen pencereyi biliyorsun demek.
+> Şimdi kadın kapıyı aralıyor, “geç kaldın” diyor. (Bunu ölçülü, sıcak bir sesle söyledi, ensen ürperdi.) Prens ne der? Çabuk söyle, düşünürse yalan olur.
+- “Geç kaldım. Beni yine de içeri al.” | 5 | (Lambaya baktı, lamba kabahatliymiş gibi.) Bunu yazmam. Yani yazarım. Salona söylemem, burada dursun, bu bizim olsun.
+- “Yol bozuktu.” | -1 | (Kahkahayla geriye yattı.) Yol bozukmuş! Kadın kapıyı kapattı. Prens gitsin kadıya, yolu şikâyet etsin!
+- “Sen de erken gelseydin.” | 3 | O! Dilli prens. Kadın bunu sever ama belli etmez. Bak, belli ediyor muyum? Etmiyorum.
+> Son yer. Kadın elini uzatıyor, böyle. (Uzattı. Bileklerinde ince halkalar şıngırdadı.) Burada söz yok, prens yalnız bir şey yapıyor, ben de o yeri her gece hızlı geçiyorum. Yavaş nasıl olur, bilmem lazım.
+- (Elini tut, dudağına götür.) | 5 | (Masalcının sözü bitti. Halkalar bile sustu.) …Yavaşı buymuş. Anlatılmaz ki bu. Yarın da hızlı geçerim, sana bakmadan.
+- (Avucunu aç, içine bir nohut koy.) | 4 | (Nohuda baktı, sonra sana, gülmekten iki büklüm oldu.) Prens nohut getirmiş! Yarın salon kapıyı kırar. Elimi bırakma ama, bitmedi sahne.
+- Masal bitti, geç oldu. | -2 | Masalın bittiğini ben söylerim, meslek benim. (Elini çekti, lambayı düzeltti.) Neyse. Geç oldu, doğru.

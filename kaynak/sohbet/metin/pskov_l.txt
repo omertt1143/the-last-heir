@@ -1,0 +1,63 @@
+# gun | 0 | Taşın sesi | 
+~ Surun dibinde bir taş yığını. {ad} küçük bir çekiçle tek tek vuruyor, başını eğip dinliyor.
+> Geç. Şurada dur, gölgen taşa düşmesin. (Tık.) Bu olur. (Tık.) Bu olmaz. İçi çatlak, dışından belli etmez. Sağlamı çan gibi öter. Çürüğü öksürür.
+- Ver çekici, bir de ben vurayım. | 4 | (Vurdun, dinledi.) Ne dedi? …Doğru. Öksürdü. Kulağın varmış. Çekici geri verme, sıradakini al.
+- Bana da vur, nasıl ötüyorum? | 3 | (Çekicin sapıyla omzuna dokundu, kulağını yaklaştırdı.) Ötüyor. Biraz boş. Ama ötüyor.
+- Bunu ustalar yapsa olmaz mı? | -2 | İki usta var. Ayık olanı kulede. (Tık.) Olmaz.
+> Yüz kırk taş. Öğlene biter. Sağlamları sola koy. Belinle kaldırma, dizinle. Geçen hafta bir delikanlı beliyle kaldırdı, o gün bugün yere bakıyor. Evdekiler para bulur diye sevindi.
+- (Dizinle kaldır, sola koy.) Bir. | 3 | İki. (Kendisi de bir taş getirdi.) Sen sayınca hızlı gidiyor. Say.
+- Dizime bakıyorsun, işe değil. | 4 | İşe bakıyorum. (Tık. Çürük taşa “olur” dedi, sonra geri aldı.) Konuşma. Yanlış ayırıyorum.
+- Kaftanım yeni, taş tozu çıkmaz. | -1 | Şu dal boş, as. Kaftanı ya da kendini, hangisi çalışmayacaksa.
+~ Öğle çanı çaldı. {ad} yığının üstüne oturdu, belindeki bezden kara ekmekle soğan çıkardı.
+> Otur. Altındaki sağlam, demin vurdum. (Ekmeği böldü, iki parçayı yan yana tuttu, büyüğünü sana uzattı.) Eşit değil. Gördüm. Al.
+- Küçüğü bana, sen daha çok çalıştın. | 3 | Büyüğü misafir yer. Kural benim. (Soğanın büyüğünü kendine aldı.) Soğanda kural geçmez.
+- Soğan yersek dip dibe oturulmaz. | 4 | İkimiz yersek oturulur. (Yumruğuyla kırdı, yarısını avucuna koydu.) Onu düşündüm.
+- Konaktan bir tepsi getirtseydin. | 0 | Merdivende devriliyor. Üç tepsi verdik, bir de uşak bileği. Ekmek devrilmez.
+
+# nese | 12 | Duvardaki terlik | 
+~ {ad} bir gediğin başında etrafına bakındı. Kimse yok. Önlüğünden bir terlik çıkardı.
+> Bakma. …Baktın. Peki. Taşın arkasında el kadar boşluk kalır, moloz doldururlar. Ben başka şey koyuyorum. Bu amcamın. Sol teki. (Boşluğa itti.) Üç gündür yatağın altına bakıyor.
+- Sağ teki ne zaman geliyor? | 4 | Gelmeyecek. Tek terlik arayan, iki terlik arayandan uzun arar. (Ağzının bir köşesi kalktı, indi.)
+- Bu duvarda daha neler var? | 3 | Annemin sevmediği sürahi. Amcamın kaşığı. Ustanın şişesi, doluydu. Usta o taşın önünden geçerken durup kokluyor.
+- Yazık adama, ver terliğini. | -2 | (Taşı kaldırdı, yerine oturttu.) Yazık. Duydum. Şimdi harcı ver.
+> Duvar üç yüz yıl durur. Sonra biri yıkar, taşı çeker, terliği görür. Âlimler çağırır. “Buranın halkı tek ayaklıymış” derler. (Omuzları bir kere sarsıldı. Bu gülmekti.)
+- Yanına yazalım: “Öteki teki yok, arama.” | 4 | (Kömürle taşın arkasına yazdı, ciddi ciddi.) Harfi büyük tuttum. Âlimin gözü bozuk olur.
+- Güldün. Omzundan belli. | 4 | Gülmedim. Yük oturdu. (Yüzünü sura döndü, omzu bir daha oynadı.) …İki kere oturdu.
+- Üç yüz çok, yüz yıl dursa yeter. | -1 | Yüz mü? (Mala havada kaldı.) Yüz yıl kötü harçtır. Sen biraz dolaş, sonra gel.
+~ Yandaki taşın ardında bir boşluk daha var. {ad} kenara çekildi, sana yer açtı.
+> Buraya sen koy. Harç akşama kadar yaş, acele yok. Ne olduğunu sormam. (Bekledi.) Boyunu sorarım. Taşı ona göre seçeceğim.
+- Kuşağımdan bir iplik. Seninkinden de çek. | 5 | (Çekti. Düğümü o attı, iskele düğümü, çözülmeyeninden.) Boyu küçük. Taşı yine de büyük seçtim.
+- Bir akçe. Bulan bir şey kazansın. | 2 | İyi. Terliği bulandan çok sevinir. (Akçeyi dik koydu.) Yatık durursa çürür.
+- Boş kalsın, uğraşma. | 0 | Boş yer ses yapar. Moloz koyarım. (Koydu. Biraz sert koydu.)
+
+# flort | 28 | Sirke | f b
+~ İş bitti, ikinizin de eli bileğe kadar harç. {ad} ortaya bir kova, yanına bir testi koydu.
+> Bunu su çıkarmaz, sirke ister. Tek başına olmuyor, testi kayıyor. Biri döker, biri ovar. (Kollarını uzattı.) Önce sen dök. Usta yok, gönderdim. İşi vardı. İşi ben verdim.
+- Ustaya ne iş verdin? | 3 | Kuzey uçtaki taşları saydırıyorum. Dün de saydı. (Ellerine baktı.) Dökmüyorsun.
+- (Yavaşça dök, parmaklarını ov.) | 5 | (Soluğunu tuttu, bıraktı.) Orası temiz. Orası da temiz. Devam et. Baştan bir daha bakarız.
+- Uşaklardan biri döksün. | -2 | (Testiyi koltuğunun altına sıkıştırdı, kendi döktü.) Oluyormuş. Islanarak.
+> Şimdi seninki. (Elini aldı, ocaktan yeni gelmiş taş gibi evirdi çevirdi.) Şurası dizgin. Şurası eski kesik. Burası yumuşak. Burayı hiç kullanmamışsın. (Başparmağı orada durdu, gitmedi.)
+- Kullanacak iş çıkmamıştı. | 4 | Çıktı. (Başparmağı bir tur döndü.) Ağır iş değil. Her gün ister ama.
+- Taşa da böyle mi bakıyorsun? | 3 | Taş soğuk olur. Bu… (Testiye uzandı, devirdi.) Bu başka ocaktan.
+- Tamam, temizlendi artık. | 0 | Temizlendi. (Bıraktı. Kendi elini önlüğüne sildi. Bir daha sildi. Kuruydu.)
+~ Hava karardı. Elleriniz sirke kokuyor. Usta uzaktan “kırk iki!” diye bağırdı.
+> Kırk bir onlar. (Kalkmadı.) Yeniden saysın mı? Ben yorulmadım. Omzun orada duracaksa dursun, rüzgârı kesiyor.
+- Bağır: “Yanlış, baştan!” | 4 | (Bağırdı. Sesi surdan geri döndü.) Bitirince kuledekileri de saydırırım. Orada iki yüz var.
+- (Yanaş, konuşma.) | 4 | (O da konuşmadı. Başını omzuna koydu. Önce az, sonra hepsini.) Oturdu. Kıpırdatma.
+- Adam acıkmıştır, bırak gitsin. | -1 | Doğru. (Kalktı, eteğini silkti.) Âdil olan bu. Âdil olmayı yarın da yapabilirdik. Kova sende.
+
+# dert | 45 | On dokuz basamak | 
+~ İşçiler dağıldı. {ad} hâlâ iskelenin tepesinde, direğe tutunmuş, ufka bakar gibi duruyor.
+> Git sen. Ben manzaraya bakacağım. …Manzara yok, karanlık. Peki. Çıkarken bir şey olmuyor. İnerken ayağım basamağı bulamıyor. Her akşam herkes gidince iniyorum. Oturarak.
+- Yukarı geleyim, beraber inelim. | 4 | İki kişiyi taşır, ölçtüm. (Kenara çekildi.) Ölçerken seni düşünmemiştim. Düşünmüş de olabilirim.
+- Oturarak inmek uzun sürüyor mu? | 3 | Bir ilahi boyu. Rüzgârda iki. Eteğimin arkası ondan yamalı. Annem sandalyelere kızıyor.
+- Sur ören kız merdivenden mi korkar? | -3 | Korkar. (Yüzünü çevirdi.) Bunu biri söyleyince merdiven uzuyor. Uzattın.
+> Kimse bilmesin. İşçi duyarsa çıkmaz. “Voyvodanın kızı korkuyorsa orada bir şey var” der. Ben de olsam derim. (Aşağı baktı, çabuk vazgeçti.) Kaç basamaktı? On dokuz. Biliyorum. Yine soruyorum.
+- On dokuz. Ben altından ineyim, önden. | 4 | Düşersem üstüne düşerim. Hafif değilim. …Bile bile mi söyledin bunu? İn o zaman.
+- Bu gece inmeyelim, sabah olsun. | 3 | (Dizlerini çekti.) Sabah görürler. İkimizi, iskelede. Amcam bir yaprak da bunun için yazar. Kâğıdı bitsin.
+- Oraya bir taş merdiven yaptır. | 1 | Kırk taş ister. Kırk taş gediğe gider. (Düşündü.) Duvar bitince. Şimdilik oturuyorum.
+~ İnmeye başladınız. On ikinci basamakta durdu. Bir ayağı boşlukta, gözleri kapalı.
+> Burası. Hep burası. Sağlam, kendim çaktım. (Dişlerinin arasından konuşuyordu.) Bir şey söyle. Taştan söz etme.
+- (Ayağını tut, basamağa koy.) Burada. | 5 | (Bastı.) Elini hemen çekme. Yedi tane daha var. Yedisini de bulamayacağım.
+- Saçında kireç var. Yıldız gibi duruyor. | 4 | (Tek gözünü açtı.) Nerede? (Elini saçına götürdü, direği bıraktığını anlamadı.) …On üçteyim. Nasıl oldu bu?
+- Bir şey yok, topu topu iki adam boyu. | -1 | Boy söyleme. (Direğe sarıldı.) Boyu ben de ölçtüm. Bir şey varmış.

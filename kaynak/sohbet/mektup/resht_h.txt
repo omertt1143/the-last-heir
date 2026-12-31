@@ -1,0 +1,8 @@
+sonra 2
+> Bugün kavga yok. Kütüphaneye bir kurbağa girdi! Yeşil, küçük, çok ciddi. Ocağın önündeki kitapları tek tek gezdi, Nizami’yi beğendi, üstüne oturdu. Nizami’nin hoşuna gitti galiba, ses etmedi.
+> Kovmadım. Deftere yazdım: “Bir adet, ciltsiz, kendiliğinden geldi.” Kocam akşam uğradı, kurbağaya baktı, bana baktı, “Bu da mı kuruyacak?” dedi, kapıyı yavaşça örttü.
+> Sizin mektubunuz da yolda nem almış. Ocağın önüne on iki kitap sığar demiştim, yalan oldu, on üçüncüyü sığdırdım. Kururken kıvrıldı, düzelsin diye elimi üstüne koydum. Kâğıt çabuk düzeldi. El biraz daha durdu, ocak sıcaktı, ondandır.
+> Yüksek sesle de okudum, kurbağaya. Adınızın geçtiği yerde vırakladı. Tekrar okudum, tekrar vırakladı. Üç kere denedik. Bilgi olsun diye denedik.
+- O gece mektubumun yerinde olmak isterdim.|4|Kıskandığınız mektup kurudu, rafa kalktı. Hafız biraz kaydı, yer verdi. Elim boşta kaldı, onu nereye koyacağımı da yazsaydınız bari.|f+
+- Kurbağa hâlâ sizde mi, adını koydunuz mu?|3|Kurbağaya ad koydum: Kâtip. Çünkü önüne ne koysam üstüne oturuyor. Sabahları kapıda bekliyor, sizi soruyor diye yorumluyorum.|c+
+- Kurbağayı atın, kitapları ıslatır.|-2|Kurbağayı atmadım. Islak olduğu doğru, ama bu evde kuru olan kim var? Siz de geldiğinizde damlıyordunuz.|u+

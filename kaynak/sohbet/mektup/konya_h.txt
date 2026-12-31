@@ -1,0 +1,8 @@
+sonra 2
+> Kar yağdı. Diz boyu.
+> Gece uykum yoktu. Avluya çıktım. Eldivensiz. Bir kardan adam yaptım. Omuzlu. Beyin eski kavuğunu giydirdim, eline süpürge verdim. İki kere düştüm. Kimse görmedi.
+> Sabah kapıcı ona selam vermiş. Sütçü “hayırlı işler efendim” demiş. Kadı uğradı, karşısında durdu, bir şikâyeti varmış, anlattı. Cevap alamayınca haklı buldu kendini, gitti. Şehrin en iyi yöneticisi olabilir.
+> Boyunu ayarlarken bir ölçü lazımdı. Sizinkini aldım, akılda kaldığı kadar. Omzu tam tuttu. Öğlen güneş vurdu, yanına şemsiye koydum. Hizmetçi “niye” dedi. “Erimesin” dedim. İki kelime. Kulağım yandı.
+- Üşümüşsünüzdür, ellerinizi ona mı ısıttınız?|3|Kardan adamda ısınılmaz. Denedim. Üç gün dayandı. Kavuk yerde kaldı, yanında süpürge. Eğilip aldım. Omuz yeri hâlâ belli.|f+
+- Kadı’nın şikâyeti neymiş?|3|Öğrendim. Kapısının önündeki kar. Kardan adam haklı bulmuş ki sabah kürenmişti. Ben küredim.|c+
+- Bir hanım gece karda oynar mı, hasta olursunuz.|-1|Oldum. İki gün. Ihlamur içtim. Değdi.|u+

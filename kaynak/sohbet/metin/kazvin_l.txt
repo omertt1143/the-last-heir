@@ -1,0 +1,63 @@
+# gun | 0 | Talip’in tıraşı | 
+~ Saray bahçesinin arka köşesinde bir deve bağırıyor. {ad} ipek kollarını dirseğe bağlamış, elinde kocaman bir tarak.
+> Ey yolcu, ey… boş ver, tut şunun ipini! Kırkım zamanı, seyis korkup kaçtı. Talip bu, eski talibimin devesi, kendisi gitti, bu kaldı. Isırmaz. Isırıyor da kötü niyetle ısırmıyor.
+- (İpi tut, deveyi gözünden öv.) | 4 | Öv, bayılır. (Deve boynunu omzuna koydu.) Bak, bana üç ayda koymadı o başı! Satılık hayvan! İki tatlı söze gitti!
+- Bunu seyis yapsın, elbisen ipek. | -1 | Elbisemi zaten yedi, bu ikinci katı. Seyis ağlıyor kapıda, git istersen, yan yana ağlarsınız.
+- Talibin kendisi nasıldı? | 2 | Görmedim! Ama develerini gördüm, kırk tane, hepsi aynı yana bakıyordu. Bir tek bu öteki yana. İşte bunu aldım.
+> Tüyünü tarıyorum, halam eğiriyor, sonra yatağıma yastık oluyor. Yani bir talibin devesiyle yatıyorum, gazele girse kimse inanmaz! (Deve, sen bakmazken külahını aldı, çiğnemeye başladı.) Ay. Çok mu severdin onu?
+- Annemden kalmıştı. | 3 | Ay hayır! (Kolunu deveye dirseğine kadar soktu.) Ver onu! Ver, terbiyesiz! …Aldım. Kenarında diş izi var, işleme derim, saray işi.
+- Yesin, ona daha çok yakıştı. | 4 | Yakıştı vallahi! (Külahı devenin kulağına oturttu, geri çekildi, tarağı fırlattı gülmekten.) Rüstem Han’a benzedi! Kimseye deme!
+- Yenisini sen dikersin artık. | 3 | Ben dikersem iki kulağın bir delikten çıkar. Ama deve yününden, yastığımın aynısından… Yok. O zaman aynı yünde yatarız. Halama diktiririm.
+~ Kırkım bitti. İkiniz de baştan aşağı tüy içindesiniz, yukarıdaki pencerede bir kadın kollarını kavuşturmuş.
+> Halam. Bakma, el salla. Yok, sallama, yanlış anlar. (Saçından tüy ayıklamaya başladı, sayıyla değil, gönülle.) Şimdi akşama kadar soracak: “Kimdi o tüylü adam?” Ne diyeyim?
+- Deve berberi de. | 3 | Yer bunu! Geçen sefer şair dedim, “hangisi, tüylü olan mı” dedi. (Elinde bir tutam tüy kaldı, cebine koydu.) Yastık için.
+- “Külahını deveye kaptıran” de. | 4 | Mısra gibi oldu! Sonuna bir şey lazım. “Külahını deveye, …” Neyi neye? Bakma öyle, kafiye bulamıyorum sen bakınca.
+- Gideyim, başın derde girmesin. | 0 | Başım dertten çıkmadı ki girsin. Git tabii. Kulağının arkasında tüy kaldı ama, söylemiyorum, yolda gülerler.
+
+# nese | 12 | Talip defteri | 
+~ {ad} minderin altından deri kaplı bir defter çıkardı. İçinde sütunlar var, küçük resimler, birkaç da kuru böcek.
+> Bunu halam bilmez. Taliplerimin defteri! Birinci sütun ne yolladı, ikinci sütun kaç kere “naçizane” dedi, üçüncü sütun kaş. Bak, şu: Bir küp turşu, on dört naçizane, kaş bitişik. Turşu harikaydı!
+- Turşu kaldı mı? | 2 | Kalsa evlenirdim. Halam “küpü geri yolla” dedi, yolladım, dibinde tek salatalıkla. Nazik ret böyle olur bizde.
+- Bana da bir satır aç. | 4 | Sen talip değilsin ki. (Kalemi çoktan batırmıştı.) Neyse, alıştırma olsun. Yolladığı: bir hiç. Naçizane: sıfır! Sıfır ilk defa! Kaşlar… gel ışığa.
+- Adamlarla alay etmek ayıp. | -2 | Ayıp. Onlar da kapıda dişimi sormuşlar, kaç tane diye. Dişim otuz bir. Defterde yazıyor, kendime de satır açtım.
+> Şu böceklere gelelim. Beşinci talip mektubuna gül yaprağı koymuş, gülden bu çıktı. Adını sordum, halam “uğur böceği” dedi. Uğurmuş! Adam attan düştü ertesi gün. Yani benim tarafımdan uğur, onun tarafından…
+- Peki en iyi puanı kim aldı? | 3 | Deve. Tartışma yok. İkinci sırada bir elçi var, çok güzel esniyordu. Üçüncü… Üçüncü boş. (Kalem senden yana kaydı.) Mürekkep damladı, bakma.
+- Mektubuma böcek koyarım, uğurdan. | 4 | Canlı koy! Zarftan kaçsın, halam bağırsın, ben de o arada okuyayım. (Avuçlarını ovuşturdu.) Suç ortağı arıyordum on yıldır!
+- Evlenip kurtulsan bitmez mi bu? | -1 | Bitmez, el değiştirir. Defter kocaya geçer, o da böcek sever mi, bilemem.
+~ Dışarıda halanın öksürüğü duyuldu. {ad} defteri senin kaftanının içine tıkıp düğmesini ilikledi, hepsi bir solukta.
+> (Hala başını uzattı, seni süzdü, kare şeklindeki göğsüne baktı, çıktı.) Gördü mü? Gördü. Göğsün köşeli duruyor. Ver defteri. Dur, ben alırım. Alamam. Kendi iliklediğim düğmeyi açamıyorum, elim gülüyor.
+- Acele etme, halan döner. | 4 | Dönmez, kapının arkasında dinliyor zaten. HALA! (Bir terlik sesi uzaklaştı.) Şimdi gitti. Şimdi acele edebilirim. Etmesem de olur.
+- Defteri bu gece ben okurum. | 3 | Okursan sonuna gelme! Son sayfa… hiç. Bir kaş resmi var, sahibi belli değil. Hafif de benziyor birine. Ver şunu!
+- (Defteri çıkar, uzat.) Al. | 1 | Ne çabuk. Bir gazel olsa sevgili burada elli beyit uğraştırırdı. (Aldı, minderin altına koydu.) Pratik adamsın. Yazarım.
+
+# dert | 45 | Hıçkırık | 
+~ Meclise az kaldı. {ad} odada bir ileri bir geri yürüyor. Konuşacak oldu, bütün gövdesi zıpladı.
+> Merha-hık! Başladı. Her mec-hık! mecliste başlıyor. Perdeyi bu yüzden seviyorum ben, sesim kalın sanıyorlar, “içli okuyor” diyorlar. İçli değil, tu-hık! tutuyorum! Bu akşam üç han var, üç!
+- Nefesini tut, ben sayayım. | 3 | (Yanakları şişti, gözleri sana dikildi.) …Hık! Olmadı. Sayarken yüzüme bakma, nefesimi ayrıca kesiyorsun, karışıyor.
+- Hasta olduğunu söyle, çıkma. | -1 | Geçen ay söyledim. Yedi hekim, altı ot, bir de sül-hık! sülük geldi. Hıçkırıktan daha iyi bilmiyorum hangisi kötü.
+- Hıçkırığı şiire koy. | 4 | “Ey sevgi-hık!” (Aynaya baktı, ciddileşmeye çalıştı, olmadı.) Yeni vezin bu! Ustalar mezarda döner! Bir daha söylet bana, korkum azaldı.
+> Bir şeyden korkmuyorum aslında. Yani insanlardan değil. Sessizlikten. Mısra biter, alkış daha gelmemiştir, o arada bir boşluk var ya. Orada hıçkırırsam herkes duyacak. Herkes susacak ve ben hık diyeceğim. Bunu rüyamda görüyorum, develer bile gülüyor.
+- O boşlukta ben öksürürüm. | 5 | Sen… (Bir an unuttu hıçkırmayı.) Yüksek sesle mi? Üç hanın önünde mi? Rezil olursun. Olur musun? Kaba bir öksürük olsun, köylü gibi. Hık!
+- Su iç, ters taraftan. | 2 | İçtim. (Bardağı alnına dayadı, su yakasından indi.) Bak ne oldu. Şimdi hem hıçkırıyorum hem ıslağım, şairane oldu biraz.
+- Hıçkırıkla kimse ölmedi. | 0 | Bir vezir ölmüş, halam anlattı. İki yıl sürmüş. Halam böyle zamanlarda anla-hık! anlatır hep.
+~ Kapıdan “hazır mısınız” diye seslendiler. {ad} iki eliyle koluna yapıştı.
+> Korkut beni! Çabuk! Halam böyle geçirir, aynanın arkasından fırlar. Ama senden korkmam ki ben, onu baştan söy-hık! söyleyeyim. Başka bir şey bul. Şaşırt. Hadi!
+- (Eğil, kulağına adını fısılda.) | 5 | (Dondu. Ses yok. Hıçkırık yok. Kapıdan bir daha seslendiler.) Geç-ti. Geçti! Ne yaptın sen? Şimdi de dizlerim… Dizle okunmaz neyse ki. Gidiyorum!
+- Böö! | 2 | (Baktı.) Böö mü? Üç han bekliyor, bana böö diyor! (Gülmeye başladı, gülerken durdu, elini göğsüne koydu.) Geçmiş. Ayıptır, böö ile geçti.
+- Deve perdeyi yedi yine! | 4 | NE! (Pencereye koştu. Deve uyuyordu. Döndü, yumruğunu göğsüne vurdu, hafif.) Yalancı! …Geçti ama. Bir daha söyleme, bir kere daha söyle.
+
+# flort | 28 | Selvi boylu, hançer kaşlı | f b
+~ {ad} elinde yüz tane eski gazelle dolanıyor, seni odanın ortasına, halının tam göbeğine dikti.
+> Bir şey denetleyeceğim. Bu ustalar beş yüz yıldır sevgiliye aynı şeyi diyor. Boyu selvi, kaşı yay, kirpiği ok, çenesinde kuyu. Doğru mu, bakacağım! Kımıldama. Selvi. (Etrafında dolandı.) Selvi hafif eğikmiş.
+- Rüzgâr var, senden yana. | 4 | (Kâğıtlardan birini düşürdü.) Bunu sen mi uydurdun şimdi? Ayakta? Vezinsiz? Bana bir hafta lazım bunun için! Alma onu yerden, bırak.
+- Ben sevgili miyim ki? | 2 | Örneksin. Örnek! Terzi mankeni gibi. Mankene sevgili der mi insan? Demez. …Kaşa geçiyorum, sus.
+- Ustalar abartmış, hepsi yalan. | -2 | Ben de öyle derim kötü günümde. Bugün kötü günüm değildi, az önce olmaya başladı.
+> Kaş yay değil, tırmık. Ama iyi tırmık. Kirpik ok… (Çok yaklaştı.) Batmıyor. Kaç oldu bu, üçüncü yalan! Şimdi çene. “Çene çukuruna düştüm, çıkamam” demişler. Parmağım bile sığmaz. (Denedi.) Bak. Sığmı… yor.
+- Düştün mü, çıkabiliyor musun? | 5 | Kuyu değil bu! Ufak bir çukur! İnsan buraya düşmez, yalnız biraz… takılır. Parmağım takıldı. Sakalın tuttu. İp sal, aman, bir şey söyle!
+- Şiirde burun hiç geçmez mi? | 3 | Geçmez! Beş yüz yıl kimse sevgilinin burnunu yazmamış, korkaklar! Seninkinde bir tümsek var. Hoş. Alın işte, yeni mazmun, ben buldum.
+- Halan girerse ne deriz? | 1 | “İlim” deriz. (Kapıya baktı, elini çekmedi.) Halam ilme saygı duyar. Beş solukluk saygısı var.
+~ Gazeller yere saçıldı. {ad} birini alıp arkasını çevirdi, dizinin üstünde bir şeyler karaladı, çizdi, yine karaladı.
+> Doğrusunu yazıyorum: “Boyu kapı kadar, kaşı tırmık, burnu tümsekli.” Okununca kötü. Baksana ama, sana bakınca güzel! Demek kabahat şiirde. (Kalemi ısırdı.) Bir de koku var, ona hiç girmemişler.
+- Yaklaş, onu da yaz. | 4 | (Yaklaştı, kokladı, kalem elinde kaldı, mürekkep eteğine aktı.) Yazıyorum. Yazıyorum bak. Yazmıyorum. Deve, deri, bir de… Harfi yok bunun!
+- Sıra bende. Senin kaşın ne? | 4 | Benim kaşım mı? (İki eliyle örttü.) Sabahtan beri çatıyorum onu, kıvrılmıştır. Parmaklarımın arasından bak. Tırmık deme, kırılırım. Güzel tırmık de.
+- Bu şiiri mecliste okuma. | -1 | Okursam üç talip ağlar. Haklısın da… Yırtayım mı? Yırtmam. Halam yırtar, bulunca. Köşeye koydum, sen gördün, aferin.

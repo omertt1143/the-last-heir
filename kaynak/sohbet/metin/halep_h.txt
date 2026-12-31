@@ -1,0 +1,58 @@
+# sofra1 | 0 | Fıstık kabukları | sofra
+~ {ad} fıstık yiyor, ama kabukları atmıyor. Tabağının kenarına bir şeyler diziyor, bozuyor, yeniden diziyor.
+> Merhaba! Bakmayın, daha bitmedi. Bu bir kuş. Paşa “kuş olmamış” dedi. Siz söyleyin, tarafsızsınız. Kuş mu, değil mi?
+- Kuş, ama bacağı eksik. | 3 | Bacak! (Sizin tabaktan iki kabuk aldı, sormadan.) Bakın, ayağa kalktı. Sizin fıstıktan oldu, yarısı sizin kuşunuz.
+- Kuş değil. Bence bir kadın, elinde testi. | 3 | (Başını yan yatırdı, sizden yana.) Aaa. Testi de var. Kimmiş bu kadın? Bütün gece ona bakacaksınız gibi duruyor.
+- Fıstık yenir, dizilmez. | -2 | On üç odam var, hepsini başkası dizdi. Bari bunu ben dizeyim. (Kabukları avcuyla topladı.)
+> Bir şey isteyecek olsam “ne lazım hanımım” diyorlar, ben söyleyene kadar getiriyorlar. Dün “şey” dedim. Yalnız “şey”! Bir tepsi şerbet, bir yelpaze, bir de kedi geldi. Kedi kimin, hâlâ bilmiyoruz.
+- Bir daha “şey” deyin, bakalım ne gelecek. | 4 | (Gözleri parladı, boğazını temizledi.) Şey! (Üç kişi birden koştu. Biri tuz getirdi, biri minder, biri paşayı.)
+- Aslında ne diyecektiniz? | 3 | “Şey, bugün hava güzel” diyecektim. Damda yürüyecektim. Kedi gelince unuttum, sevdim onu. Siz sorunca hatırladım.
+- Ne rahat, yorulmuyorsunuz. | -1 | Yorulmuyorum. Oturmaktan ayağım uyuşuyor yalnız. (Masanın altında ayağını salladı, belli oldu.)
+
+# sofra2 | 20 | Çekirdek | sofra
+~ Vişneli kebap geldi, Halep usulü. {ad} vişneyi ağzında çevirdi, çekirdeği dişinin arasına aldı, etrafa baktı.
+> Size bir sır: ben çekirdek atmada birinciyim. Ağızla. Kız kardeşlerimi, amcaoğullarımı, bir de deveciyi yendim. On dört karış! Şimdi paşa hanımıyım, avcuma çıkarıyorum. Bakın, ne yazık. (Çekirdeğe acır gibi baktı.)
+- Şu bakır tas boş. Beş karış var. | 4 | Yapmayın. (Tasa baktı. Paşaya baktı. Tasa baktı. Çınn! Herkes döndü.) Kaşığım düştü! Ay, kaşık elimdeymiş.
+- Ben on beş karış atarım. | 3 | Atamazsınız! Dudağınıza bakayım. (Fazla uzun baktı, kaşığını aradı, elindeydi.) Dudağınız… on iki. En çok on iki.
+- Artık böyle şeyler size yakışmaz. | -3 | (Çekirdeği avcuna bıraktı, peçeteye sardı, uşağa verdi.) Yakıştı mı şimdi?
+~ Paşa yanındakiyle vergi konuşuyor. {ad}’ın tabağında sekiz çekirdek birikmiş, sıraya dizilmiş, asker gibi.
+> Siz çok yer gezdiniz. Bana bir yer söyleyin ama şehri anlatmayın, herkes kalesini anlatıyor. Orada insan ne yer, ne kokar, kadınlar neye güler, onu söyleyin.
+- Nehir kıyısında sarımsaklı balık, ağlatır. | 3 | Ağlayarak mı yiyorsunuz? Kadınlar da ona gülüyordur! (Bir çekirdek ayırdı.) Bunu ezberledim, çekirdeği sizin balığın.
+- Hiçbiri sizin güldüğünüz şeye gülmez. | 3 | Ben neye gülüyorum ki? (Güldü. Ne demek istediğinizi o an anladı, vişneye uzandı, vişne de o renkti.)
+- Bunlar uzun, başka akşama. | 0 | Bana herkes başka akşam diyor. Bende otuz tane başka akşam birikti, hangisi sizinkiydi, karışacak.
+> (Kalkarken yanınızdan geçti. Avcunuza sıcak, minicik bir şey bıraktı.) Sekizinci. Damdan aşağısı on altı karış. Ben bu gece denerim. Siz de denerseniz, kime çarptığını söylersiniz.
+- Bunu atamam, saklarım. | 3 | Saklanır mı çekirdek? (Bir basamak çıktı, döndü.) Saklanır. Ekerseniz ağaç olur. Ama yavaş olur, sabrınız var mı, bilmiyorum.
+- Bekçiye çarparsa ben çıkmışım derim. | 3 | Demeyin! Deyin! (Eteğini topladı, merdiveni koşarak çıktı, halayığı “yavaş” diye arkasından.)
+- Uşağa vereyim, atsın. | -2 | Uşak getirir geri. “Düşürmüşsünüz hanımım” der. (İçini çekti, ama çok kısa.)
+
+# gizli1 | 60 | İlk pazarlık | gizli
+~ {ad} koltuğunun altında uzun bir şey tutuyordu, pelerine sarmış. Yüzü al aldı, nefesi hâlâ koşuyordu.
+> Çarşıdan geçtim! Tek başıma! Kimse “ne lazım” demedi! Bir şey satın aldım, kendi seçtim, kendi ödedim. İlk defa. Hazır mısınız? (Pelerini açtı.) Zurna! Ama üç deliği eksikmiş. Eve gelince saydım.
+- Dört akçeye üç delik de verilmez ya. | 3 | Dokuz verdim! Adam on iki dedi, ben “sekiz” dedim, o “on”, ben “dokuz”! Pazarlık ettim, duydunuz mu? Nasıl güzel şeymiş!
+- Üfleyin, bir de duyalım. | 3 | Burada mı? Bütün mahalle… (Üfledi. Zurnadan ördek gibi bir ses çıktı, ikiniz de yere çöktünüz.) Ördek satmış bana!
+- Sizi aldatmışlar, parasını geri alalım. | -3 | Almayın! Aldatılan benim, bırakın o da benim olsun. (Zurnayı iki eliyle göğsüne bastırdı.)
+> Sabah entarim hazır, yatağın üstünde. “Bugün mavi” diyorlar. Kahvaltım hazır, sevmediğim zeytin. Beş senedir sevmiyorum, her sabah yiyorum. Çünkü bir gün “güzelmiş” demişim, kibarlıktan. Kibarlık başıma zeytin oldu.
+- Siz ne renk seversiniz? | 4 | Ben mi? Ye… sarı. Yok, turuncu. Şimdi bilemedim! (Güldü, sonra kaşı çatıldı.) Bunu gerçekten düşünmem lazım. Yarına kadar süre verin.
+- Zeytini bana yollayın, ben yerim. | 3 | Her sabah mı? (Bir an ciddi ciddi hesapladı.) Çekirdeklerini geri isterim. Sizin ağzınızdan çıkınca kaç karış gidiyor, bilmem lazım.
+- Söyleyin, kaldırsınlar. | 1 | Söyledim, yerine daha büyüğünü getirdiler. “Bunu beğenirsiniz” dediler. (Zurnaya bir kere vurdu.) Yine de haklısınız. Bir daha derim.
+~ Mum yarılandı. {ad} zurnayı dizine koydu, deliklerini parmağıyla kapadı. Parmağı yetmedi.
+> Bunu iki kişi çalarmış belki. Eksik deliklere sizin parmak lazım. Siz arkadan uzanın, ben üflerim. Müzik için diyorum. Öyle bakmayın, gülersem üfleyemem.
+- (Kollarını iki yanından uzat.) Hazırım. | 4 | (Derin bir nefes aldı, sırtı göğsünüze değdi, zurnadan çıt çıkmadı.) Nefesim bitti. Daha başlamadan. Bir solukluk durun böyle.
+- Delik yoksa parmak ne yapacak? | 2 | Süs! (Yine de elinizi aldı, tahtanın üstüne tek tek yerleştirdi.) Bakın, ne güzel oldu. Ses çıkmaz ama güzel.
+- Bırakın zurnayı, duyan olur. | -1 | Bir şey çalmıyorduk ki. (Pelerine geri sardı, kundak gibi, sizin tarafı açık kaldı.)
+
+# gizli2 | 72 | Cepteki sorular | gizli
+~ {ad} kuşağındaki keseyi avcuna boşalttı. Bir avuç fıstık, ayıkladı, size doğru itti.
+> Her fıstık bir soru. Konakta aklıma geldikçe bir tane attım keseye, unutmayayım diye. Yirmi iki soru oldu. Üçünü yolda yedim, heyecandan. Onları hiç öğrenemeyeceğiz. Birini seçin.
+- (En büyüğünü al.) | 3 | O en zoru! Bir insanı özleyince neresi ağrır? Nazlı midem dedi. Ben buram dedim. (Köprücük kemiğini gösterdi, parmağı orada kaldı.) Siz?
+- (Avuç dolusu al.) Bir günde bitiririz. | 2 | Bitirmeyin! Bitince neye geleceğim? (Yarısını elinizden geri çaldı, parmaklarınızın arasından tek tek.)
+- Sormak için bu kadar yol gelinir mi? | -2 | Konakta sorunca “siz yorulmayın” diyorlar. (Fıstıkları keseye koydu.) Yorulmadım ben. Hiç yorulmadım hem de.
+> Şu çatlak olan benim derdim, soru değil. Sizin için ayırdım. Bizim ev sabunhanenin arkasındaydı. Defne kokardı her yer, yastık, ekmek bile. Burada gül suyu döküyorlar. Geçen gün annem geldi, sarıldık, defne koktu. Annem gidince kolumu yıkamadım üç gün.
+- Size o sabunhaneden bir kalıp getiririm. | 4 | Yeşilinden! Yeni kesilmiş, köşesi keskin olur. (Elinizi iki eliyle yakaladı.) Çarşafların arasına koyarım. Gül suyu kokuyor derim, kimse anlamaz.
+- Kolunuzda hâlâ var mı o koku? | 4 | Üç hafta oldu, gitmiştir. (Yine de kolunu uzattı, siz eğilince parmaklarını kıvırdı.) Var mı? “Var” deyin, yoksa da.
+- Gül suyu daha kibardır. | -2 | Öyle diyorlar. (Kolunu yeninin içine çekti.) Kibar şeyler de insanı aksırtıyor bazen.
+~ Kesede bir fıstık kaldı. {ad} onu avcunda sakladı, siz açmaya çalışınca öteki avcuna geçirdi.
+> Bunun sorusunu değiştirdim. İçeri girince değişti. Önce “at kaç yıl yaşar” idi. Hangi elimde? Bilirseniz sorarım. Bilemezseniz yine sorarım, ama kızarak.
+- (İki elini de tut.) İkisinde de. | 4 | Hile! (Çekmedi. Fıstık yere düştü, ikiniz de bakmadınız.) Sorum şuydu, siz de geceleri… Neyse. Cevap verdiniz siz.
+- Sol. Kalp tarafı. | 3 | Doğru! (Avcunu açtı, terden ıslanmıştı.) Soruyorum. Giderken arkanıza neden bakmıyorsunuz? Ben kapıda bekliyorum da, onun için sordum.
+- At yirmi beş yıl yaşar. | 0 | (Bir an durdu, sonra gülmekten kesesini düşürdü.) Öğrendim! Öteki soruyu da öğrenseydik iyiydi. At yirmi beş, peki.

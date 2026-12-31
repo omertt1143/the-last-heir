@@ -1,0 +1,63 @@
+# gun | 0 | Üçüncü gece | 
+~ Doğanhanede tek kandil yanıyor. {ad} yumruğunda genç bir doğanla dolaşıyor, gözlerinin altı mor.
+> Yavaş gir. Kapıyı çekme, gıcırdar. Yeni kuş bu. Uyutmuyoruz ki elimize alışsın. Üçüncü gece. O uyumazsa ben de uyumam. Kural.
+- Sen otur, kuşu bana ver. | 4 | Eldiveni tak. Sol el. Dirseğini kır. (Kuşu geçirdi, hemen oturdu.) Dizlerim ses çıkardı. Duydun mu? Sus.
+- Kuş mu alışıyor, sen mi? | 3 | İkimiz. Dün gece bana esnedi. Ben de ona. Yengem görse ikimizi de kümese kor.
+- Çırak ne güne duruyor? | 0 | Çırak on iki yaşında. Uyuyor. Büyüyünce o da mor olur, acelesi yok.
+> Konuş şimdi. Kuş insan sesine alışacak. Ne dediğin önemsiz. Alçak sesle, aynı boyda. Ben üç gecedir ona pekmez tarifi veriyorum.
+- (Kuşa, {ad} hakkında konuş.) | 5 | (Başını çevirmedi, kulağı kırmızıydı.) Aynı boyda dedim. “Güzel” derken sesin düştü. Kuş fark etti.
+- Pekmez kaç saat kaynarmış? | 2 | Beş. Taşınca yengem bağırır, onu da taklit ediyorum. Kuş en çok orayı sever.
+- Bir savaş anlatayım, uzundur. | 3 | Anlat. Bağırma ama. Ölenleri de az say, gece bu. (İkinci cümlede başı omzuna düştü, sonra doğruldu.) Uyumadım.
+~ Kandil küçüldü. {ad} duvara dayandı, gözü kapandı. Kuş sana baktı, sen kuşa.
+> (Gözü kapalı.) Uyumuyorum. Dinleniyorum. Kuş ne yapıyor? Uyursa göğsüne üfle. Ben uyursam… üfleme. Kızarım. Galiba.
+- (Üstüne kaftanını ört.) | 4 | (Sabah kuş senin yumruğundaydı, kaftan onda.) Üç gece bitti. Kuş alıştı. Kaftan at kokuyor. Bir gün daha kalsın.
+- (Yüzüne düşen saça üfle.) | 3 | (Gözünü açmadı, dudağının ucu oynadı.) Onu kuşa yapacaktın. Karıştırdın. …Bir daha karıştırma. Bugün.
+- Kalk, uyudun sen. | -1 | Uyumadım! (Yanağında duvarın sıva izi vardı.) Ver kuşu. Sen git, senin gözün daha mor.
+
+# nese | 12 | Yürüyen doğan | 
+~ Çayırda çırak yere iki çizgi çekmiş. Birinin başında tombul bir doğan, ötekinin başında bir kaplumbağa var.
+> Bu Ağa. Babamın en eski doğanı. Uçmaz. Fırlatırsın, iner, yürüyerek döner. Göbeği yere değiyor. Kaplumbağayla koşturuyoruz. Gülme, ürker. Gülebilirsin.
+- Ağa’ya beş akçe! | 3 | Dört kere kaybetti. Biliyorsun ha? Bilmiyormuşsun. (Akçeyi aldı bile.) Olsun, onu tutan olunca göğsünü şişiriyor.
+- Kaplumbağa sağlam duruyor. | 1 | Çırağın o. Adı Yıldırım. Bana karşı oynuyorsun yani. Yerini değiştir, orası düşman tarafı.
+- Doğan kısmı uçar, ayıp bu hayvana. | -2 | Uçtu o, yirmi yıl. Şimdi yürüyor. Yürüyene ayıp diyeni gagalar, geçen yıl bir mirahur gagaladı.
+> Hazır. Dur. Bırak! (Ağa üç adım attı, durdu, bir çiçeğe baktı.) Yürü! Yürü dedim! Çiçek o, çiçek! Senin tavşanın o değil!
+- (Ağa’nın önünden yürü, yol göster.) | 4 | (Ağa sana takıldı, salına salına. {ad} dizine vura vura güldü.) Aynı yürüyorsunuz! İkiniz de! Göbeksizi sensin!
+- Emirle olmaz, ona tatlı söyle. | 2 | Tatlı… “Yürür müsün lütfen.” (Ağa oturdu.) Gördün. Ben bunu denedim. Oturuyor.
+- Çırak hile yapıyor, marul sürmüş çizgiye. | 3 | Çırak! Gel buraya! (Çırak kaçtı.) Gözün keskinmiş. Kuş olsan pahalı olurdun.
+~ Kaplumbağa çizgiyi geçti. Ağa hiç umursamadan geldi, {ad} yerine senin çizmene tünedi.
+> (Gülmekten yere oturmuş, gözünü siliyor.) Beşinci yenilgi. Bir de ödül istiyor. İndirme onu. Birine kondu mu akşama kadar kalır. Yandın sen.
+- Sen de öteki çizmeme kon. | 4 | (Baktı, tarttı gibi.) Sağlam mı? (Yanına oturdu, omzunu omzuna verdi.) Deniyorum. Kıpırdama. Ağa da kıpırdamıyor.
+- Akşama kadar buradayım demek. | 4 | Buradasın. Ağa’ya ciğer getiririm. Sana da ekmek. Ağa’nınki daha iyi, baştan söyleyeyim.
+- Alın şunu, tırnağı deriyi deliyor. | 0 | Alıyorum. Ağa, gel. (Ağa gelmedi, sen ayağını çekince de sana arkasını döndü.) Küstü. O geçer üç günde.
+
+# flort | 28 | Islık | f b
+~ Çayırda sabah sisi var. {ad} elli adım öteden bağırdı: “Dur orada!” Parmağını dudağına götürdü.
+> Her kuşun bir ıslığı var bende. On iki kuş, on iki ıslık. Sana “hey” diyorum, ayıp oluyor. Bir tane bulacağım. Beğenirsen gel. Beğenmezsen dur.
+- (İlk ıslıkta yürü.) | 2 | Dur! O saksağan kovma ıslığı! Saksağan gitti, sen geldin. Geri git. Baştan.
+- Uzaktan güzelsin, iyi görünüyorsun. | 4 | (Dudağını büzmüştü, hava çıktı, ses çıkmadı.) Konuşma ben çalarken. Dudak… dudak kaçıyor.
+- Adım var benim, onu söylesen? | 0 | {ben}. Söyledim. Herkes söylüyor onu. Islığı yalnız ben çalardım. İstemiyorsan “hey” derim.
+> (İki kısa, bir uzun çaldı. Uzunu sona doğru titredi.) Bu. Dün gece buldum. Yengem “uyu artık, ne ötüyorsun” dedi. Nasıl?
+- (Hiç beklemeden, düz ona yürü.) | 5 | (Yaklaştıkça bir adım geriledi, sonra durdu.) Çabuk geldin. En çabuk kuşum bile döner bir tur atar. Sen atmadın.
+- Uzununu bir daha çal. | 3 | (Çaldı. Titreyen yeri geçemedi.) Orası öyle. Nefesim yetmiyor değil. Yetiyor normalde.
+- (Bir tur at, öyle gel.) | 4 | Dönüyor! (Kahkahası sisi deldi.) Kanadını da çırp! Çırptı! Tamam, in, in, yeter, köylü bakıyor.
+~ Şimdi tam önünde duruyorsun. Elini kuşağındaki yem kesesine attı, eli kesede kaldı.
+> Gelene ödül verilir. Yoksa bir daha gelmez. Kesede yürek var, bıldırcın. Sana olmaz. (Etrafına baktı, çayır bomboş.) Düşünüyorum. Acele ettirme.
+- Yürek olur. Seninki. | 4 | (Keseyi yere düşürdü.) Böyle laf edilmez aç karnına. Bıldırcın dedim. Bıldırcın! …Ötekini sonra konuşuruz.
+- (Yanağını göster, bekle.) | 4 | Bakma o zaman. Bakarsan yapamam. (Bir kanat kadar hafif dokundu, sırtını döndü.) Bitti. Elli adım geri git. Yine çalacağım.
+- Ödül istemez, borcum olsun. | -1 | Olmaz. Ödülsüz gelen kuş üç gün sonra başkasının koluna gider. Gördüm. Al şu ekmeği.
+
+# dert | 45 | Otur, ye, kalk | 
+~ {ad} çardakta tek başına. Önünde dört dolu fincan, hepsi soğumuş. Doğan yok yanında, eldiven de yok.
+> Görücü geldi. “Otur” dedim. Oturdular. “İç” dedim. İçtiler. Biri öksürdü, “Dur” dedim, durdu. Sonra kaçtılar. Yengem ağlıyor. Ben bir şey yapmadım ki.
+- İyi olmuş, kaçsınlar. | 4 | (Bir fincanı sana itti.) İç. …Bak. Yine yaptım. “İç” dedim. Sen de içiyorsun. İçme!
+- Görücü mü? Kim için? | 3 | (Sana baktı, ilk defa o gün yüzü gevşedi.) Sesin ince çıktı. Terzinin oğlu için. Boyu omzuma geliyor. İnceltme sesini, bitti.
+- Biraz yumuşak konuşsan olurdu. | -2 | Yengem de dedi. Yumuşağı bilmiyorum. Sekiz yaşından beri kuşla konuşuyorum. Kuşa rica edilmez.
+> Yengem ödev verdi. İçinde emir olmayan bir cümle söyleyecekmişim. Sabahtan beri deniyorum. “Hava güzel… bak.” Olmuyor. “Buyur… al.” Olmuyor. Dilim kısa benim.
+- Bana bir şey sor. Soru emir değildir. | 4 | Soru. (Kaşını çattı, uzun düşündü.) Acıktın mı? (Şaşırdı.) Oldu! Acıktın mı? Üşüdün mü? Otur! …Yok, o kaçtı.
+- Emrin hoşuma gidiyor, düzeltme. | 3 | Sana alışıksın diye öyle geliyor. Komşunun çocuğuna “sevin” dedim bayramda, ağladı. Düzelsin biraz.
+- Rica et işte, ne var bunda? | -1 | Ne var bunda. (Fincanları topladı, birini fazla sert koydu, kulpu kaldı elinde.) Bu var.
+~ Akşam rüzgârı çardağın örtüsünü kaldırdı. Atının yularını çözmek için ayağa kalktın.
+> Dur… değil. Bekle… o da değil. (Yumruğunu sıktı, açtı, kelimeleri tek tek taşıdı.) Biraz daha… kalır… mısın? (Yorulmuş gibi soluk verdi.) Oldu mu?
+- Oldu. Kalırım. | 5 | Oldu! (Koltuğun altındaki minderi sana fırlattı.) Otur! Aman. Oturur musun? İkisi de. Hangisine otursan otur.
+- Bir daha söyle, kulağım iyi duymadı. | 4 | Duydun. Ağzın gülüyor. (Yine de söyledi, bu kez daha alçak, yarım adım yakından.) Kalır mısın. Üçüncüsü yok.
+- Kapı açıkken gideyim, geç oldu. | -2 | Git. (Omzunu silkti.) Bu emir değil. İzin. Yengeme de söylerim, cümleyi kurdum, işe yaramadı derim.

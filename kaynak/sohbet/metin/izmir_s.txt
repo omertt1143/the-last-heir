@@ -1,0 +1,61 @@
+# gun | 0 | Sünger çiğnemek | 
+~ Kıyıda bir tekne dolusu kara sünger. {ad} eteğini kuşağına sokmuş, içinde çıplak ayak basıyor.
+> Kokuyor. Biliyorum. Sünger çıkınca kara olur, sütü akar. Basarsın, akar. Basarsın, ağarır. İki yüz basış. Yüz otuzdayım.
+- (Çizmeni çıkar, tekneye gir.) | 4 | (Ayağına baktı.) Beyaz ayak. Hiç güneş görmemiş. Bas. Topukla değil, tabanla.
+- Kokusu buraya kadar geldi. | 0 | Rüzgârın altında durma. Şurada dur. Orada da kokar ama denize bakarsın.
+- Kalanını ben sayayım sana. | 3 | Say. Yüksek say. Dudağını oynatıp susan sayıcıya güvenmem.
+> Yüz kırk. Kayıyor, dikkat. Kolunu ver. (Koluna tutundu, sıkı, ip tutar gibi.) Bu hız iyi. Sol, sağ. Düğünde de böyle basılır. Düğün daha pis kokar.
+- Oynuyoruz yani şu an. | 4 | Çalışıyoruz. (İki basış sonra ayağı bir çalım yaptı.) Bu kaydı. Kaydı diyorum.
+- Düşersen ben tutarım. | 2 | Ben düşmem. Sen düşersin. Yüz elli birde düşersin, dizin öyle diyor.
+- Kolumu biraz gevşet, uyuştu. | 1 | Alışmışım. Elime ne gelse öyle tutuyorum. Teyzem kapı kollarını saklıyor benden.
+~ Suyun rengi açıldı. Süngerlerden birini çıkardı, denizde çalkaladı, avucunda sıktı. Altın sarısı bir şey oldu.
+> Bak. İki yüz. Kara şeyin içinden bu çıkıyor. Ver yüzünü. (Süngerin suyunu sıktı, alnındaki teri sildi, sonra yanağını da sildi. Yanağında ter yoktu.) Yumuşak mı? Söyle, ona göre satacağım.
+- Yumuşak. Ama elinden bilemiyorum. | 5 | Elim çatlak. (Süngeri bıraktı, avucuyla bir daha sildi.) Şimdi? Hangisi? …Sus, söyleme. İkisi de satılık değil.
+- Üç akçe veririm. | 2 | Beş. Sana dört. Dördü ver, beşi borç yaz. Borçlu adam geri gelir.
+- Yanağımda ter yoktu ki. | -1 | Yoktu. (Süngeri tekneye attı.) Tuz vardı. Deniz kıyısındayız. Olmasa da olur.
+
+# nese | 12 | Leğende konuşmak | 
+~ Avluda koca bir leğen su. Teyzesi gölgede tespih çekiyor. {ad} saçını toplayıp tepesine bağlamış.
+> Oyun. Kafamı sokacağım, suyun içinde bir söz bağıracağım. Bil. Kocaman kadınım, evet. Teyzem bilir, hep “balık” der. Hiç balık demedim.
+- Hazırım, bağır bakalım. | 3 | (Daldı. Leğen fokurdadı, “bo-bo-bo-lup” gibi bir şey çıktı.) Ne dedim? Kolay bu. Çok kolay.
+- Balık! | 2 | Daha dalmadım! (Teyzesi “ben de öyle dedim” diye başını salladı.) Aynı takımsınız siz. Kurnazlık bu.
+- Bunun için mi çağırdın beni? | -2 | Yok. Leğen için. Boşaltırken bir ucundan tutarsın diye. Tut o zaman.
+> “Teyze horluyor” demiştim. Bak, kızdı. Sıra sende. Derin al. Önce boşalt, sonra doldur. Omzunu kaldırma. (Omuzlarını iki eliyle aşağı bastırdı.) Kafanı ben tutmam, korkma. Bağır.
+- (Dal, onun adını bağır.) | 4 | (Çıktığında sana havlu uzatmayı unutmuştu.) Bu… bildim. Üç kere duydum. Suyun içinden daha iyiymiş. Teyze, duydun mu? Duymamış.
+- (Dal, “teyze haklı” diye bağır.) | 4 | (Teyzesine çevirdi, teyzesi tespihi kaldırıp seni selamladı.) Bitti. Artık çorbayı önce sana koyar. Yıllardır bana koymadı.
+- Burnuma su kaçar benim. | 0 | Kaçar. Sümkürürsün. (Omuz silkti, kendi kafasını soktu, bir şey bağırdı, güldü. Söylemedi ne olduğunu.)
+> Son. Bunu bilemezsin. (Daldı. Uzun kaldı. Su neredeyse hiç fokurdamadı. Çıktı, kirpiği damlıyor, gözünü senden kaçırıyor.) Fısıldadım. Hile değil. Fısıltı da söz.
+- Bir daha fısılda. Leğensiz. | 4 | Leğensiz olmaz. Leğensiz duyulur. (Saçını sıktı, yarısı senin çizmene aktı.) Çizmeni kuruturum. Gitme kuruyana kadar.
+- “Balık” dedin. | 3 | Evet. Balık. (Yüzü kıpkırmızı, gülmekten mi soluktan mı belli değil.) Ömründe ilk defa balık. Teyzem kazandı.
+- Söylemezsen su değişmez, soğur. | 1 | Soğusun. Soğuk suda söz bozulmaz. Orada dursun, leğende.
+
+# dert | 28 | Dul balığı | 
+~ Kapının eşiğinde yosuna sarılı üç küçük balık duruyor. {ad} ayağının ucuyla onlara bakıyor.
+> Yine gelmiş. Her akşam. Kayıkçılar bırakır. Dul balığı bu. Hep üç tane, hep küçük. Parmak kadar. Büyüğünü pazarda satarlar, küçüğüyle sevap alırlar.
+- Yemiyor musun? | 2 | Üç yıldır yiyorum. Kedim bile bıraktı. Komşuda peynir yiyor artık, balık kokan kedi değil o.
+- İyi niyetle bırakıyorlardır. | -1 | Öyle. İyi niyet, kılçığı bol. Boğazımda duruyor her akşam.
+- Kim bırakıyor, yakalayalım mı? | 4 | Yakalarız. Ayak sesini bilirim. Topal Rıza salıları, Yani çarşambaları. Kapı arkasına ikimiz sığarız. Dar ama sığarız.
+> Bugün pazara gittim. Param vardı, kendi param. Kocaman bir çipura istedim. Balıkçı “ne yapacaksın tek başına” dedi. Yarısını kesti. Öteki yarısı tezgâhta bana baktı.
+- İkimiz bir bütün ederiz, ben alayım. | 4 | Sen alma. Ben alırım. Sen yanımda dur. “İki kişi” diyeyim, sesimi duysun.
+- Yarım balık da doyurur. | -2 | Doyurdu. Karnım doydu. Gözüm o yarıda kaldı, mesele karın değil.
+- Hangi balıkçı o? | 2 | Köşedeki. Vuracaksan vurma, tartısı doğru. Yalnız ağzı eğri. Bana yarım bakan çok, onun bıçağı vardı.
+~ Akşam eşiğe büyük bir çipura kondu. {ad} koydu onu, kapıyı kapatmadı, bekledi. Topal Rıza elinde üç balıkla kalakaldı.
+> “Al, dul balığı değil, bu senin” dedim. Aldı. Kaçtı. Topal nasıl koşarmış, gördün mü? (Eşiğe oturdu, kahkahası nefesini kesti.) Ona balık verdim. Ben. Kayıkçıya!
+- Yarın kendi balığını da alalım. | 4 | İki kişilik. Söyledim ya, sesli söyleyeceğim. Sen de limon seç. Ezik alma, sıkıp bak.
+- Yüzün başka oldu gülünce. | 5 | (Yanağını yokladı.) Kaslar unutmuş. Çekiyor. Bir daha söyle, bir daha çeksin, alıştırayım.
+- Ziyan ettin güzelim balığı. | 0 | Etmedim. Pahalıydı, değdi. Rıza’nın yüzünü gördün, ona iki akçe daha verirdim.
+
+# flort | 45 | Bu yandan | f b
+> Sağ kulağım tıkalı bugün. Sol tarafa geç. (Oturduğu sandıkta yer açtı, az açtı.) Daha yakın. Kısık konuş. Su kaçınca yüksek ses acıtıyor.
+- (Kulağına eğil.) Böyle duyuyor musun? | 5 | (Omzu ürperdi.) Nefesini duydum. Sözü duymadım. Baştan. Aynı yerden.
+- Tıkalı olan sol değil miydi demin? | 4 | Sol muydu? (Başını iki yana salladı, düşündü.) Geziyor demek. Sen de gezersin. Şimdi dur olduğun yerde.
+- Zeytinyağı damlat, geçer. | -1 | Damlattım. Geçti aslında. (Sandığın kapağını düzeltti.) Söylemeyecektim. Yağdan önce geçmişti.
+> Bir şey söyle. Uzun olmasın. Üç kelime. Ben kulağımda tutarım onu. Üç kelimeyi bir saat tutarım, dört kelime dağılır.
+- “Saçın deniz kokuyor.” | 4 | Tuz o. Yıkadım, çıkmıyor. (Bir tutamı burnuna çekti, kokladı, geri bıraktı. Senin tarafına bıraktı.) Çıkmasın.
+- “Gitmek istemiyorum bugün.” | 4 | İyi üç kelime. (Çıplak topuğunu çizmenin burnuna dayadı, bastı.) Ağırlık. Dipte kalmak isteyen taş tutar.
+- “Yemek ne var?” | 1 | O da üç. Bulgur var. (Güldü.) Bir saat “yemek ne var” diye çınlayacak başımda. Aferin sana.
+~ Bir süre konuşmadınız. {ad} parmağıyla dizinde sayı sayıyordu. Birden durdu.
+> Kaçta kaldım? On dokuz muydu? Yirmi dokuz mu? (Yüzünü çevirdi, burnu burnuna bir parmak.) Ben sayı kaçırmam. Teyzem yangında bile kaçırmadığımı bilir. Sen yaptın bunu. Söyle, kaçtaydım?
+- Birden başla. Acelem yok. | 4 | Bir. (Durdu.) Bir. (Yine durdu.) İkiye geçemiyorum. Birde kalalım. Bir iyi.
+- Otuz. Ben de sayıyordum. | 4 | Sen de mi? İçinden mi? (Dizindeki elini aldı, senin dizine koydu.) O zaman sen say. Ben hiç başkasına saydırmadım.
+- Boş ver sayıyı, hava karardı. | 0 | Karardı. Sayıyı boş verince kararıyor zaten hava. Kandili yakayım. Kolumu bırakırsan.

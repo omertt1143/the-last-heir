@@ -1,0 +1,63 @@
+# gun | 12 | Eşek ile ben | 
+~ Dar köprünün tam ortasında yüklü bir eşek duruyor. {ad} önünde, kolları bağlı, eşekle göz göze. İki yanda insan birikmiş.
+> Öğleden beri buradayım. Karşıya geçecek, kireç götürüyoruz. Yürümüyor. Öteki köprü aşağıda, dolanıverirsin diyorlar. Dolanmam! Ben bu köprüden dedim! O da duydu dediğimi!
+- Havuç getireyim, önüne tutarım. | 2 | Havuç rüşvettir. Verirsem yarın elma ister. (Eşeğe eğildi.) Duydun mu? Rüşvet yok!
+- Kaç saattir inat eden hanginiz? | 4 | Yan yana dursak karıştırırsınız, değil mi? Söyleyin söyleyin, bakkal da söyledi. Kulaklar onda uzun, oradan ayırıyoruz.
+- Aşağı köprüden geçseniz bitmişti. | -2 | Bitmişti. Eşek de kazanmıştı. Akşama bütün ahır duyar. Siz geçin aşağıdan, serin olur.
+> Şimdi beni dinleyin. Siz arkaya geçin, ama itmeyin. Yalnız durun. Arkasında biri var sansın. Tepmez. (Düşündü.) Bir kere tepti. Rıza Usta’yı. Hak etmişti.
+- (Eşeğin arkasına geç, dik dur.) | 4 | Ne cesur adam! Yahut ne… cesur diyelim. (Eşek başını çevirdi, size baktı, sonra ona.) Beğendi sizi. Bende daha uzun düşünmüştü.
+- Ben önde durayım, sizin yanınızda. | 4 | Önde yer yok, köprü dar. (Yine de bir ayak yana kaydı, kolu kolunuza yapıştı.) Oldu işte. Ama gözünüz eşekte olsun, bende değil, sayılmaz öyle.
+- Kireci indirelim, ben taşırım. | 3 | Altı çuval! İkisini alın, bakalım. (Yük hafifledi. Eşek bir adım attı. {ad} çığlığı bastı.) YÜRÜDÜ! Kireç ağırmış, demek haklıymış hayvan!
+~ Eşek birden yürüdü, öyle hızlı ki üçünüz de karşıya koşarak vardınız. Yüzünüz bembeyaz kireç.
+> Kazandım! (Nefes nefese, saçı başı dağılmış, size tutunuyor.) Gördünüz! Kazandım! (Eşek önündeki otu yemeye başladı. Bir an düşündü.) Bu taraf da çayırmış. O da bunu istiyormuş galiba.
+- O zaman ikiniz de kazandınız. | 3 | Olmaz öyle şey. İkisi kazanırsa inadın ne anlamı kalır! …Peki, yarısını ona verdim. Kulağını okşayın, benden kabul etmez.
+- Bir de ben kazandım. Kolumdasınız. | 5 | Hâlâ mı? (Baktı. Çekmedi, çenesini kaldırdı.) Çekersem siz haklı çıkarsınız. Durur burada bu el. Akşama kadar da durur. Yürüyün.
+- Yüzünüzü silin, millet bakıyor. | 0 | Baksınlar. Silersem “ayıp oldu” sanırlar. (Bir parmak kireç alıp kendi alnına daha sürdü.) Şimdi baksınlar.
+
+# nese | 0 | Kapıyı kim kapatacak | 
+~ Avlu kapısı ardına kadar açık. İçeride iki kaz, bir keçi, üç yabancı dolaşıyor. {ad} babasının karşısında, ikisi de tavana bakıyor.
+> Girin girin, herkes giriyor. Kapıya dokunmayın! Dört gündür açık. Babam “son giren kapatsın” dedi, ben “son giren sendin” dedim. O gün bugün kim kapatırsa yenilmiş olacak. Kazlar salıdan beri burada.
+- Ben kapatayım, ikiniz de kurtulun. | 0 | Sakın! (Baba kız aynı anda bağırdı. İlk defa birlik oldular.) Dışarıdan yardım sayılmaz, dört gün boşa gider!
+- Peki kim haklı? | 3 | Ben! (Babası öksürdü.) Öksürük cevap değil baba! Terliğinin izi eşikte duruyordu, üstüne kâse kapattım bozulmasın diye. Delil o.
+- Keçi kimin? | 4 | Bilmiyoruz ki! İkinci gün geldi, babamın kürkünde uyuyor. Süt de veriyor. Kapatırsak sahibi giremez, bakın, bu da benden yana.
+> Geceleri soğuk oluyor tabii. Babam iki yorgan aldı, ben “üşümüyorum” dedim. Üşüyorum. (Fısıltı, dudağı kıpırdamadan.) Çok üşüyorum. Ama o benden mavi. Bu gece dayanamaz, bir kaz daha girerse biter bu iş.
+- (Dışarı çık, bir kaz daha sok.) | 5 | (Kaz bağıra bağıra babanın kucağına kondu. {ad} mendilini ağzına tıkadı.) Tesadüfe bak baba! (Size, gözleri ışıl ışıl.) Tanıyor muyum ben sizi? Tanımalıyım.
+- Alın kaftanımı, örtünün. | 3 | Alırsam üşüdüm demek olur! (Kaftana baktı.) Yere düşürün. Düşen şeyi kaldırırım, temizlik olur o. …Sıcakmış. Yani temizmiş.
+- İnat uğruna hasta olunur mu? | -1 | Olunur. Halam bir pencere için bir kış öksürdü. Pencere hâlâ onun dediği gibi, açık.
+~ Bir rüzgâr çıktı. Kapı gıcırdadı, sallandı, kendi kendine küt diye kapandı. Baba kız birbirine baktı.
+> (Uzun bir sessizlik. Keçi meledi.) …Rüzgâr kapattı. Kim yenildi şimdi? Baba, “berabere” demem! (Sana döndü.) Siz son girendiniz. Girdiniz mi rüzgâr da sizin arkanızdan girdi. Demek siz kapattınız!
+- Kabul, ben yenildim. Cezam ne? | 4 | (Babası “hah” dedi, ilk kez kızına hak verdi.) Cezanız ağır: yarın kazların sahibini bulacağız, kapı kapı. Benimle. Bütün gün. İnşallah uzakta oturuyordur.
+- Rüzgârı şahit yazmam, itiraz ederim. | 4 | İtiraz ha? (Kollarını sıvadı, yüzü aydınlandı.) Oturun! Baba, minder ver bu beye. Sonunda evde doğru dürüst kavga edecek biri var!
+- Kapı da kapandı, ben gideyim. | -1 | Gidin. Ama çıkarken kapıyı… (Durdu. Babası da durdu. İkisi de size bakıyor.) Bir şey demiyorum. Hiçbir şey demiyorum.
+
+# flort | 28 | Tek kaftan | f b
+~ Yağmur bastırdı, ikiniz çınarın altına koştunuz. Tek kuru kaftan seninki, omzundan çıkarıp ona uzattın.
+> Giyin onu. Ben üşümem. (Dişi dişine vurdu.) O diş değil, yağmur. Siz giyin, siz yolcusunuz, yolcu hasta olmaz. Verseniz almam! Alıyor muyum? Almıyorum!
+- O zaman ben de giymem. | 4 | Giymeyin! (Kaftan aranızda, sizin elinizde bir kolu, onun elinde öteki.) Bakalım kim önce üşüyecek. Ben başlamadım bile.
+- (Kaftanı omzuna zorla ört.) | 0 | (Omzunu silkti, kaftan düştü.) Zorla olmaz bende. Rıza Usta’ya sorun. Kaldırın onu, çamur oldu yarısı.
+- Çok inatçısınız. | 2 | Teşekkür ederim. (Bunu ciddi söyledi. Saçından su süzülüyor.) Bir de “sen haklısın” deseniz, tam olacaktı, alırdım belki.
+> Peki. Aklıma bir çare geldi, yenilgi sayılmaz. İkimizin başının üstüne tutarız. Siz o ucu, ben bu ucu. Kimse giymiş olmaz. (Tuttunuz. Boyu kısa, kolu yetişmiyor.) Alçaltmayın! Ben uzarım!
+- (Bir adım yaklaş, kaftanı ortala.) | 4 | Bu adımı siz attınız, yazın bir kenara. (Kendisi de bir adım attı.) Bunu yazmayın. Bu yağmurdan.
+- Parmak ucunda titriyorsunuz. | 4 | Titremiyorum, uzuyorum. İkisi benzer. (Dengesi kaçtı, eli göğsünüze kondu.) Ağaca tutundum. Siz ağaçtan yanaydınız, sizin kusurunuz.
+- Yağmur dinsin, gidelim. | -3 | Dinsin tabii. (Kaftanın ucunu bıraktı. Oluk gibi bir su yalnız ona boşaldı.) Üşümedim. Soran olursa.
+~ Yağmur çoktan dindi. Güneş çıktı, yaprak bile damlamıyor. İkiniz hâlâ kaftanı başınızın üstünde tutuyorsunuz.
+> Kolum koptu. Sizinki? (Yan gözle baktı.) Önce siz indirin. Ben indirmem. İndiren “yağmur bitti” demiş olur, ben daha yağıyor diyorum. İşte. Yağıyor. Şakır şakır.
+- Şakır şakır. Bir hafta sürer bu. | 5 | (Yüzü alev alev, çenesi hâlâ dik.) Bir hafta az. Kırk gün yağanı var. (Kolu yorulup sizinkine dayandı.) Tufan bu. Kıpırdamayın, ıslanırım.
+- Haklısınız, siz kazandınız. | 3 | Kazandım mı? (Kaftan yavaşça indi, ikinizin üstüne, karanlık oldu.) E, bunu düşünmemiştim. Kazanınca ne yapılıyor burada?
+- Güneş çıktı, bakın. | -1 | Göz var bende de. (İndirdi, kaftanı katladı, yanlış katladı, bir daha katladı.) Güneşi de siz çıkardınız, oh, aferin.
+
+# dert | 45 | Yarım okka | 
+~ {ad} fırının karşısındaki duvarın dibinde bekliyor. Elinde bir ekmek var, fırına üç adım gidiyor, iki adım dönüyor.
+> Görmediniz beni. (Yakanızdan çekti, duvarın arkasına.) Geçen hafta fırıncıya “eksik tartıyorsun” dedim. Bağırdım. Bütün sokak dinledi. Dün bizim teraziye baktım. Kefeye keçi basmış. Eksik olan bizim taşmış.
+- Gidip söyleyin, olur biter. | 1 | Olur. (Üç adım gitti. İki adım döndü.) Olmuyor. Ağzımın içinde bir kelime var, dişimin arkasına yapışıyor. Taş kırarım, onu kıramam.
+- Keçi özür dilesin öyleyse. | 4 | Düşündüm! Boynuna kâğıt asacaktım. (Güldü, eliyle yüzünü kapattı.) Kâğıdı yer. Kendi yazdığım yerden başladı yemeye, denedim.
+- Fırıncı unutmuştur bile. | -1 | Unutmamış. Dün ekmeğin üstüne bir lokma hamur daha koymuş, “buyur hanım, eksik kalmasın” dedi. Boğazımda duruyor o lokma.
+> Ben haksız çıkmayı bilmiyorum. Çünkü çıkmıyorum. Çoğu zaman çıkmıyorum! Bir kere çıkınca da öyle kalıyorum işte, duvar dibinde, elimde ekmek. Yardım edin. Siz fırıncı olun. Durun şöyle. Kaşınızı çatın, unlu düşünün.
+- (Kaşını çat.) Buyur hanım, ne istersin? | 4 | Bir ekmek. Yani… Ben… Teraziniz… (Size baktı.) Fırıncının gözleri böyle değil. Kapayın gözünüzü, şaşırıyorum. Kapayın! Yok, açın, bu da beter.
+- Önce bana bir şey için deneyin. | 4 | Size ne yaptım ki ben? …Dün geç geldiniz diye kapıyı duymamış gibi yaptım. Duydum. İlk vuruşta. (Kelime dişinin arkasında kıpırdadı.) Kus… kus… kuşlar geldi.
+- Dilemezseniz de ölmez kimse. | 0 | Ölmez. Ama her sabah öteki fırına gidiyorum, yarım saat. Onun ekmeği taş gibi. Cezam bu, dişim ağrıyor.
+~ Koluna girdin, karşıya geçtiniz. Fırıncı küreğine dayanmış bakıyor. Bütün sokak birden susmuş gibi.
+> (Çenesi havada, sesi bütün sokağa yeten cinsten.) USTA! Bizim taş eksikmiş! Sizinki doğruymuş! Ben… YANILMIŞIM! (Tırnakları kolunuza geçti.) Oldu mu? Söyledim mi? Duydu mu? Duymadıysa bir daha söylemem!
+- Duydu, komşu köy de duydu. | 4 | (Fırıncı gülmekten küreği düşürdü.) Bağırarak suçladım, fısıldayarak özür olmaz. (Kolunuzdaki tırnakları gevşetti, izleri ovdu.) Bunlar için de… kuşlar geldi.
+- Kolumu bırakmayın, iyi gidiyordu. | 4 | Bırakmıyorum. Ayakta duramıyorum zaten. (Fırıncı iki sıcak ekmek uzattı.) Bölün, birini siz yiyin. Haksızlık da acıktırıyormuş, bilmezdim.
+- Biraz daha alçak söyleyebilirdiniz. | -2 | Alçak söylesem yarın “söylemedi” derler! (Ekmeği aldı, iki adım önden yürüdü, üçüncüde döndü.) Geliyor musunuz?

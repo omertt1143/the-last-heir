@@ -1,0 +1,63 @@
+# gun | 0 | Kambur kaftan | 
+~ {ad} dükkânın ortasında yarım bir kaftanla dönüp duruyor. Seni görünce omuzlarına baktı, boynundaki şeridi çıkardı.
+> Tam vaktinde! Omuz lazım bana, iki tane. Semerci Hacı Bay’ın sağ omzu düşük, tek omuzda semer taşımaktan. Gelmiyor provaya, “ben beni bilirim” diyor. Sağını düşür bakayım. Daha. Sen semercisin şimdi!
+- (Sağ omzunu düşür, homurdan.) | 4 | Homurtu kaftana dâhil değildi ama tut onu, tıpkısı! (Koltuk altından iki iğne geçirdi.) Kıpırdama, üçüncüsü nereye gitti bilmiyorum.
+- Kaftan bana kalırsa olur. | 2 | Sana kalırsa bir omzun rüzgâr alır. Sana ayrı keserim. Ölçün var bende. Yani… gözümde. Gözümle aldım, müşteri gibi!
+- Adam gelsin, kendi giysin. | -1 | Gelse giyer. Üç haber yolladım, üç semer geldi. Dükkânda at yok ki!
+> Cebini de deneyelim. Sok elini. (Soktun.) Ne var? Hiçbir şey, değil mi? Var! Dipte bir cep daha var. Karısı istedi, “kesesini orada saklar, ben de bileyim” dedi. Hacı Bay da gelip aynı cebi istedi, “karım bilmesin” diye!
+- İkisinden de para aldın mı? | 4 | Yarım yarım! Bir cebe iki yarım, tam eder. (Başparmağıyla yüksüğünü çevirdi.) Vicdanım sızladı, astarı ipekten yaptım.
+- Hacı Bay’a söylemek lazım. | 0 | Söyledim. “Cebin yerini hanımın da beğendi” dedim. Anlamadı! Ben daha ne diyeyim adama!
+- Elim cepte kaldı, çıkmıyor. | 3 | Çıkar canım, ben o ağzı… Dur, tutuyorsun beni! İçeriden! (Kumaşın üstünden eline bir tıp vurdu.) Astarımı ısıtma.
+~ Kaftanı üstünden çıkarırken bir iğne senin gömleğinde kaldı. İkinizi iplikle birbirinize bağlamış.
+> Eyvah! Kendi yenimi senin gömleğine teyellemişim. (Çekti, sen de geldin.) Ne zaman yaptım ben bunu? Semerciyi düşünüyordum! Yahut düşünmüyordum. Makas nerede?
+- Makası cebime sakladım. Aramaya başla. | 4 | Hangi cep? Senin dört cebin var, birini ben dikmedim! (Saydı, durdu.) Önce komşu geçsin camdan. Sonra ararım.
+- Kesme, böyle çorba içeriz. | 5 | Tek kolla mı? Kaşığı sen kaldır, benim kol da gelir! (Denediniz. Çorba yarı yolda döküldü.) Bir daha! Bu sefer say, üçte kaldır!
+- Makas burada, buyur. | 1 | (Kesti. İpliğin ucuna baktı, atmadı, yastığa sardı.) Sağlam iplikmiş. Yazık oldu.
+
+# nese | 12 | Pencere önü mahkemesi | 
+~ {ad} dükkânın önüne iki tabure atmış, kucağında çekirdek. Birini ayağıyla sana itti.
+> Otur, akşamüstü çekirdeği! Oyun şu: Geçene bakacağız, ne halt ettiğini bileceğiz. Şu gelen fırıncı. Dizi unlu. Fırıncının dizi niye unlanır? Diz çökmüş! Kime çökmüş?
+- Karısına. Akşam geç kalmış. | 4 | Ben de öyle dedim! Bak elinde sıcak pide, eve götürüyor, fırıncı eve ekmek götürür mü hiç! (Avucuna çekirdek doldurdu.) Bu el senin.
+- Belki un çuvalı düşürdü. | 1 | Belki! Belkiyle oyun mu oynanır! Çuval düşse ayakkabısı da unlanırdı. Bak, tertemiz. Çekirdeği geri ver.
+- Milletin işine burnunu sokuyorsun. | -2 | Burnum değil, gözüm. Burnum içeride, ütüde. Ütü! (Fırladı, döndü.) Yanmamış. Ne diyordun?
+> Sıra şu kadında! Çabuk çabuk yürüyor, sepet örtülü, iki kere arkasına baktı. Sepette ne var? Ben “kaz” diyorum. Çalıntı kaz! Hendeğin orada kaz kaybolmuştu. Bir akçesine, var mısın?
+- Varım. Sepette bebek var. | 3 | (Kadın yaklaştı, örtü ağladı.) Bebek! Halının kızının! Ben dün o bebeğe başlık diktim! (Akçeyi dişledi, sonra sana verdi.) Al, sus.
+- Varım. Turşu küpü. | 2 | (Örtü ağladı.) İkimiz de bilemedik, bebekmiş! Bebeğe kaz dedim ben. Kaz! Annesine söylersen seni iğnelerim.
+- Sen yanılmazsın, kaz olsun. | 0 | (Örtü ağladı.) Yanılmaz mıyım! Bak yanıldım işte, hem de bağıra bağıra. Dalkavuk da para kaybeder burada.
+~ Çekirdek bitti. Sokağın karşısında iki komşu kadın oturmuş, onlar da size bakıp fısıldaşıyor.
+> Şunlara bak hele. Onlar da bizi oynuyor. (Eğildi, dudağını oynatmadan.) Balıkçının karısı “akraba” diyor. Ebe “değil” diyor. Ebe kazanacak, bahse girerim. Ne yapsak da işi karıştırsak?
+- (Elini tut, onlara selam ver.) | 4 | (Sokakta iki tabure birden devrildi.) Ebe kazandı! Ay, gördün mü yüzünü! Bırakma şimdi elimi, bakıyorlar daha. Gittiler mi? Bakmıyorum. Sen de bakma.
+- Akrabayız diye bağırayım. | 2 | Bağır! (Bağırdın. Ebe daha beter güldü.) Olmadı. Öyle bakan akraba olmaz demek ki. Nasıl bakıyordun ki? Bir daha bak hele.
+- İçeri girelim, laf çıkmasın. | -1 | Laf içeri girince çıkar. Kapıyı kapatınca balıkçının karısı kitap yazar! Otur oturduğun yerde.
+
+# flort | 28 | Kesik düğme | f b
+~ {ad} eline verdiğin düğmeyi mumun önünde evirip çevirdi. Sonra kopan yere, sonra yüzüne baktı.
+> Geçen hafta bir düğme. Ondan önceki hafta bir düğme. Bugün bir düğme. Bu ipliği ben mumladım, at çekse kopmaz! Uçları da düpdüz. (Tabureyi gösterdi.) Otur bakalım şuraya. Kapıyı da kapat.
+- Ata yakaladım, koptu. | 2 | Atın bıçağı mı var? Kopan iplik saçaklanır, bu kesilmiş! Kesen de sağdan sola kesmiş. At solak mı bari?
+- Suçumu kabul ediyorum. Bıçakla kestim. | 4 | Hemen kabul etme! Ben daha sorguya oturmadım! (Bozuldu.) Üç soru hazırlamıştım, güzel sorulardı. Sorayım mı yine de? Soruyorum.
+- Dikersen dik, acelem var. | -3 | Dikerim. (İki solukta bitirdi, ipi dişiyle kopardı.) Koptu dersen bu sefer attır. Bir akçe.
+> Birinci soru! Kaldığın yerin dibinde koca bir terzi varken buraya niye geldin? İkinci soru! Dün de geçtin, camdan gördüm, girmedin, bir daha geçtin. İki kere! Üçüncüyü unuttum, sen öyle bakınca.
+- Öteki terzinin sakalı var. | 3 | Var! Hem de iplik takılır ona, bir kere dikişten kıl çıkmıştı. (Güldü, toparlandı.) Gülmedim. Sorgudayız. Başka?
+- Girmeye bahanem yoktu, düğme sağlamdı. | 5 | (Ağzı açıldı, kapandı. İğneyi yastığa değil masaya sapladı.) İtiraf bu. Yazılı lazım. Yazma, yazma! Aklımda durur o benim.
+- Üçüncüyü ben sorayım: camda ne arıyordun? | 4 | Işık arıyordum! Terzi camda oturur! …Dünden beri de aynı dikişi dikiyorum. Sökerim, dikerim. Sen geçene kadar. Kapat bu bahsi.
+~ Düğmeyi üstünde dikmeye başladı. Alnı çenenin hemen altında, ipliği çekerken nefesi boynuna vuruyor.
+> Hüküm! Bundan sonra düğme kesmek yasak, düğmeye yazık. Kapıdan girersin, “bahanem yok” dersin. Ben de “bende de yok” derim. (İplik bitti. Dişiyle kesmek için eğildi, orada kaldı.) Kıpırdama. Kesemedim daha.
+- Kesme. Acele eden mi var? | 4 | İplik boynuma dolandı. Yok, senin boynuna. Kimin boynu bu? (Kıs kıs güldü, sesi yakandan geldi.) İyi, biraz daha dikerim.
+- Bahanem yok. Olmuş mu, prova ettim. | 4 | Olmuş! Biraz daha kısık söyle, yarın bir daha prova. Ebe duyarsa tabureyi buraya taşır.
+- Hükme itirazım var, düğme benim. | 0 | Düğme senin, iplik benim! Dava uzar bak. (Kesti, geri çekildi, saçını topladı.) Uzasın mı? Uzamasın. Bilmem. Git de düşüneyim.
+
+# dert | 45 | İğnenin gözü | 
+~ Hava kararmak üzere. {ad} kapıya arkasını dönmüş, ipliği iğneye uzatıyor. Yanından geçiyor. Bir daha. Bir daha.
+> (Sesini duyunca iğneyi eteğine sakladı.) Geldin mi! Hiç, oturuyordum. İplik kötü bu, Kefe ipliği, tüylü. İğne de eğri zaten. Mum da… Mumu niye üfledin? Üflemedin mi? Neyse. Otur!
+- Ver, ben geçireyim. | 4 | (Vermedi. Sonra avucunu açtı, iğneye değil duvara bakarak.) İlk seferde geçirme bari. Biraz uğraşmış gibi yap.
+- Sabah ışığında dikersin. | 0 | Sabah da dikiyorum! Sabah oluyor. Akşam olmuyor. Yani oluyor da… Hava soğudu, kapıyı it.
+- Mum yanıyor. Gözün mü yoruldu? | 2 | Gözüm iyidir benim! Karşı damda üç güvercin var, birinin ayağı aksıyor! …Uzağı görüyorum. Burnumun dibi bulanıyor, o kadar.
+> Kimseye deme. Bir terzinin gözü gitti dedin mi, ertesi gün herkes gelir kumaşını geri alır, hem de üzülerek alır! Komşunun oğluna bir akçe veriyorum, sabahtan yirmi iğneye iplik geçiriyor. “Bana sabır öğretiyor” diyormuş anasına.
+- Yirmi iğne yetiyor mu geceye? | 4 | On dokuzunda bitiyorum. Yirmincisi yastıkta duruyor, güvence. (Yastığı sana uzattı.) Bu akşam on birde bitti. Kışlık dikiyordum, kürk astarlı.
+- Venedik’te göze cam satarlarmış. | 3 | Duydum. Burna takılıyormuş, kadın onunla baykuşa dönüyormuş! Kaç para? …Yok, meraktan sordum. Kaç para?
+- Oğlan er geç söyler, sen söyle. | 1 | Oğlana kaftan sözü verdim, düğmeli. Kaftan bitmedikçe susar. Üç yıldır yeni uzunluğunu alıyorum, çocuk büyüyor, iyi ki!
+~ Yirmi iğneyi önüne dizdin, ipleri tek tek geçirdin. O da yanında oturmuş, her birini ışığa tutup sayıyor.
+> Elin de titremiyor, sinir oldum. (Başını uzattı, sana iyice sokuldu, sonra geri çekilip kollarını açtı.) Bak ne tuhaf, bu kadar yakında yüzün bulanık. İki adım geri git de seni göreyim. Gitme! Şaşırdım. Hangisi?
+- Gitmem. Bulanık idare et. | 5 | Burnun iki tane. Biri düzgün. (Parmağıyla yokladı, gerçek olanı buldu.) Bununla idare ederim. Öteki de fena durmuyor hani.
+- Akşamları gelir, iğneleri dizerim. | 4 | Yirmi iğneye bir akçe veriyorum, pazarlık yok! …Çorba da var. Oğlana ne diyeceğim ben, işinden ettim çocuğu!
+- (İki adım geri git.) Görüyor musun? | 3 | Görüyorum. (Uzun baktı, yakandan ayağına kadar.) Yakan eğri. Onu ben dikmiştim. Bir de… yok, başka kusur bulamadım. Gel buraya hadi.

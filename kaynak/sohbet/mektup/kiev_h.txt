@@ -1,0 +1,8 @@
+sonra 2
+> Üç haber var. Biri diş, biri horoz, biri sizinle ilgili. Sırayla.
+> Demircinin dişini çektim. Kolu benim belim kadar. Kerpeteni görünce bayıldı, iyi oldu, bayılınca kıpırdamadı. Ayılınca “çekin artık” dedi. Dişi avucuna koydum. Kerpeteni o yapmış meğer, geri istedi.
+> Ücret olarak horoz verdi. Bacağı eğriydi, iki çubukla sardım. Şimdi peşimden ayrılmıyor. Kiliseye geldi. Sofraya geldi. Dün omzuma çıktı, kocam ona da iyi akşamlar dedi. Gece yarısı ötüyor, vakti yanlış. Düzeltmedim, neşeli.
+> Üçüncüsü reçete. Size. Yün çorap giyin. Akşamları sıcak su için. Ayda bir kere Kiev yolunu tutun, aç da olur, tok da. Yan etkisi bende görülüyor.
+- Reçeteye uydum, yola çıkıyorum.|4|Reçeteye uyan hasta azdır. Kapıyı ben açacağım. Horoz da gelir, engel olamıyorum. Çorabınızı göreceğim.|f+
+- Demirci şimdi nasıl?|3|Öteki dişi ağrıyor, söylemiyor. Eliyle yanağını tutuyor, “bıyığım” diyor. Horozu görünce sokağını değiştiriyor.|c+
+- Reçeteniz çokmuş, kısaltın biraz.|-2|Kısalttım. Yün çorap. Gerisini sildim. Horoza da okudum, ötmedi.|u+

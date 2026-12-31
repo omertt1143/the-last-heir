@@ -1,0 +1,63 @@
+# gun | 0 | İpli sepet | 
+~ Valinin konağının altındasın. Üst kattan ipe bağlı bir sepet indi, şapkana çarptı. Balkonda {ad}.
+> Çekilin, çekilin! Yok, çekilmeyin, siz çekilmeyenlerden misiniz? Balıkçı sepete hamsiyi atıp kaçıyor, parayı bile yarın alıyor! Şuna iki ekmek koydurur musunuz, sıcak olsun!
+- Koydururum. Bahşişim ne? | 4 | Bahşiş mi? (Kayboldu, sepete bir kayısı düştü, iki kat yukarıdan.) Birini ısırmıştım, bakmadım hangisi! Tek kayısı! Neyse, ısırık o!
+- Hizmetçiniz yok mu? | 0 | Üç tane var! Üçü de bugün hasta! Pazartesileri hep hasta olurlar, pazartesi çarşıya beraber çıkılıyor da!
+- Niye kaçıyor balıkçı? | 2 | Gözüm değer diye! Hamsiye değmiş zaten, hepsinin gözü bana benziyor! Fırın köşede, köşede, sağda!
+~ Ekmekleri koydun. Sepet çıktı, balkona varmadan durdu, yan yattı, bir ekmek kaydı.
+> Tutun! Tutun! (Tuttun. Karşı pencerede üç kişi istavroz çıkardı.) Tuttu! Gördünüz mü, tuttu! Benim ekmeğimi tuttu, bir yeri de kırılmadı! Kırılmadı değil mi?
+- Yandı yalnız, ekmek çok sıcak. | 3 | Üfleyin! Ben de buradan üflüyorum! (Gerçekten üfledi, iki kat yukarıdan, saçının yarısı balkondan sarktı.) Geldi mi?
+- Bir daha atın, bir daha tutarım. | 4 | Atmam! Ekmek atılmaz, günah! …Yastık atılır mı? Durun, yastık getireyim! Hayır, dayım evde. Yarın yastık!
+- Düğümünüz kötü, ondan kaydı. | 1 | Düğüm mü? Yalnız düğüm mü? Buna hiç bakan olmamıştı, hepsi bana bakıyordu! Nasıl atılır iyisi, gösterin, elinizle, yukarıdan görürüm!
+> Sepet bir daha iniyor, dikkat! İçinde bir kâğıt var, okumayın, yani okuyun, ben içeri girince! Girdim! (Girmedi, perdenin arkasında ayakları görünüyordu.)
+- (Yüksek sesle oku.) “Yarın yine geçin.” | 4 | Bağırmayın! Bütün sokak duydu! (Karşı pencereye döndü.) Balıkçıya yazmıştım onu! …Balıkçı okuma bilmiyor!
+- (Kâğıdı öpüp sepete geri koy.) | 4 | (İp öyle hızlı çekildi ki sepet üç kere duvara vurdu.) Bir şey kırıldı! Benim saksı! Olsun! Çirkin saksıydı!
+- Yarın işim var, kâğıt sizde kalsın. | -2 | Kalsın! Zaten alışveriş listesiydi! Arkasında yazıyordu öteki! Sarımsak, hamsi, bir de… sarımsak!
+
+# nese | 12 | Kiralık bakış | 
+~ Çarşıda kalabalık ikiye ayrıldı, ortasından {ad} yürüyor. Yanına geldi, koluna girdi, keyfi yerinde.
+> Bugün işim var, para kazanıyorum! Peynirci Gennaro bana bir provola verdi, karşıdaki peynircinin önünden yavaş geçeyim diye! Yavaş geçiyorum! Bakın, tezgâha örtü seriyor!
+- Karşıdaki ne verdi, geçmeyin diye? | 4 | İki provola! (Hırkasının altını açtı, üç peynir de oradaydı.) Dayım bana “iş bilmez” diyor! Aptallık onda! Birini siz taşıyın, soğuk!
+- Zavallı adamın işini bozuyorsunuz. | -1 | Bozmuyorum! Dün kuyruk vardı! “Uğursuz kız bile alıyor, demek iyi” diyorlar! …Yani galiba. Şimdi siz deyince düşündüm.
+- Bana da bakın, para vereyim. | 3 | Size mi? Size bedava bakıyorum ya! (Durdu, baktı, yolun ortasında bir eşeğe çarptı.) Eşek oradaydı! Önce oradaydı!
+> Şimdi en güzeli! Merdivenli yokuştaki kumarcılar! Ben köşeden çıkınca zarı bırakıp ceplerine sarılırlar. Hepsinin bir eli cebinde, bir ay taş basamakta oturmuşlar, ezberledim! Hazır mısınız?
+- Ben de cebimi tutar gibi yapayım. | 4 | Yapın! İnandırıcı yapın! Yok, o cep boş, belli oluyor! (Kolunu çekti.) Bırakın cebi, kolum üşüdü, orayı tutun!
+- Birlikte köşeden bağıralım. | 4 | Ne diye? “Bu!” diye mi? (Birlikte bağırdınız. Üç adam, bir tavuk ve bir papaz basamaklara dağıldı.) Papaz da mı oynuyormuş! PAPAZ DA!
+- Üstlerine gitmeyin, ayıp. | 0 | Üstlerine gitmiyorum, köşeden dönüyorum! Köşe orada! Şehir öyle yapılmış!
+~ Yokuşun tepesinde, bir duvarın üstünde üçüncü peyniri bölüştünüz. Rüzgâr var, saçı peynire yapışıyor.
+> (Ağzı dolu.) Siz niye boynuz taşımıyorsunuz? Kuşağınıza baktım, cebinize baktım, boynunuza da baktım, yok! Unuttunuz mu, yoksa… Peynir döküldü!
+- Boynuma ne zaman baktınız? | 5 | Az önce! Dün de! (Kabuğu ısırdı, kabuk yenmez, yuttu.) Boynuz arıyordum! Resmî bakıştı o! Vazife!
+- Unuttum, yarın takarım. | -3 | Takın tabii. Kırmızı mercanı iyidir. Şu yokuşun başındaki satıyor, bana satmıyor yalnız.
+- Sizden sakınacak hâlim yok. | 4 | Yok mu? (Kırıntıları eteğinden silkti, bir güvercin kondu, kaçmadı.) Bakın, o da taşımıyor! İki kişi oldunuz!
+
+# dert | 28 | Perdenin arkasındaki beşik | 
+~ {ad} salonda, kucağında minicik bir başlık örüyor. Şişleri sinirle çarpıştırıyor.
+> Kuzinim doğurdu! Üç hafta oldu! Kız mı oğlan mı söylemediler bana! “Uyuyor” dediler! Üç hafta! Hangi bebek üç hafta uyur, ayı mı bu!
+- Başlık kime göre, büyük olmuş. | 3 | Ayıya göre! (Başlığı kendi yumruğuna geçirdi.) Kafasını bilmiyorum ki ölçüsünü bileyim! Bilerek büyük ördüm, bir gün sığar nasılsa!
+- Tedbir almışlar, anne yüreği. | -3 | Tedbir. Evet. Kapıya sarımsak da asmışlar, ben gelince. Tazeydi. Benim için taze sarımsak almışlar.
+- Gidip kapıda bağıralım. | 2 | Bağırdım! Bir bebek ağladı içeride! Demek ki uyumuyormuş! O gün onu öğrendim, eve kadar sevindim!
+> Dün gittim, beşiğin önüne perde çekmişler, perdeye de resim asmışlar, ben resme bakayım diye! Elma resmi! Yarım saat “ne güzel elma” dedim! (Bir ilmek kaçırdı.) Perdenin altından ayağı çıktı. Bu kadar. Şu kadar!
+- Ayak nasıldı, onu anlatın. | 5 | Buruşuk! Ceviz gibi! Baş parmak ötekilere küsmüş, ayrı duruyor! (Burnunu ilmeğe sildi.) Dayımın ayağı! Zavallı yavru, dayımın ayağı var!
+- Elma güzel miydi bari? | 3 | Kurtluydu! Ressam kurdunu da yapmış! Onu bebeğin önüne asıyorlar da beni… (Gülerken iki şiş de yere düştü.) Kurt benden uğurlu yani!
+- Siz de gitmeyin bir süre. | -1 | Gitmesem “gelmedi de ondan sıhhatli” diyecekler! Gitsem hapşırsa benden! Hapşırık bile benim bu şehirde!
+~ Şişleri topladın. O başlığı ters yüz etti, düz yüz etti, sonunda sana uzattı.
+> Bunu siz götürür müsünüz? “Çarşıdan aldım” deyin. Benim ördüğümü söylemeyin, yakarlar. Bir de… bakıverin yüzüne! Bana anlatırsınız. Kimin burnu var, onu öğrenin yeter!
+- Sizin ördüğünüzü söylerim. | 2 | Söylemeyin! …Ama yakmazlarsa, sorarlarsa, “ilmekleri sıkı” derlerse! O zaman söyleyin! O sıkıyı ben yaptım!
+- Birlikte gideriz, perdeyi ben tutarım. | 4 | Tutar mısınız? Açık tutar mısınız, yani öteki tarafa? (Elinizi tuttu, içindeki şişi unutmuştu.) Batırdım! Kan yok! Gidiyoruz, cuma değil, salı!
+- Uzun uzun bakar, size çizerim. | 4 | Çizim bilir misiniz? Bilmeseniz de olur! Burnu burun olsun, gerisini ben uydururum! Karşılığında size de öreceğim, eğin başınızı, ölçeyim!
+
+# flort | 45 | Sandalyeyle dans | f b
+~ Boş salonda {ad} bir sandalyeyi belinden tutmuş, döndürerek dans ediyor. Seni görünce sandalyeyi düşürdü.
+> Prova bu! Saraya balo geliyor! Dans hocam ayak bileğini burktu, benden değil, sarhoştu! Bu sandalye ondan iyi, ayağıma basmıyor, bahane de bulup gitmiyor!
+- Sandalyeden izin alayım. | 4 | Alın! Kıskançtır! (Sandalyeye eğildi, dinledi, doğruldu.) “Bir dans” diyor! Yalnız bir! Eliniz nereye gelecek, biliyor musunuz?
+- Ben dans bilmem. | 2 | Ben de iki kişilik bilmiyorum! Kimse ikinci kişi olmadı ki! İki bilmeyen bir bilen eder mi? Etmez! Deneyelim!
+- Baloda sizi kaldıran olur mu ki? | -3 | Sandalye kaldırır. (Kaldırıp duvara dayadı.) Geçen sefer meyve masasını bekledim ben, bir kavunla tanıştık. İyi bir kavundu.
+~ Avuçlarını etekliğine sildi, elini uzattı, geri çekti, eldiveni varmış, onu çıkardı, yine uzattı.
+> Dört adım sol, dönüş, dört adım sağ. Ben sayacağım! Siz bana bakmayın, sayıyı şaşırırım! Bir! İki! …İki! Size bakmayın dedim! İki!
+- Üçü ben söyleyeyim: üç. | 4 | Üç! Teşekkür! Dört! (Döndünüz, saçından bir toka fırladı, avizeye takıldı.) Orada kalsın! Orası da süslensin!
+- Bakmadan dönersem duvara çarparız. | 4 | O zaman bakın! Yalnız dönerken! (Bütün dans dönüşten ibaret kaldı, üç kere, dört kere.) Başım döndü! Danstan! Yalnız danstan!
+- Elbiseniz ayağıma dolanıyor. | 0 | Elbise değil o, kedi! Çekil, sen çekil! Bizi ayırmaya geldi, sandalyeden rüşvet almış!
+> (Müzik zaten yoktu, siz durunca da hiçbir şey değişmedi, eli omzunuzda kaldı.) Balo cumartesi. Orada ben oturacağım, onlar boynuzlarını tutacak. Şimdi bu dansı uzatsak? Çaktırmadan. Kimse saymıyor!
+- Cumartesi de ben kaldırırım sizi. | 5 | Herkesin önünde mi! O mumların, o avizenin altında mı! (Boynuza değil, yakanıza yapıştı.) Avizeyi iki kere sağlamlatacağım! Üç kere!
+- Bir, iki, iki, iki… | 4 | Beni taklit ediyorsunuz! (Alnını omzunuza vurdu, orada bıraktı.) İki. En sevdiğim sayı o. Üçe geçmeyin, sakın geçmeyin.
+- Yoruldum, sandalyeye oturayım. | -1 | Oturun! O da sizi istiyordu zaten! Ben şu tokayı alayım avizeden! Zıplayarak! Tek başıma!

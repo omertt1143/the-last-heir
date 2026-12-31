@@ -1,0 +1,56 @@
+# sofra1 | 0 | Aşçının adı | sofra
+~ Kuzu geldi. Herkes övdü. {ad} bıçağını bıraktı, masaya bir baktı.
+> Güzel kuzu. Kim pişirdi? (Kimse bilmedi.) On iki kişisiniz. Üç yıldır yiyorsunuz. Bilene budu veririm.
+- (Kapıdaki uşağa sor.) Adı ne aşçının? | 4 | (Uşak “Yunus” dedi.) Sordunuz. Hile değil, akıl. Bud sizin. Yunus’a da selam gidecek, sizden.
+- Aşçı işte. Adı mühim mi? | -3 | Mühim. Sizin de adınızı unutuyorum şu an. Bakın. Gitti.
+- Bilmiyorum. Ama sizinkini biliyorum. | 3 | Hah. (Bir kemik koydu önünüze. Üstünde epey et vardı.) Yarım cevap. Yarım bud.
+> Uşak Tolga. Kapıdaki Baybars. Şu köpek de Vezir. Vezir hariç hepsi maaşlı. (Köpek adını duydu, geldi, başını senin dizine koydu.) Garip. Yabancıya gitmez.
+- Vezir beni beğendi. Ya hanımı? | 4 | Vezir kokuya bakar. Kuzu yağı var elinizde. (Kalktı, geçerken baktı.) Hanımı daha bakıyor.
+- Merhaba Vezir. Ben de {ben}. | 4 | (Köpeğe tanıtılmanıza şaşırdı. Ağzının bir kenarı oynadı.) Usulünce. Duydun mu Vezir, {ben}.
+- Köpek sofrada mı durur hep? | -1 | Durur. Lafını bilir, konuşmaz. Hepinizden iyi misafir.
+
+# sofra2 | 20 | On beş kelime | sofra
+~ {ad} selam yerine elini kaldırdı. Lord gülüyor: “Bahse girdik. Bu gece on beş kelimeyi geçmeyecek.”
+> Hoş geldiniz. (Parmağıyla iki gösterdi. On üç kaldı. Tuzu işaret etti, uzatmadılar, omuz silkti, kalktı kendi aldı.)
+- (Tuzu al, karşılığını işaretle ver.) | 4 | (İşaretinizi izledi. Tuz, sonra ay, sonra kaşık. Hiçbir şey anlamadı. Yine de başını salladı, ciddi ciddi.)
+- Ne koydunuz bahse? | 3 | At. (On iki.) Kır. (On bir. Bir kır atı vermek üzere olan Lord’a baktı. Lord artık gülmüyordu.)
+- Zaten az konuşurdunuz, fark olmadı. | 0 | (Bir kelimeye kıymadı bile. Çorbanızı önünüzden alıp Vezir’e gösterdi.)
+> (Molla uzun bir fıkra anlattı. Herkes ona baktı. O parmaklarını saydı, tarttı.) Kısaltın. (On.) Gemici öldü. (Sekiz. Fıkranın sonuymuş.)
+- (Gülmeden önce yüzünü çevir.) | 2 | (Gördü. Bir parmağını dudağına koydu. Sonra o parmağı saydı mı diye düşündü. Saymadı.)
+- Mollanın hevesi kırıldı. | -1 | (Mollaya bir parça helva yolladı. Helva kelime sayılmıyor.)
+- Bana da bir kelime ayırın. | 4 | (Yemek boyunca bekletti. Kalkarken yanınızdan geçti.) {ben}. (Yedi kaldı. Atı da aldı.)
+~ Avluda kır at bağlıydı. {ad} yularını tuttu, bahsi bitmişti ama yine de acele etmedi.
+> Yedi kelimem artmıştı. İsraf sevmem. Şöyle kullanacağım: Yarın. Sabah. Erken. At. Bineceğim. Siz de. (Yularla oynadı.) Yedi oldu.
+- “Siz de” iki kelimeydi, saydım. | 4 | Saydınız. Güzel. Ben de saydım. Bilerek ikiye böldüm, uzun sürsün.
+- Hayhay, sabah buradayım. | 3 | Lord da gelecek. O uyanırsa. Uyanmaz. Köpek gelir.
+- Sabah işim var. | -2 | İşiniz varsa var. (At başını salladı. O da onunla birlikte döndü.)
+
+# gizli1 | 60 | At gibi gülmek | gizli
+~ Buluştuğunuz yerde eşik ıslaktı. Ayağın kaydı, kolunu savurdun, pelerinin mumun üstüne kapandı. Karanlık.
+> (Karanlıkta bir ses. Bir homurtu, bir kişneme.) Ben değildim o. (Mum yandı. Yüzü kıpkırmızı, eli ağzında.) Unutun.
+- Kapıda at mı var? | 2 | Var. Kır at. Dışarıda. Uzakta. (Bir homurtu daha kaçtı.) Lanet olsun, siz de komik düşüyorsunuz.
+- O sizin gülüşünüz müydü? Bir daha! | 4 | Hayır. Emirle olmaz. Komut verirsem ordu gelir, o gelmez. (Ama elini ağzından çekti.)
+- Dizim acıdı, güleceğinize baksanız. | -1 | Bakıyorum. Kanama yok. Çamur var. Yaşarsınız.
+> Derdim bu. Sizinki daha büyüktür, gülmeyin. Kısrak gibi gülerim. Gelin olduğum gün ozan güldürdü beni, kaynatamın atı cevap verdi. O günden beri gülmem. Sert derler. Sert değil. Tedbir.
+- At ne cevap verdi? | 4 | (Yine kaçtı. Uzun, burnundan, gemi azıya almış.) …Bunu. Tam bunu. Utanmaz adam, bilerek sordunuz.
+- Kaynatanız artık duymaz. Gülün gitsin. | 3 | Duymaz. Sağır, rahmetliden beter. (Durdu.) Sağ aslında. Yanlış söyledim. Dilim karıştı burada.
+- Kapalı gülmeyi öğrenebilirsiniz. | -2 | Denedim. Hapşırık oluyor. Bir elçi çok yaşa dedi. Beş kere.
+> Kocam bilmez. Yirmi yıl, bilmez. “Hanımım gülmez” der, övünür. Siz düştünüz, bir solukta öğrendiniz. (Kolunuzdaki çamuru başparmağıyla sildi, orada bıraktı parmağını.) Ne yapacağız?
+- Her gelişimde kapıda düşeceğim. | 5 | Boynunuz kırılır. (Kişnedi. Alnını omzunuza dayadı, orada devam etti, sizi de sarsarak.) Bir daha söyleyin.
+- Sırrınız bende kalır. | 2 | Kalsın. Ama köşeye koyup unutmayın. Arada çıkarın, tozunu alın.
+- (Elini elinin üstüne koy.) | 4 | Çamur bulaştı. (Baktı ikisine.) Bulaşsın. İyi durdu.
+
+# gizli2 | 72 | Dokuz madde | gizli
+~ {ad} selam vermeden mumu yaktı. Keçe çizmesinden dörde bükülmüş bir liste çekti, ışığa tuttu.
+> Liste yaptım. Sizin hakkınızda. Dokuz madde. Dizilmiş, mühürsüz. Yorum istemem. Bir: Geç kalıyor. İki: Geç kalınca koşuyor. Üç: Koşunca saçı dikiliyor.
+- (Saçını düzelt.) | 2 | Bırakın! Üçüncü madde bozuldu. (Uzandı, eliyle saçınızı geri dikti.) Oldu.
+- Koştuğumu nereden biliyorsunuz? | 3 | Ses. Nal sesini tanırım. Sizin ayak sesiniz nal gibi. Sol biraz geç basıyor.
+- Bütün hatalarımı mı yazdınız? | -1 | Hata diyen siz. Ben “madde” dedim. Kulağı eksik dinliyor. Bunu da ekliyorum.
+> Dört: Uşaklara adıyla sesleniyor. Beş: Yemeği köpeğe kaçırıyor, gören yok sanıyor. Altı: Elleri büyük. Yedi: Ellerine çok bakıyorum. (Durdu.) Yedi atlanacaktı.
+- Yediyi bir daha okuyun. | 4 | Yedi. “Ellerine çok bakıyorum.” Oldu mu? Yazı benim, inkâr yok. Verin şu eli. Madem ölçtüm, sağlaması yapılsın.
+- Köpeği söylemeyin lorda. | 1 | Lord da kaçırıyor. Köpek bu yüzden Vezir. İki kapıdan yiyor.
+- Sekizi merak ediyorum. | 3 | Acele etmeyin. Yediden zor çıktım. (Kâğıt titredi. Mumdandır, dedi. Mum kıpırdamıyordu.)
+> Sekiz: Yokken evde bir şey eksik. Aradım. Kaşık tamam, at tamam, köpek tamam. (Kâğıdı indirdi.) Dokuz boş. Sabaha kadar oturdum. Yazamadım. Siz doldurun.
+- “Dokuz: O da aynı listeyi tutuyor.” | 4 | (Kâğıda baktı, size baktı.) Kaç madde? …Söylemeyin. Teker teker isterim. Her gelişte bir madde.
+- (Kâğıdı al, boş yeri öp, geri ver.) | 4 | (Kâğıdı büktü, çizmesine geri soktu.) Yürürken basarım. Unutmam. Üstüne basa basa derler ya.
+- Boş kalsın, sekiz de yeter. | 0 | Boşluk sevmem. Hendeğe benziyor. Bir dahakine düşünmüş gelin.

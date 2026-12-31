@@ -1,0 +1,61 @@
+# sofra1 | 0 | Düğümlü peçete | sofra
+~ Lordun sofrasında mersin balığı var. {ad} yemiyor, önündeki peçeteye düğüm üstüne düğüm atıyor.
+> Kusura bakmayın, elim boş duramıyor. Bu deve düğümü, bu kazan düğümü. Bu da kocamın kuşağına attığım. Üç gündür çözemedi, sofraya öyle oturdu.
+- Bana da bir düğüm öğretir misiniz? | 3 | (Peçeteyi önünüze attı.) Altından geçirin, kendinize çekin. Hayır, kendinize dedim. Bana doğru çekiyorsunuz.
+- Lord hazretleri bana yardım et der gibi bakıyor. | 2 | Bakar. Bakmak serbest. Yardım edenin kuşağına da atarım, söyleyin ona göre baksın.
+- Sofrada balığa mı baksak, düğüme mi? | -1 | Balık kaçmaz, pişmiş. Siz bakın balığa. Kılçığı soldadır.
+> Bir de şu var, adı “misafir düğümü”. Atarken gevşek durur. Misafir kalkmaya niyetlendi mi sıkışır. (Peçetenin ucunu sizin tabağın altına itti.)
+- Kalkmayı denemesem de olur mu? | 4 | (Balıktan bir parça aldı, nihayet.) Olur. Denemeyenin düğümü acıtmaz.
+- Şehirde buna kilit diyorlar. | 1 | Kilidin anahtarı kaybolur. Benim düğümün ucu elimde durur, görüyorsunuz.
+- Yarın erken yola çıkacağım ama. | 0 | Çıkarsınız. Herkes çıkar. Peçeteyi bırakın, o ev malı.
+> (Kocası gülerek kuşağını gösterdi, sofra güldü. {ad} sofraya eğildi, tuzu uzatır gibi.) Ucunu buldunuz mu, yoksa bakıyor musunuz yalnız?
+- Buldum. Çözmeye elim varmadı. | 4 | (Tuzu fazla döktü.) Balık da pek tuzluymuş bu akşam. Kim yaptı bunu?
+- Çözdüm bile, buyurun. | 1 | (Peçeteyi evirdi, çevirdi.) Dişinizle çözmüşsünüz. Ucu ıslak. Hile sayılır, yarım not.
+- Bıçakla kessek? | -3 | Kesmek! İpi kesen adama deve yükletmem ben. Kaşık verin ona, bıçağı alın önünden.
+
+# sofra2 | 20 | Tüküren deve | sofra
+~ Avludan bir böğürtü geldi. Sofradakiler sıçradı, {ad} kaşığını bile kıpırdatmadı.
+> Gümüş o. Yaşlı devem. Sevmediğine tükürür. Geçen hafta tuz emininin sakalını buldu, dört adım öteden. Kocam özür mektubu yazıyor hâlâ, ben de bakıp gülüyorum.
+- Demin yanından geçtim, bana dokunmadı. | 4 | Gördüm. Kokladı sizi, bir de içini çekti. Yaşlıdır ama gözü yaşlanmamış.
+- Tuz emini hak etmiş miydi? | 3 | Terazisinin bir kefesi ağırdı. Deve hesap bilmez ama ağırlık bilir.
+- Böyle hayvanı kapıda tutmak ayıp olmuyor mu? | -3 | Ayıbı tüküren yapmadı. Tükürdüğü yere sebep olan yaptı. Pilavınızı yiyin.
+> Kocam yeni misafiri önce onun önünden geçirir oldu. Elçiyi bile. “Sınav” diyor. (Lord uzaktan kadeh kaldırdı, {ad} başıyla selamladı.) Elçi geçti, şapkası kaldı.
+- Ben sınavı kaçıncı olarak geçtim? | 3 | Birinci oldunuz. Tek siz geçtiniz çünkü. Öyle hemen dikleşmeyin, kuşağınız attı.
+- Şapkayı ne yaptınız? | 2 | Gümüş’e giydirdik. Elçiden iyi taşıdı, kulakları var.
+- Ya sahibesinin sınavı nasıl geçilir? | 4 | (Ayranını içti, bardağın üstünden baktı.) Ben tükürmem. Benimkini geçemeyen, geçemediğini de anlamaz.
+~ Kalkarken avluda deve boynunu uzattı, dudaklarıyla yeninin ucunu yakaladı, bırakmadı.
+> Çekmeyin, yırtılır. (Yanınıza geldi, devenin kulağına bir şey söyledi, yeniniz kurtuldu. Kumaşı düzeltirken eli bileğinizde bir an oyalandı.) Islandı biraz. Geçer.
+- Kulağına ne dediniz? | 4 | “Sıranı bekle” dedim. (Döndü, eteğini toplayıp içeri yürüdü. Geri bakmadı, omuzları gülüyordu.)
+- Bu kaftan pahalıydı. | -2 | Kurur. Pahalı şeyler geç kurur, bilirim. Gece rüzgâra asın.
+- Teşekkür borcum var, deveye de size de. | 2 | Deveye bir avuç kuru üzüm. Bana… onu düşünürüm. Üzümle geçiştirilmem.
+
+# gizli1 | 60 | Taşıyanı taşımak | gizli
+~ {ad} pelerininin altından bir ip çıkardı, mumu ona bağladı, yukarı astı. Işık sallanmayı bıraktı.
+> Oldu. Karanlıkta otursak da olurdu. Ama yüzünüzü görmek için geldim, o kadar yolu kulağıma gelmedim ya. Dönün biraz. Bu yanağınızda rüzgâr yanığı var.
+- Yolda size acele ettim, rüzgâra karşı. | 4 | (Avucunun içiyle yanağınıza dokundu, kısa.) Rüzgâra karşı gidilmez, yanına kırılır. Bir dahaki sefere yan gelin. Ama gelin.
+- Siz de her yere ip taşıyor musunuz? | 2 | İpsiz kadın yarım kadın. Bir de iğne var, bir de peynir. Aç mısınız?
+- Mumu söndürsek, görürler. | 0 | Gören olsa Gümüş böğürürdü. (Mumu eliyle siper etti.) Yarım ışık. Pazarlık bu, uzatmayın.
+> Bugün bütün obanın yükünü ben bağladım. Yetmiş iki düğüm. Kaynanamın sandığı, komşunun küpü. Akşam oturdum, sırtım tutuldu. Hepsi “{ad} yapar” diyor. Yaparım. Ama ben de bir gün deveye yük gibi binmek istiyorum, gözüm kapalı.
+- Sırtınızı bana yaslayın. Bu gece yük sizsiniz. | 5 | (Yaslandı. Önce iyice denedi, çekilir misin diye. Sonra bütün ağırlığını bıraktı.) Deve gibi de kıpırdamıyorsunuz. Güzel.
+- Yarın komşunun küpünü komşu bağlasın. | 3 | Dökülür! …Dökülsün mü? Turşu suyu bütün yola akar. (Güldü.) Bir görsem de ölsem gam yemem.
+- Siz olmasanız ne yaparlardı, övünün. | -1 | Övünüyorum zaten, sabahtan beri. Bel ağrısına övünç sürülmüyor.
+> (Omzunuzun üstünden konuşuyor, sesi yavaşladı.) Bir şey demeyin şimdi. Su sesi var sanki. Yoksa sizin kalbiniz mi bu, ırmak gibi gidiyor?
+- Benim. Siz yaslanınca taştı. | 4 | Taşarsa toplarım. En iyi bildiğim iş. (Elinizi buldu, parmaklarınızı tek tek, düğüm atar gibi geçirdi.)
+- Su sesidir, dışarısı ıslak. | -1 | Ya. Dışarısı ıslak. (Doğruldu, peleriniyle uğraştı.) Suyun da lafını size mi soracağım.
+- (Susup elini tut.) | 4 | (Uzun uzun oturdunuz. Mum yarılandı.) Öğreniyorsunuz. Geveze olsanız sizi iki sefer çağırmazdım.
+
+# gizli2 | 72 | Yarım çuval | gizli
+~ {ad} yanında küçük, boş bir heybe getirmiş. Önünüze koydu, ağzını açtı.
+> Oyun oynayacağız. Obada kızlar oynar, ben şimdi oynuyorum, geç kaldım. Su geliyor diyelim. Heybeye tek şey sığar. Ne alırsınız?
+- Sizi. Heybeye sığmazsanız sırtıma alırım. | 4 | (Kahkahasını pelerinle bastırdı.) Çocuk, kazan, un der adam! …Ağırım ben. İki kürküm, bir de inadım var.
+- Kılıcımı alırım. | -1 | Suyu mu keseceksiniz? Hep kılıç der erkekler. Sonra ıslak ıslak, kılıçla, aç otururlar.
+- Önce siz söyleyin, siz ustasınız. | 3 | Usta söylemez, toplar. (Heybeye uzandı, içine sizin eldivenin tekini koydu, ağzını büzdü.) İşte.
+> Sahiden bir şey diyeceğim. Bu toplanma işinde her şeyin yeri belli. Kazan ikinci devede, keçe altta. Sizi nereye koyacağımı bilmiyorum. Akşam beşikle sandığın arasında durup bunu düşündüm, süt taştı.
+- Bir yere koymayın, ben yanınızda yürürüm. | 4 | Yaya mı? (Baktı, gözünü kaçırmadı.) Bozkır uzun. Ayağınız su toplar. Toplasın, ben sararım.
+- Süt taştıysa iş ciddi. | 3 | Hiç taşırmadım, on dokuz yıldır. Ocak kokuyor hâlâ. Kocam “ne oldu” dedi, “rüzgâr” dedim. İçerideydik.
+- Yer aramayın, ben gelir giderim. | -2 | Gelir giderim diyen kervancıdır. Ona da tuz satarım, düğümümü göstermem.
+~ Gitme vakti geldi. Pelerininin bağını kendisi bağlamadı, iki ucunu avucuna bıraktı.
+> Haydi. O kadar öğrettim. Bağlayın bakalım boynuma. Gevşek olursa yolda düşer, sıkı olursa söylenirim. (Çenesini kaldırdı, bekledi.)
+- (Misafir düğümünü at.) | 5 | (Kalkmayı denedi, bağ sıkıştı. Bir size baktı, bir düğüme.) Kendi düğümümle… Eh. Oturayım o zaman biraz daha.
+- (Bağla, saçını da pelerinden kurtar.) | 4 | (Eliniz ensesine değince gözünü yumdu.) O işi tarif etmemiştim. Kendiniz buldunuz. İyi buldunuz.
+- Siz bağlayın, elim titriyor. | 1 | Titresin, soğuktandır. Yani öyle deriz. (İki parmağıyla bağladı, bir solukta. Biraz da gücendi.)

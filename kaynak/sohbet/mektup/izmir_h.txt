@@ -1,0 +1,7 @@
+sonra 2
+> Size bir yarış anlatacağım. İki gün sürdü. Komşunun kızı üç salyangoz getirdi, ben de bahçeden bir tane buldum, kabuğunda dört buçuk kıvrım vardı, adını Telaş koydum.
+> Yol, avlu taşının bir ucundan öteki ucuna. Sekiz karış. Birinci gün hiçbiri kıpırdamadı. İkinci gün Telaş bir boynuzunu çıkardı, hepimiz ayağa kalktık. Aşçı bir marul yaprağı koydu bitişe. Öğleden sonra kızınki uyudu, ötekiler geri döndü. Telaş kazandı. Çığlık atmışım, sokaktan bakmışlar.
+> Gece masada gezmesine izin verdim. Sabah mektubunuzun üstünden geçtiğini gördüm. Gümüş bir iz bırakmış, eğri büğrü, tam adınızın altında, çizilmiş gibi. Ben çizmedim. Ama silmedim de, ışığa tutup iki kere baktım. Üç.
+- Altını siz de çizin, imzası tam olsun.|3|Çizdim. Mürekkep damladı, bir küçük, bir büyük. Büyüğün neye benzediğini yazmayacağım, kâğıdı ters çevirdim.|f+
+- Telaş’a ödül ne verdiniz?|4|Marulun hepsi onun oldu. İki gündür içinde oturuyor, penceresi var, kapısı var. Evi bizimkinden düzenli.|c+
+- Salyangoz marulu bitirir, dikkat edin.|0|Bitirdi. Aşçı bana, ben de Telaş’a baktım. Şimdi bahçenin öbür ucunda yaşıyor, küs değiliz.|u+

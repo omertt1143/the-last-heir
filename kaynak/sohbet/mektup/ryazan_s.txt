@@ -1,0 +1,7 @@
+sonra 3
+> Bugün sana hiç kule, hiç peder yok, bugün bal sağdık! Sabahtan akşama. Saçımda bal, dirseğimde bal, kapının kolunda bal, babamın sakalı masaya yapıştı, makasla ayırdık, öyle güldüm ki on ikinci kovan ne oluyor diye çıktı baktı.
+> Her kovanın balı ayrıdır, bilmezsin. İhlamur altındaki açık renk, akılsız tatlı. Derenin yanındaki koyu, biraz acı, insan ikinci kaşıkta anlıyor. Yedinci kovanınki geç oluyor, tembel ama en güzeli o, söyleme şımarır.
+> Sana küçük bir çömlek ayırdım. Üstüne adını yazacaktım, elim yapış yapıştı, parmağımı bastım. Parmak izim duruyor, onu yalama, yani… bal olan yerini ye, izi kalsın.
+- İz kalsın diye çömleği hiç açmadım.|5|Açmadın mı! Bal darılır! Üçüncü kovana söyledim, “al sana, biri izini yemeye kıyamadı” dedim.|f+
+- İkinci kaşıkta anladım. Koyu olanı.|5|Koyuyu sevdin! Herkes açığı sever! Dereye koştum, onlara haber verdim, akşam yemeği yandı.|f+
+- Sıcak su yumuşatırdı, sakala yazık olmuş.|2|Su mu! Biz de sonradan düşündük. Babam yarım sakalla ayine gitti.|c+

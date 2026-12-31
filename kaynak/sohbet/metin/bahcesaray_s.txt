@@ -1,0 +1,63 @@
+# gun | 0 | Kendi okkam | 
+~ Pazarda bir yağcı tezgâhının önü kalabalıktı. {ad} torbasından demir bir okka taşı çıkardı, güm diye terazinin yanına koydu.
+> Bu benim okkam. Çantamda gezer. Şimdi seninkiyle benimkini tartalım yağcı efendi, bakalım hangisi zayıflamış. (Kolundan seni çekti.) Sen dur şurada. Şahitsin. Bir şey bilmen gerekmez, gözün açık olsun yeter.
+- Gördüm! Onun taşı havada kaldı! | 3 | Yazdım. Bir şahit, iki göz. Yağcı efendi, bir kaşık daha koy. Bir kaşık daha. O kaşığı yalama, onu da koy.
+- Bunu her gün taşıyor musun? | 3 | Her gün. Sağ omzum soldan bir parmak aşağıda. Terzi bilir, dava etmiyorum. (Torbayı uzattı.) Tut da gör. Tutuyorsun, güzel.
+- Bir kaşık yağ için değer mi? | -2 | Bir kaşık bugün. Yılda bir küp eder, hesapladım. Şahitliğini geri alıyorum, sen yağcının akrabası mısın?
+> Bak şimdi yoğurtçu beni gördü, kendi kendine kâseyi dolduruyor. Kasap kemikleri ayırıyor. Ben daha ağzımı açmadım! (Yanına eğildi.) Bütün çarşı benimle yürürken doğru tartar. Seninle yürürken iki kat, seni kâtip sandılar.
+- Kâtip gibi durayım, kaş çatayım. | 4 | (Baktı, dudağını tuttu.) O kaş değil, diş ağrısı. Dur, düzelteyim. (Parmağıyla iki kaşını birleştirdi.) Hah. Çekmedim elimi, tutsun diye.
+- Kâtip değilim de ne diyeyim soran olursa? | 3 | “Dosyası var” de. Kimin dosyası, deme. Benim de haberim olmasın daha, inceleme safhasında.
+- İnsanlar senden korkuyor galiba. | 0 | Taşı doğru olan korkmaz. Turşucu bak nasıl gülüyor. O doğru. Turşusu kötü ama doğru.
+~ Çarşı bitti, sepet doldu. Son dükkânda satıcı kadın iki elmayı eliyle tarttı, {ad} hiç bakmadan parasını verdi.
+> Tartmadım, evet. Gördün, inkâr etmem. Aklım sendeydi. (Elmanın birini sana attı.) Birinin yanında ilk defa ölçüsüz alışveriş ettim. Bunu zabıt tutma. Yahut tut, bana ver, saklarım.
+- Zabıt: davacının yanağı elma gibi. | 4 | İtiraz ediyorum! …Hangi elma? Kırmızısı mı? (Okka taşını ayağına düşürüyordu, sen tuttun.) İtirazımı geri aldım, taş tanık.
+- Elma eksik geldi, yarısını sen ye. | 4 | Yarısı kaç dirhem? (Isırdı, geri verdi.) Fazla ısırdım. Hakkın kaldı bende. Yarın gelir alırsın.
+- Demek kandırılman kolaymış. | -1 | Bir kere. Dön, o elmaları tartalım. Dön dedim. Şimdi içime kurt düştü.
+
+# nese | 12 | Ayağımla girmem dedim | 
+~ Fırının karşısında durmuş, kapıya bakıyordu. Fırıncı da kapıdan ona. İçeriden kıymalı börek kokusu geliyordu.
+> Bu fırına giremem. Geçen sene “böreğin kenarı yanık” dedim, o “değil” dedi, ben haklıydım. Kızdım, üç komşunun önünde yemin ettim: “Bir daha bu kapıdan ayağımla girmem.” Sözüm sözdür. (Gözü parladı.) Ayağımla.
+- Seni ben taşırım. | 5 | HAH! Bir senedir bunu diyecek birini bekliyorum! Eğil. Sırtını dönme, evet dön. Bak, yerden kesildim, yemin duruyor, börek de duruyor!
+- Pencereden girsen? | 3 | Kapı demiştim, pencere demedim, doğru. Aklın çalışıyor. Ama pencerede tepsi var, tepsinin suçu yok. Kucak daha temiz yol.
+- Söz verdiysen başka fırına git. | -1 | Öteki fırının böreğini gördün mü? Ben gördüm. Üstünde ağladım. O da tuzladı zaten.
+> (Kapıdan geçerken başını eğdi, fırıncıya pek nazik selam verdi.) Selamünaleyküm Halil Usta. Gördüğün gibi ayağım yerde değil. İki tane kıymalı. Yanık olmayanından. (Kulağına fısıldadı.) Beni düşürürsen yemin bozulur, sıkı tut.
+- Tutuyorum. Bütün gün tutarım. | 4 | Bütün gün lazım değil, iki börek. …Üç börek. Yavaş yavaş söylesin fiyatını, ben de yavaş yavaş itiraz edeyim.
+- Halil Usta gülüyor. | 3 | Gülüyor! Geçen güzden beri suratı mayasızdı! Üç komşu da kapıya geldi. Şahit bol. Hepsi yazılsın: ayak havada!
+- Ağırsın, bir an yere koyayım mı? | -2 | SAKIN! Bir an da olsa girmiş olurum! Ağırsam taşım çantamda, ondan. Çabuk ol, çık, çık!
+~ Dışarıda, karşı duvarın üstüne oturdunuz. Börek elinizi yakıyordu. {ad} ağzı dolu, bacaklarını sallıyordu.
+> Kenarı yine yanık. (Kahkahası böreğe kaçtı.) Yanık! Haklıymışım! Bir sene boyu haklı yaşadım, bir de börekli haklı olmak varmış! Sen o yağlı ağzınla gülme, ben de gülüyorum, davamız düşer.
+- Yarın yine taşıyayım mı? | 4 | Yarın poğaça günü. Cuma da çörek. Yeminimi hiç bozmam artık, kusura bakma. Ömür boyu taşınacağım bu kapıdan.
+- Usta kenarı bilerek yakmıştır, sen gel diye. | 3 | (Çiğnemeyi bıraktı.) Halil Usta mı? Yetmiş yaşında, dört torunu var! Yok. Hayır. …Bana bilerek kim ne yakmış ki.
+- Barışın artık, bir yanık kenar yüzünden. | 0 | Barışığız zaten. Küslüğün keyfini sürüyoruz ikimiz de. Sen iyi niyetlisin, ye.
+
+# dert | 28 | Haklıyım, sofra boş | 
+~ {ad} evde iki tabak koymuştu, birinin önünde kimse yoktu. Boş iskemleye parmağını sallıyordu, seni görünce indirdi.
+> Prova yapıyordum. Komşu Hatice yemeğe geldi dün. “Bu pilav güzel olmuş” dedi. Ben “lapa olmuş” dedim. Benim pilavım! Kendi pilavıma dava açtım, kazandım. Hatice eve gitti, pilav bana kaldı.
+- Lapa mıydı sahiden? | 3 | Lapaydı. Delil tencerede, bak. (Kapağı açtı, kaşık dik durdu.) Haklıyım! …İşte. Yine yaptım. Bir insan pilavda haklı çıkınca ne kazanır?
+- (Otur, boş tabağın önüne.) | 4 | O Hatice’nin yeri. (Pilavı koydu.) Artık değil. Yaz bunu, tabak el değiştirdi. Güzel dersen inanmam, kötü dersen kırılırım, sen yalnız ye.
+- Biraz alttan alsan ne olur? | -1 | Alttan aldığım yedi sene var, onun dosyası kalın. (Tuzluğu düzeltti, bir daha düzeltti.) Neyse. Ye, soğuyor.
+> Bana “haklısın Allah için” diyorlar. Sonra kalkıp gidiyorlar. Düğünde yanımdaki yer hep boş, bir laf ederim de dilime dolanırlar diye. Ben yalnız doğruyu düzeltiyorum. Bir de yanlışı. Bir de noktasını.
+- Düğünde yanına ben otururum. | 4 | Yanlış bir şey dersen düzeltirim ama. (Durdu.) Bir tanesini düzeltmem. Günde bir hak. Onu iyi kullan, ziyan etme.
+- Benimle kavga et, ben kalkıp gitmem. | 5 | Gitmem mi dedin? Gidersen? Gitmezsen… (Cümleyi üç yerinden tuttu, bağlayamadı.) Söyleyecek karşı sözüm yok. Dur, bulurum. Bulamadım.
+- Senin huyun böyle, değişmez. | -2 | Değişmez diye karar mı çıktı? Hangi mecliste? Ben savunmamı vermedim daha.
+~ Tencereyi aranıza çekti, iki kaşık batırdı. Sonra kollarını kavuşturup çok ciddi bir yüz takındı.
+> Çalışacağım. Bana saçma bir şey söyle, ben de “haklısın” diyeceğim. En saçmasını söyle. Dişimi sıkarım, masayı tutarım, dayanırım. (İki eliyle masanın kenarını tuttu.) Söyle.
+- Kar karadır. | 3 | Hak… Hak… (Alnında damar çıktı.) …lısın. Of! Karnıma ağrı girdi! Beyaz! Bembeyaz! Ama dedim, duydun, önce dedim!
+- Dünyanın en güzel pilavı bu. | 3 | Haklısın. (Hiç zorlanmadı, sonra tencereye baktı.) Dur, bu lapa. Nasıl kandım? Yüzüne bakıyordum, ondan. Yüz delil sayılmaz.
+- Sen benden hoşlanıyorsun. | 4 | Hak… (Masayı bıraktı, kaşığı aldı, ters tuttu.) Saçma bir şey söyle demiştim. Bu olmadı. Bu sayılmaz. Başka bir tane söyle.
+
+# flort | 45 | Komşuluk senedi | f b
+~ Masada temiz bir kâğıt, bir hokka, iki kalem duruyordu. {ad} kollarını sıvamış, dilinin ucu dışarıda başlık yazıyordu.
+> Otur karşıma. Sen gidip geliyorsun, ben de ne olduğunu bilmek isterim. Yazısız iş ağzımı yaktı bir kere. Birinci madde: “Taraflar aynı masada oturur.” İkinci madde boş. Teklifin varsa söyle, hemen “evet” demem.
+- “Aynı yanda oturur” olsun. | 4 | Bu bir değişiklik teklifi. (Düşündü, iskemleyi eliyle yokladı, kalktı, senin yanına oturdu.) Oy birliğiyle geçti. İki kişilik meclis, çabuk çalışıyor.
+- “Biri susunca öteki sormaz” yaz. | 2 | Sormaz mı? Ben? O maddeye şerh düşerim. “Üç nefes bekler, sonra sorar.” Uyar mı? Bekledim. Uyar mı?
+- Kâğıda ne gerek, sözüm yeter. | -3 | Bir sözüm yeter diyen vardı. (Hokkanın kapağını kapattı.) Kâğıt sana gerekmiyor olabilir. Bana gerek. Gücenme, ben de gücenmedim, az.
+> Üçüncü madde. Yazdım bile, okuyorum: “Taraflardan biri, kalem tutan elin üstüne el koyarsa yazı bozulur, sorumlusu odur.” (Kalemi kâğıda dayadı, bekledi, hiç yazmadı, eline baktı.) Uyarıyorum yani. Açıkça.
+- (Elini elinin üstüne koy.) | 5 | (Kalem boydan boya bir çizgi çekti.) Bozuldu. Sorumlu sensin. Ceza maddesi yazılmamış, bak şu işe. Elini çekme, delil karışır.
+- Cezası nedir bunun? | 4 | Aklımda üç ceza var. İkisi tarla sürmek. Üçüncüsünü yazamam, kâğıt kızarır. (Kulakları kâğıttan önce kızardı.)
+- Tamam, dokunmam o zaman. | -1 | …Dokunmaz. Peki. (Maddeyi baştan okudu.) Ben bunu yanlış yazmışım galiba. Kimse satır arası okumuyor bu memlekette.
+~ Sıra imzaya geldi. Mühür yoktu. {ad} başparmağını hokkaya batırdı, seninkini de tutup bir güzel boyadı.
+> Şuraya basacaksın. Ben de yanına. (Bastınız. İki iz birbirinin üstüne taştı, kenarları karıştı.) Hımm. Hangisi senin hangisi benim, belli değil. Kadı bunu ayıramaz. Ben de ayıramam. Kötü senet oldu. Çok kötü. Çerçeveleteceğim.
+- Süresini yazmadın. | 4 | Yazmadım. (Mürekkepli parmağıyla burnunu kaşıdı, burnu karardı.) Süresi yazılmayan senet ne olur, biliyor musun? Biri bozana kadar yürür. Bozmam ben.
+- Bir de yanağına basayım, asıl nüsha olsun. | 4 | İki nüsha şarttır, doğru! (Yanağını uzattı, gözünü yumdu.) Bastın. Şimdi ben. Dur, titreme. Titreyen benim, sen dur.
+- Leke oldu, temizini yazalım. | 0 | Temizini yazarsak bir akşam daha sürer. (Gözünü kıstı.) Sen bunu bilerek mi dedin? Dediysen hemen yırtıyorum.

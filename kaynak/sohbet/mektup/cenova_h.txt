@@ -1,0 +1,8 @@
+sonra 1
+> Dün pencereden bir rezalet izledim, size yazmak için kalemi elime zor aldım, gülüyorum. Tunus’tan gelen gemiden bir maymun kaçtı. Küçük, kuyruğu uzun. İskelede gümrük memurunun şapkasını kaptı, vinç direğine çıktı, şapkayı giydi.
+> Memur aşağıdan bağırdı: “İn, devlet adına!” Maymun eğildi, selam verdi. Hamallar alkışladı. Sonra memurun yaptığını yapmaya başladı: Bir gemiyi gösterdi, başını salladı, elini açtı, para istedi. Kocam da pencereye geldi. “En dürüstü bu” dedi.
+> Üç incirle indirdiler. Şapka iade edildi, içinde bir incir çekirdeği vardı.
+> Bir gözlemim daha var, o başka günden. Son gelişinizde limandan yukarı çıkarken üç kere pencereme baktınız. Üçüncüde perdenin arkasındaydım. Birincide de. İkincide gittim, saçımı düzelttim, döndüm. Siz bunları görmediniz, ben görülmediğimi gördüm.
+- Dördüncü bakışı saklamıştım. Perdeyi aralayın.|4|Perdeyi araladım. Kocam “içerisi soğudu” dedi, biraz kapattım. Bir göz sığacak kadar bıraktım. Sağ gözüm. Dördüncüyü bekliyor.|f+
+- Maymuna ne oldu sonra?|3|Maymun limanda kaldı. Memur ona küçük bir şapka diktirmiş. Artık iki memurumuz var, küçüğü rüşveti incirle alıyor.|c+
+- Pencereden adam izlemek size yakışmıyor.|-3|Perdeyi çektim, iki gün. Üçüncü gün gemiler benden sorulmaya başlandı, kimin geldiğini bilen kalmamış. Yine açtım.|u+

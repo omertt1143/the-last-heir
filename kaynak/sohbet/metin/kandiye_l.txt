@@ -1,0 +1,63 @@
+# gun | 0 | Dudak okuma | 
+~ Konağın yüksek balkonu. Aşağıda çarşı, sesler buraya gelmiyor, yalnız el kol görünüyor. {ad} korkuluğa sarkmış.
+> [YABANCI balkona girer. KIZ ona iskemle göstermez, çünkü iskemlede zeytin var.] Bak, şu şişman ile şu şemsiyeli. Ne dediklerini duymuyoruz. O hâlde biz diyeceğiz. Şişman benim!
+- (Şemsiyeli olarak:) “Borcumu ne gün verirsin?” | 4 | (Kalın sesle:) “Hangi borç? Ben ikiz kardeşiyim!” (Şişman tam o an iki elini havaya kaldırdı.) GÖRDÜN MÜ! Oynuyor adam, oynuyor!
+- Belki ciddi bir şey konuşuyorlar. | 1 | Ciddiyse daha iyi! Ciddi adam komik olduğunu bilmez, en temiz oyuncu odur. Hadi, zeytin ye, ısın.
+- Milleti gözetlemek hoş değil. | -2 | [YABANCI öğüt verir. Seyirci esner.] Peki, gözünü kapat sen. Ben sana da anlatmam.
+> Şimdi gözlüklü kadın geldi, şemsiyelinin koluna girdi. Karısı bu! Yok, karısı olsa öyle girmez, sepetini verir. Kim bu kadın? Çabuk, sahne soğuyor!
+- Şişmanın karısı. | 4 | (Korkuluğa vurdu, bir saksı sallandı.) İhanet! İlk perdede! Sen tehlikelisin. Otur şuraya. Zeytinleri kucağına al, iskemle senin.
+- Diş çekicisi. Şemsiyeli korkudan tutunuyor. | 3 | Yüzü de ona göre! Bak çenesini tutuyor! …Şemsiyeyi bırakmıyor zavallı. Ona bir ad ver, ben ağrısını yazayım.
+- Kardeşidir. | 1 | Kardeş. (Kafasında çevirdi.) Doğru olabilir. Doğru şeyleri kullanamıyorum, elimde bir çuval doğru var, kimse gülmüyor.
+~ Çarşı boşaldı. Karşı evin camında ikinizin yansıması görünüyor: bir kadın, bir adam, arada zeytin.
+> Şunlara bak. (Camı gösterdi.) Uzaktan ne konuştukları duyulmuyor. Adam bir şey diyecek gibi. Kadın da saçını düzeltiyor, niye düzeltiyor, saçı düzgün! Sen adamı söyle, ben karışmam.
+- Adam: “Yarın da bu balkona gelsem?” | 4 | [KADIN zeytin çekirdeğini yutar.] Öhö! Bu yazılı değildi! …Kadın “kapı açık” diyor. Bekçi hariç. Bekçiyi ben hallederim.
+- Adam: “Zeytin bitti.” | 3 | Zalim! (Kahkahasını eliyle tuttu.) Kadın sessiz kalıyor. İçinden çok şey diyor ama, dudağı oynuyor, bak.
+- Adam gidecek, geç oldu. | 0 | [Çıkar.] En çok o notu yazdım bu şehirde. Git, git, arkana dönüp bakarsan iyi olur ama, usulen.
+
+# nese | 12 | Onuncu ölüm | 
+~ Konağın merdiveninin dibinde {ad} boylu boyunca yatıyor, bir kolu basamakta. Hizmetçi üstünden atladı, elinde tepsiyle geçti gitti.
+> (Tek gözünü açtı.) Şşt. Ölüyüm. Salonda Señor Nikolò var, taş koleksiyonunu getirdi, kırk iki taş. Ev halkı alıştı bana, onuncu ölümüm bu. Sen yenisin, inandırırsın. Bağır!
+- Hekim! Yetişin! Ah, ne genç gitti! | 4 | (Dudağının kenarından:) “Ne güzel gitti” deseydin. Olsun. Titre biraz, evet, dizine vur, çok güzel. Geliyor, öldüm.
+- Neyden öldün? Bilmem lazım. | 4 | Akıllısın! Kırgınlıktan. Yok, zehirli erik! Erik iyi, mor. Dilimi göster istersen, sabah böğürtlen yedim.
+- Kalk hadi, adama ayıp. | -2 | [ÖLÜ, YABANCI’ya kırılır.] İyi. Kalkarım. Kırk iki taş, ikimiz birden, yan yana. İlki granit.
+~ Señor Nikolò elinde bir taşla kapıda göründü, yerdeki kızı gördü, taşı düşürdü. Taş kendi ayağına düştü.
+> (Kıpırdamadan, dişinin arasından:) Zıplıyor mu? Bana bakma! Anlat! Ne yapıyor? Burnumda kirpik var, gülersem kalkarım, kalkarsam granit!
+- Tek ayakta dua ediyor. | 4 | (Ölünün karnı titremeye başladı. Omuzları da. Bir ölü bu kadar kıpırdamaz.) Son nefesler bunlar! Son nefesler! Kapat yüzümü!
+- (Nabzına bak.) Yaşıyor! Aşkla kurtulur! | 5 | (İki gözü birden açıldı.) Hangi oyundan bu? (Nabzı parmağının altında dörtnala gitti.) Bir mucize! Yavaş uyanıyorum! Bileğimi bırakma!
+- Señor, şaka yapıyor, buyurun. | 0 | Hain. (Kalktı, eteğini silkti, tatlı tatlı gülümsedi.) Señor! Taşlar! Bu bey de taş sevdiğini söylüyordu, en çok o!
+> Gitti. Topallaya topallaya. Üzüldüm mü? Azıcık, ayak parmağına. (Yerden kalkmadı, elini uzattı.) Ölüyü kaldırmak da rolün parçası. Ağır davran, seyirci hâlâ içeride olabilir.
+- (Kaldır, elini bırakma.) | 4 | (Ayaktaydı, düşecek yer de yoktu, yine de sana yaslandı.) Diriliş uzun sürer. Lazarus da böyle yapmıştır, kesin birine tutundu.
+- On birinci ölüm ne zaman? | 3 | Pazar, noter geliyor. Boğulma düşünüyorum. Leğen lazım. Sen leğeni taşırsın, sonra da üstüme kapanıp ağlarsın.
+- Ben de yatayım yanına. | 3 | (Yanına yatan sana baktı, burun buruna.) İki ölü. Tavanda örümcek varmış, on ölümdür görmemişim. Kalkmayalım hemen, mermer serin.
+
+# dert | 28 | “Ekmek” | 
+~ Boş yemek salonu. {ad} masanın başında ayakta, elinde kadeh, karşısında on iki iskemle. Birine şapka giydirmiş.
+> Yarın babamın misafirleri var, ben kadeh kaldıracağım. Geçen sefer kalktım. Söz hazırdı, üç cümle, inci gibi. Herkes sustu, bana baktı. Ağzımı açtım. “Ekmek” dedim. Oturdum.
+- Ekmek mi? Yalnız ekmek mi? | 3 | Yalnız ekmek! Bir amiral “amin” dedi! [KIZ yüzünü şapkalı iskemlenin arkasına saklar.] Gülme. Biraz gül, tamam, yeter.
+- Yutkun, sonra başla. Kolay. | -1 | Kolay. Kolay diyenlerin hepsi iskemlede oturuyor. Yutkundum zaten, ekmekten önceydi.
+- Amiral ne giymişti? | 4 | Amiral mi? Kırmızı… sen beni oyalıyorsun. (Kadehi indirdi, omzu da indi.) Oyala. Kırmızı çorap. Tekinde delik vardı.
+> Başkasının ağzına laf koymam bir nefes sürer. Kendi ağzıma gelince dilim odun. Balkonda aslanım, kapı arkasında aslanım. Üç kişi bana dönsün, ellerim nerede dursun bilmiyorum. Nerede durur insanın eli?
+- (Bir elini tut.) Biri burada dursun. | 4 | [KIZ nota bakar. Notta bu yok.] …Peki öteki? Ötekinde kadeh var, tamam! İki elim de iş buldu. Kimse bırakmasın.
+- Kocaman kaşık tut, kürek gibi. | 3 | (Kepçeyi aldı, asker gibi durdu.) Sayın misafirler! …Ay! Çıktı! Kepçeyle çıktı! Gümüşlerin arasında kepçe, babam ölür.
+- Sen söyleme, Stathis söylesin. | 0 | Stathis söyler, hep söyler. Ben de alkışlarım Stathis’i. Ellerim alkışta iyidir, onda sorun yok.
+~ İskemlelerden birine sen oturdun, şapkalının yanına. {ad} kalktı, kadehi titredi, şarap masaya damladı.
+> (Fısıltıyla:) Herkese bakınca oluyor bu. Bir kişi seçeceğim. Yalnız ona söyleyeceğim, ötekiler duyarsa duysun. (Sana döndü. Rengi gitti, geri geldi, fazlasıyla geldi.) …Sofraya hoş geldin.
+- Hoş buldum. Devam et, buradayım. | 4 | (Devam etti. Üç cümlenin üçünü de söyledi, gözünü bir kere kaçırmadan.) Oldu! Yalnız dördüncü cümle geliyordu, onu yuttum. Yarına kalmaz.
+- (Ciddi ciddi:) Ekmek. | 5 | (Şarabı burnundan geldi.) Alçak! Alçak! Yarın karşıma otur, dilim tutulursa ağzını oynat, sessiz: ekmek! Yaparım o zaman!
+- Amirali seç, en önemli o. | -1 | Amiralin çorabını seçerim, delikten bakar bana. [YABANCI ipucunu kaçırır.] Neyse. Şapkalı da kötü değildi.
+
+# flort | 45 | Kapıdan gir | f b
+~ {ad} seni odadan dışarı itti, kapıyı kapattı. Sonra bir karış açıp başını uzattı.
+> [Bir oda. KIZ yalnız. YABANCI girer.] Bunu göreceğim. Bir erkek kapıdan girip bir kadını görünce ne yapar? Yazanlar hep şapkasını düşürtüyor. Kimse düşürmez şapkasını. Gir!
+- (Gir, şapkanı düşür.) | 4 | (Yastığı kafana attı.) ÇIK! Baştan! (Kapı kapandı, arkasında güldüğü duyuluyordu, gülmesinin bitmesini bekledin.)
+- (Gir, onu gör, dur.) | 4 | (Hiçbir şey demedi. Kalemi düştü. Şapka değil, kalem.) …Bu iyiydi. Kötüydü. Emin olamadım, bir daha gir.
+- (Gir.) Üşüdüm, içeride mi konuşsak? | 1 | Bak bu da gerçek, erkek kısmı üşür! Ama seyirci parasını geri ister. Çık, elini ısıt, öyle gir.
+> İkinci giriş. Dört adımın var. Üçüncüde bir şey aklına geliyor, dördüncüyü atamıyorsun. Ne geldiği bana yazılmadı, gözünden bakacağım. [KIZ saçını açar. Sıcaktan. Yalnız sıcaktan.]
+- (Dört adım at. Bir de beşinci.) | 5 | Dört demiştim… (Eteğinin ucu çizmenin altında kaldı, çekmedi.) Beşinci yönetmene aittir. Sen onu… onu atmışsın. Dursun orada.
+- (Üçüncüde dur, saçına bak.) | 3 | Ne geldi aklına? Söyleme! Söyle! Hayır, söylersen kısalır! (Kendi saçını kendi parmağına doladı, çözemedi.)
+- Kaç kere daha gireceğim? | -2 | [Oyuncu yorulur.] Hiç. Bir daha girme. Yoruluyorsa gerçektir, onu da öğrendim. Kapı orada, biliyorsun yolunu.
+~ Yedinci giriş. Mum yarıya indi. Artık kapıyı kapatmıyor, kapı ile kendi arasındaki yolu da kısaltmış: bir adım kaldı.
+> Şimdi en zoru. Kadın ne yapar? (Kâğıdı aradı, kâğıdın üstünde duruyordu.) Hep erkeği yazdılar. Kadın “ah” der, bayılır. Ben bayılmam. Elim şurada… elim nerede dururdu benim?
+- Unuttun mu? Burada dururdu. (Uzat.) | 4 | (Aldı. Öteki elini de verdi, sonra çenesini de omzuna bıraktı.) Fazla mı? Fazla yazdım galiba. Kısaltmıyorum. Kimse dokunmasın bu sahneye.
+- Bayıl, ben tutarım. | 4 | On ölüm öldüm, bir kere tutan olmadı. (Kendini bıraktı. Tuttun.) Oh. Yer böyle gelmiyormuş insana. [Uzun durulur.]
+- Kadın gülsün, sahne hafiflesin. | 2 | (Güldü, burnu çenene çarptı.) Ay, dişin! Hafifledi, evet! [İKİSİ burunlarını tutar.] Bunu kimseye seyrettirmem.

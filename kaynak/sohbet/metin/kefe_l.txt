@@ -1,0 +1,63 @@
+# gun | 0 | Yelken sayımı |
+~ {ad} üst sofanın deniz penceresinde, dizinde ince bir defter. Limana üç yelken giriyor.
+> Şöyle oluyor… Babam kâtiplere güvenmez, gelen gemileri buradan bir de ben yazarım. Yükünü uzaktan tahmin ediyorum. Hani, sıkılmamak için. Sen de tahmin etsen… işin yoksa yani.
+- İlki tuz. Ağır oturmuş suya. | 4 | Tuz… (Kalemi durdu.) Ben çekirdekli üzüm demiştim. Bir badem koyayım mı üstüne? İki badem. İki çok mu oldu?
+- Ortadaki ne taşıyor sence? | 3 | Peynir. Martılar öyle uçuyor, sarhoş gibi. Tulum patlamış herhâlde, geçen ay da bir, neyse, o uzun.
+- Aşağı inip sorsak daha kolay. | -1 | Kolay, evet. İnersek pazarın içinden geçiliyor. (Defterin köşesini kıvırdı.) Buradan da görünüyor zaten.
+~ Rüzgâr sayfayı çevirdi. Yelken resimlerinin arasında, kenarda, küçücük bir çizmeli adam çizilmişti.
+> O mu? O… hamal. Limanda çok hamal var. (Defteri çabucak öteki dizine geçirdi.) Kâğıt ziyan olmasın diye boşluklara çiziyorum. Kedi de var, istersen kediye bakalım.
+- Hamalın çizmesi benimkine benziyor. | 4 | Benziyor mu? (Çizmene baktı, defterini açıp bir daha baktı, kapattı.) Sizin çizmeci çok satmış demek ki. Liman burası.
+- Kediye bakalım, peki. | 3 | (Omuzları indi, üç kedi gösterdi.) Bu üçüncünün kuyruğu… çizmeli hamalın yanında duruyor işte. Kediyi de gösteremedim doğru dürüst.
+- Resim yapacağına sayıma baksan. | -2 | Baktım. Üç gemi. Yazdım. Dördüncü boş kaldı, o da akşam gelir.
+> Gelen gemi değişti, tuzmuş sahiden. Badem senin. (Avucunu uzattı, badem terden parlamıştı.) Bir de… giden sütunu var burada. Senin yola çıkışın hangi gün? Defter için soruyorum, sütun boş duruyor.
+- Defter mi soruyor, sen mi? | 4 | Defter. (Kalemi ağzına götürdü, mürekkepli ucunu.) Defter çok merak etti ama, akşamdan beri.
+- Rüzgâr dönene kadar buradayım. | 4 | Rüzgâr. (Pencereden parmağını çıkarıp tuttu.) Hiç dönecek gibi değil. Bunu iyi anlarım ben. Bir hafta diyeyim.
+- Yarın sabah ilk ışıkla. | 0 | (Yazdı.) “Sabah.” İlk ışık buraya biraz geç vurur, tepe var. Yani acele etmene… neyse. Yazdım.
+
+# nese | 12 | Hırsız martı |
+~ Pencerenin pervazına koca bir martı kondu. {ad} parmağını dudağına götürdü, sana yanına çökmeni işaret etti.
+> Kıpırdama. Adı Tahsildar. Her sabah babamın tabağından bir şey alır, makbuz da bırakır, pervaza bak. Babam dört yıldır uşakları suçluyor. (Omuzları sarsıldı, sesi hiç çıkmadı.)
+- Bugün ne tahsil edecek? | 4 | Uskumru. Kılçıklı tarafı. Ben… tabağı pencereye bir parmak yaklaştırıyorum. Yalnız bir parmak. Kalanı kendi gayreti.
+- Sen gülünce hiç ses çıkmıyor. | 3 | Çıkmıyor mu? Bu evde aşağıdan ses gelir, yukarıdan gitmez. Öyle alıştım. (Güldü yine, yalnız burnu ses çıkardı.)
+- Suçu uşaklar mı çekiyor yani? | -1 | Çekmiyorlar! Her suçlanan benden bir çeyreklik alır. Sıraya koydular aralarında. Aşçı iki kere girdi sıraya.
+~ Martı uskumruyu kaptı, ama bırakıp senin kuşağından sarkan püskülü yakaladı. Çekiyor.
+> Ay! Vergini istiyor senin! (Eteğini ağzına bastırdı.) Çekme, inatlaşır. Püskülü ver, kıymetli değilse. Yahut ben… dur, ben alayım.
+- (Kuşağını ona bırak, sen kımıldama.) | 4 | (Bir eli martının gagasında, bir eli belinde kaldı. İkisine de bakamadı.) Şimdi hangisini önce bırakacağımı şaşırdım.
+- Makbuzunu isterim ama! | 4 | (Martı pervaza makbuzunu bıraktı. {ad} yere oturdu, iki eliyle yüzünü tuttu.) Verdi! Ödendi! Kes, ne olur, babam duyacak!
+- Kış! Defol, pis kuş! | -2 | Gitti. Püskülü de aldı. Yarın sana uğramaz herhâlde. Küser o.
+> (İçeriden bir öksürük geldi, sonra: “Uskumrum nerede?” {ad} seni perdenin arkasına çekti. Omuz omuzasınız, ikiniz de titriyorsunuz.) Gülme. Sen gülersen ben de…
+- (Dudağını ısır, ona bakma.) | 3 | Bakmadığını görüyorum. (Alnını perdeye dayadı, perde titredi.) Dört yıldır bunu tek başıma yapıyordum, ne kadar eksikmiş.
+- Tahsildar aldı deyip çıkayım mı? | 2 | Çıkma! Yani… babam sorar, kim, der. Ben de şimdi martı diyemem, sen diyemem. Biraz daha durulsun.
+- (Kulağına eğil.) Uskumrulu perde kokusu. | 4 | Kokuyor, evet. (Kulağını eliyle kapattı, fısıltı kaçmasın ister gibi.) Bunu burada tutacağım, akşam yemeğinde lazım olacak.
+
+# dert | 45 | Kuru ayak |
+~ Akşam alacasında küçük bir taşlık koy. {ad} ayakkabılarını çıkarmış, elinde tutuyor, suya iki karış uzakta duruyor.
+> Bunu söylersem gülersin. Doğma büyüme buradanım, penceremde deniz var. Ayağım hiç değmedi. Yani, denize. Annem “ıslanan kız konuşulur” derdi. Sonra büyüdüm, artık sormak da ayıp oldu.
+- Gülmedim. Kaç adım kaldı? | 4 | İki. Bir buçuk. Dalga geldikçe yarım, sonra yine iki. Ben oturup bunu hesaplıyorum işte.
+- Şu kadarcık suya mı dert ettin? | -3 | Küçük, evet. (Ayakkabısının tekini giydi.) Küçük diye söylemiştim zaten.
+- Ne kaybettin ki, soğuk ve tuzlu. | 1 | Soğuk mu? Ne kadar? (Merakla suya eğildi.) Bak, bunu bile kitaptan… yok, onu kitap da yazmıyor.
+> Balıkçının oğluna bir kez sordum, deniz nasıl diye. “Islak” dedi. (Eteğini bir parmak kaldırdı, indirdi, bir parmak daha kaldırdı.) Karanlık olunca görünmez, değil mi? Ayak yani.
+- Ben önden gireyim, sen elime tutun. | 5 | Çizmenle girdin! (Elini tuttu, sıktı, girdi.) A! A, taşlar oynuyor. Kaçıyor altımdan. Bırakma, bir daha gelsin.
+- Arkamı dönerim, rahat rahat gir. | 3 | Dön. (Su sesi, sonra kısa bir çığlık.) Dönme! Yani… dön bana. Buz gibiymiş, tek başına buz gibi.
+- Gören olur, eve dönsek iyi olur. | -2 | Olur. Olurdu. (Ayakkabılarına baktı.) Hep biri görüyor, haklısın.
+~ Taşlığa oturdunuz. Ayakları kumlu, ıslak, eteğinin ucu ağırlaşmış. Kurulayacak bir şey yok.
+> Tuz kalıyormuş kuruyunca. Çekiyor. (Ayak bileğini parmağıyla çizdi, beyaz çizgiye baktı.) Eve böyle gireceğim. Merdiven kum olacak. Annem süpürürken bulacak, bir şey demeyecek. Neyse… demesin.
+- (Mendilini çıkarıp uzat.) | 3 | Kurulamayayım. (Mendili aldı, yine de katladı, koluna soktu.) Bu dursun. Başka gün kurularız. Başka günler var artık, yolu öğrendim.
+- Bir taş al, pervazına koy. | 4 | (Aradı, ayağının altındakini seçti.) Bu bana bastı, ben buna. Yanına… bir tane de seninkinden alayım. Çizmenin altındakinden.
+- Annene düştüm dersin. | 0 | Düştüm. (Denedi, sesi inandırıcı değildi.) Girdim desem daha kısa ama. Bilmiyorum, merdivende karar veririm.
+
+# flort | 28 | Ağızdaki iplik | f b
+~ Kolunun yakası sökülmüş. {ad} iğneyi hazırlamış, ama iğneden önce dudağının arasına bir parça iplik uzatıyor.
+> Üstünde dikerken ağzına iplik alacaksın. Âdet. Yoksa aklın da dikilirmiş. Bir de… iplik düşmesin diye konuşulmuyor. Yani sen konuşamıyorsun. Ben konuşabiliyorum. Ne tuhaf âdet.
+- (İpliği dişlerinin arasına al, sus.) | 4 | (İlk dikişi attı.) Rahatmış böyle. Cevap gelmeyince insan… Çok dik oturma, kolun uzuyor.
+- Çıkarıp vereyim, öyle dik. | 0 | Öyle de olur. (İğneyi yastığa sapladı.) Olur tabii. Gömleğin masada durur, sen orada durursun. Daha doğru dikilir.
+- Uydurdun bunu, değil mi? | 3 | Süt annem yapardı! Bir kısmını o. Konuşmama kısmı… onu yeni ekledik. İpliği al, lütfen, elim yoruldu.
+> Şöyle diyeyim. Geçen salı sofanın döşemesini üç kere sildirdim, ayak izin vardı. İkisinde sildirdim. Üçüncüde… halıyı çektim üstüne. Halı şimdi eğri duruyor. (Dikişe eğildi.) Bir şey söyleme, iplik düşer.
+- (Kaşını kaldır, gözünü ondan ayırma.) | 4 | Bakma da. Bakmanın âdeti yok, ona bir şey bulmamışlar. (İğneyi kendi parmağına batırdı.) Ay. Bir şey değil. İyi oldu.
+- (İpliği çıkar.) Hangi halı? | 2 | Konuştun! Dikildi aklın, gördün mü… (Kulaklarına kadar kızardı.) Kapı önündeki. Küçük. Basma ona.
+- (Yakanı işaret et, acele etsin.) | -2 | Tamam. Bitiriyorum. (Son sözlerini de iki dikişte topladı, sustu.)
+~ Dikiş bitti. Makas masada, uzakta. {ad} makasa baktı, sonra ipliği dişiyle koparmak için bileğine eğildi.
+> (İplik koptu. Başını hemen kaldırmadı, soluğu bileğinde.) Bitti. Çıkarabilirsin ağzındakini. Yani… istersen. Dediklerimin hepsini duydun mu? Rüzgâr vardı biraz.
+- Duydum. Öteki yenimi de sökeyim mi? | 5 | Sökme! (Öteki yenine baktı, dikişini tırnağıyla yokladı.) Şurası gevşek ama. Bir haftaya açılır. Ben… ipliği kaldırmam ortadan.
+- (Ağzındaki ipliği onun parmağına sar.) | 4 | (Parmağını havada tuttu, dokunmadan baktı.) Islak bu. Akşam sofrada çatalı öteki elimle tutarım artık.
+- Rüzgâr vardı, duyamadım pek. | 1 | Ha. İyi. (Ferahladı, sonra hiç ferahlamadığını anladı, makası çekmeceye koydu.) Gelecek sökükte pencereyi kapatırım.

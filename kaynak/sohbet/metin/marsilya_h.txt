@@ -1,0 +1,59 @@
+# sofra1 | 0 | Kırk kaşık | sofra
+~ {ad} elinde kepçe, sofranın başında ayakta. Tencere bir fıçı kadar. Lord yanında uslu uslu tabağını tutuyor.
+> Oturun oturun, balık çorbası, safranı bol oldu, elim kaydı, elim hep kayar, on kişi yazmıştım yirmi iki geldiniz, olur, su var, balık da var, kaşık yok ama, kaşıklar on dokuz
+- Ben kaşıksız içerim, kâseyi dikerim. | 3 | Dikin tabii, dedem de öyle içerdi, bıyığı bütün hafta safran kokardı, sizde bıyığın yeri güzelmiş, neyse, ekmek uzatın şuraya
+- Sizinkini paylaşırız. | 4 | Benimkini mi, ben zaten kepçeyle içiyorum, kepçe büyük, iki kişi sığar, a ne diyorum ben, kocacığım tabağını uzat, taşacak
+- Önceden sayılsaydı keşke. | -2 | Saydım, ikisi komşu, üçü yağmurdan kaçan, biri de siz, sizi saymaya kalkınca sayı karıştı, soğuyor için
+~ Lord sonunda kaşık istedi. {ad} cebinden bir tane çıkardı, baktı, bir tane daha çıkardı, sonra dört tane.
+> Buradaymışlar! Ben toplarım, sofradan kalkarken elimde ne varsa cebime koyarım, geçen pazar kilisede eğildim, bir çatal düştü, papaz “bağış mı?” dedi, bağış dedim, ne diyeyim
+- Cebinizde başka ne var? | 3 | Durun bakayım, ip, yarım mum, bir düğme, bir ceviz, birinin nişan yüzüğü, kimin bu yüzük, kocacığım yüzüğün nerede senin
+- Bir gün beni de cebe koyun bari. | 4 | Sizi mi, sığmazsınız, omuzdan takılır, (kepçe havada kaldı) hem cebimden çıkanı herkes görüyor işte, orada saklanılmaz
+- Çatalı geri istediniz mi papazdan? | 1 | İstedim, eritmiş, çan ipine kanca olmuş, pazarları bizim çatal çalıyor yani, biraz tiz
+
+# sofra2 | 20 | Kimin konuğu | sofra
+~ Sofranın ucunda koca sakallı bir adam oturuyor, iştahla yiyor. {ad} sürahiyi bahane edip kulağına eğildi.
+> Bakmayın öyle, usulca, şu adam üç akşamdır burada, ben kocamın konuğu sandım, kocam benimki sandı, kadınlar birbirinin kardeşi sandı, kimse tanımıyor, dün üçüncü tabağı istedi, verdim
+- Ben sorarım kim olduğunu. | 3 | Nasıl sorulur ki, “afiyet olsun, kimsiniz” mi denir, siz bir yol bulun, ben tabağına bakmaya devam edeyim, bitiyor bakın
+- Belki evi karıştırmıştır, alıştırın. | 4 | Ben de alıştım zaten, dün öksürdü, ıhlamur kaynattım, kapı açık olunca insan bazen kim olduğunu sormayı unutuyor, sizi de sormamıştım
+- Kapıyı kapalı tutun siz de. | -3 | Kapıyı mı, (sürahiyi bıraktı) o kapının önünden evi taşırım da kapıyı kapamam, tuz ister misiniz, istemezsiniz
+~ Adam ağzını sildi, ayağa kalktı, kadehini lorda kaldırdı: “Hancı, bu gece hesap ne tuttu?”
+> Hancı dedi! Han sanmış burayı! Üç gündür! (Gülmemek için peçeteyi ısırdı, peçete yetmedi, yanındaki koltuğun kolunu tuttu, o kol sizin kolunuzdu) ay, affedersiniz, iskemle sandım
+- İskemle rahat, tutmaya devam edin. | 4 | İskemleler konuşmaz, (hemen çekmedi, bir gülme daha geçirdi oradan) sağlammış ama, bizim iskemleler gıcırdar
+- Lordum, yatak parası da alın! | 3 | Alıyor, bakın alıyor! Kocam elini uzattı, vali, el uzattı, üç gece altı akçe dedi, hem de ucuz dedi, çorba meşhur olacak
+- Adam mahcup olacak, söylemeyelim. | 2 | İyi kalplisiniz ama geç kaldınız, yastığı da beğenmemiş, onu anlatıyor şimdi, yastığı ben dolmuştum oysa
+> Gidiyor, yarın yine gelirim dedi, gelsin, ben her akşam bir tabak fazla koyarım zaten, kim gelirse onun, siz gelince sizin oluyor, siz gelmeyince de bir süre kaldırmıyorum, dalıyorum
+- O tabağı kimseye vermeyin artık. | 4 | Veremiyorum ki, dün kedi oturdu önüne, kediye bile “orası dolu” dedim, sonra boş tabağa baktım, kocam da baktı, tuz istedi
+- Gelmeden haber yollarım, ziyan olmaz. | 2 | Yollayın, ama erken yollamayın, erken bilince iki kere pişiriyorum, ilki heyecandan tuzlu oluyor
+- Fazla tabak israf değil mi? | -1 | İsraf denize dökülendir, tabakta duran beklemedir, aman neyse, kemikleri köpeğe ayırın
+
+# gizli1 | 60 | Beş şal | gizli
+~ {ad} geldi ama nesi şal nesi kendi, belli değil. Üst üste sarınmış, yalnız gözleri görünüyor.
+> Çıkarken kapıda kadınlar vardı, “üşürsün” dediler, biri bir şal attı omzuma, öteki geri kalmadı, beş tane oldu, nereye gittiğimi sormadılar bile, terledim yolda, tutun şunun ucunu, dönüyorum
+- (Ucundan tut, döndür.) | 4 | Durun durun durun, başım, (iki tur attı, tutunacak yer aradı, sizi buldu) biri çıktı, dört kaldı, sırtım bir soluk aldı
+- Beş şalla kale gibi olmuşsunuz. | 3 | Kale ya, burcu da var bakın, sağımdaki düğüm Mireille’in, o düğüm eliyle çözülmez, dişle çözülür, yok ben çözerim, siz bakmayın öyle
+- Kalsınlar, hava soğuk. | -2 | Kalsınlar mı, peki, ben de burada bir çamaşır yığını gibi dururum, konuşurum da, sesim gelir mi içeriden
+> Bu yeşili balıkçının karısının, her cuma bana kötü balık verir, sonra pişman olur, iyisini getirir, bu gri çok kokuyor koklamayın, dul Agathe’in, içinde nane saklar, bunu da kim örmüş, bir ilmek kaçmış
+- Her birini böyle anlatacak mısınız? | 3 | Anlatırım, elim oyalansın diye, şalı anlatırken sizin yüzünüze bakmak zorunda kalmıyorum, bakınca da şalı unutuyorum, gördünüz mü, hangisindeydik
+- Anlatın, ben birer birer katlarım. | 4 | Siz katlayın, (ellerinize baktı, lafın ucunu kaçırdı) köşeleri nasıl da denk getiriyorsunuz, kim öğretti size, bana hiç kimse şal katlamadı
+- Kadınlar bizi biliyor olmasın? | -1 | Bilseler altıncıyı getirirlerdi, düşünmeyin onu, düşündürdünüz beni de, kapıyı çekmiş miydim ben
+~ Son şal kaldı. Krem renginde, ucu yanık. Onu çıkarmadı, bir ucunu açıp yanında yer gösterdi.
+> Bu benimki, ucunu çorbada yaktım, bunu çıkarmam, ama geniştir, iki kişi örter, denemedim yani, öyle tahmin ediyorum, gelin buraya, hayır daha buraya, rüzgâr bulur arayı
+- (Şalın altına gir.) Rüzgâra yer kalmadı. | 4 | Kalmadı, (ilk defa cümlenin ardından bir şey eklemedi, başı omzunuza kaydı, parmağıyla şalın yanık ucunu çeviriyordu)
+- Ucunu nasıl yaktınız? | 3 | Kepçeyle dalmışım, bir gelen vardı kapıdan, omzu ıslaktı, siz miydiniz o akşam, sizdiniz galiba, işte şal öyle yandı
+- Dört şalı size geri giydirelim artık. | -2 | Aceleniz mi var, haydi, tersinden sarın o zaman, ilk naneliyi, bari sıcakken gideyim
+
+# gizli2 | 72 | Rüzgâr çağıran | gizli
+~ {ad} mumun başında bir şey mırıldanıyordu. Sen gelince ağzını eliyle kapattı, sanki süt taşmış.
+> Duydunuz mu, duymadınız değil mi, bir şey değildi, dilimin ucundaydı kaçtı, bizim limanda vali karısı şarkı söylerse mistral çıkar derler, bir kere söyledim, çıktı, iki kayık bağını kopardı, o gün bugün susuyorum
+- Kimse söylemese de çıkar o rüzgâr. | 1 | Çıkar, ben de öyle dedim, ama kadınlar başlarını kaldırıp bana bakıyor, haklısınız demenin bir faydası olmuyor o bakışa
+- Neydi o türkü, ucunu duydum. | 4 | Çamaşır türküsü, saçma, bir adam gömleğini arıyor, on iki kıta arıyor, gömlek üstünde, (güldü, sonra tavana, rüzgâr var mı diye kulak verdi)
+- Uğursuzluksa söylemeyin gitsin. | -3 | Söylemiyorum zaten, on dokuz yıl oldu, siz de limandanmışsınız meğer, mumu biraz çekin gözüme geliyor
+> Çorba karıştırırken içimden söylüyorum, kepçe ele veriyor, tempo tutuyor, geçen gün bütün kadınlar kepçeyle ayak vurmaya başladı, farkında değillerdi, ben hemen soğan doğradım, soğanın makamı yok
+- Bana söyleyin. Rüzgâra ben karışırım. | 4 | Siz mi karışacaksınız, nasıl, (düşündü, inanmak istediği belliydi) kulağınıza söylerim o zaman, ince söylerim, liman uyanmaz
+- Ben başlayayım: “Gömleğim nerede…” | 4 | O öyle değil! Aman ne kötü, ne kötü söylediniz, bu sesle rüzgâr ters döner gider, durun, durun ben göstereyim, kalkmayın
+- Soğanla susturmak da bir yol. | 0 | Yol da gözüm yanıyor, kocam “her çorbada ağlıyorsun” diyor, soğandan diyorum, yalan değil, yarım
+~ Söyledi. Kısık, pürüzlü, tatlı bir sesle, kulağının dibinde. Üçüncü kıtada bir yerde bir kapı çarptı.
+> (Dondu.) Çıktı! Gördünüz mü, çıktı işte, ben çıkardım, kayıklar, bağlı mıydı kayıklar, (kolunuza yapıştı, bir yandan da gülüyordu) dokuz kıta daha vardı üstelik, ne yapacağız şimdi
+- Kapıyı ben açık bırakmıştım. | 4 | Siz mi, (gözünüze uzun uzun baktı) yalan mı söylüyorsunuz, söylüyorsunuz, söyleyin, bir daha söyleyin, ben de dördüncü kıtaya geçeyim
+- Çıkmışken bitirin, boşa gitmesin. | 4 | Doğru, ha üç ha on iki, (nefesi kulağınıza değiyordu, sesi bu sefer kısılmadı) adam gömleğini on ikincide buluyor, sakın önceden söylemeyin
+- Gidip kayıklara bir bakalım. | -1 | Bakalım tabii, (hemen kalktı, bir şalına takıldı) aklım sizde, ayağım limanda, böyle kadınla da türkü bitmez zaten

@@ -1,0 +1,8 @@
+sonra 2
+> Bu mektupta ambar yok, çuval yok, müfettiş yok. Bir günlüğüne hesabı kapattım. Mürekkep donmuştu, koynumda çözdüm, harfler ondan böyle rahat duruyor.
+> Kapının önüne kardan bir nöbetçi yaptık. Aşçı, ben, iki seyis. Burnu havuç, başında beyin eski kavuğu, elinde süpürge. Kethüda üç akşam selam verdi ona. Dördüncü akşam “cevap versene be adam” diye azarladı. Beş kişi duvarın arkasında gülmekten karın içine oturduk.
+> Bey de görmüş. Bir şey demedi, sabah baktık, kardan adamın boynunda kendi atkısı var.
+> Boyunu size göre yapmıştım, göz kararı. Yanına durup ölçtüm: çenem tam omzuna geliyor. Bu bilgi bir işe yaramaz, yine de yazdım, boş yer vardı.
+- Çenenizin yeri hazır, omuz bekliyor.|3|Kardan olanı dün güneşe dayanamadı, omuz bir yana, kavuk bir yana. Sizinki eriyen cinsten değildir umarım. Bu soru değil, not.|f+
+- Kethüda gerçeği öğrenince ne yaptı?|4|Süpürgeyi elinden alıp yerine geçti! Bir akşam boyu kımıldamadı. Ben geçerken selam verdim, göz kırptı. Beşimiz yine duvarın arkasındayız.|c+
+- Kale kapısında kardan adam, düşman güler.|-1|Gülsün, gülenin eli titrer, ok atamaz. Havuç yerinde duruyor. Sizi de karşısına bir nöbete yazdım, tek başınıza.|u+

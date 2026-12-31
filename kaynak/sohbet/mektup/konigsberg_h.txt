@@ -1,0 +1,8 @@
+sonra 2
+> Leylekler geldi! Bu sabah, bacaya, geçen yılki çift. Adam önce geldi, yuvayı düzeltti, hanımı geldi, hepsini baştan düzeltti. Bütün avlu yukarı bakıyordu, sütçü bir güğüm süt döktü, kedi memnun.
+> Kocam şapkasını çıkarıp selam verdi onlara. Leylek de takırdadı. Karşılıklı bir hayli konuştular. Ne dediğini sordum, “yol kalabalıkmış” dedi.
+> Bizim burada derler ki, ilk leylek gagasını nereye çevirirse misafir oradan gelir. Baktım, sizin tarafa çevirdi. Uzunca. Sonra kendi kanadını kaşıdı ama ben o kısmını kimseye söylemedim.
+> Misafir odasının çarşaflarını güneşe serdim. Leylek için, dedim. Aşçı “leylek yatakta mı yatar” diye soruyor hâlâ.
+- Leylek yalan söylemez, yoldayım.|4|Aşçıya da söyledim, sizin için balık ayırdı. Yatak meselesini o zaman anladı galiba, bana bakıp tuz serpti.|f+
+- Hanım leylek yuvayı beğendi mi sonunda?|3|Beğendi, bir çöp hariç. O çöpü üç kere attı, adam üç kere geri koydu. Şimdi üstünde oturuyorlar.|c+
+- Leylek kaşınıyormuştur yalnız.|-1|Kaşınıyordu, evet. Çarşafları topladım, mis gibi kokuyorlar. Boşa gitmez, biri yatar.|u+

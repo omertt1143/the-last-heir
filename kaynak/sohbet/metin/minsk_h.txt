@@ -1,0 +1,63 @@
+# sofra1 | 0 | Eller nerede | sofra
+~ {ad} tabağındaki kaz buduna bakıyor ama dokunmuyor. Elleri masanın altında. Kayınvalidesi tam karşısında.
+> (Dudağını oynatmadan.) Şşt! Misafir! Sabah çok kürek çektim, avuçlarım su topladı, bıçak tutamıyorum! Kayınvalidem görürse “işte” der! Bir “işte” der ki üç gün sürer! Et kesmeyi bilir misiniz?
+- (Tabakları değiştir, kesilmişini ver.) | 4 | HA! …Yani “ha, ne güzel yağmur”! (Yağmur yoktu.) Ne çabuk yaptınız! Siz tabak hırsızı mısınız? Öyleyseniz de susarım!
+- Elle yiyin, olsun bitsin. | 2 | Elle yersem avucum yukarı bakar! …Durun, tersten tutarım! (Budu tersinden kaptı, yağı dirseğine kadar aktı.) Oldu bu!
+- Küreği kürekçiye bırakın siz de. | -2 | “İşte!” Aynısı! Ses bile aynı! (Buda uzaktan, inatla, aç aç baktı.)
+> Sabah sis vardı, burnumu göremiyordum! Dosdoğru bir balıkçının ağına girdim! Adam çekiyor, bağırıyor: “BÜYÜK TUTTUM!” Ben de içeriden bağırdım: “TUTTUN!”
+- Sizi kaça satacakmış? | 4 | (Suyu burnuna kaçtı.) Okkayla! Siz olsanız ne ver… yok! Sormadım! Kayınvalidem dudak okuyor!
+- Ağdan nasıl çıktınız? | 3 | Dişimle! Balıkçı ağının arkasından ağladı, ben de ona kocamın yeni ağını verdim! Kocam onu arıyor şimdi! Bakın, soruyor!
+- Siste suya çıkmak tehlikeli. | 0 | Biliyorum! Sis de biliyor! İkimiz de çıkıyoruz işte, o saatte nehirde bağırınca kızan yok!
+~ Kayınvalidesi birden “gelin, ellerin nerede” diye sordu. Bütün masa döndü.
+> Ellerim mi? Buradalar! Dizimde! Misafire bir şey anlatıyordum da, elimi kolumu sallamayayım dedim! (Sana baktı. Yardım ister gibi değil, yarışı başlatır gibi.)
+- Hanımım şükrediyordu, biz böldük. | 4 | AMİN! (Gözlerini sımsıkı yumdu.) Gördünüz mü, o da amin dedi! Size borcum var! Büyük! Ne istersiniz, düşünün, acele etmeyin!
+- (Fısılda.) O elleri ben de görmek isterim. | 3 | (Masanın altından birini açtı, hemen kapadı.) Kötü, değil mi? …Yüzünüz hiç buruşmadı! Bir daha bakın! Bakın hadi!
+- (Karışma, çorbana dön.) | -1 | (İki elini birden havaya kaldırdı.) İşte ellerim! “İşte” dedi o da! Aynı anda dedik! Üç gün başladı!
+
+# sofra2 | 20 | Örtüdeki hayvan | sofra
+~ Kayınvalidesi sofraya bir örtü serdirdi. “Gelinin ilk nakışı” dedi. Ortasında turuncu, şişkin bir şey var.
+> (Yüzünü kapattı, parmak arasından bakıyor.) Bana bakmayın! Ona da bakmayın! Kırk gün işledim! Papaz “şalgam” dedi, bereket duası okudu! Siz ne görüyorsunuz? Dürüst olun! Çok da dürüst olmayın!
+- Ördek. Suya yeni inmiş. | 4 | ÖRDEK! BİLDİ! (İskemlesi devrildi.) Suya indiğini bile gördü! Siz bu sofradan bir yere gitmiyorsunuz, kapıyı kilitleyin!
+- Çizme mi o? | 2 | Çizme! Papazdan iyi! Şu gagası da… yani burnu! Çizmenin burnu! Ördekti. Neyse, ördeği de giyerim!
+- Güzel bir desen olmuş. | 0 | “Desen.” İnsan ne olduğunu bilmeyince desen der! Kayınvalidem de öyle dedi, çorbaya bakarak!
+> Size de işledim! Mendil! Küçük yaptım, küçük olunca içine az yanlış sığıyor! (Masanın altından avucuna sıkıştırdı.) Şimdi açmayın! …Açın! Kocam şahin anlatıyor, tam sırası, AÇIN!
+- Bu kuşun burnu bana benziyor. | 4 | Sizsiniz o! Üç kere söktüm o burnu! Bütün akşam burnunuzu düşündüm! …Nakış için! NAKIŞ için!
+- İçinde iğne kalmış. | 3 | ONU ARIYORDUM! (Parmağını uzattı, delik deşik.) Batırdınız mı siz de? Batırmışsınız! Oldu, artık siz de nakışçısınız!
+- Bunu bu sofrada alamam. | -2 | Alamaz mısınız? Peki. (Mendili çizmesine tıktı.) Zaten kuyruğu sökülüyordu.
+~ Kayınvalidesi yeni bir kumaş uzattı. “Sıra geyikte” dedi. {ad} kumaşı eline alınca omuzları sarsıldı.
+> (Gülmemek için yanağını ısırıyor.) Geyik! Boynuzlu! Ben boynuzu ördekte harcadım, şimdi ne yapacağım! İddiaya girelim, Paskalyaya kadar biter bu geyik! Bitmezse ne istersiniz benden?
+- Bir sabah beni kayığa alın. | 4 | OLUR! (Masaya vurdu, çorbalar sıçradı.) Geyik olur diyorum anne, geyik! …Bitmeyecek o geyik. Tek boynuzda kalacağım, söz!
+- Geyiği isterim, nasıl çıkarsa çıksın. | 3 | Nasıl çıkarsa mı! Cesursunuz! Kapınıza asın, hırsız ne olduğunu anlayana kadar siz uyanırsınız!
+- Kayınvalideniz haklı, çalışın. | -2 | Yanındaki iskemle boş! Geçin oturun! Birlikte “işte” dersiniz, iki sesli olur!
+
+# gizli1 | 60 | Çarşafın dört ucu | gizli
+~ {ad} pelerininin altından koca bir bohça çıkardı, yere attı. İçinden bembeyaz bir çarşaf döküldü.
+> GÜLMEYİN! Kaçırdım bunu! Katlamayı öğreneceğim, bu gece, sizinle! Yalnızken kolum yetmiyor, sonunda ben içinde katlanıyorum! Şu iki ucu tutun! Tuttunuz mu? Güzel! Şimdi… şimdi ne oluyor?
+- Şimdi bana doğru yürüyorsunuz. | 4 | Size doğru! Kayınvalidem bunu hiç anlatmadı! (Uçlar uçlara değdi, parmaklar da.) Ha! Demek bu iş ondan iki kişilikmiş!
+- Önce silkeleyelim, hızlı! | 3 | ŞAK! (Mum söndü.) Eyvah! …Yaktım işte. Biraz geç yaktım, saklayacak değilim!
+- Buluşmaya çarşafla mı gelinir? | -2 | Çiçekle gelsem solardı! (Ucun birini bıraktı.) Güldünüz. Gülmeyin demiştim. Ağzınız durdu, kaşınız güldü.
+> Kocamın bir ablası var, Ludka. Çarşafı HAVADA katlıyor! Her hatamda “Ludka olsa” diyorlar. Dün dolabı açtım, on iki çarşaf üstüme indi. Altında oturup kaldım. Karanlıktı, sabun kokuyordu, çıkasım gelmedi.
+- Ludka kürek çekebiliyor mu? | 4 | Ludka mı? Leğene basınca çığlık atıyor! (Durdu, yüzü yavaş yavaş aydınlandı.) Ay! Ludka suda BATAR! Bunu nasıl düşünmedim!
+- Bir dahakine beni de o yığına çağırın. | 5 | On iki çarşafın altına? İkimiz? (Kulağına kadar kızardı.) Dolap küçük ama… ölçerim yarın! Karışla!
+- Ludka’dan öğrenseniz ya. | -3 | Öğrendim! “Önce ellerini yıka” dedi. Yıkamıştım. Bütün sabah nehirdeydi o eller.
+~ Çarşaf dörde indi, sekize indi. Her katta bir adım yaklaştınız. Aranızda bir yastık kadar bez kaldı.
+> Bitiyor! Ne güzel katlıyorduk! (Burnu bezin üstünden göründü.) Bir kat daha var. Onu da yaparsak aramızda bez kalmıyor, hesap ettim! Yapıyor muyuz? Ben yapıyorum!
+- (Son katı ondan önce yap.) | 5 | (Çarşaf ikinizin göğsü arasında sıkıştı.) DÜZGÜN OLDU! Kenar kenara! Bakayım! Bakamıyorum, eğilirsem burnunuza çarparım… Çarptım!
+- Bozalım, baştan katlayalım. | 4 | BOZALIM! (Bir silkeledi, çarşaf ikinizin başına indi.) Aa! Mum buradan da görünüyor! Kar yağmış gibisiniz! Kıpırdamayın, erimeyin!
+- Bir ses var, toplanın. | 0 | Fare o! (Yine de topladı, çarşafı bohçaya tıktı, buruş buruş.) Gitti güzelim katlar! O fareyi bir bulursam!
+
+# gizli2 | 72 | Karada kürek | gizli
+~ {ad} pelerinini yere serdi, ortasına oturdu. Elinde iki uzun değnek var, dizinin önünü gösteriyor.
+> BİNİN! Kayık bu! Size kürek öğreteceğim, ıslanmadan! Önüme oturun, sırtınız bana! …Olmaz, koca adamsınız, önümü göremem! Neyse, zaten nehir yok, neyi göreceğim! Oturun!
+- (Önüne otur.) Nereye gidiyoruz? | 4 | Açığa! (Kolları iki yandan uzandı, ellerini seninkilerin üstüne koydu.) Gevşek tutun! Küreği boğuyorsunuz, ne yaptı o size!
+- Kayık su alıyorsa ben boşaltırım. | 3 | ALIYOR! Nereden bildiniz! (Şapkanı eline tutuşturdu.) Boşaltın! Daha hızlı! İyi tayfasınız, sizi başka kayığa vermem!
+- Karada kürek mi çekilir? | -2 | Suda da “çekilmez” diyorlar! (Değneği yere vurdu.) Bir yerde de “çek” deyin be! İnecekseniz iskele şu tarafta!
+> ÇEK deyince göğüsten! Bırak deyince soluk! ÇEK! (Soluğu ensende.) Nehirde bir yer var, köprüden sonra, ses kesiliyor. Küreği orada bırakıyorum. Evde bir şeyi bırakınca kırılıyor, orada kayık kendi gidiyor. Sizi oraya götürmek istiyorum.
+- Geçtik bile köprüyü. Dinleyin. | 4 | (Değnekleri bıraktı, kollarını bırakmadı. Üçe kadar ancak dayandı.) Güzel, değil mi? DEĞİL Mİ! Of, bozdum! Bir daha geçelim!
+- Eğilin, köprü alçak! | 4 | HA! (Çenesini omzuna dayadı.) Daha alçağı var, eğilin! Bu nehirde çok köprü var, şimdi saydım, dokuz tane!
+- Evde de bir köşe bulun kendinize. | 0 | Buldum! Bir köşede durdum! “Gelin hasta” dediler, ayaklarıma hardal bağladılar!
+~ Mumun alevi yana yattı. Değneklerin biri çoktan yuvarlanıp gitmiş.
+> FIRTINA! Tutunun! Batıyoruz! Ben batmaya alışkınım, siz ne yaparsınız? (Yeninden yakaladı, yüzü yüzünün önünde.) Batarken bir şey söylenir, âdettir! Çabuk, su dizimizde!
+- (Onunla birlikte yana devril.) | 5 | ŞLAP! (Yan yana, sırtüstü, katıla katıla.) Yüzme bilir misiniz? Bilmeyin! Kurtarayım! (Yakandan çekti, burnu burnuna geldi. Orada unuttu.)
+- Yine olsa yine bu kayığa binerim. | 4 | (Gülmesi yarıda kaldı.) Böyle son söz mü olur! İnsanın batası kaçar! Geri alın! …Almayın!
+- Karaya çıkalım, geç oldu. | -1 | Karadayız zaten! (Pelerini altından çekti, silkeledi, omzuna attı.) Alın, kayık gitti, siz kaldınız!

@@ -1,0 +1,63 @@
+# gun | 0 | Keçe tepmek | 
+~ Çadırların önünde uzun bir hasır rulo. İçinde ıslak yün var. {ad} ve beş kadın kollarıyla yuvarlıyor.
+> Hoş geldiniz. Bir kişi eksik. Gülsüm’ün beli tutuldu. (Yanındaki boşluğu çenesiyle gösterdi.) Diz çökün. Kolunuzu benimkinin yanına koyun. Üç deyince itin.
+- (Diz çök.) Üç. | 4 | Ben diyecektim. (Yine de itti.) Peki. Üç. Bundan sonra beraber deriz.
+- Bir oymak beyinin kızı keçe mi teper? | 1 | Gece üşüyor mu, üşüyor. O zaman teper. Kolunuz boş duruyor.
+- Ben uzaktan bakayım, kaftanım ıslanmasın. | -1 | Bakın. Şu taş kurudur. Sıkılırsanız köpek var, onunla oturun, o da itmiyor.
+> Yavaş. Acele eden keçeyi yamultur. Kolunuzu kırmayın, omzunuzu verin. (Omzu omzuna dayandı, çekmedi.) Böyle. Kadınlara bakmayın, gülüyorlar.
+- Neye gülüyorlar? | 3 | Rulo sola gidiyor. Hep sola. Sol yanımda siz varsınız. Siz çekiyormuşsunuz, öyle diyorlar.
+- Gülsünler, omzum burada rahat. | 4 | Söylemeyin duyarlar. (Bir tur daha döndü rulo.) Benimki de rahat. Bunu da söylemeyin.
+- Biraz hızlansak da bitse. | 0 | Bin kere yuvarlanır. İki yüzdeyiz. Acelesi olana ince keçe düşer, sırtı donar.
+~ Rulo açıldı. Beyaz keçenin ortasında koyu bir leke var: senin elinin izi, parmak parmak.
+> Eliniz kök boyalıymış. (Uzun uzun baktı.) Bu yıkanınca çıkmaz. On yıl durur. Kadınlar kesip atalım mı diye soruyor.
+- Yanına sizinkini de basın, nakış olur. | 5 | (Elini boyaya soktu, bastı, kalktı.) Oldu. Bu keçe satılmaz. Kapıma asılır. Soran olursa rüzgâr yaptı derim.
+- Kusura bakmayın, yenisini yapalım. | 2 | Bin kere daha mı? Oturun. Ayran için önce. Yarın konuşuruz bini.
+- Kesin, kötü görünüyor. | -2 | Keseriz. (Bıçağı aldı, keçeye baktı, bıçağı geri koydu.) Akşam keserim. Şimdi hava kararıyor.
+
+# nese | 12 | Deve Hanım | 
+~ Direğe bağlı, uzun kirpikli bir dişi deve var. {ad} yuları sana uzattı. Yüzünde hiçbir şey kıpırdamıyor.
+> Bu Hanım. Uysaldır. Misafiri hep buna bindiririz. (Arkada beş çoban birden sırtını döndü.) Buyurun. Önünden yaklaşın.
+- Çobanlar niye arkasını döndü? | 4 | Güneş gözlerini alıyor. (Güneş çobanların arkasındaydı.) Akıllı adamsınız. Yazık oldu.
+- (Önünden yaklaş.) | 3 | (Hanım bir şey çiğnedi, durdu, sana tükürdü. {ad} mendil uzattı, hazırdı.) Sizi sevdi. Sevmediğine tekme atar.
+- Deveye binmem, at getirin. | 0 | At getirirler. Uzun yeleli, çok uslu. Hanım’ın yanında o da uslu durmaz ama, orası size kalmış.
+> Geçen yıl bir vergi memuru gelmişti. Hanım sarığını yedi. Ben “durun” dedim deveye. Yavaş söyledim. Çok yavaş. İkinci sarığı da vardı adamın.
+- Onu da mı yedi? | 3 | Yarısını. Doymuştu. Öteki yarısıyla Rüstem kuşak yaptı, bayramda takar.
+- Siz gülüyorsunuz şu anda. | 4 | Gülmüyorum. (Sol gözünün kenarı kıpırdadı.) O kum. Bozkırda kum olur. Çok yakından bakmayın, geçer.
+- Memura saygısızlık olmuş. | -1 | Olmuş. Özür diledik, bir koç verdik. Koçu da Hanım seçti.
+~ Deve başını eğip senin omzuna koydu. Çobanlar sustu. {ad} yuları unutmuş, öylece bakıyor.
+> Bunu yapmaz. Bana üç yılda yaptı. (Yaklaştı, devenin öteki yanına geçti.) Ne verdiniz ona? Hurma mı? Elinizi açın bakayım.
+- (Boş avcunu göster.) Hiçbir şey. | 4 | Boş. (Avcuna baktı, bir an parmak ucuyla dokundu, tuz arar gibi.) O zaman kendiliğinden. Hanım’ın zevki iyidir.
+- Dişi olan herkes bana dayanamaz. | -1 | Öyle mi? (Yuları gevşetti. Hanım seni saçından ısırdı.) Dayanamadı.
+- Siz üç yıl beklediniz, ben üç nefes. | 3 | Saydım. Dört nefesti. Kıskanmadım. Kıskanan bey olmaz. Biraz ötede durun devemden.
+
+# flort | 28 | Kement | f b
+~ {ad} kementle bir kazığı yakalıyor. Her atışta kazık. Sen yaklaşınca bir daha attı. İlmek omuzlarına oturdu.
+> Elim kaydı.
+- Eliniz kazıkta hiç kaymıyordu. | 4 | Kazık durur. Siz yürüyordunuz. (İpi gevşetmedi.) Yürüyen şey zordur. Tuttum yine de.
+- (İpi çöz, geri uzat.) Buyurun. | 1 | Sağ olun. (Aldı, sardı. Üç adım gittin, ilmek yine omuzlarına indi.) Yine kaydı.
+- Beni koyun mu sandınız? | 0 | Koyun daha çabuk teslim olur. Bir de yünü var. Sizin neyiniz var, ona bakıyorum.
+> Bizde kız, beğendiğini söylemez. Ayıptır. İpi eline alır, atar, “elim kaydı” der. Karşıdaki de anlar. Yahut anlamaz, o zaman ipe yazık olur.
+- Peki anlayan ne yapar? | 4 | İpi çözmez. (Çok ağır çekti, bir el boyu.) Bu kadarını bilirim. Ötesini teyzelerime sormadım. Sorsam yarın bütün yayla bilir.
+- Kaç kişiye kaydı eliniz bugüne dek? | 2 | Kementi on yıldır atarım. Kazık, tay, bir de Rüstem. (Durdu.) Rüstem’inki gerçekten kaydıydı.
+- Güzel âdet, bizde mendil düşürürler. | 3 | Mendil hafif. Rüzgâr alır, yanlış adama gider. İpin ucu bendedir.
+~ Çeke çeke seni bir adım ötesine getirdi. İpi eline doladı. Şimdi ne diyeceğini bilmiyor, belli.
+> Bundan sonrasını düşünmemiştim. (Yüzü taş gibi, kulakları kor.) Tay olsa alnını okşarım. Nal bakarım. Size nal bakamam.
+- (Alnını eğ.) Tay sayın. | 5 | (Avucunu alnına koydu, saçını geriye itti, çok yavaş.) Ürkmediniz. İyi cins. …Şimdi çözeceğim ipi. Birazdan.
+- Şimdi sıra bende, verin ipi bana. | 4 | (Verdi. İlk atışın ıska, ikincisi ıska.) Üçüncüde ben yaklaşırım. Kimse görmez. Atın.
+- Çobanlar bakıyor, çözün isterseniz. | -1 | Bakıyorlar. Doğru. (İki hareketle çözdü, ipi kuşağına astı.) Eliniz ince düşünüyor. Ben biraz kalın düşünmüştüm.
+
+# dert | 45 | Kova | 
+~ {ad} bir kova suyun üstüne eğilmiş, dişlerini gösteriyor. Ayak sesini duyunca hemen doğruldu, kovaya tekme atacak oldu.
+> Su bakıyordum. Temiz mi diye. (Yalan söylemeyi bilmiyor.) …Gülmeyi deniyordum. Kapatın perdeyi.
+- Bana da gösterin, sudan iyi bakarım. | 3 | (Dudağını kaldırdı. Kurt gibi oldu.) Gördünüz. Şimdi unutun.
+- Neden denenir ki gülmek? | 2 | Lazım oldu. Un gibi, ip gibi. Bir bakmışsın çuvalda kalmamış.
+- Bey kızına ciddiyet yaraşır. | -1 | Yaraşıyormuş, öyle derler. Yaraşanı giydim. Çıkmıyor üstümden.
+> Dün Halime’nin küçüğünü kucağıma verdiler. Yüzüme baktı, dudağı titredi, bir ağladı, köpekler kalktı. Rüstem aldı, sustu. Rüstem’in ağzı yayvandır, çocuklar sever. Ben ona bir şey yapmamıştım. Bakmıştım yalnız.
+- Çocuk ağzınıza değil kaşınıza bakmıştır. | 4 | Kaşıma mı? (Kovaya eğildi, kaşlarını indirdi, kaldırdı.) Çatık duruyormuş. Kendi kendine. Bunu bilmiyordum.
+- Çocuklar ağlar, sizinle ilgisi yok. | 0 | Üç çocuk oldu. İkisine ilgisi yok derim. Üçüncüde bana bakan kovadır.
+- Bana baktığınız gibi baksaydınız susardı. | 5 | Size nasıl bakıyorum? (Cevabı beklemedi, suya eğildi. Sudaki kadın gülüyordu.) Hah. Kıpırdamayın. Bunu ezberleyeceğim.
+~ Halime çocuğu kapıya getirdi. {ad} ayağa kalktı, geçit önünde duran biri gibi nefes aldı, sana baktı.
+> Verin. (Aldı.) Merhaba. (Çocuk baktı, dudağı kımıldadı. O sana döndü, gözüyle yardım istiyor.) Çabuk. Bir şey yapın.
+- (Devenin tükürüşünü taklit et.) | 4 | (İkisi birden güldü, kucağındaki kıkırdak, kendisi kısa ve kalın bir ses.) Bu benim sesimmiş. Kalınmış.
+- Kaşlarınızı kaldırın, saçını koklatın. | 4 | (Çocuk örgüsünü tuttu, ağzına soktu, sustu.) Yiyor. Yesin. Uzundur. Siz de durun burada, gitmeyin, uğurlusunuz.
+- Halime’ye geri verin, zorlamayın. | -2 | (Verdi. Kollarını nereye koyacağını bilemedi.) Haklısınız. Suyu dökeyim ben.

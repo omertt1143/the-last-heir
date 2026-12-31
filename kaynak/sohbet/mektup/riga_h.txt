@@ -1,0 +1,8 @@
+sonra 2b
+> Nehir çözüldü, efendim! Bizde bu bir siyasi olaydır.
+> Buzun hangi gün kırılacağını her yıl meclis oylar. Bu yıl büyük çoğunlukla salı dendi. Buz toplantıya katılmamış, pazar sabahı kırıldı, tam vaazın ortasında, gürr diye. Papaz “kıyamet” sandı, cemaat sahile koştu, kürsüde bir papaz bir de kedi kaldı.
+> Kocam sahilde pazarı bilenlere bir fıçı bira sözü vermişti. Bilen bir kişi çıktı: ben. Gizli oy kullanmışım. Fıçıyı eve yuvarladık, ikimiz de çamura oturduk, bir alkış koptu ki seçimde öylesi olmadı.
+> Fıçının üstüne iki maşrapa koydum. Birinin kulpu sola bakıyor, siz öyle tutuyorsunuz, sofrada görmüştüm. Kimin diye soran olursa “buzun” diyeceğim.
+- Kulpuna yetişmek için yola çıkıyorum.|4|Acele edin efendim, maşrapaya bir komisyon üyesi göz koydu. “Buzun” dedim, inandı, buza selam söyledi.|f+
+- Pazar olacağını nereden bildiniz?|3|Balıkçının dizinden. Meclise bilirkişi olarak teklif ettim, dizi içeri aldılar, balıkçı kapıda kaldı.|c+
+- Başkan hanımı bahse girer mi?|-1|Girmiş, kazanmış, çamura da oturmuş. Eteğim hâlâ kurumadı, şikâyetinizi ona asıyorum.|u+

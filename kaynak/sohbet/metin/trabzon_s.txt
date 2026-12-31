@@ -1,0 +1,63 @@
+# gun | 0 | Üstüpü | 
+~ Çekekte ters çevrilmiş eski bir sandal, altından zift dumanı çıkıyor. {ad} elinde tokmak, tahtaların arasına kendir tıkıyor.
+> Zifti karıştır. Kaynamasın. Kaynarsa sakız gibi olmaz, taş gibi olur. Kaşığı da yalama. Gülme, geçen çırak yaladı. Pekmez sanmış.
+- (Karıştır.) Çırak ne oldu? | 3 | Üç gün konuşmadı. Çenesi yapışmış. Ustalar memnundu. Dördüncü gün konuştu, yazık oldu.
+- Bu yamalık sandala değer mi? | -1 | Kırk yıl balık getirmiş. Sen kaç yıl getirdin? (Tokmağı vurdu.) Karıştır, dibi tutuyor.
+- Koku başımı döndürdü. | 2 | Zifttendir. Rüzgârı arkana al. (Biraz yana kaydı, yanında yer açtı.) Burası daha iyi. Burada ben tuttum rüzgârı.
+> Şimdi dinle. Tokmağı vuruyorum. Tok… tok… tık. Tık dedi mi dolmuş. Fazla vurursan tahta açılır, az vurursan su girer. Al, sen vur. Bileğin gevşek olsun.
+- (Vur.) Tok… tok… tık. Oldu mu? | 4 | Oldu. (Elini yarığa sürdü, bir daha sürdü.) İlk seferde olmazdı bu. Kim öğretti sana? Ben mi? Demek iyi ustayım.
+- Bileğimi göster, nasıl gevşek? | 4 | Böyle. (Bileğinden tuttu, salladı.) Taş gibi. Bırak kendini. Bırak… Bıraktın. Ben de bırakayım. Birazdan.
+- Hepsi aynı ses bana göre. | 0 | Başta öyledir. Ben iki yıl tak duydum. Sonra bir gün tık dedi, sevinçten tokmağı denize attım.
+~ Zift çekildi, sandal kapkara parladı. İkiniz de parladınız. {ad} elinin tersiyle alnını sildi, alnında bir yol oldu.
+> Bu ellerle bir yere dokunamazsın yarına kadar. Kapıyı dirseğinle açarsın. Yemeği biri yedirir. Benimkini dedem yedirir, kaşığı burnuma sokar, gözü seçmiyor.
+- Ben sana yediririm, sen bana. | 4 | İkimiz de ziftliyiz. (Durdu, ölçtü, biçti.) Uzun saplı kepçe var. İki tane. Karşılıklı oturursak yetişir. Mercimek var.
+- Alnında yol çıkmış, denize gidiyor. | 3 | Seninki de var. Seninki daha uzun, kulağa kadar. (Güldü, dişleri bembeyaz göründü.) İki gemi olduk.
+- Yağla çıkar bu, hemen yıkanalım. | 1 | Çıkar. Zeytinyağı, sonra kül. Aceleci adamsın. Zift aceleyi sevmez, daha çok yapışır.
+
+# nese | 12 | Oturağın altı | 
+~ {ad} bir kayığın içine sırtüstü uzanmış, oturağın altını oyuyor. Talaş yüzüne yağıyor. Seni görünce bıçağı sakladı.
+> Bir şey yok. Budak alıyorum. (Kıpırdadın, o da kıpırdadı, önünü kapattı.) Orada durma. Işığımı kesiyorsun. Hayır, eğilme.
+- (Eğil, oturağın altına bak.) | 4 | Gördün. (İçini çekti.) Ustabaşı o. Kurbağa olarak. Kulağını iyi yaptım, değil mi? Kulağı gerçekte de öyle.
+- Budak hiç böyle kıkırdamaz. | 3 | Tahta gıcırdadı. (Dudağını ısırdı, omzu oynadı.) Kestane gıcırdar. Tamam, gel, yat şuraya, bak. Kimseye söylemek yok.
+- İşini bölmeyeyim, sonra gelirim. | -1 | Gel. (Bıçağı çıkardı, işe döndü. Kaçırdığın şeyi söylemedi, eliyle üstünü örttü.)
+~ Yanına uzandın. Omuz omuza, dar bir teknenin dibinde. Oturağın altından bir sürü küçük yüz size bakıyordu.
+> Her kayıkta var bir tane. Liman bilmiyor. Bu hoca, uyurken. Bu balıkçı Temel, hamsi ağzında. Şu da mübaşir, ona boynuz koydum, sonra pişman oldum, tavşan kulağı yaptım.
+- Bunların üstünde oturuyor adamlar! | 4 | Hem de her gün. (Sonunda patladı, sesi teknenin içinde çınladı.) Ustabaşı da kendi üstüne oturdu geçen hafta! Rahatmış, dedi!
+- Dedenin haberi var mı? | 3 | Eliyle buldu. Hocada durdu, “bu horluyor” dedi. Sonra bana daha ince bir bıçak verdi. Öteki kalınmış.
+- Yakalanırsan başın yanar. | 0 | Yakalanmak için oturağın altına girmesi lazım. Ustabaşının göbeği girmez. Hesapladım, dört parmak artıyor.
+> Şu köşe boş. Bir yüz sığar. (Yan döndü, burnu burnuna yakındı, yüzüne tahta gibi baktı.) Senin çenen zor. Alnın kolay. Kıpırdama.
+- Beni ne yapacaksın, kurbağa mı? | 4 | Yok. Seni olduğun gibi. (Bıçağın sapını çenesine dayadı.) Bu da garip oldu, şimdi baktım. Bir tek seni hiç bozmadım.
+- Seni de yanıma koy. | 5 | Kendi yüzümü bilmem ki. Dereye baksam oynar. (Bıçağı uzattı.) Sen oy benimkini. Çirkin olsun, zararı yok. Yanında olsun.
+- Ben çıkayım, sırtım ağrıdı. | -2 | Çık. Kalıp lazım değil, aklımda kaldığı kadar yaparım. (Oydu bir şey. Kulakları uzun oldu.)
+
+# flort | 28 | Tahtanın iki ucu | f b
+~ Sekiz arşın bir kalas iki sehpaya yatırılmış. {ad} bir ucunda, bir gözü kapalı. Seni öteki uca yolladı.
+> Eğri mi, ona bakacağız. Gözünü tahtanın hizasına indir, birini kapat. Ucundan ucuna bak. Kambur görürsen söyle. Benim gördüğüm… Senin ucun iyi görünüyor.
+- Ben tahta görmüyorum, seni görüyorum. | 4 | Kambur muyum? (Gözünü ayırmadı.) Değilsem iyi. Tahtaya da bak ama arada. O da oradan geçiyor.
+- Ortada bir kambur var, solda. | 3 | Gördün onu. (Tebeşirle bir çizgi çekti.) Çoğu görmez, “düz” der geçer. Bir daha bak bakalım, başka ne görüyorsun.
+- Hangi gözü kapatacağım? | 0 | Az göreni. Hangisi olduğunu bilmiyorsan ikisini de aç, öyle gel. Yanlış göz öteki tahtayı da eğri gösterir.
+> Rendeliyorum. Her üç çekişte bakacaksın. (Rendeledi. Her çekişte bir adım sana geldi.) Bir. İki. Üç. Şimdi? Şimdi nasıl?
+- Yaklaştı. | 4 | Tahta mı? (Durdu, bir uzun talaş omzuna düştü.) Tahta yerinde duruyor. Ona dokunan yaklaşıyor. İki adım daha işi var.
+- Biraz daha, tam olmadı. | 4 | Olmuştu o. (Yine de çekti, boşa, incecik bir tüy kalktı.) İş bilmiyorsun. Yahut çok iyi biliyorsun, iş uzatmayı.
+- Düz oldu, bırakabilirsin. | -2 | Bıraktım. (Rendeyi yan yatırdı, olduğu yerde kaldı, tahtanın ortasında.) Çabuk bitti bugün.
+~ Kalasın sonuna geldi. Aranızda yalnız sehpa kalmıştı. Avucunu tahtanın üstüne koydu, seninkinin yanına, parmak kadar açıkta.
+> Birleştirirken araya kâğıt sokarız. Kâğıt girmezse oturmuş demektir. (Ellerinizin arasına baktı.) Buraya kâğıt girer. Bir yaprak. İki yaprak belki.
+- (Elini kaydır, kapat arayı.) | 5 | (Serçe parmağı seninkinin altına girdi.) Girmez artık. (Başka bir şey demedi, elini de çekmedi, dışarıda bir martı bağırdı durdu.)
+- Kâğıt getireyim, deneyelim. | 3 | Getir. (Gidip döndün, el oradaydı, kıpırdamamış.) Sok. Girmedi. Kâğıt mı kalınmış, el mi yürümüş, sorma.
+- Akşam oldu, tahtayı kaldıralım. | -1 | Kaldıralım. Sen o ucu al, ben bunu. (Sekiz arşın öteden baktı.) Yine uzadı bu tahta.
+
+# dert | 45 | Dizden yukarı | 
+~ Koyda kimse yok. {ad} üstünde mintan ve şalvar, suyun içinde diz boyunda duruyor. Seni görünce kıyıya bir adım attı.
+> Tahta yıkıyordum. (Elinde tahta yoktu. Eline baktı.) Neyse. Yüzme bilmiyorum. Kayık yapıyorum ve yüzme bilmiyorum. Söyledim işte. Dedem bilmiyor.
+- (Gülme. Suya gir, yanına git.) | 4 | Pabucunla girdin. (Pabuçlarına baktı, gülecek yer buldu.) Şişer onlar. Senden önce onlar yüzer, görürsün.
+- Kayık yapan yüzmez mi hiç! | -3 | Yüzmez bazen. (Kıyıya çıktı, şalvarının suyunu sıktı.) Ekmekçi de aç yatar. Tahta nerede kalmış, ona bakayım.
+- Ne zaman öğrenecektin? | 2 | Her yaz bu yaz diyorum. On dört yaz oldu. Dize kadar geliyorum, diz “buraya kadar” diyor. Laf dinliyorum dizden.
+> Bir kayığı suya bırakırken gözümü kapatıyorum. Herkes dua ediyorum sanıyor. İçinde ben olsaydım diye geçiyor içimden. Devrilse, içindekiler çıkar, ben kalırım. Kendi yaptığımın altında.
+- Tahta neden batmaz, bana anlat. | 5 | İçi hava. Bir de suya direnmez, yatar üstüne. (Sustu. Suya baktı.) …Yatar üstüne. Kendi ağzımla söyledim, değil mi?
+- Sırtüstü yat, altından tutarım. | 4 | İki elinle mi? (Yattı, kaskatı, burnunu tuttu.) Bırakma. Bırakmadın, biliyorum, eller orada. Yine de söylüyorum, bırakma.
+- Binmezsin olur biter. | 0 | Binmiyorum zaten, kıçta oturuyorum, limana yakın. Kimse fark etmedi. Hep dümen bende sanıyorlar.
+~ Güneş alçaldı. {ad} sırtüstü suyun üstünde, gözleri kapalı, kulağı suyun içinde. Ellerin altındaydı, sonra bir parmağın.
+> Ses değişti. Suyun altından liman duyuluyor, tık tık, çekiç. (Gözünü açtı.) Elin nerede? Sağ elin. İkisini de görüyorum. İkisi de havada. {ben}. Ben kendi başıma mı…
+- Çoktan beri. Yüzüyorsun. | 4 | Yüzüyor muyum? (Sevindi, sevinince battı, boynuna sarılıp çıktı, su püskürttü.) Yüzdüm! Kaç nefes? Yalan söyleme, usta gibi say.
+- İstersen geri tutarım. | 4 | Tutma. (Bir an.) Tut. Lazım diye değil. (Islak başını koluna yasladı, su ikinizi birden salladı.) Böyle de batmıyormuş insan.
+- Tamam, ders bitti, çıkalım. | -1 | Bitsin. Üşüdüm zaten. (Dişleri vuruyordu ama gözü koyda kaldı.) Yarın yalnız dizime kadar girerim, sen olmazsan.

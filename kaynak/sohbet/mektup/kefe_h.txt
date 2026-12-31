@@ -1,0 +1,8 @@
+sonra 2
+> Bugün size keçiyi yazıyorum. Bey pazardan süt için aldı, sütü yok. Keçi değil o, kadı. Sakalı var, herkese yukarıdan bakıyor, önüne ne koysan okuyup yutuyor.
+> Pazartesi beyin sarığını yedi, yarısını. Salı çarşafı. Çarşamba komşu Tatar gelini geldi, “bizde keçiye şarkı söylenir, uslanır” dedi. Söyledik, ikimiz, avluda, el çırparak. Keçi dinledi, sonra gelinin kuşağını yedi. Bey pencereden gülerken yarım sarığı düştü, onu da yedi.
+> Şimdi suçumu yazıyorum. Mektubunuz kuşağımdaydı, ucu dışarı çıkmış. Bir köşesini kopardı. Tam “sizi” diye başlayan yerden sonrası yok. Sizi ne? Sizi sordum mu, sizi üzdüm mü? İki gündür tamamlıyorum aklımda, her sefer başka bitiyor.
+> En son bitirdiğim hoşuma gitti. Yazmam. Keçiye baktım, o biliyor, geviş getiriyor.
+- “Sizi” dedikten sonra “özledim” vardı.|4|Keçiye sordum, başını salladı. Demek midesinde öyle tatlı bir şey varmış, ondan sonra iki gün hiçbir şey yemedi. Ben de az yedim.|f+
+- Keçinin adını ne koydunuz?|3|“Efendi” koyduk. Bey avluda “Efendi, gel” deyince geçen gün imam da döndü baktı. Şimdi alçak sesle çağırıyoruz.|c+
+- Mektupları kuşakta değil sandıkta tutun.|0|Sandığa koydum. Efendi sandığın kulpunu yedi. Doğru akıl verdiniz ama keçi okumamış onu.|u+

@@ -1,0 +1,63 @@
+# dert | 0 | Kapı yanındaki masa | 
+~ Dükkânda raf raf tepsi var. {ad} birini daha tutuyor, koyacak yer arıyor, sana dönüyor.
+> ALTMIŞ BİR! Altmış bir tepsi! Kimi evlendirsem düğünden sonra tepsi yolluyor. Bir kişi de çorap yollasa! Tutun şunu. Bekâr mısınız? Tutun, önce tutun!
+- Bekârım. Tepsiyi nereye koyayım? | 3 | Bekârsınız! Güzel! Yani mesleğim için güzel! Tepsiyi öbür tepsinin üstüne, o da öbürünün. Yavaş, dağ o, devrilir!
+- Satsanıza bunları. | 1 | Satamam! Her birinin arkasında kimin düğünü olduğu yazıyor. Şu mesela, kavgalı olanlar. Bakın, kenarı ezik.
+- Çok düğüne gidiyorsunuz, ne hoş. | 0 | Hoş, hoş… Hangi masada oturuyorum, onu sorun. Sorun! Tamam, sormayın, ben söyleyeceğim nasılsa.
+> Kapının yanındaki masada! Hep! Bir yanımda üşüyen dede, bir yanımda paltolar. Çalgı başlıyor, erkekler bana bakıyor, hemen kaçıyor. “Çöpçatanla dans eden evlenir” diye laf çıkarmışlar!
+- Evlenmekten korkan varmış demek. | 2 | Yirmi iki yaşında koca bir kasap, beni görünce masanın altına girdi! Oradan evlendirdim onu, masanın altından!
+- Ben kaçmam. Paltoları bir kenara koyun. | 4 | (Kalemi kulağının arkasından düştü.) Siz… bunu müşteri olarak mı… Paltoları mı… Hangi kenara? Ay, durun, ne diyordum!
+- Oturup seyretmek de keyiflidir. | -1 | Keyifli, evet. Dede de öyle diyor. Dede seksen bir yaşında ama, haberiniz olsun.
+~ Çarşının köşesinde bir kemancı çalmaya başladı. {ad} ayağıyla tempo tuttuğunu fark etti, durdurdu.
+> Bir de gülmeyin, ben dans bilmiyorum. Doksana yakın düğün! Seyrettim hep! Ayakları ezbere bilirim, sağ, sol, dön. Yalnız kendi ayaklarıma hiç söylemedim.
+- (Elini uzat.) Sağ, sol, dön. | 5 | Sağ… sol… (Döndü, etekleri tepsilere değdi, altmış bir tepsi birden yıkıldı.) DURMAYIN! Toplarız! Çalgı bitmeden toplanmaz!
+- İlk düğünde deneriz, tenhada bir köşede. | 3 | Düğünde tenha köşe olmaz, ben o köşelere hep iki kişi oturtmuş olurum! Neyse. Bulurum. Kendi işime de köşe bulurum!
+- Dedeyle başlayın, o sabırlıdır. | 2 | Dede mi! (Düşündü.) Dedenin gözü zaten dul Marya’da. Aa! DEDENİN GÖZÜ MARYA’DA! Kalemim nerede benim!
+
+# gun | 12 | Çatıcının provası | 
+~ {ad} seni kolundan tuttuğu gibi içeri aldı. İçeride, taburede, iri yarı bir çatı ustası terliyor.
+> Tam vaktinde! Bu usta altı kat yukarıda dans eder, bir kıza “günaydın” diyemez. Yarın kızla görüşecek, prova lazım. Oturun şuraya. Kız sizsiniz!
+- Hangi örtü bana yakışır? | 4 | MAVİ! (Başına bağladı, geri çekildi, bir kaşını kaldırdı.) Aman nazar değmesin. Bıyık biraz kalabalık ama gözler tamam.
+- Kız ben miyim? | 2 | Annem nezleli, komşunun kazı ısırıyor, geriye siz kaldınız. Dizlerinizi bitiştirin. Ayıp, kız böyle mi oturur!
+- Olmaz, tanıdık gören olur. | -2 | Görsün, belki size de talip çıkar! Çıkmaz, somurtanı kimse almaz. Peki, tabureyi kız yaparım, o somurtmuyor.
+> Usta, başla! Bak ne tatlı kız. (Usta sana baktı, yutkundu, “hava… kiremit” dedi.) Olmadı! Kıza kiremit denmez! Gözüne bak, bir güzel yerini söyle!
+- (İncecik sesle:) Kiremit ne renk, ustam? | 4 | (Usta gürledi: “Kırmızı! Yanağınız gibi!”) SÖYLEDİ! Duydunuz mu! Yanağınız da sahiden kızardı, çok iyi oynuyorsunuz!
+- Usta, bana değil {ad} hanıma bak da çalış. | 3 | (Usta döndü, “siz çok gürültülüsünüz” dedi.) Eh… Doğru söyledi! Kızmadım! Dürüstlük, yeşil mürekkep!
+- Bu adam iki günde öğrenmez. | -1 | Kunduracı da öğrenmez dediler, şimdi üç çocuğu var, üçü de geveze. Sabır, biraz sabır, iki gün çoktur bile!
+~ Usta sonunda iki cümle söyleyip sevinçle çıktı. Örtü hâlâ başında, {ad} çözmek için eğildi.
+> Kör düğüm olmuş, kıpırdamayın. (Burnu burnuna yakın, düğümle uğraşıyor.) Tuhaf. İnsan bir müşteriye bu kadar yaklaşınca kusur görür. Bakıyorum, bakıyorum…
+- Buldunuz mu bari bir tane? | 4 | Arıyorum! Acele ettirmeyin! (Düğüm çoktan çözülmüştü, ikiniz de gördünüz.) Sol kaşınız. Sağdakinden iyi. Kusur sayılır!
+- Düğümü bırakın, böyle iyi. | 4 | Örtüyle mi kalacaksınız? Ah. Yani… böyle. (Defterini ters tuttu, bir şeyler yazdı.) Yazdım. Ne yazdım, okuyamıyorum.
+- Ustadan ne kadar aldınız? | 1 | Çatıyı aktaracak, yağmur defterime damlıyor. Bir de tepsi getirir düğünden sonra. Altmış iki.
+
+# flort | 28 | Laf ettirme dersi | f b
+~ {ad} iki tabureyi karşılıklı koymuş, üç hokka dizmiş: yeşil, sarı, kırmızı. Sana bir kız arıyormuş hâlâ.
+> Siz sınıfta kalırsınız! Kıza ne diyeceksiniz, “iyi günler” mi? Çalışacağız. Şu iskemleye bir güzel söz söyleyin. İskemle nazlıdır, ona göre!
+- İskemle, bacakların ne düzgün. | 3 | Bacaktan başlanmaz, KIRMIZI! (Kendi eteğini bir çekiştirdi.) Yine de iskemle memnun oldu. Biri memnun oldu burada.
+- İskemleye değil size söylesem? | 4 | Bana mı? Prova için mi? Prova için olur! Prova için… (Kırmızı hokkaya sarı kalemi batırdı.) Buyurun, hazırım. Değilim. Buyurun!
+- Ben laf bilmem, gelen beni böyle alsın. | -1 | Böyle mi? Kapıdan girip durarak mı? Çatıcı bile kiremit dedi! Hiç değilse bir kiremit deyin!
+> Tamam, kız benim. (Oturdu, çenesini kaldırdı, tek gözünü açtı.) “Ay gibisiniz” demeyin, onu dokuz kişi dedi kızlara, aya bakan kalmadı. Bir gördüğünüzü söyleyin!
+- Çenenizde mürekkep var. Yeşil. | 5 | Yeşil iyi demek! (Silmeye davrandı, vazgeçti.) Durum şu: bu… bu iltifat değildi, ama ben niye oldu sandım? Duruyor mu hâlâ?
+- Konuşurken elleriniz sizden önce gidiyor. | 4 | GİTMİYOR! (İki eli havadaydı, dizine bastırdı, biri kaçtı.) Şuna bakın! Bir laf ettiniz, ellerimi idare edemez oldum!
+- Gözleriniz güzel. | 1 | Sarı. Düşünülecek. Güzel de, hangi güzel? Kedininki de güzel. Bir daha çalışın, vaktim var. Çok vaktim var!
+~ Üç hokka da kurudu. Kapıda iki müşteri bekliyor, {ad} içeriden sürgüyü çekti.
+> Sıra benim. Hoca da gösterecek, ayıp olmasın! (Sana eğildi, ağzını açtı, uzun bir süre hiç ses çıkmadı.) …Ay. Ben. Bu bende hiç olmaz!
+- Kiremit deyin, yeter. | 4 | (Bir kahkaha attı, alnı omzuna çarptı, orada kaldı.) Kiremit. Kiremit! Kıpkırmızı kiremit! Oh, çıktı işte!
+- Susunca da çok hoşsunuz. | 3 | Alışmayın! Yılda bir olur! Bugün oldu, kaçırmadınız! (Parmağını dudağına koydu, kendi kendini susturdu, gülüyordu.)
+- Müşteriler bekliyor, açın kapıyı. | -2 | Açıyorum. Doğru, iş iştir. (Sürgüyü ters çekti, bir daha çekti.) Buyurun içeri! Bugün yalnız bitişik sandalye kaldı!
+
+# nese | 45 | Tek eldivenler | 
+~ {ad} tezgâhın altından bir sepet çıkardı, etrafa bakıp önüne itti. İçi eldiven dolu, hepsi tek.
+> Yemin edin! Kimseye söylemek yok! Bunlar kaybolmadı. BEN ALDIM. Oğlandan sağı, kızdan solu. Sonra ikisine de “çarşıda tek eldiven bulunmuş, gidin sorun” diyorum. Aynı gün, aynı köşe!
+- Yani hırsızsınız! | 3 | HIRSIZ! Evet! Kırk eldiven, on bir düğün! Şehrin yargıcı beni assa, ipin iki ucunu iki bekâra tutturur, öyle giderim!
+- Ya köşede hiç konuşmazlarsa? | 3 | Oldu! İkisi yarım gün durmuş, konuşmamış, burunları donmuş. Aynı hekime gitmişler. HEKİMDE tanıştılar!
+- Bu biraz ayıp olmuyor mu? | 0 | Oluyor. Kışın daha ayıp oluyor. Ama papaz da eldivenini buldu geçen gün, yanında çöreğiyle. Ödeştik.
+> (Sepeti karıştırdı, birini hızla en alta soktu, üstüne oturdu.) Hepsi bu! Kalmadı! Ne bakıyorsunuz, sepet işte! Bakın, kuş geçti!
+- O benim eldivenim. | 4 | Hangi eldiven! …Şu mu? Aa! Nasıl girmiş! Sepet açgözlü bir sepet, önüne gelene ağzını açıyor!
+- Kuş nerede? Ben de bakayım. | 2 | Kuş uçtu. (Üstünde oturduğu şeyi biraz daha örttü.) Siz çok iyisiniz ya, insan size yalan söylerken terliyor.
+- Kaç gündür sizde? | 4 | Dokuz! Yani hiç! Yani dokuz gündür burada YOK! Of, ben bunu çok iyi yaparım başkalarına, bana ne oluyor!
+~ Eldivenini geri verdi. Avucunda ötekini de gördün: küçük, mavi, onun kendi solu.
+> Bu şey için… Sizi bir köşeye yollayacaktım. Bizim köşeye. Oraya kim gidecekti, onu yazmamıştım. (Mavi eldivenin parmağını içeri itti, dışarı çıkardı.) Hava da soğuktu.
+- Hangi köşe? Ben şimdi gidiyorum. | 5 | Şimdi mi! Kürkçünün önü! Durun, ben… ben sizden önce varmalıyım! (Koştu, döndü, sepeti eline tutuşturdu, yine koştu.)
+- Eldiveni sizde kalsın, elim üşümüyor. | 4 | (Eldiveni taktı, içinde eli kayboldu.) Kocaman! İki elim sığıyor. Üç sığar. Üçüncüsü… Neyse, müşteri geldi! Gelmedi!
+- Müşterilere kurduğunuz tuzağı bana da mı kurdunuz? | -1 | Tuzak mı? Köşe dedim ben, tuzak demedim! Alın eldiveninizi, ikisini de sağlam giyin, hava sert.

@@ -1,0 +1,8 @@
+sonra 1
+> Bugün ocaktan başka şeyden söz edeceğim. Fındıktan! Harman yerine serdik, bütün mahalle geldi. Kabuğunu dişiyle kıran var, taşla kıran var, bir de bizim bey var, avucunda sıkıp kırıyor, herkese gösteriyor. Üçüncüde parmağı şişti. Şimdi kaşığı sol eliyle tutuyor.
+> Çocuklar sepetin içine girdi, sepet yokuştan aşağı gitti. Arkasından ben, benim arkamdan keçi. Sepeti denize iki adım kala tuttum. Alkışladılar. Keçiyi alkışladılar, o önce varmış.
+> Bir kabuktan iki iç çıkarsa dilek tutulur bizde. Bana çıktı. Birini yedim. Ötekini bu mektuba sarıyorum, kocaman bir şey değil, bulamazsanız kâğıdı silkeleyin.
+> Dilek mi? Tuttum, evet. Yerseniz olurmuş. Ne tuttuğumu yazarsam bozulur, siz yine de çiğnerken bir düşünün.
+- Yedim. Yüzünüzü düşünerek çiğnedim.|4|Yediniz ha! Mektubunuzu okurken yağı taşırdım, ocak parladı, bir kaşım yarım şimdi. Dileğin yarısı oldu sayılır. Hangi yarısı, yazmam.|f+
+- Keçiye benden bir avuç fındık verin.|3|Verdim, elimi de yedi az kalsın. Artık kapının önünde yatıyor, kendini yarışçı sanıyor. Bey ona selam veriyor, bana vermeden.|c+
+- Fındık yolda kırılmış, ulak yemiş.|-1|Ulak mı? Ben o ulağa bir de peynir vermiştim yola! Dileğim şimdi bir ulağın midesinde. Allah onu size mektup taşımaktan yormasın.|u+

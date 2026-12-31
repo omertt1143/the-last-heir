@@ -1,0 +1,53 @@
+# sofra1 | 0 | Yirmi sekiz sandalye | sofra
+~ Viyana’da lordun sofrası. İki kont aynı sandalyenin arkasında duruyor. {ad} elinde küçük bir defterle yetişti.
+> Efendiler, bu sandalye ikinizin de değil, sandalye cilada. Siz sola, siz de sola. (Kontlar ayrıldı. Size döndü.) İkisi de “sol” duyunca kazandığını sanıyor. Yılda dokuz kez.
+- Ben hangi sıradayım, efendim? | 3 | On yedinci. Sağınızda sağır başpiskopos, solunuzda sütun. Rahat edersiniz. Tam karşınız… ortadaki şamdandan sonra benim.
+- Sandalye gerçekten cilada mıydı? | 3 | Bu sarayda on yıldır her tartışmalı sandalye cilada. Marangoz bayramlarda bana ciğer ezmesi yollar.
+- Bir sandalye için kavga olur mu? | -1 | 1531’de oldu, üç dikiş. Defterde kayıtlıdır. Buyurun, çorba yediyi çeyrek geçe.
+~ Çorba tam vaktinde geldi. Tam vaktinde kalktı. Kaşığın havada kaldı.
+> Yetişemediniz. İlk gelişte herkes aç kalkar. İpucu vereyim: kocam kaşığı bırakınca hepimizinki biter. Bugün aç, yani dört kaşık fazlanız var.
+- Siz kaç kaşık yiyebiliyorsunuz? | 4 | (Durdu, defterini yokladı, bulamadı.) Ben… uşaklara bakıyorum o sırada. Sorunuz programda yoktu.
+- Kaşığa değil, şamdanın arkasına bakıyordum. | 4 | Şamdan yerinden iki parmak kaymış. (Uşağa işaret etti, şamdan bir parmak daha kaydı.) Şimdi düzgün.
+- Aç misafir ayıptır bizim orada. | -2 | Bizim burada geç misafir ayıptır. İki ayıp yan yana oturur, sağlı sollu.
+
+# sofra2 | 20 | On yedinci çocuk | sofra
+~ Çocuklar iyi geceler demeye geldi. Boy sırasıyla dizildiler. {ad} başparmağıyla sayıyor, duruyor, baştan sayıyor.
+> On yedi. Bizde on altı var. (Sesini alçalttı.) Efendim, siz de sayar mısınız? Rica ederim, yüzünüzü bozmadan.
+- On yedi. Dokuzuncunun önlüğü unlu. | 4 | Fırıncının oğlu! Üç gündür Latince dersine giriyor demek. Öğretmen “en iyisi dokuzuncu” demişti.
+- On altı. Biri çok sevimli, iki kere saydınız. | 2 | Hesapta sevimli diye kalem yoktur. (Dudağının kenarı seğirdi.) Ama açarım bir gün.
+- Çocuklarınızı nasıl karıştırırsınız? | -3 | İsimleriyle, doğdukları saatle, kızamıklarıyla sayabilirim. Sayıyla değil. Size de iyi geceler.
+> Kocam görmedi daha. Görünce soracak: “Bu hangimize benziyor?” Geçen sefer elçinin cücesiydi, pasta verip yolladık. Şimdi ne yapayım? Siz tarafsız devletsiniz.
+- Pastasını yesin, Latincesini de bitirsin. | 4 | Karar: onaylandı. Yarından itibaren on yedi önlük. (Defteri kapattı, size baktı, sonra kapatmadığını sanıp bir daha kapattı.)
+- Ben de sıraya girsem, bana da bakar mısınız? | 4 | Boyunuza göre en sona düşersiniz. En sonuncunun yorganını ben örterim. (Kulağının arkasına bir kalem sıkıştırdı.) Usul böyle.
+- Mutfağa geri yollayın. | -1 | Dokuzuncu duydu, dudağı titredi. Cümlenizi tutanağa almıyorum, iyiliğinize.
+
+# gizli1 | 60 | Gündem maddeleri | gizli
+~ {ad} mumun altına bir kâğıt açtı. Numaralı. İlk satırın yanına bir çizik attı.
+> Bir: geliş. Oldu. İki: selamlaşma, kısa. Üç: hâl hatır. Dört… dördü boş bıraktım. Bir saat uğraştım, dörde yazacak kelimeyi bilemedim.
+- İkinciyi atlamayalım, kısa olmasın. | 4 | Kısa yazmıştım. (Kalemi kaptı, “kısa”nın üstünü çizdi, sonra kalemi elinizde unuttu.) Tadilat. Buyurun, selamlayın.
+- Dört numaraya “bakışma” yazın. | 4 | Süre? (Baktı. Sürenin yazılmadığını uzun zaman ikiniz de hatırlamadınız.) Taştı bu madde. Beşten çalarız.
+- Kâğıdı bırakın, içinizden geldiği gibi. | -1 | İçimden kâğıt geliyor. Rica ederim gülmeyin, onu bırakınca elim ne yapacağını şaşırıyor.
+> Beşinci madde benimle ilgili. Küçüklerden biri sordu: “Siz neyi seversiniz?” Ben de “program ne diyorsa” dedim. Çocuk gitti. Merdivende düşündüm. Üç gündür düşünüyorum. Renk bile bilmiyorum. Bir renk!
+- Şimdi seçelim. Mumun dibindeki mavi? | 4 | O mu? (Alevin dibine eğildi, uzun uzun.) O. Evet. Kayıt: mavi, küçük, sıcak. Bir tane oldu.
+- Koca saray kurdunuz, onu seviyorsunuz. | 1 | Merdiveni severim, itiraf edeyim. Boşken. Demek boş merdiveni seviyorum. Tuhaf bir hanım çıktı ortaya.
+- Meşgulsünüz, renk bekler. | -2 | Bekler. On beş yıldır bekleyenler listesi var bende, efendim. Kendimi listenin altına yeni yazdım.
+~ Uzakta kule saati vurdu. {ad} her vuruşta irkildi, sonuncuda kâğıdı ters çevirdi.
+> Altıncı madde “kalkış”. Şimdi olması gerekiyordu. Dakik kadınımdır, bilirsiniz. Bu sarayda takvimi bana bakıp düzeltirler.
+- Saat ileri gitmiş olabilir. | 4 | İleri mi? Usta geçen ay ayarladı. …Ustadır, yanılır. Bir çeyrek. İki çeyrek yanıldığı da olmuştur.
+- (Kâğıdı cebine koy.) Altıncı madde kayıp. | 4 | Resmî evrak! (Cebinize uzandı, eli kaldı orada, kalbinizin üstünde.) Düzenli atmıyor bu. Çok düzensiz. İyi.
+- Kapıya kadar geçireyim öyleyse. | 0 | Tam vaktinde. Kusursuz. Kusursuzluğa kızmak ilk defa başıma geliyor, onu da listeye yazarım.
+
+# gizli2 | 72 | Yedi çeşit selam | gizli
+~ {ad} kapının hizasında dimdik durdu, eteğini açtı, sana doğru ağır ağır eğildi.
+> Bu, üçüncü derece. Dük kardeşine yapılır. Yedi derecesi var, kapıdakine baş, krala yer. Size hangisini yapacağımı bulamadım, hepsini denedim aynada. Ayna yoruldu.
+- (Aynı derecede eğil.) Berabere mi? | 4 | Diziniz erken bükülüyor. (Dizinize eğilip düzeltti, kalkarken başınız başına değdi.) Bu da sekizinci derece. Yeni.
+- Eğilmeyin bana, dik durun. | 3 | Dik durunca göz göze geliniyor, derecelerin sebebi de o. Kazaları önlemek. …Bir kaza olsun.
+- Üçüncü derece az değil mi? | 1 | İtiraz makamı benim. İtiraz kaydedildi, reddedildi, bir de gülümsendi. Sonuncusu usulsüz.
+> Elimi yılda iki yüz kişi öper. Eldivenin üstünden, havadan, sıra sıra. Dün parmağımı kapıya sıkıştırdım, baş nedime önce hekimi, sonra tutanağı çağırdı. Kimse şöyle bir tutup “acıdı mı” demedi.
+- Acıdı mı? | 4 | (Eldivenini parmak parmak çekti. Tırnağı morarmıştı.) Acıdı. Çok acıdı. Merdivende gülümsüyordum, İspanyol dilinde.
+- (Eldivensiz elini avucuna al.) | 4 | (Geri çekmedi. Omuzları indi, sanki biri kordonunu çözmüştü.) Hangi derece bu? Söylemeyin. Kitabı kapalı kalsın.
+- Hekim çağırmaları doğru olmuş. | -2 | Doğruydu. Hekim de önce eğildi. Sonra parmağa baktı, dört kişinin arkasından.
+> Yanıma üç adımdan fazla sokulmak yasaktır, kuralı ben yazdım. Yaldızlı harfle asılı. Siz şu an… (Yere baktı, taşları saydı.) Yarım adımdasınız.
+- Yarım adım daha kaldı demek. | 4 | (Gözünü taştan kaldırdı.) O yarımı kural yazmıyor. Unutmuşum yazmayı. Dalgınlık. (Yarımı kendi yürüdü.)
+- Ceza nedir, öderim. | 3 | Avluda bir gece nöbet. Nöbeti de ben denetlerim. Yağmurda, pelerinle, tek başıma. İyi düşünün suçunuzu.
+- Kuraldır, geri çekileyim. | -1 | Üç adım. Tam ölçü. Benim kuralıma benden çok uyan birini bulmuşum, tebrik ederim ikimizi.

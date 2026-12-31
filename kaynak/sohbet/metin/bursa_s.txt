@@ -1,0 +1,61 @@
+# gun | 0 | On bir tavuk | 
+~ İkindi. {ad} elinde bir tas arpayla avluda duruyor, dudakları kıpırdıyor.
+> Sekiz, dokuz, on. On. (Bir daha baktı.) On bir olacaktı. Kümesi kapatamıyorum, ekmek de fırında. Boyun uzun, duvarın arkasına baksana.
+- (Duvara tırman, bak.) Burada! Damda! | 4 | Dam bizim değil, komşunun. Tavuk da bizim değilmiş gibi bakıyor. Sen kal orada, kımıldama, geliyorum.
+- Karanlıkta kendi döner o. | 0 | Dönmez. Geçen ay birini tilki aldı, on ikiydi. Ondan beri ben de içeri girmiyorum saymadan.
+- On tavuk da yeter sana. | -2 | Yeter tabii. On da yeter, dokuz da yeter. Öyle öyle kümes boşalır. Merdiveni tutar mısın?
+~ Kaçak tavuk bulundu, asmanın dibinde kabarmış duruyor.
+> Kanadından tutma, bağırır, mahalle toplanır. Göğsünün altından. Şöyle, iki elini aç, üstüne eğil. (Yanına çömeldi, ellerini tutup biçimini gösterdi, biraz uzun gösterdi.) Anladın mı?
+- Anlamadım, bir daha göster. | 4 | Anladın sen. (Bir daha gösterdi.) Tavuk da anladı, bak, yan yan kaçıyor. Üçümüz de anladık.
+- Tavuk tutmak değil bu, mücevher tutmak. | 2 | Günde bir yumurta veriyor. Mücevher ne veriyor? Ellerin sıcakmış, tavuk da onu sever zaten.
+- Ben iki haydut birden yakaladım, bu ne ki. | 1 | (Tavuk omzuna bastı, arkana atladı.) Haydutlar daha ağır demek. Tüyünü alayım ağzından.
+~ On birinci tavuk koltuğunda, öfkeyle söyleniyor. {ad} kümesin kapağını sürgüledi, ellerini önlüğüne sildi.
+> On bir. Oldu. Ekmek de yanmıştır biraz. Altı yanık, üstü güzel olur, bizim fırın öyle. İki kişilik böldüm sabahtan. Bir düşüneyim, niye iki kişilik böldüm acaba.
+- Yanık tarafı ben yerim. | 3 | Yarısını yersin, yarısını ben. Yanık da bölünür. Tabağın pencereden yana, kestane var önünde.
+- Belki geleceğimi biliyordun. | 4 | Bilmiyordum. Sekiz gündür iki kişilik bölüyorum, bugün tuttu. Kalanını tavuklar yedi, ondan semizler.
+- Tokum, yola çıkacağım. | -1 | Bir tanesini sarayım o zaman. Bez geri gelsin ama, takımı bozuluyor.
+
+# nese | 12 | Gıcırdayan tahta | 
+~ Odada yalnızdın. Döndün, {ad} bir karış arkanda, elinde tepsi. Ne kapı duydun ne ayak sesi.
+> Korkuttum. (Hiç gülmedi, ama gözü parladı.) Sarayda böyle yürünür. Topuk değmez, etek hışırdamaz. Bekçiyi öyle bayılttım bir kere, başucuna çorba koymuştum.
+- Ne zamandır arkamdaydın? | 3 | Bıyığını çekiştirip pencereye kaşını çattığından beri. Kime çattın bilmiyorum, cam çatladı sandım.
+- Bana da öğret. | 4 | Çizmeni çıkar. Çorabın delikmiş. Dursun, delikten ses çıkmaz.
+- Çıngırak tak bari boynuna. | 0 | Kediye taktım, kedi iki günde susturmayı öğrendi. Bana hiç takma.
+> Şu sofada on dört tahta var. Üçüncü gıcırdar, dokuzuncu ağlar, on birinciye komşu bile bağırır. Karşıya ses çıkarmadan geçersen tepsideki helva senin. Çıkarırsan bulaşık senin.
+- (Üçüncüyü atla, dokuzuncuya bas.) | 2 | Ağladı. Ben sana dokuz demiştim. Leğen sağda, küllü su yanında. Kolunu sıva, yavaş sıva.
+- Seni kucağıma alıp geçersem? | 4 | O zaman on dördü birden bağırır. (Düşündü.) Yarısına kadar gelse de insan bir şey öğrenir gerçi.
+- Helvaya zaten razıydım, uğraşmayayım. | -1 | Uğraşmadan yenen helva, düz helva. Al. Ben kendim geçerim, sen bakarsın.
+> (Eteğini iki parmağıyla tuttu, on dört tahtayı bir solukta geçti, tam önünde durdu. Çıt yok.) Oldu mu? Bir kusurum var, söyleyeyim. Durmayı öğretmediler. Hep fazla yakında duruyorum.
+- Kusur değil bu, sakın düzeltme. | 4 | Peki. (Gerilemedi. Altındaki on dördüncü tahta gıcırdadı.) Bu gıcırdamazdı. Yeni bir şey oldu buna.
+- Yüreğin gıcırdıyor, onu duydum. | 3 | O duyulur mu? (Elini göğsüne koydu, dinledi.) Duyulurmuş. Bunun üstünden nasıl atlanır, öğretmediler.
+- Güzel. Şimdi helvayı böl. | 1 | Böldüm bile, sen ayağıma bakarken. Büyük parça sende. Ayağıma çok baktın.
+
+# flort | 28 | Mendil düşürmek | f b
+> Sana bir iş soracağım. Çeşmede kadınlar anlattı, bir erkek beğenilince mendil düşürülürmüş. Dün düşürdüm senin önünde. Sonra yere bir şey düşmüş diye alıp katladım, cebime koydum. Doğru mu yaptım?
+- Bir daha düşür, ben alacağım. | 4 | Şimdi mi? Yer süpürülmüş, iyi. (Düşürdü. İkiniz de baktınız.) Al hadi. Temizdir, dün yıkadım.
+- Benim önümde mi? Bilerek mi? | 4 | Bilerek. Bilerek düşürdüm, alışkanlıkla aldım. Elim benden terbiyeli.
+- Çeşmedekilere kulak asma. | -1 | Asmıyorum. Su doldururken kulak açık kalıyor, kapağı yok. Mendili sandığa koyayım o zaman.
+> İkincisi göz süzmekmiş. Aynada denedim. (Gözünü yavaşça kıstı, başını eğdi, bir süre öyle durdu.) Nasıl oldu?
+- Uykun mu geldi? | 2 | Komşu da öyle dedi, yastık getirdi. Bırakayım bunu ben.
+- Düz bak. Sen düz bakınca yetiyor. | 5 | Düz mü? (Düz baktı. Uzunca.) Bu kolaymış. Bunu bütün gün yaparım, iş arasında da yaparım.
+- Bir gözünü kıs, ötekini açık tut. | 1 | (İkisini birden kapattı.) Olmuyor. Karanlık oldu. Sen orada mısın hâlâ?
+> Üçüncüsünü söylemediler, güldüler, su döktüler. Üçüncüsünü ben kendim düşündüm. (Yakanı düzeltti. Yakan düzgündü. Eli yakanda kaldı.) Bu mudur?
+- Budur. Ötekilere gerek bile yokmuş. | 4 | Onları da öğrendik, ziyan olmasın, arada yaparız. Şimdi düğmene bakıyorum. Gevşemiş. Dikerim. Üstündeyken dikerim.
+- (Elini tut, yakanda kalsın.) | 4 | Kazan taşacak. (Mutfaktan bir cızırtı geldi.) Taştı. Olsun, ocağı sabah silmemiştim zaten.
+- Yakam zaten düzgündü. | 0 | Biliyorum, ben sana kapıda baktım, düzgündü. Onu söylemeyecektin, dördüncü şey de buymuş demek.
+
+# dert | 45 | Kapıdaki hırka | 
+~ Kapının arkasında çivide eski bir erkek hırkası asılı. {ad} onu silkeledi, içinden bir güve uçtu.
+> Kocamındı. Seferden dönünce giyecekti. Her bahar silkeliyorum, her bahar biraz eksiliyor. Kolunun biri güvenin artık. Atamıyorum da, giyen de yok.
+- Nasıl adamdı? | 3 | Sessiz. Eve gelir, hırkayı giyer, “hah” derdi. Bir tek o “hah”ı hatırlıyorum iyice. Yüzü bir gün var, iki gün yok.
+- Lavanta koy, güve gelmez. | 2 | Koydum. Güve lavantayı da sevdi. Bizim mahallenin güvesi her şeyi yiyor, imamın cübbesinden belli.
+- At gitsin, yer tutuyor. | -3 | Bir çivi yer tutuyor. Evde otuz çivi var, yirmisi boş. (Hırkayı geri astı.) Dokunma.
+> Asıl derdim şu. Ona üzülmem lazım, ben hırkaya üzülüyorum. Üç yıl çorbasını koydum, tuzlu mu severdi, unuttum. Dün bunu düşünürken sana çorba koyuyordum. Seninkini biliyorum.
+- İkimize de yer var bu evde. | 4 | Var. Odalar geniş. (Hırkanın yakasını düzeltti.) O da çok yer kaplamazdı zaten, köşeye otururdu.
+- Tuzlu severdi de geç. | 1 | Belki. Bütün askerler tuzlu sever. Bir şey unutulunca yerine doğruya yakın bir şey konuyor demek.
+- Benimkini nasıl severmişim? | 3 | Az tuzlu, bol ekmekli. İlk kaşıkta yanarsın, belli etmezsin. Gözün yaşarır. Ben de o sıra başka yere bakarım.
+~ Hırkayı kucağına aldı, sağlam kolunu ölçer gibi uzattı, sonra senin koluna baktı.
+> Sağlam yerinden bir yastık çıkar. İçine tavuk tüyü korum, tüyüm çok. Pencerenin önüne koyarım, oraya kim oturursa. (Dikiş kutusunu açtı.) Sen oturuyorsun oraya. Şimdi fark ettim.
+- Otururum. “Hah” da derim oturunca. | 5 | (İğneye ipliği geçiremedi, bir daha denedi.) De. Ama kendi sesinle de. O seninki olur.
+- Yanına bir çivi de bana ver, hırkam var. | 4 | Yirmisi boş dedim ya. Kapıya yakın olanı al. Yok, uzak olanı al, çıkarken geç bulasın.
+- Bana uğursuz gelir ölü yastığı. | -2 | Ölünün değil, güvenin yastığı. Peki. Sana hasır korum, tüysüz.

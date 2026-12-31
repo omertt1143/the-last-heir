@@ -1,0 +1,63 @@
+# gun | 0 | Ağaçta kalkılmaz | 
+~ Sarayın ceviz ağacının altında bir çift işlemeli pabuç, yan yana, özenle konmuştu. Sahibi yukarıda, ince dalın ucundaydı.
+> Hoş geldiniz. İnemiyorum, yani inebilirim, istemiyorum. Odaya her büyük girdiğinde ayağa kalkarım, âdetim böyle. Bu sabah on yedi kere kalktım. Ağaçta kalkılmaz, düşersin. Buldum yerimi.
+- Ben de çıkayım, siz kalkmazsınız. | 4 | Kalkmam. (Yanındaki dalı eliyle yokladı.) Şu dal sizi çeker. Şu çekmez. Şuna bastınız. Kalın olanı, sağdaki, hah.
+- Aşağıda örtü tutayım mı? | 3 | Tutun, dört ucundan. Yalnız üç uşak da denedi, kafasına ceviz gelen gitti. Dağda örtüyü tutan şikâyet etmez.
+- Saray kızı ağaca çıkar mı? | -2 | Çıkmazmış. Üç kişi söyledi, siz dördüncüsünüz. Dal kalabalık oldu, aşağıda durun.
+> Uzun sırıkla vuruyorlardı ağaca, küser. Dalı sallayacaksınız, omzunuzla, bir ahbabı dürter gibi. (Salladı, avluya dolu gibi ceviz yağdı. Aşağıdan bir ses “yetişin” diye bağırdı.) Bir vezirdi galiba.
+- Özür dileyelim mi? | 1 | Dağda özür odunla dilenir. Adama şimdi odun atarsam yanlış anlar. Bir sepet ceviz yollarım, kırığından.
+- Bir daha sallayın, ben de dürterim. | 4 | Birlikte o zaman. (Omuzlar aynı dala dayandı, dal sallandı, siz de.) Ağacı dürtüyoruz. Bana değdiğiniz yer ağaç değil, onu da söyleyeyim.
+- Yeter, bütün saray toplanacak. | 0 | Toplansın, ceviz bol. Belki biri de oturur altına, ayakkabısını çıkarır.
+~ İnmek için son dala oturdu, çıplak ayağını sallandırdı. Yer iki adam boyu aşağıdaydı, atlayacağı belliydi.
+> Dağda aşağıda bekleyen, kollarını açar, sesini çıkarmaz. Burada “aman hanımım” diye bağırıyorlar, ayağım şaşıyor. Siz hangisisiniz, göreyim. (Eteğini topladı, gözünü sana dikti.)
+- (Kollarını aç, hiç konuşma.) | 5 | (Atladı. Yere bastı, yine de kollarının içinde durdu.) Yakalamanıza lüzum yokmuş. Ben de fark ettim. Biraz geç.
+- Aman hanımım! | 2 | (Dalda kaldı, gülmemek için yanağını ısırdı.) Bilerek yaptınız. Sesiniz de tam kâhya kadın. Bir daha yapın, sonra atlayacağım.
+- Pabuçlarınızı tutayım bari. | 3 | Onları kimse tutmaz, sıkarlar. Siz tutarsanız iyi anlaşırlar belki. Ben gelene kadar biraz genişletin.
+
+# nese | 12 | Mermerin iyi yanı | 
+~ Geceydi, sarayın uzun sofası bomboştu. {ad} ucunda durmuş, elinde ipek bir yastık, ayağında kalın yün çorapla karanlığı dinliyordu.
+> Sessiz. Nöbetçi şimdi öteki avluda, bir ilahi boyu dönmez. Dağda kışın dereye post atar kayardık. Burada buz yok diye üzülmüştüm. Sonra mermeri cilalarken gördüm. (Yastığı yere koydu.) Oturun arkama.
+- (Otur, beline tutun.) | 4 | Sıkı tutun. Daha sıkı. Kaymayla ilgisi yok, daha iyi oluyor böyle. (Ayağıyla duvarı itti, sofa uçtu.)
+- Önce siz kayın, bir göreyim. | 2 | Gördünüz mü? (Karanlıktan bir “küt” geldi.) Şamdan. Yerini değiştirmişler. İyiyim. Şamdan da iyi.
+- Birisi görürse ne deriz? | 0 | Yastık taşıyoruz deriz. Yalan değil. Biraz hızlı taşıyoruz.
+~ Sofanın sonunda perdeye dolanıp durdunuz. {ad} perdenin içinde, elini ağzına bastırmış, sarsıla sarsıla gülüyordu.
+> Dün annem yakaladı beni. Yastığın üstünde, tam önünde durdum. Hemen ayağa kalktım tabii, büyük girdi. O da baktı, baktı, “soldaki sofa daha uzundur” dedi. Gitti. Annem! Demek o da biliyor uzunluğunu!
+- Bir gece onu da çağırın. | 4 | Çağırmadım, yastığı kapısına koydum. Sabah yastık benim kapımdaydı. Bir köşesi yırtılmış. Hızlı kaymış.
+- Soldaki sofa nerede, gidelim. | 4 | Orada mermer eğimli. Duramazsınız, ancak birine çarpınca durursunuz. Önden siz gidin, ben çarpacak birini isterim.
+- Hanım hanımcık durun biraz. | -2 | Duruyorum bütün gün. Geceye kadar ne biriktiyse mermere bırakıyorum. Siz perdeden çıkın, nöbetçi saraylı birini görsün.
+> Bir şey deneyeceğim, dağda karşılıklı oynardık. Ayakta, çorapla. Siz oradan gelin, ben buradan, tam ortada durulur, değmeden. Değen kaybeder. (Karşı uca yürüdü, sesi uzaktan geldi.) Hazırım!
+- (Kay, durma, çarp.) | 4 | (Burun buruna, ikiniz de yerde.) Kaybettiniz. Ben de durabilirdim, durmadım. İkimiz de kaybettik. Kazanan yok, bir daha.
+- (Tam bir karış kala dur.) | 4 | Durdunuz. (Nefesi çenende, kımıldamıyor.) Çok güzel durdunuz. Bu oyunun kötü yanı da bu, iyi oynayınca hiçbir şey olmuyor.
+- Çorabım delik, ben geçeyim. | 0 | Delik çorap tutar, haklısınız. Verin yarın yamarım. Dağ yaması, içi kalın olur, kaymaz ama.
+
+# flort | 28 | Laf oturması | f b
+~ Seni bir odaya aldı. Köşede kulağı ağır işiten ihtiyar bir dadı çorap örüyordu. {ad} karşına, dizleri bitişik, dimdik oturdu.
+> Dağda bir âdet var. Delikanlı ile kız herkesin önünde oturur, birbirine takılır, laf atar. Ayıp değildir. Dokunmak yok, küsmek yok, cevapsız kalan kaybeder. Çok ciddi bir iştir. Ben başlıyorum. (Boğazını temizledi.) Kulaklarınız büyük.
+- Sizi üç dağ öteden duymak için. | 5 | (Ağzını açtı, kapadı, dadıya baktı, dadıdan yardım gelmedi.) Bu… Bir puan. Güzelmiş. Duydunuz mu bari ne dedim üç dağ öteden?
+- Sizin de gözünüz büyük, hep bende. | 4 | Kulağa bakıyordum. Büyük ya, insanın gözü takılıyor. (Göz kapaklarını indirdi, altından yine baktı.) Şimdi buruna bakıyorum.
+- Kulaklarım mı? Ayıp oluyor ama. | -1 | Küsmek yok dedim. Küstünüz. Dadı da duysaydı ilmek kaçırırdı.
+> Sıra yine bende. Dağda yirmi delikanlı oturdu karşıma. Birine “atınız sizden akıllı” dedim, hâlâ atına danışırmış. Size kolay olsun diye yumuşak söylüyorum: Siz kapıdan girince bu oda daralıyor.
+- Daralsın, yaklaşırız. | 4 | (Minderi bir parmak öne kaydı, dizi hiç oynamadı sanki.) Oda daraldı, ben oturuyorum. Âdet duvarlara karışmaz.
+- Çıkıp bir daha gireyim mi? | 3 | Girin, girin, ben bir hazırlanayım. (Çıktın, girdin. Yanağını elleriyle serinletiyordu.) Yine daraldı. Sahi. Sınadık.
+- Yirmi delikanlı mı? Çokmuş. | 1 | Saydınız demek. (Dudağı kıvrıldı.) On dokuzu kapıdan çıkarken gülüyordu, biri ağlıyordu. Siz hangisi olacaksınız?
+~ Dadının şişleri durdu, uyumuştu. {ad} dönüp baktı, sonra sana döndü. Eli minderin kenarında, elinin bir serçe parmağı ötesindeydi.
+> Gözcü uyuyunca oturma biter. Âdet böyle, kalkmam gerekir. (Kalkmadı.) Bir şey var. Dokunmak yok dedim ama kol ucu sayılmaz. Kol ucu bezdir. (Yeninin ucunu iki parmağıyla tuttu.) Bez tutuyorum ben şimdi.
+- (Sen de onun yeninin ucunu tut.) | 4 | İki bez. (Kumaşı parmağına doladı, bir tur daha doladı, eli sonunda eline geldi.) Kısaymış bu bez. Sarayda her şeyi kısa kesiyorlar.
+- Dadıyı uyandırmayalım, yavaş konuşalım. | 4 | (Fısıldadı.) Zaten duymaz ki. (Yine de kulağına eğildi.) Bir laf daha kaldı, onu gözcüsüz söylemek yasak. İçimde kaldı. Kabarıyor.
+- Kim kazandı şimdi? | 1 | Kazanan sorarsa kaybeder. Kural mı bu? Şimdi koydum. Oturun, bir el daha, dadıya da şerbet getireyim, uyumasın. Uyusun.
+
+# dert | 45 | Gül yağı | 
+~ Kapısını açtığında ellerini arkasına sakladı. Pencerenin kenarındaki taş duvarda taze sürtünme izleri vardı, taşın tozu eteğindeydi.
+> Her gece iki kadın geliyor, ellerime gül yağı sürüyor, bir de ipek eldiven geçiriyor. “Yumuşasın” diye. Yumuşuyor. (Avuçlarını açtı, ortası pembe pembe soyulmuştu.) Ben de sabah duvara sürüyorum. Duvar da yumuşak, saray taşı.
+- (Avucunu al, üfle.) | 4 | Acımıyor. (Üflemeni bekledi, elini geri istemedi.) Birazcık acıyor desem devam eder misiniz? Acıyor.
+- Neden istiyorsunuz sert kalsın? | 3 | Şurası keçi ipiydi. Şurası balta. Şu, kar küreği. Bir kış okur gibi okurdum avucumu. Şimdi bomboş, birinin eli gibi.
+- Yumuşak el güzeldir, bırakın sürsünler. | -2 | Güzeldir. Yastık da güzeldir. (Eldivenlerini giydi, sana bir şey ikram etti, tabak elinden kaydı.) İpek tutmuyor işte.
+> Dün gizlice ahıra gittim. Çocuğun elinden yabayı aldım, on kere salladım, on birincide su topladı elim. On! Dağda bir ahırı bitirir, öğlene türkü söylerdim. Seyis çocuk “hanımım, ben yaparım” dedi. Bana acıdı. Dokuz yaşında.
+- Yarın on bir kere sallarsınız. | 4 | On bir. Sonra on iki. (Parmağıyla dizine saydı.) Bir ayda ahırın yarısı eder. Siz saymaya gelin, ben hile yaparım yoksa.
+- Eldivenleri keçiye giydirelim. | 4 | (Bir “pıh” çıktı ağzından, kendi de beklemiyordu.) Sığar mı? İki parmak fazla gelir. Bana bir keçi bulun, siz de tanık olun.
+- Artık buna lüzum yok ki, saraydasınız. | -1 | Lüzum yok. Bana da öyle dediler, bohçamdaki baltayı alırken. Kapı kolu tutacakmışım bundan sonra.
+~ Akşam olunca iki kadın kapıyı vurdu, ellerinde yağ şişesi. {ad} bir sana baktı, bir kapıya, şişeyi alıp onları geri yolladı.
+> Bu gece yağ sizde kalsın. Ama parmak uçlarıma sürün yalnız, avucuma değil. (Elini uzattı, avucunu yarı yumdu.) Orada bir tane kaldı, küçücük, şuracıkta. Bıçak sapından. Onu bırakın, o benimle gelsin nereye gidersem.
+- (Yağı sür, o nasırın çevresinden dolaş.) | 4 | Yolu biliyorsunuz artık. (Parmakları gevşedi, avucu kendi kendine açıldı.) İki kadın bu işi çabuk bitiriyordu. Siz uzun tutun.
+- Benim de nasırım var, bakın. | 5 | (Avucunu avucuna yasladı, ikisini birbirine uydurur gibi kaydırdı.) Sizinki de sapmış. Kılıç mı? Benimki bıçak. Komşu olmuşlar.
+- Bir gün o da geçer, üzülmeyin. | 0 | Geçmesin diye uğraşıyorum zaten. Şişeyi verin, kapağını sıkı kapatın, gül kokusu dağda sinek çeker.

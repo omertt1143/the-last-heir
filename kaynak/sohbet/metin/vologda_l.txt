@@ -1,0 +1,63 @@
+# gun | 0 | Yüksük | 
+~ Konağın mutfağında uzun masa, üstünde kırk börek. {ad} birini kulağına tutmuş sallıyor.
+> GİRME! Yok, gir! Kapıyı kapat! Kırk börek yaptım, annemin misafirleri geliyor, yüksüğüm birinin içinde! Gümüş! Hangisinde bilmiyorum! Papazın karısının üç dişi var, birini benim yüzümden kaybedemez!
+- Hepsini tek tek yiyelim, buluruz. | 4 | KIRKINI MI? (Baktı, sana baktı.) Sen yirmi, ben yirmi! Yavaş ısır! Lahanalılar solda, ölürsek sağdakilerden ölelim!
+- Dikiş yüksüğü hamurda ne arıyor? | 3 | Hamuru onunla kesiyorum, küçük küçük yuvarlak, süs! Annem “hanım eli değsin” dedi. Değdi! Eldivenini de bıraktı!
+- Annene söyle, bir özür dile, biter. | -1 | Söylersem ayılır bayılır, ayılınca da konuşur! Geçen sefer bir hafta tuz istedi benden, o kadar, “tuz”!
+> Ağır olan odur! Ellerini aç. (Avuçlarına birer börek koydu, bileklerinden tutup tarttı.) Hangisi ağır? Düşün! Senin ellerin terazi şimdi, kıpırdatma, ay ne sıcak elin… BÖREK sıcak!
+- Sol ağır. Elini çekersen şaşırırım. | 4 | Çekmem! (Çekmedi. Kıkırdamaya başladı, dört el birden titredi, börekler de.) Böyle tartılmaz! Ama dursun!
+- İkisi bir. Sırayla hepsini tartalım. | 3 | Sıra! Düzen! Sen çok akıllısın! (İki börek kaldırdı, birini yere düşürdü.) Bu tık demedi. Eledim! Köpek de eledi!
+- Ortadan yarıp baksak ya hepsine. | 0 | Kırk yarık börek! Annem “bunlara ne oldu” der, “merak ettim” mi diyeyim? …Üçünü yarayım. Beşini.
+~ Avluda kızak çanları. Misafirler indi. Masada yedi börek, unlu iki yüz kaldı.
+> Geldiler! Yetişmedi! Yedisini tepsiye dizeceğim, sen de misafir say kendini, papazın karısı hangisine uzanırsa ondan önce davran! Beni kurtar! Yüzünde un var, dokunma, yakışmış!
+- Yedisini de ben kaparım, gözün arkada kalmasın. | 4 | Rezil olursun! (Ellerini çırptı.) Benim için obur olacak! (Sonradan gördün: yüksük baştan beri öteki elinin parmağındaydı.)
+- Senin yüzündeki un da yakışmış. | 4 | Neresinde? (Sildi, çoğalttı.) Tepsi! Kapı! Annem! (Parmağındaki yüksüğü o zaman gördü, tepsinin arkasına çöküp katıla katıla güldü.)
+- Ben arka kapıdan çıkayım en iyisi. | -2 | KAÇAK! (Tepsiyi kaptı.) Tamam, git, git! Papazın karısının dişini mezarına… (Parmağına baktı.) Aa. Yüksük. Geri gel?
+
+# nese | 12 | Kardan babam | 
+~ Konağın avlusunda, babasının eski kürküyle kalpağını giymiş bir kardan adam. {ad} odun yığınının ardından seni çağırıyor.
+> Eğil! Şişt! Bak şimdi, kâhya geliyor. Sabah geçerken buna selam verdi! Dün hesap okudu! Baştan sona! “Uygun mudur beyim” dedi, bekledi, “uygundur” deyip gitti! Babam bu kış hiç bu kadar iyi yönetmemişti!
+- Ağzına bir pipo soksak, tam olurdu. | 0 | Pipo ne? Çalgı mı? Yok, bırak, ağzı az dişli olsun, babamın gülüşü öyle! Sus sus, geldi!
+- Sakalını kim yaptı? Pek asil durmuş. | 4 | Ben! Süpürgeden! (Gururdan yığından bir odun devirdi.) Süpürgeci kadın arıyor, konağı üç kere dolaştı, karşısında durup “beyim gördünüz mü” dedi!
+- Baban görürse kıyamet kopar. | 2 | Gördü! Yanına gitti, göbeğini ölçtü, “bu kadar yok” dedi! Şimdi her sabah gelip ikisi yan yana duruyor, kimin iyi göründüğünü soruyor!
+> KONUŞTURALIM! Ben kalın ses yapamıyorum, sen yaparsın! Yığının arkasından söyle! Kâhya geçince “herkese ikişer ballı çörek” de! (Eliyle ağzını tuttu, sonra senin ağzını tuttu.) Şimdi değil! Şimdi değil!
+- (Elinin arkasından) “Çörek! Hemen!” | 4 | AVUCUM GIDIKLANDI! (Kâhya durdu, şapkasını çıkardı, mutfağa koştu.) Koştu! KOŞTU! Sen beyliğe doğmuşsun!
+- Çörek az, “kızıma bir at” diyeyim. | 4 | Ben atı olan kızım, çöreği olmayan! (Yine de kolunu koluna doladı.) Ama düşündün. Kardan bile olsa bana at aldın!
+- Adamla böyle eğlenmek ayıp değil mi? | -2 | Ayıp mı? (Yüzü düştü, düşünceye daldı.) Ona da bir çörek ayıracaktım. İki! …Söylerim akşama. Güler o. Güler, değil mi?
+~ Akşama doğru güneş vurdu. Kardan adamın burnu düştü, bir kolu eğildi.
+> Eriyor! Babam eriyor! Dur, kolunu tut! (İkiniz iki koluna girdiniz, kardan adam aranızda kaldı.) Bakma öyle üstünden. Babam aramızda. Uygunsuz!
+- Beyim, kızınızla yürümeme izin var mı? | 5 | (Kürkün arkasına saklandı, kalın sesle:) “UYGUNDUR.” (Kendi sesiyle:) Duydun mu! Dedi! Kâhyaya yazdıracağım!
+- Göbeğine kar ekleyelim, bir gün daha dursun. | 3 | Göbekten başlayalım, orası en kolayı! (Avuç avuç kar taşıdı, yarısını senin yakana koydu.) Elim kaydı! İki kere!
+- Bırak erisin, yenisini yaparsın. | -1 | Ama bu kadar iyi olmaz! Bu dinliyordu! (Kalpağını çıkarıp koltuğunun altına aldı.) Kürkü sen taşı bari, ıslak.
+
+# dert | 28 | Yanlış yerde | 
+~ {ad} evin arka merdivenine oturmuş, ağzına mendil tıkamış. Ağlıyor sandın, omuzları gülüyor.
+> Gülmüyorum! Gülüyorum ama gülmüyorum! Halamın kocası öldü, evde yas var, ben içeride duramadım! Üzülünce böyle oluyor bende, korkunca da! Halam bir baktı ki… Kapıyı gösterdi bana. Kapıyı!
+- Gel, burada istediğin kadar gül. | 4 | (Mendili çıkardı, güldü, güldü, sonra ses değişti, gözünü koluna sildi.) Bak. Şimdi doğrusu geldi. Geç geliyor bu, hep arkadan!
+- Halan kızmamıştır, acıdandır o. | 2 | Kızdı, kızdı! “Senin yüreğin yok mu” dedi. Var! Bir tane var! Yanlış yere bağlamışlar, bir ipi çekince öteki oynuyor!
+- Aklına kötü bir şey getir, durur. | -2 | KÖTÜSÜ BU ZATEN! (Yine tuttu, iki büklüm oldu.) Bak ne yaptın! Kötüsünü düşündüm!
+> Eniştem iyi adamdı, biliyor musun, cebinde bana hep kabak çekirdeği taşırdı, kendi çocuklarına söylemezdi. Bir tek ben ağlamamışım evde. Yarın yemeği var, “gelme” dediler. Gelme! Beni!
+- Çekirdeği anlat onlara. Yeter o. | 4 | Çocukları bilmiyor ki! (Birden doğruldu.) …BİLMİYORLAR! Cebine bakarlarsa bulurlar, benim payım vardı orada! Gidip söyleyeceğim!
+- Yarın kapıda ben de dururum seninle. | 4 | Durur musun? Tutarsa, kolumu sık. İyice! (Kolunu uzattı.) Dene. Daha sıkı. …Hah. Bunda gülmem. Bunda başka bir şey oluyor.
+- Dedikleri gibi yap, bir süre gitme. | 0 | Belki. (Mendili katladı, açtı.) Eniştem “bizim güleç nerede” derdi ama. Boş duracak yerim. Görecekler boşluğu.
+~ Karanlık bastı. İçeriden ilahi sesi geliyor. {ad} iki basamak aşağı, senin yanına kaydı.
+> Bir şey diyeceğim, sakın yanlış anlama! Seni görünce de geliyor bu gülme! Sahiden! Kapıdan girince başlıyor, dudağımı ısırıyorum! Komik olduğundan değil! Yani komiksin de. Ondan değil!
+- Üzülünce, korkunca… Ben hangisiyim? | 5 | Korkunca! (Söyledi, ağzını kapattı.) Kötü korku değil! Kızak tepeden bırakılmadan önceki! …Sormasaydın! Sordun işte, iyi ettin!
+- Isırma dudağını, bırak gülsün. | 4 | (Bıraktı. Küçücük bir şey çıktı, kahkaha bile değildi, yanağını omzuna sakladı.) Bu kadarmış. Bu kadarcık şeyi mi tutuyormuşum!
+- Halanın yanında bana bakma o zaman. | 1 | Bakmam! Tavana bakarım! Tavanda da leke var, sana benziyor, geçen pazar fark ettim! OF!
+
+# flort | 45 | Atsız kızak | f b
+~ Kızaklık. {ad} atı koşulmamış büyük kızağa kurulmuş, kürke sarınmış, elinde dizgin, ucu boşta.
+> Bin! Çabuk! Kaçıyorum! …Prova yapıyorum yani, at yok, at yukarıda uyuyor. Annem görücülerle içeride. Ben burada dördüncü köye vardım! Bin hadi, üşüyor yolcular!
+- (Kürkün altına gir.) Nereye kadar? | 4 | Denize kadar! (Dizini dizinin yanında buldu, dizgini şaklattı.) Çok hızlı gidiyoruz! Kalbim ondan böyle! HIZDAN!
+- Arabacı parasını peşin alır mı? | 3 | Peşin! Bir iltifat! Bozuk olmasın, tam olsun! (Avucunu açtı, bekledi, bekleyince yüzü al al oldu.) Yarısını da veresiye yazarım!
+- At yoksa kaçılmaz, üşüteceksin. | -2 | Var say! Bir saniye! VAR SAY! (Kürkü çenesine çekti.) Kaçarken bile biri “üstünü ört” diyor bana. Örttüm!
+> Şimdi orman. Karanlık. Sağda kurt var! (Koluna yapıştı.) Korkma! Sen korkma! Uydurdum kurdu ama kendim inandım, sesini de duydum! …O köpekmiş. Bizim köpek. Kolunu bırakmıyorum yine de, orman uzun.
+- Orman hiç bitmesin, ben yolu bilirim. | 4 | Bilirsen biter! Bilme! Kaybol! (Fısıldadı.) Şu ağacı üçüncü kez geçiyoruz, gördün mü? Ne güzel kaybolduk!
+- Kurtlara böreğini at, kurtulalım. | 3 | BÖREĞİM VARDI! (Cebinden ezik bir börek çıkardı, böldü, büyüğünü sana verdi.) Kurda yok. Kurt aç kalsın, o uydurma.
+- İçeriden seslerini duyuyorum, dönelim mi? | 0 | Duymuyorsun! Rüzgâr o! (Dinledi.) …Annem o. Duymuyorum yine de. Sen de duyma. Bir köy daha!
+~ Kapının altından mum ışığı sızdı, geçti. İkiniz de kürkün altında soluğunuzu tuttunuz.
+> Gittiler. (Çıkmadı.) Vardık ama biz, biliyor musun? Durdu kızak. Ben hep varınca ne yapacağımı düşünmeden kaçıyorum. Şimdi burun buruna kaldık, bende laf bitti, bir şey yap, güleceğim yoksa!
+- (Gülmeden önce öp.) | 5 | (Gülmedi. Dizgin elinden kaydı. Sonra çok ciddi bir sesle:) Dönüş yolu da var. Dönüş aynı yol. Uzun. Hadi!
+- Gül. Ben o sesi duymaya geldim. | 4 | (Güldü, alnını göğsüne gömdü, gülüşü gömleğinin içinde kaldı.) Kürkün altında gülünce sıcak oluyormuş! Bir daha söylesene!
+- Varınca inilir. İnelim, soğudu. | -3 | İnilir! Tabii! (İnerken eteğine bastı, kızaktan yuvarlandı.) İNDİM! Yolculuk bitti! Bahşiş istemem!

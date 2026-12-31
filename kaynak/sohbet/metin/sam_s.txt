@@ -1,0 +1,64 @@
+# gun | 0 | Safranın hilesi | 
+~ Baharatçı dükkânı. {ad} tezgâha iki tas su koymuş. Karşısında gezgin bir satıcı var, kesesini okşuyor.
+> Sen de dur, iki göz daha olsun. Bu adam safranın dirhemini üç akçeye veriyor. Üç akçeye safranın çuvalını bile vermezler. Onun için soruyorum: bu neyin nesi?
+- Belki malı çalıntıdır. | 2 | O zaman dört derdi. Çalıntının fiyatı belli, çarşının yarısı. Üç, çok daha kötü bir sayı.
+- Ucuzsa al, sevap olsun. | -2 | Kime sevap? Geçen yıl annem ucuz diye tarçın almış, içinden kapı tahtası çıktı. Zerde yedik, dilimizi kıymık aldı.
+- Suya at, görelim. | 4 | (Sana ilk defa dikkatlice baktı.) Biliyorsun demek. Kim öğretti? Sonra söylersin. Tası tut, dökülmesin.
+~ İki tutamı iki tasa bıraktı. Birinin suyu anında kıpkırmızı oldu. Ötekinde hiçbir şey olmadı.
+> Al işte. Çabuk boyayan sahte, aspir o, hem de boyalı. Hakikisi nazlanır. Önce hiçbir şey vermez, insan boşa para verdim sanır. Bir zaman bekleyeceksin. (Satıcı kesesini toplayıp yok oldu.) Kapıyı da çarptı.
+- Bekleyelim öyleyse, acelem yok. | 4 | Müşteri beklemez. Sen müşteri değil misin? (Bir iskemle itti sana.) Oturma ücreti yok. Söyleyeyim dedim, bazısı soruyor.
+- Güzel laf edenler de öyle midir? | 3 | Evet! Geçende bir tüccar kapıdan girdi, “gözleriniz yakut” dedi. Kıpkırmızı oldu su, hemen. Yakut da kırmızı, göz mü olur.
+- Bu iş uzun sürer, ben çarşıya çıkayım. | -1 | Çık. İki tane bakır tas daha lazım, yanındaki dükkânda on bir akçe, dokuza verir. (Taslara baktı.) Kaçıracaksın ama.
+~ Bir zaman sonra ikinci tasın dibinden ince, altın sarısı bir iplik yükseldi. Başlarınız tasın üstünde birleşti.
+> Geldi. Bak, bak, dibinden. (Fısıldıyordu, tas ürkecekmiş gibi.) Her sefer aynı şey oluyor, her sefer bakıyorum. Yirmi yıldır. Annem “kızım su bu” diyor.
+- (Tasa değil, ona bak.) Güzelmiş. | 4 | Çok g… (Başını kaldırdı, burnun burnuna yakındı.) Tasa bakacaktın. Tas burada. Aşağıda.
+- Ben de yavaş renk veririm. | 4 | Verir misin? (Tasa baktı, sana baktı.) Hiçbir şey olmuyor gibi duruyordun demin. Dibinde bir sarı var ama, şimdi gördüm.
+- Kaç akçelik su oldu bu? | 1 | İki buçuk. Zerdeye koyacağım, ziyan olmaz. Gelirsen bir tabak yersin, yarım akçelik düşer sana.
+
+# nese | 12 | İnsan tozları | 
+~ Rafların arkasında gizli bir raf daha var. {ad} seni oraya soktu, perdeyi çekti. Kırk küçük kavanoz, hepsinin boynunda bir yafta.
+> Kimseye göstermem bunu. Müşterilerin karışımını yapıyorum, kendi huylarına göre. Bak, bu Kadı Efendi. Kuru zencefil, az kekik, çok tuz. Bu da annem: tarçın, tarçın, bir yerden sonra acı biber. Kokla.
+- (Annesini kokla.) | 4 | Dikkat, arkadan gelir. (Hapşırdın.) İşte! Hep öyle yapar! Reçel verir, tam yerken “niye evlenmedin” der.
+- Kadı duyarsa ne olur? | 3 | Duymadı da yedi. Kendi kendini yahnisine koymuş, “bu ne tatsız bir şey” demiş. Çırak anlattı. Üç gün gülemedim, belim ağrıdı.
+- İnsanla alay etmek değil mi bu? | -1 | Değil! Ölçüyorum. Dirhemi dirhemine. Kendimi de yaptım, en kötü tarafımı koydum: kuru sarımsak. Al, alay ara içinde.
+> Bu komşu Hayriye, içinde ne var bil. Bilirsen bir tutam bedava. Bilemezsen de bedava, ama yazarım. (Kavanozu burnuna uzattı, gülmemek için yanağını içeriden ısırıyor.)
+- Kimyon… bir de dedikodu? | 4 | (Kavanozu düşürüyordu.) Çörek otu o! Her yere yapışıyor, dişten çıkmıyor! Ama dedikodu daha doğru, yaftayı değiştireceğim!
+- Bilemedim. Hayriye’yi tanımam. | 1 | Tanırsın, kapıdan girerken perdeyi oynatan. Seni saydı bile. Bu hafta üçüncü gelişinmiş, ben iki sanıyordum.
+- Kavanoz boş gibi. | 2 | Boş değil, dibinde bir çörek otu var. Bir tane. Ağzından bir şey kaçar diye korkuyor, o yüzden az veriyor.
+~ En arkada yaftasız bir kavanoz gözüne ilişti. {ad} senden önce davranıp önlüğünün altına soktu.
+> O bitmedi. Yani denemesi sürüyor. Üç kere döktüm, baştan yaptım. Karabiber koydum, çok geldi. Çıkardım, sen… o kişi gibi olmadı. Yirmi iki akçelik malzeme gitti, kimseye söyleyemem.
+- O kişi kim? | 3 | Boyu uzunca. Çok yol yürüyen biri. (Önlüğü burnuna kadar çekti.) Tezgâha dirseğini dayıyor, dirseğini çek, sallanıyor.
+- Kakule eksiktir belki. Yakından bak. | 4 | Yakından mı? (Kaftanına doğru bir karış eğildi, durdu.) Kakule değil. Tuz var. Bir de… yazmam lazım. Kalemim neredeydi, kulağımda mıydı?
+- Bir türlü olmuyorsa bırak. | -2 | Bırakayım. (Kavanozu rafa, en arkaya koydu.) Yirmi iki akçe. Sarımsak kavanozunun yanında dursun, arkadaş olurlar.
+
+# dert | 28 | Deftersiz gün | 
+~ {ad} dükkânın kapısını kilitlemiş, elleri önünde bağlı duruyor. Kemerinde defter yok. Yeri boş, biraz solgun.
+> Bir söz verdim. Bugün hiçbir şeyin fiyatını söylemeyeceğim. Akşama kadar. Dün düğünde gelinin küpesine “on sekiz akçe, taşı cam” demişim. İyilik olsun diye! Kız ağladı. Kaynanası daha çok ağladı.
+- Cam mıydı sahiden? | 3 | Camdı! Kaynana biliyormuş, ondan ağladı. (Ağzını kapattı.) Yirmi kişi vardı odada. Yirmi üç. Off, sayı da sayılıyor mu?
+- Yanında yürüyeyim, kaçırırsan dürterim. | 4 | Dürt. Ama hafif, bu entari… (Dudaklarını birbirine yapıştırdı, gözleri büyüdü.) Bu entari güzel. Bitti cümle. Güzel.
+- Doğruyu söylemişsin, ne var bunda? | -1 | Ben de öyle dedim, kapıdan çıkarken. “Doğru söyledim” diye. Kimse kapıyı tutmadı. Bir de kapı ağırdı.
+> (Çarşıda yürüyorsunuz. Halıcıyı geçerken inledi.) Görmedim. Görmedim. O halı o paraya… Kuş! Ne güzel kuş! (Kuş yoktu.) Annem “sende her şeyin ardı rakam” dedi. Babam ölünce defter bende kaldı. Biri tutmazsa dağılıyordu her şey, ne yapsaydım.
+- Bugün ben tutarım her şeyi. Sen yürü. | 5 | Sen mi? (Koluna girdi, önce ucundan.) Ağır gelirse söyle. …Demek böyle yürünüyormuş. İnsanın eli boş kalıyor, bir tuhaf.
+- Deftersiz de dağılmaz. | 0 | Dağılır. Geçen sene bir hafta yattım, çırak zencefili kum diye kedinin altına serdi. Kedi mesut, ben değil.
+- Bana bak, bende fiyat yok. | 4 | (Baktı.) Yok. (Bir daha baktı, aradı.) Bulamıyorum. Kemer desem var, çizme desem var, gerisine ne yazacağımı bilemiyorum.
+~ Akşam oldu. Sokağın köşesinde bir çocuktan bir demet yasemin aldı, sana uzattı. Dudağı titriyor, bir şey tutuyor.
+> Bu sana. Hediye. Aklıma geldi, aldım. (Uzun uzun sustu, alnı terledi.) Bir şey demiyorum. Hiçbir şey demiyorum. Güneş battı mı?
+- Battı. Haydi, söyle. | 4 | İKİ AKÇE! (Duvara yaslandı, ferahladı.) İki verdim, bir ederdi! Pazarlık etmedim! Senin için pazarlık etmedim, bu bende ne demektir, haberin var mı!
+- (Yasemini yakana tak.) Paha biçilmez. | 4 | Biçilir de… (Yakandaki çiçeği düzeltti, elini çabuk çekemedi.) Biçmiyorum. Akşama kadar dedim ama, biraz daha uzasın.
+- Bir akçe bile etmez bu. | -3 | Biliyorum. (Demetin sapındaki ipi çözüp cebine koydu.) İpi işe yarar. Ben dükkânı açayım, saat geç oldu.
+
+# flort | 45 | Kakule | f b
+~ Kepenkler inik, tek kandil yanıyor. {ad} tezgâhın ardında bir şey çiğniyor. Seni görünce çiğnemeyi kesti.
+> Hiç. Kakule. Mala bakıyorum. (Yuttu, öksürdü.) Beş tane yemişim. Bizde kakuleyi hanımlar alır, akşama doğru. Kocası yoldan dönünce. Nefes için. Yani mideye de iyi gelir, daha çok mideye.
+- Midende bir şey mi var? | 2 | Var. Serçe gibi, çırpınıyor. Kakule geçirmiyor, bilakis. (Tezgâhı sildi, silinmiş tezgâhı.) Müşteriye söylemeyeceğim bunu.
+- Bana da ver bir tane. | 5 | (Kâseyi uzatırken iki tanesi yere zıpladı.) Sen niye… Sen niçin istiyorsun? Söyleme. Al. Al, iki tane al.
+- Beş tane çok, defterden düş. | -1 | Düştüm. Kendi hesabıma yazdım, beş tane, bir pul. (Kâsenin kapağını kapattı.) Mala bakmak bitti o zaman.
+~ İkiniz de çiğniyorsunuz. Dükkânda yalnız çıtırtı var. Göz göze geldiniz, ikinizin de çenesi durdu.
+> Kabuğunu yutma, dişe takılır. İçindeki tohum on yedi tane olur, bazen on dokuz. (Bir solukta söyledi bunları.) Ben heyecanlanınca bilgi veriyorum. Zencefil topraktan çıkar. Karanfil tomurcuktur. Tarçın kabuktur. Bitti, bildiklerim bitti.
+- Tomurcuğu anlat biraz. | 4 | Açmadan toplanır. Açarsa kokusu gider, o yüzden kimse beklemez açsın diye. (Bir an düşündü.) Yazık aslında. Bir tanesi açsaymış keşke.
+- (Tezgâhın öte yanına geç.) | 4 | Orası benim tarafım. Müşteri girmez. (Yana kaydı, yer açtı.) Çekmeceye çarpma. Bana çarpabilirsin, ben çekmece değilim.
+- Hepsini biliyordum zaten. | -2 | Biliyordun. (Bir tomar külah aldı, katlamaya başladı.) İyi. Külahın da kâğıttan yapıldığını biliyorsundur.
+> (Kandil cızırdadı, aranızda bir külah boyu yer kaldı.) Nefesin kakule kokuyor. Benimki de öyle olmalı. İki dükkân yan yana aynı malı satınca… ne olur, biliyor musun? Biri kepenk indirir. Ya da birleşirler.
+- Birleşsinler. (Alnını alnına koy.) | 5 | (Gözünü yumdu, bir eli hâlâ külahta.) Ortaklık… senetsiz… (Külah buruştu.) Kaç nefes oldu, saymadım. Ben! Saymadım!
+- Hangisi daha kârlı? | 3 | Hesap makul olsun dersen kepenk. (Yakandan bir kakule kabuğu aldı, atmadı, avucunda tuttu.) Makul olmasın bu akşam.
+- Annen yukarıda, duyar. | 0 | Uyuyor. Üç basamak gıcırdarsa uyanmıştır. (Tavana baktı. Gıcırdadı.) Bir. (Gıcırdadı.) İki. Al külahı, tarçın alıyorsun, çabuk!

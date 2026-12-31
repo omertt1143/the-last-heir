@@ -1,0 +1,62 @@
+# sofra1 | 0 | Kaçak terlik | sofra
+~ {ad} sofrada dimdik oturuyor, tek kaşı havada. Çizmenizin yanına küçük, topuklu bir şey çarptı.
+> Sakın eğilmeyin. Terliğim sizin tarafa kaçtı. Kadıya bir tekme atacaktım, muhabbetimizden, ıskaladım. Şimdi ben bir ayak eksik, siz bir ayak fazlasınız.
+- (Ayağınla usulca ona doğru it.) | 3 | Biraz sol. Biraz daha. Hah. (Yüzü kıpırdamadı, kadıya “buyurun pilav” dedi.) Bu işi önceden yapmışsınız.
+- Fidyesi nedir bunun? | 3 | Fidye ha! Tatlıma kadar razıyım. Tatlım bademli. Daha fazlasını isterseniz terlik sizde kalsın, kulağınıza küpe yapın.
+- Kadıya neden tekme atıyordunuz? | 0 | Üçüncü defa aynı fıkrayı anlatıyor. Sonunu ben söyledim geçen sefer, dargın. (Fıkrayı dinlemeye döndü, siz de mecburen.)
+> Şu misafirlere birer ad taktım, içimden konuşurum onlarla. Şu bıyıklı, Çifte Saçak. Yanındaki Kuru İncir. Öteki her lafa “aynen” diyor, o da Yankı Efendi. Aynen, değil mi?
+- Aynen. | 3 | (Şerbeti boğazına kaçtı.) Yapmayın! Kocam öksürdüm sanıyor, hekim çağırır, hekimin adı daha kötü.
+- Benim adım ne? | 2 | Sizinkini daha bulamadım. İki tane var elimde, birini söylesem kızarsınız, ötekini söylesem ben kızarırım.
+- Ayıp değil mi, misafire ad takmak? | -2 | Yankı Efendi böyle demezdi. (Kaşı bir parmak daha kalktı.) Size de bir ad çıktı, sağ olun.
+~ Sofra kalkarken {ad} da kalktı. Topuklarının üstünde bir minare gibi uzadı, sana yukarıdan baktı.
+> Terliği geri verdiğiniz için bir kere teşekkür edeceğim, dikkatle dinleyin, senede bir oluyor. …Oldu, geçti. Kaçırdınız.
+- Bir dahaki seneye erken gelirim. | 3 | Erken gelin. Terlik iki tane, öteki de yolu öğrenir.
+- Kaşınızdan anladım teşekkürü. | 2 | O kaş kendi başına buyruktur. Ne dediyse geri alıyorum. Yarısını.
+- Rica ederim, kim olsa verirdi. | -1 | Kim olsa. Peki, kim olsaya selam söyleyin.
+
+# sofra2 | 20 | Taklitçi | sofra
+~ Beyler kapıda atlara bakıyor, sofrada kadınlarla siz kaldınız. {ad} peçeteyi başına kavuk gibi sardı.
+> Şşt, dinleyin, kim bu? (Karnını çıkardı, sesini kalınlaştırdı.) “Efendim bu Vardar rüzgârı, efendim, dizime vurdu, efendim, dizim de deftere vurdu!” Bilene bir zeytin.
+- Defterdar! Dizinden tanıdım. | 3 | Alın zeytini. Kapıda da böyle yürüyor, bir dizi vergiden muaf.
+- Bir daha yapın, bu sefer oturarak. | 2 | Oturamaz o, dizi! (Yine de oturdu, “efendim” diye inledi. Yandaki hala masaya kapandı.)
+- Duyarsa çok üzülür. | -1 | Duydu geçen ay. “Bu kimin taklidi” diye sordu, en çok o güldü.
+> Şimdi zor bir tane. (Peçeteyi indirdi. Omzunu geriye attı, sofraya yandan baktı, lokmasını ağzına götürürken yarı yolda durdu, gözü bir yere takıldı.) Bu kim?
+- Bu ben miyim? Ben öyle durmam! | 3 | (Aynen öyle durdunuz.) Kızlar, bakın, iki tane oldu! Aslı bu taraftaki, daha az konuşanı.
+- Güzel. Lokma nerede takıldı peki? | 4 | (Peçeteyi eline doladı.) Onu taklit eden bilir, taklit edilen de bilmezden gelir. Siz yutun önce.
+- Beni bu kadar seyrettiniz demek. | 2 | Herkesi seyrederim, sanatım bu. (Kaşını kaldırmayı unuttu, sonra kaldırdı. Geç kaldı.)
+~ Avludan ayak sesleri geldi. Bir anda herkes tabağına döndü. {ad} başındaki peçeteyi hâlâ unutmuş.
+> Neden bana öyle bakıyorsunuz? Hepiniz bakıyorsunuz. Yüzümde bir şey mi var?
+- (Başını işaret et, belli etmeden.) | 3 | (Çekti aldı, dizine serdi, ermiş gibi önüne baktı.) Kurtardınız beni. Karşılığını yarın pilavın dibinden öderim.
+- Kavuğunuz yakışmış, defterdar hanım. | 2 | (Peçeteyi kaptı, size attı. Beyler girdiğinde peçete sizin kucağınızdaydı.) Misafirimiz de ne dağınık.
+- (Bir şey deme, gül.) | -2 | (Beylerden biri “hayrola” dedi, kadın kızardı.) Tamam. Sizin taklidinize bir de bu hainliği ekliyorum.
+
+# gizli1 | 60 | Alaysız bir cümle | gizli
+~ {ad} girdiğinde ağzı açıktı, bir şey diyecekti. Seni gördü, ağzını kapattı, alnına vurdu.
+> Yolda öyle iğneli bir laf hazırlamıştım ki! Üç sokak boyunca cilaladım. İçinde deve vardı, sizin burnunuz vardı. Şimdi hepsi uçtu. Boş geldim, idare edin.
+- Burnumla deveyi yan yana koyun, bulursunuz. | 3 | Dur durun… hörgüç… Yok, burnunuz bu ışıkta güzel duruyor, malzeme bozuldu.
+- Laf olmasa da olur, geldiniz ya. | 3 | Laf olmayınca ben kim oluyorum? (Pelerinin ipiyle oynadı.) Elim boş kalıyor. Bir şey tutsam. Yok, sizi demedim. Dedim mi?
+- Belki kırıcıydı, iyi ki uçmuş. | -1 | Benim laflarım kırmaz, çizer. Şimdi siz de biraz çizdiniz, ödeştik.
+> Geçen hafta dişim ağrıdı. Sofrada söyledim, hepsi güldü. “Yine neyin taklidi bu” dediler. Yemin ettim, daha çok güldüler. Berber çektiğinde kaynanam “ay sahiymiş” dedi. Dişi mendille gösterdim, ona da güldüler.
+- Hangi diş? Hâlâ ağrıyor mu? | 4 | Arkadaki. Geçti. (Yanağını tuttu.) Geçti de, siz sorunca bir sızladı. Şımardı hemen.
+- Çok iyi taklit yapıyorsunuz da ondan. | 0 | Biliyorum. Kendi kazdığım kuyunun ipini de kendim ördüm. İpi beğeniyorlar.
+- Dişi de saklasaydınız, delil olurdu. | 2 | Sakladım! Kutuda. Üstüne de yazdım: “Şaka değil.” Bir gün torunlar mirasa sevinir.
+> Şimdi size alaysız bir cümle söyleyeceğim. Üç hakkım var. (Boğazını temizledi.) Sizi görünce… sizi görünce tavuklar aklıma geliyor. Olmadı. Bir. Gözleriniz… çift. Hay Allah! İki.
+- (Elini tut.) Üçüncüyü bekliyorum. | 4 | (Elinize baktı, laf aradı, bulamadı.) Sizi bütün hafta bekledim. …Buyurun! Deve bile koyamadım içine!
+- Gözlerimin çift olduğunu bilmiyordum. | 3 | Şımarmayın, tek olsa da gelirdim. Aaa. Bu sayılır mı? Bu alaysızdı! Üçüncüye kalmadan oldu!
+- Zorlamayın, alaycı hâliniz kolay. | -2 | Kolay. Herkes kolayını seviyor. (Kaşını kaldırdı, sofradaki hâline döndü.) Peki, tavuklarda kalmıştık.
+
+# gizli2 | 72 | Dört parmak | gizli
+~ {ad} terliklerini eline aldı, topuklarından tutup sana gösterdi. Karşında birden küçülüverdi.
+> İşte büyük sır. Dört parmak. Boyum bu benim. Kocam bile sofrada uzun sanıyor. Gülün, gülün de bitsin.
+- Gülmüyorum. Yüzünüz daha yakın oldu. | 3 | Uzak oldu! Aşağı indim ya! (Parmak ucunda kalktı.) …Şimdi yakın oldu. Yorucuymuş, çabuk konuşun.
+- Kaşınız aynı yerde duruyor ama. | 3 | Kaşım minareden bağımsızdır. (Kaldırdı, dengesi bozuldu, omzunuza tutundu.) Bunu ayağım yaptı, ben değil.
+- Dört parmak için bunca zahmete değer mi? | -1 | Merdiven başında duran siz olsaydınız sorardım. Kapıdan her giren önce kimin yüksekte durduğuna bakıyor.
+> Kızken ben oynardım. Dört kaşık, iki elimde, düğünün sonuna kadar. Kaşıkçı bana bedava verirdi. Şimdi “hanım oynamaz, hanım seyreder” diyorlar. Kaşıklar mutfakta, çorba karıştırıyorlar, zavallılar.
+- Burada seyreden yok, oynayın. | 4 | Kaşıksız mı? (Parmaklarını şıklattı, bir döndü, eteği mumu söndürüyordu.) Belim unutmamış! Ben unuttu sanıyordum!
+- Kaşık mı istediniz? (Cebinden çıkar.) | 5 | Siz bunları… cebinizde… Kaşıkla mı geziyorsunuz? (Gözü doldu, hemen kızdı.) Gülün biraz, yoksa rezil olacağım!
+- Hanım olmanın da bedeli var. | -2 | Kaynanam da aynen böyle der. Aynı kelimeler. Bir an arkanızda onu gördüm, içim çekildi.
+~ Yalın ayak kaldı. Yer buz gibiydi. Bir sizin çizmelerinize, bir kendi ayaklarına baktı.
+> Bir teklifim var, ama alay edeni pişman ederim. Yer soğuk, sizin çizmeniz geniş. Ayaklarımı üstüne koysam? Şöyle. Biri. Öteki. Şimdi siz yürürseniz ben de yürürüm, mecbur.
+- (Belinden tut, bir adım at.) | 4 | (Sizinle birlikte yalpaladı.) Sağ dedim, sağ! Ben hiç böyle uzun olmamıştım. Topuk dedikleri insandan da oluyormuş.
+- Çizmem yeni boyandı ama buyurun. | 2 | Boyası ayağıma çıkarsa bir hafta çorapla gezerim. Siz de sebebini bilip susarsınız. Hoş bir işkence.
+- Terliğinizi giyseniz daha kolay. | -2 | Kolaydı. (İndi, giydi, yine yukarıdan baktı.) Buyurun. Hanımefendi hazretleri yerine döndü.

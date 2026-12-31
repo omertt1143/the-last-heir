@@ -1,0 +1,62 @@
+# sofra1 | 0 | Yenden çıkanlar | sofra
+~ {ad} mendil aramak için elini yenine soktu. Tahta bir kaşık çıktı. Bir daha soktu, tavuk tüyü çıktı.
+> Durun, mendil dipte. Bu kızlardan birinin süt dişi. Bu ip. Bu… bu ne? Bu dün aradığımız kapı tokmağı. Bey! Tokmak bende! (Bey duymadı.) Neyse, kapı alıştı artık.
+- Dibine kadar bakalım, belki ben de çıkarım. | 3 | Çıkarsanız iade etmem. O yene giren bana kalıyor, tokmağa sorun.
+- Mendil benden olsun. | 2 | Beyaz! Lekesiz! (Işığa tuttu, yavaşça kokladı, esnedi.) Bunu yene koymam, orada bir günde büyür, çoluk çocuğa karışır.
+- Kızlarınız pek başıboş galiba. | -3 | Başı boş olan benim, onların başı kalabalık. (Dişi mendilsiz sildi, yerine koydu.)
+~ Esnemesi bitmedi, ortasında dondu. Sofranın yarısı da onunla esnedi. Kadı efendinin çenesi çıt etti.
+> Bulaştırdım, affedin. Geçen cuma hutbede esnemişim, kafesin arkasından. İlk saf esnemiş, sonra hoca. Hutbe kısa sürdü, cemaat bana duacı.
+- (Esnemeni tut, gözün yaşarsın.) | 3 | Tutmayın, içeride kalır, pazara kadar taşırsınız. (Yaşaran gözünüze baktı, kendi de yeniden başladı.) Eyvah, ikimiz de gittik.
+- Bu gece erken yatın bari. | 1 | Yatarım. Biri su ister. Yatarım. Biri rüya görür. Yatarım. Biri “anne uyudun mu” der.
+- Sofrada esnemek görgüye sığmaz. | -2 | Sığmıyor, haklısınız, ağzım büyük. (Bir daha esnedi. Bu sefer mahsustu.)
+> Size ne diyordum? Ha, şu bademi uzatır mısınız, beyim. …Beyim mi dedim? Size mi? Yorgunluktan. Bugün keçiye de “kızım” dedim, cevap verdi.
+- Buyurun, hanımım. | 3 | (Bademi aldı, elinizin üstünde bir parmağı kaldı.) Uykuluyken her şeye inanırım, sınamayın beni.
+- Keçi ne dedi? | 3 | “Mee” dedi, ama beşinciden daha saygılı. (Kendi kendine güldü, bademi yutunca hıçkırık tuttu.)
+- Ben beyiniz değilim, karıştırmayın. | -1 | Görüyorum. Onun önünde de badem var, vermiyor. (Badem tabağını ötekine doğru çekti.)
+
+# sofra2 | 20 | Uyku yerleri | sofra
+~ {ad} geç geldi. Yanağında hasır izi var, saçında bir saman. Hiçbir şey olmamış gibi oturdu.
+> Beni aramışlar. Kuyuya bile bakmışlar. Un sandığının arkasındaydım. Orada bir hasır var, bir karış da karanlık. Bu konakta uyunacak yedi yer buldum, hepsini derece derece yazdım.
+- (Saçındaki samanı göster.) | 3 | Alır mısınız, elim yemekte. (Eğdi başını. Siz alınca samana baktı.) O altıncı yerden, samanlık. Sıcak ama keçi horluyor.
+- Birinci hangisi? | 3 | Söylemem! Söylersem ertesi gün dört çocuk, bir kaynana yatar orada. Kulağınızı getirin. …Yok, getirmeyin, bey bakıyor.
+- Bir hanım un sandığının arkasında mı uyur? | -1 | Önünde uyuyunca buluyorlar.
+> Üçüncü sırada çeyiz dolabı var. Lavanta kokar, dizler karnında yatılır. Geçen ay görücüler geldi komşu kıza, dolabı açtılar, ben çıktım. “Günaydın” dedim. Nişan oldu yine de.
+- Görücüler sizi istemedi mi? | 4 | (Öksürüğe tutuldu, şerbet burnundan geldi.) İsteseler dolapla birlikte giderdim! Vallahi giderdim, taşıması zor olurdu yalnız.
+- Dolaptan her sabah biri çıksa keşke. | 2 | Sizinkinden ne çıkıyor sabahları? Çizme mi? (Yanağını avcuna dayadı, göz kapağı ağır, bakışı uyanıktı.)
+- Komşuya ayıp etmişsiniz. | -2 | Komşu her düğünde anlatıyor, bensiz fıkrası yok. (Samanı masadan üfledi, sizin tabağa kondu.)
+~ Sofrada ses azaldı. {ad} başını duvara dayadı. Omzunla duvar arasında bir karış yer vardı, ona baktı.
+> Bir yer daha buldum, sekizinci. Kalın çuha, içi pamuk, sessiz. Yazmayacağım onu deftere, denenmemiş yer yazılmaz.
+- Neresi o? | 2 | (Gözü kaftanınızın omzunda kaldı.) Şu yakınlarda bir yer. Fazla kıpırdıyor bu akşam, onu diyeyim.
+- Çuha sizin için kıpırdamaz. | 3 | Kıpırdamasın. Bir gün yorulursam… Her gün yorgunum ben, o kolay. (Doğruldu, bey su istemişti.)
+- Odanıza çıkın, rahat rahat yatın. | 0 | Oda birinci sırada olmalıydı, değil mi? On dördüncü. Kapısının tokmağı da bende, bulamıyorum.
+
+# gizli1 | 60 | Bıyık | gizli
+~ {ad} peçesini açtı, gülümsedi. Üst dudağının üstünde kömürle çizilmiş, iki ucu kıvrık bir bıyık vardı.
+> Niye öyle bakıyorsunuz? Yorgun muyum çok? Öğlen azıcık daldım, kızlar yanımdaydı, hiç ses çıkarmadılar. Melek gibilerdi. …Siz neden dudağınızı ısırıyorsunuz?
+- Paşam, hoş geldiniz. | 3 | Paşam mı? (Mendile sildi, mendil siyah oldu.) Kapıdaki bekçi bana selam durmuştu! Ben de almıştım selamı!
+- Yaklaşın, bir şey var, ben sileyim. | 4 | Ne var, un mu? (Çenesini kaldırdı, gözünü kapattı.) …Neden iki taraftan siliyorsunuz? BIYIK mı var bende?
+- Size böyle de saygı duyarım. | 1 | Böyle derken? Nasıl derken? (Bıçağın yüzünde kendine baktı, bir çığlık, sonra bıyığı burdu.) Yakışmış ama, kabul edin.
+> Ben size bir şey anlatacaktım. Üç senedir anlatacağım. Kime başlasam yarıda kalıyor, biri düşüyor, biri kusuyor, çorba taşıyor. Şöyle: Bir gün pazara gidiyorum, önüme bir keçi… (Durdu, bekledi, kapıya baktı.) Kimse kesmedi.
+- Bir keçi, evet? | 4 | Evet mi? Devamını istiyorsunuz? (Dizini altına aldı, yerleşti, gözü ışıdı.) Keçinin ağzında bir mektup vardı!
+- (Hiç kıpırdama, bekle.) | 2 | Kıpırdamıyorsunuz bile. Üç senedir bu sessizliği arıyorum. Dilim tutuldu şimdi, sonunu heyecandan…
+- Uzun mu? | -3 | Yok. (Peçesini katladı.) Keçi geçti, gitti. Bu kadardı.
+> Kısacası keçi, kadının mektubunu yedi. Kadı davayı mektupsuz gördü, iki taraf da barıştı. Bitti! Ay, bitti. (Şaşkın şaşkın size baktı.) O kadar da iyi hikâye değilmiş. Üç sene neler ummuştum ben bundan.
+- Ben sonuna kadar ağzınıza baktım. | 4 | Bıyığa bakmışsınızdır. (Dudağına dokundu, siz bakmaya devam edince elini indirdi.) Bıyık gitmişti, değil mi? Hâlâ bakıyorsunuz.
+- Keçi mührü de yedi mi? | 3 | Mührü bir hafta sonra geri verdi! O kısım var bir de, unutmuştum! (Kolunuza vura vura güldü, eli orada kaldı.)
+- Hikâyenin ana fikri nedir? | -1 | Kâğıdı yüksek yere koyun. (Esnedi.) Fikri mi olacaktı onun, hocam?
+
+# gizli2 | 72 | Uydurma türkü | gizli
+~ {ad} sırtını dayadı, bacaklarını uzattı, ayakkabısının tekini öbür ayağıyla itip çıkardı.
+> Bir türküm vardı. Annem söylerdi, ben de her gece söylerim. Geçenlerde ortancam dedi ki, “anne, ikinci kıtası her gece değişiyor.” Değişiyormuş. Aslını unutmuşum. Ne zaman unuttuğumu da bilmiyorum. Dün keçiler ikinci kıtada pilav yiyordu.
+- Söyleyin birinciyi, ikinciyi buluruz. | 4 | (Mırıldandı, sesi pürüzlüydü, güzeldi. İkinci kıtaya gelince size baktı.) Burada bir köprü vardı. Ya da bir köpek. Siz seçin.
+- Uydurulanı daha güzeldir belki. | 3 | Kızlar da öyle diyor, pilavlıyı istiyorlar her gece. Annem duysa beni terlikle kovalar, sonra oturur o da söylerdi.
+- Annenize sorun, olur biter. | -2 | Kabrine sordum geçen bayram. (Ayak parmaklarını oynattı, bir süre onlara baktı.) Cevabı rüzgâr aldı.
+> Bari işe yarasın, atışalım. Ben bir mani uydurdum mu düşünmeden söylerim. Dinleyin: “Armut dalda sallanır, yorgun başım yan yatar, karşımdaki beyefendi pek de uzak oturur.” Kafiyesi yok, farkındayım. Uykudan.
+- “Armut düşer dibine, ben de geldim dizine.” | 4 | (Gelmenizi bekledi, geldiniz.) Kafiyelisi buymuş demek! Durun, dizim uyuştu, öteki dize gelin.
+- “Uzak dedi, yaklaştım; bıyığına şaştım kaldım.” | 3 | O bıyığı ölene kadar duyacağım! (Ayakkabısının tekini size attı. Tutamadınız.) Şimdi elimde bir ayakkabı kaldı, cevap verin!
+- Mani bilmem ben. | -1 | Kimse bilmiyor ki, ağızdan kaçıyor. Peki, siz uzakta oturun, ben kendimle atışırım.
+~ Bir süre yalnız mum çıtırdadı. {ad} başparmağıyla elinin içine küçük küçük daireler çiziyordu.
+> Bu kadar uyku borcum var, burada gözüm kapanmıyor, bakın. Evde ayakta uyuyan kadınım ben. Size kötü bir haber vereyim, siz beni uyandırıyorsunuz.
+- Buna çok üzüldüm. (Hiç üzülme.) | 3 | Üzülün, üzülün. Yarın sofraya burnumla otururum. Soran olursa keçi uyutmadı derim. (Daireyi bir daha, daha yavaş çizdi.)
+- Avcumda ne yazıyorsunuz? | 4 | Tavuk. (Güldü, elinizi kapattı, üstüne kendi elini koydu.) Tavuk değil. Sabah sorun, uykuluyken söylerim, sorumlusu olmam.
+- Biraz gözünüzü kapatsanız iyi olur. | 0 | İyi olur tabii, herkese göre iyi olur. (Kapattı. Bir gözünü açtı, hâlâ orada mısınız diye.)

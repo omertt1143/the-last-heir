@@ -1,0 +1,62 @@
+# sofra1 | 0 | Kadeh sözü | sofra
+~ Lord kadehini kaldırmış, misafirleri selamlıyor. {ad} karşında oturuyor, dudakları kocasınınkiyle birlikte oynuyor.
+> Efendiler, hanımlar! …Affedersiniz, ayağa kalkan ben değilim. Siz yeni misafirsiniz, karşıma oturttular. Kadeh sözü uzun sürer, çorba soğur. Ekmeği elinize alın, konuşma biter bitmez yarış başlıyor.
+- Dudaklarınız cümleden önce bitiyor. | 3 | Dikiş sayıyorum efendim. (Elinde dikiş yoktu. Peçeteyi kaptı.) İşte, dikiş.
+- Kocanız güzel konuşuyor. | 1 | “Turna balığı kadar sabırlı” deyişini beğendiniz mi? Güzel benzetme. Kim bulduysa aferin ona.
+- Uzun sözü sevmem, açım. | -1 | Öyleyse yandınız. Daha atalar geçecek, sonra nehir, sonra balık. Nehirde uyuyan olur, dirsek atarız.
+> İyi kadeh sözü üç nefeste biter. Birinci nefes güldürür, ikincisi birini mahcup eder, üçüncüde içilir. Haydi, sıra misafirde. (Kadehini sana doğru eğdi.) Bütün masa dinliyor, sesinizi arkaya atın.
+- Ev sahibine, balığa ve karşımda dikiş dikene! | 4 | (Peçeteyi yüzüne götürdü, gülüşü yine de taştı.) Üç nefes! Tam üç! Balık bile mahcup oldu, bakın, ağzı açık kaldı.
+- Ben söz bilmem, afiyet olsun. | 1 | İki kelimede bitti. Voyvodalar sizden ders almalı. Ama bana borcunuz var, tatlıya kadar üçüncüyü düşünün.
+- Siz söyleyin, ben dinleyeyim. | 2 | Hanımlar kadeh sözü söylemez, “çorba ister misiniz” der. Çorba ister misiniz? …Duydunuz mu, onu bile güzel söyledim.
+~ Zencefilli ekmek geldi. Yandaki ihtiyar bey, vurduğu ayıyı bir kez daha anlatmaya başladı.
+> (Masanın üstünden eğildi.) Bu ayı ilk sofrada köpek kadardı. Güzün iskemleyi geçti. Şimdi iyice bakın, bu akşam bir yere kadar daha büyüyecek. Bahse var mısınız? Ben çan kulesi diyorum.
+- Ben kapıdan sığmaz diyorum. | 3 | (İhtiyar kollarını açtı, şamdanı devirdi.) Kapı! Kapı dediniz, kapı oldu! Zencefilli ekmeğim sizindir, helal olsun.
+- Kazanırsam gelecek sofrada yanınıza otururum. | 4 | Yanım piskoposundur, iyi adam, sağır. (Bakışını tabağına indirdi, geri kaldırdı.) Hem karşısı daha iyi. Karşıdan yüz görünür.
+- İhtiyarla eğlenmeyelim. | 0 | Eğlenmek mi? O ayıyı ben besliyorum. Her sofrada “Peki pençesi?” diye soran benim.
+
+# sofra2 | 20 | Fındık hesabı | sofra
+~ {ad} tabağının kenarına fındık diziyor. Masanın öbür ucunda voyvodanın kâtibi bir şey anlatıyor.
+> On dört. On beş. (Bir fındık daha koydu.) Kâtip efendi “şey” dedikçe bir fındık. Uzun kış geceleri böyle geçer. Geçen ay bir elçi geldi, kâse bitti, cevize geçtim.
+- Ben “yani”leri sayayım, siz “şey”leri. | 4 | Ortağım geldi! (Kâseyi ortaya itti.) Siz kuru üzüm koyun, fındık benim. Karıştırırsak adam iki kat konuşmuş olur.
+- Kâtip duyarsa alınır. | 1 | Bir kere duydu. “Kaç etti?” dedi, söyledim, bir hafta ağzını açmadı. Hanımı bana iki kavanoz bal yolladı.
+- Ne dediğini dinlemiyor musunuz? | 0 | Dinliyorum efendim. Köprü çürümüş. Söylediği bu. Gerisi fındık.
+> (Kocası uzaktan neye güldüğünüzü sordu.) Fındığın iyisini konuşuyoruz! (Sana döndü, sesi indi.) Şimdi siz bir şey anlatın. Uzunca. Saymayacağım, söz. (Avucunda dört fındık hazırdı.)
+- (Yoldaki seli hiç takılmadan anlat.) | 3 | Bir tane bile yok! (Fındıkları avucunda salladı.) Canımı sıktınız. Baştan alın, bu kez yüzüme bakarak anlatın.
+- Şey… siz öyle bakınca… şey… | 4 | İki! (Fındıkları tabağa değil, senin önüne bıraktı.) Bunlar deftere girmez. Bunlar bende başka bir hesapta duruyor.
+- Ben kendimi saydırmam. | -1 | Haklısınız, ayıptır. Kâtip efendi nerede kalmıştı? On altı.
+~ Mumlar değişti, kâtip sonunda sustu. {ad} tabaktaki sırayı parmağıyla bir daha geçti.
+> Yirmi üç! Elçiyi geçti. Sayan yer, bizim masanın yasası budur, on biri size, on biri bana. Bir tanesi ortada kaldı. Tek sayılar hep kavga çıkarır.
+- Ortadakini bölüşelim. | 4 | (Fındığı kırdı, büyük parçasını önüne itti.) Büyüğü misafire. Küçüğüyle de itiraz hakkımı saklı tutuyorum, geç vakte kadar.
+- Kâtibe verin, o kazandı. | 3 | (Fındık elden ele gitti. Kâtip “şey, sağ olun” dedi.) Yirmi dört! Çift oldu, hesap kapandı!
+- Ben fındık sevmem. | -2 | Her misafire uygun bir sözüm vardır, buna yok. Buyurun, elma var. Elma sessiz yenmez, onu da sayarım.
+
+# gizli1 | 60 | Kol boyu | gizli
+~ {ad} mumun altında bir kâğıdı önce burnuna, sonra kol boyu uzağa tutuyor. Seni görünce arkasına sakladı.
+> Efendiler! …Efendi. Bir kişi. Bir kişiye nasıl başlanır, onu bilmiyorum, ben kalabalığa alışığım. Size giriş hazırlamıştım, güzeldi de. Okuyamıyorum. Harfler bu güz küçüldü.
+- Verin, size ben okuyayım. | 4 | (Verdi, gözlerini yumdu.) “Pelerininizi asın, acelem yok…” Durun! Sizin ağzınızda bambaşka duruyor bu. Gerisini okumayın, kızarırım.
+- Kâğıtsız söyleyin. | 3 | Kâğıtsız. Peki. (Göğsünü şişirdi.) Geldiniz. Sevindim. …Bu kadar mı? Kırk satır yazmıştım ben!
+- Harf küçülmez, gözünüz yorulmuş. | 0 | Mürekkepçiye kızdım, kâğıtçıya kızdım, mumcuyu değiştirdim. Sırada gözüm vardı zaten. Acele ettirdiniz.
+> (Kesesinden bakır çerçeveli bir gözlük çıkardı.) Danzig’den getirttim. Gece bununla yazarken hizmetçi kız beni baykuş sandı, süpürgeyle geldi. O günden beri kesemden çıkmıyor. Körlük bir, süpürge iki, hangisinden korkayım bilmiyorum.
+- Takın, bir bakayım. | 4 | (Taktı, çenesini kaldırdı.) Buyurun, gülün. …Niye gülmüyorsunuz? Ben gülmenize hazırlanmıştım. Bu bakışa hazırlığım yok.
+- Baykuş da gece gelir, sessiz gelir. | 4 | Gece gelir, pelerinle gelir, kimseye söylemeden gelir. (Kendi pelerinine baktı.) Aman efendim, süpürgeli kız haklıymış!
+- Genç hanımlar da takıyormuş. | -2 | “Genç hanımlar da.” O “da” küçücük kelime, geldi kucağıma oturdu. Kaldırın onu oradan.
+~ Gözlüğü kesesine koydu. Sen yaklaşınca gözlerini kıstı, başını geri çekti.
+> Olmadı, dağıldınız. Kol boyunda pek iyisiniz, kaşınız bile yerinde. Yaklaştıkça buğu oluyorsunuz. Ne yapacağız, sizi hep uzaktan mı seveyim? …Seyredeyim. Seyredeyim diyecektim.
+- (Bir adım daha at.) Görmeseniz de olur. | 5 | (Parmağını kaşında, burnunda gezdirdi.) Kaş. Burun. Hatip burada “özetle” der. Özetle… (Parmağı dudağının kıyısında durdu, cümle bitmedi.)
+- (Geri çekil.) Buradan iyi mi? | 1 | Pırıl pırıl. Tabak gibi. Ne güzel, ne de uzak. …Bir adım gelin. Kulağınız buğulu kalsın, razıyım.
+- Dil sürçmesini de tutanağa yazalım. | 4 | Tutanakta sürçme olmaz efendim, silinir. (Durdu.) Silmeyin. Kenarına not düşün: sözün sahibi geri almamıştır.
+
+# gizli2 | 72 | İki kişilik meclis | gizli
+~ {ad} mumu ortaya koydu, tabanıyla yere üç kere vurdu. Pelerininin altından ciddi ciddi bakıyor.
+> Oturum açıldı! Tek madde var: misafir, ev sahibesinin elini tutsun mu? Siz lehte konuşacaksınız, ben aleyhte. Usul budur. Buyurun, kürsü sizin. (Elini arkasına sakladı.)
+- Madde açıktır. El üşümüş. | 4 | Kısa, delilli. (Elini çıkarıp baktı.) Üşümüş. Ben de “eldivenim var” diyecektim, evde kalmış. Kasten bırakmadım. Tutanağa öyle yazın.
+- Konuşmam, gelir tutarım. | 3 | Usulsüzlük! Söz almadan yürüyor! (Geri kaçtı ama yarım adım kaçtı.) İtirazım kayda geçsin, kendim de kalayım.
+- Ben aleyhteyim, gören olur. | -2 | Aleyhte olan bendim, yerimi aldınız. (Kapıya bir baktı.) Şimdi koca mecliste bir ben kaldım lehte, iyi mi?
+> Biraz ara. Şunu da söyleyeyim: evde benim her sözüm bir işe koşuluyor. Köprüye, vergiye, piskoposa. Geçen gün kediye güzel bir şey demek istedim, ağzımdan “sayın heyet” çıktı. Kedinin yüzünü görecektiniz.
+- Kedi ne cevap verdi? | 2 | Çekimser kaldı. Hep çekimserdir. Cumaları balık görünce fikri oluşuyor.
+- Bana işe yaramaz bir şey söyleyin. | 5 | İşe yaramaz… Yağmurda ıslak kiremit kokusunu severim. Yeninizdeki düğme gevşek, onu da severim. Oh! İkisi de hiçbir işe yaramıyor!
+- Biraz susun, dilinizi dinlendirin. | -1 | Topala “otur” denmez efendim, koluna girilir, yürütülür. Susmak da öyle, bana iyi gelmiyor, denedim, bir öğle yemeği sürdü.
+> Oylamaya geçiyoruz! Lehte olanlar elini kaldırsın. (Elini kaldırdı. Sana baktı, ötekini de kaldırdı.) Bunu sizin yerinize kaldırdım, yoldan geldiniz, kolunuz yorgundur.
+- (Havadaki eli yakala.) | 5 | Madde… oybirliğiyle… (Parmaklarını seninkilere geçirdi.) Oturum kapanmıştır diyecektim. Demiyorum. Horoz desin.
+- İki el, iki oy. Burada hile var. | 3 | İspat edin! (Avuçlarını burnunun dibine tuttu.) Bakın, ikisi de benim, ikisi de lehte. İyice bakın, acelesi yok.
+- Çekimserim. | 0 | Kedim gibi. (Ellerini indirdi, birini senin yanına, ulaşacağın yere koydu.) Çekimserlere cumaya kadar balık yok, bilginiz olsun.

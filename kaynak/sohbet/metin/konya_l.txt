@@ -1,0 +1,63 @@
+# gun | 0 | Çarşaf katlamak | 
+~ Öğle güneşi. {ad} çamaşır ipinin yanında ayakta duruyor, kucağında koca bir çarşaf, gözleri kapalı.
+> Uyumuyorum. (Gözünü açmadı.) Güneş vurdu da, kirpiğimi… Kâhya kadın bana bunu verdi, tek başına katlanmıyor, iki uç lazım, ben bir ucum. Sen de
+- Öteki uç benim. | 4 | Hah. Öteki uç. (Tek gözünü açtı.) Uzaktasın ama. Çarşaf büyük. İyi ki küçük yatak çarşafı değil, ya da kötü ki
+- Ayakta mı uyuyordun? | 1 | Bir kere merdivende uyudum. Basamakta. Misafir geçmiş, “ne güzel oturuyor” demiş. Sen ayakta uyumanın kolay olduğunu mu sanıyorsun?
+- Git yat, bunu ben hallederim. | -1 | Yatınca kaçar. Uyku diyorum. Ayakta gelir, yatakta kaçar. Kedi gibi, çağırınca gelmiyor.
+~ Çarşafın uçlarını tuttunuz, gerdiniz, ortadan katladınız. Sonra uçları birleştirmek için birbirinize yürüdünüz.
+> (Köşeleri senin avucuna bıraktı, parmaklarını geri almayı unuttu.) Şimdi ben geri gidiyorum, bir daha geliyorum. Kaç kere böyle? Dört mü? Kâhya kadın iki derdi. İkide biter o iş, bana göre
+- Dört. Belki beş. | 4 | Beş olur. (Gitti, geldi. Geldiğinde biraz daha yakındı.) Çarşaf küçüldü. Ondan bu kadar yakın. Benlik bir şey yok.
+- Şu köşe eğri oldu, açalım baştan. | 4 | Açalım. (Bütün çarşafı saldı, rüzgâr ikinizin üstüne örttü, içerisi bembeyaz.) Aa. Burada gündüz yok. Az duralım burada
+- İkide bitirelim, başka çarşaflar da var. | 0 | Bitirelim. Ama sepete bakma. Dokuz tane daha var. Ben sana söylemedim, sepet söyledi.
+> Lavanta koymuşlar suyuna. (Katlanmış çarşafı sana uzatacaktı, yanağına yasladı, sesi yavaşladı.) Sıcacık. Bir şey diyecektim, ağzımdaydı. Senin omzun da böyle… güneş görmüş mü bugün?
+- Gördü, sabahtan beri. Yasla, bak. | 5 | (Yaslandı. Dört nefes sonra ağırlaştı, sonra birden doğruldu.) Uyumadım! Horladım mı? Çarşaf katlıyorduk. Katlayalım.
+- Kâhya kadın geliyor. | 3 | (Gözleri fal taşı gibi açıldı, çarşafı ters tuttu.) Nerede? Yok kimse. …Bir daha yapma. Ayıldım bak, bütün günümü yaktın.
+- Çarşaf kırışıyor. | -1 | Kırışsın, üstünde uyunacak zaten. Uyuyan için söylüyorum. Ben kırışıksız çarşafın kızıyım.
+
+# dert | 12 | Kar yağmış | 
+~ Kapıda ayak izleri, çocukların yarım bıraktığı bir oyun. {ad} saçı yastıktan dağılmış, eşikte bakıyor.
+> Kar yağmış. Sabah. Çocuklar oynamış, dadım karsambaç yapmış, pekmezli. Ben uyuyordum. Uyandığımda bu kalmıştı. (Duvar dibinde avuç kadar kirli bir kar.) Bu işte.
+- (Karı avucuna al, ona getir.) | 4 | (Avucunu altına tuttu.) Soğuk. Gerçekmiş. Sabahın ortasından kaçırdığım bir parça. Damlıyor, çabuk bakayım
+- Kış uzun, yine yağar. | 0 | Yağar. Sabah yağar. Ben o saatte yine ötedeyimdir, ağzım açık.
+- Pekmez kalmıştır mutfakta. | 3 | Pekmez kalmıştır! (Yürümeye başladı, durdu, geri geldi.) Kaşık? Kaşık orada. Gel, iki kişilik kar var bunda, biri küçük olsun.
+> “Uyandırmaya kıyamadık” diyorlar. Hep. Halamın kızı uğramış, alnımdan öpüp gitmiş, duymadım. Bir gelin alayı geçmiş, davullu. Davulla uyanmamışım! Yarım gün yaşıyorum ben, onu da herkes yatınca.
+- Bir dahakine ben uyandırırım seni. | 5 | Kıyar mısın? Sahiden kıy. Seslenme, seslenmek yetmiyor. Burnumu sık. Kapı çalıyorum sanırsın ama uyanırım.
+- Gecen ötekilerin gecesinden uzun ama. | 3 | Uzun. Kedilerin ne yaptığını bilirim. Bekçinin kime kızdığını da. Kimse sormuyor bunları kahvaltıda.
+- Erken yat, bu kadar basit. | -2 | Erken yattım. Tavanda yetmiş üç tahta var. Bir tanesinin damarı deveye benziyor. Bu kadar basit.
+~ Güneş kayan karı da aldı. {ad} eşiğe oturdu, eteğinin yarısını senin oturman için yana çekti.
+> Anlat hadi. Bu sabahı. Ben yokken ne oldu, sen buradaydın. Küçük şeyleri de. Kim kaydı, kim güldü, sen ne… Ben gözümü yumacağım, görmek için. Uyursam dürt.
+- Kâhya kapıda kaydı, sarığı kuyuya gitti. | 4 | (Gözü kapalı, omzu titriyor.) Hayır. Hayır! Sarık yüzdü mü? Bana neden kıyamadınız, buna kıyılır mı hiç!
+- Pencerene baktım, perde kapalıydı. | 4 | (Gözü açıldı.) Baktın mı? Sabah? O perde bundan sonra açık. Ben uyurum yine. Sen bak, ben sonra sorarım nasılmışım.
+- Bir şey olmadı, soğuktu. | -1 | Soğuktu. Tamam. Onu biliyordum, ayağımdan. (Avlunun ıslak taşına baktı.) Kötü masalcısın. Otur yine de.
+
+# nese | 28 | Eksilen baklava | 
+~ Gece yarısı. {ad} elinde şamdan, ayağında çorap, kilerin kapısından seni çağırıyor. Hiç uykulu değil.
+> Şşş, gel. Bu saatte ben başka biriyim, tanışalım. (Dolabı açtı, bir tepsi baklava.) Yarınki misafire. Yetmiş iki dilim. Kâhya kadın saydı, ben de duydum saydığını. Şimdi hüner, yiyip de yetmiş iki bırakmak.
+- Nasıl olacak o? | 3 | Şöyle. (Bir dilim yedi, komşu iki dilimi bıçağın ucuyla böldü, araladı.) Bak, yetmiş üç oldu. Fazla bile. Bir tane daha yememiz şart.
+- Mumu tutayım, sen kes. | 4 | İyi suç ortağı mum tutandır. Az yukarı. Az daha… benim yüzüme tutuyorsun, baklava orada. Orada diyorum.
+- Yakalanırsak ne diyeceğiz? | 1 | Kedi deriz. Kedi üç yıldır her şeyi üstleniyor. Bıçak kullandığına da inandılar, evin huyu böyle.
+> (Ayak sesi geldi. Mumu üfledi, seni kolundan çekip un çuvallarının arkasına soktu. Fısıltısı kulağının dibinde.) Aşçı. O da yiyor. Her gece. Kimse kimseyi görmüyor, evin nizamı bu. Nefes alma. Ya da az
+- (Fısılda.) Bütün ev burada mı? | 3 | Salı günleri. (Gülmemek için alnını omzuna bastırdı.) Geçen salı dadım vardı, turşuyla. Üç karanlık adam olduk burada, kimse selam vermedi.
+- (Kıpırdama. Elini bırakma.) | 4 | (Aşçı gitti. Kapı kapandı. O kımıldamadı.) Gitti. Emin değilim. Bir daha dinleyelim. Karanlıkta kulak… uzuyor.
+- Hapşıracağım, un kaçtı. | 2 | Hayır! (Burnunu iki parmağıyla sıktı, karanlıkta ilk denemede buldu.) Geçti mi? Ne güzel burunmuş, el kadar. Bırakmıyorum daha.
+~ Mumu yeniden yaktı. Tepsiye baktınız. İçinde artık doksan küsur, tırnak kadar baklava var.
+> Biraz fazla kestik. (Ağzını tuttu, gözlerinden yaş geliyor.) Misafir bunu iğneyle toplar. Dudağında kırıntı var. Dur, delil o. Delil bırakmayız. (Parmağının ucuyla aldı, kendi ağzına attı.)
+- Seninkinde de var. (Uzan, al.) | 4 | (Gözünü yumdu bekledi. Mum çıtırdadı.) Aldın mı? Bir daha bak. Bu evde delili iyi ararlar.
+- Yarın misafir gelince yüzüne bakamam. | 3 | Bana bak o zaman. Ben uyuyor olurum. Sofrada, dik. Sen gülersen seni de kediye yazarız.
+- Sabah söyleyelim, biz yedik diye. | -2 | Sabah mı? Sabah söylenir mi böyle şey? Gündüzün işi değil bu. (Şamdanı aldı.) Neyse, uykum… yok, gelmedi.
+
+# flort | 45 | En sıkıcı masal | f b
+~ Gece. {ad} minderde yan yatmış, şalı çenesine çekmiş, seni bekliyor. Gözleri kocaman açık.
+> Herkes güzel masal anlatıyor bana, uyuyayım diye. Güzel masalda uyunmaz ki. Sen bana dünyanın en sıkıcı şeyini anlat. En sıkıcısını. Kuru, uzun, hiç kimse ölmesin.
+- Atların nal vergisini anlatayım. | 4 | Ooo. (Yastığı düzeltti.) Anlat. Hangi atlar? Beyazdan da alınıyor mu? Neden alınıyor? Dur, bu meraklı çıktı. Olmadı.
+- Bir ordunun mercimek hesabı var. | 4 | Mercimek iyi. Kaç çuval? Üstlerine kim yatıyor? Sen yattın mı? Mercimeğin üstünde yatan adamı düşündüm şimdi. Uykum kaçtı.
+- Ben masal bilmem. | -1 | Bilmediğini anlat. O da uzun olur. …Olmaz mı? İyi. Tavana döneyim, deve yerinde mi
+> Sesin bozuyor işi. Sözler sıkıcı, tam istediğim gibi, ama ses arkadan geliyor, sıcak, sonra ben söze değil sese… Kıs biraz. Yok, o daha kötü oldu. Kalınlaştı. Ensemde duydum.
+- (Daha da kıs, eğil.) Böyle mi? | 5 | (Şal yavaşça burnuna çıktı, yalnız gözleri kaldı.) Böyle uyunmaz. Böyle bir kadın bir hafta uyumaz. Devam et. Mercimekte kalmıştık
+- Susayım o zaman. | 1 | Susma. Susunca ev çatırdıyor. Sen çatırdamıyorsun hiç. Biraz çatırda, konuş, nal de, vergi de.
+- Yazayım, kendin oku. | 0 | Mum lazım okumaya. Mumda da yüzün görünüyor. O zaman ne anladık karanlıktan?
+~ Horoz ötmeden az önce. Sen artık ne dediğini bilmeden sayıyorsun. {ad} şalın altından elini çıkardı, kolunu buldu.
+> Bir şey söyleyeceğim, uykuluyum diye say. Sabah sorma. Sorarsan inkâr… Uyumak istemiyorum ben bu gece. İlk defa kendim istemiyorum. Uyursam sen gidersin çünkü, sen de o
+- Gitmem. Uyanınca buradayım. | 4 | O zaman uyurum. Uyumam. (Parmakları kolunda gevşedi, sonra yine sıktı.) Burada mısın? Baktım. Bir daha bakacağım birazdan.
+- Neydi o son söz? “Sen de o” ne? | 4 | (Güldü, yüzünü yastığa gömdü, ses boğuk çıktı.) Yarım bıraktım işte. Tamamı uyanıkken söylenmez. Yarısı senin olsun, düşün dur.
+- Sabah olunca sorarım ama. | 2 | Sor. Ben o saatte hiç kimseyim, saçım da dik olur. Dik saçlı bir inkâr görürsün. Gülme, sahiden dik

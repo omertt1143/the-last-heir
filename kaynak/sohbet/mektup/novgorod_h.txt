@@ -1,0 +1,8 @@
+sonra 3
+> Tereyağı haftası. Büyük oruçtan önce yedi gün gözleme yenir. Sabahtan beri tava başındayım. Kocam yirmi dörtte durdu. Durduğu yer sedirdi, hâlâ orada, düğmeleri açık. Papaz yirmi altıda. Papaza yarış demedim, kendi başlamış.
+> İlk gözleme hep bozuk çıkar. Bu seferki çizme gibi çıktı. Burnu kalkık, topuğu yanık. Kimin çizmesine benzettiğimi yazmayacağım. Ayırdım, üstüne kâse kapattım. Kedi iki kere yokladı, kediyi dışarı koydum. On yıldır o kediyi dışarı koymamıştım.
+> Akşam kızakla tepeden kaydılar. Bana da bin dediler. Unlu önlükle bindim. Bağırmışım. Herkes dönüp kim bağırdı diye bakmış, ben de baktım.
+> Gözleme üç gün dayanır. Dördüncü gün ben yerim.
+- Dördüncü gün yetişirsem kim yer?|4|Çizmeyi ortadan böldüm, burnu size kaldı. Topuğu ben yedim. Kâse hâlâ kapalı, kedi hâlâ küs.|f+
+- Kızakta ne diye bağırdınız?|3|“Tavayı kim çeviriyor” diye. Yokuş aşağı. Şimdi bahçeden geçen herkes bana bunu soruyor.|c+
+- Yirmi dört gözleme israf olmuş.|-2|Yenen şey israf olmaz. Sizin payınızı da sayıya kattım, yirmi beş etti. Kedi memnun.|u+

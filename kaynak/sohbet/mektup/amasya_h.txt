@@ -1,0 +1,8 @@
+sonra 2
+> Bu hafta tatil. Rapor yok, öğrenci yok, yalnız elma var. Bahçeyi topladık, dört ağaç, on bir sepet, bir arı. Arı benim başörtümün içindeydi. Hanımlığım o sırada biraz aksadı, ağacın çevresinde üç tur koştum, oğlum turları saydı.
+> Asıl anlatacağım bu değil. Komşunun kızı geldi, bakırcı çırağına mektup yazdıracakmış, “siz bilirsiniz” dedi. Bilirim tabii. İlk satırı üç kere bozdum. Bahar koydum olmadı, bülbül koydum hapşırdı kız. Sonra elim kendiliğinden bir cümle yazdı. Kız bir okudu, yüzü elma gibi oldu, kâğıdı kapıp kaçtı.
+> Sonradan fark ettim, cümle sizinmiş. Son mektubunuzun ortalarında bir yerde duruyordu. Çalmışım. Bir öğretmen için ağır suç bu, kaynağını da göstermedim.
+> Çırak evet demiş! Düğün güze. Siz şimdi onlara bir düğün armağanı borçlusunuz, ben de size bir cümle.
+- Cümlenin asıl sahibi sizdiniz zaten.|4|Aidiyet eki tartışmalı. Yine de kız size bir çift çorap örmüş, düğün armağanıymış. Birinin parmağı fazla. O parmak da benim ricam, sebebi sorulmasın.|f+
+- Arı ne oldu?|3|Yaşıyor! Reçel kâsesinin kapağında oturuyor, oğlum adını “kadı efendi” koydu. Beni üç tur koşturan tek canlıdır, saygım var.|c+
+- Benim sözümü başkasına yazmayın.|-1|Haklısınız, izinsiz alıntı. Özrümü yazdım, altını çizdim. Çırağa da haber saldım, geri veremiyormuş, ezberlemiş.|u+

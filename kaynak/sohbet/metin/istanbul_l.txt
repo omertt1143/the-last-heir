@@ -1,0 +1,63 @@
+# gun | 0 | Gezen ibrik | 
+~ Sedirin önünde yirmi kadar hediye dizili. {ad} elinde kamış kalem, gümüş bir ibriğe bakıyor, ibriği tanıyor gibi.
+> Perşembeleri hediye gelir, ben teşekkür yazarım. Şu ibriği iki yıl önce ben birine vermiştim. Dibinde diş izim var, küçükken ısırmışım. Altı konak gezmiş, bana dönmüş. Benden çok yer görmüş.
+- Dişini göster, karşılaştıralım. | 4 | (Yaşmağının ucunu tuttu, sonra vazgeçti.) Delil isteyen kadı gibi geldin. İbriğe inan, o yalan söylemez.
+- Kimin getirdiğini yüzüne vur. | 1 | Vurmam. Pek sevindiğimi yazarım, bir de “diş gibi sapasağlam” derim. Anlayan bir hafta uyumaz.
+- Hediyeye böyle bakılmaz, ayıptır. | -2 | Ayıbı ben yapmadım, ibrik yaptı. Teşekkürü bitireyim o zaman. “Beğendim” yazdım. Dördüncü yalanım bugün.
+> Elin boş duruyor, yaz sen de. Şu kutuyu Tokat’tan yollamışlar, içi leblebi şekeri. Ne diyeyim adama? Kısa olsun ama uzun sürmüş gibi dursun.
+- “Bir oturuşta bitti” yaz. | 4 | Hanedandan biri hiçbir şeyi bir oturuşta bitirmez, resmen böyledir. (Ağzına üç tane attı.) Resmen.
+- “Gönderene ömür, yiyene diş” yaz. | 3 | Bunu yazarım. Altına da mührümü basarım. Tokat’ta çerçeveletirler, torunlarına okurlar, zavallılar.
+- “Lütfunuz bizi ziyadesiyle mesrur etti.” | 0 | Bak, sen de yapabiliyormuşsun. Bunu on kâtip yazıyor bana, on birincisine yerim kalmadı.
+~ Kutular azaldı. En dipte senin getirdiğin küçük şey duruyor, üstünde etiketi yok.
+> Bunu kim yolladı, bilen çıkmadı. Kalfalar iki gündür tahmin ediyor. Ben biliyorum tabii. Söylemedim, eğleniyorum. Teşekkürü nereye yazayım bunun?
+- Yazma. Yüzüme bir bak, yeter. | 5 | (Baktı. Kalem kâğıda değdi, koca bir leke oldu.) Teşekkür gitti. Lekeyi saklarım, altına tarih atarım.
+- Beğenmediysen altı konak gezsin. | 3 | Bu odadan çıkmaz o. Diş izi de yok üstünde. Henüz.
+- Etiketi düşmüş, söyle de yazsınlar. | -1 | Yazsınlar, sonra on sekiz kişi okusun. İnsan her şeyi deftere geçirtmez, bunu da ben mi öğreteceğim?
+
+# nese | 12 | Bir parmak yastık | 
+~ Kabul odası boş. {ad} seni içeri aldı, kapıyı araladı, köşedeki kırmızı yastığı gösterdi.
+> Şu, baş kalfanın yastığı. Yeri bellidir, kırk yıldır orada oturur. Ben her sabah onu kapıya doğru bir parmak itiyorum. Yirmi üçüncü gündeyiz. Bir şey diyen yok.
+- Kapıya ne zaman varır? | 4 | Hesapladım, bahar başı. Sofaya çıktığı gün dışarıdan el öptürecek. O günü başka hiçbir bayrama değişmem.
+- Hiç mi fark etmemiş? | 3 | Dün “Bu oda serinledi” dedi. Kapıdan geliyor hanımım. Üstüne şal verdim, içim acımadı.
+- Yaşlı kadınla uğraşılır mı? | -1 | Yaşlı dediğin bana yemekte kaç lokma aldığımı saydırıyor. Onun saydığı lokma, benim saydığım parmak. Ödeşiyoruz.
+> Bugünkünü sen it. Ben fazla iterim, belli olur, elim heyecanlı. Dizini kilime sürtme, iz kalıyor. Hadi, ben kapıya bakarım. Gelen olursa öksürürüm.
+- (Diz çök, bir parmak it.) | 4 | (Üstüne eğilip ölçtü, omzuna değdi.) Bir parmak… senin parmağın kalınmış. Bir günü bedavaya geçtik. İyi iş.
+- Seni öksürürken duymak için iki iterim. | 4 | (Öksürdü. Gelen giden yoktu.) Gördün, güzel öksürürüm. Hekime öyle öksürdüm, üç gün üzüm yedirdiler.
+- (Yastığı eski yerine koy.) | -3 | Yirmi üç gün… (Yastığa baktı, sana baktı.) Bunu düşmanım yapmadı bana. Düşmanlarımı da az değil sanırdım.
+~ Sofadan terlik sesi geldi. İkiniz birden perdenin arkasına çekildiniz. Baş kalfa girdi, oturdu, omzunu ovdu.
+> (Kulağına, dudağını kıpırdatmadan.) Gülme. Gülersen ben de gülerim, ben gülersem durmam. Nefesini de az al, saçımı oynatıyorsun.
+- (Daha az nefes al, daha yakın dur.) | 4 | (Gözünü perdenin püskülüne dikti.) Bu püskülde otuz dört tel var. Üç kere saydım. Başka yere bakamıyorum, sebebi sensin.
+- (Gülmemek için elini sık.) | 4 | (Elini geri vermedi. Kalfa kalkıp gittikten çok sonra fark etti.) Gitmiş o. Ne zaman gitmiş? Neyse, tedbirli olalım.
+- Çıkıp selam vereyim, ayıp oluyor. | -2 | Selam verirsen seni kapıdan, beni sofradan ederler. Dur orada, püsküle bak, iyi gelir.
+
+# flort | 28 | Kırmızı ibrişim | f b
+~ Kafesin arkasında gölgesi var, yüzü yok. Bir delikten kırmızı ibrişimin ucu sarktı, burnunun önünde sallandı.
+> Parmağına bağla. Öteki ucu bende. Yan odada iki kalfa dinliyor, konuşursak yazarlar, ibrişimi yazamazlar. Bir çekiş evet, iki çekiş hayır. Anladınsa çek.
+- (Bir kere çek.) | 3 | (Bir çekiş geldi. Arkasından bir tane daha, hafif.) İkincisi hayır değildi, elim alıştı. Sayma onu.
+- Hangi parmağıma? | 4 | Sen hangisini istersen. (Bir an geçti.) Ben bendekini söylemem. Söylersem kalfaların defteri dolar.
+- Üç çekiş ne demek? | 3 | Onu daha kararlaştırmadım. Aklıma bir şey geldi, sonra kalfaların yaşı geldi aklıma, vazgeçtim.
+~ Yan odadan bir öksürük duyuldu. {ad} yüksek sesle havadan söz etti, bir yandan ibrişimi gerdi.
+> (Yüksek sesle.) Bugün poyraz var! (Fısıltıyla.) Soruyorum: Dün gece beni düşündün mü? (Yüksek sesle.) Poyraz da çok sert! Çek, bekliyorum.
+- (Bir kere, uzun uzun çek.) | 5 | (Kafese bir şey çarptı.) Alnım o. İpin öteki ucunda ben vardım, unutmuşsun. Çarptığıma değdi, gene çek.
+- (İki kere çek, sonra bir daha.) | 3 | Hayır, sonra evet. Yani düşünmedin, şimdi düşünüyorsun. Şimdisini kabul ettim, düne ceza keseceğim.
+- Poyraz iyidir, havayı temizler. | -2 | (İbrişim gevşedi.) Kalfalar bu cevabı çok beğendi. Birinin kaleminin hızlandığını duydum. Ben beğenmedim.
+~ Akşam ezanı okundu. İbrişim gerili duruyor, iki uçtan da çeken yok, bırakan da yok.
+> Bunu toplayıp sepete koymam lazım. Sabah gergefte bu kırmızıyı arayacaklar, bir arşın eksik diyecekler. Ne yapalım, sen söyle, bana sorulursa bugün her şey poyrazdandır.
+- Kes ortadan. Yarısı bende kalsın. | 4 | (Makas sesi geldi, ağırdan.) Kestim. Gergefte bir lalenin yarısı eksik kalacak. Soranlara “öyle açtı” derim.
+- Çöz deme bana. Ben böyle giderim. | 4 | Giderken makara dönüyor, duyuyor musun? Avluya kadar geldi. Köşeyi dönünce kopar. Yavaş dön.
+- Eksik bulunmasın, al geri. | -1 | Aldım. Doğrusu bu. Bu odada doğrusunu yapan çok var, {ben}. Bir sen değildin sanıyordum.
+
+# dert | 45 | Kırk kişi güldü | 
+~ {ad} seni ocağın yanına oturttu. Dışarıda bir kadın hâlâ gülüyor, kendini zorlayarak.
+> Sabah bir fıkra anlattım. Kırk kişi güldü. Biri yere kapandı gülmekten. Fıkranın sonunu söylememiştim daha, {ben}. Hapşıracaktım, durdum, onlar bitti sandı.
+- (Gül.) | -2 | Sen de mi? Ben bunu şaka diye anlatmadım. İyi, bununla kırk bir etti.
+- Sonu neydi, bana anlat. | 4 | Sahi mi? Peki. Hoca eşeğe ters binmiş… (Anlattı, sonunu yanlış söyledi, durdu.) Kötüymüş. Bak, bunu bugün ilk ben öğreniyorum.
+- Onlar da korkudan gülüyor, acı onlara. | 2 | Acıyorum, akşamları karınları ağrıyor. Ama benim de karnım hiç ağrımadı gülmekten. Aynı odada oturuyoruz, iki dert ayrı.
+> Ben komik miyim, bilmiyorum. Güzel miyim, onu da sordum, “ay parçası” dediler. Aşçının kedisine de öyle diyorlar, duydum. Sen dürüst bir şey söyle bana. Bir tane. Kötüsünden.
+- Burnunun ucu üşüyünce kızarıyor. | 4 | (Hemen aynaya gitti.) Kızarmış! Yirmi kadın bunu bilip susmuş demek. (Burnunu eliyle örttü, yine de keyfi yerine geldi.)
+- Sesin alay ederken inceliyor. | 3 | İncelmez. (İncelmişti.) …Musiki hocama altın veriyorlar, bunu söylemeye korktu herhalde.
+- Hiç kusurun yok ki. | -3 | Bir tane istedim, {ben}. Bir tane kusur. Kapıda kırk kişi var, sırayla bunu söylüyorlar bana.
+> O zaman kural koyalım. Komik değilsem gülme, yüzüme bak, dümdüz. Ben anlarım, gücenmem. Gücenirsem de bir gün sürer. Deneyelim. Bir kadı, bir paşa, bir de ördek aynı kayığa binmiş.
+- (Dümdüz bak.) | 4 | Beğenmedin. (Yüzü aydınlandı.) Beğenmedin! Ördeği değiştireyim. Otur, sabaha kadar düzeltiriz bunu.
+- Ördek paşaya benziyorsa gülerim. | 4 | (Ağzını kapattı, omuzları sarsıldı, burnundan bir ses çıktı.) Bu ses bana mı aitti? Karnım ağrıdı. Demek burası ağrıyormuş.
+- Ben zaten gözüne bakmaktan fıkrayı duymadım. | 3 | Bu ne gülmek ne gülmemek. Kurala böyle bir şey yazmadım. (Mendilini iki kere katladı.) Yazayım.

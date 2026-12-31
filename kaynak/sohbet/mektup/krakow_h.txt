@@ -1,0 +1,8 @@
+sonra 1
+> Kürkü bırakın, mantar zamanı! Benim ormanda bir yerim var, borowik dolu, kafaları ekmek gibi! Otuz yıldır kimseye söylemedim. Kocam yirmi yıldır peşimde. “Hava alacağım” diyor, sepetle hava alıyor!
+> Bu sabah yine geldi arkamdan. Çalı çalı yürüyor, bir ayı bile daha sessizdir. Ben de onu bataklıktan geçirdim. İki kere! Bir çizmesi kaldı orada. Sonra oturdum, bekledim, ekmeğimi böldüm, “Ne tesadüf!” dedim. “Hava almaya çıktım” dedi, çorabıyla.
+> Eve dört sepetle döndüm. Tavandan mantar sarkıyor, uyurken burnuma değiyorlar.
+> Size bir harita çizdim, kâğıdın arkasında. Çarpı koyduğum yer yalan, orada kocamın çizmesi var. Doğrusu: Devrik kayından sonra durun, gözünüzü kapatın, burnunuz nereye dönerse. Bulursanız sepet getirmeyin. Benimki büyük, sapını iki kişi rahat tutar.
+- Bulurum. Sapın öbür ucu bende.|4|Sepetin sapını bezle sardım, elinizi kesmesin! Kocam gördü, “iki kişilik sarmışsın” dedi. “Elim büyüdü” dedim! Mantarın başında kızardım, yaşıma bakmadan!|f+
+- Lordun çizmesi çıktı mı bataklıktan?|3|Çizme çıktı! İçinde bir kurbağa oturuyordu! Kocam “kiracı aldım” diyor. Yarın yine peşimden gelecek, bu sefer çizmesini iple bağlamış!|c+
+- Mantarı pazardan alın, dizinize yazık.|-2|Pazardan mı! Pazarın mantarı yolda ağlamış, benimki gülüyor! Dizim de mantar gününde hiç ağrımaz, bunu hekim bile yazdı!|u+

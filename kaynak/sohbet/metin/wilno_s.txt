@@ -1,0 +1,63 @@
+# gun | 0 | Lahana fıçısı | 
+~ Avluda koca bir fıçı, içinde kıyılmış lahana. {ad} etekliğini dizine toplamış, içinde ağır ağır yürüyor.
+> Kışlık. Ayakla basılır, elle olmaz. Suyunu verene kadar. (Fıçının dibindeki kovayı gösterdi.) Ayaklarını yıka. Topuklarını da. İki kişi olunca çabuk biter.
+- (Çizmeni çıkar, ayağını yıka.) | 4 | Göster. (Eğildi, baktı.) Sol topuk bir daha. Senin turşunu kışın ben yiyeceğim.
+- Ayaklarım gıdıklanır benim. | 3 | Lahana gıdıklamaz. Tuz yakar biraz. Gir, elimi tut, kenarı kaygan.
+- Bu yenir mi böyle? | -1 | Bugüne kadar yedin. Hangi handa turşu yediysen birinin ayağı vardı.
+> Zıplama. Yürü. (Fıçı dar, sırt sırta sığıyorsunuz, dönünce yüz yüze.) Kimyon attım, bir de elma. Altta kalan elmayı kışın bulan, bir gün hiçbir iş yapmaz bizde.
+- Elmayı sen bul, işi ben yaparım. | 4 | Odun kırılacak, kar kürenecek, su çekilecek. Sayıyorum ki duyasın. …Elmayı işaretledim, çentik attım sapına.
+- Dönünce başım dönüyor. | 2 | Bana bakarak dön. Sabit bir yere bakacaksın. (Baktın. Lahanaya basmayı bıraktı, sonra hatırladı.)
+- Tek başına ne kadar sürer bu? | 1 | Yarım gün. İki kişiyle de yarım gün sürdü şimdi. Demek hızlı değiliz.
+~ Lahana suyunu verdi, bileklerinize çıktı. Komşu kadın çitten baktı, baktı, gitti.
+> Akşama bütün köy bilir. Fıçıda adam varmış. (Omzuna tutundu, bir ayağını çıkardı, ötekini çıkarmadı.) Şimdi çıkarsak suçlu gibi oluruz. Biraz daha basalım.
+- Biraz daha basalım. | 4 | (Başını salladı. Bastınız. Lahana çoktan olmuştu, ayağının altı biliyordu, seninki de.)
+- Ne diyecekler peki? | 2 | Turşusu iyi olmuş diyecekler. Kışın gelip isterler. Bir kâse veririm, kıskanan çok ister.
+- Adın çıkmasın, ben ineyim. | -2 | Adım çıkalı çok oldu. Yılanla çıktı. İn, ayağını silecek bez direkte.
+
+# nese | 12 | Bizde âdettir | 
+~ Eşikte {ad} seni durdurdu. Yüzünde hiçbir şey yok, elinde bir kepçe var.
+> Bekle. İlk kar düşmeden gelen misafir eşikte üç kere döner, kepçeyi öper. Âdettir. Yapmazsan süt kesilir.
+- (Üç kere dön, kepçeyi öp.) | 4 | (Başını ağır ağır salladı.) Bir daha dön, soldan. …Oldu. Keçi de gördü. Artık geçerli.
+- Böyle âdet duymadım hiç. | 2 | Duymazsın. Uzaktan geliyorsun. Uzaktan gelen de döner, o iki kere.
+- Boş inanç bunlar. | -2 | Peki. Süt keserse sana yollarım, kesik kesik.
+> (İçeride önüne kaşık koydu, ters.) Çorbayı içmeden sobaya adını söyleyeceksin. Yüksek sesle. Bir de kaç koyunun olduğunu.
+- (Sobaya:) Ben {ben}! Koyunum yok! | 4 | (Sırtını döndü, omuzları oynuyordu.) Duydu soba. Koyunsuz adamı da kabul eder. Bir odun attı içeri, gördün mü. O bendim ama.
+- Sen gülüyor musun? | 3 | Gülmüyorum. Dişim ağrıyor. (Ağzını önlüğüyle örttü, gözünden yaş geldi.) Çok ağrıyor.
+- Önce sen söyle de göreyim. | 1 | Soba beni tanır. Otuz yıllık soba. Beni görünce tüter.
+~ Kepçe duvarda. Çorba bitti. {ad} karşına oturdu, dirseğini masaya koydu, yüzü yine dümdüz.
+> Papaz da kepçeyi öptü. Geçen gelen vergici keçiye selam durdu. Yılda bir misafirim olur, bir yıl gülerim. Sen hepsini yaptın, bir şey sormadan. Sende bir yıl fazla gülerim.
+- Uydurdun mu yani hepsini! | 3 | Kepçeyi annem uydurmuş. Babam öpmüş onu. Ondan sonra annemi öpmüş. Demek boş değil.
+- Bir âdet daha uydur, onu da yaparım. | 5 | (Düşündü. Uzun düşündü.) Çorbadan sonra misafir, ev sahibinin elini tutar. Kar erimeye başlayana dek. …Tuttun. Şimdi de âdet oldu.
+- Beni herkesin yanında gülünç etme de. | 0 | Kimse yok burada. Keçi var. Keçi anlatmaz.
+
+# flort | 28 | Ağızda iplik | f b
+~ {ad} göğsündeki kopuk düğmeye baktı. İğneye iplik geçirdi, bir ucunu kesip dudağının arasına koydu.
+> Üstündeyken dikerim. Çıkarırsan üşürsün. İpliği ısır, bırakma. Adamın üstüne dikiş dikilirken konuşursa aklı da dikilir elbiseye. Bunu uydurmadım, bunu herkes bilir.
+- (İpliği ısır, başını salla.) | 3 | İyi. (Yaklaştı, iğneyi tuttu.) Konuşamayan adam rahat adam. Bakması da var ama, onu bağlayacak iplik bulamadım.
+- (İpliği çıkar:) Aklım zaten sende. | 4 | Tak onu ağzına. (İğne kumaşta durdu, bir süre orada kaldı.) Bir kere söyledin, sayılmaz. İkincide dikerim seni bu eve.
+- (Gömleği çıkarmaya davran.) | -1 | Dur. Soba yanmıyor bugün. İşi zorlaştırma, bir düğme bu.
+> Sen cevap veremezken söyleyeyim. (Gözü iğnede.) Gelirken yolu üç dönemeç öteden tanıyorum. Atının nalı gevşek, sol arka. Nalbant var köyde. Göndermedim. Sesini şaşırmayayım diye.
+- (Kaşlarını kaldır, gözünü ondan ayırma.) | 4 | Kaldırma o kaşı. İplik kaydı. (Kaymamıştı. Aynı deliğe ikinci kez girdi.) Bakma dedim. Demedim mi? Diyorum.
+- (Elini dizinden al, bileğine koy.) | 5 | (Bileğin nabzı parmağına vurdu.) İğne tutan ele dokunulmaz. (Elini değiştirdi, iğneyi öbürüne aldı.) Solla da dikerim. Yavaş olur.
+- (Atına, pencereye bak.) | -2 | Nal için mi baktın? Nalbant çayırın başında. Bugün yetişirsin.
+~ Düğme çoktan sağlamlaştı. İplik uzun geldi, dişiyle koparması gerekti, göğsüne eğildi.
+> (Kopardı, ama başını hemen kaldırmadı. Saçı çenenin altında, ekmek ve kekik kokuyor.) Bitti. Artık konuşabilirsin. Ne söyleyeceğini merak ediyordum. Etmiyorum da de istersen.
+- (İplik ağzında, hâlâ sus.) | 4 | (Bekledi. İpliğin ucunu tuttu, yavaş yavaş çekti ağzından.) Bunu da saklarım. Neye yarar bilmem. Kısa bir iplik.
+- Öteki düğmeler de gevşek bence. | 4 | (Tek tek yokladı. Hepsi sapasağlam.) Bu gevşek. (Kopardı, avucuna aldı.) Gördün mü, elime geldi.
+- Teşekkür ederim, borcum ne? | 0 | Bir düğme. (İğneyi yakasına sapladı.) Borcun bir düğme kadar işte. Odun da kırabilirsin.
+
+# dert | 45 | Gece çalınan kapı | 
+~ Akşam. {ad} havanda kök dövüyor, önünde altı küçük çömlek. Birinin kapağına düğüm atmış, birine tüy bağlamış.
+> Bu bel için, değirmencinin karısına. Düğümlü olan öksürük, komşu çocuğun. Tüylü, papazın nasırı. Gece gelir alırlar. Gündüz çeşmede yüzüme bakmazlar. Yılanlı kadından merhem alınmaz çünkü.
+- Tüylüyü de papaz mı alıyor? | 3 | Kendi gelmez. Kilisenin kedisi istiyor sanırsın. “Bir hayvanın nasırı var” diyor zangoç.
+- O zaman gündüz verme sen de. | 2 | Çocuk öksürüyor. Öksürük gece gündüz bilmez, annesi bilir. Çömlek dolsun, sonra kızarım.
+- Hiç olmazsa sana muhtaçlar. | -1 | Muhtaç adam teşekkür etmez. Çömleği geri de getirmez. On dört çömlek eksik bende.
+~ Kapı üç kere vuruldu. {ad} seni omzundan itti, sobanın arkasına. Bir kadın sesi fısıldıyor.
+> (Kapıyı aralık tuttu.) Al. Sabah akşam, sırtına. Çeşmede görüşmeyiz, bilirim. (Kadın eğildi, sobaya baktı.) O mu? Soba. …Sobanın çizmesi var, evet.
+- (Sobanın arkasından öksür.) | 3 | Soba nezle. (Kadın gülmeye başladı, elini ağzına bastı. Bu kapıda gülen olmamıştı, ikisi de şaşırdı.)
+- (Çık, selam ver.) İyi akşamlar. | 4 | (Kadın bir sana baktı, bir ona. “Çeşmede anlatırsın” dedi.) Çeşmede. Duydun mu? Çeşmede dedi bana.
+- (Nefesini tut, kıpırdama.) | 1 | (Kadın gitti.) İyi sobasın. Fazla iyi. Ben de öyle duruyorum çeşmede, kova dolana kadar.
+> Kocam sağken o çeşmede en çok ben konuşurdum. İnanma istersen. Şimdi kovamı doldururum, su sesi olur, o bana yeter derim. (Havana baktı.) Yetmiyormuş. Bu akşam çok konuştum bak.
+- Yarın çeşmeye birlikte gideriz. | 4 | İki kova var evde. Birini ben taşırım. (Durdu.) Kolunu da isterim giderken. Gündüz gözüyle, o taraftan.
+- Bana anlat. Sabaha kadar dinlerim. | 4 | Sabaha kadar olmaz, keçi var. (Tabureyi yanına çekti.) Değirmencinin karısından başla o zaman. Uzun bir beli var, uzun da dili.
+- Çömlekleri geri istesene. | 2 | On dört kapı çalmak lazım. Gündüz. (Bir gülümseme geçti yüzünden.) “Çömleğimi almaya geldim.” Kocasının önünde. Papazdan başlarım.

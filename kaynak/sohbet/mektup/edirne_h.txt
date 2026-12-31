@@ -1,0 +1,8 @@
+sonra 2
+> Size bir hırsızlık yazacağım, gülmek için. Kilerde on iki kavanoz vişne vardı. Salı sayımında on bir çıktı. Çarşamba on.
+> Aşçıya baktım, aşçı bana baktı. İkimiz de sustuk. Gece kilerin önüne un serdim, ince elekten. Sabah iki sıra ayak izi, gidiş ve dönüş. Aşçının ayağı tekne gibidir, bu küçüktü. Ölçtüm. Sonra kendi ayağımı yanına koydum.
+> Meğer uykumda kalkıp vişne yiyormuşum. Kaşıkla. Kaşık yastığımın altından çıktı. Aşçıdan özür dilemedim, ama öğlen ona ilk tabağı verdim, anladı.
+> Dün gece de kalkmışım. Bu sefer kilere değil, yazı masasına gitmişim. Kâğıtta bir tek kelime vardı, benim yazım, sizin adınız. Yanında vişne lekesi. Kâğıdı saymadım, hiçbir sütuna uymadı.
+- O lekeli kâğıdı bana yollayın.|3|Lekeli kâğıt yollanmaz, ayıp. Zarfın dibine bakın yalnız, belki yapışmış bir şey vardır.|f+
+- Kiler anahtarını yatarken komşuya verin.|2|Komşuya verdim. Uykumda komşuya gitmişim. Şimdi onun kapısında da un var.|c+
+- Uyurgezerliğe hekim baksa iyi olur.|0|Hekim nabzıma baktı, “vişneyi azaltın” dedi. Üç akçe aldı. Üç kavanoz ederdi.|u+

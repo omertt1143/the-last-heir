@@ -1,0 +1,8 @@
+sonra 2
+> LAHANA! Her yerde lahana! Durun, baştan alıyorum!
+> Kayınvalidem “turşu kur” dedi, kurdum! “Kapağına taş koy” dedi, koydum! Ya az koymuşum ya çok, fıçı pazar günü, yemeğin ortasında BAM dedi! Papaz tam şükrediyordu! Şamdanda lahana, kocamın ensesinde lahana, papazın kadehinde bir havuç!
+> Bir an kimse çiğnemedi! Sonra kayınvalidem saçından bir yaprak aldı, yedi, “tuzu eksik” dedi! Kocam masanın altına girdi, kaşık arıyormuş, omuzları gülüyordu, gördüm!
+> Bir yaprak tavanda kaldı! Merdiven getirdiler, indirtmedim! Yandan bakınca burnu tıpkı siz! Akşamları mumu söndürmeden ona iyi geceler diyorum, dün biraz eğildi, yemin ederim!
+- İndirtmeyin, gelip yerini ben alırım.|4|TAVANDA MI DURACAKSINIZ! Ocağın üstünü ayırdım, sıcak! Ben altına oturur bakarım! Boynum tutulur, olsun!|f+
+- Papaz kadehteki havucu ne yaptı?|3|YEDİ! “Fena değil” dedi! Şimdi kapıdan şapkayla giriyor, tavana bakıyor, sonra bir küçük fıçı istiyor! Ona patlamayanından kuracağım!|c+
+- Turşu ciddi iştir, dikkat edin biraz.|-2|Ettim! Bütün duvarları ciddi ciddi sildim! Yaprağı da indirttim. Bakın, bu cümlede hiç bağırmadım.|u+

@@ -1,0 +1,51 @@
+# sofra1 | 0 | Belindeki kepçe | sofra
+~ {ad} sofraya koşarak yetişti. İpek kaftan giymiş ama belinde hâlâ kepçe asılı. Kimse söylemeye cesaret edemiyor.
+> Affedersiniz, geç kaldım, tencere taştı, sonra kedi, sonra… Niye herkes belime bakıyor? (Baktı.) Ah. Ah, kepçe. Şey, kılıç yerine diyelim. Demeyelim. Yerin dibine gireyim.
+- Girmeyin, çorbayı kim dağıtacak? | 3 | Doğru. (Kepçeyi beline almaktan vazgeçti, tencereye daldırdı.) Dağıtayım da ellerim bir işe yarasın bari. Sizinki bol etli oldu, yanlışlıkla.
+- Yakışmış, kaftandan daha çok. | 4 | Yok canım, kepçe işte, sapı eğri… (Tasınızı taşırdı.) Bakın ne yaptınız. Yani ben yaptım. Yani siz söylediniz de.
+- Uşaklar dağıtsaydı keşke. | -1 | Onlar da dağıtır elbet. (Kepçeyi hemen uşağa verdi, sonra elini koyacak yer bulamadı.)
+> Kocam herkese “bu çorba ölüyü diriltir” diyor, ne olur demeyin öyle beyim, sonra getiriyorlar. Mercimek, soğan, biraz da limon. Hepsi bu. (Seni gözetledi.) Tuzu nasıl? Kötüyse söyleyin, alınmam. Alınırım ama belli etmem.
+- Tuzu iyi, gözünüz üstümde, içemiyorum. | 4 | (Hemen tavana baktı.) Bakmıyorum. Şu kiriş ne güzelmiş. …İçtiniz mi? Bitirdiniz mi? Bakabilir miyim artık?
+- Biraz limon daha isterdi. | 2 | Ben de öyle düşünmüştüm! Aşçı “yeter” dedi. (Yarım limonu avucuna sıktı, çekirdekleri parmağında kaldı.) Oh, birisi söyledi nihayet.
+- Ölüyü bilmem, beni diriltti. | 3 | Siz de başlamayın, yarın kapıda sıraya dizilirler. (Ama güldü, tepsiyi yüzüne siper etti.)
+
+# sofra2 | 20 | Hıçkırık | sofra
+~ {ad} hıçkırık tuttu. Şeyh efendi en ciddi yerinde, o her cümlenin sonuna bir “hık” koyuyor.
+> Affe… hık. Bütün Erdebil bana derdini getirir, ben bir hıçkırığı… hık. Kocam “nefesini tut” dedi, tuttum, morardım. Halam sırtıma vurdu. Şimdi sırtım da… hık.
+- Şekerli su, yavaş yavaş, yedi yudum. | 2 | (İçti, saydı, bekledi. Sofra da bekledi. Uzun bir sükût.) Geçti! Bakın ge… hık. Of.
+- Şeyh efendi her hıkta duruyor, bakın. | 3 | Alkış sanıyor za… hık. Güldürmeyin, gülünce iki tane birden geliyor, çıkacak yer bula… hık.
+- Dışarı çıksanız, söz bölünüyor. | -3 | Haklı… hık… sınız. (Kalkmaya davrandı, kocası eteğinden tuttu, oturttu. Bir süre size bakmadı.)
+> En iyisi korkutmakmış, öyle derler. Haydi, biriniz beni korkutsun. (Kocası “böö” dedi. Hiç.) Beyim, sizden kork… hık… mam ki ben. Siz deneyin bari. Ama fena bir şey söylemeyin.
+- (Alçak sesle.) Yüzünüz çok güzel. | 5 | (Gözü kocaman açıldı, nefesi kesildi. Bekledi. Bir şey gelmedi.) …Geçti. Ah. Geçti ama şimdi başka bir yerim çarpıyor.
+- Şeyh efendi çorbanıza tuz attı! | 3 | Ne! (Tasına yapıştı. Hıçkırık gitti.) Atmamış. Siz… İlaç diye yalan ha? İyi yalan. Musahip olun bizim eve.
+- Korkutmak ayıp olur, geçer kendi. | 0 | Geçer tabii. (Yatsıya kadar geçmedi. Şeyh efendi sözü ikiye böldü, yarısını haftaya bıraktı.)
+
+# gizli1 | 60 | Soğan eli | gizli
+~ {ad} geldi, selam verdi, ellerini pelerininin içinden hiç çıkarmadı. Mumu dirseğiyle düzeltmeye çalışıyor.
+> Oturayım mı şöyle? Uzağa oturayım. Yok bir şeyim, üşüdüm. Üşümedim aslında. (Pelerin kendiliğinden düştü, elleriyle tutmadı.) Siz alır mısınız onu, benim ellerim şey… dolu. Değil. Off.
+- (Pelerini omzuna koy, yanına otur.) | 4 | (Donakaldı, burnunu omzuna çevirdi, kendini koklar gibi.) Yanıma oturdunuz. Rüzgâr hangi taraftan esiyor, siz öteki yana geçseniz?
+- Ellerinize bir şey mi oldu? | 3 | Olmadı. Yani yirmi yıldır oluyor. Söyleyeceğim, ama siz mumun alevine bakarken söyleyeyim, bana bakmayın.
+- Beni görmek istemediyseniz gideyim. | -2 | İstemesem kapıda üç kere geri dönüp yine gelir miydim? Gitmeyin. Ama bunu demeseydiniz iyiydi.
+> Soğan. Her gün on okka doğruyorum, sirkeyle ovuyorum, limonla ovuyorum, külle ovuyorum. Geçmiyor. Hamamda görümcemin kadınları bir tas öteye kayıyorlar, nazikçe. Bu akşam gül yağı da sürdüm. Oldu mu size güllü soğan!
+- Güllü soğandan güzel dolma olur. | 4 | (Ağzı açık kaldı, sonra koca bir kahkaha, hemen iki eliyle kapattı. İki eliyle.) Ah! Ellerim! Kokladınız mı? Koklamadınız inşallah.
+- Verin bir koklayayım. | 4 | Vermem! …Çabucak o zaman. (Uzattı, yüzünü öteki yana kaçırdı.) Söyleyin hemen. Uzatmayın. Niye bırakmıyorsunuz?
+- Eldiven taksanız doğrarken? | 1 | Taktım. Çorbada eldivenin ipi çıktı. Musa hekim “şifalı mı” diye sordu, alay etti.
+> Ben bu ellerle bir sürü alın tuttum, bebek yıkadım, bir gün çekinmedim. Sizin yüzünüze değecek diye kapıya kadar titredim ama. (Eli havada, yanağınla arasında bir parmak yer.) Çekeyim mi?
+- (Yüzünü eline yasla.) | 5 | (Soluğunu tuttu. Sonra parmakları usulca açıldı.) Gözünüz yaşardı. Soğandan mı? Soğandan deyin de ben de ağlamayayım.
+- Bütün mahallenin karnı bu kokuyla doydu. | 3 | Öyle de denir… Yok, fazla güzel söylediniz, inanmam. (Ama eli indi, yanağınızda kaldı, orada unuttu.)
+- Gelecek sefer sabunla yıkarsınız. | -3 | Yıkarım. (Elini pelerinine soktu.) Yıkadım da geldim zaten.
+
+# gizli2 | 72 | Nabız | gizli
+~ {ad} bu sefer çantasıyla geldi: bez, merhem, küçük bir kaşık. Dizlerinin üstüne diziyor.
+> Kimse sorarsa hastaya gidiyordum. Yalan söyleyemem ben, yüzüm kızarır. O yüzden siz hastasınız. Olur mu? Bir yeriniz ağrısın Allah aşkına, küçük bir şey olsun.
+- Uykum kaçıyor, sofranızdan beri. | 4 | Ah. (Kaşığı düşürdü, eğildi, bir müddet doğrulmadı.) Onun merhemi yok bende. Bende de var ondan, geçmiyor.
+- Şu parmağımda bir kıymık var. | 3 | Sahici mi? (Sevinçle eğildi, iğneyi mumda ısıttı.) Hah, gerçekten var! Ne iyi ettiniz! Kıpırdamayın, elinizi dizime koyun.
+- Bende hiçbir şey yok, turp gibiyim. | -1 | Ne olurdu bir öksürseydiniz. (Çantayı kapattı, açtı, yine kapattı.) Şimdi yalancı oldum.
+> Nabzınıza bakayım bari. (İki parmağını bileğine bastırdı, dudağı sayarak kıpırdadı.) Yirmi sekiz, yirmi dokuz, otuz… (Başını kaldırınca göz göze geldiniz.) Otuz… Kaçtaydım ben?
+- Baştan sayın, acelem yok. | 4 | Bir, iki… (Dörtte yine karıştırdı.) Musa hekim görse çırağı kovar. Bilekten değil galiba, başka yerden sayılıyor sizinki.
+- Şimdi de ben sizinkine bakayım. | 4 | Benimkine kimse… Durun, koşarak geldim, ondan hızlı. (Koşmamıştı. Bileğini uzattı, gözlerini yumdu.) Kaç?
+- Otuz deyin, geçin. | -2 | Nabız yuvarlanmaz, günah. (Elini çekti, bezleri katladı. Çok düzgün katladı.)
+> Reçete yazayım o hâlde, her hastaya söylerim: Sabah sıcak çorba. Akşam ayaklar kuru. (Utandı, sesini mumun arkasına sakladı.) Bir de gece yatmadan beni düşünmek. Az. Fazlası çarpıntı yapar, kendimden biliyorum.
+- Kaç kaşık düşüneyim? | 4 | Üç kaş… Benimle eğleniyorsunuz! (Çantasıyla kolunuza vurdu, merhem kapağı fırladı.) Üç. Tepeleme. Oldu mu? Tepeleme olsun.
+- Aynısını size de yazıyorum, uyun. | 4 | Ben ilacı kendim hiç içmem ki. (Durdu.) Bunu içiyorum ama. Aylardır. Kimseye danışmadan, dozu da kaçtı.
+- Çorbanın içinde soğan olsun mu? | 3 | Olsun, bol olsun. (Elini sakladı alışkanlıkla, sonra çıkardı, uzattı size.) Artık saklamayacağım, söz verdim ya kendime.

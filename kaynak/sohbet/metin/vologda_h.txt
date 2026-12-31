@@ -1,0 +1,63 @@
+# sofra1 | 0 | Gözü kapalı | sofra
+~ Sofra toplanırken lord övündü: “Hanımın parmakları görür.” Hanım gözlerini yumdu, avucunu açıp bekledi.
+> Buyurun, ne koyarsanız. (Birinin eldiveni geldi.) Keçi. Sol teki. Sahibi tırnağını yiyor. (Birinin kemeri geldi.) Yeni delik açılmış, bu kış sofra bol geçmiş. Sıradaki?
+- (Kendi kolunu uzat, ses çıkarma.) | 4 | Yün. Yağmur yemiş. Dirseği… (Parmağı dirseğinizde kaldı.) Bunun içinde biri varmış. Neden kimse söylemiyor?
+- (Lordun kaşığını koy.) | 2 | Kocamın kaşığı. Isırık izi üçüncü dişten. (Gözü hâlâ kapalı, size döndü.) Kolay oldu bu, beni kayırdınız.
+- Aralıktan bakıyorsunuz bence. | -2 | (Gözünü açtı, kemeri sahibine verdi.) Bakarak bilseydim kör iğne vurmazdım parmağıma. Tatlı isteyen var mı?
+> Kumaş yalan söylemez, insanın eli de. Sizin kolunuza sökük dikilmiş, acele, kalın iplikle. Dikenin eli koca bir el. Bir at eyeri diken el.
+- Ben diktim, yolda, dizimin üstünde. | 4 | Siz mi? (Dikişi baştan sona bir daha okudu.) On üç ilmek, dördü yanlış. Yanlışları güzel yanlış. Sökmem bunu.
+- Seyisim dikti, eli ağırdır. | 1 | Seyise söyleyin, ipliği mumlasın. (Bir parça mumu peçeteye sardı.) Sizin eliniz ağır mı, onu bilemedim hâlâ.
+- Yenisini alırım, eskisi atılsın. | -2 | Atılsın. (Kolunuzu bıraktı.) Bu evde atılan kumaş olmaz, ama sizin eviniz sizin tabii.
+~ Lord esnedi, mum kısaldı. Hanım son kez gözünü yumdu, avucunu yine açtı. Misafirler dağılmaya başladı.
+> Bir tane daha bilirsem gidip yatacağım. Bilemezsem bütün gece düşünürüm, haberiniz olsun. Koyun bakalım.
+- (Kendi elini koy.) | 4 | Hm. (Uzun hm.) Bilemedim. Hiç bilemedim bunu. (Gülümsemesini saklamadı, gözü kapalı diye görünmez sandı.)
+- (Avucuna bir fındık koy.) | 3 | Fındık. İçi boş. (Kulağına götürüp salladı, sonra cebine attı.) Boş fındığı bana verdiniz, dolusunu kime?
+- Geç oldu, bırakalım oyunu. | 0 | Bırakalım. (Avucunu kapattı, içinde bir şey varmış gibi öyle götürdü.) İyi geceler efendim.
+
+# sofra2 | 20 | Ağızda iplik | sofra
+~ Düğmen kopup çorbaya düştü. Hanım yanına geldi, iğnesi zaten yakasındaydı. Senin ağzına bir parça iplik verdi.
+> Dişinizin arasında tutun, bırakmayın. Bizde üstünde kumaş varken dikilen adam iplik çiğner, yoksa aklını da dikerler. Konuşmak yok. Kıpırdamak da yok. Göğsünüz sizin değil şimdi, benim.
+- (İplik ağzında, başını salla.) | 4 | Aferin. İlk misafir ki söz dinliyor. (İğne girdi çıktı.) Nefesinizi de biraz alın, morardınız.
+- Hımm mım hım mımm? | 4 | Ne dediniz? (İğne havada kaldı, omuzları titriyordu.) Dökmeyin beni, elim oynar, düğmeyi burnunuza dikerim.
+- (İpliği çıkar.) Hurafe bu. | -3 | Peki. (Düğmeyi avucunuza koydu, iğneyi yakasına batırdı.) Aklı başında adamlar düğmesini kendi diker.
+~ Lord karşıdan seyrediyor, “bana da böyle eziyet eder” diyor. Hanımın alnı neredeyse çenene değecek.
+> Kalbiniz iğneyi itiyor. Tık, tık. Düzgün dikemiyorum. Kocam uyuyan ayı gibidir, onda dümdüz gider. Söyleyin yavaşlasın. Ah, konuşamazsınız. Ne iyi.
+- (Gözünü ona dik, ipliği çiğne.) | 4 | Bakmak yasak dememişim. (Bir ilmek kaçtı, sonra bir daha kaçtı.) Demeliymişim. Şimdi iki kere dolamam gerek.
+- (Yutkun.) | 2 | Yuttunuz mu ipliği! (Çenenizi iki parmağıyla açtırdı.) Yok, duruyor. Ödümü kopardınız. Kapatın. Kapatın ağzınızı.
+- (Lorda bak, omuz silk.) | 0 | Kıpırdadı! Efendim, güldürmeyin misafiri! (İğneyi biraz fazla batırdı galiba. Galiba bilerek.)
+> Oldu. (Makas elinin altında dururken eğildi, ipliği göğsünüzün dibinden dişiyle kesti, doğruldu.) Artık konuşabilirsiniz. Bu düğme kopmaz. Koparmak isteyen önce ceketi yırtar.
+- Öteki düğmeler de gevşek galiba. | 4 | Yoklayayım. (Birini çekti. Taş gibiydi.) Hiç gevşek değil. (İkinciyi de yokladı.) Haftaya gevşer belki, siz bilirsiniz.
+- İpliği ne yapayım? | 3 | Cebinize koyun. Atarsanız başkası bulur, sizi kendine bağlar derler. (Ben demiyorum, der gibi omzunu kaldırdı.)
+- Terzilik ücretiniz ne kadar? | -2 | Ücret mi? (Güldü ama yarısını.) Bir kase çorba dökülmüş üstünüze, onu silin, ödeşelim.
+
+# gizli1 | 60 | Durmayan parmaklar | gizli
+~ Eldivenleriyle oturdu. Pelerinini çıkardı, başlığını indirdi, eldivenleri çıkarmadı. Bir süre ona baktın.
+> Sormayın. Peki, sorun. Parmak uçlarım zımpara gibi. İğne, yıllarca iğne. İpeğe değsem ipek takılıyor, tel tel çıkıyor. Yüzünüze değerim de çizilir diye… işte. Eldiven güzel, değil mi? Tavşan.
+- (Eldivenin ucunu tut, usulca çek.) | 4 | Çizilirse ben demiştim derim. (Parmakları çıktı, utangaç utangaç.) Hadi, kaçacak yer kalmadı bunlara.
+- Benim avcum kabza nasırı, bakın. | 4 | (Eldiveni kendi çıkardı, avucunuzu yokladı.) Oo. Bu benden beter! İkimizden bir törpü çıkar! Rahatladım doğrusu.
+- Merhem sürün, yumuşar. | 0 | Sürüyorum. İğne kayıyor sonra, halıya saplanıyor, kocam buluyor, ayağıyla. (Eldivenini düzeltti.)
+> Bakın, şimdi de durmuyorlar. (Elini mumun önünde tuttu, baş ve işaret parmağı havada bir şey geçirip duruyordu.) Boş. İplik yok. Gece uykuda da yapıyorum. Hizmetçi “hanım ruhlara dikiş dikiyor” demiş.
+- (Parmaklarının arasına parmağını koy.) | 5 | (Durdu. İlk defa ikisi de durdu.) …Aa. Demek delik bu kadarmış. Çekmeyin, denemem bitmedi.
+- Ne dikiyorlar, bakayım. Kaftan mı? | 3 | Dün yorgandı bence. Bugün… (Havayı eğilip inceledi, ciddi ciddi.) Yaka. Sizin yakanız bu! Ölçüsü tıpatıp.
+- Yorgunsunuz, biraz iş bırakın. | -1 | İşi bıraktım, parmaklar bırakmadı. Onlara kimin söz geçirdiğini bulamadım. (Ellerini kucağına, üst üste kapattı.)
+~ Şimdi çıplak parmaklarıyla kaşının üstünden geçiyor. Bir ip çeker gibi, hafif, durup dinleyerek.
+> Acıyorsa söyleyin. Çiziyor muyum? (Şakağınızda yavaşladı.) Burası ipekten ince. Hiç takılmadı. Tuhaf, beni takılmadan geçiren tek kumaş sizsiniz.
+- Baştan alın, bir yeri atladınız. | 4 | Neresini? (Düşündü, buldu, atladığı yeri kendi de biliyormuş.) Burasını. Onu sona saklamıştım, işçi alışkanlığı.
+- Bu parmaklar bütün gece dursun orada. | 4 | Dursun. (Başını omzunuza, parmaklarını yanağınıza bıraktı.) Bakın, hiçbir şey dikmiyorlar. Uslu uslu oturuyorlar.
+- Biraz çiziyor, evet. | -3 | (Elini hemen çekti.) Söylemiştim. (Eldivenleri bir bir giydi, sonra parmakların arasını bastırıp oturttu.) Tavşan iyi tavşandır.
+
+# gizli2 | 72 | Yedi iğne | gizli
+~ Başörtüsünün altında sıkı bir topuz var. Bir iğne çıkarıp avucuna bıraktı. Sonra elini yine saçına götürdü.
+> Bizde evli kadının saçını el görmez. Benimkini aynam görüyor, o da buğulu. Yedi iğne var. Tuttuğunuz iğne kadar soru sorarım, hepsine doğru söylersiniz. Birinci: beni ilk nerede fark ettiniz?
+- Gözünüz kapalıyken. Gülümsüyordunuz. | 4 | Görünmüyor sanıyordum! (İkinci iğneyi çabuk çabuk çıkardı, avucunuza batırdı biraz.) Demek kapalı göz çift taraflı kapalı değilmiş.
+- Düğmemi dikerken. Ensenizde bir tel vardı. | 4 | Şu tel mi? (Bir iğne daha, tel omzuna indi.) Hep o kaçar. Kırk iğne taksam o kaçar. Akıllıymış.
+- Lordun sofrasında, herkes gibi. | -1 | Herkes gibi. (İğneyi geri istedi, aldı, yerine taktı.) O zaman altı iğne. Bir hak yandı.
+~ Avucunda beş iğne oldu. Saçı yarı açık, yarı tutulu. Işığın önüne geçerken bir yanını senden sakladı.
+> Bu yana bakmayın. Orada beyaz bir tutam var. Tam bir parmak eninde. Bir gecede çıktı, sebebini bilmiyorum, kötü bir gece de değildi. Aynanın karşısında hep o yana örtü çekerim.
+- (Öbür yana geç, tutamı parmağına sar.) | 4 | (Nefesi kısaldı.) Beyaz iplik en zor görünendir, işçi bilir. Siz eliyle koymuş gibi buldunuz.
+- Ay ışığı vurmuş oraya, kalkmamış. | 4 | Ay mı? (Tutamı burnunun ucuna getirip şaşı baktı.) Oradan bakınca… öyle de olur. Aynaya söyleyeyim, ona hiç böyle demedi.
+- Cevizle boyanır, belli olmaz. | -2 | Boyadım. Yastık belli etti. (Örtüyü o yandan biraz çekti.) Yastık da siz de haklısınız, belli oluyor.
+> İki iğne kaldı. Hepsi bunlarda duruyor, çekince ne olacağını siz görün, ben arkama göremem. (Sırtını döndü. Ensesi mumda ısındı.) Hadi. Yavaş. Saç kırılır, gönül… Neyse, saç kırılır işte.
+- (İkisini birden, usulca çek.) | 4 | (Saçı sırtına ağır ağır döküldü.) Boynum ne kadar hafifledi! Başım uçacak, tutun! Yok, sahiden tutun, tutun dedim.
+- Sonuncuyu bırakayım, bir dahaki sefere. | 3 | (Omzunun üstünden baktı.) Bir iğneyle bir haftayı mı tutturacaksınız bana? Tutturursunuz siz. Cebinize koyun ötekileri.
+- Siz çekin, elim titriyor. | 1 | Titrer mi? (Döndü, elinize baktı, avucuna aldı.) Titriyor sahi. Güzel titriyor. İğneyi ben çekerim, siz bakın.

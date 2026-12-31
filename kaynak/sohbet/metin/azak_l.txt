@@ -1,0 +1,63 @@
+# gun | 0 | Barut serme |
+~ İç avluda keten bezler serili, üstünde kara barut kuruyor. {ad} yalınayak, elinde tahta kürek. Seni görünce avucunu kaldırdı.
+> Dur. Orada. Nemli barut, güneşe serdim. Kural üç: demir yok, ateş yok, koşmak yok. Mahmuzun var. Çıkar. Çizmeyi de.
+- (Çizmelerini çıkar, kapıya diz.) | 4 | (Ayaklarına baktı.) Çorabın delik. Sol. Kayda geçmez. Küreği al, tahtadır. Karıştır, savurma.
+- Bir kıvılcımdan ne olur? | 1 | Avlu gider. Sen gidersin. Çamaşır ipi kalır. Geçen sefer öyle olmuş, ipi hâlâ kullanıyoruz.
+- Çizme çıkarmam, buradan bakarım. | -1 | Bak. Oradan barut görünmez, ben görünürüm. Barutu say.
+> Tavuk da giremez, kedi de. Sen girdin. (Yan yana karıştırıyorsunuz, kürekler aynı anda dönüyor.) Yavaş. Sağdan sola. Kolun iyi. Yani kürek kolu olarak iyi.
+- Sen de iyi karıştırıyorsun. Aklımı. | 4 | (Kürek durdu. Barutu düzledi, düz olan yeri.) Avluda laf atılmaz. Tehlikeli madde var. Kapıda atılır.
+- Bu kadar barut neye yeter? | 2 | Kırk atış. Yahut bir düğün. Babam düğünde toplara dokundurtmuyor. Cimri. Söyleme.
+- Askere yaptırsan olmaz mı? | -2 | Asker tütün içiyor, cebinde çakmak. Ben içmiyorum. Mesele kapandı.
+~ Gölge avluya indi, bezleri dürdünüz. İkinizin de yüzü, elleri, ayakları kapkara. Sayım tamam, kayıp yok.
+> Yıkanana kadar ocağa yaklaşma. İkimiz de yanarız. (Su kovasını getirdi, avucuyla su döktü ayaklarına, bir an fazladan döktü.) Kıvılcım gördüm demiştin. Gördün mü?
+- Gördüm. Sende, demin, yan bakınca. | 5 | (Kovayı yere koydu. Su sıçradı.) Rapor et. Hayır. Etme. Islat orayı. Beni yani. Kendimi. Yüzümü yıkayacağım ben.
+- Kıvılcım yok. Ama hava sıcak. | 3 | Sıcak. Doğru. Güneş batalı çok oldu. (Havluyu uzattı, ucunu bırakmadı.) Gene de sıcak.
+- Ayağım temiz oldu, çizmemi ver. | 0 | Al. Çorabı da dik. Beyaz iplik mutfakta, üçüncü raf. Bitti.
+
+# nese | 12 | Topun içindeki tavuk |
+~ {ad} seni burca çıkardı, en büyük topun başına. Çevreyi kolladı, sonra başıyla namluyu gösterdi.
+> Bak içine. Elini sokma. (İçeriden kızgın bir gıdaklama geldi.) Topçubaşı. Rütbeyi ben verdim. Yedi yumurtanın üstünde. Yirmi bir gündür kale bu topu atamıyor, babam bilmiyor.
+- (Namluya selam dur.) Topçubaşım! | 4 | (Yüzü kıpırdamadı. Omzu kıpırdadı.) Selamı aldı. Göz kırptı. Herkese kırpmaz, babamı gagaladı.
+- Düşman gelirse ne olacak? | 3 | Hesapladım. Yedi yumurta, bir tavuk, otuz adım menzil. Önce şaşırırlar. Sonrası öteki topların işi.
+- Bunu babana söylemek lazım. | -2 | Lazım. Yarın. Yarın da yarın derim. Civcivin sırası kaleden önce.
+> (Merdivende ağır adımlar. {ad} dimdik oldu.) Babam. Misafire top gösterecek. “Doldurun, atalım” diyecek. Her misafire diyor. Fikir lazım. Üç nefeslik vaktin var.
+- Ben misafirim, kulağım ağrıyor derim. | 4 | Dedin. İnandı. “Yazık, gençsin” dedi, indi. (Duvara yaslandı, nefesini bıraktı.) İyi asker olurdun. Kulağına bakayım, sahte mi.
+- (Paltonu çıkarıp namluya tıka.) | 4 | (Babası “bu ne?” dedi, “rutubet için” dedi {ad}, dümdüz.) Gitti. Palton artık yumurtalı. Fedakârlık kaydedildi. Yanına çiçek de çizerim.
+- Atsınlar, tavuk da alışkındır. | -3 | (Seni burcun kapısına kadar yürüttü.) Aşağı. Mutfağa. Orada yumurta sevenler oturuyor.
+~ Namluda ince bir cik sesi. Sonra bir tane daha. {ad} dizlerinin üstüne düştü, mızrağı unuttu.
+> Çıktı. Biri çıktı! (Sesini hemen kıstı.) Islak. Çirkin. Kel. Çok güzel. (Avucuna aldı, sana uzattı, ellerinizi birbirine kapattı.) Tut. Üşümesin. Bozma çemberi.
+- Adını ne koyuyoruz? | 4 | Gülle. (Güldü. Kısa, tek nefes, kendi de şaştı.) Babam “gülleler hazır mı” diye soracak. Hazır diyeceğim. Yalan olmayacak.
+- Çemberi bozmam. Akşama kadar dururum. | 4 | Akşam nöbet değişir. (Parmaklarını seninkilerin altına yerleştirdi.) Bu nöbet değişmez. Civciv için. Büyük oranda civciv için.
+- Çok minikmiş, bana ver de sen ötekine bak. | 1 | Mantıklı. (Elini çekti, ötekine baktı, geri dönüp avucunun üstünü örttü.) Mantıklıydı. Olmadı.
+
+# dert | 45 | Laf listesi |
+~ Cephane odasında {ad} bir fıçının başında oturuyor. Önünde bir liste var, alnı terli.
+> Durum: Haftaya un tüccarının kızı geliyor. Benim yaşımda. İki gün kalacak. Bu kalede kız yok, hiç olmadı. Topçu var, aşçı var, tavuk var. Kızlar ne konuşur, bilmiyorum. Liste yaptım. Dört madde.
+- Oku bakalım maddeleri. | 4 | Bir: hava. İki: rüzgâr. Üç: surların kalınlığı. Dört: “Sen nasılsın.” Dördüncüyü sona koydum. Cevap verirse ne derim, yazmadım.
+- Listeyle sohbet mi olur? | -2 | Olmaz demek. (Kâğıdı dörde katladı, çizmesine soktu.) İki gün susarım. Susmayı bilirim.
+- Ben o kız olayım, dene bende. | 5 | Sen. Kız. (Süzdü, omzuna fıçının örtüsünü attı.) Oldu. Hoş geldin. Yolculuk nasıldı. Sur on iki ayak kalındır. …Kötü. Baştan.
+> Geçen yıl bir papazın yeğeni gelmişti. Saçıma çiçek takmak istedi. Bileğini tuttum, refleks. Ağladı. Sonra bütün akşam uzak oturdu. Elim çabuk benim. Dilim yavaş. Ters takmışlar.
+- Benim saçıma tak, elin alışsın. | 4 | (Fıçının üstündeki kuru dalı aldı. Kulağının arkasına koydu, çok dikkatli, fitil yerleştirir gibi.) Kaldı. Ağlamadın. İki başarı.
+- Bileğimi tut, ben ağlamam. | 4 | (Tuttu.) Bu yakalama. (Parmaklarını gevşetti, bırakmadı.) Bu ne, bilmiyorum. Kızda bunu yapmam. Bu başka.
+- Kız çok nazikmiş, takılma. | 0 | Takılmadım. Çiçeği sakladım. Papatya. Barut kesesinde duruyor. Takılmadım yani.
+~ Listeyi yeniden düzelttiniz. Artık içinde sur yok. Son satır boş kaldı, {ad} kalemi ısırıyor.
+> Bir de bu var. Kızlar birbirine “kimin var” diye sorarmış. Aşçı söyledi. Sorarsa ne diyeyim? Boş bırakamam. Boş satır şüphe çeker. (Kaleme baktı, sana bakmadı.) Tavsiye bekliyorum.
+- Benim adımı yaz. | 4 | (Yazdı. Beş harfte iki kere kalemi batırdı.) Yazıldı. Yalnız provadır. (Kâğıdı kuruturken üfledi, uzun üfledi.) Mürekkep silinmez cinsten.
+- “Sır” de, gözünü kaçır. | 4 | (Denedi. Gözünü tavana dikti.) Böyle mi? (Bir daha denedi, sana bakıp kaçırdı.) Bu oldu. Sana karşı kolay geliyor.
+- “Kimsem yok” dersin, olur biter. | -1 | Kısa. Net. (Yazdı. Altını çizdi, sonra çizginin altına bir soru işareti.) Doğru mu, araştırılıyor.
+
+# flort | 28 | Fener dili | f b
+~ Burçta gece. {ad} kapaklı bir fener getirdi, seni on adım öteye dikti. Kapak açılıp kapanıyor.
+> Kulelerin fener dili. Dokuz kelime var, fazlası yok: gel, dur, su, ekmek, ateş, kayık, adam, iyi, kötü. Kısa ışık, uzun ışık. Öğreteceğim. Karşı kule uyuyor. Yani karşı kule sensin.
+- Dokuz kelimeyle ne anlatılır ki? | 2 | Kuşatma anlatıldı. Doğum da. “Adam. Küçük. Kötü ses. İyi.” Küçük yok gerçi, parmakla gösterdiler.
+- On adım çok uzak, yakında öğreneyim. | 4 | Yakında fenere gerek kalmaz. (Bir adım geldi.) Dokuz. Bu ders için uygun mesafe. Bir de rüzgâr var, sekiz.
+- Bağırsak olmaz mı? | -1 | Olur. Kale uyanır. Babam da. Sonra dokuz kelimeyi ona sen anlatırsın.
+~ Fener yandı söndü. Uzun, kısa, kısa. {ad} yüzünü fenerin arkasında tutuyor, sesini çıkarmıyor.
+> (Işıklar: “Adam. İyi.” Durdu. “Su yok. Ekmek yok.” Durdu. Kapağı elinde titretti. “Gel.”) Çeviri istersen vereyim. Kıtlık bildirimi. Örnek cümle. Kitapta vardı.
+- (Feneri al: “Gel” diye geri yolla.) | 5 | Bu… cevap değil. Bu aynı emir. İkimiz de “gel” dersek ortada buluşulur. (Buluşuldu. Fener yerde, ikinizi de alttan aydınlatıyor.) Usule uygun.
+- Ekmek getireyim mi aşağıdan? | 1 | Örnekti! (Durdu.) Peynirli olsun. Yok. Kal. Ekmek kelimesini yanlış öğrettim sana.
+- “Adam, iyi” kısmını tekrar et. | 4 | Tekrar yalnız anlaşılmazsa edilir. Anladın. (Kapağı yine de kaldırdı: uzun, uzun, kısa.) Rüzgârdan. Kapak gevşek.
+> Karşı tepeden bir ışık. (Gerçek kule uyanmıştı: “Kim? Kötü?”) Gördü. Hepsini görmüş. (Yüzünü iki eliyle kapattı, tek nefes güldü.) Cevap lazım. Dokuz kelimeyle. Yardım et.
+- “İyi. İyi. Dur.” | 4 | (Yolladı. Karşıdan: “İyi.” Sonra bir daha: “İyi iyi.”) Bu Cafer. Sabaha bütün kuleler bilir. (Feneri kapattı, karanlıkta yanında kaldı.) Bilsin.
+- “Kayık. Kayık. Kayık.” Şaşırsın. | 3 | Üç kayık! Kale silahlanır! (Bileğini yakaladı, kapağı kapattı.) Tehlikelisin. Bana fazla yaklaştığın için feneri uzak tutuyorum. Yalnız ondan.
+- Ben ineyim, sen halledersin. | -2 | Hallederim. (“Adam gitti” diyecekti, gitti kelimesi yoktu.) “Adam. Kötü.” Yolladım. En yakını buydu.

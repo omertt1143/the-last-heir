@@ -1,0 +1,63 @@
+# gun | 0 | Çarşaf dolabı | 
+~ {ad} seni çamaşır odasına soktu, kapıyı ayağıyla itti. Çarşaf dolabını açtı: raflarda çarşaf yok, kırık çömlek var.
+> Alçak sesle. Kâhya kadın çarşafları nerede sanıyor, bilmiyorum. Bağı bellerken çıkıyor bunlar, bahçıvan gübre arabasına atıyor, ben geri topluyorum. Yüz altmış parça. Üç testi ederler, belki dört. Belki bir testi, bir eşek.
+- (Bir parça al, ötekine dene.) | 4 | (Nefesini tuttu.) Oturdu. Üç haftadır o parçayı ters tutuyormuşum. Siz bir de utanmadan ilk elde yaptınız bunu.
+- Eşek nereden çıktı? | 3 | Şu kulak. (Avucuna koydu.) Ya eşek kulağı ya testi kulpu. Ben eşek olsun istiyorum. Siz de isteyin, ikimiz istersek olur.
+- Pazarda yenisi iki kuruş. | -2 | İki kuruş, evet. (Kulağı avucundan aldı, mendile sardı.) Yenisini yapan adamın parmak izi kuruduğunda ben doğmamıştım diyemiyorsunuz ama.
+> Bakın, burada. Dibinde bir parmak izi var. Çömlekçi çamur yaşken tutmuş. Başparmak. Ben her gün kendiminkini koyuyorum, küçük geliyor. (Bileğinden tuttu, başparmağını izin üstüne getirdi.) Bir de siz.
+- Tam oturdu. | 4 | (Üç kere kaldırıp koydu parmağını.) Tam. O zaman ustamız sizin boyunuzdaymış. Şimdi onu gözümde bir yere koyabilirim. Rahatsız edici ölçüde yakışıklı oldu.
+- Biraz büyük geldi benimki. | 2 | Demek sizden ince biriymiş. Belki çırak. Acele etmiş, ustası bağırmış… Durun, anlatmaya başlarsam akşam yemeğini kaçırırız.
+- Parmak izi işte, herkeste var. | 0 | Herkeste var, haklısınız. (Bileğini bırakmayı unuttu, yine de.) Ben o herkesten birine takıldım, kusura bakmayın.
+~ Koridorda ayak sesi. Kâhya kadın. {ad} dolabın kapağını kapatamadı, ikinizi de kapının arkasına çekti.
+> (Dudağı kulağında.) Çarşaf almaya geldiyse mahvolduk. Kırk yastık yüzü istemişti. Bir şey düşünün. Ben dün gece uyumadım, aklım yerinde değil, saçımda da toprak var galiba.
+- (Saçındaki toprağı parmağınla al.) | 4 | (Kâhya geçti gitti. O hâlâ kıpırdamadı.) Gitti. Demin gitti aslında. Biraz daha var mı toprak? Bir bakın, iyice bakın.
+- Çarşaflar nerede gerçekten? | 3 | Bağ evinde. Bahçıvan bahar temizliği yapıyorum diye asıyor, topluyor, asıyor. Dördüncü haftası. Ona bir şapka borcum var.
+- Ben çıkıp yastık yüzlerini isteyeyim. | 1 | Bir misafir, çamaşır odasından çıkıp yastık yüzü isteyecek. (Omuzları sarsıldı, ağzını kapattı.) Yapmayın. Yarın bütün Roma konuşur.
+
+# nese | 12 | Konuşan heykel | 
+~ Alacakaranlık. Köşedeki burnu kırık eski heykelin üstü kâğıt dolu. {ad} pelerini başına çekmiş, etrafı kolluyor.
+> Tanıdınız mı bu beyi? Pasquino. Roma bir şey söylemek isterse bunun üstüne yapıştırır, şiirle. Sabah bütün şehir okur. Suçlu heykeldir. (Pelerininin içinden bir kâğıt gösterdi.) Bu akşam da biraz suçlu olacak.
+- Siz mi yazıyorsunuz bunları! | 4 | Fısıltı! Ben kim, yazmak kim? Ben yalnız yapıştırırım. Tutkal da benim. Mürekkep de. Kafiyeler kendiliğinden geliyor.
+- Kime dokunuyor bu seferki? | 3 | Amcamın sofrasındaki bankere. Balığa “taze mi” diye sordu, iki gün eve gitmedi. “Balık üç günde kokar, sinyor ikinci günde.” İki mısra daha var.
+- Yakalanırsanız amcanız zor durumda kalır. | -1 | Amcam geçen ay birini okudu, kendisi hakkındaydı, yemekte ezberden söyledi. Yine de… haklısınız, pelerini biraz daha indireyim.
+> Tutkal dondu, soğuktan. Elinizin sıcağı lazım, şişeyi avucunuzda tutun. İki kişi köşede durunca bekçi başka şey sanır, daha iyi. (Koluna girdi, sana dönük, yüzü pelerinin içinde.) Şimdi o başka şeye benzeyin.
+- (Eğil, kulağına bir şey fısıldar gibi yap.) | 5 | (Bekçi boğazını temizledi, yolunu değiştirdi. Tutkal akmaya başlamıştı.) Ne fısıldadınız? Hiçbir şey mi? Çok güzel bir hiçbir şeydi.
+- Bekçiyle ben konuşurum, geçer. | 1 | Bekçi konuşkandır, sabaha kadar yengesini anlatır. Siz durun böyle. Durmak yetiyor.
+- Son mısra ne? Kafiye tutmamış olabilir. | 3 | Tutmamıştı! Üç gündür “limon”a bir şey arıyorum. Siz “timon” dediniz mi demin? Demediniz. Ama şimdi buldum, sağ olun.
+~ Kâğıt yapıştı. İki adım geri çekilip baktınız. Yanında yeni bir kâğıt daha var, o da görmüş, yanakları pembe.
+> Şunu okumayın. (Okudun: “Bağdaki hanım gülüyor bugünlerde, sebebi çizmeli.”) Bu benim yazım değil. Bahçıvanın yazısı. Yazmayı ben öğrettim ona, nasıl pişmanım bilemezsiniz.
+- Çizmeli kim acaba? | 4 | Bilinmiyor. Heykel de söylemez. (Çizmelerine baktı, sonra göğe.) Çamurlu biri. Uzaktan gelmiş. Öğretmeseydim “y”yi, “gülüyor” yazamazdı.
+- Kopartalım, adınız çıkmasın. | 0 | Kopartalım. (Köşesinden tuttu, çekmedi.) Tutkalı iyi yapmışım. Çıkmıyor. Yarın yağmur yağar belki.
+- Altına bir mısra da ben yazayım. | 4 | (Kalemi sana uzattı, sırtını döndü, masa olsun diye.) Omzumun üstünde yazın. Ne yazdığınızı harf harf hissederim, haberiniz olsun.
+
+# dert | 28 | Düzeltilmiş burun | 
+~ Pencerenin önünde örtülü bir resim. {ad} örtüyü kaldırdı: güzel bir kadın. Ona benziyor, ama bir eksik var.
+> Amcam ısmarladı. Napoli’ye, Ferrara’ya yollanacak, tanımadığım beyler bakacak. Usta üç hafta karşımda oturdu. Bitince sordum, “burnum nerede?” “Düzelttim, hanımefendi” dedi. Sanki devrilmiş bir çit.
+- Geri koysun. Yüzünüz onsuz boş. | 4 | (Parmağı burnuna gitti.) Boş mu? Büyükannemden geldi bu. Bağda bir bozuk paranın üstünde de gördüm aynısını, bir imparatorun karısıydı. Geri koysun.
+- Resim güzel, üzülecek bir şey yok. | -2 | Güzel, evet. Napoli’deki bey kapıyı açınca karşısında bu kadını bekleyecek. Ben de arkasında duracağım herhâlde, burnumla.
+- O beyler sizi görmesin, daha iyi. | 3 | Onu ben de düşündüm. (Örtüyle oynadı.) Kendi hesabınıza mı söylediniz, benim hesabıma mı? Bunu alçak sesle cevaplayabilirsiniz.
+> Kim bakıyorsa bana bir şey düzeltiyor. Terzi omzumu, amcam sesimi, “biraz yüksek konuş, kimse duymuyor.” Eski duvarlarda bir kadın gördüm, çenesi yamuktu. Boyacı bırakmış. Onu yapan adama bir kadeh şarap borcum var.
+- Neresini düzelteyim diye baktım. Bulamadım. | 5 | İyi bakmamışsınız. Daha uzun bakın. (Işığa döndü, kıpırdamadan durdu, kirpiği titriyordu.) Hâlâ mı yok? O zaman siz de kötü ressamsınız.
+- Biraz yüksek konuşsanız fena olmaz ama. | -1 | (Daha da alçalttı.) Efendim? (Dudaklarını oynattı, hiç ses çıkmadı. Ne dediğini sormadın, o da söylemedi.)
+- Sesinizi duymak için yaklaşıyorum, iyi ya. | 4 | (Başını kaldırdı, ne kadar yakın olduğuna o an baktı.) Demek ondan. Amcam kadar uzakta oturanlar ne kaçırıyor, bilmiyorlar.
+~ Ustanın boyaları hâlâ masada, ıslak bezle örtülü. {ad} önce fırçaya, sonra sana baktı.
+> Usta öğleden sonra gelecek. Bir toprak boyası, bir de gölge. Bende el var, cesaret yok. Köpek bile çizdim, ata benzedi. Yanlış yaparsam Ferrara’ya gagalı bir kadın gider.
+- Gagalı kadını kimse istemez. Yapın hemen. | 4 | (Güldü, fırçayı batırdı.) Siz de o gagayı istiyor gibi bakıyorsunuz ama. (Bir çizgi. Bir daha. Kadın birden ona benzedi.) İşte. Merhaba.
+- (Elini tut, fırçayı birlikte götürün.) | 4 | (Nefesi kesildi, fırça kaymadı.) Tam orası. Kemeri var, az çıkın… Yüzümü gözünüz kapalı biliyormuşsunuz. Bunu ne zaman öğrendiniz?
+- Amcanıza danışın önce. | 0 | Danışırım. Yemekte. Banker de bir fikir söyler, onun burnu pek düzgündür. (Fırçayı bezin altına koydu.)
+
+# flort | 45 | Kolu nereye gidiyordu | f b
+~ Limonluğun dibinde iki mermer gövde var, bir kadın, bir erkek. İkisinin de kolları omuzdan kırık.
+> Bunları dün yıkadım. Bir çift, tek taştan. Kolların yeri belli değil. Yalnız izler var: burada bir parmak, şurada bir avuç. Taştan okumaya çalıştım, olmadı. Bir gövde daha lazım. İki. (Pelerinini çıkardı.) Bilim için.
+- Bilime çok saygım vardır. | 4 | Belli, hemen kaftanınızı çözdünüz. Yalnız üstünüz, soğuk bugün. (Mermere baktı, sana baktı, mermere bakmayı bıraktı.)
+- Hangisi olacağım, kadın mı erkek mi? | 3 | (Eliyle ağzını kapattı.) Çıkıntınıza göre erkek. Burun çıkıntısı! Heykelin burnu! Limonlar duydu bunu, Tanrım.
+- Mermerci çağırsanız daha doğru olur. | -2 | Mermerci çağırırım tabii. Yetmiş yaşında, Bay Ottavio. Onunla duracağım o zaman karşı karşıya. Peki.
+> Kadının belinde bir avuç izi var. Sizinki oraya. (Elini aldı, götürdü.) Biraz aşağı. Fazla. Hah. Benim bir elim onun ensesinde kırılmış. (Parmakları ensene değdi, soğuktu, sen irkildin.) Pardon. Mermer gibi, değil mi?
+- Mermer böyle ısınmaz. | 4 | (Parmakları gerçekten ısınıyordu.) Not almam lazım bunu. Ama kalem sağ elimde olurdu, sağ elim de ensenizde. Aklımda tutarım.
+- Öteki elleri nerede bunların? | 4 | Bilmiyorum, iki gecedir onu düşünüyorum. Yere mi sarkıyordu, birbirini mi tutuyordu… Siz olsanız nereye koyardınız? Kendiniz değil. Heykel olsanız.
+- Kolum uyuştu, not aldınız mı? | -1 | Aldım, aldım. (Çekildi, iki limon düştü daldan.) Heykelin sabrına bakın, bin altı yüz yıl. Siz bir limon düşümü durdunuz.
+~ İki taşın arasında aynı duruşta kaldınız. Yüzleriniz bir nefes uzakta. Mermerdekiler de öyle bakıyor.
+> Bakın, şimdi anladım. Eksik olan kol değilmiş. Kırıldıkları an, bir şeye başlamak üzerelermiş. Usta orada bırakmış onları. Ne zalim bir usta. (Sesi neredeyse yok.) Siz olsanız tamamlar mıydınız?
+- (Tamamla.) | 5 | (Bir limon daha düştü. Bu sefer dönüp bakmadı.) Bunu kitaba nasıl yazacağım? “Varsayılan duruş, bir kere denendi.” Bir kere yetmez. İki kere denenir.
+- Usta bıraktıysa acele etmeyelim. | 3 | (Alnını çenene dayadı, güldüğünü omzundan anladın.) Acele etmeyelim. Ama yarın yine gelin. Duruşu unutursak bilim çok zarar görür.
+- Taş bu, sonunu herkes kendi düşünür. | 0 | Herkes kendi düşünür, evet. (Pelerinini aldı.) Benim düşündüğüm biraz ayrıntılıydı.

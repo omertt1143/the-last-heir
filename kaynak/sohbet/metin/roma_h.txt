@@ -1,0 +1,59 @@
+# sofra1 | 0 | Yelpazenin dili | sofra
+~ Yirmi kişilik sofra. {ad} yelpazesini iki kere açıp kapadı, uşak koşup karşıdaki bankerin şarabını sulandırdı.
+> Bir şey görmediniz. Yelpaze bu, hava sıcak. Bankerimiz üçüncü kadehte şarkı söyler, dördüncüde faizini anlatır. Şarkıya razıyım.
+- Bir kere daha açın, ne olacak bakayım. | 3 | (Bir kere açtı. Kapıda üç uşak hazır ola geçti.) Meraklı misafir pahalıya patlıyor, bunlar şimdi üç tatlı birden getirir.
+- Benim kadehim için işaret var mı? | 4 | Var. (Yelpazeyi yarıda tuttu.) Bu. “Doldur ama gözünün önünden ayırma” demek. Uşağa diyorum tabii.
+- Adamın içkisine karışmak ayıp değil mi? | -2 | Ayıptır. Onu damadının kulağında kasidesiyle bırakayım mı? Bir gece bırakmıştım, damat keşiş oldu.
+~ Canın sıkıldı, peçetenle terini sildin. Anında önüne kocaman bir tabak sardalya kondu.
+> (Dudağını ısırdı.) Peçeteyi alnınıza götürmek “balık isterim” demektir. Elinizi kulağınıza sürmeyin, tuz gelir. Çenenizi hiç sürmeyin, arabanızı hazırlarlar.
+- (Bütün sardalyaları ye.) | 3 | Hepsini! Uşak ağlayacak, on yıldır o tabak geri dönüyordu. Yarın adınız mutfakta anılır.
+- Yanıma siz gelin diye ne yapayım? | 4 | Öyle bir işaret yok. (Yelpazeyi kapattı, ucunu masaya iki kere vurdu.) Bulursak ikimiz biliriz. Uşaklara öğretmeyiz.
+- Hiç kımıldamayayım en iyisi. | 0 | Kımıldamamak “cenazeden geliyorum” demektir. Bakın, papaz size doğru kalktı bile.
+
+# sofra2 | 20 | Şekerden kuğu | sofra
+~ Dört uşak şekerden bir kuğu getirdi, koyun kadar. Boynu şimdiden yana yatmış. {ad} gülümsemesini bozmadı.
+> Üç gün uğraştılar. (Dişlerinin arasından konuşuyordu.) Boyun gidiyor. Kocam konuşmasını bitirene kadar dayanmalı. Kocam daha dedesine gelmedi. Bana bir şey bulun, ince, uzun, sağlam.
+- (Çatalını gizlice uzat.) | 4 | (Çatalı kuğunun ensesine soktu, saçını düzeltir gibi yaptı.) Eliniz çabuk. Bunu aklımın iyi yerine yazıyorum.
+- Mumluktan bir mum alayım mı? | 2 | Şeker erir, kuğu yüzer. Ama telaş etmeden düşündünüz, bu sofrada ona da puan var.
+- Yıkılsın, herkes güler. | -3 | Gülerler. Kırk yıl gülerler. Çocuklarına anlatırlar. Siz Roma’da hiç yıkılan bir şeye bakan görmediniz mi?
+> Dedesine geldi. Alkışlayın, alkış tatlıyı ayakta tutar… Hayır, fazla alkışladınız, baştan alacak!
+- Suç bende, bardağımı devireyim mi? | 4 | Bu fedakârlığı saklayın, balık zamanı lazım olur. (Yine de bardağınıza bir göz attı, içi sıcaktı.) Teklif eden az çıkar.
+- Lord güzel konuşuyor ama. | 2 | Güzel konuşur. Ben her birini üç kere dinliyorum, biri aynanın önünde. Aynadaki daha kısa.
+- Ben biraz hava alayım. | -2 | Şimdi kalkan, dedeye kalkmış olur. Oturun. Dizinizi bile kımıldatmayın.
+~ Konuşma bitti, tam o anda kuğunun başı koptu, yuvarlandı, senin tabağında durdu.
+> (Bütün sofra sustu. {ad} kadehini kaldırdı.) Âdetimizdir! Kuğu, gecenin en sevdiği konuğa başını verir! (Sofra alkışladı. Eğildi, fısıldadı.) Bunu şimdi uydurdum. Yiyin.
+- Kuğunun sevgisi mi, sofra sahibesinin mi? | 4 | Kuğu kafasını kaybetti. Ben henüz kaybetmedim. (Kadehini dudağına değdirdi.) Aradaki fark bu, iyi sayın.
+- (Gagasını kırıp ona uzat.) | 3 | Gagayı bana ha. (Aldı, küçük bir çıtırtı.) Konuşmayayım diye mi, konuşayım diye mi? Karar vermeden yedim.
+- Şeker dişime dokunuyor benim. | -1 | Gelecek sefer size peynirden bir boğa yaptırırım. Boynu kalın olur, içim de rahat eder.
+
+# gizli1 | 60 | İki kişilik plan | gizli
+~ {ad} pelerinini çıkarmadan kesesinden iki isim kâğıdı çıkardı. Birinde senin adın yazılı, birinde hiçbir şey.
+> Alışkanlık işte. Kırk kişiyi oturtmak kolay, birbirlerinden nefret ederler, düzen kendiliğinden çıkar. İki kişide elim kaldı. Yolda düşündüm, iki kişi yedi türlü otururmuş.
+- Yedisini de deneriz. | 4 | Sırayla ama. (Kâğıdınızı dizine koydu.) Birincisi karşı karşıya. Elçiler böyle oturur, kimse bir şey koparamaz. Çabuk geçelim onu.
+- Öteki kâğıt niye boş? | 3 | Adımı yazarsam burada olduğuma delil olur. Boş kâğıda kimse kızamaz. Hem siz görür görmez okudunuz.
+- Ben ayakta dururum, yorulmayın. | -2 | Ayakta duran ya nöbetçidir ya alacaklı. Hangisi olduğunuzu söyleyin de kesemi ona göre tutayım.
+~ Üçüncü düzende yan yanaydınız, omuzlarınızın arasına bir mum sığıyordu. Mumu kaldırdı.
+> Yan yana oturanlar birbirini görmez, bu kötü. Ama birbirini duyar. Siz şu an çabuk nefes alıyorsunuz mesela. Bunu masada bilseydim sizi kraliçelerin yanına oturturdum. İyi ki bilmiyordum.
+- Kraliçeleri istemem, yerim iyi. | 4 | Mevkiden vazgeçen misafir! (Başını omzunuza koydu, kesin bir şey yerleştirir gibi.) Buna dördüncü diyelim. Beşinciye acele etmeyelim.
+- Siz de çabuk alıyorsunuz, duydum. | 3 | Merdiven çıktım. (Durdu.) Merdiven yoktu, değil mi? Yolda bir yalan hazırlamalıydım, gafil avlandım.
+- Bu oyunu kaç kişiyle oynadınız? | -4 | (Mumu yerine, aranıza koydu.) Birinci düzene dönelim. Elçiler gibi.
+> Altıncıda biri ötekinin elini tutar, ama masanın altından. Sofrada en çok bunu ayırdım. Yanlarına gidip “çorba nasıl?” derdim, dört el birden havaya kalkardı.
+- (Elini tut.) Çorba nasıl? | 4 | (Eli kalkmadı, sizinkini sıktı.) Çorba mükemmel. Soran olursa daha tatmadık bile.
+- Çok kişinin gecesini bozmuşsunuz. | 2 | Bozdum. Bu gece kapı her gıcırdadığında omzum kalkıyor, cezamı çekiyorum. Şu kapıya bir bakar mısınız?
+- Yedinci nasıl, onu söyleyin. | 0 | Yedinciyi söylersem gelecek sefere merak kalmaz. Yirmi yıl konuk ağırladım, tatlıyı çorbayla vermem.
+
+# gizli2 | 72 | Yedi gülüş | gizli
+~ Bir şaka yaptın. {ad} güzel bir kahkaha attı, sonra kaşını çattı, elini boğazına götürdü.
+> Affedersiniz, bu üç numaraydı. Yaşlı asker fıkrasına attığım. Yedi gülüşüm var benim. Bir elçilere, iki kaynanalara… Size üç numarayı atmak istememiştim, kendiliğinden çıktı.
+- Şakam o kadar kötü müydü? | 3 | Orta. Askerden iyiydi, elçiden kötüydü. Bakın, bunu bile söylemem ben kimseye. Size söyleyiverdim.
+- Bana sekizincisini bulalım. | 4 | (Durdu, ciddi ciddi düşündü.) Bir tane vardı galiba. Kızken. Annem “onu evde bırak” dedi, ben de bıraktım.
+- Yine de güzel güldünüz. | 0 | Güzeldir, üstünde çok çalıştım. İşte dert o ya. Güzel olsun diye başımı da yana eğiyorum.
+> Dün mutfakta aşçının külahı çorbaya düştü. Komikti, biliyorum, herkes yerlere yattı. Ben de güldüm. İçimden saydım: beş numara. Kendi mutfağımda! Kimse bakmıyordu bile.
+- (Külahı nasıl düştüğünü oynayarak göster.) | 4 | (Dudağı seğirdi.) Yapmayın. Kepçeyi unuttunuz. Kepçe kafasına… Hayır, dönmeyin öyle, yapmayın dedim!
+- Yorulmuşsunuz siz. | 3 | Yanaklarım yoruldu. (Yüzünü avucunuza bıraktı.) Tutun biraz, şunları bir akşam başkası taşısın.
+- Hepimiz konuklara rol yaparız. | -2 | Yaparız, evet. (Pelerinini topladı, iki numara gülümsedi.) Ne güzel söylediniz.
+~ Sonunda, hiç yeri değilken, burnundan bir ses çıktı. Domuz yavrusu gibi. Gözleri kocaman açıldı.
+> Oydu! (İki eliyle ağzını örttü, omuzları sarsılıyordu.) Aman ne çirkinmiş! Annem haklıymış! Bunu duydunuz mu? Duymadınız. Duyduysanız yemin edin, duymadınız!
+- Duydum. En güzeli buydu. | 4 | (Bir daha çıktı, bu kez yüzünü göğsünüze gömüp boğdu.) Göğsünüze güldüm, izi kalır şimdi. Orada kalsın, evde yeri yok.
+- (Aynı sesi çıkar.) | 4 | (Gözünden yaş geldi.) Rezil olduk! İki rezil! Kardinaller görse ikimizi ahıra oturturdu. Yan yana ama, şart koşarım.
+- Bunu sofrada yapmasanız iyi olur. | -3 | (Sustu, saçını düzeltti.) Annem de aynı yerden konuşurdu. Eldivenimi uzatır mısınız?

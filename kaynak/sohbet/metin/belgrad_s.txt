@@ -1,0 +1,64 @@
+# gun | 0 | Bir ayak kalas | 
+~ Kıyıyla yüzen değirmen arasında ince uzun bir kalas var. {ad} üstünde koşarak geldi, kalas yay gibi zıpladı.
+> Geldin! Çabuk, müşteri var, üç kişi, üçü de korkuyor! Bu kalastan geçmek kolay, tek kuralı var, durma! Duran düşer! Dün muhtar durdu! Hâlâ kurutuyoruz muhtarı!
+- (Koş, arkasından geç.) | 4 | DURMADI! Baba, durmadı bu! (Ucunda kolundan yakaladı, hızını alamayınca un çuvallarına gömüldünüz.) Bir de durmayı öğretmem lazımmış!
+- Yanına bir kalas daha koysanız? | 0 | Olur mu! Eğlencesi kaçar! Vuk da öyle dedi, Vuk’u dinlemeyiz biz! Sen Vuk’un tarafı mısın yoksa!
+- (Ortasında dur, manzaraya bak.) | 1 | Durma! DURMA! (Kalas sallandı, sen sallandın, o iki sıçrayışta gelip kuşağından çekti.) Güzel manzara, evet! Buradan da görünüyor!
+> Şimdi teyzeyi geçireceğiz! Seksen yaşında, buğdayını kimseye emanet etmez, torbayla geçer! Ben önden, sen arkadan! Ben gerisin geri yürürüm, bakma ayağıma, ezberim var! Teyze, bana bak! Aşağıya bakma!
+- Teyzeyi sırtıma alayım. | 4 | (Teyze çoktan sırtına çıkmıştı, bastonuyla yolu gösteriyor.) HAH! Teyze seni sevdi! Ben de… teyze sevdi yani! Yürü yürü!
+- Teyzeciğim, elimi tutun. | 3 | “Seninkini tut, kızı tut” dedi teyze! Duydun mu! (Kulağına kadar kızardı ve neredeyse suya basıyordu.) Teyze, önüne bak!
+- Kıyıda beklesin, unu ben getiririm. | -1 | Seksen yıldır bekletmemiş kimse! (Teyze seni bastonla kenara itti, tek başına geçti.) Gördün mü! O da hiç durmadı!
+~ Müşteriler gitti. Kalasın ortasında karşı karşıya kaldınız, o kıyıya gidiyor, sen değirmene. Yol tek kişilik.
+> Eyvah! Biri geri gidecek! Ben geri gitmem, hiç gitmedim! Sen de gitme! Yan yana sığmayız! Dönerek geçeriz, birbirimize tutunup, bir, iki, üçte! Ben üçü beklemem genelde!
+- (Belinden tut, dön.) | 5 | (Dönüp geçtiniz. Bırakmadınız. Kalas ağır ağır yaylandı.) Geçtik! Geçtik mi? Bir daha dönelim, emin olmadım! Yanlış tarafta kaldım galiba!
+- Üçü ben sayarım. Bir… bir buçuk… | 4 | ÇABUK SAY! (İkide atladı, kucağına.) Buçuk ne demek! Ömrümde buçuk beklemedim! Düşmedik ama! Düşmedik, değil mi?
+- Ben geri giderim, sen geç. | 1 | Olur mu öyle! (Oldu. Yanından geçerken durdu, bir an.) Durdum! Kalasta durdum! Senin yüzünden! Suç sende, hoşça kal!
+
+# nese | 12 | Öteki yaka | 
+~ {ad} kıyıda, iki elini ağzına boru yapmış, sisin içine, nehrin karşısına doğru bağırıyor.
+> GÜNAYDIIIN! (Karşıdan bir ses: “…AYIIIN!”) Duydun mu! Bu benim arkadaşım! Altı yıldır her sabah bağırışırız! Yüzünü hiç görmedim! Adını da yanlış duydum galiba, ya Pero ya Çorba!
+- Çorba olsun, daha güzel. | 4 | ÇORBAAA! (“…BUYUUUR!”) Aa! Cevap verdi! Altı yıldır Pero diyordum adama! (Seni omzundan sarstı.) Sen bugün ne iyi geldin!
+- Karşıya geçip baksan ya. | 1 | Olmaz! Ya hoşlanmazsam! Ya ağzında diş yoksa! Böyle en iyi arkadaşım o! Gemi kiralamayacaksın, söz ver!
+- Bütün köy uyuyor daha. | -1 | Uyansınlar! Güneş uyandı! Ördekler uyandı! (Sesini biraz kıstı, bir ördek kadar.) Uyansınlar ama, değil mi?
+> Bir haber versene ona, ben hep aynı şeyi bağırıyorum, sıkıldı adam! Ama kısa! Su yarısını yiyor! Geçen “babam hasta, ıhlamur” dedim, karşıdan bir sal dolusu hıyar geldi!
+- “BURADA BİR MİSAFİR VAR!” | 3 | (Karşıdan: “…KAÇ KİLE?”) Buğday sandı seni! (Karnını tuttu.) Seni tartıyor! KİRALIK DEĞİİİL! Yani satılık! Yani of, değil işte!
+- “BU KIZ ÇOK GÜZEEEL!” | 4 | (Karşıdan tertemiz geldi: “BİLİYORUUUZ!”) …Hiç bozulmadan gitti! Altı yıldır ilk defa! (Yüzünü avuçlarıyla kapadı, aradan baktı.)
+- “HIYAR İÇİN SAĞ OOOL!” | 3 | (“…SAĞIM SOLUM NEHİİİR!”) Haklı! Adam haklı! (Yere oturdu gülmekten, senin paçandan çekti, sen de oturdun.)
+~ Sis aralanıyor. Karşı kıyıda küçücük bir karaltı görünmeye başladı. {ad} bir anda gözlerini kapattı.
+> Bakma! Görmeyeceğim! Altı yıl! Sen bak, bana söyleme! Yok söyle! Yok söyleme! Sis dağılmasın! Külah mı takmış? Elini mi sallıyor? (Senin elini buldu, sıktı, sıkı sıktı.)
+- El sallıyor. Yanında biri daha var. | 4 | Biri mi var! Onun da misafiri mi var! (Gözünü açmadan zıpladı.) O da benim gibi tutuyor mudur elini! Tutuyordur! Bırakma, bozulmasın!
+- Söylemem, sis bozulmadan gözünü kapat. | 4 | Kapattım! (Kapalı gözle sana döndü, burnu burnuna yaklaştı.) Sen neye benziyordun bakayım! Dur, seni gördüm ben! Yine de tarif et!
+- Diş falan yok adamda. | -2 | (Eli gevşedi.) Şaka mı? Şaka de! …Demedin. Yarın yine bağıracağım, haberin olsun. Dişsiz de günaydın der insan.
+
+# dert | 28 | Un bebek | 
+~ {ad} değirmende un çuvalını kundaklamış, kucağında, ayaklarının ucunda yürüyor. Seni gördü, çuval elinden kaydı.
+> Düşürdüm! Beşinci çocuğum bu! Gülme! Ablam doğurdu, tombul, kocaman kafalı, adı Luka! Herkesin kucağına verdiler! Muhtarın bile! Bana gelince “sen dur” dediler! Neymiş, ben ani hareketmişim!
+- Ani misin? | 2 | DEĞİLİM! (Kolunu savurdu, elek duvardan indi, tas eleğin üstüne, tavuk tasın üstüne.) …Bu tavuğun suçu!
+- Çuvalın başını tut, boynu yumuşak. | 4 | Boynu! Boynunu unutuyormuşum! (Çuvalı dirseğine yatırdı, dilini çıkarmış, bütün dikkatiyle.) Böyle mi? Bak durdu! Ağlamıyor!
+- Kendi çocuğun olunca tutarsın. | -3 | Herkes öyle diyor! Ablam da dedi! (Çuvalı yere indirdi, ucunu çözdü.) Luka şimdi büyüyor ama! Ben çocuk istemiyorum ki, Luka’yı istiyorum!
+> Ben bir yere girince önce bardakları kaldırıyorlar! Gördüm! Dayımın evinde üç kadın birden kalktı, bardak topladı! Hoş geldin demeden! Kırdım tabii ben de, bir kere, altı tane, ama kırk yıl önce! Üç yıl önce!
+- Bana gelince bardakları sen dizersin. | 5 | Ben mi? Camları mı? (Ellerine baktı, sanki yeni takılmışlar gibi.) Dizerim! Yan yana! Kırılırsa… kırılırsa ne dersin? Çabuk söyle!
+- Bardak kırılır, uğur getirir. | 3 | Altı tane kırdım, demek ki çok uğurluyum! Dayıma söyle bunu! Tasla su veriyor bana, bakır tasla, köpek gibi!
+- Biraz yavaşlasan mesele kalmaz. | -1 | Denedim! Pazar günü yavaşladım! Yarısında hasta mısın diye sordular! Alnıma sirkeli bez koydular, {ben}!
+~ Ablası eşikte göründü, kundakta Luka uyuyor. Size baktı, çuvala baktı, içini çekti, bebeği uzattı.
+> (Fısıltıyla bağırdı.) Şimdi mi? Şimdi mi! Unlu elim! Boynu! Sen arkama geç, düşersem beni tut, ben onu tutarım! Aldım… aldım. (Luka ağzını şapırdattı. O nefes bile almıyor.) …Ne kadar sıcakmış.
+- (Arkasında dur, dirseklerini tut.) | 4 | (Sırtını yavaşça sana dayadı.) Üçümüz de duruyoruz. (Bunu neredeyse sessiz söyledi.) Kimse bir şey kırmıyor. Kımıldama sen de. Biraz daha.
+- Bak, ünlemsiz konuşuyorsun. | 4 | Şşş. Duyarsa uyanır. (Gözü Luka’da, gülümsemesi sende.) Sana da böyle konuşayım mı bir gün? Alışkın değilsin, korkarsın.
+- Hadi ver artık, yoruldun. | 0 | Yorulmadım. (Yine de verdi, iki eliyle, tüy bırakır gibi.) VERDİM! DÜŞÜRMEDİM! (Luka uyandı.) Eyvah!
+
+# flort | 45 | Çark dönerken | f b
+~ Değirmenin içi gök gürültüsü gibi, taşlar dönüyor, duvarlar titriyor. {ad} kulağına bağırarak konuşuyor.
+> UNU ŞURAYA AL! NE? UNU DEDİM! BURADA HER ŞEYİ BAĞIRARAK SÖYLERSİN, KİMSE DUYMAZ! BABAM KAPIDA, DUYMAZ! VUK YUKARIDA, DUYMAZ! NE İSTERSEN SÖYLE!
+- SEN ÇOK HOŞUMA GİDİYORSUN! | 4 | NE? BOŞ ÇUVAL MI? (Çuval getirdi. Gözlerinin parlamasından belli, ne dediğini bal gibi duydu.) BİR TANE DAHA GETİREYİM Mİ!
+- KULAĞIM AĞRIDI, ÇIKALIM! | -1 | ÇIKARSIN TABİİ! ALIŞIRSIN! BEN DOĞDUĞUMDAN BERİ BURADAYIM! (Eline balmumu tutuşturdu.) KULAĞINA TIKA! YA DA GİT!
+- (Kürekle una bir kalp çiz.) | 4 | (Bağırmayı unuttu. Eğildi, yanına bir kalp daha çizdi, elek sallandı, ikisi birbirine karıştı.) NE GÜZEL ÇİZDİN ÖYLE!
+~ Taşa buğday döktünüz. Un havada uçuşuyor, kirpiğine kondu. Kulağına eğildi, soluğu sıcak.
+> SANA BİR ŞEY DİYECEĞİM! DUYMAZSIN ZATEN! ONUN İÇİN DİYORUM! GELMEDİĞİN GÜN BU ÇARK YAVAŞ DÖNÜYOR! SU AYNI SU! BEN KIZIYORUM ÇARKA! ANLADIN MI? ANLAMA!
+- ANLAMADIM! BİR DAHA SÖYLE! | 4 | GELMEDİĞİN GÜN DEDİM! ÇARK! BEN! SEN! (Her sözde bir adım geldi, sonuncusunda arada un tozu bile kalmadı.) OF! ÇUVAL DEDİM!
+- BEN DE YOLLARI YAVAŞ BULUYORUM! | 4 | YOLLAR MI YAVAŞ? (Güldü, dişine un kaçtı, öksürdü, yine güldü.) ATINA DA KIZIYOR MUSUN? KIZMA ATA! BANA ANLAT!
+- ÇARKI YAĞLAMAK LAZIM! | -2 | YAĞLADIK DÜN! (Küreği aldı, unu biraz hızlı attı, yarısı sana.) AFFEDERSİN! RÜZGÂR! İÇERİDE RÜZGÂR VAR!
+~ Tam o anda dışarıda bir dal çarka takıldı. Taşlar durdu. Bir anda koca bir sessizlik oldu.
+> …VE SENİ ÖPMEK İSTİYORUM DEDİM! (Sesi bütün Sava’da çınladı. Kapıda babası öksürdü. Yukarıda Vuk bir şey düşürdü. {ad} iki eliyle ağzını kapattı, gözleri kocaman.) …Çuval dedim.
+- Çuval duydum ben de. Hangi çuval? | 5 | Şey çuval. (Unlu parmak uçlarını yanağına değdirdi, beş beyaz iz kaldı, sonra çarka doğru koştu.) DALI ALIYORUM! DÖNSÜN! ÇABUK DÖNSÜN!
+- (Unlu yanağını uzat.) | 4 | (Baktı, babasına baktı, tavana baktı, şimşek gibi öptü.) BİTTİ! Baba, burnuna un kaçmış, onu aldım! Vuk, GÜLME!
+- Baban duydu, ben çıkayım. | -2 | Duydu! Evet! Karşı kıyı da duydu! (Kalasa kadar koştu yanında.) Bağırdım, biliyorum! Ama yalan bağırmadım!

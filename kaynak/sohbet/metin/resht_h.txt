@@ -1,0 +1,64 @@
+# sofra1 | 0 | Hafız’a soralım | sofra
+~ Sofrada cevizli ördek var. {ad} tabağının yanına eski bir kitap koymuş, altına peçete sermiş.
+> Hafız da bizimle yiyor, kusura bakmayın, nemlenince huysuz oluyor. Size bir fal açayım mı? Niyetinizi içinizden tutun. Geçen gelen kadı yüksek sesle tuttu, hepimiz öğrendik.
+- Tuttum. Yüzüme bakmayın, belli olur. | 3 | Bakmıyorum. (Baktı.) Hafız’ın işini kolaylaştırdınız.
+- Kadı ne dilemiş? | 3 | Tayin. Hafız ona sabah rüzgârından söz etti. Kadı bunu ferman sandı, sandıklarını topladı. Hâlâ kapıda duruyorlar.
+- Şiirle fal mı olurmuş? | -2 | Olmazmış. (Kitabın iki kapağını avuçlarıyla örttü.) Duymadı, duymadı. Buyurun, ördekten alın.
+~ Kitabı açtı, parmağını satırda gezdirdi. Kocası karşıdan “Hayırlı mı bari?” diye seslendi.
+> Hayırlı, hayırlı! (Sonra başını yana eğdi, parmağını satırdan çekmedi.) İlk dize yolculuk diyor. İkincisi… ikincisine ceviz sosu damlamış, okunmuyor. Ne yazık.
+- Sosu göremedim, sayfa tertemiz. | 4 | (Kitabı kapattı.) Gözünüz pek keskin. Böyle misafiri mumdan uzağa oturtmak lazımmış.
+- O dizeyi ben uydurayım mı? | 2 | Uydurun. Ama vezni tutsun, yoksa bütün gece rafta homurdanıyor, uykusuz kalan ben oluyorum.
+- Lord okusun, belki o seçer. | -1 | O şiiri buyruk okur gibi okuyor. Hafız bir kere alındı, üç gün kapağını açtırmadı.
+~ Tabaklar kalkıyor. {ad} kitabı peçetesine sarıp kucağına aldı.
+> Niyetiniz çıkarsa haber edin. Çıkmazsa da edin, onu üç gece ocaktan uzağa koyarım, aklı başına gelir.
+- İkinci dizeyi öğrenene kadar gelirim. | 4 | Öyleyse o sosu silmekte acele etmeyeyim. (Peçetenin ucunu özenle içeri kıvırdı.)
+- Niyetim zaten bu sofradaydı. | 3 | Ördek mi? Herkes onu diliyor. (Sürahiyi kaldırdı, gülümsemesi sürahinin arkasında kaldı.)
+- Kitabı bana satar mısınız? | -3 | (Kitabı uzaktaki dizine aldı.) Size turşu satayım. Onu da vermem ya, neyse.
+
+# sofra2 | 20 | Üç tas | sofra
+~ Dam akıyor. Sofranın ortasında üç tas duruyor, üçünün sesi ayrı: tın, tun, tonk.
+> Bakır olan yeni geldi, sesi daha oturmadı. Siz şu mindere buyurun, evin en kuru yeridir. Herkesi oturtmam. Defterdar geldi, kenarda ıslana ıslana pilav yedi.
+- Kurusu sizin olsun, ben ıslanırım. | 3 | İki inatçıya havlu yetmez. Oturun. Ben bu yağmurda doğdum, bana işlemiyor artık.
+- Defterdardan üstün müyüm yani? | 3 | O incecik adam, çabuk kuruyor. Siz… (Omuzlarınıza baktı, tasa döndü.) Siz geç kurursunuz. Hesabım bu, başka hesap yok.
+- Şu dama iyi bir usta lazım. | 0 | Üç tane baktı. Üçü de başını kaldırıp “pek güzel akıyor” dedi, parasını aldı gitti.
+> (Kaşığıyla sürahiye vurdu, dördüncü sesi ekledi.) Duyuyor musunuz? Bir de ben. Kocam buna gürültü diyor. Kendisi geceleri alttan alta horluyor, o da fena değil, makama oturuyor.
+- (Kaşığınla bardağına vur, katıl.) | 4 | Geç girdiniz. (Gözü tastaydı ama gülümsüyordu.) Ama güzel girdiniz. Bir daha, bu kez benimle aynı anda.
+- Lord horladığını kabul ediyor mu? | 2 | Etmiyor! “Gök gürledi” diyor. Bu şehirde itiraz da edilmiyor, gök hep gürlüyor.
+- Yemek soğuyor hanımefendi. | -2 | Soğusun, pilavın soğuğu da pilavdır. (Kaşığı yerine bıraktı.) Tonk tek başına kaldı.
+~ Omzuna kocaman bir damla düştü. Evin en kuru yeri de o kadar kuru değilmiş.
+> A! Oraya hiç damlamazdı. (Peçetesini uzattı, bir ucunu kendi elinde tuttu.) Dam sizi merak etmiş. Eskidir, misafire düşkündür.
+- Zevkini sahibesinden mi almış? | 4 | Dam yaşlı, ayıp nedir bilmiyor. Sahibesi biliyor. (Peçetenin ucunu ancak o zaman bıraktı.)
+- Bir tas da bana koyun öyleyse. | 3 | Sesinizi bilmeden koyamam. Önce uzunca dinlemem lazım, hangi tasın yanına yakışacaksınız.
+- Demek bu evde kuru yer yokmuş. | 0 | Var, kütüphanede bir karış. Onu da kitaplar vermiyor. Ben istedim, bana bile vermediler.
+
+# gizli1 | 60 | Yapışık sayfa | gizli
+~ {ad} pelerininin altından küçük bir kitap çıkardı. Kendi saçından su damlıyor, kitabı kuru tutmaya uğraşmış.
+> Evet, kitap getirdim, gülmeyin. Başkası böyle geceye koku sürünüp gelir, ben Nizami’yle geldim. İki sayfası yapışmış. Bırakıp çıkacaktım, arkamdan çok fena baktı.
+- Üç kişiyiz demek. Nizami rahat mı? | 4 | Değil. Aşkı yazar ama yakından görünce utanır. Mumu ona doğru itin, bize değil.
+- Siz sırılsıklamsınız, önce siz kuruyun. | 3 | Ben mi? (Saçından akan suya şaşırdı.) Ona bakarken kendimi unutmuşum. Pelerininizin yarısını alırım. Yarısını ama.
+- Keşke onu evde bıraksaydınız. | -2 | Evdeki elini tutmuyor ki. …Kitabın elini. Kapağını yani. Ne diyorsam onu unutun.
+> Yapışan sayfa çekilmez, yırtılır. Üflenir. Siz o köşeden, ben bu köşeden. Hafif hafif. Harfleri kaçırmayalım.
+- (Eğil, sayfaya yavaşça üfle.) | 4 | (O da üfledi. İki nefes sayfanın ortasında karşılaştı, kâğıttan önce o ürperdi.) Oluyor. Kesmeyin, oluyor.
+- Ne kadar hafif? | 3 | Uyuyan birinin yüzüne üfler gibi. (Göstereyim derken nefesi yanağınıza geldi.) Şöyle. Bir kere de kâğıda yapsaydım iyiydi.
+- Muma tutsak çabucak kurur. | -3 | Muma mı! (Kitabı göğsüne bastı.) Külü de çabucak kurur. Üflemeyi bilen birini umuyordum.
+~ Sayfa açıldı. İki yüzün yazısı birbirine geçmiş, satırlar iç içe. Omzu omzunda, doğrulmadı.
+> Bakın hele, mürekkepleri karışmış. Hangi söz hangisinindi, artık ayıramayız. (Sesini alçalttı.) Ben kitaptan söz ediyorum. Yüzünüzü düzeltin.
+- Kitap kapansın, biz böyle kalalım. | 4 | (Kapağı örttü, üstüne mendilini serdi.) Görmesin. Görürse sabaha bütün raf duyar, en çok da Sadi konuşur.
+- Parmağıma da mürekkep geçmiş. | 3 | (Elinizi muma tuttu, lekeyi kendi parmağıyla izledi.) Bu bir vav. “Ve” diye okunur. Demek cümle bitmemiş.
+- Yazık olmuş, okunmaz bu. | -1 | Okunur. Başını yana eğip iyice yaklaşınca. Siz dimdik oturuyorsunuz, ondan.
+
+# gizli2 | 72 | Küçülen harfler | gizli
+~ {ad} mumun dibinde, bir kitabı kolu yettiğince uzağa tutmuş. Seni görünce telaşla kucağına indirdi.
+> Okuyordum. Yani okur gibi yapıyordum. Size bir şey söyleyeyim, raftakiler duymasın: harfler bu kış küçüldü. Hepsi birden küçülmüş olamaz, değil mi?
+- Verin, ben okuyayım size. | 4 | (Kitabı verdi, ucunu bırakmadı.) Ağır ağır ama. Bunu ezbere bilirim, güzel yerleri atlarsanız duyarım.
+- Venedik’ten gözlük getirteyim. | 3 | Bir tane var, burnumu ısırıyor. Takınca baykuş oldum, Firdevsi güldü. …Yumuşağını bulursanız getirtin. Size bakarken takarım.
+- Yaştandır, herkese olur. | -3 | Aynam da böyle diyor. O hiç olmazsa sabah söylüyor. Mumu kısalım, bu gece harfsiz oturalım.
+> Konuklar gelince “bize okuyun” diyorlar. Kitabı açıp ezberden söylüyorum, arada sayfa çeviriyorum. Geçen akşam ters tutmuşum. Kimse anlamadı. Bir kâtip anladı, öksürdü.
+- Öksürene ne dediniz? | 3 | “Eski usul böyledir” dedim. (Elini ağzına kapatıp güldü.) Adamcağız iki haftadır ters okumaya çalışıyormuş.
+- Kocanıza söyleseniz? | 1 | Üzülür, odaya kırk mum diktirir. Kâğıt dolu odaya kırk mum! İyi adamdır ama evi yakar.
+- Ezber de tükenir bir gün. | -2 | Tükenir. (Sayfanın ucunu düzeltti.) Bunu her gece tek başıma düşünüyorum zaten. İki kişi düşününce hafiflemedi.
+~ Uzağı hâlâ iyi seçiyormuş. Sana bakmak için bir adım geri çekildi, sonra vazgeçti.
+> Tuhaf bir hesap. Geri dursam yüzünüzü görüyorum. Yaklaşsam yüz gidiyor, yalnız sıcağınız kalıyor. İkisi birden olmuyor, kime şikâyet edeyim?
+- Yaklaşın. Yüzümü ben anlatırım. | 4 | (Geldi, gözlerini yumdu.) Kaştan başlayın. Burnu kısa geçin. Gerisini parmağımla okurum, o daha küçülmedi.
+- Geri durun da beni iyice görün. | 2 | Gördüm, ezberledim de. (Yine de yaklaştı, alnını omzunuza koydu.) Ezberim kuvvetlidir, az önce övündüm ya.
+- Karanlıkta fark etmez ki. | 0 | Eder. Hafız’ı karanlıkta raftan bulurum ben, sırtından. (Ellerini kendi yenine soktu.) Hadi, bir sayfa okuyun.

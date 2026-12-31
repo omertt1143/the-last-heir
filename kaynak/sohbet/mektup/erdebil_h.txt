@@ -1,0 +1,8 @@
+sonra 3
+> Bir kar yağdı, kapının eşiği kayboldu. Çorbayı bekleyen çocuklar sıkılmış, avluya kardan bir kadın yapmışlar. Eline kepçe vermişler, burnuna soğan. “Bu kim” dedim. Güldüler. Ah, o burun. O kadar mı büyük benim burnum?
+> Ertesi sabah kardan kadının önünde bir adam gördüm, adak bırakıyordu. Yarım koyun peyniri. “O kar” dedim, “olsun, bu konuşmuyor, daha iyi dinliyor” dedi. Alındım biraz, peyniri de çorbaya kattık.
+> Kocam geçerken ona selam vermiş, “üşüme” demiş, alaca karanlıkta. Yemin ediyor bilerek yaptığına, kulakları öyle demiyor.
+> Bir de şey var, yazıp yazmamakta kaldım. Geçen gelişinizde unuttuğunuz eldiveni çocuklar bulup onun eline geçirmişler. Gece kalktım, terlikle karın içinde, eldiveni geri aldım. Kardan bir kadını kıskanmışım. Eldiven yastığımın… yani çekmecede.
+- Eldivenin tekini de yolluyorum, yastığa.|4|Çekmece yazmıştım ben oraya! Yazmıştım, değil mi? İkisi de yastı… çekmecede. Yan yana. Artık üşümüyorlar.|f+
+- Terlikle karda! Ayaklarınız ısındı mı?|3|Isındı, tuğla koydum. Hapşırdım iki gün, kapıdakiler bana “çok yaşa” diye dizildi. Ne tuhaf, iyi geldi hepsi birden.|c+
+- Kardan kadın sizden sessizmiş, iyi olmuş.|-2|Eridi o. Bir soğan kaldı ortada, bir de kepçe. Ben de bu mektubu kısa kesiyorum, az konuşayım.|u+

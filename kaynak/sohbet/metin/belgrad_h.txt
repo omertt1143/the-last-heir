@@ -1,0 +1,59 @@
+# sofra1 | 0 | Kim nereye oturur | sofra
+~ Tam oturacaktın, {ad} minderi eliyle iki karış yana çekti. Çevrene baktın, herkes biraz şaşkın oturuyor.
+> Oraya değil, şuraya. Bu akşam sofrayı yeniden dizdim. Horlayan hocayı duvara, küs iki kardeşi yan yana, çok yiyeni tatlıdan uzağa. Beş akşamda bir değiştiririm. Kimse nedenini bilmez, kethüda ağlamaklı olur.
+- Beni neden buraya koydunuz? | 3 | Kapıdan cereyan geliyor, siz iri yarısınız, kesersiniz. (Arkanızdaki kapı kapalıydı. Baktınız, baktığınızı gördü.)
+- Küs kardeşler ne âlemde? | 3 | Bakın, büyüğü küçüğe ekmek verdi. Yanlışlıkla. İki kap sonra konuşurlar, soğanı ortalarına koydum.
+- Ben eski yerimi severdim. | -1 | Orada tahta kurdu var. Sevdiyseniz buyurun, o da sizi sevmiş, bacağınızda izi vardır.
+~ Çorba geldi. Kapıya bakan bir uşak döndü durdu, kâseyi kime vereceğini bilemedi.
+> Bir faydası daha var bunun. Her akşam yanıma başka biri düşüyor. Geçen sefer pirinç tüccarı düştü, yedi kap boyunca pirinç konuştuk. Bu akşam siz düştünüz. Yani düştünüz değil, dizdim.
+- O hâlde pirinçten başka bir şey konuşalım. | 3 | Neden konuşalım? Durun, bulgur demeyin. (Dirseğini dayadı, bekledi, hiç acelesi yoktu.)
+- Yarın akşam yerim yine burası mı? | 2 | Yarın dizmem gerek, usul usuldür. Gerçi cereyan yarın da eser. Kapı eski.
+- Kısmet, kim nereye düşerse. | 0 | Kısmet mi? Ben öğleden beri minder taşıyorum, kısmet yatıyordu.
+
+# sofra2 | 20 | Yayın balığı | sofra
+~ Ortaya sofra boyunda bir balık kondu. Bıyıkları tepsiden sarkıyor. {ad} kollarını kavuşturdu, seyrediyor.
+> Bunu ben tuttum. Tuna’da, sabah, eteğim belimde. Yarım saat o beni çekti, yarım saat ben onu. Sonunda ikimiz de çamura oturduk, bakıştık. Bıyıklarından tuttum, “sen misafirliğe geliyorsun” dedim.
+- Eteğiniz belinizde demek, gözümde canlandı. | 2 | Balık canlansın gözünüzde. (Tabağınıza kocaman bir parça koydu.) Kılçıklıdır, ağzınız meşgul olur.
+- Oltayla mı, ağla mı tuttunuz? | 3 | Elle! Kolum hâlâ balık kokuyor. (Kolunu uzattı, siz koklarken vazgeçti, çekti.) Kokuyor işte, inanın.
+- Hanımın balık tutması tuhaf kaçmaz mı? | -2 | Tuhaf olan yemesi değil, tutması mı? O tabağı alayım mı önünüzden?
+> Kethüda çarşıda anlatmış, balık bir kulaç olmuş. Berber iki kulaç yapmış. Öğlen fırıncı bana sordu: “Hanımım, kayığı yutan balığı siz mi tuttunuz?” Tuttum dedim. Ne diyeyim adama, ekmek sıcaktı.
+- Ben üç kulaç anlatırım, söz. | 3 | Dört deyin, pazarlık payı kalsın. İçinden bir de kunduracı çıkarın. Kunduracıya borcum var.
+- Doğrusu kaç karıştı? | 1 | On bir. (Etrafa baktı, eğildi.) On bir buçuk. O yarımı kimseye söylemedim, sizde dursun.
+- Abartı kötüdür, düzeltin. | -1 | Fırıncıyı üzemem. Düzelteni bu şehirde kışın odunsuz bırakırlar. Odunu da ben dağıtırım.
+~ Balıktan yalnız kafa kaldı. {ad} kılçıkları tabağın kenarına boy sırasına koymuştu, seninkileri de.
+> Küçüğüm balığın yanağını sever, saklıyorum. Bir yanağı onun. Öteki yanak adettir, sofradaki en tatlı misafire gider.
+- Kim o misafir? | 3 | Bilmem, tatmadım hepsini. (Kendi lafına kendi güldü, elinin tersiyle ağzını kapattı.) Balık diyorum! Alın şunu.
+- O da oğlunuzun olsun, iki yanak yesin. | 4 | Öyle mi? (Peçeteye sardı, yumuşak yumuşak.) Kardeşiyle kavga etmezler bu gece. Siz de aç kalmayın, buyurun, benimki.
+- Hocaya verin, büyüğümüzdür. | 0 | Hoca uyudu. Yanağını sofraya dayamış, sayılır mı?
+
+# gizli1 | 60 | Sallanan düğme | gizli
+~ {ad} pelerinini katladı, kenara koydu. Sonra göğsündeki düğmeye baktı. Düğme bir iplikte sallanıyordu.
+> Ne kadar zamandır böyle geziyorsunuz? Bir şehir geçtiniz bununla. Kimse söylemedi mi? Çıkarmayın, üşürsünüz. İğnem yanımda, hep yanımdadır. Kıpırdamayın yeter.
+- (Nefesini tut, dimdik dur.) | 3 | Nefes alın, kaftan düzleşiyor, ölçü tutmuyor. (Alnı çenenize değecek kadar yakındı.) Bu kadar da derin almayın.
+- Düğmeyi bilerek gevşettim. | 3 | Yalan. Bunu at gevşetmiş, iplikten belli. (İğneyi geçirdi.) Ama iyi yalan, ilikleyelim onu da.
+- Terzim var, zahmet etmeyin. | -1 | Terziniz düğmeyi asmış, dikmemiş. O adama para mı veriyorsunuz? Beni kızdırmayın, iğne elimde.
+> Büyük oğlum dün kapıda elini çekti. Öpecektim, arkadaşları vardı. “Anne, yapma” dedi, dişinin arasından. Çok ayıp ettim, eşkıya gibi bakıyorlardı. Akşam da gelip yatağıma oturdu, “şimdi olur” dedi. Şimdi oluyormuş. Bana saat vermiş.
+- Öptünüz mü akşam? | 4 | Naz yaptım! “Düşüneyim” dedim. İki nefes dayandım. (İğne durdu, burnunu omzuna sildi.) Kulağından öptüm, sabun kokuyordu.
+- Erkek çocuk öyle olur, geçer. | -1 | Geçiyor işte, derdim o. Geçmesin. (İpliği biraz sert çekti.)
+- Beni kapıda, herkesin içinde öpebilirsiniz. | 2 | (İğne elinize battı. Kazara mı, anlamadınız.) Ay! Laf atmayın dikişin ortasında. Kanadı mı? Ver… verin bakayım.
+~ İplik bitti. Makas getirmemişti. Sana baktı, düğmeye baktı, bir daha sana baktı.
+> Şimdi bunu dişimle keseceğim. Evde de öyle yaparım, herkese. Yani çocuklara. Göğsünüze eğileceğim, siz tavana bakın. Tavanda ne var, bana anlatın, oyalanın.
+- Tavanda bir şey yok. Saçınız fındık kokuyor. | 4 | (İpliği ısırdı ama kalkmadı.) Fındık yağı. Uçları kırılmasın diye. Kalbiniz atıyor buradan, düğmeyi oynatıyor.
+- Bir örümcek var, o da bize bakıyor. | 3 | Söyleyin arkasını dönsün. (Çıt. Doğruldu, düğmeyi iki parmağıyla çekiştirdi.) Sağlam. Bunu artık kimse koparamaz. Ben hariç.
+- Makas bulayım, durun. | 0 | Bulun bakalım, burada ne makası… (Siz ararken kesti, iğneyi yakasına taktı.) Aradığınız düğmenin üstündeydi, bitti.
+
+# gizli2 | 72 | Kıpırdamadan durmak | gizli
+~ {ad} geldiğinden beri yer silkeledi, mum düzeltti, pelerinini iki kere katladı. Şimdi de seninkine uzanıyor.
+> Verin, yamuk atmışsınız. …Bakmayın öyle, biliyorum. Elim boş duramıyor. Dün gece rüyamda kiler dizdim. Uyandım, yorgundum. Gidip sahicisini dizdim.
+- (Ellerini tut.) Pelerin yamuk kalsın. | 4 | Kalsın. Kalsın mı? Kolu yerde. (Elleri avcunuzda kıpır kıpırdı.) Kolu yerde diyorum, ben gördüm artık.
+- Kiler güzel oldu mu bari? | 2 | Çok güzel. Mercimekler boy sırasında. Mercimeğin boyu yok diyeceksiniz, var, bakınca var.
+- Düzenli hanım evin direğidir. | -2 | Direk de ayakta uyur zaten. (Pelerininizi elinizden aldı, bir güzel katladı.)
+> Bir oyun oynayalım. Oturacağız. Hiçbir şey yapmayacağız. İlk kıpırdayan kaybeder. Çocuklarla oynarım, hep ben kaybederim, küçüğüm bile acıyor bana. Hazır mısınız? Başladı. …Mum akıyor. Mum akıyor!
+- Aksın. Bana bakın, muma değil. | 4 | Size bakmak iş sayılır mı? Sayılmaz, değil mi? (Baktı. Omuzları bir karış indi.) Kolaymış bu. Şey, kolay değilmiş.
+- Kaybeden ne verecek? | 2 | Bir iş. Yani bir iş yapmayacak! Bir gün boyunca hiç! O cezayı ben alırsam evde panik çıkar.
+- Mumu ben düzeltirim, siz durun. | 0 | Kaybettiniz! (Zıpladı.) Ben de kalktım, ben de kaybettim. Mum kazandı. Yeniden.
+~ İkinci tur uzun sürdü. Başı ağır ağır yana kaydı, omzuna geldi. Nefesi yavaşladı.
+> Uyumuyorum. Omzunuzu ölçüyorum. Bir minderlik yer var burada… Ellerime bakar mısınız, duruyorlar mı? İkisi de? Ben göremiyorum, gözüm kapalı.
+- Duruyorlar. Biri benim elimde. | 4 | Ha, o yüzden. (Parmağı parmağınızın üstünde bir kere oynadı.) Bu kıpırdamak değil. Yerleşmek. Saymayın onu.
+- Bir de horluyorsunuz. | 3 | Horlamam! (Gözünü açtı.) Horladım mı? Hocayı duvara koyuyorum bir de. Kimseye demeyin, beni de duvara koyarlar.
+- Geç oldu, sizi evde ararlar. | -2 | (Doğruldu, elini saçına götürdü, on iş birden aklına geldi.) Haklısınız. Hamur mayalıyordu. Keşke yarım saat sonra haklı olsaydınız.

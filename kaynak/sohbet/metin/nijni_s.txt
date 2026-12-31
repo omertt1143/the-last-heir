@@ -1,0 +1,63 @@
+# gun | 0 | Sen kapısın | 
+~ Çayırda bembeyaz bir gürültü. {ad} omzunda uzun bir sopa, ağılın yıkılmış çitini gösterip sana el sallıyor.
+> Kaz: çok! Kapı: yok! Dün gece boğa devirmiş. Gel, sen kapısın! Şu iki kazığın arasına geç, kollarını aç, bacağını kapa! Kapı dediğin düşünmez, durur!
+- (Kollarını aç.) Kapı hazır. | 4 | Aferin kapı! Geniş kapı! Meşeden misin sen? Voyvoda’ya dikkat et, o kapıları sınar!
+- Kaz benden kaçar mı ki? | 2 | Kaçmaz! Üstüne gelir! Kaz dediğin tilkiden kaçar, insandan hesap sorar. Dizini koru, ötesi kolay!
+- Çiti onarsak daha akıllıca. | -1 | Onarırız, akşama! Kazlar akşamı beklemiyor ama, bak lahanaya giriyorlar! Çekil bari, çocuk dursun oraya!
+~ Sürü üstüne aktı. En önde göğsü çıkık, iri bir kaz. Boynunu yere uzattı, tıslayarak doğru dizine geliyor.
+> VOYVODA! O kapı! Kapı ısırılmaz! (Sopayı salladı, güldüğü için ıskaladı.) Sakın kaçma, kaçarsan bütün sürü seni kovalar, geçen yıl vergi tahsildarını dereye kadar götürdüler!
+- (Dimdik dur, kazın gözüne bak.) | 3 | (Voyvoda durdu. Bir göz seni süzdü, sonra öbür göz. Geçti gitti.) VAY! Selam verdi sana! Bana hiç vermedi, köftehor!
+- (Kaç.) | 4 | HAHAHA! Kapı kaçıyor! Kapı kaçıyor, tutun kapıyı! (Koşup yetişti, kolundan yakaladı.) Dur, dur, geçtiler! Ne koştun ama, bacak varmış sende!
+- Çek şu hayvanı, yoksa vururum! | -4 | Vur bakayım! (Araya girdi, sopayı yere sapladı.) O kaz üç kış geçirdi, sen bir sabah geçiremedin. Hadi güle güle.
+> Son kaz da girdi! (İçeri bakıp hızlı hızlı parmak oynattı.) Tamam! Hepsi! Bir fazla hatta… O fazla sensin, ağılın içindesin. (Elini uzattı.) Çık hadi. Yahut çıkma, yer var.
+- Çıkmam, kaça bakılıyor burada? | 4 | Arpa, su, bir de akşam türkü! Tüy alırız karşılığında. (Yakandan bir tüy kopardı.) Bak, peşin ödedin bile!
+- (Elini tut, onu da içeri çek.) | 4 | (Ayağı kaydı, samana düştü, bağırdı, sonra düştüğü yerden sana baktı.) Şimdi iki fazla oldu! Hesabım şaştı! Şaşsın!
+- Üstüm başım pislik oldu. | 0 | Oldu! Yeşil yeşil! Kuruyunca dökülür. Dökülmezse yakışır. Bende de var, bende ne duruyor!
+
+# nese | 12 | Voyvoda’nın güreşi | 
+~ Panayırın kenarında iplerle bir halka. İki kaz karşı karşıya, birbirinin kanadından tutmuş itişiyor. {ad} ipe asılmış.
+> İT VOYVODA! KANADINDAN! Kan yok bunda, kural var! Kanadından tutacak, itecek, kim arkasını dönerse kaybeder. Beyler bile dönüyor, bu dönmez! Kaça oynuyorsun? Çabuk!
+- On kopek Voyvoda’ya! | 3 | (Sırtına bir şaplak indirdi, ciğerin öttü.) İşte adam! Kaybedersek beraber aç kalırız, üç şalgamım var, birini sana ayırdım!
+- Öteki daha iri ama. | 2 | İri! İri de aptal! Bak nasıl bakıyor, sahibi gibi. (Sahibi yanındaydı, duydu, kızardı.) Ne var? Yüzünü ben mi yaptım!
+- Hayvana yazık değil mi? | 0 | Yazık mı? Dün gece karnı doydu, sırtı kaşındı, bugün de alkış! Bana bunların üçünü yapsan ben de itişirim!
+> (Rakip kaz bir adım geriledi. {ad} heyecandan koluna yapışmış, sıkıyor.) Dönecek, dönecek, dönüyor! Kuyruğa bak kuyruğa! Nefes alma! Sen nefes alınca Voyvoda bozuluyor!
+- (Nefesini tut.) | 3 | (Kaz döndü! Kalabalık patladı.) ALDIK! Al nefes! Al! Yüzün mor! Ölme şimdi, para bölüşeceğiz!
+- Kolumu koparıyorsun. | 1 | Öbürünü ver o zaman! (Kaz döndü, kalabalık patladı, o iki kolunu da kaldırdı havaya, seninkilerle beraber.) ALDIK!
+- Ben kaza değil sana bakıyordum. | 4 | NE? (Kaz döndü, kalabalık patladı, o duymadı bile.) Yendik mi? Ne zaman? Senin yüzünden kaçırdım en güzel yerini! Ne dedin sen?
+~ Voyvoda’nın boynuna kırmızı bir kurdele bağladılar. Kaz kurdeleyi yedi. {ad} avucundaki kopekleri saydı.
+> Kopek: yirmi! Şalgam: üç! Kurdele: kazın karnında! Bununla ballı içki alınır, bir maşrapa. İki maşrapaya yetmiyor. Bir maşrapa, iki ağız! Kim başlıyor?
+- Sen. Ben senin içtiğin yerden içerim. | 5 | (İçerken öksürdü, bal burnundan geldi.) Böyle… böyle laf içkinin ortasında söylenmez! (Maşrapayı çevirdi, yerini parmağıyla gösterdi.) Buradan içtim.
+- Voyvoda başlasın, o kazandı. | 4 | HAKLI! (Kaz gagasını soktu, başını salladı, üç adım yan yan yürüdü.) Sarhoş oldu! Bey gibi yürüyor! Aynı bizim kadı… sus, arkanda!
+- Ben içmem, sana afiyet olsun. | -1 | Tek başıma mı kutlayacağım? (Yarısını içti, yarısını kaza verdi.) Senin yarını o içti. Yarın başı ağrırsa sana gönderirim.
+
+# dert | 28 | Yatağın altındaki | 
+~ {ad} kapıyı aralık tutmuş, içeri sokmuyor seni. Arkasından, yatağın altından boğuk bir “gaak” geldi.
+> Yok bir şey! Karnım guruldadı! (Gaak.) Çok açım! (Gaak, gaak.) …İyi, gir, kapıyı kapa. Babam duyarsa yandım. Kaz: 1. Yatağın altında. Adı Fındık. Ad koymayacaktım!
+- Fındık burada ne yapıyor? | 2 | Saklanıyor! Yarın kasap geliyor! Güz bu, güzün gelir. Kazcıyım ben, işim bu, biliyorum! Ama bu elimden yedi, anladın mı? Avucumdan!
+- (Yatağın altına eğil.) Merhaba Fındık. | 4 | (Bir gaga burnunu yokladı, ısırmadı.) Sevdi seni! Bak ısırmadı! (Burnunu koluna sildi.) Tüy kaçtı gözüme. İki gözüme.
+- Kaz bu, kesilir, satılır. | -2 | Ben de dokuz yaşımdan beri öyle diyorum. Her güz. Yüksek sesle. Sana kalmadı öğretmek!
+> Sofrada kaz çıkınca “dişim ağrıyor” diyorum. Babam üç kere diş çektirtti bana! Üçü de sağlamdı! (Ağzını açıp gösterdi, boş yerleri parmağıyla saydı.) Bir, iki, üç. Kazcının kızı kaz yemiyor, desinler mi köyde!
+- Desinler. Balık da güzeldir. | 3 | Balığa ad koymadım hiç, iyi fikir! (Düşündü.) Koymam da! Bir tanesinin bıyığı vardı gerçi… Yok, koymam!
+- Üç sağlam diş! Fındık’a değer mi? | 3 | O dişler Fındık’tan öncekiler içindi. Kestane, Pabuç, bir de Kör Nikita. (Saydı, sesi biraz çatladı.) Değerdi. Evet.
+- Köyün lafına bakılmaz. | 0 | Bakılmaz! Bakmıyorum! Kulağım bakıyor, ben bakmıyorum. Kes şunu, börek ye, sende diş var.
+~ Dışarıda babasının sesi: “Kaz eksik! Bir kaz eksik!” Fındık yatağın altından cevap verdi. {ad} yorganı üstüne attı.
+> Bir şey bul! Çabuk! Bende akıl bitti, bende bir tek bağırmak var! (Yatağa oturdu, altından “gaak” geldi, o da hemen “gaak” diye öksürdü.) Böyle akşama kadar öksüremem!
+- (Dışarı:) O kazı ben aldım! Kaça? | 5 | (Baban “altı kopek!” diye bağırdı. Kız sana bakakaldı.) Aldın mı? Fındık’ı mı? Senin mi şimdi? O zaman… görmeye geleceksin, mecbursun!
+- Voyvoda’ya eş dersin, eş kesilmez. | 4 | EŞ! Sürüyü o yürütür, eşsiz yürümez! (Pencereden bağırdı.) BABA! VOYVODA EVLENDİ! (Döndü, sırıttı.) Düğün yaparız. Sen sağdıçsın.
+- Babana doğruyu söyle, kızmaz. | 1 | Kızmaz. Güler. Gülmesi daha fena, bir kış sürer onun gülmesi. (Kapıya yürüdü yine de.) Sen Fındık’ı tut. Karnından.
+
+# flort | 45 | Katran teknesi | f b
+~ Ağılın arkasında sığ bir katran teknesi. {ad} kaza çizme yaptığı yeri gösterirken ayağı kaydı, seni de tuttu.
+> DUR! Kıpırdama! Bastık! (Yüz yüze duruyorsunuz, dört ayak da katranda.) Çekersen çizme kalır, ayak çıkar. Çekmezsen kuruyunca seneye çıkarız. Kaz: sıfır. Aptal: iki!
+- Seneye kadar ne yiyeceğiz? | 4 | Cebimde yarım çörek var! (Eliyle yokladı, senin cebini yokladı.) Bu benim cebim değil. Pardon. Neyse, elim içerideyken… sende fındık varmış!
+- Çocukları çağır, kum getirsinler. | 0 | ÇOCUKLAR! (Uzaktan bir gülüşme, kaçan ayaklar.) Gittiler köpekler! Bütün köye anlatacaklar! İyi, anlatsınlar, yerimiz belli, gelsinler baksınlar!
+- Seni bilerek mi tuttum sandın? | 3 | Ben seni tuttum! Ben! Düşerken aklıma direk geldi, elime sen geldin. (Kolunu hâlâ tutuyordu.) Direk şurada bak, daha yakınmış.
+> Yakındın sen de. Yakınmışsın yani. (Burnu burnuna değecek.) Kirpiğinde saman var. Çocuk gibi durma öyle, ben de gülerim, gülersem sallanırız, sallanırsak oturacağız. Katrana oturan kalkamaz!
+- (Belinden tut.) Sallanma o zaman. | 4 | (Ömründe ilk kez bağırmadı.) Tutma demeyeceğim. Tut. (Uzaktan Voyvoda bağırdı.) SANA NE BE! Dön önüne!
+- Samanı sen al, ellerim dolu. | 4 | Neyle dolu? (Belindeki ellerine baktı.) Ha! Benimle doluymuş! (Üfledi samana, çok üfledi, gözün yaşardı.) Çıktı! Bir tane daha arayayım!
+- Oturalım, ayaklarım yoruldu. | 1 | OTURMA! (Dizinden tuttu, ikiniz de yaylandınız.) Benim eteğim bir tane, kopacak! Eteksiz mi gezeyim köyde! Hoşuna gider ama, sırıtma!
+~ Katran ağır ağır kabuk bağladı. Güneş çekildi. Sürü çevrenize toplandı, halka olmuş, seyrediyor.
+> Kaz seyirci: çok! Bunlar kur yapanı böyle seyreder. Boyun uzatmanı bekliyorlar. (Sesini kıstı, pek kısılmadı.) Ben de bekliyorum galiba. Kaz mı oldum, ne oldum!
+- (Boynunu uzat, dudağının kenarından öp.) | 5 | (Bir an ses yok. Sonra bütün sürü birden bağırdı.) BEĞENDİLER! (Kulaklarına kadar kızardı.) Ben de. Ben de beğendim. Bağırmadan söylüyorum bak!
+- Önce sen uzat, usta sensin. | 4 | Usta ha! (Boynunu uzattı, burnunuz çarpıştı.) AH! Kazlar bunu nasıl beceriyor! Bir daha, eğik gel, eğik!
+- (Çizmeyi bırak, yalınayak çık.) | -2 | Çıktın! Çizmesiz! (Teknede tek kaldı, senin boş çizmelerine baktı.) Eh, bunlar da kötü konuşmuyor. Sopayı uzat bari!

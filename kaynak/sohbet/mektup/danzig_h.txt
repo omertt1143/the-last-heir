@@ -1,0 +1,8 @@
+sonra 1
+> Timsahın kiracısı var. Bunu yazmak için iki gün bekledim, emin olmak istedim.
+> Toz alırken ağzının içinden bir ses geldi. Timsah kırk yıldır konuşmuyor, durdum. Mumla baktım: dilin olması gereken yerde bir yuva, yuvada bir fare, farenin altında beş tane daha. Fasulye kadar. Dişlerin arasından giriyor, içerisi kuytu, kapısı kötü görünüyor. Akıllı hayvan.
+> Etiketi değiştirdim. “Timsah. İçinde altı fare.” Kocam “ya onlar ya ben” dedi. Dün gece terlikle odaya girdiğini gördüm, elinde peynir vardı. Hiçbir şey görmemiş gibi yattım.
+> Yuvayı neyle örmüşler diye eğildim. Yosun, kadife tüyü, bir de sizin mektubunuzun kenarı. Selamınızın olduğu yer. Fare o kadar kâğıdın içinden en yumuşağını seçmiş. Bana kalan kısımda selam yok, haberiniz olsun.
+- Yenisini yolluyorum, selamı bol.|4|Geldi. Alt yarısını fareye ayırdım. Üst yarısı bende, yastığın soğuk yanında. Artık soğuk değil. Ölçtüm.|f+
+- Fareler büyüyünce ne olacak?|3|Büyüdüler. Dördü ambara taşındı, biri timsahta kaldı. Kocam ona “küçük vekil” diyor, peynirin iyisini götürüyor.|c+
+- Bir kedi alın, kabuklara yazık.|-2|Kedi geldi, timsahı gördü, pencereden çıktı. Öğüdünüzü deftere yazdım, karşısına “denendi” koydum.|u+

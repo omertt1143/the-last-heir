@@ -1,0 +1,63 @@
+# sofra1 | 0 | Perhiz tabağı | sofra
+~ Bugün perhiz günüymüş. Senin önünde kızarmış ördek, hanımın önünde haşlanmış şalgam var. Bir dilim.
+> Afiyet olsun, siz yolcusunuz, yolcuya perhiz yazılmaz. Ben bakmıyorum. (Baktı.) Tanrı affetsin. Derisi çıtır mı? Sormak yemek sayılmaz, bunu sormuştum.
+- Çıtır. İçi yumuşacık, vişneli. | 4 | Vişneli! (Şalgamı gözü kapalı ısırdı.) Bir daha söyleyin. Yavaş. Vişneyi en sona bırakın.
+- Ben de şalgam yiyeyim, eşit olalım. | 3 | Yok yok, ikimiz de çekersek ördeğe yazık. (Tabağınızı kendine doğru değil, burnuna doğru azıcık çevirdi.)
+- Sizi günaha sokmayayım, susayım. | -1 | Doğru, susun. (Şalgam ağzında döndü durdu.) Susmanın da kokusu çıkıyor sofraya, bakın.
+> Bir şey daha soracağım, sonra yemin… yemin de günah, sonra sahiden susacağım. Parmağınızda yağ kaldı. Yalayacak mısınız, peçeteye mi sileceksiniz? Ben çocukken yalardım.
+- (Parmağını yala, gözünü ondan ayırma.) | 4 | Hiiç. (Haçını tuttu, bırakmadı.) Bu akşam yirmi kere fazla eğileceğim ikonun önünde. Kimin yüzünden, söylemem.
+- Peçeteye sileyim, ayıp olmasın. | 0 | Evet. Ayıp olmasın. (Peçeteye baktı, sonra şalgama. Bir iç çekiş, çok terbiyeli.)
+- Şalgamınıza süreyim, kimse görmez. | 3 | Aman! (Tabağını kaçırdı ama uzağa kaçırmadı.) Orada, kenarda, olursa… yanlışlıkla damlamış olur.
+~ Lord “hanım yine perhizde” diye güldü. Gece yarısı çanı çaldı mı perhiz bitermiş, hanım bunu iki kere söyledi.
+> Gece yarısından sonra kilerde soğuk ördek yenir bu evde. Ayakta. Tek başıma yerim, dua gibi. Misafirin de su içmeye kalktığı olur tabii, ona karışılmaz.
+- Çok susayan bir adamım ben. | 4 | Ördek tuzluydu zaten. (Şalgam tabağını gururla kaldırdı.) Budun birini iki kişilik bırakırım. Yani büyük bırakırım, demek istedim.
+- Bana ördeği yarın da anlatın. | 2 | Ben mi anlatacağım? (Yanağı pembeleşti.) Ben anlatırsam vişneden öteye geçemem, sabah olur.
+- Gece yemek mideye ağır gelir. | -2 | Peder de öyle der. (Peçetesini düzeltti.) Midem yıllardır çok hafif, sağ olsun ikiniz de.
+
+# sofra2 | 20 | Arılara haber | sofra
+~ Hanım sofraya petek getirdi. Kaşığından bal inceciklenip akıyor, o da akmasına bakıyor.
+> Kendi arılarım. Mumu kiliseye, balı sofraya. Bizde evde ne olursa arılara gidip söylenir, söylenmezse küserler. Doğum, ölüm, misafir. Dün yanlarına gittim, “biri geliyor” dedim.
+- Arılar ne dedi peki? | 3 | Vızıldadılar. Uzun sürdü. (Kaşığı ballı ballı size uzattı.) Dedikoducudur bunlar, dindar evde bile.
+- Beni nasıl anlattınız onlara? | 4 | “Bir misafir” dedim. İnanmadılar, etrafımda döndüler. Biraz daha söyledim. O kovan bu hafta iki kat bal yaptı.
+- Papaz duymasın, hurafe bu. | -2 | Duydu, ondan da eğildim zaten elli kere. (Peteği önünüzden bir karış öteye aldı.)
+> Kovana maskeyle gidilmez, arı korkanı bilir. Eli yavaş olacak insanın. (Bileğinizi iki parmağıyla tutup masaya indirdi.) Böyle. Kaşığa atlamayın. Bekleyin, kendisi gelir.
+- Beklemeyi sizden öğrenirim. | 4 | Ben çok bekledim, iyi öğretirim. (Parmaklarını çekti, bal bulaşmıştı, ikinizde de iz kaldı.) Tüh. Yapıştı bu.
+- Ya sokarsa? | 2 | Sokarsa canı yanan arıdır. Siz ovalar geçersiniz. (Lord “beni üç kere soktu” diye bağırdı öteden.)
+- Bal bal işte, ekmeğe sürelim. | -1 | Sürün. (Peteği kesti, bastırarak.) Bir yaz uçtular onun için, siz iki lokmada… sürün, sürün.
+~ Lord gidip pencereyi açtı. İçeri tek bir arı girdi, dolandı, senin omzuna kondu.
+> (Sesini alçalttı.) Kıpırdamayın. Bakmaya gelmiş. Ben ona anlatmıştım, yetmemiş demek. (Eğildi, arıya üfledi, nefesi boynunuza geldi.) Git kızım, git, doğruymuş işte.
+- Neymiş doğru olan? | 4 | Kovanda kalsın o. (Yerine oturdu, peçetesini aradı, peçetesi kucağındaydı.) On eğilme. Yok, on beş.
+- Bir daha üfleyin, gitmedi galiba. | 3 | Gitti! Tavanda! (Yine de omzunuza bir daha baktı.) Siz günah işletmeye kiminle talim ettiniz?
+- (Arıyı elinle kovala.) | -3 | Yapmayın! (Arı pencereyi zor buldu.) Şimdi gider kovana ne anlatır. İki hafta yüzüme bakmazlar.
+
+# gizli1 | 60 | Günah pazarlığı | gizli
+~ Koynundan mumla lekelenmiş bir kâğıt çıkardı. Üstünde bir liste var, her satırın yanında bir sayı.
+> Bu akşamı baştan yazdım, sonra şaşırmayayım diye. Yalan söyleyip çıkmak, otuz eğilme. Pelerin ödünç almak, beş. Size bakmak… burayı boş bıraktım, uzun mu bakılacak bilemedim. Siz ne dersiniz?
+- Uzun. Yarısını ben eğilirim. | 5 | Yarısını mı? (Kâğıdı indirdi.) Günah bölüşülür mü? Peder bunu hiç söylemedi. Siz ikonun hangi yanında durursunuz? Sola geçin, sol boş.
+- Toptan alınca indirim olmaz mı? | 4 | (Kahkahayı eliyle bastırdı.) Pazarlık etmek üç! Güldürmek on! Kaleminizi verin, sayfa yetmeyecek.
+- O zaman eve dönün, liste kısa kalsın. | -3 | Kısa liste. Kısa listem çok benim, bir sandık dolusu. (Kâğıdı katladı, mumun yanına koydu.)
+> Bir şey itiraf edeyim, listede yok. Dizlerim ağrıyor. Çok eğildim ben bu kadar yıl. Peder’e desem gururdandır der. Merdiveni yan yan iniyorum, hizmetçi “yengeç” diyor arkamdan, duydum.
+- (Pelerinini katla, altına koy.) Oturun. | 4 | Yumuşakmış. (Dizlerini ovdu, sonra size baktı.) Bunu kiliseye götürsem? İçinde siz kokarsınız ama, dua karışır.
+- Bundan sonra oturarak dua edin. | 3 | Oturarak! Tanrı ayağa mı kalkar o zaman? (Düşündü.) Yok. O da oturur belki. Yorulmuştur o da.
+- Kaz yağı sürün, bir şeyi kalmaz. | 1 | Sürüyorum, kedi peşimden kiliseye geliyor. Yengeç, arkasında kedi. Görseniz siz de eğilirdiniz.
+~ Kalemi mürekkebe batırdı, sayfanın en altına bir satır yazdı, eliyle kapattı.
+> Bunu daha işlemedim. Önceden yazdım. Sayısını da koydum, yüz. (Elini açmıyor.) Ya siz okursunuz ya ben söylerim. İkisi de çok zor, ben yüz kere eğilmeyi tercih ederim aslında.
+- (Elini yavaşça kaldır, oku.) | 4 | “Elini tutmak ve bırakmamak.” (Yüzünü omzunuza sakladı.) Yazım kötüdür. Yanlış okumuş olmayın? Doğru okudunuz.
+- Söylemeyin, yapın. Sonra yazarız. | 4 | (Elinizi tuttu. Mürekkep ikinize de bulaştı.) Yüz azmış. Bunu silip iki yüz yapmam lazım. Birazdan. Elim dolu.
+- Pişman olacaksanız üstünü çizin. | 0 | Çizdim. (Çizgi ince oldu, altı okunuyordu.) Mürekkep sulu. Peder’in mürekkebi, sabaha hepsi okunur yine.
+
+# gizli2 | 72 | Uyuyan hanım | gizli
+~ Oturdunuz, iki laf ettiniz. Mumu düzeltip döndüğünde {ad} omzuna yaslanmış, uyuyordu. Elindeki tespih yere kaydı.
+> (Gözü kapalı.) Hımm. Ördeği kapatın. (Bir nefes.) Bırakma. (Sonra irkilip doğruldu.) Uyudum mu? Uyumadım. Gözümü dinlendirdim. Bir şey dedim mi? Bazen konuşurmuşum. Dediysem saymayın.
+- “Ördeği kapatın” dediniz. | 3 | Aman, bu iyi. Bu günah değil. (Rahatladı, sonra gözleri kısıldı.) Başka? Yüzünüzde başka bir şey daha var sizin.
+- “Bırakma” dediniz. Bırakmadım. | 5 | (Uzun bir kızarma.) Onu tespihe demişimdir. (Yerdeki tespihe baktı.) Belki de… Bırakmamışsınız sahiden, kolunuz uyuşmuş.
+- Horladınız biraz. | -1 | Horladım! Tanrım! (Başörtüsünü çenesine kadar çekti.) Bir hanım, böyle bir gecede… Size gözlerimin sürmesini göstermek için gelmiştim oysa.
+> Gece yarısı duası, seher duası, bir de ikisinin arasında hizmetçinin çocuğu ağlar. Gençliğimden beri bir geceyi baştan sona uyumadım. Rüyalarımın sonu yok benim. Hep ortasında çan çalıyor.
+- Uyuyun şimdi, çanı ben beklerim. | 4 | Siz mi? Sahi mi? Peki ama çan bir vurursa hemen… yok, siz beklersiniz. (Pelerini ikinizin üstüne çekti.) Rüyanın sonunu size anlatırım.
+- Rüyanın ortasında kim var? | 4 | Bir panayır, bir salıncak, bir de… (Parmağını dudağınıza bastı.) Sonunu görmeden kimse söylenmez. Çan çalıyor, gördünüz mü, tam orada!
+- Duayı bir gece atlasanız? | 0 | Bir gece atladım. O gece uyuyamadım duayı düşünmekten. Çan da çaldı üstüne. Ben böyle bir sakarım.
+~ Başını yine omzuna koydu. Bu sefer gözleri açık. Uyumaya çalışmıyor, çalışıyor gibi yapıyor.
+> Uyuyorum ben. (Gözleri açık.) Uykuda söylenenler sayılmaz, sormuştum. Yani şimdi ne desem listeye girmez. (Nefesini tuttu.) Çenenizin altı… sakalın başladığı yer. İki haftadır düşünüyorum. Uyuyorum.
+- (Fısılda.) Ben de uyuyorum. Devam edin. | 4 | İkimiz birden uyuyoruz! (Parmağı çenenizin altına gitti, tam oraya.) Hımm. Sert. Rüyamda daha yumuşaktı. Bu daha iyi.
+- Uyuyan kadın bu kadar güzel olur mu? | 4 | Olmaz, gözünüz dalmış, siz de uykudasınız. (Gülümsedi, gözünü sıkı sıkı yumdu.) Bir daha söyleyin, duymadım, uyuyordum.
+- Uyanın, sabaha az kaldı. | -2 | Uyandım. (Tespihi yerden aldı, taneleri sayıp bir tanesini atladı.) Rüyanın sonu yine olmadı. Alışığım.

@@ -1,0 +1,8 @@
+sonra 2
+> Bu mektubun sağ köşesi yok, keçi yedi. Önce keçiyi anlatayım, sonra köşeyi.
+> Cuma pazarına keçe almaya gittim, çizmelerin içine. Yolda ballı çöreğe saptım, kumaşçıyla ipek konuştum, bir cenaze alayına karıştım, kimin olduğunu bilmiyorum, ağladım da. Eve dönünce elimde bir ip vardı, ipin ucunda bir keçi. Kocam keçiye baktı, bana baktı, “bir harf” dedi.
+> Adı Harf oldu. Bir kulağı aşağıda. Merdiven çıkmayı seviyor, inmeyi bilmiyor, her akşam iki uşak kucakta indiriyor. Şimdiye kadar üç çorap yedi, bir de dua kitabından bir Salı günü.
+> Köşede size bir şey yazıyordum. Düşünmeden yazmıştım, güzeldi, şimdi düşününce elim gitmiyor. Yani sizin için ne dediğimi bir ben biliyorum, bir de keçi. Karşıma geçmiş, çiğniyor.
+- Keçiyi sorguya çekmeye geliyorum.|4|Geleceksiniz diye keçiyi taradım. Önce onu, sonra kendimi. Kendim daha uzun sürdü, bunu da yazmasam olurdu.|f+
+- Peki keçe? Ayağınız üşümüyor mu?|3|Keçeyi sonunda aldım, Harf onu da yedi. Ayaklarımı akşamları onun altına sokuyorum. Uzun yoldan ama keçe yerini buldu.|c+
+- Pazara bundan sonra uşak yollayın.|-2|Uşak gitti, dosdoğru keçe getirdi. Akşam yemeğinde kimse gülmedi. Bu mektubun dört köşesi de yerinde, bakın, ama içi boş.|u+

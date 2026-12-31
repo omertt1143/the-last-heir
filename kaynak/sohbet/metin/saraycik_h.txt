@@ -1,0 +1,52 @@
+# sofra1 | 0 | Yarım kâse | sofra
+~ {ad} kımızı kendi eliyle dağıtıyor. Tuz tüccarının kâsesi ağzına kadar dolu, seninkinin yarısı boş.
+> Kâsenize bakıp gücendiniz. Gücenmeyin, okuyun. Bozkırda ev sahibi konuşmaz, doldurur. Şu dolu kâseyi görüyor musunuz? “İç de git” demek.
+- Yarım kâse ne demek peki? | 3 | “Bitince yine isteyin, yine geleyim.” Tüccara söylemeyin, cömertliğimden memnun, bakın nasıl gülüyor.
+- O hâlde benimkini çeyrek koyun. | 4 | (Testiyi tutan eli durdu.) Çabuk öğreniyorsunuz. Çeyrek koyarsam bütün gece sizin yanınızda dolaşırım, sofra aç kalır.
+- Ben dolusunu isterim, susadım. | -2 | Buyurun. (Ağzına kadar doldurdu, bir damla da taşırdı.) Yolunuz açık olsun.
+> (Tüccar kalkıp vedalaştı, {ad} onu başıyla uğurladı.) Üç kelime etmeden gönderdim. Kocam “adam ne kibar, vaktinde kalktı” diyor her seferinde.
+- Lord hazretleri kâselerin dilini bilmiyor mu? | 3 | Bilmez. Yirmi yıldır onunkini yarım koyarım. Az koyuyorum sanıp testiyi yanına alıyor.
+- Beni de böyle mi yollayacaksınız? | 4 | (Kâsenize iki yudumluk kımız koydu, daha azını koymadı.) Görüyorsunuz ya, elim varmadı.
+- Ne güzel, kimsenin haberi olmadan. | 0 | Haberi olana da dolusu var. Peyniri uzatır mısınız?
+
+# sofra2 | 20 | Elçinin bıyığı | sofra
+~ Sofrada yeni bir elçi var, bıyığı kımıza batıyor. {ad} yanında, dudağını kıpırdatmadan fısıldıyor.
+> Bakın şimdi. Bıyığını sola silerse savaştan söz edecek. Sağa silerse para isteyecek. Sakın gülmeyin, ben yirmi yıldır gülmüyorum.
+- Sağa sildi. Kaç akçe? | 3 | Boynunu kaşımadı, demek az. Üç yüz. (Elçi öksürdü, “üç yüz” dedi.) Peyniri alın, ağzınız meşgul olsun.
+- Ya emerse? | 4 | (Dudağını ısırdı, testinin arkasına eğildi.) Yapmayın. Yirmi yılımı yakacaksınız. Emdi bile… Allah’ım, emdi.
+- Elçiyle eğlenmek size yakışmıyor. | -3 | Eğlenmiyorum, okuyorum. Sizi de okudum. Tuzunuz eksik, uzatayım.
+> Herkesin bir şeyi vardır. Kocam yalan söyleyeceği vakit yüzüğünü çevirir. Aşçı pilavı yaktıysa türkü söyler. (Göz ucuyla baktı.) Sizinkini de buldum, ilk akşam.
+- Neymiş, söyleyin de saklayayım. | 3 | Söylersem saklarsınız, ben de seyirden olurum. Şimdi de yapıyorsunuz üstelik.
+- Ben de sizinkini buldum. | 4 | Benimkini mi? (Bileziğini yukarı itti, sonra elini çabucak çekti.) …Bulmuşsunuz. Kimseye satmayın, pahalıya gider.
+- Benim sakladığım bir şey yok. | 1 | İşte tam bunu derken. Kulağınız. Bakmayın öyle, aynaya gidip bakın.
+
+# gizli1 | 60 | Ev sahibi kim | gizli
+~ {ad} önce mumu, sonra minderi düzeltti. Koynundan ufak bir tulum çıkardı, kalktı, sana ikram etmeye davrandı.
+> Bakmayın, elim kendiliğinden gidiyor. Gizli gizli buluşmaya geldim, yine misafir ağırlıyorum. Ayıp olmasa yolluk da sardıracaktım size.
+- Oturun. Bu gece ev sahibi benim. | 5 | (Tulumu size uzattı, oturdu, ellerini nereye koyacağını bilemedi.) İkram edilince ne yapılırdı… Teşekkür mü ediliyordu?
+- Yolluğa hayır demezdim. | 2 | Kuşağımda kurut var. Taş gibidir ama aşkla… yani tuzla yoğruldu. Dilim sürçtü, geçin.
+- Alışkanlık, ne yapsanız değişmez. | -1 | Bunu elçiler de der. Onlara dolu kâse veriyorum.
+> İtirafım var, kapıyı dinleyen yoksa söyleyeyim. Dilim eskisi gibi değil. Geçen ay kışlık kımızı tattım, ekşi mi, olmuş mu, ayıramadım. Ben! Hizmetçi kızın suratına baktım, onun yüzü buruşunca “ekşi” dedim.
+- Verin, birlikte tadalım. Ben söyleyeyim, siz ölçün. | 4 | (Yudumladınız, o ağzınıza baktı.) “Duman, ardından badem.” …Evet. Badem. Orada işte. Siz deyince geldi yerine.
+- Belki de hastaydınız, burnunuz tıkalıydı. | 3 | Nezleydim hakikaten. Hiç aklıma gelmedi. Bir ay yas tuttum, üç mendil eskittim, düşünememişim.
+- Kızın yüzüne bakıp bilmek de ustalıktır. | 4 | (Bir an gururlandı, sonra ciddileşti.) Yani hile yaptım, onu da iyi yaptım, öyle mi? Bunu beğendim. Bunu alıyorum.
+> (Tulumu size geri verdi, parmakları tulumun boynunda kaldı.) Yirmi yıldır kim ne içer bilirim. Bana “siz ne istersiniz” deseler, ne diyeceğimi bu akşam yolda düşündüm.
+- Ne istersiniz, {ad}? | 4 | (Bileziğini yukarı itti. Bu sefer saklamadı.) Biraz daha oturmanızı. Kısa bir liste, yirmi yıla göre.
+- Buldunuz mu cevabını? | 3 | Buldum. Karşımda oturuyor, kaşı kalkık. Tulumu bırakın da elinizi verin, tulum bekler.
+- Kımızın iyisini istersiniz siz. | 0 | O benim işim. İşimi sormadım. (Tulumun ağzını iyice bağladı.)
+
+# gizli2 | 72 | Sofranın gizli dili | gizli
+~ {ad} dizinin üstüne bir mendil serdi, iki ceviz, bir kaşık dizdi. Savaş planı yapan paşa gibi.
+> Yarın akşam sofradayız, kocam, imam, altı misafir. Konuşamayacağız. O yüzden dil kuracağız. Kaşığı ters korsam “kaşınız çatık, düzeltin” demek.
+- Cevizi iki kere vurursam ne demek olsun? | 3 | “Canım sıkıldı.” İmam hikâyeye başlayınca çok vuracaksınız, avluda ağaçkakan var sanacaklar.
+- “Çok güzelsiniz” için ne yapayım? | 4 | (Cevizi elinden düşürdü.) Onun için… tuz isteyin. Ama sofrada tuz dururken. Ben anlarım, tuz da anlar.
+- Ya yakalanırsak, vazgeçelim. | -2 | Kırk elçiyi yakalanmadan savdım, iki cevizden mi korkacağım? Verin cevizimi.
+> Bir de “görmek istiyorum” lazım. Şöyle: serçe parmağımı kâsenin kenarında gezdireceğim. (Elinizi çevirdi, avucunuzun kenarında gösterdi, yavaş yavaş.) Bir tur. Anlaşıldı mı?
+- Anlamadım, bir daha gösterin. | 5 | Yalancı. Kulağınız kızardı, sizin yalanınız orada. (Gösterdi yine de. İki tur.)
+- İki tur ne demek? | 4 | İki tur “bu gece” demek. Üç turu yok, üç turda kâse devrilir, biz de rezil oluruz.
+- Anlaşıldı. Sıradaki ne? | 0 | Sıradaki mi? Elçi gibisiniz, maddeleri geçiyorsunuz. Bu maddede biraz dursaydık.
+~ Mum dibe indi. Cevizleri topladı, birini kuşağına koydu, birini avucuna bıraktı.
+> Evde kırk altı minder var, nerede kimin oturduğunu gözüm kapalı bilirim. Burada sizin nefesinizden başka yer bilmedim bu gece. Bunu işaretle nasıl söyleyeceğimi bulamadım, o yüzden ağzımla söylüyorum.
+- (Tuz iste.) | 4 | (Etrafa baktı. Ne sofra var, ne tuz. Yüzünü omzunuza gömüp güldü.) Peki. Anladım. Ben de sizi.
+- (Avucuna bir tur çiz.) | 4 | (Parmağınızı durdurdu, kapattı elinin içine.) Yarım bırakın. Yarım kâsenin ne demek olduğunu öğretmiştim.
+- Yarın sofrada unutmayayım bunları. | 1 | Unutursanız ben hatırlatırım. Dolu kâse korum önünüze, içiniz cız eder.

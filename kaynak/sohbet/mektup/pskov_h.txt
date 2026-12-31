@@ -1,0 +1,8 @@
+sonra 3
+> 16 Nisan. Kuyruksallayan: 2. Yer: kocamın miğferi. Kapının yanındaki çividen iki gün indirmemiş, içine yosun doldurmuşlar. Kocam aldı, içinden bir çift göz baktı, yerine astı. Hiçbir şey demedi.
+> 18 Nisan. Yumurta: 5. Kocam sura kürk şapkayla çıktı. Askerler emir sanmış. Akşama yirmi miğfer çıkmıştı baştan, yirmi kürk vardı. Hava da sıcaktı, çok terlediler.
+> 19 Nisan. Kapının önünden parmak ucunda geçiyoruz bütün ev, aşçı bile, o da seksen beş okka. Kapı tıkırtısı: 4. Dördünde de kalktım baktım. Rüzgâr: 3. Kedi: 1. Aradığım tür yok.
+> Not: Aradığım tür uzun bacaklı, kaşı kesik. Bu sayfada niye durduğunu bilmiyorum, kuş değil.
+- Göçü değiştirdim, rüzgârı size göre aldım.|4|Rüzgâr batıdan. Siz ne yandan gelirsiniz, yazmamışsınız. Dört pencereyi de açtırdım. Kocam üşüdü, kürkü var nasılsa.|f+
+- Yavrular çıkınca miğfer ne olacak?|3|Yavru: 5. Kocam öğlenleri gelip çivinin altında duruyor. “Nöbet” diyor. Cebinden kurt çıktı.|c+
+- Kapıya bakmayın, çalışın siz.|-2|Kapıya bakış: 0. Serçe: 12. Kaz: 9. Bugünün hepsi bu.|u+

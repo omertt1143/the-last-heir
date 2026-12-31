@@ -1,0 +1,57 @@
+# sofra1 | 0 | Sanırım maydanoz | sofra
+~ Prag’da lordun sofrası, uzun ve loş. {ad} çorbana yeşillik serpiyor, hiç acele etmeden.
+> İyi akşamlar. Bunu bahçemden topladım. Maydanoz. Baldıran da tam yanında yetişiyor, yaprakları kardeş gibi. Ben ayırırım. Çoğunlukla.
+- (Kaşığı doldur, gözüne bakarak iç.) | 4 | Hiç bakmadınız bile çorbaya. (Başını azıcık yana eğdi.) Maydanozdu. Şimdi biraz üzüldüm, daha uzun sürer sanmıştım.
+- Önce siz buyurun hanımefendi. | 3 | Akıllı misafir. (İçti. Bekledi. Bir kaşını kaldırdı.) Bir şeyim yok galiba. Rengim nasıl?
+- Baldıranı söktürün, tehlikeli. | -1 | Çiçeği güzel. Ayrıca salyangozlar onu yemiyor. Bahçede tek sözünü tutan o.
+> Uşağımız Vavřinec’i tanıdınız mı? Arkanızda. Yirmi yıldır orada. Yemeği beğenirse öksürür. Beğenmezse de öksürür. Aradaki farkı ben altı ayda çözdüm.
+- (Arkana bak.) Aman, ne zaman geldi? | 3 | Gelmedi, hep oradaydı. (Uşak öksürdü.) Size ısındı. Gördünüz mü, ne güzel öksürdü.
+- Fark ne, bana öğretin. | 4 | Beğenince gözünü kapatır. Ben de kapatırım. (Bir kaşık aldı, kapattı, açtığında size bakıyordu.) Çorba için.
+- Bu ev biraz ürkütücü. | 0 | Biraz mı? Vavřinec duydu, alındı. O bunun için çok uğraşıyor.
+~ Rüzgâr bacada uğuldadı. Kocası şarabını tazeledi, {ad} tabağını duvardaki resimlere doğru hafifçe kaldırdı.
+> Kalabalık sofrayı severim. Siz geliyorsunuz diye gümüşleri çıkarttım. Bıçaklar yeni bilendi. Etten. Yani et için.
+- Bıçaktan çok siz korkutuyorsunuz beni. | 4 | Teşekkür ederim. (Yanağına ağır ağır bir renk geldi, o da şaşırdı buna.) Üşümüş olmalıyım.
+- Et güzel pişmiş. | 2 | Geyik. Penceremden seslenirdim ona. Şaka. Sesim o kadar çıkmaz.
+- Erken kalkmam gerekecek. | -2 | Herkes erken kalkar bizden. Kapıda birbirlerine çarparlar. Atınız hazır, Vavřinec çoktan bilmiş.
+
+# sofra2 | 20 | On üçüncü vuruş | sofra
+~ Salondaki saat vurmaya başladı. On, on bir, on iki. Bir daha. Sofrada kimse kıpırdamadı.
+> On üç. Hep böyle yapar. Usta üç kere geldi, üçünde de on iki vurdu, gözünün içine baka baka. Usta gidince yine on üç.
+- Fazla olan saat kimin oluyor? | 4 | Kimsenin. Ben kullanıyorum. (Bardağının kenarında parmağını gezdirdi.) Kocam uyumuş olur, dünküler bitmiştir, yarınkiler gelmemiştir.
+- Yay gevşemiştir, bakayım mı? | 1 | Bakın. Parmağınızı içeri sokmayın. Sokarsanız da sayın sonra, beş mi diye.
+- Uğursuz sayıdır, durdurun bari. | -1 | Durdurduk bir hafta. O hafta süt de kesildi. Sütçü evlenmiş meğer, yine de saati kurdum.
+> Bir de merdiven var. Yedinci basamak gece kendi kendine gıcırdar. Hizmetçiler “hanım yürüyor” der. Ben yatakta oturur, dinlerim. Kendi ayak sesimi. İyi bir yürüyüşüm var.
+- Ben geçsem hangi basamak gıcırdar? | 4 | Hiçbiri. Söyledim onlara. (Kocası “neyi söyledin” diye döndü.) Tahtalara, canım. Yağlandıklarını.
+- Tahta kurur, çeker, ondandır. | 2 | Marangoz da öyle dedi, yedinciye basmadan inerken. Üzerinden atladı. Çevik adam.
+- Uyumak için papatya kaynatın. | 0 | Kaynattım. Merdivene de döktüm biraz. O gece ikimiz de uyuyamadık.
+
+# gizli1 | 60 | Bağırma dersi | gizli
+~ Döndün, {ad} arkandaydı. Ne kapı sesi duydun ne ayak. Mumun alevi bile oynamamıştı.
+> İyi akşamlar. Epeydir buradayım. Kendi kendinize bir türkü söylediniz, ikinci yarısını uydurdunuz. Kötüydü. Çok hoştu.
+- Ödüm koptu! | 3 | (Yere baktı, sanki arıyordu.) Düşen bir şey yok. Elinizi verin, bakayım. …Evet, epey atıyor. Benim yüzümden. Ne güzel.
+- Neden seslenmediniz? | 2 | Seslenince insanlar yüzlerini toplar. Toplanmamış hâlinizi görmek istedim. Fena değil, bir yanı.
+- Yeterince usul geldiniz, demek kimse görmedi. | 1 | Bir baykuş gördü. Hiçbir şey söylemedi. Ona güvenilir.
+> Eskiden böyle değildim. Beş ağabeyim vardı, evde konuşmak için bağırmak gerekirdi. Tepeden çağırırdım, dört tarla öteden atlar dönerdi. Sonra buraya geldim, herkes fısıldıyor. Geçen gün denedim. Sesim çıkmadı. Kaybetmişim.
+- Şimdi bağırın. Yüzünüzü pelerinime gömün. | 4 | (Gömdü. Önce hiç, sonra göğsünüzde boğuk, uzun bir “HEEEY”. Başını kaldırdı, saçları dağılmıştı.) Bir at gelecek şimdi.
+- Fısıltınız da yetiyor bana. | 3 | Size yetiyor. (Dudağını kulağınıza yaklaştırdı.) Yetiyor mu? …Ürperdiniz. Tamam, bu da bir sesmiş.
+- Ses kaybolmaz, hatırlarsınız bir gün. | -2 | Bir gün. Evet. Evde bunu da söyleyen bir koltuk var, kadife, çok saygın.
+~ Dışarıda gerçekten bir at kişnedi. {ad} donakaldı. Sonra omuzları sarsılmaya başladı.
+> (Gülmesi önce sessizdi, sonra hıçkırık gibi bir ses çıktı, eliyle yakaladı.) Aman. Bu benden mi çıktı? Çirkin bir gülüş. Kaz gibi. Ağabeylerim öyle derdi.
+- Kazı bir daha çağırın. | 4 | Kendi gelir. (Alnını omzunuza dayadı, orada bir daha güldü, sesli.) Ceketinize bir şey oldu. Gözyaşı. Neşeli tür, leke yapmaz.
+- Çirkin değil. Uzun zamandır kapalı kalmış. | 3 | Kiler gibi. Havalandırmak gerek. Haftada bir mi? İki mi? Siz hesaplayın, ben gülerken sayamıyorum.
+- Şşt, duyacaklar. | -1 | (Kapandı, bir kapak gibi, usulca.) Evet. İyi geceler demenin de bir sesi vardı, onu kullanayım.
+
+# gizli2 | 72 | Hırsız karga | gizli
+~ {ad} mumun yanına küçük bir kese boşalttı. Düğmeler. Bakır olan tanıdık geliyor.
+> Bir kargam var, adı Dekan. Size bir şey getirdi. Daha doğrusu sizden bir şey getirdi. Üç düğme, bir toka. Kendi seçti. Ben yalnız pencereden gösterdim, “şu bey” dedim.
+- Bir aydır yakam açık geziyorum! | 3 | Biliyorum. Pencereden bakıyordum. (Bir an durdu.) Düğmeleri yavaş yavaş istedim. Birden olsa hasta olurdunuz.
+- Dikin bari, ceza olarak. | 4 | (İğneyi yakasından çıkardı, hazırdı.) Kımıldamayın. İğne boynunuza çok yakın. Ben de öyle.
+- Kargaya hırsızlık mı öğrettiniz? | -1 | Üç hafta, cevizle. Siz “ne zekiymiş” dersiniz sanmıştım. Dekan’a söylemem, içlenir.
+> Kocam beni cam gibi taşıyor. Üşümeyeyim, düşmeyeyim, ata binmeyeyim. Onu anlıyorum. Üç kere kaybetmiş insan elini açamıyor. Ama nehir dondu, herkes kayıyor. Ben şalın içinde pencereden sayıyorum, kaç kişi düştü. Kırk bir. Hepsi gülerek kalktı.
+- Kırk ikinci siz olun. Elinizden tutarım. | 4 | Tutmayın. Düşerken bırakın, kalkarken tutun. (Düşündü.) Yok, düşerken de tutun, siz de düşün. Kırk iki ve kırk üç.
+- Haklı adam, buz tehlikelidir. | -3 | Buz, evet. Ocak da. Zeytin çekirdeği de. (Düğmeyi yarım bıraktı, ipliği kopardı.)
+- Ona o kırk bir kişiyi anlatın. | 2 | Kalkanları mı? Hep düşenleri söylemişim ona. Yarın kalkışlarını sayarak anlatırım. Kocam sayıya inanır.
+> Dün elma ağacına çıktım. Düştüm. Bakın. (Kolunu sıvadı, dirseğinde kocaman mor bir leke.) Sekiz yıldan beri ilk çürüğüm. Rengi değişiyor. Sabah eflatundu, kimseye gösteremedim. Güzel değil mi?
+- Çok güzel. Yeşile dönecek kenarı. | 4 | (Gözleri ilk defa kocaman oldu.) Dönecek mi? Haftaya yine gelirim, birlikte bakarız. Bir çürük beklemek ne hoşmuş.
+- (Çürüğün kenarını usulca öp.) | 4 | (Nefesini tuttu. Kaz sesi gibi bir şey kaçtı ağzından.) Dirseğim de var. Öteki. Orası çürük değil. Olsun.
+- Merhem süreyim, izi kalmasın. | 0 | Kalsın istiyorum. Bu evde duvardakilerden başka bir şeyin izi olsun. Kolumu indireyim ben.

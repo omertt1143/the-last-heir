@@ -1,0 +1,9 @@
+sonra 2
+> Bu mektubu yakmanıza gerek yok! İçinde bir şey yok. İlk defa böyle bir şey yazıyorum, elim alışmadı, yine kapıya baktım.
+> Peynirli çörek yaptım, kendi elimle. Vali hanımı mutfağa girmezmiş. Girdim. Aşçı kapıda haç çıkardı. On sekiz çörek; altısı yandı, beşi kaçtı… Kaçtı dediğim, eğimli masadan yuvarlandı, köpek yetişti. Kocama “aşçı yaptı” dedim. Aşçı “ben yapmadım!” diye bağırdı, onuru varmış.
+> Kocam iki tane yedi, su istedi, bir tane daha yedi. Bence sevdi. Suyu çoktu.
+> Size bir tane yolluyorum, ortasında başparmağımın izi var. Hepsine çatal bastım, buna parmağımı bastım. Neden? Çatalı bulamadım. Buldum. Elimdeydi çatal.
+> Katırlar cumaya hazır. Ulak da kapıda bekliyor, bu sefer sahiden biri var!
+- Başparmağımı ize koydum. Ufakmış eliniz.|4|Koydunuz mu! Ben de öteki çöreklere baktım, hepsinde çatal izi. Pişman oldum, hepsine basaydım.|f+
+- Yedim. Suyu ben de çok içtim.|3|Tuz! Tuzu iki kere koymuşum, biri kapıya bakarken. Bir dahaki sefere kapıyı da kapatırım, tuzluğu da.|c+
+- Mutfağı aşçıya bırakın siz.|-2|O da öyle diyor. Önlüğü sakladı benden. Nerede olduğunu biliyorum ama.|u+

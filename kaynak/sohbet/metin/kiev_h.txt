@@ -1,0 +1,63 @@
+# sofra1 | 0 | Perşembe âdeti | sofra
+~ Sofrada herkes ağzını açmış, dilini çıkarmış. {ad} elinde şamdanla sıradan geçiyor. Lord da çıkarmış.
+> Perşembe âdeti. Dil görülmeden çorba yok. Geçen kış iki hummayı böyle yakaladım. (Sana geldi, şamdanı kaldırdı.) Siz. Yeni. Çıkarın.
+- (Dilini çıkar.) | 3 | Pembe. Kenarı dişli, az uyumuşsunuz. Üstünde kuru üzüm var, beklememişsiniz. Geçin.
+- Önce siz gösterin. | 4 | (Masa dondu. Şamdanı sana verdi, dilinin ucunu çıkardı, çekti.) Gördünüz. Göremediyseniz üzülürüm, tekrarı yok.
+- Ben sağlamım, gerek yok. | -1 | Bir ulak da böyle dedi. Cuma günü terledi. Peki. Dil sizin.
+> (Karşına oturdu.) Karşı sırada üç adam. Biri gut. Şarabını suladım, bilmiyor. Biri diş. Hep sağdan çiğniyor. Üçüncü âşık. Ona ilacım yok, ekmeğini fazla koyuyorum.
+- Âşık olduğunu nereden anladınız? | 4 | Tuzluğu boş yere üç kere uzattı. (Elindeki tuzluğa baktı. Masaya koydu.) Bu başka. Benim çorbam tuzsuzdu.
+- Gutlu olan fark ederse? | 2 | Etti. “Bu yıl bağ zayıf” dedi, bağcıyı azarladı. Bağcının başı ağrıdı. Ona da yakı yolladım.
+- Bana bakınca ne görüyorsunuz? | 3 | Sol omuz düşük, kılıçtan. Sağ çizme sıkıyor. Bir şey daha var. Onu sofrada söylemem.
+~ Uşak önüne ufacık bir kadeh koydu. Koku gözünü yaktı.
+> Yaban turpu, bal, sert içki. Yeni misafire bir yudum. Bağırana ikincisi yok. Bağırmayana da yok. İçerken göz bebeğinize bakacağım. İş icabı.
+- (İç, gözlerini ondan ayırma.) | 4 | Büyüdü. (Biraz daha baktı.) Turptan. (Önündeki suyu aldı, hepsini içti.) Benimki de turptan.
+- Birlikte içelim. | 3 | İçtim. (Yüzü kıpırdamadı, bir gözünden yaş indi.) Rüzgârdan. İçeride rüzgâr var.
+- Kokusu bana yetti. | 0 | Koku da işe yarar. Burun açılmış. Yarım ilaç, yarım misafir.
+
+# sofra2 | 20 | Masanın altı | sofra
+~ Masanın altından ince bir sızlanma geldi. Lordun av köpeği patisini kaldırmış. {ad} örtüyü açtı, altına girdi.
+> (Sesi aşağıdan geldi.) Diken. Derin. Bana bir el lazım, titremeyen. Kocam elçiyle meşgul. Siz inin.
+- (Masanın altına gir.) | 4 | Dizinize dikkat, orada piskoposun ayağı var. Patiyi tutun. Öteki patiyi. O benim elim.
+- Bir uşak çağırayım. | 0 | Uşak geçen sefer bayıldı. Köpek onu yaladı, ayılttı. Uşağı yormayalım, siz inin.
+- Köpeğin adı ne? | 2 | Elçi. Adı eskiydi, yukarıdaki sonradan geldi. Bu akşam “Elçi, yat” diyemiyorum. Ondan böyle sızlanıyor.
+~ Az sonra ikiniz de örtünün altındaydınız. Aranızda bir mum, bir köpek, bir cımbız.
+> Mum soluğunuzla oynuyor. Tutun biraz. (Cımbızı sıktı.) Yukarıda ne konuşuluyor? Bir şey duymuyorum. Kulağımın dibinde siz varsınız.
+- Sınır taşlarını. Uzun sürer. | 4 | İyi. Acele yok. (Diken çoktan cımbızın ucundaydı. Eli yerinden kalkmadı.) Kalan var mı, bir bakayım.
+- Soluğumu ne kadar tutayım? | 3 | Yirmiye kadar. On dört. On beş. Bırakın, morardınız. Ciğer iyi. İnat da iyi.
+- Çabuk olun, gören olacak. | -1 | Köpek görecekler. Dikenli. (Çekti.) Çıktı. Siz de çıkabilirsiniz.
+> Önce ben çıkarım. Siz ona kadar sayın. Elinizde bu olsun. (Avucuna bir kaşık koydu, parmaklarını tek tek üstüne kapattı.) Kaşık düşürdünüz. Aradınız, buldunuz. Sıkı tutun.
+- Bir kaşık daha düşürsem? | 4 | İkincisi sakarlığa girer. Sakarlığa ayrıca bakarım. Ama ayakta, ışıkta, uzun uzun.
+- Ona kadar saydım, çıkmıyorum. | 3 | (Örtünün kenarı kalktı, başı göründü.) Elçi sizi soruyor. İki ayaklı olan. Çıkın.
+- Yalana ne gerek, köpeğe baktık. | 1 | Doğru. Doğruyu söyleriz. Kaşık yine dursun. Yarayı da iki kat sararım ben.
+
+# gizli1 | 60 | Ağrıyan yer | gizli
+~ {ad} selam vermeden elini alnına koydu. Sonra boynuna, sonra kulağının arkasına. Başını iki yana salladı.
+> Ateş yok. Kesik yok. Kırık yok. (Elini çekti, havada unuttu.) Kötü. Burada durmanıza sebep kalmadı. Ağrıyan bir yer söyleyin. Küçük de olur.
+- Ağrımıyor. Sizi görmeye geldim. | 4 | Görmeye. (Çantasını açtı, kapattı, yere bıraktı.) Çantada buna göre bir şey yok. Bekleyin. Düşünüyorum.
+- Şurası. (Rastgele bir yer göster.) | 3 | Orası dalak değil. Orası düğme. (Düğmeye bastı.) Acıdı mı? İyi. Ağır vaka. Uzun bakmam gerekir.
+- Kışları omzum ağrır. | 1 | (Parmağını bastı, yeri ilkinde buldu.) Kaz yağı. Yün. Bitti. (Durdu.) Hızlı bitti. Dizinizden ne haber?
+> Şu elime bakın. Sarımsak, katran, ısırgan. Bu eli kim tuttuysa bir yeri acıyordu. Geçince bırakır. Öyle olmalı. Dün bir çocuğun kolunu sardım, koşup gitti, arkasından bakarken içerledim. Saçma.
+- (Elini tut. Hiçbir yerin ağrımıyor.) | 5 | Neresi? (Cevap gelmedi.) Hiçbir yer mi? (Parmakları seninkilerin arasında kaskatı durdu, sonra yerini buldu.) Kalsın. Bakıyorum.
+- Çatlaklarına merhem süreyim. | 3 | Merhemi ben yaptım, kendime sürmeyi unuttum. Sürün. Az alın. …Biraz daha alın. Öteki elim de çatlak.
+- İyileşen gider tabii, işiniz bu. | -2 | Evet. İşim bu. (Elini yenine çekti.) Sordum, cevabını aldım. Kısa sürdü.
+~ Mum çıtırdadı. Eli ışığın altında, avucu yukarı bakıyor. Parmağıyla izleri gösterdi.
+> Bu iğne. Bu kaynar su. Bunu at ısırdı, haklıydı. (Bir çizgiyi atladı.) O yeni. Mektubunuzu açarken kâğıt kesti. Sarmadım. Hekim olarak ayıp.
+- Neden sarmadınız? | 3 | Çorbaya tuz atarken yanıyordu. Yanınca aklıma siz geliyordunuz. Günde iki öğün. Hastam yapsa azarlardım.
+- Öpeyim, geçsin. | 4 | Öyle ilaç yok. (Düşündü.) Denenmemiş demek doğru olur. Deneyin. …Geçmedi. Bir daha deneyin.
+- Bundan sonra beze yazarım. | 4 | Beze. O zaman uzun yazın. Okurum, kaynatırım, sararım. (Durdu.) Kaynatmam. Yazı çıkar.
+
+# gizli2 | 72 | Kötü hasta | gizli
+~ {ad} mumun yanına çöktü. Gözlerinin altı mor, esnemesini yuttu.
+> Uyuyamıyorum. Dört gece oldu. Bütün Kiev’e kediotu verdim, Kiev horluyor. Bende işlemiyor. Biri inler de duymam diye kulağım kapanmıyor. Bu gece ben hekim değilim. Sizsiniz. Başlayın.
+- Dilinizi çıkarın. | 3 | (Çıkardı.) Ne gördünüz? Bilmiyorsunuz. Yine de öyle ciddi durun, iyi geliyor.
+- Başınızı dizime koyun. | 4 | Hangi kitapta var bu? (Koydu. Boynu tahta gibiydi.) Diziniz sert. İyi. Yumuşakta hiç uyuyamam.
+- Gözünüzü yumun, uyursunuz. | -1 | Gözüm kapanınca kulağım büyüyor. Bu öğüde kasabada yumurta bile vermezler. Baştan alın.
+> Kötü hastayım ben. İlacı sorarım, ölçüsünü sorarım, hekimi azarlarım. (Bir gözünü açtı.) Elinizi saçıma koymak istiyorsunuz, niyetiniz belli. Olur. Önce ne kadar süreceğini söyleyin.
+- (Elini saçına koy.) Mum bitene kadar. | 4 | Uzun mum o. (Gözü kapandı, hemen açıldı.) Toka var, batar. Sola. Biraz daha. Hah. Oradan ayrılmayın.
+- Hasta soru sormaz. | 3 | Bunu ben söylerim. Günde on kere. Ne sevimsiz sözmüş. (Ağzının kenarı kıpırdadı.) Bir daha söyleyin ama.
+- Size bir masal anlatayım. | 2 | İçinde yaralı olmasın. Kurt varsa topallamasın. Kalkar bakarım, masal yarım kalır.
+~ Dışarıda bir tahta gıcırdadı. Doğruldu, dinledi, omzuna geri yaslandı.
+> Tahta. Tahtanın ağrısı olmaz. (Sesi ağırlaştı.) Soluğunuzu sayıyordum, yirmide şaştım. Ben sayıda şaşmam. Dudağınızın kenarında bir çizgi var, yara mı diye… neydi, bir şey diyecektim.
+- (Eğil, çizgiyi göster.) | 4 | (Yakından baktı. Sonra daha yakından, dudağıyla, kısacık.) Yara değilmiş. Gülünce olan yer. Orayı sarmayın.
+- Uyuyun. Sesleri ben dinlerim. | 5 | Siz mi? (Yüzüne baktı, ölçüp biçti.) Biri inlerse uyandırın. İnlemezse de… (Cümlenin ortasında uyudu. Eli yenini bırakmadı.)
+- Uykunuz geldi, eve dönün artık. | 0 | Gelmedi. (Gelmişti.) Dönerim. Yatak geniş, döşek kuştüyü. Hiçbiri işe yaramıyor. Pelerinimi verin.

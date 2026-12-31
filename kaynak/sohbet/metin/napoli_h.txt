@@ -1,0 +1,59 @@
+# sofra1 | 0 | Hamsi davası | sofra
+~ Sofranın ortasında boş bir tabak. Lord bir kediyi gösteriyor, kedi lordu. {ad} bıçağının sapıyla masaya vurdu.
+> Sessizlik! Dava açıldı. Tabakta on iki hamsi vardı, şimdi yok. Davacı kocam, davalı kedi. Kedinin dili yok, ona bir avukat lazım. Siz! Yemeğinizi bırakın, kalkın!
+- Müvekkilim tok, bıyığına bakılsın. | 4 | Bıyık incelensin! (Kediyi kaldırdı, kokladı.) Bıyık temiz! Kocam, efendim, bir de sizinkini uzatın!
+- Kediyi tanırım, suçludur. | 2 | Kendi müvekkilini satan avukat! Bizim sokakta altı ay iş bulamaz. Ama dürüst, bunu da yazın.
+- On iki hamsi için bu gürültü niye? | -2 | On iki kere küçüktür, bir kere büyüktür. Oturun. Yerinize papaz geçsin, o hayvandan anlar.
+~ Kocası bıyığını sildi, geç kaldı. {ad} iki elini masaya dayadı, doğruldu.
+> Karar! Davacı yarın bütün hamsileri kendi ayıklayacak, kediye altısı verilecek. Avukata da… (Durdu, avukatı baştan aşağı tarttı.) Avukata ücret gerekir. Ne istersiniz?
+- Bir dava daha isterim, yarın akşama. | 4 | Davası olmayan adam dava istiyor! (Kocası güldü. O gülmedi, peçetesini iki kere katladı.) Bir suç bulurum size, kolay.
+- Kedinin payından bir hamsi. | 3 | Tanıkla paylaşım, bozulmuş adalet! (Yine de tabağınıza iki tane koydu, birini en büyüğünden seçti.)
+- Hiçbir şey, görevim. | 0 | Bedava avukat olmaz, arkasından bir şey çıkar. Limon alın hiç olmazsa, limonla borç ödenir.
+
+# sofra2 | 20 | Yanlış balkon | sofra
+~ Sokaktan bir lavta sesi geldi, ardından ince, titrek bir şarkı. {ad} çatalını havada durdurdu, dinliyor.
+> Tonino bu. Karşı kapıdaki Carmela’ya söylüyor ama yine bizim balkonun altında durmuş, çünkü bizim duvar sesi güzel verir. Söyleyin bakalım, siz de hâkimsiniz bu akşam. Bu sese ne atılır? Çiçek mi, su mu?
+- Çiçek. Saksısız olsun ama. | 3 | Merhametli hâkim! Geçen ay saksısını unuttum. Oğlan yana kaçtı, şarkının en iyi yeri orasıydı.
+- Su. Soğuk olmasın. | 3 | Ilık su! Bakın bu akıllı karar. Sesini de açar, belki üçüncü kıtada tutturur.
+- Kapıyı kapatalım, yemek yiyelim. | -3 | Kapatmak mı? O kapı ben gelin geldiğimden beri kapanmadı. Menteşesi bile unuttu nasıl kapandığını.
+> (Balkona çıktı, aşağıya seslendi.) Tonino! “Gözlerin yıldız” deme, Carmela şaşıdır, alınır! Ellerini söyle, elleri güzel! (Döndü, oturdu.) Bu çocuklara her şeyi ben öğretiyorum.
+- Size söyleseydi neyi söylesindi? | 4 | Bana mı? (Bıçak ekmeğin ortasında kaldı.) Bana “sesin” derlerdi. Üç sokak ötedeki kilise de aynı şeyi söylerdi, şikâyet mektubunda.
+- Lord size ne söylemişti vaktiyle? | 2 | O söylemedi, uşağına söyletti, uşak kekemeydi. Sabaha kadar sürdü. (Kocasına baktı, omzuna vurdu.) Üşüttüydü benimki.
+- Şaşı lafı kırıcı olmadı mı? | 0 | Carmela kendisi söyler! “Tek bakışta iki müşteri görüyorum” diyor. Balık satıyor, işine yarıyor.
+~ Şarkı bitti. Sokak alkışladı. {ad} saksıdan bir karanfil kopardı ama aşağı atmadı, masaya koydu.
+> Bu artık bana kaldı. Carmela’ya atılacaktı, dayanamadı, kapıya indi, çiçeğe gerek kalmadı. (Karanfili tuzlukla bardağının arasında itti.) Sahipsiz mal. Yasa ne der?
+- Bulanındır. (Al, yakana tak.) | 4 | Bakın ne çabuk buldu! (Sesi bütün masaya gitti, gözü yakanızda kaldı.) Adil. Adil olması canımı sıktı, ama adil.
+- Lorda verin, eski günlere. | 3 | (Kocasının kulağının arkasına taktı.) Oldu mu? Oldu. (Yan gözle baktı.) Cömert adamsınız, cömertliğinizi ben hesaba yazıyorum.
+- Suya koyun, solmasın. | -1 | Karanfil bu, çorba kemiği değil. Peki, koydum. Yasa bazen çok sıkıcı oluyor.
+
+# gizli1 | 60 | Fısıltı | gizli
+~ {ad} pelerinine sarınmış, parmağını dudağına götürdü. Sonra ağzını açtı, bütün karanlık yankılandı.
+> GELDİM! (İki eliyle ağzını kapattı.) Ah! Fısıldadım sandım! Benim fısıltım bu! On yedi kapıya seslenmekten içeride başka ses kalmamış!
+- (Gülerek parmağını onun ağzına koy.) | 4 | (Sustu. Uzun sustu, ona göre çok uzun.) Mm. (Parmağınızın altından.) Çek… çekmeyin, çekerseniz konuşurum.
+- Uzaktan bir köpek cevap verdi size. | 3 | Noterin köpeği o! Tanıdı beni! (Sesini kısmaya çalıştı, kısılmadı.) Yarın davacı olur, uykusu bölünmüş.
+- Yavaş olun, yakalanacağız. | -1 | Yavaşım! (Değildi.) Sinirlenince daha çok çıkar, bana yavaş denmez. Kocaman harfle söyledim bunu, değil mi?
+> Öğretin bana. Ciddiyim. Kulağıma bir şey fısıldayın, nasıl yapıldığını duyayım. Ben bütün ömrümce bağıranları dinledim, fısıldayana “yüksek söyle” dedim.
+- (Kulağına adını fısılda.) {ad}. | 4 | (Omzu kulağına kadar kalktı.) Bu… bu haksız delil. Bir daha söyleyin, duymadım. Duydum. Yine söyleyin.
+- Nefesten konuşun, sesten değil. | 3 | Nefesten. (Kulağınıza denedi, yalnız ılık bir hava geldi.) Bir şey söylemiş oldum mu? Söyledim. Ama ben bile duymadım.
+- Bu yaşta öğrenilmez o. | -4 | (Bu kez gerçekten sustu. Pelerininin bağını düzeltti.) Buyurun. Demek yolu buymuş.
+~ Bir süre denediniz. Sonunda sesi ince, titrek, küçücük çıktı. Kendisi de tanımadı.
+> (Fısıldadı.) Böyle mi? Kim bu konuşan? Bu kadının hiç davası yok galiba. Bununla ancak bir kişiye konuşulur, öteki kapılar yetişemez.
+- O bir kişi yaklaşsın mı? | 4 | Yaklaşmazsa duymaz. (Yanağı yanağınıza değdi.) Bakın bu ne kadar kullanışlı bir şeymiş, yıllardır balkonda soğuk alıyorum.
+- Bu sesi balkonda da kullanın. | 1 | Assunta “Donna öldü” diye çığlık atar. Kalsın. Bunu yalnız geceleri çıkarırım kutusundan.
+- Öteki sesinizi daha çok severim. | 3 | SAHİ Mİ! (Köpek yine havladı. {ad} alnını göğsünüze dayadı, gülmekten titriyordu.) Siz istediniz. Suçlu sizsiniz.
+
+# gizli2 | 72 | Hâkim sanık yerinde | gizli
+~ {ad} ayakta seni bekliyor. Mumu senin eline tutuşturdu, kendisi karşına geçti, ellerini önünde kavuşturdu.
+> Bu gece hâkim sizsiniz. Sanık benim. Suçlar: evden çıkmak, merdiveni gıcırdatmamak, bir de gelirken gülümsemek. Üçü de sabit. Buyurun, sorgulayın.
+- Üçüncüsü ağır. Kime gülümsediniz? | 4 | Kapıya! (Mumun üstünden baktı.) Kapı buraya geliyordu. Hâkim fazla yakından soruyor, sanık terledi.
+- Sanık otursun, yorulmuş. | 3 | Sanık oturmaz. (Oturdu.) Ayaklarıma ilk kez bir mahkeme acıdı. Tutanağa geçsin, ayakkabılar da çıksın.
+- Hiçbiri suç değil, beraat. | 0 | Bu kadar çabuk mu? Ben elbise seçtim bu davaya! Biraz uğraşın benimle.
+> Bir de gizli suç var. Dün indim aşağı, sokağa, Assunta’nın kapısına. Kadınlar kâğıt oynuyordu, gülüyorlardı. Bana iskemle verdiler, tozunu sildiler. Kimse gülmedi artık. Herkes haklı görünmeye çalıştı. Kartları bile düz tuttular.
+- Hile yapın. Açık açık hile. | 4 | Hile mi! (Düşündü, dişleri göründü.) Yenimden papaz düşürsem… Assunta masayı devirir! Yıllardır masa devrilmedi bana! Yapacağım bunu.
+- Yanınıza oturup ben gülerim. | 3 | Siz kıkırdarsanız ben de dayanamam, kadınlar da bizden şüphelenir, bir gürültü çıkar. Oh, ne güzel bir gürültü.
+- Hâkimlik böyledir, saygı duyuyorlar. | -3 | Saygı. Evet. Tozunu sildiler dedim ya. O bezi de tanıyorum, konuk beziydi.
+~ Elindeki mum yarıya indi. Saçından bir tutam çıkmış, düzeltmedi. Kararı bekliyor.
+> Eee? Mahkeme uyudu mu? Suçumu söyledim, cezamı alayım. Hafif verirseniz itiraz ederim, bilin. Ben adil bir ceza çekmek isterim, uzunca.
+- Ceza: şafağa kadar yanımda kalmak. | 4 | Müebbet istemiştim. (Mumu elinizden alıp üfledi.) Neyse, şafak bu mevsim geç geliyor. Yasada bir açık bulmuşsunuz.
+- Hâkim de suçlu, davadan çekiliyor. | 4 | Hâkim de mi! Suçu ne? (Ellerinizi tuttu, avuçlarınıza baktı.) Aynı merdiven, aynı gülümseme. Çete bu. Çeteye tek hücre yeter.
+- Karar yarına kaldı, geç oldu. | -2 | (Elini kalçasına koydu.) Bizim sokakta dava ertelemem ben. Ertelenen davanın çorbası soğur. İyi geceler, sayın hâkim.

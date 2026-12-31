@@ -1,0 +1,63 @@
+# gun | 0 | On iki yılın tezgâhı | 
+~ Bağdat’ta eskiciler çarşısı. {ad} yere bir kilim sermiş, üstüne bir erkeğin bütün eşyasını dizmiş.
+> Buyur, bak, bakmak bedava. Bunlar eski kocamdan kalanlar. Bıyık yağı, yarım. Kahve cezvesi, dibi yanık, kendi yaktı. Çorap, tek. Eşini on iki yıl aradım, bulamadım. Tekini satıyorum, dert sahibine geçsin.
+- Tek çorabı kim alır? | 3 | Tek ayaklı biri. Yahut benim gibi inatçı biri. Sabah bir adam pazarlık etti, “öteki de var mı” dedi. Dövüyordum az kalsın.
+- Ayıp olmaz mı adamın malını satmak? | -1 | Üç kere haber yolladım, gel al diye. “Hatıra kalsın” dedi. Hatırayı da koydum, köşede, iki akçe.
+- Cezveyi alırım, dibini kazırım. | 4 | Kazır mısın? (Kaşını kaldırdı.) Kendin mi? Elinle? Ucuza vereyim sana. Kazırken de seyredeyim, görmedim hiç.
+~ Koca göbekli bir müşteri geldi, bıyık yağını kokladı, “bu ne kadar?” dedi.
+> Sana on akçe. (Sana döndü, dudağını oynatmadan.) Üç eder. Ama elini sormadan soktu. (Adama.) On iki! Bıyığına baktım, iki kat sürmen gerekecek!
+- (Müşteri gibi yap.) On beş veririm! | 4 | Duydun mu ağa, on beş verdi beyefendi! (Adam on altıya alıp kaçtı. O sana baktı, ilk defa iğnesiz.) Sen tehlikelisin.
+- Üçe ver, adam sevinsin. | -2 | Sen de mi onların tarafındasın? Git yanında dur, bıyığınız birbirine yakışır.
+- (Arkanı dönüp gülmeni sakla.) | 3 | Omzun gülüyor, görünüyor arkadan. (Dirseğiyle böğrüne vurdu.) Ciddi dur, ticaret yapıyoruz.
+> (Güneş dönünce kilimde yalnız çorap kaldı.) Bunu götürmem eve. Vallahi götürmem. Sana hediye ediyorum. Yok, dur, sana tek çorap verirsem laf çıkar. Laf çıksın mı?
+- Çıksın. Öteki tekini de ben bulurum. | 4 | Hah, ara bakalım. Bizim evde sedirin altına üç kere baktım. (Çorabı eline tutuşturdu.) Bir de sen bakarsın, bir gün.
+- Köpeğe verelim, oynasın. | 3 | (Attı. Köpek kokladı, geri getirdi.) Gördün mü! Köpek bile iade ediyor! (Kahkahası çarşıyı döndürdü.)
+- Kilimle birlikte sar, yarın satarsın. | 0 | Yarın. On iki yıl böyle dedim zaten. Yarın. (Çorabı kilime sardı, ayağıyla bastırdı.)
+
+# nese | 12 | Beddua yarışı | 
+~ Akşam, dam üstü. Üç komşu kadın karpuz yiyor. {ad} seni görünce çekirdeği tükürüp yer açtı.
+> Otur, hakem lazım. Beddua yarışındayız. Kural: kimse ölmeyecek, kimse hasta olmayacak. Kötü olacak ama ufak olacak. Sütçünün karısı başladı: “Yastığının iki yüzü de sıcak olsun.”
+- Tüylerim ürperdi, on üzerinden sekiz. | 3 | Sekiz mi? Dur daha. (Kollarını sıvadı.) “Pabucunun içine her sabah bir tek mercimek düşsün, bulama!” Hah! Üfledi hepsi!
+- Beddua günahtır, dua edin. | -2 | Dua mı? Peki. Allah sana sabır versin, karpuzun da kabak çıksın. İkisi bir arada, ister beğen ister beğenme.
+- Ben de girebilir miyim yarışa? | 4 | Erkekten beddua çıkmaz, küfür çıkar. Dene bakalım. Utanma, karpuz ye önce, ağzın alışsın.
+> Hadi, sıra sende. Kime istersen. Çorap bırakan adamlara mesela, ismini vermiyorum. (Kadınlar kıkırdadı.) İçten olsun. İçten olmayan tutmuyor.
+- Çorabının dikişi hep tırnağına gelsin. | 5 | (Çekirdek boğazına kaçtı, sırtına vurdular.) Bu… bu şaheser! Bunu niye ben bulmadım? Kim yolladı seni bana?
+- Kaşınınca sırtına eli yetişmesin. | 4 | Ooo! (Kadınlara döndü.) Duydunuz mu? Yumuşak gösteriyor kendini, içi akrep dolu bunun. Karpuzun göbeğini ona verin!
+- Adamın aklına ben gelmem, boş ver. | -1 | Boş verince karpuz tatsız oluyor. Neyse. Berberin karısı, sen devam et, bu daha ısınmamış.
+~ Kadınlar birer birer evlerine indi. Damda siz ikiniz, bir tabak kabuk, bir de sıcak Bağdat gecesi kaldı.
+> Sana da bir tane hazırlamıştım. Gelmeden önce. (Kabuklarla oynadı.) “Gideceği yol uzun olsun, atı topallasın, dönüp dolaşıp bizim sokağa düşsün.” Beddua bu, sakın yanlış anlama.
+- Tuttu bile. Atım dün topalladı. | 4 | Yalan! (Elini ağzına kapattı.) Nallat hemen! Yok, acele etme. Bağdat’ın nalbandı yavaştır, haftaya bakar.
+- Ben de sana edeyim: uykun kaçsın. | 4 | Kaçsın mı? Kaçıyor zaten, kimden bilirdim. (Yelpazesini hızlı hızlı salladı.) Geri al onu. …Alma, yarısı kalsın.
+- Yanlış anlamadım, iyi geceler. | -1 | Anlamadın mı? Aferin. (Kabukları topladı.) Pabucuna mercimek düşsün emi.
+
+# flort | 28 | Güzel laf küpü | f b
+~ Sofada, kapının yanında küçük bir küp duruyor. {ad} üstüne bezden bir kapak geçirmiş, kapakta bir yarık var.
+> Yeni usul. Bu evde güzel laf eden bir akçe atar. Gözüm, saçım, boyum, hepsi bir akçe. “Ceylan” iki akçe. Dün fırıncı “bu sabah pek iyisiniz” dedi, attırdım. Küp doldukça kafam dinleniyor.
+- (Küpe peşin beş akçe at.) | 4 | Beş mi! Ne diyeceksin sen beş akçelik? (Bir adım geri gitti, kapıya çarptı.) Kapı oradaymış. Söyleme daha. Hazır değilim.
+- Fena laf edene ne var? | 3 | Bedava. Hatta yemek veriyorum. “Çorba tuzlu” diyene bir tas daha koyarım.
+- Bu ne tuhaf âdet. | -1 | Tuhaf mı? Fena laf sayılır, bedava. Otur. (Tası biraz sertçe bıraktı önüne.) Ye.
+~ Çorbayı koyarken kolu kolunun üstünden geçti. Yeninin ucu tasa girdi, fark etmedi.
+> Ne bakıyorsun öyle? Bakışı da ücrete bağlarım, söyleyeyim. Yarım akçe. Çorbaya bak, çorba bedava. (Kepçeyi tencereye değil masaya koydu.) Bak, şaşırttın beni, bu da bir akçe.
+- Yenin çorbada. | 4 | (Yenine baktı, sıktı, kahkahayı koyverdi.) Bak işte! Laf dediğin bu! On iki yılda bir adam şunu diyemedi: “Yenin çorbada!”
+- Ellerin güzel. Al, bir akçe. | 3 | (Elleri önlüğün altına kaçtı.) Çatlak o eller, sirkeden. …Akçe düştü mü? Düştü. Geri vermem. Lafı da vermem.
+- Borca yazalım, kesem ahırda. | 2 | Veresiye güzel laf ha! En tehlikelisi! Faizi var onun, haberin olsun. Her gün gelip ödersin, azar azar.
+> (Tasları kaldırırken durdu, sana arkası dönük konuştu.) Şey diyecektim. Sen gelince merdiveni üçer üçer çıkıyorsun ya, gıcırtısından tanıyorum. O ses iyi. Yani merdiven eskimiş, o bakımdan. (Sustuğunuzda kesesini açtığını duydun.)
+- (Bekle. Akçe küpe düşsün.) | 5 | (Tın.) Bir. (Biraz durdu. Tın.) İki. Bir de aklımdan geçirdim. (Kulaklarına kadar kızarmış döndü.) Güleni döverim.
+- Bunu ben sana ısmarlayayım. (At.) | 4 | Benim lafımı sen mi ödüyorsun? (Küpü kucağına aldı, sarıldı.) Bak o zaman masraf açarım ben! Yıllardır birikti!
+- Merdiveni çakayım, gıcırdamasın. | -2 | Dokunma! …Dokunma dedim. Bırak gıcırdasın. Sen anlamadın, neyse, akçe bende kaldı, ucuz kurtuldum.
+
+# dert | 45 | Sedirin üstü | 
+~ Kapı açık. {ad} sedirin üstünde ayakta duruyor, bir elinde oklava, bir elinde terlik. Yüzü bembeyaz.
+> Bağırma. Yere de basma. Akrep var. Kilimin altına girdi, öğleden beri buradayım. Öğleden beri! Çorba ocakta kömür oldu, kokuyu alıyorsundur.
+- Komşuyu çağırsaydın ya. | -1 | Çağırayım da akşama bütün sokak “gördün mü, evde erkek lazım” mı desin? Akrep soksun daha iyi. O bari konuşmuyor.
+- (Yanına, sedirin üstüne çık.) | 4 | Niye çıktın? Sen onu öldürecektin! (Koluna yapıştı.) Neyse, iyi oldu. İki kişi daha yüksekten bakıyoruz.
+- (Çizmenle kilimi kaldır.) | 3 | Dur dur dur! Hangi köşe? O köşe değil! (Oklavayı sana uzattı, sonra geri aldı, terliği verdi.)
+> Ben sıcaktan korkmam, borçtan korkmam, kadıdan korkmam. Bir bundan. Geceleri lambayla yatak silkeliyorum, üç kere. Boşandığıma bir gün pişman olmadım, bir bu yazın, bir bu yatağı silkelerken… O adam da korkardı, beraber bağırırdık.
+- Bunu kimseye söylemem. | 4 | Söyleme. (Omzunu omzuna dayadı.) Dışarıda dilim iki karış ya, herkes akrebi benden korkar sanıyor.
+- Her gece yatağını ben silkelerim. | 4 | (Yan gözle baktı, kaşı kendiliğinden kalktı.) Yatağı. Silkeleyip gideceksin yani. …Bu sıcakta nasıl kızarttın beni, şaştım.
+- Koca Bağdat’ta akrepten çok ne var? | 0 | Doğru, laf çok. Lafı ezemiyorum ama terlikle. (Kilime baktı.) Kıpırdadı mı o?
+~ Kilimi birlikte kaldırdınız. Altından minicik, saman renkli bir çekirge çıktı, zıpladı, pencereden gitti.
+> Çekirge. (Uzun uzun pencereye baktı.) Öğleden beri. Çekirge. Çorbam yandı, dizim tutuldu. Bir kelime edersen bu terlik elimde.
+- Koca bir akrepti. Gözümle gördüm. | 5 | Kocaman! (Terliği attı, sana sarıldı, sonra sarıldığını fark etti, bırakmadı.) Kıskaçları şu kadar vardı. Böyle anlatacaksın, anlaştık.
+- Çekirgeler de bazen sokar. | 3 | Sokmaz! Sen beni avutuyorsun! (Güldü, dizine vura vura.) Kötü avutuyorsun. Otur, ekmek peynir çıkarayım.
+- Boşuna korkmuşsun işte. | -3 | Boşuna. (Sedirden kendi indi, uzattığın eli görmedi.) Onu ben de biliyorum. Bir kelime etme demiştim.

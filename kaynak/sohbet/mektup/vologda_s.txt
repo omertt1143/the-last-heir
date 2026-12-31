@@ -1,0 +1,7 @@
+sonra 3
+> Bu hafta herkes yerli yerinde, doğan yok, ölen yok. Boş durmayı beceremem, turşu kurdum, iki fıçı.
+> Hamamı yaktım sonra. Kendime. Ebenin hamamı hep başkasına yanar, lohusaya, bebeğe. Girdim, oturdum, su döktüm, çıktım, kara yuvarlandım. Bağırmışım. Komşu “doğum mu var” diye koştu, elinde bez, baktı ki benim, kar içinde, kıpkırmızı. “Kendi kendimi doğurdum” dedim. Kadıncağız bezi bana sardı.
+> Sofrada şimdi ekmek var, turşunun suyu var, yanağım hâlâ sıcak. Böyle akşam ziyan olmasın dedim, oturdum sana yazıyorum. Karşımda otursan yazmazdım. Ne yapardım, onu yazmıyorum, lafı dolandırmayan kadın da bazen durur.
+- Durma. Orada otururum, sen de anlatırsın.|5|Anlatmam, turşu koyarım önüne. Ekşi yiyen adamın yüzü yalan söylemez, oradan başlarız.|f+
+- Kara yuvarlanan kadını kim bezle kurutsun?|4|Edepsiz! Bez komşuda. Kurudum ben çoktan. …İki kere okudum gene de.|f+
+- Üşütürsün, bir daha yapma.|1|Yirmi yıldır her kış yaparım. Üşüten, sobanın yanında oturandır.|c+

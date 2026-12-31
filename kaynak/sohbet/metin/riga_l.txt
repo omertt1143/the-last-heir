@@ -1,0 +1,64 @@
+# gun | 12 | Delil adında bir keçi | 
+~ Belediye başkanının evi. Mutfak kapısı açılıyor, önce bir keçi çıkıyor, arkasından elinde yarım kâğıtla {ad}.
+> Kapat kapıyı, kapat! Bu keçi benim değil, şehrin! İki komşu “benim” diye davalık, karar çıkana kadar babamda duruyor, delil diye. Ben bakıyorum. Demin davanın kâğıdını yedi. Kendi davasını!
+- Hangi yarısını yedi? | 4 | Kasabın şahitliğini! Geriye “…ve boynuzu eğriydi” kaldı! (Kâğıdı ışığa tuttu.) Bu da kimin işine yarar, bilmem ki.
+- Bağırsana, ip mi kopmuş? | 1 | İp de delildi. Onu dün yedi. Bağırıyorum, meee diyor, sanki ben başlatmışım.
+- Babana söyle, kâtip yenisini yazsın. | -1 | Söylerim! Elbette! (Bir süre keçiye baktı.) Yarın söylerim. Bu sabah da şapkasının kurdelesini anlatmam gerekti.
+> Asıl süt meselesi var. Her sabah bir tas. Dökersem israf, içersem hırsızlık. Kime ait bu süt? Babam üç kitaba baktı, bulamadı. Ben de peynir yaptım. Peynir hakkında hiç hüküm yok, ona baktım!
+- Peyniri tadalım, sonra düşünürüz. | 4 | İkimiz yersek ikimiz suçlu oluruz! (Dilimi kocaman kesti.) Büyük kestim. Suç büyüdü. Al, ye, çabuk.
+- Yarısını birine, yarısını ötekine ver. | 3 | Ne akıllısın! Benim aklıma gelince altı peynir olmuştu ve dördü yoktu. Dördünü… keçi yedi diyelim.
+- Hırsızlık bu, haberin olsun. | 0 | Biliyorum! (Yüzü al al.) Gece uyumadım zaten, kalktım bir dilim yedim, öyle uyudum.
+~ Keçi ikinizin arasına girdi, senin kuşağını çiğnemeye başladı. {ad} bir ucundan çekti, sen öteki ucundan.
+> Bırak onu, Delil! Bırak! (Kuşak birden boşaldı, geri geri gidip duvara dayandınız, dip dibe.) Şey. Seni sevdi galiba. Yani keçi. Keçi sevdi. Herkesi yemez, bak.
+- Bakıcısı da sever mi? | 5 | Ben kuşak yemem! (Elinde hâlâ kuşağının ucu var, bırakmayı akıl edemedi.) Yani… bazen. Hayır! Meee dedim say.
+- Kuşağım! Yarısı gitti. | 1 | Dikerim! Kendi kuşağımdan ekleyeyim, aynı kırmızı değil ama… benimki daha uzun, bolca var.
+- Mahkemede ben de şahit olurum. | 3 | Kimin lehine? Keçinin mi? (Rahatladı, güldü.) Senin kâğıdını yedirmem. Onu ben saklarım, yüksek bir yerde.
+
+# nese | 0 | Ciddi durma dersi | 
+~ {ad} avluda dimdik duruyor, elinde koca bir mum, dudakları içeri kaçmış. Seni görünce yanakları şişti.
+> Güldürme! Pazar günü alayda şehrin mumunu ben taşıyacağım. İki saat ciddi durmak lazım. Geçen yıl piskoposun midesi guruldadı, ben de… Mum söndü. Üfleyerek değil, gülerek söndü. Gel, karşımda dur, beni dene.
+- (Midenle gurulda.) | 4 | (Kaskatı kesildi, sonra burnundan bir düdük sesi çıktı.) Haksızlık! Bu nasıl oldu! Gerçek miydi, yaptın mı onu?
+- Benim yüzüm komik değil ki. | 3 | Öyle mi! Şu kaşın! Biri piskopos, öteki zangoç! (Mumu yere bıraktı, dizlerini tuttu.) Bir daha, baştan, bakmam ona.
+- Kutsal gün, gülünür mü hiç? | -2 | Gülünmez. Gülünmediği için zaten! Yasak olmasa kimin aklına gelir! (Özür diler gibi mumu düzeltti.)
+> Bir çarem var. Gülmek gelince üzücü bir şey düşünürüm. Eski çizmemi düşünüyorum, sobaya düşen. Kokusunu. Ama sonra babamın “kim yemek yakıyor” deyip kaşıkla geldiğini… Ay! Bak! Üzücü de komik çıkıyor bende!
+- Daha üzücüsü: Yarın gidiyorum. | 4 | (Yüzü sahiden düştü.) A. (Bir nefes.) Bu işe yaradı. Çok yaradı. Başka bir şey bul, bunu kullanmayalım.
+- Vergi defterini düşün. | 3 | Oldu! Ciddiyim! Bak! Üçüncü sayfa… Üçüncü sayfada babam bir kediye yanlışlıkla vergi yazmıştı. Olmadı!
+- Bırak, başkası taşısın mumu. | -1 | Öteki aday Kristine, o aksırır. İki yıl önce saçı tutuştu. Yok yok, yine en iyisi benim, düşün artık.
+~ Son deneme. {ad} mumu yaktı, seninle burun buruna durdu. İkiniz de gözünüzü kırpmıyorsunuz.
+> (Dudaklarını kımıldatmadan konuşuyor.) Gülmüyorum. Mum da dümdüz. Demek yakından bakınca oluyormuş. Uzaktayken komiksin. Yakındayken… (Alev titredi.) Bu ben değilim! Rüzgâr!
+- Pazar günü en önde dururum, bana bak. | 4 | Sana bakarsam eteğime basarım! Bakmazsam da gülerim! (Mumun damlası eline düştü, duymadı.) Önde dur. Yine de dur.
+- Yakındayken ne? | 4 | (Mumu üfledi. Bile bile.) Söndü! Gördün mü, ders bitti! Mum sönünce ders biter, kural! Yeni kural!
+- (Kaşlarından birini kaldır.) | 3 | ZANGOÇ! (Kahkahasından mum söndü, komşu pencere açtı.) Özür dilerim Bayan Ozols! Çalışıyoruz! Kutsal iş!
+
+# dert | 28 | Özür kavanozu | 
+~ Mutfak rafında bir kavanoz, içi yarı yarıya fenik dolu. {ad} bir fenik daha attı, sesine kendi de irkildi.
+> Annem koydu. Her özür dileyişimde bir fenik. Dün on dokuz! Masaya çarptım, masadan özür diledim. Sabah yağmur yağdı, komşudan özür diledim. Yağmur için! Aslında kusura bakma, bunu sana… Ay. (Bir fenik daha.)
+- O sonuncusunu ben ödeyeyim. | 4 | Olmaz, suç benim! Yani suç değil, cümle! (Feniği alıp bana mı sana mı diye döndü durdu.) Yarı yarıya olsun.
+- Annen acımasız ama akıllı. | 3 | Hiç konuşmadan yaptı üstelik! Kavanozu koydu, kaşığını yaladı, gitti. Onun bir bakışı on sayfa.
+- Az özür dile, bitsin. | -1 | Haklısın, özür… (Eliyle ağzını tuttu.) Bak! Bak ne kadar kolaymış! Bitsin demek!
+> Babam başkan olalı böyle. Fırıncı ekmeği yaksa bana “babana söyle odun pahalı” diyor, ben “affedersiniz” diyorum. Çeşme donuyor, affedersiniz. Kilisenin eşiği yüksek, affedersiniz. Akşam yatağa bir giriyorum, bütün Riga üstümde.
+- Çeşmeyi ben de dondurmadım, rahat ol. | 4 | Kim dondurdu o zaman? (Bir an gerçekten düşündü.) Kış! Kış dondurdu! Vay hain! Yıllardır ben çekiyorum!
+- Yarın çarşıya beraber çıkalım. | 4 | Beni dürtersin, değil mi? “Aff” dedim mi, dirseğinle. Çok sert değil. Moraran yerden özür dileyemem.
+- Babanın kızısın, sana söyleyecekler. | -3 | Tabii. Söylesinler. (Kavanozu eliyle tarttı.) Affedersin, seni de tuttum burada. İki fenik eder bu.
+~ Çarşıya çıkıp döndünüz. Dört dirsek, bir fenik. {ad} kapıda durmuş, kolunu ovuyor, yüzü ışıl ışıl.
+> Dört! Dört kere “aff” dedim, sustum! Kasap bekledi bekledi, sonra o benden özür diledi! Kasap! Eti de fazla tarttı! (Feniği avucunda çevirdi.) Bu bir taneyi bilerek attım. Ayağına basmıştım.
+- Bir daha bas, onda para alınmaz. | 5 | (Bastı. Çok hafif, burnunun ucunda durdu, inmedi.) Özür dilemiyorum. Bak, hiç dilemiyorum. Annem görse kavanozu kaldırır.
+- Kavanozdaki parayla ne yapacaksın? | 3 | Bir kürk eldiven alırım. Ya da iki çift. İki çift alırsam… elin kaç parmak? Beş! Ne soruyorum ben!
+- Kasaba ayıp oldu ama. | 0 | Ayıp mı oldu? Gidip… (Döndü, durdu, geri döndü.) Hayır! Tuzak bu! Dirsek atsana sen bana!
+
+# flort | 45 | Ben kaymayı bilmem | f b
+~ Daugava donmuş. {ad} kıyıda, ayağına kemik paten bağlamış, sana iki elini birden uzatıyor. Fazla masum bakıyor.
+> Ben hiç bilmem kaymayı. Hiç! Düşerim ben. Tutman lazım. İki elimden. Belki bir de… belimden, düşersem yani. Babamın bir kanunu var, buzda düşen kendi öder. Beni tutarsan şehir kâr eder.
+- Şehrin hatırı için. (Belinden tut.) | 4 | Şehir teşekkür ediyor. (Sesi incecik çıktı.) Çok sıkı tut. Şehir çok… Bu buz da ne kaygan bu yıl.
+- Rigalısın, nasıl bilmezsin? | 3 | Şey… hep hastaydım! Kışları! (Göz göze gelmemeye çalıştı.) Bütün kışlar. Yanağım o yüzden kırmızı.
+- Kıyıda otur o zaman, güvenli. | -3 | Kıyıda. (Uzattığı ellerine baktı, eldivenlerini düzeltti.) Kıyı da güzel tabii. Kıyının da buzu var.
+~ Küçük adımlarla ilerlerken bir oğlanın köpeği buzda kopup gitti. {ad} elini bıraktı, ok gibi fırladı.
+> (Köpeği kaptı, tek ayak üstünde döndü, kar savurarak önünde durdu.) Yakaladım! Gördün mü, delik vardı orada, az kalsın… (Nefesi buhar oldu, yüzü yavaşça değişti.) Ah. Ben kaymayı bilmiyordum.
+- Çok çabuk öğrendin. | 4 | Hocam iyiydi! (Köpeğin arkasına saklandı.) Yedi yaşımdan beri yalan… kayıyorum. Tamam! Belimi tut diye söyledim!
+- Suçunu itiraf edecek misin? | 5 | Ederim! Hemen! Elini tutmak istedim, bir bahane lazımdı, buz ordaydı, buzu da suça ortak ettim! Cezam ne?
+- Beni kandırdın yani. | -1 | Kandırdım. İki dönüm buz boyunca. (Köpeği sana uzattı, barış hediyesi gibi.) Bu dürüst. Bunu tut.
+~ Köpek sahibine gitti. Akşam mavisi buza indi, uzakta biri fener yaktı. {ad} patenlerinin üstünde sallanıyor.
+> Şimdi ben biliyorum, sen düşüyorsun. Sıra bende o zaman. Ellerini ver. Bırakmam, gerçekten bırakmam, bu yalan değil. Ama şunu da söyleyeyim, dönüşlerde biraz yakın durmak lazım. O yalan. Ama biraz.
+- Düşerim, daha yakın dur. | 4 | Düşmüyorsun ki! Dimdik duruyorsun! (Bir baktı, sırıttı.) A! Sen de kaymayı biliyorsun! Suçlu! İkimiz de!
+- Öteki kıyıya kadar gidelim. | 4 | Öteki kıyıda bir kulübe var, balıkçı sosis kızartır. Dönüş karanlık olur. Annem çorbayı ocakta tutar, o anlar.
+- Üşüdüm, dönelim artık. | 0 | Dönelim. Ellerin de buz. (Eldiveninin tekini çıkarıp sana giydirdi, olmadı, yarısında kaldı.) Böyle gidelim, yarım yarım.

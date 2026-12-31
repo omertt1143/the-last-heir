@@ -1,0 +1,63 @@
+# gun | 0 | Horultu hesabı | 
+~ Akşam olmuş, avlu yük dolu. {ad} elinde defter, yolculara oda dağıtıyor, kalemi kulağının arkasında.
+> Şu yün tüccarı horlar, altı numaraya. Yanına sağır derviş gider. Keçeci uykusunda pazarlık eder, onu ahır tarafına yazdım. Bir tek seni bilmiyorum. Horlar mısın?
+- Hiç dinlemedim kendimi. | 4 | Olmaz, bana cevap lazım. Bu gece duvarın öteki yanında ben hesap yapacağım. Sabah söylerim. (Yazdı: “bakılacak”.)
+- Horlamam. | 1 | Hepsi öyle der. Geçen ay horlamam diyen yüzünden katır ipini kopardı. “Beyanı budur” yazıyorum.
+- Bana yalnız kalacağım oda ver. | 0 | Bu kalabalıkta mı? Üç akçe fazlası var, bir de surat. Surat bedava. On bir numara.
+> İki yatak eksik çıktı. (Kalemin ucunu ısırdı, hesapladı.) Kazancılar kardeş, tek yatakta yatarlar, küserlerse kazanla uyurlar. Kaldı bir hoca. Sen olsan hocayı kimin yanına koyarsın?
+- Keçecinin yanına. Sabaha tövbe ettirir. | 4 | (Defterin arkasına saklandı, omzu sarsılıyor.) Yazdım. Sabah biri imana gelir ya da hoca keçe alır, ikisi de kâr.
+- Benim yatağımı ver, ben ocakta kıvrılırım. | 4 | (Gözünü defterden kaldırdı, seni baştan yazıyor gibi baktı.) Ocak başı benim yerim. Yer var gerçi. Bir minder kadar.
+- Doldu de, kapıyı kapat. | -1 | Bu soğukta mı? Hoca yaşlı adam. Babam bile böyle demez, o da her şeye “doldu” der.
+~ Herkes yerleşti. {ad} merdivenin alt basamağına çöktü, bir kapıdan ilk horultu geldi.
+> Altı numara. (Kulağını verdi, bir tane daha.) Dokuz da başladı. Dokuz yazmamıştım. Bunu severim, han yatar, ben dinlerim. Her gece ayrı türkü. Dur… duyuyor musun, keçeci indirim yapıyor.
+- Senin horladığını kim yazıyor? | 4 | Kimse. (Yanağı ısındı, defteri kapattı.) Ben horlamam. Beyanım budur. Doğrusunu isteyen dinlesin.
+- (Yanına çök, birlikte dinle.) | 4 | (Etek ucunu çekip yer açtı.) Dört numara ince, on bir numara boş. On birin sahibi merdivende oturuyor çünkü.
+- Yarın kaç kişi gelir? | 1 | Pazartesi, otuzu bulur. İyi soruymuş, uykum kaçtı. Arpaya bakayım ben.
+
+# nese | 12 | Unutulanlar sandığı | 
+~ {ad} avluda bir sandığın başında. İçinden tek çizme, bir ney, üç takke, bir de takma sakal çıkardı.
+> Yolcunun unuttukları. Bir yıl bekletirim, sahibi gelmezse satarım. Hepsi yazılı. Şu sakal mesela: “Bursalı molla, kirazlı gün.” Adam sakalsız gitmiş, ben sabah başkası çıktı sandım, para istedim yeniden.
+- Ödedi mi? | 3 | Ödedi! Sakalsız hâliyle bir gece, sakallı hâliyle bir gece. Defterde iki ayrı kişidir hâlâ.
+- Tak şu sakalı. | 4 | (Etrafa baktı, taktı, sesini kalınlaştırdı.) “Hatun, bu yatakta pire var!” (Kendi sesine döndü.) Pire onundu bu arada.
+- Eşyaya dokunma, sahibi gelir. | -1 | Gelirse veririm, yerleri belli. Sen kadı kâtibi gibi konuştun, onlardan birinin de takkesi burada.
+> Oyunumuz var halamla. Eşyadan adamı buluruz. Bu tek çizme: sağ ayak, topuğun içi yenmiş, burnu yanık. Söyle bakalım, kim bu?
+- Ocağa ayağını uzatıp uyuyan biri. | 4 | Bildin. Aşçıbaşı eskisi, Tırnovalı. Uyanınca “pastırma mı var?” dedi. (Seni sandığın bu yanına çekti.) Otur, halamı yenersin sen.
+- Tek ayaklı bir korsan. | 3 | Edirne’de korsan. (Kahkahası ağzından kaçtı, eliyle yetişemedi.) Neyle gelmiş, Tunca’dan mı? Yazıyorum bunu, “korsan, muhtemelen”.
+- Bilmem, bana hepsi aynı. | -2 | Aynı değil. (Çizmeyi bezle silip geri koydu.) Bakmayınca aynı.
+~ Sandığın dibinde ince bir yüzük mendile sarılı. {ad} onu ötekilerden ayrı tutuyor.
+> Bunu üç yıldır satmıyorum. Süresi doldu, biliyorum. “Belki döner” diye yazdım, altına da kimse görmesin diye kaz resmi çizdim. Defterimde bir tek burası usulsüz.
+- Parmağına oluyor mu? | 4 | Olmaz ki denemedim. (Fazla çabuk söylemişti.) …Bir kere. Oluyor. Bir şey bilmek için takılmaz yüzük, dedim, çıkardım.
+- Ben de bir şey unutsam, saklar mısın? | 5 | Neyi unutacakmışsın? (Defteri açtı, boş satırı parmağıyla tuttu.) Söyle, yer ayırayım. Süresiz yazarım. Kazı da çizerim.
+- Sat gitsin, dam akıyordu. | 0 | Akıyor. (Tavana baktı, yüzüğe baktı.) Biraz daha aksın. Leğen koydum altına.
+
+# flort | 28 | Hesap pusulası | f b
+~ Yola çıkmaya hazırlanıyorsun. {ad} önüne katlanmış bir kâğıt koydu, kollarını kavuşturdu, bekledi.
+> Hesabın. Oku, itirazın varsa söyle. Yatak bir. Arpa iki. Mum bir. Merdivende bana bakmak… (Öksürdü.) Dokuz.
+- Dokuz mu? On ikiydi. | 5 | (Defterini açtı, parmağıyla indi satırdan satıra.) Üçü arkam dönükken demek. Onları kaçırmışım. Yazıyorum, faiziyle.
+- Pahalı bir hanmış. | 2 | Yatak ucuz. Öteki kalem yeni açıldı, ne istenir bilmiyorum, çarşıda soramadım.
+- Mum yakmadım ben. | -1 | (Mumu çizdi. Yalnız mumu.) Düştüm. Başka itirazın? …Yok demek. Herkes en çok muma itiraz ediyor zaten.
+> Bir de şu var. Dün tuzluğu uzatırken elin elimde kaldı. Bunu nereye yazacağımı bilemedim. Kira desem değil, bahşiş desem hiç değil. “Çeşitli” dedim.
+- Alacak yaz. Geri istiyorum. | 4 | (Tuzluğu buldu, önüne koydu, elini de üstünde unuttu.) Ödendi. Say istersen. Ben sayıyorum, acele edilmez para sayarken.
+- “Çeşitli”nin altını çiz. | 3 | (Çizdi. Kalem fazla bastı, alt sayfaya geçti.) Arpanın üstüne çıktı. Babam sorarsa arpa pahalandı derim.
+- Tuzluk ağırdı, ondandır. | -2 | Doğru. Bakır. Siliyorum. (Sildi, kâğıt inceldi, delindi.) Bu da kâğıt masrafı.
+~ Heyben omzunda, eşiktesin. Kâğıdın altında bir satır daha var, yazısı ötekilerden küçük.
+> Onu okuma. Yolda oku. Yok, ver, okuma, yanlış pusulayı vermişim. (Kâğıdı tuttu, sen de tutuyorsun.) Yırtılacak. İkimizden biri bırakacak, ben bırakmam, baştan söyleyeyim.
+- (Oku.) “Erken gidiyor.” Kaç akçe bu? | 4 | Karşısı boş, gördün. Koyacak rakam bulamadım. (Heybeyi omzundan aldı.) Yağmur gelecek. Hava güneşliydi, evet, gördüm.
+- Ben de bırakmam. | 4 | (Kâğıt aranızda gerildi, sonra o bir adım, sen bir adım.) Kâğıt kurtuldu. Babam sofada. Ben… arpaya bakacaktım, değil mi?
+- Al, yolda okuyacak vaktim olmaz. | -3 | Olmaz tabii. (İkiye katladı, dörde katladı, önlüğüne koydu.) Hesabın tamam. Yolun açık olsun, on bir numara.
+
+# dert | 45 | Bir adet özlem | 
+~ {ad} ocağın önünde bir kâğıdı buruşturmuş, sonra kıyamayıp dizinde düzeltmiş. Tekrar tekrar okuyor.
+> Bohçacı Emetullah’ın oğlu askerde, benden mektup yazmamı istedi. Yazdım. Oğlandan cevap gelmiş: “Ana, borcum neyse söyleyin, satıp yollayayım.” Mektubu hesap sanmış.
+- (Gülme, kâğıdı iste.) | 4 | Al, gör. (“Ana özlemi, bir adet. Çorap, iki çift. Dua, günde beş.”) Sen de gülmek istiyorsun, burnundan anladım. Dudağını ısırma, kanayacak.
+- Gül biraz, güzel hikâye bu. | 0 | Çarşı gülüyor zaten. Ekmekçi sabah bana “bir adet hayırlı sabah” dedi. Gülerim ben de, yarın.
+- Oğlan anlamamış, sen iyi yazmışsın. | 1 | Anlamış, o da bizim gibi han çocuğu. Benim yazdığımdan bu anlaşılıyor işte.
+> Kadın bana ağlayarak anlattı, ben hepsini topladım, sütuna döktüm. Elim başka türlüsünü bilmiyor. Babamın ağrısını yazarken bile “bel, sol taraf” diyorum. İnsan yazarken biraz… gevşer, değil mi?
+- Yanına bir sebep ekle. Çorap niye iki? | 5 | Biri ıslanırsa diye. Kadın oğlunun ayağı üşür diye uyumuyormuş. (Durup kalemi kaptı.) Dur. Onu yazmamışım ben. Onu yazmamışım!
+- Yazma, konuşur gibi söyle, ben yazayım. | 3 | Sen yaz. “Oğlum, ayağın…” (Sesi kısıldı.) Bak, ağzımdan çıkınca hesap olmuyor. Yalnız sen de çirkin yazıyormuşsun.
+- Mektup işini imama bıraksın kadın. | -2 | İmam altı akçe alıyor. Ben bedavaydım, ucuz mal işte. (Kâğıdı yeniden buruşturacaktı, elini tuttu.)
+~ Yeni mektup bitti, tek sütun yok içinde. {ad} kalemi bırakmadı, önüne boş bir kâğıt daha çekti.
+> Elim ısınmışken bir tane daha. Askere değil. (Sana bakmadan yazdı, eliyle örttü.) Sebepli yazıyorum. Birinin gelişine seviniyormuşum, çünkü… Çünküsünü bulamadım. Bak şu ocağa sen, bana değil.
+- Çünküsü ocağa bakmıyor, sana bakıyor. | 4 | (Örttüğü eli kaydı, kelime dağıldı.) Mürekkep yayıldı. İyi oldu, okunuyordu. Ocağa bak dedim ya sana.
+- Altına bir adet yaz, öyle gelsin bana. | 4 | (Güldü, burnunu koluna sildi.) “Bir adet {ad}.” Olur mu? Cevap olarak borcun neyse deme de.
+- Sonra bitirirsin, geç oldu. | -1 | Geç oldu. (Kuruttu, katladı, tarihini yazdı.) Çünküsü boş kaldı. Defterde boş satır sevmem ben.

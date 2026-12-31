@@ -1,0 +1,57 @@
+# sofra1 | 0 | Tıkır tıkır tabak | sofra
+~ Kandiye’de lordun sofrası. Tabağında biberiyeli salyangozlar, elinde bir toplu iğne. Herkes sana bakıyor.
+> Yersiniz, değil mi? Yemeyen olur, ayıp değil. Ayıp da… Yani ayıp, biraz. İğneyi batırın, çevirin, çekin. Çabuk! Yok, acele yok, neden çabuk dedim.
+- (Batır, çevir, çek.) Güzelmiş! | 3 | Oh! Karşıdaki yüzbaşı iki akçeye bahse girmişti, yemez diye. Ben yer dedim. Yani içimden dedim.
+- Siz çevirin, ben seyredeyim. | 4 | Beni seyretmeyin, elim titrer. (Titredi, salyangoz masada yuvarlandı, sizin dizinize düştü.) Gördünüz işte.
+- Bunun evi var, yazık değil mi? | 0 | Evi var da kirası yok… Bu bir şakaydı, kocamın şakası. O söyleyince gülünüyor.
+> İğnenin sırrı şu, kabuk ses çıkarmayacak. Çıkaran, bu evde o gece bir türkü borçlanır. Benim hiç çıkmaz. (Tam o an elindeki kabuk “fıss” diye öttü.) Sandalyeydi o.
+- Evet, sandalyeydi. Ben de duydum. | 4 | (Size öyle minnetle baktı ki üç kişi dönüp baktı.) Eski sandalye. Çok eski. Ceviz. Dededen.
+- Sandalye bir türkü borçlandı. | 3 | Sandalyenin sesi kısık bu akşam! Kış gelsin. Yaza. Bir ara söyler, sandalye.
+- Yakalandınız, buyurun türkü. | 1 | Haindir misafirimiz! (Gülerek ayağınıza bastı masanın altından, yanlışlıkla, sonra bir daha.)
+~ Uşak boş kabukları toplarken {ad} birini avucunda sakladı.
+> Küçükken bunları kulağıma tutardım, deniz sesi gelir diye. Gelmez. Biberiye gelir. Alın, siz de… Yok, bırakın, bakıyorlar.
+- (Kulağına tut.) Biri konuşuyor içinde. | 4 | Ne diyor? (Eğildi, sonra hatırladı, doğruldu.) Söylemeyin. Sonra. Salyangozun acelesi olmaz.
+- Cebime koyuyorum, kimse görmeden. | 3 | Görmedim. Ben de görmedim. Neyi görmediğimizi de unutalım.
+- Deniz pencerenin altında zaten. | -1 | Evet. Orada. Kocaman. (Kabuğu tabağa geri koydu.) Haklısınız tabii.
+
+# sofra2 | 20 | Yüzük kimde | sofra
+~ Yemekten sonra oyun. Herkes avuçlarını kapatmış, bir yüzük elden ele dolaşıyor. Bulmak sende.
+> Bende değil. Hemen söyleyeyim, vakit kaybetmeyin. Avucum neden sıkı? Üşüdüm. Temmuzda üşünür, neden üşünmesin, dayım da üşürdü.
+- O zaman sizi en sona bırakıyorum. | 3 | En sona mı? O kadar dayanamam! (Yüzük şıngırdadı.) Bileziğim. Bilezik takmıyorum bugün. Eyvah.
+- (Yalanı gör, başkasını seç.) Yüzbaşı! | 4 | Bulamadı! Bulamadı! (Sonra gözünüze baktı, sevinci yavaşladı.) …Bildiniz. Bile bile yüzbaşı dediniz.
+- Sizde. Çok konuştunuz. | 1 | Hep konuşuyorum ama! Bazen boşken de konuşuyorum. (Kocası gülerek alkışladı.) Bu evde sır saklanmaz ki!
+> Şimdi ben bulacağım. Avucunuzu uzatın. Bakmam lazım. Kural bu, avuca bakılır. İki eliniz de. (Parmaklarının ucuyla dokundu, unuttu, orada kaldı.) Neye bakıyordum?
+- Yüzüğe. | 3 | Yüzüğe! Evet. Yüzük. Bu elde yok. Bu elde de yok. Bir daha bakayım, birinciyi iyi bakmadım.
+- Nabzıma. Siz de duydunuz. | 4 | (Elini ateşten çeker gibi çekti.) Sıcakmışsınız. Yani hava. Pencere! Biri pencereyi açsın!
+- Bulamazsınız, ben iyi saklarım. | -1 | İyi saklayanı sevmem oyunda. İnsan hiç mi kızarmaz? Sıradaki lütfen.
+
+# gizli1 | 60 | Üç bahane | gizli
+~ {ad} soluk soluğa girdi. Sepetinden bir tavuk başını uzatıp sana baktı.
+> Tavuğu sormayın. Sorun. Kâhyaya “adak mumu” dedim, aşçıya “hasta ziyareti”, kocama “tavuk”. Neden tavuk dedim? Dedim bir kere. Yanımda tavuk olması gerekti.
+- Tavuğun adı ne? | 3 | Adı yok, yarına çorba… (Tavuk gıdakladı.) Yok, çorba değil. Şimdi bakınca olmaz. Adı Bahane olsun.
+- Üç bahane bana, ne şeref. | 4 | Dördüncüsü de vardı, yolda lazım olmadı. (Tavuğu yere bıraktı, iki eli boş kaldı, sizinkilere uzandı.) Oh. Geldim.
+- Tek bahane yeterdi, karıştırırsınız. | -1 | Karıştırdım bile. Tavuğa mum adadım galiba, hastayı da haşlayacağım.
+> Kapıyı kapattınız mı? Kapattınız. Mandal? …Bir bakayım. (Baktı, döndü, yine baktı.) Evde de böyleyim. Gece üç kere kalkıyorum, ön kapı, arka kapı, kiler. Sonra yatıp düşünüyorum, kileri çektim mi?
+- Bu gece kapı bende, siz oturun. | 4 | Siz mi bakacaksınız? İkide bir? (Oturdu, omuzları indi.) Bakın bakın, söyleyin bana. “Kapalı” deyin. Ses olarak iyi geliyor.
+- Kilerde ne var ki, kim girer? | 1 | Fıçı var, soğan var. Kimse girmez. Bunu ona anlatın. (Elini kalbinin üstüne koydu, sonra sizin elinizi koydu.) Buna.
+- Evham bu, bırakın geçer. | -2 | Geçmiyor bırakınca. Bir gece bıraktım, sabaha kadar kapı düşündüm. Mandala bir daha bakacağım.
+~ Tavuk pelerinin üstüne kuruldu, uyudu. {ad} ilk defa kapıya değil sana dönük oturuyor.
+> Ne kadar oldu bakmayalı? Uzun oldu. Kapı orada mı hâlâ? Söylemeyin. Yüzünüze bakınca arkamı unutuyorum, bu tehlikeli bir şey. Çok… Neyse. Güzel bir tehlike.
+- Arkanıza ben bakıyorum. Siz bana bakın. | 4 | (Baktı. Bir kez bile dönmedi. Eliyle kolunuzu yokladı, mandal yoklar gibi.) Kapalı. Sağlam.
+- (Usulca söyle.) Kapalı. | 4 | (Gözlerini yumdu, başı omzunuza düştü.) Bir daha. Kiler için. …Bir de sebepsiz söyleyin.
+- Horoz ötecek, tavuğu alıp gidin. | 0 | Bu horoz değil ki! Tamam, anladım. Beş bahane oldu. Beşincisi dönüş için.
+
+# gizli2 | 72 | İki mısralık | gizli
+~ {ad} alçak sesle bir şey mırıldanıyor. Seni görünce sustu ama ayağı tempoyu bırakmadı.
+> Duydunuz mu? Duymadınız. Mani gibi bir şey, bizim adanın. Biri iki mısra atar, öteki karşılar. Tarlada olur, düğünde olur. Vali evinde olmaz, köylü işi derler.
+- Burası vali evi değil. Atın bir tane. | 4 | Atayım mı? Hızlı söylerim ama! “Merdivende bir ses oldu, kalktım baktım: kedi. / Kedi beni bilir, dün gece de böyle dedi.”
+- Karşılayamam ama dinlerim. | 2 | Karşılanmayan mani havada kalır, uğursuzdur. Kötü olsun, olsun da! Kafiye uymazsa öksürürüz.
+- Köylü işi değil, halk edebiyatı. | -1 | Öyle deyince ayakkabı giymiş gibi oldu. Köylü işi deyin, seviyorum ben onu.
+> Evlendiğimden beri söylemedim. Kocam yasaklamadı, sormadı da. Ben kendim sustum, vali hanımı susar sandım. Dün banyoda ağzımdan kaçtı. Hizmetçi kız kapının ardından karşıladı! İki mısra! Kafiyeli!
+- Kız ne dedi? | 3 | “Hanım suda türkü söyler, sabun kulak verir.” Gerisini diyemem. Utandım, güldüm, su döktüm. Bugün bana iki kere göz kırptı.
+- Bir gün sofrada söyleyin, şaşırsınlar. | 4 | Sofrada mı! Kocam kaşığı düşürür. …Düşürsün. Yüzbaşı karşılamaya kalkar, kafiyeyi vurur, yaralar. Ay, bunu istedim şimdi.
+- Susmak yakışırdı da belki. | -3 | Yakışıyordu, söylediler. (Ayağı durdu.) Mumun fitili uzamış, keseyim ben onu.
+> Sıra sizde. Kaçmak yok, kapı kapalı, baktım. Dinleyin, atıyorum: “Mumu yaktım, boyu kısa, gecem ondan kısa.” Hadi. Hadi! Kısa’ya kafiye bulun.
+- “Bir elin var avucumda, gerisi de olsa.” | 4 | (Ağzı açık kaldı.) Uydu. Uydu! Bu bizim köyde söylense kavga çıkardı. (Öteki elini de verdi.) Alın, gerisi.
+- “Yetişirdim ben sana, şu kapı açık olsa.” | 3 | Kapıya laf yok, kapı kapalı kalacak! (Gülmekten size tutundu.) Ama kafiye tamam. Hile gibi, tamam.
+- “Tavuk gelmiş, çorba yok, bu ne biçim yasa!” | 2 | Olmadı! Oldu! (Avucuyla kahkahasını kapattı, sonra sizinkini de kapattı.) Duyacaklar. Bir tane daha.

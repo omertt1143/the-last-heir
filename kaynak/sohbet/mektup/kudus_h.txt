@@ -1,0 +1,8 @@
+sonra 2
+> ZEYTİN! Zeytin topladık! Her yerim yağ, kâğıt da yağ, buradan öteki yüzü görünüyor, iki yüzünü birden okuyun!
+> Eşek önde, ben arkada, çocuklar her yerde! Musa ağaca çıktı, inmedi, “ben artık zeytinim” dedi. Altına çarşaf serdik, silkeledik! Düştü! Sepete koyduk, tarttırdık, zeytinci onu da yazdı! Bey parayı sayarken “bir çocuk fazla satmışız” dedi. ŞAKA yaptı! Bey! Bir hafta bunu anlattı, her seferinde aynı yerde kendisi güldü!
+> Akşam çocuklar “kime yazıyorsun” diye toplandı. Bir dosta, dedim. Resminizi yaptılar, duvara, kömürle! Üç bacağınız var, biri kılıçmış! Burun yok, unutmuşlar!
+> Burnu ben ekledim. Sonra kaşı düzelttim. Sonra öteki kaşı. Musa en son “hanım anne YETER, mum bitti” dedi. Ne kadar olmuş ki? Çok benzedi ama!
+- Kaşımı bu kadar iyi mi biliyorsunuz?|4|Kaşınızı bilmiyorum, UYDURDUM! Uydurduğum tuttu mu yoksa? Çocuklar duvarı badana edecekti, orayı atladılar. Ben bir şey demedim! Demiş de olabilirim!|f+
+- Musa zeytin olmaktan vazgeçti mi?|4|Geçti! Şimdi kapı oldu! İçeri girmek için burnuna basıyoruz, gıcırdıyor! Bey de bastı, iki kere, gerek yokken!|c+
+- Duvardaki resmi silin, gören olur.|-1|Sildim! Tamam! Kömür iyi çıkmıyor, bacağın teki kalmış. Kılıç olan. Çocuklar ona da selam veriyor, haberiniz olsun!|u+

@@ -1,0 +1,63 @@
+# sofra1 | 0 | Dikenli misafir | sofra
+~ Yanındaki iskemlede insan yok. Tabağı, peçetesi ve kadehiyle kurutulmuş, yusyuvarlak, dikenli bir balık oturuyor.
+> Sizi tanıştırayım. Kirpi balığı, sıcak denizlerden. Her sofraya odamdan bir misafir indiririm, bu akşam sıra onun. Az yer, söz kesmez. Kocam yanına oturmuyor, geçen sefer dirseği değdi.
+- (Balığa başınla selam ver.) | 4 | (Kadehi dudağında kaldı.) Selam verdiniz. Elçi iskemlesini çekmişti. Sizi bu masaya yeniden yazacağım, balığın öbür yanına. Orası benim yanım.
+- Canlıyken de bu kadar şişman mıydı? | 3 | Hayır. Korkunca şişer. Böyle de kalmış. Demek son gördüğü şeyden hiç hoşlanmadı.
+- Sofrada ölü balık görmek istemem. | -2 | Önünüzdeki ringa ne peki? (Ringaya baktı.) Haklısınız, onu tanıştırmadım. Ayıp ettim.
+> Öteki günleri de bilin. Salı timsah gelir. Perşembe bir çift Lapon ayakkabısı, yan yana otururlar, kimseye karışmazlar. İki başlı kuzuyu indirmiyorum artık. Aşçı iki tabak çıkarıyor, sonra bana hesabını soruyor.
+- Cuma günü ben gelsem? | 4 | Cuma boş. (Seni kaşından çenene kadar süzdü.) Sağlam parça, biraz güneş görmüş. Pencereden uzağa oturtmam gerekir. Kapıdan da uzağa.
+- Ayakkabılar iyi anlaşıyor mu? | 3 | Sol teki hep bir parmak önde duruyor. Kaç kere düzelttim, sabaha yine önde. Artık ona sormadan dokunmuyorum.
+- Kocanız bunlara ne diyor? | 1 | Timsaha “sayın vekil” diyor. Kocam belediye meclisinde çok oturdu. Benzeten o, ben değilim.
+~ Lord kadehini kaldırdı, misafirleri tek tek andı. Balığı da andı. {ad} sana doğru eğildi.
+> Soldaki bey balığa bakıp bana acıyor. Sağdaki hanım dokunmak istiyor, utanıyor. İnsanlara da böyle bakarım, meslek kusuru. Sizin ne yaptığınızı çıkaramadım. Epeydir uğraşıyorum.
+- Ben size bakıyorum. | 4 | (Peçetesini katladı, açtı, aynı yerinden katladı.) Görmüştüm de adını koyamamıştım. Az bulunur cinsten. Işığa tutmayalım, sofra kalabalık.
+- Ben de dokunmak istiyorum. | 3 | Balığa. (Tabağını sana çevirdi.) Karşıdan değil, yandan, yatırarak. Parmağınızı şöyle verin. Gördünüz mü, batmıyor.
+- Ringasını yiyecek mi, onu bekliyorum. | 2 | Alın, darılmaz. Ama aşçı dönüşte tabakları sayar. Bu akşam balığın iştahı açıkmış derim, siz de öyle deyin.
+
+# sofra2 | 20 | Ejder yumurtası | sofra
+~ Bir kaptan bohçasını açtı, sofraya baş büyüklüğünde beyaz bir yumurta koydu. “Ejder” dedi. Komşuların iskemleleri gıcırdadı.
+> (Yumurtayı tıklattı, kokladı, sana eğildi.) Devekuşu. Bende üç tane var. Ama adamın hırkasına bakın, düğmeleri açık kalmış. Dört ay koynunda taşımış bunu. Ne diyeyim ona şimdi?
+- “Hangi cins ejder?” diye sorun. | 4 | (Sordu. Kaptan yemek bitene kadar kanadını anlattı.) Devekuşuna üç akçe veririm. Bu anlattığına on beş verdim. Kuyruğu için ayrıca iki.
+- Doğruyu söyleyin, öğrensin. | 1 | (Kaptana fısıldadı. Adam “biliyorum hanımım” dedi, “ama güzel ejderdi.”) Parasını verdim. Ejderi de ona bıraktım.
+- Düpedüz dolandırıcı bu. | -2 | Dolandırıcı yumurtayı torbada taşır, koynunda değil. (Yuvarlanmasın diye altına kendi peçetesini sıkıştırdı.)
+> Denizciler neler getirdi. Denizkızı tırnağı, istiridyeydi. Dev dişi, kazma ucuydu. Bir şişe de Afrika gecesi, mantarı mühürlü. Onu açmadım. İçinde gece yoksa adama ayıp olur. Varsa da benim odam küçük.
+- Şişeyi birlikte açalım. | 4 | (Ekmek bölüyordu, bölmedi.) Önce mumları söndürmek gerekir. Yoksa çıkanı göremeyiz. Söndürünce de göremeyiz. Bunu uzunca düşüneceğim.
+- Ben size ne getireyim? | 3 | Cebinizde ezilmiş, ne olduğunu unuttuğunuz bir şey. Kaptanlar hep büyük şey getiriyor. Rafta büyük yer kalmadı.
+- Boş şişeye para mı verdiniz? | -1 | İki akçe. Şişesi güzel. Kocam da bunu sormuştu, aynı kaşla.
+~ Yumurta elden ele dolaştı, sana geldi. Ağır, serin, kaymak gibi.
+> İki elle. (Ellerini seninkilerin altına koydu.) Düşerse içinden ejder çıkmaz ama kaptan çok üzülür. Siz tutun. Ben size güvenmiyorum, elimi ondan çekmiyorum.
+- Haklısınız, çok sakarım. | 4 | Belli. (Elleri olduğu yerde kaldı.) Masanın öbür ucundan bile görülüyor sakarlığınız. Biraz daha tutalım o hâlde.
+- Isınıyor bu, içinden çıkacak. | 4 | (Başını eğdi, dinledi.) Kocam “ne yapıyorsunuz” diyor. “Kuluçka” dedim. Yalan sayılmaz.
+- Buyurun, sizde dursun. | 0 | (Aldı, rafa koyar gibi önüne koydu. Peçeteyi biraz fazla düzeltti.) Bende durur tabii. Durmayanı görmedik.
+
+# gizli1 | 60 | Delikli kâğıtlar | gizli
+~ {ad} kesesinden pergel, ip ve küçük kâğıtlar çıkardı. Her kâğıdın bir köşesi iğneyle delinmiş.
+> Kıpırdamayın. Kayda geçeceksiniz. Dört yüz altı kabuğum var, hepsinin boyu, geldiği yer, kusuru yazılı. Sizin kâğıdınız yok. Yatakta aklıma geliyor bu, kalkıyorum. Kollarınızı açın.
+- (Kollarını aç.) Kusurumu da yazın. | 4 | En önce onu. Kusursuz parça çoğu zaman alçı çıkar. (İpi göğsünden dolandırdı, uçlar birleşti, okumadı.) Baştan ölçeyim. Sayıyı kaçırdım.
+- Geldiğim yer biraz karışık. | 3 | “Geliş yeri karışık.” Bunu yazarken elim hızlanır. Öylelerini alt rafa koymam, göz hizasına koyarım.
+- Ben kabuk değilim hanımım. | -1 | Değilsiniz. (Pergeli kapattı.) Kabuk olsanız gece yola çıkmazdım, sabahı beklerdiniz. Kollarınızı indirin, üşüyeceksiniz.
+> Geçen hafta kocamın bir tüccar misafiri odama baktı. “Kireç yapmaya iyi” dedi, “iki çuval eder.” Herkes güldü. Ben de güldüm, ev sahibiyim. Gece hepsini kulağıma tuttum, sırayla. Kireç gibi ses çıkarmıyorlar.
+- O iki çuvalda en sevdiğiniz hangisi? | 5 | En ucuzu. Kırık bir midye, dokuz yaşımda buldum, ayağımı kesti. (Avucunu açtı. Midye oradaydı, avucunun biçimini almıştı.) Buyurun. Siz tutun.
+- Tüccarı da çuvala koyup tartalım. | 3 | (Burnundan güldü, kısacık.) Çuvalı doldurmaz. Yakası doldurur. Kulağıma da tutmam onu.
+- Tüccarın işi hesap, alınmayın. | -2 | Hesabı doğruydu. Kireç doğru, iki çuval doğru. Siz de doğru söylediniz. Bu hafta üç doğru işittim, yeter bana.
+~ Kâğıda bir söz yazdı, ipini düğmene geçirdi. Yazılı yüzünü çevirdi, okutmadı.
+> Odamda her parçanın altında aynı söz vardır: “Dokunmayınız.” Elim ezberledi artık. (Kâğıdı düzeltti. “Dokunulur” yazıyordu.) Elim yanlış yazmış. Başka kâğıdım da kalmadı.
+- Doğru yazmış mı, bir deneyin. | 5 | (Tek parmakla koluna değdi, cam tutar gibi. Sonra bütün avucuyla.) Doğru yazmış. Altına bir de “sıcak” eklemem gerekecek.
+- Bir tane de ben size yazayım. | 4 | (Kalemi verdi, çenesini kaldırdı.) Okunaklı yazın. Nemden korunur deyin, sert ışık sevmez deyin. O sözü de yazın, en alta, küçük.
+- Yolda düşürürüm bunu. | 0 | Düşürürsünüz. Bulan da uymaya kalkar. (İpi düğmenden çözdü, kâğıdı kendi yenine koydu.) Bende dursun, burada geçerlidir.
+
+# gizli2 | 72 | Cep sergisi | gizli
+~ {ad} pelerininin ucunu yere serdi, kırışığını avucuyla düzeltti. İki yanına birer mum dikti.
+> Odamı buraya getiremem, küçüğünü kuruyoruz. Cebinizde ne varsa bezin üstüne. Her birine bakıp size sizi anlatacağım. Yanılırsam bir mum söndürürsünüz. Az yanılırım, bilmenizi isterim.
+- (Çakını, ipini, kuru ekmeğini diz.) | 3 | Çakının sapında diş izi var, çocuk dişi. Eskiden beri sizde. Ekmeğin yarısı yok, ısırık geniş. Atınıza vermişsiniz. Umarım atınıza.
+- Önce sizin cebiniz. | 3 | Bir tıpa. Bir balık pulu. Çürük bir fındık. (Fındığı kulağının dibinde salladı.) Sesi güzel, ondan taşıyorum. Siz bir de öbür kulağınızla dinleyin.
+- Cebim boş benim. | -1 | (Astarını ters çevirdi, bir tutam toz döküldü.) Boş değil, toz. Üflemeyin, onu da koyduk. Biraz kasvetli bir köşe oldu.
+~ Astarının dibinden küçük bir bağa toka kaydı, bezin tam ortasına düştü.
+> Bu benim. Geçen buluşmada kayboldu, evde kadifelerin altını, timsahın ağzını aradım. Demek sizdeymiş. Nerede bulundu, ne kadar kaldı, hangi cepte? Kayıt için soruyorum. Yalnız kayıt için.
+- Buldum. Bilerek geri vermedim. | 4 | “Bilerek.” (Sözü tartar gibi söyledi.) Odamdan üç kere eşya çalındı, hepsi “elime geçmiş” dedi. Sizinki temiz iş. Hangi cep, söylemediniz.
+- Düşürdünüz mü, bıraktınız mı? | 4 | (Tokayı mumun arkasına, gölgeye itti.) Ben ömrümde bir kabuk düşürmedim. Şimdi bunu düşünün, bana da bakmayın düşünürken.
+- Unutmuşum onu, buyurun. | 0 | (Saçına taktı, eğri taktı.) Unutulan şey tozlanır. Bu tozlanmamış. Ben size değil tokaya inanıyorum.
+> Dün aynanın önünde kendime bir kâğıt yazdım. Alışkanlık. “Kadın. Kuzeyden. Kenarları aşınmış.” Güldüm. Sonra düzeltmeye kalktım, başka söz bulamadım. Kabuklara yarım sayfa yazan benim.
+- “Aşınmış” değil, “elden düşmeyen” yazın. | 5 | Elden düşmeyen. (Elini bezin üstündeki boş yere koydu, avucu yukarı.) Öyleyse buyurun. Yerini bozmadan alın. Bozabilirsiniz de.
+- Yarım sayfayı ben yazarım. | 4 | Siz mi? Ölçü almanız gerekir. Işığı yaklaştırın. (Mumu kendisi yaklaştırdı.) Acele etmeyin, ben bir kabuğa üç gün bakarım.
+- Yaşınıza göre çok iyisiniz. | -3 | “Yaşına göre.” Bunu çatlak vazoya yazarım ben. (Mumun birini üfledi.) Sergi bu gecelik bu kadar.

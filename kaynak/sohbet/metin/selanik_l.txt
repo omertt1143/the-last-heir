@@ -1,0 +1,63 @@
+# gun | 0 | Çarşaf arası | 
+~ Damda ipler gerili, çarşaflar rüzgârda şişiyor. {ad} ağzında mandal niyetine bir ip parçası, sana el salladı.
+> (Sesi bütün mahalleye yetti.) GELDİN! Kâhya bu işi bana bırakmıyor, ben de sabah erkenden kaçırıyorum. Rüzgârı seviyorum, yüzüme konuşuyor. Şu ucu tut. Önüme geç de söyle, çarşaf girmesin araya.
+- (Önüne geç.) Günaydın. | 3 | Günaydın! Bak, tane tane oldu. Bıyığına da dokunmuşsun, dün gördüğüm tel gitmiş. Ben fark ederim, işim bu.
+- (Elinle uzaktan “çok iş var” de.) | 2 | Çok… keçi var? Çok sopa var? Elin güzel ama okunmuyor. Dudağını kullan sen, o çalışkan.
+- Biraz alçak, komşular duydu. | -2 | (Okudu, omzunu silkti, sesini daha da açtı.) KOMŞULARA DA GÜNAYDIN! Karşı damdaki hanım el salladı, ben alıştırdım onu.
+~ Rüzgâr çarşafı ikinizin arasına attı. Sen konuşuyordun, cümlenin ortası beze sarılıp gitti.
+> Dur! Başını okudum, sonunu okudum. “Sen bugün” dedin, sonra bez, sonra “eşek gibi.” Bana ne dedin sen {ben}? Ortasını söyle, ortası önemli.
+- “Çok güzelsin, ben de bakıyorum” ortasıydı. | 4 | “Sen bugün çok güzelsin, ben de bakıyorum eşek gibi.” (Birleştirdi, sesi çatladı.) Bez akıllıymış, bölmüş ki iki kere okuyayım.
+- “Erken kalkmışsın, çalışıyorsun” idi. | 1 | Doğru. Kâhya da böyle der. O da eşeği sona koyar, nedense hep sona.
+- Önemli bir şey değildi. | -4 | (Elindeki ıslak yastık yüzünü koluna attı.) O kelimeyi evde yasakladım ben. Damda da yasak. Aşağı in, ortasını bul, öyle gel.
+> Bir oyunum var. Çarşafın arkasına geçiyorum. Sen öbür yanda bir şey söyle, ben elimi beze koyayım, nefesinden bulayım. Kısa olsun. Türkü söyleme, geçen çırak söyledi, balıkçı sandım.
+- (Bezin üstünden, eline doğru: “{ad}.”) | 5 | (Uzun süre ses gelmedi.) Bir daha. (Söyledin.) Bu benim. Bunu bilirim, sıcak gelir. Böyle sıcağı ilk… üçüncü ile de emin olayım.
+- (Bezin üstünden: “Hav.”) | 3 | Hav! Köpek! Buldum! (Çarşafın altından başını çıkardı, saçı dağınık, gözü parlıyor.) Bir de kedi yap, kedi zordur.
+- Islak bez bu, üşüteceksin. | 0 | “Üşüteceksin.” Onu bezden değil yüzünden okudum, bezin kenarından baktım. Hile yaptım, üşütmem de.
+
+# dert | 12 | Mum üflemeden | 
+~ Ocaklı oda, kapı kapalı. {ad} önüne bir mum koymuş, ona doğru bir şeyler söylüyor. Mum sönüyor, yeniden yakıyor.
+> Dün mevlitte halama gizli bir şey söyledim. “Karşıdaki hanımın dişi takma.” Fısıldadım sanıyordum. Yetmiş kadın döndü. Hanım da döndü. Dişini tuttu.
+- Takma mıymış gerçekten? | 3 | Takma! Geyik kemiği. Ağzına bakınca görürsün, sol yan hiç kımıldamıyor. Haklıydım ama bütün Selanik haklı olduğumu duydu.
+- (Gülümse, mumu yeniden yak.) | 3 | Sen gülünce sol yanağın önce gidiyor. Tamam, ben de güleyim. Bir gün. Halam daha gülmüyor.
+- Demeseydin, el âlemin dişi. | -2 | Biliyorum. (Mumu tırnağıyla kazıdı.) Herkes bin tane der, kulağa der, ben bir tane dedim, tavana kadar çıktı.
+> Fısıltı ne kadar, bilmiyorum. Ölçüsü yok. Alçaltıyorum, “hiç duyulmuyor” diyorlar, yükseltiyorum, kapılar açılıyor. Mum titrerse yüksek, titremezse alçak dedim, kendi kendime. Mumdan iyi bir şey lazım.
+- Elin ağzımda dursun, ben fısıldayayım. | 4 | (Avucunu uzattı, dudaklarına bir parmak kala tuttu.) …Bu kadar mı? Bu kadarcık mı? Kuş tüyü gibi. Ben yıllardır davul çalmışım.
+- Kulağıma söyle, ben elimi kaldırırım. | 5 | (Eğildi.) BÖYLE Mİ? (Kulağın çınladı, elini kaldırdın.) Böyle mi? (Kaldırdın.) Böyle mi… (Saçı yanağına değiyordu.) Elini kaldırmadın.
+- Yazarsın, fısıldamana gerek kalmaz. | -1 | Yazarım. Kucağımda hokkayla mı oturayım mevlitte? Hanımın dişi düşene kadar mürekkep kurumaz.
+~ Gece ilerledi, mum yarıya indi. Artık söylediğinin çoğu mumu kıpırdatmıyor.
+> Oldu galiba. Bir sır söyleyeyim, prova. Kimseye söylememişim. (Mum hiç titremedi.) Halam yemeğin tuzunu kaçırınca aşçıyı suçluyor. Ne dedim, duydun mu? Kaç kişi duydu?
+- Bir kişi. O da ben. | 4 | Bir kişi. (Parmağını kaldırıp baktı, bir.) Yetmişten bire indim ben bugün. Gel, bir sır daha söyleyeyim, yalan bir sır, uydururum.
+- Yarısı uçtu, yaklaş biraz. | 4 | (Yaklaştı, mumu eliyle aranızdan çekti, yan tarafa koydu.) O engel oluyormuş. Şimdi? …Yalan söylüyorsun, hepsini duymuşsun. Yüzünden okudum.
+- Halanı bana şikâyet mi ediyorsun? | 0 | Denemeydi bu. (Mumu üfledi, bu kez bilerek.) Şimdi de sana kötü bir şey dedim, karanlıkta, okuyamadın. Eşitlendik.
+
+# nese | 28 | Rıhtım okuması | 
+~ Pencereden rıhtım görünüyor. {ad} dirseklerini pervaza dayamış, sana yanında yer açtı, bir avuç kestane verdi.
+> Şu iki kaptan. Uzak ama okurum. Soldaki “buğday” diyor. Sağdaki “küflü” diyor. Soldaki de sağdakinin anasını… Bunu çevirmeyeyim. Ağzı da çok düzgün, kabahat onda değil, bende.
+- Bana sansürsüz anlat! | 3 | Olmaz! (Kulağına söyledi yine de. Mahalle duydu, kaptan da duydu, başını kaldırdı.) Eğil! Eğil!
+- Kestane soy, ben de seslendireyim onları. | 4 | Sen ses ol, ben ağız! Bak soldaki açtı: hadi! (Sen kalın sesle konuştun, o sana bakıp gülmekten kabukları yuttu.) Devam!
+- Ayıp, başkasının lafı dinlenmez. | -1 | Dinlemiyorum ki. (Kaşını kaldırdı.) Duymam ben. Bakıyorum. Pencere bizim, ağız onların.
+> Bak şu gümrükçü. Kendi kendine konuşur, her gün aynı saatte. “Ona söyleyeceğim. Bugün söyleyeceğim.” Fırıncının kızı geçiyor. Söylemiyor. Bir ay oldu! Pencereyi açıp ben söyleyeceğim artık, sesim yeter.
+- Açma, birlikte sayalım, bugün belki söyler. | 3 | (Omzuna dayandı, ikiniz de nefesinizi tuttunuz.) Ağzını açtı… açtı… “Bir somun” dedi. Bir somun! Üç günlük ekmek yiyor adam aşktan!
+- Aç, bağır, ben arkandayım. | 4 | (Pencereyi açtı.) SÖYLE ARTIK! (Gümrükçü somunu düşürdü. Kız da güldü. {ad} pencerenin altına çöktü, seni de çekti.) Gördü mü? Gördü mü bizi?
+- Söylememesi daha iyi, rezil olur. | -2 | Olur. Olsun. Ben haftada üç kere rezil olurum, bak, sapasağlam duruyorum. Kestaneni ver, geri aldım.
+~ Kestaneler bitti. Rıhtım boşaldı. {ad} artık denize değil, camdaki yansımana bakıyor.
+> Seni de okuyorum bazen, haberin yokken. Sokakta yürürken kendi kendine bir şey söylüyorsun. Söyleyeyim mi ne dediğini? Söylemeyeyim. Söyleyeyim! Köşeyi dönmeden önce hep aynı.
+- Ne diyorum? | 4 | Yolda “sol, sol” diyorsun! Kapımızı şaşırma diye! (Cama hohladı, senin yüzünün olduğu yere bir ok çizdi.) Bu da benden, sola.
+- Eyvah. Okuduysan cevap ver o zaman. | 4 | (Camda sana değil, yanında duran sana döndü.) Cevabım sana değil, köşeye. Köşeye her gün “şimdi döner” diyorum. Dönüyorsun.
+- Beni gözetleme bir daha. | -3 | Peki. (Perdeyi indirdi, ucunu düzeltti.) Perde inince ben burada yalnız perde görürüm. Güzel perdedir, çiçekli.
+
+# flort | 45 | Sırt sırta | f b
+~ {ad} seni yere, minderin üstüne oturttu, kendisi de arkana geçip sırtını sırtına dayadı.
+> Böyle otur. Ağzını görmüyorum, hiç göremem. Sen konuş, ben sırtından dinleyeceğim. Gelen kelimeyi tahmin edip söyleyeceğim. Bilemezsem ne istersen söylemiş olursun, haberim olmaz. Güzel oyun, değil mi?
+- “Yarın yağmur yağacak.” | 1 | Uzun… düz… ortası çukur. Hava durumu mu bu? (Sırtını biraz çekti.) İnsan benim sırtıma havadan söz eder mi?
+- “Bütün gün seni düşündüm.” | 4 | (Sırtı bir an kaskatı oldu.) Bu… bu odun dedi. Odun kırdım. Öyle bir şey. Kulaklarıma bakma, kestaneden onlar.
+- (Hiç konuşma, sırtına yaslan.) | 4 | Konuşmuyorsun. Ama bir şey geliyor yine de. (O da yaslandı, ağırlığını verdi.) Bunun kelimesi ne? Kelimesi yoksa uzasın.
+~ Tam karşıda, duvara dayalı duran bakır siniye gözün takıldı. Sinide senin yüzün pırıl pırıl görünüyor.
+> Hadi bir daha söyle. Daha uzun, daha güzel bir şey. Bilemem ki zaten. (Sinide gözleri senin ağzında, gülüşünü tutmak için dudağını ısırıyor.)
+- “Arkamdaki kız hile yapıyor.” | 5 | (Çığlık attı.) YAPMIYORUM! (Yaptığı ortaya çıktı.) Siniyi aşçı koydu oraya! Ben yalnız… biraz sağa çektim. İki kere.
+- (Siniyi görmemiş gibi: “Çok güzelsin.”) | 4 | (Sinideki yüzü pembeleşti.) Bilemedim. “Mercimek” mi? Bir daha söyle, mercimeği çok sevdim.
+- (Uzan, siniyi ters çevir.) | -1 | (Sırtı birden soğudu.) Güzel siniydi. Sen kuralcıymışsın. Şimdi gerçekten hiçbir şey bilmiyorum, mutlu musun?
+> (Döndü, yüz yüze oturdunuz, dizleriniz değiyor.) Tamam. Hilesiz. Şimdi ben söyleyeceğim, ses vermeden, yalnız dudakla. Sen okuyacaksın. Bakalım kolay mıymış ağza bakıp aklını toplamak.
+- (Oku.) “Yarın… da… gel.” | 4 | (Ellerini çırptı.) Bildin! Birinci derste! Bir de ikinci kelimeyi atladın, oraya senin adını koymuştum. Yarın onu çalışırız.
+- Toplayamadım aklımı, baştan. | 4 | (Tekrarladı, daha yavaş. Sonra bir daha, ondan da yavaş.) Şimdi anladın mı halimi? Ben her gün seninle böyle konuşuyorum.
+- Ses verirsen daha kolay anlarım. | -2 | Evet. Bana da öyle kolay olurdu. (Dizini çekti, sini gibi parlak bir gülüş taktı.) Sesle söyleyeyim: yemek hazır.

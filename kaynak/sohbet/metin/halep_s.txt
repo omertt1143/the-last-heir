@@ -1,0 +1,63 @@
+# gun | 0 | Çile tutmak | 
+~ Tezgâhın ayak tahtası durdu. {ad} sana baktı, sonra ellerine baktı, eliyle bir minder gösterdi.
+> Kapı aralık kalsın. Boşsa ellerin, işime yarar. Çileyi çözeceğim, tutacak kimse yok. Kollarını öne uzat. Biraz aç. Kavun tutar gibi.
+- (Kollarını uzat.) Bu kadar kavun yeter mi? | 3 | Büyük kavun. İyi. (İpliği bileklerine geçirdi, parmağı değmesin diye dikkat etti. Bir kere değdi.)
+- Bir sandalye arkası da tutar bunu. | 0 | Tutar. Sandalye de laf etmez hem. Ama otur madem, uzatmışsın kollarını.
+- Ellerin niye mavi? | 3 | Çivit. Bileğe kadar. Komşunun oğlu beni görünce eldiven giymişim sanıp sormuş, yaz günü üşüyor mu diye.
+> (Yumağı sarmaya başladı, gözü iplikte.) Sola. Şimdi sağa. Benimle birlikte sallanacaksın, yoksa düğüm olur. Bizim Antep’te buna gelin oynatmak derler… Neyse. Sağa.
+- (Bile bile sola git.) | 2 | Sağa dedim. (İplik gerildi, dolandı.) Gördün mü? Şimdi sen konuşma, ben de gülmeyeyim, bunu açalım.
+- Oynatan kim, gelin hangimiz? | 3 | Sallanan sensin. (Dudağının kenarı oynadı, başını eğdi.) Al, bir de duvak lazım sana.
+- Ne dokuyacaksın bundan? | 4 | Alaca. Uzaktan kırmızı görünür, yakına gelince mavisi çıkar. Yakına gelen az, onun için kırmızı sanıyorlar.
+~ Çile bitti. Bileklerinde ince ince mavi çizgiler kalmıştı.
+> Eyvah. İplik iyi kurumamış. Bu çıkmaz bugün. Limon sür. Çarşıda soran olursa… Ne dersin sorana?
+- Derim ki iki saat bir kadının esiriydim. | 4 | Deme! (Kapıya baktı, sonra bileğine.) İki saat olmadı hem. O kadar olsaydı yumak da büyük olurdu.
+- Limon sürmem. Dursun. | 4 | (Yumağı sepete koydu, düştü, bir daha koydu.) Üç güne kendi gider o. Ben söyleyeyim de.
+- Kapıya çarptım derim. | 2 | Çizgi çizgi bir kapıya. Olur. Bizim mahalle daha kötüsüne inandı.
+
+# nese | 12 | Duvarın kulağı | 
+~ {ad} parmağını dudağına götürdü, ortak duvarı gösterdi. Duvarın ardında bir tas şıngırdadı, sonra tas da sustu.
+> (Fısıldadı.) Meryem dinliyor. Beş yıldır dinler. Geçen hafta canım sıkıldı, duvara doğru “üç deve aldım” dedim. Ertesi sabah kasap bana hayırlı olsun dedi.
+- (Yüksek sesle.) Develer nasıl, iyiler mi? | 4 | (Gözleri büyüdü, eliyle ağzını kapattı.) Birinin… birinin dişi ağrıyor! (Fısıldadı.) Bak, tası yere bıraktı, iki eliyle dinliyor.
+- Ayıp değil mi kadına? | 0 | Ayıp. Ama ben susunca merak edip börek yapıp geliyor. Börek de iyi. İki taraf da kazançlı.
+- Sahiden deve sandılar mı? | 3 | Biri kiralamak istedi. Ahırım yok, avluya sığmaz demedim. “Yolda” dedim.
+> (Duvara yaklaştı, eliyle seni çağırdı.) Şimdi sıra sende, benim aklıma gelmiyor. Büyük bir şey olmasın, inanmaz. Küçük olsun, ama gidip anlatmadan duramasın.
+- “Kadının sakalı takmaymış!” | 4 | (Duvarın ardından bir “hii” sesi geldi. {ad} omzuna kadar kızardı, gülüşünü başörtüsüne sakladı.) Yarın cumaya kimse hutbe dinlemez.
+- “Bu kumaşın sırrı sarımsakmış!” | 3 | Yarın bütün sokak iplikleri sarımsaklar. (Durdu.) Yahu tutarsa ne yaparım? Bana da kalmaz sarımsak.
+- “Meryem Hatun’un böreği eşsizmiş!” | 5 | (Baktı sana, gözü yumuşadı.) İyi adamsın sen. (Duvardan usulca bir burun çekme geldi.) Akşama börek var. Peynirli.
+~ Kapı çalındı. Meryem eşikteydi, elinde boş bir kâse, gözü avluda, deve arıyordu.
+> Tuz istiyormuş. Geçen hafta da istedi, tuzdan konak yapacak bu kadın. (Tuzu verdi, kapıyı aralık bıraktı, sırtını duvara dayadı, sessiz sessiz sarsıldı.) Bakma bana, yine başlarım.
+- Bakarım. Gülünce başka oluyorsun. | 4 | (Hemen toplandı. Toplanamadı.) Bunu alçak söyle. O duvar küçük lafları büyük duyar.
+- Bir gün o da sana oynarsa? | 3 | Oynadı. Bana “kumaşçı kellendi” dedi, dükkâna gidip adamın kavuğuna baktım yarım gün. Ödeşiyoruz.
+- Biz de işimize dönelim artık. | -1 | Dönelim. (Yüzünü sildi.) Üç arşın borcum var bugün. Unutmuştum, ne iyiydi.
+
+# dert | 28 | İğnenin deliği | 
+~ {ad} pencerenin dibinde, ışığa kaldırdığı iğneye iplik geçirmeye çalışıyor. Yanında ucu yalanmış, bükülmüş bir sürü iplik.
+> Dur, geçti. Geçmedi. (İğneyi indirdi.) Kimseye deme. İğnenin deliğini göremiyorum. Tezgâhta elim biliyor yolu. İğnede el bilmiyor, göz lazım.
+- Ver, ben geçireyim. | 4 | (İğneyi avucuna bıraktı, elini çabuk çekti.) Bir seferde. Bak şuna. İnsan sinir olur.
+- Gözün yorulmuştur, dinlenirse geçer. | 0 | Dinlendirdim, cuma cumartesi. Pazar günü mercimeği taşıyla pişirdim.
+- Ne zamandır böyle? | 3 | Kıştan beri. Önce kandil kötü dedim, kandili değiştirdim. Sonra iğne kötü dedim. Şimdi kötüleyecek bir ben kaldım.
+> Ustam da böyle bıraktı. Önce iğne, sonra ince iplik, sonra kapıda oturup geçenin sesini tanıdı. Benim elimden başka işim yok. Bir de turşu kurarım, turşuyla ev dönmez.
+- Seninki dönerse ben yerim, küple. | 3 | Küple yenmez, miden yanar. (Gülümsedi.) Sarımsaklı mı, sade mi? Öyle, laf olsun diye soruyorum.
+- Venedikliler göz camı satıyor, buluruz. | 4 | Burnuna taktıkları mı? Tüccarda gördüm, baykuşa benziyordu. (Düşündü.) Baykuş da ama gece iplik geçirir.
+- Kalın iplikle dokursun sen de. | -2 | Çuval dokurum yani. Çuval da lazım tabii. (İplikleri topladı, saymadan attı.)
+~ On iğne çıkardı, bir kumaş parçasının üstüne dizdi. On da kısa iplik kesti, sessizce önüne itti.
+> Madem oturuyorsun. Hepsini geçir. Hafta boyunca birer birer kullanırım, bitince… bitince bakarız. Meryem’den istesem bütün Halep bana iğne geçirmeye gelir.
+- (Geçir.) Bitince yine gelirim. | 5 | On iğne sekiz gün gider. (İğneliği senin tarafına çevirdi.) Hızlı dikersem altı.
+- On birinciyi de ver, hayrına. | 3 | On birinci yok. Kesmediydim. Dur, keserim. (Kesti. On ikinciyi de kesti.)
+- Meryem duysa da yardım eder, iyi kadın. | 1 | Eder. Yanında da ağlar. Benim ağlamaya değil, on ipliğe ihtiyacım var.
+
+# flort | 45 | Eşik | f b
+~ Kapı bir karış aralık. {ad} içeride, eşiğin beri yanında yere oturmuş, turunç soyuyor. Sen taşın üstündesin, sokakta.
+> Oraya otur, orası sokak sayılır. Sokakta herkes oturur. Ben de evimde oturuyorum. Aramızda kapı var. Bunda bir şey yok yani, hesapladım.
+- Kapı bir karış açık ama. | 3 | Hava girsin diye. (Kabuğu soydu, uzun, koparmadan.) İki karış açsam rüzgâr yapar.
+- Güzel hesap. Uyarım. | 4 | Uyarsın. (Bir dilim ayırdı, tam eşiğin üstüne, tahtanın ortasına koydu.) Bu da sınırda duruyor. Kimsenin değil. İstersen al.
+- İçeri gelsem daha rahat ederdik. | -3 | (Kapıyı bir parmak itti.) Rahat ederdik. Onun için gelme. Turunç da ekşi zaten.
+> (Parmakları kapının kenarında.) Kolunu geri çek, gölgen içeri düşüyor. Dizime kadar geldi. (Çekilmedi, dizine baktı.) Gölgeyi de hesaba katmamışım.
+- Çekeyim mi gölgemi? | 4 | Güneş çeker birazdan. (Eteğini düzeltti, gölgenin üstünden, yavaş.) Güneşin işine karışmayalım.
+- Gölgem senden cesur çıktı. | 4 | O sahipsiz geziyor. (Yüzü turuncuya dönmüştü, turunçtan değil.) Sen ona bak, ondan ayrı kal.
+- Ayaklarım uyuştu, kalkayım mı? | -1 | Kalk, uyuşmuştur, taş soğuk. (Son dilimleri kendi yedi, ekşiden yüzünü buruşturdu.)
+~ Sokağın başında ayak sesi oldu. {ad} kapıyı kapattı. Ses geçip gitti. Kapı kapalı kaldı ama arkasından bir nefes duyuluyordu.
+> (Kapının ardından.) Gittin mi? Gitmedinse söyleme. Gittinse de… Alnımı kapıya dayadım, tahta serin. Bunu kapıya söylüyorum, haberin olsun.
+- (Sen de alnını kapıya daya, konuşma.) | 4 | (Uzun sürdü. Sonra kapının altından bir turunç yaprağı itti, ucunu bir an bırakmadı.) Kapı iyi dinliyor bugün.
+- Kapıya söyle, yarın yine buradayım. | 4 | Söylerim. Kapı da der ki… (Sustu, tırnağı tahtayı çizdi.) Gündüz gel. Yanına bir minder koyarım, taş soğuk.
+- Aç kapıyı, kimse yok sokakta. | -2 | Kimse yok, biliyorum. Ben varım. (Sürgü yavaşça yerine oturdu.) Git, {ben}. İyi git, düşme basamakta.

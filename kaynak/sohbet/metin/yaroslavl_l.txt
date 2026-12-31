@@ -1,0 +1,63 @@
+# gun | 0 | On iki yumurta | 
+~ Kilerde {ad} yumurta kırıyor. Sarılar bir kâsede, aklar koca bir leğende. Leğen dolmuş.
+> Ah. Geldin. Sana bir yalan hazırlamamıştım. (Kâseyi önlüğüyle örttü, tam örtemedi.) Sarısı bana lazım. Ne için olduğunu sorma, sorarsan uyduracağım, bugün zaten iki tane uydurdum.
+- Sormam. Ver bir tane de ben kırayım. | 4 | (Yumurtayı avucuna koydu, elini hızlı çekti.) Kenara vur, hafif. Sarısı dağılırsa… dağılmasın lütfen.
+- O iki yalan neydi? | 3 | Aşçıya “başım ağrıyor” dedim, anneme “yumurtalar bozukmuş”. Başım şimdi gerçekten ağrıyor. Demek yarısı doğru çıktı.
+- Bu kadar yumurtayı pazarda satsan para eder. | -1 | Satmak mı? Hayır. Yani teşekkür ederim. Hayır. (Kâseyi biraz daha kendine çekti.)
+> Sarıyı yıkamak gerekir. Avuçtan avuca geçirirsin, akı süzülür, zarı kurur. Bak. (Sarı, iki avcunun arasında küçük bir güneş gibi yuvarlandı.) Şimdi sen tut. Titreme. Ben titreyince patlıyor.
+- (Avuçlarını onunkilerin altına aç.) | 4 | (Sarı kaydı, eli de kaydı, ikisi de senin avucunda kaldı.) Patlamadı. …Elimi geri alayım. Birazdan.
+- Sen niye titriyorsun ki? | 3 | Soğuktan. (Kiler ılıktı.) Üç etti. Yalanları sayıyorum, akşam toplu itiraf ederim.
+- Elim bulaşmasın, ben bakayım. | 0 | Bak tabii. Bakılırken daha çok titriyorum, onu da bil. (Sarı patladı.) Bildin.
+~ Leğendeki aklar köpürmüş. Aşçı kadın yukarıdan “gene mi ak?” diye sesleniyor.
+> Üç haftadır evde ak yeniyor. Ak çorbası, aklı börek, bir de adını kimsenin bilmediği beyaz bir şey. Babam dün masada “bu tavuklar niye sarısız yumurtluyor” dedi. Ben tuzluğa baktım.
+- Tuzluk ne yaptı? | 3 | Beni ele vermedi. İyi bir tuzluk. …Gülme, ben de gülerim, yukarıdan duyulur.
+- O beyaz şeyi ben yerim. Getir. | 4 | Gerçekten mi? (İki tabak getirdi, büyüğünü sana itti.) Yüzünü buruşturma. Ya da buruştur, ben de buruşturuyorum.
+- Babana doğrusunu söyle, bitsin. | -1 | (Önlüğünün ucunu katladı, açtı, yine katladı.) Sen babamı masada gördün mü? Kaşıklar bile izin alıp şıngırdıyor.
+
+# nese | 12 | Huş kabuğu | 
+~ Konakta uzun bir öğle oturması. {ad} köşede, kucağında bir huş kabuğu, elinde kömür. Omuzları sarsılıyor.
+> Hiç. Hiçbir şey yok. (Kabuğu yenine soktu, ucu dışarıda kaldı.) Diyakozun boynuna baktın mı? Bakma. Şimdi yutkunacak. …Yutkundu. (Yüzünü örtüsüne gömdü.)
+- Göster, kimseye söylemem. | 3 | (Kabuğu dizinden kaydırdı: cüppeli bir kaz.) Ben kaz demedim. Kömür dedi.
+- Kaşlarını da çiz, kaşları ayrı yaşıyor. | 4 | (Gözü büyüdü. Üç çizgi çekti, kaz bir anda diyakoz oldu.) Bu senin günahın. Ben yalnız elimi ödünç verdim.
+- Adamla alay etmek ayıp değil mi? | -2 | Ayıp. (Kabuğu ters çevirdi, ellerini üstüne koydu.) Böyle söyleyince komikliği de gitti.
+> Hepsini çizdim. Vergici porsuk, halam kilitli sandık, kâhya ayakta uyuyan at. Akşam sobaya atıyorum, delil kalmasın. Kâhyayı iki kere yaktım, adam ertesi sabah “sırtım yanıyor” dedi.
+- Üçüncü kere yakma bari adamı. | 2 | Yakmadım. Bahçeye gömdüm. Dün “üşüyorum” diyordu. (Ağzını iki eliyle kapattı.)
+- Babanı da çizdin mi? | 0 | (Hemen kapıya baktı.) O çizilmiyor. Yani çiziliyor da… kömür çekiniyor. Başkasını soralım, olur mu?
+- Beni de çizdin. Kulağın kızardı. | 4 | Çizmedim. (Kulağını örttü.) Bir kulak çizdim. Kimin olduğu altında yazmıyor.
+~ Yeninden bir kabuk daha düştü. Bu sensin. Kulaklar kocaman, ağız yarım bırakılmış.
+> Onu ver. O bitmedi. Sen gülmeye başlayınca ağzının sağ köşesi önce kalkıyor, kömür yetişemiyor. …Bunu içimden söyleyecektim.
+- (Gülümse, kıpırdamadan bekle.) Çiz. | 5 | (İki çizgi. Kömürü elinde unuttu, yalnız baktı.) Oldu. Bunu sobaya atmayacağım. Nereye koyacağımı da sorma.
+- Kulaklarım bu kadar mı gerçekten? | 2 | Biraz küçülttüm hatta. (Ciddiydi. Yarım nefes sonra ciddi değildi, örtüsüne kaçtı.)
+- Bunu ben alıp arkadaşlara göstereyim. | -1 | Kime? Kaç kişiye? (Kabuğu geri istedi, parmaklarıyla yüzünü sildi.) Kulaklar kaldı, onu gösterirsin.
+
+# flort | 28 | On bir bakış | f b
+~ Akşam ayini dağıldı. {ad} karda durmuş, kandilini bilerek ağır yakıyor.
+> Bugün sana baktım. Ayinde. Saydım, on bir. İlahi uzundu. Sekizincide diyakozun arkasında kalmıştın, eğilmem gerekti, halam belim tutuldu sandı.
+- Ben de saydım. On dört çıktı. | 4 | On dört mü? (Dudağı kıpırdadı, yeniden topladı.) Üçünü saklamıştım. Tavana bakıyor gibi yapmıştım. Görmüşsün.
+- On bir az. Yarın yirmi olsun. | 3 | Yirmide boynum öyle kalır. (Boynunu ovdu.) …On beş. Başlangıç için.
+- Ayinde insan önüne bakar. | -2 | Bakar. Evet. (Kandil söndü, yakmak için arkasını döndü.) Yarın direğin arkasında dururum. Orada bakacak bir şey yok.
+> Bir şey ölçmem lazım. Kaşınla gözünün arası aklımda yanlış kalmış, geceleri düzeltip duruyorum. (Eldivenini çıkardı.) Başparmağımla. Çabuk biter. Dokunmam bile. Belki biraz.
+- (Eğil, yüzünü kandile çevir.) | 5 | (Parmağı kaşında durdu, ölçmeyi bıraktı.) Yanlışmış. Daha yakınmış. (Fısıldadı.) Sen de öyle.
+- Geceleri yüzümle mi uğraşıyorsun? | 3 | Kaşınla. Yalnız kaşınla. Burnun salı günleriydi. …Ay, bunu da söyledim.
+- Parmağın buz gibi, sonra ölçersin. | -1 | (Eli havada kaldı, eldivene geri girdi.) Sonra. Olur. Kaş yerinde durur, değil mi?
+~ Yokuştan halasının sesi geldi. {ad} kandili üfledi. Karanlıkta omzu omzuna değdi.
+> Halam beni kandilsiz bulamaz. Karanlıkta sayı da tutulmuyor, şimdi ne kadar baksam yazılmaz. Sen de bakabilirsin istersen. Görmem. Kızardığımı da görmezsin, iyi düşündüm.
+- Bakıyorum. Burnunun ucu da kızarmış. | 3 | Karanlıkta nasıl gördün? (Burnunu kapattı, sonra elini indirdi.) Kalsın. Gör.
+- Bakmak yetmez, elini ver. | 4 | (Eldivensiz olanı verdi. Yokuşun sonuna kadar da istemedi.) Bunu kaça yazayım? On altı mı, baştan bir mi?
+- Halana ses ver, merak etmesin. | 0 | Doğru. (“Buradayım hala!” dedi, sesi çatladı.) Çok düşüncelisin. Bugünlük biraz az olsaydın.
+
+# dert | 45 | Şaşı serçeler | 
+~ Dizinde bir nakış kasnağı var. Dört serçe işlemiş, dördünün gözü ayrı yöne bakıyor.
+> Annem sekiz yıldır nakışlarımı misafire gösterir. “Kızımın eli” der. Kızının eli değil. Manastırda Agafya diye bir rahibe var, tanesini dört kopeğe işliyor. (Kasnağı kaldırdı.) Kızının eli bu.
+- Şu dördüncüsü bana göz kırpıyor. | 3 | O düğüm. Göz olacaktı, düğüm oldu. (İstemeden güldü.) Kırpıyor ama, haklısın.
+- Agafya’nın işi iyi mi bari? | 2 | Fazla iyi. Bir örtüye halam ağladı. Bunu Agafya’ya anlattım, fiyatı beşe çıkardı.
+- Biraz çalışırsan sen de öğrenirsin. | -2 | Altı yıl çalıştım. Her cuma. (İğneyi kasnağa batırdı, öbür yandan parmağına çıktı.) Gördün.
+> Pazar günü teyzem geliyor, Kostroma’dan. Karşıma oturup “eli nasıl yürüyor göreyim” diyecekmiş. Annem bir haftadır seviniyor. Ben bir haftadır hangi parmağımı sarsam diye bakıyorum.
+- Hepsini saralım. “Kapıya sıkıştı” derim. | 4 | Sen yalan söyleyemezsin, kaşın oynuyor. (Elini yine de uzattı.) Ama sar. Kalınca sar. Acele etme.
+- Annene ondan önce sen söyle. | 3 | Dün denedim. “Anne” dedim. “Söyle yavrum” dedi. “Örtü güzel durmuş” dedim. (Alnını kasnağa dayadı.)
+- Bir örtü için dert edilir mi? | -1 | Bir değil, yirmi üç. Yirmi üç kere de “aferin” dedi. Onları hangi sandıkta geri vereceğim?
+~ Kasnağı ışığa çevirdi. İpliğin altındaki kömür çizgisi görünüyor, kanatlar orada başka duruyor.
+> Önce kömürle çiziyorum, kömürken uçuyorlar. Sonra iğne geliyor, hepsi yere düşüyor. Teyzem kömüre bakmaz. (Göz ucuyla sana baktı.) Sen hangisine bakıyorsun?
+- Kömüre. Şunun kanadı ıslak gibi. | 4 | (Kulağına kadar kızardı.) Yağmurdan yeni çıkmıştı. Çatının altında titriyordu. Islaklığını… nereden anladın?
+- Şu an sana. Serçeler beklesin. | 3 | (Kasnak kaydı, iğne eteğinde asılı kaldı.) İşte, ben de şaşı oldum. Beşinci serçe.
+- Teyzene şaşıları göster, güler geçer. | 1 | Gülerse kurtuldum. Gülmezse Kostroma’ya kadar her handa anlatır. Yolda altı han var.

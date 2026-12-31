@@ -1,0 +1,63 @@
+# gun | 0 | On bir mavi | 
+~ Tezgâhın üstüne bir çanak boncuk dökülmüş. Hepsi mavi. {ad} parmağının ucuyla ayırıyor, tıkır tıkır.
+> Otur. Şu iskemle değil, o yapışır, dün reçine döküldü. Bunları ayıracağız. On bir çeşit mavi var burada. Başla sen, şu yandan.
+- Ben bir çeşit görüyorum. | 3 | Bir mi? Zavallı. (Bir boncuğu burnuna kadar yaklaştırdı.) Bak bu sabahın altısı. Bu da yedisi. Görmüyor musun, yedi olmuş!
+- (İkiye ayır: koyu, açık.) | 2 | Çabuk bitirdin. İki yığın. Bunlar şimdi küs, birbirlerini tanımıyorlar. Olsun, küsleri ben barıştırırım.
+- Karışık satsan kim anlar? | -2 | Ben. (Boncukları önüne çekti, bir süre yalnız tıkırtı duyuldu.) Sen anlamazmışsın, onu anladık.
+> Her birinin adı var. Bu “çamaşır suyu.” Bu “üşümüş dudak.” Şu tombul “pazartesi.” Şuna ad bulamadım, dört gündür öyle bakıyor bana, isimsiz.
+- “Ödünç mendil” olsun. | 4 | Ödünç mendil. (Boncuğa söyledi, bekledi.) Oldu, bak, rahatladı! Şimdi geri vermezler onu, ödünç mendil hiç geri gelmez.
+- Adı {ben} olsun. | 3 | Sen mavi değilsin ki. (Sana baktı, boncuğa baktı, gene sana.) Mavi değilsin. Ne olduğunu bulunca söylerim. Uzun sürecek galiba.
+- Boncuğa ad mı konur? | -1 | İneğe konuyor. İnek bundan daha sıkıcı bir renk.
+~ Yığınlar bitti. Parmaklarınız son boncuğun üstünde buluştu, ikiniz de çekmediniz.
+> Bu on birinci. (Fısıldadı.) Elini kaldırma hemen. Gölgende başka duruyor, senin gölgen biraz kahverengi. İyi geldi ona.
+- O zaman burada dururum akşama kadar. | 4 | Akşam olunca hepsi kararır, kimse elini nerede unuttuğunu bilmez. (Kulak memesi pembeydi.) Bir tek şey dedim, renkten söz ettim.
+- Gölgem kahverengi mi? | 3 | Ceviz kabuğu, içinden. Herkesinki gridir. Sokakta arkandan gelirken fark etmiştim. Yani önümdeydin. Yol dardı.
+- Boncuk benim olsun, hatıra. | 1 | Sayılı bu, gemici alacak. Sana çatlak olanı vereyim. (Verdi.) Çatlağı güzel, işi yok, benim gibi oturur durur.
+
+# nese | 12 | Camdan sinek | 
+~ {ad} dükkânın perdesinin arkasına çömelmiş, seni kolundan çekip yanına indirdi. Avucunda bir sinek duruyor.
+> Şşt. Camdan. Kanadına bak, altı gün uğraştım, iki tanesini nefesimle kırdım. Dışarıda bir tüccar şarap içiyor. Bunun o kadehte olması lazım.
+- Ver, ben koyarım. | 4 | (Sineği avucuna bıraktı, parmaklarını tek tek kapattı üstüne.) Bacağından tutma. Bir de gülme. Sen gülünce omzun önden haber veriyor.
+- Neden bu adam? | 2 | Boncuğa “şekerleme” dedi, dişine vurdu. Hem kırmızı bir suratı var, siyah sinek kırmızıda güzel durur.
+- Koca kadınsın, ayıp değil mi? | -2 | Ayıp renksiz bir şey, bir türlü göremedim. Çömelmene gerek yok öyleyse, git ayakta dur.
+~ Tüccar kadehi kaldırdı, durdu, sineği gördü. Üfledi. Sinek kıpırdamadı. Bir daha üfledi, bıyığı şarap oldu.
+> (Ağzını senin koluna bastırdı, sesi yenine gidiyordu.) Konuşuyor onunla! “Hadi yavrum” dedi sineğe! Bak, bak, kaşık istiyor!
+- (Başını eğ, o da görünmesin.) | 3 | (Başı çenenin altında kaldı.) Kısık gül. Hayır, ben gülüyorum, sen değil. İkimizden biri tüccarın dilini bozacak.
+- Efendim, o sinek hanımefendinin! | 5 | (Gözleri kocaman oldu, sonra ayağa fırladı.) Evet! Benim! Adı Marin! Yüzme öğretiyorduk! (Tüccar kadehi öptü mü, içti mi, anlaşılmadı.)
+- Yutarsa boğulur, gidip alayım. | 1 | Yutmaz, bıyığı süzgeç. …Al hadi, doğru diyorsun. Süzgeçte bir delik var, sağda.
+> Marin kurtuldu. Tüccar beş akçeye satın almak istedi, karısının çorbası için. Satmadım. (Sineği yakana kondurdu, eliyle düzeltti.) Buranın sineği artık. Kaçarsa bana gelir, yolu biliyor.
+- Sinek konduğu yeri tatlı bulurmuş. | 4 | Camdan bu, tat almaz. (Eli yakanda bir şey daha düzeltti, düzeltecek şey yoktu.) Ben ona anlatırım nasılmış.
+- Bana bir de örümcek yap. | 3 | Örümceğin bacağı sekiz, biri hep küser. Yaparım. Kimin yatağına koyacağız? Söyleme, yüzünden okuyayım.
+- Yakamda sinekle mi gezeceğim? | 0 | Gezme, dur. Sinek durmayı sever. İki şikâyetten biri gitti, bak.
+
+# dert | 45 | Sağ kaş | 
+~ {ad} seninle hep sol yanını dönerek konuşur. Bugün önünü kestin, sağ kaşı kömürle çizilmiş, ucu da akmış.
+> Gördün. Tüh. Bir tarafım gerçek, bir tarafım kömür. Ocağın ağzı üfledi, kaşımı aldı götürdü. Yanmış kaş ne kokar, bilir misin? Tavuk. İki gün tavuk gibi gezdim.
+- Kömürü de güzel çekmişsin, şaşırmış duruyor. | 4 | Şaşkın oldu, değil mi? Bir tarafım “aa” diyor, öteki tarafım bir şey duymamış. (Kaşını oynattı, yalnız biri oynadı.) Bak!
+- Ne kadarda çıkar geri? | 1 | İki ay. Sonra ocak yine üfler. Üçüncü kaşım bu benim, sağda. Solu tek, sadık olan o.
+- Bu yüzden mi saklanıyordun, bir kaş için mi? | -2 | Bir kaş için. (Yine sol yanını döndü.) Ocakta gülmüyorlar buna. Çeşmede gülüyorlar. Sen çeşme tarafındaymışsın.
+> Çeşmede kızların yüzü süt gibi. Benimkinde nokta nokta yanık var, burnumun üstünde bir tane, çapak sıçradı. Cama hiç kızmadım. Ama geçen gün kendimi kovanın suyunda gördüm, o kadar toplamışım ki, tezgâha benzemişim.
+- Burnundakini hep yıldız sanıyordum. | 4 | O mu? (Parmağıyla buldu, durdu.) Çil dersin, pire dersin, yıldız nereden geldi aklına? …Hangi renkti sence? Yok, söyleme, akşam söylersin.
+- Yüzünü ıslak bezle sar ocakta. | 2 | Dedem sarardı, sakalı için. Beze bakınca camı göremiyorum, orası dert. Ama kaşa kadar sarsam… Deneyeyim. Bez beyaz olsun.
+- Çeşmedekiler de bir şey bilmez. | 0 | Biliyorlar. Kaşın yandığını biliyorlar. Doğru bildiler, o yüzden güldüler.
+~ Yağmur çiselemeye başladı, kömür şakağına doğru yürüdü. Eliyle durdurmaya çalıştı, alnına da bulaştı.
+> Gitti. Şimdi alnım da kaş oldu. (Cebinden bir parça kömür çıkardı, tuttu, uzattı.) Ayna yok burada. Sen çizer misin? Ama güzel çiz, “aa” demesin bu sefer.
+- (Çenesini tut, yavaşça çiz.) | 5 | (Gözünü kapatmadı, sana baktı. Kaş bitti, sen elini çekmedin, o da söylemedi.) Bitti mi? …Öteki kaşı da çiz. Var ama, çiz.
+- Çizmeyeyim. Böyle bak bana. | 4 | Böyle mi, yarım? (Yüzünü tam döndü, iki yanıyla.) Yağmur yağıyor, sayılmaz bugün. Yarın da böyle bakarsan bakarım ben de.
+- Elim titrer, bıyık olur. | 2 | Bıyık iyi! Çeşmeye bıyıkla giderim, kaşı kimse görmez! (Gülünce kömür dudağına kadar aktı, bıyık kendiliğinden oldu.)
+
+# flort | 28 | Göz rengi | f b
+~ {ad} seni pencerenin önüne oturttu, çeneni eliyle ışığa çevirdi. Dizinde bir tabla dolusu cam kırığı var.
+> Gözünün rengini arıyorum, uyuyan rengi değil, bakan rengi. Kıpırdama. Kırpma da. Kırpabilirsin, ama az.
+- Neden istiyorsun rengimi? | 2 | Lazım. (Bir cam seçti, attı.) Neye lazım olduğunu cam bitince bulacağım, önce hep renk gelir.
+- Sen de bana bakacaksın o zaman, uzun uzun. | 4 | Mecburen. İş bu. (Tabladan bir cam aldı, ters tuttuğunu görmedi.) Çok zor bir iş, evet, ışık da şey, duruyor.
+- Çabuk olur mu, işim var. | -2 | İşi olan gözün rengi gri olur. Buldum bile. (Camı tablaya attı.) Git, bu kadarı yetti.
+> (Bir camı yanağına dayadı, gözünle yan yana tuttu.) Bu değil, bu çorba. Bu da değil, sonbahar bu, senin gözünde daha yaprak düşmemiş. Bir de… dur. Değiştirdin! Az önce başkaydı!
+- Sen yaklaşınca değişti. | 5 | (Geri çekildi, baktı. Yaklaştı, baktı. Geri çekildi.) Doğru! İki renk bu, uzak ile yakın! Yakını bir daha görmem lazım. Bir daha.
+- Buluttandır, güneş girdi. | 0 | (Gökyüzüne baktı. Hiç bulut yoktu. Bir şey demedi, sana göz ucuyla güldü.) Bulut. Yazayım.
+- Çorba dediğin hangisiydi? | 2 | Mercimek, dünden kalma. Üzülme, bir köşende duruyor hâlâ, sol gözünde, dipte.
+~ Tablada iki cam kaldı. Işık çekildi, yüzünü görmek için iyice sokulması gerekti; saçından is ve ıslak kül kokusu geldi.
+> Biri bu. (Camı kaldırdı, gözüne tuttu, camın arkasından baktı.) Neredeyse. Bir nefes eksik. Hangi nefes, seninki mi benimki mi, onu bilmiyorum.
+- (Nefesini tut.) | 3 | Tuttun. (O da tuttu. Cam elinde buğulandı, demek ki tutamamış.) Üf. Ben bozdum. İyi bozdum ama.
+- İkisini karıştır, bakalım. | 4 | (Alnı alnına değdi, cam ikinizin arasında kaldı.) Böyle durursak bulurum. Bulunca söylemem, yine ararım.
+- Yarın gündüz bakarsın, karardı. | -1 | Yarın başka gözle gelirsin sen. (Camı cebine attı, burnunu çekti.) Bunu saklıyorum, adı “az kaldı.”

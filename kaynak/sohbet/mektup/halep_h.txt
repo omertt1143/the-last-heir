@@ -1,0 +1,8 @@
+sonra 2
+> Size bir baklava yazacağım. Yemeyin ama.
+> Nazlı ile mutfakta eski bir tarif bulduk, aşçının annesinden kalma. Dedik ki bunu harf harf okuyup yapalım, kimseye sormadan. Kırk kat açtık. Fıstık, yağ, tamam. Sonra “üstüne bir kâse toz” yazıyor. Şekerin tozu yanı. Yani. Meğer tuz ile toz aynı yazılıyormuş! Aynı harfler, aynı sıra! Biz tuz okuduk.
+> Paşa iki dilim yedi. “Değişik” dedi, bir testi su içti. Nazlı ile kilere kaçtık, un çuvalına yüzümüzü bastırdık gülmekten.
+> Sonra merak ettim, başka var mı diye. Var: gül ile kül. İkisi de bir yazılıyor, hangisi olduğunu okuyan bilecek. Bu kâğıdın köşesine o kelimeyi yazdım size, güzelce. Hangisi olduğunu söylemiyorum. Siz nasıl okudunuz?
+- Gül okudum. Okuyan kül oldu.|3|İkisini de mi okudunuz! Nazlı “bu adam kelimeyi bitirmiş” dedi. Köşeye yenisini yazacaktım, elim mürekkebe değil yanağıma gitti.|f+
+- Tuzlu baklavadan bana da kaldı mı?|3|Bir tepsi! Kediye verdik, bize küstü. Paşa dün “o değişikten yok mu” diye sordu, gerçekten sordu.|c+
+- Tarifi aşçıya bıraksaydınız keşke.|-1|Aşçı da okuyamıyormuş ki, meğer ezberdenmiş. Şimdi tarifi ona biz okuyoruz. Tuzu da söylüyoruz.|u+

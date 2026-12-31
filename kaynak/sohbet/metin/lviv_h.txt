@@ -1,0 +1,62 @@
+# sofra1 | 0 | Kilerin anahtarı | sofra
+~ Ortaya bir tepsi lorlu börek geldi. {ad} oturmadı, ayakta tepsiyi süzüyor. Kaşında un var.
+> Bir şey söyleyeceğim, hoş karşılanmayacak. Kilerin anahtarı bu böreklerin birinde. Hamuru ben yoğurdum. Boynumdaydı, eğildim, sonra boynumda değildi. Kırk iki börek var, yavaş yiyin lütfen.
+- Kiler kapalıysa bal likörü de içeride mi? | 3 | İçeride! (Masada kimse kıpırdamadı.) Bakın, herkes nasıl dikkatle çiğniyor şimdi. İyi söylediniz.
+- Yoklaya yoklaya yerim. | 2 | Öyle yapın. Kocamın dayısı üçünü yuttu bile, bir gözümüz de onda olsun.
+- Hamura anahtarla girilir mi hanımım? | -1 | Girilmez. Girdim. İsterseniz ekmek var, onu fırıncı yaptı, içinden yalnız ekmek çıkar.
+> Geçen güz de yüksüğüm kaybolmuştu, piskopos çorbasında buldu, uğur sanıp cebine attı. “Benim o” dedim, inanmadı, güldü. (Tabağına baktı.) Sizinki neden ötekilerden tombul?
+- Bölelim, birlikte bakalım. | 4 | (Eğildi, başlarınız neredeyse değiyordu.) Lor. Yine lor. Ama güzel kokuyorsunuz. Börek! Böreğe dedim onu.
+- Yüksük ona kalsın, sevinmiş. | 3 | Kaldı. Ben parmağımı deliyorum, o beni her gördüğünde kutsuyor. Sanırım başa baş gidiyoruz.
+- Anahtarı bulana ne var? | 2 | Teşekkür var. Az buldunuz, yüzünüzden okudum. Kiler açılırsa sucuk da olur, ama önce açılması lazım.
+~ Dişine sert bir şey değdi. Masadakiler sana döndü.
+> Buldunuz! Dişiniz sağlam mı? Güzel dişti. Yani gülerken görünüyor, oradan biliyorum. (Avucunu uzattı, çekti, yine uzattı.) Herkes bize bakıyor, ben artık konuşmayayım.
+- (Anahtarı silip avucuna bırak.) | 3 | Lorlu. Olsun. (Avucunu hemen kapatmadı.) Ilıkmış. Börekten ılık bu, börekten.
+- Size sağlam bir ip gerek. | 1 | İpim sağlam, düğümüm çürük. Bağlarken lafa dalıyorum. Şu an da dalıyorum, görüyorsunuz.
+- Bir tane daha alayım, belki yüksük de çıkar. | 4 | (Gülmekten iskemleye çöktü.) Çıkmaz, o piskoposta… Durun. Dikiş iğnem neredeydi benim? Durun, çiğnemeyin!
+
+# sofra2 | 20 | Bıldırcınlı başlık | sofra
+~ Piskoposun kız kardeşi yeni başlığını masaya gösteriyor. Tepesinde doldurulmuş bir bıldırcın var. {ad} telaşla sana eğildi.
+> Yardım edin. Birazdan “nasıl olmuş” diye bana soracak. Ben yalan söyleyince kulaklarım oynuyor, bütün Lviv bilir. Hem doğru, hem nazik bir söz bulun. Çabuk, dönüyor!
+- “Kuş çok canlı duruyor” deyin. | 4 | Kuş çok canlı duruyor! (Kadın sevindi, elini öptürdü.) Doğru da, deminden beri bana bakıyor. Siz tehlikeli birisiniz.
+- “Size çok yakışmış” deyin. | 0 | Size çok yakış… (Kulakları oynadı. Masa kulaklarına baktı.) …mak üzere. Yakışmak üzere. Of.
+- “Böylesini hiç görmedim” deyin. | 3 | Böylesini hiç görmedim! Bıldırcın da görmemiştir. (Elini ağzına kapattı.) Bu ikincisini içimden mi dedim?
+> Şunu bana öğretin. Kocam “gömleğim nasıl” dedi, “lekeli” dedim, elçilerin önünde. Siz kolay bir yalan söyleyin, ben yüzünüze bakıp nasıl yapıldığını göreyim.
+- Bu akşam size hiç bakmadım. | 4 | (Yüzünü inceledi, sonra tabağına eğildi.) Hiçbir yeriniz oynamadı. Kulak yok, kaş yok. Ama ben kızardım. Bu nasıl ders?
+- Çorba çok güzeldi. | 2 | Yanıktı! Biliyordum! Üç kişi övdü, üçüne de teşekkür ettim. Peki yanık tadı ağzınızı buruşturmadı mı?
+- Öğrenmeyin, böyle kalın. | 1 | Kolay söylüyorsunuz. Son düğünde gelin “yorgun muyum” diye sordu. Yorgundu. O gün bugündür bizi vaftize de çağırmıyorlar.
+> Deniyorum, sıkı durun. (İki eliyle kulaklarını kapattı.) Siz sıkıcı bir misafirsiniz. Ne zaman gideceğinizi de, ne zaman döneceğinizi de hiç merak etmiyorum. Oldu mu?
+- Eller neden kulakta? | 4 | İndiremem, altında düğün var. (Bir elini araladı, kulağı sahiden oynuyordu.) Gördünüz işte. Masaya söylemeyin.
+- Öyleyse sabah yola çıkarım. | 0 | Sabah mı? Sabah çok er… Yani çıkın! Ne fark eder! (Elleri indi, iki kulağı birden oynadı, sen kapıya bakıyordun.)
+- (Alınmış gibi önüne bak.) | 3 | Eyvah, inandı! Yalandı, hepsi yalandı! (Güldüğünü gördü.) Vay! Asıl usta sizmişsiniz, kulağınız bile kıpırdamadı.
+
+# gizli1 | 60 | On iki gömlek | gizli
+~ {ad} pelerininin içinden katlanmış bir kâğıt çıkardı, muma tuttu. Ağzı açık kaldı.
+> Size söyleyeceklerimi yazmıştım, burada dilim dolaşır diye. Dinleyin: on iki gömlek, dört yastık yüzü, bir masa örtüsü, şarap lekeli. (Durdu.) Bu çamaşır listesi. Öteki kâğıt çamaşırcıda!
+- Çamaşırcı okuma bilir mi? | 3 | Bilmez. Oğlu bilir, kilisede okuyor, sesi de pek gür. (Pelerinin ucunu ısırdı.) Adınız yoktu orada. Yalnız gözleriniz vardı.
+- Siz okumaya devam edin. | 4 | Altı havlu, iki çarşaf, “gelince omzuna bakma”. (Kaşları kalktı.) Karışmış bu. Geç de kalmış, çarşaftan önce bakmıştım.
+- Biraz toparlanın hanımım. | -2 | Toparlanıyorum. Sabahları toparlanıyorum, öğleye dağılıyor. (Kâğıdı katladı, nereye koyduğunu hemen unuttu.)
+> Annem hamur açarken bir türkü söylerdi. “Kapıda kar var, kardan atım var.” İkinci satırı yok! Düşürmüşüm. Kaç gündür evde bir satırla dolaşıyorum, aşçı “ya bitirin ya susun” dedi.
+- Bir daha söyleyin, belki gelir. | 4 | (Alçaktan söyledi, aynı yerde takıldı.) Söz gelmedi. El geldi. Tam burada unlu bir el ensemi tutardı. Unlu el geldi bakın.
+- İkinci satırı biz uyduralım. | 3 | “Binen üşümüş, çorbaya düşmüş.” (Kendi uydurdu, kendi güldü.) Annem duysa oklavayla kovalardı. Bu kalsın şimdilik, ötekisi bulunana kadar.
+- Bir türkü için üzülünür mü? | -1 | Yüzük de kaybettim, üzülmedim. Yüzüğün yenisi var. Bunun yerine ne alayım, kaç arşın alayım?
+~ Listeyi yeninde buldu, arkasını çevirdi. Orada da kendi yazısı varmış.
+> “Üşürse elini tut. Üşümezse bahane bul.” (Kâğıdı göğsüne yapıştırdı.) Bunu içimden okumam gerekirdi. Ama yazdım, benim yazım, bakın “b”ler devrik. İnkâr da edemem.
+- (Elini uzat.) Hiç üşümedim. | 5 | O zaman bahane… bahane… (Aramadan tuttu.) Buldum: listede yazıyor. Gömlekler sayılıyorsa bu da sayılır.
+- Donuyorum, bakın, titriyorum. | 4 | Ne kötü titriyorsunuz! (İki eliyle birden tuttu.) Ben de kötü inanıyorum. İyi denk geldik.
+- O kâğıdı yakın bence. | 0 | (Ucunu muma verdi, kararınca telaşla üfledi.) Olmaz, gömleklerin sayısı da burada. On iki. Aklınızda tutar mısınız?
+
+# gizli2 | 72 | İki sol eldiven | gizli
+~ {ad} ellerini öne uzattı. Eldivenlerin ikisi de sol tekiydi, sağ elinin başparmağı boşta sallanıyordu.
+> Bakın size nasıl geldim. Evde bir sepet eldiven var, hepsi dul. Karanlıkta giydim, yarı yolda fark ettim. Dönsem başka bir şeye dalardım, kendimi bilirim. Böyle geldim.
+- Sağ elinizi bana verin, sıkışmış. | 4 | (Eldiveni çektiniz, parmakları tek tek kurtuldu.) Beş. Tamammış. Dördü üşüyor, biri sizin bileğinize yapıştı, ben karışmıyorum.
+- Size yeni bir çift getireyim. | 2 | Getirmeyin, haftaya teke iner. Bir tek getirin. Doğrudan. Eşini hiç göstermeyin bana, alışmayayım.
+- Epey beklettiniz beni. | -1 | Beklettim. Kapıdan iki kere çıktım, ilkinde çizmem yoktu. Söyleyecek güzel özrüm vardı, o da çizmenin yanında kaldı.
+> Bir şey daha var. Sizin yanınızdan dönünce iki gün hiçbir şey kaybetmiyorum. Anahtar çivisinde, iğne iğnelikte. Hizmetçim alnıma elini koydu, “hanımım, hekim çağırayım mı” dedi. Hoşuma da gitmiyor bu, korkuyorum.
+- Bende de tersi oluyor, yolu şaşırıyorum. | 4 | Demek size geçti! Bir huyum vardı, onu da siz aldınız. İyi bakın ona. Çizme sever, tek tek.
+- Uzatın bileğinizi, ateşinize bakayım. | 3 | (Uzattı.) Atıyor mu? Demin yavaştı bu. Siz tutunca doğru saymaz, çekin elinizi. …Çekmeyin, ben yanlış sayarım.
+- O zaman daha seyrek görüşelim. | -2 | Seyrek. (Kuşağının ucunu düğümledi, çözdü.) Olur. Ben eve gider, kaybedecek bir şey bulurum. Zor olmaz.
+~ Mum bitmek üzere. Pelerinini giydi, ters giydi, çıkarıp yeniden giydi.
+> Gidiyorum. (Gitmedi.) Öpülmeyi bekler gibi duruyorum, değil mi? Yüzümde ne varsa dışarıda, kapatacak peçe de almadım. Siz bir şey yapın, ben burada dikilip kalırım yoksa.
+- (Eğil, yanağından öp.) | 5 | (Kıpırdamadı. Eldivenleri yere düştü.) Bir şey kaybettim. Ne olduğunu bilmiyorum. Burada düşürdüm, bir daha gelip bakmam lazım.
+- Yüzünüzde yazanı sesli okuyayım mı? | 4 | Okumayın, yanlışı çoktur! …“Bekler gibi” demişim. “Gibi”yi çizin oradan. O fazla olmuş.
+- Eldivenleriniz burada kalmasın. | 1 | (Birini aldı, ötekini senin kuşağına soktu.) Bu sizde kalsın. Ömrümde ilk defa bir tekin nerede olduğunu bileceğim.

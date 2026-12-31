@@ -1,0 +1,63 @@
+# gun | 0 | Yirmi iki kıta | 
+~ Bira kazanı fokurduyor. {ad} elinde kayık küreği gibi bir tahtayla karıştırıyor, bir yandan avaz avaz türkü söylüyor.
+> …ON BİR! Değirmencinin kazı kaçtı! Selam! Duramam! Bu kazan yirmi iki kıta kaynar, fazlası acı, azı su! Türküyü kaybedersem birayı kaybederim! Küreğin öbür ucundan tut!
+- (Tut.) Kaz nereye kaçtı? | 4 | On ikide papazın bahçesine, on üçte çorbaya düşüyor! Kurtuluyor, merak etme! On dokuzda belediye reisi oluyor! ÇEVİR!
+- Kum saati kullansan ya? | -1 | Babam kum saatini kazana düşürdü! O fıçıyı içen üç gün gıcırdadı! Kaz düşmez, kaz sağlamdır! Kaçıncıdaydım ben?
+- Sesinden kazan titriyor. | 2 | Titresin, topak olmaz! Geçen kış boğazım şişti, fısıltıyla kaynattım, bira da hasta oldu! Söylemiyorsun, söyle!
+> On dördü hep unutuyorum! Kaz çorbadan çıktı, sonra? Sonra bir şey giyiyor! Çabuk! Köpüğe bak, yükseliyor, köpük beklemez!
+- Aşçının önlüğünü giyiyor! | 4 | OLDU! Ölçüye de oturdu! (Küreğin üstünden sana bir omuz attı, bileğine kadar köpük sıçradı.) Bundan sonra böyle söylenecek! Eskisi neymiş, kime ne!
+- Bir kıta atla, on beşe geç. | 0 | Atlarsam bira bilir! Hah, “külahını” giyiyormuş! Külah! Sen konuşurken geldi aklıma, bak işe yaradın istemeden!
+- Kazı boş ver, yüzün buhardan parlıyor. | 3 | Ter o! Buhar değil, dürüst ter! (Koluyla sildi, kolu daha ıslaktı.) …Parlıyor mu? ON BEŞ! Kaz bana karışma!
+~ Yirmi ikinci kıta bitti, ateşi çektiniz. Tahtanın iki ucunda ikiniz de nefes nefesesiniz.
+> (İlk kepçeyi üfledi, sana uzattı.) Daha bira değil bu, tatlı su. Çocukluğu. İç de yüzüne bakayım, ben birayı dilimle değil, içenin suratıyla ölçerim!
+- (İç, suratını hiç bozma.) | 3 | Taş gibi durdu! Bakıyorum! Sol kaşın! Sol kaşın oynadı, gördüm! Beğendin! Kaş yalan söylemez, ağızdan iyidir!
+- Suratımı böyle yakından mı ölçüyorsun? | 4 | Uzaktan ölçülür mü! (Burnun dibindeydi, fark etti, çekilmedi, kepçeyi araya soktu.) Kepçe var arada! İş bu! İç!
+- Ben şarap adamıyım. | -2 | Şarap mı! Ayağıyla ezilen şey! (Kepçeyi kendi dikti.) Bitirdim, sana kalmadı. Üzümle konuş sen!
+
+# nese | 12 | Yalan testisi | 
+~ Han tıklım tıklım. {ad} masanın üstüne çıkmış, elinde kapaklı koca bir testi, öteki elinde bir çan.
+> YALAN GECESİ! En büyük yalanı atan bu testiyi bedava içer! Doğru söyleyen bulaşığa gider! Balıkçı turna balığına semer vurdum dedi, güldük geçtik! Kim var? SEN! Çık buraya!
+- Dün gece ayı söktüm, sildim, yerine taktım. | 4 | (Pencereye koştu, baktı.) PARLIYOR! Şahit bende! Bir köşesini unutmuşsun yalnız, orası hâlâ isli! Adam devam ediyor, SUSUN!
+- Ben hiç yalan söylemem. | 4 | (Hancı kızı çanı düşürdü, bütün oda masalara vurdu.) BU! Bu yılın yalanı bu! Yüzü de kıpırdamadı, bak, bak şuna!
+- Yalan yarışı mı olur, ayıptır. | -3 | Doğru söyledi! KURAL KURALDIR! (Eline ıslak bir bez tutuşturdu, alkışladılar.) Mutfak solda, otuz bardak!
+> Sıra bende! Hakem de oynar! Dinleyin: Babam dün akşam yemek yaptı, YANMADI! (Oda yıkıldı. Köşeden babası “bir kere oldu” diye bağırdı, onu da yalandan saydılar.) İkincisi var, dur!
+- İkincisi ilkini geçemez. | 2 | Geçer! (Ağzını açtı, sana baktı, kapattı.) Geçerdi. Unuttum. Demin buradaydı, şimdi sen varsın yerinde!
+- Babana bir bardak benden. | 3 | BABA! BARDAK GELDİ! Yemeğin için değil, cesaretin için! (Sana eğildi.) O şimdi yarın da pişirir, bunu sen ödersin, haberin olsun!
+- Söyle hadi, yüzüme bakarak söyle. | 4 | “Bu adamı hiç merak etmiyorum!” (Sessizlik. Sonra balıkçı testiyi alıp onun önüne koydu.) NE VAR? NE GÜLÜYORSUNUZ? Kazandım mı ben?
+~ Mumlar kısaldı. Son sarhoş da çıktı. {ad} masanın kenarında, ayakları sallanıyor, testi ikinizin arasında.
+> Bitiremedik bunu! Bak ne diyeceğim, her yudumda bir yalan daha, ama küçük, cep yalanı! Ben başlarım: Ayağım ağrımıyor! (Pabucunu çıkardı, oh çekti.)
+- Benim de gidesim var. | 5 | (Yudumu yarıda kaldı.) Yalan mıydı o? YALANDI DEĞİL Mİ! Hah! (Testiyi sana itti, parmakları da testiyle geldi.) En küçüğü, en iyisi!
+- Ayakların çok zarif. | 1 | Kürek gibi! Hem de Tuna küreği! Ama cep yalanı olarak güzeldi, cebime koydum! Sen bana bak, yavaş iç şunu!
+- Yoruldum, doğru söylüyorum. | 0 | Doğru söyledi, bulaşığa! …Yok, git yat. Kapıya kadar gelirim, ağrımayan ayağımla.
+
+# dert | 28 | Fısıltı | 
+~ Hanın arka kapısı. {ad} sus işareti yaptı, iki yanına baktı ve sokağın ucuna kadar duyulacak bir sesle konuştu.
+> SANA BİR ŞEY FISILDAYACAĞIM! (Karşıda bir pencere açıldı.) Hah işte! İşte derdim bu! Ben fısıldadım bunu! Fısıltım bu benim! Kapat pencereni Gertrud, sana değil!
+- Ne? Duyamadım. | 4 | (Göğsüne bir tane vurdu, seninkine, avucuyla.) Seni gidi! Gülme! Gülme dedim, güldürme beni, gülünce köprüden duyuluyor!
+- Gürültü değil, neşeli bir ses seninki. | 1 | Neşeli! Cenazede de neşeli! “Başınız sağ olsun” dedim, atlar kaçtı! Tabutsuz gittiler, dönüp bir daha geldiler!
+- Alçak konuş, olur biter. | -2 | Olur biter! Vay! Akıl! (Kollarını kavuşturdu, on nefes konuşmadı, onuncuda pencere merakla bir daha açıldı.)
+> Kiliseye gittim, günah çıkardım. Bölmeden çıktım, bütün sıra bana bakıyor. Biri “turta için üzülme, bizde de olur” dedi! Lisbeth de artık derdini anlatmıyor bana. “Söylerim ama önce kırlara çıkalım” diyor. Kırlara! Kışın!
+- Ben anlatırım. Bütün şehir duysun. | 4 | Ne anlatırsın? DUR! Söyleme! Önce Gertrud yatsın! (Kolundan tuttu, tuttuğu yeri bırakmayı unuttu.) Sen harbiden anlatır mısın bana?
+- Turtaya ne olmuş? | 3 | Komşunun turtasıydı! Pencerede soğuyordu! Yarısını yedim! Yarısını da kedi yedi diyecektim, ben söylemeden bütün sokak biliyordu!
+- Lisbeth de haklı biraz. | 0 | Haklı! Düğün günü saklıydı, ağzımdan kaçtı, damat bile benden duydu! Haklı işte. Haklı olması fena zaten.
+~ Seni mahzene indirdi. Fıçılar iki sıra, tavan alçak, üst kapak kapalı. Burada bağırsan yukarı yalnız bir uğultu çıkar.
+> Öğret bana! Sen nasıl yapıyorsun, o içinden konuşmayı? (Kulağını uzattı, saçından ıslak arpa kokusu geldi.) Bir şey söyle öyle. Ben tekrar edeyim. Uzun olmasın, uzun olursa coşuyorum!
+- (Kulağına, incecik:) “Turta güzeldi.” | 4 | (Omzu kulağına kaçtı.) Gıdıklıyor! “TURTA…” yok! “Turta… güzeldi.” (Çıktı! Mum bile oynamadı.) Duydun mu? DUYDUN MU! OLDU!
+- Elini boğazıma koy, titremeyi dinle. | 4 | (Koydu, avucu kocaman ve sıcaktı.) Mırıl mırıl, fıçı gibi. (Kendi sesi de indi, kendisi de şaşırdı.) Bak. Böyle oluyormuş.
+- Olmuyorsa zorlama, bağır gitsin. | 3 | (Bağırdı. On iki fıçı cevap verdi, tavandan toz indi. Yüzü açıldı.) OH! Yarın yine çalışırız! Bugün bu kadar kibarlık yeter!
+
+# flort | 45 | Fıçının içinden | f b
+~ Avluda yan yatmış, adam boyu bir fıçı. İçinden fırça sesi ve küfür geliyor. Kapağından bir pabuç dışarı bakıyor.
+> KİM O? Çizmenden tanıdım, tapa deliğinden görüyorum! Yıkıyorum bunu, dibindeki tortu taş olmuş! Gitme! Konuş benimle, burası karanlık, sıkıldım! (Delikte bir göz belirdi, kırpıldı.)
+- (Deliğe eğil.) Merhaba, göz. | 4 | MERHABA! (Fıçı gümledi, tavuklar kaçtı.) Ay, sen de tek göz oldun! Ne kocamanmış! Kirpiğin var, kirpiğin toz olmuş, dur üfleyeyim!
+- Çık da konuşalım. | 1 | Çıkamam, halim fena! Tortu saçımda, burnumda, nereyi sorarsan orada! Güzel olunca çıkarım! Yılbaşında!
+- Meşgulsün, sonra uğrarım. | -2 | (Fırça durdu.) Uğra. (Fırça iki kat hızlandı.) UĞRA! SONRA! BEN BURADAYIM ZATEN, FIÇIDA!
+> Sana bir şey diyeceğim, ama yüzümü görmeden. Göz de yok, gözü çekiyorum. (Göz çekildi. Ses fıçıda yuvarlandı, kalınlaştı.) Sen üç gündür gelmeyince kapıya baktım. Kapıyı da yağladım, gıcırtısını sen sanıyordum her sefer.
+- Bir daha söyle, bu tarafa iyi gelmedi. | 4 | GELDİ! Avluya geldi, sana mı gelmedi! (Bekledi.) …Kapıyı yağladım dedim. Üç kere. Yağ bitti. Pilicin yağını da sürdüm!
+- (Avucunu fıçının tahtasına koy.) | 5 | Ne yaptın? Orası ısındı. (İçeriden de bir avuç kondu, tam karşısına, tahta arada.) Buldum elini. İki parmak meşe var. İnce meşe bu, biliyor musun?
+- Yolum uzundu, işim vardı. | 0 | Biliyorum işin vardı! Kapı bilmiyordu! Kapıya anlatırsın onu!
+~ Çıkmaya kalktı. Omuzları geçmedi. Bir daha denedi. Fıçı seninle birlikte avluda yarım tur döndü.
+> SIKIŞTIM! Girerken geçtim! Öğlen çörek yedim, ondan! Çek! Kolumdan çek! Yavaş çek! HIZLI ÇEK! (Şlop diye çıktı, seni de devirdi, tepeden tırnağa tortu, üstünde.) …Selam.
+- Selam. Yılbaşı olmuş. | 4 | (Bir an anlamadı, sonra önlüğünü başına geçirdi, kenarından baktı.) Güzel miyim yani? Bu hâlde? KÖR müsün? …Kalkma, az daha kör dur.
+- Arpa kokuyorsun. Kalkma hemen. | 4 | Kalkmıyordum ki! (Kulağına eğildi, çalıştığı gibi, incecik.) Ben de. Kalkmayı. İstemiyorum. (Doğruldu, gururla.) FISILDADIM, DUYDUN MU!
+- Kaburgam! Kalk, kaburgam! | 2 | (Fırladı, seni de kucaklayıp dikti, orana burana baktı.) Hangisi? Bu mu? Bu? Gıdıklandın, sağlamsın! Çörekten o, ben normalde tüyüm!

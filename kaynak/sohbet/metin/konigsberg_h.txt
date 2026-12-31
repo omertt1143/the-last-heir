@@ -1,0 +1,57 @@
+# sofra1 | 0 | Saman çöpü | sofra
+~ Königsberg’de lordun sofrası. {ad} cebinden bal rengi bir taş çıkardı, tabakların arasına koydu.
+> Bu sabah kıyıdan topladım, kehribar. Fırtınadan sonra çıkar. İçinde bir sivrisinek var, bakın, bacağı bile duruyor. Kocam “en uslu misafirimiz” diyor ona.
+- Ben de uslu dururum, taşa girmeden. | 3 | Belli olur, çorba daha gelmedi. (Kepçeyi önce size uzattı, sonra usul öyle değildi, geri çekti.) Az sabır.
+- Sabah kıyı soğuk olmaz mı? | 3 | Soğuk olur, onun için kimse olmaz. Ayakkabımı elime alırım. Bunu size neden söyledim, aşçı bile bilmez.
+- Kaça satılır bu? | -1 | Danzig’de iyi satılır. Bu satılmaz, içinde ev sahibi var. Ekmek alır mıydınız?
+> Bir marifeti daha var. Yününüze sürtün, sonra şu samana tutun. Yavaşça. Acele edeni sevmez.
+- (Sürt, samana yaklaştır.) Zıpladı! | 4 | Zıplar ya! (Ellerini çırptı, sonra kucağına topladı.) Ben her sabah yapıyorum bunu. Her sabah da şaşırıyorum. Az masraflı kadınım.
+- Bir de sizin saçınıza tutayım. | 4 | (Bir tel gerçekten kalktı, taşa doğru eğildi. Eliyle bastırdı, yine kalktı.) Yün meselesi bu. Herkese yapar. Galiba.
+- Cin işidir, uzak durayım. | 0 | Cin olsa samanla uğraşmazdı. Durun siz, uzaktan da güzel görünür.
+~ Taş elden ele dolaştı, en son sana geldi. Hâlâ sıcaktı.
+> Sizde kalsın bu akşam. Avuçta tutunca çam kokar. Yarın verirsiniz, ya da öbür gün. Denizin işi bitmez, yenisini getirir.
+- Vermeye gelirim, hem kokusunu anlatırım. | 4 | Anlatın. Yalnız uzun anlatın. Benim çevremde herkes kısa anlatıyor, işleri var.
+- Sivrisineğe iyi bakarım. | 3 | Şarap vermeyin, alışık değil. (Bir an sahiden ciddi durdu, sonra gözleri kısıldı.)
+- Kaybederim diye korkarım, almayayım. | -1 | Kaybetmek kötü değildi, denize düşerse yolunu bilir. Peki, bende dursun.
+
+# sofra2 | 20 | Büyüyen yılan balığı | sofra
+~ Kocası gençliğinde tuttuğu yılan balığını anlatıyor. {ad} dudaklarıyla sessizce ona eşlik ediyor, kelimesi kelimesine.
+> (Sana doğru eğildi.) Şimdi “kolum kadardı” diyecek. İlk yıl kol kadardı. Noel’de kapı kadar oldu. Bu akşam rüzgâr güzel, kayığı geçebilir.
+- Kapıya üç akçe koyuyorum. | 3 | Ben kayığa. (Kocası iki kolunu açtı, yetmedi, uşağı da çağırdı.) Uşak eklendi! Kayık. Üç akçemi yarın alırım, yüzünüzü unutmam.
+- Siz hiç sıkılmıyor musunuz bundan? | 3 | Balık her seferinde başka yerden kaçıyor. Ben de onu bekliyorum. Bir gece bizim merdivenden kaçtı.
+- Düzeltsenize, herkes biliyor yalanı. | -3 | Yalan değil, balık büyüyor. Canlı şeyler büyür. Turşudan alın, ekşi iyi gelir.
+> Şimdi bir yer var, birinin “sonra ne oldu?” demesi gerek. Hep ben derim. Bu akşam siz söyler misiniz? Kaşığı bırakınca. …Bıraktı.
+- (Merakla sor.) Sonra ne oldu efendim? | 4 | (Kocası parladı, sandalyesini size çevirdi. {ad} masanın altından eteğini düzeltirken bileğinize dokundu.) Sağ olun. Çok iyi sordunuz.
+- Ben sizin balığınızı merak ediyorum. | 3 | Benimki küçük. Ringa. Tuzlu, sessiz. (Dudağını peçeteye sildi, silecek bir şey yoktu.) Kaçmadı ama, onu söyleyeyim.
+- Uyuyor numarası yapsam olur mu? | 0 | Başrahip yapıyor zaten, bakın, bir gözü açık. İki kişi olunca horlama karışır.
+
+# gizli1 | 60 | Çeneyi silmek | gizli
+~ {ad} oturur oturmaz atkını düzeltti, yakanı ilikledi, çenendeki kırıntıyı mendiliyle sildi. Sonra eline baktı.
+> Ah. Yaptım yine. Elim kendi kendine gidiyor. Dün de papazın burnunu silmişim, vaaz ortasında. Kimse bir şey demedi, o teşekkür etti.
+- Kırıntı kalmadı mı başka? | 4 | (Mumun ışığına çevirdi yüzünüzü, sabırla aradı.) Yok. Şurada bir tane… o sizin beninizmiş. Olsun, bakmış oldum.
+- Ben hasta değilim, bırakın. | -2 | Değilsiniz. (Mendili dörde katladı.) İyi olan insana nasıl dokunulur, elim onu biraz unutmuş.
+- Şimdi sıra bende. (Şalını ört.) | 4 | Yok, ben üşümem. (Sonra sesi kesildi, siz ucunu omzuna sokarken kımıldamadı.) …Orası açıktı, evet. Akşamdan beri.
+> Üç gündür boğazım yanıyor. Kimseye demedim. Desem hepsi “siz de hastalanırsanız” diye başlıyor, sonu gelmiyor o cümlenin. Bir kere de “yat” desinler istiyorum. Yalnız “yat”. Şikâyet de değil bu, çorbası da benden.
+- Oturun. Elmayı ben soyarım. | 4 | (Elini iki kere bıçağa uzattı, ikisinde de geri çekti.) Kabuğu kalın gidiyor. Bir şey demedim. Güzel gidiyor. Kalın.
+- Yatın. | 4 | (Bir güldü, gözü doldu sonra, sonra yine güldü.) Bu kadar kısa mıymış? Bir daha deyin. Biraz daha sert.
+- Kendinize dikkat etmelisiniz. | -1 | Etmeliyim. Yarın listeye koyayım, güvercinlerden sonra. Siz de aynı cümleyi öğrenmişsiniz.
+~ Elmanın bir dilimini ona uzattın. Almak için elini kaldırdı, sonra kaldırmaktan vazgeçti.
+> Ben herkese “ağzınızı açın” derim, günde kırk kere. Şimdi siz öyle tutunca ne yapacağımı şaşırdım. Gülünç, değil mi? Bilmediğim bir taraftayım.
+- Ağzınızı açın. | 4 | (Açtı, gözlerini kapatarak. Elma çıtırdadı.) Tatlıymış. (Çenesinden bir damla süzüldü, bekledi. Siz silene kadar kımıldamadı.)
+- Dilimi masaya koyayım, siz alın. | 0 | Koyun. (Aldı, yedi, teşekkür etti.) Kolayı böyle, elbette. Böyle herkes yapar.
+- Yarın bir elma daha getiririm. | 3 | Yarın iyi olurum ben. (Biraz öksürdü, zorla, hiç benzemedi.) Olmayabilirim de. Kırmızı olsun.
+
+# gizli2 | 72 | Kırmızı çorap | gizli
+~ {ad} gri mantosuyla gri bir sandalye gibi oturuyor. Eteğinin altında ayaklarını sakladı, belli ki bile bile.
+> Size bir suçumu göstereceğim. Gülmeyeceksiniz, kızmayacaksınız, “aa” demeyeceksiniz. Pazarda bir Hollandalı vardı. Bir çift kalmış. Sekiz gündür yatağın altında duruyor.
+- Yemin ederim, “aa” demem. | 3 | Peki. (Eteği iki parmak kaldırdı. Ateş gibi kırmızı çorap, ayak bileğinde.) …Diyecektiniz. Dudağınız “a” oldu.
+- (Bak.) Bunlar suç değil, bayram. | 4 | Bayram! (Ayağını öne uzattı, sağa çevirdi, sola çevirdi.) Yürürken kimse görmüyor. Ben biliyorum ama. Merdiveni ikişer indim.
+- Bu yaşta kırmızı biraz fazla mı? | -4 | (Etek indi, düzeltildi.) Hollandalı da öyle bakmıştı. Parasını verince geçti onunki.
+> Benden gri bekliyorlar. Hasta bakan kadın gri giyermiş, yavaş yürür, içini çekermiş. Geçen gün güldüm, avluda, köpek ördekten kaçıyordu. İki hanım başını salladı. “Nasıl gülebiliyor” dediler. Ördeği görmediler ki.
+- Ördeği baştan anlatın bana. | 4 | Boynu şöyle uzun! (Kalktı, kollarını açtı, kırmızı ayaklarıyla vak vak yürüdü.) Köpek de böyle, dana kadar! Bakın, yine güldüm.
+- Ben gri görmüyorum karşımda. | 4 | Ne görüyorsunuz? (Sordu, sonra yüzünü iki avucuna aldı.) Durun, söylemeyin. Peki, söyleyin. Kısık sesle.
+- Onlar da sizi düşünüyordur. | -2 | Düşünüyorlar, evet. Oturup düşünüyorlar. Bir gece gelip kalsalar, ben de onları düşünürdüm.
+> Bunları giyince ayağım yerinde durmuyor. Eskiden bir halka oyunumuz vardı, limanda. İki kişiyle halka olur mu? Olmaz. Çember çıkmaz ondan.
+- Olur. Verin iki elinizi. | 4 | (Döndünüz, bir çemberden çok bir yumurta çizdiniz. Başı döndü, göğsünüzde durdu.) Bir tur daha. Bu sefer yavaş. Acelemiz yok ya.
+- Biraz oturun, yorulmuşsunuz. | -1 | Oturayım. Herkes oturtuyor beni bu ara. Ayakta gelmiştim ben buraya, hem de kırmızı.
+- Çorabı yarın da giyin, gündüz. | 3 | Gündüz mü? Kocam görse “bayrak mı” der, selam verir. (Düşündü, yüzü aydınlandı.) Selam versin. Güzel selam verir.

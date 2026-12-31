@@ -1,0 +1,63 @@
+# gun | 0 | Kozanın ucu | 
+~ İpekhanenin içi buhar. On dokuz kadın kazan başında. {ad} eline bir çalı süpürgesi tutuşturdu, el kadar.
+> Bununla suyu döveceksin, usulca. Kozaların ucu süpürgeye takılır, ucu bulan çeker. Biz buna “ucunu bulmak” deriz. Üç Marie iddiaya girdi, bulamazmışsın. Ben senden yana koydum, bir haşlanmış yumurta. Mahcup etme beni.
+- Yumurtanı kaybettirmem. (Suyu döv.) | 4 | Yavaş, çorba karıştırmıyorsun! Hah, takıldı! Marie! Büyük Marie! Yumurtaları getir, üçünü de!
+- Neden bana güvendin? | 3 | Güvenmedim, acıdım. Üçü de karşıya koyunca birinin bu yana koyması lazımdı. Hak meselesi.
+- Bu kokuya nasıl dayanıyorsunuz? | -2 | Hangi kokuya? (On dokuz kadın aynı anda kendi kolunu kokladı.) …Sağ ol. Şimdi hepimiz düşüneceğiz akşama kadar.
+> Şimdi ucu bana ver. Bırakma, uzat. Gözle görünmez, parmakla bilinir. (Parmaklarını seninkilerin üstünden yürüttü, ipliği aradı.) Nerede bu? Bu iplik mi, senin parmağın mı?
+- Parmağım. İplik çoktan düştü. | 5 | Düştü mü? (Elini çekmesi gerekirdi, çekmedi.) Bir daha arayalım öyleyse. Kızlar, siz işinize bakın! Hepiniz! Aynı anda!
+- İplik. Sağlam tuttum. | 3 | Bakalım. (Çekti, incecik bir parıltı kazandan makaraya kadar gerildi.) Elin iş biliyor. Bunu öğle molasında epeyce konuşurlar.
+- Ben göremiyorum, sen al. | 0 | Kimse göremiyor canım, biz görüyor muyuz sanıyorsun? Sekiz yıldır görünmeyen bir şey çekiyoruz.
+~ Makaralar dönmeye başladı. Kadınlardan biri bir türkü tutturdu, ötekiler katıldı. {ad} dudağını ısırıyor.
+> Sözlerine kulak verme. Yani… makine ritmi tutsun diye söyleriz. Bu kıta “kapıdan bir yakışıklı girdi” diye başlıyor. Eskiden “kapıdan bir keçi girdi”ydi. Bu sabah değişmiş.
+- Keçiyken daha güzeldi. | 3 | (Kahkahadan makarayı kaçırdı.) Kızlar, keçiyi geri istiyor! Geri koyun! Hayır, ikisi birden girsin kapıdan!
+- İkinci kıtada ne oluyor? | 4 | Sözcü kızarıyor. Kafiyesi tutmuyor ama ısrar ediyorlar. (Yüzünü buhara soktu.) Buhardan o, buhardan.
+- Beni şarkıya malzeme etmeyin. | -1 | Biz neyi görsek şarkı ederiz, geçen ay fırıncının siğilini söyledik. Sen siğilden iyi durumdasın.
+
+# nese | 12 | Pembe gömlekler | 
+~ Saône kıyısı, çamaşır günü. {ad} dizlerine kadar suda, bir gömleği sıkıyor. Gömlek pembe.
+> Gülme. Bak, gülme dedim. Bunlar Doublet’in gömlekleri, on tane, bembeyazdı. İçine Louise’in kırmızı çorabı düşmüş. Düşmüş diyoruz. Biz kararı oyladık, on sekize bir “düşmüş” çıktı.
+- Karşı oyu kim verdi? | 4 | Ben. Çorap benim çünkü, Louise’in üstüne yıkmışlar, içime sinmedi. Neyse, artık çorap da pembe.
+- Hâkime ben de “düştü” derim. | 3 | Tanık sayısı yirmi oldu! Bir de keman bulsak düğün olur… yani, kalabalık olur. Kalabalık diyecektim.
+- Adama yazık, parasını ödeyin. | -2 | Öderiz tabii, kesiyor zaten. Pembe gömlek de onda kalır. Biz kapıda duralım da nasıl giydiğini görelim, onu da kessin.
+~ Kıyıdaki kadınlar bir gömleği sopaya geçirip yürüttü. {ad} çenesini yukarı kaldırdı, göbeğini çıkardı.
+> (Sesini kalınlaştırdı.) “Hanımlar, ben sizin babanız sayılırım.” Bastonunu böyle tutar, kediden kaçarken de böyle. Kediden kaçışını yapayım mı? Suyun içinde yapmadım hiç, dur, eteğimi tut.
+- (Eteğini tut, göz ucuyla ona bak.) | 4 | (Taklidin ortasında yakaladı.) Doublet’e bakacaksın, Doublet’e! Bana değil! …Kediyi unuttum. Neredeydim?
+- Kedi ben olayım. Miyav. | 4 | (Bastonu düşürdü, suya oturdu.) Bu kadar kötü bir kedi görmedim! Kızlar, bunu alıyoruz! Oylamaya lüzum yok!
+- Dikkat, biri patrona söyler. | 0 | Kim söyleyecek? Söyleyenin çorabı da kırmızı olur. Biz böyle şeyleri aramızda kurutuyoruz.
+> Islandım. Çok fena ıslandım. (Yanına tırmandı, saçından sular akıyor, ayaklarını senin botlarının yanına uzattı.) Kocam “sen çocuk musun” derdi buna. Değilim. Gülmek için çorap boyayan koca bir kadınım.
+- (Pelerinini omzuna at.) Koca kadın üşümesin. | 4 | Hepsi görüyor. (Pelerini çenesine kadar çekti.) Görsünler. Kokusu sinerse geri vermem, usulümüz böyle.
+- Bir gömlek de bana boyasana. | 3 | Sana mor yakışır. Mor pahalı ama. Şarapla deneriz, artanını da içeriz. Artmazsa da gömleği beyaz giyersin.
+- Çorapların teki nerede kaldı? | 1 | Rhône’a doğru gidiyor. Marsilya’da bir balıkçı tutar, karısına anlatana kadar akşamı eder.
+
+# dert | 45 | Kurdele oylaması | 
+~ Tuhafiyecinin tezgâhı. {ad} bir saattir iki kurdeleye bakıyor. Biri kahverengi, biri nar kırmızısı.
+> Tek kurdele alacağım, tek! Kızlara sordum, on dokuzumuz oyladık. Kahverengi çıktı. Kir göstermezmiş, yasa da uyarmış, iki eteğe birden gidermiş. Haklılar. Yarım mola buradayım, hâlâ almadım.
+- Sen hangisine oy verdin? | 4 | Kahverengiye. Herkes elini kaldırınca benimki de kalktı. El alışmış. Yolda baktım, kendi elime kızmışım.
+- Kırmızıyı al, sana yakışır. | 1 | Bak, yirminci oy da geldi! Hepinizin bir fikri var benim saçım hakkında. Bir benimki eksik.
+- Alt tarafı kurdele. | -2 | Evet. Üç denier. Alt tarafı. (Kahverengiyi eline aldı, geri koydu.) Tezgâhtar da senin gibi bakıyor, ikinize ayıp oldu.
+> Pazarlığa girsem patronu terletirim. On dokuz kişinin ne istediğini uykumda sayarım. Ama kendim çorbaya tuz atarken Louise’e bakıyorum. Louise yanımda yok, evdeyim, yine bakıyorum. Tuzsuz içiyorum sonra.
+- Gözünü yum, elini uzat. | 4 | (Yumdu. Eli kahverenginin üstünden geçti, durmadı.) Bu. Bunun kumaşı daha… yok, kumaşına falan bakmadım. Bunu istedim.
+- Ben arkamı dönüyorum. Sen seç. | 5 | Dönme. Yok, dön. (Arkandan bozuk para sesi geldi.) Döndüm say. Aldım! Kimseye sormadan aldım, kulaklarım yanıyor!
+- Hep başkasını düşünmek iyi bir huy. | 0 | İyi huy, tamam. Tuzsuz çorbanın da faydası varmış. Eczacı öyle diyor, kendisi içmiyor.
+~ Kapıdan çıktınız. Nar kırmızısı kurdele avucunda, yumruğunu açıp açıp bakıyor.
+> Yarın on sekiz kadın “oylamada böyle çıkmamıştı” diyecek. Ne diyeceğim ben? Sözcüyüm ya, herkesin yerine cümle kurarım. Bir bunun cümlesi yok.
+- “Canım istedi” de. | 4 | Canım istedi. (Sesini denedi.) Canım istedi! Fırıncı baktı. Baksın, onun da canı istesin bir şey.
+- (Kurdeleyi saçına bağla.) | 4 | Sıkı bağla, cesaretim oradan kaçmasın. (Düğüm bitti, parmakların ensesinde kaldı.) Düğümü yavaş kontrol et. Yavaş.
+- Kahverengiyi de al, kavga çıkmasın. | -3 | İkisini üst üste takayım, kırmızı altta kalsın, öyle mi? On yıldır öyle takıyorum zaten.
+
+# flort | 28 | Talepler | f b
+~ {ad} kapıda önünü kesti. Elinde katlanmış bir kâğıt, arkasındaki pencerede bir sürü baş.
+> Mesleğim gereği geldim, şahsi bir şey yok. Bir toplantı yaptık, konu sendin. Talepler var, okuyorum. Madde bir: haftada bir gelmek az bulunmuştur, iki istenir. Üç Marie üç dedi, ortasını bulduk.
+- Üçe razıyım. | 4 | İlk teklifte razı olunmaz! Bana pazarlığı mahvettin. (Kâğıda bir şey yazdı, kalemi kırıldı.) Üç. Üç yazdım.
+- Karşılığında ne veriyorsunuz? | 3 | İşte adam gibi pazarlık! Çorba, bir tabure, pencere kenarı. Taburenin ayağı kısa, yana kayarsın. Yanda ben oturuyorum.
+- Bunu on dokuz kişi mi konuştu? | -1 | Konuştu. Bıyığını da konuştu. Orada bir uzlaşma çıkmadı, gelecek toplantıya kaldı.
+> Madde iki: sözcüye bakarken lafın yarısını duymuyormuşsun, şikâyet var. Bakmak serbest kalsın, ama dinleyerek bakılsın. (Gözünü kâğıttan kaldırdı, sen bakıyordun.) Gördünüz mü kızlar! Şu an! Suçüstü!
+- Ne dedin? Duymadım. | 4 | (Pencereden bir çığlık koptu, on sekiz kişilik.) Kesin sesinizi! …Ağzımı okuyordun demek. Ağzım ne diyormuş?
+- Dinledim. Her kelimesini say istersen. | 3 | Say. Yok, sayma, inandım. İtiraz geri alındı. Gözler… gözler yerinde kalabilir, onlara şikâyet yok.
+- O şikâyeti yazan sen misin? | 2 | El yazısı benim, evet, kâtip de benim. İmza çok ama, bak, on dokuz çarpı. Birinde vişne lekesi var, o değilim.
+~ {ad} kâğıdın altını kıvırdı, pencereden görünmesin diye sırtını döndü.
+> Madde üç var. Oylanmadı. Kızların haberi yok, dün gece mutfakta ekledim. Okumayacağım, boğazım kurudu. Al, sen oku. İçinden oku.
+- (Oku. “Bir öpücük. Yanaktan, şimdilik.”) | 5 | (Yanağını çevirdi, gözünü yumdu, sonra pencereyi eliyle perdeledi.) Çabuk! …O kadar da çabuk değil. Geri aldım, uzun uzun.
+- Yüksek sesle okuyayım mı? | 2 | Okursan seni Saône’a atarım! Sözcü olarak değil, kendim atarım! Ver o kâğıdı! Yok, sende kalsın. Katla.
+- Bu maddeyi de oylayın bence. | -2 | Oylayalım. On dokuz el, bir yanak. Kâğıdı ver, yanlış kişiye getirmişim talebi.

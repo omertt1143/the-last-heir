@@ -1,0 +1,8 @@
+sonra 2
+> Kavunlar oldu. Bu yıl öyle tatlı ki bıçağı görünce kendi yarılıyor. Dün kadınlarla tepeye çıktık, çekirdek tükürme yarışı yaptık. Ağzımı bozmadan söyleyeyim, birinciyim. On bir adım. Kaynanam ikinci oldu, rüzgârı bahane ediyor.
+> Yaşlı devemiz Gümüş yarış bitince ödül kavununu yedi. Kabuğuyla. Sonra dönüp yarışa katıldı, on dört adım. Birinciliğim böyle gitti, bir deveye.
+> Zarfın dibinde üç çekirdek bulacaksınız. Yıkadım. Yani birini yıkadım. Hangisi olduğunu söylemem, düşünün durun.
+> Size bir kavun ayırdım, kuyuda soğuyor. Bıçakla değil elle yenir bizde, suyu bileklere akar. Karşınıza oturup seyredeceğim, şimdiden söylüyorum ki uzun yenli giymeyin.
+- Yıkanmamış olanı buldum, onu cebimde taşıyorum.|4|Cebinizde demek. Nereden bildiniz yıkanmadığını, onu hiç sormuyorum. Kavunu kuyuda iki kere yokladım bugün, bekliyor. Ben de biraz.|f+
+- Gümüş’ü tebrik edin, yarış yarıştır. Sırtınız nasıl?|3|Ettim, kulağını salladı. Sırtım da iyi. Sorunca daha iyi oldu, tuhaf. Koca obada kavun sayan çok, sırt sayan az.|c+
+- Lordun hanımı çekirdek tükürür mü hiç?|-2|Tükürür, on bir adım. Sizin kavunu komşuya verdim. O tükürürken bakmıyordu, seviyordu.|u+

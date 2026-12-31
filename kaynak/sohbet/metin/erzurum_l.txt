@@ -1,0 +1,63 @@
+# gun | 0 | Pazartesi sırası | 
+~ Odanın kapısından merdivene kadar asker dizilmiş. {ad} masada, hokkası koltuk altında, kürkten bir burnu görünüyor.
+> Sıraya gir. Şaka. Girme, sıra yarın biter. Şuraya otur, kâğıtların üstüne kum serp. Kum yoksa kar serp, o da kurutmuyor ama hoş duruyor.
+- Hokka niye koltuğunun altında? | 3 | Yumurta sanıyorum onu. Yirmi gün oldu, çıkmadı. Çıkarsa mavi civciv olacak.
+- (Kumu serp, sıradakini çağır.) | 4 | Sesin de var senin. Kâtibi çağırdım mı fare sanıyorlar. Kal, sana aylık bağlarım: ayda bir bardak sıcak su.
+- Paşa kızı bununla mı uğraşır? | -1 | Kasımdan nisana kadar gergef işledim bir kere. Kırk iki tavşan çıktı. Askerler yine okuma bilmiyordu.
+> Bak bu fena. Karısına yazdırıyor. “Seni çorba gibi seviyorum” dedi. Sıcak mı, bol mu diye sordum. “Var ya da yok” dedi. Bunu nasıl yazayım?
+- Aynen yaz. Kadın anlar. | 4 | Yazdım. Asker baktı, okuyamıyor, yine de başını salladı. Demek harflerin yüzü doğru olmuş.
+- “Sensiz karnım aç” de. | 4 | (Kalemi durdu.) Sen kaç kişiye yazdın böyle? Sorgu değil. Kayıt için. Mürekkep donmadan söyle.
+- Biraz süsle, gül falan koy. | 0 | Gül koydum geçen sefer birine. Karısı “kim bu Gül” diye cevap yazdı. O günden beri çiçek yok.
+~ Sıra bitti. {ad} parmaklarını açamıyor, kalem donmuş gibi elinde duruyor. Sana uzattı, kalemle birlikte.
+> Alsana şunu. Ben bıraktım, parmaklar haber almadı. Her pazartesi olur. Bir keresinde kalemle uyudum, sabah yastıkta “iyiyiz” yazıyordu.
+- (Parmaklarını tek tek aç.) | 4 | Bir. İki. (Üçüncüde sustu, saymayı sana bıraktı.) Yavaş. Acımıyor. Onun için demedim yavaş diye.
+- Sobaya yaklaş, çözülür. | 2 | Yaklaştım geçen hafta, kürkün tüyü tutuştu. Askerler alkışladı. Isınan olmuş çünkü.
+- Bir de bana yaz, elin açılmışken kapanmasın. | 3 | Sen okuma biliyorsun, sana ağızdan söylerim. Pazartesi dolu ama. Salı bomboş, haberin olsun.
+
+# nese | 12 | Donmuş bölük | 
+~ Avluda sabah karanlığında on dört don ve gömlek ayakta duruyor. İçlerinde kimse yok. {ad} sonuncunun kolunu selama kaldırıyor.
+> Çamaşır ipte donmuş, baktım dimdik. Ziyan olmasın dedim. Bölüğü topladım. Şu öndeki çavuş, göbeği var, içine kar doldurdum. Tut şunu, rüzgâr firar ettiriyor.
+- (Gömleğe selam ver.) Rahat, asker! | 4 | Rahat duramaz, donuk. (Güldü, buharı yüzüne çarptı.) Ama selamını aldı. Bölüğün senden başka dostu yok, bilesin.
+- Niye yapıyorsun bunu? | 1 | Şubat diye. Şubatta ya bunu yaparsın ya duvarla kavga edersin. Duvarla geçen yıl ettim, o kazandı.
+- Askerler donsuz mu kaldı? | 3 | Yatakta bekliyorlar, yorganla. Teftiş var dedim. Kıpırdamazlar. Bu kalede ilk defa herkes yerinde.
+> Geliyor! Babam! Direğin arkasına! (Seni yakandan tutup çekti, direk bir kişilikti.) Nefes alma. Buhar çıkıyor, görür. Kürkün içine nefes al. Benimkine. Olur.
+- (Kürküne sokul, nefesini tut.) | 5 | (Kulağına fısıldadı.) Omzun titriyor. Gülme sakın. Ben gülersem ikimiz de sürgünüz. Buradan nereye sürülür, onu bilmiyorum.
+- Paşa bizi böyle görürse? | 2 | Seni don sanır. Dimdik dur. Bir kolunu kaldır. …Oldu. En yakışıklı donum sensin.
+- Ben çıkıp söyleyeyim, ayıp olmasın. | -3 | Çıkma! (Çıkmadın ama bir an bakıştınız.) Seni Bursa’ya yazacağım, ılık adamsın sen.
+~ Paşa karanlıkta bölüğün önünde durdu, “hazır mısınız” dedi. Ses çıkmadı. Bir daha dedi. Sonra çavuşun göbeğini yokladı.
+> (Fısıldadı.) Bak, dudağı oynadı. Oynadı! Bunun adı bu kalede kahkahadır. (Paşa göbeğe selam verip yürüdü.) Üç yıldır uğraşıyorum bu dudakla.
+- Bir dahakine süvari yapalım. | 4 | At nereden bulacağız? …Çarşaf! Çarşaftan at! (İki koluna yapıştı.) Sen gitme bir yere. Kar yağsın, dört at çıkar.
+- Baban seni seviyor. | 3 | Seviyor. Donlara verdiği selamı bana da verir bazen. (Çavuşun göbeğini düzeltti.) Hadi, bölüğü katlayalım. Katlanırsa.
+- Üşüdüm, içeri girelim. | 0 | Gir. Ben bölüğü dağıtıp gelirim, askeri açıkta bırakmam. Çorbaya geç kalma, o da donuyor.
+
+# flort | 28 | Kime yazıyoruz | f b
+~ Salı günü. Sıra yok, kapı kapalı. {ad} temiz bir kâğıt koydu, karşısındaki tabureyi ayağıyla sana itti.
+> Buyur asker. Yazı bilenler de oturabilir, bugün indirim var. Aşk mektubu yazıyorum. Sen söyle, ben yazayım. İlk soru: kime?
+- Bir kadına. Burnu kürkten çıkmış. | 4 | (Kürkü burnunun üstüne çekti.) “Burnu… kürkten…” Tarif yetmez. Bu kalede kürkten çıkan çok burun var. Devam et.
+- Adını sonra söylerim. | 3 | Boşluk bırakıyorum. (Bıraktığı boşluk tam kendi adı kadardı, ölçtün.) Hepsi böyle der. Sonra adı kendiliğinden düşer.
+- Yazdıracak kimsem yok benim. | -1 | Yok. Peki. Tabure boş kalmasın diye oturdun o zaman. (Kaleme üfledi.) Bari teyzene bir selam yazalım.
+> Devam. Gözü zeytin, kaşı hilal, onlar hazır. Bana bir şey söyle ki dokuz asker daha söylememiş olsun. Zor, biliyorum. Ben de bulamıyorum.
+- Gülünce önce buharı görünüyor. | 5 | (Yazdı. Durdu. Güldü, buharı çıktı, eliyle dağıtmaya kalktı.) Bunu yazmadım. Yazdım. Yanına ne koyayım, nokta mı?
+- Bütün kaleyi giydiriyor, donlarını bile. | 3 | Mektuba don girdi. Seni tebrik ederim, dokuz asker cesaret edememişti. Altını çiziyorum.
+- “Çok güzelsin” yeter. | 0 | Yeter. Yirmi altı kişiye yetti bu hafta. (Yazdı, el alışkanlığıyla, bakmadan.) Yirmi yedi.
+~ Mürekkep donmaya başlamıştı. Hokkayı iki avucuna alıp üfledi, sen de üfledin. Alınlarınız hokkanın üstünde buluştu.
+> Sonunu ben ezbere yazarım: “Baki selam.” Bu sefer yazmayacağım onu. Kâğıdı koynuma koyuyorum, kurusun. Posta nisanda. Nisana kadar bende kalır, açıp okursam sen görmedin.
+- Yanlışı varsa her salı düzeltelim. | 4 | Çok yanlışı var. Baştan aşağı. (Kürkün altını yokladı, kâğıt hışırdadı.) Bir satır bir salı. Nisan yetmez, uyarayım.
+- Adı boş kaldı. Şimdi söyleyeyim mi? | 4 | Söyleme. (Kalemi aldı, boşluğa sana yazdırdı, elinin üstünden tutarak.) Bak, donmadı. Demek adı sıcakmış.
+- Bitti mi? Borcum ne kadar? | -2 | İki odun. (Tabureyi ayağıyla geri çekti.) Askere bir odun, alay edene iki.
+
+# dert | 45 | Kartopu | 
+~ Aşağıda askerler kartopu oynuyor, bağırış avluyu tutmuş. {ad} surun üstünde, avucunda sıkılmış bir kar, atmıyor.
+> Üç kıştır buradayım. Kâtibe attılar, imama attılar, bir kere yanlışlıkla topa attılar. Bana atan yok. Ben geçerken dururlar. Kar havada durur neredeyse.
+- Paşa kızısın, korkuyorlardır. | 1 | Neden korkuyorlar? Babam kartopunu asacak değil ya. İp de donuk hem.
+- Sen at o zaman ilk topu. | 3 | Attım. Geçen kış. Çavuşun kulağına. Döndü, eğildi, “sağ olun” dedi. Kulağından kar akıyordu adamın.
+- (Yerden kar al, sıkmaya başla.) | 5 | Ne yapıyorsun? (Bir adım geri gitti, gözü elinde.) Yapmazsın. Yapamazsın. …Yapsana.
+> Mektuplarını biliyorum, analarının adını biliyorum, kimin ayağı kokuyor onu bile. Sofraya oturunca “buyurun hanımım” deyip bana kaşığın en temizini veriyorlar. Kirlisini istiyorum. Kirli kaşık derdi.
+- Saçma. Al benimkini, yalanmış. | 4 | (Kaşığı kuşağından çıkardığını görünce dayanamadı.) Sen kaşıkla mı geziyorsun? Ver. Vermezsen paşa kızı olurum.
+- Saygıdandır, kıymetini bil. | -2 | Biliyorum. Rafa koydum, kıymetli şeyler rafta durur. (Avucundaki kar buza dönmüştü.)
+- Onlar da senden utanıyordur. | 3 | Bütün sevda laflarını ben yazdım tabii. Benim yüzüme bakınca kendi çorbasını hatırlıyor adam. Bunu düşünmemiştim.
+~ Aşağıdan bir top yükseldi, yolunu şaşırdı, tam {ad} alnında patladı. Avluda üç yüz kişi sustu. Bir miğfer düştü.
+> (Kar kirpiklerinden akıyordu. Uzun bir an kıpırdamadı. Sonra surun kenarına çıktı, bağırdı.) KİM ATTI! …Çok güzel attı! Bir daha!
+- (Yanına çömel, ona top sık.) | 4 | Sık! Yuvarlak yap, bu ne, köfte mi! (Üçünü birden attı, omzu omzuna çarpa çarpa.) Sağdan geliyorlar! Yaşasın, bana geliyorlar!
+- (Aşağıdakilere katıl, ona at.) | 4 | Hain! (Topun yakasından içeri girdi, çığlığı dağdan döndü.) Bunu yazacağım! Hem de büyük harfle! Gel buraya, yaklaş, yakından atacağım!
+- Bir yerin acıdı mı? İn oradan. | 0 | Acıdı. Çok güzel acıdı. İnmem. Sen in istersen, hedef daralıyor burada.

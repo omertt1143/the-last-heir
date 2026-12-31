@@ -1,0 +1,65 @@
+# gun | 0 | Kuyunun boyu | 
+~ Kalenin avlusunda {ad} kuyunun ağzına eğilmiş. Belinde cetvel, elinde düğümlü ip, dişinin arasında tebeşir.
+> (Tebeşiri ağzından aldı.) İpin ucunu tutun lütfen. Aşçı bu kuyuya elli kulaç diyor, nalbant otuz. İkisi de eğilip bakmış, öyle söylüyor. Bakınca burnunuz görünür, dip görünmez.
+- Tuttum. Bu düğümler ne için? | 3 | Her kulaçta bir tane. On birincisi biraz şişman, onu bağlarken hapşırdım. Hesaba kattım.
+- Kırk deyin, ikisi de sevinir. | -2 | Kırk demekle kırk olmuyor. (İpi elinden biraz geri aldı.) Siz çarşıda da böyle mi alışveriş yaparsınız?
+- Kovayı sarkıtsanız yetmez mi? | 1 | Kova yüzer, ip gevşer, yanlış çıkar. Taş bağladım. Üç funt. Elbette tarttım.
+~ İp on dokuzuncu düğümde bitti, taş hâlâ boşlukta. {ad} ipe baktı, kendi bileğini tuttu, yüzünü buruşturdu.
+> İp yetmedi. Çan ipi var ama onu geçen yıl kestim, çana yaklaşmam yasak. Taş atıp sayacağız. Saymak için düzgün atan bir nabız lazım, benimki bugün güvenilir değil. Kolunuzu verin.
+- (Kolunu uzat.) Buyurun. Hep düzgün atar. | 4 | (İki parmağını bileğine koydu, dudakları kıpırdadı.) Hep düzgün dediniz. Bu yokuş çıkıyor. Siz ise ayakta duruyorsunuz.
+- Sizinki niye güvenilir değil? | 4 | Öğleden beri bozuk. Siz de öğlen geldiniz. Bunlar iki ayrı bilgi. Aralarına henüz çizgi çekmedim.
+- Horozla saysak? | 2 | Mutfağın horozunu denedim. Bir ötüyor, sonra ikindiye kadar düşünüyor.
+~ Taş gitti, aşağıdan bir “cup” geldi. {ad} parmaklarını bileğinden çekmedi.
+> Dört vuruş. Belki beş. Taş düşerken bana baktınız, bir vuruş araya sıkıştı. Bu ölçü geçmez. Bir daha atacağız. Bu sefer bana bakmadan, duvara bakın, duvar güzeldir.
+- (Gözlerini kapat.) Oldu mu? | 4 | Kapalı. Atıyorum. (Cup.) Altı! Daha kötü oldu! Demek bakmakla ilgisi yokmuş. Bunu yazmam gerek, tebeşirim nerede?
+- Avluda kaç taş var? | 4 | On bir. Yavaş atarsak akşamı buluruz. Ben çok yavaş atarım.
+- Aşçı haklı deyin, kapansın. | -2 | Haklı değil ki. (Bileğini bıraktı, parmaklarını eteğine sildi.) Siz gidin, ben mutfağın horozuyla devam ederim.
+
+# nese | 12 | Eğri gölge | 
+~ Avlu duvarında eski bir güneş saati. {ad} altında dikiliyor, yüzü bir şey saklayacak kadar ciddi.
+> Gölgeye bakın. Öğle olmuş, değil mi? Olmadı. Ama birazdan çan çalacak, altmış asker çorbaya koşacak. (Demir çubuğu çenesiyle gösterdi, sesini kıstı.) Eğri. Ben eğdim. Bağırmayın.
+- Kaç derece eğdiniz? | 4 | İki buçuk! (Kollarına yapıştı sevinçten.) Üç olsa babam anlar. İki olsa çorba yetişmez. Tam ortası, bir hafta uğraştım!
+- Siz bu eğriye nasıl dayanıyorsunuz? | 3 | Dayanamıyorum. Sabahları önünden gözüm kapalı geçiyorum. Salı günü çeşmeye çarptım.
+- Komutanın bunu bilmesi gerekmez mi? | -2 | Gidip söyleyin. Yolunuz altmış aç askerin önünden geçiyor, ona göre yürüyün.
+> Sebebi lahana. Aşçı erken pişirir, çan geç çalardı, lahana kaynadıkça kaynardı. Koku yirmi sekiz basamak çıkıp benim kapımda dururdu. Şimdi çan erken, lahana diri. Bütün kale memnun, niye memnun bilmiyor.
+- Mevsim dönünce gölge şaşmaz mı? | 4 | Şaşar. Merdivenle çıkıp yeniden eğiyorum, gece, terlikle. Nöbetçi beni uykuda geziyor sanıyor, elimden tutup odama götürdü bir kere.
+- Hiç kimse anlamadı mı? | 3 | Papaz öğle duasına geç kalıyorum sanmış, kendine iki gün oruç yazmış. Kapısına turta bıraktım. Büyük turta.
+- Odanızı değiştirseydiniz. | 1 | Masam kapıdan çıkmıyor. İçeride çakmıştım. Evet, kapıyı ölçmeden. Bunu dışarıda anlatırsanız inkâr ederim.
+~ Çan çaldı. Askerler kaşıklarıyla koştu, en önde göbekli bir çavuş vardı.
+> Çavuş Brandt’a bakın! Bu kapıya on yedi adımda varırdı, şimdi on dörtte! Karnı önden gidiyor, kendisi sonra! (Omuzları sarsıldı, yüzünü omzuna gömdü.) Gülmüyorum. Toz kaçtı.
+- Omzumda kalın, toz geçene kadar. | 4 | İnatçı bir toz bu. (Altmış askerin altmışı da geçti, avlu boşaldı, başını kaldırmadı.) Az daha var.
+- Gülünce burnunuz sola kayıyor. | 4 | (Burnunu yakaladı.) Ne kadar? Hayır, söylemeyin! Akşam aynanın önünde gülerim, kendim bakarım. Neye güleceğim peki? Siz de gelin.
+- Görecekler, toparlanın. | -1 | Toparlandım. (Yüzü bir anda dümdüz oldu.) Omzunuz da sertmiş zaten, kemik.
+
+# flort | 28 | Bir cetvel boyu | f b
+~ {ad} seni burcun altındaki çizim odasına aldı. Kapı aralık, masada baştan başa uzanan bir cetvel var.
+> Dadım Ottilie şart koştu: erkek misafirle aramda bir cetvel boyu olacak. Hangi cetvel diye sormadım, en uzununu aldım. Şu ucunu göğsünüze dayayın, öteki ucu bende. Tamam. Edepliyiz.
+- (Ucunu göğsüne daya.) Biraz uzun değil mi? | 4 | Uzun. Tahta esnemiyor da. Denedim. Sizden önce sandalyeyle denedim, sandalye daha az konuşuyordu.
+- Dadınız nerede? | 2 | Kapının ardında, çorap örüyor. Şişlerini duyuyor musunuz? Tıkır tıkır. Durursa bir şey duymuş demektir, hemen havadan konuşuruz.
+- Ben pencerede durayım, daha uygun. | -1 | Orası üç cetvel eder. (Tahtanın ucu boşta kaldı.) Çok uygun, evet. Sesinizi de duyamıyorum artık, buraya geri gelin.
+~ Cetvelin iki ucunda duruyorsunuz. {ad} tahtanın ortasındaki pirinç çiviyle oynuyor.
+> Bir kusurunu söylemem lazım. Bu cetvel katlanıyor. (Tık. Tahta ortadan büküldü, bir adım yaklaştı.) Menteşe. Taşıması kolay olsun diye. Ottilie boyunu bilir, menteşesini bilmez.
+- Ne zaman taktınız o menteşeyi? | 5 | Dün gece. (Kızardı, boynuna kadar.) Taşımak için dedim ya. Masadan buraya kadar. Taşıyorum işte.
+- Cetvel aynı cetvel, şart bozulmadı. | 4 | Bozulmadı! Ottilie’ye tam bu sözlerle söyleyeceğim. Yüzünüz de böyle masum dursun, yanımda getireceğim sizi.
+- Başka yeri de katlanıyor mu? | 3 | İki yeri daha. Acele etmeyin, menteşeler yeni, gıcırdar. Gıcırtı olunca öksürün, kalın öksürün.
+~ Tık. Tık. Cetvelden geriye bir karış kaldı. Kapının ardında şişler bir durdu, bir başladı.
+> (Fısıldıyor, nefesi çenende.) Buradan bakınca sol kaşınızda üç kıl ters duruyor. Uzaktan görünmüyordu. (Cetvel elinden kaydı, taşa düştü, eğilip almadı.) Düştü. Elimde ölçü kalmadı.
+- (Cetveli ayağınla masanın altına it.) | 5 | (Sesi duydu, gözünü ayırmadı.) Kendi kaydı herhalde. Zemin meyilli burada. Ben de kayıyorum galiba, tutun.
+- O üç kılı düzeltin o zaman. | 4 | (Başparmağıyla kaşının üstünden geçti, kıllar yine döndü.) Olmadı. Bir daha. Olmadı. Bu iş uzun sürecek, rahat durun.
+- Alayım cetveli, dadınız girer şimdi. | 0 | Alın. (Tahtayı boydan boya açtı, ucunu göğsüne dayadı, biraz sertçe.) Böyle iyi mi? Ottilie bayılır size.
+
+# dert | 45 | Sayı sayan at | 
+~ Büyük salonda sofra dağılmış. {ad} merdivende oturuyor, pabuçları yanında, avucunda bir ceviz.
+> Babamın misafirleri vardı, on iki kişi. Çorbadan sonra “sorun kızıma” der hep. Yirmi üç kere on yedi. Söylerim, alkışlarlar. Panayırda ayağıyla sayı sayan bir at vardı, ona da alkışlıyorlardı. Ona havuç da verdiler.
+- Kaç ediyor sahi? | -3 | Üç yüz doksan bir. (Cevizi çok sıktı, çatırdadı.) On üçüncü misafir. Havuç getirdiniz mi bari?
+- Havucum yok. Cevizi kırayım mı? | 4 | Kırın. Kabuk iki eşit çıkarsa içi benim. (Baktı, eşit değildi.) Biri büyük. Büyüğü siz alın, hayır, ben. Ben alayım bu akşam.
+- Babanız sizinle övünüyor. | 2 | Övünüyor, biliyorum. Atın sahibi de öyleydi, geceleri örtüsünü kendi örtermiş. Babam kötü değil. Yalnız başka bir şey sormuyorlar sonra.
+> Alkış bitince yanımdaki subay sandalyesini öbür yana çevirdi. İki tabak boyunca ensesine baktım. Laf olsun diye laf bende yok. “Hava güzel” dedim, sonra yarınki rüzgârı da söyledim, öbür günü de. Adam tuzluğu istedi.
+- Rüzgârı bana anlatın, tuz istemem. | 5 | Yarın kuzeyden, öğleden sonra döner. (Yan gözle baktı, kaçmamıştın.) Bulutlar da var. Üç çeşit. Pabucumu itin, oturun, uzun bu.
+- Ensesi nasıldı bari? | 4 | Kırmızı! Yakası iki parmak dar. Söyleseydim terziye gider kurtulurdu. Söylemedim. Bütün gece ördek yutarken izledim.
+- Zamanla öğrenirsiniz havadan konuşmayı. | -1 | On iki yemektir öğreniyorum. (Pabucunun tekini giydi.) Bu da on üçüncüydü.
+~ Bir basamak aşağı kaydı, tam yanına. Dizi dizine değdi, çekmedi.
+> Çalışalım o zaman. Siz misafirsiniz, ben laf ediyorum. (Boğazını temizledi.) İyi akşamlar. Yolunuz… uzun muydu? Bakın, kaç mil diye sormadım. Zor tuttum, dilim ısırık.
+- Uzundu ama ucunda siz vardınız. | 4 | (Ağzı açık kaldı.) Buna ne denir? Buna çalışmadık! Tekrar söyleyin, aynı yerden, belki cevabını bulurum. Bulamazsam yine söylersiniz.
+- Kırk iki mil. Sorun, çekinmeyin. | 4 | Kırk iki! At kaç kere su içti? Hangi nalı aşındı? (Kolunu tuttu.) Bu çok güzel bir sohbet, siz de öyle mi buluyorsunuz?
+- Önce gülümseyin, misafir öyle ister. | 0 | (Bütün dişlerini gösterdi, bir süre tuttu, kapattı.) At da böyle yapıyordu. Bunu geçelim.

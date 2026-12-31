@@ -1,0 +1,63 @@
+# sofra1 | 0 | Dilimin ucunda | sofra
+~ {ad} elinde tepsi, masayı üçüncü kez dolaşıyor. Kendi tabağı boş, iskemlesi hiç çekilmemiş.
+> Ah, yiyin, yiyin! Siz… durun, söylemeyin, dilimin ucunda! Tomasz? Değil, Tomasz’ın kulağı kepçe! Andrzej? O bıyıklı! Ah, yüzünüz var, adınız yok bende! Bir çörek alın, ben bulana kadar çiğneyin!
+- {ben}. | 2 | {ben}! Hah! (Hemen parmağına kırmızı bir ip bağladı.) Kırmızı ip sizsiniz! Yarın “bu kimdi” dersem karşıma geçip durun, bulurum!
+- Bulana kadar çörek varsa söylemem. | 4 | Ah sizi kurnaz! (Tabağına iki tane koydu, sonra bir tane daha.) Ben de bulmuştum aslında, çorbada bulmuştum! Çörek yiyin diye arıyorum!
+- Adımı kapıda söylemiştim hanımım. | -2 | Söylediniz tabii, ah bendeki kafa! (Tepsi eğildi, çöreğin biri yere kaçtı.) Siz alınmayın, ben kendime alınıyorum zaten.
+> Üstünde haşhaş, içinde erik! Fırının önünde dört çocuk nöbetteydi, her biri birer tane aşırdı, saydım, görmedim! Görmemek de iş, boynum tutuluyor öbür yana bakmaktan! Siz de aşırın, dönüyorum! (Sahiden arkasını döndü.)
+- (Tepsiden bir çörek aşır.) | 4 | (Dönmeden güldü.) Duydum! Eliniz hafifmiş, çocuklar daha gürültülü! Bir tane daha alın da öyle döneyim!
+- (Birini onun boş tabağına koy.) | 4 | (Döndü, tabağa baktı.) Bu kimin? Benim mi? Ah, sıcakmış! Haşhaşlı! Ben bunu böyle mi yapıyormuşum! (Ayakta, iki ısırıkta yedi.)
+- Çocuklara biraz sert olun. | -1 | Sertim ya! İki alana kaşımı kaldırıyorum! (Kaldırdı. Tepsideki çörekler bile korkmadı.) İşte böyle, buna dayanamıyorlar!
+~ Lord bir şey istedi. {ad} gitti, yarı yoldan döndü, ne istediğini unuttu, yine gitti.
+> Tuz muydu, testi miydi? Üç şey götürdüm, gülüyor bana! (Elini salladı, parmaklarında renk renk ip.) Mavi arabanın tekeri, sarı fırıncının kızı, yeşil… ah, yeşil kimdi? Kırmızıyı demin sizin için bağladım, onu biliyorum!
+- Yeşil de ben olayım. | 4 | İki ip birden mi, ötekilere ayıp olur! (İpi yine de çekip bir düğüm daha attı, sıkı.) Olsun! Siz uzaktan geliyorsunuz, yolda gevşer!
+- Kırmızının ucu ne kadar uzun kalmış. | 3 | Uzun mu? (Baktı, ip bileğini iki kere dolanmıştı.) Ah, makas uzaktaydı! Uzaktaydı yani! Siz çöreğinize baksanıza!
+- Yeşili çözün, belli ki mühim değil. | 0 | Çözersem kesin mühim çıkar! Geçen güz bir ip çözdüm, komşunun ineği akşama kadar kapımda bağırdı!
+
+# sofra2 | 20 | Kule keçileri | sofra
+~ Sofranın ortasında iki oyma keçi duruyor, birinde tuz var, birinde biber. {ad} ikisini burun buruna getirmiş.
+> Şehir kulesinin yeni saatini gördünüz mü! Öğle vurunca iki keçi çıkıyor, tokuşuyor, on iki kere! Çocukları götürdüm, yarısı ağladı, ben alkışladım! Bu ikisini ustasına yaptırdım, çörek karşılığı! Bakın! (Tok! Tuz saçıldı.)
+- Hangisi kazanıyor? | 3 | Hiçbiri! Öğlen kafa kafaya, sonra kapak kapanıyor, içeride yan yanalar! Kocam da “tanıdık geldi” dedi, ah o adam!
+- Öteki keçiyi bana verin. | 4 | (Biberliği uzattı.) Yavaş ama! Tok! …Tok! Ah, kocam “hanım, elçi bakıyor” diyor! Baksın! Daha on tane var!
+- Tuz döküldü, uğursuzluktur. | -1 | Ah, sol omuzdan arkaya atılır! (Attı, arkadaki uşağın gözüne geldi.) Ah Bartek, Bartek’im, sil gözünü! Uğursuzluk ona çıktı, gördünüz mü!
+> Masalı da var! Kulenin açıldığı gün aşçı geyik budunu yakmış, çırak yerine iki keçi bulup getirmiş, keçiler mutfaktan kaçmış, doğru kuleye! Ben olsam ben de kaçardım! Fırının önünden kuleye! Orada “tuz nerede” diyen olmaz!
+- Kaçarsanız arkanızdan gelirim. | 4 | Basamağı çok ama! (Yüzünü eliyle yelpazeledi.) Öğleye yetişemeyiz, akşamı buluruz! Ah, tuz nerede? Tuz… önümdeymiş!
+- Keçiler sonra ne olmuş? | 2 | Herkes öyle gülmüş ki kesmeye kıyamamışlar! Bütün davet aç dönmüş! Ah, o gün orada olsaydım iki tepsi yetiştirirdim!
+- Keçi kuleye çıkmaz hanımım. | 0 | Çıkmaz mı! Bartek’in keçisi kilisenin damında üç gün oturdu! Peder aşağıda vaaz verdi, o yukarıda geviş getirdi!
+~ Lord armudunu övüyor, sofra onu dinliyor. {ad} iki keçiyi yavaşça önüne sürdü, alın alına dayadı.
+> Ustaya dedim ki arada bir de böyle dursunlar, tokuşmadan! “Çarkı buna göre değil” dedi! Ah, bütün çarklar kavgaya göre! Böyle daha güzel değil mi? Bakın, hiç kıpırdamadan.
+- Güzel. Biber sizsiniz, belli. | 4 | Ben mi? Ah, bu yaşta biber! (İki yanağını birden tuttu.) Bana hep tuz derler! Yok bir şey canım, misafir keçiyi övdü, armudunu ye sen!
+- Çocuklar buna da ağlardı. | 2 | Ağlamazlar! …Ağlarlar, ağlarlar! Hepsi “ben de” deyip ortaya dalar, keçiler altta kalır! Bakın, biberi kurtarayım ben!
+- Armut hakikaten iyiymiş. | 0 | Armut mu? Ah, armut! (Keçileri ayırdı, tabağına armut yığdı. Tuzluk kabukların altında kaldı.)
+
+# gizli1 | 60 | Kiraz kırmızısı | gizli
+~ {ad} telaşla geldi, gri mantosu çenesine kadar ilikli. Bir cebinden çörek çıkardı, öteki cebinden yine çörek.
+> Ah, sıcak getireyim dedim, yolda soğudu, koynuma aldım, ezildi! Yiyin, sonra konuşalım! Yok, önce konuşalım! Yok, yiyin! Size bir şey göstereceğim, cesaretim gidip geliyor, şu an gitti!
+- Bölüşelim, o arada döner. | 4 | (Çenenden bir kırıntı aldı, kendi ağzına attı, donup kaldı.) Ah! Alışkanlık! Bebeklere öyle yaparım! Siz bebek değilsiniz! Gördüm, değilsiniz!
+- Gösterin, ses çıkarmam. | 3 | Çıkarın! Sessizlikte hiç yapamam! Siz konuşun, yüksek yüksek konuşun, ben o gürültüde gösteririm!
+- Bunun içi dışına çıkmış. | -1 | Çıkmış, ah! (Çöreği mendile geri sardı, köşelerini düzeltti.) Öbür cebimdekine bakayım, o daha az ezik. Belki.
+> Kumaşçıdan kırmızı istedim. “Hanımefendiye gri getireyim” dedi, pek kibar, gözünü kaçırarak! Gri aldım! Ah, ağzım var dilim yok! Bana bütün köy “ana” der, güzel de derler, ama kırmızıya bakarken de mi anayım canım!
+- Ben size hiç “ana” demedim. | 5 | Demediniz! Dikkat ettim ben ona! Bütün günleri unutuyorum, onu unutmadım! (Gülerken gözünü sildi, yanağında un kaldı.)
+- O kumaşı ben alayım size. | 3 | Aman, kumaşçı duyarsa fırıncı duyar! …Ne kırmızısı alırdınız? Kiraz mı, kiremit mi? Hiç, merak işte! Kiraz mı dediniz?
+- Gri de asil renktir. | -2 | Asil. Kumaşçı da “asil” dedi. (Bir düğme daha iliklemek istedi, iliklenecek düğme kalmamıştı.)
+~ Üst düğmeyi çözdü, geri ilikledi, yine çözdü. Mantosunun ucunu ters çevirdi. İçi kıpkırmızıydı.
+> Astarını kendim diktim! Gece, kocam horlarken! Pazar günü kilisede bununla oturdum, peder alçakgönüllülüğü anlatıyordu, ben içeriden kıpkırmızı dinledim! Ah, gördünüz işte! Bir şey deyin! Demeyin! Deyin!
+- Kiraz kırmızısı. Ne yakışmış size. | 4 | Bildi! Kiraz! (Ucundan tutup yarım döndü, dizi çıtladı.) Ah! Dizim de beğendi! Bir daha döneyim mi, öteki dizim gücenmesin!
+- Bu gece tersinden giyin onu. | 4 | Tersinden! (Mantoyu çevirip omzuna aldı, muma doğru durdu.) Ah, sıcacıkmış dışarıdan da! Bakın! İyi bakın, giderken grisini giyeceğim!
+- Kocanız fark etmedi mi? | 0 | Etmedi, horluyordu dedim ya! (Mantonun ucunu bıraktı, kırmızı içeride kaldı.) Ah, tam da açmıştım…
+
+# gizli2 | 72 | Uyuyana söylenir | gizli
+~ Mum kısaldı. {ad} yanına oturdu, konuşurken eli kendiliğinden sırtını pışpışlamaya başladı.
+> Ah, elim! Kendi kendine yapıyor! Bu elle bütün köyün bebeklerini uyuttum, bir de iki papaz, bir de vergi memuru! Kocam sofrada omzuna dokundurtmuyor! Siz kaçıncı pışta gidersiniz acaba?
+- Deneyin. Kolay uyumam ben. | 3 | Vergi memuru da öyle dedi! (Kolunu sıvadı, başını dizine çekti.) Rahat mı? Dizim çıtlarsa kapı sanmayın!
+- Bebeklere yaptığınızı istemem. | 4 | İstemez misiniz? (El durdu, sonra omzuna başka türlü kondu, yavaşça.) Ah… bunu bilmiyormuş bu el. Acemiliğine verin. Öğrenir, çabuk öğrenir!
+- Uyumaya mı geldik buraya? | -1 | Ah, sahi, neye gelmiştik! (Ellerini eteğine topladı.) Bir şey anlatacaktım, ipim de yanımda yok…
+> Bakın, bir huyum var! Yüzüne söyleyemediğimi uyuyana söylerim! “Burnun büyüyecek güzelim, üzülme”, “dayın sana borçlu”, hepsini! Size de bir şey var, kaç gündür dilimde! Bir zahmet uyusanıza!
+- (Gözünü yum, uyur gibi yap.) | 5 | Gitti mi? (Kulağına eğildi.) Atınızın nalını iki sokak öteden tanıyorum. Kapıya koşup sonra yürüyorum, belli olmasın diye… Ah! Gülüyorsunuz!
+- Uyanıkken söyleyin. | 1 | Olmaz! Yüzünüz karşımda, cevap verecek gibi duruyor! Biraz yastık gibi bakın! …Hayır, yastık böyle bakmaz!
+- Siz uyuyun, ben söyleyeyim. | 4 | Ben mi? (Gözünü yumdu, birini hemen açtı.) Uyudum! Horluyorum, bakın! Yavaş söyleyin, uyuyanın kulağı ağır olur, iyice yaklaşın!
+~ Şalını ikinizin dizine çekti. Eli püskülleri taradı, durdu, yine başladı.
+> Akşam olunca çocuklar evine gidiyor, elim ortada kalıyor. Yastığı pışpışlıyorum! Geçen gece hamur teknesini pışpışladım, bir kabardı, bir kabardı! Gülün, ben de güldüm! Sonra biraz da… ah, neyse, çörekler güzel oldu!
+- (Elini al, yanağına koy.) | 5 | (El bu kez pışpışlamadı.) Ah. Durdu. Kendi durdu! Kıpırdamayın, sakın, şimdi yine başlar! …Başlamıyor. Bakın, ne uslu duruyor!
+- O hamurdan bana da ayırın. | 3 | Ayırdım bile! Kabarırken başında ne söylediğimi sormayın ama! Hamura söyledim, siz yiyince size geçer!
+- Elinize bir iş bulun, örgü örün. | -2 | Örüyorum ya. Sandıkta on dört çift patik var. (Püskülleri saymaya başladı.) On beşinciye yün alayım, evet, yün alayım.
