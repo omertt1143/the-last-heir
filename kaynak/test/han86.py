@@ -23,7 +23,7 @@ with basla('/tmp/han86',W,H) as T:
     # hanın resmi: düğme sayısı artınca ekrandan düşmemeli (Ömer, 25 Aralık); en kalabalık hâl 9 düğme
     for ad,es in (('8 düğme',0),('9 düğme',1)):
         pg.evaluate("(e)=>{const E=__es88.D();if(e&&!window._d88){window._d88=__es88.D;__es88.D=()=>Object.assign({},window._d88(),{n:5});}UI.m285={};UI.hanSek=null;render()}",es);pg.wait_for_timeout(600);T.sh('resim'+str(es))
-        T.ol('han resmi görünür, '+ad,pg.evaluate("()=>{const a=document.querySelector('#app .win>.asahne'),n=document.querySelectorAll('#app .m285g button').length;return a&&a.offsetHeight>=70&&!!a.querySelector('img')&&n>=8}"))
+        T.ol('han resmi görünür, '+ad,pg.evaluate("()=>{const a=document.querySelector('#app .win>.dr99'),n=document.querySelectorAll('#app .m285g button').length;return a&&a.offsetHeight>=70&&!!a.querySelector('canvas,.pr')&&n>=8}"))
         T.ol('düğmeler ekranda, '+ad,pg.evaluate("()=>{const n=document.getElementById('nav').getBoundingClientRect().top;return [...document.querySelectorAll('#app .m285g button')].every(b=>b.getBoundingClientRect().bottom<=n)}"))
     pg.evaluate("()=>{if(window._d88)__es88.D=window._d88;render()}");pg.wait_for_timeout(300)
     # dama

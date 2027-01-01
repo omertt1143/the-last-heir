@@ -27,7 +27,7 @@ with basla('/tmp/esnaf99',W,H) as t:
                 if w=='nasil' and J("()=>!!document.querySelector('#sl79 [data-w=nscvp]')"):d('nscvp');x=J(SIGMA);x and kot.append((c,tip,'cevap',x))
             J("()=>__sl79.kapat()")
     ol('%d konu 124 kişide sığıyor ve temiz'%n,not kot,kot[:6]);print(sorted(ad.items())[:12])
-    x=[k for k in J("()=>Object.keys(HANLAR)") if not J("(c)=>Object.values(__ld99.coz()).some(z=>z.kim==='h:'+c&&z.yer)",k)];ol('her hancının hikâyesi ve şehir sözü var',not x,x)
+    x=[k for k in J("()=>Object.keys(HANLAR)") if not J("(c)=>Object.values(__ld99.coz()).some(z=>z.kim==='h:'+c&&z.yer)",k)];ol('her hancının hikâyesi ve şehir sözü var',not x,x);x=[k for k in J("()=>Object.keys(CITIES)") if not J("(c)=>Object.values(__ld99.coz()).some(z=>z.kim==='t:'+c)",k)];ol('her tüccarın hikâyesi var',not x,x)
     # tüccarın önerdiği mal gerçekten daha pahalı satılır
     x=J("()=>{const o=[];for(const c of Object.keys(CITIES)){const s=__es63.gotur(c),m=/^(.+?) al, (.+) götür/.exec(s);if(!m)continue;const g=Object.keys(MALLAR).find(k=>MALLAR[k].ad===m[1]),k=Object.keys(CITIES).find(k=>ekle(CITIES[k].ad,'ye')===m[2]);if(!g||!k||fiyat(k,g)<=fiyat(c,g))o.push(s)}return o}");ol('fiyat sözü doğru',not x,x[:4]);print(J("()=>['edirne','venedik','moskova'].map(c=>__es63.gotur(c)+' | '+__es63.usta(c))"))
     # zincir: heybe İstanbul’dan Belgrad’a

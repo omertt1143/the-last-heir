@@ -16,7 +16,7 @@ def ol(ad,ok,ek=''):
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome' if os.path.exists('/usr/bin/google-chrome') else None,args=['--use-gl=swiftshader','--enable-webgl','--ignore-gpu-blocklist','--enable-unsafe-swiftshader']);pg=b.new_context(viewport={'width':W,'height':H},has_touch=True,service_workers='block').new_page()
     pg.on('pageerror',lambda e:hata.append(str(e)[:300]));pg.on('console',lambda m:hata.append(m.text[:300]) if m.type=='error' else None)
-    pg.goto(f'http://127.0.0.1:{sv.server_port}/index.html');pg.wait_for_timeout(2500);pg.evaluate(BAS,{})
+    pg.goto(f'http://127.0.0.1:{sv.server_port}/index.html');pg.wait_for_timeout(2500);pg.evaluate(BAS,{});pg.add_style_tag(content='#ov{display:none!important}')  # menüdeki soru sahnelerin üstüne açılmasın
     for _ in range(4):
         try:pg.get_by_text('Geç',exact=False).first.click(timeout=1000)
         except Exception:pass
@@ -24,9 +24,9 @@ with sync_playwright() as p:
     # 1) bütün zincirler, bütün cevaplar: motor üstünden
     r=pg.evaluate("""()=>{const Z=__zn67.ZN,k=[];let n=0;for(const a in Z){for(const d in Z[a].d){const N=Z[a].d[d];for(const x in N.a){const y=N.a[x],e=y[3];n++;(y[2]||[]).forEach(s=>{if(!N.a[s[1]])k.push(a+'/'+d+'/'+x+' -> '+s[1]);});
       if(e){if(e.git&&e.git!=='son'&&!Z[a].d[e.git])k.push('git '+e.git);['dama','kavga','oyun'].forEach(t=>{const L=e[t]&&(t!=='kavga'?e[t].slice(1):[e[t].w,e[t].l]);(L||[]).forEach(q=>{if(!N.a[q])k.push(d+' '+q);});});}
-      if(!['reis85','es88','vz89'].includes(N.yer)/* oyuncunun açtığı sohbet: cevap sohbeti bitirir; sınaması reis, esir88, vezir89 */&&!y[2]&&!(e&&(e.git||e.gitf||e.dama||e.kavga||e.oyun)))k.push('çıkmaz '+a+'/'+d+'/'+x);}}}return {k,n};}""")
+      if(a!=='sir99'&&!['reis85','es88','vz89'].includes(N.yer)/* sir99 kendi kapanır (entrika99); oyuncunun açtığı sohbet: cevap sohbeti bitirir; sınaması reis, esir88, vezir89 */&&!y[2]&&!(e&&(e.git||e.gitf||e.dama||e.kavga||e.oyun)))k.push('çıkmaz '+a+'/'+d+'/'+x);}}}return {k,n};}""")
     ol(f"zincirlerde kopuk dal yok ({r['n']} bölüm)",not r['k'],r['k'])
-    r=pg.evaluate("""(HZ)=>{const hz=eval(HZ),k=[];let n=0;['erkek','kadin'].forEach(cins=>{for(const a in __zn67.ZN)for(const d in __zn67.ZN[a].d){if(['reis85','es88','vz89'].includes(__zn67.ZN[a].d[d].yer))continue;hz();S.cins=cins;S.zn67={};for(const q in __zn67.ZN){__zn67.basla(q).d='son';S.zn67[q].v.iyi=3;S.zn67[q].v.dost=1;}Object.assign(S.zn67.vezirlik.v,{vz:'Vezir',lord:'Bey'});/* oyunda vezir sohbeti doldurur */const z=S.zn67[a];/* hikâyeler birbirinin değişkenini okur: hepsi sırayla kurulur */if(a==='hanci'&&d!=='goz'){__zn67.ZN.hanci.d.goz.a.kal[3].is(z.v);}z.d=d;if(a==='at')z.v.adi='Rüzgâr';const N=__zn67.ZN[a].d[d];
+    r=pg.evaluate("""(HZ)=>{const hz=eval(HZ),k=[];let n=0;['erkek','kadin'].forEach(cins=>{for(const a in __zn67.ZN)for(const d in __zn67.ZN[a].d){if(a==='reis99'/* kişisini haydutbas99 doldurur */||['reis85','es88','vz89'].includes(__zn67.ZN[a].d[d].yer))continue;hz();S.cins=cins;S.zn67={};for(const q in __zn67.ZN){__zn67.basla(q).d='son';S.zn67[q].v.iyi=3;S.zn67[q].v.dost=1;}Object.assign(S.zn67.vezirlik.v,{vz:'Vezir',lord:'Bey'});/* oyunda vezir sohbeti doldurur */const z=S.zn67[a];/* hikâyeler birbirinin değişkenini okur: hepsi sırayla kurulur */if(a==='hanci'&&d!=='goz'){__zn67.ZN.hanci.d.goz.a.kal[3].is(z.v);}z.d=d;if(a==='at')z.v.adi='Rüzgâr';const N=__zn67.ZN[a].d[d];
        for(const x in N.a){const o=Object.assign(N.E.kur());let r;try{const e=N.a[x][3];if(e&&(e.dama||e.kavga||e.oyun))continue;S.es=null;r=N.E.sec(x,o);}catch(e){k.push(a+d+x+' '+e.message);continue;}S.dugun=null;n++;const t=[o.ad,o.kim,o.anlat,o.soz,r.anlat,r.soz,r.devam&&r.devam.anlat,r.devam&&r.devam.soz,N.davet&&__zn67.V(N.davet,z.v)].join(' ')+JSON.stringify((r.devam||{}).sec||'');if(/[{]\\w+[}]|undefined|null|NaN/.test(t))k.push(a+'/'+d+'/'+x+': '+(/.{20}([{]\\w+[}]|undefined|null|NaN).{10}/.exec(t)||[t.slice(0,80)])[0]);S.mod='sehir';z.d=d;}}});hz();S.zn67={};return {k,n};}""",HZ)
     ol(f"zincir metinleri dolu ({r['n']})",not r['k'],r['k'][:8])
     # 2) davet kartı
@@ -53,7 +53,7 @@ with sync_playwright() as p:
     # 5) rastgele karşılaşmalar: her biri açılır, sığar, her cevabı çalışır
     r=pg.evaluate("""(HZ)=>{const hz=eval(HZ),O=__ol161,k=[];let n=0;const T=O.OLAY.concat(O.YOL).filter(e=>/^rs_/.test(e.id));T.forEach(E=>{const gez=(o,der)=>{(o.sec||[]).forEach(s=>{const q=JSON.parse(JSON.stringify(o));let r;try{r=E.sec(s[1],q)||{};}catch(e){k.push(E.id+' '+s[1]+' '+e.message);return;}n++;const t=JSON.stringify([q.anlat,q.soz,r.anlat,r.soz,r.devam&&r.devam.anlat]);if(/undefined|NaN|[{]\\w+[}]/.test(t))k.push(E.id+' metin '+t.slice(0,90));if(r.devam&&der<4)gez(Object.assign({},q,r.devam),der+1);});};hz();document.querySelectorAll('#mn61').forEach(e=>e.remove());try{gez(E.kur(),0);}catch(e){k.push(E.id+' '+e.message);}});hz();return {k,n,t:T.length};}""",HZ)
     ol(f"karşılaşmalar ({r['t']} olay, {r['n']} cevap)",not r['k'],r['k'][:8])
-    pg.reload();pg.wait_for_timeout(2500);pg.evaluate(BAS,{})
+    pg.reload();pg.wait_for_timeout(2500);pg.evaluate(BAS,{});pg.add_style_tag(content='#ov{display:none!important}')  # menüdeki soru sahnelerin üstüne açılmasın
     for _ in range(4):
         try:pg.get_by_text('Geç',exact=False).first.click(timeout=1000)
         except Exception:pass
