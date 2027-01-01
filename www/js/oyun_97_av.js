@@ -121,7 +121,8 @@ function kovala(a,tip,p,zorla){if(a.kv97||a.kv97n||S.av97||a.deniz||ogr())return
 /* Nefes (30 Aralık): eskiden son olayın üstünden 2 gerçek dakika geçmesi gerekirdi; yolun günü 5 saniye olduğundan kovalamaca neredeyse hiç başlamıyordu. Şimdi 24 saniye yeter (uzun yolun çetesi gibi),
    sıklığı oyun günü tutar: sıradan çete en sık ARA günde bir peşe düşer ve yolda haydut çıktıktan sonraki temiz seferlerde (yt78 ys) düşmez. Soyduğun kervanın, kaçırdığın kızın, aranmanın hesabı (avk97) bu arayı beklemez. */
 /* 31 Aralık (Ömer: "haydut takip etme işi yok gibi"): ölçümde askerin varken 200 günde 1-2 kovalama çıkıyordu; en çok 15 günlük ara tıkıyordu. Ara 6 gün, iki günlük yolda da kovalanılır. */
-var NEFES=.4,ARA=6,GOZ=6;
+/* 1 Ocak (Ömer'in görevi): yolda peşe düşen çete ordunun en az %70'i kadar olur (%90'dı; ordu büyüyünce yolda neredeyse hiç kovalanılmıyordu). Haritada dururken (gozcu) %90 kalır. */
+var NEFES=.4,ARA=6,GOZ=6,YOL_ESIK=.7;
 function ara(a){if(a.kv97n||a.deniz||a.kvg||a.gun<2||a.p<.08||a.p>.7||ogr()||window.__yt78&&!window.__yt78.izin(NEFES))return;var P=ben(),n=asker(),K=S.avk97;
   /* soyduğun kervanın sahibinin tuttuğu adamlar */
   if(K&&S.gun>=K.gun&&a.gun>=5&&a.p>.15){for(var i=0;i<14;i++){var g=i/14*6.283,x=P.x+Math.cos(g)*6,y=P.y+Math.sin(g)*6;if(su(x,y)||x<8||x>312||y<22||y>184)continue;S.avk97=null;
@@ -131,8 +132,8 @@ function ara(a){if(a.kv97n||a.deniz||a.kvg||a.gun<2||a.p<.08||a.p>.7||ogr()||win
       if(K.prl){C.sayi=K.say||C.sayi;ceteSenkron();bil('⚔ '+K.ad+' alacağını tahsile geldi! Şehre varırsan kurtulursun.');return;}
       bil('🏴 '+KA(K.kul)+' lordları soyduğun kervanı unutmadı: '+C.ad+' çetesini peşine taktılar!');return;}}
   if(a.hk||S.gun-(S.kvS97==null?-99:S.kvS97)<ARA||window.__yt78&&!window.__yt78.kapali&&window.__yt78.YT().ys>0)return;
-  var c=(S.ceteler||[]).find(function(c){if(c.olu||c.prl||c.od||c.gorev||window.__gr99&&window.__gr99.korur(P.x,P.y,c.sayi)||a.yer===c.id||(a.cg&&a.cg[c.id])||c.sayi<Math.max(4,n*.9))return false;var d=uz(yeri('cete',c),P);return d>3&&d<8;});if(c&&kovala(a,'cete',c)&&a.kv97)S.kvS97=S.gun;}
-/* haritada dururken (ordugâh, yolculuk yok): görüş içindeki (GOZ) senden güçlü çete seni fark eder ve üstüne gelir. Kural eskisidir: yolculuktaki gibi ARA günde bir, ordunun en az %90'ı kadar çete;
+  var c=(S.ceteler||[]).find(function(c){if(c.olu||c.prl||c.od||c.gorev||window.__gr99&&window.__gr99.korur(P.x,P.y,c.sayi)||a.yer===c.id||(a.cg&&a.cg[c.id])||c.sayi<Math.max(4,n*YOL_ESIK))return false;var d=uz(yeri('cete',c),P);return d>3&&d<8;});if(c&&kovala(a,'cete',c)&&a.kv97)S.kvS97=S.gun;}
+/* haritada dururken (ordugâh, yolculuk yok): görüş içindeki (GOZ) senden güçlü çete seni fark eder ve üstüne gelir. Kural eskisidir: yolculuktaki gibi ARA günde bir, ordunun en az %90'ı kadar çete (yolda 1 Ocak'tan beri %70, YOL_ESIK);
    kaçmak için yola çık, şehre varan kurtulur (isBaslat sarması kovalamayı yola taşır). 31 Aralık. */
 var gT=0;function gozcu(){if(Date.now()-gT<1000)return;gT=Date.now();var P=S.poz218;if(!P||S.aktif||S.av97||ogr()||su(P.x,P.y)||window.__yt78&&!window.__yt78.izin(NEFES)||S.gun-(S.kvS97==null?-99:S.kvS97)<ARA)return;var n=asker();
   var c=(S.ceteler||[]).filter(function(c){if(c.olu||c.prl||c.od||c.gorev||c.av||S.encCete===c.id||c.sayi<Math.max(4,n*.9)||window.__gr99&&window.__gr99.korur(P.x,P.y,c.sayi))return false;var d=uz(yeri('cete',c),P);return d>.9&&d<GOZ;}).sort(function(a,b){return uz(yeri('cete',a),P)-uz(yeri('cete',b),P);})[0];if(!c)return;
@@ -188,6 +189,6 @@ setInterval(function(){try{if(typeof S==='undefined'||!S||S.ekran!=='oyun')retur
   else if(!S.av97&&!S.aktif&&S.poz218&&haritada()&&bos()&&acikHarita()&&!document.hidden)gozcu();
 }catch(e){if(window.console)console.error('av97',e);}},100);
 
-window.__av97={NEFES:NEFES,ARA:ARA,GOZ:GOZ,gozcu:gozcu,dugme:dugme,kart:kart,basla:basla,birak:birak,kovala:kovala,kov:kov,haracN:haracN,hizO:hizO,hizH:hizH,tahmin:tahmin,yeri:yeri,adim:avAdim,
+window.__av97={NEFES:NEFES,ARA:ARA,GOZ:GOZ,YOL_ESIK:YOL_ESIK,gozcu:gozcu,dugme:dugme,kart:kart,basla:basla,birak:birak,kovala:kovala,kov:kov,haracN:haracN,hizO:hizO,hizH:hizH,tahmin:tahmin,yeri:yeri,adim:avAdim,
   konum:function(id){var v=S&&(S.av97||S.aktif&&S.aktif.kv97);return v&&v.id===id?v:null;}};
 })();

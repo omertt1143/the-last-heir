@@ -20,16 +20,16 @@ function yakin(n){const s=S(),A=C()[s.sehir];return Object.keys(C()).filter(c=>c
 /* ---------- A) yolda kovalanma ---------- */
 function yolculuk(N,R){const s=S();const KAPI={};let kov=null,bas0=0,yak=0,kurt=0,sefer=0,firsat=0,adimS=0,gun0=s.gun,yolGun=0;
  const kv=oy('window.__av97');
- while(s.gun-gun0<N){const hedef=yakin(6)[Math.floor(Math.random()*6)];s.hedef=hedef;s.mod='dunya';s.panel=null;oy('UI').erzakUyari=null;
+ let bos=0;while(s.gun-gun0<N&&bos<400){const hedef=yakin(6)[Math.floor(Math.random()*6)];s.hedef=hedef;s.mod='dunya';s.panel=null;oy('UI').erzakUyari=null;
   if(Y.ys>0)Y.ys--;/* yol kesenden sonraki iki temiz sefer (tarayıcıda yol() düşer) */
-  try{oy('yolaBasla(true)');}catch(e){}if(!s.aktif){s.mod='sehir';continue;}sefer++;const a=s.aktif;let n=0,bu=0;yolGun+=a.gun||0;
+  try{oy('yolaBasla(true)');}catch(e){}if(!s.aktif){s.mod='sehir';bos++;if(bos%50===0){s.gun++;}continue;}bos=0;sefer++;const a=s.aktif;let n=0,bu=0;yolGun+=a.gun||0;
   while(s.aktif===a&&n++<6000){Y.t+=100;if(olayVar())Y.so=Y.t;
    if(s.enc&&s.enc.tip==='haydut'){if(!Y.hk){Y.hk=1;Y.ys=2;}}else Y.hk=0;
    if(s.kov218){if(s.kov218.av)yak++;kapat();s.kov218=null;if(s.aktif)s.aktif.durdu=false;continue;}
    if(olayVar()||s.aktif.durdu){kapat();continue;}
    /* fırsat: kovalama koşuluna uyan bir çete 3-8 uzakta mı (kapılar hariç) */
-   if(process.env.KAPI&&!a.kv97&&a.p>.08&&a.p<.7){adimS++;try{const P=oy('yolXY(S.aktif)'),as=Math.floor(s.asker.sayi||0);if((s.ceteler||[]).some(c=>!c.olu&&!c.prl&&!c.od&&!c.gorev&&c.sayi>=Math.max(4,as*.9)&&uz(c,P)>3&&uz(c,P)<8)){firsat++;
-     const G=oy('window.__gr99'),kp=a.kv97n?'bu_yolda_kovalandi':a.gun<3?'kisa_yol':a.hk?'yakalandin_bu_yolda':(s.gun-(s.kvS97==null?-99:s.kvS97)<kv.ARA)?'ara_gun':Y.ys>0?'yol_kesenden_sonra':Y.t-Y.so<24000?'24_sn':(s.ceteler||[]).every(c=>!(c.sayi>=Math.max(4,as*.9)&&uz(c,P)>3&&uz(c,P)<8)||(G&&G.korur(P.x,P.y,c.sayi))||a.yer===c.id||(a.cg&&a.cg[c.id]))?'devriye_ya_da_hedef':'gecti';KAPI[kp]=(KAPI[kp]||0)+1;}}catch(e){}}
+   if(process.env.KAPI&&!a.kv97&&a.p>.08&&a.p<.7){adimS++;try{const P=oy('yolXY(S.aktif)'),as=Math.floor(s.asker.sayi||0);if((s.ceteler||[]).some(c=>!c.olu&&!c.prl&&!c.od&&!c.gorev&&c.sayi>=Math.max(4,as*(kv.YOL_ESIK||.9))&&uz(c,P)>3&&uz(c,P)<8)){firsat++;
+     const G=oy('window.__gr99'),kp=a.kv97n?'bu_yolda_kovalandi':a.gun<3?'kisa_yol':a.hk?'yakalandin_bu_yolda':(s.gun-(s.kvS97==null?-99:s.kvS97)<kv.ARA)?'ara_gun':Y.ys>0?'yol_kesenden_sonra':Y.t-Y.so<24000?'24_sn':(s.ceteler||[]).every(c=>!(c.sayi>=Math.max(4,as*(kv.YOL_ESIK||.9))&&uz(c,P)>3&&uz(c,P)<8)||(G&&G.korur(P.x,P.y,c.sayi))||a.yer===c.id||(a.cg&&a.cg[c.id]))?'devriye_ya_da_hedef':'gecti';KAPI[kp]=(KAPI[kp]||0)+1;}}catch(e){}}
    const k0=!!a.kv97;try{oy('adim()');}catch(e){break;}if(!k0&&a.kv97){bas0++;bu=1;}
   }
   if(bu&&!s.kov218)kurt++;
