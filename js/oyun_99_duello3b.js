@@ -32,6 +32,7 @@ function veri(d){const ogr=OGR(d),dov=(S.beceri&&S.beceri.dovus)||0,zirhli=zirh(
  let fon=null;try{fon='../'+window.__dl30.fonSec(d)[0];}catch(e){}
  return {ad:d.ad,ogr,model:model(d),R,beceri:Math.min(1000,dov),silah:yum||d.silahsiz?'kilic':/^(gurz|balta|cifte)$/.test(t)?'gurz':/^(pala|yatagan)$/.test(t)?'pala':'kilic',altin:!!(w&&w.hd&&!yum&&!d.silahsiz),yumruk:yum,silahsiz:!!d.silahsiz,
   gerek:et(d),kalan:Math.max(.5,d.kalan*et(d)/d.gerek),can:d.can,canMax:d.canMax,
+  /* oyun_27_ek'teki karar penceresi bu dövüşte çıkar mı */karar:!/^(ogretici|ogrreis|turnuva|arena|meydan|saf|kavga|cetekapi|trn239|talip99|baron99|hz99)$/.test(d.tip||''),
   /* gerçek zamanda daha çok darbe gelir: tek darbe canın en çok %23 kadarını alır */
   vurus:ogr?tam:Math.round(cl(tam/d.canMax,.07,.23)*d.canMax),
   pencere:cl(pencere,.85,1.35),goz:cl(goz,.8,1.25),kalkan,fon};}
@@ -50,8 +51,10 @@ function baslat(){yukleniyor(true);if(!hazir||!CUR||CUR.bitti)return;const d=CUR
  W3.basla(v).then(()=>{if(CUR===d)yukleniyor(false);},e=>{if(CUR===d)api.hata(e||'dövüşçü inmedi');});}
 /* #s134 penceresi çıkmayan dövüşler (öğretici, tuzak, talip…) sonucu burada okur */
 function sonuc(d){if(!KUTU||CUR!==d||document.getElementById('s134'))return;const s=KUTU.querySelector('.d3s');s.innerHTML=`<div><h3>${d.zafer?'Kazandın!':'Yenildin'}</h3><p>${H(d.sonMetin)}</p><button type="button" data-a="duelloKapat">Devam et</button></div>`;s.hidden=false;}
-function bitir(z,m){const d=CUR;if(!d||d.bitti||S.duello!==d)return;yaz(m);if(z)d.kalan=0;else d.can=Math.max(0,d.can);try{duelloBitir(z);}catch(e){if(window.console)console.error('d3b',e);}
- try{(z?SFX.zafer:SFX.yenilgi).call(SFX);}catch(e){}try{kaydet();}catch(e){}render();setTimeout(()=>{if(S.duello===d)sonuc(d);},600);}
+/* karar 3 boyutlu sahnede verildi: sonucu oyun_27_ek yazsın diye penceredeki aynı düğmeye basılır */
+function kararBas(k){let n=0;document.body.classList.add('d3bsec');const t=setInterval(()=>{const b=document.querySelector('#s134 .d280kr [data-d280="'+k+'"]');if(b)b.click();if(b||++n>50){clearInterval(t);document.body.classList.remove('d3bsec');}},40);}
+function bitir(z,m,k){const d=CUR;if(!d||d.bitti||S.duello!==d)return;yaz(m);if(z)d.kalan=0;else d.can=Math.max(0,d.can);try{duelloBitir(z);}catch(e){if(window.console)console.error('d3b',e);}
+ try{(z?SFX.zafer:SFX.yenilgi).call(SFX);}catch(e){}try{kaydet();}catch(e){}render();if(z&&k)kararBas(k);setTimeout(()=>{if(S.duello===d)sonuc(d);},600);}
 function yaz(m){const d=CUR;if(!d||!m||d.bitti)return;d.can=Math.max(0,Math.round(m.can));d.kalan=Math.max(0,Math.ceil(m.kalan*d.gerek/m.gerek-1e-6));d.girdi=1;}
 /* beceri ağacındaki düello yetenekleri (oyun_55): eski ekranda tur başında işliyordu, burada darbe başına */
 const bc=a=>{try{return window.__bcV?window.__bcV(a):0;}catch(e){return 0;}};
@@ -63,7 +66,7 @@ const api={var:var_,olur:()=>location.protocol!=='file:'&&gl(),veri,model,get ha
  ses(){if(typeof CFG==='undefined'||!CFG)return 1;if(CFG.ses===false)return 0;const a=CFG.vMas==null?1:CFG.vMas,b=CFG.vSfx==null?1:CFG.vSfx;return a*b;},tit(n){try{if(CFG.tit!==false&&navigator.vibrate)navigator.vibrate(n);}catch(e){}},
  durum(m,sakla){const s=yetenek(m);yaz(m);if(sakla)try{kaydet();}catch(e){}return s;},
  bloklandi(m){const d=CUR,n=bc('Karşı hamle');if(!d||!n||OGR(d))return;d.bl54=(d.bl54||0)+1;if(d.bl54%(4/n)===0&&m.kalan>1){m.kalan--;yaz(m);}},
- bitti(z,m){bitir(z,m);},teslim(m){yaz(m);const d=CUR;if(!d||d.bitti)return;duelloTeslim();setTimeout(()=>{if(S.duello===d)sonuc(d);},600);}};
+ bitti(z,m,k){bitir(z,m,k);},teslim(m){yaz(m);const d=CUR;if(!d||d.bitti)return;duelloTeslim();setTimeout(()=>{if(S.duello===d)sonuc(d);},600);}};
 window.__d3b=api;
 /* ---------- bağlantı: 3B açıkken eski turların zamanlayıcısı işlemez ---------- */
 {const a=duelloSaat,b=duelloTur,c=duelloCevap,e=window.duelloHTML||duelloHTML;
@@ -74,5 +77,5 @@ window.duelloHTML=function(){return var_()?'<div class="d3by"></div>':e.apply(th
 const _r=render;render=function(){const x=_r.apply(this,arguments);try{bagla();}catch(e){if(window.console)console.error('d3b',e);}return x;};
 /* Ayarlar › Görüntü (düğmesi oyun_35'te). Dövüş ortasında kapatılırsa eski ekranla kaldığı yerden sürer */
 window.addEventListener('click',e=>{const b=e.target&&e.target.closest&&e.target.closest('[data-a="d3bSet"]');if(!b)return;e.preventDefault();e.stopImmediatePropagation();const v=b.dataset.v;CFG.d3b=v;bozuk=false;try{cfgKaydet();}catch(x){}b.dataset.v=v==='1'?'0':'1';b.setAttribute('aria-checked',v==='1'?'true':'false');if(v==='0')kutuSil();const d=mevcut();if(d){if(!d.bitti)duelloTur();render();}},true);
-const y=document.createElement('style');y.textContent='body.d3bacik{overflow:hidden}body.d3bacik #nav,body.d3bacik #topbar{display:none!important}body.d3bacik #app{visibility:hidden}body.d3bacik .d282f{display:none}#d3b{position:fixed;inset:0;z-index:62;background:#120c07;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}#d3b[hidden],#d3b [hidden]{display:none!important}#d3b iframe{width:100%;height:100%;border:0;display:block}#d3b .d3y,#d3b .d3s{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#1d1712;color:#f6e7c6;font:600 20px Lora,Georgia,serif;text-align:center;padding:18px}#d3b .d3s{background:#0009}#d3b .d3s>div{width:100%;max-width:360px;background:linear-gradient(180deg,#2a2112,#16110a);border:2px solid #d9b061;border-radius:16px;padding:20px 16px}#d3b .d3s h3{margin:0 0 8px;font-size:23px}#d3b .d3s p{margin:0 0 16px;font-size:16px;font-weight:500;line-height:1.45}#d3b button{min-height:50px;padding:8px 24px;font:inherit;font-size:17px;color:#fff0cc;background:#5b3718;border:1.5px solid #d9ab56;border-radius:12px}#d3b .d3s button{width:100%}';document.head.appendChild(y);
+const y=document.createElement('style');y.textContent='body.d3bacik{overflow:hidden}body.d3bacik #nav,body.d3bacik #topbar{display:none!important}body.d3bacik #app{visibility:hidden}body.d3bacik .d282f,body.d3bacik .s134i:has(.d282k),body.d3bsec .d280kr{display:none!important}#d3b{position:fixed;inset:0;z-index:62;background:#120c07;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}#d3b[hidden],#d3b [hidden]{display:none!important}#d3b iframe{width:100%;height:100%;border:0;display:block}#d3b .d3y,#d3b .d3s{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#1d1712;color:#f6e7c6;font:600 20px Lora,Georgia,serif;text-align:center;padding:18px}#d3b .d3s{background:#0009}#d3b .d3s>div{width:100%;max-width:360px;background:linear-gradient(180deg,#2a2112,#16110a);border:2px solid #d9b061;border-radius:16px;padding:20px 16px}#d3b .d3s h3{margin:0 0 8px;font-size:23px}#d3b .d3s p{margin:0 0 16px;font-size:16px;font-weight:500;line-height:1.45}#d3b button{min-height:50px;padding:8px 24px;font:inherit;font-size:17px;color:#fff0cc;background:#5b3718;border:1.5px solid #d9ab56;border-radius:12px}#d3b .d3s button{width:100%}';document.head.appendChild(y);
 })();

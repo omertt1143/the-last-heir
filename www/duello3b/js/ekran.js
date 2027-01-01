@@ -27,22 +27,28 @@ function olay(e,o={}){const h=o.hat;SH.olay(e,o,d||this);
  else if(e==='nefessiz'){$('nefesk').classList.add('az');setTimeout(()=>$('nefesk').classList.remove('az'),300);soz('Nefesin yetmiyor',600);}
  else if(e==='kirik'){cal('kalkan',.9);P.tit([60,30,60]);soz('Bloğun kırıldı, sersemledin!',950);}
  else if(e==='sersem'){soz(o.kirik?'Bloğu kırıldı, vur!':'Dengesi bozuldu, vur!',950);cal('kilic',.8);}
- else if(e==='bitti'){const x=d;son=x;setTimeout(()=>{if(son!==x||d!==x)return;son=null;durdu=true;kip='son';joyBirak();P.bitti(o.zafer,x);},1300);}}
+ else if(e==='bitti'){const x=d;son=x;joyBirak();$('oyun').classList.add('sade');setTimeout(()=>{if(son!==x||d!==x)return;durdu=true;$('soz').textContent='';if(o.zafer&&v.karar){kip='karar';$('karar').hidden=false;return;}son=null;kip='son';P.bitti(o.zafer,x);},o.zafer?1500:1300);}}
+/* karar: seçilen sahne oynanır, sonuç ondan sonra oyuna yazılır. Son darbeyi ve uzatılan eli oyuncu yapar; beklerse kendiliğinden olur */
+let KR='',krT=0;$('karar').onclick=e=>{const b=e.target.closest('button');if(!b||kip!=='karar')return;KR=b.dataset.k;$('karar').hidden=true;kip='sahne';krT=0;SH.sonSec(KR);joyBirak();
+ if(KR==='oldur'){$('jk').classList.add('ac');soz('Sağ çubuğu yukarı it, sonra bırak',9000);}else if(KR==='af'){$('jb').classList.add('ac');$('jb').firstElementChild.textContent='Elini uzat';soz('Sol çubuğu yukarı it, elini uzat',9000);}else soz('Ellerini arkasına bağladın',1700);};
+function sahneYap(){if(SH.sonYap()){$('jk').classList.remove('ac');$('jb').classList.remove('ac');joyBirak();soz('',0);$('soz').textContent='';if(KR==='oldur')cal('kilic_cek',.7);}}
+function sahneKare(ms){krT+=ms;if(krT>6500&&SH.sn&&SH.sn.ev===1&&KR!=='esir'){if(KR==='oldur')SH.sonGer(true);if(krT>7200)sahneYap();}if(SH.sonBitti()){kip='son';const x=son;son=null;P.bitti(true,x,KR);}}
+const sonSes=e=>{if(e==='darbe'){cal('hasar',1);cal('kilic',.5);P.tit([70,30,90]);kiz=.35;}else if(e==='yere'){cal('hasar',.35);P.tit(30);}else if(e==='tuttu'){P.tit(25);soz('Ayağa kalk!',1300);}else if(e==='kilic')cal('kilic',.45);};
 /* ana oyun çağırır: yeni dövüş */
 let SIRA=0;
 function basla(x){const n=++SIRA;v=x;durdu=true;son=null;d=null;
- return indir(x.model).then(()=>{if(n!==SIRA)return;if(!SH){SH=new Saha($('uc'));olcu();}
+ return indir(x.model).then(()=>{if(n!==SIRA)return;if(!SH){SH=new Saha($('uc'));SH.sonSes=sonSes;olcu();}
   SH.yeni({model:x.model,k:x.model,renk:0xd9c7a0,egri:true,yumruk:x.yumruk,silahsiz:x.silahsiz||x.yumruk});SH.fon(x.fon);
   kurMotor();$('rad').textContent=x.ad;$('jkad').textContent=x.yumruk||x.silahsiz?'Yumruk':'Kılıç';
   /* darbe pulları: çoksa tek çubuk */const g=Math.ceil(x.gerek);$('pul').innerHTML=g>18?'<div class="cubuk" style="flex:1"><i style="flex:none;border:0;border-radius:0"></i></div>':'<i></i>'.repeat(g);$('pul').dataset.k='';
-  kiz=0;joyBirak();$('birak').hidden=x.ogr;if(!A.y){goster('yardim');}else ac();});}
+  $('jb').firstElementChild.textContent='Blok';kiz=0;$('oyun').classList.remove('sade');$('karar').hidden=true;$('jk').classList.remove('ac');$('jb').classList.remove('ac');joyBirak();$('birak').hidden=x.ogr;if(!A.y){goster('yardim');}else ac();});}
 function kurMotor(){const x=v,eski=d;d=new Duello(x.R,{beceri:x.beceri,silah:x.silah,talim:x.ogr,hiz:A.h,oto:A.o,gerek:x.gerek,kalan:x.kalan,can:x.can,canMax:x.canMax,vurus:x.vurus,carp:x.carp,pencere:x.pencere,goz:x.goz,kalkan:x.kalkan},olay);
  /* hız ya da oto blok dövüş ortasında değişirse durum korunur */if(eski){d.kalan=eski.kalan;d.can=eski.can;d.nefes=eski.nefes;d.denge=eski.denge;d.say=eski.say;}}
 function ac(){goster('dovus');A.n++;sakla();soz('Gözünü kılıcından ayırma',1300);cal('kilic_cek');durdu=false;onceki=performance.now();}
 /* tek döngü; telefon yetişemezse çözünürlük kendiliğinden düşer */
 let yavas=0,say=0;
 function dongu(z){requestAnimationFrame(dongu);const ham=z-onceki;onceki=z;if(window.__elle||!gorunur||!SH)return;kare(Math.min(150,ham));if(ham<200){yavas+=ham;if(++say===45){if(yavas/45>23)SH.hafiflet();yavas=say=0;}}}
-function kare(ms){if(!d||kip==='mola'||kip==='yardim'||document.hidden)return;for(let q=ms;q>0;q-=34){const p=Math.min(34,q);if(!durdu){joyTut();d.adim(p);}SH.adim(p/1000,d);}SH.ciz(ms/1000,sakin,false);gosterge(ms/1000);}
+function kare(ms){if(!d||kip==='mola'||kip==='yardim'||document.hidden)return;for(let q=ms;q>0;q-=34){const p=Math.min(34,q);if(!durdu){joyTut();d.adim(p);}SH.adim(p/1000,d);}if(kip==='sahne')sahneKare(ms);SH.ciz(ms/1000,sakin,false);gosterge(ms/1000);}
 function gosterge(s){const r=d.r,p=d.p,hz=r.dur==='kur',u=hz?r.t/r.T:0;let y='';if(!d.son&&hz&&u>=d.B.ok)y=r.hat+' var';if($('yon').getAttribute('class')!==y)$('yon').setAttribute('class',y);
  kiz=Math.max(0,kiz-s*2);$('kizar').style.opacity=Math.max(kiz,d.can<d.canMax*.3?.45:0);
  $('can').style.transform=`scaleX(${d.can/d.canMax})`;$('nefes').style.transform=`scaleX(${d.nefes/100})`;$('denge').firstElementChild.style.transform=`scaleX(${d.r.agir?1:d.denge/100})`;
@@ -51,13 +57,14 @@ function gosterge(s){const r=d.r,p=d.p,hz=r.dur==='kur',u=hz?r.t/r.T:0;let y='';
 /* iki çubuk: sağ el kılıç (it = ger, bırak = vur, başka yana it = aldat, ortaya çek = vazgeç), sol el blok (tuttuğun sürece), aşağı = geri sıçrama */
 const JR=42,ESIK=22,GERI=11,yer=e=>{const r=$('oyun').getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top];},yonu=(x,y)=>Math.abs(y)>Math.abs(x)*1.05?(y<0?'tepe':'asagi'):x<0?'sol':'sag',kolu=(x,y)=>{const k=SH&&SH.kol;if(k){k.x=x;k.y=y;}};
 const CUB={kilic:{el:$('jk'),yer:()=>[W-82,H-152]},kalkan:{el:$('jb'),yer:()=>[82,H-152]}};
-function cubCiz(c,x=0,y=0){const b=c.id!==undefined?c.b:c.yer();c.el.style.transform=`translate(${b[0]}px,${b[1]}px)`;c.el.lastElementChild.style.transform=`translate(${x}px,${y}px)`;c.el.className='cub '+(c.id!==undefined?c.h?'bas tam':'bas':'');}
+function cubCiz(c,x=0,y=0){const b=c.id!==undefined?c.b:c.yer();c.el.style.transform=`translate(${b[0]}px,${b[1]}px)`;c.el.lastElementChild.style.transform=`translate(${x}px,${y}px)`;const ek=c.el.classList.contains('ac')?' ac':'';c.el.className='cub'+ek+' '+(c.id!==undefined?c.h?'bas tam':'bas':'');}
 function joyBirak(){for(const k in CUB){const c=CUB[k];c.id=undefined;c.h='';cubCiz(c);}kolu(0,0);}
 const acik=()=>kip==='dovus'&&!durdu&&d&&!d.son;
-function yonSec(k,h){if(!acik())return;if(k==='kilic'){if(h&&h!=='asagi')d.ger(h);else d.iptal();}else if(h==='asagi')d.kac();else if(h)d.blok(h);else d.birak();}
-$('alan').onpointerdown=e=>{if(kip!=='dovus')return;e.preventDefault();const p=yer(e),k=p[0]>W/2?'kilic':'kalkan',c=CUB[k];if(c.id!==undefined)return;try{$('alan').setPointerCapture(e.pointerId);}catch(x){}c.id=e.pointerId;c.b=p;c.h='';cubCiz(c);};
+const sahneEl=k=>kip==='sahne'&&(KR==='oldur'?k==='kilic':KR==='af'&&k==='kalkan');
+function yonSec(k,h){if(sahneEl(k)){if(KR==='oldur')SH.sonGer(!!h);else if(h)sahneYap();return;}if(!acik())return;if(k==='kilic'){if(h&&h!=='asagi')d.ger(h);else d.iptal();}else if(h==='asagi')d.kac();else if(h)d.blok(h);else d.birak();}
+$('alan').onpointerdown=e=>{if(kip!=='dovus'&&kip!=='sahne')return;e.preventDefault();const p=yer(e),k=p[0]>W/2?'kilic':'kalkan',c=CUB[k];if(c.id!==undefined)return;try{$('alan').setPointerCapture(e.pointerId);}catch(x){}c.id=e.pointerId;c.b=p;c.h='';cubCiz(c);};
 $('alan').onpointermove=e=>{for(const k in CUB){const c=CUB[k];if(c.id!==e.pointerId)continue;const p=yer(e);let x=p[0]-c.b[0],y=p[1]-c.b[1],l=Math.hypot(x,y);if(l>JR){c.b=[p[0]-x/l*JR,p[1]-y/l*JR];x*=JR/l;y*=JR/l;l=JR;}kolu(x/JR,-y/JR);const h=yonu(x,y);if(l>ESIK){if(h!==c.h){c.h=h;yonSec(k,h);}}else if(c.h&&l<GERI){c.h='';yonSec(k,'');}cubCiz(c,x,y);}};
-$('alan').onpointerup=$('alan').onpointercancel=e=>{for(const k in CUB){const c=CUB[k];if(c.id!==e.pointerId)continue;const h=c.h;c.id=undefined;c.h='';cubCiz(c);kolu(0,0);if(acik()){if(k==='kilic'){if(h&&h!=='asagi')d.sal();}else d.birak();}}};
+$('alan').onpointerup=$('alan').onpointercancel=e=>{for(const k in CUB){const c=CUB[k];if(c.id!==e.pointerId)continue;const h=c.h;c.id=undefined;c.h='';cubCiz(c);kolu(0,0);if(sahneEl(k)&&KR==='oldur'&&h)sahneYap();if(acik()){if(k==='kilic'){if(h&&h!=='asagi')d.sal();}else d.birak();}}};
 function joyTut(){if(!d||d.son)return;const p=d.p,b=CUB.kalkan,k=CUB.kilic;if(p.dur!=='serbest')return;if(b.h&&b.h!=='asagi'){if(p.blok!==b.h)d.blok(b.h);}else if(k.h&&k.h!=='asagi'&&!p.blok)d.ger(k.h);}
 const TK={a:'sol',d:'sag',w:'tepe'},TB={ArrowLeft:'sol',ArrowRight:'sag',ArrowUp:'tepe'};
 addEventListener('keydown',e=>{if(e.key==='Escape')return dur();if(!acik())return;const t=e.key.length===1?e.key.toLowerCase():e.key;if(TK[t]||TB[t]||t==='s'||t==='ArrowDown')e.preventDefault();if(e.repeat)return;if(TK[t]){CUB.kilic.h=TK[t];d.ger(TK[t]);}else if(TB[t]){CUB.kalkan.h=TB[t];d.blok(TB[t]);}else if(t==='s'||t==='ArrowDown')d.kac();});

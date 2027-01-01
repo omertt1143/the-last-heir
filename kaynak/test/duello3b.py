@@ -25,8 +25,8 @@ with basla('/tmp/d3b',W,H) as t:
         w(1800);t.sh(o['tip'])
         z=i%2==0
         pg.evaluate("z=>{const d="+F+".__d3.d;if(z){d.r.dur='topar';d.r.T=999;d.r.t=0;d.p.dur='kur';d.p.hat='sag';d.p.t=0;d.p.T=1;d.kalan=.5;}else{d.can=1;d.p.dur='topar';d.p.t=0;d.p.T=3000;d.r.dur='kur';d.r.hat='sol';d.r.t=0;d.r.T=1;}}",z)
-        for _ in range(30):
-            w(500)
+        for _ in range(60):
+            w(500);pg.evaluate("()=>{const W="+F+";if(W.__d3.kip==='karar')W.document.querySelector('#karar [data-k=esir]').click();}")
             if pg.evaluate("!!(S.duello&&S.duello.bitti)"):break
         w(2500);r=pg.evaluate("()=>({b:S.duello&&S.duello.bitti,z:S.duello&&S.duello.zafer,s:!!document.querySelector('#s134'),p:!!document.querySelector('#d3b .d3s:not([hidden])'),m:S.duello&&S.duello.sonMetin})")
         ol(o['tip']+' sonucu işledi',r['b'] and r['z']==z and (r['s']!=r['p']),r);t.sh(o['tip']+'_son')
@@ -36,6 +36,21 @@ with basla('/tmp/d3b',W,H) as t:
     # gerçek parmak: sağ çubuk gerer ve vurur, sol çubuk bloklar
     ac(TUR[7]);hazir();pg.evaluate("()=>{const d="+F+".__d3.d;d.akil=()=>{};}");w(300);pg.mouse.move(W*.78,H*.72);pg.mouse.down();pg.mouse.move(W*.78+40,H*.72,steps=4);w(150);a=pg.evaluate("()=>{const p="+F+".__d3.d.p;return [p.dur,p.hat]}");pg.mouse.up();w(1500);b=pg.evaluate("()=>{const d="+F+".__d3.d;return [d.say.isabet,S.duello.kalan<S.duello.gerek]}");ol('sağ çubuk vurur',a==['ger','sag'] and b==[1,True],[a,b])
     pg.mouse.move(W*.2,H*.72);pg.mouse.down();pg.mouse.move(W*.2-40,H*.72,steps=4);w(300);a=pg.evaluate(F+".__d3.d.p.blok");pg.mouse.up();w(200);ol('sol çubuk bloklar',a=='sol' and pg.evaluate(F+".__d3.d.p.blok")is None,a)
+    # son sahne: karar 3B'de verilir, sonucu oyun_27_ek yazar
+    for k,cub,kul in (('oldur',.78,'osm'),('af',.2,'alm'),('esir',0,'fra')):
+        ac(dict(tip='lordmey',ad='Bey '+k,hasar=18,sure=2.7,ek=2,c='istanbul',kul=kul));hazir();w(500)
+        pg.evaluate("()=>{const d="+F+".__d3.d;d.r.dur='topar';d.r.T=999;d.r.t=0;d.p.dur='kur';d.p.hat='sag';d.p.t=0;d.p.T=1;d.kalan=.5;}")
+        for _ in range(60):
+            w(300)
+            if pg.evaluate(F+".__d3.kip")=='karar':break
+        w(1500);t.sh('karar_'+k);pg.frame_locator('#d3b iframe').locator('#karar [data-k='+k+']').click(timeout=30000);w(1500)
+        if cub:pg.mouse.move(W*cub,H*.72);pg.mouse.down();pg.mouse.move(W*cub,H*.72-40,steps=4);w(700);t.sh('once_'+k);pg.mouse.up();w(900);ol(k+' çubukla yapılır',pg.evaluate(F+".__d3.sh.sn.ev")>=2)
+        for _ in range(60):
+            w(300)
+            if pg.evaluate("!!document.querySelector('#s134')"):break
+            if _==2:t.sh('sahne_'+k)
+        w(900);r=pg.evaluate("()=>[S.duello.karar280,!document.querySelector('.d280kr'),document.querySelector('#s134b').style.display!=='none']");ol(k+' oyuna işledi',r==[k,True,True],r);t.sh('sonuc_'+k)
+        pg.evaluate("()=>document.querySelector('#s134b').click()");w(800);ol(k+' kapandı',pg.evaluate("()=>!S.duello&&document.querySelector('#d3b').hidden"))
     # kayıttan dönüş
     ac(TUR[2]);hazir();pg.evaluate("()=>{const d="+F+".__d3.d;d.can=d.canMax*.5;d.kalan=Math.round(d.kalan-2);"+F+".document.querySelector('#dur').click();}");w(300);t.sh('mola')
     a=pg.evaluate("()=>[S.duello.can,S.duello.kalan]");pg.evaluate("()=>{S=JSON.parse(JSON.stringify(S));render();}");w(500);hazir()
