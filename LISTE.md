@@ -87,4 +87,4 @@ Kod ve görsel alınmaz, yalnız fikir; kuralı bizimdir. Biri beğenilmeden öt
 4. Esaret (Captivity Events): `oyun_99_esaret.js`. Yayında (28 Aralık 2026, Ömer: "sadece süre geçirme olsun", "ekstra bir mekaniğe ihtiyacımız yok"). Üç düğmeli zarlı kaçış kalktı; esarete seçim, şans, çubuk eklenmez.
 5. Kendi köyünü kurma (Player Settlement): Ömer'in kararı (28 Aralık): oyunda yalnız BİR kez kurulur, şartı ağır olur, fetih yolundan zor olur; beylik olunca üç soruyla kendi töresi ve bayrağı (1. seçenek).
    - Birinci parça yayında (28 Aralık 2026, Ömer onayladı): köy kur, kasabaya kadar büyüt (`oyun_99_koykur.js`).
-   - İkinci parça yapılmadı: şehir öteki şehirler gibi gerçek şehir olur (pazar, han, vergi, garnizon, kervan, kuşatma), beylik kendi devletini ilan eder.
+   - İkinci parça yapıldı, Ömer'in onayını bekliyor (1 Ocak 2027, `oyun_99_sehirkur.js`): şehir öteki şehirler gibi gerçek şehir olur, 180 gün tutulunca tek başına devlet ilan edilir, töre üç soruyla yazılır.

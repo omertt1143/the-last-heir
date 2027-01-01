@@ -43,7 +43,7 @@ const editor=()=>{const U=uiG(),kur=!S.devlet,val=U.dvAd!=null?U.dvAd:(S.devlet?
  return `<div class="sec snc156"><h4>🏳 ${kur?'Devletini ilan et':'Devlet adı ve sancak'}</h4><div class="sn1">${sancakSVG()}<input type="text" id="dvAd" maxlength="24" placeholder="Devletin adı (örn. Karadeniz Hanlığı)" value="${esc(val)}" autocomplete="off"></div>${oner}<div class="chips sx">${SR.map((c,i)=>`<button class="chip ${snc().r===i?'on':''}" data-a="krl" data-t="n156" data-k="renk" data-i="${i}" style="min-width:34px"><span style="display:inline-block;width:16px;height:16px;border-radius:4px;background:${c}"></span></button>`).join('')}</div><div class="chips sx">${SA.map((c,i)=>`<button class="chip ${snc().a===i?'on':''}" data-a="krl" data-t="n156" data-k="amb" data-i="${i}" style="min-width:34px">${c}</button>`).join('')}</div><div class="chips"><button class="chip" data-a="krl" data-t="n156" data-k="${kur?'kur':'ad'}">${kur?'🏳 Bu adla devleti kur':'✔ Adı ve sancağı kaydet'}</button></div></div>`;};
 const _dv156=devletHTML;devletHTML=function(){let h=_dv156.apply(this,arguments);
  try{if(!h)return h;const L=mulkler();
-  if(!S.devlet&&L.length>=3){h=h.replace(/<div class="chips"><button class="chip" data-a="devletKur"[\s\S]*?<\/div>/,'')+editor();}
+  if(!S.devlet&&L.length>=(window.__sk99?__sk99.gerek():3)){h=h.replace(/<div class="chips"><button class="chip" data-a="devletKur"[\s\S]*?<\/div>/,'')+editor();}
   else if(S.devlet){h+=mirasEtiket()+editor();}}catch(e){}
  return h;};
 const _kt156=krlTik;krlTik=function(a,b){
@@ -52,7 +52,7 @@ const _kt156=krlTik;krlTik=function(a,b){
   else if(k==='oner'){U.dvAd=DEVLET_AD[i](S);}
   else if(k==='kur'||k==='ad'){const ad=temiz(U.dvAd!=null?U.dvAd:(S.devlet&&S.devlet.ad));
    if(ad.length<3){toast('Devlet adı en az 3 harf olmalı.');return true;}
-   if(k==='kur'){if(S.devlet||mulkler().length<3)return true;S.devlet={ad,gun:S.gun};const m=`🏳 ${S.ad}, “${ad}” adıyla devletini ilan etti!`;akisEkle(m,'oyuncu');gunlukYaz(m);itibarEkle(Math.round(200/namBolen()));try{hikayeKontrol();}catch(e){}S.son={metin:m,chg:[]};}
+   if(k==='kur'){if(S.devlet||mulkler().length<(window.__sk99?__sk99.gerek():3))return true;S.devlet={ad,gun:S.gun};if(window.__sk99)__sk99.ilan();const m=`🏳 ${S.ad}, “${ad}” adıyla devletini ilan etti!`;akisEkle(m,'oyuncu');gunlukYaz(m);itibarEkle(Math.round(200/namBolen()));try{hikayeKontrol();}catch(e){}S.son={metin:m,chg:[]};}
    else if(S.devlet){S.devlet.ad=ad;S.son={metin:`🏳 Devletin adı “${ad}” olarak kaydedildi; sancak yenilendi.`,chg:[]};}
    U.dvAd=null;kaydet();}
   render();return true;}

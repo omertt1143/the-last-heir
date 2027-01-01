@@ -45,8 +45,9 @@ function anasayfa(G){var L=mulkler(),K=krl(),v=UI.kr99,mes=mesruiyet(),un=unvanO
   if(g.el.every(function(e){return e.matches('p.note');})&&/·|Topraklarım/.test(g.ad)&&!BIL.some(function(b){return b[0].test(g.ad);}))return;/* yalnız bilgi: Halk ve divan'da */
   var b=BIL.filter(function(b){return b[0].test(g.ad);})[0],alt=b?b[3]:'';if(b&&/Vassal/.test(b[2])){var n=Object.keys((S.sf143||{}).vas||{}).length;alt=n?n+' vassal':'henüz yok';}if(b&&b[2]==='Harem')alt=(window.__a52?window.__a52.esler().length:0)+' eş';if(b&&/Yolu/.test(b[2]))alt=(g.ad.split('·')[1]||'').trim();
   T.push(['data-kr99="g'+i+'"',b?b[1]:'📜',b?b[2]:es(g.ad.replace(/^[^\p{L}]+/u,'').slice(0,22)),alt]);});
- if(!S.devlet&&L.length<3)T.push(['data-kr99y="Devlet kurmak için üç şehrin olmalı."','🏳','Devlet kur',L.length+'/3 şehir','engel']);
+ if(!S.devlet&&L.length<(window.__sk99?__sk99.gerek():3))T.push(['data-kr99y="Devlet kurmak için üç şehrin olmalı."','🏳','Devlet kur',L.length+'/3 şehir','engel']);
  if(S.devlet&&!K.tac)T.push(L.length<3?['data-kr99y="Taç için üç şehrin olmalı."','👑','Taç giy',L.length+'/3 şehir','engel']:S.para<1200?['data-kr99y="Taç için 1.200 akçe gerek."','👑','Taç giy','1.200 akçe','engel']:['data-a="krl" data-t="tac"','👑','Taç giy','1.200 akçe','benim']);
+ if(window.__sk99&&S.devlet&&S.devlet.sk&&S.ky99&&S.ky99.sehir)T.push(['data-sk99="tore"','📜','Töre',S.ky99.tore?'üç hüküm':'henüz yazılmadı',S.ky99.tore?'benim':'']);
  return acil()+not('<b>'+es(S.devlet?S.devlet.ad:'Topraklarım')+'</b> · '+es(un)+(K.tac?' · taçlı':'')+'<br>Haftada '+isr(krlNet())+' akçe','kr99o')+kare(T);}
 function sehir(c,G){var M=S.mulk[c],v=UI.kr99s,d=guvenli(c),bul=function(r){return G.filter(function(g){return r.test(g.ad);})[0];},A=es(CITIES[c].ad),don=geri('',A,1);
  if(v==='kus'&&M.kusat){var k=bul(/Kuşatma/);if(k)return don+ic(k);}
