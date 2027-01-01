@@ -1,0 +1,78 @@
+/* 3 BOYUTLU DÜELLO (window.__d3b; Ömer, 2 Ocak: "oyundaki düelloyu değiştirebilirsin, bütün düello maçlarını").
+   Görüntü ve dövüş motoru ayrı sayfadadır (duello3b/index.html, three.js), kuşatma gibi çerçevede açılır. Bu dosya köprüdür:
+   duelloBaslat zincirinin kurduğu S.duello'yu (can, kalan, hasar, sure, ek) sayfaya verir, sonucu duelloBitir(z)'e yazar; ödül ve ceza orada kalır.
+   Kapalıysa (WebGL yok, dosya:// ile açıldı, sayfa yüklenemedi, internetsizken dövüşçü inmemiş, Ayarlar › Görüntü) eski sıra tabanlı düello (oyun_04, oyun_31) çalışır. Zar yoktur: sonucu yön okuma ve zamanlama belirler. */
+(function(){
+'use strict';
+if(typeof document==='undefined'||!document.body||!document.createElement||window.__sim196||window.__d3b||typeof duelloBaslat!=='function'||!window.__dl30)return;
+const cl=(x,a,b)=>Math.max(a,Math.min(b,x)),OGR=d=>d.tip==='ogretici'||d.tip==='ogrreis',hs=s=>{let h=7;s=String(s||'');for(let i=0;i<s.length;i++)h=(Math.imul(h,31)+s.charCodeAt(i))>>>0;return h;};
+let KUTU=null,W3=null,hazir=false,bozuk=false,glv=null,BEK=0,SIL=0,CUR=null;
+function gl(){if(glv!=null)return glv;glv=false;try{const c=document.createElement('canvas'),g=c.getContext('webgl2')||c.getContext('webgl');glv=!!g;const e=g&&g.getExtension('WEBGL_lose_context');if(e)e.loseContext();}catch(e){}return glv;}
+const var_=()=>!bozuk&&!window.__d3yok/* eski ekranın sınamaları */&&location.protocol!=='file:'&&!(typeof CFG!=='undefined'&&CFG&&CFG.d3b==='0')&&gl();
+const mevcut=()=>{try{return S&&S.duello||null;}catch(e){return null;}};
+/* ---------- rakibin gövdesi: düellonun kıyafeti (oyun_31 kiyafet) hangi dövüşçüye denk gelir ---------- */
+const KIY={yeniceri:['tam'],pehlivan:['aki','tam'],tatar:['akr','dag'],tatarok:['dag','yay'],kizilbas:['sip'],arap:['pos'],bedevi:['pos'],moskof:['dag','tuf'],landsk:['par'],parali:['par','tuf'],eskrim:['ven'],korsan:['pos','hay'],kabadayi:['hay'],bicakci:['akr','hay'],dervis:['orm','yay'],yumruk:['hay','akr','orm'],yumruk2:['hay']};
+const LORD={osm:'osm',saf:'sip',arap:'osm',mem:'osm',kir:'bey',mos:'bey',leh:'alm',alm:'alm',fra:'fra',ita:'ita',ven:'ita',isp:'isp',ing:'ing'};
+function kul(d){let k=d.kul;try{if(!k)k=SEHIR_KULTUR(d.c&&CITY_EK[d.c]?d.c:S.sehir);}catch(e){}return k||'osm';}
+function model(d){const ad=String(d.ad||'').replace(/\s*\(\d+\/\d+\)$/,''),h=hs(ad);
+ if(d.tip==='lordmey'||(d.tip==='meydan'&&!d.cete)||d.tip==='varis')return LORD[kul(d)]||'osm';
+ /* batı turnuvalarına yabancı şövalyeler de gelir */if(d.tip==='turnuva'&&/^(fra|ita|ven|alm|leh)$/.test(kul(d))&&h%3===0)return ['ing','isp',LORD[kul(d)]][(h>>>3)%3];
+ if(/levent|korsan|denizci/i.test(ad))return ['pos','hay'][h%2];if(/suikast|gölge|hırsız|kaçak/i.test(ad))return ['akr','orm'][h%2];
+ const L=KIY[window.__dl30.kiyafet(d)]||KIY.kabadayi;return L[h%L.length];}
+/* ---------- S.duello → motor sayıları ---------- */
+/* oyun 2 ile 35 arası darbe ister; gerçek zamanda ikisi de kötüdür (biri 4 saniyede biter, öteki bitmez). Ekranda 5-13 pul olur, kalan oranla geri yazılır */
+const et=d=>OGR(d)?Math.min(7,d.gerek):Math.round(cl(d.gerek<5?4.4+d.gerek*.3:d.gerek,5,13));
+function veri(d){const ogr=OGR(d),dov=(S.beceri&&S.beceri.dovus)||0,zirhli=zirh(),w=S.donanim&&S.donanim.silah,t=w&&w.t;
+ /* süre beceriyle uzar; rakibin ustalığı o pay çıkarılınca okunur */
+ const sure=(d.sure||3)/(1+Math.min(.45,dov/2000)),b=ogr?(d.tip==='ogretici'?150:200):Math.round(cl(250+(2.85-sure)*385+(d.ek||0)*12,170,950)),u=b/1000,k=d.kisi280;
+ const R={ad:d.ad,beceri:b,ek:0,hasar:12,ara:cl(880-440*u,460,880)*(k==='saldir'?.85:k==='sabir'?1.25:1),ofke:140-85*u,bag:135-42*u,firsat:3700-2100*u,atak:k==='saldir'||(k!=='sabir'&&b>420),karsi:k==='sabir'||b>500,aldat:(b>600?1:0)+(k==='sinsi'?1:0),kac:k==='sinsi'?3400:0};
+ const tam=Math.max(4,Math.round((d.hasar||10)*(ogr?1:1.3)*(d.zirhsiz?1.5:1)*(1-Math.min(.4,zirhli/130))));
+ let pencere=1,goz=1,kalkan=false;try{kalkan=kalkanVar();pencere=blokTutar({ek:d.ek,hasar:d.hasar})/.72;goz=1+(.2-rakipBlok(d))*1.2;}catch(e){}
+ const yum=!!d.yumruk||d.tip==='sokak';
+ let fon=null;try{fon='../'+window.__dl30.fonSec(d)[0];}catch(e){}
+ return {ad:d.ad,ogr,model:model(d),R,beceri:Math.min(1000,dov),silah:yum||d.silahsiz?'kilic':/^(gurz|balta|cifte)$/.test(t)?'gurz':/^(pala|yatagan)$/.test(t)?'pala':'kilic',altin:!!(w&&w.hd&&!yum&&!d.silahsiz),yumruk:yum,silahsiz:!!d.silahsiz,
+  gerek:et(d),kalan:Math.max(.5,d.kalan*et(d)/d.gerek),can:d.can,canMax:d.canMax,
+  /* gerçek zamanda daha çok darbe gelir: tek darbe canın en çok %23 kadarını alır */
+  vurus:ogr?tam:Math.round(cl(tam/d.canMax,.07,.23)*d.canMax),
+  pencere:cl(pencere,.85,1.35),goz:cl(goz,.8,1.25),kalkan,fon};}
+/* ---------- çerçeve ---------- */
+const H=s=>String(s==null?'':s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function kutuAc(){if(KUTU)return;hazir=false;W3=null;const o=document.createElement('div');o.id='d3b';o.hidden=true;o.innerHTML='<div class="d3y"><b>Rakibin karşına çıkıyor…</b><button type="button" hidden>Klasik ekranla aç</button></div><div class="d3s" hidden></div>';
+ const f=document.createElement('iframe');f.title='Düello';f.setAttribute('allow','autoplay');f.src='duello3b/index.html';o.insertBefore(f,o.firstChild);document.body.appendChild(o);KUTU=o;o.querySelector('.d3y button').onclick=()=>vazgec();}
+function kutuSil(){clearTimeout(BEK);clearTimeout(SIL);SIL=0;if(KUTU)KUTU.remove();KUTU=null;W3=null;hazir=false;CUR=null;}
+function vazgec(){bozuk=true;kutuSil();document.body.classList.remove('d3bacik');const d=mevcut();if(d&&!d.bitti)duelloTur();render();}
+function yukleniyor(v){if(!KUTU)return;const y=KUTU.querySelector('.d3y');y.hidden=!v;clearTimeout(BEK);y.lastChild.hidden=true;if(v)BEK=setTimeout(()=>{y.lastChild.hidden=false;},9000);}
+function bagla(){const d=mevcut(),ac=!!d&&var_()&&S.ekran==='oyun';if(ac)kutuAc();if(!KUTU)return document.body.classList.remove('d3bacik');
+ const once=!KUTU.hidden;KUTU.hidden=!ac;document.body.classList.toggle('d3bacik',ac);
+ if(ac){clearTimeout(SIL);SIL=0;if(once!==ac&&hazir)W3.gorunur(true);if(CUR!==d){CUR=d;KUTU.querySelector('.d3s').hidden=true;if(d.bitti){yukleniyor(false);sonuc(d);}else baslat();}}
+ else{CUR=null;if(once&&hazir)W3.gorunur(false);if(!SIL)SIL=setTimeout(()=>{SIL=0;if(KUTU&&KUTU.hidden)kutuSil();},45000);}}
+function baslat(){yukleniyor(true);if(!hazir||!CUR||CUR.bitti)return;const d=CUR;let v;try{v=veri(d);}catch(e){return api.hata(e);}
+ W3.basla(v).then(()=>{if(CUR===d)yukleniyor(false);},e=>{if(CUR===d)api.hata(e||'dövüşçü inmedi');});}
+/* #s134 penceresi çıkmayan dövüşler (öğretici, tuzak, talip…) sonucu burada okur */
+function sonuc(d){if(!KUTU||CUR!==d||document.getElementById('s134'))return;const s=KUTU.querySelector('.d3s');s.innerHTML=`<div><h3>${d.zafer?'Kazandın!':'Yenildin'}</h3><p>${H(d.sonMetin)}</p><button type="button" data-a="duelloKapat">Devam et</button></div>`;s.hidden=false;}
+function bitir(z,m){const d=CUR;if(!d||d.bitti||S.duello!==d)return;yaz(m);if(z)d.kalan=0;else d.can=Math.max(0,d.can);try{duelloBitir(z);}catch(e){if(window.console)console.error('d3b',e);}
+ try{(z?SFX.zafer:SFX.yenilgi).call(SFX);}catch(e){}try{kaydet();}catch(e){}render();setTimeout(()=>{if(S.duello===d)sonuc(d);},600);}
+function yaz(m){const d=CUR;if(!d||!m||d.bitti)return;d.can=Math.max(0,Math.round(m.can));d.kalan=Math.max(0,Math.ceil(m.kalan*d.gerek/m.gerek-1e-6));d.girdi=1;}
+/* beceri ağacındaki düello yetenekleri (oyun_55): eski ekranda tur başında işliyordu, burada darbe başına */
+const bc=a=>{try{return window.__bcV?window.__bcV(a):0;}catch(e){return 0;}};
+function yetenek(m){const d=CUR;if(!d||OGR(d))return;const a=bc('Kanlı kılıç'),b=bc('İkinci nefes');
+ if(a&&!d.kk54&&m.kalan>1&&m.kalan<=m.gerek/2){d.kk54=1;m.kalan=Math.max(1,m.kalan-Math.max(1,Math.round(m.kalan*.2*a)));}
+ if(b&&!d.nf54&&m.can>0&&m.can<m.canMax*.3){d.nf54=1;m.can=Math.min(m.canMax,Math.round(m.can+m.canMax*.2*b));return 'Canın toparlandı';}}
+const api={var:var_,olur:()=>location.protocol!=='file:'&&gl(),veri,model,get hazir(){return hazir;},get W3(){return W3;},get kutu(){return KUTU;},
+ bagla3(w){W3=w;hazir=true;if(CUR&&!CUR.bitti)baslat();},hata(e){if(!KUTU)return;if(window.console)console.warn('d3b: 3 boyutlu düello açılamadı, eski ekranla sürüyor',e);vazgec();},
+ ses(){if(typeof CFG==='undefined'||!CFG)return 1;if(CFG.ses===false)return 0;const a=CFG.vMas==null?1:CFG.vMas,b=CFG.vSfx==null?1:CFG.vSfx;return a*b;},tit(n){try{if(CFG.tit!==false&&navigator.vibrate)navigator.vibrate(n);}catch(e){}},
+ durum(m,sakla){const s=yetenek(m);yaz(m);if(sakla)try{kaydet();}catch(e){}return s;},
+ bloklandi(m){const d=CUR,n=bc('Karşı hamle');if(!d||!n||OGR(d))return;d.bl54=(d.bl54||0)+1;if(d.bl54%(4/n)===0&&m.kalan>1){m.kalan--;yaz(m);}},
+ bitti(z,m){bitir(z,m);},teslim(m){yaz(m);const d=CUR;if(!d||d.bitti)return;duelloTeslim();setTimeout(()=>{if(S.duello===d)sonuc(d);},600);}};
+window.__d3b=api;
+/* ---------- bağlantı: 3B açıkken eski turların zamanlayıcısı işlemez ---------- */
+{const a=duelloSaat,b=duelloTur,c=duelloCevap,e=window.duelloHTML||duelloHTML;
+duelloSaat=function(){return var_()?undefined:a.apply(this,arguments);};
+duelloTur=function(){const d=mevcut();if(!var_()||!d)return b.apply(this,arguments);d.hamle='acik';d.tur=(d.tur||0)+1;d.faz='sec';d.anim=null;};
+duelloCevap=function(){return var_()?undefined:c.apply(this,arguments);};
+window.duelloHTML=function(){return var_()?'<div class="d3by"></div>':e.apply(this,arguments);};}
+const _r=render;render=function(){const x=_r.apply(this,arguments);try{bagla();}catch(e){if(window.console)console.error('d3b',e);}return x;};
+/* Ayarlar › Görüntü (düğmesi oyun_35'te). Dövüş ortasında kapatılırsa eski ekranla kaldığı yerden sürer */
+window.addEventListener('click',e=>{const b=e.target&&e.target.closest&&e.target.closest('[data-a="d3bSet"]');if(!b)return;e.preventDefault();e.stopImmediatePropagation();const v=b.dataset.v;CFG.d3b=v;bozuk=false;try{cfgKaydet();}catch(x){}b.dataset.v=v==='1'?'0':'1';b.setAttribute('aria-checked',v==='1'?'true':'false');if(v==='0')kutuSil();const d=mevcut();if(d){if(!d.bitti)duelloTur();render();}},true);
+const y=document.createElement('style');y.textContent='body.d3bacik{overflow:hidden}body.d3bacik #nav,body.d3bacik #topbar{display:none!important}body.d3bacik #app{visibility:hidden}body.d3bacik .d282f{display:none}#d3b{position:fixed;inset:0;z-index:62;background:#120c07;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}#d3b[hidden],#d3b [hidden]{display:none!important}#d3b iframe{width:100%;height:100%;border:0;display:block}#d3b .d3y,#d3b .d3s{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#1d1712;color:#f6e7c6;font:600 20px Lora,Georgia,serif;text-align:center;padding:18px}#d3b .d3s{background:#0009}#d3b .d3s>div{width:100%;max-width:360px;background:linear-gradient(180deg,#2a2112,#16110a);border:2px solid #d9b061;border-radius:16px;padding:20px 16px}#d3b .d3s h3{margin:0 0 8px;font-size:23px}#d3b .d3s p{margin:0 0 16px;font-size:16px;font-weight:500;line-height:1.45}#d3b button{min-height:50px;padding:8px 24px;font:inherit;font-size:17px;color:#fff0cc;background:#5b3718;border:1.5px solid #d9ab56;border-radius:12px}#d3b .d3s button{width:100%}';document.head.appendChild(y);
+})();

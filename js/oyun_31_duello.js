@@ -395,5 +395,5 @@ function kur(){
   bilgi:()=>({derin:der.m.visible,coz,poz,goster,W,H,fs,resim:RES.size,sahne:SH,kare:app.ticker.started}),yerlestir};
 }
 addEventListener('resize',()=>{if(acik&&G)try{G.yerlestir();kirli=true;}catch(e){}});
-window.__dl30={kiyafet,get G(){return G;},get kapali(){return KAPALI;},get acik(){return acik;},yenidenKur};
+window.__dl30={kiyafet,fonSec,get G(){return G;},get kapali(){return KAPALI;},get acik(){return acik;},yenidenKur};
 })();

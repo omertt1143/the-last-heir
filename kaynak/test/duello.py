@@ -13,6 +13,7 @@ def ol(ad,ok,ek=''):
 HZ="()=>{S.hikayeKart=null;S.parsomen=false;S.ruya=null;S.ogretici=null;S.enc=null;S.rp229serbest=1;S.yol199=null;document.querySelectorAll('#yl199').forEach(e=>e.remove());if(S.zincir)S.zincir.adim=99;S.tanit=new Proxy({},{get:()=>1,set:()=>true});S.para=9000;S.sehir='istanbul';S.konusma=null;S.son=null;S.mod='sehir';S.panel=null;S.aktif=null;S.savas=null;S.kusatma=null;}"
 with sync_playwright() as p:
     b=p.chromium.launch(args=['--use-gl=swiftshader','--enable-webgl','--ignore-gpu-blocklist','--enable-unsafe-swiftshader']);pg=b.new_context(viewport={'width':414,'height':727},has_touch=True,service_workers='block').new_page()
+    pg.add_init_script('window.__d3yok=1')  # eski sıra tabanlı ekranın sınaması; 3 boyutlusu duello3b.py
     pg.on('pageerror',lambda e:hata.append(str(e)[:300]));pg.on('console',lambda m:hata.append(m.text[:300]) if m.type=='error' else None)
     BUYUK=lambda yol:(lambda t:yol.fulfill(status=200,content_type='text/javascript',body=t.replace('11.6vh','14.4vh').replace('24vh','29.6vh')))(open(K+'/docs/js/'+yol.request.url.split('/')[-1].split('?')[0]).read())
     for f in ('oyun_23.js','oyun_27_ek.js'):pg.route('**/js/'+f+'*',BUYUK)

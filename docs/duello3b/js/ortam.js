@@ -1,0 +1,4 @@
+/* ORTAM: metalin yansıttığı gökyüzü; bir kez kurulur */
+let ORTAM=null;
+function ortamKur(cizici){if(ORTAM)return;const c=document.createElement('canvas');c.width=4;c.height=256;const x=c.getContext('2d'),g=x.createLinearGradient(0,0,0,256);[[0,'#fff6e6'],[.3,'#b9a79c'],[.5,'#8a6a5c'],[.55,'#3a2622'],[1,'#1c1210']].forEach(a=>g.addColorStop(...a));x.fillStyle=g;x.fillRect(0,0,4,256);const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;
+ const e=new THREE.Scene();e.add(new THREE.Mesh(new THREE.SphereGeometry(5,24,16),new THREE.MeshBasicMaterial({map:t,side:THREE.BackSide})));const k=new THREE.Mesh(new THREE.PlaneGeometry(3,4),new THREE.MeshBasicMaterial({color:0xffffff,side:THREE.DoubleSide}));k.position.set(-3,2,3);k.lookAt(0,0,0);e.add(k);const P=new THREE.PMREMGenerator(cizici);ORTAM=P.fromScene(e,.03).texture;P.dispose();}

@@ -889,9 +889,10 @@ const NARR={
   kural:['<b>Üç tur:</b> çeyrek final, yarı final, final. Her turda başka bir dövüşçü çıkar.','<b>Enerji</b> girişte bir kez gider; turlar arasında düşmez. Canın ise taşınır: her turdan sonra yalnız biraz nefes alırsın (+12).','Kazandıkça küçük bahis payı, finali alırsan büyük ödül senindir. Elenirsen giriş ücreti geri gelmez.']},
  kapi:{ad:'Reisin kapısı',ik:'🏴',an:'Avluda reisin adamları sıra olmuş: bekçi, kolcu, demirci kolu ve sağ kolu. Her biri bir öncekinden sert vurur. Hepsini geçersen reis kendi eliyle kapıyı açar; ama o noktaya gelince canın tam olmayacak.',
   kural:['<b>Beş dövüş:</b> dört kapı adamı, sonra reisin kendisi. Turnuva gibi sırayla, ara vermeden.','<b>Enerji</b> girişte bir kez gider (60). Canın turlar arasında yalnız %15 dolar; yenilirsen her şey biter: −150 akçe, can −20, çete ilişkisi −15.','Yenersen çetenin başına geçersin.']}};
+/* 3 boyutlu düello (oyun_99_duello3b) açıkken */const ORTAK3=['<b>Sağ çubuk kılıcındır:</b> bir yana it, kılıcın gerilir; parmağını kaldırınca iner. Başka yana itersen aldatırsın.','<b>Sol çubuk bloktur:</b> darbe hangi yandan geliyorsa oraya it. Bloğa çarpan rakip o an açıktır, hemen vur.'];
 const ORTAK=['<b>Rakibin hamlesini oku:</b> soldan savuruyorsa <b>Sol blok</b>, sağdan ise <b>Sağ blok</b>, tepeden ise <b>Eğil</b>.','Doğru karşılarsan dengesi bozulur; hemen ardından açık verir, o an <b>Sol / Sağ vuruş</b> ile ağır darbe indir.','Kalkanıyla bir yanını kapattıysa öbür yanına vur (solunu kapattıysa sağ vuruş).','Süre sınırlı: geç kalırsan darbe tam yerine iner. Becerin arttıkça saldırı yönünün ipucu daha sık görünür.'];
 let anl=null;
-function kartYap(k){const N=NARR[k];return {anl154:1,k,baslik:N.ik+' '+N.ad,an:N.an,kural:N.kural.concat(ORTAK)};}
+function kartYap(k){const N=NARR[k];return {anl154:1,k,baslik:N.ik+' '+N.ad,an:N.an,kural:N.kural.concat(window.__d3b&&window.__d3b.var()?ORTAK3:ORTAK)};}
 const _dbs=duelloBaslat;duelloBaslat=function(o){
  try{if(o&&!o.an154&&((o.tip==='sokak'&&o.trn===1&&(o.rd||0)===0)||(o.tip==='cetekapi'&&o.kapi===0))){
    S.beklet154={o:JSON.parse(JSON.stringify(o))};S.hikayeKart=kartYap(o.tip==='sokak'?'trn':'kapi');return;}}catch(e){console.error('a154',e);}
