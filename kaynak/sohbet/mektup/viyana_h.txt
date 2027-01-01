@@ -1,0 +1,9 @@
+sonra 2
+> Rapor, konu: kar.
+> Sabah yedi: Avluya yağdı, bir karış. Yediyi on geçe: İlk kartopu. Atan: üçüncü prens. İsabet: İspanya elçisinin şapkası. Yedi buçuk: Elçi sordu, “karşılık vermem usule uygun mudur?” Defterde yoktu. Hemen yazdım: “Eşit rütbeye serbest, yukarıya yalnız gevşek kar.”
+> Sekiz: Savaş. On altı çocuk, dört süt ana, bir elçi. Süt analar kazandı. Dokuz: Kocam pencereden seyretti, saat onu unuttu. Hiç unutmaz.
+> Onu çeyrek geçe: Ben de bir tane attım. Kime olduğu tutanakta “rüzgâr” diye geçiyor. Eldivenimin teki hâlâ ıslak.
+> Ek: Size bir kartopu ayırttım. Buz mahzeninde, etiketli. Hedefi bellidir. Bahara kadar geçerli.
+- Geliyorum. Göğsümü açık tutarım.|4|Kayda geçti: Hedef gönüllü. Nişancı heyecanlı. İkinci bir top da yapıldı, tedbiren.|f+
+- Elçi nasıl, şapkası kurudu mu?|3|Kurudu. Her sabah camdan havaya bakıyor. Kar yağmayınca Madrid’e şikâyet yazıyor.|c+
+- Hanımefendiye kartopu yakışır mı?|-2|Usule bakıldı, yakışmazmış. Eldiven kurumadan madde değiştirildi, artık yakışıyor.|u+

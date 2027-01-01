@@ -1,0 +1,63 @@
+# gun | 0 | Üç ringa, bir savaş | 
+~ Balık pazarı. {ad} bir ringayı kuyruğundan havaya kaldırmış, tezgâhtaki kadına sallıyor. Sepeti senin koluna astı.
+> Bu balık taze mi? Bu balık benden yaşlı! Gözüne bak, küsmüş! (Sana döndü, sesini kıstı.) Sen kocamsın şimdi, cimri olacaksın. Ben al diyeceğim, sen alma diyeceksin. Hadi! Yüzünü ekşit!
+- Alma karıcığım, bu balık kokmuş! | 4 | Karıcığım mı! (Bir an şaşırdı, sonra balığı daha hırslı salladı.) Duydun mu Hertha! Adam cimri! Yarı fiyat ver, evde ağlatmasın beni!
+- Ama taze görünüyor bana. | -2 | Ah! Ah! Kendi ordumdan vuruldum! (Hertha’nın yüzü güldü, fiyat iki şiling arttı.) Sepeti ver, kolun da hain!
+- (Yüzünü ekşit, tek laf etme.) | 3 | Bak bak, surata bak! Dişi mi ağrıyor diyecekler! Güzel! Öyle kal, ucuzluyor!
+> Şimdi en mühimi: Gidiyormuş gibi yapacağız. Koluma gir. Ağır yürü, arkana bakma. Bakan kaybeder! Bir adım, iki adım… Çağırmazsa bugün ekmek yeriz, haberin olsun. Üç. Çağırsana be kadın!
+- Sen bakıyorsun arkana. | 4 | Bakmıyorum! Boynum tutuldu! (Bir daha baktı.) Tutuldu yine! Sen önüne bak, kolumu da sıkma. Az sık. Tamam, öyle.
+- Kaç kere böyle ekmek yedin? | 3 | Geçen ay dört! Hertha inat, ben inat! Beşincisinde kapıma balık bırakmış, parasını ertesi gün bağırarak istedi.
+- İki şiling için değer mi? | -1 | İki şiling için kim konuşuyor! Yirmi yıllık Hertha bu! Bedavaya verse hastalandı sanırım, hekim yollarım!
+~ Arkadan bir çığlık koptu: “Al, zehir olsun!” Üç ringa havada uçup sepete indi. {ad} zaferle dönüp eğildi.
+> Zehir olsun dedi, duydun mu? Beni seviyor! (Önlüğünde pullar parlıyor.) Bunu soğanla, ekşi kremayla yapacağım. Kocalık bitti, bırak kolumu… Yahut dur, köşeyi dönene kadar. Hertha bakıyor.
+- Köşeyi geçtik, hâlâ koldayız. | 5 | Hangi köşe? Şu mu? O köşe sayılmaz, eğri o! Köşe dediğin dik olur! Bizimki ta kilisenin orada!
+- Soğanı ben doğrarım. | 3 | İnce doğra! Kalın doğrarsan bağırırım. İnce doğrarsan da bağırırım, o ayrı, ona alış.
+- Aldığın balık yine de küçük. | 2 | KÜÇÜK MÜ? (Sevinçten gözleri açıldı.) Yürü, eve kadar bunu konuşacağız! Küçükmüş! Anlat bakalım!
+
+# nese | 12 | Böcek demeyi öğren | 
+~ Dükkânda müşteri yok. {ad} tezgâha bir kehribar koydu, içinde kocaman kara bir böcek.
+> Bunun Lehçesini söylersen şu tatlıyı yersin. Söyleyemezsen ben yerim, karşında, ağır ağır. Dinle: Chrząszcz! Hadi. Dilini dişine daya, hşonşç! Yağmurlu havada sobaya su dökülmüş gibi!
+- Hışşonş… hapşu! | 4 | Hapşırdı! (Tezgâha kapandı, omuzları sarsılıyor.) Çok yaşa! Böceğe hapşırdı! Tatlının yarısı senin, emek var bunda!
+- Sizin dilde sesli harf yok mu? | 3 | Var, pahalı! Boşa harcamıyoruz! Siz Türkler ü-ü-ü diye savuruyorsunuz, müsrifler!
+- Bu dil kulağıma pek kaba geldi. | -3 | Kaba! Böceğe kibar kibar “efendim” mi diyelim? (Tatlıyı aldı, ağzına attı.) Bu da kaba. Fıstıklıydı.
+> Şimdi küfür öğreteceğim, lazım olur. Psiakrew! Köpek kanı demek. Ayağını masaya vurunca, vergi memuru gelince, çorba taşınca. Ama yüreğinden gelecek! Karnından! Ver elini, şuraya bastır, karnına.
+- Psiakrew! (Masaya da vur.) | 4 | OOH! (Kapıdan geçen rahibe sıçradı.) Bravo! Sandomierz’de doğmuşsun da haberin yok! Bir daha, camlar oynadı!
+- Bana daha tatlı bir şey öğret. | 4 | Tatlı mı? (Gözünü kıstı, saçını kulağının arkasına attı.) “Kochany.” Eşek demek. Bana hiç söyleme, ben sana söylerim.
+- Küfür kadına yakışmaz. | -2 | Yakışmaz ya, onun için bizde yüz tane var, sizde kaç? (Elini çekti.) Çorba taşsın da göreyim seni.
+~ Kapı açıldı, bir Leh denizci girdi. {ad} sana “Kochany, şu teraziyi uzat” dedi. Denizci sana göz kırptı.
+> (Denizci çıkar çıkmaz tezgâhı silmeye başladı, hızlı hızlı.) Ne sırıttı o öyle! Eşek dedim! Bizde kocaya da denir eşek, kardeşe de! Ne bakıyorsun? Tezgâh kirli!
+- Denizci bana manasını söyledi: sevgili. | 4 | O denizci Gdańsk’lı! Orada başka! (Bezi suratına kapattı, sesi boğuk geldi.) Psiakrew. Köpek kanı. Bunu doğru öğrettim.
+- Peki, eşeğin olayım. | 4 | (Bezi durdurdu.) Olursun. İyi. İnatçı da eşek zaten. (Kendi kendine güldü, terazi elinden kaydı.) Kochany!
+- Tezgâhı deldin, yeter. | 1 | Delerim! Benim tezgâhım! Babadan değil kocadan ama benim! Sen de böceği say hâlâ, söyleyemedin!
+
+# dert | 45 | Kaybolan kelime | 
+~ {ad} ocağın başında, elinde uzun saplı bir kepçe, ona ters ters bakıyor. Çorba kaynayıp taşmış.
+> Bunun adı ne? Almancası Kelle. Türkçesi kepçe, onu da biliyorum! Lehçesi yok. Gitmiş. Sabahtan beri mutfağı dolaşıyorum. Kendi anamın kepçesi, kendi dilimde adı yok!
+- Belki “kepçeski” filan? | 3 | Kepçeski! (İstemeden burnundan bir ses çıktı.) Kepçeskiymiş! Seni Krakov’da asarlar! Bir tane daha söyle, yaklaşıyorsun!
+- Yorgunsun, yarın gelir aklına. | 1 | Yarın? Ya yarın kaşık da giderse? Çarşamba tuz gider, pazara dilsiz kalkarım! Yorgun değilim. Azıcık.
+- Bir kelime bu, ne fark eder? | -3 | Sen bütün gün kendi dilinde bağır, sonra gel bana kelime sadakası ver! (Kepçeyi tencereye çarptı.) Eder! Fark eder!
+> Eskiden unutsam mutfaktan bağırırdım, Jagna adını söylerdi, yanına bir de “aptal” koyardı. Şimdi bağırıyorum, ev kibar kibar susuyor. Rüyamda anam geldi dün. Çorba verdi. Bana Almanca “buyurun” dedi. Anam! Buyurun!
+- Bana bağır. Bilmem ama aptal derim. | 5 | (Kepçe havada kaldı.) Dersin değil mi? Yüksek sesle? (Burnunu koluna sildi.) Denesene. Hadi, bir kere, mutfaktan sayılır.
+- Kayıp kelimeleri bir deftere yazalım. | 3 | Yazalım! Kaçmadan, hepsini! Önce küfürleri, onlar kıymetli. Sonra sebzeler. Sonra… sonra bakarız.
+- Almancan da güzel, üzülme. | -1 | Güzelmiş. Güzel Almancam var, evet, onunla pazarda balık alırım. Anamla balık almıyorum ben.
+~ Mutfağı kelime kelime dolaştınız: soba, tuzluk, süpürge. Sen her eşyanın adını yanlış söyledin, o bağırıp düzeltti.
+> Sus, sus, geliyor! Ho… cho… Kapıyı aç, ayak altında durma! (Kepçeyi iki eliyle kavradı.) CHOCHLA! Chochla! Buldum! Dolabın arkasında değilmiş, dilimin altındaymış, namussuz!
+- Chochla! (Sen de bağır.) | 4 | İkimiz birden! CHOCHLA! (Boynuna atıldı, sırtından aşağı çorba damladı.) Çorba! Üstüne döktüm! Dur, silme, hatıra o!
+- Hohla? Kohla? | 4 | Aptal! Cho! Cho! Boğazından! (Parmağını boğazına koydu, orada unuttu.) Bir daha söyle. Yanlış söyle ama, bağırmak iyi geliyor.
+- Çorba dibine tutmuş. | 0 | Tutsun! Bugün kepçeyi yeriz! (Tencereye baktı.) Şey… kepçe hakikaten daha iyi duruyor. Ekmek kes.
+
+# flort | 28 | Ağzında iplik | f b
+~ {ad} yakandan tutup seni pencereye çekti. Dişlerinin arasında iğne, gözü sarkmış düğmende.
+> Bu ne rezalet? Bu düğme kendini asmış! Çıkarma ceketi, üstünde dikerim. Ama üstünde dikilirken ağzına iplik alacaksın, yoksa aklını da dikerim ceketine. Bizde herkes bilir! Aç!
+- (Aç ağzını, ipliği ısır.) | 4 | Oh! Artık konuşamazsın! (Yüzüne sinsi bir sevinç yayıldı.) Şimdi sana iki haftalık lafım var, hepsini dinleyeceksin, itiraz yok!
+- Aklımı dik, zaten sana takıldı. | 4 | (İğneyi yanlış deliğe soktu.) Ona… ona cevap vermem, iğne tutuyorum! Aç dedim ağzını! Susturmadan duramıyorum seninle!
+- Çıkarayım, rahat dikersin. | -1 | Rahat mı! Rahat isteyen terziye gider! Terzi Otto var köşede, elleri buz gibi, konuşmaz da. Git!
+> Bir: Geç geliyorsun. İki: Erken gidiyorsun. Üç: Saçını kesmişsin, sormadın! Dört: Gözlerin… gözlerin böyle bakacaksa ben dikemem! (İğneyi çekti, düşündü.) Beş yok. Beş sensin. Cevap ver! Aa, veremezsin.
+- (Ağzında iplik:) Mmm. Mm-mm! | 5 | “Mmm” ne demek? Evet mi? Hayır mı? Kabalık mı ediyorsun? (İpliğin ucunu tuttu, çekmeye kıyamadı.) Bir daha yap. Hoşuma gitti.
+- (Beş parmağını kaldır, sonra yumruk yap.) | 3 | Beşi kabul mü ediyorsun, beni mi dövüyorsun? (Yumruğunu iki eliyle açtı.) Kabul. Yazdım bunu. Kabul etti!
+- (İpliği tükür.) Ben de konuşacağım! | 2 | Tükürdü! Aklın gitti bak, yakana dikildi! (Memnun.) Konuş! Hadi! Dört gün hazırlandım bu kavgaya, tek başıma edemem!
+~ Düğme oturdu. Makas masada, bir kol boyu ötede. {ad} makasa baktı, sana baktı, almaya gitmedi.
+> Makas uzak. (Eğildi, ipliği göğsünün üstünde dişiyle kopardı, başını kaldırması uzun sürdü.) Bitti. Sağlam oldu. Atı bağlasan durur. Niye konuşmuyorsun? İplik yok ki artık ağzında!
+- Öteki düğme de gevşek galiba. | 4 | Hangisi? Bu mu? Bu taş gibi! (Tuttu, kopardı.) A! Gevşekmiş! İyi ki söyledin! Otur oturduğun yere!
+- Aklımı diktin sahiden, laf bulamadım. | 4 | Diktim ya! Çift iplikle! Sökmeye kalkma, kumaşı bozarsın! (Yakanı düzeltti, bir daha düzeltti.) Bozma kumaşı.
+- Eline sağlık, borcum ne? | -2 | Borcun mu! Üç şiling! Beş! On! Terzi miyim ben! (İğneyi yastığına sapladı.) Para diyor bana!

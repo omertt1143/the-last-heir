@@ -1,0 +1,66 @@
+# gun | 0 | Lübeckli alıcı | 
+~ Rıhtımda bir Hollanda gemisi, on iki fıçı ringa. {ad} koluna girdi, gülümsüyor, konuşurken dudağı oynamıyor.
+> Yürüyün, durmayın, balığa kızmış gibi bakın. Siz Lübeck’ten geldiniz, ringa alıyorsunuz, keseniz şişman, aklınız zayıf. Kaptan Cornelis fıçıya dokuz gulden istiyor. Yedi eder. Tanıştığımıza memnun oldum.
+- Aklım ne kadar zayıf olsun? | 4 | Kapıdan geçerken alnını vuran bir adam kadar. Vurmayın ama! O alın dürüst duruyor, bugün bana lazım.
+- Rakip alıcı fiyatı yükseltmez mi? | 3 | Malı beğenirse yükseltir. Siz burun kıvıracaksınız. Öyle değil. Daha pahalı kıvırın. İşte!
+- Beni bu işe karıştırmayın. | -2 | Karıştırmam. Şurada durun, uzağa bakın. Lübeckliler de aynen böyle durur, sağ olun, oldu bu iş.
+~ İlk fıçının kapağı açıldı. Üst sıra gümüş gibi parlıyor. Kaptan göğsünü şişirdi.
+> (Kulağına, çok alçak sesle.) Üst sıra hep böyle süslüdür, düğün alayı gibi. Bana dibi lazım. Devirin desem darılır. Sakar bir Lübeckli olsaydı keşke yanımda. İri, dikkatsiz bir Lübeckli.
+- (Ayağın kaymış gibi yap, fıçıyı devir.) | 4 | Ah beyim, ne yaptınız! (Balıklar pabuçlarına kadar aktı, gözü dipte.) Dip sapsarı. Çok güzel devirdiniz, eve de beklerim.
+- (Kolunu omzuna kadar daldır.) | 3 | Lübeck usulü! (Dipten çıkan balığa üçünüz de bakamadınız.) Bir hafta bütün kediler sizi selamlar, haberiniz olsun.
+- Kaptana sorayım, dip nasılmış? | 0 | “En âlâ” dedi, duydunuz. (Bir iç çekti, eteğini fıçıya taktı, devirdi.) Aa, benim sakarlığım. Dip de sarıymış, vah vah.
+~ Fıçılar altı buçuğa indi, sarıları kaptan ayıklayacak. Rıhtımın sonuna geldiniz.
+> Altı buçuk! Bu akşam uyumam sevinçten! (Koluna baktı, kendi eli hâlâ oradaydı.) İş bitti. Lübeckli beyefendi serbest kalabilir. Ama kaptan bakıyordur şimdi. Bir tur daha atalım, inandırıcı olsun.
+- Kaptan çoktan içeri girdi. | 4 | Kamaranın penceresi var. Siz denizci değilsiniz, bilmezsiniz, çok bakarlar oradan. Yavaş yürüyün, uzun baksın.
+- Benim payım ne bu işten? | 3 | Bir ringa. (Yüzüne baktı.) İki. Akşam kızartırım, karşınızda da ben otururum. Oturmamı ayrıca yazmıyorum, açılış hatırına.
+- İçime sinmedi, adamı kandırdık. | 1 | Sarı balığı dibe dizen o! …Peki, gemiye bir teker peynir yollarım. Vicdan gideri. Yarısı sizden.
+
+# nese | 12 | Kırk çuval | 
+~ Borsa binasının yan sokağı. {ad} bir bira fıçısının üstüne çıkmış, camdan içeri el kol ediyor.
+> Fıçıyı tutun, çabuk! İçeri kadın almıyorlar. Almasınlar, ben de girmiyorum, pencereden bakıyorum. İçeride kâtibim Matthias da bana bakıyor. Kulağıma dokunursam alır, burnuma dokunursam satar.
+- Çenenize dokunursanız? | 3 | Turşulu ekmek. Onu kapıdan çıkarken alıyor. En çok çalışan işaretimiz odur.
+- (Sıkı tut.) Düşerseniz yakalarım. | 4 | Ben buradan düşmem. (Bir ayağını kenara kaydırdı, aşağı baktı, geri çekti.) Yakalar mıydınız sahi? Sonra konuşalım, balmumu iniyor.
+- Hile değil mi bu? | -1 | Camı onlar takmış. Rahatsız olan perde çeksin. Perdeyi de benden alırlar, keten bende.
+~ Bir arı geldi, dolandı, {ad} neredeyse şaşı bakıyordu artık: burnunun tam ucuna kondu.
+> Kovamıyorum! Dokunursam bütün keteni satar! Yukarı gelin, üfleyin! Kulağıma da değmeyin sakın, sol kulağım yüz fıçı tereyağı!
+- (Fıçıya çık, burnuna üfle.) | 5 | (Arı gitti. İki kişi bir fıçının üstünde, burun buruna kaldınız.) Gitti mi? Emin olamadım. Bir daha üfleyin.
+- (Şapkanı salla, arıyı kov.) | 3 | Şapka sallamak ne demek? Bizde öyle bir işaret yok! Bakın, Matthias da bilmiyor, bakın nasıl koşuyor!
+- Bırakın satsın, arı sokacak. | -1 | Sokarsa şişer, iner. Keten bir gitti mi gelmez! (Burnunu cama sürttü, arı kaçtı, cam buğulandı, içerisi kayboldu.)
+~ Kâtip Matthias yan kapıdan çıktı. Elinde bir satış kâğıdı, yüzü kireç gibi.
+> (Okudu. Bir daha okudu.) O kargaşada kırk çuval kuş yemi almışız. Kırk! Benim bir tane kuşum yok! (Dudağını ısırdı, tutamadı, duvara yaslanıp gülmekten iki büklüm oldu.) Kuş yemi! Matthias, neremi kaşıdım ben?
+- Kırk da kuş alırız, yem bedavaya gelir. | 4 | Adam batıran hesap bu! (Kolunu çimdikledi, gözünden yaş geliyor.) Dedem böyle bir fikirle değirmen almıştı. Un hâlâ yok.
+- Yirmi çuvalı benim, suç ortağıyım. | 4 | Nereye koyacaksınız? Bende dursunlar, siz gelip bakarsınız. Yem çok bakım ister. Her gün bakılır yeme.
+- Bir dahakine dikkat edersiniz. | 0 | Matthias da aynısını söyledi. Ama o aylık alıyor bunun için. Siz bedavaya niye yoruluyorsunuz?
+
+# dert | 28 | Üç mü, sekiz mi | 
+~ Dükkân kapanmış. {ad} arkada bir faturayı burnuna dayadı, sonra kolunu sonuna kadar uzatıp baktı.
+> Gelin, şu rakam üç mü, sekiz mi? Alçak sesle. Dün tuzu üç yazdım, sekizmiş. Evvelsi gün biberde tersi oldu. Uzağım mükemmel, limandaki geminin halatını sayarım. Burnumun dibi sis.
+- Üç. Ben okuyayım, siz yazın. | 4 | (Omuzları indi.) Okuyun. Yavaş okuyun. “Ödenecek” deyişiniz çok hoş, borcum varmış gibi olmuyor. Bir daha deyin.
+- Gözlük alsanıza. | 2 | Aldım. Çekmecede. Çekmece kilitli. Üstünde de iki defter, bir elma var. Rahatı yerinde.
+- Yaş ilerliyor demek. | -3 | Eşik yüksek, çıkarken dikkat edin. …Oturun, kovmadım. O rakamı bir daha okuyun, bu sefer yalnız rakamı.
+> Bir gün taktım, tezgâha öyle çıktım. Kumaşçı Reinhold “nineciğim” dedi, defolu topu önüme sürdü, üstüne indirim istedi. Bir çift cam, bir sabahta on iki gulden! Dükkânda zayıf görünmenin tarifesi varmış meğer.
+- Siz Reinhold’a ne dediniz? | 3 | “Torunum, hiç uzamamışsın” dedim. Çizmesinin içinde mantar var, bilirim, mantarı ben sattım. İyi geldi ama gözlük çekmeceye gitti.
+- Takın, gülen olursa ben kapıdayım. | 1 | Kapıda Jost var, eski pehlivan. Gülene çarem çok. Gülmeyip içinden fiyat kırana yok.
+- Şimdi takın. Dükkânda bir ben varım. | 4 | Sizsiniz ya zaten mesele. (Boynundaki ipten anahtarı çıkardı.) Arkanızı dönün. Dönmeyin. Elmayı tutun, düşmesin.
+~ Çekmeceyi açtı. Tel gözlüğü burnuna oturttu, faturaya bakacaktı, başını kaldırdı ve sende takıldı.
+> Aa. Kirpiğiniz varmış. (Eğildi, biraz daha eğildi.) Tek tek görünüyorlar. Çenenizde de bir iz var, incecik. Ben sizi bunca zaman toptan görmüşüm.
+- Perakende nasılım? | 5 | Fiyat söylemeyeceğim. Malı beğenen alıcı belli ederse yanar. (Belli etti.) Kımıldamayın, daha alnınıza gelmedim.
+- Yakışmış, gözleriniz kocaman oldu. | 4 | Baykuş gibi mi? İyi, baykuş pahalıdır. (Çıkaracaktı, eli tellerde kaldı.) Siz gidince çıkarırım. O yüzden geç gidin.
+- Fatura duruyor. Üç mü, sekiz mi? | 1 | Üç. (Yazdı, kalemi bıraktı.) Fatura bitti. Ben çenede kalmıştım, biraz ışığa dönün.
+
+# flort | 45 | Kehribar denetimi | f b
+~ Tezgâhta bir kâse tuzlu su, bir mum, bir tutam saman, bir avuç kehribar. {ad} kapıya “kapalı” levhasını astı.
+> Bunların yarısı sahte, reçine. Dört denemesi var. Hakikisi tuzlu suda yüzer. Sürtünce saman çeker. Isınınca çam kokar. Dördüncüyü sonra söylerim. İki elim yetmiyor, üçüncüsü siz olun.
+- Dördüncüyü şimdi söyleyin. | 2 | Peşin bilgi pahalıdır. Neyiniz var? (Üstüne başına baktı, uzun uzun.) Verirdim belki de. Suyu uzatın siz.
+- (Kolunu sıva.) Emrinizdeyim. | 4 | (Sıvanmış koluna baktı, taşı kâseye değil masaya bıraktı.) Yüzmedi. …Kâse şuradaymış. Baştan alıyorum.
+- Hepsini satıcıya geri yollayın. | -1 | Yollarım, o da bana başkasını yollar. Bu kapıyı kolay iş için kapatmadım. Yani, iş için kapattım.
+~ Bir parçayı yün şalına hızlı hızlı sürttü, samana değil, senin saçına uzattı.
+> Bakın, kalkıyor! (Bir tutam saçın taşa doğru dikildi.) Hakiki bu, çekiyor. Taşın marifeti, benimle ilgisi yok, ben yalnız tutuyorum. Biraz yaklaşayım da nereden başlıyor çekmeye, onu bulalım.
+- Taş olmasa da çekiliyorum. | 4 | (Taşı indirdi. Saç yattı, aranız açılmadı.) Hm. Bunu kâğıda geçirsem Matthias okur. Geçirmeyeyim.
+- Saman dururken niye saçım? | 5 | Saman dün de oradaydı, evvelsi gün de. (Gözünü kaçırmadı.) Saman bana böyle bakmıyor. Şikâyetiniz varsa yazılı alırım.
+- Saçımı dağıttınız. | -1 | Düzeltirim. (İki parmakla yatırdı, tezgâh siler gibi çabucak.) Buyurun, sandıktan yeni çıkmış gibi.
+~ İpe dizilmiş tek bir taşı boynuna taktı, düğümünü ensende bağladı. Bağladı, bitirdi, elleri orada kaldı.
+> Dördüncü deneme bu. Hakiki kehribar tende ısınır, sahtesi soğuk kalır. Bir mum boyu beklenir. Bu mum da yepyeni, bakın, dibine kadar var. Tesadüf işte.
+- Isındı bile. | 4 | (Avucunu taşın üstüne koydu.) Isınmış. Altı daha sıcak. Altında bir şey de vuruyor, kaçak yolcu mu taşıyorsunuz siz?
+- Mum yeni, benim de acelem yok. | 4 | Benim hep acelem olur, şehir bilir. Levhayı görünce hasta sanacaklar, çorba getirecekler. Getirsinler, açmıyorum.
+- Taşın fiyatı ne? | 1 | Satılık değil, denetimde. Çıkarırsanız deneme bozulur, yarın yeniden gelirsiniz. …Çıkarın isterseniz.

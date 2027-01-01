@@ -15,7 +15,7 @@ with basla('/tmp/salon',W,H) as t:
     yaz=lambda:J("()=>[...document.querySelectorAll('#sl79 main p')].map(p=>p.textContent).join(' | ')")
     def sig(ad):x=J(SIGMA);ol('sığıyor: '+ad,not x,x)
     # menü
-    hal();b=J("()=>[...document.querySelectorAll('.m285g button b')].map(x=>x.textContent)");ol('salonda üç düğme',len(b)==3 and b[0]=='Konuş',b)
+    hal();b=J("()=>[...document.querySelectorAll('.m285g button b')].map(x=>x.textContent)");ol('salonda Konuş, Şehir düzeni, Kişiler, ibadethane',len(b)==4 and b[0]=='Konuş',b)
     ol('geçiş izni düğmesi salondan kalktı',J("()=>!document.querySelector('#app button[data-gm234]')"));t.sh('1salon')
     pg.locator('#app .m285g [data-t="sl79"]').click();pg.wait_for_timeout(300);sig('lordla konuşma');t.sh('2konus')
     # hizmet: red ve kabul
@@ -56,7 +56,7 @@ with basla('/tmp/salon',W,H) as t:
     for i in range(8):
         J("(i)=>{const A=__as9.A9(),s=A.sv['l:smolensk'];s.gonul=70;s.risk=5;s.son=-9;s.hamile=null;S.gun+=3;S.aw={tip:'kisi',key:s.key};const a=__mk61.ac;__mk61.ac=(k,o,b)=>b(true);__as9.eylem('bulus',s.key);const y=[...document.querySelectorAll('#sl79 footer button')];(i===7?y.find(b=>b.textContent.includes('Bahçe')):y[0]).click();__mk61.ac=a}",i);pg.wait_for_timeout(60);gor.append(yaz());kot+=J(SIGMA)
         if i==2:t.sh('15bulusma')
-        J("(i)=>document.querySelectorAll('#sl79 footer button')[i%3].click()",i);kot+=J(SIGMA);J("()=>document.querySelector('#sl79 footer button').click()")
+        J("(i)=>document.querySelectorAll('#sl79 footer button')[i%3].click()",i);kot+=J(SIGMA);J("()=>{for(let n=0;n<9;n++){const b=document.querySelectorAll('#sl79 footer button');if(!b.length)break;b[0].click()}}")
     ol('8 buluşma sahnesi, tekrarsız ve sığıyor',len(set(gor))==8 and not kot,kot[:5])
     ol('buluşma sonrası hanımın ekranına dönülür',J("()=>S.aw&&S.aw.tip==='kisi'"))
     J("()=>{const s=__as9.A9().sv['l:smolensk'];s.son=-9;s.gonul=70;const a=__mk61.ac;__mk61.ac=(k,o,b)=>b(false);__as9.eylem('bulus',s.key);[...document.querySelectorAll('#sl79 footer button')].find(b=>b.textContent.includes('Bahçe')).click();__mk61.ac=a}");ol('oyunu kaybeden yakalanır',J("()=>S.aw&&S.aw.tip==='yakala'"))

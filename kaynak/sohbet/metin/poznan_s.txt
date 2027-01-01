@@ -1,0 +1,66 @@
+# nese | 0 | Çukurdan ses | 
+~ Akşamüstü mezarlıktan geçiyorsun. Açık bir çukurdan bir el çıktı, “gel” dedi. Sonra {ad} başını uzattı.
+> Bağırmayın. Bağırmadınız, iyi. İnin aşağı, çabuk. Üç delikanlı geliyor, kim korkmaz diye bahse tutuşmuşlar. Her hafta gelirler. Her hafta ben de buradayım. Bizim meslekte eğlence azdır.
+- (Çukura atla.) | 4 | Düzgün indiniz. (Omuz omuza sıkıştınız.) Bunlar bir kişilik kazılır. Misafire göre düşünmemiştim, kusura bakmayın.
+- Bu çukur kimin? | 3 | Değirmencinin halasının. Perşembeye gelecek. Sağken o da severdi böyle şeyleri, izin almış sayıyorum.
+- Ben yukarıdan bakayım. | 0 | Yukarıda durursanız sizden korkarlar, emeğime yazık. (Pelerininden çekti, kaydın.) Ayağınız kaydı. Geçmiş olsun.
+~ Ayak sesleri yaklaştı. Delikanlılardan biri ıslık çalıyor, ıslık titriyor.
+> (Kulağına fısıldadı, saçı yanağına değdi.) Islıklı olan Kuba. En cesuru o, en önde kaçar. Geçen hafta “yorganım kısa” dedim, şapkasını bıraktı gitti. Bu hafta siz söyleyin. Sesiniz kalın, ziyan olmasın.
+- (Boğuk boğuk.) “Bira getirdiniz mi?” | 5 | (Çığlık, koşan altı ayak, yere bırakılan bir testi.) Getirmişler. (Testiyi içeri çekti, sana baktı.) Yıllardır buradayım, bunu akıl edemedim. İlk yudum sizin.
+- Siz söyleyin, ben küreği vurayım. | 4 | (“Kuba,” dedi, “çorbam soğudu.” Vurdun: tak, tak.) Adını duyunca daha iyi koşuyor. Tıkırtınız güzeldi, ölü eli gibi.
+- Yazık, ödleri kopar. | -1 | Üçünün de bıyığı var. Yazın taşlarımı devirmişlerdi, dört tane, biri kucağımda taşındı. Ödü bırakın, onlar bana bel borçlu.
+~ Sesler kesildi. Yukarıda bir şapka kaldı. Çukurda ikiniz, sırtınız toprakta.
+> (Ağzını önlüğüyle kapamış, omuzları sallanıyor.) Ben böyle gülerim, ses çıkmaz. Kocam ağlıyorum sanır, mendil getirirdi. (Gözünü sildi, yanağı çamur oldu.) Merdiveni yukarıda unutmuşum. Bir süre buradayız.
+- Omzuma basın, sizi çıkarayım. | 3 | Olur. (Ayağını kaldırdı, geri indirdi.) Çizmem çamurlu. Kurusun önce. Killi toprak, geç kurur.
+- Acelem yok, yer de rahat. | 4 | Rahat diyen ilk müşterimsiniz. Ötekiler bir şey belirtmedi. (Yana kaydı.) Ayağınızı uzatın, o köşe sizin.
+- Merdiven nasıl unutulur? | 2 | Unutulmaz. (Karşı duvara baktı.) Bunca yıldır bir kere unuttum. Bugün. Üstünde durmayalım.
+
+# gun | 12 | Yüz yıkama günü | 
+~ {ad} bir taşın önünde diz çökmüş. Kovada sirkeli su, elinde kıl fırça, dirseğine kadar yosun.
+> Cumartesi yüzlerini yıkarım. Bu Wojciech, kulak arkası hep yosun. Şurada boş bir fırça var. Siz yandaki hanımı alın. Belediye başkanının anasıymış, sert ovmayın, gücenir.
+- (Fırçayı al, başla.) | 4 | Yukarıdan aşağı. (Kendi taşında uzun zaman aynı yeri ovdu, sana bakıyordu.) İyi ovuyorsunuz. Hanım da memnun, ses etmiyor.
+- Yağmur yıkamıyor mu bunları? | 2 | Yağmur ıslatır. Sizi de ıslatıyor, yıkıyor mu? (Eğildi, ensene baktı.) Yıkamış. Neyse, taş başka.
+- Ölü bilmez ki temizi kiri. | -2 | Bilmez. Torunu bilir, kirli görünce adım hızlandırır. O hanımı bırakın, ona ben bakarım.
+~ Fırçaların altından yazılar çıktı, harf harf. {ad} yan yana dört taşı küreğin sapıyla gösterdi.
+> “Eşsiz eş Agnieszka.” Yanındaki “eşsiz eş Barbara.” Onun yanındaki Jadwiga, o da eşsiz. Koca hep aynı koca, dördüncü taşta kendisi yatıyor. “Sabırlı adam” yazdırmış. Taşçının eli titremiş orada, görüyorsunuz.
+- Sabırlı olan hanımlarmış. | 3 | Bence de. Üçüne baharda menekşe koyarım. Ona da koyuyorum bir şey, haksızlık olmasın. Isırgan.
+- Size “eşsiz” yazsam yeridir. | 5 | Yeridir. Dulum, eşim yok. (Üç fırça daha attı, durdu, kulakları kızardı.) Öbürünü demişsiniz. Bende geç düşer, derin kuyu.
+- Sizin taşınızda ne yazacak? | 4 | “Az konuştu.” Harf parayla, kısa tuttum. Siz geleli konuşmam uzadı, taşçı zengin olacak.
+~ Son taş da bitti. {ad} kovayı döktü, doğrulurken beli yarı yolda kaldı.
+> Durun. Bel. (İki büklüm, aşağıdan sana baktı.) Olur bu. Ya akşama kadar böyle gezerim ya da biri sırtıma basar. Çatırdarsa kaçmayın, iyi sestir.
+- (Avucunla yavaşça bastır.) | 4 | Biraz sağ. Orası. (Çat.) Oh. (Doğruldu ama arkasını dönmedi.) Elinizi birden çekmeyin, yel girer.
+- Böyle gezin, size yakıştı. | 3 | Pazara bir kere böyle gittim. Ne düşürdünüz dediler, beş kişi benimle yere baktı. Bir düğme bulduk. Aşağısı fena değil.
+- Bu işe genç birini tutun. | -1 | Tuttum. İki gün durdu, üçüncü gün gemici oldu. Boğulmayı daha uygun bulmuş. Neyse, bel kendi açılır.
+
+# flort | 28 | Kilitli kapı | f b
+~ Gün battı. {ad} mezarlığın demir kapısında, elinde fener, omzunda koca bir şal. Kapıyı yokladı, sana döndü.
+> Kapıyı kilitledim. Siz içeride kalmışsınız. Anahtar kulübede, kulübe de öbür uçta. Aceleniz varsa yürürüz. Aceleniz yoksa yine yürürüz, yavaş.
+- Yavaş olsun. | 4 | Olsun. (Feneri kıstı.) Yağ pahalı. Işık azalınca yakın yürümek gerekiyor, taşlara takılırsınız. Benim taşlarım, ayıp olur.
+- Kilitlerken beni görmediniz mi? | 3 | Gördüm. Çizmenizi gördüm, şapkanızı gördüm, ağaca yaslanışınızı gördüm. Kilitlerken aklımdan çıkmış. Böyle anlatırız.
+- Duvardan atlarım, zahmet etmeyin. | -2 | Atlarsınız. Öbür yanı ısırgan, belinize kadar. Ben ekmedim. Ama suladım. Önümden yürüyün, yol bu taraf.
+~ Kayınların arasında yol daraldı. Tepede bir baykuş öttü, ikiniz de aynı anda durdunuz.
+> Baykuş. Korkan kolumu tutar. (Bekledi.) Korkmayan da tutabilir, defterini tutmuyorum. Geçen güz şehir kâtibi iki kolumu birden tuttu, feneri dişimle taşıdım.
+- (Koluna gir.) Çok korktum. | 4 | Belli. (Yan gözle baktı.) Sırıtıyorsunuz ama. Biraz titreyin, hayvan emek verdi, ötüyor.
+- Şalınız geniş, ben de üşüdüm. | 4 | (Bir şey demedi, şalın bir ucunu kaldırıp seni altına aldı.) Teyzem ördü, iki kişilik olmuş. Hesabı kötüydü rahmetlinin. İyi ki kötüymüş.
+- Ben baykuştan korkmam. | 0 | İyi. (İki adım attı.) Ben bazen korkarım. Ayda bir kadar. Bu akşama denk geldi.
+~ Yolun sonunda duvarın yarısı yıkık. İnek geçer oradan, arabasıyla.
+> (Feneri hemen öbür yana çevirdi.) Oraya bakmayın. (Birkaç adım yürüdü.) Baktınız. Evet, yıkık. Geçen bahardan beri. Kapıyı niye kilitlediğimi sormayın, hazırlıklı değilim.
+- Ne yıkığı? Karanlık, bir şey görmedim. | 5 | (Feneri yüzüne kaldırdı, ağzının bir yanı kıpırdadı.) Görmediniz. O zaman anahtar daha uzakta. Çeşmenin oradan dolaşalım, orası da uzun.
+- Yarın da kilitli kalayım mı? | 4 | Yarın erken kilitlerim. Öğle gibi. Ekmek getirin, içeride kalan acıkıyor. Kaz yağı bende.
+- Buradan çıkıvereyim öyleyse. | -1 | Çıkın. (Feneri ayağının önüne tuttu.) İkinci taş oynar, ona basmayın. Yarın öreceğim o duvarı. Belki.
+
+# dert | 45 | Çiçekli tabak | 
+~ Pazar yeri. Fırıncı ekmeği verdi ama parayı eline almadı, {ad} uzanınca bir tabak itti. Sikke çınladı.
+> Tabak benim. Yani bana mahsus. Kenarında çiçek var, seçmiş, sağ olsun. Elime değmiyorlar, ölüye değdi diye. Ben günde altı kere yıkarım. Fırıncı yıkamaz, hamurunu hep birlikte yiyoruz.
+- (Sikkeni onun avucuna koy.) Siz ödeyin. | 4 | (Avucuna baktı, sonra tabağa bıraktı.) Şimdi bunda sizin eliniz de var. Bakın, adam hangisini maşayla alacağını şaşırdı.
+- Fırıncıyla konuşayım mı? | 1 | Kötü adam değil. Karısını gömdüğüm gün elimi sıkmıştı. Bir ay hamuru tutmadı, benden bildi. Tabağı o ay aldı.
+- Âdettir, aldırmayın. | -2 | Âdet. (Ekmeği koltuğunun altına soktu.) Benim de âdetim var, cumartesi kimseyle konuşmam. Bugün cuma, şanslısınız. Yürüyelim.
+> Terzi ölçümü karşıdan alır, gözüyle. Kollarım hep uzun gelir, ondan. Düğünde halka kurarlar, sıra bana gelince elini değil mendilini uzatırlar. Ucundan tutarım. Evde on bir mendilim var, hiçbiri takım değil.
+- Kollarınızı kıvırayım mı? | 4 | (Uzattı. İki kat kıvırdın, bileği çıktı.) Buradaymış. (Bileğini evirdi çevirdi.) Öbürünü de yapın. Yavaş yapın, terzi görsün.
+- Halkada yanınızda ben dururum. | 4 | Ayağınıza basarım. Dansım kötüymüş, mendilin öbür ucundan kimse söylememişti, seyredenler söyledi. (Yürüdü, durdu.) Çizme giyin.
+- Mendilleri satın bari. | 2 | Götürdüm pazara. Mezarcıdan mendil. Bir tek nezleli bir keşiş aldı, o da geri getirdi, ütülü.
+~ Kilisenin arkasında alçak bir duvara oturdunuz. {ad} ekmeği dizine koydu ama bölmedi.
+> Bölerdim de, elim değecek. (Avuçlarını eteğine bastırdı, kucağında kapadı.) Siz bölün isterseniz. Gücenmem. Gücenirim de anlaşılmaz, yüzüm buna elverişli.
+- (Kapalı elini aç, avucunu tut.) | 4 | (Sana değil, karşıdaki güvercine baktı, uzun uzun.) Nasırlıdır, haber vereyim. …Ekmek bayatlıyor. Bayatlasın.
+- Siz bölün. Büyüğü de benim. | 4 | (Böldü, büyüğü sana verdi, ilk lokmayı yutana kadar gözünü ayırmadı.) Yaşıyorsunuz. Fırıncıya uğrayıp sizi göstereyim diyorum.
+- Ben böleyim o zaman. | -1 | Bölün. (Payını ucundan aldı, parmağın parmağına değmesin diye özenle.) Güzel böldünüz. Kabuğunu kuşa atarım ben, siz yiyin.

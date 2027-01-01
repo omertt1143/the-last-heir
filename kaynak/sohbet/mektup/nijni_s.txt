@@ -1,0 +1,8 @@
+sonra 2
+> Kaz: 1960. Tilki: 0. Keyfim: 1, büyük.
+> Bugün hiçbir şey olmadı! Güneş çıktı, yol düz, çizmeler ayakta. Çocuklar kazlara türkü öğretiyor. Kazlar bir tek “gaak” diyor ama tam yerinde diyorlar, vallahi, nakaratta.
+> Öğlen bir derenin başında durduk. Voyvoda suya baktı, kendini gördü, yarım gün kendine kur yaptı, kanat açtı, boyun uzattı. Ben de eğildim yanına, baktım. Burnum soyulmuş, saçımda tüy var. Fena durmuyor o tüy. Çıkarmadım.
+> Sen kur yaparken boynunu uzatanlardan mısın, kanat açanlardan mı? Merak ettiğimden değil, kazlarla bahse girdik.
+- Yanına oturup susanlardanım.|5|Kazlar kaybetti! Hepsi kanat demişti! Susanı ben de bilemedim, öyle kalakaldım, kaşık elimde.|f+
+- Kanat. Ama biri kırık, yavaş açarım.|4|Kırık kanadı sararım ben, iki çıtayla. Üç kaza sardım, üçü de beni ısırdı. Sen ısırma.|f+
+- Bir tane eksilmiş, o nerede?|3|1960 dedim ya! Biri bir köyde kaldı, bir kaza âşık oldu. Zorlamadım.|c+

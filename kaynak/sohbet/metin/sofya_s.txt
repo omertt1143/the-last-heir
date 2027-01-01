@@ -1,0 +1,62 @@
+# gun | 0 | Ayak kaldırma |
+~ Menzilhanenin avlusu. {ad} iri bir demir kırın arka ayağını dizinin üstüne almış, tırnağından çakıl kazıyor.
+> Önden gel, görsün seni! Adı Muhtar. Her işe karışır, hiçbirini yapmaz. Boşsan omzunu böğrüne daya, bana yaslanıyor eşşek herif. At olacak bir de.
+- (Omzunu ata daya.) Dayadım. | 4 | Biraz daha. Ha, şimdi sana yaslandı! Dört yüz okka. Yüzünü buruşturma, alınır.
+- Muhtar’a at de, eşek deme. | 2 | Duydun mu Muhtar, avukatın var! (At kulağını oynattı.) Duydu. Şimdi hiç çalışmaz bu.
+- Seyisin yok mu bunun için? | -1 | Var. Muhtar’ın ısırdığı elini sarıyor. Öteki elini de geçen ay sarmıştı.
+> Törpü! Ağzımdaki çivileri sayma, yutmam. Yani bir kere yuttum. (Elini arkaya uzattı, bakmadan; törpüyü bekliyor, parmaklarını oynatıyor.) Sağdaki. Senin sağın değil, atın sağı!
+- (Törpüyü avucuna koy, elini biraz tut.) | 4 | Törpü bu mu? Törpü bu değil. (Dönmedi, ama tırnağı aynı yerden üç kere kazıdı.) Hadi, tırnak bekliyor.
+- Hangi çiviyi yuttun, nasıl çıktı? | 1 | Çıktığını nereden biliyorsun? Yağmurlu havada sol yanım gıcırdıyor!
+- Atın sağı neresi, şaşırdım. | 3 | Atın sağı, sen onunla aynı yere bakarken sağın. Bir insanla yan yana durmak gibi. Çoğu karşısına geçip şaşırıyor.
+~ Dördüncü ayak bitti. Muhtar ağırlığını birden çekti, sen boşluğa sendeledin, {ad} seni kuşağından yakaladı.
+> Yıkılma! (Bırakmadan süzdü.) Omzun kıl olmuş, dizin gübre. Bizim ahırın malı gibi duruyorsun. Damgam eksik, o kadar.
+- Damga nereye vuruluyor? | 4 | Sol sağrıya! (Dediğini duydu, çivileri tek tek ağzından avucuna çıkardı.) Şey. Sen git bir su iç. Ben de içeyim. Ayrı kovadan.
+- Yarın da geleyim, kaç ayak kaldı? | 3 | On dört at var, dörtle çarp, bana sorma. Yarın Nohut var, gıdıklanır, gülersin.
+- Üstüm başım battı, bir bez ver. | 0 | Bez şu. Atı sildiğim bez, temizdir. Senden temizdir.
+
+# nese | 12 | Oturan at |
+~ Avluya kibirli bir ulak girdi, kırbacını masaya vurdu. {ad} en güzel eyeri kendi eliyle sildi, bu hayra alamet değil.
+> En iyi atımı vereceğim ağaya! Nohut! (Yanından geçerken koluna dirsek attı, fısıldadı.) Bu adam geçen sefer atımı topal getirdi. Nohut’un bir huyu var. Şimdi duvarın üstüne çık, yer kapmadan.
+- Ne huyu var, söyle de göreyim. | 3 | Bir söze oturur. Dizini kırar, köpek gibi oturur! Üç ay havuçla öğrettim. Hangi söz, bekle.
+- Yer ayırdım. İki kişilik, sıkışırız. | 4 | Sıkışırız! (Eteğini topladı, duvara senden önce çıktı.) Daha gel, daha. Duvar dar değil de ben iyi göremiyorum.
+- Adama yazık, belki yolu uzundur. | -2 | Atın yolu da uzundu. Yazıksa insin yürüsün, iki ayağı var, topal da değil.
+> (Ulak atın üstünde göğsünü şişirdi, “Çekilin, devlet işi!” diye bağırdı. Nohut oturdu.) Hah! (Ağzını eline bastırdı.) Devlet! Söz bu! Her ulak günde kırk kere söylüyor!
+- (Avluya seslen.) Ağam, bir daha de! | 4 | (Ulak dedi. Nohut yine oturdu.) Kes, öldüreceksin beni, duvardan düşeceğim! (Koluna yapıştı, düşecek gibi değildi.)
+- Hangi sözle kalkıyor peki? | 3 | “Affedersin.” Şimdiye kadar bir ulak buldu, o da iki günde! Öteki yaya gitti Filibe’ye.
+- Başın derde girer bundan. | 0 | Ne yazacaklar deftere? At oturdu mu? Yazsınlar, okuyan da güler.
+~ Ulak küfrede küfrede öteki atı alıp gitti. Nohut hâlâ oturuyor, siz de duvarın üstünde.
+> Kocam sağken böyle şeylere dirgeni yere çalardı. Kızdığından değil, gülmemek için. (Gözünü sildi.) Sana da öğreteyim mi bir söz? Ben derim, sen oturursun.
+- Öğret. Havuç istemem ama. | 4 | Havuçsuz nasıl olacak? (Düşündü, düşündüğü şeye kendi güldü, ayağıyla duvarı tekmeledi.) Başka bir şey buluruz. Aç mısın mesela?
+- Zaten oturuyorum, işe yaradı bile. | 3 | Dur, ben ne dedim ki? “Sıkışırız” dedim. Söz bu demek! Aklımda.
+- Ben sirk atı değilim. | -2 | Değilsin. Nohut hiç surat yapmaz. İn, duvar soğuk.
+
+# dert | 45 | Çiğnenmiş arpa |
+~ Akşam. {ad} ahırın eşiğinde taş havanda arpa dövüyor. Yanında kır düşmüş, çenesi sarkık yaşlı bir kısrak.
+> Nine’nin dişi kalmadı. Arpayı böyle un edip suyla yoğuruyorum, avucumdan yiyor. Her cuma derici gelir, “deri eskimeden sat” der. Bugün cuma. Geldi. Dirgenle uğurladım.
+- Ver havanı, biraz ben döveyim. | 4 | (Verdi, bileğini ovaladı.) Çok ezme, tanesi kalsın. Tanesini bulunca seviniyor, dişi var sanıyor.
+- Kaç yaşında Nine? | 3 | Otuz bir. Ben gelin geldiğimde beni almaya o gelmişti. Duvağıma aksırdı. Duvak hâlâ lekeli, saklarım.
+- Derici haksız değil, yem pahalı. | -4 | (Havanı kendine çekti.) Yolun o tarafta. Dericiye yetişirsin, topallıyor, dirgen değdi biraz.
+> Nine menzile çıkamaz, araba çekemez. Defterde satırı “yük” diye geçiyor. Yük! Geceleri uyanıyorum, dinliyorum, soluyor mu diye. Sonra kendi soluğumu tutmuşum, onu fark ediyorum.
+- Bu gece ben dinlerim, sen uyu. | 5 | Samanda mı yatacaksın? (Battaniye getirdi, iki taneydi.) Ben de uzaktan bakarım, sen dinleyebiliyor musun diye. Bir köşeden.
+- Defteri ver, o satırı düzeltelim. | 4 | (Kalemi mürekkebe batırıp uzattı.) “Emekli” yaz. Dur. “Ev sahibi” yaz. Eğri yazdın, olsun, kendisi de eğri.
+- Çok yıpratıyorsun kendini. | 0 | Kaşağıdan iki kat yıpranırım. Laf işte. Suyu uzatsana, hamur kuruyor.
+> (Nine avucundaki hamuru bitirdi, başını {ad} yerine senin omzuna koydu, gözünü yumdu.) Bak hele! Otuz yıllık emeğe bak, ilk gördüğü adama! Nine, ayıp!
+- Zevkine diyecek yok. | 3 | Zevki berbattır, kocamın katırına da vurgundu! …Ağır mı başı? Ağırdır. Kımıldama, uyudu.
+- Yer var, öteki omzum boş. | 4 | Var mı? (Bir an ayakta dikildi, elini eteğine sildi, sildi.) Hamurluyum. (Geldi, başını koydu.) İki yük oldun şimdi.
+- Üstüme salya akıttı. | 1 | Akıtır. Duvağıma ettiğinin yanında hiç. Sırana giriyorsun, lekeliler sırasına.
+
+# flort | 28 | Üzengi boyu | f b
+~ Eyer odasında tahta bir sehpanın üstünde yeni bir eyer. {ad} kayış deliyor, seni görünce bizi ağzından çıkardı.
+> Tam vakti! Çık şuna otur. Bu eyer bir müşterinin, bacak boyu seninki kadar. Müşteri filan yok, kimseye deme, eyeri boş görünce canım dikmek istedi. Hadi, bin!
+- (Tahta sehpaya ciddiyetle bin.) Deh! | 4 | Deh deme, yürür müürür, başımıza kalır! (Sehpanın kuyruk yerine bir şaplak attı.) Sağlammış.
+- Müşteri yoksa eyer kimin? | 3 | Kimin olursa. Soran binsin. Çok sordun, bin!
+- Tahta eyerde ne işim var? | -1 | Atı hak etmeyen önce tahtaya biner. Sen tahtayı da hak etmedin şimdi.
+> Üzengi boyu kolla ölçülür. Parmak uçların eyere, üzengi koltuğuna gelecek. Ama senin kolun titriyor, benimkiyle ölçelim. (Kolunu bacağının yanına uzattı, parmak ucu dizinde durdu.) Oynama.
+- Oynamıyorum. Nefes de almıyorum. | 4 | Nefes al! Nefessiz bacak uzar mı kısalır mı bilmem! (Ölçtü. Kayışa bakmadan delik açtı, yanlış yere.) Tüh.
+- Kolun kısa, bir daha ölç. | 4 | Kısa mı! (Yaklaştı, omzu dizine değdi.) Kısa değilmiş. Bir de sol taraf var. Sol bacak ayrı ölçülür. Uydurmuyorum. Biraz uyduruyorum.
+- Terzi bunu iple yapıyor. | 0 | Terziye git o zaman, sana şalvar diksin, şalvara bin.
+~ Kayışta artık yedi delik var, biri bile doğru yerde değil. {ad} üzengiyi tutuyor ama gözü üzengide değil.
+> İnmene yardım edeyim. Ata binerken herkes yardım eder, inerken eden yok, millet çamura iniyor. (İki elini kaldırdı.) Ver ağırlığını bana.
+- (Ellerini tut, yavaşça in.) | 5 | (Yer yoktu, eyerle duvar arasında burun buruna kaldınız.) Dar yapmışlar burayı. Ben yaptırdım. Kocaman yapacaktım, iyi ki param yetmemiş.
+- İnmesem de böyle konuşsak? | 3 | Boynum tutulur! (Yine de başını kaldırdı, kaldırdığı yerde bıraktı.) Tutulsun. Nohut merhemi var.
+- Atlayıp inerim ben, çekil. | -2 | (Çekildi.) Atladın. Aferin. Çiviye bastın. Ona da ben bakayım istersen, ya da bakmayayım.

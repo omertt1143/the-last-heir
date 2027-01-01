@@ -1,0 +1,59 @@
+# sofra1 | 0 | Tabak altı | sofra
+~ {ad} seni başıyla selamladı, tek söz etmedi. Oturunca tabağının altında katlı bir kâğıt buldun: “Çorba sıcak.”
+> (Sizinle göz göze geldi. Kaşığını kaldırdı, üfledi, içti. Kâğıda baktı, size baktı.)
+- (Yanlış anla, hemen iç, yan.) | 2 | (İkinci kâğıt geldi. “Yazmıştım.” Üçüncüsü hemen arkasından: “Su sağda.”)
+- (Kâğıdı çevir, yaz.) “Siz üfler misiniz?” | 3 | (Okudu. Kaşı oynadı. Kalemini aradı, buldu.) “Büyümüşsünüz.” (Ama kâseyi iki parmak kendine çekti, bir kere üfledi.)
+- Dilinizi mi yuttunuz, konuşsanıza. | -3 | Tuz. (Tuzu uzattınız. Uzun süre başka bir söz çıkmadı.)
+~ Yandaki müderris bir hikâyeye başladı. Uzun. İçinde dedesi, dedesinin katırı, katırın da dedesi vardı.
+> (Bir parça kâğıt daha. Bu sefer minicik.) “Katır ölüyor.”
+- (Yaz.) “Neden söylediniz!” | 4 | (Dudağının kenarı kaçtı. Çorbaya eğildi, omuzları kıpırdadı. Yeni kâğıt:) “Üç kez öldü. Alıştık.”
+- (Yaz.) “Bitince bahçeye çıkalım mı?” | 1 | “Ay var. Bey de var.” (Kâğıdı katladı, tabağınızın altına değil, kendi yenine koydu.)
+- (Müderrisi can kulağıyla dinle.) | 0 | (Bir süre size baktı, sonra o da dinledi. Katır öldü. Siz üzüldünüz.) “İyi insansınız. Yazık.”
+> (Kalkarken önünüzden geçti. Sesi alçak, biraz hışırtılıydı.) Kâğıtları yanınızda götürün. Hepsini. Uşak okumayı söktü.
+- Birini saklayacağım. Çorbalıyı. | 3 | O sizindi zaten. Yanığınıza da bal sürün. (Yedi kelime. Kendi de saymış gibi durakladı.)
+- Sesiniz güzelmiş. | 2 | Az kullanılmış. Ondan. (Yürüdü. Kapıda bir kere dönüp baktı.)
+- Uşak ne anlayacak ki? | -1 | “Çorba sıcak”ı anladı. Dün soğuttu, öyle getirdi.
+
+# sofra2 | 20 | Yanlış pencere | sofra
+~ Açık pencereden bir güvercin girdi, sofranın üstünde döndü, ekmek sepetine kondu. Bacağında kâğıt var.
+> Benim. Adı Mühür. Yolluyorum, getiriyor. Meram’daki bacıma alıştırdım. Tek kusuru var. Bacıma gitmiyor.
+- Kime gidiyor? | 3 | Bekçiye. Kırk gündür. “Bamyayı dizdin mi” yazmışım. Adam bıyığını yağlamaya başladı.
+- Bu kâğıdı ben açabilir miyim? | 2 | Açın. (Açtınız, bekçinin yazısıydı: “Dizdim. Siz de iyi misiniz.”) Gördünüz. Kırk gün oldu, diyemiyorum adama.
+- Kuş kesilir, yenir. | -4 | Elinizi sepetten çekin. (Güvercini avcuna aldı. Pencere kapandı, sohbet de.)
+~ Kuş {ad}’ın bileğinden yürüdü, masayı geçti, senin önünde durdu. Bacağını uzattı.
+> Size geldi. Bir daha gelirse alışır. Üçüncüde bırakmaz. Ona göre ekmek verin.
+- (Bir lokma ver. Bir lokma daha.) | 4 | İki oldu. (Güvercine bakıyordu, ama yanakları size aitti.) Penceresi güneye mi bakıyor sizin odanın?
+- Bekçi kıskanır. | 3 | Bıyığını keser. (Kısa bir soluk kaçtı burnundan. Gülmüştü, peçeteyle örttü.) Mahalle yas tutar.
+- Bana ne yazarsınız bu kuşla? | 2 | Kuş küçük. Az taşır. (Düşündü.) “Geldi mi.” Gelirse zaten geldi. Olsun, yine de yazarım.
+
+# gizli1 | 60 | Mum sönünce | gizli
+~ {ad} küçük defterini, kalemini çıkardı, mumun yanına dizdi. Kapıdan bir esinti geldi. Mum söndü.
+> Olmadı. (Karanlıkta el yordamı, bir şey devrildi.) Hokka. Mürekkep. Nerede… Bu ne? Burnunuz mu?
+- Burnum. Artık mavi galiba. | 4 | Siyah. (Bir ses çıktı ondan, boğazında kaldı.) Silerim. Bulursam. Bu yanağınız. Bu da siyah oldu.
+- Mumu yakayım. | 0 | Yakın. Yok, durun. Biraz dursun. Kalem yok, mecbur konuşacağım. Bakalım oluyor mu.
+- Karanlıkta oturulmaz, çıkalım. | -2 | Ben otururum. (Kalkmadı. Siz de bir yere çıkamadınız, kapıyı bulamadınız.)
+> Demin gülecektim. Tuttum. Gülüşüm kötü. Çocukken imam ezanı şaşırmış. Annem “ağzını kapa, dam uçar” derdi. Kapadım. Artık burnumdan gülüyorum. O da ıslık gibi. Kedi geliyor.
+- Dam uçsun. Burası bizim değil. | 4 | Sizin değil mi? Kimin? (O tutulan şey bir an daha tutuldu, sonra kaçtı. Kocaman, hırıltılı, sonu çığlıklı bir kahkahaydı.) …Uçtu mu?
+- Kaç kedi geldi bugüne kadar? | 3 | Dört. Biri kaldı. Adı Buyur. (Yine o ıslık. Gerçekten ıslıktı. Dışarıda bir köpek cevap verdi.) Köpek. Bu yeni.
+- Hanımlara ölçülü gülmek yakışır. | -3 | Annem de böyle demişti. (Ses kesildi. Karanlıkta yalnız kalem kutusunun kapanışını duydunuz.)
+~ Mumu yaktın. İkinizin de yüzü, eli, yakası mürekkep içindeydi. {ad} sana uzun uzun baktı.
+> Yanağınızda dört parmak var. Benim. Yazı gibi. (Yaklaştı, kendi elini izlerin üstüne koydu. Tam oturdu.) İmza.
+- Ne yazıyor orada? | 3 | Kısa bir şey. (Elini çekmedi.) Okumanız iyi değil. İyi. Çünkü yüzünüz ayna değil, göremezsiniz. Ben gördüm.
+- Silmeyin. Böyle dönerim. | 4 | Görürler. Sorarlar. “Hokka devrildi” dersiniz. Doğru. (Başparmağı elmacık kemiğinizde kaldı.) Doğrusu bile yalan duruyor.
+- Bu çıkar mı, yarın divana gireceğim. | 0 | Limonla. İki gün. (Mendilini ıslattı, işe koyuldu, biraz bastırarak.) Divan. Tabii. Kıpırdamayın.
+
+# gizli2 | 72 | Üç katlı kâğıt | gizli
+~ {ad} avcunu açtı. Üç kâğıt, üçü de aynı katlanmış, kenarları yumuşamış, çok taşınmış.
+> Size yazdım. Vermedim. Taşıdım. Cebim ağırlaştı. Birini seçin. Ötekiler yanacak. Kural bu.
+- (Ortadakini al, aç.) | 3 | “Bugün iki tabak koydum, biri fazlaydı.” (Siz okurken yüzünü mumdan çevirdi.) Pazartesi yazmıştım. Aşçı şaşırdı.
+- Üçünü de isterim, kural bozulsun. | 3 | Açgözlü. (Ama avcunu kapatmadı.) Birini okuyun. İkincisini ben söylerim. Üçüncü yanar. Orta yol.
+- Siz seçin, benim için fark etmez. | -3 | Fark etmez. (Üçünü birden muma tuttu. Çabuk yandılar, kâğıt inceydi.)
+> Saçımda ak çıktı. Bir tel. Kına yaktım. Hepsi tuttu, o tutmadı. Şimdi kızılların içinde tek başına, bayrak gibi. Koparsam yerine yedi gelirmiş. Komşu dedi. Komşu sevindi derken.
+- Nerede, gösterin bana. | 4 | Şurada. (Başını eğdi, saçının kokusu geldi, kına ve biraz duman.) Buldunuz mu? Uzun sürdü. Buldunuz, biliyorum. Durun orada.
+- Kınayı dinlemeyen tek tel o demek. | 4 | Dinlememiş. (Eli saçına gitti.) Kime çekmiş acaba. (Burnundan o ıslık çıktı.) Kalsın. Adı da olsun. İnat.
+- Yaş işte, hepimize gelir. | -1 | Size de geldi mi? Gösterin. (Şakağınızı aradı, bulamadı, bozuldu.) Gelmemiş. Bir de “hepimize” diyorsunuz.
+~ Defterinden bir yaprak kopardı, bir şey yazdı. Katlamadı, sana uzattı. Mürekkebi ıslaktı.
+> Bunu taşımadım. Taze. “Elinizi verin.” (Siz okurken elini çoktan uzatmıştı, yazıdan önce.)
+- (Elini tut, altına “verdim” yaz.) | 4 | (Tek elinizle yazdınız, eğri büğrü oldu. Okudu.) Yazınız çirkin. (Kâğıdı göğsüne soktu.) Bunu yakmam.
+- Söyleseydiniz de verirdim. | 2 | Verin. (Söylemişti. Kendi de duydu.) Tek kelime. Ucuzmuş. (Parmaklarını parmaklarınızın arasına geçirdi, sıktı.)
+- Sizi yazarken seyretmek daha güzel. | 3 | O hâlde uzun yazayım. (Boş elinizi mürekkep altlığı yaptı, bileğinize yazdı.) “Yarın yıkamayın.” Kısa oldu. Alışkanlık.

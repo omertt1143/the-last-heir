@@ -1,0 +1,63 @@
+# gun | 0 | Ölü lazım | 
+~ {ad} mutfak masasını silmiş, iki ucuna birer mum dikmiş. Sana baktı, sonra masanın boyuna.
+> İyi ki geldiniz. Yarın bir halatçı var, uzun ağıt. Prova için ölü lazım. Geçen sefer komşunun oğlu yattı, uyudu, horladı. Siz horlar mısınız?
+- (Masaya uzan.) Ne iş yapıyordum ben? | 4 | Halat. Dört çocuk. İçkiden değil, merdivenden. Ayaklarınız taşıyor, zararı yok, onunkiler de taşar.
+- Un çuvalı koysanız olmaz mı? | 1 | Koydum. Çuvala ağlarken acıktım. Buyurun, masa temiz, sirkeyle sildim.
+- Canlı insan ölü gibi yatırılmaz. | -2 | Haklısınız. Ben üç kere yattım, hiçbir şey olmadı. Belim açıldı hatta. Peki, sandalyeye buyurun.
+~ Prova başladı. Ellerini birleştirdiler, kaldırdılar, beğenmediler, yine birleştirdiler. Eller onundu.
+> “Ah, sağlam bilekli halatçım!” (Durdu, düz sesle.) Bileğe fazla bastım. Aile bunu duyunca bileğe bakar. Halatçınınki inceyse iş yatar. Sizinki inceymiş zaten, bir daha tutayım.
+- Ölü dediğinin nabzı böyle atmaz. | 5 | Atıyor, evet. (Parmağını çekmedi, saydı.) Hızlandı da. Siz çok kötü bir ölüsünüz. Parasını keserim.
+- Gözümü açabilir miyim? | 2 | Biri açmıştı bir keresinde. Sahici ölü. Sinirdenmiş. Ben bayıldım, o para da sayıldı, bayılma sandılar.
+- Biraz sesli ağlayın, duyulmuyor. | 0 | Mutfak bu, ses büyür. Kilisede açarım. Sesin yeri ayrıdır, tencerenin kapağı gibi. Siz yatın.
+> Şimdi en zor yer. Mendili yüzünüze örtüyorum, üstüne eğiliyorum, “gitme” diyorum. Yarım nefes susup. Gülmeyin. Mendil oynuyor. Üfürmeyin de.
+- (Mendilin altından) Gitmiyorum. | 4 | (Mendili kaldırdı. Epey yakındı, repliğini kaybetmişti.) Orada cevap verilmez. Otuz yıllık iş, hiç kimse cevap vermedi orada.
+- Bu mendil lavanta kokuyor. | 3 | Benimkidir, işinki değil. Karışmış. İşinki soğan kokar. Verin… Kalsın yüzünüzde. Bitirelim önce.
+- Tutuldum, kalkabilir miyim? | -1 | Kalkın. Halatçı kalkmayacak yarın, sizden kolay iş. Omuzunuzu ovardım, prova bitti ama, tarifede yok.
+
+# nese | 28 | Çeşme başında yarışma | 
+~ Çeşmenin başında iki siyahlı kadın karşı karşıya, çevrede çocuklar. Biri {ad}.
+> Şu karşıdaki Filomena. Rakibim. Yılda bir kere burada ağlaşırız, kazanan yukarı mahalleyi alır. Bir hakem lazım, tarafsız. Siz beni tanımıyorsunuz. Anlaşıldı mı?
+- Sizi hayatımda görmedim hanımefendi. | 4 | Güzel. (İki adım gitti, döndü.) Fazla güzel söylediniz. Hafif içerledim. Neyse, bunu ağlarken kullanırım.
+- Nasıl puan vereceğim? | 2 | İlk damla kaç nefeste geldi, ona bakın. Benimki dört. Filomena altı der, sekizdir. Burun akarsa eksi.
+- Ağlama yarışı mı olurmuş? | -2 | Şarap yarışı olur, horoz yarışı olur. Bizimkinden sonra kimse ölmez. Kenara buyurun, çocukların önünü kapatıyorsunuz.
+> (Filomena çeşmeye sarılıp inledi. {ad} kulağına eğildi.) Bakın, taş kucaklıyor. Taş kucaklama eski usul. Bir de sağ gözü önce ağlar onun, solu tembeldir. Bir kere gördünüz mü, artık başka yere bakamazsınız.
+- Sahi, solu bomboş. | 4 | (Tülünün altında omuzları sarsıldı. Çocuklar “başladı!” diye bağırdı, ağlıyor sandılar.) Güldürmeyin. Yanlış yere yazacaklar.
+- Size bakıyordum ben, görmedim. | 4 | Tülün içi görünmüyor ki. (Bir ucunu iki parmak kaldırdı, bıraktı.) Şimdi gördünüz. Hakeme bir bakış, rüşvetten sayılmaz.
+- O da emek veriyor, dalga geçmeyin. | -1 | Geçmem. Kızı evlenirken peruğumu ona ben verdim. Şimdi o perukla bana karşı ağlıyor, bakın.
+~ Sıra onda. Kollarını açtı, derin nefes aldı, tam o an bir keçi çeşmeye çıkıp meledi. Uzun, titrek.
+> (Kolları havada kaldı.) Bu keçi benden iyi. Dürüst olalım. Titremesi doğru, sonu düşüyor, burnu da kuru. Yukarı mahalle keçinindir.
+- Keçiye tek peruk yetmez. | 5 | (Güldü. Sesli güldü, tülün kenarını ısırdı, Filomena da güldü, çeşme başı koptu.) Siyahla güldüğümü gördünüz. Aramızda.
+- Hakem kararı: siz kazandınız. | 1 | Adam kayırdınız. Çok belli. Filomena “bu kim” diye sordu. “Hiç tanımam” dedim, sesim inceldi.
+- Sıranızı kaptı, itiraz edin. | 0 | Keçiye mi? Dilekçeyi kim okur, o yer kâğıdı. Bırakın, o da ekmek parası.
+
+# dert | 45 | Kısılan ses | 
+~ {ad} boynuna yün atkı sarmış, önünde bir tas sıcak ballı şarap. Seni görünce eliyle “sus” dedi.
+> (Fısıltıyla.) Ben susacağım, siz değil. Sesim gitti. Salı günü gitti, kuyumcunun yengesinde, tam “ah”ın ortasında. “A” çıktı, “h” çıkmadı. Aile bana baktı.
+- Yaklaşayım, duyamıyorum. | 4 | (Sandalyeyi çekti, ağzı kulağına geldi.) Aile bana baktı, dedim. Bir de… bir de yok. Yaklaştınız diye uzattım.
+- Kaç gün konuşmayacaksınız? | 2 | Aktar yedi dedi. Yedi günde iki cenaze kaçar. Kimse beni beklemez, bekleyemez yani, yaz günü.
+- İyi dinlenin, bahane olur. | -1 | Dinlenmek. Dün dinlendim. Dolabı üç kere topladım, içinde dört parça var.
+> Kapının önünden bir kız geçti, yeni başlamış. Sesi çan gibi. Kısa ağıda iki karlin alıyormuş, yarı para. Peruğu da yok, kendi saçını yoluyor. O yaşta saç çok. (Şarabı karıştırdı, içmedi.) Ben o parayla mumu ödeyemem.
+- Çan gibi ses cenazeyi düğüne çevirir. | 4 | (Gülmeye çalıştı, ses yerine ıslık çıktı.) Bunu Filomena’ya söyleyeceğim. Yazarak. Bir haftada ilk iyi haber.
+- Beraber çalışın, siz öğretin ona. | 3 | Ben peruğu, o sesi. (Düşündü, parmağıyla masada hesap yaptı.) Olabilir. Saçı kalmadan yetişmem lazım.
+- Siz de ucuzlatın o zaman. | -3 | Olur. İki karline “ah” satarım, “h”si sizden. Balın kapağını kapatır mısınız, sinek giriyor.
+~ Tas boşaldı. Atkının ucu çözüldü, bağlamak için uğraştı, düğüm ensesine kaçtı.
+> Sesim gelmezse ne yaparım diye düşündüm gece. Elimden başka iş gelmiyor: ağlarım, peruk tararım, tuzlu balık yaparım. Üçü de insanın yanında uzun durulan işler değil.
+- Balığın yanında uzun dururum. | 4 | Çok sarımsaklı. (Atkıyı bağladınız, o eğildiği yerden kalkmadı hemen.) Pazar gelin. Pazar kimse gömülmez, sofrada otururuz.
+- Fısıltınız bana yetiyor. | 4 | Size yeter. Kiliseye yetmez. (Yine de kulağına eğildi.) Ama şunu bilin: fısıltıya da para almam gerekirdi, sizden almıyorum.
+- Yarın bu saatte sesiniz döner. | 1 | Döner mi? Falcı gibi konuştunuz. Dönerse ilk sözü size söylerim. “Buyurun” derim herhâlde, alışkanlık.
+
+# flort | 12 | Geçmiş zamanla övgü | f b
+~ {ad} kapıyı açtı, siyahını düzeltti, seni süzdü. Yüzü pek ciddi.
+> Ne güzel omuzları vardı. (Eliyle ağzını kapattı.) Var. Var diyecektim. Affedin. Ben insanı yalnız öldükten sonra överim, dilim öyle alışmış. Omuzlarınız duruyor, buyurun.
+- Daha başka nelerim vardı? | 4 | Yürüyüşü vardı. Şapkasını eline alışı… (Kaşlarını çattı.) Yine yaptım. Siz de yardım etmiyorsunuz ama, soruyorsunuz.
+- Beni öldürdünüz kapıda. | 3 | Nur içinde yatın. İçeri girmeden önce çizmenizi silin. Ölüler silmez, ondan anlaşılır farkınız.
+- Uğursuzluk bu, geri alın lafı. | -2 | Aldım. Geri aldım. Omzunuz yokmuş gibi yapalım. Paltonuzu nereye asacağım şimdi?
+~ Tuzlu balığı ikiye böldü, büyük parçayı sana verdi, sonra bir kâğıtla kalem çıkardı.
+> Sağlara nasıl söylenir, bir liste yaptım. Okuyorum, siz düzeltin. “Gözleriniz güzeldir.” “Sesiniz sıcaktır.” “Geldiğinizde sevinildi.” Sonuncusunu kim sevindi diye sorarlar, değil mi?
+- Sorarlar. Kim sevindi? | 5 | (Kâğıda baktı, orada yazmıyordu. Kalemi aldı, bir kelime ekledi, kâğıdı ters çevirdi.) Yazdım. Balık soğuk yenir, ondan yiyin.
+- “Gözlerin güzel” deyin, yeter. | 3 | “Gözleriniz güzel.” (Bekledi.) Kısa oldu. Kısa ağıt gibi. Bitince ne yapılıyor, bakmaya devam mı ediliyor?
+- Biraz resmî, kadı mektubu gibi. | 0 | Notere ağlamıştım geçen ay, ondan bulaşmıştır. “Yukarıda adı geçen gözler.” Baştan yazayım.
+> Şimdi siz bana söyleyin, bakayım nasıl oluyor. Yalnız yavaş söyleyin. Bana övgüyü hep paramı verirken söylerler, kese şıngırdar, duyulmaz.
+- Siyahın içinde bir tek sizi görüyorum. | 4 | (Kaşığı tabağın yanına değil, tuzluğun içine koydu.) Duyuldu. Kese yoktu bu sefer. Bir daha söyleyin, kontrol edeyim.
+- (Kesesiz elini göster, sonra elini tut.) | 4 | Boş. (Avucuna baktı, içini yokladı.) Elleri sıcaktı. Sıcak. Sıcak! Bu sefer düzelttim, gördünüz mü?
+- İyi ağlıyorsunuz, herkes söylüyor. | -1 | Sağ olun. (Elini uzattı, alışkanlıktan, sonra geri çekti.) Pardon. Para verecek sandım.

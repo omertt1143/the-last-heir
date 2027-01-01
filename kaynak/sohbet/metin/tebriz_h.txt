@@ -1,0 +1,52 @@
+# sofra1 | 0 | Köftenin içi | sofra
+~ Ortaya karpuz kadar tek bir köfte geldi. {ad} bıçağı aldı, kesmedi, üstüne hafifçe vurdu.
+> Tebriz köftesi budur. İçinde bir şey saklıdır. Bilen baş parçayı alır, bilemeyen bulaşığa girer. Kocam geçen ay iki kazan ovdu, eli yumuşadı, faydasını gördü.
+- Bütün bir tavuk var içinde. | 4 | (Kaşı kalktı.) Kapıyı mı dinlediniz? Tavuğun içinde yumurta, yumurtanın içinde de bir erik. Oraya kadar gelemezdiniz tabii.
+- Köftenin içinde köfte. | 2 | Bu cevabı kocam verdi geçen ay. Kazanlar mutfakta, solda.
+- Kesin de görelim, soğuyor. | -1 | Üç ordu bekledim ben bu evde, sizin karnınız bir köfteyi bekler.
+> Yirmi yumurtayla bağladım, bir öğlen boyu yoğurdum. Kollarıma bakın. (Yenini sıyırdı, geri indirdi, senin baktığını görünce bir parmak daha geç indirdi.) Yani köfteye bakın.
+- Köfteye bakıyordum. Çok sağlam köfte. | 4 | Sağlamdır. Elli yıllık tarif. (Kestiği baş parçayı “yanlışlıkla” sizin tabağa düşürdü.)
+- Tarifini verir misiniz? | 0 | Veririm. İlk satırı: Tebriz’de doğun. Gerisi kolay.
+- Bulaşığa ben girerim, siz yorulmuşsunuz. | 3 | Misafir bulaşığa girmez. Ama mutfağın yolunu soran olursa, soldadır, dedim az önce.
+
+# sofra2 | 20 | Halı pazarlığı | sofra
+~ Bir tüccar sofradan önce halısını serdi. {ad} çarığını çıkarmış, halının üstünde ileri geri yürüyor.
+> Halıya elle bakılmaz, topukla bakılır. Bu Tebriz işiyim diye bağırıyor ama ayağıma Karabağ’dan mektup okuyor. (Tüccar boynunu büktü.) Seksen değil, otuz.
+- Ben de yürüyeyim mi üstünde? | 4 | Çizmeyi çıkarın. (Yan yana iki tur attınız.) Topuğunuz ağır, çorabınız delik. Halıya bir şey dedi mi? Bana dedi.
+- Kırk verin, adam yoldan gelmiş. | -1 | Ben de üç kuşatmadan geldim. Otuz. Acımaya başlarsam ev halı dolar, gidin bakın, doldu zaten.
+- Şu köşedeki kuşu yanlış dokumuşlar. | 3 | (Eğildi, baktı.) Kuş değil o, nar. …Kuş. Allah Allah, kuşmuş. Yirmi beş! Gördünüz, kuş çıktı!
+> (Tüccar yirmi yediye razı oldu, {ad} elini sıktı.) Halının yüzü misafire, tersi sahibine gösterilir. Tersine bakmadan alan, çok ağlar. (Sana döndü.) Sizin hep yüzünüzü görüyoruz bu sofrada.
+- Tersim karışıktır, düğümü çok. | 4 | Düğümü çok olan geç sökülür. Kötü bir şey söylemediniz. Farkında mısınız, kendinizi pahalıya sattınız?
+- Tersimi göstermem kimseye. | 1 | Hakkınızdır. Tüccar da böyle dedi, ben köşesinden kaldırdım baktım. Köşeniz nerede sizin?
+- Halıdan insana nasıl geçtiniz? | -2 | Yürüyerek. Topuğum hâlâ üstünde. Yemek geldi, oturun.
+
+# gizli1 | 60 | İki günlük yol | gizli
+~ {ad} pelerininin eteğinde bir yırtıkla geldi, soluk soluğa, pek gururlu.
+> Duvardan atladım! Kapı vardı, evet. Ama kapıdan gizli buluşmaya gidilir mi? Yarısında kaldım, bir bacağım burada, bir bacağım evde. Neyse, geldim.
+- Bir dahaki sefere sizi ben indiririm. | 4 | Kollarınızı açıp altta duracaksınız yani. (Düşündü, boğazını temizledi.) Duvarı yükselttireyim o hâlde biraz.
+- Dizinizi vurdunuz mu? | 3 | Vurdum. Duvar daha fena oldu. (Elinizi dizinin yanından geri itmedi.) Orası, evet. Bastırmayın, durun öyle.
+- Bu yaptığınız delilik, düşebilirdiniz. | -3 | Düşmedim. Üç kere ordu geldi düşmedim. Duvardan mı düşeceğim, bir de azar mı işiteceğim?
+> Oturun, size bir şey diyeceğim, gülerseniz geri atlarım. Herkes benden yol sorar. “Isfahan nasıldır, Şiraz nasıldır.” Anlatırım. Köprüsünü, gülünü. (Sesini alçalttı.) Hiç görmedim. En uzağım bağ evi, iki günlük yol. Birinde yarısından döndüm.
+- Peki o köprüyü nasıl anlattınız? | 4 | On yedi kemerli diye! Kafadan attım. Bir Isfahanlı da “aynen öyle” dedi. O da görmemiş demek ki, sahtekâr.
+- Gidelim. Yarın değil ama bir gün. | 3 | “Bir gün” iyi yer. Hiç gitmedim, oraya da çok methederler. …Yine de söyleyin bir daha.
+- Ne kaçırdınız ki, yol toz toprak. | 0 | Kaçırdığımı görsem bilirdim ne kaçırdığımı. Tozunu bile merak ettim, şimdi siz yazık ettiniz toza.
+> Kaldığıma pişman değilim, sakın öyle anlamayın. Kapım benim kapım. Ama gece ayaklarım kıpır kıpır oluyor, yatakta yürüyorum. (Avucunu açıp dizine koydu.) Siz gezmişsiniz. Buradan yürütün beni.
+- (Parmağınla avucunda yola çık.) | 5 | (Bileğe varınca “burası neresi” dedi, fısıltıyla.) Kazvin mi? Güzelmiş Kazvin. Yavaş geçelim, hayvanlar dinlensin.
+- Gözünüzü yumun, anlatayım. | 4 | (Yumdu. Handan, pireden, seher vaktinden söz ettiniz.) Pireyi atlamadınız. Yalan söyleyen pireyi atlar. Devam edin.
+- Harita getireyim size gelecek sefere. | 1 | Haritada hepsi bir karış. Bir karış için duvar mı atladım? (Avucunu yarım kapattı.)
+
+# gizli2 | 72 | Zarlar ve sorular | gizli
+~ {ad} koltuğunun altından bir nard tahtası çıkardı. Pulların ikisi eksik, yerine kayısı çekirdeği koymuş.
+> Kaybeden doğru cevap verecek. Yarım doğru yok, “şey” demek yok. Kocamla akçesine oynarım, sizinle akçesine oynamam. Akçeniz bende de var. Atın.
+- (At.) Altı altı! | 3 | Hile! …Hile değil, bu zarlar nankör, yirmi yıl besledim. Peki, sorun. Çabuk sorun, cesaretim soğumadan.
+- Kaybedersem ne soracaksınız? | 3 | Onu üç gündür seçiyorum. On bir taneydi, dokuzunu eledim, ikisi gece uyutmuyor. Atın dedim!
+- Kumar günah değil mi? | -2 | Kayısı çekirdeğine oynuyoruz. Günahı da o kadar. Bahçıvana sayarım.
+> (Zarı üfledi, attı, iki bir geldi. Yine de pulunu altı hane yürüttü, gözünü senden ayırmadan.) Ben kazandım. Soru: İlk akşam sofrada bana ne zaman baktınız? Köfteden önce mi, sonra mı?
+- Önce. Köfteyi o yüzden bilemedim. | 4 | Bilmiştiniz de bilemediniz de, karışık orası. (Pulları boşuna düzeltti.) Önce demek. Ben kapıdan girerken bakmıştım.
+- Pulu altı hane yürüttünüz, gördüm! | 4 | Gördünüz de sustunuz ha! İşte buna düştü gönlüm. Hileyi görüp bekleyen adama. Geri alıyorum pulu, iki hane.
+- Sonra. Çok açtım. | 0 | …Doğru cevap istedim, aldım. (Bir kayısı çekirdeğini ısırdı.) Acı badem çıktı bu.
+~ Oyun yarım kaldı. Son zar tahtanın kenarında, ikinizin elinin arasında duruyor.
+> Dişimi sıkıp söylüyorum: Ben inatçıyım, bilirsiniz. “Bakmam” dedim bir hafta. Yedi gün, saydım. Sekizinci gün saçımı üç kere ördüm, sonra kendime “kaldın yine kapıda” dedim. Sizden yana kaldım bu sefer.
+- Zarı bırakalım, el sizin. | 4 | (Zarı aldı, avucunuza bastırdı, elinizi kendi eliyle kapattı.) El sizin dediniz. Tuttum. Geri vermem, haberiniz olsun.
+- Ben on gün dayandım, sizi geçtim. | 4 | On mu! (Hem kızdı hem güldü.) İnatta beni geçen olmadı daha. Bir daha dayanın da görelim. Haydi. …Yok, vazgeçtim.
+- Oyunu bitirelim, önde gidiyorum. | -1 | Önde mi? (Tahtayı pat diye kapattı, çekirdekler sağa sola uçtu.) Şimdi kimse önde değil.

@@ -1,0 +1,8 @@
+sonra 1
+> Bu mektup sayılmaz, kelime sırasını bozmayın. Bugün bir laf var, çünkü başıma iş açtı. Bizde şansı yaver giden “domuzum var” der. Domuz bereket, sucuk, kış demek. Kocamın annesine kâğıtta üç el üst üste kazandım, sevinçle söyledim: “Domuzum var!”
+> Sofra dondu. Kaynanam kâğıtlarını yavaşça indirdi, “Nerede?” dedi. Anlatamadım. Ertesi sabah noterin karısı bir çuval palamut yolladı, hayvan içinmiş. Öğleden sonra papaz geldi, avluya baktı, yatağın altına baktı.
+> Akşam kocam iple bir domuz yavrusu getirdi. “Madem herkes biliyor” dedi. Şimdi gerçekten domuzum var. Pembe, bir kulağı kara. Kaynanam ona gizlice elma veriyor.
+> Sizi de o kâğıt oyununa benzettim dün. Elime nereden geldiğinizi bilmiyorum, ama geldiniz. Yani siz de domuzumsunuz. Bunu bir Toskanalıdan duyarsanız darılın. Benden duyarsanız biraz kızarın.
+- Kızardım. Siz de benim domuzumsunuz.|4|Mektubunuzu kaynanam gördü! “Kim sana domuz diyor?” dedi. “Bir dost” dedim, yüzüm yanıyordu. Bana da gizlice bir elma verdi.|f+
+- Yavrunun adını ne koydunuz?|3|Yavrunun adı Glück oldu, şans demek. Kocam “Glik” diyor, hayvan ona gelmiyor. Bana koşuyor. Size de koşardı, elinizde elma olursa.|c+
+- Bu lafı sofrada bir daha kullanmayın.|-2|Kullanmadım. Dört gün uslu oturdum. Beşinci gün noter kendisi söyledi: “Bugün domuzum var!” Şimdi bütün sokak söylüyor.|u+

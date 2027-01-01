@@ -1,0 +1,63 @@
+# gun | 0 | Beyaz bulamaç | 
+~ {ad} sarayın bodrumunda, dirseklerine kadar beyaz bir fıçının içinde. Başını kaldırmadan konuştu.
+> Yaklaşmayın, eşikte kum var, kum kile düşerse bir haftam gider. Yok, yaklaşın. Ayakkabıları çıkarıp yaklaşın. Dük de çıkardı, çorabı delikti.
+- (Ayakkabılarını eşiğe bırak.) Benimki de delik. | 4 | (Eğilip baktı, ciddi ciddi.) Sol, başparmak. Dükünki topuktandı. Not ettim, karışmasın.
+- Bu fıçıda ne yapıyorsunuz? | 2 | Topak arıyorum. Parmakla bulunur, gözle bulunmaz. Şu ana kadar on dört topak, bir küpe. Küpe benim değil.
+- Ben yukarıda bekleyeyim, işiniz bitsin. | -1 | Bitmez ki. Yukarıda beklerseniz saçınız benimki gibi ağarır, benimki yıkanınca geçiyor.
+> Eleği tutar mısınız? İpek, çeyizimdendi, artık elek. Annem bilmiyor. Sallamayın, titretin. Sinek kovar gibi değil, uyuyanı uyandırmak istemez gibi.
+- Annenize ne diyeceksiniz? | 3 | “Çeyizim çok kullanışlıymış” diyeceğim. Yalan sayılmaz. Çarşafları da pres bezi yaptım.
+- (Elekten çok ona bak.) Böyle mi? | 4 | Elek orada değil. (Bileğinizi iki beyaz parmakla eleğin üstüne çekti, bir an fazla tuttu.) Burada.
+- Bir ırgat tutsanız bunu iki akçeye yapar. | -2 | Tuttum. Eleği yıkadı, sıktı, astı. İki akçe verdim, bir çeyiz çarşafı daha kestim.
+~ Kil süzüldü, topak topak masaya kondu. Bileğinde beş beyaz parmak izi duruyordu.
+> (İzi gördü.) O kurursa kalkar. Üç yıkamada, sabunla. Yıkamazsanız çatlaya çatlaya kendi gider, akşama kadar yolda dökersiniz. İnsanlar sorar tabii.
+- Sorana “imza” derim. | 4 | İmza! (Avucuna baktı, sonra bileğinize.) Orta parmak silik çıkmış. Durun, onu bir daha basayım, eksik iş sevmem.
+- Yıkarım, elbise yeni. | 0 | Leğen orada. Su soğuk. Suyu ben ısıtmadım, siz geleceksiniz diye ısıtmayı düşündüm, sonra topak buldum.
+- Siz de alnınıza sürmüşsünüz. | 3 | Nereye? (Koluyla sildi, iki kat oldu.) Şimdi? Gülmeyin, buranın aynası yok, siz söyleyeceksiniz.
+
+# nese | 12 | On yedi çatlak kâse | 
+~ Uzun masada on yedi çatlak kâse dizili. {ad} iki tahta kaşıkla başlarında.
+> Atılacaklar bunlar. Ama dün birine dirseğim çarptı, “sol” dedi. Ötekine bilerek çarptım, “mi” dedi. O saatten beri uyumadım. Dinleyin.
+- Hangisi en güzel ses veriyor? | 3 | Dudağı kırık olan. Sağlamken lafını bile etmezdim. Kırıldı, sesi açıldı, şimdi kimseyi susturmuyor.
+- Kâse çalınır mı, içine çorba konur. | -1 | Konur da altından çıkar. Hepsi delik. Çorbayı kaybedersiniz, müziği alırsınız, kârdasınız.
+- Bir oyun havası isterim. | 4 | Üç nota eksik ama deneyeceğim. Eksik yerlerde siz “hop” deyin. Tam yerinde deyin, geç kalırsanız bozulur.
+> (Çaldı, eksik yerde durup size baktı.) Hop deyin! …Geçti. Bir daha. Aşçıbaşı dün o kadar bağırdı ki kapıya nöbetçi geldi, nöbetçi de “hop” dedi.
+- Hop! | 4 | Erken! (Kaşığı şakacıktan omzunuza vurdu.) Omzunuz da ses veriyor. Re. Kalın bir re, işime yarar, kıpırdamayın.
+- Yüzünüze bakınca sırayı kaçırdım. | 4 | Yüzümde nota yok. (Eliyle yanağını yokladı, yalnız kil buldu.) Bakmayın o zaman. Yahut bakın, yavaş çalarım.
+- Yukarıdan duyarlar, ayıp olur. | 0 | Duydular. Kardinal “hangi kilise bu” diye sormuş. Ablam “bizim bodrum” diyememiş, San Lorenzo demiş.
+~ Havanın sonunda en baştaki kâse ikiye ayrıldı. İkiniz de öylece kaldınız.
+> Sol gitti. (Parçaları kaldırdı, birbirine değdirdi: çın, tık.) İki oldu. Biri sol, biri… bilmiyorum, hiç duymadığım bir şey. Birini cebinize koyun.
+- Bu hangisi, sol mu öteki mi? | 3 | Söylemem. Akşam tek başınıza vurup bulun. Bulunca gelip söyleyin, ikisini yan yana çalarız.
+- (Parçayı onunkine değdir.) Beraber daha iyi. | 5 | (Tekrar değdirdi, sonra bir daha, notayı aramıyordu artık.) Bunu masaya yazmayacağım. Yerini ben bilirim.
+- Cebim yırtılır, sizde kalsın. | -1 | Kenarını taşa sürterdim, kesmezdi. Neyse. Rafa koydum, sizin değil diye bir yere yazmadım.
+
+# dert | 28 | Başkasının elleri | 
+~ Duvara dayalı, boyası taze bir portre. {ad} önüne oturmuş, kendi ellerini resminkilerle yan yana tutuyor.
+> Saray ressamı üç ay uğraştı. Yüz benim. Boyun benim, kolye ablamın. Eller kimin, onu bulamadım. Bembeyaz, üç parmağı yok gibi ince. Benim başparmağım yanık, bakın.
+- Yanık nereden? | 3 | Kapağı bezsiz açtım. Acelem vardı. Kapağın acelesi yokmuş. Ressam “bu el tablodan taşar” dedi.
+- Resimdeki eller de zarif aslında. | -1 | Zarif. Bir işe yaramamış eller onlar. Tuzluğu bile uzatamaz.
+- Bu resimde sizi tanımazdım. | 4 | Annem de iki kere baktı. İkinciye “gözlerinden belli” dedi. Kucağa kadar inmedi, ben indirdim.
+> Sorup öğrendim, terzinin çırağıymış, el modeli. Eldiven giyip uyurmuş. Ben de bir gece denedim, bademyağı, eldiven, her şey. Sabaha eldivenin içinde kil vardı. Nereden geldiğini açıklayamıyorum.
+- Rüyanızda çalışmışsınızdır. | 4 | Çalıştım! Üstelik rüyada kulpu düzgün takmıştım. Uyanınca nasıl yaptığımı unuttum, asıl derdim o.
+- Ressama söyleyin, düzeltsin. | 2 | Söyledim. “Signorina, bu tablo damat adaylarına gidecek” dedi. Demek ki damada önce haber vermemek gerekiyormuş.
+- Eldiven her gece giyilirse yumuşar. | -2 | Yumuşasın diye uğraşan ben miydim? Bir gece bendim. Sizden de duyunca iki gece oldu.
+~ Elini kucağına sakladı, sonra vazgeçip masanın üstüne, tam ortaya koydu.
+> Bu soldaki yarık kireçten. Bu, tel. Şu küçük ay biçimlisi bir çömlek, bana kızgındı. Saymıyorum, sayarsam deftere girer. Siz bakın. Çirkinse “çirkin” deyin, kısa söyleyin.
+- (Yanık başparmağını öp.) | 5 | (Elini çekmedi, yalnız ötekiyle portreyi duvara çevirdi.) O görmesin. Kıskanır, elinden bir şey gelmez.
+- Sıcak. Tablodakiler buz gibi görünüyor. | 4 | Sıcak, evet. Sobanın yanından yeni… iki saat önce kalktım. O zaman bu başka bir şeyden.
+- Çirkin değil, hor kullanılmış. | 1 | Hor değil. Çok. Aradaki farkı kil bilir, siz de öğrenirsiniz. Şu fıçının kapağını tutun, oradan başlayın.
+
+# flort | 45 | Kızarma noktası | f b
+~ {ad} seni bir tabureye oturttu, eline yanan bir mum verdi, birkaç adım geri çekildi.
+> Kızgın kile bakarak anlarım, rengi söyler: önce kiraz, sonra portakal, sonra saman. Yüzler de öyle midir diye merak ettim. Kıpırdamayın. Bir şey yapmayacağım, yalnız yaklaşacağım.
+- Hangi renkte bırakacaksınız beni? | 4 | Kirazda bırakan çok olur. Ben sabırsız değilim. (Bir adım attı.) Kulaklar başladı. Önce kulak, ilginç.
+- Aynısını ben de size yapacağım. | 3 | Sıranızı bekleyin, önce ben. İki ateş bir arada yakılırsa hangisi ısıttı bilinmez.
+- Bu mum elimi yakıyor, bitti mi? | -2 | Bitti. Mumu bırakın. (Üfledi.) Renk hiç değişmedi, onu yazacaktım, yazmıyorum.
+~ Bir adım daha geldi, bir daha. Eteğinin ucu dizine değdi, mumun alevi ikiniz arasında yattı.
+> Üfürüyorsunuz. Yani nefes alıyorsunuz, alın tabii, ama alev bana doğru geliyor, sonra geri. (Alevi izledi.) Bir de hızlandı. Ben mi yaptım onu?
+- Siz yaptınız. Durun orada. | 4 | Durursam ne öğrenirim? (Durdu. Epey durdu.) Çok şey. Durunca da çok şey öğreniliyormuş.
+- Alev size gelirken ben de geliyorum. | 4 | Geldiniz bile. Tabure gıcırdadı. Onu ben getirttim, gıcırdayanını seçtim, belli olsun diye.
+- Mum ucuz, fitili kötü. | 0 | Fitil kötü. Elbette. Cebimde üç fitil daha var, size hangisinin kötü olmadığını uzun uzun anlatırım şimdi.
+> (Mumu yüzüne kaldırdı ama bu sefer kendi yüzü aydınlandı.) Ne renk oldunuz diye bakacaktım. Siz bana bakıyorsunuz. Bende ne renk var? Doğru söyleyin, ben kendimi göremiyorum.
+- Kirazı geçmiş, portakala dönmüş. | 5 | Bu kadar erken mi? (Avucunu yanağına bastı.) Kapağı kapatın öyleyse. Isı kaçmasın. Biraz böyle kalalım.
+- (Mumu üfle.) Karanlıkta renk olmaz. | 4 | (Karanlıkta nefesi güldü.) Olmaz ama sıcaklık olur. Onu elle ölçeriz. Eliniz nerede? …Buldum.
+- Yorgun görünüyorsunuz, solgun yani. | -1 | Solgun mu? O mum yanlış. Mumu değiştireyim. Siz de tabureyi pencereye çekin, böyle kötü sonuç duymadım.

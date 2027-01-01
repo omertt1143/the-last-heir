@@ -1,0 +1,51 @@
+# sofra1 | 0 | Pilavdan dağ | sofra
+~ Yemek geldi ama kimse el süremiyor. {ad} sofrayı düzenliyor: pilavı dağ yaptı, reyhanı kıyısına dikti.
+> Aşçı koyar, ben yerleştiririm. Yoğurdu ortaya dökmeyin, o göldür. Şu zeytin tek başına durmuş, bakın, ne güzel yalnız. (Zeytinin yanına ikincisini koydu, geri çekilip baktı.) Yok. Böyle daha iyi.
+- Dağın güneyi boş, oraya bir köfte? | 3 | (Gözünü kısıp ölçtü.) Biraz sola. Biraz daha. Durun! Köy oldu. Şimdi köye yol lazım, havucu verin.
+- Bana da bir yer gösterin manzarada. | 4 | Siz şöyle dönün, mum solunuzdan vursun. (Baktı, başını eğip bir daha baktı.) Sizi ellemeyeceğim. Yerinde duruyorsunuz.
+- Yemek bu, karnımız aç. | -1 | Haklısınız, acıkınca göz körleşir. (Dağın tepesinden bir kaşık aldı, önünüze yıktı.) Buyurun, heyelan.
+> Kocam sabırla bekliyor, gördünüz mü, kaşığı elinde, dağa âşık. Bir gün bekleyemedi, gölden girdi. (Lord “bir kere oldu” dedi.) Yoğurt safrana karıştı, bütün vadi sarardı. İtiraf edeyim, o renk daha güzeldi.
+- Bozulunca güzelleşen şey çoktur. | 1 | Bunu bana bahçıvanım da der, geç kaldığı günler. Siz neyi bozdunuz da böyle söylüyorsunuz?
+- Ben nereden girsem beğenirsiniz? | 4 | (Kaşığın sapıyla incecik bir patika çizdi, senin önünden kendi önüne kadar.) Buradan. Acele eden dağdan iner, siz patikadan gelin.
+- Safran pahalıdır, yazık olmuş. | 0 | Yazık olmadı, yedik. Pahalı şeyin en iyi yeri midedir, der kocam. Doğru der.
+
+# sofra2 | 20 | Oturak ölçüsü | sofra
+~ {ad} sofraya boynunda düğümlü bir ölçü ipiyle geldi. Önce halasını, sonra kadıyı ölçtü.
+> Bahçeye oturak yaptırıyorum. Alçak olsa kadı kalkamıyor, yüksek olsa halamın ayağı sallanıyor. Herkesin diz boyuna bakıyorum. Kocamınkini biliyorum, ona on beş yıldır yastık koyuyorum. Uzatın bacağınızı.
+- Buyurun, gıdıklanırım ama. | 3 | Gıdıklanan yerine oturak yapılmaz. (İpi gerdi, düğümü saydı, sonra bir daha saydı.) Yanlış saydım. Sizin yüzünüzden, güldürdünüz.
+- İp benim için kısa kalır. | 1 | Yetti bile. Boyunuzla övünmek için erken, daha oturmadınız ki. Oturunca herkes bir boy.
+- Marangoz ölçsün bunu, siz niye? | -2 | Marangoz tahtayı ölçer, ben oturanı. (İpi topladı.) Sizi kadıyla aynı boya yazdım, halam düşünsün.
+> Şimdi en zoru: Oturak kaç kişilik olsun? Tek kişilik olsa mahzun durur, üç kişilikte ortadaki sıkılır. (İpi iki eliyle açtı, daralttı, sana baktı.) Şu kadar desem? Omuz payı bırakmadım.
+- Tam olmuş. Payı bırakmayın. | 4 | (İpe orada bir düğüm attı.) Kocam “dar olmuş” diyecek. “Kışın rüzgâr geçmesin” derim. Bakın, hazır.
+- Siz oturun bir ucuna, deneyelim. | 4 | Sofrada mı? (Halası öksürdü. İpi yere serdi, iki ucunu gösterdi.) Siz orada durun, ben burada. Hayalen oturduk. Güzelmiş manzarası.
+- Üç kişilik yapın, kadı da sığsın. | 0 | Kadıya ayrı bir taş düşündüm, ırmağın öte yanında. Orada ses güzel yankılanır, kendini dinler.
+
+# gizli1 | 60 | Saksı katili | gizli
+~ {ad} pelerinin altında bir şey saklıyor. Çıkardı: bir saksı, içinde kahverengi, kıvrık bir çöp.
+> Bunu görün de içim rahatlasın. Yasemindi. Bütün Isfahan bahçesini bana çizdirir, bir pencere saksısını yaşatamıyorum! Altıncı bu. Komşuya “tohuma kaçtı” diyorum. Neresi tohum, bakın şuna.
+- (Çöpü inceleyip.) Uyuyor belki. | 3 | Altısı birden mi uyuyor? (Yine de eğilip çöpe kulağını dayadı, başınız başınıza değdi.) Bir şey demiyor. Siz bir şey diyor musunuz?
+- Suyunu kim veriyor? | 4 | Ben. Sabah. Bir de akşam, içim elvermiyor. Bir de gece, uyanırsam. …Boğmuşum. Altı yaseminin altısını da sevgiden boğmuşum!
+- Çöpü atın, yenisini alırsınız. | -2 | Altıncı “yenisi” buydu zaten. (Saksıyı pelerinin altına geri aldı, sizden saklar gibi.)
+> Bir bahçeye uzaktan bakmayı iyi bilirim, geri çekilir, tepesinden görürüm. Yakındakine gelince elim ayağım karışıyor. Kızıma da böyleyim, üç kere üstünü örterim, çocuk terden uyanır. (Sana baktı.) Size de yaparım, uyarayım.
+- Örtün üstümü. Ben sıcağa dayanırım. | 5 | (Pelerininin yarısını üstünüze çekti, sonra biraz daha çekti, kendi açıkta kaldı.) Başladım bile, gördünüz mü? Durdurun beni.
+- Ben söylerim size “yeter” diye. | 4 | Söyleyin sahiden. Yasemin söyleseydi bir tanesi yaşardı. (Rahatladı, omzunu bıraktı.) “Yeter” deyin ama hemen demeyin.
+- Uzaktan bakın o zaman, öylesi iyi. | -2 | Uzaktan gördüm sizi, epey bakmıştım. Buraya onun için gelmedim. (Eteğindeki toprağı silkti.)
+> (Saksının toprağını parmağıyla yokladı, durdu, mumu çekti.) Durun… Bir şey var burada. Şu yeşil, tırnak kadar. Görüyor musunuz? Ben hayal mi kuruyorum, geri çekil deyin bana!
+- Geri çekilin. Üç gün su yok. | 4 | Üç gün! (Elini arkasına götürdü, kendi bileğini tuttu.) Siz de tutun şu eli, tek başıma yapamam. Hah, böyle kalsın üç gün.
+- Adını koyalım. | 3 | Koymam, ad koyunca beter seviyorum. …Yedi olsun. Yedinci hakkı. Çaktırmayın kendisine.
+- O yosun galiba. | 0 | Yosun mu? (Uzun uzun baktı.) Yosun. Olsun, o da bir şey, onu da ben yetiştirdim demek ki.
+
+# gizli2 | 72 | Dört adım | gizli
+~ {ad} seni kapının yanında durdurdu, elini kaldırdı. Sonra aranızdaki yeri adımladı, yavaşça.
+> Kımıldamayın, ölçüyorum. Dört adım. Bu, sofra mesafesi: “Yolculuk nasıldı” derler buradan. Sesinizi bir deneyin, bakalım yankı yapacak mı.
+- Yolculuk uzundu, dört adımı kaldı. | 4 | (Güldü, kendi adımını düzeltti.) Ezberden konuşmadınız. Mimar kısmı bu cevabı duvara yazdırır.
+- Yolculuk nasıldı, hanımefendi? | 2 | Çok resmî, çok güzel. Kadı burada olsa uykusu gelirdi. Kalın orada, az daha seyredeyim.
+- Ölçmeyi bıraksak bir gece? | 0 | Bırakırsam ne kadar yaklaştığınızı bilemem. O zaman tadını kaçırırım. Bir sabır, bir adım.
+> İki adım. (Yaklaştı.) Burası dost mesafesi, insanın kirpiği sayılmaz ama kokusu gelir. Siz at ve biberiye kokuyorsunuz. Bahçeye biberiye ektim geçen hafta, yol kıyısına. Sebebini kimseye çizmedim.
+- Siz de mürekkep ve ıslak toprak. | 4 | İltifat mı bu? (Bileğini burnuna götürüp kokladı.) Doğru ama. Bana gül diyen çok oldu. Toprak diyen… yaklaşın, hakkınız.
+- Bahçıvan sormadı mı? | 3 | Sordu. “Arılar için” dedim. Arılar da geldi bu arada, yalanım bal verecek yakında.
+- Biberiye çabuk kurur bu iklimde. | -1 | Biliyorum nesi kurur nesi kurumaz. (Yarım adım geri gitti.) İki buçuk oldu şimdi. Yazık.
+> Şimdi bir karış. (Pelerininizin eteği pelerinine değdi.) Bunun adını bilmiyorum, planlarımda yok. Hep buraya bir çalı koyar geçerim. Bu gece çalı koymadım. Bir şey söyleyin, yoksa ölçüyü uyduracağım.
+- (Son karışı sen kapat.) | 4 | (İp elinden düştü, düğüm düğüm yere serildi. Kimse toplamadı.) …Ölçü kaldı mı? Kalmadı. Ne iyi.
+- Buraya oturak koyalım, iki kişilik. | 4 | Omuz paysız! (Alnını göğsünüze vurdu, hafifçe.) Unutmamışsınız. Yarın marangoza “kışa yetişsin” diyeceğim, sebebini o da bilmesin.
+- Çalı da yakışırdı aslında. | -3 | Yakışırdı. (Eğilip ipini topladı, düğümlerini tek tek saydı.) Dikenlisinden.

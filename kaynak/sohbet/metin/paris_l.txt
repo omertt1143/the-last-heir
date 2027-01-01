@@ -1,0 +1,63 @@
+# gun | 0 | Mum dipleri | 
+~ Balodan kalan boş salon. {ad} elinde bir sepet, şamdanların altında çömelmiş, dökülen muma bakıyor.
+> Günaydın. Olay yerine basmayın. Nedimelerin hakkıdır, balodan artan mum dipleri bizim olur. Topluyorum. Toplarken bakıyorum da. Şu şamdana bakın: damla tek taraflı.
+- Ne demek tek taraflı? | 3 | Biri kapıyı uzun süre aralık tutmuş. Cereyan soldan. Ya kaçmak istedi, ya beklediği vardı. İki kuru gözyaşı… hayır, o da mum.
+- Sepeti ben tutayım. | 3 | Tutun. (Sepeti verdi, hemen içindekileri saydı.) Güvenmediğimden değil. Yirmi altı. Sonra da sayacağım, güvenmediğimden değil.
+- Mum mumdur, süpürün gitsin. | -2 | Süpürgeci de öyle dedi. Süpürgeci geçen yıl halının altındaki yüzüğü de süpürdü. Kayıtlara geçti.
+~ Perdenin dibinde iki mum yan yana bitmiş, eriyip birbirine yapışmıştı. Yanlarında bir terlik.
+> Bulgu. İki mum, bir terlik. Terlik sol. Kadın. Topallayarak dönmüş ya da hiç umurunda olmamış. (Terliği kaldırıp içine baktı.) Umurunda olmamış. Bakın, içinde bir gül yaprağı var.
+- Umurunda olmamak güzelmiş. | 4 | (Terliğe baktı, size baktı, terliği sepete koydu, mumu yere bıraktı.) Karıştırdım. Terlik oraya, mum buraya. Sepet yirmi yedi oldu.
+- Sahibini bulup verelim. | 1 | Verirsek bildiğimiz anlaşılır. Kapısının önüne bırakır, çalar, kaçarım. Üç kere yaptım. Üçünde de yakalandım.
+- Hizmetçi düşürmüştür, büyütmeyin. | -1 | İpek terlikle mi, balo salonunda, gül yaprağıyla? Ona o maaşı kim veriyor? Ben de oraya geçeceğim.
+> Son şamdan. Şu köşe. Burada biri durmuş, tek başına, uzun. Mum dibine kadar yanmış, duvarda omuz izi var. Boyu… (Yanınıza geldi, duvara baktı, omzunuza baktı.) Orta.
+- Dün gece oradaydım. Sizi bekledim. | 4 | Ben perdenin arkasındaydım! (Eli ağzında dondu.) Şey. Perdeyi kontrol ediyordum. Dört saat. Sağlam perde.
+- (Omzunu duvardaki ize daya.) | 4 | Uyuyor. Tam uyuyor. (Eliyle izin kenarından geçti, sizin de kenarınızdan.) Delil bu. Silinmesin. Süpürgeciye söylerim.
+- Ben değildim, meyhanedeydim. | 0 | Meyhane. Doğrulanabilir. Hangisi? Yok, sormuyorum. Sepeti alayım, yirmi yedi mum, bir de yanlış tahmin.
+
+# nese | 12 | Takma bıyık | 
+~ Pazarda yanına geniş şapkalı, kalın bıyıklı ufak tefek bir adam yanaştı. Bıyık biraz sola kaymış.
+> (Kalın sesle.) İyi günler. Ben Jean. Kömürcüyüm. Buradan sık geçerim. Beni tanımıyorsunuz. (Eteğinin ucu pelerinin altından görünüyordu.)
+- Memnun oldum Jean. Kömür nerede? | 4 | Kömür… evde. (Düşündü.) Kömürcü kömürünü yanında taşır mı? Taşırmış. Bunu yazmalıydım. Bıyığa çok vakit harcadım.
+- Günaydın hanımefendi. | 2 | (Fısıltıyla.) Bozuyorsunuz! Nereden belli oldu? Şapka mı? Fırıncı da bildi, balıkçı da, bir bebek de bana el salladı.
+- Bu kılık yakışıksız, eve gidin. | -3 | Jean gidiyor. Jean zaten geçiyordu. Bıyığı düzelteyim de öyle, kapıcı beni bıyıksız tanımıyor.
+> Sınav şu: kılık değiştirip yüz adım yürüyeceğim, tanınmadan. Rekorum on bir. Tavukçuda bitti. “Bonjour matmazel, bıyık yeni mi?” dedi. Yanımda yürüyün, dikkati dağıtın.
+- Koluma girin, eski dost gibi. | 4 | Kömürcüler kol kola yürür mü? (Çoktan girmişti.) Yürüsün. On iki, on üç. Rekor! Yavaşlayın, bitmesin bu… bu araştırma.
+- Yüksek sesle hava durumu konuşalım. | 3 | “Bulut var Jean!” deyin. (Dediniz. O da “Var!” diye kükredi, tavuklar kaçıştı.) Yirmi iki! Tavuklar bile inandı!
+- Ben arkadan geleyim, dikkat çeker. | 0 | Arkadan. Arkadan yürüyeni ilk ben fark ederim, işi biliyorum. Bir köşede takıldım yine, kapıya. Kırk sayılır mı?
+~ Otuz birinci adımda hapşırdı. Bıyık uçtu, döndü, senin yakana yapıştı.
+> Kıpırdamayın. Delil üstünüzde. (İki parmağıyla uzandı, bıyığı almadı, başını yana eğdi.) Sizde daha iyi durdu. Haksızlık. At kılı bu, üç akşam ördüm.
+- (Bıyığı dudağına tak.) Ben Jean. | 5 | (Gülmekten bir sepet turpa tutundu.) Matmazel ben olayım o zaman! Jean, siz… siz hep mi böyle bakarsınız kömür satarken?
+- Alın. Yüzünüz böyle daha güzel. | 4 | (Yüzüne dokundu, sanki orada başka bir bıyık arıyordu.) Kılıksız mı? Yalnız böyle? Bunu not alacağım. Kalemim Jean’ın cebinde.
+- Turpçu bize bakıyor, toplanın. | -1 | Turpçu baştan beri biliyordu. Kovaya “Jean’a indirim yok” yazmış. Toplandım, buyurun, önden siz.
+
+# dert | 28 | Dokuzuncu tanışma | 
+~ Saray koridoru. Süslü bir marki karşınızda eğildi, {ad} için “tanışmış mıydık?” dedi, cevabı beklemeden geçti.
+> Dokuzuncu. (Defterini açtı, bir çizgi attı.) O adamla dokuzuncu kez tanıştım. Üçüncüde yan yana yemek yedik. Tuzunu bana uzattırdı. Beşincide şapkasını buldum. Her seferinde “enchanté”.
+- Onuncuda başka bir ad söyleyin. | 4 | Yaptım! Altıncıda “ben kontes Turp’um” dedim. “Babanızı tanırım” dedi. (Güldü, defteri dizine vurdu.) Babamı tanırmış!
+- Markiler böyledir, boş verin. | 0 | Markiler, evet. Aşçı da, öğretmenim de, bir kere de teyzem. Teyzem marki değil.
+- Belki gözü bozuktur adamın. | 2 | Karşıdan bir ördeğin adını bildi. Ördek göldeydi. “Bakın, bizim Philippe” dedi. Gözü iyi.
+> Gizlenmek istediğimde herkes görüyor. Sütun arkasında, fıçı içinde, “aa, siz misiniz” diyorlar. Görünmek istediğimde de… Geçen ay doğum günümdü, salonun ortasında durdum. Sarı giydim. Bir uşak üstüme pelerin astı.
+- Pelerini sahibine geri verdiniz mi? | 3 | Bir saat bekledim. Ağırdı, içi kürk. Adam alırken bana bahşiş verdi. (Cebinden bir metelik çıkardı.) Saklıyorum. Delil.
+- Sarı elbiseyi bir daha giyin, bana. | 5 | (Metelik elinden düştü, yuvarlandı, ikiniz de bakmadınız.) Size mi? Yani yalnız bir kişiye mi? Fazla sarı o. Uzaktan da görünür.
+- O kadar kalabalıkta olur öyle şey. | -1 | Olur. Kalabalık elli kişiydi, ben askılıktım. Not: olağan.
+~ Koridorun başında marki geri dönüyordu, bastonu tıkır tıkır. {ad} çabucak doğruldu, sonra omuzları indi.
+> On geliyor. Ne diyeyim? Ya da siz deyin. Beni birine tanıtın, bir kere de ben tanıtılayım, kendi ağzımla değil. Fazla uzun olmasın, soluğu yetmiyor adamın.
+- “Bu hanımı görmek için geldim.” | 4 | (Marki durdu, ilk defa yüzüne baktı, adını sordu, tekrar etti.) Yazdım: doğru söyledi. Harfi harfine. Koluma girin, dizim tuttu.
+- “Kontes Turp.” | 4 | (Marki eğildi: “Babanız nasıllar?” İkiniz de cevap verecek hâlde değildiniz.) Filizlendi deyin! Filizlendi! …Koluma girin, düşüyorum.
+- Siz sütunun arkasına geçin, gitsin. | -2 | Orası iyi. Orada görünürüm. (Geçti. Marki “aa, siz misiniz” dedi, başkasının adıyla.) Teşekkür ederim, yazmıyorum bunu.
+
+# flort | 45 | Sorgu | f b
+~ {ad} seni bir iskemleye oturttu, mumu yüzüne çevirdi, kendisi karanlıkta masanın öbür ucuna geçti.
+> Sorguya hoş geldiniz. Usulüne göre yapacağım, kitabı var, okudum, yarısını. Soru bir: dün ikindi üstü avludan geçerken yukarı bakıp gülümsediniz. Yukarıda kim vardı? Dikkatli olun.
+- Siz vardınız, ayakkabınız görünüyordu. | 4 | Ayakkabı! (Karanlıkta masaya dizini vurdu.) Kayda geçmesin. İtiraf ilk soruda alındı. Kitapta bu yok, on soru daha hazırlamıştım.
+- Vekil isterim, hakkımdır. | 3 | Benim. (Öbür iskemleye geçti, sizin tarafa.) Müvekkilim susma hakkını kullanıyor. (Geri koştu.) Kabul edilmedi! İki tarafı da yoruyorsunuz.
+- Kuşa gülümsedim herhâlde. | -2 | Kuş. (Yazdı, uzun yazdı.) O pencerede üç yıldır kuş durmaz. Ben varım diye. Soru iki: bir şey içer misiniz?
+> Soru dört, üçü atlıyorum, üçü çok özeldi. Tanık ifadesine göre benimle konuşurken başka, ötekilerle başka gülüyormuşsunuz. Tanığın adını veremem. Tanık benim. Farkı gösterin.
+- (Ötekilere güldüğün gibi gül.) | 3 | Bu değil. Bu hancıya. Ötekini istiyorum, solda bir çizgi oluyor, tam… (Masanın üstünden parmağıyla gösterdi, az kalsın dokunuyordu.) Orada.
+- Üçü sorun, dördü bırakın. | 5 | Üç… (Kâğıdı çevirdi, tersten okudu, düzeltti.) “Uyurken hangi yana dönersiniz?” Görevle ilgisi var. Pencere durumu. Cereyan!
+- Tanık taraflı, geçersiz. | 1 | Tanık taraflı, evet. Baştan beri. Belgelendirdim bile. Yine de dinlenir, elinde başka kimse yok mahkemenin.
+~ Mum sonuna geldi. {ad} iskemlesini sürükleye sürükleye masanın senin tarafına kadar getirdi.
+> Kitapta son sayfada diyor ki, sanık konuşmazsa ışık söndürülür, sessizce oturulur, dayanamayıp söyler. (Mumu söndürdü.) Şimdi susuyoruz. …Ben dayanamadım. Ben söyleyeceğim. Hayır. Siz söyleyin.
+- Suçluyum. Her akşam aynı yoldan geçtim. | 4 | Bilerek mi? (Karanlıkta kolunuzu buldu, bir de öbür kolunuzu.) Karar: serbest değilsiniz. Gerekçesini sabaha kadar yazarım, oturun.
+- (Sus. Elini bul.) | 4 | (Parmakları mürekkepliydi, yapıştı.) Sanık el koydu. Yok, sanığın eline el konuldu. Yazamıyorum, karanlık. İyi ki karanlık.
+- Kitabı siz yanlış okumuşsunuz. | 0 | Yarısını okudum dedim. Öbür yarısında ne yapılıyor? …Bilmiyorsanız mumu yakayım. Çakmak taşı nerede, üstüne oturdum galiba.

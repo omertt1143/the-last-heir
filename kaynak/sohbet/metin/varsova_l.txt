@@ -1,0 +1,63 @@
+# gun | 0 | Cevizler meclisi | 
+~ Uzun boş sofra, üstünde kırk ceviz. {ad} birini alıyor, iki sandalye öteye koyuyor, başını iki yana sallıyor.
+> Hoş geldiniz, sağdaki cevize dokunmayın, o bir voyvoda. Akşama kırk konuk var, yirmi altısı birbirine dargın. Şu ceviz bunun değirmenini yakmış. Şu ikisi kardeş, miras yüzünden konuşmuyor. Tuzluğu da hesaba katıyorum, uzatırken kavga çıkıyor.
+- Dargınların arasına sağır birini koyun. | 4 | Sağır… (Bir cevizi havada tuttu.) Teyzem Eufemia! İki kulağı da tatilde! Altı düşmanlığı tek teyzeyle çözdünüz. Sizi bırakmam ben.
+- Oturan nereye isterse otursun. | -1 | Bir kere öyle yaptık. Çorbaya varmadan iki düello, bir de nişan bozuldu. Nişana üzülmedim, çorbaya üzüldüm.
+- Ben hangi cevizim? | 4 | Siz… (Avucunu açtı, içinde sıcacık bir ceviz.) Daha yerinizi bulamadım. Sabahtan beri elimde dolaşıyorsunuz. Unuttum yani. Elimde unuttum.
+~ Köpeği Bastion masanın ucuna çenesini koydu, sakince bir cevizi ağzına aldı, kütürdetti.
+> Bastion! O kont Potulicki’ydi! (Kırıkları topladı, düşündü.) Bir boş sandalyem oldu şimdi. Kontun karısı rahatlar. Kontun alacaklısı rahatsız olur. Siz bu akşam kont olur musunuz? Bıyık bulurum.
+- Bıyıksız olmaz mı? Yüzüm tanınsın. | 3 | Tanınsın, evet. Ben de bir akşam boyunca tanıdık bir yüze bakmış olurum. Ötekilerin yüzünde ancak faiz okuyorum.
+- Kontun borcu ne kadar, önce onu söyleyin. | 4 | (Gözleri parladı.) Önce borcu sordunuz! Ne güzel bir soru! Sekiz yüz. Kontun yerinde kont olmayın, benim yanımda siz olun.
+- Köpeği dışarı alın, işiniz bozuluyor. | -2 | Bastion bu evde en az zarar veren konuktur. (Köpek ayağınıza oturdu, bütün ağırlığıyla.) Oyunuzu da kullandırmaz artık.
+> Son ceviz. Yanımdaki sandalye. Oraya her sofrada bir pırasa kadar neşeli bir piskopos düşer, çünkü kimseyi gücendirmez. (Piskoposu üç sandalye öteye itti.) Bu akşam onu gücendireceğim. Hesabı size ait.
+- Piskoposa bir sebep bulalım. | 3 | Buldum. “Cereyan var efendim.” Pencereyi de ben açarım. Üşürseniz yaklaşın, sebebini zaten hazırladım.
+- (Cevizini al, onunkinin yanına koy.) | 4 | (İki ceviz birbirine değip tıkırdadı.) Değmesinler, tabak sığmaz… (Ayırmaya kalktı, parmağıyla biraz daha itti.) Küçük tabak koyarım.
+- Piskoposla iyi geçinmeniz lazım sizin. | 0 | Lazımdır. Lazım olanları şu sepete koyuyorum, bakın, ağzına kadar dolu. Ceviz bitti, liste bitmedi.
+
+# nese | 12 | Burun kaşıma | 
+~ Küçük salonda kâğıt oynanıyor. {ad} iki amcasıyla masada. Seni arkasındaki sandalyeye çağırdı, sesini alçalttı.
+> Çabuk öğrenin. Karo için burnunuzu kaşıyın. Kupa için öksürün. Maça için “ne sıcak” deyin. Amcam Zygmunt’un kâğıtlarını oradan görüyorsunuz. Hile değil bu, haber alma. Ne kazanırsam yoksullara gidiyor, yarısı. Yani üçte biri.
+- (Burnunu kaşı, öksür.) | 4 | Karo ve kupa! (Masaya vurdu, amcası küfürle kâğıtlarını attı.) Efendim, sizi evlat edinelim. Hayır, durun, evlat olmaz, başka bir şey düşünürüm.
+- Karşılığında bana ne var? | 3 | İşte bu! Pay soruyor! Kazancın onda biri ve mutfağın ballı kurabiyesi. Fazlasını isterseniz görüşme odamız bahçede.
+- Amcanıza acımıyor musunuz? | 0 | Amcam geçen Paskalya benden bir at kazandı, kolunda beş as vardı. Acıyorum, daha iyi saklasaydı.
+~ İki el daha geçti. Amcası gözünü kıstı. Sen öksürdün, ama toz kaçmıştı. {ad} bütün parasını kupaya koydu.
+> (Kâğıtlar açıldı. Maça.) …Sizin boğazınıza ne oldu? Otuz zloti öksürdünüz siz! (Yüzünü kâğıtlarının arkasına sakladı, omuzları oynuyordu, ağlamıyordu, fena hâlde gülüyordu.) Ömrümde bu kadar pahalı nezle görmedim!
+- Borcumu ödeyene kadar buradayım. | 4 | Otuz zloti. Günde bir zlotiden bir ay eder. Faizini de… (Parmaklarıyla saydı, sayıyı büyüttü.) Şubata kadar buradasınız.
+- Toz kaçtı, vallahi! | 3 | Toz! Hizmetçiye söyleyeceğim, bir daha bu salonu silmesin. Yahut hep silsin. Karar veremedim, siz öksürünce kötü duruyor kalbim.
+- Kumar böyledir, biri kaybeder. | -1 | Ben kaybetmem, efendim, ben yatırım yaparım. (Zygmunt amca paraları cebine indirdi, ıslık çalarak.) Bu kötü bir yatırımdı.
+> (Amcaları gitti, fısıldadı.) Şimdi asıl marifetime bakın. (Eteğini silkeledi, otuz zloti, bir as, bir de Zygmunt’un gözlüğü döküldü.) Kaybettiğim hiçbir şeyi kaybetmedim. Gözlüğü niye aldım bilmiyorum, alışkanlık.
+- Bende eksilen bir şey var mı? | 5 | (Elini hemen arkasına götürdü.) Mendiliniz. İlk öksürüğünüzde. Geri vermem, delil. Üstünde baş harfiniz var, işime yarar.
+- Gözlüğü ben götüreyim, “yerde buldum” derim. | 3 | Siz masum bakınca herkes inanır. Ben bu bakışı aynada üç kış çalıştım, olmadı. Bir daha bakın, belki kopya ederim.
+- Paraları geri verin, ayıp. | -3 | Vereceğim, vereceğim. (Topladı, bir zlotiyi masanın altına bıraktı.) Yanınızda insan zengin olamıyor.
+
+# flort | 28 | Rüşvet | f b
+~ Hana bir uşak geldi, seni bahçeye çağırdı. Bankta {ad}, yanında örtülü bir sepet, elleri dizinde, çok resmî.
+> Oturun. Yarın sabah yola çıkıyormuşsunuz. Haber aldım, kimden diye sormayın, ahırcı. Bu şehirde herkes bana rüşvet verir, ben kimseye vermem. Bugün usulü ters çevirmeye geldim. (Örtüyü kaldırdı.) Birinci teklif: ballı çörek.
+- (Bir çörek al.) Bir günümü aldınız. | 4 | Bir gün! Çörek başına mı? (Sepetin dibini yokladı.) On iki tane var. Aşçı sabaha kadar yirmi daha yapar. Başka işi yok adamın.
+- Ben satılık adam değilim. | 1 | Biliyorum. O yüzden zor iş bu, o yüzden sepetle geldim. Satılık olsanız ahırcıyla yollardım.
+- Yarın önemli işim var. | -2 | İş. Tabii. (Örtüyü örttü, köşesini düzeltti, bir daha düzeltti.) Çöreği alın yine de. Yolda soğuk yenir.
+> İkinci teklif, daha ağır: babamın yasak üzüm likörü. Üçüncü teklif listede yazılı değil. (Kürkünün yakasıyla oynadı.) Listede yazılı değil, çünkü yazarken kâtip omzumdan bakıyordu. Kötü yetiştirilmiş bir kâtip.
+- Üçüncüsünü duymadan imzalamam. | 5 | Üçüncüsü benim. Yani akşam yürüyüşü. Benimle. Şu ıhlamur yolu. Dört yüz adım, yavaş yürünürse altı yüz. Hep yavaş yürürüm.
+- Likörle başlayalım, dilim çözülür. | 3 | (Kadehi sizinkinden içti, kendi kadehini hiç görmemiş gibi.) Çok sert. Söylenmeyecek şeyler hep likörün dibinde oturuyor.
+- Bu teklifleri kaç kişiye yaptınız? | 0 | Hiç kimseye. Acemiliğimden belli olmuyor mu? Ben alan taraftayım hep, elim uzatınca nereye koyacağını bilmiyor.
+~ Bastion sepete burnunu soktu, iki çörek götürdü. Kimse bakmadı. {ad} sana biraz daha yakın oturuyordu.
+> Rüşvet alan karşılığını verir, kanun böyle. Kaldığınız her gün için ben ne istiyorum, onu söylemedim. Pazarlıkta susarım normalde. İlk konuşan kaybeder. (Bekledi. Sen de bekledin.) …Beni özleyin istiyorum. Kaybettim işte.
+- Onu peşin ödedim, haftalardır. | 4 | Haftalardır mı! Faizsiz mi! (Eldiveniyle yüzünü yelledi, hava buz gibiydi.) Alacaklıymışım da haberim yokmuş, ben, ben ha!
+- Siz kaybetmediniz, ben de susuyordum. | 4 | İkimiz de susuyorduk. Demek ben kaybetmedim, berabere. Beraberlikte sepet ortada kalır. Biraz yanaşın, sepet dar.
+- (Gül.) Pazarlık diye buna derim. | 2 | Gülün, gülün. Zygmunt amcam görse gözlüğünü çıkarır, siler, yeniden takardı. Yeğeni hayatında bir kere açık oynadı.
+
+# dert | 45 | At arabası hanımı | 
+~ Ahır. {ad} kapının dışında duruyor, bir adım içeri attı, geri aldı. İçeride yaşlı bir kır at yem yiyor.
+> Kapıyı kapatın, kimse duymasın. Herkes “ne zarif hanım, hep arabayla gezer” der. Zarafet değil. Attan korkuyorum. (Fısıldayarak.) Magnat kızıyım, üç yüz atımız var, üç yüz! Yanlarından geçerken dua ediyorum, sayarak.
+- Bunca yıl nasıl sakladınız? | 3 | Kurnazlıkla! Bir yıl “bileğim burkuldu”, bir yıl “eyer modası geçti”, geçen yıl “at bana dargın.” Sonuncusuna en çok inandılar.
+- Şu yaşlı kır, ısıracak hâli yok. | 2 | Dişlerini gördünüz mü, klavsen gibi! Adı Kuzucuk. Bu ismi koyan da şakacıymış. Üç yıl önce bana hapşırdı, daha geçmedi.
+- Bir Leh hanımı attan korkar mı? | -3 | Korkmaz efendim. Onun için kapıyı kapatın dedim. (Eteğini topladı, yüzü yine salondaki yüzdü.) Arabamı çağırır mısınız?
+> Sekiz yaşında düştüm. Bir şey olmadı, bir diz, bir dirsek. Ama babam atı önce okşadı, sonra beni kaldırdı. Ata korkmuş dedi. O günden beri at görünce dizim değil başka bir yerim sızlıyor. Söyleyince ne küçük kaldı bu.
+- Küçük değil. Ben önce sizi kaldırırdım. | 5 | (Kapı kolunu tuttu, bıraktı, senin kolunu tuttu.) Sonra atı okşardınız ama. Tamam. Sırası böyle olsun, razıyım. Sonra okşayın.
+- Babanıza hiç söylediniz mi? | 3 | Babam üç yüz oyu sayar, bir dizi saymamış. Söylesem üzülür, üzülünce at hediye eder. Tanıyorum adamı.
+- Çocuklukta kalmış o, unutun. | -1 | Ben borç unutmam ki. Kimin bana ne kadar kurabiye borcu var, altı yaşımdan beri aklımda. Bu da orada, aynı rafta.
+~ Kuzucuk başını kaldırdı, yemini çiğneyerek {ad} hanıma baktı. İkisi de birbirini tarttı.
+> Bakıyor. Bu bakışı tanırım, dilekçe sahibi bakışı. Bir elma getirdim, cebimde, üç gündür getiriyorum, üç gündür kendim yiyorum. Siz elinizi benim elimin altına koyar mısınız? Kaparsa önce sizinkini kapsın.
+- (Elini onunkinin altına koy.) | 4 | (At elmayı aldı, avucuna ılık ılık soludu.) Bıyığı var! Gıdıklıyor! Bırakmayın! At gitti, biliyorum. Yine bırakmayın.
+- Elmayı yarı yarıya yiyelim, ata çekirdek. | 3 | Üçe bölelim, seçimde herkese pay düşsün. (Atın payını kendi eliyle uzattı, gözü sımsıkı kapalı.) Aldı mı? Parmak sayın!
+- Yarın binmeyi deneriz. | 0 | Yarın mı? Yarın bileğim burkuk. (Bir an sonra güldü.) Bakın, ne çabuk geldi. Bir hafta elma. Sonra bir bacak üstünden geçer belki.

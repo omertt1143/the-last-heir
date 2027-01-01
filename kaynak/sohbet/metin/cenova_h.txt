@@ -1,0 +1,64 @@
+# sofra1 | 0 | Yanlış iplik | sofra
+~ {ad} sofrada az yiyor, çok bakıyor. Gözü kaftanının üçüncü düğmesinde durdu, sonra çizmelerine indi.
+> Dağ yolundan geldiniz. Yağmura tutuldunuz, ama bir saat kadar. Atınız sola çekiyor. Üçüncü düğmeyi de yolda biri dikmiş, iplik mavi, ötekiler kara. Çorba sıcak, dikkat edin.
+- Hepsini nereden bildiniz? | 3 | Bilmedim, baktım. Çamur yalnız sol çizmede. Mavi iplikse… onu bilmiyorum. Onu merak ettim yalnızca.
+- Düğmeyi ben diktim, eğri mi? | 4 | (Bir daha baktı, omzu gevşedi.) Eğri. Siz diktiyseniz güzel eğri. Yedi kere geçirmişsiniz, dört yeterdi.
+- İnsana böyle bakılır mı hanımım? | -2 | Haklısınız. (Gözünü tuzluğa çevirdi.) Tuzluğun da kapağı çatlak. Ona bakmam ayıp olmuyor.
+~ Lord güldü, “Bana da her sabah böyle yapar,” dedi. {ad} ona bakmadan “Kahvaltıda incir yediniz, gizlice,” dedi.
+> Kırıntısı yok, ama uşak bugün reçelden söz etmedi. O ancak suç ortağı olunca susar. (Alçak sesle, yan tarafa eğilerek.) Sizin uşağınız var mı? Sormam gerek, düğmeyi hesaba katıyorum.
+- Yok. Dikişi de söküğü de benim. | 4 | Öyleyse mavi iplik sizin zevkiniz. (Ekmeğini böldü, bölmesi uzun sürdü.) Kara bulamadınız mı, aramadınız mı? Hayır, söylemeyin, bulurum.
+- Var ama iplik konusunda susuyor. | 2 | Demek o da bir şey gizliyor. İyi uşakmış. Bizimki incire satıldı.
+- İnciri ben de yerdim lordum. | 0 | Bakın, erkekler hemen birlik oluyor. Kavanozu yarın saydıracağım, ikinize de.
+~ Kalkarken düğme koptu, masanın altına yuvarlandı. {ad} yerini hiç aramadan eğilip aldı.
+> Sağa kaçacaktı, masa oraya eğik. (Düğmeyi avucunda tarttı.) Bunu geri vereyim mi, yoksa doğru iplikle mi vereyim? İkincisi bir ziyaret daha demek.
+- İkincisi. İplik sizin seçiminiz olsun. | 4 | (Düğmeyi yeninin içine koydu.) Mavi seçersem alışkanlıktan sayın. Terziye söylemeyin, alınır.
+- Zahmet etmeyin, bir tane bulurum. | -1 | (Düğmeyi masaya, tam önünüze bıraktı.) Tabii. Limanda düğmeci çok, üçüncü dükkân iyidir.
+- Bende kalsın, uğur olur. | 2 | Kopan düğmeden uğur mu çıkar? (Yine de verdi.) Cebinizin dibi delik, öteki cebe koyun.
+
+# sofra2 | 20 | Vergici | sofra
+~ Pencere açık. Pervaza iri bir martı kondu, sofraya bakıyor. Kimse kovmadı. Lord selam verdi.
+> Vergici geldi. Her akşam, balık tabağa inince. Kocam onunla pazarlık ediyor. Geçen hafta bir sardalyaya anlaştılar, sonra Vergici bütün tabağı götürdü. Bir gözüyle bakarken öteki gözüyle sayıyor.
+- Sizin gibi yani. | 4 | (Kaşı kalktı, uzun baktı.) Beni martıya benzettiniz. Kocamın yanında. (Sardalyayı tabağınıza koydu.) Doğru tespit, ödülü bu.
+- (Martıya bir parça ekmek uzat.) | 1 | Ekmeği almaz, bakın, hakarete uğradı. Şimdi sırtını döner… döndü. Üç akşam küs kalır.
+- Pencereyi kapatsanız ya. | -2 | Yarım kapattık bir keresinde. Camı gagaladı, komşular alacaklı sandı. O pencere kapanmaz.
+> Limanda kırk martı var, çoğunu tanırım. Topal Bianca, Hırsız, Noter, Noter’in dul karısı. Noter ölmedi, taşındı. Karısı yine de öyle dolaşıyor.
+- Ben kuş olsam adım ne olurdu? | 4 | (Hiç düşünmedi, demek önceden düşünmüştü.) “Direğe konmayan.” Hep dönüyorsunuz, bir yere inmiyorsunuz. İyi uçuyorsunuz ama.
+- Noter neden taşınmış? | 3 | Karısı balığı bölmüyordu. Şimdi tersanede genç bir martıyla. Tüyleri dökük, mutlu görünüyor.
+- Kuşların hepsi birbirine benzer. | -1 | Size göre. Onlar da limandan çıkan adamlar için aynı şeyi konuşuyordur.
+~ Vergici bir hamlede lordun tabağından en büyük balığı kaptı. Lord “Haydut!” diye pencereye koştu.
+> (Koşan kocasına bakmadı.) Sola gidecek. Hep sola gider. (Gözü sendeydi.) Siz de kapıdan çıkınca sola dönüyorsunuz. Sağda iskele var, daha kısadır.
+- Solda pencerenizin önünden geçiliyor. | 4 | Geçiliyor. (Bardağını kaldırdı, içmedi.) Ben de yolunuzu şaşırdınız sanmıştım. Dört kere üst üste.
+- Fark etmemiştim, alışkanlık. | 2 | Bir daha fark edin öyleyse. Fark edince insanın yürüyüşü değişiyor, ona da bakacağım.
+- Haydi balığı kurtaralım! | 0 | Balık gitti. Kocam birazdan gelir, “kaçırdım” der. Ben de her zamanki gibi şaşırırım.
+
+# gizli1 | 60 | Gözü kapalı | gizli
+~ {ad} geldiğinde sana baktı, uzun uzun, sonra gözlerini yumdu. Pelerininin bağı hâlâ elinde.
+> Sizi yolda ezberden anlattım kendime. Doğru mu, yanlış mı, sınayacağım. Bakmadan. Sol kaşınızın ucunda küçük bir çizgi var. Saçınız bugün kulağınızın arkasında. Ağzınızın kenarı… orası oynak, hep değişiyor.
+- Şimdi nasıl, ağzımın kenarı? | 4 | Yukarıda. Sesinizden belli. (Parmağını uzattı, yerini hiç aramadan buldu.) Burada. Bir karış şaşmamışım.
+- Kaşımdaki iz nereden, onu bilin. | 3 | Düşmüşsünüz. Kavga izi kalın olur, bu ince. Bir ağaçtan. Dut muydu? Dut olsun, yakışır.
+- Benim tek merakım kapı kilitli mi. | -1 | Kilitli. İki kere çevirdim, ikinciyi siz duymadınız. (Gözünü açtı.) Sınav yarım kaldı.
+> Bir şey fark ettim gelirken. Ben herkese bakıyorum da, bana bakılınca ne yapacağımı bilmiyorum. Elim nereye gider, onu bile bilmiyorum. Deneyin. Siz bakın. Gördüğünüzü söyleyin, süslemeyin.
+- Küpenizin teki yok. | 4 | (Kulağını yokladı, güldü, yüzünü kapattı.) Şehirde kim neyi unutmuş hep bilirim! Aynanın önünde duruyordur. Bir tek siz gördünüz.
+- Boynunuzda bir damar atıyor. Hızlı. | 4 | (Elini boynuna götürdü, atan yerin üstüne.) Süslemeyin dedim, siz de süslemediniz. Bunun böyle bir tehlikesi varmış.
+- Çok güzelsiniz. | 0 | O bakmak değil, o söylemek. (Yine de saçını düzeltti.) Biraz daha durun, bir şey bulursunuz.
+~ Mum titredi, gölgeniz duvarda bire indi. O gölgeye baktı, sen ona.
+> Bakın. Oradaki ikisi bizden cesur. (Omzunu biraz çevirdi, gölge kıpırdadı.) Uzaktan bakan biri şimdi ne derdi acaba? Ben pencerede olsam ne derdim?
+- “Perdeyi çekin” derdiniz. | 4 | Hayır. Çekmelerini hiç istemezdim. (Mumu üfledi. Gölge gitti, kendisi kaldı.) Al işte, artık seyirci yok.
+- “Bu kadın kim?” derdiniz. | 3 | Tanımazdım, doğru. Saçı dağınık, tek küpeli, geç kalmış. (Başını omzunuza koydu.) Onu bir süre daha izleyelim.
+- Uzaktan bakan olmasın da. | -2 | Olmaz. Limanda geceleri tek bakan benim, ben de buradayım. Siz fazla ihtiyatlısınız bu akşam.
+
+# gizli2 | 72 | Karada yaşayan | gizli
+~ {ad} bugün bir şeye gülmüş, sonra canı sıkılmış. İkisi de yüzünde duruyor. Lafı üç kere başka yere çevirdi.
+> Söylüyorum. Limanda doğdum. Her yelkeni tanırım, bağladıkları düğümden kaptanı bilirim. Ben hiç gemiye binmedim. Bir kere bile. Kayığa da. Kimse bilmiyor, çünkü herkes binmişimdir sanıyor.
+- Ben de sanıyordum! Hiç mi? | 3 | Hiç. Sorulunca “ah, o dalgalar” diyorum. Yalan değil. Dalgaları gördüm. Karadan.
+- Korkar mısınız, istemez misiniz? | 4 | İkisi de. İskelede bir ayağımı uzatırım, tahta oynar, geri çekerim. (Gösterdi, eteğinin ucundan ayağı göründü.) Şu kadar. Hep şu kadar.
+- Yarın bir kayık tutarız, biter. | -2 | Yarın bütün liman iskelede toplanır. Biter, evet. Bende biter o.
+> Bugün bir denizci karısı akıl sordu, “gemi tutunca ne yaparsınız?” dedi. “Ufka bakın” dedim. Nereden bildim, bilmiyorum. Yalan söylerken ne güzel öğüt veriyormuşum. Kadın elimi öptü.
+- Öğüt doğru. Ben de ufka bakarım. | 3 | Doğru mu? (İçi rahatladı, sonra güldü.) Demek yirmi yıldır doğru yalan söylüyorum. O da bir zanaat.
+- Denizde nasıl durulur, göstereyim. | 4 | Burada mı? Karada? (Eteğini topladı, etrafına bakındı, kimse yokken bile.) Peki. Çabuk. Fikrimi değiştirmeden.
+- Kadına gerçeği söyleseydiniz. | -2 | Söyleseydim midesi yine bulanırdı, benim de yüzüm. Biri yeter dedim.
+~ Yan yana, ayaklarınız açık durdunuz. Yer kımıldamıyor ama sen yavaşça sallanmaya başladın.
+> Dizleri mi bırakacağım? Bıraktım. (Koluna tutundu, sonra beline.) Şimdi hangi rüzgâr? Söyleyin ki bileyim, ben rüzgârı bilirim, ayağımı bilmem.
+- Hafif bir poyraz. Bana yaslanın. | 4 | (Yaslandı. Sallanmanız yavaşladı, o yine de bırakmadı.) Deniz tutmadı. Başka bir şey tuttu galiba. Ufka bakmam gerek, ufuk nerede?
+- (Birden yana yat.) Büyük dalga! | 4 | (Küçük bir çığlık, sonra boynunuza asılı bir kahkaha.) Kaptan! Bir daha! Bir daha gelsin o dalga!
+- Oldu işte, gemi bundan ibaret. | 0 | Bu kadar mı? (Kolunu çekti, yere baktı, yer duruyordu.) Limana erken vardık. Ben daha yeni açılıyordum.

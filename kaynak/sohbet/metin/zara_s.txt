@@ -1,0 +1,63 @@
+# gun | 0 | Tuz | 
+~ Kayalık kıyı. {ad} yalınayak, eteğini beline sokmuş, bir çukurun dibini istiridye kabuğuyla kazıyor.
+> Tuz. Dalga doldurur, güneş kurutur, ben toplarım. Kabuk şurada. Çizmeyi çıkar. Kaya ıslak.
+- (Çizmeleri çıkar, yanına çök.) | 3 | Ayağın beyaz. Hiç güneş görmemiş. (Bir daha baktı.) Dikkat et, martı balık sanır.
+- Çizmeyle de olur. | 0 | Olur. (Beş adım sonra oturduğun yerden kalkmana yardım etti.) Olmadı. Çıkar.
+- Pazarda tuz ucuz, satın alsan? | -1 | Pazar üç saat kürek. Tuz burada. (Sırtını döndü.) Güneşimi kapatma.
+~ Uzun süre yalnız kabuk sesi duyuldu. İkinizin torbası da yarılandı.
+> İyi çalışıyorsun. Konuşmuyorsun. Geçen yaz bir gezgin geldi, kuşları sordu. Bütün kuşları. (Kabuğu durdu.) İkinci gün yanlış kuş söyledim. Yazdı.
+- Hangi kuşu söyledin? | 4 | Martıya “tepeli ördek” dedim. (Yüzü kıpırdamadı, burun kanatları kıpırdadı.) Zagreb’de bir kitapta duruyor şimdi.
+- … | 4 | (Bekledi. Sen de bekledin. Dudağının bir ucu kalktı.) Hah. Sen kalabilirsin.
+- Peki şu öten kuş hangisi? | 1 | O keçi. (Kazımaya döndü.) Kuş soran çok yaşamaz burada.
+> Elin çatlamış. Tuz çatlağa girer. Göster. (Avucunu kendi kuru bileğine sürdü, silkeledi, evirip çevirdi.) Yakıyor mu?
+- Yakıyor. Biraz daha bak. | 4 | Bakıyorum işte. (Üfledi. Rüzgâr yetiyordu aslında, gene de üfledi.) Zeytinyağı sürerim. Evde. Tuz bitince.
+- Yok, iyiyim. | 1 | İyi değilsin, kanıyor. Erkekler kanarken iyi olur hep. Tuz kırmızı oldu, o torbayı ben alırım.
+- Senin ellerin nasıl dayanıyor? | 3 | Dayanmıyor. Alıştılar. (Elini açtı, gösterdi, seninkinin yanına koydu, bir boy ölçtü.) Seninki büyükmüş. Neyse. Tuz.
+
+# nese | 12 | Keçilerin adı | 
+~ Taş ağılın önü. {ad} sağıyor, süt kovaya incecik vuruyor. Alnını keçinin karnına dayamış, sana oradan bakıyor.
+> Bu Papaz. Uzun bağırır, az süt verir. Şu Vali. Yüksek yere çıkar, inemez. O kahverengi, Vergici. Bir gözünü bağla, gene bulur ekmeği.
+- Papaz efendinin haberi var mı? | 4 | Geldi buraya, paskalyada. “Papaz, in oradan pis hayvan” dedim. İkisi birden döndü. (Sağmayı kesti, omzu sallanıyordu.)
+- Vali’yi indireyim mi? | 3 | İndir. (Seyretti. Vali seni iki kere kayadan kaydırdı, üçüncüde kendi indi.) Aynı babası. Yani Zara’daki.
+- Büyüklere saygısızlık değil mi? | -2 | Keçi mi büyük, vali mi? (Kovayı öteki yanına aldı.) Süt sakin ister. Sonra konuşuruz.
+> Yeni bir oğlak var. Adını geçen hafta koydum. Uzaktan gelir, kapıda durur, bir şey istemeden bakar. (Sana bakmıyordu.) Adını sorma.
+- {ben}! (Oğlak dönüp baktı.) | 5 | (Yüzünü keçinin karnına gömdü, kulakları dışarıda kaldı, kızardıkları görünüyordu.) Tesadüf. Rüzgâra döndü.
+- Yakışıklı mı bari? | 4 | Dizleri çarpık. Kirpiği uzun. (Süt kovanın dışına gidiyordu, epeydir.) Kirpiğe bakmadım. Biri söyledi.
+- Sormuyorum. | 2 | Sorma. (Oğlak geldi, senin kuşağını yemeye başladı.) Sormadın, o söyledi. Kuşağına sahip çık.
+~ Kova doldu. Kalktı, dizini ovdu. Oğlak ikinizin arasına girip oturdu.
+> Bir de sana benzeyen yanı şu: gidince ağıl geniş oluyor. (Tası daldırdı, uzattı.) Süt. Sıcak. İç, bıyık yapma.
+- (Bıyık yap, bile bile.) | 4 | (Tek ses çıkardı, “hıh” gibi. Elinin tersiyle sildi dudağını. İkinci kere de sildi, bıyık kalmamıştı.) Oğlaktan betersin.
+- Yarısı senin. (Tası paylaş.) | 3 | (Senin içtiğin yerden içti. Tası çevirmeye vakti vardı, çevirmedi.) Papaz’ınki yağlı olur. Hakkını yemeyeyim.
+- Keçi sütü ağır gelir bana. | 0 | (Tası oğlağın önüne koydu.) O içiyor. Adaşın senden anlıyor bu işten.
+
+# dert | 45 | Boy verir | 
+~ Küçük koy. Su cam gibi. {ad} dizine kadar girmiş, bir balık sepetine bakıyor. Sepet üç adım ötede, dipte.
+> Sepetin ipi koptu. İçinde ıstakoz var. (Su dizinde, bir adım daha atmadı.) Rüzgâr yok. Su soğuk değil. Raporum bu kadar.
+- Girip alsana, derin değil. | -1 | Derin. (Döndü, kıyıya çıktı, ayaklarını uzun uzun kuruladı.) Istakozu sevmem zaten.
+- Ben alırım. (Suya dal.) | 3 | (Sen çıkana kadar nefesini tutmuş, yüzü mosmordu.) Çok kaldın! …Istakoz iyi. Sen? Sen de iyi. Tamam.
+- Yüzme bilmiyor musun? | 3 | (Kıyıya, denize, tepeye baktı, duyacak keçi aradı.) Bağırma. Adada yaşıyorum. Dört yanım bu. Ayıp bir şey.
+> Köyde bilmiyorlar. Kaptanlar sorsa “iyi yüzerim” diyorum. Kayığa binince bir elim hep tahtada. Rüyamda ada küçülüyor, sabah kalkıp adımla ölçüyorum. Aynı.
+- Ben de sabahları kesemi sayarım. | 1 | Kese batsa ölmezsin. (Kum attı ayağına, az.) Ama iyi. Sayan bir tek ben değilmişim.
+- Öğretirim. Şimdi. | 4 | Şimdi mi? Keçiler… (Keçiler yatıyordu.) Fener… (Öğlendi.) Mazeretim kalmadı. Dur, saçımı bağlayayım.
+- Kaç adım çıkıyor ada? | 4 | Dokuz yüz kırk. Bir kere dokuz yüz otuz sekiz çıktı. O gün hiçbir şey yapamadım, iki adımı aradım. Büyük basmışım.
+~ Suyun göğsüne geldiği yerdesiniz. Sırtüstü yatırdın, elin sırtının altında. Tahta gibi duruyor, gözü sıkı kapalı.
+> Batıyorum. (Batmıyordu.) Elini çekme. Konuş. Sen konuş, ben sessiz dururum, işim bu benim. (Parmakları omzunu bulmuş, kumaşı bırakmıyordu.)
+- Hava: açık. {ad}: yüzüyor. | 5 | (Bir gözünü açtı.) Raporu ben veririm. (Öteki gözünü de açtı, göğe baktı, kasları birer birer gevşedi.) Doğruymuş. Açık.
+- Elimi çektim bile. (Çekmedin.) | -1 | (Bir çırpındı, ikiniz de tuz yuttunuz, boynuna asıldı.) Yalan söyledin! Suda yalan olmaz! (Asıldığı yerden inmedi ama.)
+- Korkunca bana böyle sarılıyorsan, öğrenme. | 3 | (Sarıldığını o an gördü. Düşündü.) Öğrenirim. Sonra gene sarılırım. İkisi ayrı iş.
+
+# flort | 28 | Fırtına raporu | f b
+~ Kayığın hazır. Deniz dümdüz, otlar kımıldamıyor. {ad} kıyıda, parmağını ıslatıp havaya kaldırdı, kaşını çattı.
+> Kötü. Çok kötü rüzgâr var. Çıkılmaz bugün.
+- (Kıpırdamayan yelkene bak, ona bak.) | 3 | Üstten esiyor. Çok üstten. Sen göremezsin, kayıkçı değilsin.
+- Ne kadar kötü? | 4 | Kürek kırılır. (Bir tüy havada asılı durdu, sonra dümdüz aşağı indi. İkiniz de baktınız.) Tüyler de kırılır.
+- Rüzgâr yok ki, ben çıkıyorum. | -3 | Yok. (İpi kendi çözdü, kayığı itti.) Yokmuş. Yanlış bakmışım, gözüme bir şey girdi.
+> Çorba koydum. Fazla koymuşum. Fırtınada iki kişilik koyulur, denizci usulüdür. (Çorbanın kokusu geliyordu. Sabahtan beri pişmiş bir koku.)
+- Fırtınayı ne zaman bildin? | 4 | Sabah. (Düşündü.) Dün. Kuru fasulye geceden ıslanır, yalan söyletme bana.
+- Kaşıklar da iki mi? | 3 | Kaşık bir. Birini keçi yedi, sapı durur. (Kapıyı ayağıyla açtı, seni önden geçirdi, kolun koluna sürttü. Kapı genişti.)
+- Çorbayı içer, akşama dönerim. | 0 | Akşam da eser. (Omuz silkti.) Sen bilirsin. Tuzu az koydum, nasıl seversin bilmiyordum.
+~ Gece. Ocak çıtırdıyor. Dışarıda çıt yok, bir cırcırböceği bütün yalanı ele veriyor.
+> Dinle. (Dinlediniz. Cırcır.) Azıttı fırtına. (Battaniyenin yarısını senin dizine attı, yarısı kısaydı, yanaştı.) Çatı gıcırdıyor. Duydun mu?
+- Duydum. Biraz daha yanaş, uçmayasın. | 4 | Hafifim, uçarım. (Yanaştı. Başını omzuna koymadan önce bir yokladı, düz mü diye.) Durdu. Burası siper.
+- O cırcırböceği. | 1 | Cesurmuş. (Battaniyenin altında ayağına bastı, hafif.) Sen de ondan ol. Sus.
+- Sabaha diner mi? | 4 | (Ocağa baktı, saçında kıvılcım rengi vardı.) Üç gün sürer bunlar. Bazen dört. Fasulye var.

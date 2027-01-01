@@ -14,6 +14,14 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 - Horoza ne oldu?|4|Adını Emanet koydum. Her sabah gidenlerin yerine de ötüyor, tek başına, bütün sokağa.|hor
 - Unutursanız ne olacak? Yaşınız da var.|-3|Yaşım elli bir. Unutacak olan siz olun. Ayva sini, nar çeyiz, asma kitap.|kst
 - Birine öğretin yerlerini, ezberden.|4|Torunuma türkü yaptım. “Ayva dibi ay gibi.” Sokakta söylüyor, kimse anlamıyor. Ömrüm uzadı.|turku
+#ya
+> Dama çıktım. Karı kürüyecektim, torunum merdiveni tutacaktı. Torunum bir kedi gördü. Merdiven bir yana, ben bir yana. Öğleden ikindiye kadar damda oturdum, kimseye seslenmedim, gururum var.
+> Fena da olmadı. Bütün Tebriz ayağımın altındaydı, kimin turşusu çok, kimin bacası eğri, hepsini gördüm. Sonra yolda bir atlı belirdi. Omuzlarından sizi sandım. Kalktım, örtümü salladım, iki kolumla. Öyle iki kere de zıpladım, dam kaymış, bereket.
+> Vergi memuruymuş. Adam da bana el salladı. O gün bugündür kapıdan geçerken eğilip selam veriyor, geçen ayın vergisini de eksik yazmış.
+> Kocam “memur niye bu kadar kibar” diyor. Siz bir an önce gelin de ben kimi salladığımı bileyim. Dama çıkmasını da artık öğrendim, inmesini değil.
+- Geliyorum. Damda kalın, ben indiririm sizi.|4|Merdiveni kendim devirdim sabahtan, haberiniz olsun. Kolay inmem. Kollarınızı da görmüş olurum, omuzlarınızda yanılmıştım bir kere.|f+
+- Üşümediniz mi o kadar vakit?|3|Üşüdüm. Akşam burnum nar gibiydi. Torunum özür diye kediyi yatağıma getirdi. Kedi de ısıttı doğrusu, şimdi ikisine de kızamıyorum.|c+
+- Vergi memurunu görünce ne yaptınız?|0|Ne yapacağım, sallamaya devam ettim. Yarısında bırakılır mı, ayıp olur. Siz de hiç kıskanmadınız, onu da not ettim.|u+
 #3 bek=9
 > Ordu geldi mi, gelmedi mi, bilmiyorum. Dördüncü gün asker girdi sokağa, hangisinin askeri, üstü tozdu, belli değil. Kapıyı çaldı. Açtım.
 > Çocuktu. On yedi. Su istedi. İçerken bahçeye baktı, “maydanozunuz ne güzel” dedi. Bir tutam koparmaya eğildi.
@@ -51,6 +59,14 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 - Kocanız ne diyor bütün bunlara?|4|“Beni hiç yormadın” dedi. Yıllardır rüya görüyormuş, bana söylemiyormuş, korktuğundan. Oturdum dinledim, sabaha kadar.|koca
 - Artık yormayın, dinleyin yalnız.|4|Denedim. Bir kadın anlattı, bitirdi, ben sustum, kendi çözdü. Ağlayarak teşekkür etti.|dinle
 - Kürkü satın, uğursuzdur.|-3|Uğursuz değil. Üşümüş bir kürk. Satılmaz.|kst
+#ya
+> Rüyamda bir tatlı gördüm, bembeyaz, üstünde safran tüyleri, yiyen herkes bir parmak yerden yükseliyordu. Uyandım, tarifi elimin içindeydi sanki, unutmadan mutfağa koştum, terliksiz.
+> Aşçı “hanımım, sirke kaç ölçü” dedi, “rüyada ölçü olmaz” dedim. Pişirdik. Kocam bir kaşık aldı, gözünden yaş geldi, “yükseliyor muyum” diye sordu kibarca. Komşunun keçisi kokladı, bizimle selamı kesti.
+> Ertesi gece yine gördüm aynı tatlıyı, meğer sirke değilmiş, gülsuyuymuş, şişeleri karıştırmışım. Yeniden yaptık. Bu sefer tepsi yarım gün dayandı, onu da ben kapıya oturup korudum.
+> Size anlatmayı unuttuğum: İki rüyada da siz tadıyordunuz ilk kaşığı, dudağınızın kenarında bir safran teli kalıyordu, ben uzanıyordum almaya, her seferinde horoz ötüyordu. Horozu bu akşam kümesin öbür ucuna taşıttım.
+- Safran teli duruyor hâlâ, horoza kanmayın.|4|Duruyor mu? Dokunmayın sakın, silmeyin, ben geleyim. Bu gece erken yattım, üç yastıkla, belki üçüncüsü sizin tarafınızdır.|f+
+- Lord yükseldi mi sonunda?|2|Sandalyesinden, evet, su içmeye. İkinci tepside iki parmak yükseldi, kendi söyledi, eliyle gösterdi. Ben de ölçtüm, kemerinden.|c+
+- Rüyadan yemek olmaz, tarif sorun birine.|-2|Sordum, o da uyuyordu. Tatlı bitti zaten. Kokusu perdede kaldı, akşamları sallanıyor.|u+
 #4 son
 > Dün gece rüyamda bir şey görmedim. Hiç. Bembeyaz da değil, kara da değil. Hiçbir şey yoktu ve ben oradaydım, rahattım.
 >?koca Kocam rüyasını anlatıyor her sabah. Hep aynı: Bir at var, atın adı yok. Bana ad soruyor. Ben de soruyorum ona.
@@ -75,6 +91,14 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 - Veziri de o gölgeye oturtun.|4|Oturttum! Öğle vakti, şerbetle! Bir saat kalkmadı. Kalkınca “bu yol burada bir nefes almalı” dedi, kendi buldu sandı.|vez
 - Önce kocanıza yürüterek anlatın.|4|Elinden tuttum, düz çizgiyi yürüttüm, güneşte. Sonra benimkini. “Hangisi kısa” dedi, “öbürü daha kısa geldi.” Ölçtük, uzunmuş.|yuru
 - Dallarından birini kesin, uzlaşın.|0|Kestiler, ben sormadan, küçüğünü. İçinden bir kuş yuvası çıktı. Uzlaşma böyle bir şeymiş.
+#ya
+> Bahçeye bir muziplik yaptım. Havuzun başında yedi yassı taş var, altıncısının altından ince bir boru geçiyor. Basan, ensesinden aşağı bir fiske su yiyor. Yerini yalnız ben biliyordum. Yani biliyordum sanıyordum.
+> İlk gün imam efendi geldi, altıya bastı, göğe baktı, “hayırlı yağmur” dedi, ellerini açtı. Bozamadım, ben de açtım. İkinci gün kocam beni gezdirdi, kolumda, pek nazik. Taşları tersten saymışım. İkimiz de sırılsıklam olduk, o kahkaha attı, ben çizime küstüm.
+> Şimdi bahçıvanın çocukları sıraya giriyor altıncı taş için. Tarhımın kenarı çamur oldu. İçimdeki mimar ağlıyor, kalanı pencereden seyrediyor.
+> Yerini size yazdım artık, basmazsınız. Basmazsınız, değil mi? Ben yine de o öğle havuzun karşısına, gölgeye bir minder ile kuru bir havlu koydururum. Her ihtimale karşı.
+- Altıncı taş demiştiniz, iki kere basarım.|4|İki kere! O hâlde havlu bir tane kalsın, ötekini kaldırttım. Suyun yönünü de biraz değiştirdim, güneş arkanızdan vuracak. Çizdim, güzel duruyor.|f+
+- Çizime küsmeyin. İmamın duası tuttu mu?|3|Barıştık çizimle. Dua da tuttu, akşam sahiden yağdı! İmam şimdi komşu köyden çağrılıyor. Boruyu söyleyemiyorum, köylü sevinçli.|c+
+- Borunun yeri yanlış, havuzdan uzak olmalı.|-2|Haklısınız, dört parmak. Düzelttirdim. Doğru olunca su sesini kaybetti, çocuklar da gelmiyor.|u+
 #3
 > Sabah işçiler geldi, baltayla. Emir eskiymiş, yenisi ulaşmamış. Ben daha yatak kıyafetindeydim.
 > Koştum. Çınara sırtımı verdim. Ustabaşı durdu, ben de durdum. İlk defa ağacı sırtımla duydum, içi serin, uğulduyor.
@@ -112,6 +136,14 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 - Hekimi kendi kapınıza oturtun.|4|Oturttum! İhtiyar, aksi, adı Musa. Önce ona görünüyorlar, sonra bana. Bana kalan çorba. Ne güzel şey bana kalan!|hekim
 - Örtüyü takmayın, önlükle çıkın.|4|Önlükle çıktım. Lekeliydi, soğanlıydı. Yarısı gitti, hayal kırıklığından. Kalanlar gerçekten hastaydı.|onluk
 - Şeyh haklı, umut da ilaçtır.|-2|İlaçtır. Hekimden önce verilirse zehirdir.|kst
+#ya
+> Bir kar yağdı, kapının eşiği kayboldu. Çorbayı bekleyen çocuklar sıkılmış, avluya kardan bir kadın yapmışlar. Eline kepçe vermişler, burnuna soğan. “Bu kim” dedim. Güldüler. Ah, o burun. O kadar mı büyük benim burnum?
+> Ertesi sabah kardan kadının önünde bir adam gördüm, adak bırakıyordu. Yarım koyun peyniri. “O kar” dedim, “olsun, bu konuşmuyor, daha iyi dinliyor” dedi. Alındım biraz, peyniri de çorbaya kattık.
+> Kocam geçerken ona selam vermiş, “üşüme” demiş, alaca karanlıkta. Yemin ediyor bilerek yaptığına, kulakları öyle demiyor.
+> Bir de şey var, yazıp yazmamakta kaldım. Geçen gelişinizde unuttuğunuz eldiveni çocuklar bulup onun eline geçirmişler. Gece kalktım, terlikle karın içinde, eldiveni geri aldım. Kardan bir kadını kıskanmışım. Eldiven yastığımın… yani çekmecede.
+- Eldivenin tekini de yolluyorum, yastığa.|4|Çekmece yazmıştım ben oraya! Yazmıştım, değil mi? İkisi de yastı… çekmecede. Yan yana. Artık üşümüyorlar.|f+
+- Terlikle karda! Ayaklarınız ısındı mı?|3|Isındı, tuğla koydum. Hapşırdım iki gün, kapıdakiler bana “çok yaşa” diye dizildi. Ne tuhaf, iyi geldi hepsi birden.|c+
+- Kardan kadın sizden sessizmiş, iyi olmuş.|-2|Eridi o. Bir soğan kaldı ortada, bir de kepçe. Ben de bu mektubu kısa kesiyorum, az konuşayım.|u+
 #4 son
 >?hekim Musa bana diken çıkarmayı öğretiyor, ben ona gülmeyi. İkimiz de kötü öğrenciyiz.
 >?onluk Çocuklar bana “soğan hatun” diyor. “Şifa”dan iyidir, hak edilmiş.
@@ -136,6 +168,14 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 - Önce ahırda, üstünde durun yalnız.|4|Bindim. Kımıldamadık. Bir saat. İkimiz de nefes aldık. Dizim ağrıdı, güzel ağrıdı.|yavas
 - Bugün çıkın, düşünmeden.|1|Çıktım, yarı yola. Dizim kilitlendi. İndim, Karabiber’le yan yana yürüdük eve. Kimse görmedi, sanıyorum.|yari
 - Kocanız yürüsün, ne olur?|-1|Olur da, o zaman onun tepesi olur.
+#ya
+> Konakta canım sıkıldı, yarış kurdum. Atsız. Aşçı, kilerci, bahçıvan ve kocamın kâtibi, ellerinde birer tepsi, her tepside altı yumurta, avluyu üç kere dönecekler. Ben de damın kenarından bağırıyorum, kim önde, kim çamurda.
+> Kâtip hiç beklemediğim bir at çıktı. İkinci turda herkesi solladı, sonra kapıdan giren kadıya çarptı. On sekiz yumurta. Kadı efendi sakalından sarısını silerken “kim kazandı” diye sordu. Aşçı kazandı, iki yumurtayla. Birini de yolda yemiş.
+> O kadar bağırmışım ki sesim gitti. İki gündür fısıldıyorum. Kocam ne kadar yumuşadığımı anlatıp duruyor dostlarına. “Tuzu ver” diyorum, gözleri doluyor.
+> Şimdi gelseniz, ne dediğimi duymak için eğilmeniz gerekirdi. Epey eğilmeniz. Hekim ses üç güne döner diyor, ben acele etmesin dedim. Fısıldayarak.
+- Eğilirim. İki kulağımı da getiriyorum.|4|Bir kulak yeter, ötekiyle yolu dinlersiniz. Sesim döndü bu sabah, seyise bağırdım, cam titredi. Size yine fısıldarım, ikisi ayrı ses.|f+
+- Ballı süt için. Kâtibin hâli nasıl?|3|İçtim, boğazım kadife. Kâtip her sabah avluda gizli gizli koşuyor, elinde boş tepsi. Kadı da bir at yetiştiriyormuş, kendi mübaşirini. Baharda görürüz.|c+
+- Kadıya ayıp olmuş, özür dileyin.|-1|Diledim, fısıltıyla, duymadı. Bir daha dilemem. Yumurtasını da yıkadık, kaftanı şimdi eskisinden temiz.|u+
 #3 bek=8
 >?yavas Her gün biraz. Kapıya kadar. Çeşmeye kadar. Bugün tepenin dibine kadar. Başımı kaldırdım, tepe büyümüş üç yılda.
 >?yari Yarı yolu dört kere yaptım. Beşincide yarı yol olduğunu fark etmedim, geçmişim.
@@ -166,6 +206,14 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 - Onu ocağın başköşesine alın.|4|Aldım. Hafız itiraz etmedi. Sayfalar ısınınca babamın tütünü koktu.|baba
 - Hiç yağmadığı gün var mı?|4|Aradım, bir gece. Bir tane buldum! “Bugün yağmadı. Kızım doğdu.” Elim yandı sanki.|baba
 - Yazısı kötüyse sona kalsın.|-3|Yazı kötü, evet. El soğuktu demek.|kst
+#ya
+> Bugün kavga yok. Kütüphaneye bir kurbağa girdi! Yeşil, küçük, çok ciddi. Ocağın önündeki kitapları tek tek gezdi, Nizami’yi beğendi, üstüne oturdu. Nizami’nin hoşuna gitti galiba, ses etmedi.
+> Kovmadım. Deftere yazdım: “Bir adet, ciltsiz, kendiliğinden geldi.” Kocam akşam uğradı, kurbağaya baktı, bana baktı, “Bu da mı kuruyacak?” dedi, kapıyı yavaşça örttü.
+> Sizin mektubunuz da yolda nem almış. Ocağın önüne on iki kitap sığar demiştim, yalan oldu, on üçüncüyü sığdırdım. Kururken kıvrıldı, düzelsin diye elimi üstüne koydum. Kâğıt çabuk düzeldi. El biraz daha durdu, ocak sıcaktı, ondandır.
+> Yüksek sesle de okudum, kurbağaya. Adınızın geçtiği yerde vırakladı. Tekrar okudum, tekrar vırakladı. Üç kere denedik. Bilgi olsun diye denedik.
+- O gece mektubumun yerinde olmak isterdim.|4|Kıskandığınız mektup kurudu, rafa kalktı. Hafız biraz kaydı, yer verdi. Elim boşta kaldı, onu nereye koyacağımı da yazsaydınız bari.|f+
+- Kurbağa hâlâ sizde mi, adını koydunuz mu?|3|Kurbağaya ad koydum: Kâtip. Çünkü önüne ne koysam üstüne oturuyor. Sabahları kapıda bekliyor, sizi soruyor diye yorumluyorum.|c+
+- Kurbağayı atın, kitapları ıslatır.|-2|Kurbağayı atmadım. Islak olduğu doğru, ama bu evde kuru olan kim var? Siz de geldiğinizde damlıyordunuz.|u+
 #3
 > Bir fikrim var, gülmeyin. Ocağa on iki kitap sığıyor. Ama şehirde kaç ocak var?
 > Kitapları evlere yollayacağım. Bir gece kurusun, bir de okusunlar, bedeli bu. Kocam “geri gelmez” diyor. Kitaplar da korkuyor. Sadi dün cildini gevşetti.
@@ -190,6 +238,14 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 - Doğru yazılmış mı? Ne ağır.|4|Nihayet anlayan biri! Şairler hakarete dayanır, isabete dayanamaz.|sair
 - Aralarına kimi oturtacaksınız?|3|Sağır bir kont var, çok işe yarar. Ama onu bu ay üç ev istiyor.
 - Birini çağırmayın, iş biter.|-1|Çağırılmayan, gelenden çok konuşulur. Yirmi yıllık tecrübe.
+#ya
+> Kardinaller bir gün beklesin, size enginarı anlatacağım. Aşçım Beppe “iyi enginar bulamadım” dedi. Üç haftadır bulamıyor. Bu sabah hizmetçimin önlüğünü giydim, sepetimi aldım, çarşıya kendim indim.
+> Bulamadığı yalan. Enginarcı bir dul, güzel de bir dul. Beppe’ye en kötülerini satıyor ki ertesi gün yine gelsin. Beppe de alıyor ki yine gitsin. Üç haftadır kocam odun yiyor, iki kişi mutlu.
+> Asıl vukuat balıkçıda. Beni hizmetçi sandı, elime bir barbun tutuşturdu, “gözlerin gibi taze” dedi. Balığın gözüne baktım. Fena değildi doğrusu. Yirmi yıldır bana dük övgüsü, elçi övgüsü geldi, hiçbiri kızartılmıyordu.
+> Barbunu yedim. Yerken düşündüm: Siz o tezgâhın arkasında olsanız elime ne tutuştururdunuz? Dikkatli cevap verin, ölçü artık barbun.
+- Hiçbir şey. Elinizi tutar, balığı unuturdum.|4|Balığı unutan balıkçı batar. Siz batarsınız, ben de her sabah tezgâhınıza gelip nasıl battığınıza bakarım. Önlüğü geri vermedim.|f+
+- Aşçıyla dul ne oldu, evleniyorlar mı?|3|Beppe’yi evlendiriyorum. İlk yemekte onu dulun yanına oturttum, önlerine de enginar koydum. İkisi de tabağa bakıp kızardı. Kolay işti.|c+
+- Çarşıya tek başınıza inmeniz doğru değil.|-2|Tek inmedim, sepet vardı. Bir daha size balık göndermem, öğüt göndermişsiniz, o da taze değildi.|u+
 #2
 > Plan şu. Ruffaldi pencereden yana, öksürür, yakınır. Salvano kapıdan yana, sıkılırsa kaçacağını bilsin, kaçmaz. Ortalarına Dona Lucia, doksan yaşında, ikisini de bebekken tanımış, ikisinin de burnunu silmiş.
 > Bir de gizli bir şey yaptım. İsim kâğıtlarını kendi elimle yazdım. Ruffaldi’nunkine onun ilk şiirinden bir dize koydum. Salvano’nunkine de Ruffaldi’nunkinden. Kazara gibi.
@@ -221,6 +277,14 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 - Heimweh. Evimin duvarına yazdım.|4|Duvara mı? Şimdi bir duvar daha biliyor onu. İki olduk.|duvar
 - Kocanıza da öğretin bir kelime.|4|Denedim. “Schmetterling” dedim, kelebek. Hapşırdım sandı, “çok yaşa” dedi. Güldüm. Ondan önce güldüm, ilk defa!|kel
 - Toskanaca daha güzel, alışırsınız.|-3|Güzel. Misafir odası gibi güzel. Oturulmuyor.|kst
+#ya
+> Bu mektup sayılmaz, kelime sırasını bozmayın. Bugün bir laf var, çünkü başıma iş açtı. Bizde şansı yaver giden “domuzum var” der. Domuz bereket, sucuk, kış demek. Kocamın annesine kâğıtta üç el üst üste kazandım, sevinçle söyledim: “Domuzum var!”
+> Sofra dondu. Kaynanam kâğıtlarını yavaşça indirdi, “Nerede?” dedi. Anlatamadım. Ertesi sabah noterin karısı bir çuval palamut yolladı, hayvan içinmiş. Öğleden sonra papaz geldi, avluya baktı, yatağın altına baktı.
+> Akşam kocam iple bir domuz yavrusu getirdi. “Madem herkes biliyor” dedi. Şimdi gerçekten domuzum var. Pembe, bir kulağı kara. Kaynanam ona gizlice elma veriyor.
+> Sizi de o kâğıt oyununa benzettim dün. Elime nereden geldiğinizi bilmiyorum, ama geldiniz. Yani siz de domuzumsunuz. Bunu bir Toskanalıdan duyarsanız darılın. Benden duyarsanız biraz kızarın.
+- Kızardım. Siz de benim domuzumsunuz.|4|Mektubunuzu kaynanam gördü! “Kim sana domuz diyor?” dedi. “Bir dost” dedim, yüzüm yanıyordu. Bana da gizlice bir elma verdi.|f+
+- Yavrunun adını ne koydunuz?|3|Yavrunun adı Glück oldu, şans demek. Kocam “Glik” diyor, hayvan ona gelmiyor. Bana koşuyor. Size de koşardı, elinizde elma olursa.|c+
+- Bu lafı sofrada bir daha kullanmayın.|-2|Kullanmadım. Dört gün uslu oturdum. Beşinci gün noter kendisi söyledi: “Bugün domuzum var!” Şimdi bütün sokak söylüyor.|u+
 #2
 > İkinci kelime: Kuddelmuddel. Karışıklık demek, ama tatlı olanı, çocuk odası gibi. Söyleyin, dudağınız ne yapıyor bakın.
 > Bir şey oldu. Pazarda birini duydum. Arkamda. “Verdammt” dedi biri, usulca! Küfürdür, güzel küfürdür. Döndüm, kalabalık. Üç gün o tezgâhın önünde durdum.
@@ -251,6 +315,14 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 - Sebebi ne?|4|Bilmiyorum! Bunu on yedi kapıya söyleyemem. Hâkim kendi davasını bilmiyor.|bilmez
 - Balkona çağırın, davasını anlatsın.|4|Çağırdım, aşağıdan, sokaktan bağırsın diye. “Sen hâkimsin” dedi, “taraf olamazsın.” Üç ayın ilk cümlesi.|cagir
 - Gençtir, geçer kendiliğinden.|-2|Ben de on yedi kapıya öyle demedim hiç. Kendime neden diyeyim.
+#ya
+> Bugün hakkınızda dava açıldı! Şaşırmayın, sessizce oturun ve okuyun. Son gelişinizde bizim sokaktan geçmişsiniz. On yedi kapının on dördü şikâyetçi.
+> Assunta’nın ifadesi: “Adam çabuk geçti, tencereyi ocaktan alana kadar sırtını gördüm.” Carmela’nın ifadesi: “Ben iki tane gördüm, ikisi de çabuktu.” Don Ciro’nun ifadesi: “Karım pencereden sarktı, çorba yandı, zararım bir tencere fasulye.”
+> Karşı tanık bir tek kocam oldu, “Adam yürümüş işte” dedi. Yuhaladılar. Uşak kaçırdı içeri.
+> Karar: Davalı aynı sokaktan bir daha geçecek, bu kez yavaş. Balkonun hizasında duracak, ayakkabısını bağlayacak. Bağı çözük değilse çözecek. Hâkim bu davada tarafsız mıydı? Hâkim o gün balkonda fesleğen suluyordu, saksıya koyduğu su aşağıya taştı, artık kimin ıslandığını ben söylemeyeyim.
+- Islanan bendim. İki ayakkabımı da çözerim.|4|İki ayakkabı! Sokak bayram etti, saat tutanlar var. Ben tarafsız kalmak için fesleğeni şimdiden suladım. Bol suladım, yine taşacak.|f+
+- Don Ciro’ya fasulyenin parasını yolluyorum.|3|Don Ciro paranızı aldı, fasulye almadı, karısına kurdele almış. Karısı pencereden hâlâ sarkıyor ama artık kurdeleyle.|c+
+- Karara uymuyorum, arka sokaktan geçerim.|-2|Arka sokakta kız kardeşim oturur. Onun da balkonu var. Kararları benden serttir, su yerine leğeni atar.|u+
 #2
 > Sokaktan öğrendim. Kendi oğlumu sokaktan öğrendim, bunu bir düşünün.
 > Üç ay önce bir dava baktım. Bir kız, Nunzia, çeyiz borcu varmış. Kararım: Kız teyzesinin yanına gitsin, çalışıp ödesin, Capua’ya. Herkes “bravo” dedi. Gennaro’nun yüzüne bakmamışım. O gün balkonda yanımda duruyormuş.
@@ -282,6 +354,14 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 - Ona bakmak yerine sordunuz mu?|3|Hayır. Denizi de sormadan izledim dört yıl. Alışkanlık.
 - Sol el, neden sol el?|4|Sağ elini masanın altında tutuyor. Bugün gördüm. İki parmağı yok.|el
 - Belki başkası dönmüştür onun yerine.|-3|Bunu ben gece düşündüm. Siz gündüz yazdınız, daha kötü.|kst
+#ya
+> Dün pencereden bir rezalet izledim, size yazmak için kalemi elime zor aldım, gülüyorum. Tunus’tan gelen gemiden bir maymun kaçtı. Küçük, kuyruğu uzun. İskelede gümrük memurunun şapkasını kaptı, vinç direğine çıktı, şapkayı giydi.
+> Memur aşağıdan bağırdı: “İn, devlet adına!” Maymun eğildi, selam verdi. Hamallar alkışladı. Sonra memurun yaptığını yapmaya başladı: Bir gemiyi gösterdi, başını salladı, elini açtı, para istedi. Kocam da pencereye geldi. “En dürüstü bu” dedi.
+> Üç incirle indirdiler. Şapka iade edildi, içinde bir incir çekirdeği vardı.
+> Bir gözlemim daha var, o başka günden. Son gelişinizde limandan yukarı çıkarken üç kere pencereme baktınız. Üçüncüde perdenin arkasındaydım. Birincide de. İkincide gittim, saçımı düzelttim, döndüm. Siz bunları görmediniz, ben görülmediğimi gördüm.
+- Dördüncü bakışı saklamıştım. Perdeyi aralayın.|4|Perdeyi araladım. Kocam “içerisi soğudu” dedi, biraz kapattım. Bir göz sığacak kadar bıraktım. Sağ gözüm. Dördüncüyü bekliyor.|f+
+- Maymuna ne oldu sonra?|3|Maymun limanda kaldı. Memur ona küçük bir şapka diktirmiş. Artık iki memurumuz var, küçüğü rüşveti incirle alıyor.|c+
+- Pencereden adam izlemek size yakışmıyor.|-3|Perdeyi çektim, iki gün. Üçüncü gün gemiler benden sorulmaya başlandı, kimin geldiğini bilen kalmamış. Yine açtım.|u+
 #2
 > Uyumuyor yatakta. Yerde uyuyor, kapının önünde. Rüzgâr yön değiştirince uyanıyor, benden önce. “Lodos” diyor, uykusunda.
 > Bugün pazara indik. Balıkçı ona “kaptan” dedi, elini sıkmak istedi, o elini vermedi, cebine soktu. Balıkçı alındı. Ben gördüm, bir şey demedim, bir balık aldım, istemiyorduk.
@@ -313,6 +393,14 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 - Annesi güzelmiş demek.|3|Güzelmiş, biliyorum. Birlikte dans derslerine giderdik. …Bunu yazmamış olayım.|anne
 - Kırk yaşınızı içeri alın, üşümesin.|4|Alırsam elli de girer arkasından, ayağını araya sokar. Ama güldüm, çatladı yine.|al
 - Hiç göstermiyorsunuz, inanın.|-1|İnanırım. On üç yıldır inanıyorum. Yorucu.
+#ya
+> Dostum, Paris’i devirdim, kazayla! Salı sabahı acele giyindim, mum da sönüktü. Saraya vardım, merdivende ayağıma baktım: bir ayakkabım kırmızı, öteki yeşil. Dönmek için geç, saklamak için etek kısa.
+> Ne yapılır? Başı kaldırdım. Öyle bir yürüdüm ki ayakkabılar benden korktu. Bir düşes baktı, bir daha baktı, “Yeni mi?” diye sordu. “Floransa’dan” dedim. Kimse Floransa’ya sormaya gidemez, uzaktır.
+> Perşembe günü on dokuz kadın iki renk giydi. Cuma bir kont. Dün kunduracı geldi, elimi öptü, bana iki çift hediye etti. Tekleri bile isteye karışık.
+> Evde şimdi o ilk ikisinin eşleri duruyor, yan yana, bir kırmızı, bir yeşil, birbirine bakıyorlar. Hiç tanışmamışlardı. Dün gece birini biraz çevirdim, daha iyi görsün diye. Siz hangisi olurdunuz? Ben yeşilim, söyleyeyim de ona göre seçin.
+- Kırmızıyım. Beni de biraz çevirin.|4|Çevirdim. Kırmızının topuğu yeşile değiyor artık. Hizmetçim her sabah düzeltiyor, ben her akşam bozuyorum. Aramızda konuşmuyoruz bunu.|f+
+- Lord ne dedi bu modaya?|3|Kocam bir çizme, bir terlikle geldi yemeğe. “Floransa’dan” dedi. Yirmi yıldır evliyiz, adam beni böyle bir akşam yeniden kazanıyor.|c+
+- Yanlışınızı itiraf etseydiniz, güzel olurdu.|-2|İtiraf mı? Paris’te on dokuz kadını yalınayak bırakmak olur bu! Siz taşrada kaldınız biraz, hissediliyor.|u+
 #2
 > Felaket. Kilisenin vaftiz defteri. Bir kâhin gibi ihtiyar rahip, saray için soy ağacı çıkarıyormuş, herkesin doğum yılını yazıyormuş, güzel harflerle, altın yaldızla.
 > Pazartesi salonda okunacak. Yüksek sesle. Yetmiş kişi. Ben üç kat pudrayla oturacağım ve bir rahip bana elli iki diyecek.
@@ -345,6 +433,14 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 - Hizmetçi okuma bilir mi?|2|Bilmez. Ona sordum yine de, bana deli gibi baktı.
 - Kocanızın kalemi var mı?|4|Var. Terazinin yanında. Ucunu kontrol ettim. Aynı kurşun.|kalem
 - Birisi size gizli mesaj yolluyor.|0|Heyecanlandım bir an, itiraf edeyim. Sonra kitaplık anahtarının iki tane olduğunu hatırladım. Biri bende, biri onda.
+#ya
+> Evde üç yüz konuğumuz var. Kocam ipek böceği aldırdı, “yalnız bir denemedir” dedi. Tavan arasında tepsilerde yatıyorlar. Gece gündüz dut yiyorlar. Üç yüz ağız birden, yağmur yağıyor sanırsınız. İki gece şemsiyesiz çıkmadım odadan.
+> Hizmetçimiz onlara ad koymaya başladı, kırkıncıda pes etti. Kocam her sabah çıkıp “nasılız beyler?” diyor. Dipnot: yarısı hanım, ben baktım, daha doğrusu öyle hissettim.
+> Bir kaza oldu ama. Mektubunuzu orada okuyordum, ışık iyiydi. Tepsinin kenarına koydum, dut yaprağına uzandım. Döndüm, bir tanesi üstünde yürüyor. Baştan okudu, ağır ağır. “Gelirim” yazdığınız yerde durdu. Başını kaldırdı. Oraya koza ördü!
+> Sökemiyorum. Mektubunuz tavan arasında, tam o sözün üstünde beyaz bir düğme gibi oturuyor. Kocama “numune” dedim. Kelebek çıkana kadar o kelimeyi okuyamam. Bu yüzden belki kendiniz gelip söylersiniz, bir kere.
+- Gelirim. Tekrar yazdım, böcekten saklayın.|4|İkinci “gelirim”i yastığımın altına sakladım, orada böcek yok. Sabah baktım, yine de bir köşesi kırışmış. Onu ben yaptım, suçu kimseye atmıyorum.|f+
+- Kelebek çıkınca bana haber verin.|3|Kelebek çıktı! Beyaz, tombul, uçmayı bilmiyor. Mektubunuzun üstünde yürüdü durdu. Kocam “ipek gitti” dedi, ben “iyi ki” dedim, içimden.|c+
+- Kozayı kaynatın, ipeği ziyan olmasın.|-3|Tam kocam gibi konuştunuz, o bile bunu söylerken fısıldadı. Kozaya dokundurtmadım. Tepsiyi başka odaya aldım.|u+
 #2
 > Sekiz kitap buldum. Sekizinde de çizgiler. Hep geceleri okumuş, ben uyurken. Mum yağı damlamış, bir de şarap lekesi, benimki değil, ben kitapla şarap içmem.
 > Bir yerde kenara tek kelime yazmış: “Marie?” Benim adım. Satır yalnızlık üzerineydi. Oturdum, ayaklarım tutmadı.
@@ -383,6 +479,14 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 - O düğümü siz de öğrenin.|4|Öğrendim, bütün gece, sabaha karşı oldu, ona gösterdim, “anne bu çözülmüyor” dedi, güldük, çözemedik, hâlâ bardakta|dugum
 - Bir yıl bekletin, büyüsün.|2|“Bir yıl” dedim, “olmaz” dedi, “altı ay” dedim, “anne” dedi, o “anne” ile bitti pazarlık
 - Gitsin, denizci milletiz.|-1|Millet beklemez, kapıda ben beklerim, millet uyur
+#ya
+> Bugün denizden söz yok, gökten çamaşır yağdı, onu yazıyorum, mistral sabah bir esti ki bütün şehrin ipleri boşaldı, don gömlek çarşaf ne varsa kalktı, dönerek, martılar yol verdi
+> Kocamın geceliği kilisenin horozuna geçti, kollarını açmış duruyor, halkı selamlıyor, papaz “valimiz bizi gözetiyor” dedi, kocam iki gündür arka kapıdan çıkıyor, balıkçının karısı da Agathe’in çarşafıyla geziyor, üstünde A harfi var, “A mı, annemden” diyor
+> Sizin de payınız vardı, geçen gelişte bir mendil unutmuşsunuz, yıkadım, iki kere yıkadım, ipe astım, o da uçtu gitti, içim cız etti, bir mendil işte, niye cız ettiyse
+> Akşam pencereyi kapayacaktım, kancada bir şey, mendiliniz, bütün şehri dolaşmış, on yedi dam, biraz is olmuş, gelmiş benim pencereyi bulmuş, rüzgâr okuma bilir mi, harfiniz vardı köşesinde, yıkamadım bu sefer, isiyle katladım, çorba taşıyor kalkıyorum
+- Mendil yolu bulmuş. Ben de bulurum.|4|“Ben de bulurum” demişsiniz, pencerenin kancasını sağlamlaştırdım, mendil için değil artık, kocam ne o dedi, rüzgâr için dedim, ikisi de esiyor sonuçta|f+
+- Lordun geceliği indi mi horozdan?|3|Gecelik indi, bir çocuk tırmandı, ama papaz razı olmadı, bağış kutusu dolmuş o iki gün, kocam “eskisini vereyim, yine çıksın” diyor|c+
+- Mendili atın, bende çok var.|-3|Mendilde çok olan sizsiniz, bende bir tane, atmadım, Agathe burnunu sildi onunla, artık onun, A harfi de işletti üstüne|u+
 #3
 > Gemi sabah kalktı, gittim, gitmem demiştim gittim
 >?dugum bardağı götürdü yanında, düğümüyle, güverteden kaldırıp gösterdi, güneş vurdu bardağa
@@ -409,6 +513,14 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 - Yirmi bahaneyi de yazın bana.|4|Yazdım! On altısını hatırladım! Kocam gördü, “on yedinciyi unuttun, en güzeli oydu” dedi.|liste
 - Kendi kürkünüzü kendiniz alın.|3|Alırım. Üç kere kürkçüye gittim. Alınca oyun biter. Kapıdan döndüm.|oyun
 - Sizi sevmiyor demek ki.|-4|Çok kolay söylediniz bunu. Yirmi kış geçirmemişsiniz biriyle.|kst
+#ya
+> Kürkü bırakın, mantar zamanı! Benim ormanda bir yerim var, borowik dolu, kafaları ekmek gibi! Otuz yıldır kimseye söylemedim. Kocam yirmi yıldır peşimde. “Hava alacağım” diyor, sepetle hava alıyor!
+> Bu sabah yine geldi arkamdan. Çalı çalı yürüyor, bir ayı bile daha sessizdir. Ben de onu bataklıktan geçirdim. İki kere! Bir çizmesi kaldı orada. Sonra oturdum, bekledim, ekmeğimi böldüm, “Ne tesadüf!” dedim. “Hava almaya çıktım” dedi, çorabıyla.
+> Eve dört sepetle döndüm. Tavandan mantar sarkıyor, uyurken burnuma değiyorlar.
+> Size bir harita çizdim, kâğıdın arkasında. Çarpı koyduğum yer yalan, orada kocamın çizmesi var. Doğrusu: Devrik kayından sonra durun, gözünüzü kapatın, burnunuz nereye dönerse. Bulursanız sepet getirmeyin. Benimki büyük, sapını iki kişi rahat tutar.
+- Bulurum. Sapın öbür ucu bende.|4|Sepetin sapını bezle sardım, elinizi kesmesin! Kocam gördü, “iki kişilik sarmışsın” dedi. “Elim büyüdü” dedim! Mantarın başında kızardım, yaşıma bakmadan!|f+
+- Lordun çizmesi çıktı mı bataklıktan?|3|Çizme çıktı! İçinde bir kurbağa oturuyordu! Kocam “kiracı aldım” diyor. Yarın yine peşimden gelecek, bu sefer çizmesini iple bağlamış!|c+
+- Mantarı pazardan alın, dizinize yazık.|-2|Pazardan mı! Pazarın mantarı yolda ağlamış, benimki gülüyor! Dizim de mantar gününde hiç ağrımaz, bunu hekim bile yazdı!|u+
 #2
 > Bu yılki bahaneyi beklemeye başladım. Kasım geçti. Aralık geçti. Pencereyi açtım, “ne soğuk!” dedim.
 > Kocam bana baktı. Bahane yoktu. Ağzını açtı, kapattı. Sonra “evet” dedi, “soğuk” ve pencereyi kapattı. O kadar. Yirmi yılda ilk defa. Gece uyuyamadım, bir şey bozuldu sandım.
@@ -446,6 +558,14 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 - Onu yetimlere götürün, tanısın.|4|Götürdüm. Zosia kucağına çıktı, bıyığını çekti. Adam ağzını açamadı, nutku orada unuttu.|zosia
 - Adları çıkarın, rakam koyun.|0|“Üç yüz kırk çocuk.” Kocam hiç kekelemedi. Ben kekeledim, dinlerken.|rakam
 - Siz okusanız kabul etmezler.|-1|Biliyorum. Neden bana bunu yazdınız? Bildiğim şeyi. Ha. Anladım, kızmam için.
+#ya
+> Efendiler! Hanımlar! Yılan balığı! Bu mektup böyle başlıyor, çünkü bu hafta pazarda ilk ücretimi aldım, tütsülü.
+> Balıkçı kadının sesi gür ama sözü yok, bütün gün “balık, balık” diye bağırıyordu. Kulağına bir cümle bıraktım. Şimdi “Turnam uyanık, kocam uyuyor!” diye bağırıyor, tezgâhı öğleye varmadan boşalıyor. Kocası da uyandı, yılan balığını o getirdi.
+> Ertesi sabah kapıya turpçu geldi, sonra bileyci, sonra kilisenin önünde mum satan kadın. Mumcuya “Karanlıkta herkes güzel, inanmayan mum alsın” yazdım. Rahip kaşlarını çattı, iki mum aldı.
+> Dün gece hepsinin arasına sizin için de bir satır yazdım. Pazarda bağırılacak söz değil, ancak kulağa söylenir. Buraya koymuyorum. Koyarsam gelip sormazsınız.
+- Sormaya geliyorum, kulağım hazır.|4|Kulağınız hazırmış! O satırı üç kere değiştirdim, her seferinde biraz daha kısaldı, biraz daha yakından söylenmesi gerekti.|f+
+- Bileyciye ne yazdınız?|3|Bileyciye “Bıçağınız kör, kaynananız değil” yazdım. Kaynanalar güldü, bıçaklar sıraya girdi. Turpçu kıskanıyor, onunki daha kafiyesiz.|c+
+- Bir hanıma pazar bağırtısı yakışır mı?|-2|Yakışıyormuş, balıkçı da öyle dedi. Size bir dilim yılan balığı ayırmıştım. Cevabınız gelince kediye söz hakkı verdim.|u+
 #3
 > Gün geldi. Ben yukarıda, kadınlar balkonunda, parmaklığın arkasında. Kocam kürsüde. Dördüncü cümlede durdu.
 >?zosia “Kasia” dedi, sonra sustu. Sustu, sustu. Kâğıt elinde titriyor. Gözleri dolu. Bütün meclis bekliyor.
@@ -479,6 +599,14 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 - Sandalyeye siz oturun.|4|Bunu düşünmemiştim. Oturdum. Masa başka türlü görünüyormuş oradan. Pavlo’yu tam karşıdan görüyorsun.|otur
 - Pavlo da kardeşini kaybetti.|4|…Bunu dört yıl kimse söylemedi ona. Ben de. Gidip söyledim. Ahırda, atın yanında ağladı, atın yelesine.|pav
 - Kaldırın sandalyeyi, bitsin.|0|Kaldırdım. Yerdeki dört izi kaldı. İzi silmek için tahtayı değiştirmek lazımmış.
+#ya
+> Bu mektubun sağ köşesi yok, keçi yedi. Önce keçiyi anlatayım, sonra köşeyi.
+> Cuma pazarına keçe almaya gittim, çizmelerin içine. Yolda ballı çöreğe saptım, kumaşçıyla ipek konuştum, bir cenaze alayına karıştım, kimin olduğunu bilmiyorum, ağladım da. Eve dönünce elimde bir ip vardı, ipin ucunda bir keçi. Kocam keçiye baktı, bana baktı, “bir harf” dedi.
+> Adı Harf oldu. Bir kulağı aşağıda. Merdiven çıkmayı seviyor, inmeyi bilmiyor, her akşam iki uşak kucakta indiriyor. Şimdiye kadar üç çorap yedi, bir de dua kitabından bir Salı günü.
+> Köşede size bir şey yazıyordum. Düşünmeden yazmıştım, güzeldi, şimdi düşününce elim gitmiyor. Yani sizin için ne dediğimi bir ben biliyorum, bir de keçi. Karşıma geçmiş, çiğniyor.
+- Keçiyi sorguya çekmeye geliyorum.|4|Geleceksiniz diye keçiyi taradım. Önce onu, sonra kendimi. Kendim daha uzun sürdü, bunu da yazmasam olurdu.|f+
+- Peki keçe? Ayağınız üşümüyor mu?|3|Keçeyi sonunda aldım, Harf onu da yedi. Ayaklarımı akşamları onun altına sokuyorum. Uzun yoldan ama keçe yerini buldu.|c+
+- Pazara bundan sonra uşak yollayın.|-2|Uşak gitti, dosdoğru keçe getirdi. Akşam yemeğinde kimse gülmedi. Bu mektubun dört köşesi de yerinde, bakın, ama içi boş.|u+
 #3
 > Dün gece ikimiz Stefan’ı konuştuk. İlk defa. Pavlo anlattı, çocukken onun ekmeğini nasıl çalardı, bir keresinde bir kaz ikisini birden ağaca nasıl çıkardı. Ben anlattım: Nasıl uyurdu, horlamazdı ama konuşurdu, bir gece “kaz!” diye bağırmıştı.
 > İkimiz de sustuk. Aynı kaz! Güldük, komik, çok komik, bitirince yine sustuk. Pavlo “ben de seninle evlenmek istemiştim” dedi. “Ondan önce.” Bunu söylemesi dört yıl sürmüş.
@@ -510,6 +638,14 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 - Onlara ortak bir iş verin.|4|Fındık kırdırdım! İkisine de! Bir saat kimse vaftizden konuşmadı, herkes çürük fındıktan konuştu!|findik
 - Onlara Lutheryen olduğunuzu söyleyin.|4|Söyledim! Kepçeyle! İkisi de bana döndü, ilk defa ikisi aynı yana bakıyordu!|dondu
 - Birini nazikçe yollayın.|-1|Yolladım, hangisini yolladım bilmiyorum, ikisi de gitti, karı koca gibi, omuz omuza.
+#ya
+> Mantara gittik! Bütün ev! Kocama bir sepet, kaynanama bir sepet, bana bir kütük! Eğilmem yasak, hakem oldum!
+> Kocam büyükleri topluyor, kaynanam küçükleri, “lezzet onda” diye! Öğleye varmadan üç sepet doldu, dördüncüyü sincap boşalttı! Tarttım: berabere! Bizde hep berabere çıkar ama bu kez elim terazide değildi, yemin ederim!
+> Sonra bir baktım, kütüğün dibinde, çizmemin yanında bir mantar! Kestane renginde, şapkası koca, hepsinden güzel! Oturduğum yerden buldum! Kimseye göstermedim, hakem mantar toplamaz çünkü, eteğimin altına sakladım!
+> Kuruttum, bu mektubun içine koydum. Yemeyin, koklayın! Ormanda sizi düşündüğüm yer böyle kokuyordu! Yazdım işte, silemem, mürekkep az!
+- Mantar yastığımın altında duruyor.|4|Yastığın altına mantar mı konur, kurtlanır! Kaç gecedir orada? Kaynanam “neye gülüyorsun” diyor, “mantara” diyorum, inanıyor!|f+
+- Sepeti boşaltan sincap ne oldu?|3|Peşimizden geldi, ahıra yerleşti! Kaynanam “komşu” diyor, kocam “hırsız”! Arayı bulmaya çalışıyorum, sincap hiç yanaşmıyor!|c+
+- Güzel mantarmış, çorbaya kattım.|-1|Çorbaya mı! İyi! Afiyet olsun! Tuzlu muydu bari? Benim gönlümde yastık vardı, saklamak vardı, neyse, kaşık da bir yer!|u+
 #3
 > Yirmi yıldır birbirine kızan kaynanamla kocam bugün gece mutfakta oturuyordu. Ben kapıda durdum, duymadılar.
 > “Baban da iki sofra kurardı” dedi kaynanam. Kocam sustu. “Sen küçükken bir pazar ikisinde birden acıktın” dedi, “bir ondan bir bundan yedin, karnın ağrıdı.” Kocam güldü. Ben ayakta durdum, sırtım ağrıdı, çıkmadım, durdum.
@@ -541,6 +677,14 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 - Omuzlu adam nasıl?|3|Ateşi düştü. Karısının adını soruyor bana. Ben söylemedim, bilmiyorum. “Güzeldir” dedim. Uyudu.
 - Ostap’ı yollayın, diğerleri kalsın.|1|Baldır kırık. Yollasam yarı yolda kurtlar bulur. Ahırdaki kurt iyi.
 - Gömlek meselesi ne oldu?|4|Kocam aradı, bulamadı. “Güve” dedim. Baktı, baktı. “Kışın güve mi” dedi. Sustum.|guve
+#ya
+> Üç haber var. Biri diş, biri horoz, biri sizinle ilgili. Sırayla.
+> Demircinin dişini çektim. Kolu benim belim kadar. Kerpeteni görünce bayıldı, iyi oldu, bayılınca kıpırdamadı. Ayılınca “çekin artık” dedi. Dişi avucuna koydum. Kerpeteni o yapmış meğer, geri istedi.
+> Ücret olarak horoz verdi. Bacağı eğriydi, iki çubukla sardım. Şimdi peşimden ayrılmıyor. Kiliseye geldi. Sofraya geldi. Dün omzuma çıktı, kocam ona da iyi akşamlar dedi. Gece yarısı ötüyor, vakti yanlış. Düzeltmedim, neşeli.
+> Üçüncüsü reçete. Size. Yün çorap giyin. Akşamları sıcak su için. Ayda bir kere Kiev yolunu tutun, aç da olur, tok da. Yan etkisi bende görülüyor.
+- Reçeteye uydum, yola çıkıyorum.|4|Reçeteye uyan hasta azdır. Kapıyı ben açacağım. Horoz da gelir, engel olamıyorum. Çorabınızı göreceğim.|f+
+- Demirci şimdi nasıl?|3|Öteki dişi ağrıyor, söylemiyor. Eliyle yanağını tutuyor, “bıyığım” diyor. Horozu görünce sokağını değiştiriyor.|c+
+- Reçeteniz çokmuş, kısaltın biraz.|-2|Kısalttım. Yün çorap. Gerisini sildim. Horoza da okudum, ötmedi.|u+
 #3
 > Kocam yaralı geldi. Bugün. Kolunda uzun bir kesik, derin. Ahıra götürdüm, ışık orada iyi, düşünmeden götürdüm.
 > Samanın altından bir el uzandı. Ostap’ın eli. Bez tutuyordu. Bana uzattı. “Balı unutma” dedi. Kocam duydu.
@@ -572,6 +716,14 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 - O gün hangi kılıkta gireceksiniz?|4|Kayınpederimin şapkası! Büyük! Yüzüme iniyor, önümü görmüyorum, ama kimse de beni görmüyor!|sapka
 - Ona bildiğinizi söyleyin.|4|SÖYLEDİM! Kıpkırmızı oldu! Kulakları! “Kazanırsan yarı yarıya” dedi! Altı akçe! Altı!|ortak
 - Kaybederseniz rezil olursunuz.|-2|Kaybedersem Sümük’le batarım, sesim çıkmaz, balıklar bana dört anahtarı geri verir!
+#ya
+> LAHANA! Her yerde lahana! Durun, baştan alıyorum!
+> Kayınvalidem “turşu kur” dedi, kurdum! “Kapağına taş koy” dedi, koydum! Ya az koymuşum ya çok, fıçı pazar günü, yemeğin ortasında BAM dedi! Papaz tam şükrediyordu! Şamdanda lahana, kocamın ensesinde lahana, papazın kadehinde bir havuç!
+> Bir an kimse çiğnemedi! Sonra kayınvalidem saçından bir yaprak aldı, yedi, “tuzu eksik” dedi! Kocam masanın altına girdi, kaşık arıyormuş, omuzları gülüyordu, gördüm!
+> Bir yaprak tavanda kaldı! Merdiven getirdiler, indirtmedim! Yandan bakınca burnu tıpkı siz! Akşamları mumu söndürmeden ona iyi geceler diyorum, dün biraz eğildi, yemin ederim!
+- İndirtmeyin, gelip yerini ben alırım.|4|TAVANDA MI DURACAKSINIZ! Ocağın üstünü ayırdım, sıcak! Ben altına oturur bakarım! Boynum tutulur, olsun!|f+
+- Papaz kadehteki havucu ne yaptı?|3|YEDİ! “Fena değil” dedi! Şimdi kapıdan şapkayla giriyor, tavana bakıyor, sonra bir küçük fıçı istiyor! Ona patlamayanından kuracağım!|c+
+- Turşu ciddi iştir, dikkat edin biraz.|-2|Ettim! Bütün duvarları ciddi ciddi sildim! Yaprağı da indirttim. Bakın, bu cümlede hiç bağırmadım.|u+
 #3
 > YARIŞ!
 > Başladı, kötü başladım, sonuncuyum, su doldu, tasla boşaltıyorum, kürek suya değmiyor! Köprünün altında üç tanesi birbirine girdi, bam, ben yanlarından geçtim, “pardon!” dedim, dördüncü oldum!
@@ -598,6 +750,14 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 - Sorun, ne söyleyecekti?|3|Sordum. “Balina” dedi, sonra kıpkırmızı oldu, kapıya yürüdü, menteşeye çarptı.|soru
 - Kuzunun iki başı anlaşıyor mu?|4|Biri hep pencereye bakıyor. Öteki bana. Bunu fark eden ilk kişisiniz.|kuzu
 - Boynuz sahte olmasın?|-1|Babamın elinden aldım onu. Bu sorunun cevabını o elle verdim size.
+#ya
+> Timsahın kiracısı var. Bunu yazmak için iki gün bekledim, emin olmak istedim.
+> Toz alırken ağzının içinden bir ses geldi. Timsah kırk yıldır konuşmuyor, durdum. Mumla baktım: dilin olması gereken yerde bir yuva, yuvada bir fare, farenin altında beş tane daha. Fasulye kadar. Dişlerin arasından giriyor, içerisi kuytu, kapısı kötü görünüyor. Akıllı hayvan.
+> Etiketi değiştirdim. “Timsah. İçinde altı fare.” Kocam “ya onlar ya ben” dedi. Dün gece terlikle odaya girdiğini gördüm, elinde peynir vardı. Hiçbir şey görmemiş gibi yattım.
+> Yuvayı neyle örmüşler diye eğildim. Yosun, kadife tüyü, bir de sizin mektubunuzun kenarı. Selamınızın olduğu yer. Fare o kadar kâğıdın içinden en yumuşağını seçmiş. Bana kalan kısımda selam yok, haberiniz olsun.
+- Yenisini yolluyorum, selamı bol.|4|Geldi. Alt yarısını fareye ayırdım. Üst yarısı bende, yastığın soğuk yanında. Artık soğuk değil. Ölçtüm.|f+
+- Fareler büyüyünce ne olacak?|3|Büyüdüler. Dördü ambara taşındı, biri timsahta kaldı. Kocam ona “küçük vekil” diyor, peynirin iyisini götürüyor.|c+
+- Bir kedi alın, kabuklara yazık.|-2|Kedi geldi, timsahı gördü, pencereden çıktı. Öğüdünüzü deftere yazdım, karşısına “denendi” koydum.|u+
 #2
 > Jakob geldi, bu sefer kitapla. Kuzey denizinde bir balina varmış, dişi uzarmış, burgulu, beyaz. Resmini gösterdi. Benimkinin resmi. Çizgi çizgi.
 > Oturdum. Yani babam kırk yıl bana bir balık dişi hakkında masal anlattı. “Orman” dedi, “ay ışığı” dedi. Ben o ormanda büyüdüm. Şimdi orman çekildi, yerinde soğuk deniz kaldı, Jakob da durmadan özür diliyor.
@@ -631,6 +791,14 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 - Unuttuğunuz oldu mu hiç?|4|Bir kere. Maciej. On iki yıl önce. Hiç söylemedi bana, ben hatırladım, geceleri hâlâ hatırlıyorum.|mac
 - İplere birer düğüm atın, sayıyla.|3|Attım! Şimdi düğümleri çözemiyorum! Kocam makasla kesti, birini de saçımla!
 - Kendi çocuğunuz olsa bu kadar yorulmazdınız.|-5|Ona da tahta at yapardım.|kst
+#ya
+> Ah, boya! Boyayı anlatacağım! Kırmızı bitti, sarının içine maviyi düşürdüm, oldu mu size bir kova yeşil! Gün o gün, çocuk bekliyor! Atı yeşile boyadım, verdim, kaçtım!
+> Zuzia ata baktı, “KURBAĞA!” dedi, boynuna sarıldı! Ertesi sabah kapıda dokuz çocuk, hepsi yeşil istiyor, biri kanatlı istiyor! Kocam artık kapıyı “at mı, kurbağa mı” diye açıyor!
+> Sizin gününüzü bilmiyorum, sormaya da utandım! Size günsüz bir at yonttum! Gözünüzün rengine boyayayım dedim, hangi renkti diye pencerede öyle dalmışım ki çorba taştı! Kocam “yine hangi çocuk” dedi, “büyüğü” dedim!
+> At boyasız bekliyor, burnu yola dönük! Gelin de rengi yanınızda getirin!
+- Geliyorum, rengi yakından seçin.|4|Fırçaları yıkadım, boyaları dizdim! Ah, yakından bakarken elim titrerse at çilli olur, baştan söyleyeyim! Siz yine de yakın durun!|f+
+- Kurbağalar şimdi ne âlemde?|3|On yedi oldular! Köyde at kalmadı! Kanatlıyı damdan uçurmuşlar, uçmamış, bacağını yapıştırdım, şimdi topal ama gururlu!|c+
+- Bana at gerekmez, bir çocuğa verin.|-1|Verdim! Nasıl sevindi! Ah, ama pencerede yeri belli oluyordu, oraya bir saksı koydum. Saksı da yola bakıyor.|u+
 #2
 > Felaket! Defter kayboldu! Kırk altı yıllık defter! Fırına mı düştü, köpek mi aldı, bilmiyorum, evi altüst ettim, kocam “otur” diyor, nasıl oturayım, yarın kimin günü?!
 > Hepsini kafadan yazmaya başladım. Elli dört ad çıktı. On dokuzu yok! On dokuz çocuk, yüzleri var, günleri yok!

@@ -1,0 +1,60 @@
+# gun | 0 | Tavus mu, tavuk mu | 
+~ {ad} pencere önünde bir kasnağın üstüne kapanmış. Dişinin arasında iğne, yeninin ucunda mürekkep lekesi var.
+> Yaklaş, ışığımı kesme ama. Halam peşkir istedi, köşesinde tavus kuşu olacak. Üç gündür işliyorum. Şimdi bana dürüst ol, bu ne?
+- Tavus. Kuyruğundan belli. | 1 | O kuyruk değil, orada düğüm attım, çözemedim. Yalanın bile benimkinden düzgün.
+- Tavuk. Ama gururlu bir tavuk. | 4 | Gururlu tavuk! (İğne ağzından düştü.) Tam bu! Üç gündür adını arıyordum hayvanın!
+- Üç günde ancak bu mu çıktı? | -2 | Üç gün işledim demedim ki, üç gündür işliyorum. Arada pencereye baktım. İki buçuk gün kadar.
+> Halam cuma günü hanımların önünde açacak bunu. Kırmızı ipliğim de bitiyor. Ya kuyruk olur ya ibik, ikisine birden yetmez. Hadi, hayvanın kaderi elinde.
+- İbik olsun. Ne ise o olsun. | 4 | (İpliği ağzında ıslattı.) Hanımlar soracak, “sarayda tavuk mu kaldı” diyecekler. Halamın yüzünü görmen lazımdı!
+- Kuyruk. Halanı üzme. | 2 | Usturuplu adamsın. İyi, kuyruk. Yarısı ama. Yarım kuyruklu bir tavus, kaçarken kapıya sıkışmış gibi.
+- Halanla konuşayım, iplik aldırsın. | 0 | Konuşma! Halam konuşunca iş büyüyor. İplik bitti dersin, örtü takımı ısmarlar, onu da bana verir.
+> Şu ipliği iğneye sen geçir, gözüm kamaştı. (İğneyi tuttu, sen eğildin, o da eğildi. İplik üç kere yanından geçti.) Elin titriyor. Yok, benimki titriyormuş.
+- Saçın kokuyor, ondan geçiremiyorum. | 4 | Ne kokuyor? Mürekkep mi? …Lavanta de. Yalan da olsa lavanta de, bugün buna ihtiyacım var.
+- Bir daha deneyelim. Acelem yok. | 3 | Geçti. (İkiniz de iğneye baktınız.) Tüh. Yani, oh. Oh dedim.
+- Ver, ben tek başıma hallederim. | 0 | Al bakalım, tek başına. (Çenesini avucuna dayadı.) İplik sana da küstü. Tavuğun laneti bu.
+
+# nese | 12 | Şeftalici | 
+~ {ad} kafesin arkasında parmağını dudağına götürdü, seni kolundan çekti. Aşağıdan bir satıcı geçiyor.
+> Şşt! Şimdi bağıracak, dinle. Köşeyi dönünce bağırır hep. (Dudaklarını kıpırdattı, satıcıyla birlikte söyledi.) “Yanağı al, içi bal, almayan komşusuna sal!” Duydun mu? Benim o!
+- Sen mi yazdın onu? | 3 | Yazmak denmez, uydurdum. Süpürgeci kadınla yolladım. Adam eskiden “şeftaliii” deyip geçiyordu, içim kıyılıyordu.
+- Güzelmiş. Yanağı al kısmı kim? | 4 | Şeftali! Şeftali tabii! (Kendi yanağını yokladı.) Benimki şimdi al oldu, sen sorunca. Mısra sonradan doğru çıktı.
+- Komşusuna sal biraz zorlama olmuş. | 0 | Biliyorum! Biliyorum, gece onu düşündüm! Ama “bal”a başka ne gelir? Dal gelir. Çuval gelir. Çuval mı deseydim?
+> İşi ikiye katlamış. Şimdi turşucu da istiyor. Süpürgeci kadına bir kavanoz bırakmış, içinde “bana da” diye haber. Turşuya ne denir ki? Bir haftadır lahanayla yatıp kalkıyorum.
+- “Yüzünü buruşturur, sonra yine çağırır.” | 5 | (Ağzı açık kaldı.) Bunu… Bunu sen mi… Ver onu bana! Satın alıyorum! Kavanozun yarısı senin!
+- Turşucudan kaç akçe alıyorsun? | 1 | Akçe mi, ayıp! Bir kavanoz biber. İki de olurdu gerçi. Pazarlığı süpürgeci yaptı, yarısını o yemiş.
+- Bey kızına yakışır mı turşucu manisi? | -2 | Yakışmaz. Lahanaya da benim yazmam yakışmaz, o hiç sesini çıkarmıyor ama.
+> Sana da bir şey uydurdum. Yani çarşıda satılsan nasıl bağırırlardı diye. Söylemeyeceğim. Çok ısrar edersen söylerim. Az ısrar edersen de söylerim aslında.
+- Söyle. Israr ediyorum, çok. | 4 | “Yolu uzun, dili kısa, gülerse alın, gülmezse… yine alın.” (Yüzünü kafese döndü.) Sonunu bağlayamadım işte!
+- Önce fiyatımı söyle. | 3 | Satılık değilsin ki. Bağırtıyorum, müşteri geliyor, “kalmadı” diyorum. Kapatıyorum dükkânı.
+- Kalsın, ben satılmam. | -1 | Şaka da mı satılmaz? İyi. Lahanaya döneyim ben, o ısrar ediyor.
+
+# dert | 45 | Öteki el | 
+~ Sofra yeni kalkmış. {ad} sol elini yeninin içine sokmuş, bardağı sağıyla tutuyor, suyun yarısı eteğinde.
+> Gülme. Solağım ben. Bir bu el yazar, bu el diker, bu el kaşınır. Sağ elim süs, boş ibrik gibi sallanıyor kolumda. Misafirde ibrikle pilav yiyorum.
+- Ben de solak gördüm, hepsi iyi vurur. | 2 | Pilava mı? Pilava vuramıyorum. Bugün bir tane pirinci tabağın çevresinde iki tur gezdirdim.
+- Çıkar o eli, burada misafir yok. | 4 | (Yeninden parmak parmak çıkardı.) Merhaba, dedi sana. Beş parmağı da mürekkepli, kusuruna bakma.
+- Sağ elini alıştırsan olmaz mı? | -2 | Bunu dadım da derdi, bir yaz boyu kuşakla bağladı solu. Sağ elim o yaz bana küfür etmeyi öğretti, o kadar.
+> Bugün paşanın hanımı fincan uzattı, unutup solla aldım. “Öteki el kızım” dedi. Yavaş, tatlı tatlı. Öteki el! Sanki eve hırsız girmiş, ben de onunla kahve içiyorum.
+- Kızdın mı ona? | 1 | Kızamadım, sesi güzeldi. Eve gelince kızdım, yastığa. O da sol taraftaki yastıktı, yazık oldu.
+- Bir daha derse ben de solla içerim. | 5 | Sen mi? Üstüne dökersin! …İkimiz birden dökeriz. Kadıncağız bayılır. (Güldü, eliyle burnunu sildi. Sol eliyle.)
+- Kadının kötü niyeti yoktur. | 0 | Yok zaten, işin kötüsü o. Kötü niyetli olsaydı ona bir güzel laf bulurdum, rahat ederdim.
+> (Sol avucunu açtı, orta parmağındaki nasırı gösterdi.) Bak, kalem burada oturur. Hanımların elinde yüzük olur burada, bende bir yumru. Çirkin, değil mi? Çabuk söyle, düşünme.
+- (Nasırın üstüne parmağını koy.) Değil. | 4 | (Nefesi kesildi.) O… oraya kimse dokunmadı. Kalem dokundu. Kalem de böyle sıcak değildi.
+- Yüzük yanındaki parmağa takılır zaten. | 4 | (Yanındaki parmağa baktı, sonra sana, sonra tavana.) Tavan boyanmış. Ne zaman boyandı bu tavan?
+- Biraz mürekkebi yıkasan geçer. | -1 | Nasır yıkanır mı? Neyse, çabuk söyle dedim, düşünmeden söyledin. Kabahat bende.
+
+# flort | 28 | Avuç yazısı | f b
+~ Hokkası kurumuş. {ad} bir hokkaya baktı, bir senin eline baktı.
+> Kâğıt yok, mürekkep yok, aklımda da bir kelime var, uçacak. Elini ver. Aç, aç avucunu. Parmağımla yazacağım, sen bileceksin. Bilemezsen bir daha yazarım.
+- Bilsem de bilmem derim o zaman. | 4 | (Durdu.) Bu hileyi ben düşünmüştüm, sen söyledin. Ayıp. Yine de bilme.
+- (Avucunu aç, sus.) | 3 | Kocamanmış bu. Buraya kaside sığar. Kıpırdama, satır kayıyor.
+- Gıdıklanırım ben. | 1 | Gıdıklan, yalnız elini çekme. Çekersen kelimenin yarısı sende kalır, yarısı bende, ikimiz de uyuyamayız.
+~ Parmağı avucunda ağır ağır gezdi. İlk harfi çizdi, bastırdı, ikincide yavaşladı.
+> Ne yazdım? (Yüzü avucunun üstünde, nefesi parmaklarına değiyor.) Kolay kelime. Çarşıda da söylenir, her yerde söylenir. Ben söyleyince niye zor, onu bilmiyorum.
+- “Kal” mı yazdın? | 4 | “Kar” yazdım! Kar yağsın diye! …Kar yağınca da kalırsın gerçi. Bildin say. Yarım bildin.
+- Son harfi duymadım, bir daha. | 4 | Harf duyulmaz ki. (Bir daha yazdı, iki misli yavaş.) Şimdi duydun mu? Duymadın. İyi, duyma.
+- “Tavuk” mu? | 0 | Tavuk! Ben burada titreyeyim, adam tavuk desin! (Avucuna bir şaplak attı.) Ona da gülüyorum, Allah kahretmesin.
+> Şimdi sen yaz bana. (Sol avucunu uzattı, gözlerini yumdu.) Uzun bir şey yazma, dayanamam. Kısa da yazma, çabuk biter. Orta bir şey yaz. Hadi, kirpiğim oynuyor, bakmamak zor.
+- (Kendi adını yaz.) | 5 | (Avucunu kapattı, içindekini sıkı sıkı tuttu.) Bildim. {ben}. Şimdi ben bu elle nasıl yemek yiyeceğim?
+- (Bir nokta koy, bırak.) | 2 | Nokta mı? Bitti mi yani? Noktayı ben sevmem, virgül koy şuna, çabuk!
+- Yazım kötüdür, hiç girişmeyeyim. | -1 | (Tek gözünü açtı.) Ben kötü yazıyı da okurum, en çok onu okurum. Bile bile uzattım elimi. Düşün biraz.

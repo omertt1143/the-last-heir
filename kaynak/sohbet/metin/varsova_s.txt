@@ -1,0 +1,63 @@
+# gun | 0 | Kırk kaz, bir rahip | 
+~ Sal kalkmak üzere. Üstünde kırk kaz, bir de eteğini toplamış bir rahip. {ad} küreğe dayanmış, sana bakıyor.
+> Bineceksen bin. Sağa durma, kazlar sağda. Sola da durma, rahip solda. Ortaya, yanıma. Sal terazi gibidir. Seni gözümle tarttım, idare edersin.
+- (Atla, yanına dur.) | 3 | Diz bük. Dik duran suya gider. Geçen hafta bir noter dik durdu. Çok da düzgün düştü.
+- Köprü dururken neden binsinler? | -3 | Kaz köprüyü sevmez. Ben de o lafı. (Küreği çekti, bir daha sana dönmedi, kıyıya kadar.) Üç grosz.
+- Kazlarla rahip, hangisi çok konuşuyor? | 4 | (Ağzının kenarı oynadı.) Kazlar nefes alıyor arada. Yavaş söyle, bedava vaaz çeker, karşı kıyı daha uzak.
+~ Suyun ortasında sal bir yana yattı. Bütün kazlar o yana yürüdü. Rahip dua etmeye başladı.
+> Hay tüyünüze! Al şu küreği. Al dedim. Ben kazları itiyorum. Suya bastır, göğsünden it, kolundan değil. Kürek kocamın boyuna göreydi, yastık ondan. Sana yastıksız olur.
+- (Göğsünden it, sal doğrulsun.) | 4 | Doğruldu. (Kucağında iki kaz, seni süzdü.) Fena değil. Kötü de değil. Bizde bu ikisi çok laftır.
+- Sen kaz it, ben rahibi iteyim. | 4 | (Bağıra bağıra güldü, kazlar sustu.) İtme, parasını vermedi daha! Karşıda itersin!
+- Ben yolcuyum, kürek çekmem. | 0 | Yolcu. (Kazları tek ayağıyla itti, küreği tek eliyle tuttu.) Otur yolcu. Kazın altına oturma ama. Oturdun.
+> Karşıya geldik. Kaz tamam, rahip tamam, dua yarım. (Avucunu açtı, senin üç groszunu geri koydu, eli avucunda kaldı.) Kürek çekenden para almam. Nasır yapmışsın hemen. Bak. Şurada.
+- Dönüşü de ben çekeyim. | 4 | Çek. Dönüşte kaz yok, denge zor olur. Biraz bana doğru durman lazım. Nehir işi bu, laf işi değil.
+- Nasır değil o, senin parmağın. | 4 | (Bakıp güldü, çekmedi.) Demek o yüzden kıpırdıyor. Su gördü gözüm bugün çok. Etle odunu karıştırıyor.
+- Al paranı, borç sevmem. | 0 | İyi. (Aldı, dişledi, kuşağına attı.) Sağlam para. Sen de sağlamsın. Bir de dişlenmiyorsun.
+
+# nese | 12 | Nehir ağzı | 
+~ İki sal yan yana geçiyor. Öteki saldan kel bir adam bağırdı: “Hey, küreği yastıklı!” {ad} keyifle doğruldu.
+> Bu Wojtek. Âdettir, ortada karşılaşan söver. Ama kural var. Ana baba yok, ölü yok, küfür yok. Dinle. (Ellerini ağzına dayadı.) WOJTEK! SENİN SALI GÖRÜNCE KUNDUZLAR ACIYIP ODUN GETİRİYOR!
+- Bir tane de ben atayım mı? | 4 | At! Karından bağır. Nehir lafı yutar, kısa olsun. (Yana çekildi, yer açtı, omzunu omzuna dayadı.) Hadi, kel bekliyor.
+- Kunduzlar iyiydi. Sırada ne var? | 3 | Kafası var. “Ay iki tane çıktı, biri kürek çekiyor” diyecektim. Geçen yıl dedim ama. Bir laf iki kere yüzmez.
+- Kadın başına bağırılır mı hiç? | -3 | Fısıldayayım. (Kulağına eğildi.) Yüzerek dön. (Sonra küreği aldı.) Şaka. Yarısı şaka.
+~ Wojtek’in cevabı suyun üstünden geldi: “Yanındaki kim, korkuluk mu? Kargalar da mı azalttı fiyatı!”
+> Hoppala. Sana dedi. (Sana baktı, gözü parlıyor.) Bana derse gülerim. Sana derse… dur, ağzım yandı. Şimdi cevap lazım, iyi bir şey. Adamın teknesi değil bu, yolcum. Yolcuma laf.
+- “Korkuluğum ama yanımda duran güzel!” | 5 | (Kürek suda kaldı.) Bu sövme mi? (Wojtek uzaktan “ooo” çekti.) Sus kel! Sus! Sen de sus. Bir daha söyleme. Akşam söyle.
+- “Karga senin kafana yuva yapmış, boş bulmuş!” | 4 | OY! (Wojtek kasketini çıkarıp selam verdi.) Selam aldın! Üç yıl uğraşan var o kasket için. Nehirlisin artık.
+- Bırak, bağırsın dursun. | -1 | Bırakmak olmaz. Cevapsız laf suda döner döner, sala çarpar. (Kendi bağırdı, sesi biraz yalnız gitti.)
+> Wojtek bana yirmi yıldır söver. Kocam öldü, bir hafta sövmedi. Nehir sessizdi, dayanamadım, ben başladım. “Kel, dilini balık mı yedi?” dedim. Ağladı eşek. Sonra bir laf dedi, yazılmaz, suya düştüm gülmekten.
+- Bana da söv bakayım. | 4 | Sana mı? (Seni tepeden tırnağa gözden geçirdi, uzun uzun.) Çizmen… Saçın… Olmuyor. Bir kusur bul gel, utandırma beni.
+- Sana kötü laf söyleyemem. | 1 | O zaman ne yapacağız ortada karşılaşınca? El mi sallayacağız, kontlar gibi? Çalış biraz. Tatlı tatlı söv.
+- Wojtek iyi adammış. | 3 | Söyleme ona. Altından girer üstünden çıkar, şımarır. (Uzaklaşan sala bir elini kaldırdı.) KEL! YARIN DA GEL!
+
+# flort | 28 | Sis | f b
+~ Vistül’e sis çöktü. Salın öteki ucunu göremiyorsun. {ad} görünmüyor, yalnız küreğin damlası var.
+> Beyaz bugün. Beyazda göz işe yaramaz, kulakla gidilir. Sen uçta kal. Konuş. Sesin nereden gelirse burun orası. Susarsan kuma otururuz. Ne istersen söyle, hava, lahana.
+- Seni göremiyorum. Hiç hoşuma gitmedi. | 4 | (Kürek bir vuruş atladı.) Lahana demiştim. …Devam et. O taraf iyi. O taraf derinmiş.
+- Lahana. Lahana. Turşu lahana. | 3 | (Sisin içinden bir kahkaha.) Doğru gidiyoruz! Kocaman adam, lahana diyor boşluğa. Bir de pancar de, sola kıralım.
+- Demir atalım, sis kalksın. | 0 | Sis öğlene kalkar. Karşıda ineğin biri doğuruyor, ebesi bizi bekliyor. Atamam. Konuş sen.
+> Ben de söyleyeyim, ortası sessiz oluyor. Sen gelince küreği yağladım. Gıcırdamasın diye. Beş yıldır gıcırdıyordu. Bir de saçımı taradım, bak, sis var, göremedin. Boşa gitti tarak.
+- Yanına geleyim, görürüm. | 4 | Yavaş gel. Sekiz adım. Ortada bir halat var, takılma. (Saydı.) Beş. Altı. Yedi. …Yedide dur biraz. Dur da alışayım.
+- Yağ kokusu buraya kadar geldi. | 2 | Domuz yağı o. (Bir sessizlik, sonra küreğin sapına vurdu.) Kadına yağ kokuyorsun dedin, farkında mısın? Güldüm ama.
+- Kürek gıcırdasa yerini bilirdim. | 3 | Doğru. Bunu düşünmedim. (Bir şey aradı, küçük bir çan çaldı.) Keçinin çanı. Buradayım. Çın. Buradayım.
+~ Sis aralandı. Elini uzatsan değecek kadar yakınmış. Tel tel saçında su damlaları, kürek kucağında.
+> Hah. (Çekilmedi.) Ne zamandır bu kadar yakındın? Ben uzağa bağırıyordum. (Başparmağıyla kaşındaki damlayı aldı, baktı, sudan sayıp nehre silkti.) Islanmışsın. Ben de. Aynı su.
+- Tarak boşa gitmemiş. | 4 | (Elini saçına götürdü, kürek kaydı, dizinle tuttun.) Bozuldu gerçi. Bozuk da olur mu? Olur diyorsun. Peki.
+- (Alnını alnına daya.) | 5 | (Gözünü yumdu, soluğu sise karıştı.) Sal kendi gitsin biraz. Biliyor yolu. Ebe bekler. Az bekler.
+- Kıyı göründü, şurada! | -1 | Gördüm kıyıyı. Kıyı kaçmıyor. (Küreği aldı, çekti, bir de sana bakıp başını salladı.) Lahana kafalı.
+
+# dert | 45 | Kara yürüyüşü | 
+~ Pazar günü, kilise çıkışı. {ad} taş yolda yürüyor, hafif sağa, hafif sola. İki kadın arkasından fısıldaştı.
+> Duydun. “Sabah sabah içmiş.” Bir damla içmedim. Yol oynamıyor, kusur orada. Suda durmaya alışmış bacak, taşa basınca dalga bekliyor. Gelmiyor dalga. Ben de böyle gidiyorum. Ördek gibi.
+- (Yanında aynı salınışla yürü.) | 5 | (İki adım baktı, üçüncüde güldü.) Sağa basarken bekle… Hah. Şimdi iki sarhoş oldu. Kadınlara konu çıktı, bir hafta yeter.
+- Kadınlara dönüp cevap verelim. | 2 | Nehirde olsa kunduzdan başlardım. Karada dilim tutuluyor. Taş ses geri vermiyor, çan veriyor, o da başkasının.
+- Biraz dikkat etsen düz yürürsün. | -3 | Ettim. On adım düz gittim, çeşmeye çarptım. Çeşme de içmiş dediler. (Biraz ileri geçti, sallana sallana.)
+> Hanka’nın düğününde oturdum bütün gece. Oynamayı bilirim. Kocamla salda oynardık, yarısı suya düşerdi. Karada bir kere kalktım, kaynana kolumdan tuttu, “otur kızım, düşeceksin” dedi. Oturdum. Ayağım masanın altında oynadı.
+- Ayağın şimdi ne yapıyor? | 4 | (Eğilip baktı. Çizmesinin ucu taşa vuruyordu.) Hain. Çalgı da yok. Senin ağzında bir ıslık vardı demin, ondan bu.
+- Kaynana senin iyiliğini istemiş. | -1 | İstemiş. İyilikle de oturtulur insan. Sandalye aynı sandalye. Pasta verdiler, bol verdiler.
+- Salda düğün yapsınlar, onlar düşünür. | 4 | Kaynanayı da ortaya alırız! (Avucunu dizine vurdu.) Dik durur o. Çok da düzgün düşer. Oh. İçim soğudu, sağ ol.
+~ Meydanın sonunda bir kemancı akort yapıyordu. {ad} durdu. Kilise çıkışı kalabalığı hâlâ oradaydı.
+> Bakma bana öyle. Gündüz gözü, taş yol, herkes burada. Düşersem Wojtek yirmi yıl söyler. (Elini eteğine sildi, sonra bir daha sildi, sonra açık tuttu.) Çok sıkma. Çok da bırakma.
+- (Elini al, sal gibi sallan.) | 4 | (Sen sağa, o sola, sonra denk geldiniz.) Dalga buymuş. Eksik olan buymuş. Bakıyorlar mı? Baksınlar, bilet kesmiyorum.
+- Düşersek birlikte düşeriz. | 4 | Suda bu lafı etme, uğursuz. Karada… karada güzelmiş. (Belini koluna yasladı.) Tamam. Çalsın şu adam. Akordu yarın yapar.
+- Akşam, kimse yokken oynarız. | 0 | Olur, akşam. (Elini cebine koydu.) Akşam hep oynuyorum zaten. Kimse yokken. Çok iyi oynuyorum.

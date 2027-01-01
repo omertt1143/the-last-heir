@@ -1,0 +1,63 @@
+# nese | 0 | Martı Reis | 
+~ Rıhtımda, devrik bir fıçının tepesinde, elinde ekmekle gökyüzüne yumruk sallıyordu. Tepesinde iri, tek gözü bozuk bir martı dönüyordu.
+> İN AŞAĞI HIRSIZ! …Pardon, sana demedim, selam! Ona dedim! Üç sabahtır kahvaltımı alıyor! Adını Reis koydum, çünkü hiç çalışmıyor ve hep payını istiyor!
+- Ben oyalarım, sen ye! | 4 | OYALA! (Bir lokmada yarısını yuttu, konuşmaya çalıştı, tek kelimesi anlaşılmadı.) Mmf! Dedim ki, iyi adamsın! Lokmanın içinden!
+- Sen de bir parça at, sussun. | 1 | Attım dün! Bugün karısını getirmiş! Yarın kaynanası gelir, rıhtıma sığmayız!
+- Bir kuşla mı kavga ediyorsun? | -1 | Kuş mu! O gözle bir baksana! Hamal kâhyasında yok o bakış! …Sen de ondan yana mısın yoksa?
+> Dur, bir numaram var. Onun dilini çözdüm! “GAAK” gel demek. “Gak gak” git demek. Bak şimdi! (Ellerini ağzına koydu, bütün limanı ayağa kaldıran bir ses çıkardı.) GAAAK!
+- Dokuz martı geldi. | 3 | On bir! Yanlış heceye bastım, “bayram var” demişim! EKMEĞİ SAKLA! KUŞAĞINA! KUŞAĞINA!
+- (Sen de elini ağzına koy.) GAAAK! | 5 | (Fıçıdan düşecek gibi oldu, kahkahadan.) NE DEDİN SEN ONA! Kuş utandı! Baksana, öteki tarafa döndü! Kızardı o!
+- Kulaklarım çınlıyor. | 0 | HA? Benimkiler hep çınlar! Alışıyorsun! İçinde deniz var sanıyorsun, güzel oluyor!
+~ Martı süzüldü, ekmeği bıraktı, senin başlığını kaptı, bir direğin tepesine kondu. {ad} iki eliyle ağzını kapadı.
+> Aldı! Şapkanı aldı! Yani… iyi oldu biraz. Saçın varmış senin! Niye saklıyordun! (Fıçıdan atladı, tam burnunun önüne düştü, bir adım geri gitmeyi unuttu.) Rüzgârda daha da… Neyse! Direğe çıkıyorum!
+- Çıkma, onda kalsın. Sen beğendin. | 4 | Beğendim dedim mi? DEDİM Mİ? Bağırarak mı dedim? (Hamallar başını salladı.) Tamam o zaman, saklayacak bir şey kalmadı!
+- Dikkat et, ben aşağıda tutarım. | 4 | Tutarsın ha! O zaman yarısından atlarım! Hesabını yaptım, tam kucağına! REİS, ACELE ETME, GELİYORUM!
+- Başlık pahalıydı, çabuk. | 0 | Çabuk çıkarım ben! Pahalıysa Reis de bilmeli! BU PAHALIYMIŞ! …Üstüne etti. Kusura bakma, kabalık etti.
+
+# dert | 12 | Gemicinin kızı | 
+~ Bağlı bir kayığa tek ayağını koymuş, ötekini rıhtımdan kaldıramıyordu. Yüzü yosun rengiydi. Seni görünce bir türkü tutturdu.
+> Ben mi? İYİYİM! Kayığa bakıyordum! Sağlam mı diye! (Kayık parmak kadar oynadı, koluna yapıştı.) Hoppa. Tamam. Söylüyorum ama bağırtma beni: deniz tutuyor. Gemicinin kızıyım, deniz beni TUTUYOR!
+- Bağırdın bile. | 3 | (Ağzını tuttu, rıhtıma baktı.) Duydular mı? Yok, halatçı sağır. Balıkçı kadın da… o duydu. O da bana limon salladı. Biliyormuş!
+- Kimse denizde doğmaz ki. | 1 | Ben doğdum! Gemide! Babam hep anlatır! Doğar doğmaz kusmuşum, onu anlatmıyor, annem söyledi!
+- Gemici kızına bu yakışır mı hiç? | -3 | Yakışmaz. Onu biliyorum. (Kısık sesle dedi, rıhtımda bir tek onun sesi eksildi.) Neyse, kayık sağlammış.
+> Babam her sefer “seni de götüreyim, Hazar’ı gör” diyor. Ben de her sefer bir bahane! Karnım ağrıyor, tavuk hasta, komşu evleniyor! Komşuyu ÜÇ KERE evlendirdim! Dördüncüsünde babam düğün hediyesi aldı kadına!
+- Komşu hediyeyi ne yaptı? | 3 | ALDI! Güzel bir bakırdı! Şimdi bana göz kırpıyor, “bir daha evlenir miyim” diyor!
+- Babana söyle, kızmaz ki. | 1 | Kızmaz, üzülür! Kızsa bağırırım, eşitleniriz. Üzülürse ne yapayım, üzülene bağırılmaz!
+- Beraber bir kulaç açılalım. Ben tutarım. | 5 | Bir kulaç mı? BİR? (Sana baktı, suya baktı, sana baktı.) Yarım. Yarım kulaç. Belimi tut, elimi de tut, hepsini tut!
+~ Kayığı ipi çözmeden iki kere salladınız. Gözlerini sımsıkı yummuş, alnını omzuna dayamıştı.
+> Ufka bak derler, ufuk da oynuyor! Bir şey söyle bana, uzun bir şey, aklım midemden çıksın. (Bir gözünü araladı.) Sana bakınca durdu. Durdu biliyor musun! Sen sallanmıyorsun! Herkes sallanıyor, sen durmuşsun orada!
+- O zaman hep bana bak. | 4 | BAKIYORUM! Gözümü kırpmıyorum! Yaşardı! Rüzgârdan bu! Bak, tam bir kulaç olduk, ip gerildi, ben hâlâ buradayım!
+- Bir şarkı söyleyeyim, dinle. | 3 | (İki satır dinledi.) Çok kötü söylüyorsun! ÇOK! Midem bile şaşırdı, unuttu işini! Devam et, sakın durma!
+- Yüzün yeşil, çıkalım artık. | 0 | Çıkalım. Ama YARIM DEĞİLDİ, yaz bunu! Tam kulaçtı! Rıhtımı öpeceğim şimdi, bakma, orası bana özel!
+
+# gun | 28 | Kayığın karnı | 
+~ Kumda ters çevrilmiş bir kayık vardı, altından bir türkü geliyordu. Eğildin; {ad} içeride, yüzünde katran, elinde fırça, sana el etti.
+> GEL İÇERİ! (Ses kayığın karnında döndü, kulağına üç kere girdi.) Of! Burada bağırılmıyor, unutuyorum hep. Gel, sen kıtığı aralığa sok, ben katranı süreyim. İçeriden bakınca delik belli oluyor, ışık giriyor.
+- (Emekle, yanına sokul.) | 4 | Dirseğini çek, o benim karnım! Tamam, kalsın. Yer dar. Kayık bu, saray değil, iyi ki değil.
+- Dışarıdan söylesen yeter bana. | -1 | Dışarıdan duyamazsın ki, burada küçük konuşuyorum! Kırk yılda bir küçük konuşuyorum, adam dışarıda!
+- Şu delikten gökyüzü görünüyor. | 3 | Görünüyor değil mi! O deliği en sona bırakıyorum her sene. Kapatması günah gibi. Ama batıyoruz sonra.
+> Bak, buradan fısıldayınca ta öbür uca gidiyor. Çocukken babamla denerdik. Sen baş tarafa git, kulağını tahtaya koy. (Kendi kıç tarafa çekildi, duvara bir şey mırıldandı.) Geldi mi? Ne dedim?
+- “Katran bitti” dedin. | 1 | Hayır! Katran da bitti ama onu demedim! Tahta bozmuş! Bir de katran bitmiş, sahi bitmiş!
+- Duydum. Bir daha söyle, yakından. | 4 | Yakından söylenmez o! Yakından söylenecek olsa tahtaya söylemezdim! …Yaklaşma. Yaklaş. Kafanı çarpma!
+- Benim adımı söyledin. | 4 | Yalnız adını mı duydun? Arkasını da dedim! (Sevincinden doğruldu, başı kaburgaya GÜM diye vurdu.) Arkasını yarın derim, şimdi yıldız görüyorum!
+~ Alnını ovarken elindeki katranı kendi yanağına sürdü. Sonra seninkine baktı, tertemizdi. Fırçaya baktı.
+> Temizsin. Katran sürmeyene denizci demezler burada. Bir nokta. Küçücük. (Fırçayı kaldırdı, eli yüzüne gelince fırçayı bırakıp parmağıyla dokundu, burnunun ucuna.) Katran çıkmaz, biliyorsun değil mi? Üç gün kalır!
+- Üç gün sonra yeniler misin? | 4 | YENİLERİM! (Kayık çınladı, ikiniz de kulağınızı tuttunuz.) …Yenilerim. Her üç günde bir. Kayık yalan, burnun için gelirsin.
+- Şehirde beni bununla görecekler. | 2 | Görsünler! Kim sorarsa “rıhtımda bir kız” dersin! Sormayana da söyle!
+- Yağla çıkar bu, yağ var mı? | -1 | Var. Balık yağı. Üç gün katran mı kokarsın, üç hafta balık mı, seç bakalım!
+
+# flort | 45 | Çözülmeyen düğüm | f b
+~ Halat yığınının üstüne oturmuştu, elinde ince bir ip. Seni görünce ipi arkasına sakladı, sonra göstere göstere çıkardı.
+> SANA DÜĞÜM ÖĞRETECEĞİM! Gemiciye lazım olur! Ver kuşağını. Buna kazık bağı derler, çektikçe sıkışır. (İpi beline doladı, burnu çenene değecek kadar yakın.) Çektikçe… sıkışır. Onu dedim zaten.
+- Çek bakalım, doğru mu. | 4 | (Çekti, bir adım yaklaştın. Bir daha çekti.) Doğruymuş! Güzel düğüm! Eski düğüm, sağlam düğüm! Niye bağırmıyorum ben, sesim nerede?
+- Öteki ucunu nereye bağlayacaksın? | 4 | Direğe! Gemide direğe bağlanır! (Direğe baktı, uzaktaydı, omuz silkti, kendi beline bağladı.) Direk benim, itirazın varsa rüzgâra söyle!
+- Ben düğümü biliyorum aslında. | -1 | Biliyor musun? Kim öğretti? KİM? İp kısaymış zaten, neyse, sen bilirsin, sen bağla kendini bir yere!
+~ İki ucu da bağladı, bir karış ip kaldı. Tam o sırada karşı rıhtımdan balıkçı kadınlar topluca ıslık çaldı.
+> SİZE NE! DERS VERİYORUM! (Sana döndü, saçı ağzına girmiş.) Boş ver onları, kıskanıyorlar, onların düğümü hep balığa. Şimdi çözmeyi göstereyim. Şuradan çekiyorsun ve… Şuradan. ŞURADAN! …Sıkıştı.
+- Acelemiz var mı? | 4 | Benim yok! Senin var mı? Söyleme varsa! Ben de sahiden çekmiyordum zaten, çekermiş gibi yapıyordum!
+- Bıçağım var, keselim. | -2 | Kesmek mi! İyi ip bu! İpin suçu ne! (Bir çekişte çözdü.) Al, çözüldü. Çözülüyormuş işte, isteyince.
+- (Kadınlara el salla.) DERS ALIYORUM! | 5 | (Ağzı açık kaldı.) SEN DE BAĞIRDIN! BENİM GİBİ! (İpin iki ucunu tutup zıpladı, seni de zıplattı.) DUYDUNUZ MU KADINLAR! ALIYORMUŞ!
+> Böyle de yürünür. Sağ, sol. Pazara ineriz, ekmek alırız, bizi bir tek kişi sanırlar. (Yürüdü, ip gerildi, geri sekip göğsüne çarptı, orada kaldı.) Kalbin bağırıyor senin. Bak, GÜM GÜM. Sen konuşmuyorsun, o konuşuyor!
+- Senden öğrendi bağırmayı. | 4 | İYİ ÖĞRENMİŞ! (Kulağını dayadı, bu kez dudağını oynatarak, sessiz bir şey dedi. Kalbine söyledi, sana değil.)
+- Ne diyor, sen anlarsın? | 3 | “Tavuk” diyor! Şaka! Şaka! “Akşam yemeğine kal” diyor! Kalbin acıkmış! Bizde balık çorbası var, babam da var, idare et!
+- İnsanlar bakıyor, çözelim. | -1 | Baksınlar diye limanda oturuyorum ben! …Çöz sen. Ucu sende. Ama ipi atma, ıslanınca küser.

@@ -1,0 +1,57 @@
+# sofra1 | 0 | Otuz altı köfte | sofra
+~ Şam’da lordun sofrası. {ad} tepsiyi kendi getirdi, dudağı kıpırdıyor: köfteleri sayıyor.
+> Buyurun. On iki kişiyiz, içli köfte otuz altı. Adam başı üç. Dördüncüyü alanı bilirim. Söylemem ama bilirim.
+- Dördüncüyü alan kim çıkar hep? | 3 | (Gözü bir an kocasına gitti, pilavı düzeltti.) Ev sahibinin köftesi sayılmaz, derler. Ben sayıyorum.
+- Ben iki yerim, biri sizin olsun. | 4 | Hesabı bozdunuz. Şimdi otuz beş kişilik düşünmem lazım. …Koyun tabağıma. Köşesine.
+- Sofrada sayı saymak bereketi kaçırır. | -1 | Bereket sayılınca kaçmıyor. Sayılmayınca kedi kaçırıyor.
+> Cevizi bugün az koydum. Az değil, eksik. Attar dirhemi kısa tartmış. Yarın gidip terazisinin altına bakacağım, balmumu yapıştırıyor oraya.
+- Attarın yerinde olmak istemem. | 3 | İstemeyin. Geçen sefer bir şey demedim, yalnız baktım. Üstüne karanfil verdi.
+- Bana baksanız ben de karanfil verirdim. | 4 | (Tepsiyi başka yana çevirdi.) Sizde balmumu yok, belli. Neden bakayım. …Ekmek alın, soğudu.
+- Üç ceviz için değer mi? | 0 | Üç ceviz değil, bir avuç. Bir avuç da değil, her cuma bir avuç. Toplayın da görün.
+~ Tepside bir tek köfte kaldı. Bütün sofra ona bakmamaya çalışıyor.
+> Otuz altıncı. Kimse almaz şimdi, ayıp olur diye. Her akşam bir köfte ayıptan soğuyor bu evde.
+- (Uzanıp al, ikiye böl.) | 3 | (Yarısını aldı, beklemediği belliydi.) Yarım köfteyi hangi haneye yazayım ben?
+- Siz yiyin, kimse görmeden. | 2 | On bir kişi görür. On iki. (Sana baktı.) Siz çoktan görmüşsünüz.
+- Aşçının payı olsun. | 1 | Aşçı altı tane yedi. Mutfakta. Kırk iki yapmıştık.
+
+# sofra2 | 20 | Adı Kervan | sofra
+~ Sofra bu akşam avluda, havuzun başında kuruldu. Ayağına sert, soğuk bir şey değdi.
+> Kımıldamayın. Kervan’dır o. Kaplumbağam. Üç gündür havuzdan limon ağacına gidiyor, yolu ayağınızın altından geçiyor.
+- Ayağımı çeksem mi, dolaşır mı? | 3 | Dolaşmaz. Dolaşsa cumaya kalır. Siz çekin, o sizden yaşlı.
+- Yolunun üstünde olmak hoşuma gitti. | 4 | Hoşunuza gitmesin, ayakkabı yer. (Eğilip kaplumbağaya baktı, uzunca. Yanakları pembeleşmişti.)
+- Pabucumu yemeden alın şunu. | -1 | Alırsam baştan başlar. Üç gün kolay mı? Pabucunuza bakırcı yaması bulunur.
+> Marul atıyorlar önüne, acele etsin diye. Etmiyor. Marulu yiyor, düşünüyor, yine aynı adım. Beyim onun üstüne bahse girer, hep kaybeder.
+- Siz neye bahse girerdiniz? | 3 | Bahis haramdır. (Bir limon yaprağını düzeltti.) Pazartesi, ikindiden önce. Haram olmasa öyle derdim.
+- Yavaş gelen de varıyor demek. | 2 | Varıyor da limon ağacında bir şey yok. Bunu ona söylemedim.
+- Ben gelirken hiç bu kadar oyalanmam. | 4 | Biliyorum. Havuzdan kapıya otuz bir adım. Siz on dokuzda aldınız. Taşlar kaygan, diye saydım.
+
+# gizli1 | 60 | İpliği geçirmek | gizli
+~ {ad} sırtı kapıya dönük oturuyor. Elinde iğne, mumun önünde bir gözünü kapatmış.
+> Geldiniz. Bana dört yüz yirmi adım oldu, iki kere durdum, biri köpekti. Şu iğneye bakın. Deliği kapanmış olmalı.
+- (İğneyi al, bak.) Deliği açık bunun. | 2 | Açık. Biliyordum. Kapalı deseydiniz inanacaktım, siz de doğru söylediniz. Sırası mıydı.
+- Verin, ben geçireyim. | 4 | Erkek eli iplik geçirmez. (İğneyi avucunuza bıraktı, parmağı orada kaldı.) Geçirirse de kimse görmez, gece.
+- Dikişi bırakın, yüzünüze bakayım. | 1 | İşim bitince bakarsınız. Yarım iş bırakan insana bakılmaz. Azıcık bakılır.
+> Göremiyorum artık. İpliği. Gündüz oluyor, akşam olmuyor. Evdekilere demedim. Dersem elimden iğneyi alırlar, “dinlen hanım” derler. Dinlenmek istemiyorum. İğne benim.
+- Bana getirin, geceliğini hazırlayayım. | 4 | Yirmi iğne getirdim zaten. (Kutuyu açtı, dizi dizi.) Utandım, söyleyemedim. Yirmi birdir belki.
+- Gözlerinizi yormayın artık. | -2 | Bakın, siz de dediniz. Evdekilerle aynı sesle hem de. Verin iğnemi.
+- Venedikli camlar var, buruna konuyor. | 3 | Gördüm, bir kâtipte. Baykuşa benziyordu. …Bana yakışır mı, baykuşluk? Doğruyu söyleyin.
+~ İplikler geçti. Mumun boyu bir parmak kaldı. {ad} kutuyu kapattı ama kalkmadı.
+> Bitti. Kalkmam lazımdı üç iğne önce. Üç iğne önce de sizin yüzünüze baktım. Yakını görmüyorum, dedim ya. Yaklaşınca bulanık oluyorsunuz.
+- Uzaklaşayım mı, seçin beni? | 3 | (Kolunuzdan tuttu.) Durun. Bulanık da olur. Ezberden tamamlıyorum.
+- (Yaklaş.) Şimdi? | 4 | Hiç görmüyorum. (Gözünü kapattı.) Görmediğim şeyi günah diye yazamam. …Yazarım. Yarın yazarım.
+- O zaman eve dönün, geç oldu. | 0 | Geç oldu. Geç olduğunu ben derim ama. Siz “otur” diyecektiniz, sıra öyleydi.
+
+# gizli2 | 72 | Nohut çömleği | gizli
+~ {ad} pelerinini çözerken gülmemek için dudağını ısırıyor. İlk defa böyle görüyorsun onu.
+> Bir şey oldu, anlatacağım, gülmeyin. Aklıma her gelişinizde çömleğe bir nohut atıyordum. Çoğalırsa keseyim diye. Aşçı dün onu bulmuş. Pişirmiş.
+- Kaç kişilik olmuş? | 4 | Sekiz. (Yüzünü iki eliyle kapattı.) Sekiz kişilik, etli. Kepçe kepçe dağıttı, ben başımı kaldıramadım.
+- Tadı nasıldı bari? | 3 | Tuzu az. Beyim iki tabak yedi, “bu nohut başka” dedi. Boğazıma durdu, sırtıma vurdular.
+- Çoğalınca kesecek miydiniz sahiden? | 1 | Niyetim oydu. Çömlek küçüktü. Büyüğünü ben çıkardım kilerden. Demek niyetim de o değildi.
+> Bana bu evde herkes “hanımımız oturmuş kadın” der. Oturmuş! Minder gibi. Kimse kapıya bakıp hanım geliyor diye saçını düzeltmez. Ben de düzeltmiyordum. Bugün düzelttim. İki kere.
+- İkisi de tutmuş. | 4 | Tutmadı, sol yanı kaçtı. (Başörtüsünün kenarını sana gösterdi.) Bakın. Bakın dedim, elleyin demedim. Hadi, düzeltin.
+- Ben de kapıda yakamı düzelttim. | 4 | Gördüm. Eğri düzeltmişsiniz. (Uzandı, düzeltti, eli yakada bir tespih boyu kaldı.) Oldu. Olmadı. Oldu.
+- Oturmuş kadın demek övgüdür. | -2 | Övgüdür. Yaşlı ata da “uslu” derler. Teşekkür ettim mi, etmişimdir.
+> Şimdi yeni çömlek koydum. Mercimek bu sefer. Aşçı mercimeği benden sormadan pişirmez. Ufak da, çok alıyor.
+- Bugün kaç tane oldu? | 3 | Bugün saymadım, yanınızdayım. Yanınızdayken düşünmüş sayılıyor muyum, onu kime sorulur bilmiyorum.
+- Ben de cebime bir tane isterim. | 4 | (Kuşağından bir mercimek çıkardı, avucunuza koydu, parmaklarınızı tek tek kapattı.) Beş parmak. Kaybolmaz.
+- Çömleği dökün, birinin eline geçer. | 0 | Mercimek konuşmaz. Ama haklısınız. Haklı olmanızı istememiştim bu gece.

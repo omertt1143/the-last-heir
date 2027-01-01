@@ -1,0 +1,63 @@
+# gun | 0 | Tepesi açık şapka | 
+~ Evin damındaki tahta taraçadasın. {ad} başında tepesi delik koca bir hasır şapkayla güneşte oturuyor, ıslak saçı kenarlara serili.
+> Gülme. Venedik’te sarı saç böyle olur, limon, şap, bir de öğle güneşi. Dördüncü haftadayım. Terzime göre bal rengi oldum, halama göre at yelesi. Sen bir rakam ver.
+- Bal. Ama kestane balı, koyusundan. | 3 | Kestane balı ötekinin iki katına gider. Dürüst müsün, satıcı mı, anlayamadım. İkisi de işime yarar.
+- Öteki hâlini görmedim ki kıyaslayayım. | 1 | Doğru, ortada senet yok. Zanetta’nın bir tutam saklamışlığı var, sorarsan gösterir. Sorma ama.
+- Bu kadar zahmete değer mi? | -1 | Günde yarım limon, haftada bir avuç şap. Zahmeti yazmamıştım. Teşekkür ederim, moralim için bir sütun açayım.
+> Şu süngeri tut, kurudukça ıslat. Kenardan, enseme akıtma. Halamın eli titriyor, geçen hafta elbiseye damladı, elbise de sarardı. Aşağıdan geçen kayıkları da say, bir tarafım boş duruyor.
+- Yedi kayık, biri sebze, biri tabut. | 3 | Tabut sayılmaz, dönüşte boş geçer. Sebzeyi kaçtan indiriyorlar, onu duydun mu? Kulağın da çalışsın.
+- (Ensesine bir damla akıt.) Pardon. | 4 | Ah! (Omzu kulağına çıktı.) Bir damla limon, bir de kalp çarpıntısı. İkincisini kimden tahsil edeceğim?
+- Saçını tutarken kayık sayılmıyor. | 4 | Sayılır, ben ikisini birden yapıyorum. Elin dört nefestir aynı tutamda mesela. Devam et, orası daha kuru.
+~ Aşağıdan bir çan geldi. Taraçada kuruyan çarşafların gölgesi ayağına kadar uzandı.
+> Bitti, güneş San Marco’nun arkasına geçti. (Şapkayı çıkardı, saçını senden yana silkeledi.) Hesap: yüz elli kayık, bir limon, bir yardımcı. Yardımcının ücretini konuşmadık.
+- Yarın aynı saatte, ücret bu olsun. | 4 | Yarın bulutlu. (Göğe hiç bakmadan söyledi.) Bulutlu havada da oturulur, renk içeride demlenirmiş. Şimdi uydurdum.
+- Bir tutam saç isterim. | 3 | Tutamı büyük harcama. Bir tel. (Hasıra takılmış olanı çekti, parmağına doladı, sana uzattı.) Üstü kalsın.
+- Ücret istemem, hatır için yaptım. | 0 | Hatırın kuru belli değildir, sonra kavga çıkar. Al şu yarım limonu, hesap kapansın.
+
+# nese | 12 | Bir turna balığı meselesi | 
+~ Rialto’da balık tezgâhlarının arası. {ad} hizmetçisinin şalını başına çekmiş, tanınmadığını sanıyor.
+> Yanımda yürü ama kocammışsın gibi, canı sıkılmış dur. Şu turnayı görüyor musun? Kırk soldi istiyor. On sekize alacağım. Balık da sevmem, onu söyleyeyim.
+- Sevmediğin balığı niye alıyorsun? | 2 | Almıyorum, fiyatını düşürüyorum. Sen dağa niye çıkıyorsun? Orada da balık yok.
+- (İç çek.) Hanım, eve geç kaldık. | 5 | (Gözü parladı, hemen topladı yüzünü.) Harikasın. Bir daha iç çek, bu sefer kayınvaliden de bizde kalıyormuş gibi.
+- Kırk soldi zaten az para. | -2 | Şşş! Duydu! Kırk iki oldu şimdi. Sen iki adım geride dur, orada zararın az.
+> (Balığın gözüne eğildi, balıkçıya döndü.) Bu bana bakmıyor. Sabahki bakardı. Yanımdaki adam dün bundan yedi, bugün sağır. (Dirseğiyle seni dürttü.) Değil mi, canım?
+- Efendim? Ne balığı? | 4 | (Balıkçı istavroz çıkardı: “Yirmi beş!”) Duydun mu? Yok, duymadın tabii. Yirmi beş, sevgilim, yirmi beş!
+- Canım mı dedin? | 4 | Piyasa ağzı o. (Boynu kızardı.) Kulağın da pek iyi duyuyor, batırıyorsun beni.
+- Yazık adama, balığı taze. | 1 | Vicdanlı ortak iflas ettirir. …Bıyığı da titriyor, evet, gördüm. Peki, yirmide bırakırım.
+~ On sekize indi. {ad} balığı almadan teşekkür etti; balıkçı ardınızdan üç aziz adı saydı, hiçbiri dua gibi değildi.
+> (Köprüde durdu, gülmekten korkuluğa tutundu.) Yirmi iki soldi! Almadığım balıktan yirmi iki soldi kazandım! Evde bunu anlatamıyorum, halam pazar kelimesine yelpaze açıyor. Yarısı senin, ne yapacaksın?
+- Hayalî on bir soldiyle sana şarap alırım. | 4 | Hayalî şarap çarpar. Baksana, koluna girmişim, farkında değilim. Çıkmıyorum, dönüş yolu kaygan.
+- Dönüp balığı alalım, adam sevinsin. | 3 | Ne yapayım balığı? …Zanetta sever. Peki. Ama yirmi iki vermem! On dokuz. Yüzüne bakınca on dokuz buçuk.
+- Kayınvalidene de selam söyle. | 3 | Sana bayılıyor, sessiz damat diyor. (Yüzüne baktı, gözünü köprünün taşına kaçırdı.) Uzattık bu evliliği, balığa göre.
+
+# dert | 28 | Kol kadar yer | 
+~ Büyük salonda yarım kalmış bir aile resmi duruyor. {ad} önünde, elinde bir dirsek boyu ip, tuvali ölçüyor.
+> Gel, sen de say. Babam altı karış. Annem beş. Elena’nın kadifesi yedi, kucağındaki köpek bir buçuk. Ben: burnumun yarısı, bir göz, bir kol. Ressam “biraz sağa kayın hanımefendi” diyordu, dört gün kaydım.
+- O göz resmin en canlı yeri. | 4 | Bir göze bütün yüzün işini yükledim, ondandır. (İpi parmağına doladı.) Canlı mı hakikaten? Dalgın çıktım sanıyordum.
+- Köpek senden büyük çıkmış. | 3 | Köpek poz verirken uyudu bir de! Adı Duca. Dün önüne kemik koydum, başka yere yürüsün diye. Boyalı köpek yürümüyormuş.
+- Resim bu, kimse ölçmez. | -2 | Ben ölçtüm. Kimse içinde ben de varım, yarım burunla. Neyse, ipi ver.
+> Ressama kızamıyorum, parası karışla ödeniyor. Bana kızdım. “Ben de sığmak istiyorum” desem yer açacaktı adam. Rialto’da dilim durmaz, burada dördüncü gün sütunun arkasındaydım. Üstümdeki de Elena’nın geçen seneki elbisesi, üstelik.
+- O elbiseyi sende gördüm, senin sandım. | 4 | (Kolunun yamalı dikişine baktı, eliyle örtecek oldu, örtmedi.) Bundan sonra benim öyleyse. Devir işlemi tamam.
+- Ressama git, şimdi söyle. | 2 | Gideceğim. Cümleyi hazırlıyorum iki gündür, kısaltıp duruyorum. Şu an “kay” kaldı, bir tek.
+- Elena’ya niye söylemedin? | 0 | Söylesem kalkar yerini verirdi. Asıl fena olan o. Balık değil ki pazarlık edeyim, ablam.
+~ Ressamın kömürü yerde duruyor. Salonda kimse yok, köpeğin gerçeği kapıda horluyor.
+> Bak, kenarda bir karış boş perde var. Aklıma bir şey geldi, fena bir şey. (Kömürü avucuna bıraktı.) Çizmeyi bilir misin? Bilme, daha iyi.
+- (Boşluğa kocaman bir {ad} çiz.) | 5 | Bu ben miyim? Armut bu! Kollu bir armut! (Ağzını kapadı, gözünden yaş geldi.) Silme. Ressam gelene kadar en çok yer kaplayan benim.
+- Sen çiz, ben kapıyı tutarım. | 3 | (Bir çizgi çekti, geri çekildi, beğendi.) Dirseğim şuradan geçecek, Duca biraz kaysın. Ayak sesi gelirse öksür, iki kere.
+- Karışma resme, babana ayıp olur. | -1 | Ayıbın karışı kaça, biliyor musun? (Kömürü geri aldı, cebine koydu.) Parmağın kararmış. Tut şu mendili.
+
+# flort | 45 | Köprü altı | f b
+~ Üstü örtülü bir kayık. Halası önde, yelpazesi elinde, kıyıya bakıyor. {ad} karşında, dizleriniz arasında iki parmak.
+> Kural şu: açıkta hava konuşulur. Köprünün altı karanlık, dört kürek sürer, orada söylenen hesaba girmez. Eve kadar on bir köprü var. Bu sabah saydım, işim yoktu. İşim vardı, saydım.
+- Havalar da güzel gidiyor. | 3 | (Halası başını salladı, memnun.) Çok. Lodos bekleniyor. (Ayakkabısının burnu seninkine değdi, orada kaldı.) Bekleyenler sabırsız.
+- Uzun yoldan gidelim, yirmi köprü olsun. | 4 | Kürekçiye yarım duka verdim zaten. (Sesini yutup kıyıya döndü.) Ne güzel sütunlar, değil mi hala?
+- Hesaba girmeyecekse ne kıymeti var? | -1 | Hesaba girmeyen tek şeyim olacaktı. İyi, bu köprüyü sessiz geçelim, sana birini harcadım.
+~ İlk köprü. Karanlık indi, su sesi büyüdü. Elini tuttu, eldivensiz.
+> Çabuk ol, üç kürek kaldı. Bütün gün rakam tutarım aklımda, sen gelince toplamlar yanlış çıkıyor. Dün yedi ile sekize on dört dedim. Bir şey söyle, iki kürek.
+- Elin sıcak. Bu kadarına yeter vakit. | 4 | Yetti. (Işık vurdu. Elini çekti, saçını düzeltir gibi yaptı; saçı düzgündü.) Lodos dedik, hala, evet.
+- On dört olsun, ben de öyle bilirim. | 5 | Ah, yapma. (Işığa çıktınız, yüzü hâlâ sana dönüktü.) Hala, hiç! On dört dedik. Kuşlar. On dört kuş geçti.
+- Yedi, sekiz daha on beş eder. | 0 | Köprü altında ders aldım, tarihe geçsin. (Güldü ama elini de aldı.) On beş. On köprün kaldı.
+> (Son köprü. Halası esnedi, yelpaze dizine düştü.) Burası en alçağı, eğilmek lazım. (Eğildi. Sen de eğildin. Alnı alnına bir nefes kaldı.) Kürekçiye yavaş dedim. Çok yavaş dedim.
+- (Yanağına dokun.) Kaçıncı kürek? | 4 | Saymıyorum. (Gözünü yumdu, kayık iskeleye tokuştu, ikiniz de sıçradınız.) Saymayınca böyle oluyor işte! Şapkan nerede?
+- Köprünün altında dursun bu kayık. | 4 | Arkamızda lahana kayığı var, durursak küfür yeriz. (Yüzünü çekmedi.) Etsinler. Lahananın acelesi ne ki?
+- Halan uyanık galiba. | 1 | (“Uyanığım tabii,” dedi halası, gözü kapalı.) …On bir köprü boyunca mı? Hala! (Başını dizlerine gömdü, omuzları sarsılıyordu.)

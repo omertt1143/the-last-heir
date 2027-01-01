@@ -1,0 +1,62 @@
+# gun | 0 | Önce bir koklayayım | 
+~ Hanın arkasındaki bahçe kapısı. {ad} başında tülle kapıya dikilmiş, seni içeri bırakmıyor.
+> Girme, dur, önce koklayacağım, çünkü arı sarımsağı sevmez, at terini hiç sevmez, geçen hafta bir nalbant girdi, girdiği gibi çıktı, dereye kadar koştu, zaten yüzmeyi orada öğrendi. (Yakana eğildi.) Hım. Hım!
+- İki kere “hım” dedin. Hangisi kötü? | 4 | Birincisi arılar içindi. İkincisi… (Doğruldu, tülünü düzeltti.) Neyse, geç, temizsin, geç hadi.
+- Sabah sarımsaklı çorba içtim. | 2 | Biliyorum, handan çıktı o, ben doğradım! Al şu naneyi çiğne, bir de cebine koy, cepten de anlarlar.
+- Arının burnu mu var, neyle koklasın? | -1 | Nalbant da böyle dedi! Aynı bu laf! Şişince burnunu kendi bulamadı adamcağız. Çiğne şu naneyi.
+> Şunu bir tutuver. (Eline hasırdan ağır bir kovan kapağı verdi.) Dördüncünün damı bu. Damı neden aldım, anlatacağım, ama önce beşinciyi bilmen lazım, beşinci dördüncünün komşusu, kapısını onunkine çevirdi, laf dinliyor.
+- Beşinci ne duymuş, onu anlat. | 4 | Ha şöyle, doğru yerden sor! Dördüncüde erkek arılar yan gelip yatıyormuş. Güzün kapı dışarı! Babama da söyledim, ayağını masadan indirdi.
+- İkisinin arasına bir tahta koysak? | 3 | Koydum! Üstünden bakıyorlar! (Güldü, kolunu kolunun yanına dayayıp kapağı düzeltti.) Ağır mı? Az kaldı.
+- Kapağı nereye koyayım, kolum yoruldu. | 0 | Yere olmaz, karınca çıkar, karıncayı da bilmen lazım, o ayrı uzun. Tut sen, iyi tutuyorsun.
+~ Gölgeler uzadı. Altıncının halasını da dinledin. Kapak hâlâ kucağında.
+> …işte öyle, o günden beri de ıhlamura gitmiyorlar. (Durdu, sana baktı, kapağa baktı.) Sen onu niye tutuyorsun? Aaa! Dördüncü damsız! Ben sana bakıp bakıp anlatıyorum, elindekini görmüyorum!
+- Bana bakarken kapağı kim görsün. | 4 | Öyle deme, dilim dolaşıyor. (Dolaştı gerçekten.) Dördüncünün kapını kapatal… Damını! Damını kapatalım!
+- (Kapağı yerine oturt.) Altıncıda kalmıştık. | 5 | Altıncıda mı? Kalmıştık mı? (Seni kolundan yedinciye çekti.) Yürü, yürürken anlatayım, bu bahçede daha sekiz kovan var!
+- Kolum tutuldu, gerisi yarına kalsın. | -1 | Yarına mı? Yarın baştan başlamam gerekir ama. (Kapağı aldı, tek elle kaldırdı.) Hafifmiş aslında.
+
+# dert | 12 | Şapka yürüdü | 
+~ Hanın ocak başında, bir mumun yanına bıçakla beş çentik atılmış. {ad} çentikleri tırnağıyla kazıyor.
+> Şunu buldum. Hikâyeme bahse giriyorlarmış, mum hangi çentiğe inince susacak diye. Balcı Yefim ikinci çentiğe koymuş, kaybetmiş tabii. Ben de sanıyorum ki mum için eğiliyorlar, dinlemek için, yakından.
+- Bahse ben de girerim: sabaha kadar. | 3 | (Gülecekti, vazgeçti, yine güldü.) Sabaha kadar mı? Mum yetmez ki. Kilerde üç tane daha var, dur, dur, sen ciddi misin?
+- Yefim’in kaybına üzülmedim. | 4 | Ben de üzülmedim! İki yumurtasına oynamış! Yarın sabah ona iki lafım var, dört çentiklik, onu da ayakta dinleyecek!
+- Biraz kısaltsan, onlar da oturur. | -2 | Kısalttım. Geçen kış denedim. “Bir şapka vardı, bitti” dedim. Kimse bir şey anlamadı, haklılar.
+> Benim bir şapka hikâyem var. Han doluydu, tüccarın biri şapkasını ocağın yanına koydu, gece bir baktım, şapka yürüyor. Hep burada kalkarlar. “Hadi canım” derler, güler, yatarlar. Sonu duruyor bende. Beş yıldır.
+- Hangi yana yürüdü? | 4 | Kilere! Kilere doğru, ağır ağır! (Taburesini seninkine çekti, dizi dizine değdi.) Bak, bunu sordun ya, artık bırakmam seni.
+- Kalkmıyorum. Kapıyı da kapattım. | 3 | Kapattın mı sahiden? (Boynunu uzatıp baktı.) Kapatmış. Peki. Nefes alayım. Şapka, evet, gri, kenarı yanık…
+- Rüzgârdır, ocağın çekişi yapmıştır. | -1 | Rüzgâr mı? Rüzgâr kiler kapısının önünde durup bekler mi? Bekledi o! Sen de sonunu tahmin edip yatanlardansın.
+> Gittim, eğildim, kaldırdım. (Sesi iyice alçaldı.) Kirpi. Altında kirpi. Ekmek kırıntısına girmiş, dikenine şapka takılmış, çıkaramamış… Bu kadar. Sonu bu. Beş yıl sakladım, söyleyince küçücük kaldı, değil mi?
+- Kirpiye ne oldu, onu anlatmadın! | 5 | (Eli ağzına gitti.) Devamı var! Vallahi devamı var! Çünkü tüccar sabah şapkayı giydi, kirpi de… Dur, mum getireyim!
+- Güzel son. Söylerken fısıldadın. | 4 | Kirpi uyanmasın diye, alışkanlık. (Hâlâ fısıldıyordu, hâlâ yakındaydı.) Sen de fısıldıyorsun. İkimiz de niye fısıldıyoruz?
+- Kirpi çıkacağını bilmiştim. | 0 | Bildin mi? Ne zaman bildin? Kilerde mi? Söylemeseydin ya. Bir kere şaşırsaydın, yalandan, tek kaşını kaldırsaydın yeterdi.
+
+# nese | 28 | Gülen fıçı | 
+~ Kilerde üç fıçı bal şarabı var, birinin tıpası tıslıyor. {ad} üstüne oturmuş, kalkamıyor.
+> Kalkamam, kalkarsam patlar! Sabah oturdum, bir kulp düzeltecektim, tısladı, o gün bugün buradayım, yani öğleden beri. Babam sesleniyor, “geliyorum” diyorum. Gel otur sen de, iki kişi ağır basar!
+- (Yanına otur.) Burada yer dar. | 4 | Dar tabii, tek kişilik fıçı bu. (Kaymadı.) Yok, kaymayayım, tıpa kayar. Tıpa için söylüyorum.
+- Çekiç nerede? Tıpayı çakarım. | 2 | Çekiç dördüncü basamakta, yanında bir kürek, küreğin hikâyesi… Tamam, tamam, sonra. Çak! Yavaş! Gıdıklanıyor!
+- Kalk, patlarsa patlar, sileriz. | -1 | Bir kışlık bal o! Yedincinin en iyisi! Silermiş! Neyle sileceksin, ekmekle mi? …Ekmekle olur aslında.
+> Bunun adı gülen fıçı. Ortadaki ağlatan, içen anasını anar. Dipteki doğruyu söyletir, ondan papaza vermiyoruz. Geçen güz tortuları dökmüştüm, komşunun ineği yemiş, gidip kilisenin eşiğine oturmuş, kalkmıyor, bakıyor sana!
+- Dipteki fıçıdan bir maşrapa rica ederim. | 4 | Sen mi içeceksin, ben mi? (Kepçeyi iki elle tuttu.) İkimiz aynı anda içelim, yoksa biri söyler, öteki duyar, olmaz öyle!
+- İneği nasıl kaldırdınız? | 3 | Kaldıramadık! Cemaat yanından dolaştı! Biri mum yaktı önüne! Akşama kendisi kalktı, eve kadar yan yan yürüdü.
+- İçki işi sana göre değil bence. | -2 | Bana göre değil de kime göre? Balı benim, fıçısı benim, ineği komşunun! Babam kilere yaz kış inemez, dizi tutmuyor.
+~ Tıpa tavana fırladı. İkiniz de tepeden tırnağa köpük içindesiniz, {ad} gülmekten konuşamıyor.
+> Şu… şu hâline… (Eliyle kaşındaki köpüğü sildi, silerken yavaşladı.) Bir ay sonra içilecekti bu. Şimdi üstümüzden içeceğiz, israf olmaz bizde. Yani… onu öyle demek istemedim! Ayy, fıçı söyletti!
+- Ağzından çıktı artık. Hangi kaşımdı? | 5 | Sol. Yok, ikisi. (Başladı, anlatacak bir şey bulamadı, köpüğü sildiği parmağını önlüğüne götürürken yarı yolda unuttu.)
+- Kalanı kurtaralım, kova nerede? | 3 | Kova! Doğru, kova! (İkiniz birden eğildiniz, alın alına vurdunuz.) Gülen fıçı bu işte, patlamışı bile güldürüyor.
+- Üstüm başım gitti, temiz gömleğim yok. | 0 | Babamınkini vereyim, içine senden iki tane sığar. Geçen ay da o… Neyse, titriyorsun, getireyim, yürü ocağa.
+
+# flort | 45 | Köpük sönene kadar | f b
+~ Ocağın başındasınız. {ad} bir maşrapa bal şarabını masaya koydu, köpüğü taşıyor.
+> Babam dedi ki sen bir köpük sönene kadar susamazsın. Susarım! Şimdi susacağım, sen şahitsin, işaret yapmak serbest, konuşursam bir çömlek bal veriyorum, konuşmazsam… onu düşünmedim, düşüneyim, dur, yok, başlıyorum!
+- Konuşmazsan ne istersen iste. | 4 | Ne istersem mi? Ne isters… (İki eliyle ağzını kapattı. Gözleri her şeyi söylemeye devam etti.)
+- Peki. Ben de seni seyrederim. | 3 | (Dudaklarını sıktı. Kulaklarından başlayarak kızardı. Maşrapayı gösterdi: oraya bak, bana değil.)
+- Kazanamazsın, şimdiden bal hazırla. | 0 | (Ağzını açtı, kapattı, masaya parmağıyla vurdu. Üç vuruştan uzun bir cümle kurduğu belliydi.)
+> (Köpük yarıya indi. Seni gösterdi, sonra kendini, sonra parmaklarıyla havada uçan bir şey çizdi, göğsüne kondurdu. Kaşlarını kaldırdı: anladın mı?)
+- Anladım. Kalbine bir arı girmiş, ben miyim? | 4 | (Hızla başını salladı. Sonra durdu, bir parmağını havaya kaldırdı: ama uzun anlatmam lazım!)
+- Bir daha göster, daha yavaş. | 4 | (Gösterdi. Bu sefer uçan şey masadan geçti, senin elinin üstüne kondu ve kalkmadı.)
+- Omzuna sinek konmuş, dur, kovalayayım. | -2 | (Başını masaya koydu. Omuzları sarsılıyordu, gülüyor mu dövünüyor mu, konuşmadığı için öğrenemedin.)
+~ Son kabarcık da söndü. {ad} maşrapaya baktı, sana baktı, hâlâ konuşmuyor.
+> (Uzun uzun soluk aldı.) Kazandım. Bu kadar. Ne diyeceğimi biliyordum, köpük yarıdayken çok güzeldi, başı vardı, ortası vardı, bir de ahır vardı içinde. Şimdi hep kısaldı. Seni özlüyorum, buradayken bile. O kadarı kaldı.
+- Ahırı da anlat. Bütün gece dinlerim. | 4 | Ahır şöyle… (Başını omzuna koydu.) Yok, ahır dursun. İlk defa anlatmak istemiyorum bir şeyi. Bozulmasın.
+- (Bir köpük daha doldur.) Sıra bende. | 4 | Sen mi susacaksın? Sen susarsan ben ne… (Yüzünü iki avucuna alışını seyretti, karşı çıkmadı.) Ha. Böyle susuluyormuş.
+- Demek balı alamıyorum, yazık oldu. | -1 | Bal mı? Bala mı bakıyordun sen? (Maşrapayı sonuna kadar içti, ağzını sildi.) Al. Bunu da kısa anlattım.

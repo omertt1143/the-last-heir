@@ -1,0 +1,64 @@
+# gun | 0 | Burunsuz havari | 
+~ {ad} seni mutfağına aldı. Masada çorba tenceresi, çevresinde kule saatinin üç tahta havarisi yatıyor.
+> On buçuk. Çabuk otur, tutkal soğuyor. Güvercinler Aziz Petrus’un burnunu yemiş. Üç gün burunsuz geçti pencereden, altındaki kalabalık fark etmedi. Ben fark ettim. Tut şunun başını.
+- (Başı iki elinle tut.) Böyle mi? | 3 | Kulaklarından değil, ensesinden. Berberde müşteri tutar gibi. Hah. Hiç kıpırdamadı, uslu adam.
+- Çorbadan bir kaşık alayım mı önce? | 1 | O soldaki çorba. Sağdaki tutkal. Vojta geçen hafta karıştırdı, iki gün az konuştu, dinlendim.
+- Burnu olmasın, uzaktan görünmez. | -2 | Sen de uzaktan fena görünmüyordun. Yakına gelince laf ediyorsun böyle.
+> Burun yontacağım ama gözümün önünde burun yok. Vojta’nınki düğme gibi. Benimki aynada ters duruyor. (Bıçağı bıraktı, çeneni tutup yüzünü ışığa çevirdi.) Kıpırdama. Seninki iş görür.
+- Azizde benim burnum mu olacak? | 4 | Her saat başı pencereden geçeceksin. Bütün Prag sana bakacak, yalnız ikimiz bileceğiz.
+- İyi bak, kırığı var, onu da yont. | 3 | Gördüm. Şurada, solda. (Parmağını üstünden geçirdi.) Kavga mı, kapı mı? Kapı de, daha komik.
+- Çenemi acıttın. | 0 | Usta eli bu, mengeneden az yumuşak. (Gevşetti ama bırakmadı.) Şimdi?
+~ Burun yapıştı. {ad} geri çekilip bir azize baktı, bir sana. Boya fırçası dişlerinin arasında.
+> On bir oldu bile. Benzedi. Fazla benzedi. Pazarcı kadın seni görürse haç çıkarır. Bir de… yanağına biraz renk lazım, soluk kaldı. Onunki diyorum. Seninki yerinde.
+- Benimki tutkaldan değil, senden. | 4 | (Fırça ağzından düştü, Aziz Pavlus’un kafasına.) Pavlus kızıl saçlı oldu. Senin yüzünden. İyi, yakıştı.
+- Kuruyana kadar ben başında dururum. | 4 | Kuruması öğleyi bulur. Çorba da var. Demek öğleye kadar buradasın, tamam, düzeni bozulmaz.
+- Meydanda herkese anlatacağım bunu. | -1 | Anlatırsan yarın burnu değiştiririm. Kasabınki var, patlıcan gibi. Onunla geçersin pencereden.
+
+# nese | 12 | Erken öğle | 
+~ Kulenin dibinde, ekmek arası sucuk yiyorsunuz. Karşı kiliseden kalabalık dağılıyor.
+> Kimseye söylemeyeceksin. Elini sucuğa bas. Rahip Matouš var ya, vaazı uzatır. Geçen yaz öyle uzattı ki ikinci sıradaki kadın bayıldı. Ben de öğleyi vurdum. Daha öğle değildi.
+- (Elini sucuğa bas.) Yemin ederim. | 4 | Yağlı yemin tutar, kuru yemin uçar. Peki. Vurdum işte. Herkes kapıya koştu, rahip “âmin” diyemedi.
+- Şehrin saatiyle oynadın yani. | 0 | Oynamadım, itti… ittim. Bir kerecik. Sonra o farkı üç günde yedire yedire kapattım.
+- Rahip anlamadı mı? | 3 | Güneşe baktı, saate baktı, saate inandı. Güneş alındı galiba, ikindi bulutluydu.
+> İkincisi de vardı. İkincisi benim içindi. Ocakta kaz unutmuştum, aşağıda da saat başını bekleyen kırk kişi merdiveni tıkıyor. Vurdum, dağıldılar, indim. Kazın yarısı kurtuldu.
+- Kırk kişiyi bir kaza mı sattın? | 3 | Yarım kaza. Hesabı bilerek yapmış değilim. Ama yine olsa yine satarım, derisi çıtır olmuştu.
+- Üçüncüsü ne için olacak? | 4 | (Sucuğu çiğnedi, seni süzdü, yavaş yavaş.) Birinin yola çıkması gerekir, saat biraz geç vurur. Mesela.
+- Bir gün başın derde girer. | -1 | Dört akrep, iki yelkovan, bir de sen. Beni azarlayan yedi oldu.
+~ Rahip Matouš önünüzden geçti, cebinden küçük bir güneş saati çıkarıp kuleye kuşkuyla baktı.
+> (Ağzı dolu, sana sokuldu.) Güneş saati almış! Bana karşı güneş saati almış! Gülme, bakıyor. Gülme dedim, ben de gülüyorum. Bir şey konuş, sevgili sansın bizi, geçsin gitsin.
+- (Kolunu omzuna at.) Hava da güzel. | 5 | (Yutamadı, öksürdü, kolunun altında kaldı.) Gitti mi? Gitmiştir. Bakma arkana. Biraz daha gitsin.
+- Peder, kaçı gösteriyor sizinki? | 2 | Sordun! Yirmi yıl şaşmış, “sabah” dedi. (Eteğine kırıntı döküldü gülmekten.) Ters tutuyor!
+- Bizi sevgili sansın istemem. | -3 | Olur. (Bir karış öteye kaydı.) Kardeş sansın. Bu da benim sucuğum, geri ver.
+
+# dert | 45 | Sekiz saatli oda | 
+~ {ad}, evinin kapısını gözleri kızarmış açtı. Arkasından karman çorman bir tıkırtı geliyor.
+> Girsene. Dinle. Sekiz tane. Rahmetlinin duvar saatleri, hepsi yatak odasında, hepsi başka söylüyor. Gece yarısı bizde çeyrek saat sürer. Biri başlar, öteki itiraz eder. Üç gündür uyumadım.
+- Sat birkaçını, rahat et. | 1 | Alan gelir, “bu niye geri kalıyor” der. Ben ona on iki yıldır soruyorum, sana mı söyleyecek derim.
+- Hepsini aynı ana ayarlayalım. | 2 | Ayarladım. O zaman sekizi birden vurdu. Yataktan düştüm. Komşu yangın sandı, su getirdi.
+- Ben bu gürültüde bebek gibi uyurum. | 0 | Kulağın mı ağır, vicdanın mı hafif? İkisi de işime yaramaz şu an.
+> Durdurmaya elim gitmiyor. Birini durdurdum, o köşe boş kaldı, bütün gece o köşeyi dinledim. Koca kule elimin altında, mis gibi işliyor. Kendi yatağımın başındakine sözüm geçmiyor. Gülünç değil mi? Gülsene.
+- Durdurmayalım. Yorganla saralım. | 5 | Kundak yapalım diyorsun. (Gözleri ilk kez açıldı.) Sandıkta altı battaniye var. Al, sen horozlu olanı sar, gagalar.
+- Gülmem. Gel, mutfakta uyu, ben beklerim. | 4 | Mutfakta masa var, havariler var, bir de sen. Kalabalık. …Bekler misin sahiden? Kaça kadar?
+- Alışırsın zamanla. | -2 | Zamanla. Bana zamanla diyor. Sekizi de duydu, bak, biri öksürdü.
+~ Saatler battaniyelerin altında. Boğuk bir “tık” geliyor yalnız. İkiniz sandığın üstüne oturdunuz.
+> Duyuyor musun? Hiç. Yani az. Böyle kar yağmış gibi. (Başı omzuna kaydı, düzeltti, yine kaydı.) Uyumuyorum. Gözümü dinlendiriyorum. On ikide beni… (Battaniyenin altından boğuk bir horoz sesi geldi.)
+- (Kıpırdama, omzunu bırak.) | 4 | (Bir saat sonra, uykulu.) Kolun uyuştu değil mi? Oh olsun. Kalkma. Beş vakit daha.
+- Horozu ben hallederim, sen uyu. | 3 | Boynunu sıkma, tek yaylı o. (Esnedi.) Terliğini tık. Terlik sever.
+- Ben gideyim, sen yat düzgünce. | 1 | Doğrusu bu. Kapıyı yavaş çek. …Çok yavaş çek. Bu kadar yavaş gidilmez ki, otur bari.
+
+# flort | 28 | Sekiz, yine sekiz | f b
+~ Mutfak masasında küçük bir ayaklı saat. {ad} sana ballı şarap koydu, ibreyi parmağıyla gösterdi.
+> Şartım şu: Dokuzda gidiyorsun. Komşu Bayan Hanka dokuzda perde açar, kim çıkıyor diye bakar. Ben namuslu bir dulum, sen de dokuzda çıkan bir misafirsin. Şimdi sekiz.
+- Dokuzda kapıdayım, söz. | 1 | Ne çabuk söz verdin. İnsan bir “erken değil mi” der, âdet yerini bulsun.
+- Bayan Hanka da gelsin, o da içsin. | 0 | Gelir. Oturur. Gitmez. O kadın iki kışlık odun demek, bilmeden konuşma.
+- Erken değil mi dokuz? | 4 | Saat bu, ben ne yapayım. (Saate yan yan baktı.) Demirden bir şey, insafı yok.
+~ Şarap yarılandı. Sen kadehine bakarken bir “çıt” duydun. {ad} elini masanın altına indirdi.
+> Ne bakıyorsun? Sekiz işte. Daha yeni sekiz. Zaman bu, bazen ağır yürür, yemekten sonra hele. Şarabını iç. Botunu da çıkar, ayağın yaşsa hasta olursun, bana dert olur.
+- Demin de sekizdi. | 4 | Demin başka sekizdi. Bu ikinci sekiz. (Hiç gülmeden bakıyor, kulakları pembe.) Meslek sırrı, sorma.
+- İbrede parmak izi var, ballı. | 5 | (Parmağını hemen ağzına soktu, sonra yaptığını anladı.) Bal her yere bulaşıyor bu evde. Delil sayılmaz.
+- Saatin bozulmuş, bakalım mı? | -1 | Bu evden bozuk saat çıkmadı. (Alındı.) Bozuk değil. Söz dinliyor. Sen de biraz dinle.
+~ Kuleden kocaman bir çan sesi geldi. Vuruşlar on bire kadar çıktı. Masadaki saat hâlâ sekiz.
+> (Masadaki saati eteğiyle örttü.) Kuledekini unuttum. Kendi saatim beni ele verdi, görüyor musun? On iki yıl emek ver, yağını koy… Neyse. On bir. Bayan Hanka yatmıştır.
+- Ben üçüncü sekize kalırım. | 4 | (Eteği kaldırdı, ibreyi bu kez gözünün önünde geri itti.) Buyur. Sekiz. Ayağını ocağa uzat.
+- Uyumamıştır, ışığı yanıyor. | 3 | (Mumu üfledi.) Şimdi bizimki sönük, o bizi göremez. Sen de önünü göremezsin. Elini ver, düşme.
+- Beni bırakmamak için miydi bu? | 2 | Hayır. Saat şaştı. (Şarabı tazeledi.) Kırk yılda bir şaşar, sana denk geldi. Kader de, geç.

@@ -1,0 +1,62 @@
+# gun | 0 | Tünek | 
+~ Dam. Yirmi küsur güvercin sana bakıyor. {ad} de bakıyor. Elinde arpa kesesi var.
+> Aç kollarını. (Açtın.) Yavrular yabancıdan ürküyor. Alışmaları lazım. Yabancı sensin. Ağaç gibi dur.
+- (Dur. Ağaç ol.) | 4 | (Omzuna arpa serpti, başına da. Kuşlar kondu.) On bir kuş. Çınar oldun. Kıpırdama, budarım.
+- Ne kadar duracağım böyle? | 2 | Onlar uçana kadar. Dünkü ağaç aşçıydı. İkindide düştü.
+- Kaftanıma pislerler. | -1 | Pislerler. (Baktı.) Pislediler. Uğurmuş. Ben uydurmadım, çamaşırcı uydurdu.
+~ Tombul bir yavru koluna kondu, kaydı, yeniden tırmandı. {ad} dibine kadar sokuldu, soluğunu tutmuş seyrediyor.
+> Bu Lokma. Uçmuyor, yürüyor. Üç kere damdan indi, merdivenle. (Kuşun önüne avucunu tuttu. Eli koluna yaslandı.) Şimdi. Kolunu yavaş indir. Mecbur kalsın.
+- (Kolunu yavaş yavaş indir.) | 4 | Çırptı! Çırptı! (Lokma bir karış uçtu, onun başına kondu.) Uçtu. Saçıma. Sayılır. Sayıyorum.
+- Merdiven biliyorsa uçmasına ne lüzum var? | 3 | Bunu babama ben dedim. Aynı lafı. (Yan yan baktı.) İki ağacın aklı bir.
+- At havaya, uçar. | -3 | Atılan kuş uçar. Bir daha da ele gelmez. (Lokma’yı koynuna soktu.) Yürüsün.
+> (Kuşlar dağıldı. O dağılmadı.) İnebilir kolların. (İndirmeden önce altından geçti, geçerken durdu.) Bir kuşluk daha yer varmış burada. Hesap için söyledim.
+- (Kolunu omzuna indir.) | 4 | (Hiç kıpırdamadı.) Ağaç dalını düşürdü. Olur. Rüzgârdan.
+- Gel kon o zaman. | 4 | Arpan yok ama. (Yine de iki soluk kadar durdu.) Kondum. Uçtum. Gördün mü? Görmediysen yarın.
+- Kollarım koptu, oturayım. | 0 | Otur. Aşçıdan iyiydin. İkindiyi geçtin.
+
+# nese | 12 | Damlar savaşı | 
+~ {ad} damın duvarına çömelmiş, kafasında bir çuval. Karşı damda bıyıklı bir adam kuşlarını uçuruyor.
+> Eğil. O, Kuşbaz Dabbas. Kuş çalar. Ben de çalarım. Dokuz yıldır. Hesap… onda altı, bende yedi. Bugün sekiz.
+- (Çuvalın altına gir.) Tertip ne? | 4 | Dar. İyi. Tertip: Benim dişi uçar, onun erkeği âşık olur, peşinden gelir. Hep tutuyor. Erkek milleti.
+- Paşa kızı kuş mu çalar? | 0 | Paşa kızı çalmaz. Çuval çalar. Ben şimdi çuvalım.
+- Adam şikâyet etmiyor mu? | 3 | Edemez. Kadı kuşbazın yeminini tutmaz. Benimkini de. Çok rahatız.
+~ Alaca bir dişi havalandı, iki tur attı. Karşıdan beyaz bir erkek fırladı, peşine takılıp doğru sizin dama kondu.
+> Geldi! Sus. Ağ! Ağ nerede? (Ağın üstünde oturuyordunuz, ikiniz.) Kalk! Aynı anda! (Kafa kafaya vurdunuz. Kuş ikinize baktı, kaçmadı.) Akılsız. Âşık. Bakıyor hâlâ.
+- Ağa gerek yok, o kendi gelmiş. | 4 | Kendi gelmiş. (Dişiye, erkeğe, sonra sana baktı.) Yola kim yem döktü sanıyorsun sana? Kuşu dedim. Kuşa dedim.
+- (Kuşu iki elinle usulca al.) | 3 | Kanadı kapalı tut. Oldu. Elin iyi. (Kendi elini de üstüne koydu, lüzumu yoktu.) Sekiz.
+- Geri verelim, adama yazık. | 1 | Verilir. Akşama. Fidyesi bir kese susam. O da bana öyle yapıyor. Düşmanlık böyle yürür.
+> (Karşı damdan “hırsız!” diye bir bağırtı koptu. {ad} çuvalı ikinizin başına çekti.) Yokuz. Nefes alma. …Az al. Yüzün çok yakında. Bu tertipte yoktu.
+- Tertibe ekleyelim. | 4 | Dokuzuncu madde. (Çuvalın içinde gülünce burnuna saman kaçtı, hapşırdı.) Yakalandık! Koş!
+- Ne kadar saklanacağız böyle? | 2 | Dabbas üç kere bağırdı. Dördüncüyü bekle. Yavaş bağırsın.
+- Çıkıp özür dileyeyim ben. | -2 | Çuvaldan çıkan özür duyulmaz. (Başını çıkardı.) Dabbas Ağa! Bu dilemek istiyormuş! …Çık hadi. Diledin.
+
+# flort | 28 | Muayene | f b
+~ {ad} hasta bir güvercini göğsüne tutmuş, gözü kapalı dinliyor. Sonra kuşu yuvaya koydu, sana döndü.
+> Kuş iyi. Sen? Kapıdan beri bakıyorum. Tüyün kabarık. Gözün parlak. Az yiyorsun. Bizde böylesine bakılır. Otur sepete.
+- (Sepete otur.) Neyim var hekim hanım? | 4 | Konuşma. Hasta kuş konuşmaz. (Çeneni iki parmağıyla tuttu, sağa sola çevirdi. Sola bir daha.)
+- Ben iyiyim, bir şeyim yok. | 1 | Hepsi öyle der. Der gibi bakar. Sepet şurada.
+- Benden önce başka hastan yok mu? | -1 | Var. Lokma. Çok yemiş. (Yüzü ciddileşti.) İkinci sıradasın o hâlde. Bekle.
+~ Kulağını göğsüne dayadı. Saçında arpa kepeği var. Parmağıyla dizine vurarak sayıyor.
+> Çabuk vuruyor. Çok çabuk. Kuş kalbi böyledir, insanınki yavaş olur. (Durdu.) Şimdi daha çabuk. Ben dinledikçe artıyor. Kulağımı çekeyim mi? Merak ettim, onun için soruyorum.
+- Çekme. Sebebini bul önce. | 5 | Buldum galiba. (Kulağı yerinde.) Söylemem. Hastaya söylenmez. Hasta şımarır.
+- Seninki nasıl vuruyor? | 4 | Bilmem. Kendi kendini dinleyemiyor insan. (Bileğini uzattı, avucuna bıraktı.) Say. Yüksek sesle sayma.
+- Merdiven çıktım, ondandır. | -2 | Yirmi basamak. (Doğruldu.) Olabilir. Aşçı da çıkıyor, onunki de vurur. Dinlemedim.
+> Teşhis koydum. Bulaşıcı. Bende de var, sabahtan beri. İlacı üç şey: arpa, loşluk, yanında sıcak bir kuş. Arpa yemezsin. Hava kararıyor. (Bitirmedi, sepete baktı. Sepet iki kişilik değildi.)
+- (Kenara kay, yer aç.) | 5 | (Oturdu. Sepet çatırdadı.) Sığdık. Az konuşalım. İlaç işlesin.
+- Arpayı da ver, tam olsun. | 4 | (Avucuna döktü.) Yiyor! Arpa yiyor! (Gülmekten kepekler uçtu.) Hastalık ilerlemiş. Bu gece yanında durmam lazım.
+- İlaç acı mı? | 2 | Tatlı. Kötüsü o. Alışan bırakmıyormuş. Dabbas’ın karısı söyledi, onu da Dabbas’tan bilir.
+
+# dert | 45 | Uzun cümle | 
+~ {ad} damda, ayaklarını sarkıtmış. Üstünde ağır bir misafir elbisesi var, kolları kısa gelmiş gibi duruyor.
+> Teyzeler geldi. Dokuz tane. “Nasılsın” dediler. “İyiyim” dedim. Beklediler. Bitmişti. Biri ötekine “dilsiz mi” dedi. Fısıltıyla. Kulağım iyidir.
+- Teyzelere “iyiyim” yeter de artar. | 4 | Artmadı. Bir teyze “iyiyim”i yirmi cümlede söylüyor. İçinde dizi var, gelini var. Hayran oldum.
+- Biraz konuşsaydın sen de. | -2 | Konuştum. “Hurma var” dedim. (Omuzları düştü.) Doğruydu üstelik. Hurma vardı.
+- Kime göre dilsiz? Bana yetiyorsun. | 3 | Sana yetiyor. Çünkü boşluğu dolduruyorsun, yüzüme bakıp. Teyzeler yüzüme bakmadı. Kısa koluma baktı.
+> Kâğıt küçük. Yıllardır küçük kâğıda yazıyorum. Kafam da o kadar olmuş. Bir şey geliyor aklıma, uzun, güzel. Kesiyorum. Kuyruğunu kesiyorum, kanadını. Kalan şey “hurma var”.
+- Şimdi kesme. Kâğıt yok burada. | 5 | Kâğıt yok. (Etrafa baktı, sahiden yoktu.) Ne kadar uzun olabilir? Sınır koy. Sınırsız düşerim ben.
+- Az ve öz iyidir. | -1 | Herkes över onu. Uzun konuşanlar över. (Başparmağıyla tırnağını kazıdı.)
+- Dinliyorum. Akşama kadar vaktim var. | 4 | Akşam yakın. Yetiştiririm. (Derin nefes aldı, dalacakmış gibi.) Hazırım. Yok, bir nefes daha.
+> Teyzenin biri kolumu çekiştirdi ve ben ona kolun kısa olmadığını, kuşlar yenimi gagaladığı için kestiğimi, zaten sen de geçen sefer o yene bakıp güldüğün için onu değiştirmek istemediğimi söyleyecektim ve… (Nefesi bitti.) Kaçtı ağzımdan. Sonu.
+- Yeni gördüm, güldüm. Çok yakışmış. | 4 | (İki yenini birden arkasına sakladı.) Görmüş. Uzun cümle tehlikeli. İçinden her şey düşüyor.
+- Kırk kelime! Bir kuş taşımaz onu. | 4 | Saydın mı? Sen? (Kolunu koluna doladı.) Saymayı bana bırak. Sen dinle. İki tane daha geliyor, uzun.
+- Teyzelere yolla bunu. | 0 | Yollarım. Dokuz kuşla. Biri mutlaka en olmayacak yerini götürür.

@@ -1,0 +1,8 @@
+sonra 4
+> BUGÜN HİÇBİR DERDİM YOK, ONU BAĞIRIYORUM!
+> Babam evde, ama alışmış, küçük odada duramıyor, sedirde sallanıyor kendi kendine! Tuzu isterken çorap sallıyor! Annem de ona kepçe sallıyor, kepçe “kalk kendin al” demekmiş, bir günde öğrendi!
+> Pazara çıktım, balıkçı kadınlarla ses yarışı yaptık. “Taze mersin balığı” diye bağırıyorsun, kimin sesi karşı kıyıdan duyulursa. Ben balık demedim. Bir isim bağırdım. Karşı kıyıdan biri “kim o” dedi! KİM O DEDİ!
+> Kimin ismi olduğunu yazmam. Balıkçı kadınlar biliyor. Bütün pazar biliyor. Bir sen kaldın!
+- Ben buradan duydum, kendi adımı.|5|DUYDUN MU! Dört günlük yoldan! Kazandım o zaman, mersin balığı benim! Yüzüm de balık gibi oldu, kırmızısı!|f+
+- “Kim o” diyene ne cevap verdin?|4|“SANA NE” dedim! Sonra yavaşça, içimden, cevabı da söyledim. İçimden söylediğim ilk şey o olabilir!|c+
+- Pazarın ortasında bağırılır mı hiç?|0|Pazarda bağırılmaz da nerede bağırılır! Balıkçılara okudum bunu, sana kılçık yollayacaklar!|u+

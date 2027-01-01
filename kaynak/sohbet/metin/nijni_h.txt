@@ -1,0 +1,59 @@
+# sofra1 | 0 | Kule gibi başlık | sofra
+~ Hanımın başında inciden, tahtadan, telden bir başlık var, boyu iki karış. Boynunu hiç oynatmadan sana selam verdi.
+> Hoş geldiniz, eğilemiyorum, eğilirsem gider bu, geçen hafta gitti, turşunun içinden topladık incileri, papaz bir tanesini yuttu, istemeye utandık. Yana kayarsa öksürün, olur mu? Aramızda kalsın.
+- (Öksür.) Biraz sağa hanımım. | 4 | (Bir parmakla itti, çok ağırbaşlı bir yüzle.) Tanrı razı olsun. Şimdi? Şimdi öksürmeyin, bakmanız yetiyor, anladım ben.
+- Papaz inciyi geri verdi mi? | 3 | Bekliyoruz. (Dudakları titredi, başlık da titredi.) Güldürmeyin, ne olur güldürmeyin, inciler sayılı!
+- Çıkarsanız daha rahat edersiniz. | -1 | Çıkarayım, sofranın ortasında, saçım açık, sonra ikimizi de çuvala koysunlar. Siz yolcusunuz galiba, usul bilmeyen.
+~ Lord ayağa kalktı, kadeh kaldırdı. Herkes başını eğdi. Hanım gözlerini eğdi, kalanı dimdik.
+> Uzun konuşur, on kaşık soğutur. (Dudağını kıpırdatmadan fısıldıyor.) Ben bu arada misafir sayıyorum. En genci siz. Ondan sonrası kapıcı, o da altmış iki. Siz gülünce burası bir şenlendi, pencere mi açık diye baktım.
+- Pencere değil, karşımda oturan. | 4 | (Başlık öne doğru iki parmak kaydı.) Öksürün! Öksürün çabuk! …Tuttum. Bir daha öyle şey demeyin, inciler pahalı.
+- Kapıcı kırılmasın, onu da sayın. | 2 | Sayarım, sayarım, altmış iki ama sakalını tarıyor adam. Her pazar. Siz de tarayın, geride kalmayın.
+- Lord konuşurken susmak gerek. | -3 | (Susuverdi. Kadeh inene kadar bir incisi bile oynamadı.) Sustum işte. İyi susarım, evde çok çalışıyorum.
+
+# sofra2 | 20 | Fıçıdaki Timofey | sofra
+~ Sofraya mercimekli börek geldi. Lord kaşlarını çattı, “balık yiyecektik, Volga’dan gelen koca balık nerede” dedi.
+> (Çok hızlı.) Kaçtı! Balık. Kaçtı efendim. (Lord aşçıya dönünce size eğildi.) Çamaşır fıçısında. Adı Timofey. Bıyığı var, bana bakıyor, ben onu nasıl yiyeyim? Kaçtı deyin sorarsa, yemin ederim başka adam yok burada.
+- Gördüm lordum, kapıdan çıktı. | 4 | Ka… kapıdan! (Yüzünü peçeteye gömdü, omuzları sarsılıyor.) Bir de selam verdi deyin, hadi, oldu olacak.
+- Kuyruğu ıslaktı, tutamadık. | 4 | Bak nasıl biliyor! (Lord inandı mı bilinmez, böreğe başladı. O size en kalın dilimi yolladı.)
+- Ben karışmam, kocanıza söyleyin. | -3 | Peki. Söylerim. (Tabağına baktı.) Timofey’e de sizin selamınızı söylemem o zaman.
+> Akşamları yanına oturuyorum. Ben anlatıyorum, o ağzını açıp kapıyor. Yani bu evde beni en uzun dinleyen balık. Siz ikincisiniz ama siz arada göz kırpıyorsunuz, o kırpamıyor, göz kapağı yok zavallının.
+- Göz kırpmıyorum, siz öyle görüyorsunuz. | 3 | Ha, öyle mi? (Baktı, bekledi.) İşte! Kırptınız! Sağ göz! Timofey olsa tanıklık ederdi.
+- Neler anlatıyorsunuz ona? | 4 | Kim geldi, ne giydi. Dün sizi anlattım. Kaftanı, sesi, omzu… Fıçının suyunu iki kere değiştirdim, uzun sürmüş.
+- Balıkla konuşan hanım, olur şey değil. | -2 | Olmaz değil mi. Bunu da ona anlatayım, güler belki. Kabarcık çıkarıyor gülünce.
+~ Mutfaktan büyük bir şapırtı duyuldu. Lord başını kaldırdı. Hanım sana baktı, gözleri kocaman.
+> Çamaşır! (Çatalı düştü.) Çamaşır yıkanıyor efendim, akşam akşam, çok kirliydi. (Masanın altından ayakkabınıza vurdu.) Bir şey yapın, bir şey yapın!
+- (Şarkıya başla, yüksek sesle.) | 4 | (İki satır sonra o da girdi, yanlış satırdan.) Lord tempo tutuyor! Sesiniz çok kötüymüş, çok sevdim, sakın susmayın!
+- (Kadehini devir.) Ah, sakarlığım! | 3 | Aman! (Peçetelerle üstünüze atıldı, kolunuzu siliyor, kolunuz kuruydu.) Bu gece nehre bırakacağım onu, söz. Yahut yarın.
+- (Yutkun, tabağına bak.) | 0 | (Kendi kendine şapırdattı dudağını.) Benim efendim, çorba. Mercimekli böreğin çorbası. İnandı. Çok yalnızım bu işte.
+
+# gizli1 | 60 | Hıçkırık | gizli
+~ Pelerininin başlığı burnuna kadar inik geldi, çok esrarlı duruyordu. Sonra hıçkırdı. Bütün pelerin zıpladı.
+> Hık. Heyecandan. Yolda başladı. Köpekler havladı, hık, ben duvara yapıştım, bekçi “kim o” dedi, hık dedim, “geç” dedi. Demek parola oymuş. Gülmeyin! Hık. Romantik olacaktım, prova bile ettim!
+- Provayı görmek isterim. | 4 | Başlığı şöyle indirip “beklediniz mi” diyecektim, kısık. Bekle… hık… diniz mi. (Yüzünü örttü.) Olmadı, gördünüz.
+- Nefesinizi tutun, ona kadar sayayım. | 3 | (Yanaklarını şişirdi, gözleri gözünüzde.) …Yedi. Sekizi niye uzatıyorsunuz? Bilerek yapıyorsunuz! Hık. Bozuldu, baştan sayın.
+- Biraz ağır başlı olun, duyulur. | -3 | Evde bütün gün onu, hık, oluyorum. Peki. (Başlığını geri indirdi, altından bir hık daha geldi.)
+> Biliyor musunuz o evde ne varsa benden eski. Kaşığın sapı başkasının dişinden yamuk. Tarak kırık, başkasının saçından. Yatağın bir yanı çukur, benim yanım değil. Bir şeyi açıp ilk ben kullanayım, hık, istiyorum. Sabun bile yarımdı.
+- (Boynundaki atkıyı ver.) Yeni aldım. | 4 | (Burnunu gömdü.) Yeni değil bu! Siz kokuyor. …Vermem geri. Bunun eskisi güzelmiş.
+- Yarın size bir kalıp sabun getireyim. | 4 | Köşeli olsun! Köşesi hiç yuvarlanmamış! Kimseye elletmem, kapıya yazarım. (Sevinçten hık bile diyemedi.)
+- Ev eski olur, alışırsınız. | -1 | Alıştım zaten, çukura yuvarlanıp uyuyorum. Alıştım diye anlatıyordum. Hık.
+~ Bir süre ses çıkmadı. İkiniz de beklediniz. Hıçkırık gitmiş gibiydi, mum bile kıpırdamıyordu.
+> Geçti mi? Geçti galiba. Dadım, ya korkuturlar ya öperler derdi, ikisi de… (Kendi dediğini duydu. Kulağından boynuna kadar kızardı.) Dadım çok konuşurdu, boş verin dadımı.
+- Dadınızı severim. (Yanağından öp.) | 5 | (Donup kaldı. Eli yanağında.) …Hık. (Fısıltıyla.) Şimdikini ben yaptım. Yalandan. Belki bir daha gerekir diye.
+- Böö! | 3 | Ay! (Omzunuza bir şaplak.) Pislik! Bunu mu seçtiniz! (Sonra o omza yaslanıp gülmekten doğrulamadı.) Dadım size kızardı.
+- Bir bardak su da geçirirmiş. | 0 | Su. Evet. Su da geçirirmiş. (Başlığının ipini parmağına sardı.) Çok faydalı bir bilgi, sağ olun.
+
+# gizli2 | 72 | Baştan tanışalım | gizli
+~ Seni kapının dibinde durdurdu, kendi üç adım geri gitti, pelerinini düzeltti, bambaşka bir yere bakmaya başladı.
+> Beni tanımıyorsunuz. Hiç. Ben burada öylece duruyorum. Siz geçiyorsunuz. Çünkü bana kimse kur yapmadı, biliyor musunuz, bir sabah “yola çıkıyoruz” dediler, çeyiz arabasındaydım. Ben aradaki yeri istiyorum. Hadi, geçin!
+- (Geç, dön, bir daha geç.) | 4 | (Yandan baktı.) Görmüyorum sizi. İkinci geçişte biraz gördüm. Üçüncüde mendil düşüreceğim, hazır olun, almazsanız ölürüm.
+- Affedersiniz, pazar ne yanda? | 4 | Pazar mı? Bugün pazar yok ki. (Bir an unuttu oyunu.) Ha! Ha, şu yanda! Ben de oraya gidiyordum, ne tesadüf!
+- Bunlar geçti, siz evli hanımsınız. | -4 | Biliyorum. Arabayı ben anlattım size. (Mendilini koluna geri soktu.) Oyun bitti, buyurun oturun.
+~ Mendil yere düştü. Düşmedi aslında, attı. Epey uzağa attı, ikiniz de baktınız.
+> Biraz fazla fırlatmışım. (Alnına vurdu.) Neyse, bulundu. Şimdi adımı soracaksınız. Ama hemen değil, önce bir laf edersiniz, havadan, ben burun kıvırırım. Burun kıvırmayı da çalıştım, bakın. Nasıl?
+- Hava bozacak, burnunuzdan belli. | 3 | Burnumdan mı! (Kıvırmayı unuttu, güldü.) Laf atmayı da bilmiyormuşsunuz! İyi, ikimiz de acemiyiz, içim rahatladı.
+- Kıvırınca tavşana benziyor. Çok güzel. | 4 | Tavşan mı güzel, ben mi? Bunu ayrı ayrı söylemeniz lazım! Hangi tavşan? Durun, bir daha kıvırayım, iyi bakın.
+- Adınız neydi, çabuk geçelim. | 0 | Çabuk geçilmez! Geçileni gördüm ben, bir sabah sürdü! Baştan! Kapıya gidin, baştan!
+> {ad} benim adım. (Elini uzattı, parmakları soğuktu, birini geri çekti, tekrar uzattı.) Sizin? Bir şey hissettim şimdi, karnımda, kuş gibi. Oyun mu bu, hâlâ oyun muyuz, onu bana söyleyin, karıştırdım.
+- {ben}. Ben oyunu kapıda bırakmıştım. | 4 | (Elini çekmedi.) O zaman ben bir tek mendilde oynadım. (Nefes aldı.) Memnun oldum. Çok. Bu kelime az geldi.
+- Yarın aynı köşeden geçecek misiniz? | 4 | Annem izin verirse! (Gülerek döndü, etrafında bir tur, eteği mumu az kalsın söndürüyordu.) Geçerim. Mavi giyerim. Mendil iki tane.
+- Oyun tabii, geç oldu artık. | -2 | Tamam. Oyundu. (Mendili katladı, dört köşe.) Kuş da konar şimdi bir yere, rahat edersiniz.

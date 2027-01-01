@@ -1,0 +1,63 @@
+# gun | 0 | Tokmak sesi | 
+~ Dere kıyısında altı kadın çamaşır dövüyor. {ad} taşın üstünde, defteri dizinde, kalemi havada. Seni görünce kadınlar sustu.
+> Sustular. Senin yüzünden. Boş duran adama söylemezler, bakıyor sanırlar. (Yanındaki ıslak çarşafı gözüyle gösterdi.) Bir tokmak daha var orada.
+- (Kolunu sıva, tokmağı al.) | 4 | Yavaş vur. Yavaş. Öndeki kadının ardından gir, onunla birlikte değil. Oldu. Bak, omuzları gevşedi.
+- Bakmıyordum ki, sana bakıyordum. | 3 | Onu da gördüler. En baştaki kıkırdadı, ötekine söyledi. Şimdi onun türküsünü çıkarırlar, adını sorarlarsa verme.
+- Çamaşır erkek işi değil. | -2 | Türküsü de değil o zaman. Şu ağacın orası iyidir, oradan ses gitmez.
+> Dinle şimdi. Tak, tak-tak. Söz ikinci vuruşta giriyor. (Kalemin ucunu ağzına aldı, unuttu, dudağı mürekkep oldu.) Ne dedi? “Kaynanam göle…” Gerisi suya gitti.
+- “Kaynanam göle düştü, ördekler kaçıştı.” | 4 | (Yazdı, eli titriyordu gülmekten.) Ciddi mi söyledi bunu? Yan evde kaynanası var. Adını yazmayayım, yanına bir ördek çizerim.
+- Dudağın mürekkep oldu. | 3 | Çok mu? (Sildi, çenesine yaydı.) Babam sorarsa vişne yedim. Mevsimi değil ama babam vişne bilmez.
+- Sorsana kadına, tekrar söylesin. | 0 | Sorunca düzeltirler. Ayıbını atar, ağzını toplar, kilise şarkısı gibi verirler. Bir kere duyulur o. Kaçtı.
+~ Kollarına su yürüdü, çarşaf bitti. Kadınlar sen vururken bir kıta daha söyledi, sonunda hep birden güldüler.
+> Bu yeniydi. Seni söylediler. (Deftere eğildi, saçı sayfaya düştü.) “Tokmağı eğri tutar, ama kolu fena değil.” Buraya bir ad yazmam lazım. Kim için söylendiyse o yazılır.
+- Yaz: {ben}. | 4 | (Yazdı, üfledi. Bir daha baktı.) Defterde ilk erkek adı bu. Türkünün ortasında duruyorsun, ıslak ıslak.
+- Kolumu sen de fena bulmadın mı? | 4 | Ben derleyiciyim. Söyleneni yazarım. (Kalem durdu.) …Altını çizmişim. Neden çizdim onu?
+- Eğri tuttuğumu yazma ama. | 1 | Sözü değiştirmem. Eğriyse eğri. Ezgisi düz olsun diye söylemişlerdir belki, ona da bakarım.
+
+# nese | 12 | Kaz türküsü | 
+~ Müzik odası. {ad} klavsenin başında ağır, hüzünlü bir şey çalıyor. Duvardaki dedeler bile kederlenmiş.
+> Bunu bu akşam misafirlere çalacağım. Paris’ten gelmiş yeni bir hava. (Kapıya baktı, sesini indirdi.) Şimdi iki kat hızlısını dinle, ama ayağını vurma.
+- (Dinle.) Bu… bizim handa da çalınır! | 4 | Bir değirmenci kaz çalar. On iki kıta. Sonunda kaz değirmenciyi çalıyor. Yavaşlatınca keder oluyor.
+- Çok dokunaklı, yavaşı. | 1 | Kontes de öyle diyor. Geçen sefer mendil çıkardı. Kazın kaçtığı yerde ağladı, tam orada.
+- Babana saygısızlık değil mi bu? | -1 | Babam ayağıyla vurdu o havada. Hızlı vurdu. Kendi fark etmedi, ben sofraya bakıp dudağımı ısırdım.
+> Bir tehlike var, köpek. Fransızca söyleyince uluyor, kaz türküsünde susuyor, kuyruğunu sallıyor. Misafirler anlayacak diye korkuyorum. Akşam onu biri oyalamalı.
+- Köpeği ben tutarım. | 3 | Kucağında tut, ağırdır, ayağına oturur. Ayağın uyuşursa kıpırdama. Ben çalarken sana da bakarım, köpeğe bakar gibi.
+- Köpek hepsinden iyi kulaklı. | 3 | Değil mi? Ona iki kere yeni bir türkü çaldım, kötü yerinde esnedi. O yeri düzelttim. Haklıydı.
+- Köpeği dışarı bağla, olsun bitsin. | 0 | Bağladım bir kere. Pencerenin altında bekledi, alkışta havladı. Alkışı da en uzun o tuttu.
+~ Hızlıyı yeniden aldı. Bu sefer sen de dizine vuruyordun, o fark etti, çalmayı kesmedi.
+> Söz başlarken bir nefes alırsın, orada herkes acele eder. Sen etmedin. (Notadan başını kaldırdı, eli yanlış tuşa indi.) Bak. Ne yaptırdın. Paris’te böyle ses yok.
+- O yanlış ses güzeldi, bir daha bas. | 5 | (Bastı. Kulağını eğdi. Yine bastı.) Kalsın o. Akşam orada bana bakma ama, basmam gerekeceği yerde ikisini birden basarım.
+- Yanlış çalınca kızarıyorsun. | 4 | Kulak sıcağıdır. Dikkat edince olur. (Yanındaki sandalyenin üstünden notaları aldı, yere koydu.) Otur, sayfa çevir.
+- Akşama kadar çalış sen, ben gideyim. | -1 | Git. Köpek kapıya kadar geçirir. Beni geçirmez, sen gelince senin yanında duruyor zaten.
+
+# flort | 28 | Aksak | f b
+~ Kilerin eşiğindesiniz, yukarıda konuklar var. {ad} defteri açtı, boş bir sayfayı avucuyla düzledi.
+> Senin sayfan bu. Üstünde adın var, altı bomboş. Bana bir şey söyle. Ezgi olsun yeter, sözü sonra arar buluruz. Annenden, handan, attan inerken ağzına gelenden.
+- (Alçak sesle bir şey mırıldan.) | 4 | (Kalemi bıraktı. Bitince de almadı.) Sonunu yukarıda bıraktın. İnmedin. Şimdi bütün gece ben ineceğim onu, yatakta, basamak basamak.
+- Sesim kötüdür, uyarıyorum. | 2 | Kötü sesi severim, düzelteni sevmem. Şu kadar yaklaş, yukarı duyarsa keman sanmasın.
+- Türkü bilmem, sana bir fıkra anlatsam? | 0 | Onu yukarıda anlat. Orada gülünecek yeri bekliyorlar. Ben burada başka şey bekliyordum.
+> Yazarken vuruşu şaşırıyorum. Elini ver. (Parmaklarını bileğine koydu, dudağı kımıldıyor, sayıyor.) İki, üç, iki… Aksıyor bu. Türkü mü böyle, sen mi?
+- Demin düzdü, sen tutunca aksadı. | 5 | (Saymayı bırakmadı ama rakamlar karıştı.) Dört, iki, yedi… Yedi değil o. Baştan alıyorum. Baştan almak derlemede olur.
+- Seninkine bakalım, karşılaştıralım. | 4 | (Bileğini uzattı, sonra ensesini gösterdi.) Burada daha iyi duyulur diyor hekim. Üşüme değil o, elin soğuk. Kalsın.
+- Hızlı yürüdüm, ondandır. | -1 | Ondandır. (Kenara küçük bir not düştü.) “Söyleyen yorgundu.” Böyle notlar düşerim, işe yarar bazen.
+~ Yukarıda dans başladı. Tavandan toz döküldü, ikinizin de saçına.
+> Oradaki müzik üçlü. Seninki değil. (Başını göğsüne yasladı, kulağını iyice bastırdı, gözü açık.) Sus. İkisi bir arada nasıl gidiyor, onu dinliyorum. Yalnız onu.
+- (Kıpırdama, elini saçına koy.) | 4 | Orayı değiştirdin şimdi. Hızlandı. (Eliyle göğsünde vuruşu izledi, parmak ucuyla.) Bu yazılmaz. Yazmayı deneyeceğim yine de.
+- Ne duyuyorsun? | 4 | Bir at. Yokuş çıkıyor. (Biraz durdu.) Geldi kapıya, inmiyor. İnsene, diyorum içimden, karşımda sensin. Çok tuhaf bir iş benimki.
+- Yukarıdan seni ararlar şimdi. | 1 | Üç hava sonra ararlar. Bu birinci. (Yerinden kalkmadı.) İkincisi uzundur, kontesin sevdiği. Kaz var içinde.
+
+# dert | 45 | Kaçan ezgi | 
+~ {ad} mutfak masasında, defterin bir sayfasını parmağıyla örtmüş. Mırıldanıyor, duruyor, baştan alıyor.
+> Söz burada. Dört kıta, hepsi yazılı. Ezgisi gitmiş. Geçen kış bir ninniydi bu, ambarcının karısı söyledi, ağzımda taşıdım eve kadar. Yolda biri çan çaldı.
+- Kadına git, yeniden söylesin. | 1 | Gittim. Çocuk büyümüş, söylemiyor artık. “Neydi o” dedi bana. Bana sordu. Ben de ona baktım.
+- Sözden çıkarırız belki, oku bana. | 4 | “Kapa gözünü, tilki uyudu.” Düz okununca bir şey değil, bak. Tilki uyumuş. Ezgiyle okurken içim uyuşurdu.
+- Söz duruyor ya, o da bir şey. | -1 | Durur. Kurutulmuş balık da durur. Dereye koysan yüzmez.
+> Notasını öğretmediler bana ezginin. Klavsende olanı bilirim, bizimkiler tuşların arasına düşüyor. Defterde yetmiş üç türkü var, on dokuzu dilsiz. Bunu Barbora’ya bile söyleyemedim. Bilse defteri elimden alır.
+- On dokuzunu da bana oku, birini tanırım belki. | 5 | (Defteri aranıza koydu.) Bir tanesinde iki sayfa birbirine yapışık, orayı atla. …Atlama. Sana bakarken yazmıştım, o dilsiz değil.
+- Ezgiyi kendi işaretinle yaz, tepe, çukur. | 4 | Tepe, çukur. (Kenara bir çizgi çekti, inişli çıkışlı.) Yol gibi oldu. Şurada at tökezler. Evet, orada tökezlerdi ezgi!
+- Kontesin müzikçisine sor, o yazar. | 0 | Yazar. Dantel yaka takar ona. Ninni şapkayla gezer sonra. Görsem selam vermem.
+~ Kapı esintiden bir vurdu, bir durdu, bir daha vurdu. {ad} başını kaldırdı, elini senin koluna koydu, sıktı.
+> Beşiğin sesi böyleydi. Ayağıyla sallıyordu kadın. (Mırıldandı, ilk satır, ikinci satırın yarısı, sesi çatladı.) Kapıyı bırakma. Sen salla, aynı böyle, yavaş.
+- (Kapıyı ayağınla yavaş yavaş salla.) | 4 | “Tilki uyudu…” (Sonuna kadar gitti, bitince yine baştan aldı, bu sefer sana söyledi, deftere değil.) Uyuma. Çiziyorum.
+- (Mırıltıya alttan gir.) | 4 | (Gözü büyüdü ama kesmedi, elini kolundan çekmedi.) İki sesliymiş bu. Kadın tek başınaydı, öteki sesi yokmuş. Sendeymiş.
+- Unutmadan hemen yaz! | 1 | Sus, sus, sus. (Kaçtı mı diye bekledi, kaçmamıştı.) Korkuttun onu. Kapıya dön, eski hızında.

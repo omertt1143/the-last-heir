@@ -1,0 +1,63 @@
+# gun | 0 | İpliğin ucu | 
+~ Leğende sıcak su, suda kırk koza. {ad} elinde bir süpürge otu, kozaları usul usul dövüyor.
+> Alçak sesle selam verin, suyu üfürmeyin. İpliğin ucunu arıyorum. Her kozada bir uç var, yalnız bir tane. Kırk koza, kırk uç. Buldum mu bütün koza tek iplik çözülür. Bin adım.
+- (Fısılda.) Çıkrığı ben çevireyim mi? | 4 | Çevirin. Yavaş. Her turda bir sayın. Hızlanırsanız kopar, kopunca ben susarım, siz de neden sustuğumu düşünürsünüz.
+- Bin adım mı? Bir kozadan? | 3 | Yürüdüm, saydım. Bahçe kapısından cami köşesine, geri, bir daha. Komşular beni bir şey kaybetti sandı.
+- Bu kadar uğraşa değiyor mu? | -1 | Kuşağınıza bakın. İpek. (Ucu yine suda aradı.) Yirmi yedi koza eder o. Birisi uğraşmış.
+> Üç yüz on, üç yüz on bir… Bakmayın bana öyle, siz çeviriyorsunuz, iplik gözünüzün gittiği yere gidiyor. Çıkrık sola yattı. Üç yüz… kaçtı şimdi?
+- Üç yüz on iki. Ben sayıyordum. | 4 | (Başını kaldırdı.) Saymayı bırakmayan bir adam. Bu mahallede yok. Üç yüz on üç deyin. Sesiniz iyi sayıyor.
+- Baktığım yere gitsin, itirazım yok. | 4 | İplik ellerime dolandı bile. (Gösterdi, iki bileği ipek içinde.) Üç sıra. Sizin yüzünüzden. Çözmeyin, önce sayayım.
+- Üç yüz olsun, fark etmez. | -1 | On iki tur fark eder. On iki turda bir çocuk mendili çıkar. Baştan sayacağım, içimden.
+~ Son kozanın ucu kendiliğinden parmağına yapıştı. Öteki ucu senin çevirdiğin çıkrıkta.
+> Bakın şimdi. Bir ucu bende, bir ucu sizde. Gözle görünmüyor neredeyse. (Hafifçe çekti.) Duydunuz mu? Bir daha. Çok ince ama sağlamdır, bir testiyi kaldırır.
+- (Sen de hafifçe çek.) | 4 | (Parmağı kıpırdadı.) Geldi. İki kere çektiniz. Ben bir kere çekmiştim. Fazladan olanın ne demek olduğunu akşama kadar hesaplarım.
+- Şimdi koparsa kim suçlu? | 2 | Su. Hep suya deriz. Yirmi yıldır böyle, su hiç itiraz etmedi.
+- Bitti mi, elimi çekeyim? | 0 | Çekebilirsiniz. Yavaş yalnız. (İpliğin ucunu boşta görünce kendi parmağına iki kere doladı.) Bitti. Kırk.
+
+# nese | 12 | Kara dut | 
+~ Duvarın üstünden bir terlik düştü. Yukarı baktın: {ad} komşunun dut ağacında, ağzı mosmor.
+> Şşş. Aşağıda durun. Hacı Cemşid’in ağacı. Bir ayda üç kere istedim, üçünde de “olmadı daha” dedi. Olmuş. Otuz sekiz tanesinden biliyorum. Terliğimi verin, bir de eteğinizi açın.
+- (Kaftanının eteğini aç.) Atın. | 4 | Otuz dokuz, kırk… Kırk ikisi başınıza geldi, özür dilerim. Yakışıyor. Çıkmaz o, saklanın birkaç gün.
+- Böyle ağır başlı bir hanım, ağaçta… | 3 | On bir ay ağır başlıyım. Yavaş yürürüm, yavaş konuşurum. Dut on iki gün. İzin verin de on iki gün deli olayım.
+- İnin, ayıp olur, ben ona para vereyim. | 0 | Para mı? Parayla alınan dutun tadı başka. Biri çalınmış, biri manav. Üçünü yeyin, anlarsınız.
+> Eyvah, kapı. (Fısıltı bile değil artık, yalnız dudakları oynuyor.) Uyanmış. Bastonu tık, tık, tık. Yedi tıkta ağacın altına gelir. Ben beşinci dalda kaldım. İnerken terlik yok. Siz varsınız.
+- (Kollarını aç.) Beşte atlayın. | 5 | (Dörtte atladı. Kucağında, duvarın dibinde, nefesinizi tuttunuz.) Dört dedim, içimden. Beşi bekleyemedim. Bastonu duyuyor musunuz? Ben kendi kalbimi duyuyorum.
+- (Kapıya git, Hacı’yı oyala.) | 4 | (Hacı havadan sudan anlattı, sen başını salladın, arkada bir gölge duvardan indi.) Altmış iki tane! Siz iyi bir hırsız ortağısınız.
+- Merdiven getireyim. | -1 | Merdiven bir uçtan bir uca kırk adım. O yedi tık. (Kendi atladı, dizini sıyırdı.) Hesap tutmadı, zararı yok.
+~ Evin arkasında, taşın üstünde oturdunuz. Aranızda altmış dut, ikinizin de parmakları mor.
+> Hacı akşam bana gelir, “dutlarımı kargalar yedi” der. Ben “ya” derim. Her yıl. Ağzımı mendille kapatırım. (Mendili gösterdi, mordan başka rengi kalmamış.) Yedi yıllık mendil bu. Sizin ağzınız da belli oluyor.
+- Çoktan biliyordur, dutu size bırakıyordur. | 4 | (Durdu, elindeki dut yarıda kaldı.) Alt dalları budamıyor hiç. Yedi yıldır. Basamak gibi… Ah, Hacı Cemşid. Yarın ona şerbet yapayım.
+- Mendiliniz bana da lazım. | 4 | (Köşesini aradı, temiz yer yok, yine de sildi, ağır ağır, dudağının kenarından.) Çıkmadı. Sekizinci yıl siz oldunuz mendile.
+- Çalmak alışkanlık yapar, dikkat edin. | -2 | On iki gün yapar. (Kalan dutları saydı, yarısını önüne itti.) Otuz sizin. Tartışmayalım, eşit.
+
+# flort | 28 | Kuşak ölçüsü | f b
+~ {ad} elinde bir ipek iplikle önünde duruyor. İplikte küçük düğümler var, her karışta bir.
+> Bir kuşak dokunacak. On iki tezgâhtan biri boş kaldı. Ölçü lazım. Kimin için olduğunu yazmadım deftere, “uzun boylu” yazdım. Kollarınızı kaldırın. Konuşmayın, sayarken konuşulmaz.
+- (Kollarını kaldır.) | 4 | (İpliği arkandan geçirdi, uçları önde buluşturdu, bu iş için sana iyice sokulması gerekti.) Üç karış. Dört. Siz nefes almayın. Ben de almıyorum.
+- Kuşak belden ölçülmez mi? Göğsümdesiniz. | 4 | (İplik göğsünde durdu.) …Bel. Evet. Yukarıdan başladım. İnsan nereden başlarsa. Aşağı inerim, sayıyla.
+- Eski kuşağımı verin, ondan ölçün. | -1 | O olur tabii. (İpliği topladı, düğüm düğüm.) Bırakın sandığın üstüne. Yarın alırsınız. Eskisini.
+> Durun. Burada bir ses var. (Kulağını göğsüne yaklaştırdı, yetmedi, yasladı.) Seksen. Hayır. Doksan… Hızlı bu. Böcekler olsa uyanırdı. Neden hızlı?
+- Kulağınızın yeri yüzünden. | 5 | (Çekmedi.) Demek ben yaptım. Bir. İki. Yavaşlatayım derken yüze çıktı. Bırakın sayayım, bitince söylerim.
+- Merdivenden koştum. | 2 | Merdiven yok burada. (Gülüşünü göğsünde duydun.) Yalan söylerken üç kere atladı. İyi haber veriyor, sizden iyi.
+- Hasta mıyım dersiniz? | 1 | Avucunuzu verin. Ilık. Hasta değil. Bende de aynısı var iki gündür, aynı şerbeti içelim.
+~ Başını kaldırdığında iplik ikinizin arasında, düğümleri karışmış. Kaç karış olduğu belirsiz.
+> Unuttum. (Kendi inanamıyor.) Ben sayı unutmam. Altmış bin saydım, unutmadım. Beş miydi, altı mı? Şimdi ya baştan ölçeceğiz ya da kuşak uzun olacak. Çok uzun. İki kişilik.
+- Baştan ölçelim. Acelemiz yok. | 4 | Yok. (İpliği yine arkandan geçirdi, bu sefer hiç saymadan.) Bir… (Orada kaldı. İki demedi.)
+- İki kişilik olsun, dolanırız. | 4 | On iki kadın dokuyacak onu. On ikisi de soracak. (Kıpkırmızı, fısıltıyla.) “Uzun boylu, biraz da geniş” yazarım.
+- Altı olsun, fazlası kesilir. | 0 | Kesilir. Makas da var. (Altı diye yazdı, sayının üstünden üç kere geçti.) İpek kesilince ucu tel tel olur, bilin.
+
+# dert | 45 | Çıtırtı | 
+~ {ad} kapıyı açtı, gözlerinin altı mor. Elinde bir demet kuru yaprak var, kulağının dibinde hışırdatıyor.
+> Girin. Deli değilim. Uyuyamıyorum. Böcekler yaprak yerken ev çıtır çıtır eder, ben o sesle uyurum. Böcek olmayan aylarda ev susuyor. Kuru yaprak denedim. Kendin hışırdatınca uyunmuyor, kolun yoruluyor.
+- (Yaprakları elinden al, hışırdat.) | 4 | (Göz kapakları indi.) Biraz daha ince. Uçtan yiyorlar, ortadan değil. …Evet. Öyle. Siz hiç dut yediniz mi böyle?
+- Yağmurun sesi olmuyor mu? | 2 | Yağmur dışarıda. Bana içeriden bir ses lazım. Reşt’te insan yağmuru duymaz zaten, durunca duyar.
+- Ihlamur için, yatın, geçer. | 0 | Dokuz bardak içtim. Geçmedi, gece dokuz kere kalktım. Onu da saydım.
+> Komşular sırayla geldi. Biri horladı, uyandım. Biri ağladı, onu ben uyuttum. Kediyi aldılar getirdiler, kedi uyudu. Ben tavanda kırk iki tahta saydım. Kırk birincisi çatlak. Kocam çakacaktı onu. Kaldı.
+- Çekiç var mı? Hemen çakarım. | 4 | Bu saatte mi? Mahalle… (Tahtaya baktı, sana baktı.) Yok. Yarın. Gündüz gelin çakın. Bu gece bir kere daha bakayım çatlağa.
+- Onu özlüyorsunuz. | 3 | Bazı şeyini. Ayağı buz gibiydi, onu özlemem. Evde birinin suyu döküp “bir şey yok” demesini özledim. Öyle sesleri.
+- Yeni bir eve taşının. | -2 | Dut ağacı burada. Tezgâhlar burada. (Yaprakları masaya dizdi, on iki, on üç.) Tavan her evde var.
+~ Pencere kenarında oturdunuz. Yaprak bitti. Sen bir şey anlatmaya başladın, o başını duvara dayadı.
+> Susmayın. Ne anlatıyordunuz, atın nalı mı? Anlatın. Dinlemiyorum, onu söyleyeyim. Yalnız ses. Alçak, düz, arada durup nefes alan. (Gözü kapandı, açtı.) Sizde varmış. Çıtırtı gibi.
+- (Nalı baştan anlat, çok yavaş.) | 4 | Birinci çivi… (İkinci çivide başı omzuna düştü. Üçüncüde uyudu. Kedi sana kötü kötü baktı.)
+- Dinlemiyorsanız sizi anlatayım. | 5 | Uyurum şimdi, söyledikleriniz ziyan olur. (Gülümsedi, gözü kapalı.) Anlatın yine de. Birazını duyarım. Hangisini duyduğumu söylemem.
+- Ben de yoruldum, kalkayım. | -1 | Kalkın. (Kapıya kadar geldi.) Çizmeniz taşlıkta yirmi iki adım ses çıkarıyor. Yavaş yürüyün, sayayım.

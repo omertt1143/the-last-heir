@@ -1,0 +1,63 @@
+# sofra1 | 0 | Bağlı eller | sofra
+~ Hanımın yün çilesini lord tutuyormuş, ama eline kaz budu geçmiş. Hanım odaya baktı, boşta kalan iki el arıyor.
+> Siz! Kollarınızı uzatın, avuçlar birbirine baksın, biraz açık. (Gri yünü bileklerinize geçirdi.) Tamam, tutuldunuz. Yumak bitene kadar bu evden çıkamazsınız.
+- Şikâyetim yok, uzun yün müdür? | 4 | İki koyunluk. (Bir tel daha geçirdi.) Üçüncü koyun ahırda, onu da kırktırabilirim, bakarız.
+- Yemeğim soğuyacak hanımım. | 1 | Haklısınız, yünün de haklı tarafı var. (Bir lokma kaz ağzınıza tıkıştırdı.) Oldu işte, ikiniz de memnun.
+- Bu işi hizmetçi yapsa olmaz mı? | -2 | Olur. Hizmetçi de yemek yemesin, tamam. (Çileyi bileğinizden sıyırıp sandalyeye geçirdi.) Sandalye itiraz etmez.
+~ Yumak onun elinde dönüyor, yün senin bileklerinden akıyor. Sola çekince sola, sağa çekince sağa eğiliyorsun.
+> Çok güzel uyuyorsunuz ipe. Kocam hep ters yana gider, sonra yün düğüm, biz de düğüm. Siz nereye çeksem geliyorsunuz. Nereden öğrendiniz bunu?
+- İpin ucunda kimin olduğuna bağlı. | 4 | (Yumağı düşürdü, sofranın altına yuvarlandı.) Kedi! (Evde kedi yok, lord bile başını kaldırdı.)
+- At kullanan dizginden anlar. | 2 | Demek dizgin bende. (Hafifçe sola çekti. Gittiniz.) Atlara haksızlık etmeyelim, onlar bu kadar çabuk gelmez.
+- Kolum uyuştu, bitse artık. | -1 | Bitti sayılır. (Hızlandı, son tel bileğinizi yakarak geçti.) Buyurun, hürsünüz, budunuz da soğudu.
+> Son arşın. Bileğinizde kırmızı bir iz kalmış, yün sıkmış. (Masanın üstünden başparmağıyla bir kere sildi.) Bu yünden ne öreyim? İki türlü karar veremiyorum, atkı da haklı, eldiven de.
+- Atkı. Boynuma dolanır hiç değilse. | 4 | Atkı. (Boynunuza baktı, ölçü alır gibi, ölçü alması biraz sürdü.) Dört karış. Dört buçuk.
+- Lordumun gönlünden ne geçerse. | 0 | Lordumun gönlünden bir kaz daha geçiyor. Peki, ona tozluk öreyim. Doğrusu odur.
+- Eldiven. İlk iz bilekte kaldı çünkü. | 3 | Bileği uzun tutarım o zaman. (Yumağı kuşağına soktu, iğne batırdı üstüne.) İzi örter, kimse sormaz.
+
+# sofra2 | 20 | İki yanlı satranç | sofra
+~ Ocak başında bir satranç tahtası. Hanım bir beyazı oynadı, kalktı, karşı sandalyeye geçti, siyahı oynadı.
+> Rahatsız etmiyorsunuz, buyurun. Kendimle oynuyorum. Kolay değil. Karşımdaki ne düşündüğümü hep biliyor! Üç kıştır berabereyiz. Dün beyaza “aferin” dedim, siyah alındı.
+- Bir yanını ben alayım. | 4 | Hangisini? (İki sandalyeye de baktı, ikisine de kıyamadı.) Siz nereye oturursanız ben karşısı olurum. Yeni bir şey bu.
+- Siyaha üzüldüm, ona oynarım. | 3 | O da size ısındı, bakın piyonu öne çıktı. (Piyonu kendi iten kendisiydi.)
+- Lordumla oynasanız ya. | 0 | Oynadık. Şahını cebine koydu, “şahı kaçırmak kuraldır” dedi. Belki de haklı, hâlâ düşünüyorum.
+> Hamle sizde. Acele etmeyin. (Çenesini avucuna dayadı.) Düşünürken alt dudağınızı ısırıyorsunuz. Söylemesem kazanırdım, çünkü kale oynayacağınız zaman ısırıyorsunuz.
+- Şimdi de fil oynuyorum o zaman. | 2 | Isırdınız! Kale! (Kale oynadınız.) Size haksızlık ediyorum, tahtaya bakmıyorum ki ben.
+- Siz de atı tutunca gülümsüyorsunuz. | 4 | Gülümsemiyorum. (At elinde, gülümsüyordu.) Bu at değil sebebi. Siz tahtanıza bakın.
+- Yüzüme değil oyuna bakın. | -2 | Peki. (Baktı. Üç hamlede kalenizi, filinizi, atınızı topladı, sıraya dizdi.) Oyuna bakınca böyle oluyor.
+~ Lord gerinerek yanınıza geldi, tahtaya eğildi. “Kim kazanıyor?” diye sordu.
+> Karışık efendim. Misafirimin şahı benim tarafa geçmiş. Almam gerekir. Almayınca oyun bozulur. Bir türlü elim gitmiyor.
+- Şahım orada rahat, dokunmayın. | 4 | Rahatmış. (Vezirini kaldırdı, şahınızın yanına bıraktı, kural bu değildi.) Berabere efendim. Lord başını salladı.
+- Alın, oyun oyundur. | 2 | (Şahı aldı, tahtaya koymadı, avucunda tuttu.) Peki. Bunu yarın geri isteyin. İstemezseniz bende kalır.
+- Teslim oluyorum, siz kazandınız. | -1 | Ben mi? Kazanınca ne yapılır? Üç kıştır olmadı bu. (Taşları kutuya dizdi, ikisini de aynı göze.)
+
+# gizli1 | 60 | Kavga dersi | gizli
+~ Pelerinini çıkarmadan karşına dikildi, ellerini beline koydu. Elleri belinde durmadı, kaydı.
+> Bana kavga etmeyi öğreteceksiniz! Ciddiyim. Aşçıyla kilerci bağrışıyor, araya giriyorum, bakıyorum ikisi de haklı. Çorbayı ikisine de ben pişirdim sonunda. Ben kimseye kızamıyorum.
+- Peki, bana kızın. Çizmenizi ezdim. | 4 | Olur mu, karanlık, siz de… (Dudağını ısırdı.) Bakın, yine! Sizi savundum! Baştan ezin, daha sert ezin.
+- Haklıyı görmek kötü huy değil. | 2 | İkisini görmek kötü. Siz bile iki türlü baktınız şimdi. Aramızda bir kötü lazım, siz olun.
+- Kavga hanıma yakışmaz. | -3 | Bakın buna kızabilirdim. Ama anneniz öyle öğretmiştir diye düşündüm. Of. Olmuyor işte.
+> Bağırayım. (Nefes aldı.) Siz! Üç gün önce geleceğinizi söylediniz, gelmediniz! Pencerenin sağındaki mumu da solundakini de yaktım! …Yol kötüydü belki. Atınız belki… Hayır! At da suçlu! Nasıl?
+- Çok iyi. Devam edin, hak ettim. | 4 | Ettiniz! İki mum bitti! İkisi de iyi mumdu! (Yanağı al al oldu, elini üstüne bastırdı.) Ay, sıcakmış bu.
+- Kızınca gözünüz başka parlıyor. | 4 | Lafı değiştirmeyin, kızıyorum! …Nasıl parlıyor? Hayır, kızmam bitsin, sonra söylersiniz. Bitti. Söyleyin.
+- Yol gerçekten kötüydü. | 0 | Biliyorum! Biliyordum zaten! Kızgınlığım elimden gitti şimdi, tam da ısınmıştım. Çamur mu, kar mı?
+~ Yumruğunu göğsüne koydu, vuracaktı güya. Yumruk orada açıldı, avuç oldu.
+> Kendim için bir şey isteyeceğim zaman da böyle oluyorum. “Ama onun da hakkı var” diyorum, istemem gidiyor. Bu gece bir taraf tutacağım. Kendi tarafımı. Ne denir şimdi?
+- “İstiyorum” deyin, gerisi gelir. | 5 | İstiyorum. (Kulağına yabancı geldi, bir daha dedi, alçaktan.) Gitmenizi değil. Onun tersini. Oldu mu taraf?
+- Ben de sizin tarafınızdayım. | 4 | İki kişi bir tarafta! Karşısı boş kaldı! (Karşı köşeye baktı, güldü.) Bıraksınlar, biraz da boş dursun.
+- Onu siz bulacaksınız, ben karışmam. | -1 | Haklısınız. …Hayır, değilsiniz! (Göğsünüze bir tane vurdu, hafif.) Aa. Oldu! Az önce oldu!
+
+# gizli2 | 72 | İki elli eldiven | gizli
+~ Pelerininin içinden koca, gri, kundak gibi bir örgü çıkardı. Arkasında tutuyor, vermiyor.
+> Eldiven ördüm size. Yalnız ölçüde bir yanlışlık olmuş. Büyük oldu biraz. Bir el girince öteki yan boş kalıyor. Söktüm mü? Sökmedim. Yazık ettim yüne.
+- (Elini sok, ötekini ona uzat.) | 5 | (Elini yanınıza soktu, içeride bir süre yer arandı.) Tam oldu! Demek yanlışlık bende değil, tek ellerdeymiş.
+- Bu yanlış uzun uğraş istemiş. | 4 | On bir gece. Başparmağı iki kere ördüm. (Eldiveni burnunuza dayadı.) Bakmayın öyle, yanlışlık dedim ya!
+- Ayı için mi ördünüz bunu? | 1 | Ayı da üşür! (Biraz bozuldu, örgüyü çekiştirdi.) Ayıya da örerim. Sizden sonra. Belki sizden önce.
+~ Bir cebinden bir elma, öteki cebinden bir armut çıkardı. İkisini de avucunda tarttı, sana uzattı.
+> Seçemedim, ikisini de getirdim. Hep böyle geliyorum bir yere, çift, taşıya taşıya. Evden iki şalla çıktım. Yolda üç kere döndüm, sağdan mı soldan mı. Siz çabucak seçin, hayret edeyim.
+- Armut. Şimdi siz: ay mı, mum mu? | 4 | Ay! …Aa! Düşünmedim bile! Bir daha sorun! Mum da güzeldi ama. Hayır, ay! Ay dedim, bitti!
+- İkisini de yarım yarım yiyelim. | 2 | Yarım elma, yarım armut… Siz de benden oldunuz. (Isırdı, sonra yer değiştirip ötekini ısırdı.)
+- Siz karar verin, benim için fark etmez. | -3 | Etmez mi? (Elmayı bir cebine, armudu ötekine koydu.) Ben de on bir gece şu fark için uğraştım.
+> Eldivenin içi ısındı. (Parmaklarınızı saydı içeride, tek tek, yanlış saydı, baştan başladı.) Giderken bunu kim alacak? Sizde kalsa boş kalır, bende kalsa boş kalır. Yine ikisi de haklı.
+- Kimse gitmez, sorun kalmaz. | 4 | Kalmaz. (Başını omzunuza koydu, sonra öteki omzunuzu denedi, ilkine döndü.) Bu. Seçtim. Gördünüz mü?
+- Sizde kalsın, boş yerini bana ayırın. | 4 | Ayrılmış o yer. Kimse sokamaz elini, yakası dar. (Bileğini sıktı biraz.) Kocaman ama yakası dar bir eldiven.
+- İkiye keselim, hakça olsun. | 0 | Kesmek mi! Sökülür o! (Eldiveni göğsüne bastırdı, eliniz de içindeydi, siz de gittiniz.) Bunda hakça falan yok.

@@ -906,7 +906,7 @@ function kur(){
       o.x=o.x0+(e-.5)*3.4;o.ic.scale.x=ileri?1:-1;o.ic.texture=kareSec(gorT[o.tip],yur,o.ph);}
     if(o.K&&efekt){o.K.bay.skew.y=Math.sin(zaman*5+o.ph)*.16;o.K.ates.alpha=.55+.4*Math.sin(zaman*9+o.ph);}
     o.spr.position.set(o.x,o.y);o.un.y=o.uy+(efekt?Math.sin(zaman*3.4+o.ph)*1.8:0);});}
-  try{if(window.__tvIMG&&__tvIMG.b){var RK_='kart/harita/';Promise.all([resimYukle(__tvIMG.b),resimYukle('kart/kusatma/sv_halk.webp'),resimYukle(RK_+'kamp.webp'),resimYukle(RK_+'kamp_yikik.webp'),resimYukle(RK_+'kale.webp'),resimYukle(RK_+'bayrak.webp')].concat(['atli_k','atli','kervan','sehir_i','sehir_o','sehir_v','sehir_k','sehir_kk'].map(function(a){return resimYukle(RK_+a+'.webp');}))).then(function(L){resimKur(L[0],L[1],{kamp:L[2],yikik:L[3],kale:L[4],bayrak:L[5],atli_k:L[6],atli:L[7],kervan:L[8],s_i:L[9],s_o:L[10],s_v:L[11],s_k:L[12],s_kk:L[13]});}).catch(function(e){if(window.console)console.error('harita resimleri',e);});}}catch(e){}
+  try{if(window.__tvIMG&&__tvIMG.b){var RK_='kart/harita/';Promise.all([resimYukle(__tvIMG.b),resimYukle('kart/kusatma/sv_halk.webp'),resimYukle(RK_+'kamp.webp'),resimYukle(RK_+'kamp_yikik.webp'),resimYukle(RK_+'kale.webp'),resimYukle(RK_+'bayrak.webp')].concat(['atli_k','atli','kervan','sehir_i','sehir_o','sehir_v','sehir_k','sehir_kk'].map(function(a){return resimYukle(RK_+a+'.webp');}))).then(function(L){if(!app.stage)return;/* resimler inene kadar harita yeniden kurulduysa */resimKur(L[0],L[1],{kamp:L[2],yikik:L[3],kale:L[4],bayrak:L[5],atli_k:L[6],atli:L[7],kervan:L[8],s_i:L[9],s_o:L[10],s_v:L[11],s_k:L[12],s_kk:L[13]});}).catch(function(e){if(window.console)console.error('harita resimleri',e);});}}catch(e){}
   var API={ur:function(){return UR&&UR.durum();},app:app,cam:cam,oyuncu:oyuncu,sehirler:sehirler,birimler:birimler,yerS:yerS,kamplar:kamplar,gorF:gorF,yikF:yikF,atli:function(){return atliT&&atT===atliT.k?'k':'e';},resim:function(){return !!resT;},boyut:boyut,senk:senk,ilkKonum:ilkKonum,zoomDugme:zoomDugme,orta:orta,goster:goster,
     baslat:function(){app.start();},durdur:function(){app.stop();},sahip:function(){sahipSenk(true);},planRota:planRota,dokun:dokun,takipEt:function(){takip=true;},
     yolDurum:function(){return{p:oyuncu.T?oyuncu.T.d/oyuncu.T.rota.L:null,gemi:oyuncu.gemi,gecis:!!oyuncu.gecis,x:oyuncu.x,y:oyuncu.y};}};
@@ -999,6 +999,8 @@ try{var _r=render;render=function(){var x=_r.apply(this,arguments);baglan();retu
 try{var _yxy=yolXY;yolXY=function(a){try{if(a&&a.tur==='yol'&&grafHazir){var r=aktifRota(a),q=r.at(Math.max(0,Math.min(1,a.p||0))*r.L);return{x:q.x,y:q.y,sol:Math.cos(q.ang)<0};}}catch(e){}return _yxy.apply(this,arguments);};}catch(e){}
 window.addEventListener('click',function(ev){try{if(!G||!acik)return;var t=ev.target&&ev.target.closest&&ev.target.closest('[data-a="har140"],[data-a="harOrta"]');if(!t)return;
   ev.stopImmediatePropagation();ev.preventDefault();if(t.dataset.a==='harOrta')G.orta();else G.zoomDugme(t.dataset.k==='+'?1:-1);}catch(e){}},true);
-window.__gl29api={baglan:baglan,planRota:planRota,aktifRota:aktifRota,grafKur:grafKur,get G(){return G;}};
+/* kurulan şehir (oyun_99_sehirkur) tabloya girince ya da çıkınca: yollar ve harita baştan kurulur */
+function yenile(){dugum=[];kenar=[];komsu=[];sehir={};sehirler=[];grafHazir=false;RC=(typeof WeakMap!=='undefined')?new WeakMap():null;if(!G)return;if(G.app)yenidenKur(G.app);else{G.durdur&&G.durdur();if(host&&host.parentNode)host.parentNode.removeChild(host);host=null;G=null;acik=false;baglan();}}
+window.__gl29api={yenile:yenile,baglan:baglan,planRota:planRota,aktifRota:aktifRota,grafKur:grafKur,get G(){return G;}};
 if(document.readyState!=='loading')setTimeout(baglan,0);
 })();

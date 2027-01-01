@@ -1,0 +1,63 @@
+# gun | 0 | Kırk sekiz kaşık | 
+~ Sofada bir örtü serili, üstünde sıra sıra gümüş kaşık. {ad} dizlerinin üstünde, elinde defter, kulağının arkasında kamış kalem.
+> Basma! Orası çorba kaşıkları. Döküm: kırk sekiz kaşık olacak, kırk yedi var. Üç kere saydım. Dördüncüyü sen say, benim gözüm artık hepsini aynı görüyor.
+- (Diz çök, say.) Kırk yedi. Bu da senin gibi parlak. | 3 | Kırk yedi, evet. Parlak kısmını deftere yazmıyorum, orada sütun yok. (Kaleme uzandı, yine de bir şey yazdı.)
+- Bir kaşık eksik olsa ne çıkar? | -1 | Bir kaşık çıkar. Sonra bir tabak. Sonra bir gün bakmışsın, kapağın altında yalnız kapak var.
+- En son kim çorba içti? | 4 | Güzel soru. Babam, ben, kâhya, bir de yatsıda gelen kadı. Kadı temizdir. Temiz midir? Yazalım kadıyı.
+> Şu yastıkların altına bakar mısın? Ben halının altına bakıyorum. Papağana soramıyoruz, görmüş gibi duruyor ama.
+- Yastıkta kaşık yok, bir toka var. | 3 | Benim o! Ramazandan beri arıyordum. (Saçına taktı, biraz yamuk.) Döküme ekliyorum: bir toka, bulan sen.
+- Kuşun kafesine baktın mı? | 4 | (Baktı. Uzun baktı.) Bir düğme, iki fındık, bir yüzük taşı. Kaşık yok ama bu kuşla konuşacağım ben, ciddi ciddi.
+- Hizmetçiye sordun mu? | 0 | Sordum, ağladı. Sormaz olaydım. Ona bir mendil verdim, şimdi mendil de otuz bir tane kaldı.
+~ Doğrulurken kuşağından bir şımırtı geldi. Kaşık, kuşağının kıvrımına sokulmuş duruyordu.
+> Eee… Bu… Sabah bal yemiştim. Sonra sayım başladı. (Kaşığı eteğinin arkasına götürdü.) Bunu gören var mı? Tek şahit sen misin?
+- Susarım. Karşılığında bir kaşık bal. | 4 | (Kaşığı sana uzattı, sapından bırakmadı.) Bal kilerde. Rüşvet sütunu da yoktu defterde, bugün iki sütun açtırdın bana.
+- Hırsız bulundu, teslim ol. | 4 | Teslim oluyorum. (Bileklerini uzattı, güldü.) Bağlama, daha çatallar… yok, bizde çatal yok. Kepçeler var.
+- O kadar insanı boşuna aramışız. | -2 | Haklısın. Hizmetçiye mendili bir de işlemeli vereyim. Kadıyı da defterden sileyim. Of.
+
+# nese | 12 | Dikkat, yılan | 
+~ Avluda iki hamal bir sandığın iki adım ötesinde duruyor, yaklaşmıyor. {ad} direğin arkasında dudaklarını sıkmış.
+> Şşt, gel buraya, seni de görmesinler. Sandığın üstünü oku. Büyük yazdım. “Canlı yılan, dik tutunuz.”
+- İçinde ne var gerçekten? | 3 | Babamın kavukları. On bir tane. Dik tutulmaları lazım, bunu düz söyleyince kimse tutmuyordu.
+- Sen bir fenasın. Yanındayım. | 4 | Yanımda ol da biraz daha arkaya, dirseğin görünüyor. (Kolunu tutup çekti, sonra bıraktı. Biraz geç bıraktı.)
+- Yazık adamlara, korkmuşlar. | 1 | İkisine de birer kase hoşaf hazır, mutfakta. Yazıktan sonrası için. Vicdanım da dökümde var, merak etme.
+> Bu bir şey değil. Maraş’tan çıkarken birine “Kâhyanın günahları” yazmıştım. Dört kişi kaldıramadı. İçinde bakır vardı, onlar başka şeye yordu.
+- Kâhya ne yaptı? | 3 | Kapağı açtırdı, baktı, bakır havanı görünce rahatladı. Demek ki başka şey bekliyordu. O günden beri bana çok kibar.
+- Bana sandık verseler ne yazardın? | 4 | Sana mı? (Baştan aşağı baktı.) “Acele açılmaz.” Yok, onu şimdi düşündüm. Asılını sonra yazarım, kalemim yanımda değil.
+- Paşa kızına yakışır mı bu? | -2 | Yakışmaz. Babam da öyle dedi. Sonra kendi tütsü kutusunun üstüne “barut” yazdırdı bana.
+~ Hamallardan biri sandığın kapağına kulağını dayadı. İçerideki kavuklar kaydı, hışırdadı. İkisi birden avlunun kapısına kaçtı.
+> (Gülmekten çömeldi, başını koluna gömdü.) Dur. Dur, nefes… Şimdi kim taşıyacak bunu? Döküm: bir sandık, sıfır hamal, bir sen.
+- (Sandığı sırtla.) Yılan ısırırsa sen bakarsın. | 5 | Bakarım. Gece gündüz. (Yanında yürüdü, sandığı tutar gibi yaptı, tuttuğu senin kolundu.) Dik. Dik tut, ne yazıyor orada!
+- Gidip hamallara gerçeği söyleyeyim. | 0 | Söyle, doğrusu o. Ama bir dahaki sandığa inanmazlar. Bütün mesleğimi yıktın, iki lafla.
+- Birlikte taşıyalım, sen baş taraf. | 3 | Yılanın başını bana veriyorsun yani. Pekâlâ. Üç deyince. Gülme, ben gülüyorum diye sandık da gülüyor.
+
+# dert | 28 | Solda duran kapı | 
+~ {ad} seni karşıladı, alnında ceviz kadar bir şiş. Kâkülünü indirip örtmeye çalışıyor, kâkül örtmüyor.
+> Sorma. Peki sor. Gece susadım, kalktım, kapıya yürüdüm. Kapı solda. Erzurum’da solda. Burada duvar varmış.
+- Dur bakayım. (Saçını yana it.) | 4 | (Kıpırdamadı.) Acıyor. Biraz. Oraya değil, orası acımıyor. Olsun, oraya da bak.
+- Bir buçuk yıldır burada değil misin? | 0 | Buradayım. Ayaklarım arkadan geliyor, onlar daha Temeşvar’ı geçti geçmedi.
+- Bakır bir para bastır, iner. | 2 | Bastım, sahan bastım. Sahanın kenarı da iz yaptı. Döküm: bir şiş, bir yarım ay.
+> Gülünç olan başka. Uykuyla uyanıklık arasında hep bir evi arıyorum, pencere ayak ucunda, dolap kapının ardında. Hangi ev, çıkaramıyorum. Yedisini de saydım. Hiçbiri değil. Ben olmayan evde su arıyorum galiba.
+- Tarif et, birlikte çizelim. | 5 | (Defteri açtı, boş sayfa buldu.) Pencere şurada. Ocak… ocak sağda. Senin bastığın yere bir kilim koydum bak, ayağın üşümesin.
+- Rüya işte, sabah geçer. | -2 | Geçiyor. Sabah şişi kalıyor yalnız. (Kâkülünü yine indirdi.)
+- Belki daha oturmadığın bir evdir. | 4 | Ha. (Kalemi çenesine vurdu.) O zaman kaybetmedim onu, önden gidip bakmış oluyorum. Bunu sevdim.
+~ Kalktı, yatağından kapıya kadar yere fındık dizmeye başladı. Üçte birinde fındık bitti.
+> Bu gece fındığa basa basa gideceğim. Basınca “sağa” diye bağırır, ayağım değil, ben. Şu tabağı uzat. Yeme! Onlar yol.
+- (Birini ye.) Affet, köşeyi yedim. | 3 | Köşeyi! Orası tam duvarın olduğu yer! (Bir tane de kendi attı ağzına.) Öteki yanağıma da şiş çıkarsa sen bakarsın.
+- Başucuna su koysan, kalkmazsın. | 3 | (Durdu. Yerdeki fındıklara baktı.) Yirmi altı fındık dizdim ben. Bunu yirmi altı fındık önce söyleyemez miydin?
+- Ben bağırayım kapıdan, “sağa” diye. | 4 | Gece yarısı, paşanın konağında, kapımda bir erkek “sağa” diyor. Babam da soldan gelir. …Ama sesin iyi olurdu orada.
+
+# flort | 45 | Kayıt | f b
+~ {ad} defterini açmış, temiz bir sayfanın başına çizgi çekiyor. Sana bir tabure gösterdi, ortaya, ışığın altına.
+> Otur. Kıpırdama. Elimden geçen her şeyin kaydı var, bir senin yok. Bu bir eksiklik. Düzeltiyorum. Adı: {ben}. Bunu yazdım zaten, sabahtan.
+- Sabahtan mı? Sayfa hazır mıydı? | 4 | Çizgisi dünden hazırdı. (Öksürdü.) Mürekkep kurusun diye. Soru sorma, mal konuşmaz kayıtta.
+- Ben eşya mıyım? | 0 | Değilsin. Eşya sırasını bekler, sen lafa giriyorsun. Ayrı deftere mi yazsam seni.
+- Yaz: bir adam, sahibi aranıyor. | 4 | Aranıyor… (Yazdı, sonra kelimenin üstünü çizdi, yanına bir şey karaladı, eliyle kapattı.) Bakma. İmla hatasıydı.
+> Omuz: iki buçuk karış. Dur, karışım kaydı. İki buçuk. Üç de olabilir. Bir daha ölçeceğim, kıpırdadın sen. (Kıpırdamamıştın.)
+- Kıpırdarım istersen, bir daha ölç. | 5 | İstemem. İsterim. (Karışını omzuna koydu, bu sefer saymayı unuttu.) Kaç demiştim?
+- Terziler ip kullanır. | -1 | İp var. Sandıkta. İp, makas, mezura, hepsi var bende. (Elini çekti.) Getireyim ister misin.
+- (Elini tut.) Bu el kaç karış? | 4 | Bir karış, tam bir karış, ölçünün kendisi o. Onu sen tutarsan ben neyle… ölçemem. Peki, dursun.
+~ Yanına oturdu, deftere eğildi. Omuzlarınız değiyordu. Alt dudağı dişlerinin arasındaydı.
+> Son sütun: kusur. Her malın kusuru yazılır ki yolda oldu sanılmasın. Kaşında bir iz. Bir de bakıyorsun sen insana, uzun uzun. Onu nasıl yazayım?
+- Sen de bakıyorsun. İkimize birden yaz. | 4 | Tek satıra iki kişi sığmaz. (Eğildi, küçük küçük yazdı.) Sığdı. Biraz sıkışık oldu, zararı yok.
+- “Bakar” yaz, “bakılası” da ekle. | 3 | Kendini övmek de kusur, ekledim! Bak doldu sütun, senin yüzünden kenara taşıyorum.
+- Kusuru bırak, işin bitince çağır. | -2 | Bitmişti zaten. (Defteri kapattı, kalemi içinde kaldı.) Sayfayı mürekkep yapacak şimdi. İyi.

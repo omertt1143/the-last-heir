@@ -1,0 +1,65 @@
+# gun | 0 | Kolu olan resim | 
+~ Kont evinin uzun odası. {ad} bir sandalyede kaskatı oturuyor, karşısında kaşına kadar boya içinde bir ressam.
+> Selam veremiyorum, çenem boyanıyor. Annem portre istedi, duvarda bir ben eksikmişim. Dört gündür oturuyorum. Elbise bitti, sandalye bitti. Usta Matteo bana “kıpırdamayın” diyor. Nefes alıyorum, gözüne o batıyor.
+- Resme bakabilir miyim? | 3 | Bakın tabii. Başımın üstü boş, saça annemle karar veremedik. Usta oraya fırçasını siliyor. Şimdilik en neşeli yerim orası.
+- Burnunuzun ucunda boya var. | 4 | Dünden beri mi? Akşam yemeğinde yedi kişi vardı, yedisi de sustu! (Gözleri burnunda buluştu.) Mavi. Dursun, belki tutar.
+- Uslu durun da güzel çıksın. | -2 | Usta, duydunuz, bir de uslusunu çizecekmişiz. Onu yandaki duvara asarız, misafirler seçer.
+~ Çat diye bir ses. Sandalyenin kolu koptu, usta İtalyanca bir şey söyledi, uzun bir şeydi.
+> Elim havada kaldı! Bir yere dayanması lazımmış, yoksa resimde uçuyormuşum. Köpeği denedik, kaçtı. (Seni şöyle bir süzdü.) Siz kaçacak gibi durmuyorsunuz. Tabureye oturup kolunuzu uzatır mısınız?
+- (Otur, kolunu uzat.) | 4 | (Elini koluna koydu, dümdüz, tahta kaşık gibi.) “Morbido” diyor usta. Yumuşak demek. (Parmakları gevşedi, koluna yerleşti.) Fazla mı yumuşadım?
+- Köpekten sonraki ilk seçim miyim? | 4 | Arada saksı vardı, sizi üzmek istemedim. Ama saksı soğuk. Sizde o kusur yok, elim şu an çok memnun.
+- Ustanın kolu daha uygun değil mi? | -1 | İki elinde fırça var, dişinde de bir tane. (Elini saksıya koydu, saksı eteğine devrildi.) Usta sizi istiyor. Tek kelimeyle söyledi.
+~ Usta uzun süre çalıştı, sonra tuvali çevirdi. Kadının elinin altında yarım bir erkek kolu duruyor.
+> Kolunuzu çizmiş! Kol var, adam yok! (Mavi burnuyla güldü, sandalyenin öteki kolu da gevşedi.) Annem bunu salona asacak. Yüz yıl sonra soracaklar, bu kol kimin? Ne desinler?
+- “Kadının aklında biri varmış.” | 5 | (Gülüşü yarıda kaldı, elini kolundan çekecekti, çekmedi.) Varmış… Usta, yanaklara kırmızı ekleyin. Hayır, bakmayın bana, ezberden ekleyin.
+- Usta adamı da çizsin öyleyse. | 4 | O zaman yarın yine geleceksiniz. Yarın omuz, cumaya boyun. Yüz en sona. Usta yavaş çalışır, ben de ona yavaşla derim.
+- Kolu kapatsın, yanlış anlarlar. | -1 | Üstüne köpek çizer. (Elini çekti, parmaklarını oynattı.) Kaçan köpeği. Hiç olmazsa resimde dursun.
+
+# dert | 12 | Hapşırık | 
+~ Salonun pencereleri kapalı, ocak harlı. {ad} üç yorganın altında, dışarıda yalnız yüzü var, o da kıpkırmızı.
+> Hoş geldiniz, hasta değilim. İyileştim ben, çoktan, ama evde duymayan var. Bu sabah bir öksürdüm, ekmek kırıntısıydı, altı kişi koştu. Biri papazdı. Papaz niye koştu, düşünmek istemiyorum.
+- Papaz sonra ne yaptı? | 3 | Kırıntıyı gösterdim, rahatladı, sofraya oturdu. Altı yumurta yedi. Beni gömse bu kadar acıkmazdı.
+- (Yorganın birini kaldır.) | 4 | Hava! Hava varmış! İkincisini de alın. Üçüncüye dokunmayın, altında binici çizmelerim var, annem görürse kapıya kilit vurur.
+- Sizi düşünüyorlar, dinlenin. | -2 | Dinlenmekten belim tutuldu. (Yorganı çenesine çekti.) Çorbayı kapının yanındaki masaya koyarsınız, orada yedi kâse daha var.
+> Biz annemle her sabah kavga ederdik, tereyağından başlardık, akrabalara kadar giderdik. Şimdi ne desem “peki canım” diyor. Dün denedim, “ay dört köşedir” dedim. “Peki canım.” Bir bağırsa, iyileştiğime ben de inanacağım.
+- Ay dört köşe falan değil! | 5 | (Yorgandan fırladı.) Dört köşe! Köşelerini bulut kemiriyor! Ne güzel itiraz ettiniz, durmayın, masaya da vurun!
+- Çok korkmuş olmalı. | 2 | Kapımın önünde yerde uyumuş, koca kontes, terlikleri yastık yapmış. Bilince kızamıyorum da. Kızamadıkça şişiyorum.
+- Peki canım. | 4 | (Yastığı kafana attı, tutturdu.) Siz de mi! …Bir daha deyin bakayım. “Peki”yi atın, gerisi kalsın.
+~ Birden yüzü buruştu, burnunu iki eliyle kapadı, gözlerinden yaş geldi.
+> Hapşıracağım! Hapşırırsam hekim gelir, sülük kavanozuyla gelir! Dadım kapıda, kulağı tilki kulağı! Bir şey yapın! Geliyor!
+- (Burnunun kemiğini parmağınla sık.) | 4 | (Burun buruna, soluksuz beklediniz.) Geçti. …Parmağınız hâlâ burnumda. Yok, çekmeyin, pusuya yatmış olabilir.
+- (O hapşırınca “Bendim!” diye bağır.) | 4 | (Kapı açıldı, dadı yorganın üçünü de sana sardı.) Zavallı beyefendi, bakın nasıl kızarmış! (Dadının arkasından sana öpücük yolladı, sonra utandı.)
+- Hekim gelsin baksın, ne olacak? | -2 | (Hapşırdı. Altı kişi birden girdi.) Bu olacak. Şu elindeki de kavanoz. Siz de gitmeyin sakın, misafire de yapıştırıyor.
+
+# nese | 28 | Geyikli tepsi | 
+~ Kont evinin büyük merdiveni. {ad} en üst basamakta, altında kocaman bir gümüş tepsi, eteğini dizine sıkıştırmış.
+> Tam vaktinde! Şahit arıyordum. Amcamın düğün armağanı bu, geyikli, kimse kullanmıyor, yazık. Otuz dört basamak, kalın halı, dönüşte bir zırh. En iyi günümde zırhın dizine kadar gittim. Dadım aşağıda gözcü, öksürürse annem demektir.
+- Zırha çarptığınız oldu mu? | 3 | Bir kere. Demir eldiveni eteğime takılmış, sofraya onunla oturdum. Yanımdaki piskopos bütün gece kendi ellerini masanın üstünde tuttu.
+- Arkanızda yer var mı? | 4 | Tek kişilik bu. (Geyiğe baktı, sana baktı, bir karış öne kaydı.) Geyik biraz toplansın bakalım.
+- Koca kadın, tepsiyle mi? | -2 | Küçükken yasaktı, binemedim. Hepsi birikti. Siz de biriktirmişe benziyorsunuz, yüzünüz ekşimiş.
+~ Kolundan çekti, seni arkasına oturttu. Tepsi basamağın ucunda sallanırken aşağıdan bir öksürük geldi.
+> Dadım! Annem geliyor! Ya kalkıp hanım hanımcık ineriz, ya da… (Omzunun üstünden sana baktı, gözleri fena parladı.) Belime sarılın. Zırhta sola yatılacak. Sola!
+- (Sarıl ve ayağınla it.) | 4 | (Gümüş, halı, çığlık, hepsi bir arada.) Geçtik! Zırhı geçtik! Bırakmayın, daha durmadık! Durunca da hemen bırakmayın!
+- Sizin solunuza mı, benimkine mi? | 3 | Aynı tarafa bakıyoruz, bir tane sol var! (Tepsi kendiliğinden kaydı.) Düşünmeyin artık, geç kaldınız, eğiliiin!
+- Kalkalım, annenize ayıp olur. | 0 | Haklısınız, kalkalım. (Kalkarken eteği takıldı, tepsi yola çıktı.) Kalkamadık! Ayıbı aşağıda konuşuruz, tutunun!
+~ Tepsi halının bittiği yerde, kontesin iskarpinlerinin önünde durdu. İkiniz hâlâ üstündesiniz.
+> (Kontes baktı, “boynuzun ucu etek yırtar” dedi, yürüdü gitti.) Boynuzun ucu… Nereden biliyor? (Ağzı yavaş yavaş açıldı.) O da kaymış! ANNEM KAYMIŞ! Beni bırakabilirsiniz artık. Yahut durun, başım dönüyor.
+- Başınız dönmüyor, uyduruyorsunuz. | 4 | Uyduruyorum. (Kıpırdamadı, sırtını sana iyice verdi.) Beni dadım büyüttü, ne bekliyordunuz? Bir dönüyor bir durmuyor işte.
+- Bir dahakine annenizi de alalım. | 3 | O önden gitsin, yolu biliyor! Biz ikinci sefere kalırız. İkinci sefer daha yavaş inilir, halı ısınmış olur.
+- (Kalk, üstünü silkele.) | -1 | Ne çabuk kalktınız. (Tepside yalnız kaldı.) Geyik, bir sen kaldın yine. Elinizi verin bari, kalkmaya.
+
+# flort | 45 | Biri yalan | f b
+~ Akşam, şamdanda iki mum. {ad} dirseklerini masaya dayadı, burnunun önüne üç parmak kaldırdı.
+> Dadımın oyunu bu. O hep üç yalan söylerdi, tadı kaçardı, biz doğrusunu oynayalım. Üç söz, biri yalan. Bir: kaz ciğerinden nefret ederim. İki: bugün üç kere elbise değiştirdim. Üç: sizin için değiştirmedim.
+- Üçüncüsü yalan. | 4 | Hemen de bildiniz! İnsan nezaketen biraz düşünür! (Yakasını çekiştirdi.) İlki maviydi, ikincisinde oturulmuyordu. Bu nasıl? Söylemeyin. Söyleyin.
+- Kaz ciğeri yalan. | 1 | Yanlış, ağzıma koymam. Şimdi oturun hesaplayın, geriye ne kalıyor? (Bekledi.) Kalanı yüzünüzden okuyacağım, acele etmeyin.
+- İkincisi. Üç elbise çok. | -1 | Dadım da çok dedi, üçüncüde iğneyi batırdı. Şuramda delik var. Üç elbise, bir delik, siz de fark etmediniz. Güzel akşam.
+> Sıra sizde. Gözünüzün içine bakacağım, yalan orada yüzer. (Sandalyesini çekti, dizleriniz masanın altında çarpıştı, ikiniz de geri çekilmediniz.) Masa darmış. Hadi, üç söz.
+- Yorgunum. Açım. Sizi hiç özlemedim. | 5 | Yorgunsunuz, belli. Açsınız, belli. O zaman… (Dirseği masadan kaydı.) Et getirsinler size! Çabuk! Hayır, getirmesinler, kapı kapalı kalsın!
+- Yüzerim, at binerim, uçarım. | 2 | Uçmanız yalan. Ben size elbisemi, iğnemi, deliğimi açtım, siz bana kuş verdiniz. Biraz terleyin, bir daha.
+- Ben yalan söylemem. | -2 | Buyurun, birincisi bu. İkisi eksik. (Dizini usulca çekti.) En sıkıcı yalan da budur, dadım bile söylemez.
+~ Mumun biri eriyip söndü. {ad} yakmak için kalkmadı, şamdanı masanın kenarına itti.
+> Son el. Bir: artık gidin istiyorum. İki: elim üşüdü. (Elini masanın ortasına bıraktı, avucu yukarıda.) Üçüncüyü bulamadım, aklım dağınık. İkisinden bilin.
+- (Elini tut.) Gitmiyorum. | 4 | (Eli sıcacıktı.) İkisi de yalandı. Hile yaptım. Siz de hiç dava açacak gibi durmuyorsunuz, parmaklarınız çok yerleşmiş.
+- Üçüncüsü benden: sizi öpmek istiyorum. | 4 | Yalan mı bu, doğru mu? (Eğildi, yüzüne tek mumla baktı.) Buradan seçemiyorum. Bir karış daha gelin. Yarım karış daha.
+- Üşüdüyse eldiven getirsinler. | 0 | (Zili çaldı, uşak eldiven getirdi, ciddi ciddi giydi.) Sıcak oldu. Çok sıcak. Pencereyi açalım mı şimdi de?

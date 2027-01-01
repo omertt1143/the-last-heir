@@ -18,39 +18,8 @@ with basla('/tmp/gv',W,H) as T:
     # görünen liste: yalnız kabul edilen işler ve süren hikâyeler
     T.kur();pg.evaluate(DUR);t=pg.evaluate("__gorev203().map(g=>g.b)");ol('kendiliğinden hedef yok',not [x for x in t if x.startswith(('Yol','Rüya','Rehber','İlk hedef','İpucu'))],t)
     pg.evaluate("()=>{S.gorevler=[{metin:'Edirne tüccarına 20 kile buğday götür',son:S.gun+9,veren:'Hancı Yusuf',sehir:'edirne'}];}");ac();T.sh('sade');ol('kabul edilen iş görünüyor','Edirne tüccarına' in pg.locator('.sd203p').inner_text());sig('sade');pg.evaluate("S.gorevler=[]")
-    # şart satırları eski listeyle sınanır (rüya ve yol hedefleri artık pencerede yok)
-    pg.evaluate("window.__sade228=window.__sade228eski");T.kur();pg.evaluate(DUR)
-    pg.evaluate("()=>{const e=__sir210;window.__sir210=()=>[{ik:'🗡',b:\"Sır · Kara Tur'un Palası · 1/4\",m:'Erdebil · Demirci',ip:'Mühürdeki işareti tanıyacak bir demirci',btn:'<button class=\"chip\" data-sd203=\"sehirgit\" data-c=\"erdebil\">🗺 Haritada</button>'}].concat(e());}")
-    ac();T.sh('pencere');sig('dolu');t=pg.locator('.sd203p').inner_text();print(t)
-    ol('son adım yazıyor','6. adım (son)' in t.replace('ADIM (SON)','adım (son)'),t)
-    ol('tımar şartı','✓ Nam Saygın' in t and 'ilişki 22/30' in t);ol('rüya sade','İlk şehrini fethet\n' in t and 'Asker 0/50' in t and '/20.000' in t and 'Lordla ilişki 22/60' in t)
-    ol('rozet ipucunu saymıyor',pg.locator('#gd213 i').inner_text()=='3',pg.locator('#gd213').inner_text())
-    for k in ('evlen','kervan'):
-        for g in range(5):
-            pg.evaluate('(g)=>{S.gun=9100+g*7;}',g);ac()
-            if pg.locator(f'[data-sd203="ipgit"][data-k="{k}"]').count():break
-        b=pg.locator(f'[data-sd203="ipgit"][data-k="{k}"]')
-        if not b.count():ol(k+' düğmesi',False);continue
-        b.click();pg.wait_for_timeout(1800);T.sh('git_'+k);ol(k+' Git',pg.locator('#sd203').count()==0 and pg.evaluate("S.panel")=={'evlen':'han','kervan':'tuccar'}[k],pg.evaluate("[S.panel,UI.hanSek,UI.tucSek]"))
-        pg.evaluate("()=>{S.panel=null;UI.hanSek=null;UI.tucSek=null;}")
-    ac();pg.locator('[data-sd203="yolgit"]').click();pg.wait_for_timeout(500);ol('yol Git',pg.evaluate("S.panel")=='lord');pg.evaluate("()=>{S.panel=null;S.huzur=null;}")
-    ac();pg.locator('[data-sd203="sehirgit"]').first.click();pg.wait_for_timeout(6000);T.sh('haritada');ol('haritada işaretli, yola çıkmadı',pg.evaluate("S.mod=='dunya'&&S.hedef=='erdebil'&&!S.aktif"));pg.evaluate("S.mod='sehir';S.hedef=null")
-    # ünlü kişiyle tanışma sohbetinden her adımda çıkılır; balonda son cevap yazar; yarıda bırakılan sürer
-    CK='[data-a="tanisKapat"]:visible'
-    def cikis(ad):
-        pg.wait_for_timeout(900);T.sh('s_'+ad);b=pg.locator(CK);r=b.first.bounding_box() if b.count() else None;ol('çıkış var: '+ad,bool(r) and r['y']+r['height']<=H,r)
-    T.kur();pg.evaluate("()=>{S.para=9000;S.tanis={id:SAHISLAR.find(x=>x.ad==='Mimar Sinan').id,secildi:null};S.son=null;render();}");pg.wait_for_timeout(1500);cikis('ilk')
-    pg.locator('[data-a="tanisSec"]:visible').first.click();cikis('guven')
-    pg.locator('[data-k="tsc"]:visible').first.click();cikis('tepki');g=pg.evaluate("[S.tanis.tur,S.tanis.gk,S.tanis.bik]")
-    pg.locator(CK).first.click();pg.wait_for_timeout(400);ol('yarıda çıktı',pg.evaluate("!S.tanis"))
-    pg.evaluate("()=>{const b=document.createElement('button');b.dataset.a='tanisAc';b.dataset.id=SAHISLAR.find(x=>x.ad==='Mimar Sinan').id;document.getElementById('app').appendChild(b);b.click();}");pg.wait_for_timeout(500)
-    ol('kaldığı yerden sürdü',pg.evaluate("S.tanis&&[S.tanis.tur,S.tanis.gk,S.tanis.bik]")==g)
-    for _ in range(9):
-        if pg.evaluate("S.tanis.secildi!=null"):break
-        b=pg.locator('[data-k="tdv"]:visible,[data-k="tsc"]:visible').first;b.click();pg.wait_for_timeout(250)
-    cikis('cevap');t=pg.locator('.sfic').inner_text();ol('balonda cevap var','Yük yalnız' in t.replace('Aman! ','') and 'Ne istersin' not in t,t)
-    pg.locator('[data-k="tdevam"]:visible').first.click();cikis('soru');t=pg.locator('.sfic').inner_text();ol('takip cevabı balonda','en sessiz adam' in t and '2/3' in t,t)
-    pg.locator(CK).first.click();pg.wait_for_timeout(400);ol('çıktı',pg.evaluate("!S.tanis"))
+    # eski şart satırları pencereden ve güven turları sohbetten kalktı (29 Aralık); kod duruyor, yalnız yazıları denetlenir
+    pg.evaluate("()=>{window.__sade228=window.__sade228eski}")
     T.kur();pg.evaluate(DUR)
     # her yol adımı ve her rüya hedefi boş ya da bozuk yazı üretmez
     r=pg.evaluate("""()=>{const k=[];const bak=(ad)=>{const t=JSON.stringify(__gorev203().map(g=>[g.b,g.m,g.ip,g.st,g.ya]));if(/undefined|NaN|\\[object/.test(t))k.push(ad+t);return t;};

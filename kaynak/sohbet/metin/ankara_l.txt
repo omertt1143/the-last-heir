@@ -1,0 +1,63 @@
+# gun | 0 | Tay | 
+~ Çitin içinde doru bir tay, burnundan soluyor. {ad} otların arasına, sırtı taya dönük oturmuş. Yanını işaret etti.
+> Otur. Bakma ona. (Elinde bir yular, dizinin üstünde duruyor.) Bakarsan kaçar. Bakmazsan merak eder.
+- (Otur, sen de sırtını dön.) | 4 | İyi. (Bir süre geçti.) Çabuk öğrendin. Üç seyis üç günde öğrenemedi.
+- Ne kadar sürer bu? | 2 | Dün akşama kadar sürdü. Gelmedi. Bugün senin kokun var. Belki ona gelir.
+- Kement atsan bir solukta biter. | -2 | Biter. Sonra her sabah yeniden atarsın.
+~ Arkanızda otlar hışırdadı, durdu, yine hışırdadı. {ad} başını çevirmedi, gözünün ucuyla sana baktı.
+> Üç adım. (Dudağı zor kıpırdadı.) Kulağının dibinde şimdi. Gülme. Gülersen döner. …Güleceksin sen.
+- (Dudağını ısır, dayan.) | 3 | (O dayanamadı. Omuzları sarsıldı, sesi çıkmadı.) Sen değil, ben. Tüh. Bir adım geri gitti.
+- Saçımı yiyor. | 4 | Yesin. Bana dün kuşağımı yedi. (Uzandı, ıslak bir tutamı alnından çekti.) Seni sevmiş. Tadın varmış.
+- Bana mı geliyor, sana mı? | 3 | Bilmem. (Aranıza baktı.) Ortaya geliyor. Orada yer yok. Kaysan da olur, kaymasan da.
+> (Tay burnunu onun omzuna koydu. Yuları ağır ağır geçirdi. Sonra ipin ucunu sana uzattı.) Tut. Çekme. O çeksin, sen git. Bir tur. Ben buradan bakarım.
+- Hangimize bakacaksın? | 4 | Taya. (Turu bitirdin.) Tay topallıyor mu diye sordum kendime. Bilmiyorum. Taya bakmamışım.
+- Birlikte dolaştıralım. | 3 | Olur. (İpi tuttu, senin elinin hemen altından. Yukarıda yer vardı.) Olur böyle.
+- Adını ne koydun? | 1 | Koymadım daha. Seninle bir tur atsın. Sen de düşün. Uzun ad olmasın.
+
+# nese | 12 | Kayıp çizme | 
+~ Kapıda ayakkabını arıyorsun. Teki var, teki yok. Tozlu kapının önünde, fazla uslu yatıyor.
+> Arama. Gömmüştür. (Yüzü dümdüz.) Misafirin çizmesini gömer. Teki. Geçen kış bir tahsildar geldi, çok konuştu. Tek çizmeyle gitti. Çamurda.
+- Sen mi öğrettin ona? | 4 | Köpek bu. Nereden bilsin tahsildarı. (Tozlu kuyruğunu iki kere yere vurdu. Ona ters ters baktı.) Sus.
+- Ben de mi çok konuştum? | 3 | Yok. Sen az bile konuştun. (Düşündü.) O zaman başka sebepten gömmüştür. Sebebini bilmem.
+- Bağla o köpeği, pahalı çizme o. | -3 | (Tozlu’nun başına elini koydu.) O bağlanmaz. Çizmeni ben bulurum. Sonra gidersin.
+> Üç yeri var. Armudun dibi, kül yığını, halamın yatağı. Kazmayı al. Yalın ayak kaldın. (Çıkardığı kendi keçe çarığını önüne koydu, teki.) Olmaz ayağına. Yarısı girer.
+- (Çarığın içinde topalla.) | 4 | (Sırtını döndü. Omuzları oynuyor.) Yürü. Yürü, bakmıyorum. …Bir daha yürü şuradan şuraya.
+- Sen üşürsün, giy onu. | 3 | Bende öteki var. İkimiz bir çift ettik. Halam görse adını koyar bunun.
+- Halanın yatağından başlayalım. | 2 | Halam içinde. Uyuyor. Yaşmağını bile sıyırmaz, uyanmaz. Sen kaldırırsın yastığı. Ben tutamam, gülerim.
+~ Çizme kül yığınından çıktı. İçinden bir kemik, bir gümüş düğme, bir de keçeden dikilmiş küçük bir top döküldü.
+> Tahsildarın düğmesi! (Bir kahkaha kaçtı ağzından, eliyle yakalamaya kalktı.) Topu kendi topu. Kimseye vermez. Sana vermiş. İçine koymuş.
+- Sahibi de verir mi bir şey? | 4 | (Külü çizmenden silkti, uzun uzun silkti.) Çizmeni verdim ya. Geç verdim. Geç vermek de bir şey.
+- Yarın ötekini de gömsün, kalayım. | 5 | (Köpeğe bakmadan elini aşağı uzattı, kulağını kaşıdı.) Duydu. Ben bir şey demedim. O duydu.
+- Çizme kül koktu, ne yapacağız? | 0 | Kuruyunca geçer. Kurumazsa Tozlu senden ayrılmaz. O daha fena.
+
+# flort | 28 | Dört yüzlü kemik | f b
+~ Ocağın başı. {ad} keçeye bir avuç aşık kemiği döktü, birini seçti, kınalanmış gibi kızıl.
+> Ben söyleyemem. Kemik söylesin. Dört yüzü var. Çukur gelirse sen sorarsın. Tümsek gelirse ben sorarım. Yan yatarsa bakışırız. Dik durursa… durmaz o. Hiç durmaz.
+- At bakalım. Yan yatsın. | 4 | (Attı. Kemik çukur geldi. Baktı, parmağıyla itti, yan yatırdı.) Yan. Keçe eğri burada.
+- Dik durursa ne olacak, onu de. | 4 | Durmaz dedim. (Kemiği avucunda çevirdi.) Durursa kalkıp yanına gelecektim. Durmaz ama.
+- Zar gibi bir şey, kumar yani. | -1 | Çocuk oyunu bizde. (Kemikleri topladı, sonra yine döktü.) Sana göre kumar. Peki. Bana göre de biraz.
+> Tümsek. Ben soruyorum. (Uzun düşündü. Alnı kırıştı. Ocağa bir odun attı.) Sen çadırda sağa mı yatarsın, sola mı?
+- Ortaya. Şimdiye kadar. | 4 | Ortaya. (Odunu maşayla dürttü, kıvılcım kalktı.) Yer israfı. Ben sola yatarım. Laf olsun diye dedim.
+- Kapıya yakın yatarım. | 3 | Ben de öyle. İkimiz de kapıya. O zaman biri içeri geçecek. Kim, onu bilmem.
+- Tuhaf bir soru bu. | 0 | Tuhaf. En kolayı buydu. Ötekiler ağzımda kaldı.
+~ Kemiği bir daha attı. Döndü, döndü, keçenin kıvrımına takıldı. Dik kaldı. İkiniz de eğilip baktınız.
+> (Kulağına kadar kızardı.) Durdu. On yıldır atarım. (Kemiğe üfledi, düşsün diye. Düşmedi.) Tozlu şahit. Kalkıp geleceğim dedim. Dediysem gelirim.
+- (Kay, yanında yer aç.) | 5 | (Geldi, oturdu, dizini dizine dayadı, ocağa baktı.) Sıcakmış bu taraf. Bilsem kıvrımı önceden yapardım.
+- Kıvrımı sen yaptın, gördüm. | 3 | Yaptım. (Hiç duraksamadı.) Dün gece denedim, on dört kere. Yine de zor duruyor. Geleyim mi, gelmeyeyim mi?
+- Gelmesen de olur, oyun bu. | -2 | Oyun. (Kemiği yan yatırdı, avucuna aldı.) Haklısın. Yatayım ben. Sola.
+
+# dert | 45 | Geç kalan laf | 
+~ Kadınlar gitmiş, minderler dağınık. {ad} boş odada kapıya bakıp duruyor.
+> Aklıma geldi. Şimdi. Kadın “bu kız dilsiz mi” dedi. Öğleyin. Cevabı şimdi buldum. Çok da iyi. Gittiler.
+- Bana söyle, ben o kadın olayım. | 4 | (Karşına dikildi, elini beline koydu.) “Dilim var, sizinki dursun diye bekliyor.” (Durdu.) İyi mi? Öğleyin iyiydi.
+- Peşlerinden koşalım. | 3 | Atla yetişiriz. (Gerçekten kapıya yürüdü, eşikte durdu.) Yok. Yolda unuturum. Attan inene kadar başka laf bulurum.
+- Boş laf eden kadına cevap verilmez. | 0 | Ben ona vermedim diye değil. Veremedim diye.
+> Hep böyle. Lafı hazırlarım. Sıra bana gelir, konu koyuna dönmüş olur. Bir düğünde güldürecek bir hikâyem vardı. İki gün bekledim. Gelin gitti. Hikâye bende kaldı.
+- Anlat o hikâyeyi. Sıra senin. | 5 | Şimdi mi? (Boğazını temizledi, saçını düzeltti.) Bir deve hamama girmiş. Girmiş… (Gülmeye başladı, sonunu getiremedi.)
+- Yüksek sesle girsen lafa, olmaz mı? | -1 | Olmaz. Sesim çıkınca herkes döner. Dönünce laf gider. Koyun kalır.
+- Ben seni beklerim, konuyu değiştirmem. | 4 | (Bir minderi düzeltti, sonra ötekini.) Uzun sürer. Bir keresinde üç gün sürdü. Atın var, yolun var.
+~ Bir şey söyleyecek oldu. Vazgeçti. Minderin püskülünü ördü, çözdü. Oda sessizdi, bu sefer sen de bekledin.
+> Sana da biriken var. Baharda demiştin ki… Yok, kışındı. “Üşüdün mü” demiştin. Ben “yok” dedim. Üşümüştüm. (Yüzünü kaldırdı.) Cevabı buydu. Geç oldu.
+- Geç olmadı. (Kaftanını omzuna koy.) | 4 | Şimdi sıcak hava. (Yakasını yine de çenesine kadar çekti.) Dursun. O gün üşümüştüm, o güne sayalım.
+- Başka ne birikti? | 4 | Çok. (Parmaklarıyla saymaya başladı, öteki ele geçti.) Birini diyeyim. Geldiğin günler tepeye çıkmıyorum. Aşağıda işim oluyor.
+- Unuttum bile ben onu. | -2 | Ben unutmadım. (Püskülü sıkı bir düğüm yaptı.) İşte böyle kalıyor.

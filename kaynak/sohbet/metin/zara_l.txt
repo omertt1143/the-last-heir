@@ -1,0 +1,63 @@
+# gun | 0 | Dilekçe günü | 
+~ Valinin salonu dolu, herkes derdini anlatıyor. {ad} babasının iki sandalye gerisinde; seni görünce yanındaki yastığı pat pat vurdu.
+> Otur ve beni kurtar! Üç saattir keçi davası. Sözleri dinleme, sese bak. Şu kel adam sol’dan konuşuyordu, “keçi benimdi” derken la’ya çıktı. Yalan yarım ses tiz olur!
+- Öteki de çıktı ama, sakallı olan. | 4 | Çıktı! (Dizini sıktı heyecandan.) İkisi de yalancı! O zaman bu keçi kimin? Üçüncü bir adam var, Tanrım, dava uzayacak!
+- Belki keçiye üzülmüştür. | 1 | Üzülen aşağı iner, mi’ye doğru, sürüne sürüne. Annem öyle iner. Benim çeyizimden konuşurken.
+- Babana söyle, işe yarasın. | 0 | Söyledim. “Kızım ben valiyim, orgcu değilim” dedi. Bunu da la’dan söyledi, demek içi rahat değil.
+> Şimdi sıra dul Mara’da, komşusunun horozunu şikâyet ediyor. Horozu taklit edecek, her perşembe eder. Bak babamın yüzüne, bak, dudağını ısırdı. Gülersen salondan atılırız, ikinci kez atılırım bu ay.
+- (Gülmemek için onun yelpazesinin arkasına gir.) | 4 | (Yelpazenin arkasında iki kişi olmaz, yanağın yanağında.) Horoz bitti mi? Bitmedi. Bitmesin zaten.
+- Horoz haklı, kadın fazla tiz. | 3 | HAH! (Bütün salon döndü. Vali kaşını kaldırdı.) Öksürdüm! Öksürük o! …Bir sana gülüyorum, bir de cezasını ben çekiyorum.
+- Ayıp, kadının derdi var. | -2 | Derdi yok, seyircisi var. (Yelpazesini kapadı.) Peki. Ciddi dururuz. İkimiz de sıkılırız, ne güzel.
+~ Salon boşaldı. {ad} gitmedi, sandalyesini seninkine çevirdi.
+> Şimdi seni sınıyorum. Bir doğru, bir yalan söyle, ben bulacağım. Yüzüne bakmayacağım, haksızlık olur. (Gözünü yumdu, kulağını uzattı.)
+- Keçiyi ben çaldım. Bu sabah seni merak ettim. | 5 | Keçi yalan. Öteki… öteki bas geldi, ta göğüsten. (Gözünü açmadı, kulağı kıpkırmızıydı.) Baştan söyle, ikincisini. Emin olayım.
+- Hiç yalan söylemem. İkisi de bu. | 3 | Yarım ses! Yarım ses çıktın! Hem de ne kadar kolay! Bundan sonra senin bütün hayatın bana açık, bir facia senin için.
+- Kulağın yanılırsa ne olacak? | 1 | Kulağım yanılmaz, ben yanılırım. Aradaki farkı annem anlamıyor, sen de anlamadın, neyse, akşam çorbası içeriz.
+
+# dert | 12 | Karga | 
+~ Kulenin dönen merdiveninde biri şarkı söylüyor. Daha doğrusu birine bir şey oluyor. Döndün, {ad} elinde mumla taş kesildi.
+> Duydun. Duymadım de. Hayır, la’dan söyleme, düzgün söyle! Ah, bitti hayatım. Kulağım her şeyi duyuyor, boğazım hiçbirini yapmıyor. Ben bir kargayım! Nota bilen bir karga!
+- Duydum. Kedi sandım, inip bakacaktım. | 3 | Kedi! (Mumu sana doğrulttu.) Alçak! …Kedi orta sesten bağırır, ben altındayım. En azından onu duymuşsundur.
+- Fena değildi ki. | -2 | YARIM SES! Yalan! Bana yalan söylenmez, unuttun mu? Bir de acıyorsun, ikisi üst üste, akor bastın.
+- Şarkının adı ne? | 2 | Tanımadın mı? Bütün şehir bunu söylüyor, çamaşırcılar bile! Tanınmaz etmişim demek, ayrı bir başarı.
+> Herkes “sen müzik bilirsin, hadi bir şey söyle” diyor, düğünde, yortuda, sofrada! Kilise korosunda orgcu yanıma eğildi, “hanımefendi, siz yalnız ağzınızı oynatın” dedi. Üç yıldır oynatıyorum. Balık gibi.
+- Orgcu üç tuşluk adam, ona mı kaldı? | 4 | (Burnundan bir kahkaha kaçtı.) Üç tuş ama üçü de doğru! Beni ağlatan da o! Dur, gülüyorum şimdi, ikisi karıştı.
+- Balık gibi olanı göster. | 4 | (Ağzını açtı, kapadı, gözlerini devirdi, eli göğsünde.) Amin. En öndeki teyzeler ağlıyor sesime. Dalga geçme, gözün bende kaldı.
+- Söyleme öyleyse, çal yeter. | 0 | Çalıyorum zaten, parmağım nasır oldu! Ama insan banyo yaparken masayı yanına mı alacak?
+~ Kule dar. Aşağıdan rüzgâr çıktı, mum titredi, omzu omzuna dayandı.
+> Bir kere olsun yanımda biri dursun da ben karga gibi öteyim, o da kaçmasın. Çok mu bir şey istiyorum? Çok. Kulede yankı var, iki kere duyarsın.
+- (Sen de başla, bağıra bağıra, yanlış.) | 5 | (Ağzı açık kaldı, sonra katıldı, taş duvar inledi, güvercinler gitti.) Sen benden de betersin! İki karga! Bir daha, baştan, daha yüksek!
+- Kaçmam. Ama kulağımı tutabilir miyim? | 3 | Birini. Öteki benim hakkım. (Boştaki kulağına eğildi, fısıltıyla söyledi. Fısıldarken fena değildi.)
+- Aşağıda insanlar var, yarın ötersin. | 0 | Yarın. (Mumu üfledi, duman kokusu yayıldı.) Karga yarını bilmez. Önden in, basamağa dikkat, şımarma.
+
+# nese | 28 | Kalk borusu | 
+~ Gün ağarmadı daha. {ad} seni surun üstüne çıkardı, pelerininin altında geceden kalma bir çörek, ayağında tek terlik.
+> Eğil! Borazancı Šime’ye yeni kalk borusu yazdım. Eskisi bir facia: taa, taa, taa, inek doğuruyor gibi. Babam “askerî bir şey yaz” dedi. Yazdım. Askerî! Biraz.
+- “Biraz” derken neyi kastettin? | 2 | Üç vuruş. Dört olması gerekirdi. Üç vuruşla yürünmez, dönülür. …Bunu babama daha söylemedim.
+- Öteki terliğin nerede? | 3 | Annemin kapısının önünde düştü, dönemezdim! Savaş kaybı. (Çıplak ayağıyla çizmenin burnuna bastı.) Taş buz gibi. Kıpırdama.
+- Askerle oyun olmaz. | -2 | Asker üç yıldır inekle uyanıyor, ona oyun demedin. Çöreği yalnız yiyorum öyleyse.
+~ Boru öttü. Kışlanın kapısı açıldı, uykulu otuz adam çıktı. İlk onu yürümeye çalıştı, sonra sırayla sekmeye başladılar.
+> Bak çavuşa! Bak! Dönüyor! Mızrağıyla dönüyor! (Ağzını pelerinine bastırdı, gözleri dışarıda kaldı.) Aşçı reverans yaptı! Kime yaptı? Kazana yaptı!
+- Hanımefendi, bu dansı bana lütfeder misin? | 4 | Terliğim yok! (Ama eli elindeydi.) Bir iki üç, sola, hayır sola! Surdan düşersek babam ikimizi de asar, düşmeyelim!
+- Baban pencerede. Terliğin tekini tutuyor. | 3 | Nerede? AH! (Senin arkana saklandı, iki eliyle ceketinden tutup seni kalkan gibi çevirdi.) Gülüyor mu? Kaşı nerede? Kaşını söyle!
+- Çavuş gülünç oldu, yazık. | 1 | Çavuş mutlu! Görmüyor musun, kendine eş buldu, nöbetçi kulübesi! Ama tamam, çavuşa bir şarap yollarım.
+> Borazancı bitirdi, asker alkışladı, bir daha istiyorlar. Bir daha! Bana ömrümde bir daha diyen olmadı! (Çöreği böldü, büyüğünü sana verdi, sonra vazgeçip geri aldı, sonra yine verdi.)
+- Bir daha! | 4 | Sen de mi! (Ağzında lokma, yüzünde kırıntı, sana döndü.) Ne istediğini bilmiyorsun. Boruyu mu, dansı mı, beni mi? Çiğneyeyim, sonra cevap verirsin.
+- Kırıntı var, dur. | 4 | (Parmağın dudağının kenarında kaldı, o çiğnemeyi bıraktı.) …Üç vuruş dedim değil mi? Şu an beş. Altı.
+- Yarın ineğe dönerler. | -1 | Dönerler, evet, sağ ol, çörek de ağzımda taş oldu. Ama bugün perşembe ve bugün döndüler.
+
+# flort | 45 | Kolun fa | f b
+~ {ad} odada volta atıyor, parmakları havada bir şeylere basıyor. Seni görünce durdu, koluna baktı. Yalnız koluna.
+> Çalışmam lazım! Masayı cilaya verdiler, tahta yok, pencere eşiği eğri! Kolunu ver. Uzat. Bilekten dirseğe iki oktav çıkar, uzun kollusun. Kumaşı sıvıyorum, tuş örtülü çalınmaz.
+- Al. Akordum bozuksa söyle. | 4 | Bakacağız. (Dirseğinin içine bastı.) Burası fa. Bas istemiştim, tiz verdin! Gıdıklanıyorsun!
+- İkisini de vereyim, sol el boş kalmasın. | 4 | İki kol! (Yutkundu.) Cömertlik değil bu, iki klavyeli çalgı bu. Venedik’te dört yüz duka. Dur, parmağım unuttu nereden başladığını.
+- Orgcuya çalıştır, onda kol çok. | -3 | Orgcu tüylü! Tüyde kayılır! (Arkasını döndü, pencereye yürüdü.) Havada çalarım. Hava alınmaz.
+> Gözünü kapat. Ne çaldığımı bulacaksın. (Parmakları bileğinden yukarı yürüdü, yavaş, iki kısa, bir uzun.) Hızlı yere gelince kaçma. Hızlı yer dirsekte.
+- Yağmur. Yağmur çalıyorsun. | 4 | Yağmur diye bir parça yok! (Durdu.) Vardı galiba, şimdi oldu. Pencereye bakma, orada da var, ben oradan çaldım.
+- Bilmem. Baştan çal, uzun çal. | 5 | Bildin sen, bildin de söylemiyorsun. Bas sesin düştü, yakaladım. (Yine bileğinden başladı, bu sefer yarı hızda.) Yavaş çalmak daha zordur, bil.
+- Karınca yürüyor gibi. | 0 | KARINCA! İki yıllık parmak idmanı! Karınca! (Sana vuracaktı, vuracağı yer kolundu, kıyamadı.)
+~ Parça bitti. Parmakları dirseğinde değil, omzunda duruyordu; nereden çıktığını ikiniz de sormadınız.
+> Burada klavye biter. Buradan ötesine nota yazılmamış. (Baş parmağı yakanın kenarını yokladı.) Bundan sonrası doğaçlama. Venedik’te öğretmiyorlar, ayıp diyorlar.
+- Ben öğretmen değilim, birlikte bulalım. | 4 | (Alnını omzuna koydu, orada mırıldandı, karga gibi, umurunda değildi.) İkinci bölüm bu. Annem gelince bitecek. Yavaş otur, gıcırdama.
+- Yanlış basarsan söylerim. | 4 | Bas dedin mi basarım, dikkat et. (Yakanı bıraktı, bir daha tuttu.) Yanlış yok burada, ne güzel. Kaşık da yok.
+- Alkışlayayım mı? | 1 | Alkışlarsan kolunu çekersin. Çekme! Bis de, yeter. Bis de, oradan alayım.

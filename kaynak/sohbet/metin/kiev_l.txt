@@ -1,0 +1,63 @@
+# nese | 0 | Nezaket sözlüğü | 
+~ Konağın merdiven başındasınız. Aşağıda misafirler iniyor, {ad} yanında gülümseyerek hepsine el sallıyor.
+> Hoş geldiniz efendim, kaftanınız ne kadar… tanıdık! (Dudağını oynatmadan, sana.) Çevirisi: Geçen yıl da bunu giymişti, ondan önce de babası. Kiev saray dilini bilir misiniz?
+- Bilmem, bana öğretin. | 3 | Ne alçakgönüllüsünüz. O da bir deyimdir, sonra gelirim ona. Şuradaki hanıma bakın, ilk dersimiz geliyor.
+- Kibarlık bu, herkes yapar. | -1 | Ne isabetli bir görüş. (Gülümsedi. Gülümsemesinin de bir çevirisi vardı, söylemedi.)
+- Bana hoş geldiniz derken ne dediniz? | 4 | Size mi? (Bir an gülümsemesi kaydı.) Hoş geldiniz dedim. Sözlükte karşılığı yok, düz geçin.
+> (Mor şapkalı bir hanıma.) Kızınız ne şirin çalıyor, komşular da dinleyebiliyor! (Sana döndü.) Sıra sizde. Şu ter içindeki şişman beye, atını çatlatmış olana, güzel bir şey bulun. Kibarca.
+- “Atınız sizi çok özleyecek, efendim.” | 5 | (Yelpazesini açtı, arkasında bir ses çıktı, saygın bir hanımdan beklenmeyen bir ses.) Bey teşekkür etti! TEŞEKKÜR ETTİ!
+- “Yolda çok yorulmuşsunuz.” | 1 | Fazla iyi niyetli, bey şimdi size bütün yolu anlatacak. Kaçın. Hayır, geç kaldınız, kolunuza girdi bile.
+- Ben adama düpedüz “ata yazık” derim. | 2 | Düpedüz! Burada en son düpedüz konuşan adam ahırda yemek yemişti. Güzel yemişti gerçi, atlarla arası iyiydi.
+~ Sofraya çağrıldınız. Merdivende kalabalık sıkıştı, {ad} bir basamak yukarıdan omzuna yaslandı.
+> Bir şey daha öğreteyim. “Ne kadar da uzun kaldınız” denirse kalkılır. “Daha oturmadınız ki” denirse kalkılır, yalnız kapıya yavaş gidilir. (Kolunu senin koluna geçirdi.) Siz daha oturmadınız ki.
+- Kapıya çok yavaş giderim öyleyse. | 4 | Çok yavaş. (Kolunu çekmedi.) Bizim kapı uzaktadır, beyefendi. Avludan dolaşılırsa daha da uzak.
+- Yani gideyim mi, kalayım mı? | 3 | Sözlüğe bakıyorsunuz, kolunuza bakmıyorsunuz. (Kolunu biraz sıktı.) O da bir dildir, dersi ayrı.
+- Bu kadar laf oyunu beni yorar. | -2 | Ne samimi! Sizi yanına oturtayım, şu atı çatlayan beyin. O hiç oyun oynamaz, yalnız anlatır.
+
+# gun | 12 | Turp nereye oturur | 
+~ Boş sofrada {ad} tabaklara meyve ve sebze dizmiş. Bir soğanı kaldırıp uzağa koydu, soğana gücenmiş gibi.
+> Yarın yirmi iki misafir. Soğan, topçubaşı, ağlatır. Armut, yargıç, dibinden ağırdır. Bu iki elma barışık değil, tarla yüzünden. Turp ise amcam. Kabuğu ne güzel, değil mi?
+- Turpun yanına kimi koyacağız? | 3 | Sağır üzümü. Üzüm her söze “ne âlâ” der, amcam bütün gece kendini zeki sanır. Hayır işi.
+- Ben hangisiyim? | 4 | Siz mi? (Sepete baktı, eli bir ayvanın üstünde kaldı, geri çekildi.) Sizi henüz oturtmadım. Yer kalmadı, ne üzücü.
+- Turpa haksızlık ediyorsunuz. | 0 | Turptan özür dilerim o hâlde. (Turpu nezaketle çevirdi, kurtlu yanı sana baktı.)
+> Elmaları ayırmazsam çorbada tarla konuşulur. Yan yana koyarsam tabaklar uçar, tabak annemindi. Siz asker adamsınız, iki orduyu bir sofraya nasıl oturtursunuz?
+- Aralarına çok yiyen birini koyarım. | 4 | Papazı! Ağzı dolu bir papaz, taştan duvar gibidir! (Kabağı aldı, elmaların arasına törenle oturttu.) Dâhiyane, yazık, askerlikte ziyan oluyorsunuz.
+- Karşı karşıya. Göz göze vuruşsunlar. | 2 | Sizde öyle mi oluyor, karşı karşıya oturunca? (Masanın öbür ucundaydı. Farkına vardı, şamdanı düzeltti.)
+- Birini hiç çağırmayın. | -1 | Çağırmamak ne pratik! Yalnız çağrılmayan, iki yıl konuşulur. O elma da bizim suyu elinde tutuyor.
+~ Yirmi iki tabak doldu. Tek boş yer kaldı: {ad} hanımın tam karşısı. Elinde ayva, tartıyor.
+> Burası rüzgâr alır, kimse istemez. Bir misafir de hep bana bakmak zorunda kalır, ona da eziyet. Ayvayı koyayım mı, siz söyleyin. Tüylü bir şey, pişmeden ısırılmıyor.
+- Ayva razı. Rüzgâra da razı. | 5 | Ayva ne kadar… (Kelime bulamadı, ayvayı koydu, düzeltti, biraz öne çekti.) Çorba bitene kadar buradan bakabilirsiniz. Tatlıya kadar.
+- Karşı değil, yanınız boşalsa? | 4 | Yanımda armut var, yargıç! (Armudu aldı, şöyle bir baktı, ısırdı.) Yargıç hastalanmış. Ne yazık. Yarın bir geçmiş olsun yazarız.
+- Kimse istemiyorsa oraya kediyi oturtun. | -1 | Ne parlak fikir. Kedi hiç değilse kendisine ayrılan yeri tanır.
+
+# flort | 28 | Kırk iğnelik yastık | f b
+~ Pencere önünde {ad} nakış yapıyordu, iğneliği dizine aldı. Yanına bir mendil serdi, boş.
+> İddia ettiler ki ben üç cümle iğnesiz konuşamazmışım. Kardeşim söyledi, on yaşında, ne ince çocuk. Oynayalım. Her iğneli sözümde size bir eşyamı veririm. Buyurun, sorun.
+- Bugün nasılsınız? | 3 | İyiyim. Siz gelince daha… iyiyim. (Alnı terledi.) İki cümle oldu. Çizmeniz de temiz, hangi göle düştünüz? …Eyvah. Alın, yüzüğüm.
+- Amcanız nasıl? | 4 | Çok iyi, teşekkür ederim! Tanrı’ya şükür iştahı da… (Dilini ısırdı.) Bitti, bitti, alın yüzüğü. Bir solukta kaybettirdiniz beni.
+- Kaybedeceğiniz belli, oynamayalım. | -1 | Ne düşünceli rakip. (Durdu.) Bu bir iğneydi, yüzüğü alın. Demek oynamadan da kaybediyormuşum.
+> Yüzük gitti, tarak da gider bu gidişle. (Saçındaki tarağa dokundu.) Siz bana güzel bir şey söyleyin. En zor yer orası. Güzel söz duyunca elim kendiliğinden iğneye gidiyor.
+- Gülümsemeden önceki yüzünüz daha güzel. | 4 | (Gülümseyecekti. Yapamadı, yüzü öylece kaldı.) …Buna bir cevabım vardı. Hep olur. (Tarağı çıkardı, mendile koydu.) Bu iğne değil. Teslim.
+- Nakışınız ne güzel olmuş. | 1 | Teşekkür ederim. Tersini tutuyorsunuz. …Ah, tarak! Doğruydu ama, iğne sayılır mı doğru? Sayılır, tamam, alın.
+- Siz gördüğüm en zeki kadınsınız. | 2 | Kaç kadın gördünüz? (Kendi ağzını tuttu, saçından tarağı çekti, saçı omzuna döküldü.) Bir gün bu dilin kirasını isteyeceğim.
+~ Mendilde bir yüzük, bir tarak. {ad} üstünde kalanlara baktı, sonra iğneliği koltuğun arkasına attı.
+> Verecek bir şeyim kalmadı, kaftanım dışında, o da soğuk günde ayıp olur. Şimdi susarak oynayacağım. Suskunluğumda iğne var mı, siz bakın. Yakından bakın, küçük olur bizimkiler.
+- (Yaklaş, sessizce bak.) | 4 | (Dayandı. Kirpiği oynadı. Sonra çok alçak sesle.) Yok, değil mi? Aradınız, yok. Biraz daha arayın, emin olunmaz bu işte.
+- Burada bir tane var. (Dudağının kenarı.) | 4 | O… o gamze. (Parmağıyla yokladı, sen çekilince parmağı orada kaldı.) Annemdendir. İğnelemez. Amcama hiç göstermedim.
+- Kazandım. Eşyaları geri buyurun. | 0 | Geri mi? Kazanan geri vermez, ne tuhaf kazanıyorsunuz. (Yüzüğü aldı, tarağı sana bıraktı.) Onu unutmuşum gibi yapın.
+
+# dert | 45 | Küçük bey teşekkür ediyor | 
+~ {ad} bugün seni ayakta karşıladı, eldivenini takıp takıp çıkarıyor. Bahçeden bir çocuk sesi geliyor.
+> Kardeşimin hocası işi bıraktı. Çocuk ona demiş ki: “Bilginiz ne derin hocam, dibine kadar baktım, bir şey göremedim.” Sofrada herkes güldü. En çok ben güldüm. Çok güldüm.
+- Kimden öğrenmiş acaba? | 3 | (Eldivenin parmağı kaldı elinde.) Kendi cümlemdi. Kelimesi kelimesine. Üç yıl önce bir şaire söylemiştim, daha uzun boyluydu.
+- Zeki çocukmuş, ne güzel. | 0 | Zeki. Herkes zeki diyor. Bir elmaya bile zekice teşekkür ediyor. Elma korkuyor.
+- O zaman gülmeseydiniz. | 1 | Haklısınız. Gülmek kolayıma geldi. Sizin de haklı olmak kolayınıza geliyor, bakın yine yaptım.
+> Dün dizini kanattı. Koştum. Yüzüme baktı, gülümsedi, “ne sert bir taşımız varmış, babamdan kalma” dedi. On yaşında! Ağlasın istedim. Bağırsın, bana sümüğünü sürsün, yeni elbiseme.
+- Onu bahçeye çıkarıp ata bindireyim. | 4 | Atın yanında iğnesi işlemez. (Pencereye baktı.) Çamura düşerse tutmayın hemen. Bir kere, düpedüz, “of” desin.
+- Siz ağlarsanız o da ağlar. | 4 | Ben mi? Ben en son… (Hesapladı, çıkmadı.) Bizde mendiller dantellidir, ıslanmaz. Siz ne biçim yerlere dokunuyorsunuz.
+- Büyür, geçer. | -2 | Geçer. Ben de öyle büyüdüm, bakın, ne kadar geçti.
+~ Çocuk içeri daldı, dizi sarılı. Sana baktı, ablasına baktı, “Misafirimiz ne sık geliyor, bizde aç mı kalıyor?” dedi.
+> (Bir an ağzı açık kaldı.) Bu… (İki eliyle yüzünü kapattı. Omuzları sallandı, ağlıyor mu gülüyor mu belli değil. Çocuk telaşla eteğine sarıldı.) Dikkat et canım, bu etek ıslak.
+- (Çocuğa:) Ablana geliyorum. Aç değilim. | 5 | (Çocuk düşündü. “Düz söyledi” dedi.) Evet. Düz söyledi. (Yüzünü açtı, kıpkırmızı.) Bunu ondan öğren. Ben de öğreneyim.
+- (Çocuğa:) Evet, açım. Pasta var mı? | 4 | (“Var!” diye bağırdı çocuk, bütün evi çınlatarak koştu.) Bağırdı! Duydunuz mu, bağırdı! Ne kaba! Ne güzel!
+- Bakın, yine sizin gibi konuştu. | -1 | Öyle. (Çocuğun saçını düzeltti.) Bu kez size laf söyledi diye üzülemedim, kusura bakmayın.

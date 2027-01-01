@@ -1,0 +1,8 @@
+sonra 2
+> Bugün pencereden bir şey yaptım! Mutfaktan ballı çörek aldım, sepete koydum, ipe bağladım, aşağı sarkıttım. Sarı köpeğe niyet etmiştim. Rüzgâr çıktı, sepet döndü döndü, rahibin şapkasına oturdu. Yukarı baktı, gökyüzüne baktı yani, haç çıkardı, çöreği yedi.
+> Akşam vaazda “göklerin ikramı balla gelir” demiş. Dadı ağlayarak anlattı bana. Ben yastığı ısırdım. Yarın ceviz de koyacağım, bakalım cevizi nasıl açıklayacak.
+> Bu arada bu hafta üç kere koşup pencereye yapıştım, tepesi lekeli samur bir şapka geçiyor diye. Biri nalbant çıktı, biri ihtiyar bir noter, biri de tezgâhta duran satılık şapkaymış! Adamın kafası bile yoktu altında. Ona da biraz uzun baktım, ne yalan söyleyeyim, siz sandım.
+> Camda burnumun izi kalmış. Silmedim. Geçerken görürseniz bilin ki orası boş değildir.
+- Sepete bir dahaki sefer kendinizi koyun.|3|Sepete oturmayı denedim! Dibi göçtü, dadı koştu geldi, yumurta sayıyorum dedim. Siz yine de aşağıda durun, bir gün ip kalın olur.|f+
+- Rahip cevizi ne diye açıkladı?|4|Ceviz rahibin alnına geldi. “Sınavdır” demiş. Haftaya kurabiyeye dönüyorum, adam hem inançlı hem şiş.|c+
+- Sokağa bir şey sarkıtmayın, ayıp olur.|-2|Sepeti kaldırdım, dolapta duruyor. İçinde bir çörek unutmuşum, koktu. Sizin sözünüz de öyle koktu biraz, affedin.|u+

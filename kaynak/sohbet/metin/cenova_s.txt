@@ -1,0 +1,63 @@
+# gun | 0 | Yarım adamlar | 
+~ Rıhtımda altı pantolon ayakta duruyor, içleri saman dolu, üstleri yok. {ad} yedincisini dolduruyor.
+> Bacağı tutun, bunun, evet. Deniz suyuna batırdım, samanla kuruyacak ki çekmesin. Boş asınca dizleri küçülüyor, gemici yelkene çıkarken cırt. Cırt oldu mu bütün limana rezil olurum.
+- Bunların üst tarafı nerede? | 3 | Meyhanede. (Samanı tepti.) Şaka. Şaka değil aslında, sahiplerinin dördü orada, saydım gelirken. Öbür bacağı da tutun.
+- Az saman koyun, kalçası şişti. | 2 | Bu dümenci Beppe’nin. Beppe’yi gördünüz mü? Görmediniz. Bir avuç daha koyun siz.
+- Bez dururken çekmezdi zaten. | -1 | Çeker. Bezi ben bilirim, siz yolu bilirsiniz. İpi verin. O değil, mavi. O da mavi, evet, öteki mavi.
+~ Rüzgâr çıktı. En baştaki pantolon önce sallandı, sonra rıhtım boyunca koşmaya başladı.
+> Beppe kaçıyor! Tutun, önünü kesin, denize gidiyor, bir haftalık dikiş o! Makasım nerede, makas belimde, tamam, koşun!
+- (Koş, pantolona sarıl, düş.) | 4 | (Üstüne o da düştü, saman her yere saçıldı.) Yakaladık! İkiniz de… hangi bacak kimin? Bu Beppe’nin. Bu sizin. Pardon.
+- (Yolunu ıslık çalarak kes.) | 2 | Islıkla durur mu, köpek mi o? …Durdu. Babaya takıldı. Bir daha çalın bakayım, saman tutkalı gibi ıslık.
+- Rüzgâr durunca alırız. | -2 | Suya düşünce balık alır! (Tek başına koştu, bir paçasından tuttu, soluk soluğa döndü.) İyi. Şu ipi uzatın, zahmet olmazsa.
+> (Saçından saman ayıklarken durdu.) Sizde de var. Kulağın üstünde, hayır, öbür… eğilin. Saçınız sıkı dokuma, saman tutmuş. Çekiyorum. Bir tane daha. Bir tane daha varmış.
+- Bitti mi? Bitmesin de. | 4 | Bitti. Yani… (Yerden bir saman alıp omzunuza koydu.) Bakın, bir tane daha. Ne çok saman yapışmış size.
+- Sizinkileri de ben toplayayım. | 4 | Benimki saman değil iplik, onlar hep orada. (Yine de başını eğdi.) Kırmızı olanı bırakın. Yarın lazım, yerini biliyorum.
+- Üstüm battı, silkeleyip gideyim. | 0 | Silkeleyin. Kapının önünde silkelemeyin ama, yeni süpürdüm. Yarın yedi tane daha dolacak, bilginiz olsun.
+
+# nese | 12 | Cep falı | 
+~ Dükkânın tezgâhında onarıma gelmiş eski pantolonlar. {ad} birinin cebini tezgâha boşalttı.
+> En sevdiğim iş bu. Sahibini görmeden bileceğim. Bir kabuk, iki zar, yarım peksimet, bir de… kurdele. Kumar oynuyor, kaybediyor, peksimeti bitirmiyor, kurdeleyi de birine verememiş.
+- Belki kurdele kendi annesinin. | 1 | Annenin kurdelesi katlı olur. Bu buruşuk, avuçta çok sıkılmış. (Ütüledi eliyle.) Çocukcağız. Fazladan bir cep dikeyim ona.
+- Peksimeti yesem anlar mı? | 3 | Yemeyin, mart ayından kalma! Dişiniz kırılır, sonra sizin cebinizden diş çıkar, onun falına ne derim ben?
+- Yabancının cebi karıştırılmaz. | -2 | Karıştırmazsam iğne kırılıyor. Bir kere de canlı yengeç çıktı. O zaman ben de aynen öyle dedim, “yabancı” dedim.
+> Sıra sizde. Çıkarın bakalım ne varsa, buraya, tezgâha. Utanılacak bir şey varsa önce onu çıkarın, geri kalan kolay geçer.
+- Ben çıkarmam, siz bulun. | 5 | Ben mi? (Makası bıraktı, elini kuruladı, iki parmak soktu cebinize, donup kaldı.) Astarınız delik. Bacağınız sıcak. Yani cep! Cep sıcak!
+- Bir çakı, bir düğme, biraz toz. | 3 | Düğme kimin? Kendi düğmeniz değil, dört delikli bu. (Işığa tuttu.) Benimki bu! Benim önlüğümden! Ne zamandır sizde?
+- Yalnız para var, o da az. | 0 | Para fal vermez, herkeste aynı para. Bir çakıl, bir mendil taşıyın hiç değilse. Boş adam gibi görünüyorsunuz tezgâhta.
+~ Eşyaları geri koydun. O son anda kendi önlüğünün cebini yokladı, telaşla kapattı.
+> Benimki mi? Benimkine bakılmaz. Terzinin cebi bozuk olur: tebeşir, iğne, balmumu. Bir de bir şey daha var ama o işle ilgili. Neden oraya bakıyorsunuz?
+- Dürüst fal isterim, boşaltın. | 4 | (Tebeşir, iğne, balmumu… en son sizin geçen gün aradığınız eldiven teki.) Yıkayıp verecektim! Yıkadım da! Üç kere!
+- (Avucunu aç, bekle.) | 4 | (Avucuna bir balmumu koydu, kendi parmağının izi vardı üstünde.) Bu kadarını bilin şimdilik. Kaybetmeyin. Güneşe de koymayın.
+- Peki, sormuyorum. | 1 | Sorun da demedim, sormayın da. (Cebini iki kere yokladı.) Çok çabuk vazgeçtiniz, bir kere daha sorulurdu.
+
+# dert | 28 | İğnenin deliği | 
+~ Akşam inmiş. {ad} iğneyi ışığa tutmuş, ipliği uzatıyor, geçiremiyor. Bir daha. Bir daha.
+> Rüzgâr var içeride, ondan. (Pencere kapalıydı.) İğne ucuz. Hayır, ip tüylendi. (Bıraktı.) Tamam, kapıyı çekin. Deliği görmüyorum. İki aydır. Kimseye söylemeyin, bir terzi için ne demek bu.
+- (İğneyi al, ipliği geçir.) | 4 | Bu kadar çabuk! (İğneyi ters tuttu, düz tuttu.) Bir tane daha geçirin. On tane geçirin, sıraya dizeyim, yarına yeter.
+- Gözlükçü var, köprünün yanında. | 2 | Gittim. Camı taktım, tezgâha baktım, hayatımda ne kadar toz varmış! Yirmi beş akçe dedi. Tozu gördüğümle kaldım.
+- Yaştandır, olur öyle. | -4 | Yaş mı? (İğneyi yastığa batırdı.) Peki. Yaşlı terzi dükkânı kapatıyor, siz de merdivene dikkat edin, karanlık.
+> Uzağı görüyorum ama! Şu gemide halatı saran adamın çorabı yırtık, söyleyeyim. Yakın bulanık. Elimdeki iş bulanık. Dün bir paçayı tersine dikmişim, gemici giydi, “bir bacağım geri gidiyor” dedi.
+- Geri giden bacak, vazgeçerse lazım olur. | 3 | (Kahkahası tezgâha döküldü.) Bunu ona böyle satacağım! “Meyhaneden dönüş paçası!” İki akçe fazla isterim.
+- Ben yakındayım. Beni görüyor musunuz? | 5 | Siz… (Eğildi, kaşlarını çattı, daha da eğildi.) Çok bulanıksınız. İki adım geri gitseniz net olursunuz. Gitmeyin ama. Böyle kalsın.
+- Bir süre kaba iş dikin siz de. | 0 | Kaba iş yelken bezi. Onu da gördüm, kürek gibi iğnesi var. Elim ona gitmiyor, elim ince alışmış.
+~ On iğneye iplik geçirildi, yastığa asker gibi dizildi. Sokakta fener yakıldı.
+> Birini komşu çocuğa geçirtiyordum, “niye” diye sordu, şeker verdim, sustu, şeker bitti. Siz ne istersiniz susmak için? Söyleyin, hesabımı bileyim.
+- Her akşam gelip iğne geçirmek. | 4 | Bu ücret değil ki, bu iş! (Sonra anladı, iğne yastığını düzeltti, zaten düzdü.) Akşam çanı çalınca olsun. Işık azken gelin. Daha çok lazım olur.
+- Bir cam. Sizin için, köprüden. | 4 | Olmaz. O kadar para… (Parmağını masada gezdirdi, tozu yokladı.) Camla sizi de görürüm yakından. Hazır mısınız siz ona?
+- Şeker bana da olur. | 2 | Kavanoz orada. Bir tane alın. İki olsun, gözüm görmüyor nasılsa. Beyaz dişinizi gördüm ama, gülüyorsunuz.
+
+# flort | 45 | Düşen düğme | f b
+~ Tezgâhın önündesin. Ceketinin düğmesi yine sallanıyor. {ad} iğneyi daha sen söylemeden almış.
+> Yine mi? Bu ayın dördüncüsü. Kötü ceket. Kıpırdamayın, üstünüzde dikerim. Ağzınıza bir iplik alın, yoksa aklınızı da dikermişim, büyükler öyle der.
+- (İpliği ısır.) Mmm. | 3 | Konuşmayın. Mavi yakıştı. (İğneyi geçirdi, bir an ucunu nereye çıkaracağını unuttu.) Mmm demeyin, elim titriyor. Yani ışık titriyor.
+- Aklım çoktan dikili buraya. | 4 | (İplik düğüm oldu.) Hangi renkle? Yani… Bakın düğüm attırdınız. Düğümü sökmek için epey durmanız lazım şimdi.
+- Bu ceketi atayım artık. | -1 | Atmayın! Ceket iyi! Yani kötü ama düzelir. Düğmesi kötü. Yakası sağlam. Atmayın siz.
+> (Eğildi, dişiyle ipi koparacaktı, saçı çenenize değdi, koparmadı.) Bir şey diyeceğim. Düğme kendi düşmüyor. Üç dikişle tutturuyorum, bilerek. Altı atılır. Üç dikiş sekiz günde kopar, saydım.
+- Sekiz gün çok uzun. | 5 | (Başını kaldırmadı, sesi yakanızın içinden geldi.) İki dikiş atayım mı? İki dikiş dört gün. Bir atarsam… kapıya varmaz.
+- Ben de geçen sefer kendim kopardım. | 4 | Kopardınız mı! Ben de diyorum niye beş günde geldi, hesabım şaştı! (İğneyi yakanıza batırıp unuttu.) İki hilekâr. İyi.
+- Terzi müşterisini kandırır mı hiç? | -1 | Para almadım ki hiç. Bakın, sizin hesap defterinizde bir şey yok, boş sayfa. Yalnız adınız. Biraz süslü yazmışım.
+~ Düğmeyi eline aldı, tarttı. Sonra çekmeceden bir avuç daha düğme çıkardı.
+> Doğru düzgün dikeceğim şimdi. Altı dikiş. Sekiz dikiş. Bir daha düşmez. O zaman ne diye geleceksiniz? Bana bir sebep bırakın, yoksa öbür kolu da sökerim, elimde makas var.
+- Düğmesiz de gelirim, yarın akşam. | 4 | Sebepsiz mi? (Makası kapattı, açtı, kapattı.) Sebepsiz gelen müşteri olmaz. Siz ne oluyorsunuz o zaman? Durun, söylemeyin, ağzımda iğne var.
+- Sökün. Kolu da, yakayı da. | 4 | Ceketsiz kalırsınız! (Yüzü bir anda bezin kırmızısına döndü.) Yelek var içinizde, yelek, onu düşünüyordum! Çıkın dışarı, hava alın. Gelin geri.
+- Geçerken uğrarım arada. | -2 | Arada. (Sekizinci dikişi attı, dokuzuncuyu da.) Oldu. Bu düğme mezara kadar gider. Arada uğrarsınız.

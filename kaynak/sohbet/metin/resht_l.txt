@@ -1,0 +1,62 @@
+# nese | 0 | Susarak pazarlık | 
+~ Çarşıda çise var. {ad} bir balıkçının önünde durmuş, bir turna balığına bakıyor. Hiçbir şey demiyor.
+> … (Balıkçı “on akçe” dedi. O balığa baktı. Balıkçı “dokuz” dedi. O bir kaşını oynattı. Seni gördü, parmağını dudağına koydu.)
+- (Yanında dur, sen de sus.) | 4 | (Balıkçı ikinize birden baktı. “Yedi! Altı! Alın gitsin!”) …Sağ olun. İki kişi susunca daha çabuk oluyormuş.
+- (Fısılda.) Kaça kadar iner? | 2 | (O da fısıldadı.) Geçen hafta beş. Üstüne limon da verdi. Ben hâlâ balığın gözüne bakıyordum.
+- Dokuz iyi fiyat, alın işte. | -1 | (Balıkçı hemen “dokuz!” diye yapıştı. O parayı saydı.) …Dokuz oldu. Yediye inerdi. Yağmur bekler, siz beklemediniz.
+> Kimseyi kandırmıyorum. Yalnız düşünüyorum. İnsanlar boşluk görünce içine bir şey koyuyor. Balıkçı fiyat koyuyor. Terzi dün oğlunun borcunu koydu. Ben düğme soracaktım.
+- Ben ne koyayım o boşluğa? | 4 | Acele yok. (Bekledi. Yağmur çoğaldı. Bekledi. Ağzının kenarı kıvrıldı.) Üç kere yutkundunuz. Güzel gidiyor.
+- Bu biraz da kurnazlık. | 3 | (Düşündü.) Biraz. Ablam “su gibi masum, su gibi sokulgan” der. İkincisini alçak sesle der.
+- Bana sökmez, ben de susarım. | 3 | … (Sen sustun. O sustu. Balık satıldı, tezgâh toplandı.) Siz kazandınız. Çünkü ben güleceğim.
+~ Saçağın altına çekildiniz. Balığı kolunda sepet gibi taşıyor. Damla sesinden başka ses yok.
+> … (Sana bakıyor. Bakmaya devam ediyor. Balıkçıya baktığı gibi değil, orada kaşı oynuyordu.)
+- Tamam! Sizi görmek için saptım bu sokağa! | 4 | (Balık kolundan kaydı, tuttu.) Bunu… bunu fiyat sanmıştım. İndirmeyin sakın.
+- Bende satacak bir şey yok. | 1 | Biliyorum. Alacak bir şey var mı diye baktım. (Balığı öteki koluna geçirdi.) Akşam kızartırız biz bunu. Erken.
+- Yağmur dinmeyecek, ben gideyim. | -1 | Gidin. (Sen köşeyi dönene kadar aynı yerde durdu. Balık da.)
+
+# gun | 12 | Fide günü | 
+~ Tarlada diz boyu su. {ad} eteğini bağlamış, bir demet fideyle duruyor. Kıyıda sana da bir demet ayırmış.
+> Bugün dikiyoruz. Üç parmakla. Bastırınca bırakırsınız. Geri geri yürünür, dikilene basılmasın diye. (Ayağına baktı.) Çizme olmaz. Çizmeyi tarla alır, vermez.
+- (Çizmeyi çıkar, suya gir.) | 4 | (Bir an ayaklarına baktı, sonra hemen fidelere.) Beyazmış. Kurbağalar da öyle bakar, alışırlar.
+- Çizmem sağlamdır, bir şey olmaz. | 0 | … (Dördüncü adımda çizmen kaldı, sen gittin.) O orada kalsın. Seneye belki bir şey biter.
+- Ben kıyıdan demet atayım size. | 2 | Atın. Yavaş. (İlk demet suya, ikincisi alnına geldi.) …Yavaş demiştim. Yumuşakmış yine de.
+~ İki ayrı uçtan geri geri dikiyorsunuz. Kimse arkasına bakmıyor. Tarlanın ortasında sırtınız bir şeye çarptı.
+> … (O da sırtını dayamış duruyor. Çekilmedi. Dönmedi de.) Tarla bitmiş. Ortasıymış burası. Şimdi birimizin yana gitmesi lazım. Âdet öyle.
+- Kim gidecek? | 4 | Düşünüyorum. (Sırtında nefesini duydun, bir, iki, üç.) Daha düşünüyorum. Belim de ağrımıştı, iyi geldi.
+- (Kımıldama, bir fide daha dik.) | 4 | Orası dolu. (Kendisi de bir tane dikti, dolu yere.) Sık oldu. Birbirini tutar onlar. Rüzgârda.
+- Pardon, ben çekileyim. | 0 | Çekilin. (Sırtı bir an boşlukta kaldı, geriye doğru sendeledi, düşmedi.) Alışmışım. Çabuk oldu.
+> Sizin sıranız eğri. (Baktı, uzun uzun.) Bizim sıralar dümdüz. Sizinki buradan bakınca yılan gibi. Köylüler sorar. “Kim dikti?” derler.
+- Ne diyeceksiniz? | 3 | Hiç. Susarım. Onlar kendileri bulur. Yarına bir ad da takarlar. O yüzden susmayı seviyorum, zahmetsiz.
+- Söküp düz dikeyim. | 1 | Sökülmez. Kök tutmaya başladı bile. Ne çabuk. Sizin eğri, benim toprağım.
+- Eğri olsun, gelince yerimi bulurum. | 5 | (Fidelerin ucuna elini sürdü, suyun üstünden geçirir gibi.) Ben de bulurum. Siz yokken. Her sabah buradan geçiyorum zaten. Geçeceğim.
+
+# flort | 28 | Küreksiz | f b
+~ Sazlıkta dar bir kayık. {ad} karşında, kürek onda. Nilüferlerin arasına gelince çekmeyi bıraktı.
+> Burada akıntı yok. Kayık durur. Ben de düşünmeye gelirim. (Kürek suya kaydı, o da ardından baktı, uzanmadı.) …Gidiyor.
+- Kürek! Yakalayın! | 1 | Yavaş gidiyor. Yetişirdim. (Yetişmedi.) Bugün kolum kısa galiba.
+- Bile bile bıraktınız. | 4 | Elim ıslaktı. (Eline baktı. Kupkuruydu. Suya soktu, çıkardı.) Islak.
+- Peki nasıl döneceğiz? | 2 | Rüzgâr çıkar. Akşama. Yahut yarın. Dönmek için pek düşünmemiştim, gelmek için düşünmüştüm. Dört gün.
+> Ablam nişanlısına şiir okuttu. Ben şiir bilmem. Balıkçıl bilirim. Erkeği dişisine çöp getirir. Tek çöp. Dişi beğenirse yerini hafif kaydırır. (Oturduğu tahtada bir karış yana kaydı.) Bu, balıkçıl. Bilgi olarak.
+- (Kayıktan bir saz kır, uzat.) | 5 | (Aldı. Saçına mı taksın, dizine mi koysun, bilemedi, tuttu.) Çöp iyi. Düz. Bir karış daha kayabilirim. Kayık devrilmezse.
+- (Yanına geç, otur.) | 4 | (Kayık yattı, bir sallandı, omuzlar çarpıştı.) Dengeli oturmak lazım. Yani yakın. Ortaya. Ben de ortaya.
+- Balıkçıllar yılda bir eş değiştirir derler. | -2 | …Öyle derler. (Çöpe bakmadı, suya baktı.) Bizimkiler değiştirmiyor. Ben sayıyorum onları.
+~ Kürek uzakta bir yaprağa takıldı. Sis indi, kıyı kayboldu. Kayıkta yalnız ikinizin dizleri var.
+> Bir şey sormak istiyordunuz siz. Demin. Gözünüzden anladım. (Bekliyor. Bu bekleyiş balıkçıya yaptığı gibi değil, eli tahtayı sıkıyor.) Sorun. Çabuk cevap vereceğim. Deneyeceğim.
+- Elinizi tutabilir miyim? | 4 | Evet. (Kendi de şaştı.) Evet dedim. Hemen. Duydunuz mu? Hiç düşünmedim. (Elini uzatmayı unuttu, sonra uzattı.)
+- Üşüyor musunuz? | 1 | Hayır. (Çabuk söylemişti, yüzü düştü.) Evet demeliydim galiba. Bunu düşünmek lazımmış. Sorun bir daha.
+- Bir şey sormayacaktım, bakıyordum. | 4 | Ne kadar bakacaktınız? (Sis örgüsüne konmuştu, silmedi.) Rüzgâr daha çıkmadı. Var vakit. Bakın.
+
+# dert | 45 | Geç gelen cevap | 
+~ {ad} sundurmada pirinç ayıklıyor. Yanına oturdun. Epey bir zaman sonra, tasa bakarak konuştu.
+> Evet, tuzlu severim. (Yüzüne baktı.) Balığı. Geçen geldiğinizde sormuştunuz. Söz bir yerden bir yere geçti, ben daha oradaydım. Siz gittiniz. Yatarken buldum cevabı.
+- (Gül.) Ne kadar taşıdınız bunu? | 4 | Geldiğinizden beri. Birkaç tane daha var. “Yok, soğuk değil.” Bir de “size yakışmış.” Bu ikisi neyin cevabıydı, unuttum. İkincisini unutmadım.
+- Tuzlu balık getireyim o zaman. | 3 | Getirin. (Üç avuç pirinç ayıkladı.) “Zahmet olmasın” demem lazımdı. Olsun ama, zahmet.
+- Balığı ben de unutmuşum, önemi yok. | -1 | Yok. (Taneyi parmağında çevirdi, tasa attı.) Yük boşuna taşınmış, olur.
+> Sofrada hep böyle. Ablamlar konuşur, ben içimden kurarım. Tam olur, ağzımı açarım, onlar düğünü bitirmiş, keçiye geçmiş. Keçinin üstüne “gelin güzeldi” dedim geçen gün. Kırk gün güldüler.
+- Keçi de sevinmiştir. | 4 | (Omzu titredi, sessiz gülüyor, gözünden yaş geldi.) Keçi… başını kaldırdıydı. Gerçekten. Boynunda da kurdele vardı, düğünden.
+- Biraz çabuk olun, alışırsınız. | -3 | Çabuk oldum bir gün. Yanlış kovayı döktüm. (Tası dizinden indirdi, içeri baktı.) Pirinç bitti bugünlük.
+- Ben sofrada beklerim, keçiye geçmem. | 4 | Bütün sofra sıkılır. (Bir tane daha ayıkladı.) Siz sıkılmazsınız. Bunu biliyorum, çünkü demin çok uzun sustum, siz tavana bakmadınız.
+> Gülnar vardı. Kız arkadaşım. Lahican’a gelin giderken kayıkta sordu, “beni özler misin?” Ben düşünüyordum. Ne kadar, onu ölçüyordum. Kayık gitti. O yüzümü gördü yalnız. İki bahar oldu.
+- Lahican uzak değil. Gidip söyleyin. | 5 | İki bahar sonra kapıyı çalıp “evet” desem… (Gözleri doldu, güldü.) Anlar o. Hangi soruydu diye sormaz. Beni götürür müsünüz?
+- O sizi tanıyordu, biliyordur. | 3 | Biliyordur. Ben de öyle diyorum. (Tasın kenarında parmağını gezdirdi.) Yine de ağızdan çıkan başka. Bana da söylenince başka oluyor.
+- Beni özler misiniz, gidince? | 4 | (Ağzını açtı. Kapadı. Kalktı, seninle kapıya kadar yürüdü, yağmura bile çıktı.) Evet. …Yetiştim. Siz daha buradaydınız.

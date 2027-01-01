@@ -1,0 +1,63 @@
+# gun | 0 | On yedi tek çorap | 
+~ Masanın üstü çorap yığını. {ad} birini koklayıp yüzünü buruşturdu, birini güneşe tutup deliğinden sana baktı.
+> Dokuz kız, on sekiz ayak. Sepetten hep on yedi çorap çıkar. Yıllardır. Biri yiyor mu, bilmiyorum. Otur şuraya. Kırmızı dikişli üçüncünün, düğümlü altıncının. Eşle bakalım.
+- Dikişsiz, dümdüz olanlar kimin? | 4 | Benim. İşaret koymaya sıra gelmedi. (Çorabı elinden aldı, sana bir kere daha baktı.) Gözün iyiymiş. Bu evde pek işe yarar.
+- On sekizinci, yatağın altındadır. | 2 | Baktım. Yatağın altında beşinci vardı. Saklambaç oynuyormuş, bir gün önceden kalma.
+- Hizmetçi yok mu bunlar için? | -1 | İki tane var. Biri dördüncünün saçında, öteki dokuzuncunun peşinde. Çorap bana bakar. Bakıyor da.
+~ Yığın azaldı. Perde kımıldadı, altından dört çift ayak göründü. Birinin tek çorabı eksik.
+> Görme onları. Görürsen selam vermek zorunda kalırız, sonra oturturuz, sonra yedirirz. (Perdeye doğru, sesini yükseltmeden.) Sekizinci, o ayağına bir şey giy.
+- (Perdeye:) Kaç kişisiniz orada? | 3 | (Perde: “Kimse yok!” İkinci bir ses: “Üç!”) Dört. Sekizinci saymayı benden değil, ikinciden öğrendi. Ondan böyle.
+- (Çorabı perdenin altına uzat.) | 4 | (Bir el kapıp çekti. “Yakışıklı eliymiş.” “Sus!”) Duymadın bunu. Ben de duymadım. (Başını eğdi, gülümsemesi çorabın içine düştü.)
+- Biraz baş başa kalamaz mıyız? | 0 | Kalıyoruz ya. Bu evin baş başası bu. Dört kişi eksik, tenha sayılır.
+> Şimdi sen. Çizmeni çıkar. İtiraz etme, topalladın içeri girerken. (Çorabını gördü, uzun uzun içini çekti.) Bu delikten benim elim geçer. Geçiyor. Gıdıklandın mı?
+- Gıdıklandım. Çekme elini. | 5 | Çekecektim. Şimdi iğneyi arıyor gibi yapmam gerekecek. (İğne yakasındaydı, ikiniz de görüyordunuz.) Burada bir yerde.
+- Ben kendim örerim sonra. | 1 | Nasıl, sicimle mi? Ver. Yirmi yıldır delik kapatıyorum, bir adamınkini kapatmadım. Meraktan yapıyorum, iyilikten değil.
+- Zahmet etme, eskidi, atacağım. | -1 | Atılmaz. Bu evde hiçbir çorap atılmadı. Kukla olur, fener fitili olur. En kötü altıncıya tek olur.
+
+# nese | 28 | Sepetin dibindeki kavanoz | 
+~ {ad} kilerin kapısını ardınızdan çekti, üç lahanayı kaldırdı, altından avuç içi kadar bir çömlek çıkardı.
+> Konuşma, nefes de alma. Yaban mersini, ballı. Bunu on bir yıldır saklıyorum. Aynısını değil, her yaz doldururum. Bu evde yakalanmamış tek suç budur. (Tahta kaşığı kolundan çıkardı.) Buyur.
+- Kaşığı kolunda mı taşıyorsun? | 3 | Hep. Dadım da bilek ağrım var sanıyor, merhem sürüyor. Kaşığa. Kaşık hiç ağrımadı, sağlam çıktı.
+- Neden bana gösterdin? | 4 | Bilmiyorum. Bir kaşık al da pişman olmaya vaktim kalmasın. (Kaşığı uzatırken eli reçelden çok sana gitti.)
+- Kardeşlerine de versene. | -3 | (Kaşık havada kaldı.) Dokuza bölünce kişi başı bir mersin. Hesabını yaptım, üç kere. Dördüncü kerede çömleği sakladım.
+> (İkinci kaşıkta gözünü kapattı, omuzları indi. Dışarıdan ayak sesi.) Yedinci. Topuğundan belli. Burnu tazı gibidir. Dudağım mor mu? Bak çabuk, mor mu?
+- Mor. Ağzının kenarı da. (Baş parmağınla sil.) | 4 | (Kıpırdamadı. Yedinci kapıdan geçti, gitti.) Geçti mi? Geçti. Sen… silmeye devam et, belki geri döner.
+- Benimki de mor mu? | 3 | Seninki daha beter. Boya kazanına düşmüş gibisin. (Omuzuyla omzuna vurdu, sessiz sessiz güldü.) Suç ortağım pek acemi.
+- Yakalansak ne olur, reçel işte. | -1 | Yakalanırsak reçel “bizim” olur. Tarağım, yastığım, kırmızı kuşağım gibi. Kapıyı tut sen.
+~ Çömleğin dibi göründü. Kaşık tek, iki kişinin gözü de son mersinde.
+> Son kaşık. On bir yıldır hep bana kaldı. (Kaşığı doldurdu, havada bir sana, bir kendine gezdirdi.) Ablalar son lokmayı verir, usul böyle. Ama bu benim. Benim ama… of.
+- Usulü bırak, aç ağzını. (Sen yedir.) | 4 | (Şaşkın şaşkın yuttu.) Biri bana kaşık tuttu. (Çiğnedi, düşündü.) Tuhaf. Güzel. Söyleme kimseye, mersini de bunu da.
+- Yarısını sen, yarısını ben. | 4 | Mersini ısıracak mıyız? (Isırdı, yarısını kaşıkta uzattı, mosmor bir ciddiyetle.) Al. Bunu yirmi yıl içinde bir tek sana yaptım.
+- Ver bana, sen çok yedin. | -2 | Tamam. (Verdi, çömleği lahanaların altına geri koydu.) Dokuzuncu da tam böyle der. Aynı yüzle.
+
+# dert | 12 | Ablanın nezlesi | 
+~ {ad} üç şala sarınmış, burnu pancar gibi, elinde kepçe. Tencereye uzanırken aksırdı, kapak yere düştü.
+> Hasta değilim. (Aksırdı.) Bunlar hastayken ben çorba yaparım, ıhlamur kaynatırım, alnına sirkeli bez korum. Ben hastayken ne oluyor biliyor musun? “Abla, yemek ne zaman?”
+- Ver o kepçeyi, otur. | 5 | (Vermedi. Çektin. Vermedi. Aksırınca gevşedi, aldın.) Oturunca ne yapılıyor? Elimi nereye koyacağım? Kucağıma mı? Burada mı dursun?
+- Birine söyle, onlar yapsın. | 1 | Söyledim. Beşinci çorba yaptı. İçinden kuşağı çıktı. Kendi kuşağı. “Koku versin” diye koymuş.
+- Hafif bir şey, yarına geçer. | -2 | Geçer. Geçiyor hep. Geçerken ekmek de yoğruluyor. Çekil biraz, hamur taşacak.
+> (Kapı aralandı, içeri sıra sıra beş baş uzandı. “Ölüyor mu?” “Ölürse kırmızı kuşak benim.”) Ölmüyorum! Kuşağa dokunan da ölür! (Bir aksırık, beş baş birden kayboldu.)
+- (Kapıyı kapat, ıhlamuru uzat.) | 4 | (Bardağı iki eliyle tuttu, buharın ardından seni seyretti.) Bal koymuşsun. Nereden bildin? Ben hep herkese korum, kendime unuturum.
+- Seviyorlar seni, korktular. | 2 | Biliyorum. İkinci deminden beri merdivende ağlıyor, buradan burnu duyuluyor. Çıkıp onu avutmam lazım. Tut beni, çıkmayayım.
+- Kırmızı kuşak kime kalacak peki? | -1 | Sana vasiyet yazdırmadım. (Burnunu sildi.) Komikti biraz. Kafam zonklamasa gülerdim.
+~ Şallar sobanın yanında tütüyor. {ad} başını duvara dayadı, gözleri bir kapanıp bir açılıyor.
+> Alnıma bak, ateş var mı? Ben kendi alnıma koyunca elim de sıcak, anlamıyorum. Dokuz kişinin alnını bilirim, dokuzuncusu benim, bir onu bilmem.
+- (Elini alnına koy, orada tut.) | 4 | Var mı? (Gözünü yumdu.) Varsa da söyleme. Bu elin soğuğu iyi. Biraz daha dursun, çorba kendi kendine kaynar.
+- Sekizini de sıraya dizeyim, baksınlar. | 3 | (Güldü, öksürdü.) Dizilirler. Boy sırasına. Yedisi “var” der, altıncı “ablam numara yapıyor” der. Haklı da çıkar belki.
+- Var. Yat, ben gideyim de dinlen. | 0 | Git, tabii. (Şalı çenesine çekti.) Şu bardağı da bırak yanıma. Hayır, daha yakına. Senin durduğun yere.
+
+# flort | 45 | Adam tarafı | f b
+~ Boş salon. {ad} süpürgeyi duvara dayadı, eteğini düzeltti. Kapının ardında birileri kaval üflüyor, pek kötü.
+> Sekizine de dans öğrettim. Biri adam olacaktı, hep ben oldum. Elimi arkama korum, kızı döndürürüm, eğilirim. Kadın tarafını bilmiyorum ben. Yani biliyorum da… ayağım bilmiyor.
+- Bugün adam ben olayım. | 4 | Ol. (Yine de sana doğru eğildi, tam bir bey gibi. Doğruldu.) Bak, gördün mü? Sırtım kendiliğinden yapıyor.
+- İkimiz de adam olalım, çarpışırız. | 3 | Çarpışırız. Dördüncüyle çarpışmıştık, çenesinde izi durur. (Kollarını sıvadı.) Kalk. Korkan kavalcıya katılsın.
+- Süpürgeyle çalış, ben seyredeyim. | -2 | Süpürgeyle çalıştım. Uyumlu, ama soğuk. (Süpürgeyi eline aldı.) Gel süpürge, bizden seyir istediler.
+> (Elini tuttun, hemen seni döndürdü. Bir tur döndün.) Affedersin! Alışkanlık. Dur, ben döneceğim, sen döndüreceksin. Kim başlıyor? Sol mu? Niye bana öyle gülüyorsun?
+- İyi döndürüyorsun, bir daha döndür. | 4 | Şımarma. (Döndürdü yine de, bu sefer dönüşün sonunda bırakmadı.) Kızlarda burada el bırakılır. Sende unuttum.
+- Bırak kendini, ben tutuyorum. | 5 | Bırakmak… (Parmakları tek tek gevşedi, sonra omuzu, sonra bütün ağırlığı.) Ağırım. Dokuz kişilik yorgunluk var bende. Tut iyice.
+- Ayağıma bastın. | 0 | Basarım. İki kere daha basacağım, sayılı. Onuncu adımda düzelir. Sekizincide düzelmişti. Sekizinci kızda yani.
+~ Kaval birden sustu. Kapı aralığında üst üste sekiz göz var. {ad} fark etti, elini çekmedi.
+> Görüyorlar. Yarın sofrada anlatacaklar, yedi türlü. (Alnı omzuna değecek kadar yaklaştı.) Bir şey yap da anlattıklarına değsin. Ama ayağımı yerden kesme, başım dönüyor zaten.
+- (Elini dudağına götür, öp.) | 4 | (Kapıdan bir çığlık, bir “ben demiştim!”, bir şeyin devrilmesi.) O vazoydu. Kırık vazo için sonra kızarım. Öbür elim de burada.
+- (Eğil, kulağına fısılda.) Yarın yine. | 4 | (Kapıdan: “Ne dedi? NE DEDİ?”) “Süpürge eskimiş” dedi! (Sana dönüp, dudağının ucuyla.) Yarın. Kavalsız.
+- Çocukların önünde olmaz. | -2 | Dördü benden uzun. Çocuk kalmadı orada. (Geri çekildi, kapıya yürüdü.) Dağılın! Bitti! Adam utandı!

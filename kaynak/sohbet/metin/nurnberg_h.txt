@@ -1,0 +1,57 @@
+# sofra1 | 0 | Kazın maliyeti | sofra
+~ Nürnberg’de lordun sofrası. Ortada kızarmış bir kaz. {ad} ona bir kaza değil, bir faturaya bakar gibi bakıyor.
+> Kaz, on dört fenik. Karabiber, dokuz. Sizin önünüzdeki but, tek başına dört. Afiyetle yiyin, bilerek yiyin yeter.
+- Dört fenik tadı var, helal olsun. | 3 | Üç buçuk olurdu, aşçı pazarlık etmedi. Yarım fenik lezzeti ona borçlusunuz.
+- Benim bu akşamki maliyetim kaç? | 4 | Bir but, iki kadeh, bir çeyrek mum. (Gözü kısıldı.) Dikkat dağıtma kalemi de var, onu fiyatlayamadım.
+- Sofrada paradan konuşulur mu? | -1 | Konuşulmayınca kaz bedava mı geliyor? Kocamın dedesi böyle derdi, iflas etti.
+~ Zencefilli çörek geldi. Kocası bir tane aldı, iki tane aldı, üçüncüye uzanırken karısına baktı.
+> İki, efendim. (Kocası elini çekti, güldü.) Kapağın içine çizik atıyorum. Hizmetçiler benim çizgimi biliyor, kendi çiziklerini daha ince atıyorlar.
+- Siz kaç tane yediniz? | 4 | (Kapağı yavaşça kapattı.) Bu soru denetim yetkisi ister. …Beş. Numune hanesinde.
+- Benimkini kendisine vereyim. | 2 | Devir işlemi. Kabul. Kocam şu an sizi kardeşlerinden çok seviyor, bu da bir gelir.
+- Bir çörek için adam üzülür mü? | 0 | Üzülmez. Hekim üzülür, ben hekime öderim. Üç çörek, bir hacamat.
+> Siz şimdi saymaya başladınız. Görüyorum. Dudağınız oynuyor. Şamdanları mı sayıyorsunuz?
+- Kaç kere güldüğünüzü sayıyorum. | 4 | Kaç? (Merak, belli etmek istemediği kadar.) Bir? Bir buçuk. Buçuğu kabul ederim, dişim görünmemişti.
+- On iki şamdan, biri sönük. | 3 | On üç. Biri perdenin arkasında, görünmeyen kalem. Yine de fena başlangıç değil.
+- Saymıyorum, uykum geldi. | -2 | Esneme, üç adet. Onu da ben saydım.
+
+# sofra2 | 20 | Pul yarışı | sofra
+~ Kocası masaya çizgili bir bez serdirdi, iki avuç pirinç hesap pulu döktü. Bütün misafirler iskemlesini çekti.
+> Bu evin tek eğlencesi. Biri sayı söyler, iki kişi pulla toplar. Sekiz yıldır yenilmedim. Karşımdaki iskemle ondan soğuk. Buyurun.
+- (Otur, pulları karıştır.) Başlayalım. | 3 | Pullar öyle karıştırılmaz, sırası… (Bekledi.) Peki. Karışık olsun. Size bir avantaj, yüzde beş.
+- Kaybeden ne öder? | 4 | Bir soru. Cevabı doğru olacak. (Bir pulu parmağının ucunda döndürdü, düşürdü.) Kaybetmeyi planlamıyorum.
+- Benim kafam hesaba basmaz. | -2 | Basar. Aylığınızı eksik verseler gece kalkar bulursunuz. İskemle soğumaya devam etsin.
+> (Pullar şakır şakır.) Bin yüz kırk altı! Siz? …Bin yüz kırk altı mı? Aynı anda? Olmaz. Kâğıdı gösterin. (Kâğıda eğildi, saçından bir tel hesabınızın üstüne düştü.) Doğru.
+- Berabere. İki soru oluyor. | 4 | Biri sizin, biri benim. Şu an değil. Sorumun iyi bir faizi olsun istiyorum.
+- Telin düştüğü yeri okuyamıyorum. | 4 | (Teli üflemedi, siz de üflemediniz.) Yüzler hanesi. Orası… birdi. Elinizle örtmeyin.
+- Şansım tuttu. | 0 | Toplamada şans yoktur, dokuz yılda aradım. Kendinize iftira etmeyin.
+
+# gizli1 | 60 | Mürekkepli parmak | gizli
+~ {ad} eldivenlerini çıkarmadan oturdu. Mum erimeye başladı, hâlâ çıkarmadı.
+> Akşamın bilançosunu vereyim: iki sokak, bir köpek, bir eğri kaldırım. Bir de siz. Kayıp yok. Eldivenler üşüdüğümden.
+- Eliniz terliyor, çıkarın. | 3 | Dikkatlisiniz. Bu özelliğinizi birinci görüşmede yazmıştım. Artı hanesine. Şimdi pişmanım.
+- Ben çekeyim mi, parmak parmak? | 4 | On parmak, on işlem. (Elini uzattı, yüzünü mumdan yana çevirdi.) Yavaş yapın, hata payı bırakmam.
+- Üşüdüyseniz kalsın. | 0 | Üşümedim. Yalan beyandı. Düzeltmenizi bekliyordum, siz kabul ettiniz.
+> İşte. Üç parmak, dokuz yıllık. Safran üstüne mürekkep, limon çıkarmıyor. Tüccar hanımları iki çeşit bakar bu ele, önce ele, sonra kocama acır gibi. Ben de pastaya uzanmıyorum. Pastayı severim.
+- (Lekeli parmakları tut.) Bu en iyisi. | 4 | Hangisi? Ortanca mı? O kalemin yeri, nasırlı. (Çekmedi, nasır parmağınızın altında ısındı.) Siz hesap bilmiyorsunuz. Devam edin.
+- Bana da sürün, ikimiz lekeli olalım. | 4 | (Başparmağını dilinin ucuyla ıslattı, bileğinize bastı.) Tuttu. Mühür sayılır bu. Neyi onayladım, okumadım.
+- Sirkeyle ovsanız çıkar. | -2 | Sirke, limon, kül, sünger taşı. Dört gider, sıfır gelir. Çıkmasını isteseydim bakıcıya giderdim.
+> Yarın loncanın hanımları geliyor, pastayla. Eldivensiz oturacağım. Kararı şu an veriyorum, şahidi sizsiniz. Sol bileğinizde de imza var.
+- En büyük dilimi alın, benim için. | 4 | İki dilim. Birini cebime koyarım size, mendille. Bu evden dışarı ilk defa kayıtsız mal çıkacak.
+- Laf ederlerse ne dersiniz? | 3 | “Bu leke yılda on bin gulden.” Doğru rakam. Sonra çatalı bırakıp parmağımı yalarım.
+- Risk almayın, eldiven kalsın. | -1 | Risk dediğiniz bir dilim pastadır. Büyük tüccarmışsınız, hayret.
+
+# gizli2 | 72 | Yedi kere sekiz | gizli
+~ {ad} girer girmez cebinden katlı bir defter yaprağı çıkardı, sana doğru suç aleti gibi uzattı.
+> Okuyun. Salı günkü kayıt. Yedi kere sekiz, elli dört. Elli DÖRT. Dokuz yılda tek yanlış yazmadım. Satırın yanında da bir şey var, küçük, kenarda. Onu okumayın.
+- Kenarda bir burun çizili. Benim burnum. | 4 | Benzemiş mi? (Yaprağı geri kaptı, baktı, bir daha baktı.) Kaş çok kalın olmuş. Yani karalama. Mürekkep damlası, kaşlı.
+- Elli dört olsun, kim bilecek? | 0 | Ben bilirim. Bakır bilir. İki sandık eksik gitse Augsburg da bilir. Mühim olan orası değildi yalnız.
+- Salı günü ne düşünüyordunuz? | 4 | Yağmur yağıyordu. Siz de o gün ıslanmıştınız. Elli altıyı yazacaktım, saçınızdan su damladı. Kafamın içinde. Elli dört.
+> Babam oğlu olmadığı için bana öğretti hesabı. Fındıkla. Beş yaşımdaydım… “Bilen yer” derdi. On yaşımda kardeşim doğdu. Fındık ona geçti. Kapının arkasından dinledim, cevapları avucuma yazdım.
+- Kardeşiniz şimdi iyi hesap bilir mi? | 3 | Fındık sever. (Bir şey daha söyleyecekti, güldü yerine.) Şişman bir papaz oldu. Vergisini ben hesaplıyorum, gizlice.
+- Yedi kere sekiz? (Bir fındık uzat.) | 5 | (Fındığa uzun baktı.) Elli altı. (Aldı, dişiyle kırdı, yarısını dudağınıza uzattı.) Bölüşülür. Kural değişti.
+- Sonunda öğrenmişsiniz işte. | -2 | Sonunda, evet. Sonuç hanesi doğru. Ara işlemleri kimse sormuyor, sormayın siz de.
+~ Mum bir parmak kaldı. {ad} yanlış yaprağı ne yırttı ne düzeltti. Dörde katlayıp duruyor.
+> Düzeltmem gerek. Üstünü çizer, doğruyu yazar, yanına parafımı atarım, sebebini belirtirim. Sebep hanesi iki parmak eninde. Ne yazayım oraya?
+- “Muhasebeci başkasına bakıyordu.” | 4 | Geçmiş zaman kullanmışsınız. (Başını kaldırdı, baktı, hâlâ bakıyordu.) Düzeltin: bakıyor.
+- “Yağmur.” Yalan değil. | 3 | Yağmur. Beş harf… altı. Görüyorsunuz, yine şaşırdım. Yanınızda bana kalem verilmemeli.
+- Yaprağı yakın, iz kalmasın. | -3 | Defterden yaprak yakan muhasebeciye ne denir, bilirsiniz. Kötü bir hata değildi. Dursun istemiştim.

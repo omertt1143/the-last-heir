@@ -1,0 +1,63 @@
+# gun | 0 | Çarşaf rüzgârı | 
+~ Hanın arkasında on iki çarşaf ipte çırpınıyor. {ad} birinin peşinden koşuyordu, sana çarptı, çarşafla birlikte.
+> Ay! Kusura bakma! Sen değil, çarşaf. Yani sen de. İkinize de. (Çarşafı başından çekti, saçın diken diken oldu.) Bir yerin acıdı mı?
+- Acımadı. Güzel kokuyormuş çarşaf. | 3 | Kül suyu ile lavanta. Lavantayı annem fazla buluyor. Yolcu lavantayla uyurmuş, sabah geç kalkarmış. Özür dileriz artık yolcudan.
+- Çarşaftan da mı özür diliyorsun? | 3 | Yok canım! (Çarşafı silkeledi, kenarını düzeltti.) Biraz. Yere düşmesi onun suçu değildi.
+- Önüne baksan iyi olur. | -2 | Haklısın. Bakıyordum aslında, önümde çarşaf vardı. Haklısın yine de.
+> Bir ucundan tutar mısın? Zahmet olmazsa. Oluyorsa kapıya bağlarım. İkiye katlayıp birbirimize yürüyeceğiz, köşeler köşelere gelecek. Bunu hep annemle yaparız, o hızlı yürür.
+- (Yavaş yavaş yürü.) | 4 | (O da yavaşladı. Köşeler buluştu, elleriniz de.) Şimdi… şimdi ben alıyorum ucunu. Birazdan. Bak, tam denk geldi.
+- Zahmet değil, on ikisini de katlarız. | 3 | On ikisini mi? On bir desek, birinin üstünde kaz yürüdü. Onu görmedim sayıyorum, sen de görme.
+- Kapı daha iyi katlar belki. | 0 | Kapı hiç şikâyet etmez. Ama yürümez de. (Gülecek gibi oldu, çarşafla ağzını örttü.)
+~ Rüzgâr son çarşafı ipten aldı, ikinizin üstüne örttü. Altı bembeyaz, dışarıda kazlar bağırıyor.
+> Kusura… Bu rüzgâr hep böyle. (Çıkış arıyordu, yanlış tarafa gitti, omzuna geldi.) Burası dışarısı değilmiş.
+- Değil. Ama acelemiz mi var? | 4 | On ikinci bu. Sonra yok. (Durdu, sesini alçalttı.) Kaza kadar sayıyorum. Beş kaz var. Bir… iki…
+- Bu taraftan, tut kolumu. | 3 | Tuttum. (Dışarı çıktınız, annesi kapıdaydı, sepetle.) Anne, çarşaf topluyoruz! …Toplamıyor muyuz? Topluyoruz.
+- Şu kazlar bizi mi seyrediyor? | 2 | Ediyorlar! Öndeki müftü gibi bakıyor. Ondan her sabah özür dilerim ben, neden bilmiyorum.
+
+# dert | 12 | Yedi süpürge | 
+~ Merdiven altında yedi yeni süpürge dayalı. {ad} önlerine geçti, görünmesinler diye kollarını açtı. Görünüyorlardı.
+> Süpürgeci geldi. Bir tane alacaktım. Adam “yedisi kaldı, yol uzun, belim ağrıyor” dedi. Ben de… Kusura bakma, sana niye anlatıyorum. Süpürge lazım mı sana?
+- Lazım. Atım süpürmeyi seviyor. | 4 | (Bir an inandı.) At mı… Ha! (Güldü, kolları indi.) O zaman ona uzun saplısından ayırayım.
+- “Hayır” desen ne olurdu? | 3 | Bilmiyorum ki. Hiç oraya kadar gitmedim. Dilimin ucuna gelince ağzım “olur tabii” diyor.
+- Paranı sokağa atmışsın. | -2 | Attım, evet. Süpürürüm belki geri. (Süpürgelerden birinin tellerini düzeltmeye başladı.)
+> Süpürge neyse. Geçen kış bir yolcu “beni sabah uyandır” dedi. Beş gün uyandırdım. Meğer adam ilk sabah gitmiş, yatakta başkası varmış. O da bir şey dememiş, o da benim gibi herhalde.
+- (Gülmekten merdivene otur.) | 3 | Gülme! Zavallı beş gün horozdan önce kalktı! (Yanına çöktü, dirseğiyle dürttü.) Giderken bana teşekkür bile etti!
+- Gel, çalışalım. Bana “hayır” de. | 5 | Şimdi mi? Peki, olur. …Olmadı değil mi? Bir daha. H… (Yüzünü elleriyle kapattı.) Çok kaba geliyor ağzıma!
+- İnsan biraz sert olmalı. | -1 | Olmalı tabii. Annem de her sabah öyle diyor. “Olur” diyorum ona da.
+~ Bir süpürgeyi süpürgeci diye karşısına dikti, başına bir de sarık doladı. Boğazını temizledi.
+> Hayır efendim, almayayım. (Süpürge devrildi. {ad} eğilip kaldırdı.) Ay, kusura bakmayın! …Bak gördün mü? Düştü diye adama üzüldüm.
+- Bana sor, ben süpürgeciyim: yedi tane? | 4 | Hayır. (Nefesini tuttu.) Bir tane. O da sen satıyorsun diye. …Bu sayılır mı? İçinde hayır vardı.
+- Üzülme. Altısını ben alıyorum. | 0 | Alma! Belin ağrır! Bir de şimdi sana mı kakaladım! Tamam, sayılsın bu: hayır! Hayır, alma!
+- Bir dahakine ben de yanında durayım. | 4 | Durur musun? Konuşmadan, arkamda. (Süpürgenin sarığını çözdü, katladı.) Ayağına basarsam “de” demektir. Yavaş basarım.
+
+# nese | 28 | Horultu defteri | 
+~ Gece yarısı, sofa. {ad} çorapla, elinde fener, odaların önünde durup dinliyor. Seni görünce parmağını dudağına koydu.
+> Şşt. Kusura bakma, ayıp bir şey yapıyorum. Üçüncü odadakini dinle. Testere. Bak, takıldı, budağa geldi. Şimdi… (Bekledi.) Geçti budağı.
+- Bunu her gece mi yapıyorsun? | 3 | Her gece değil. Dolu olunca. Boşken kiler kapısını dinliyorum, o da gıcırdar ama hevesi yok.
+- (Kulağını kapıya daya.) Bu iki kişi. | 4 | İki kişi! Biri soruyor, öteki cevap veriyor! (Ağzını kapattı.) Sen de iyi dinliyorsun. Beşinciye götüreyim seni.
+- Yolcuların mahremi değil mi bu? | -2 | Öyle, değil mi? (Feneri indirdi.) Ben yalnız yaşıyorlar mı diye… Yok, dinliyorum işte. Kusura bakma.
+> Taklidini de yapıyorum ama kimseye yapmadım. Kediye yaptım. Kısık yapayım, tamam mı? Bu, geçen haftaki tahıl tüccarı. (Yanaklarını şişirdi, bir manda sesi çıkardı, sonunda ince bir ıslık.)
+- (Kahkahanı koluna göm.) Islık, ıslık! | 5 | Islık dişinden! Dişi eksikti! (İkiniz de duvara yapıştınız. İçeriden biri “kim o” dedi.) Kedi efendim! Kedi diyor muyum hiç, ay!
+- Bir de beni yap. | 4 | Seni mi? Sen horlamıyorsun. (Fener titredi.) Yani geçen kalışında önünden geçerken… geçiyordum. Süpürüyordum. Gece.
+- Bir genç kadına göre tuhaf hüner. | 0 | Tuhaf. Biliyorum. Köydeki teyzem hamur açar, ben manda sesi çıkarıyorum. Çeyizlik bir şey değil.
+~ Mutfağa kaçtınız. {ad} iki kişilik ekmek kızarttı, üstüne kaz yağı sürdü, hâlâ omuzları gülüyordu.
+> Özür dilemedim, fark ettin mi? “Kedi” dedim, özür dilemedim. İyi geliyormuş böyle gece gece ayıp şeyler. Sende bir şey var, yanında yalan bile söyledim.
+- Yarın gece de sofadayım. Çorapla. | 4 | Çorabın kalın olsun, dördüncü tahta ihbarcıdır. (Ekmeğin büyük tarafını sana çevirdi.) Yedinci odaya bir papaz geldi. Umutluyum.
+- Seni böyle gülerken görmek hoş. | 4 | (Yağlı parmağını nereye koyacağını bilemedi, burnunu sildi, burnu parladı.) Kusu… Hoş mu? Peki. Hoş olsun.
+- Uykum geldi, ben yatayım. | -1 | Yat tabii, tuttum seni. (Feneri uzattı.) Dinlemem. Söz. Belki geçerken, bir kere.
+
+# flort | 45 | Ağzında iplik | f b
+~ Göğsündeki düğme bir iplikte sallanıyordu. {ad} iğnesini çıkardı. Çıkarmana vakit bırakmadan karşına geçti.
+> Üstünde dikeceğim, zahmet etme. Ama ağzına bir iplik al, ısır. Yoksa aklın da dikilirmiş. Annem öyle der. Yani konuşamazsın. Kusura… Hayır. Konuşma. Isır.
+- (İpliği ısır, gözünün içine bak.) | 4 | Gözüne iplik de demiştir herhalde annem. Onu da bağlasak. (İğneyi ters tuttu, çevirdi.) Bakma, şaşırıyorum.
+- Aklımı dik, zararı yok. | 4 | Isır dedim! (Güldü, ipliği kendi eliyle dudağının arasına koydu, hemen çekti.) Aklın lazım. Sonra seni ne yapayım akılsız.
+- Boş inan bunlar. | -1 | Öyledir belki. Yine de ısır, ne olur. Bir şey olursa ben sebep oldum diye kırk yıl düşünürüm.
+~ İğne girip çıkıyordu. Sen konuşamıyordun. Bunu fark edince {ad} biraz doğruldu, sesi değişti.
+> Cevap veremiyorsun değil mi? İyi. O zaman söyleyeyim. Bu düğme düşmeyecekti. Ben… dün çorba koyarken gördüm, sallanıyordu, bir şey demedim. Düşsün diye bekledim. Bir gün. Düşmedi, ben çağırdım.
+- (Kaşlarını kaldır.) | 3 | Kaldırma öyle! Zaten pişmanım! …Değilim. Ağzında iplik var, pişman değilim, kimseye söyleyemezsin.
+- (Öteki düğmeyi de göster, sağlam olanı.) | 5 | O sağlam ama. (Baktı. İki parmağıyla ipini gevşetti, gözü sende.) Sallanıyormuş. Allah Allah. Yarın gel ona.
+- (İpliği çıkar.) Söyleseydin dikerdin. | -2 | Dikerdim. Hemen, ayaküstü, üç düğümle. (İpliği yerden aldı.) Çıkardın. Tam da şeydi… Neyse, bitiyor.
+> Bitti. (Düğümü attı. Makas masadaydı, uzakta. Eğildi, ipliği dişiyle kopardı, alnı göğsünde bir an durdu.) Çok hızlı atıyor. Bu ben değilim. Bu sensin.
+- İkisi birden. Dinle, karışıyor. | 4 | (Dinledi.) Biri soruyor, öteki cevap veriyor. (Doğruldu, yüzü al al.) Özür dilemiyorum. Bunu da dik aklına.
+- Merdiven çıktım, ondandır. | 1 | Merdiven dündü. (Düğmeyi okşar gibi yokladı.) Sağlam oldu. Seninki de yalan olarak fena değil, benden öğrenmişsin.
+- Bir düğme daha kopar istersen. | 3 | Kopar mıyım hiç! (Elini arkasına sakladı. Eli boş değildi.) …Bu kolundan. Az önce. Sen bakıyordun, ben de… Otur, dikeyim.

@@ -1,0 +1,62 @@
+# gun | 0 | Dokuzuncu tahta | 
+~ Eski evin koridoru. {ad} elinde bir çanak don yağı, dizlerinin üstünde, döşeme tahtalarının arasını yağlıyor.
+> Orada dur. (Fısıltıyla.) Bastığın iyi tahta. Yanındaki kötü. Onun yanındaki Vera halamdan beter, herkese her şeyi anlatır. Bu evde kırk iki tahta var, on biri konuşur.
+- Hangisi en geveze? | 3 | Dokuzuncu. Dedem ona “kapıcı” derdi. Gece su içmeye kalkan, sabah sofrada kaç bardak içtiğini dinler.
+- (Fısılda.) Niye fısıldıyoruz? | 2 | Fısıldıyor muyuz? (Düşündü.) Ben buna konuşmak diyorum. Sen gelince bağırıyorsun sandım, meğer öteki evlerde öyleymiş.
+- Çivi çak, yağla uğraşma. | -1 | Çekiç sesi. Bu evde. (Çanağa baktı.) Yağ iyidir. Yağ kimseye duyurmaz iş gördüğünü.
+~ Koridorun öbür ucundaki pencereye gitmeniz gerek, yağ kabı orada. {ad} ayakkabılarını çıkarıp eline aldı.
+> Benim bastığıma bas. Tam ben çekerken sen koy. İki sola, bir uzun, sonra duvar dibi. Yanlış basarsan aşağıda üç kişi başını kaldırır. İkisi hizmetçi, biri annem.
+- (Adım adım ardından git.) | 4 | (Yarı yolda durdu, sen duramadın, burnun saçına değdi.) …Burada durulur. Yol böyle. (Yolun öyle olmadığı sesinden belliydi.)
+- (Bile bile dokuzuncuya bas.) | 3 | (Tahta bağırdı. Dondunuz. Aşağıdan annesi “kedi mi” dedi.) “Kedi!” (Sana dönüp dudaklarını oynattı.) Çizmeli kedi.
+- Ben aşağıdan dolanırım. | -1 | Dolan. Sana hangi basamakların sağlam olduğunu da söylemeyeyim, dolanınca öğrenirsin.
+> Oldu. Bu pencerenin önü en sessiz yer. Üç tahta meşe, hiç ses vermez. Ben burada yemek yerim, burada dikerim. (Eteğini toplayıp yanında bir tahta boşalttı.) Birini sana ayırıyorum. İkinciyi. Birinci benim.
+- Üçüncüsü kime kalıyor? | 3 | Yağ çanağına. (Çanağı üçüncüye koydu, uzağa.) Bak, doldu. Artık üç kişiyiz ve biri donuyor.
+- İkinci tahta dar, sana değiyorum. | 4 | Dardır. Dedem dar kestirmiş. (Kımıldamadı.) Kımıldarsam belki öter. Risk almayalım. Biraz daha.
+- Rahat değil, sandalye yok mu? | 0 | Sandalye dört ayağıyla konuşur. Var ama. Aşağıda. Annemin yanında. Buyur otur, sorular da orada.
+
+# nese | 12 | Sessiz gevrek | 
+~ {ad} masaya bir tabak kupkuru çavdar gevreği koydu. Yanına da bir avuç akçaağaç yaprağından yapılmış küçük bir taç.
+> Bizim evin oyunu. Bu gevreği ses çıkarmadan yiyen kazanır. Kırt yok. Çıt yok. Dokuz yıldır taç bende. (Tacı takıp düzeltti, çok ciddi.) Geçen kış Vera halam dişini kırdı, yine duyuldu.
+- Sırrı ne, ıslatıyor musun? | 2 | Islatmak hile. Halam öyle kovuldu masadan. Dil ile damağın arasında bekletirsin, unutursun. Unutunca erir.
+- Taç yakışmış, kraliçem. | 4 | Eğilme. Eğilince sandalye konuşur. (Tacın altından baktı.) Bir kere daha söyle ama. Aynı sesle. Alçak alçak.
+- Dokuz yıldır oynadığın bu mu? | -2 | Bu. Bir de duvarları dinliyorum. (Tabağı kendine doğru çekti.) O daha heyecanlı ama seyircisi az.
+> Başlıyoruz. Göz göze oturulur, kural bu, hile yapanın gözü kaçar. (Gevreği ağzına koydu. Yüzü taş gibi. Yalnız kaşının biri ağır ağır kalktı.)
+- (Sen de koy. Sen de kaş kaldır.) | 4 | (Öbür kaşı da kalktı. Burnundan ince bir hava kaçtı. Omuzları titredi, dudakları dayandı.) Hmm! (Bu “hile” demekti.)
+- (KIRT.) | 3 | (İki eliyle ağzını kapattı, gözlerinden yaş geldi, sandalyenin yarısından aşağı kaydı.) Ahır bile duydu! At kişnedi! Duydun mu!
+- (Gözünü kaçır.) Aç değilim ben. | -1 | (Kendi gevreğini yuttu, tık diye bir ses çıkmadı.) Dokuz yıl oldu on. Rakipsiz de sayılır.
+~ Son tek gevrek kaldı. {ad} onu ortadan ikiye böldü, avuçlarının içinde, sesi avucunda kalsın diye.
+> Bu final. (Yarısını sana uzattı, parmakları kırıntılı.) Kaybeden, kazananın kulağına bir laf söyler. Güldürücü olacak. Kazanan gülerse taç el değiştirir. En zor yeri burasıdır.
+- (Kaybet, eğil.) “Evde bir tek kalbim öttü.” | 5 | (Gülmedi. Kulağından boynuna kadar kızardı.) Bu güldürücü değildi. Kurala uymadı. (Tacı çıkarıp senin başına koydu yine de.)
+- (Kaybet, eğil.) “Halanın dişi gevrekteydi.” | 4 | (Bir saniye. İki. Sonra evin on yıldır duymadığı bir kahkaha.) Al tacı! Al, git, saklan, annem geliyor!
+- Taç sende kalsın, yarımı da sen ye. | 0 | Bağışlanan tacı takmam. (İki yarımı da tabağa koydu, yan yana.) Yarın bitiririz. Bekleyince daha kurur, zorlaşır.
+
+# dert | 45 | Kimse’yi aramak | 
+~ Akşam, evin arkası. {ad} duvar dibinde eğilmiş, çalılara doğru fısıldıyor. Sesi iki adım ötede bitiyor.
+> Kedim kaçtı. Adı Kimse. Dedem koydu. “Evde kim var” diye sorulunca “Kimse” derdik, yalan olmazdı. (Yutkundu.) Şimdi iki saattir Kimse yok. Çağırıyorum, duymuyor.
+- Kimse’yi mi arıyorsun, birini mi? | 3 | (Gülmek üzereydi, eli yolda kaldı.) Kötü bir akşamda iyi bir laf oldu bu. Dur, bulunca gülerim.
+- Biraz daha yüksek seslen. | 0 | Sesleniyorum ya. (Dudakları oynadı, çalıdan bir yaprak düştü.) Bu yükseği. Bundan sonrası yok bende.
+- (Bağır:) KİMSE! KİMSE YOK MU! | 4 | (İki eliyle koluna yapıştı.) Ne yapıyorsun, bütün sokak… (Karşı evden “ben varım” diye ses geldi.) Aman Tanrım, Pyotr amca.
+> Pazarda da böyle. “Bir levrek” diyorum, balıkçı arkamdakine satıyor. Eve hep kalan balıkla dönüyorum. Annem beni balıktan anlamıyor sanıyor. Anlıyorum. Yalnız balıkçı beni anlamıyor.
+- Yarın pazara beraber gidelim. | 3 | Sen mi bağıracaksın? Hayır. Sen yanımda dur, uzun boylu dur. Ben bir daha denerim. Levrek. Le… levrek.
+- Bana alışınca sesin çıkıyor, farkında mısın? | 4 | (Durdu, dinledi, sanki sesi hâlâ havadaymış gibi.) Çıkıyor mu? Demin dört kelime söyledim, sen öne eğilmedin. Eğilmedin, değil mi?
+- Alışırsın, sıraya girip bekle. | -1 | Bekliyorum zaten. Beklemekte iyiyim. Balık değil, sabır satsalar tezgâh benim olurdu.
+~ Damdan bir miyavlama geldi. Kocaman gri bir kedi, tam bacanın dibinde oturmuş, size yukarıdan bakıyor.
+> Kimse! (Fısıltıydı, ama ucu çatladı, sese döndü. Kedi kulağını dikti, inip ayağının dibine geldi.) Duydu. Sen de duydun mu? O sesi. O benim miydi?
+- Senindi. Bir daha isterim, bana. | 4 | Sana kedi gibi mi sesleneyim? (Kulağına yaklaştı.) {ben}. (Sesle söyledi, fısıltıyla değil.) Tamam. Bu kadar. Yoruldu ağzım.
+- (Kediyi kucağına ver, elleriniz karışsın.) | 3 | Dikkat et, tırmalar. (Kedi tırmalamadı. O da elini aradan çekmedi.) İki saat bağırdığımı kediye söyleme, şımarır.
+- Kedi acıkmıştır, ondan indi. | 0 | Olabilir. (Kediyi koynuna soktu.) Yine de ben sesimden bileceğim. Bu geceliğine.
+
+# flort | 28 | İki kişilik sözlük | f b
+~ Bahçede, çamaşırların arasındasınız. İki çarşafın ötesinde bir hizmetçi mandal arıyor. {ad} sana doğru eğildi.
+> Bu evde duvar dinler, çarşaf da dinler. Bize söz lazım. Ben bir şey derim, başkası başka anlar. Mesela “yağmur yağacak” dersem, “yanıma gel” demek. Sen de bul bir tane.
+- “Çizmem dar”: seni düşündüm. | 4 | Çizmen dar demek. (Yüzünü çarşafa döndü, çarşaf nefesiyle kıpırdadı.) Çok mu dar? Ne zamandan beri? Yürürken de mi?
+- “Lahana pahalandı”: şu kadın gitsin. | 3 | (Hizmetçiye baktı.) Lahana gerçekten pahalandı. Hem de çok. Nasıl ucuzlar bu lahana, bilmiyorum.
+- Açık konuşsak daha kolay değil mi? | -2 | Kolay. Kolay olanı üç yaşında bıraktık biz. (Bir mandalı alıp dikkatle ipe taktı. Altında çamaşır yoktu.)
+> (Hizmetçi yaklaştı. {ad} sesini yükseltti, yani duyulur hâle getirdi.) Bugün yağmur yağacak! Belli. Gök… (Gök masmaviydi.) Dizlerim söylüyor.
+- (Yanına bir adım gel.) Islanırız. | 4 | Sırılsıklam. (Hizmetçi göğe baktı, omuz silkti, sepeti alıp gitti.) Gitti. Ama yağmur daha dinmedi. Dinmesin.
+- Benim de çizmem dar, bugün. | 4 | (Hizmetçi “kunduracı köşede” dedi. {ad} dudağını ısırdı, gözü yaşardı.) Kunduracı bunu genişletemez, Darya. Git sen.
+- Yağmur mu? Hava açık. | 0 | (Gözlerini yumdu, açtı.) Sözlüğü kapatıp başa dönüyoruz. Birinci sayfa. Yağmur ne demekti?
+> Bir söz daha var. Onu ben önceden koydum, sana söylemedim. Dün sofrada kullandım, tam karşıma bakarak. “Tuzu uzatır mısın” dedim. (Parmağıyla çarşafın kenarını kıvırıyor.) Bil bakalım.
+- Tuz “elini ver” demek. | 4 | (Başını salladı, elini çarşafın altından uzattı.) Sen dün tuzu verdin. Gerçek tuzu. Çorbayı içemedim, zehir gibiydi.
+- Bilmedim. Ama tuzu şimdi uzatayım. (Eğil.) | 4 | (Dudağın yanağına değdi, çarşaf ikinizin üstüne kapandı.) Bu… sözlükte yoktu. (Sesi neredeyse duyuldu.) Ekle. Sayfa bir.
+- Tuz tuzdur. | -2 | Tuzdur. Evet. Beş harf bile değil. (Çarşafı ipten topladı, kurumamıştı daha.) İçeri gireyim, yağmur yağmayacak.

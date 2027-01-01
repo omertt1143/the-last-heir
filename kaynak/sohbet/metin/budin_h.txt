@@ -1,0 +1,58 @@
+# sofra1 | 0 | Üç lokma | sofra
+~ Daha besmele bitmeden {ad} çorbasını yarılamıştı. Sırtı duvarda, yüzü kapıda oturuyor. Sana göz ucuyla baktı.
+> Kusura bakmayın. Yirmi yıl çadırda yemek yedim, boru çalmadan bitirmeye alıştım. Burada boru yok, biliyorum. Kaşık bilmiyor.
+- Yarışalım mı? | 3 | (Kaşığını kaldırdı, tarttı sizi.) Yeniçeri ağasını yendim ben. Üç, dört… (Beşi söylemedi, tası boştu.) Kusura bakmayın.
+- Ben arkanızı kollarım, siz yavaş yiyin. | 3 | Arkamda duvar var. (Bir kaşık aldı, bu sefer çiğnedi.) Duvarla konuşulmuyor ama. Kalın bakalım nöbette.
+- Hanımların sofrası biraz ağır olur. | -2 | Ağırını da gördüm. Sekiz kapta uyuyakaldım, tatlının içinde. (Ekmeği elinin kenarıyla böldü.)
+> Şu tasın dibine bakın. Çizik var, üç tane. Bu tas benimle Belgrad’ı, Peç’i, bir de bir bataklığı gördü. Konakta altın yaldızlı tas verdiler. Yaldızlısına mendil koydum, içine düğme koydum. Çorba buna yakışıyor.
+- Çiziklerin hikâyesi var mı? | 4 | Birincisi eşek. İkincisi yine aynı eşek. Üçüncüsü bir top güllesi, ama eşek kadar kötü değildi. (Tası size çevirdi, dokunun diye.)
+- Bataklıktan sağ çıkan tas uğurludur, verin öpeyim. | 2 | Kenarından ben içtim az önce. (Söyledikten sonra ağzını sildi, peçeteyi gereğinden uzun tuttu.)
+- Vali konağında eski tas olur mu? | -1 | Oluyor, bakın. Eski olan her şeyi atsaydık bu sofrada benden başlarlardı.
+~ Uşak tabakları toplamaya geldi. {ad} onunkini kendi topladı, altı tabağı bir kola dizdi, hiç ses çıkarmadan.
+> Alışkanlık. Şimdi herkes bakıyor, değil mi? Bakmayın, siz de bakmayın. Yedinciyi alacağım, sizin önünüzdeki.
+- (Tabağı kendi elinle koluna koy.) | 3 | (Kolu kıpırdamadı, gözü bir an kıpırdadı.) Sekiz taşırım. Elinizi çekebilirsiniz artık. Tabak yerinde.
+- Kolunuzun gücünü şimdi anladım. | 2 | Çadır direği tutan kol bu. Fırtınada bir gece tuttum, sabah direk benden özür diledi.
+- Yedi yerinde dursun, uşak alsın. | 0 | Uşak merdivende düşürüyor. İki haftada on dört tabak. Ama emir sizin, misafirsiniz. (Tabağa üzülerek baktı.)
+
+# sofra2 | 20 | Kelebek diye bağırmak | sofra
+~ Dışarıda biri bağırdı, avluda bir şey devrildi. {ad} yerinden kalkmadan pencereye gürledi: “ŞMETTERLİNG!” Ses kesildi.
+> Ahırdaki kiraz hırsızı. Her akşam gelir. Bu kelimeyi duyunca kaçar. Nemçe dilinde kelebek demek. Söyleyin bakalım, öyle duruyor mu?
+- Ben de duysam kaçardım. | 3 | Bir ordu kaçırdım bununla. Yani bir karakol. Yani iki kişi. (Ciddiyetini bozmadı, yalnız burnu oynadı.)
+- Bir daha söyleyin, gözümün içine bakarak. | 3 | (Baktı.) Şmetterling. (Bu sefer alçak söyledi, sahiden kelebek gibi çıktı. Hemen tuza uzandı.) Yok, bu işe yaramaz.
+- Sofrada bağırmak âdet midir burada? | -2 | Kirazlar benim. (Pencereyi kapattı.) Siz tatlınızı yiyin, bağırmadan.
+> Beş dilde kelime bilirim, hiçbiri işe yaramaz. Macarcadan lahana, geyik, bir de “ayağıma bastın”. Sırpçadan bir ninni, bir küfür, hangisi hangisi unuttum. Komşunun bebeğine söyledim, annesi yüzüme baktı.
+- Bebek uyudu mu? | 3 | Uyudu! Mışıl mışıl. Demek ki doğrusuydu, yahut bebek de kaba. (Güldü, sesi derinden geldi, sofradakiler dönüp baktı.)
+- Bana Macarca bir şey öğretin. | 3 | Kedveş. Söyleyin. Kedveş. (Söylediniz. Kulağının arkasını kaşıdı.) Güzel söylediniz. Ne demek olduğunu şimdi söylemem.
+- Bunca yılda bir dil öğrenseydiniz bari. | -3 | Kazan başında kitap yoktu. (Lahanayı Macarca istedi, uşak getirdi, konuşma bitti.)
+
+# gizli1 | 60 | Mumsuz ders | gizli
+~ {ad} gelir gelmez mumu iki parmağıyla söndürdü. Sesi karanlığın içinden, hiç aramadan seni buldu.
+> Korkmayın. Yüze kadar sayın, göz alışır. Ben gece gezen kadınım, mumla değil kulakla yürürüm. Sizin ayak sesiniz solunuza basıyor. Çizmenizin topuğu gitmiş.
+- Siz neredesiniz peki? | 3 | Bulun. (Sesi sağdan geldi. Döndünüz.) Orada değilim artık. (Bu sefer ensenizin dibindeydi, hiçbir tahta gıcırdamamıştı.)
+- Saymayı elinizi tutup yapsam olur mu? | 4 | Kör çırak ustasının elini tutar, usul böyledir. (Avucu sertti, nasırlıydı, sıcaktı.) Otuzda bırakacaktınız. Kırk olduk.
+- Mumu yakın, ne lüzumu var. | -2 | (Yaktı. Işıkta birden daha dik, daha resmî durdu.) Lüzumu yoktu. Hoşuma gidiyordu yalnız.
+> Konakta tüylü bir döşek verdiler. İçine gömülüyorum, bataklık gibi. Hanımlar geldi, elime baktılar. Biri ötekine “çadır gelini” dedi, duymayacağım sandı. Yirmi adımdan fare duyarım ben. Kalktım, kendilerine reçel ikram ettim. Kaşığı biraz sert koydum.
+- Bu eli saklamayın, reçelden tatlı. | 3 | Abartmayın. Vişneydi o. (Nasırını başparmağınıza sürttü, törpü gibi.) Bakın, kumaş takılıyor. Sizin parmağınız takılmadı ama.
+- Çadırda en çok neyi özlüyorsunuz? | 4 | Yağmuru. Bezin üstünde yağmur, altında biz, kuru. (Farkında olmadan yaklaşmıştı.) Kiremit yağmuru içeri almıyor, sesini bile.
+- Hanımların gözüne girmeye çalışın. | -3 | Bataklığa girdim, ona da girerim gerekirse. (Yerini değiştirdi, sesi bir adım öteden geldi.) Gerekmiyor.
+~ Karanlığa alışmıştın. Yüzünü seçiyordun artık. O seni çoktan seçmişti, belliydi.
+> Son ders. Karanlıkta birine yaklaşırken nefesini tutma, tutarsan duyulur. Olduğu gibi al, ver. Ben size geliyorum şimdi. Dört adım. Duyduğunuzda “dur” deyin.
+- (Hiçbir şey deme.) | 4 | (Dördünü de attı. Nefesi çenenize vuruyordu.) “Dur” demeniz lazımdı. Sınıfta kaldınız. …Hiç üzülmediniz bakıyorum.
+- (Dördüncü adımda.) Beşinci var mı? | 3 | Beşinci sizin üstünüze basar. (Alnını omzunuza dayadı, yarım adımlık.) Buçuk oldu. Buçuk sayılmaz ordugâhta.
+- Dur! (İlk adımda.) | 0 | İyi kulak. Fazla iyi. (Durdu, üç adım ötede kaldı.) Bazı nöbetçiler vardır, dost gelince de borazan çalar.
+
+# gizli2 | 72 | Parola | gizli
+~ Kapıya vardın, itmedin. İçeriden bir nefes sesi, sonra alçak, düz bir ses geldi: “Parola.”
+> Şaka etmiyorum. Söylemeyen giremez. Ordugâhta bir kere paşayı yağmurda bıraktım bu yüzden, haklı buldu, sonra bir hafta hapşırdı.
+- Kelebek. | 4 | (Sürgü çekildi.) Doğrusu “lahana”ydı. (Kolunuzdan içeri aldı, kapıyı omzuyla kapattı.) Ama o akşamı unutmamışsınız, bu da geçer.
+- Parola yok, yalnız ben geldim. | 3 | “Yalnız ben” de olur. (Kapı aralandı, tek gözü göründü.) Bu gece için kabul. Yarın değiştiririm, ezberlemeyin.
+- Uğraştırmayın, açın. | -2 | Paşa da böyle demişti. (Açtı, ama otuz kadar saydıktan sonra. Saydığını duydunuz.)
+> Alnımda bir çizgi var, şurada. Görüyor musunuz? Güneşe karşı yürümekten. Ben gülsem de o kızıyor. Sabah hizmetçiye “günaydın” dedim, kız ağladı. “Çorba güzel” dedim, aşçı istifa etti. İki kere “güzel” dedim, eşyasını topladı.
+- (Parmağını çizginin üstünde gezdir.) | 4 | (Gözünü kapattı.) Yirmi yılda oldu o, bir gecede açılmaz. (Çizgi biraz açıldı.) Devam edin yine de. Belki inatçı değildir.
+- Aşçı döndü mü? | 3 | Peşinden koştum. Ben koşunca daha hızlı kaçtı! Köprüde yakaladım, sarıldım. Bayıldı. Şimdi mutfakta, bana hep iki kâse koyuyor.
+- Daha yumuşak bakmayı deneyin. | -1 | Denedim. Aynada. (Gösterdi. Gerçekten korkunçtu.) Gördünüz. Kızgın hâlim daha iyi.
+~ Dışarıda bir baykuş öttü. {ad} saymadan bildi, “dişi” dedi. Sonra pelerininin bir ucunu kaldırdı.
+> Buraya gelin. Yağmurluk bu, iki kişi alır, denenmiş. Gece yarısından sonra yarım saatlik bir vakit var, bilir misiniz, köpekler susar, horozlar başlamamış olur. O vakit kimsenin değildir. Bu gece ben aldım onu.
+- (Pelerinin altına gir.) Kime vereceksiniz? | 4 | (Pelerini omzunuza çekti, kolu orada kaldı.) Verdim ya. Konuşmayın şimdi, bitiyor. (Sonra kendi konuştu, uzun uzun, fısıltıyla.)
+- Bana Macarca bir söz söyleyin, yavaşça. | 4 | Kedveş. (Karanlığa söyledi, size değil.) Sevgili demek. Sofrada herkesin içinde söyledim bir akşam, lahana sandılar. Fenayım ben.
+- Vakit geçmiş, yola çıkmalı. | 0 | Geçmiş. (Yakanızı ilikledi, asker yolcu eder gibi, bir de omzunuza vurdu.) Solunuza basmayın. Topuk çaktırın.

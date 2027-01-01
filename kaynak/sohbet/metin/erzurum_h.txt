@@ -1,0 +1,59 @@
+# sofra1 | 0 | Kırk iki dolma | sofra
+~ Kadayıf dolması geldi. {ad} tepsiye eğildi, dudakları kıpırdıyor. Beyi ekmeğini bölüyor, alışkın.
+> Otuz dokuz, kırk, kırk bir… Kırk iki sarmıştım. Biri mutfakla bu kapı arasında kaybolmuş. On dört adım. Beyefendi, siz kapıya yakın oturuyorsunuz, ellerinizi görelim.
+- (İki elini açıp göster.) Tertemiz, buyurun. | 2 | On parmak, tamam. Şerbet yok. (Elinize gereğinden biraz uzun baktı.) Bir nasır fazla, onu yazmıyorum.
+- Ben yedim. Kapı arkasında, ayakta. | 4 | Yalan! Bıyığınızda ceviz yok. Aşçıyı koruyorsunuz. İyi, suçlu bulundu, ceza da size: iki tane daha yiyeceksiniz.
+- Bir dolma için sofra mı aranır? | -1 | Bir dolma aranmazsa yarın tepsi aranır. Buyurun, sizinkini koydum. Bir tane.
+~ Beyi güldü, “bu kadın kar tanesini sayar” dedi. {ad} hiç istifini bozmadan tepsiyi önüne sürdü.
+> Kar sayılmaz, saçak buzu sayılır. Bu sabah pencerede on dokuzdu. Akşam on sekiz. Birini siz düşürdünüz gelirken, başınızı eğmediniz. Boyunuzu oradan biliyorum.
+- Kapınız alçak, boyum suçsuz. | 3 | Kapı üç arşın. Demek ki sekiz parmak… Neyse, ölçü bende kalsın. Bey, tuzu verir misin?
+- Buzu geri asmak için ne yapayım? | 2 | Gece dışarıda bekleyin, elinizde ibrik. Sabaha bir buz olur, bir de siz. İkisini de sayarım.
+- Pencereden beni mi seyrediyordunuz? | -2 | Buzu seyrediyordum. (Tabakları toplamaya başladı, birer birer, sesli.) Bir. İki. Üç.
+
+# sofra2 | 20 | Yorganın altı | sofra
+~ Tandırın üstüne kürsü, kürsünün üstüne yorgan. Üçünüz dizinize kadar içindesiniz. Beyi ısındı, gözü kapanıyor.
+> Erzurum’da misafire önce yorgan verilir, sonra hâl hatır sorulur. Ayağınız donuksa adınız akla gelmez. Şimdi hesap yapıyorum: üç kişiyiz, altı ayak eder. Ben burada yedi buluyorum.
+- Yedincisi benim değil, yemin ederim. | 2 | Sizinkiler ikisi de çizmeli, onları tanıdım. Biri fazla yaklaşmış, öteki terbiyeli duruyor.
+- Bir daha sayın, acele etmeyin. | 4 | (Saydı. Ayağınızın üstünden bir çorap geçti, yavaş.) Yedi. Bey, sen kıpırdama. Yedi, evet.
+- (Ayaklarını hemen geri çek.) | 0 | Şimdi beş oldu. Hesap daha beter bozuldu. Üşüyeceksiniz de.
+> (Yorganın ucunu kaldırdı. Tekir kedi, ateşin karşısında sırtüstü.) Buyurun, artan ayak. Dört de bunda varmış. On ayakmış, ben yedide kalmışım. Hiç şaşmam. Bu akşam şaştım.
+- Şaşırtan ne oldu acaba? | 3 | Sıcak. (Çorabını düzeltti.) Sıcakta sayılar gevşer. Bey de gevşedi, bakın, ağzı açık.
+- Kedi hangi birine sokulmuş, ona bakın. | 1 | Sizin çizmeye. Balık yağı sürmüşsünüz. Gönül meselesi değil, hemen sevinmeyin.
+- Ben kalkayım, geç oldu. | -1 | Kalkın. Kapıya on dört adım. Soğuk olan on birincisi, haberiniz olsun.
+~ Beyi irkilip uyandı, “kaç kişiydik” dedi. {ad} yorganı omzuna çekti onun, sonra ucunu sana uzattı.
+> Üç kişiydik, üç kişiyiz. Yorgan dört arşın, üçe bölünce size bir karış eksik düşüyor. O karışı ben kendi payımdan verdim. Yazdım ama, borçtur.
+- Karışın geri ödemesi ne zaman? | 3 | Kış burada sekiz ay. Acele ettirmem. Faizi de var, onu sonra konuşuruz.
+- Hepsini alın, ben terledim zaten. | 1 | Terlemişsiniz, evet. Kulağınızdan belli. Tandır o kadar sıcak değildi hâlbuki.
+- Bir karışın hesabı mı olur? | -2 | Olur. Çekmeseydiniz görürdünüz. Aldım geri.
+
+# gizli1 | 60 | Uzağı gören | gizli
+~ {ad} iki kaftan üst üste giymiş, başında beyinin kalpağı. Senden beş adım ötede durdu, gelmiyor.
+> Orada kalın bir an. Bakacağım. Beş adımdan çok iyisiniz. Üçten de iyisiniz. İki adımdan sonra yüzünüz dağılıyor, çorbaya düşmüş mühür gibi. Gözlerim gidiyor benim, yakını görmüyorum artık.
+- O hâlde beş adımda dururum, bakın. | 3 | Duruyorsunuz. Bir elinizde eldiven yok. Kaşınızın biri kalkık. Tamam, gördüm, şimdi gelin, orada üşürsünüz.
+- (İki adıma kadar gel.) Burası nasıl? | 4 | Burada üç kaşınız var. Üçü de fena değil. …Biraz daha gelin, belki ikiye iner.
+- Gözlük taksanız geçer. | 0 | Gözlük takan hesap tutar, tutturan görür. Kethüda “hanım yaşlandı” der. Kalsın.
+> Dün mumları yanlış yazdım. Altmış yerine altı. Bütün kat karanlıkta kaldı, herkes duvara tutuna tutuna yattı. Aşçı turşu küpüne oturdu. “Ay sonudur, kısıyoruz” dedim. Kimse anlamadı. Ben anladım.
+- Rakamları iri yazın, avuç kadar. | 4 | Avuç kadar. (Avucunuzu aldı, içine parmağıyla kocaman bir altı çizdi.) Bunu gördüm. Bak bunu çok iyi gördüm.
+- Aşçı küpten çıktı mı bari? | 3 | İki kişi çekti. (Güldü, eliyle ağzını tuttu.) Turşuyu yedik yine. Saydım, on bir salatalık ezilmiş.
+- Deftere başkası baksın, dinlenin. | -2 | O defter benim. Elimden alınırsa geriye ne kalır, oturup kaz tüyü mü yolayım?
+~ Mumu ikinizin arasına koydu. Gözlerini kıstı, sonra başını geri çekti, sonra bir daha yaklaştı.
+> Yakından göremiyorum dedim ya, başka yolu var. Köydeki kör nine herkesi eliyle tanır. Ayıp değil onunki. Benimki ayıp olur mu, onu hesaplayamadım.
+- (Elini alıp yüzüne koy.) Hesaplayın. | 4 | Bir alın. İki kaş. Burun, burada kırılmış, kaç yaşında? Bir dudak… (Elini çekti.) Gerisi yarına kaldı.
+- Ayıbı bölüşürüz, yarısı benim. | 3 | Küsurat çıkar. (Eldivenini çıkardı ama elini kendi kolunun altına soktu.) Bir dahaki sefere tam bölünürüz.
+- Bence de olmaz, geç kaldınız. | -1 | Geç kalmadım, iki kaftan giydim, onu çıkarmak vakit alıyor. Giyili duruyor işte. İyi geceler.
+
+# gizli2 | 72 | Yüze kadar | gizli
+~ {ad} geldi, kalpağın karını silkeledi, eteğini topladı ve oturmadan konuştu.
+> Kural koydum yolda. Yüze kadar sayacağım, yüzde kalkıp gideceğim. Nöbetçi döner, bey su ister, bin türlü iş var. Yüz iyi sayıdır, ne az ne çok. Bir. İki.
+- Yavaş sayın, kovalayan yok. | 3 | Üç buçuk diye bir sayı var mı? Vardır. Üç buçuk. Üç buçuğun çeyreği.
+- Ben de tersten sayayım, buluşalım. | 4 | Yüz, doksan dokuz… Ellide mi buluşuyoruz? (Eteğini çekip yanınıza yer açtı.) Elli kalabalık olur, siz oraya sıkışın.
+- Yüz çok, elliye kadar yeter. | -2 | Elli! Pazarlığı aşağı yapan ilk müşterisiniz. Yirmi, otuz, kırk. Eldivenim nerede?
+> Doksan altı. Doksan yedi. Şimdi sizin elinizi tutuyorum çünkü parmakla sayıyorum, benimkiler dondu, işlemiyor. Sizde on tane var, hepsi çalışıyor.
+- Her parmağa bir sayı mı bir söz mü? | 4 | Serçeye “iyi ki geldiniz” düştü. Yüzüğe… onu atladım. Orta parmak on dört. Neden on dört, bilmem.
+- (Ellerini avucuna alıp üfle.) | 3 | Doksan yedi. Doksan… yedi. Üflemeyin, siliniyor. Üfleyin. Doksan yedi.
+- Doksan sekiz, doksan dokuz, yüz. | -3 | (Durdu.) Doğru. Yüz oldu. Hesabınız sağlammış. Keşke olmasaydı, orada bir rakam da ben yutardım.
+~ Mum bir parmak kaldı. Yüz çoktan geçti, ikiniz de lafını etmiyorsunuz.
+> Ben hiç eksik çıkarmam. Kethüda beni sınamak için torbaya bir akçe fazla koyar, bulurum. Bu gece kaçta kaldığımı bilmiyorum ve kalkıp aramıyorum. Fena bir şey bu. Omzunuz rahatmış.
+- Yarın baştan sayarsınız. | 4 | Birden mi? Yarın sıfırdan başlayayım ben. Sıfırda ne kadar durulur, onun kuralı yok.
+- Kaçta kaldığınızı ben biliyorum. | 2 | Söylemeyin. Söylerseniz doğru çıkar, doğru çıkarsa kalkarım. Susun, kalpağı da başınıza geçiririm.
+- Torbadaki fazla akçe kime kalıyor? | 1 | Bana! Otuz iki tane birikti. Bir gün size bir şey alacağım. Otuz iki akçelik. Ne olduğunu sormayın.

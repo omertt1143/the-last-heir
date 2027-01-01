@@ -1,0 +1,59 @@
+# sofra1 | 0 | Etek ve çan | sofra
+~ Beyi atını anlatıyor. {ad} hanım tabağına çiğ börek koydu, sıcak yağ parmağına sıçradı, gülüverdi.
+> Bugün keyfim yerinde, sormayın. Sizin dilde nasıl deniyor… eteğim çan çalıyor. Öyle değil mi? Bey niye güldü? Ne dedim ben, ne çalıyor eteğim?
+- Zil. Ama çan daha güzel olmuş. | 4 | Zil küçük, evet. Benimki büyük bugün, çan olsun. (Eteğini hafifçe salladı.) Duydunuz mu? Beye söylemeyin, duymamış o.
+- Zil çalar. Ama anlaşıldı, keyfiniz belli. | 1 | Zil. Zil, zil. (Mutfak kapısına dönüp bir daha denedi.) Yarına kadar bilirim. Öbür gün yine çan olur.
+- Doğrusunu öğrenemediniz mi hâlâ? | -3 | Öğrendim çok şey. Bu kalmış. (Börek tabağını başka yana çevirdi.) Sıcakken yenir, soğudu sizinki.
+~ Beyi kahkahasını bitirip böreğe döndü. {ad} hanım yanağını avucuna dayadı, sana doğru hafifçe eğildi.
+> Bir de şu var, hiç anlamadım: “Gözüm sizi ısırıyor.” Göz ısırır mı? Diş yok gözde. Ama siz kapıdan girince dedim ki, tamam, bu adam ısırıldı. Yanlış mı kullandım yine?
+- Tam yerinde. Isırılan benim, razıyım. | 4 | Razıymış. (Peçeteyi ağzına götürdü, gülüşü iki yandan taştı.) Bu lafı sevdim. Düzeltmeyin bunu, böyle kalsın.
+- “Bir yerden ısırıyor” denir. | 1 | Bir yerden. Nereden? (Sizi baştan aşağı süzdü, sonra beyine tuz uzattı.) Bilmem. Yerini bulunca söylerim.
+- Beni birine benzettiniz galiba. | 0 | Benzettim, bir balıkçıya. O da böyle böreği iki elle tutar. Alınmayın, iyi balıkçıydı.
+
+# sofra2 | 20 | Kalkanın düğmesi | sofra
+~ Tepside koca bir kalkan balığı. {ad} hanım derisinden kemik düğmeleri tek tek ayıklayıp bir fincana atıyor.
+> Bu balık paltosunu ilikleyip gezer denizde. Terzisi iyi, siz de bakın, hiç eğri dikilmemiş. Ben her kalkandan bir düğme saklarım. Bir kutu oldu. Paltom yok, düğmem çok.
+- İlik lazım size o zaman. | 4 | İlik, evet. (Bir düğmeyi parmağında döndürdü, tabağınızın kenarına bıraktı.) Bu sizin olsun. İliğini ben ararım evde.
+- Kaç kalkan yediniz siz? | 2 | Yüz on. Bey on bir, kedi gerisi. Kedi benden gürbüz, hiç düğme ilikleyemiyor, karnı dışarıda.
+- Kemik parçası işte, atın gitsin. | -2 | Attım. (Fincanı kapağıyla kapattı.) Attığım yer burası, kapağı var.
+> Bey geçen sene sordu, ne yapacaksın bunları. Dedim ki bir gün biri düğmesiz gelir, ben hazırım. Siz geldiniz. Yakanızda biri eksik. Baktım ben kapıda, bakmak ayıp değil, düğmeye baktım.
+- Yolda düştü. Nereye, hatırlamam. | 1 | Düğme kaybolmaz, başka yere gider. İğne vereyim, kendiniz dikin. Ben söylerim, siz dikersiniz, bey güler.
+- Yalnız düğmeye mi baktınız? | 4 | (Balığın kuyruğunu fazla dikkatle ayırdı.) Düğmenin durduğu yere de baktım, boş yere. Bey, kuyruk sana, sen seversin.
+- Eksik değil, bilerek açık bıraktım. | 0 | Kefe’de rüzgârla böyle şaka olmaz. Yarın öksürürsünüz, ben de “bilerek” derim.
+~ Kalkarken avucuna bir şey sıkıştırdı. Pürüzlü, küçük, balık kokuyor.
+> Kaybetmeyin. Düğme sizde, ilik burada durur, ikisi aynı şehirde olunca palto kendiliğinden kapanır. Öyle bir laf yok, ben uydurdum. Sizin dilde her laf güzel, bir tane de ben koyayım istedim.
+- Bu lafı ben de kullanırım artık. | 3 | Kullanın. “Kefe’de bir hanım dedi” demeyin ama. “Rüzgâr dedi” deyin, rüzgâra kimse kızmaz.
+- Paltoyu kim giyecek? | 3 | Hangimiz üşürse. (Bir adım geri gitti, beyinin koluna girdi, omzunun üstünden baktı.) Ben çok üşürüm.
+- Uğur getirir mi bu? | 0 | Balığa getirmedi, bakın, tepside. Size belki. Yine de yıkayın onu.
+
+# gizli1 | 60 | Ö | gizli
+~ {ad} hanım nefes nefese geldi. Bir şey söyledi, anlamadın, kendi dilindeydi. Elini ağzına kapattı.
+> Ay. Yanlış dil çıktı. Koşunca böyle oluyor, korkunca da, bir de… üç hâlim var, o dil üçünde çıkıyor. Koştum, korkmadım. Üçüncüyü sormayın.
+- Sormam. Ne dediğinizi sorsam? | 4 | “İyi ki ışığın var” dedim. Mum içindi bu. (Muma bakmadı.) Bizde ışık da, dünya da aynı kelime. Şimdi anladınız, yazık.
+- Üçüncüsünü yüzünüzden okudum. | 3 | Yüzüm Türkçe yazmıyor. (Başörtüsünün ucunu yanağına çekti.) Okuyamazsınız… Okudunuz mu? Kaçıncı satırdasınız?
+- Türkçe söyleyin de anlayalım. | -2 | “Merhaba” dedim. (Pelerinini omzuna aldı.) Türkçesi bu kadar kısa.
+> Çocuklar bana gülüyor, benimkiler. “Göz” diyorum, “anne, ‘gyoz’ dedin” diyorlar. Bakkal taklidimi yapıyormuş, ondan duymuşlar. Ben de güldüm. Sonra bütün gün göz demedim, “bakacak yer” dedim, tavuğun bakacak yeri şişmiş dedim. Yoruluyor insan.
+- Tavuğa ne sürdünüz peki? | 3 | Papatya! (Kahkahasını pelerinine gömdü.) Siz tavuğu sordunuz ya, ben ağlayacaktım tam, kaldı orada. İyileşti tavuk.
+- Bir daha söyleyin, kulağıma hoş geldi. | 4 | Göz. (Bekledi.) Göz. Gülmediniz. Gyoz, gyoz! Şimdi ben gülüyorum. Sizin gyozünüz de güldü, gördüm.
+- Çocuktur, gülerler, geçer. | 0 | Geçer. Onlar büyür, ben o harfte kalırım. Neyse, tavuk iyi, onu diyordum.
+~ Sana sokuldu, dudaklarını yuvarladı, o harfi çıkarmaya çalıştı. Mum her seferinde titredi.
+> Ağzınızı gösterin bana. Nasıl yapıyorsunuz, dudak nerede duruyor? Yavaş söyleyin. “Gönül” deyin. Bunun içinde iki tane var, iki kere bakarım.
+- (Yavaşça) Gönül. | 4 | Gö… (Gözü dudağınızda kaldı, sesi yarıda bitti.) Bir daha deyin. Öğrendim aslında. Yine de bir daha deyin.
+- Yakına gelin, ışık az burada. | 3 | Geldim. (Burnu burnunuza değdi değecek.) Buradan harf görünmez ki. Başka bir şey görünüyor. Geri gideyim ben, biraz.
+- O harf olmadan da konuşulur. | -1 | Konuşulur. “Kalp” derim, onda yok. Kalp doktorun işi ama, ben ötekini istiyordum.
+
+# gizli2 | 72 | Mum ve su | gizli
+~ {ad} hanım yanında küçük bir tas su getirmiş. Yere çömeldi, mumu eline aldı, alevi eğdi.
+> Bizim kızlar yapardı bunu, kışın, büyükler uyuyunca. Mumu suya damlatırsın, donar, bakarsın ne çıkmış. Koyun çıkarsa zengin koca. Kaşık çıkarsa çok çocuk. Bana hep kaşık çıkardı. Sizinkini dökelim.
+- Koyun çıkarsa kime gideceğim? | 3 | (Dirseğiyle dürttü.) Koyuna gidersiniz. Durun, damlıyor. Bu ne… çizme bu. Çizmeniz kaçıyor yine, hiç oturmaz mı o?
+- Elinizi verin, birlikte dökelim. | 4 | (Mumu iki elle tuttunuz.) Titretmeyin. Siz titretmiyorsunuz, benmişim. Bakın, iki damla yapıştı, ben bir şey yapmadım.
+- Buna inanıyor musunuz gerçekten? | -2 | İnanmam. Kaşık da çıkıyordu, çocuk da çıktı. İnanmam yine de. Tası dökeyim mi?
+> Şimdi benimki. (Damlattı, uzun baktı.) Kapı bu. Yok, köprü. Yan çevirince balık. Kızlar olsa kavga ederdi şimdi, Oksana “köprü” derdi, bağıra bağıra. Oksana çok bağırırdı. Kulağım onu arıyor bazen, burada kadınlar alçak konuşuyor.
+- Ben bağırayım: Köprü bu! Köprü! | 4 | Şşşt! (Ağzınızı eliyle kapattı, kendisi gülmekten iki büklüm.) Oksana da böyle bağırırdı, burnu kırışırdı. Sizinki de kırıştı.
+- Oksana’yı anlatın biraz. | 3 | Kısa boylu, uzun dilli. Bir oğlanı kuyuya itti, sonra ip attı, sonra evlendi onunla. Böyle severdi o. Ben de iterim, dikkat edin.
+- Balık bence. Balık bol burada. | 0 | Balık. Kefe’de her şey sonunda balık oluyor. Olsun, balık diyelim.
+~ Su donmuş mumlarla doldu. {ad} hanım birini aldı, ılık ılık senin avucuna bastırdı.
+> Bir âdet daha var, onu söylemeyecektim. Kız mumu kimin avucunda soğutursa onun rüyasına girer o gece. Ben kız değilim, koca hanımım, bana işlemez. Avucunuzu niye kapattınız?
+- Kaçmasın diye. Bu gece uyuyacağım. | 4 | (Yumruğunuzun üstüne kendi elini koydu.) Geç kalırsam kapıyı aralık bırakın rüyada. Ben eşikte üç kere öksürürüm.
+- Hangi dilde konuşacaksınız orada? | 4 | Rüyada mı? İki dilde. Güzel yerleri benimkiyle söylerim, anlamazsınız, sabah bana sorarsınız. Söylemem.
+- Rüyada da yakalanırız biz. | -1 | Rüyada bekçi mi var? Siz koyarsınız oraya da. (Mumu geri aldı.) Kendi avucumda soğusun.

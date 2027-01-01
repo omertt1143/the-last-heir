@@ -1,0 +1,8 @@
+sonra 2
+> İyi akşamlar. Bu mektupta kimse ölmüyor. Baştan söyleyeyim de rahat oturun.
+> Bugün mantar toplamaya gittik, aşçı, uşak, ben. Uşak hepsini bana sordu: “Bu olur mu efendim?” Olmaz dediklerimi de sepete koydu, renkleri güzelmiş. Kırmızı benekli olanları salona dizdik. Kocam bir tanesine uzandı. Üçümüz birden “hayır” dedik. Bu evde ilk defa üç kişi bir ağızdan konuştu, hoşumuza gitti, akşama kadar her şeye “hayır” dedik.
+> Akşam yağmur yağdı. Mantarlı çorba içtik, iyi olanlardan. Hepimiz hâlâ buradayız.
+> Size kurutulmuş bir tane gönderiyorum. İkisi birbirine çok benziyor. Bu iyisi. Yerken beni düşünün, ötekini yerken de düşünürdünüz ama daha kısa.
+- Yedim. Uzun uzun düşündüm.|4|Uzunmuş, demek doğrusunu yollamışım. O gece tabakta kalan öteki mantara baktım, rahatladım.|f+
+- Uşak hâlâ “hayır” diyor mu?|3|Dün kilise vergisine de dedi. Tahsildar gitti. Maaşını artırdık, ona da hayır dedi.|c+
+- Köpeğe verdim, tedbiren.|-1|Köpek nasıl? İyidir. Ona adımı söyleyin, tanışalım, o bana güvenmiş hiç olmazsa.|u+

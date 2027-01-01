@@ -1,0 +1,62 @@
+# nese | 0 | Asinus es | 
+~ Başpiskoposun kabul odası. Kafeste bir sığırcık, önünde {ad}, elinde bir solucan, yüzünde masum bir ifade.
+> Salve. Kuşa ders veriyorum. Amcam ona “Deo gratias” öğretmemi istedi, konuklar içeri girince söylesin diye. Öğrettim. Sonra ders biraz genişledi. Lütfen kafese yaklaşıp şapkanızı çıkarır mısınız?
+- (Şapkanı çıkar, eğil.) | 4 | (Kuş seni süzdü. “Asinus es” dedi.) …“Eşeksin” demek. Şahsi almayın. Dün bir kontu iki kere aynı kanıya vardı.
+- Bir tuzak seziyorum. | 3 | “Cave”, sakının demek. Sezginiz iyi. Kuş sezgili insanları sevmez, onlara başka kelimesi var, onu hiç çevirmem.
+- Amcanızın kuşuyla alay etmeyin. | -2 | Alay eden kuş, efendim. Ben yalnız filleri çektirdim. (Solucanı kuşa uzattı, size değil ona gülümsedi.)
+> Konuklar Latinceyi bildiği için kimse ağzını açamıyor. Herkes duyuyor, herkes “ne güzel dua” diyor. Geçen cuma bir elçi haç çıkardı. Ben klavsenin arkasına çöktüm, nota düşürmüş gibi. Uzun bir notaydı.
+- Elçi bilmiyor muydu gerçekten? | 3 | Biliyordu. Çıkarken bana eğilip “et tu” dedi, “sen de.” Meslekten sayılırım artık. Ömrümün en güzel hakareti.
+- Klavsenin arkası iki kişi alır mı? | 4 | (Klavsene baktı, sonra size, ölçer gibi.) Dizler çekilirse alır. Bunu… bir merak konusu olarak hesapladım. Yalnız merak.
+- Bir gün başınız derde girer. | 0 | “Forte.” Belki demek. Girerse kuşu suçlarım. Kaç yılda bir konuşan bir suçlum oluyor ki.
+~ Kapı açıldı, tombul bir rahip girdi. Kuş boynunu uzattı. {ad} soluğunu tuttu, kolunuza dokundu.
+> Şimdi, hiçbir şey belli etmeyin. (Kuş uzun uzun rahibe baktı. Sonra tatlı tatlı “Deo gratias” dedi. Rahip geçti.) …Hain! Adam gidince yaptığı şeye bakın! Bütün hafta bu rahibi bekledim ben!
+- (Kuşa) Asinus es. | 4 | (Kahkahasını elinin tersiyle tuttu, tutamadı.) Vurgunuz kusursuz! “Es”i uzattınız! Kuş da şaşırdı, bakın, tüyünü kabarttı!
+- Kolumu hâlâ tutuyorsunuz. | 4 | Tutuyorum. “Teneo.” Hem tutmak hem kavramak demek. (Bıraktı, sonra kolunuzdaki buruşuğu düzeltti.) Şimdi kavradım.
+- Kuş rahibi sizden iyi tanıyor. | 2 | Olabilir. Rahip ona fındık getiriyor. Ahlak kitapları bu konuda çok sayfa harcamış, kuş tek fındıkla özetledi.
+
+# gun | 12 | Fare payı | 
+~ Kütüphane. Raflar tavana kadar, kitapların kimi zincirli. {ad} yerde oturuyor, çevresi açık ciltlerle dolu.
+> Üstlerine basmayın, soldaki Cicero, sağdaki ondan nefret ediyor. Her ay kitapları sayıp hasarı yazarım. “Sayfa kırk, mum.” “Sayfa doksan, şarap, amcam.” “Sayfa yüz on, fare, ilgisini kaybetmiş.”
+- Fareler hangisini seviyor? | 4 | Hukuku. Derisi yağlı. Şiire dokunmuyorlar, bir tek Ovidius’un kenarı kemirilmiş, o da aşk bölümünde. İçli bir fare.
+- Bana bir iş verin. | 3 | Şu fırça, şu toz, şu da siz. Sırttan dışa doğru, okşar gibi. (Bir an durdu.) Kitabı. Cümlenin nesnesi kitaptı.
+- Bunu bir hizmetçi yapamaz mı? | -2 | Yapar, efendim. Geçen yıl biri rafları renge göre dizmiş. Augustinus’u üç hafta yeşillerin arasında aradım.
+> Şunun kenarına biri not düşmüş, bakın, yüz yıl önce. Küçücük: “burada uyudum.” Bütün ciltte tek dürüst cümle. Ben de altına bir şey yazmak istiyorum, amcam kızmasın diye kurşun uçla.
+- “Ben de” yazın. | 4 | “Ego quoque.” (Yazdı, üfledi.) Şimdi üç yüz sayfada iki uykucu var. Yüz yıl sonra üçüncü gelir, sıkılmaz artık.
+- “Burada iki kişi oturdu” yazın. | 5 | (Kalemi durdu.) Çoğul… Duo sedebant. İkisi oturuyordu. Bitmemiş zaman bu, “hâlâ oturuyorlar” gibi. Bilerek seçtim, size söylememem lazımdı.
+- Kitaba yazı yazılmaz. | -1 | Yazılmaz. Bunu bana ilk öğreten kitabın kenarında yazıyordu. (Kurşun ucu cebine koydu.)
+~ En üst raf kaldı. {ad} merdivene çıktı, zincirli cildi çekti. Zincir kısa geldi, o da orada kaldı.
+> Bir sıkıntımız var. Kolluğumun danteli zincire dolandı. Aristoteles beni bırakmıyor. Size aşağıdan nasıl göründüğümü sormayacağım. Merdivene çıkmanız gerekecek. Bir kişilik merdiven, ama dilbilgisi izin veriyor.
+- (Çık, danteli usul usul çöz.) | 4 | Nefesiniz kulağıma geliyor. Bilgi olarak söylüyorum. (Dantel çözüldü, ikiniz de kıpırdamadınız.) Sallanıyor. Merdiven. Merdiven mi?
+- Aristoteles’i kıskanmaya başladım. | 4 | Kıskanmayın, iki bin yaşında ve hiç karşılık vermiyor. (Dantelini çekti, yırtıldı.) Siz bir kere söyleyip iki cümlelik iş yaptınız.
+- Danteli kesin, olsun bitsin. | 0 | Makas masada. Pratik bir çözüm. Romalılar da böyle yol yapmış, güzel tepeleri dümdüz etmişler.
+
+# flort | 28 | Avuç içi | f b
+~ {ad} mürekkebi yana itti. Elinde kuru bir tüy var. Öteki elini açıp sana uzattı, avucu boş.
+> Bir oyun. Kuru tüyle avucunuza bir kelime yazacağım, bakmadan bileceksiniz. Roma’da çocuklara harfi böyle öğretirlermiş. Öğretmezlermiş de olabilir. Kaynağım yok, bu akşam uydurdum. Elinizi verin.
+- (Elini ver, gözünü kapat.) | 4 | İyi öğrenci. (Bileğinizi alttan tuttu.) Bilek hızlı atıyor. Bunu sormadım, not da vermeyeceğim. Yalnız fark ettim.
+- Bilirsem ödülü ne? | 3 | “Praemium.” Bilirseniz bir kelime daha. Bilemezseniz aynı kelime bir daha, daha yavaş. Kötü kurgulanmış bir ceza, farkındayım.
+- Gıdıklanırım, kâğıda yazın. | -1 | Kâğıtta herkes okur. (Tüyü kendi avucunda gezdirdi.) Hayır, o kadar gıdıklamıyor. Biraz. Peki, bir kere deneriz.
+> (Tüy başparmağınızın kökünden başladı, ağır ağır indi.) Birinci harf. Kıpırdamayın, bozuluyor. İkinci harf. Güldünüz, bu yüzden bir bacağı eksik kaldı. Üçüncü. Şimdi söyleyin. Acele yok, ders bitmiyor, zili ben çalıyorum.
+- “Manus.” El. | 3 | Doğru… Manus. Hem el hem güç demek. (Tüyü bıraktı, parmağıyla altını çizdi.) Bu, tashih işareti. Doğruya da konur, ben koyuyorum.
+- Anlamadım. Bir daha. Daha yavaş. | 5 | (Gözünü kaldırdı.) Anladınız siz. (Yine de baştan başladı, her harfte bir soluk bekledi.) Böyle devam edersek akşam bir kelimede kalırız.
+- “Asinus” mu yazdınız? | 4 | (Güldü, tüy avucunuzun dışına kaçtı.) Kuşla konuşmayı kesin! Hayır. O kelimeyi avuca değil, alna yazarım ben.
+~ Sıra sende. Tüyü sana verdi, kolunu masaya uzattı, kolluğunu dirseğine kadar sıyırdı.
+> Ben de bilmeden bekleyeceğim. Bilmemek bana iyi gelmiyor genelde, elim ayağım tutmaz. Kendi dilinizde yazın, alfabeyi bilmiyorum, hiç hile olmaz. (Gözünü kapadı.) Kapalı. Yarısı.
+- (Bileğinin içine “kal” yaz.) | 4 | Üç harf. Son harf uzundu, dirseğime kadar gitti. (Gözünü açmadı.) Çevirmeyin. Ben buldum. Yanlış bulduysam da kalsın.
+- (Hiçbir şey yazma, tüyü bekletip gülümse.) | 2 | Bekliyorum… Bekliyorum. Bu boşluk da bir işaret mi, şiirde var böylesi. (Gözünü araladı, yakaladı.) Öyle bakmak hile!
+- (Kendi adını yaz.) | 1 | İmza. Demek kitabı kapattınız, bitirmişsiniz. Romalılar yalnız malına yazar adını. (Kolunu çekerken gülüyordu.) Dava açarım.
+
+# dert | 45 | Açıklamalı şaka | 
+~ {ad} küçük bir defteri kapatıp eteğinin altına itti, sonra vazgeçip çıkardı. Üstünde “Ridicula” yazıyor.
+> Gülünç şeyler demek. Şakalarım. Yirmi üç tane. Yanlarına kaç kişinin güldüğünü yazıyorum. Birinci: bir kişi, ben. İkinci: iki kişi, ben ve amcam, ama o öksürüyor da olabilirdi. Soru işareti koydum.
+- Birini anlatın, deftere geçeyim. | 4 | Şimdi mi? Hazırlıksız? Hepsi hazırlıktan öldü zaten. Peki. Dik durmayın, daha rahat gülünür. Ben dik duracağım.
+- Latincesini mi, düzünü mü yazıyorsunuz? | 2 | İkisini de. Bir de dipnotlarını. Dipnotu olan şakaya kimse gülmezmiş, bunu dipnota yazmıştım.
+- Şaka hesaplanmaz ki. | 0 | Öyle derler. Hesaplayamadım da. Yirmi üçün toplamı yirmi altı ediyor, üçü amcamın nezlesi.
+> Eski bir Yunan şakası. Bir bilgin az kalsın boğuluyormuş. Yemin etmiş: yüzmeyi öğrenmeden bir daha suya girmeyecekmiş. (Bekledi. Kaşını kaldırdı.) Çünkü… su olmadan… öğrenemez. Bakın, açıkladım! Hep açıklıyorum! Sofrada da bunu yapıyorum!
+- (Gerçekten gül.) Zavallı adam, karada kulaç atıyordur. | 5 | Karada! (Öyle bir güldü ki defter yere düştü.) Kulaç! Halının üstünde! Bunu yazmam lazım, benden iyi bitirdiniz!
+- Açıklamayın, susun, bekleyin. | 4 | Sustuğum yerde ayıp olmuş gibi geliyor. Dayanayım. (Dudağını ısırdı, gözünün içine baktı.) Zor bu, siz bakınca daha zor.
+- Kibar bir şakaymış. | -3 | Kibar. (Yazdı.) “Yirmi dört: kibar.” O sütunu yeni açtım. Dolacak gibi duruyor.
+> Sofrada bütün erkekler birbirinin sözünü alkışlıyor. Ben bir şey söyleyince “ne hoş, ezberlemiş” diyorlar. Ezberlemedim, uydurdum. Uydurduğumu söyleyince de “kimden” diye soruyorlar. Sonra çorba geliyor, ben çorbaya bakıyorum.
+- “Kuştan” deyin. | 4 | Kuştan! (Avucunu masaya vurdu, kendi de ürktü.) Bunu cuma söyleyeceğim. Açıklama yapmadan. Çorbaya da bakmadan. Siz karşımda oturun.
+- Cuma sofrada ben gülerim, yüksek sesle. | 3 | Sahiden gelirse gülün, gelmezse çatalınızı düşürün. Bana o da yeter. Yok, yetmez. Sahiden gelsin.
+- Siz okumuş hanımsınız, onlara bakmayın. | 1 | Bakmıyorum, çorbaya bakıyorum dedim. (Defteri kapadı, bir daha açtı, adınızı bir yere yazdı.) Yirmi altıydı, yirmi yedi oldu.

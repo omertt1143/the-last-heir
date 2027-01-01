@@ -1,0 +1,63 @@
+# gun | 0 | On iki kâse | 
+~ Han tıklım tıklım. {ad} tencerenin başında, kaşıkla havada hesap yapıyor, dudakları kıpırdıyor.
+> Çorba on iki kişilik! İçeride on dokuz kişi var! On dokuzdan on iki çıktı, yedi çıktı, yediye su koydum, su bitti! Siz! Siz namuslu görünüyorsunuz. Yalan söyler misiniz?
+- Ne kadar yalan lazım? | 4 | Bir kaşıklık! Şu masaya oturun, karnınızı ovun, yüksek sesle “bir kâse beni devirdi” deyin! Kuzenim denedi, kimse inanmadı, sıska!
+- Yalan yerine balık alıp geleyim. | 2 | Balıkçı hem uzakta hem alacaklı! Beş sou borcum var, görürse şarkı söylüyor, adım geçiyor içinde! Olmaz!
+- Doğruyu söyleyin, çorba bitti deyin. | -1 | Kime? Şu tayfaya mı? Geçen gün “tuz bitti” dedim, ağladı adam! Kocaman adam! Ben kaldıramam!
+~ Seni salonun ortasındaki masaya oturttu, önüne boş bir kâse koydu, göz kırptı.
+> (Bağırarak.) Aman beyefendi, daha koymayın demiştiniz! (Fısıldayarak.) Şimdi. Karnınızı ovun. Daha acıklı. (Bağırarak.) GÖRDÜNÜZ MÜ, KOCA ADAM YARISINI BİTİREMEDİ! (Fısıldayarak.) Pek de güzel oynuyormuşsunuz, nereden çıktınız siz?
+- (İnleyerek) Bu aşçı beni öldürecek. | 4 | (Yedi kişi kaşığını bıraktı.) İŞE YARADI! Yani… beyefendiyi hava alsın diye dışarı çıkarayım! Koluma girin! Sahiden girin!
+- Güzel kadının çorbası ağır olurmuş. | 5 | (Kepçe elinden kaydı.) Bu… bu metinde yoktu. Uydurdunuz mu? Yalan mıydı o da? Hangisi yalandı? Sonra söyleyin! Söyleyin ama!
+- Ben sahiden açım, haberiniz olsun. | 1 | BİLİYORUM! Kendime ayırdığım kâse fırının arkasında, sizin! Yarısı! Üçte ikisi! Kaşığı birlikte tutarız!
+> Tamam. On dokuz kişi, on iki kâse, herkes tok, iki kişi hasta. Şunlar hasta mı, rol mü yapıyor, bakacağım. (Sandalyenize oturdu, siz de oturuyordunuz.) Ay! Hesap yaparken yer sayamıyorum! Bir sandalye, iki kişi! Şimdi kalkıyorum.
+- Kalkmayın. İkiye bölündü, tuttu. | 4 | Tuttu! Kalansız! (Yarım sandalyede dimdik oturdu, kulakları pembe.) Bu hesabı anneme göstermem, sağlamasını ister.
+- (Kalk, sandalyeyi ona bırak.) | 3 | Bütün sandalye benim mi? Bir haftadır oturmamıştım! Siz ayakta, ben oturuyorum, bana hizmet edin! ŞAKA! …Bir su mu getirseniz?
+- Hastalara bakın önce. | 0 | Baktım, biri nişanlısına naz yapıyormuş. Öteki de seyrediyor. Çorbam aklandı!
+
+# nese | 12 | Ağlayan kontun odası | 
+~ Üst kat, dört numara. Tavandan bir kovaya su damlıyor. {ad} kovanın yanında gururla duruyor.
+> En pahalı odamız! Eskiden “dam akıyor” diyordum, ucuza bile kalmıyorlardı. Şimdi “kont burada ağlıyor” diyorum, sevdiği kız gemiyle gitmiş, gözyaşı iki yüz yıldır diniyor sanıyor! ÜÇ KATINA VERİYORUM! Adı Aldebert!
+- Yazın yağmur yağmayınca ne olacak? | 3 | Yazın teselli buluyor! Fiyatı yarıya iniyor, “mutlu kont” diye satıyorum! Hesabım ağustosa kadar tamam!
+- Kız dönmüş mü bari? | 4 | Kimse sormadı bunu, müşteri bile! Bir düşüneyim… DÖNDÜ! Balkondan bağırdı! Vay canına, tüylerim kalktı, kendi yalanımdan!
+- Bu düpedüz dolandırıcılık. | -2 | Dolandırıcılık olsa makbuz vermezdim! Makbuzda “gözyaşı dahil” yazıyor! …Damı yaptırayım mı yani? Parası nerede?
+~ Aşağıdan ayak sesi geldi. Bir tüccar ve karısı, odayı görmeye. {ad} seni dolaba itti, elinize bir zincir verdi.
+> Zincir, inleme, bir de “Marguerite” deyin! Çok değil, iki kere! Üçüncüsünde ağlayan müşteri oldu, para iade ettim! Nefesinizi… niye bana öyle bakıyorsunuz, dolap dar, biliyorum!
+- “Marguerite” yerine sizin adınızı inlesem? | 4 | OLMAZ! Karışır her şey! Ben orada kontu değil sizi duyarım, sonra kapıyı açarım! (Kapıyı kapadı, geri açtı.) Bir kere. Alıştırma olarak.
+- (Zinciri şıngırdat, uzun uzun inle.) | 4 | (Kadın bir çığlık attı, tüccar “iki gece alıyoruz” dedi.) SATILDI! Siz nerede okudunuz bu zinciri! Çıkın, çıkın da sarılayım! Yani tokalaşayım!
+- Ben hayalet olmam, ciddi adamım. | -1 | Ciddi adam da ölünce hayalet olur! Verin zinciri, annem yapar. O yapınca herkes kaçıyor ama, “kont” değil “vergici” sanıyorlar.
+> (Çift aşağı indi, kapıyı kapadı, yüzünü yastığa bastırıp güldü.) İki gece! Dam parası çıktı! Çıktı ama yaptırırsam kont gider! NE YAPACAĞIM? Hem kuru dam istiyorum hem Aldebert’i, ikisi birden durmuyor bu odada!
+- Kontu öteki odaya taşıyın. | 4 | Taşınan hayalet! “Yan odaya küstü!” Bunu düşünen kafayı öpmek… ölçmek lazım! Ölçmek dedim! Şapka numaranız kaç?
+- Damı ben onarırım, kont için delik bırakırım. | 4 | Ufak bir delik! Hüznü kadar! (Kovayı kucağınıza verdi.) Aldebert’ten sonra bu odaya bu kadar iyi davranan erkek olmadı.
+- Paranızı alın, konuyu kapatın. | 0 | Kapattım. Siz de her şeyi kapatıyorsunuz, dolabı bile sert kapattınız, menteşesi düştü! Onu da yazıyorum!
+
+# dert | 28 | Hayır dersi | 
+~ {ad} avluda oturuyor. Kucağında bir keçi, omzunda birinin çocuğu, ayağının dibinde üç sepet incir.
+> Sormayın! Sorun! Keçi Madam Roux’nun, iki günlüğüne, üç hafta oldu! Çocuk kimin bilmiyorum, sabah “tutar mısın” dediler! İncirler satılacakmış! HAYIR diyemiyorum! Ağzım H’yi yapıyor, sonra “hay hay” çıkıyor!
+- Çocuğu bana verin, bir elinizi kurtarın. | 4 | (Çocuk size geçti, burnunuzu tuttu, bırakmadı.) Bakın, o da diyemiyor! Yok, o bal gibi diyor, benden iyi! Burnunuz sağlam mı?
+- Alıştırma yapalım. Ben sorayım, siz hayır deyin. | 4 | Evet! AY! Daha başlamadan yenildim! Baştan! Sorun! Kolay bir şey sorun, para mara!
+- Bir kere hayır deseniz biter. | -1 | Bir kere demiştim, süpürge satan bir adama. Yüzü düştü, dört süpürge aldım. Beşincisi hediye geldi.
+> Başlıyoruz. Dik oturdum, keçi de dik oturdu. Yalnız beni üzmeyin, yani… siz üzülmeyin. Suratınızı asmayın sakın, ben suratı görünce her şeyi veriyorum, geçen hafta yatağımı verdim.
+- Bana keçiyi satar mısınız? | 2 | Ha… Hay… HA-YIR! Benim değil ki, ondan kolay geldi! Keçi sayılmaz! Bir daha, zorundan!
+- Artık gitsem, kızar mısınız? | 5 | HAYIR! Yani EVET! Yani hayır, gitmeyin! (Ağzını eliyle kapadı.) Dedim! Bu tertemiz çıktı! Bir tek bunda çıktı! Niye bunda çıktı!
+- Bütün gün çalışır mısınız, bedava? | 1 | Olur. (Bir an baktı.) OLUR DEDİM! Gördünüz mü, nasıl kaydı ağzımdan! Annem de böyle büyütmüş oteli!
+~ Kapıda Madam Roux göründü. Elinde bir keçi daha var. {ad} kolunu sıktı, tırnakları battı.
+> İkincisini getirmiş! İkizi! Ne diyeceğim? Yanımda durun, kolunuzu bırakmayacağım, morarırsa merhem var. “Madam, ha…” Bakıyor. Gülümsüyor. Dizlerim “hay hay” diyor.
+- (Kulağına fısılda) Gitsem kızar mısınız? | 4 | HAYIR! (Bütün avluya bağırdı, Madam Roux keçisiyle geri döndü.) GİTTİ! Hile yaptınız! Kulağım yanıyor! Bir daha yapın, başka müşteriye!
+- Ben söyleyeyim sizin yerinize. | 0 | Söylersiniz, sonra o bana küser, ben onu yemeğe çağırırım, üç keçi olur! Hesabını yaptım, olmuyor!
+- Bir keçi evet, ikincisi hayır. Pazarlık edin. | 3 | “Madam, bir tane yeter!” (Madam “peki” dedi, gitti.) Peki dedi! PEKİ! Üzülmedi bile! Üç hafta ben kime üzüldüm!
+
+# flort | 45 | Dördüncü tuzluk | f b
+~ Masana dördüncü tuzluğu bıraktı {ad}. Üçü hâlâ yan yana duruyor. Yüzü gayet ciddi.
+> Tuzunuz bitmiştir diye düşündüm. Bitmemiş. Hiç kullanmamışsınız. Olsun, yedek. Ben zaten şu masaya gidiyordum. Şu masada kimse yok, onu da biliyorum. Bir şey sormayın.
+- Kaşığım da kirli galiba. | 4 | HEMEN! (Gitti, geldi, altı kaşık getirdi.) Altı dedim, belki beş kere daha kirlenir! Beş kere daha gelmem gerekir demek! Ne yorucu iş!
+- Tuzluklar bir filo oldu, amiral kim? | 3 | Bu, kapağı eğri olan! Her tarafı arıyor, bir limanı bulamıyor! Tuzluktan bahsediyorum! YALNIZ TUZLUKTAN!
+- Teşekkür ederim, bir şey istemiyorum. | -2 | İstemiyorsunuz. Tamam. (Dört tuzluğu topladı.) Kırk yılda bir yemeği tuzsuz severler zaten, siz ondansınız.
+> Annem sayıyormuş, on bir kere geçmişim önünüzden. Öteki masalar iki. Bir adam bir saattir su istiyor! Anneme “yolumun üstü” dedim. Annem hanın planını çizdi bana, un üstüne, parmağıyla! Yolumun üstü değilmişsiniz!
+- Yol uzunmuş, oturup dinlenin. | 4 | Bir nefeslik! (Oturdu, bir nefes aldı, sonra bir daha.) Çabuk bitiyor bu nefesler. Kısa kesilmiş, terzisi kim bunun!
+- Yarın masamı mutfağın önüne taşırım. | 5 | ANNE, YOLUMUN ÜSTÜ OLUYOR! (Bütün salon döndü.) …Bağırdım mı? Bağırdım. Masayı ben taşırım, siz tuzları alın!
+- Adamın suyunu verin de rahatlasın. | 1 | Verdim! Sirke vermişim! Adam içti, “güzelmiş” dedi! Sizin yüzünüzden, siz bakarken şişeye bakamıyorum!
+~ Salon boşaldı. Beşinci kez masayı siliyor. Masa pırıl pırıl, bezi kuru.
+> Bahanem kalmadı. Bitti, hepsini kullandım, tuz, kaşık, ekmek, “sinek vardı.” Sinek yoktu! Elim boş geldim bu sefer. İlk defa elim boş geliyorum birine. Nereye koyulur bu el, bez de yoksa?
+- (Avucunu masaya aç.) Buraya. | 4 | (Koydu. Kaldırdı. Koydu.) Oturdu. Tam geldi! Hesap yapmadım, valla! Anne, yat sen, ışığı ben söndürürüm!
+- Sinek vardı, ben de gördüm. | 4 | GÖRDÜNÜZ MÜ! (Yalanı bölüştüğünüz için gözü parladı.) Kocaman bir sinekti! Yarın yine gelir o! Aynı saatte!
+- Bahanesiz gelen hesabı da getirir. | -1 | Hesap! Doğru! Dört tuz, altı kaşık, bir… (Bezi omzuna vurdu.) Sayamadım. Kapıda ödersiniz, anneme.

@@ -1,0 +1,8 @@
+sonra 3
+> Bu sayfada ağırlık yok, tartıyı duvara astım. Yalnız gülünecek bir şey yazacağım. Bir de küçük bir şey, sonda.
+> Dağın dibindeki sıcak suya gittik, bütün kadınlar, iki araba. Kadı efendinin kaynanası “su otuz yaş gençleştirir” dedi. Komşumuz Desa üç kere girdi çıktı, sonra kocasına “beni tanıdın mı” dedi. Adam “tanıdım” dedi. Desa bütün yol konuşmadı onunla. Adama doğruyu söyledi diye acıdım, kadına da sorduğu için.
+> Ben bir kere girdim. Parmaklarım kuru erik oldu, onu saymazsak aynı çıktım. Dönüşte arabacı yolu şaşırdı, bir bağın ortasında durduk, üzüm yedik, sahibi geldi, o da yedi.
+> Küçük şey şu: suyun buharında kendime bir iyi yan, bir kusur söyledim. İyi yanım, sözümü tutarım. Kusurum, o sırada sizin mektubunuzu ezberden okuyor olmam. Bunu yazıp yazmamayı iki gün tarttım. Demek tartı duvarda durmuyormuş.
+- O kusuru düzeltmeyin.|4|Düzeltmedim. Bir cümle daha ezberledim hatta, hangisi olduğunu yazmıyorum. Kısa bir cümle, içinde virgül var.|f+
+- Desa’ya söyleyin, su işe yaramış.|3|Söyledim, sizin adınızla. Kocasıyla barıştı. Şimdi size selam yolluyor, kocası da yolluyor, ama onunki biraz kısa.|c+
+- Ezber iyi, ama mektupları yakın.|0|Doğru olan bu. Yaktım birini. Ezberim kuvvetliymiş, yakmak hiç işe yaramadı.|u+

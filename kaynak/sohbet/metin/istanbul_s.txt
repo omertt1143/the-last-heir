@@ -1,0 +1,63 @@
+# gun | 0 | Askı niyetine | 
+~ Dükkânda bir hanım yarım saattir çuha beğenemiyor. {ad} seni kapıda görünce kolundan çekti, ortaya dikti.
+> Hah, işte boyu tamam bu, bakın hanımım, kocanız da böyle demiştiniz, biraz daha göbekli, göbeğe minder koyarız. Kıpırdama sen. Merhaba bu arada. Kollarını aç, korkuluk gibi, tamam.
+- (Kollarını aç.) Göbeği nereden bulacağız? | 4 | Paşa var! Yani kedi. (Kediyi kaftanın içine soktu.) Bakın hanımım, hem duruyor hem mırlıyor, kocanız da mırlar mı?
+- Ben sana uğramıştım, hamal değilim. | -2 | Hamal demedim ki, askı dedim, askı daha temiz iş. Peki, in, süpürge sapına giydiririm, o itiraz etmez.
+- Bir selam bekliyordum önce. | 2 | Verdim ya, arada kaynadı! Baştan: merhaba, hoş geldin, sol omzunu indir. Oldu mu? Oldu.
+> (Hanım etrafında dolanıp “Yakışıklıymış askınız” dedi.) Yakışıklı değil efendim, kumaş yakışıklı! Yani o da… Hanımım siz kumaşa bakın kumaşa, yüzü satılık değil, satılık olan omzundan aşağısı. Aman, o da değil!
+- Omzumdan yukarısı kime ayrıldı? | 4 | (İğneyi yakaya takacaktı, kendi parmağına batırdı.) Ay! Müşteri var! Ayrıldı mayrıldı diye laf etme, dilim dolanıyor!
+- Hanımım, ne verirseniz razıyım. | 0 | Razıymış! Ne razısı! Hanımım bu çuha size olmaz, renk atar, ben söyleyeyim, içimde kalmasın.
+- Bu yeşil bana gerçekten yakıştı. | 2 | Yakıştı da böbürlenme, Paşa’ya daha çok yakışmıştı geçen. Neyse, dön bir arkanı, iplik var.
+~ Hanım altı arşın aldı, gitti. Sen hâlâ kolların açık, içinde kediyle duruyorsun.
+> İndirsene kollarını! Aa, unutmuş, ben de unuttum. Altı arşın sattık, babam olsa üç satardı, bana da “gevezelik etme” derdi. Hakkını vereyim, ne istersin, ne keseyim sana?
+- Bir mendil. Kenarını sen işle. | 3 | Ben işlersem yamuk olur, halama… Yok, ben işlerim, yamuk olsun. Üzerine de ne işledim diye sorma, kuş o.
+- Kollarım açıkken bir hoş geldin daha. | 4 | (Bir adım attı, kedi aradan başını çıkardı.) Paşa ezilir! Yani ezilmese… Babam kaç adımda gelir camiden, sayayım mı?
+- Altı arşının altıda biri benimdir. | -1 | Vay, tüccarlık etti! Bunu babam duymasın, seni işe alır, sonra ikinizi birden çekemem.
+
+# dert | 12 | Laf orucu | 
+~ {ad} tezgâhın başında ağzını sımsıkı kapatmış. Seni görünce eliyle “git” dedi, sonra “dur” dedi, sonra “otur” dedi.
+> (Parmağıyla ağzını gösterdi, güneşi gösterdi, sonra dayanamadı.) İkindiye kadar konuşmayacaktım! Halamla iddiaya girdim! Kuşluktan beri iyiydim, sen niye geldin şimdi, bozdun orucu, zaten sinek de vardı!
+- Ben söylemem, devam et sen. | 3 | Söylemezsin değil mi? Bak iyi insansın. O zaman tuttum ben bunu, hâlâ tutuyorum. İçimden tutuyorum yani.
+- Neyine girdin iddiaya? | 3 | Bir tepsi baklavaya. Halam “sen susarsan ben uçarım” dedi. Uçmasını da isterdim aslında, elli okkadır, bizim cumbadan.
+- Biraz susmak iyidir, dinlenirsin. | -3 | Hı. (Ağzını kapattı. Kumaşı kattı. Bir daha kattı. Oda ilk kez bu kadar sessizdi, hiç hoş değildi.)
+> Şaka değil aslında halamınki. Akşam sofrada bir şey anlatıyorum ya, tam en iyi yerine geliyorum, babam “tuz” diyor. Tuzu veriyorum. Devam eden yok sonra, herkes çorbasında. Bizim sofrada hepsi yarım, on yedi tane yarım hikâyem var, saydım.
+- Şu en iyi yerinden başla. Ne oldu sonra? | 5 | (Ağzı açık kaldı.) Sonra mı? Sonra… berber leğenle düştü. Ay, sen “sonra” dedin, ben öteki on altıyı da hazırlayayım!
+- Tuzu baştan önüne koy babanın. | 4 | Tuzu baştan… Ay bu ne akıl! Karabiberi de! Ekmeği de! Bahanesi kalmaz adamın, mecbur dinler, kaçamaz!
+- Baban yorgundur, ondandır. | 0 | Yorgun, biliyorum. Ben de onu güldüreyim diye anlatıyorum ya zaten. Neyse, tuz iyi tuz.
+~ Kapıdan halası başını uzattı. {ad} yanaklarını şişirip sustu, sana yalvarır gibi baktı.
+> Mmm. Mm-mm. (Halası “Aferin, nasıl da susmuş” dedi, sana döndü: “Konuştu mu hiç?”) Mmm!
+- Tek kelime etmedi, ben de şaşırdım. | 4 | (Halası gitti. Boynuna atılacaktı, tezgâha atıldı.) Yalancı! Benim için! Baklavanın yarısı senin, ortası, çıtır yeri de değil, ortası!
+- Gözleriyle konuştu, güzel konuştu. | 4 | (Kulakları kızardı, mm bile diyemedi. Hala gidince de bir süre öyle kaldı.) …Ne dedi gözlerim? Hepsini mi duydun?
+- Konuştu, on altı hikâye kaldı. | 1 | Hain! Gitti baklava! (Halası içeri girip oturdu.) İyi, madem gitti, hala bak, bir berber var, leğenle…
+
+# flort | 28 | On iki arşın | f b
+~ Yere on iki arşın atlas yayılmış. {ad} bir ucunu sana uzattı, öteki ucuyla dükkânın dibine yürüdü.
+> Katlayacağız bunu, babam camiden gelmeden, yere serdiğimi görürse yandım. Köşeleri tut, sıkı tut, sonra bana doğru gel, ucunu bana ver. Çabuk çabuk. Hatice geçen gün Çorlu’dan… Yok, anlatmayacağım, gel hadi.
+- (Yürü, ucu ver, ellerin değsin.) | 4 | Sıcak eli… elin sıcakmış, atlas soğuk ya, ondan belli oldu. Altı arşın kaldı. Git yerine. Çok gitme.
+- Hatice’ye Çorlu’da ne olmuş? | 2 | Bir şey olmamış, bir katır görmüş. Vallahi bu kadar. Ama uzun anlatıyordum onu, iyi gidiyordu.
+- Ben tutayım, sen gel bu sefer. | 4 | Ben mi geleyim? Olur. (Geldi, kumaşı verdi, dönmeyi unuttu.) Ha, dönecektim. Dönüyorum işte, döndüm.
+> Altı oldu üç. Üç arşın ne ki, bak yüzünü görüyorum artık, kaşının üstünde bir çizgi var, nereden o? Söyleme, tahmin edeyim, kapı. Kılıç dersen inanırım ama kapı daha güzel.
+- Kapıydı. Kimseye söyleme. | 4 | Söylemem! Hatice’ye bile! Yani kapı deriz, hangi kapı olduğunu demeyiz. Yaklaş, sıra sende, bu sefer yavaş.
+- Kılıç. Üç kişiydiler. | 1 | Üçü de kaşına mı vurdu? Pek nişancılarmış. Kapı olsaydı öperdim, kılıç kendi iyileşsin.
+- Lafı bırak, baban gelecek. | -2 | Gelecek. Doğru. (İki kat işi tek solukta bitirdi, sana bakmadı, köşeler de tutmadı.) Bak yamuk oldu.
+~ Son kat. Atlas bir yastık kadar kaldı, ikinizin arasında. Dışarıda babasının öksürüğü duyuldu.
+> Bitti. Katlanacak yeri kalmadı. (Bırakmadı.) Ben şimdi bir şey diyecektim, on iki arşın boyunca ezberledim, uçtu gitti. Sen söyle, sende vardır bir şey, sende hep var.
+- Aç şunu, baştan katlayalım. | 5 | (Topu yere bir silkeledi, on iki arşın kapıya kadar koştu.) Baba! Kumaş düştü! Biz topluyoruz! Uzun sürer!
+- Arada kumaş var, yoksa söylerdim. | 4 | (Atlası yavaşça tezgâha bıraktı.) Şimdi yok. (Babası girdi.) Şimdi de babam var! Hep bir şey var bu dükkânda!
+- Güzel katladık, bereketini görün. | -1 | Bereket. On iki arşın yürüdüm, bereket çıktı sonunda. Selametle, köşeye iplik takıldı, onu da al.
+
+# nese | 45 | Gözü bağlı usta | 
+~ {ad} gözüne siyah bir tülbent bağlatmış, ellerini öne uzatmış, tezgâhın arkasında bekliyor.
+> Ver elime bir kumaş, ne verirsen ver, bileceğim! Bursa’dan bir tüccar geldi, babama “kızın anlamaz” dedi, on yedi top sordu, on yedisini de bildim, adam şapkasız dışarı çıktı. Sarıksız yani. Ver ver!
+- (Çuha ver.) | 2 | Çuha. Selanik. Üstüne de bir şey dökülmüş, pekmez. Bu kadar kolayını verme, ayıp ediyorsun ustaya.
+- (Kediyi uzat.) | 4 | Kadife! Yok, tüylü, sıcak, ısır… Paşa! (Tırmık yedi, gülmekten tezgâha yaslandı.) Kedi verdi bana, kedi!
+- Pekâlâ da görüyorsundur altından. | -1 | Görmüyorum! Bak kaç parmak gösteriyorsun, bilmiyorum, dört. Dört müydü? Tesadüf o, vallahi!
+> Zor bir şey ver şimdi, işin ucuna baklava koyuyorum. Halamdan kazandığımın yarısı duruyor, bayatladı ama baklava bayatlayınca daha baklava oluyor. Hadi, ne verdin, elime gelmedi?
+- (Kolunu uzat, yenini tutsun.) | 4 | Bu keten, ucuz, dirseği yenmiş, içi dolu… (Bileğine kadar yürüdü parmakları.) Dolu bu. Sensin bu. Baştan alayım, emin değilim.
+- (Boş elini avucuna koy.) | 4 | Deri. Eski, nasırlı, Tokat işi… (Durdu, avucunu bir daha yokladı.) Bunun topu yok bizde. Bir tane mi var bundan?
+- (Mendil ver, ıslak.) | 0 | Iyy! Bu ne, neyle ıslak, söyleme, söyle! Su mu? Yemin et su diye!
+~ Tülbent hâlâ gözünde. Çözmek için ellerini kaldırdı, düğüm saçına dolaştı.
+> Takıldı! Çözemiyorum, sen bağla demiştim Hatice’ye, gemici düğümü atmış kız. Gel arkama, saçımı koparma, bir tane kopar en çok. Karanlık burası, sen neredesin, ses ver, laf et bir şey!
+- Buradayım. Ense kökünde. | 5 | (Bir an tek laf çıkmadı ağzından, sahiden.) …Buldum seni. Düğüm dursun biraz, acelesi yok, ben de zaten bir şey görmüyordum.
+- Şimdi sen bil: elim mi, tülbent mi? | 4 | Elin. Elin. Bu tülbent. Bu yine elin. On yedide on yedi, yazdır bunu Bursa’ya!
+- Makas nerede, keseyim gitsin. | -2 | Makas mı! Saçım o benim! Dur, dokunma, ben bir Hatice’ye bağırayım. HATİCE!

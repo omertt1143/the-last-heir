@@ -61,9 +61,9 @@ with sync_playwright() as p:
     pg.locator('#app [data-t=sl79][data-k=ac]').first.click();pg.wait_for_timeout(300);d=pg.locator('#sl79 footer button',has_text='dertleşelim');ol('lord düğmesi',d.count()==1)
     if d.count():i0=pg.evaluate("S.lordIliski.istanbul||0");d.first.click();pg.wait_for_timeout(300);n=oyna('lord','lord');ol('lord sohbeti',n>=3,(n,i0,pg.evaluate("S.lordIliski.istanbul")))
     pg.evaluate("()=>{S.panel='tuccar';UI.tucSek='haber';render();}");pg.wait_for_timeout(500);pg.get_by_text('Sohbet ve haber').first.click();pg.wait_for_timeout(500);pg.screenshot(path='/tmp/sb/tuccar_panel.png');d=pg.locator('[data-t=sb63][data-k=tuccar]');ol('tüccar düğmesi',d.count()==1)
-    if d.count():d.first.click();pg.wait_for_timeout(300);ol('tüccar sohbeti',oyna('tuccar','tüccar')>=3)
+    if d.count():d.first.click();pg.wait_for_timeout(300);pg.locator('#sl79 [data-w=uzun]').click();pg.wait_for_timeout(300);ol('tüccar sohbeti',oyna('tuccar','tüccar')>=3)
     pg.evaluate("()=>{S.panel='han';hanciAc();render();}");pg.wait_for_timeout(500);pg.screenshot(path='/tmp/sb/hanci_panel.png');d=pg.locator('[data-t=sb63][data-k=hanci]');ol('hancı düğmesi',d.count()==1)
-    if d.count():d.first.click();pg.wait_for_timeout(300);ol('hancı sohbeti',oyna('hanci','hancı')>=3)
+    if d.count():d.first.click();pg.wait_for_timeout(300);pg.locator('#sl79 [data-w=uzun]').click();pg.wait_for_timeout(300);ol('hancı sohbeti',oyna('hanci','hancı')>=3)
     # bütün şehirlerin lorduyla, söz bitene kadar
     q=pg.evaluate("""()=>{const B=__sb63,o={n:0,bozuk:[],tur:{},sahne:{}};S.sb63=null;S.lordIliski={};for(let t=0;t<6;t++)Object.keys(CITIES).forEach(c=>{S.gun+=3;S.lordIliski[c]=60;const w=B.kim('lord',c);if(!B.basla(w))return;const h=B.H(w),id=h.sahne.id;o.sahne[id]=(o.sahne[id]||0)+1;let n=0;while(h.sahne&&n<20){const b=B.bolum(h);B.sec(w,(n+t)%b.o.length);n++;}o.n++;h.log.forEach(x=>{if(/[{}]|undefined|NaN/.test(x.m)||w.R&&/\\b[Ll]ord/.test(x.m))o.bozuk.push(x.m);});});return o;}""")
     ol('lord sahneleri bir kez',all(v==1 for v in q['sahne'].values()) and not q['bozuk'],(q['n'],len(q['sahne']),q['bozuk'][:3]))

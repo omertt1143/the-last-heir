@@ -1,0 +1,63 @@
+# gun | 0 | Bilmeceli pazar |
+~ Pazar yeri. {ad} boş bir sepetle peynircinin önünde duruyor. Elleri konuşuyor, peynirci terliyor.
+> Sen! İyi. Yardım. Ben istiyorum… beyaz. Koyundan. Yumuşak, ağlıyor. (Yumruğunu sıktı, parmaklarının arasından su akıyormuş gibi yaptı.) Bu adam bana bulut satıyor herhâlde, anlamadı.
+- Peynir. Taze olanından. | 4 | Pey-nir! (Peynirci ellerini göğe açtı.) Senin de elin var, dilin de var. Sepet sende dursun, akşama kadar gitme.
+- Ağlayan koyun mu istiyorsun? | 3 | Koyun değil! Koyun ağlamıyor, koyun… mee! (Peynirci de güldü, bütün sıra güldü.) Peki. Koyun güzel söyledim, değil mi?
+- Listeyi bir yazdırsaydın bari. | -1 | Yazsam, orada başka yazı, burada başka yazı. İki yazı, bir peynir yok. (Sepeti öbür eline aldı.)
+> Şimdi zor. Bir şey, küçük. Yuvarlak. Çok elbise giymiş, üst üste. Ben soyuyorum, ben ağlıyorum. Kötü bir erkek gibi. Ne bu?
+- Soğan! Bir okka verin. | 3 | So-ğan. (Kokladı, burnunu çekti.) Orada “tsıbulya” derler. Uzun ad, aynı ağlamak.
+- Kötü erkek mi? Kim o? | 4 | Yok kimse! Örnek! (Seni üstten alta süzdü, omzundaki abayı, içindeki yeleği, gömleği saydı.) Sen de üç kat. Dikkat ediyorum.
+- Lahana mı istiyorsun yani? | 0 | Lahana ağlatmaz. (Lahanaya baktı, sana baktı.) Sen iyi adam, bilmece kötü. Olsun.
+~ Sepet doldu: peynir, soğan, bir ip, kimin istediği belli olmayan bir süpürge. Köşede durdu, elini cebine attı.
+> Son kelime. Bu, yemek değil. Birisi benimle gezdi, taşıdı, yoruldu. Ben ona bir şey vermek istiyorum, para değil. Ağızda, tatlı… (Avucunda iki kuru incir.) Adı incir, biliyorum. Vermenin adı ne?
+- İkram. | 3 | İkram. (İnciri ağzına doğru uzattı, yarı yolda durdu, avucuna bıraktı.) Avuca ikram. Ağıza ikram başka gün. Bugün yirminci kelime bu, yoruldum.
+- Hediye. Ama yarısını sen ye. | 4 | (İkiye ayırdı, irisini sana uzattı, sonra değiş tokuş etti, sonra yine etti.) Hangisi büyük? Hangisi benim? Karıştı. İkisini de ısır, bitsin!
+- Gerek yok, borçlanma bana. | -2 | Borç. Bu kelimeyi biliyorum, herkes çabuk öğretti. (İncirleri cebine koydu.) Ben borç demedim halbuki.
+
+# nese | 12 | Hamaldan öğrendim |
+~ Sokağın başında {ad} seni gördü, yüzü ışıdı, bütün mahallenin duyacağı bir sesle el salladı.
+> Hoş geldin, HERGELE! (Bir pencere kapandı.) Yeni kelime! Rıhtımda hamallar birbirine diyor, sarılıyorlar, gülüyorlar. Demek ki çok sevdiğin insana. Sen çok hergele!
+- Hoş bulduk! Sen de az hergele değilsin. | 5 | Ben de mi? (Elini göğsüne koydu, iltifat almış gibi eğildi.) Teşekkür! Dün imam efendiye de dedim. Öksürdü. Çok duygulandı galiba.
+- Onu bir daha yüksek sesle söyleme. | 2 | Alçak sesle mi? (Kulağına sokuldu.) Hergele. (Sen kızarınca gözleri büyüdü.) Alçak sesle daha kötü oldu! Ne bu kelime?
+- O kelime kaba, ayıp. | -1 | Ayıp. (Ağzını kapadı.) Ama adamlar gülüyordu. Ayıpla gülen adam çok, orada da vardı. Tamam, sildim.
+> Öteki kelimeleri de söyleyeyim, sen de bana iyi, kötü de. (Parmak saydı.) “Ulan.” “Hay maşallah.” “Yürü be aslanım.” Sonuncuyu dün ata söyledim, at yürüdü. Demek ki aslanım, at demek.
+- Aslanım bana denirse ne demek? | 4 | (Düşündü, çevrende bir tur attı.) Sen dört ayak değil. Yürüyorsun ama. Yürü be aslanım! (Yürüdün. Çığlık attı.) Çalıştı! Geri gel!
+- “Ulan” kötü, “maşallah” iyi. | 3 | Demek ben komşunun bebeğine “ulan maşallah” dedim. Yarısı iyi. Annesi yarı güldü zaten. Doğru ölçmüş.
+- Hamalların yanına gitme bir daha. | -2 | Gitmeyeyim. (Kollarını kavuşturdu.) Evde bana yavaş yavaş, tek tek kelime veriyorlar, ilaç gibi. Hamal kepçeyle veriyor!
+~ İmam efendi sokağın ucunda göründü, sizi fark etti, belli belirsiz yolunu değiştirdi. {ad} koluna yapıştı.
+> Özür lazım! Çabuk, güzel bir şey öğret, imama. Uzun olsun. (Gözü sende, dudakları hazır, ilk heceyi bekliyor. Hâlâ kolunu tutuyor.)
+- “Kusura bakmayın, dilim sürçtü.” | 3 | (Koştu, söyledi, geri koştu.) Güldü! Bana “estağfurullah hergele” dedi! Bu imam çok iyi! Kolun nerede kaldı, ver, onu bıraktım orada.
+- “Bu adam öğretti” de, beni göster. | 4 | (Gösterdi, iki eliyle, gururla.) “Bu adam!” İmam sana başını salladı, uzun. Şimdi ikimiz suçlu. İki kişi suç daha hafif, daha tatlı.
+- Boş ver, unutur gider. | 0 | Unutmak. Ben o işi çok iyi yapıyorum, imam bilmez. (Yine de imamın arkasından eğilip selam verdi.)
+
+# dert | 28 | Arkadan seslenen |
+~ Kuyunun başında komşu kadın {ad} diye üç kere seslendi. O dönmedi, kovasını doldurmayı sürdürdü.
+> (Sen yanına gelince irkildi.) Ne? Bana mı dedi? Uf. (Kadın gitmişti bile.) Komşu şimdi “kibirli” diyor. Yahut “sağır”. İkisi de değil. Orada adım Handziya idi. Kulağım hâlâ Handziya.
+- Ben sana hangisiyle sesleneyim? | 4 | Dur, bir düşün… Bilmiyorum. Biri küçüklüğüm, biri ekmek yaptığım. (Kovayı bıraktı.) Şimdilik “hey” de. Yok, “hey” de deme.
+- Üç kere daha söyleyeyim, alışırsın. | 3 | Söyle. (Söyledin.) Bir daha. (Söyledin.) Üçüncüde bir şey kıpırdadı, kulakta değil. Neyse, orayı kuyuya söylerim.
+- Kadına ayıp oldu, git gönlünü al. | -1 | Gideceğim. Haftada dört kapı geziyorum, “duymadım” diye. En iyi söylediğim cümle bu artık. Hatasız.
+> Kendi kendime çalışıyorum, gece. {ad}, diyorum, dönüyorum. Yine diyorum, yine dönüyorum. Kedi bana bakıyor. Kedi de dönmeye başladı! Şimdi evde benim adıma benden çabuk kedi dönüyor.
+- Kediye Handziya de, değişsinler. | 4 | (Bir an durdu, kuyunun kenarına vura vura güldü.) Olur! O zaman biri hep döner! Kedi Handziya’ya çok yakışır, şişman ve inatçı.
+- Kendin söyleyince olmaz, başkası demeli. | 4 | Başkası. (Kovanın suyuna baktı, sudaki sana.) Sen gidince kim diyecek? Kaç gün kalıyorsun? Adımı soruyorum, seni sormuyorum. Az soruyorum.
+- Bir ad işte, çok büyütme. | -3 | Büyütme. Senin adın kaç tane? Bir. (Kovasını aldı.) Bir tane olunca küçük olur tabii.
+~ Oyun kurdunuz: o arkasını dönüp yürüyecek, sen bir yerde sesleneceksin. On adım gitti, sırtı dimdik.
+> (Omzunun üstünden, bakmadan.) Hile yok! Öksürmek yok! Yalnız ad! Dönmezsem komşu haklı. Dönersem… dönersem sen düşün bir şey. Hadi!
+- (Alçak sesle.) {ad}. | 5 | (Döndü. Öyle çabuk döndü ki kova savruldu, etekleri ıslandı.) Duydum! Bağırmadın bile! (Islak, on adımı geri geldi.) Bir daha söyle, yakından.
+- (Bağır.) {ad}! Komşu da duysun! | 3 | (Döndü, iki kapı da açıldı.) Üç kişi döndük! Komşu, ben, bir horoz! (Kollarını kaldırdı.) Sağır değilim! Kibirli de! Islağım!
+- Handziya! | 0 | (Hemen döndü. Sonra omuzları düştü.) Hile demiştim. Bu çok kolaydı. Kolay olmasına kızdım, sana değil.
+
+# flort | 45 | Yüz dersi | f b
+~ {ad} mutfakta karşına bir tabure çekti, dizleri dizlerine değecek kadar yakına. Kollarını sıvadı, işi ciddi.
+> Bugün ders: yüz. Evin, pazarın kelimesi var bende. Yüzün az. Ben gösteririm, sen söylersin, yanlış dersen vururum. (Parmağını burnunun ucuna bastı.) Bu?
+- Burun. | 3 | Bu-run. Orada “nis”. Kısa, çünkü soğuk, çabuk söylüyorlar. (Parmağını çekmedi.) Seninki sıcak. Buna uzun ad lazım.
+- Düğme. Basınca konuşuyorum. | 4 | Düğme! (Bastı. Sustun. Yine bastı.) Konuş! Bozuk bu! (Güldü, bir daha bastı.) Bozuk ama satmıyorum.
+- Bunlar çocuk dersi, sıkılırız. | -3 | Çocuk dersi, evet. Ben o dersin yarısında gittim. (Tabureyi geri itti, tabure gıcırdadı.) Sonra otururuz.
+> (Parmağı kaşından geçti, elmacık kemiğinden indi, her durakta kelimeyi bekledi, dudağının kenarında kaldı.) Bunu orada biliyorum. “Usta.” Ağız demek. Burada usta ne?
+- İşini iyi bilen adam demek. | 4 | (Ağzına baktı, kelimeyi tarttı, ikisini yan yana koydu.) Aynı kelime olabilir. Bilmiyorum. Kontrol edilmedi. (Kendi dediğinden ürküp ocağa döndü.)
+- Öyleyse bana “usta” de. | 4 | Usta. (Söylerken kendi ağzı büzüldü, elini götürüp yokladı.) Bu kötü oyun! Demirciye de usta diyorum her sabah! Artık diyemem!
+- Dudak o, usta değil. | 1 | Du-dak. (Tekrar etti, ezber eder gibi, başını sallayarak.) Doğru söyledin, teşekkür. Öteki daha… neyse. Dudak.
+~ Ocakta bir şey taştı, ikiniz de bakmadınız. Elini alıp kendi yüzüne götürdü, avucunu yanağına yerleştirdi.
+> Şimdi sen sor. Ben cevap. Sınav! (Yanağı avucunda ısındı.) Çabuk sorma. Ben yavaşım ya. Yavaş sor, yavaş gez, ben… kelimeyi arıyorum orada.
+- (Kaşını parmağınla çiz.) Bu? | 4 | Kaş. (Gözünü kapadı.) Yanlış mı? Doğruysa da bir daha sor. Bugün aklım çok tembel, hep unutuyorum, bak, unuttum.
+- (Parmağını dudağının kenarına koy.) Bu? | 5 | (Kelime gelmedi. İki dilden de gelmedi. Soluğu parmağına değdi.) Biliyordum. Az önce biliyordum! …Ders bitmesin.
+- Çorba taşıyor, önce ona bak. | -1 | Çorba! (Fırladı, tencereyi çekti, parmağını yaktı.) Çorba kelimesini ilk hafta öğrendim. Bugün hiç lazım değildi.

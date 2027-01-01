@@ -1,0 +1,63 @@
+# gun | 0 | Kumaşın yalanı | 
+~ Şam çarşısı, bir kumaşçının önü. {ad} parmaklarını toplardan birinde gezdiriyor. Yanında küçük kâtibi Halil var.
+> (Sana doğru başını çevirdi, sen daha selam vermeden.) Çizmenin tabanında taş var, sol. Hoş geldin. Tut şunun ucunu, usta bana “halis Halep ipeği” diyor. Yutkunarak diyor.
+- (Kumaşın ucunu tut.) Yutkunursa ne olur? | 4 | Yalan boğazdan geçerken takılır. Dinle bak: Usta, bu ipek mi? (Usta yutkundu.) Duydun mu? Gluk dedi.
+- Ne renk olduğunu söyleyeyim mi? | 2 | Halil söylüyor zaten. Geçen gün mora “küsmüş kırmızı” dedi. Senden de bir tane alayım, dükkân eğlensin.
+- Kumaş seçmek sana zor olmuyor mu? | -2 | Oluyor. İki satıcı aynı anda konuşunca. (Sesi düzdü.) Sen de tek tek konuş, kolaylaşır.
+~ Usta alnını silip arkadan başka bir top getirdi. {ad} kumaşı yanağına sürdü, sonra Halil’in yanağına sürdü.
+> Bu ipek. Hem de terli elle katlanmamış. (Durdu.) Bana değil, bir kaftana lazım. Boyu senin kadar birine. Kolunu ver, Halil’in kolu yetmiyor, ondan üç Halil gerekiyor.
+- (Kolunu uzat.) Kim bu adam? | 4 | (Omzundan bileğine karışladı, dirseğinde bir an kaldı.) Bir yolcu. Rüzgâr kokuyor. İki kol istiyor maalesef, ötekini de ver.
+- Üç Halil mi? | 3 | Halil: Ben iki buçuk sayılırım! (Parmak ucunda yükselmişti.) Bak, topuğu havada. Yer gıcırdıyor, kaçmaz benden.
+- Yolcunun kaftanı var zaten. | -1 | Var, sağ yeninde iki sökük. Rüzgâr oradan ıslık çalıyor. (Kumaşı yavaşça topladı.) Çalsın.
+> Hesap tamam. Usta, terziye yolla. (Kapıya yürüdü, eşikte sana döndü, tam yüzüne.) Kaftan bitince içine sen girersin, ben de elimle bakarım, dikişi doğru mu diye. Terzilere güvenmem.
+- Dikişe bakmak uzun sürer mi? | 4 | Omuzdan başlarım. Acelem yok benim. (Halil öksürdü.) Halil, git bak bakalım çarşının öbür ucu yerinde mi.
+- Rengini sormadın hiç. | 3 | Sahi. Ne renk? …Yok, söyleme. Halil dün gece “senin yolcu ne renk” dedi bana. Koyu dedim. Sıcak koyu.
+- Parasını ben ödeyeyim. | 0 | Ödedim. Kesemin sesini duymadın mı? Demek o ara başka şey dinliyordun.
+
+# nese | 12 | Işık sönünce | 
+~ Konakta gece. Son kandil söndü, göz gözü görmüyor. Karanlıkta biri kolundan tuttu, nane kokuyor.
+> Şşt, benim. Gündüz bu ev herkesin, kandil sönünce benim. Aşçı kayısı ezmesini kilitledi, anahtarı da kuşağına. Gidiyoruz. Ben önden. Sen tut eteğimden, bir yere çarparsan özür dileme, dolap duymaz.
+- (Eteğinden değil, elinden tut.) | 4 | O da olur. (Parmakları seninkilerin arasına girdi.) Şimdi beş adım düz. Sağında bir küp var. Vardı. O ses neydi?
+- Anahtar aşçıda, nasıl açacağız? | 3 | Aşçı sırtüstü yatar, horlarken göbeği iner. İner inmez çekiyorum. Üç yıldır çekiyorum. Kuşağı incelmiş diyor.
+- Kandil yakalım, düşeceğiz. | -2 | Düşersen sen düşersin. (Sırıttığı sesinden belliydi.) Dur, öyle demedim. Yanıma sokul, basamak var, iki.
+> Dur. (Seni bir duvara yasladı, kendi de yanına yaslandı.) Teyzem. Terliğini sürüyor. Su içmeye kalktı, üç yudum içer, bir of çeker, döner. Nefesini tut, senin nefesin çok kalın.
+- (Nefesini tut.) | 3 | Bir yudum. İki. Üç. (Koridordan “of” diye bir ses geldi.) Söylemiştim! Ver nefesini artık, patlayacaksın.
+- (Kulağına.) Kalp de tutulmuyor ama. | 4 | (Elini göğsüne bastı, sanki susturacakmış gibi.) Bu ne gürültü! Teyzem davul geçiyor sanacak. …Benimki de katıldı.
+- Yakalanırsak ne deriz? | 1 | Ben “yolumu şaşırdım” derim, herkes inanır, üzülür, üstüne şerbet verirler. Sen ne dersin, onu düşünmedim.
+~ Kilerde yere oturdunuz. Dolap açık, ezme elden ele dolaşıyor. Karanlıkta bir türlü ağzını bulamıyorsun.
+> Çenene sürdün. Şapırtısından belli. (Uzandı, ezmeyi elinden aldı, tek seferde ağzına koydu.) Gören insanları karanlıkta seviyorum. Bebek gibi oluyorsunuz. Hepiniz elini uzatıp duvara merhaba diyorsunuz.
+- Bir lokma daha ver, öğrenemedim. | 4 | Öğrenemedin mi? Yazık. (Bir lokma daha verdi, parmağı dudağında biraz geç kaldı.) Uzun bir ders bu. Kış boyu sürer.
+- Demin duvara iki kere selam verdim. | 4 | Duydum! Birinde “affedersiniz” de dedin! (Gülerken yüzünü omzuna bastırdı, ses çıkmasın diye.) Sürahiydi o.
+- Aşçıya yarın ne diyeceğiz? | 0 | Fare deriz. Aşçı bu evde kırk okkalık bir fare olduğuna inanıyor. Tuzağa peynir değil kayısı koyuyor, sağ olsun.
+
+# flort | 28 | Kiler defteri | f b
+~ {ad} odasında, minderde oturuyor. Kapının ağzında Halil var, elinde kalın, unlu bir defter.
+> İyi ki geldin. Kiler defteri okunacak, Halil’in sesi bugün kısık. (Halil: Değil!) Kısık. Halil, bahçeye çık, limonları say. Sonra yaprakları. (Kapı kapandı.) Buyur. Birinci sayfa. Yakın oku, defter eski.
+- (Yakına otur.) “Pirinç, on iki çuval.” | 4 | (Başını arkaya yasladı.) On iki çuval. Ne güzel on iki. Bir daha söyle, tam yazamadım. Yazmıyorum da zaten.
+- Kiler defterini dinleyip ne yapacaksın? | 3 | Ne yazdığını biliyorum, ezberimde. Mercimek dört, nohut altı. (Yanakları ısındı.) Bir de sen söyle bakalım, aynı mı.
+- Halil benden iyi okur, çağırayım. | -3 | Çağır. Halil’in sesi iyidir, tiz, düzgün. (Eliyle minderdeki yerini düzeltti.) Limonlar da yarım kalmasın.
+~ Sayfayı çevirdin. O biraz daha yanaştı, elini gırtlağına koydu, sesin geldiği yere.
+> Oku, oku. Ben buradan dinleyeyim. (Avucu boynunda.) “Zeytinyağı” deyince burası titriyor. “Bal” deyince daha aşağısı. Kör kız uydurdu deme, gerçekten öyle. Bal nerede yazıyor?
+- “Bal. Bal. Bal.” Üç küp. | 5 | (Kahkahası yarıda kaldı.) Bir küptü o. Yarın iki küp daha aldırayım, defter yalancı çıkmasın.
+- Yazmıyor burada bal. | 2 | Nasıl yazmıyor? Aşçı! Yine deftere geçirmemiş! …Neyse, bağırmayayım. Sen söyle yine de, yazılı olması şart değil.
+- Yutkunursam ne duyarsın? | 4 | Yutkundun. (Parmakları kımıldamadı.) Yalan yutkunması değil bu. Bunu bilmiyordum, bunu yeni duydum. Bir daha yapsana.
+> Son sayfa. Orada bir şey yazmıyor, boş. (Sesini alçalttı.) Boş sayfayı da oku. İçinden ne geliyorsa. Halil limonları iki kere sayar, sağlamcıdır.
+- “Saçın nane kokuyor. Bir de sen.” | 4 | Ben mi? Ben ne kokuyormuşum? (Cevabı beklemeden yakasını burnuna çekti.) Kayısı. Eyvah. Dün gece yine gittim, kimseye söyleme.
+- “{ad}.” | 5 | (Adını senin ağzından duyunca elini çekti, sonra geri koydu.) Kiler defterinde yokum ben. Yaz. Bir tane. Yanına da “eksilmesin” yaz.
+- “Halil, otuz sekiz limon.” Geliyor. | -1 | (Dışarıdan “otuz sekiz!” diye bir ses geldi.) Çabuk saymış hain. Defteri kaldır, biraz da öteye otur. Biraz dedim, o kadar değil.
+
+# dert | 45 | Ona sor | 
+~ Konağa misafir gelmiş. Kürklü bir hanım {ad} yerine Halil’e eğilmiş, tane tane bağırıyor.
+> (Hanım: HANIMIN ŞERBET İSTER Mİ?) (Halil: İster. Kendisi de duyuyor.) Hanım gitti mi? Kürkü gıcırdıyordu, oh. Üç saat oturdu. Üç saat Halil’le konuştu. On iki yaşında çocuğa benim belimin ağrısını sordu.
+- Kulağın sağır sanıyor galiba. | 3 | Hepsi öyle! Gözüm görmüyor diye bağırıyorlar. Sağır olsam herhâlde yüzüme mum tutacaklar.
+- Bir dahakine sen de bağır. | 4 | BUYURUN HANIMEFENDİ! (Mutfakta bir tepsi düştü.) Of, içim açıldı. Tepsiye üzüldüm, ama açıldı.
+- İyi niyetlidir, kusuruna bakma. | -2 | İyi niyetli. Evet. İyi niyetle koluma girip beni kapı diye dolaba götürdü. Dolapta bir müddet durduk ikimiz.
+> En fenası ne, biliyor musun? Alışıyorum. Birisi Halil’e sorunca ben de Halil’i bekliyorum, ne diyecek diye. Geçen gün çorbayı sevip sevmediğimi ona sordum. (Halil: Seviyor. Tuzunu az buluyor.)
+- Halil’in ağzı var, seninki daha güzel. | 4 | (Güldü, parmaklarını dudağına götürdü, orada unuttu.) Bunu Halil duymasın. (Halil: Duydum.) Halil, tepsiye bak.
+- Halil çok akıllı bir çocuk. | 0 | Öyle. (Halil kabardı.) Ama ben Halil’i anlatmıyordum şimdi. Gördün mü, sen de az kalsın ona dönüyordun.
+- Çorbanın tuzu nasıl? Sana soruyorum. | 5 | Az. (Omuzları indi.) Az tuzlu, dibi tutmuş, nanesi iyi. Bak ne çok şey diyecekmişim çorbaya dair. Devam et, başka sor.
+~ Kapıdan teyzesi girdi, sana baktı ve Halil’e döndü: “Beyefendi hanımının yanında üşümüyor mu?”
+> (Hiç bozmadı, senin yerine cevap verdi.) Üşümüyor teyze. Eli sıcak, elimde. Ayakları da rahat, çizmesini çıkardı. Beyefendi hakkında ne öğrenmek istersen bana sor, ben tercüme ederim.
+- (Teyzeye başını salla, hiç konuşma.) | 4 | “Çok memnun oldum” diyor teyze. (Teyzesi şaşkın çıktı. {ad} iki büklüm oldu.) Kafanı salladın değil mi? Yakan hışırdadı!
+- Teyze, hanımefendiye sorun, o bilir. | 4 | (Teyzesi yutkundu, sonra: “Kızım… sen üşüyor musun?”) Hayır teyzeciğim. (Sesi incecikti.) Bu yıl ilk sorusu bu bana.
+- Elini çekeyim, teyzen gördü. | -1 | Çek. (Elini kucağına aldı.) Teyzem gördü, Halil gördü. Bir ben görmedim, bir de sen gördüğünden utandın.

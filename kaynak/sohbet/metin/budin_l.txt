@@ -1,0 +1,63 @@
+# gun | 12 | Yarım günlük hamur | 
+~ Konağın mutfağında duman, un ve üç aşçı var. {ad} sana bakmadan bir önlük fırlattı, önlük yüzüne geldi.
+> Yoğurmayı bilir misin? Bilmezsin. Güzel, bilen adam kendi bildiğini yapar. Yumruğunla bas, katla, çevir. Hamur sana küserse kulak memesi gibi olmaz, taş olur.
+- (Kendi kulak memene bak.) Bu kadar mı? | 4 | Dur bakayım. (Uzandı, unlu parmağıyla yokladı.) Yok, seninki fazla yumuşak. Biraz daha su götürür… hamur diyorum!
+- Aşçı dururken niye sen? | 2 | Aşçı çorbacı. Hamura vurur, sevmez. Hamur anlar, inat olsun diye kabarmaz. Benimkiler hep kabarır, sor.
+- Önlük kısa geldi bana. | 0 | Önlük aynı önlük. Sen uzunsun. Kes de ver, yarısını da bacağına dolarız.
+> Şimdi tuz. Üç parmak ucuyla. (Senin parmaklarına baktı.) Seninkiyle iki. Durma öyle. Karşı yakada tuzu avuçla atarlarmış, vay o ekmeğin haline.
+- Borbála duymasın bunu. | 4 | Duydu, yazdım ona! O da bizim yoğurda soğan doğradığımızı yazmış, “barbarlar” demiş. Çerçeveletip asacaktım, babam okur diye korktum.
+- Parmaklarım tuz ölçmeye de yarıyormuş. | 3 | Yarar. Büyük, temiz… temiz mi? Göster. (Avucunu çevirdi, baktı, bırakması biraz sürdü.) Eh. Geçer.
+- Tuzsuz olsun, daha sağlıklı. | -2 | Tuzsuz mu? (Üç aşçı birden döndü.) Duymadınız, bir şey demedi o. Seni kurtardım, sus artık.
+~ Hamur kabardı. Tekneden taşıp kenardan sarkıyor, {ad} iki eliyle tutmaya çalışıyor, saçı gözüne giriyor.
+> Tut ucunu! Ucunu! Kaçıyor bu! Bir elinle de şu saçımı al gözümden, ben elimi bırakamam, bırakırsam yere iner!
+- (Saçını kulağının ardına koy.) | 4 | (Hamur o arada iki parmak daha sarktı.) İndi işte. Sen de… Öyle yavaş alınır mı saç? Tut şunu, tut!
+- (Hamuru iki elinle yakala.) | 3 | Kurtardın! Saçım kaldı ama. (Üfledi, saç geri düştü.) Bir ekmekten adamın aklı başında mı, burdan belli oluyor.
+- Yere düşenini tavuklara veririz. | 1 | Tavuklar dünden beri kabarık geziyor zaten. Daha da şişerlerse uçarlar.
+
+# nese | 0 | Kör tadım | 
+~ {ad} seni mutfağın kapısında yakaladı. Elinde bir mendil, arkasında dört küçük kâse.
+> Tam zamanında! Kâhya kaçtı, imrahor kaçtı. Gözünü bağlıyorum, dört kaşık veriyorum, ne olduğunu biliyorsun. Bilemezsen bulaşık senin.
+- (Eğil, gözünü bağlasın.) | 4 | (Düğümü attı, sonra gevşetti, sonra yine sıktı.) Acıyor mu? Kirpiğin sıkışmış. Kirpiğin uzunmuş senin, haksızlık bu.
+- Kâhya niye kaçtı? | 3 | Geçen sefer üçüncü kâse yanlışlıkla sabundu. Yanlışlıkla! Yüzü öyle güzel oldu ki bir daha yapsam mı diye düşünmedim değil.
+- Karnım tok, sonra belki. | -1 | Karnına sormadım, diline sordum. (Kâseleri tepsiye dizdi.) İmrahorun yeri belli, samanlıkta saklanıyor, giderim ona.
+> Aç ağzını. Birinci. (Kaşık önce çenene değdi.) Pardon, yukarıymış. Söyle! Çabuk söyle, yüzün eğleniyor, ben de bakıyorum!
+- Erik. Ama içinde bir şey daha var. | 4 | Karabiber! Buldu! Karabiberi buldu! (Ayağını yere vurdu, aşçılara bağırdı.) Size kimse bulamaz demedim mi, bu buldu!
+- Bilmem ama kaşığı tutan güzel. | 3 | Görmüyorsun ki! …Aklında mı tuttun yani? O zaman ikinciyi daha büyük doldurayım sana.
+- Kayısı mı bu? | 1 | Kayısı mı! Eriğe kayısı diyen adamı bizim köyde kuyuya sarkıtırlar. Tatlıca bir kuyuya. Bir daha dene.
+~ Dördüncü kaşıkta gözlerinden yaş geldi. Acı kök, sirkeyle. Mendil ıslandı, {ad} gülmekten tepsiye tutunuyor.
+> Karşı yakanın tarifi! Yaban turpu! Eti böyle yiyorlarmış, ağlaya ağlaya! Dur, su verme, su azdırır. Ekmek! Ekmek ye! Ay, burnun!
+- Sen de ye. Birlikte ağlayalım. | 5 | (Kaşığı daldırdı, yuttu.) Bir şey yokm… (Gözleri doldu, eline yapıştı, sıktı.) Çok kötü! Çok güzel! Bir daha!
+- Bunu düşmana versek kale düşer. | 3 | Tarif düşmanın! (Ağzını kapattı, güldü.) Babama deme, duvara küple dökmeye kalkar.
+- Bu şaka biraz ağır oldu. | -2 | Oldu, değil mi. (Mendilin ıslağını sıktı, ekmeği önüne koydu.) Bal getireyim. Bulaşığı da ben yıkarım.
+
+# dert | 28 | İki tabak | 
+~ Ziyafet dağılmış. {ad} mutfağın basamağında, dizinde el sürülmemiş bir börek tepsisi, kenarından kenarından yiyor.
+> Buna dört saat verdim. Yaprağından mum ışığı geçiyordu. Geçirdim, baktım. Sofrada bir paşa bana ne dedi, bil. “Kızım, aşçınızın eli lezzetli.”
+- Sen yaptım deseydin ya. | 3 | Diyecektim, ağzımı açtım. Annem ayağıma bastı. Paşa kızı hamura girmezmiş, sergiye girermiş. Ayak parmağım hâlâ duruyor orada.
+- Aşçı da sevinmiştir. | 0 | Aşçı çorbacı diyorum sana! Adam “eksik olmayın” dedi, eğildi, iki akçe bahşiş aldı benim böreğimden!
+- (Tepsiden koca bir dilim al.) | 4 | Onu alma, o köşesi yanık. (Baktı, sustu, sonra sana iyi tarafını çevirdi.) Buradan al. Peynirin çoğu burada.
+> Öyle büyük bir şey değil, biliyorum. Kale duruyor, herkes sağ. Ama ben bir işi sahiden iyi yapıyorum ve bunu yalnız düşman biliyor. Gülme, düşman mektupla biliyor. Tarif yazıyorum ya, altına adımı.
+- Ben de biliyorum artık. Düşman da değilim. | 4 | Değilsin. (Kırıntıyı parmağının ucuyla topladı.) Kaşık düşmanısın. İkinci dilim de gitti, görüyorum.
+- Hamura bir işaret koy, imzan olsun. | 5 | İşaret! (Doğruldu, tepsi kaydı.) Kenarına bir çentik! Bir kişi bilsin yeter, ötekiler çiçek sansın. Sen bilirsin. Olur mu? Sen bil.
+- Annen haklı, adın çıkmasın. | -3 | Adım çıkmasın diye adımı çıkarıyorlar işte. (Örtüyü tepsinin üstüne çekti.) Geç oldu, ocağı kapatacağım.
+~ Kapıdan baş aşçı göründü. Avucunu açtı, iki akçeyi basamağa, {ad} yanına bıraktı, bir şey demeden gitti.
+> Al işte! Şimdi de kızamıyorum adama! (Akçeleri havaya attı, birini tuttu, biri basamaktan yuvarlandı.) Hayatımda kazandığım ilk para. Yarısı da sıçan deliğine gitti.
+- (Yere uzan, akçeyi çıkar.) | 4 | Koca adam yerde! Kolun sığmaz! …Sığdı! Üstün başın kurum oldu. (Yakanı çırptı, çırpması bitmedi bir türlü.)
+- Kalanla ne alacaksın? | 3 | Bir akçeye mi? Tarçın. Ucundan. Yahut hiç harcamam, duvara çakarım, annem her geçişinde çorbası dökülür.
+- Bir akçe de ben vereyim, tamamlansın. | -1 | Olmaz! Bahşiş oluyor o zaman. Ben kazandım bunu, sıçan da kazandı kendininkini.
+
+# flort | 45 | Tepsi soğurken | f b
+~ Kurabiyeler pencerede soğuyor. {ad} önlerinde nöbet tutuyor, elinde merdane, seni görünce merdaneyi indirdi, sonra yine kaldırdı.
+> Dokunma. Soğuyacak. Sıcakken yenirse dağılır. Yüze kadar say, sonra bir tane. Hayır, benden uzakta say. Orada, dolabın yanında.
+- Dolap çok uzak, sesim yetişmez. | 4 | Yetişir. …Yetişmez mi? İki adım gel o zaman. İki dedim! Üçüncüyü ayağın kendi mi attı?
+- (Kurabiyeye uzan.) | 2 | (Merdane eline indi, pamuk gibi.) Bu ihtardı. İkincisi kaşığa, üçüncüsü anneme kadar gider.
+- Yüz çok, sonra uğrarım. | -3 | Uğra. (Tepsiye döndü, düz duran kurabiyeyi düzeltti.) O zamana kadar kalmaz, haberin olsun.
+> Kırk ikideyiz. Yüzümde un var mı? Var bir yerde, hep var. Söyleme nerede. Göster. Parmağını kullanma, unu yayarsın. Tarif et. Ben tarifi iyi anlarım.
+- Gözün altı. Aşağı. Biraz sola. Dur orada. | 4 | (Parmağı dudağının kenarında durdu.) Burada un yok. Burada un olmadığını ben biliyorum, sen de biliyorsun.
+- Un yok. Bakmak için yalan söyledim. | 3 | Daha bir şey dememiştin ki! Yalanı söylemeden önce itiraf ettin. (Güldü, merdaneyi kucağına bastırdı.) Acemi.
+- Aynaya bak, orada görürsün. | 0 | Mutfakta ayna olmaz. Bakır kapak var. Onda da burnum kazan gibi çıkıyor. İyi, un dursun.
+~ Kimse saymıyordu artık. Dışarıda bir at kişnedi, içeride ocak çıtırdadı. Bir kurabiyeyi ikiye böldü.
+> Büyük yarı kimin, küçük yarı kimin? Hakkıyla böldüm, bak. (Bakınca büyük olanı arkasına sakladı.) Bunu almak için bir şey vereceksin. Akçe geçmez.
+- Yarın sabahımı vereyim, burada dururum. | 5 | Sabah mı? Ben fırını şafakta yakıyorum. Uykulu uykulu gelirsin, saçın yatık… (Kurabiyenin ikisini de eline koydu.) Gel.
+- Bir öpücük nasıl olur? | 3 | Pahalı! Bu küçük kurabiyeye! (Parmağının ucuna un aldı, burnuna bastı.) Bu kaparo. Kalanı babamın karşısında, usulünce.
+- Küçük yarıyla da doyarım. | 1 | Doyarsın! Kanaatkâr adam! (Büyük yarıyı kendi yedi, sinirle.) Nefis olmuş. Bilmiyorsun ne kaçırdığını.

@@ -1,0 +1,55 @@
+# sofra1 | 0 | Masanın altı | sofra
+~ Sofrada sayamadığın kadar çocuk var. Masanın altından biri çizmeni çekiyor. {ad} hanım çorbayı ayakta dağıtıyor.
+> HOŞ GELDİNİZ! Oraya oturmayın, orada bal var! Oraya da oturmayın, orada Musa var! Bey, kay biraz! Tamam, sığdınız! Mercimek seversiniz değil mi, sevmiyorsanız da mercimek!
+- Severim. Çizmemi seveni de var altta. | 3 | (Eğilip baktı.) İKİ kişiler! Bağcıkları birbirine bağlıyorlar, kalkarken zıplayın! Ben her akşam zıplıyorum!
+- Musa’yı kucağıma alayım, yer açılır. | 4 | Alın! Ağırdır, terler, soru sorar! (Bir an kepçe havada kaldı.) Yakıştı da size. MUSA, kulağı çekme, sonra çekersin!
+- Her akşam böyle gürültülü müdür? | -1 | Bu mu? Bu sessizi! Üçü nezle bugün! (Tabağınıza bir kepçe daha indi, biraz sert.) Yiyin, ağız dolunca kulak rahat eder!
+~ Ayağa kalkmak istedin, bağcıklar tuttu. Bütün sofra bir ağızdan “DÜŞÜYOR!” diye sevindi.
+> (Kolunuzdan yakaladı, kepçe öteki elinde.) Tuttum! Bir günde üç kişi tutuyorum böyle, kolum kuvvetli! Siz ötekilerden uzunsunuz yalnız! Bey, gördün mü, düşmedi! Kırk para kaybettiniz çocuklar!
+- Bir daha düşsem yine tutar mısınız? | 4 | (Bıraktı, sonra çorba lekesini kolunuzdan sildi, leke yoktu.) Bilerek düşeni yere bırakırım! …Yavaş düşerse düşünürüm!
+- Kırk parayı ben ödeyeyim onlara. | 2 | ÖDEMEYİN! Yarın kapıda gelen herkesi düşürürler! Dün kadının kâtibini düşürdüler, adam hâlâ dua ediyor!
+- Çözün şunu, rezil oldum. | -2 | Rezil mi? Burada herkes ikişer kere düştü! (Dizinin üstüne çöktü, çözdü, kalktı.) Buyurun, kalkabilirsiniz, çorbanız kaldı.
+
+# sofra2 | 20 | Susan kazanır | sofra
+~ Bütün ev susuyor. Çocuklar yanaklarını şişirmiş, bey tavana bakıyor. {ad} hanım parmağı dudağında, gözüyle sana yer gösterdi.
+> (Fısıltıyla, ama avludan duyulur.) Oyun oynuyoruz! Konuşan yarın odun taşır! Kaç yıldır oynuyoruz, hiç kazanmadım! Hiç! …Bu konuşma sayılmaz! Fısıltıydı! Sayılmaz dedim, ne bakıyorsunuz!
+- (Parmağını dudağına koy, başını salla.) | 3 | (O da başını salladı. Bir. İki. Üç nefes dayandı.) Yüzünüz çok komik oldu ama! …AH! Yandım!
+- Sayıldı, odun sizin. | 1 | SİZ de konuştunuz! Odun ikimizin! (Çocuklar masayı yumrukluyor.) Yarın gün doğarken ahırın önü, eldiven getirin!
+- Çocuk işi bu, ben yemeğimi yerim. | -2 | (Bey bile size baktı.) Konuştu! Hem de sıkıcı bir şey söyledi! Onun cezası iki kat, bana değil çocuklara sorun!
+~ İkinci el başladı. Bu defa yalnız gözler konuşuyor. {ad} hanım tuzu istemek için kaşını sana kaldırdı.
+> (Kaşı önce tuza gitti, sonra ekmeğe, sonra size, orada durdu. Yanakları kızarana kadar tuttu kendini, sonra kepçeyi düşürdü.) TUZ! Tuz dedim! Üç saattir tuz diyorum gözümle, siz bana bakıyorsunuz!
+- Tuz dediğinizi anlamadım, başka anladım. | 4 | Ne anladınız? …SÖYLEMEYİN! (Kepçeyi almak için masanın altına girdi, epey kaldı orada.) Burada bir çorap buldum!
+- (Tuzu uzat, hiç konuşma.) | 3 | Konuşmadı! Kazandı! Dışarıdan gelen kazandı! (Tuzu elinizden alırken parmağınızı da aldı.) Pardon! Tuz! Tuzu alıyorum!
+- Böyle bakarsanız herkes yanlış anlar. | 0 | Herkes kim? Bey mi? Bey üç kere tuzu uzattı bana bu yıl, üçünde de limon istemiştim!
+
+# gizli1 | 60 | Cep | gizli
+~ {ad} hanım geldi, pelerininin etekleri çamur, saçında bir saman çöpü. Fısıldamak istedi, bir baykuş havalandı.
+> GELDİM! …Geldim. Çok mu bağırdım? Benim fısıltım bu. Çarşıda böyle konuşunca fiyat soruyorlar bana. Durun, bir şey batıyor. (Cebini boşalttı: tek patik, yarım simit, bir sapan.) Aşk için hazırlandım sanıyordum ben bir de!
+- Sapan bana mı, kendinize mi? | 3 | Kaçarsanız diye! (Taşsız sapanı başının üstünde çevirdi, kendi kulağına vurdu.) Kaçmayacaksınız, belli. Simit ister misiniz, yarısı yenmiş?
+- Hazırlanmış hâliniz en çok bu hoşuma gitti. | 4 | Saman çöpüyle mi? (Çöpü siz aldınız, o da durdu, inanılmaz bir şey, ses çıkarmadan durdu.) …Bir tane daha olabilir, arkada.
+- Biraz daha alçak sesle, yakalanacağız. | 0 | Alçak! (Aynı yükseklikte.) Bu alçak! Bundan aşağısı bende yok, içimde öyle bir basamak yapmamışlar!
+> Bir de bu var. (Avucunda kertenkele kuyruğu.) Büyüğümün. Kendi doğurduğum. Dün onu sırada gördüm. Akşam herkes derdini söylemeye gelir, dizilirler. O da dizilmiş. Dokuzuncu. “Anne” demek için beklemiş.
+- Dokuzuncu ne dedi, sırası gelince? | 4 | “Bir şey yok” dedi! (Burnunu patiğe sildi, sonra patiği tanıdı.) Bir şey varmış. Kertenkele ölmüş. Kuyruğu ondan aldım, sordum sonra.
+- Ona ayrı bir kapı açın, sırasız. | 4 | Sırasız kapı… Kilerin kapısı! Orası küçük, iki kişilik! Yarın, ekmek keserken! SİZİ öperim! …Yani teşekkür için. Yani. Neyse!
+- On altı çocuğa bakıyorsunuz, anlar o. | -3 | Anlar. Çok akıllı çocuk, hep anlıyor. (Kuyruğu mendile sardı, bağırmadı, cebine koydu.) Anlamasa keşke bir gün.
+~ Eli hâlâ cebinde, bir şey arıyor. Bulamadı. İki cebini de ters çevirdi, ikisi de iki kulak gibi sarktı.
+> Size bir şey getirmiştim! Ezberledim yolda hem de! Güzel bir laftı, üç gün uğraştım! Çarşının ortasında tekrar ediyordum, nohutçu “âmin” dedi. Şimdi yok! Uçtu! Boş geldim işte size, ceplerim bile boş!
+- Nohutçu ne duydu acaba? | 3 | (Kahkahasını iki eliyle tuttu, omuzları zıpladı.) “Gözlerin” ile başlıyordu! Adam nohuda baktı! Hatırlamaya başladım, susun, kaçar!
+- (Ellerini ters dönmüş ceplere koy.) | 4 | (Kalakaldı, burnunuzun dibinde.) Şimdi dolu. (Bu sefer gerçekten fısıltıydı, siz bile zor duydunuz.) Bakın! Varmış o basamak!
+- Üzülmeyin, laf önemli değil. | -1 | Üç gün uğraştım diyorum size! Mercimek yaktım o laf yüzünden! Önemliydi, çok da iyiydi, yazık oldu.
+
+# gizli2 | 72 | On sekizinci | gizli
+~ Pelerinin yakası açılmış. {ad} hanım konuşurken hiç bakmadan uzandı, yakanı ilikledi, burnunu sildi.
+> Bir de soğan alacaktım, unuttum, sonra Musa… (Elindeki mendile baktı, sonra burnunuza.) Ben ne yaptım? SİZİN burnunuzu mu sildim? Koskoca adamın? El kendi gidiyor, ben karışmıyorum ki ona!
+- Öteki yanım da soğuk aldı galiba. | 3 | Utanmaz! (Yine de sildi, daha yavaş, daha uzun.) Evde bunu yapınca kaçıyorlar! Siz niye kaçmıyorsunuz?
+- Beni kaçıncı çocuk yazdınız? | 4 | Yazmadım! Sizi ayrı bir yere yazdım! (Duydu ne dediğini, mendili ağzına bastı.) Bunu kimse duymadı! Yüksek mi söyledim? YÜKSEK Mİ SÖYLEDİM?
+- (Mendilden geri çekil.) Çocuk değilim. | -1 | Değilsiniz, gördüm, boyunuz var! (Mendili katladı, dörde, sekize.) El alışmış işte. Kırmayın şunu, gün doğmadan kalkıyor.
+> Şey diyecektim! Bugün bir kere oturdum. Avluda, taşın üstüne. Hiçbiri gelmedi. Yüzümü güneşe verdim, ayakkabımı çıkardım. Aklıma kim gelsin? Söylemem! Ayağımı kedi yaladı, bağırdım, on altı kişi koştu!
+- Ben de koşardım, on yedinci. | 4 | Siz koşunca çığlık devam ederdi! (Kendi lafına kendisi güldü, alnını göğsünüze vurdu, iki kere.) Ah, neler söylüyorum ben!
+- Kim geldi aklınıza? | 3 | BURNUNU sildiğim biri! Bulun bakalım! Bugün epey burun sildim, liste uzun! Bir tanesi uzun boyluydu ama!
+- Kedi haklı, ayak tozludur. | 0 | Tozlu tabii! Kudüs tozu bu, millet onu görmeye üç ay yürüyor! Ben bedava getiriyorum ayağımda!
+~ Mum azaldı. Başını omzuna koydu, sesi ilk kez kısıldı. Eli sırtında, uyutur gibi ağır ağır vuruyor.
+> Uyu… Yani uyumayın! Ninniye başlamışım, duydunuz mu? Hep aynısını söylerim, sonunu bilmem, sonuna kadar uyanık kalan olmadı. Siz uyanıksınız. Şimdi ne olacak, sonu yok bunun, uyduracağım.
+- Uydurun. Sabaha kadar uyumam. | 4 | “Deve gitti, çan kaldı… bir de uzun boylu bir adam kaldı…” Kafiyesi bozuk! Olsun! Eli bırakmayın, elsiz söyleyemiyorum!
+- Sırtıma vurmaya devam edin yalnız. | 3 | Ediyorum. (Pat, pat. Sonra pat’lar bitti, eli durdu sırtınızda.) Bu uyutmak için değildi. Sonuncusu. Fark ettiniz mi?
+- (Esne.) Vallahi işe yarıyor. | -1 | UYUMAYIN! Bütün gün çocuk uyutup buraya da adam uyutmaya mı geldim? (Sizi iki omzunuzdan sarstı.) Kalkın, yürüyeceğiz!

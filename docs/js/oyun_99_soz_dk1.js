@@ -419,8 +419,8 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 - Tüyü bana sakla.|6|Pencereye koydum. Serçenin biri gelip bakıyor, akrabası mıdır nedir.
 #git ?git son
 > Krakov’dayım, geldim, elma aldım, elmacı kadın “Siz yabancısınız galiba” dedi. Bana! Elmayı geri vermeyi düşündüm.
-> Kelimelerim eskimiş. Kardeşimin çocukları benim gibi konuşup gülüyorlar, büyükannelerinin büyükannesi gibiymişim. Kardeşim de geceleri uykumda Almanca küfrettiğimi söyledi, inanmıyorum.
-> Dorothea sandıkla kehribar yolluyor, pazarda satıyorum. Her sandıkta mektup var, her satırında yanlış. Düzeltip geri yolluyorum, o da düzelttiğimi düzeltip yine yolluyor. Tabağı daha fırlatmadım, içinde elma duruyor.
+> Kelimelerim eskimiş. Kardeşimin çocukları benim gibi konuşup gülüyorlar. Uykumda Almanca küfrediyormuşum, inanmıyorum.
+> Dorothea sandıkla kehribar yolluyor, pazarda satıyorum. Her sandıkta mektup var, her satırında yanlış. Düzeltip geri yolluyorum. Tabağı daha fırlatmadım, içinde elma duruyor.
 >?kst Bana bir kere “söyle, bitsin” demiştin, Kaspar için. Bitmezdi. Beni dinlemeden akıl vermene üç dilde kızdım, en çok Lehçede.
 >?nz&!kst Yanında olsam kavga eder miyiz demiştin, cevap vermemiştim. Ederiz. Tuz için. Barışmasını da ben başlatırım, bunu yazdım, bir daha söylemem.
 >?f&!kst Elma yerken seni düşündüm, bunu da yaz bir kenara, sonra yüzüme vurursun.
@@ -541,10 +541,9 @@ window.DERT_KISA=(window.DERT_KISA||'')+`
 - Çeşmede duyduğun ad mıydı?|6|Belki. Sonu tutuyor. Annemin ağzını hatırlıyorum, sesi yoktu, şimdi biraz var gibi.
 - Emin olmak için annesine sorabilirsin.|5|Ostap da öyle dedi, o bilir hepsini, dedi, kız gel dedi.
 #son son
-> Kiev’in altında, köydeyim. Kadın kapıda oturuyordu. Ayağımı duydu, Olena dedi. Değilim dedim, Hanna’yım, değirmencinin. Kızınızla altı yıl yan yana yattım, size onu anlatmaya geldim.
-> Ellerini uzattı, saçıma koydu. Dokuz gündür anlatıyorum. Neyi çaldığını, neye güldüğünü. Bazı yerleri iki kere anlattırıyor. Ninniyi yanlış söylüyormuşuz, bir kelimesi başkaymış, onu düzeltti.
-> Değirmen yıkılmış, taşı duruyor. Annemle babamı soranlar var, bir tek mezarın yerini biliyorlar, yarın gideceğiz.
-> Ne zaman dönerim bilmiyorum. Tavuklar komşuda. Bursa’daki evim duruyor.
+> Kiev’in altında, köydeyim. Kadın kapıda oturuyordu. Ayağımı duydu, Olena dedi. Değilim dedim, Hanna’yım, değirmencinin. Kızınızı anlatmaya geldim.
+> Ellerini saçıma koydu. Dokuz gündür anlatıyorum, neye güldüğünü bile. Ninninin bir kelimesi başkaymış, düzeltti.
+> Değirmen yıkılmış, taşı duruyor. Yarın annemle babamın mezarına gideceğiz. Ne zaman dönerim bilmiyorum.
 >?kst Zamanla unuturlar demiştin bir kere. Unutmamışlar. Ben o cümleyi unutmaya çalışıyorum, senin hatırına.
 >?f&!kst Bir türküyü de ben öğrendim burada, sevdiğine söylenen. Sözlerinin yarısını biliyorum, kalanını dönüşte.
 - Döndüğünde kapıda ben olurum, Hanna.|7|Kapının anahtarı komşuda. Tavukları da say, on bir taneydi.

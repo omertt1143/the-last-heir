@@ -1,0 +1,63 @@
+# gun | 0 | Balkon locası | 
+~ Limana bakan balkon. İki iskemle, bir kâse badem. {ad} dirseklerini korkuluğa dayamış, aşağıyı seyrediyor.
+> Geç kaldınız, birinci perde bitti! Şişman bir noter kayığa binecekti, kayık istemedi. Oturun. Kural şu: aşağıdan geçen herkese bir isim ve bir sır veriyoruz. Şu yeşil şapkalı sizin. Buyurun, hızlı, köşeyi dönüyor!
+- Adı Baptiste. Şapka karısının. | 4 | Karısı biliyor mu? Biliyor! Arkadan geliyor bakın, başı açık! (Badem kâsesini devirdi.) Siz bu işte korkunçsunuz, haftada iki gün gelin.
+- Zavallı adam, işine gidiyordur. | -1 | Gidiyordur. Biz de burada ayıp ediyoruz. (Üç nefes dayandı.) Ama şapkanın tüyü canlı, gördünüz, kıpırdadı!
+- Sırrı şu: balkona bakmaya geliyor. | 3 | Bana mı? O şapkayla mı! (Yine de saçını düzeltti, sonra bunu yaptığını anladı.) Yel vardı.
+> Şimdi bakın, iki rıhtımın arasında bir kadın sepetle duruyor. Her gün. Ben ona Régine diyorum. Régine bir kaptanı bekliyor, sepette onun çorapları var. Uydurdum tabii. Dün sahici bir kaptan geldi, sepeti aldı, kadını öptü! Korktum!
+- Bana da bir şey uydurun, belki tutar. | 4 | Sizi mi? Siz… bir balkona çıkıyorsunuz. (Durdu.) Gerisi aklıma geldi ama söylemem. Tutarsa ne yaparız sonra!
+- Demek kâhinsiniz. Notere ne olacak? | 3 | Kayığa binecek, kayık da ona alışacak. Büyük aşklar böyle başlar, önce biri batıyor sanır.
+- Çoraplar gerçekten çorap mıydı? | 1 | Ekmekti. İki somun ekmek. Ayağa da giyilmez bayat Marsilya ekmeği, denedim diyemem ama düşündüm.
+~ Güneş direklerin arkasına indi. Aşağıdan bir balıkçı kadın balkona bakıp elini beline koydu, bir şey bağırdı.
+> Ne dedi, duydunuz mu? “Balkondaki çift badem atmasın” dedi! Çift! Bize isim ve sır verdiler! Biz veriyorduk, o bize verdi! (Yüzünü iskemlenin arkasına gömdü.) Sırrımız ne acaba?
+- İnip sorayım mı? | 2 | Sormayın! Yahut sorun ama bağırarak anlatmasın, teyzem alt katta uyuyor. Yahut sormayın! Badem yiyin!
+- Badem atıyoruz. Büyük sır. | 3 | Şimdi de attım! Elimden kaydı! Noterin şapkasına girdi, bakın, bakın, çıkarıp yedi! Çok sevdim bu adamı.
+- Biraz yaklaşın, sırrın hakkını verelim. | 4 | (İskemlesini bir karış çekti. Gıcırtısını bütün liman duydu.) Yaklaşmadım. İskemle yaklaştı. Bana bakmayın, ona bakın.
+
+# nese | 12 | Amiralin bıyığı | 
+~ Uzun merdiven, duvarda çerçeve çerçeve büyük dedeler. {ad} bir taburenin tepesinde, elinde kömür kalemi.
+> Tabureyi tutun, sallanıyor! Şimdi size ailemi tanıtayım. Bu amiral, üç gemi batırdı, ikisi bizimdi. Bu başrahibe, hayatta gülmemiş. Geçen kış hepsine küçücük bir bıyık çizdim. Başrahibeye en güzeli düştü.
+- Kimse fark etmedi mi? | 3 | Bir misafir amirale “bıyığı size çekmiş” dedi, babama! Babamın bıyığı yok! Babam ertesi gün bıyık bırakmaya başladı!
+- Şu köşedekine keçi sakalı isterdim. | 4 | Büyük halam o! (Çoktan çiziyordu.) …Aman Tanrım, yakıştı. Elli yıldır eksiği buymuş kadının. Siz sanatkârsınız.
+- Atalara saygısızlık olmuyor mu? | -2 | (Kalemi indirdi, başrahibeye baktı.) Olabilir. O da bana yedi yıldır aynı yüzle bakıyor, ama. Ödeştik saysam?
+> Ayak sesi! Teyzem! Tabureden inemem, eteğim çerçeveye takıldı! Siz… siz durun oraya, boş çerçevenin arkasına! Portre olun! Kıpırdamayın! Ciddi bakın! Daha ciddi, sanki vergi topluyorsunuz!
+- (Portre ol, çeneni kaldır.) | 5 | (Teyzesi geçti, durdu, “bu yeni mi” dedi, yürüdü.) …Gitti. Bir şey diyeyim, evdeki en yakışıklı dede sizsiniz.
+- Çerçeveye sığmıyorum, omuzlarım! | 3 | Omuzları dışarıda kalsın, taşan resim daha pahalı olur! (Teyzesi köşeyi döndü.) Sığdınız. Benim de içim taştı, tutamıyorum.
+- Teyzenize doğrusunu söyleyelim. | -1 | Söyleyelim. (İçini çekti, kalemi uzattı.) “Teyzeciğim, başrahibeyi tıraş ediyorduk.” Siz başlayın, arkanızdayım.
+~ Teyzenin sesi uzaklaştı. {ad} takılan eteğini kurtardı, tabure yana yattı, omzuna tutundu.
+> Tabure bitti, ben de bittim. İnmem lazım. İki basamak var, biri yok. (Aşağı bakmadı, sana baktı.) Kömürlü elim ensenizde kaldı, beş parmak. Mühür gibi oldu. Banyoya kadar bana aitsiniz, kusura bakmayın.
+- Yıkanmam o zaman. | 4 | Yıkanın! Yıkanmayın! Bilmiyorum, bugün karar verdirmeyin bana! (Yere bastığı hâlde omzunuzdan inmedi.)
+- (Kalemi al, ona bir bıyık çiz.) | 4 | (Şaşı baktı, bıyığını burdu.) Matmazel, bu gece amiral benim. Bir gemi batırmam gerekiyor, uygun geminiz var mı?
+- Dikkat edin, düşüp bir yerinizi kırarsınız. | 0 | Teyzemin sesi sizden çıktı! Bakın, arkanıza bakın, orada mı? Değilmiş. İnsan ürküyor.
+
+# dert | 28 | Küçük gülüş | 
+~ {ad} aynanın karşısında, bir yelpazeyi ağzına kapatıyor, açıyor. Arada “hı hı” diye garip bir ses geliyor.
+> Bekleyin, çalışıyorum. “Hı hı.” Beğendiniz mi? Yeni gülüşüm bu, teyzem buldu. Eskisi limanda duyuluyormuş. Dün yemekte piskopos kaşığını düşürdü, benimkinden. Kaşık düştü diye daha çok güldüm!
+- “Hı hı” olmuş mu? Fare öksürüyor. | 4 | (Asıl gülüşü patladı, aynanın yanındaki şişe tınladı.) Gördünüz mü ne yaptınız! Bir sabah çalıştım ben ona! Fareyi de rahat bırakın!
+- Yelpaze yakışmış. | 0 | Yakışır tabii, arkasında ben yokum. Yelpazenin yüzü hiç kırışmıyor, kaşık da düşürtmüyor.
+- Piskopos kaşığını neden düşürdü? | 2 | Gülüşüm kapı gıcırtısı gibi başlıyor, sonra martı oluyor. O martı kısmında düşürdü. Hazırlıksız yakalanmış adam.
+> Küçükken ablam taklidini yapardı, bütün sofra gülerdi, ben hepsinden çok gülerdim. Dün kimse gülmedi, bir tek ben. Ortalık öyle bir sustu ki, gülüşümü gördüm, salonun ortasında duruyordu, nereye gideceğini bilmiyordu.
+- Gelecek yemekte yanınızda ben gülerim. | 5 | Beraber mi? Siz martıya yetişemezsiniz ki! (Yelpazeyi bıraktı.) Siz başlayın, ben üstüne gelirim. Suç ortak olur. Kaşıkları toplarız.
+- Ben o sesi merdivenden tanıyıp koşuyorum. | 4 | Koşuyor musunuz? Demek nefes nefese gelmeniz ondan. Ben de basamakları suçluyordum. Biraz… bir daha söyler misiniz?
+- Yemekte biraz kısabilirdiniz. | -3 | Kısarım. “Hı hı.” Oldu mu? (Gözü aynada kaldı, size değmedi.) Teyzem de memnun olur, tanıştırayım sizi.
+~ Yelpazeyi pencerenin önüne koydu. Dışarıda bir martı bağırdı. {ad} dudağını sıktı, omuzları titremeye başladı.
+> Yapmayın. Bakmayın bana. Bakarsanız başlarım, başlarsam limana gemi yanaşır. Bir, iki… Size söylüyorum, o kaşı kaldırmayın!
+- (Kaşını kaldır.) | 4 | (Kapı, sonra martı, sonra iki büklüm size tutundu.) Hain! Karnım! Aşağıda biri selam verdi, gemi sandı gerçekten!
+- Martıya cevap verin, ayıp olur. | 3 | (Pencereye çıkıp güldü. Üç martı birden karşılık verdi.) Gördünüz mü? Akrabaymışız! Teyzeme söylemeyelim, soy kütüğüne yazmaz.
+- Yelpazeyi vereyim mi? | -1 | Verin. (Aldı, açtı, sonra size salladı onunla.) Sizi serinletir. Bana lazım değil, ben böyle kaşık düşürerek yaşayacağım.
+
+# flort | 45 | Duvardaki ikisi | f b
+~ Tek mum yanıyor. {ad} onu yere koydu, ikinizin gölgesi duvara kocaman vurdu.
+> Şşş, onlara bakın, bize değil. Şu uzun olan sizsiniz, şu yanındaki saçı dağınık hanım da ben. Ne rahat duruyorlar, görüyor musunuz? Aralarında bir adım var ama duvarda yarım parmak. Teyzeme sorsanız biz çok uzağız.
+- Hanımın saçı pek güzel dağılmış. | 4 | Rüzgârdan. Odada. (Gölgesi saçını toplamaya kalktı, elini yarı yolda bıraktı.) Bırakıyorum, madem birileri beğenmiş.
+- (Elini uzat, gölgen onun yanağına değsin.) | 5 | (Yerinde duruyordu, kimse dokunmamıştı, yine de yanağını tuttu.) Sıcak… Duvar sıcak yani. Yaptığınıza bakın, duvar ısındı.
+- Mumu kaldırın, halı tutuşacak. | -1 | Haklısınız. (Mumu bir karış itti.) Gölgeler kısaldı. Sizin gölge de memnun değil, omuzları düştü.
+> Şimdi onları konuşturacağız. Uzun beyefendi diyor ki, kalın sesle: “Matmazel, bu akşam neden bademi üç kere düşürdünüz?” Hanım cevap veriyor: “Ne münasebet!” Yalan söylüyor hanım, benden duymuş olmayın.
+- “Ben de üç kere topladım, elinize değsin diye.” | 4 | Beyefendi bunu dedi mi! Gölge mi, siz mi? Fark önemli! Gölgeye kızarmam ayıp olur, size kızarırım!
+- “Hanımın burnu uzamış.” | 3 | (Kendi burnunu tuttu, gölge de tuttu.) Mumdan! Yandan vuruyor! Beyefendinin kulağı da kepçe, susuyordum ben, terbiyemden.
+- “Geç oldu, hanımefendi. İyi geceler.” | -3 | Gölge kibar çıktı. (Şapkanızı uzattı, duvardaki kadın uzatmamış gibiydi.) Hanım bir şey diyecekti ama perde indi.
+~ Mum cızırdadı, alev yatıp kalktı. Duvarda iki gölge bir an tek gölge oldu. {ad} nefesini tuttu.
+> Öptüler! Gördünüz mü? Bizi hiç beklemediler! Biz burada terbiyeli terbiyeli duruyoruz, onlar… (Sana döndü, artık duvara bakmıyordu.) Geri kaldık. İnsanın kendi gölgesinden geri kalması çok fena bir şey.
+- Yetişelim öyleyse. (Bir adım at.) | 4 | (Bir adımı siz attınız, yarımı o attı.) Yetiştik. Durun, mumu üflemeyin, ne yaptığımı görmek istiyorum. Yok, üfleyin!
+- Rüzgâr yaptı, onları suçlamayın. | 2 | Pencere kapalı! (Kontrol etti, kapalıydı, sevindi.) Demek kendileri istediler. Ben hanımın tarafını tutuyorum.
+- Yarın onlara hesabını sorarız. | 1 | Yarın öğlen küçücük olurlar, ayağımızın dibine saklanırlar. Akşamı bekleyin. Ben bekliyorum, bilginiz olsun.

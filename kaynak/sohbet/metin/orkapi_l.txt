@@ -1,0 +1,62 @@
+# gun | 0 | On iki kese | 
+~ {ad} çadırın önüne on iki küçük kese dizmiş. Birini açtı, içinden bir tutam toprak alıp diline değdirdi.
+> Tuzlu. (Tükürdü, keseyi sola koydu.) Hendek kıyısı. Orada kuyu kazan, bir ay sonra turşu kurar. Otur. Eteğime basma, orası kuzey.
+- Kuzey neden eteğinde? | 3 | Keseler yere sığmadı. Kuzeyi kaldırdım, dizime aldım. Ağır değil.
+- Ver, ben de tadayım. | 4 | (En küçük keseyi uzattı, ağzını büzüp bekledi.) O kireçli. Yutma. …Yuttun. Neyse, kemiğe iyi gelir.
+- Toprak yenir mi, hasta olursun. | -1 | Yemiyorum, okuyorum. Sen mektubu yiyor musun?
+> Bugünkü iş şu. Yengem keseleri devirmiş, hepsi karışmış. “Süpürdüm, toprak doluydu” diyor. Yengem temiz kadındır. Şimdi hepsini baştan bulacağım. Gözünü kapa, avucunu aç.
+- (Gözünü kapat, iki avucunu da aç.) | 4 | İkisini açtın. Biri yeterdi. (İkisine de koydu.) Sağdaki kum, dere boyu. Soldaki kara. Karışırsa seni de keseye koyarım.
+- Yengene hiç kızmadın mı? | 2 | Kızdım. Yatağının altına bir avuç kum serdim. Sabah “içim kaşınıyor” dedi. Ödeştik.
+- Sana baksam da avucumla bulsam? | 3 | Bakan avucuyla bulamaz. Kapa. …Hâlâ bakıyorsun. Kirpiğin oynuyor.
+~ Akşama kadar on bir kese yerini buldu. Son avuç senin elinde kaldı, rengi hiçbirine benzemiyor.
+> (Bileğini tuttu, avucunu burnuna yaklaştırdı. Uzun kokladı.) Bunu tanımıyorum. At var, deri var, yol var. Bu benim kesemden değil. Bu senin elin.
+- On ikinciye onu koy öyleyse. | 5 | (Keseyi avucunun altında silkti, ağzını iki kere düğümledi.) Az çıktı. Yarın daha kirli gel.
+- Yıkayayım mı elimi? | 1 | Yıkama. Daha okuyordum. Neyse, yemeği onunla yeme, börek toprağı sevmez.
+- Kese bir eksik, yengene söyleyelim. | 0 | Söyleme. Birini de atmıştır. Yengem saymayı bilmez, ben bilirim, o yüzden ikimiz de uyumayız.
+
+# nese | 12 | Üç at, bir şişman | 
+~ {ad} çadırın arkasında yüzükoyun yatıyor, kulağı yerde. Elini kaldırdı: gelme değil, sus.
+> Üç at geliyor. Biri nalını düşürecek, tıkır diyor. Bir de şişman biri var, eyerde sola yatıyor. (Dinledi.) Dayım. Kazanı saklayın.
+- (Yanına uzan, kulağını yere koy.) | 4 | Öteki kulağın. O taraf rüzgârı dinler. (Başını iki eliyle çevirdi. Burun buruna geldiniz.) Böyle. Duyulur şimdi.
+- Kazanı ben saklarım, nereye? | 3 | Keçenin altına. Geçen sefer sandığa koyduk, sandığa oturdu. Kapak yemeği ezdi, dayım yine yedi.
+- Atlarla gözcü yollasanız ya. | -1 | Gözcü tepede uyur. Ben burada uyanığım. Hem gözcü dayımın geldiğini görür, aç olduğunu görmez.
+> Ne güldüğümü sorma. Yılda iki kere gülerim, biri bu. Dayım gelmeden kardeşlerime “şimdi üç kişi gelecek, biri aksırarak inecek” diyorum. Küçüğü beni ermiş sanıyor. Aksırık kolay. Dayım koyuna yakın inince aksırır, koyunu ben bağlıyorum.
+- Koyunu nereye bağladın? | 4 | Tam ineceği yere. İki tane. (Yüzü hiç oynamadı, omuzları sarsıldı.) Biri yeni kırkıldı, tüyü havada.
+- Kardeşine söyle, günah. | 0 | Söyledim. İnanmadı. “Koyun da mı ermiş” dedi. Artık koyuna selam veriyor.
+- İkinci güldüğün ne zamandı? | 3 | Sen hendeği atlarken. Yarısını atladın. Yerden duydum önce, sonra döndüm baktım. Bakmaya değerdi.
+~ Üç atlı göründü. Şişman olan indi, derin bir nefes aldı ve bütün oymağı ayağa kaldıran bir aksırık patlattı.
+> (Koluna yapıştı, yüzünü omzuna gömdü. Ses çıkarmadan gülüyor.) Kıpırdama. Görürse anlar. Bitince çekilirim. Bitmedi daha.
+- Bitmesin, ben buradayım. | 4 | (Gülmesi geçti, alnı omzunda kaldı.) Bitti aslında. Biraz önce. Söylemeyecektim.
+- Çok yaşa diye bağırayım mı? | 3 | Bağır. (Bağırdın. Dayı bir daha aksırdı.) Yapma. Karnım ağrıdı. Bir yıllık gülme bitti, kışa ne kalacak.
+- Dayına yazık, adam terlemiş. | 1 | Yazık değil. Saklanan kazanı kokuyla bulur şimdi. Say. Beş, dört… (Çadırdan kapak sesi geldi.) Bu sefer çabuk oldu.
+
+# dert | 28 | Döşemenin altı | 
+~ {ad} akşam davetinden erken dönmüş, elinde yenmemiş bir çibörek. Yolun kenarında durup onu sana uzattı.
+> Al. Sıcaktı, soğudu. Yemeğe çağırdılar. Daha oturmadan kadın kilimi kaldırdı, “bir bak hele, burada var mı” dedi. Hep böyle. Sofraya çağırırlar, döşemenin altını gösterirler.
+- Yarısını böl, birlikte yiyelim. | 4 | (Böldü. Büyük parçaya baktı, sana verdi, sonra ucundan geri ısırdı.) Tuzu eksik. Orada da böyle demek isterdim, sormadılar.
+- Var mıydı altında? | 1 | Sen de. …Vardı. Üç kulaçta. Söylemedim. “Çöreğe bakıyorum” dedim.
+- Marifetin var, tabii soracaklar. | -2 | Sütçüye gidince inek sorarlar. Onu da biliyorum. Ama sütçüyü düğünde oynatırlar bari.
+> Bir kere de yüzük sordular. Kuzu sordular. Bir kadın kocasını sordu, “nerede yatıyor” diye. Ben suyu bilirim. Koca başka iş. Yine de gösterdim. Orada değildi, daha kötü yerdeydi.
+- Ben bir şey sormaya gelmedim. | 4 | Biliyorum. Bir saattir ayağıma bakmadın. Herkes ilk ayağıma bakar. Sen… başka yerlere baktın. Gördüm.
+- Daha kötü yer neresi? | 3 | Kaynanasının çadırı. Mantı yiyormuş gizli gizli. Kadın iki gün konuşmadı benimle, mantıyı ben yemişim gibi.
+- Gitme bir daha, evde otur. | 0 | Oturdum bir ay. Yengemle. Yengem süpürüyor, ben kaçıyorum. Davet daha az tozlu.
+> Ne istediğim belli. Biri beni çağırsın, kilimi kaldırmasın. Çörek versin. “Saçın dağılmış” desin, “otur” desin. (Saçını düzeltti, daha çok dağıttı.) Bu kadar. Küçük bir şey, biliyorum.
+- Saçın dağılmış. Otur. | 5 | (Baktı. Olduğu yere, yolun ortasına oturdu.) Oturdum. Araba gelirse sen söyle. Ben bu gece yeri dinlemiyorum.
+- Yarın bana gel. Kilimi çivilerim. | 4 | Çivile. Kaç çivi? …Dört yeter. Çöreği ben getiririm, seninki yanıktır. Yanığını da yerim.
+- Küçük değil, onlara da söyle bunu. | 2 | Söylerim. Kadına “kilimi indir, açım” derim. (Dudağıyla denedi, sessizce.) Zor cümle. Bir daha denerim.
+
+# flort | 45 | Sol ayağın | f b
+~ Yağmurdan kalan çamurda bir sıra ayak izi var. {ad} çömelmiş, parmağıyla kenarlarını ölçüyor. İzler senin.
+> Bunlar senin. Pazardan gelmişsin. Şurada durmuşsun, bana elma almışsın yahut almamışsın, onu çamur yazmaz. (Eliyle ileriyi gösterdi.) Buradan sonra adımın açılıyor. Benim çadırım görününce.
+- Rüzgâr arkamdaydı, ondan. | 1 | Rüzgâr yandan esti bugün. Ben de buradaydım. Yalanın topuğu derin oluyor, seninki de batmış.
+- Elmayı aldım. (Koynundan çıkar.) | 4 | (Isırdı, ağzı doluyken ize döndü.) Demek ondan sola yatmış. Elma koynundaymış. Sol tarafta. Kalbin üstünde, ezilmiş biraz.
+- İzimi sürmek âdetin mi? | 2 | Keçinin izini sürerim. Kurdun. Seninkini iki haftadır. Kurdu bıraktım, sürüden bir koyun gitti.
+~ Ayağa kalktı, eteğini topladı, çıplak ayağını senin izinin içine koydu. Etrafında bir parmak boş yer kaldı.
+> Büyükmüş. İçi soğumamış daha. (Ayak parmaklarını oynattı.) Sen de bas. Yanına değil. Karşısına.
+- (Çizmeni çıkar, karşısına bas.) | 5 | Çoraplı basılmaz. …Çorabın da delikmiş. (Çamur ikinizin arasında kabardı, parmakları seninkilere değdi, çekmedi.) Hımm.
+- Çizmem yeni, buradan bakarım. | -2 | Bak. Çizme de baksın. (Ayağını izden çıkardı, içi suyla doldu.) Güzel çizme. Sesi yok ama.
+- Karşına basarsam gidemem sonra. | 4 | Çamur tutar, doğru. Bir koyunumuz iki gün kaldı böyle. Yem götürdük. Sana da götürürüm.
+> Şimdi gözümü kapayacağım. Sen yürü. Yaklaşırsan bilirim, uzaklaşırsan bilirim. Durursan… durursan bilmem, onu daha çözemedim. Dur demiyorum. Yürü.
+- (Sessizce yaklaş, bir nefes kala dur.) | 4 | (Kapalı gözle elini kaldırdı, yüzünü buldu, burnundan başladı.) Buradaymış. Yerden gelmedi bu. Nefesten geldi. Yeni öğrendim.
+- (Etrafında dolan, onu şaşırt.) | 3 | Döndün. Bir daha döndün. Başım döndü, ayağın değil. (Kolunu yakalayıp seni durdurdu.) Yeter, kuyu dolabı mısın.
+- Aç gözünü, akşam oluyor. | 0 | (Açtı.) Akşam oluyormuş. Onu horoz da söyler. (Eteğini bıraktı.) Yarın yağmur yağarsa bir daha sorarım.

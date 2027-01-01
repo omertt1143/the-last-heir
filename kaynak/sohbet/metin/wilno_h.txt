@@ -1,0 +1,57 @@
+# sofra1 | 0 | Biri keser öteki seçer | sofra
+~ Tepside son bir mantarlı çörek kaldı. İki yaşlı akraba aynı anda uzandı. {ad} yerinden fırladı.
+> Durun! Bırakın ikiniz de! Biri keser, öteki seçer! (Birine bıçağı verdi, adam kıl payı ölçmeye başladı.) Gördünüz mü? En doğru kesen en aç olandır! Siz yeni misafir, siz de kavgalı mısınız bir şeyle?
+- Çorbayla. Önümde iki kâse var. | 3 | İkisi de sizin! Soldaki kocamın usulü, tuzlu! Sağdaki kaynanamın, tuzsuz! Ortasını yalnız ben yerim, kaşığım yorgun!
+- Kavgam yok, karnım var. | 2 | Ne güzel cümle! Bunu ocağın üstüne yazdıracağım! Uzatın tabağınızı, iki taraftan da koyayım!
+- Bir çörek için bu telaş niye? | -1 | Bir çörek mi! Geçen kış bir turşu yüzünden iki aile selamı kesti! Turşu bitti, küslük duruyor!
+> Şimdi sıra bizde! Bir parça bal peteği kalmış, ben göz koydum, siz de baktınız, gördüm! Ben keseceğim, siz seçeceksiniz! (Kesti. Biri avuç kadar, biri tırnak kadar oldu.) Elim kaydı! Haydi!
+- (Küçüğü al.) | 3 | Olmaz! Kuralı bozdunuz! Herkes büyüğü alır, küçüğü bana kalır, düzenim böyle! (Büyük parçaya bakakaldı, bal bileğine aktı.)
+- (Büyüğü al.) | 2 | Aferin! Hiç utanmadan! Ağzınız da doldu, konuşamazsınız, şimdi rahat rahat size bakarım! Size laf anlatırım diyecektim!
+- Ben peteğe değil, size bakmıştım. | 4 | (Bıçağı bala sapladı.) Kaynanam bu yandan iyi duyar! Öteki yanıma geçin de söyleyin! …Yani söylemeyin! Yiyin!
+
+# sofra2 | 20 | Dört dilli sofra | sofra
+~ Bir yanında Rigalı bir tüccar, öbür yanında bir Rus boyarı bağrışıyor. Birbirinin dilini bilmiyorlar. {ad} aralarında oturuyor.
+> (Sana eğildi.) Tüccar “sakalı süpürge” dedi! (Boyara döndü, tatlı tatlı bir şey söyledi, boyar sakalını okşadı.) “Sakalınız pek gür” diye çevirdim! Bu masada on yıldır savaş çıkmadı, tercümanı ben olduğum için!
+- Boyar ne cevap verdi? | 3 | “Burnu turp gibi” dedi! “Yüzünüzden sağlık akıyor” diye gitti! Bakın bakın, tokalaşıyorlar!
+- Barışı koruyan hanıma selam olsun! | 3 | Hangi hanıma? (Arkasına baktı.) Ha, bana! Durun, bunu çevirmesi zor, önce biraz kızarmam lazım!
+- Yalan çeviriyorsunuz demek. | -1 | Yalan değil, tabaklama! Deri çiğ giyilmez! Siz hiç çiğ çizme giydiniz mi? Boyar giymiş, ayağı da öyle kokuyor!
+> Ağzım dört dil oldu, yoruldum! Biraz siz konuşun, ben hiçbir şeye çevirmeyeyim! Kocam öte uçta geyik anlatıyor, kimse duymaz! Ne derseniz olduğu gibi alacağım, söz!
+- Yorgunluk size güzel duruyor. | 4 | (Eli yanağına gitti.) Aldım! Olduğu gibi! Eyvah, nereye koyacağım şimdi bunu! Çevirsem kolaydı!
+- Çorba fazla tuzlu. | 2 | Oh! Dosdoğru! Ne rahatmış bu! Kocamın kâsesinden içmişsiniz, çabuk kâseleri değişin!
+- Bırakın şimdi, tüccar sizi çağırıyor. | -1 | Çağırıyor! Hep çağırırlar! (Döndü, iki söz çevirdi, sana geri dönünce çorbası soğumuştu.)
+> Tüccar sizi soruyor! “Bu misafir kim, neden hep bu yana bakıyor” diyor! Ona ne diyeyim? Çabuk, boyar da merak etti, kaşını kaldırdı!
+- “Yolunu kaybetmiş” deyin. | 3 | Dedim! “Bulmuş gibi duruyor” diyor! Bunu da size çiğ çiğ çevirdim, hiç tabaklamadan!
+- “Dil öğreniyor” deyin. | 4 | (İki dilde söyledi, iki baş birden sallandı.) “Zor dildir, kolay gelsin” diyorlar! Hangi dil olduğunu sormadılar, şükür!
+- “Duvardaki halıya bakıyor” deyin. | 1 | Halıya! Güzel! …Kaynanam duydu! Halıyı size anlatmaya geliyor! Oturun, uzun halıdır o!
+
+# gizli1 | 60 | İki elma | gizli
+~ {ad} koşarak geldi, eli böğründe. Başörtüsü bir omzuna kaymış, saçı ötekine.
+> Geç kaldım! İki yere söz vermişim, ikisine de gittim, sonra buraya koştum! Durun, bir nefes. Bir nefes de öteki tarafım için. Oldu! Merhaba!
+- Oturun, önce soluğunuz gelsin. | 3 | Oturunca birine bir şey lazım sanıp kalkıyorum! (Kalktı, elini tuttun, geri oturdu.) Ha! Böyle kalkılmıyormuş! İyi, böyle durayım!
+- Bir yere de yavaş gidin. | 0 | Yavaş giden kaynanamdır! O gelince herkes ayağa kalkar! Ben koşarak girerim, “kapıyı ört” derler!
+- Buraya koşmanız hoşuma gitti. | 4 | Öteki ikisine yürümüştüm! (Elini ağzına bastırdı.) Bunu söylemeyecektim! Yol boyu kendime tembih ettim, “yürüdüm de” diye!
+> (Pelerininden iki elma çıkardı.) Şunu çözün! Ekşiyi kocam sever, tatlıyı kaynanam! Ben hangisini severim? Pazarda önlerinde öyle durdum ki satıcı mum yakacağım sandı! Bilmiyorum! Kendi ağzımı bilmiyorum!
+- Yumun gözünüzü, ben ısırtayım. | 5 | (Yumdu, ısırdı, ötekini de ısırdı.) Bu! Hayır, o! Hayır… Parmağınız da mı elmaydı? Şaşırttınız beni! Baştan! Yavaş!
+- İkisini de yersiniz, ne var bunda. | -1 | Hep öyle yapıyorum! İki kâse, iki elma, iki dua! Günde altı öğün ortasını buluyorum, siz de “orta” dediniz!
+- En son kendinize ne aldınız? | 3 | Kurdele! Kırmızı! Yoksa mavi miydi… İkisini de aldım! Eyvah, ben kurdeleyle bile uzlaşmışım!
+~ Elmaları aranıza, yere dizdi. Bu kez koşacak bir yeri yokmuş gibi duruyor.
+> Bu gece bir şey seçeceğim! Kendim! (Elmalara baktı, sana baktı, elmalara baktı.) Gülmeyin, kalbim nasıl atıyor! Birini alırken öteki gücenir diye korkmaz mı insan?
+- Burada gücenecek öteki yok. | 4 | (Sağına baktı, soluna baktı.) Yok! Sahiden yok! (Elmaların üstünden geçti, kolunu kaptı.) Bunu seçtim! Sarmayın, böyle alıyorum!
+- Elma gücenmez, ben gücenirim. | 4 | Gücenmeyin! Siz gücenirseniz arayı kim bulacak! (Elini yakana koydu.) İşte, barıştık! Hiç küsmeden, ne çabuk!
+- Acele etmeyin, sonra seçersiniz. | 1 | Sonra! Sonra deyince biri benim yerime seçiyor! (Ekşiyi kaptı, ısırdı, yüzü büzüldü.) Kötü seçtim! Benim ama! Benim kötüm!
+
+# gizli2 | 72 | Kavga istiyorum | gizli
+~ {ad} geldi, selam vermedi, ellerini beline koydu. Kaşlarını çatmayı denedi, yalnız biri çatıldı.
+> Benimle kavga edin! Herkesi barıştırıyorum, kendim bir kere kavga etmedim! Kaynanam ediyor, kocam ediyor, avludaki kazlar bile ediyor! Haydi! Bir kusurumu söyleyin!
+- Geç kalıyorsunuz, her sefer. | 3 | Her sefer mi! Biri çizme yüzündendi! (Birden sevindi.) Kızdım! Duydunuz mu, sesim kalınlaştı! Durmayın!
+- Bir kusur bulamıyorum. | 1 | Böyle kavga mı olur! Arayın! Uğraşın biraz! Kulağım büyüktür, alın, oradan başlayın, ben de bağırayım!
+- Yorgunum, bu gece kavga çekemem. | -1 | Barıştınız bile! (Elleri belinden düştü.) Hep böyle! Tam kapışacak birini buluyorum, adam esniyor!
+> Şimdi sıra bende! Siz… çok uzak duruyorsunuz! Mektubu kısa yazıyorsunuz! Bir de öyle bir gülüyorsunuz ki insan ne diyeceğini unutuyor, haksızlık bu, düpedüz! Savunun kendinizi!
+- (Yanına sokul.) Birincisi düzeldi. | 4 | Ama daha bağıracaktım! (Omzu omzuna değdi, sesi yarıya indi.) Buradan bağırılmıyor, çok yakın! Kurnazlık bu! Kurnaz!
+- Parmağınızla göğsüme vuruyorsunuz. | 4 | Vuruyorum! (Parmağına baktı, çekmedi.) Hak ettiniz! …Durun, altından biri de bana vuruyor! Kalbiniz mi o? O da mı kavgacı?
+- Kısa yazarım, işim çok. | -2 | İşiniz çok! (Bu kez iki kaşı da çatıldı.) Hah, bu sahici oldu. Beğenmedim. Oyunu daha güzeldi.
+~ Söyleyecek kusur kalmadı. İkiniz de soluk soluğasınız, mum bile yana yatmış.
+> Şimdi ne oluyor? Ben hep buradan sonra giriyorum! Birinin elini alırım, ötekinin elini alırım, üst üste koyarım! (Kendi ellerine baktı.) Ama taraf benim! Bunu bana kim yapacak!
+- (Elini al, kendi elinin üstüne koy.) | 5 | Böyle! Tam böyle! Bizimkilerinki hiç bu kadar sıcak olmuyordu, kaynanamın eli buz! Çekmeyin, barış iyice tutsun!
+- Haksız olan öper, küslük biter. | 4 | Haksız kim? Benim! Baştan beri benim! (Yanağını öptü, çok acele, yarısı kulağına geldi.) Haftaya yine haksız olacağım, hazır olun!
+- Barışmayalım, sabaha kadar küs duralım. | 2 | Yan yana mı küseceğiz? Olur! (Döndü, sırtını sırtına dayadı.) Küstüm! Kıpırdamayın, küsken pek rahatmış burası!

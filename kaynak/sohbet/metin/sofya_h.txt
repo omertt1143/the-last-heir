@@ -1,0 +1,58 @@
+# sofra1 | 0 | Bir iyi, bir kusur | sofra
+~ {ad} hanım yoğurdu tabaklara eşit böldü, kaşığın tersiyle üstlerini düzledi. Sana döndü.
+> Bizde bir âdet var, ben çıkardım. Yeni misafire bir iyi yanını, bir de kusurunu söylerim, yemekten önce. Yalnız iyisini söylesem dalkavukluk, yalnız kusurunu söylesem kabalık olur. Hazır mısınız?
+- Kusurdan başlayın, tatlı sona kalsın. | 4 | Kaftanınızın üçüncü düğmesi dördüncü iliğe girmiş. İyi yanınız da şu: demin beri biliyordunuz, hiç telaşlanmadınız.
+- Önce beyinize ne demiştiniz? | 3 | “Dürüstsünüz” dedim, bir de “horlarsınız.” Daha nişanlıydık. (Beyi başını salladı.) Nereden bildiğimi hâlâ sorar.
+- Ben almayayım, iştahım kaçar. | -1 | Peki. (Yoğurdu uzattı.) O zaman iki taraf da bende duruyor, siz yalnız ekmeğinizi yiyin.
+> Bitmedi, misafirin de hakkı var. Bana bir iyi, bir kusur. Bey ilk yıl “yok” dedi, üç gün konuşmadık. Üçüncü gün “yok demek kusurumdu” dedi. Buyurun, acele etmeyin.
+- İyi yanınız gözünüz. Kusuru da o. | 4 | (Kaşığı bir an havada kaldı.) İkisini bir yere koydunuz. Âdet bozuldu… Bey, ekmek uzatır mısın, soldakini.
+- Yoğurdu fazla düzlemişsiniz. | 2 | Doğru. Bir gün pürüzlü bırakacağım, sırf rahatsız olmak için. İyi yanımı atladınız, onu borç yazdım.
+- Bu kadar kısa zamanda tanınmaz ki. | 0 | Tanınmaz. Tahmin edilir. Ben üç düğmeden bir ömür çıkardım, siz bir lokma çıkaramadınız.
+
+# sofra2 | 20 | Çile | sofra
+~ Sofradan sonra {ad} kucağında mavi bir yün çilesiyle geldi. Beyi hemen ellerini sakladı, bu işi biliyor.
+> Kollarınızı uzatın, bir arşın açın. Çileyi size geçireceğim, ben yumağa saracağım. Bey iki tur dayanır, sonra burnu kaşınır. Sizin burnunuz nasıldır?
+- Şimdiye kadar uslu bir burundu. | 3 | Göreceğiz. (İpi bileklerinize geçirdi, sıkmadan.) Mavi yakıştı. Yalnız bileklere, gerisine karışmam.
+- Yani beni bağlıyorsunuz. | 4 | Bağlamıyorum. Bir ucu sizde, bir ucu bende, ortası da boş. Bağ dediğiniz düğümlü olur. (Bir düğüm çıktı.) Bu yünün kabahati.
+- Elçiyim ben, yün mü tutacağım? | -2 | Haklısınız. Yün bir zahmettir. (Çileyi iki sandalyeye gerdi.) Sandalyeler de ağırbaşlıdır, şikâyetçi değilim.
+> (Sarıyor. Her turda ip biraz kısalıyor, o da biraz yaklaşıyor.) Bunun kötü tarafı şu, iş bitince insan karşısındakinin dibinde buluyor kendini. İyi tarafını düşünmedim henüz. Bey, ne kaldı orada?
+- Yavaş sarın, acelem yok. | 4 | (Bir tur eksik sardı, geri açtı.) Gevşek olmuş, baştan alıyorum. Yün titizlik ister.
+- Bey “az kaldı” diyor. | 2 | Bey hep öyle der, iyi haber vermeyi sever. (Yumağı avucunda çevirdi.) Az kalmış, evet. Yazık, güzel yündü.
+- Burnum kaşındı. | 1 | Dayanın. …Dayanamıyorsunuz. (Yumağın ucuyla burnunuza dokundu.) Bey, gülme, sen ikinci turda kaşınmıştın.
+~ Çile bitti. Bileğinde tek bir kat ip kaldı, ikiniz de görüyorsunuz.
+> Bundan bir çift çorap çıkar, bir de küçük artar. Çorap beyin, onu baştan söyledim. Artan parçaya karar veremedim. Atmak israf, saklamak… saklamanın adını koyamadım.
+- Bana verin, kitabıma ayraç olur. | 3 | Ayraç. Hem işe yarar, hem masum. (Kesti, ölçtü, bir parmak uzun bıraktı.) Fazlası makasın hatası.
+- Düğüm atıp kedinize verin. | 0 | Kedi bir akşamda çözer onu. (İpi yumağın içine soktu.) Peki, orada dursun, kimseye görünmeden.
+- Saklayın. Adını sonra koyarız. | 4 | “Koyarız” dediniz, çoğul. (İpi yüzüğünün altına değil, yenine soktu.) Bey, uykun geldi, gözlerin söylüyor.
+
+# gizli1 | 60 | Bir arşın | gizli
+~ {ad} hanım gelir gelmez koltuğunun altından tahta bir arşın çıkardı, ikinizin arasına yere koydu.
+> Gelmem doğru değildi. Gelmek istediğim de doğru. İkisini de getirdim. Şu tahta arada duracak. Onun ötesinde konuşuruz, güleriz, bakarız. Bakmaya sınır koymadım, orada kendime güvenmedim.
+- Tahtanın benden yanı daha soğuk. | 3 | Aynı taş, aynı soğuk. …Pelerinimin ucunu uzatayım. Uç sayılmaz, uç kumaştır.
+- Kural sizin, ben uyarım. | 4 | Uyarsınız, biliyorum. (Tahtayı düzeltti, düzeltirken bir parmak kendine çekti.) Eğri duruyordu.
+- (Tahtayı ayağınla kenara it.) | -3 | (Kalktı, tahtayı eski yerine koydu.) Bu benim ayakta durabildiğim yer. Bir daha itmeyin onu.
+> Bütün gün hakemim evde. Aşçı ile kilerci, iki oğlan, bir de bey ile kardeşi. “Hanım söylesin, hanım tartar.” Tartıyorum. Bu sabah bir böreğin köşesi için mahkeme kurdum. Bir kerecik haksız olmak istiyorum. Bağıra bağıra.
+- Bana haksızlık edin. Buyurun. | 4 | Size mi? Burnunuz eğri! …Değil. Çizmeniz çirkin! …Onu inandırarak söyledim. Bir daha! Geç kaldınız, hem de erken geldiniz!
+- Böreğin köşesi kime gitti? | 3 | Ben yedim. Hüküm buydu, ikisi de kabul etti. (Gülüşünü tutamadı.) Hiç vicdan azabı duymadım, şimdi anlattım işte.
+- Hakem olmak da bir şereftir. | -1 | Şeref, evet. Bunu da haklı buldum. Görüyorsunuz, burada bile size hak veriyorum, ne sıkıcı.
+~ Mum alçaldı. Tahta arşın yerinde, ama ikinizin eli de onun üstünde duruyor, yan yana, değmeden.
+> Terzi olsam “iki parmak” derdim aradaki için. Bir yıl önce sorsanız, elimi buraya koyacağıma inanmazdım. Bey iyi adamdır, onu eksiltmeden söylüyorum. Siz de… sizin için cümle kuruyorum, kurulmuyor.
+- Kurulmasın. İki parmak bana çok geldi. | 4 | (Serçe parmağı kalktı, sizinkinin üstüne kondu, kuş gibi.) Şimdi bir parmak kaldı. Ölçtüm. Oradan öteye bu gece yok.
+- O cümleyi beklerim, uzun olsa da. | 3 | Uzun olmaz. Olsa olsa üç kelime. Onu da yarıda keserim ben, huyumu biliyorsunuz.
+- Beyinizi hiç anmasanız burada. | -2 | Anmazsam yalan söylemiş olurum. Hem size, hem ona. (Tahtayı koltuğunun altına aldı.) Bu gecelik ölçü tamam.
+
+# gizli2 | 72 | İki doğru, bir yalan | gizli
+~ {ad} pelerininin başlığını geri attı. Saçı ilk kez toplanmamış, kendisi de buna şaşkın.
+> Oyun oynayalım. Üç şey söylerim, ikisi doğru, biri yalan. Bulursanız sıra bende değil sizde. Bir: çocukken çan kulesine çıkıp inemedim. İki: ata binmekten korkarım. Üç: saçımı aceleden böyle bıraktım.
+- Yalan üçüncüsü. Aceleden değil. | 4 | (Bir tutamı kulağının ardına koydu, geri düştü.) Dört iğne çıkardım, hepsi elimde. Birincide bildiniz, oyun mu bu?
+- Kuleye siz çıkmazsınız. | 1 | Çıktım! İki papaz indirdi beni, biri başımdan, biri ayağımdan. Yanıldınız ama yüzünüz iyi yanıldı.
+- Saçınız dağılmış, tarak vereyim mi? | -2 | (Saçını topladı, dört iğne, sırayla.) Oldu. Toplu şeyleri sevdiğimi unutmuşum bir an.
+> Şimdi siz söyleyin. Üç şey. Yalanı da güzel seçin, ben kolay bulurum. Yüzünüze bakarak bulurum, haberiniz olsun. Epey bakmam gerekebilir.
+- Uykum var. Üşüdüm. Aklım sizde değil. | 4 | Üç tane dediniz, üçü de yalan! Kural bozdunuz. (Yaklaştı, gözünüzün içini aradı.) Üçüncüsü en kötü yalan. En sevdiğim de o.
+- Doğruyum. Dürüstüm. Yalan söylemem. | 2 | Bu bilmece olmuş. Sabaha kadar uğraşırım, siz de bunu istiyorsunuz galiba.
+- Ben böyle oyunları bilmem. | 0 | Bilmezsiniz. Zahmetli tarafı da yok hâlbuki. Peki, bir tur daha ben söyleyeyim.
+~ Dışarıda bir köpek havladı, sustu. {ad} dört saç iğnesini avucunda sallıyor.
+> Son tur. Bir: evimde mutluyum. İki: buraya gelirken yolda üç kere geri döndüm. Üç: yarın gelmeyeceğim. Yalanı bulun, ama yüksek sesle söylemeyin. Elime yazın, iğneleri alın, yer açılsın.
+- (Avucuna “üç” yaz, elini kapat.) | 4 | (Yumruğunu sıkı sıkı tuttu.) Bildiniz. Bununla ne yapacağız şimdi? Bir iğne sizde kalsın, eksiğini ben bileyim.
+- Üçü de doğru olsun isterseniz. | 3 | Beni düşünüyorsunuz, bu haksızlık. Kızmaya hazırlanmıştım. (İğneyi yakanıza taktı.) Üçüncüyü siz bozdunuz, yazıldı.
+- Mutluyken niye geliyorsunuz ki? | -1 | İkisi birden sığıyor, ben de şaşıyorum. Sizden bunu sormamanızı beklerdim. Sormanız da hakkınız. Üşüdüm.

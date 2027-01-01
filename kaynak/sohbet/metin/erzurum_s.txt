@@ -1,0 +1,63 @@
+# nese | 0 | Çizme okumak | 
+~ Hanın girişinde sıra sıra ıslak çizme. {ad} önlerinde çömelmiş, defteri dizinde, seninkini eline almış, tabanına bakıyor.
+> Kıpırdama, çorapla kal. Bir: tabanında kırmızı çamur, güneyden geldin. İki: sol topuk aşınmış, attan hep o yana iniyorsun. Üç: içinde bir arpa tanesi. Bunu açıkla.
+- Arpa atın, çizmeye bakarken düşmüş. | 3 | Yazdım: “At da eşya karıştırıyor.” Atla konuşacağım. Seninki kolaymış, itiraf ediyorsun. Yarın zoru var, Kayserili gelecek.
+- Bunları bilmen beni ürküttü. | 0 | Ürkme, çizmeye bakıyorum, sana bakmıyorum. (Baktı.) Bir kere baktım. Kayda geçmesin.
+- Dördü de var: buraya acele geldim. | 4 | (Tabanı bir daha çevirdi.) Çamur topuğa kadar sıçramış, koşmuşsun. Doğru. Kime koştuğunu taban yazmıyor. Eksik taban bu.
+> Şimdi sen dene. Şu ince burunlu kimin? Sofraya bak, dört kişi var: kadı kâtibi, nalbant, iki kaynana. Yanlış bilirsen bu akşam sobaya sen bakarsın.
+- Kâtibin. Burnu mürekkep lekeli. | 4 | (Defteri kapattı.) Dört kıştır soruyorum bunu, bilen çıkmadı. Lekeyi ben de görmemiştim. Sakın kimseye söyleme görmediğimi.
+- Kaynananın. İnce ama vurmaya alışık. | 4 | Hangisinin? Dur, bak, ucunda sıva var! Duvara vurmuş! (Eliyle ağzını tuttu.) Gelini soldaki odadaydı. Dosya büyüyor.
+- Çizmeden adam tanınmaz. | -2 | Tanınmaz mı? Seninkinin bağı üç yerinden düğümlü. Yenisini almaya üşenmişsin. İstersen devam edeyim.
+~ Kapıdan karlı, iri bir yolcu girdi, çizmesini çıkarmadan yürüdü. {ad} yerdeki ize baktı, sonra sana, gözü parladı.
+> Oynuyoruz. Ben “tüccar” diyorum, iki akçe. İze bak, içe basıyor, cebi ağır. Sen ne diyorsun? Çabuk, adam oturursa ıslaklık bozulur.
+- Ağır cep değil, kucağında tavuk var. | 4 | (Yolcunun kürkü gıdakladı.) Hayır! (Defterin arkasına saklandı, omuzları sallanıyordu.) İki akçe. Al. Tavuğu da yazmam lazım, yatak ister mi?
+- Kazanırsam akçe istemem, bu akşam otur. | 4 | Ben akşam oturmam, sayım yaparım. (Bir an düşündü.) Otururken de sayılır. Çorbayı sen getir, kaşığı ben sayarım.
+- İki akçeye değmez, sen kazandın. | -1 | Oynamadan kazandım. (Bir çizgi çekti.) Defterde böyle bir hane var, en sıkıcı hane.
+
+# gun | 12 | Kim nerede yatacak | 
+~ Dokuz yatak, on dört yolcu. {ad} masaya nohut dizmiş, her nohut bir kişi. Seni görünce bir mercimek çıkardı.
+> Yardım et, bu üçüncü deneme. Horlayan iki hoca. Uykusu hafif bir ebe. Bir de baba oğul, küsler. Horlayanları yan yana koyarsam birbirini susturur mu, coşturur mu?
+- Mercimek ben miyim? | 3 | Sensin. Nohutlar bitti. Küçümseme, yerin belli değil daha, en son seni koyacağım. (Mercimeği avucunda ısıttı.)
+- Küsleri tek yatağa koy, barışırlar. | 5 | Yahut biri düşer. (Nohutları yan yana itti, bekledi.) Yorgan da tek. Yorganı çekiştirirken konuşmak zorundalar. Bu iş muhtarlık ister, sende var.
+- İlk gelen ilk yatar, bitti gitti. | -2 | Geçen yıl kâhya öyle yaptı. Tuzcunun koynunda bir keçi, keçinin sahibi damda. Bitti gitti, evet.
+> Bir de sen meselesi. Bir: sofada soba var ama ebe var. İki: ahır üstü sıcak ama deve kokar. Üç: mutfağın yanındaki sedir. (Öksürdü.) O benim kapıma yakın. Yalnız bilgi olarak söylüyorum.
+- Bilgi olarak üçüncüyü alayım. | 4 | (Mercimeği koydu, geri aldı, yine koydu.) Yazdım. Gerekçe: “Ocak söner, bakacak biri lazım.” Gerekçesiz iş yapmam ben.
+- Deveyle yatarım, sen rahat et. | 2 | Fedakârlık hanesi boştu, doldu. Deve tekmeler ama. Yorganı kalın vereyim, iki tane.
+- Üçüncü biraz ayıp kaçmaz mı? | 0 | Kaçar mı? (Defterin kenarına bir soru işareti koydu.) Babam sofada, kapı açık, ebe uyanık. Kaçacak yer yok ki ayıba.
+~ Tam bitti derken kapı çalındı. Üç kişi daha. Masadaki nohutlar titredi, {ad} alnını masaya dayadı.
+> On yedi. Kalkma, bir şey demiyorum, sayıyorum. (Alnında bir nohut yapışmış, doğruldu.) Tamam. Yeni liste. Kalem nerede? Kalemi gören var mı?
+- Kulağında. Nohut da alnında. | 4 | (İkisini de yokladı.) Nohut kimdi? Ebe! Ebeyi kaybettim sanmıştım! (Güldü, nohudu avucuna koydu.) Tut bunu, düşürme, kadın lazım bize.
+- (Alnındaki nohudu al.) | 4 | (Elin alnındayken gözünü kapadı, bir nefeslik.) İki… şey… On yedi. On yedideydik. Devam ediyorum.
+- Yeter, kapıyı aç, sığarlar. | 1 | Kar varken kapı zaten açılır. Sığmayı ben yaparım. Sen açmaya git, kaşlarını çatma, yolcu üzülür.
+
+# flort | 28 | Hesap pusulası | f b
+~ Heybeni omuzladın, hesabı istedin. {ad} upuzun bir kâğıtla geldi, ucu yerde sürünüyordu.
+> Kalem kalem okuyorum, itirazı olan elini kaldırsın. Çorba, iki. Yatak, dört. Atın arpası, üç. Merdiveni ıslık çalarak çıkmak, bir. Bana bakmak… (Çevirdi kâğıdı.) On bir.
+- On bir mi? Ben on dört saymıştım. | 5 | (Kalemi durdu.) Üçünü kaçırmışım. Hangileri? Dün ocakta mı? Çamaşırda mı? Kaçak bakış cezası ayrıdır, iki kat.
+- Bakmak da mı paralı bu handa? | 3 | Yeni kondu. Dün gece. Bir tek seni tutuyor, öteki yolculara uymadı. Kumaşı sana göre biçtim kuralı.
+- Acelem var, topla gitsin. | -3 | (Kâğıdı yırttı, ilk üç satırı bıraktı.) Dokuz akçe. Bozuğun var mı?
+> Bir de alacaklar var, hakkını yemem. Odunu taşıdın, eksi iki. Babamı güldürdün, eksi üç. Dün tabağıma etini koydun, gördüm. Onun fiyatını bulamadım. Boş bıraktım, bak, burası.
+- Oraya ben yazayım mı? | 4 | (Kalemi verdi, sonra elini kalemin üstünde unuttu.) Okunaklı yaz. Yavaş yaz. Harfleri de büyük yap, yerimiz bol.
+- Etli tabak bedava olur. | 3 | Bedava diye hane yok. Olursa bütün Erzurum gelir. (Kendi tabağından bir şey hatırladı, kızardı.) Bir tane açalım, senin adına.
+- Sana iki akçe daha bırakayım. | -2 | Bahşiş mi? (Akçeleri tırnağının ucuyla sana geri itti.) Yanlış haneye koydun onları.
+~ Topladı, çıkardı, topladı. Kâğıdın dibinde bir sayı yoktu. Dudağını oynatıp bir daha saydı.
+> Tutmuyor. Ya sen borçlu çıkıyorsun ya ben. Bu hesap bugün kapanmaz. Kural: hesabı kapanmayan yolcu handan ayrılamaz. Kuralı yazalı çok oldu, mürekkebi ıslak, ona bakma.
+- (Heybeyi yere bırak.) Kapanmasın. | 4 | (Heybeyi aldı, kendi arkasına koydu, üstüne de oturdu.) Teminat. Yarın yeniden bakarız. Ben yarın da yanlış toplarım.
+- Senin toplaman hiç şaşmazdı. | 4 | Şaşmaz. Kırk yolcu, on dört deve, bir akçe şaşmadı. (Kâğıdı burnuna kadar kaldırdı.) Bir yolcuda şaştı. Say artık kaç kişi olduğunu.
+- Yol kapanmadan çıkmam lazım. | 0 | Doğru, kar toplanıyor. (Kapıyı kendi açtı.) Borçlu gidiyorsun, haberin olsun. Kâğıdın yarısı bende.
+
+# dert | 45 | Üç kere kapı | 
+~ Gece, sofa soğuk. {ad} gömleğinin üstüne kürk almış, avlu kapısının sürgüsünü yokluyor. Döndü, iki adım attı, geri geldi.
+> Uyandırdım mı? Kapıya bakıyorum. Bir: kilitledim. İki: kilitlediğime baktım. Üç… Bu üçüncü. Dün altıydı. Listesini tutmuyorum bunun, tutarsam görürüm kaç olduğunu.
+- (Sürgüyü sen de yokla.) Kilitli. | 4 | Sen de baktın. İki göz iki göz daha, dört. (Omuzları biraz indi.) Senin elin sıcak, sürgü bile yumuşadı.
+- Kilitli işte, git yat. | -2 | Gideyim. (Yarı yola kadar gitti. Ayak sesi durdu.) Sen yat, ben arkandan gelirim.
+- Yatınca ne oluyor? | 4 | Kulağım kalkıyor. Ben yatıyorum, o kalkıyor. Bütün hanı dolaşıp geliyor, “bir şey unuttun” diyor. Neyi diyorum, söylemiyor.
+> Gündüz iyiyim. Gündüz sorsan han benim cebimde. Gece on yedi kişi uyuyor, bir ben uyanık, hepsinin nefesi bana emanetmiş gibi. Birini yanlış sayarsam sabah eksik çıkacak sanıyorum. Gülersin buna.
+- Gülmem. Bu gece ben sayayım. | 5 | Sen mi? (Kalemi kulağından aldı, verip vermemeyi düşündü, verdi.) Ebe iki nefes alır, bir verir, onu ölmüş sanma. Korkutur adamı.
+- Kapıya bir çan as, açılırsa çalar. | 3 | (Düşündü, kaşı çatıldı.) Rüzgârda da çalar. Keçinin çanı var… Yok, iyi bu. Kalın bez sararım, yalnız insana çalar.
+- Han işi böyle, alışacaksın. | 0 | Alıştım zaten. Altı kere bakmaya alıştım. İşin kötüsü iyi yapıyorum bunu da.
+~ Sobanın yanına oturdunuz. {ad} sayarak nefes veriyordu, sayılar seyreldi. Başı bir düştü, bir kalktı.
+> Uyumuyorum. Gözümü dinlendiriyorum. On üç… (Başı omzuna yaslandı.) Kapı… kapıya baktın mı? Sen baktın. Onu yazdım. On üç…
+- Baktım. Hepsi burada. Sen de. | 4 | Ben de mi? Kendimi saymamıştım. (Kürkün ucunu senin dizine de çekti, gözü kapalıydı.) On dört, o zaman.
+- (Kıpırdama, omzunu ver.) | 4 | (Sabah defterinde kargacık burgacık bir satır vardı: “Omuz, bir. İyi durumda.” Yazdığını hatırlamıyordu.)
+- Odana git, burada üşürsün. | 1 | Gidiyorum. (Kalktı, kapının önünden geçti, elini uzattı, uzattığı eli geri çekti.) Bakmadım! Gördün mü, bakmadım.

@@ -1,0 +1,63 @@
+# gun | 0 | Böreğe pusu | 
+~ Sarayın arka merdiveni. {ad} seni kolundan çekip basamağın altındaki karanlığa soktu, parmağı dudağında.
+> Sofrada en dipte oturuyorum ya, yemek bana gelene kadar kemik oluyor. Dün geyik geldi, boynuzu geldi! Onun için artık yemeği yolda karşılıyorum. Şimdi yılanbalıklı börek geçecek. Hazır ol.
+- Plan ne? | 4 | Uşak Jost merdivende hapşırır. Tozdan. Tozu ben serptim! Hapşırırken tepsi yana yatar, sen alttan tutarsın.
+- Dükün böreğini çalmak suç değil mi? | 1 | Dilimini çalmak suç, köşesini almak akrabalık. Uzak akrabalık, tam köşe kadar.
+- Mutfaktan istesen vermezler mi? | -2 | Verirler. Ne zevki var ki! (Yüzünü buruşturdu.) Sen kapıyı çalıp girenlerdensin, anladım.
+> Geliyor! Hayır, o kontesmiş. Kontes de mutfaktan geliyor, göğsünde peçete var, içinde tavuk budu! Gördün mü! Bütün saray bu merdivenden besleniyor! Kimse sofrada doymuyor demek!
+- Kontesle ittifak kuralım. | 4 | İki kapıyı da tutarız! Haritası bende, cebimde. (Çıkardı.) Kırmızılar börek, maviler nöbetçi, bu leke reçel.
+- Buda pusu kuralım, daha yakın. | 3 | Ay sen fenasın! Olmaz ama. Aynı işi yapanın budu alınmaz, meslek terbiyesi.
+- (Karanlıkta iyice yanına sokul.) | 4 | Hey, orası benim köşemdi. (Kıpırdamadı.) Dar iyi. Dar olunca nefesim de duyulmuyor. Seninki duyuluyor ama!
+~ Yukarıda bir “hapşu!” koptu. Tepsi yattı, bir dilim börek kaydı, senin ellerinle onunkilerin arasına düştü.
+> (Fısıltıyla çığlık attı.) Tuttuk! Sıcak sıcak sıcak! Bırakma! Hayatımda ilk kez yemeğin dumanını gördüm. Hep soğuk geliyor bana, bunun dumanı var, baksana, güzel şeymiş!
+- İlk lokma senin, dumanıyla. | 4 | (Isırdı, ağzı yandı, gülmekten yaş geldi.) Yanıyor! Çok güzel yanıyor! Sen de, hemen, soğumadan!
+- Ellerimiz yapıştı, farkında mısın? | 4 | Yağdan. Yılanbalığı yağı, bal gibidir, çıkmaz. Acele etme, kontes geçsin. Geçti mi? Bir daha geçer o.
+- Jost’a yazık, azar işitecek. | 0 | Jost’un payı alt basamakta duruyor, bezin altında. Hapşırık bedava mı sanıyorsun?
+
+# nese | 12 | Cilalı koridor | 
+~ Uzun galeri pırıl pırıl cilalanmış. {ad} çizmelerini çıkarmış, ayağında kocaman keçe terlikler, sana da bir çift attı.
+> Ayda bir gün cila günüdür, bütün ay o günü beklerim! Koşarsın, kapıda durursun, durmazsan zırhlı şövalyeye çarparsın. Rekor dokuzuncu portreye kadar. Rekor kimin, sor bakalım!
+- Senin. Bu akşam bende olacak. | 4 | Oho! (Eteğini iki eliyle topladı.) Dokuzuncu, şu şaşı amiral. Kimse onun gözüne girmeden geçemedi, geç de göreyim.
+- Kontesin, bence. | 3 | Yedinci portre! Nereden bildin? Gece yarısı, geceliğiyle! Kimseye söylemedim ben, terliği anlattı.
+- Kırılırız, ben oturup bakayım. | -2 | Otur, şurada kırılacak bir şey yok, senden başka. (Terliğinin tekini geri aldı.)
+> Ben başlıyorum. İki adım, üç adım, şimdi! (Kaydı, kollarını açtı, saçı arkasında uçtu.) Büyük hala! Piskopos! Çirkin ikizler! Amiral! Ama… DURAMIYORUM! (Şövalyenin miğferi güm diye düştü.)
+- (Arkasından kay, tut.) | 5 | (Çarpışma döne döne amiralin altında bitti.) Onuncu! İki kişi onuncu! (Kollarının arasında soluk soluğa.) Sayılır mı böyle?
+- Miğfer bana baktı. | 3 | İçinde Jost’un sakladığı sucuk var. Bana da baktı. Dur, onu hemen geri tık, sucuk delildir.
+- Biri gelir, toparlan. | 0 | Gelirse ne diyeceğiz? “Şövalye başladı” deriz. Onun lafına karşı bizimki. O konuşamıyor!
+~ Miğferi ters taktınız. Şövalye şimdi arkaya bakıyor. {ad} duvara yaslanmış, eteği toz, yanağı kıpkırmızı.
+> Bir tur daha, ama bu sefer el ele. Bir şey soracağım: Sen neden gülerken gözünü kısıyorsun? Geçen gün sofrada denedim, ben kısınca hapşıracak sandılar. Herkes tabağını çekti!
+- Sofrada bana mı benzemeye çalıştın? | 4 | Çok sıkılmıştım! …Balıkla salata arası. Bir de salatayla peynir arası. Peynirde vazgeçtim, yok, vazgeçmedim.
+- Güneştendir. | 1 | Güneş mi? Burası Königsberg! Yılda dört gün görürüz, birinde de mahzende çalışıyorduk.
+- El ele kayarsak kim durduracak? | 4 | Kimse! İşte bütün güzelliği o! Hadi, bir, iki… (Üçü beklemedi.)
+
+# dert | 45 | Yedinci oda | 
+~ {ad} koridorda tahta bir sandığı ipinden çekiyor. Üstünde bir yastık, yastığın üstünde bir çift çizme.
+> Taşınıyorum! Yine. Lübeck’ten bir baron gelmiş, benim oda ona verildi. Bu yedincisi. Yeni yerim çamaşır odası. Çok kibar bir oda, bütün gece çarşaflar “iyi geceler” diyor.
+- Sandığın öteki ucunu ver bana. | 3 | Ağır değil ki. Yedi taşınmada hafifletiyor insan. Bu sandığa girmeyen şeye heves etmiyorum artık.
+- Baronu çamaşır odasına yollayalım. | 3 | Horluyormuş, çarşaflar korkar. Yok, o iyi biri aslında, özür diledi. Özür dileyince kızamadım, asıl ona kızdım!
+- Çok da dert değil, oda oda işte. | -2 | Evet. (Sandığı çekti, tekeri takıldı.) Oda oda işte. Söyleyişin de Kâhya Frau Möller’inkine benzedi.
+> Hep gülüyorum buna, sen de gül. Ama şimdi yeni odada gece kalkıyorum, kapıyı bulamıyorum. Elim duvarda geziyor. Kapı hep bir önceki odanın kapısının yerinde kalıyor. Salı günü dolaba girdim, içeride epey bekledim.
+- Dolabı ben de bulurum. Seslenirsin. | 4 | (Sandığın üstüne oturdu.) Seslenmeyi hiç düşünmedim, biliyor musun? Kapıyı aradım durdum. Adını bağırsam duyar mısın?
+- Yatağından kapıya bir ip gerelim. | 5 | İp! Tut, yürü, kapı! (Yüzü aydınlandı, sonra burnunu eteğine sildi.) Her odaya takarız. Sen bağla, ben düğüm bilmem.
+- Mum yaksana. | 1 | Bana haftada iki mum veriyorlar, ikisini de seninle merdiven altında yaktım. Pişman değilim, onu da söyleyeyim.
+~ Çamaşır odasında ip gerildi. {ad} gözlerini yumup ipi tutarak yürüdü, kapı yerine sana tosladı.
+> Kapı! (Gözleri kapalı, elini yüzünde gezdirdi.) Kapının burnu var. Kapı bugün tıraş olmamış. (Gülüyordu, eli yanağında durdu.) Şu çividen sonra bir şey asmadım ben hiçbir duvara. Sen bir çivi çaktın demin.
+- Çivi kalsın. Oda değişirse sökerim. | 4 | Sökersin, taşırsın, yine çakarsın. Sandığa bir çekiç sığar. Sen… sen sandığa sığmazsın, ölçtüm gözümle.
+- Kapı ses vermesin bari, bulunsun. | 4 | Şşt, kapılar konuşmaz. (Alnını göğsüne dayadı.) Bu sefer yerini aklımda tutuyorum. Bir daha söküp götürmesinler.
+- Frau Möller’le konuşurum, oda verir. | 0 | Verir! Lübeck’ten biri gelene kadar. Yok, sen konuşma, sonra bana soğuk su verdiriyor.
+
+# flort | 28 | Çalınmış eşya | f b
+~ Rıhtımda yürüyorsunuz. {ad} önüne geçti, geri geri yürüyor, elleri arkasında, dili yanağında.
+> Oyun var! Senden üç şey aldım. Biri sabah, biri merdivende, biri demin sen martıya bakarken. Haberin var mı? Yok! Yüzünden belli! Ne eksik, söyle, bilirsen birini geri veririm.
+- (Ceplerini yokla.) Eldivenimin teki! | 3 | Bildin! (Kendi eline takılıydı, sana salladı.) Veriyorum. Isıttım da veriyorum. Teşekkür et, bedava ısıtmam.
+- Aklım eksik, merdivenden beri. | 4 | (Geri geri yürürken bir halata takıldı, tutmasan sudaydı.) Onu… onu ben almadım! Bakayım. Ceplerimde yok! Belki var.
+- Para kesem nerede? | -1 | Kemerinde! Kesene elimi sürmem, ben hırsız mıyım! (Bir an düşündü.) Yani öyle hırsız değilim.
+> İkincisi bir düğme, üçüncüsü mendil. Mendilde bir “M” harfi var! Kim bu M? Maria mı, Margarethe mi? Umurumda değil, meraktan soruyorum. Mendili de suya atacaktım, rüzgâr müsaade etmedi.
+- Martin. Beni tıraş eden berber. | 3 | Berber! Yaşasın berber! (Mendili öptü, sonra koklayıp yüzünü ekşitti.) Sabun. Bıyık sabunu. Öptüm bunu ben!
+- Kıskanırken burnun oynuyor. | 4 | Oynamıyor! (Burnunu avucuyla kapadı.) Kıskanmak sofradaki ilk on kişinin işi. Benimki deniz havası. M kim!
+- Mendil anamın yadigârıydı. | -1 | Ah. (Hemen katladı, düzgünce cebine koydu.) Yıkarım, ütülerim. Çalarken sormak lazımmış, bunu kimse öğretmiyor.
+~ Rıhtım bitti, ileride yalnız su var. {ad} avucunda düğmeyi zıplatıyor, vermeye de niyeti yok gibi.
+> Düğmeyi geri istiyorsan bir şartı var. Sen de benden bir şey çal. Ama ben duymadan! Şimdiden söyleyeyim, çok zordur, bende uyku bile tetiktedir. (Gözlerini yumdu, yüzünü sana kaldırdı.) Hadi. Bekliyorum. Duymuyorum.
+- (Yanağından bir öpücük çal.) | 5 | (Gözünü açmadı.) Duymadım. Hiç duymadım. Hırsızlık böyle olmaz ki, bir daha göster, öğrenemedim!
+- (Saçındaki kurdeleyi usulca çöz.) | 4 | (Saçı rüzgârda dağılınca anladı.) Aa! Usta eli! Sakla onu, göğüs cebine koy. Oradan geri çalması zevkli olur.
+- Düğme sende kalsın, yenisini dikerim. | 0 | Oyunu hiç bilmiyorsun! (Bir gözünü açtı.) Neyse, kaftanın önü açık kaldı, ona razıyım.

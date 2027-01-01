@@ -799,7 +799,7 @@ function yonetimHTML(c){const M=S.mulk[c],mesgul=!!S.aktif,dis=mesgul?'disabled'
 const DEVLET_AD=[s=>`${s.ad}oğulları Beyliği`,s=>`Devlet-i ${s.ad}`,s=>`${CITIES[s.dogum]?CITIES[s.dogum].ad:'Doğu'} Sultanlığı`];
 function devletHTML(){const L=mulkler(),mesgul=!!S.aktif;if(!L.length)return '';
  return `<h4>🎖 Unvanın · ${unvanOyuncu()}</h4><p class="note">${L.length} şehir: ${L.map(c=>`${CITIES[c].ad} (huzur ${S.mulk[c].huzur}, garnizon ${S.mulk[c].garnizon})`).join(' · ')}</p><p class="note">Unvanlar: 1 şehir Bey · 3 Emir · 6 Melik · 12 Sultan · 22 Cihan Hükümdarı (rüyanın gerçekleştiği gün).</p>
- ${!S.devlet&&L.length>=3?`<div class="chips">${DEVLET_AD.map((f,i)=>`<button class="chip" data-a="devletKur" data-i="${i}" ${mesgul?'disabled':''}>🏳 “${f(S)}” adıyla devlet kur</button>`).join('')}</div>`:!S.devlet?'<p class="note">Üç şehrin olunca kendi devletini ilan edebilirsin.</p>':''}`;}
+ ${!S.devlet&&L.length>=(window.__sk99?__sk99.gerek():3)?`<div class="chips">${DEVLET_AD.map((f,i)=>`<button class="chip" data-a="devletKur" data-i="${i}" ${mesgul?'disabled':''}>🏳 “${f(S)}” adıyla devlet kur</button>`).join('')}</div>`:!S.devlet?'<p class="note">Üç şehrin olunca kendi devletini ilan edebilirsin.</p>':''}`;}
 
 /* ---------- 4. yaşayan dünya: lordlar ölür, şehirler el değiştirir ---------- */
 function dunyaGun(){if(!S)return;ceteGun();S.lordAd=S.lordAd||{};S.unvanAd=S.unvanAd||{};S.sahip=S.sahip||{};

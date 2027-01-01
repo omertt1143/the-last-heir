@@ -1,0 +1,63 @@
+# gun | 0 | Yalancı müşteri | 
+~ Çömlek tezgâhının önü bomboş. {ad} testilerin arasından başını çıkardı, sana iki eliyle işaret ediyor.
+> Şşt! Buraya! Bir iyilik isteyeceğim, çok küçük. Müşteri müşteriyi çeker, boş tezgâha kimse gelmez. Siz şurada durun, bir testi kaldırın, “vay” deyin. O kadar! Yüksek sesle ama. İçten!
+- (Testiyi kaldır.) VAY! VAY VAY VAY! | 4 | Bir vay dedik! Karşıdaki kasap satırını düşürdü! …Ama bakın, üç kişi döndü. Bir daha. Yarım vay.
+- Ne kadar güzel eller. Yani testi. | 4 | T-testi! Testiden konuşuyoruz! (Bir kâse devirdi, havada yakaladı.) Bunu yüksek sesle söylemeyin, onu ben duyayım yeter.
+- Müşteriyi kandırmak doğru mu? | -1 | Kandırmıyorum, testi gerçekten vay! Tamam, siz vay demeyin. Orada durun, düşünür gibi. Asık suratla da müşteri gelir belki.
+~ Şişman bir hanım yanaştı. {ad} hemen doğruldu, sesi inceldi, gözleri parladı.
+> Hanımım, o bardak mı? O bardaktan bir gelin su içmiş, kaynanası üç gün konuşamamış! (Sana döndü, kaş göz ediyor.) Bu bey de şahittir. Değil mi? Oradaydınız siz. Hani. Düğünde.
+- Oradaydım. Dördüncü gün konuştu, yazık. | 4 | (Hanım iki bardak aldı, koşarak gitti.) Dördüncü gün! Bunu nereden buldunuz! Siz benden betersiniz, tezgâhın arkasına geçin!
+- Ben hiçbir düğünde yoktum. | -2 | …Yokmuş. Hanım da yok artık. Gitti. (Bardağı sildi, yerine koydu.) Doğru, yoktunuz. Ayıp ettim size.
+- Kaynana benim kaynanamdı. | 2 | (Gözleri fal taşı.) Evli misiniz! …Ha, uydurdunuz. Uydurdunuz değil mi? Ben de içimden bir şey hesaplıyordum, bozuldu.
+> On bir bardak, dört testi! Bir de çatlak bir tabak, onu da “aşk çatlağı” diye verdik. (Paraları üç kere saydı, üçünde de başka çıktı.) Size hakkınızı vermem lazım. Ne istersiniz?
+- Aşk çatlağı nedir, onu anlatın. | 4 | Şey… iki kişi aynı tabağa uzanır… elleri… (Sizinki de onunki de aynı kâsenin üstündeydi.) Bakın çatladı! Çatlamadı. Ben çatladım.
+- Yarın yine geleyim, vay derim. | 4 | Gelin! Bu sefer başka bir şey deyin ama, tanırlar. “Aman” deyin! Ben bu gece size üç tane hikâye yazarım, seçersiniz!
+- Bir akçe yeter. | 1 | Bir akçe. Buyurun. (Verdi, sonra parmağının ucuyla geri aldı, silip parlatıp yine verdi.) Çamurluydu.
+
+# nese | 12 | Kapaklar | 
+~ Dükkânın arkasında bir raf dolusu küp kapağı. Her kapağın tepesinde küçücük bir kafa var.
+> Oraya bakmayın! …Baktınız. Olan oldu. Komşularım. Şu burnu patlıcan olan kasap. Şu ağzı açık olan tellal değil, sakın tellal demeyin. Şu üç çeneli de vergi memuru, en büyük küpe onu koydum, oturaklı.
+- Kasap bunu gördü mü hiç? | 3 | Gördü! “Bu adam kime benziyor?” dedi, yarım saat düşündü! “Amcama” dedi, satın aldı! Turşu küpünde duruyor şimdi!
+- (Kaldır.) Bu biraz… tellal. | 4 | Tellal değil o! Esneyen bir adam! Meydanda, davulla esneyen… Tamam tellal! Yerine koyun, şimdi buradan geçer, sesi çıkmazsa benden bilir!
+- Komşularınız gücenmez mi buna? | -1 | Gücenmesinler, ben onları severim… Sevmesem burun vermem, düz kapak yaparım. (Rafın önüne bir bez çekti.)
+> Neyse, bitti, gidelim, dışarıda hava çok güzel, bahar. (Sırtını rafın en alt gözüne dayamış, kımıldamıyor.) Ne? Burada bir şey yok. Örümcek var. Büyük. Isırıyor.
+- Örümceğin burnu benimkine benziyor. | 5 | BENZEMİYOR! (Eliyle örttü, parmaklarının arasından iki kaş göründü.) Kaşı benziyor. Tamam. Bir tek kaşı. Ve kalanı.
+- Çekilin, ısırsın, ben kaldırayım. | 4 | (Çekilmedi. Sen uzanınca burun buruna kaldınız.) Şimdi… şimdi ikisini de görüyorum. Çenesini yanlış yapmışım.
+- Peki, görmedim sayalım. | 1 | Sağ olun! (Rahatladı, sonra yüzü düştü.) Yani hiç mi merak etmediniz? Azıcık bile mi?
+~ Kapağı sonunda ortaya çıkardı. Senin kafan. Yanında iki tane daha senin kafan duruyor.
+> Üç tane, evet, saymayın! İlkinde kulak büyük oldu. İkincisi çok ciddi çıktı, ondan korktum, geceleri duvara çeviriyorum. Üçüncü en iyisi. Ağzını yaparken biraz uzun sürdü.
+- Ağzımda ne vardı ki uzun sürdü? | 4 | Hiç! Kil inatçıydı! (Kiremit rengi oldu.) Ezberden yapılmıyor, aslına bakmak lazım. Bakmıyorum ama! Bakıyorum. Kapatın onu.
+- Hangi küpün üstüne konacak bu? | 3 | Boş olanın. Bir küp var, ne koyacağımı bilmiyorum, onu bekletiyorum. Şimdi başı oldu işte. Yüzünü kapıya çevirdim.
+- Yirmi akçeye birini alırım. | -1 | Satılık değil. Kasabı alın, tellalı alın. Pardon, esneyen adamı. Bunların fiyatı yazmıyor bakın, çünkü yok.
+
+# flort | 28 | Nişanlı meselesi | f b
+~ {ad} seni görünce önlüğünü yüzüne kapattı, sonra koluna girip hızlı hızlı yürütmeye başladı.
+> Yürüyün, gülümseyin, bir şey sormayın! Köşede halam var, üç yeğenini birden bana beğendirmeye geldi, birinin dişi de yok! Ben de… küçük bir şey dedim. “Nişanlıyım” dedim. “Kiminle?” dedi. Siz geçiyordunuz.
+- (Kolunu iyice koluna dola.) Güzel hava, canım. | 5 | (Ayağı ayağına dolandı.) C-canım dediniz! Halam duydu! Ben de duydum! Biriniz bir daha desin, hangisine inanacağım!
+- Ne zamandan beri nişanlıyız? | 3 | Bahardan beri. Köprüde istediniz, yağmur vardı, ben hayır dedim, siz ıslandınız, ben de… Çok güzel uydurmuşum, anlatırken ağladım.
+- Beni karıştırmasaydınız keşke. | -3 | Haklısınız. Hemen düzeltirim. “Öldü” derim. (Kolunu bıraktı.) Yok, öldürmem. “Uzağa gitti” derim, bir daha dönmedi.
+> Halam geliyor! Kesin soracak! “Kızımızın nesini beğendin?” der, herkese onu sorar. Güzel bir şey söyleyin, ama inanılır olsun, halam yalanı kokusundan anlar, bana çekmiş. Yani ben ona!
+- “Yalan söylerken sağ kulağı kızarıyor” derim. | 4 | (Elini kulağına attı.) Sahi mi! Hangisi, bu mu? O zaman siz hep… her seferinde… biliyor muydunuz! Yer yarılsa! Çukur da yok yakında!
+- “Bana testi satamadı, kendini anlattı” derim. | 4 | (Durdu, gülmeyi unuttu.) Bunu şimdi mi buldunuz? Bu çok iyi. Ben bunu bulamazdım. Uydurma değil gibi duruyor.
+- “Hamarattır” derim, yeter. | 0 | Hamarat mı! Halam o lafı eşeklere söyler! …Söyleyin tamam. Ben de size “terbiyeli” derim, ödeşiriz.
+~ Halası seni süzdü, iki yanağını sıktı, “olur bu” deyip gitti. {ad} hâlâ kolunu bırakmadı.
+> Gitti. Artık şey yapabiliriz, ayrılabiliriz. Kolunuz yani. (Bakıyor, bırakmıyor.) Halam üç gün burada. Arada bir görünmek lazım. Pazarda. Köprüde. İnandırıcı olsun diye! Başka sebebi yok!
+- Sağ kulağınız kızardı. | 5 | Kızarmadı! (İki kulağını birden kapattı, kolun boş kaldı, hemen geri taktı.) Köprüde. İkindide. Yağmur yağmasa da gelin.
+- Halanız gidince ne olacağız? | 4 | O kısmını daha uydurmadım. (Ayağıyla toprağı eşeledi.) Belki uydurmam. Kendi gelsin, bakalım ne olacak. Korkunç bir his bu!
+- Üç gün idare ederim. | 1 | İdare! Tamam. İdare edin. (Yürüdü, dört adım sonra döndü.) Ama canım derken idare eder gibi demeyin, belli olur.
+
+# dert | 45 | Geceki çark | 
+~ Vakit geç. Atölyede tek bir kandil yanıyor. {ad} bir testiyi ıslatıp baştan çekiyor, seni görünce dondu.
+> Sessiz! Babam uyuyor. Bunu görmediniz. Yani gördünüz, bari yardım edin, şu kandili tutun. Bu testi benim değil, onun. Gündüz o yaptı. Ağzı yamuk. Hepsinin ağzı yamuk bu bahar.
+- (Kandili tut, sus.) | 4 | (Çark döndü, testinin ağzı yavaşça yuvarlandı.) Biraz sola. Eliniz titremiyor, ne güzel. Onunki titriyor. Söyledim işte.
+- Her gece mi yapıyorsunuz bunu? | 3 | Her gece. Sabah kalkıyor, “bak kızım, usta eli” diyor. “Maşallah baba” diyorum. Gündüzleri niye esniyorum sanıyordunuz?
+- Söyleyin gitsin, büyük adam. | -1 | Söyleyin gitsin mi? Kırk yıl testi yaptı o eller. Siz söyleyin o zaman, yatağı şurada. …Kandil sallanıyor, düz tutun.
+> En kötüsü ne, biliyor musunuz? Ben her gün on tane yalan söylerim, hepsi eğlencelidir. Bu eğlenceli değil. Bunda gülmüyorum. (Alnını koluyla sildi, çamur daha beter bulaştı.) Bir de iyi yalan, onu da belirteyim, hiç yakalanmadım.
+- Belki o da biliyor, size söylemiyor. | 4 | Yok canım! (Durdu.) Dün “bu kulpu ben mi taktım?” dedi. Güldü. Öptü alnımdan. …Yok canım. Biliyor mu? BİLİYOR MU?
+- Alnınıza çamur oldu. (Sil.) | 4 | (Gözünü kapattı.) Çıktı mı? Çıkmamıştır. Bir daha bakın. Kilin zor çıkmasına ilk defa seviniyorum.
+- Yalanın iyisi kötüsü olmaz. | -2 | Olmuyormuş. (Çarkı durdurdu.) Siz kandili bırakın, ben karanlıkta da yaparım. Alıştım.
+~ İçeriden bir öksürük geldi. İkiniz de çömeldiniz, küçük kandil aranızda, nefesler tutuldu.
+> (Fısıltıyla.) Döndü, yattı. Yarın bir şey yapacağım. Çarkı ben çevireceğim, kulpları o taksın. Kulp oturarak takılır, titrese de tutar. “Belim ağrıyor, bana yardım et” derim. Bu da yalan. Küçük boy.
+- Sizin beliniz, onun eli. Güzel ortaklık. | 4 | Dükkânın adı da öyle olsun! (Güldü, ağzını senin omzuna kapadı, ses çıkmasın diye.) Pardon. Burası en yakın yerdi.
+- Yardım isteyin, belini karıştırmayın. | 3 | Dümdüz mü? “Baba, yanıma otur” diye mi? (Dudaklarını oynatarak denedi.) Kısaymış. Yalanı hep daha uzun oluyor, ondan hoşuma gidiyordu.
+- Geç oldu, ben kalkayım. | 0 | Kalkın tabii. Yavaş, eşikte üç testi var, bir de kedi… (Şangır.) İki testi var.

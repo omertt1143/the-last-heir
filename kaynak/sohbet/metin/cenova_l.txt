@@ -1,0 +1,63 @@
+# gun | 0 | Kurşunla dip | 
+~ Liman içinde küçük bir sandal. {ad} elinde ipe bağlı bir kurşun, küreği sana uzattı.
+> Kürekler sizde, dip bende. Şu kurşunun altına içyağı sürdüm, dibe değince ne varsa yapışıp geliyor. Böyle öğreniyoruz: çamur mu, kum mu, birinin çorbası mı. İskeleye çarpmayın, orası dedemin.
+- Hangi yöne çekeyim, kaptan? | 4 | Kaptan! (Kurşunu yanlış yere, kendi eteğine bıraktı.) Dip: kumaş. İskeleye, yani sola. Soldan söyleyince de sola gidin.
+- Bunu bir balıkçıya yaptırsanız. | -1 | Yaptırdım. “Derin” yazmış. Bütün koyun için, tek kelime: derin. Gemi o derinin ortasında oturdu, üç gün.
+- Kürek çekmeyi az bilirim. | 2 | Belli oluyor, aynı martının yanından üç kere geçtik. O da size baktı üçüncüde. Az daha ıslatmadan çekin.
+> (Kurşunu çekti, altını kokladı.) Dört kulaç, midye kabuğu, bir de… düğme. Kemik düğme. Yazıyorum: “Burada biri ceketsiz kaldı.” Dedem okumaz bu notları, kaptanlar okur, gülerler.
+- Benim düğmem de eksik, bakın. | 4 | (Eğildi, sandal da eğildi, düğmeyi ceketinize tutup ölçtü.) Olmadı. Sizinki daha küçük. Yine de dibinize kadar baktım sayılır.
+- Kulaç neye göre ölçülüyor? | 2 | İki kol açıklığı. Benimki kısa, denizi derin gösteriyor. (Kollarını açtı, size baktı.) Sizinkiyle ölçsek liman sığlaşır.
+- Haritaya düğme yazılmaz ki. | -2 | Yazılmaz, doğru. Kuru harita da yapılır. Öbür koyda kayalık yazmayan bir haritacı vardı, ciddi bir adamdı.
+~ Bir geminin dalgası geldi, sandal yan yattı. İkiniz birden aynı küpeşteye tutundunuz, daha da yattı.
+> Karşıya! Karşıya geçin! Yok, ben geçeyim! (İkiniz de geçtiniz.) Biri kalsın! Meryem Ana, amiral torunu limanda, dört kulaçta battı diyecekler!
+- (Onu ortaya, yanına oturt.) | 4 | (Sandal düzeldi. Diz dize kaldınız.) Denge böyleymiş demek. Dedem kırk yıl safra taşı taşıdı boşuna.
+- Siz oturun, ben suya atlarım. | 3 | Atlamayın, içyağı kalmadı, sizi neyle çıkaracağım? (Kolunuza yapıştı, iki eliyle.) Oturun. Emir bu. Az önce kaptandım.
+- Yüzme bilirim, telaşa gerek yok. | -1 | Ben sizin için telaşlanmadım, defter için! …Defter kuru. Siz de kurusunuz. Hadi, iskeleye.
+
+# nese | 12 | Mutfak Denizi | 
+~ {ad} seni kolundan çekip bir odaya soktu, kapıyı sürgüledi, dolabın arkasından katlı bir kâğıt çıkardı.
+> Bunu evde yalnız kedi biliyor. Konağın haritası. Oda oda. Burası Mutfak Denizi, sığ, aşçıbaşı fırtınası öğleden önce. Şurası Kiler Boğazı, geçiş gece, çorapla.
+- Bu canavar kim, bıyıklı? | 4 | Kâhya. (Ağzını kapadı, omuzları sarsıldı.) Dişlerini saydım, on dokuz, hepsini çizdim. Uyurken ağzı açık, kolay saydım.
+- Kilerde ne arıyorsunuz çorapla? | 3 | İncir reçeli. Sahili burada, şu taralı yer. Geçen ay yarısı aşındı kıyının. Aşınmanın sebebi haritada yazmıyor.
+- Dedeniz görse kızar buna. | 0 | Onu da çizdim. Bakın, pencere önü, “Horlayan Burun.” Fenerli. Kızacaksa önce burnuna kızsın.
+> Sizi de koyacaktım ama yeriniz belli değil, bir kapıda duruyorsunuz bir sofrada. Haritacı buna akıntı der. Bir yere işaret koyun, kendi elinizle, nerede bulunursunuz?
+- (Onun odasının önüne nokta koy.) | 4 | Orada demir yeri yok! (Kâğıdı kaptı, silmedi, noktanın çevresine minicik bir iskele çizdi.) Vardı demek. Gözden kaçmış.
+- Kilerin önüne, reçelin yanına. | 3 | Korsan! Orası benim suyum. (Kalemin ucunu burnunuza dayadı.) Yarı yarıya anlaşırız. Kaşık sizden.
+- Ben bu haritada olmayayım. | -3 | Peki. (Kalemi hokkaya koydu.) Boş bırakırım orayı. Merdivenin yanında bir boşluk olur, kimse sormaz.
+~ Koridorda ağır ayak sesleri. İkiniz haritaya eğildiniz; Horlayan Burun yerinden kalkmıştı.
+> (Fısıltıyla.) Dedem. Adımından belli, sol ayağı güverteye basar gibi. Mumu söndürün. Gülmeyin. Siz başlarsanız ben tutamam kendimi, benim kahkaham limandan duyulur.
+- (Mumu üfle, elini tut, gülme.) | 5 | (Elini sıktı, sıktı, sonunda burnundan ince bir ses kaçtı.) …Geçti. Reçele gidiyor. Meğer aşındıran benden başka biri daha varmış!
+- “Miyav” diyeyim mi? | 3 | Deyin! (Dediniz. Kapının ötesinden tok bir ses: “Kedi bende.”) Batırdınız bizi! Kedi kucağındaymış! Tayfa, dolaba!
+- Kapıyı açalım, saklanacak ne var? | -1 | Bir sürgü, bir mum, bir harita, bir de siz varsınız. Dördünü nasıl anlatırım, sıraya koyamadım daha.
+
+# dert | 28 | Dalgakıranın ucu | 
+~ Dalgakıranın en ucunda, son taşta {ad} oturmuş. Ayakları boşlukta, gözleri açıkta bir yelkende.
+> Buyurun, dünyanın sonuna hoş geldiniz. Benimkinin. Tunus’u çizerim, Kıbrıs’ı çizerim, Azak’ın sığlıklarını elim kendi bilir. Gidip gördüğüm en uzak yer bu taş. Üstünde martı pisliği var, dikkat.
+- Neden bir gemiye binmediniz? | 2 | “Kadın gemiye uğur getirmez.” Aynı adamlar burun heykelini kadın yapıyor, dalgaya onu tutuyorlar. Tahta olsaydım çok gezmiştim.
+- Çizen, gidenden iyi bilir kıyıyı. | -1 | Dedem de böyle der. O kırk kıyıya ayak bastı, sonra oturdu, öyle dedi. Ayakkabısında hâlâ kum var.
+- (Son taşa, yanına otur.) | 3 | Kayın kayın, pislik orada. (Omzunuz omzuna değdi, çekilmedi.) İki kişi oturunca taş biraz daha açıkta duruyor sanki.
+> Geçen hafta bir tayfa haritama baktı, Tunus’taki ağaçlarıma güldü. “Hanım, bunlar süpürge” dedi. Hurmaymış öyle değilmiş. Ben hurmayı bir testinin üstünden baktım çizdim. Testiyi yapan da görmemiş herhâlde.
+- Ben gördüm, gelin tarif edeyim. | 5 | Yavaş söyleyin! (Kalem yoktu, parmağını suya batırıp taşa çizdi.) Gövdesi mi pullu? Balık gibi mi? Kurumadan söyleyin, kuruyor!
+- Süpürgeyle de yol bulunur. | 3 | (Güldü, burnunu şalına sildi.) “Üçüncü süpürgeden sancağa.” Bunu duyan tayfa Tunus’a süpürmeye gider.
+- Tayfa cahildir, kulak asmayın. | 0 | Cahil değil. Hurmanın altında uyumuş. Ben de yatağımda uyudum. Aramızdaki fark o kadar, bir uyku.
+~ Yelken ufukta küçüldü, bir nokta kaldı, sonra o da silindi. {ad} hâlâ oraya bakıyordu.
+> Siz de böyle gidiyorsunuz. Söylemeyecektim, dilim çözüldü, düğümü gevşekmiş. Buradan bakıyorum: önce bacaklarınız gidiyor, sonra şapka. Şapka uzun sürüyor. Onu severim.
+- Bir gün o yelkende yan yana oluruz. | 4 | Yan yana mı? Bana kova da lazım olur, bilmiyorum ki deniz beni tutar mı. (Düşündü.) Tutarsa tutsun. Kovayı siz taşıyın.
+- Dönerken de önce şapkam görünür. | 4 | Biliyorum. Öğleyi vurunca buradayım, üç gün önce de, dün de. (Sustuğunu fark etti, sudan yüzünü yıkadı.) Bugün hava sıcakmış.
+- Burada üşürsünüz, inelim artık. | 1 | İnelim. Aşağısı da ev tarafı. Şu şalın ucunu tutun, yosunda kayıyorum. Bıraktığınızda söyleyin.
+
+# flort | 45 | İzbarço | f b
+~ Masada iki karış halat. {ad} sana el etti, bileğini açmanı istedi, halatı ölçtü.
+> Bir düğüm göstereceğim, her denizci bilir. Çektikçe sıkılmaz, istediğin zaman çözülür. Tayfalar “iyi evlilik” der buna. Ben demiyorum, onlar diyor. Kolunuzu verin.
+- Kötü evliliğin düğümü hangisi? | 3 | Kör düğüm. Onu herkes atar, öğretmeye gerek yok. (İpi bileğinize doladı, tırnağı hafifçe çizdi.) Affedersiniz. Kıyı çizgisi.
+- Öteki ucunu nereye bağlayacaksınız? | 4 | Masanın ayağına diyecektim. (Masaya baktı, kendi bileğine baktı.) Masa zaten hiçbir yere gitmiyor. Yazık ipe.
+- Halat kirli, kolumu karartır. | -2 | Katran o. Gemiler onunla su almaz. Peki, sandalyenin bacağında göstereyim, sandalye temiz sayılır.
+~ İp artık ikinizin arasında gergin. {ad} çekti, yüzü değişti. Bir daha çekti. Düğüm küçüldü.
+> Şey. Bu izbarço değil. Bir yerde sola gideceğine sağa gitmişim, sizin yüzünüzden, konuşuyordunuz. Çözülmüyor. Kımıldamayın. Hayır, kımıldayın, bu tarafa, benim olduğum tarafa.
+- Kesecek bıçağım var ama söylemem. | 5 | Söylediniz işte! (Bıçağa uzanmadı. Gözü kuşağınızda, eli elinizde.) Kör bir şeydir herhâlde. Kör. Bakmaya bile değmez.
+- Amiral torunu düğüm atamadı mı? | 3 | Attım! Fazla iyi attım! Bu düğümün adı yok, ben buldum, adını da sonra koyarım, şimdi iki elim lazım, biri sizde!
+- Hizmetçiyi çağıralım. | 0 | “Bizi çözer misiniz” mi diyeceğim? Akşama bütün liman gemi gibi yan yana bağlandığımızı duyar. …Çağırmayın.
+> (Kapı çalındı. Seni masanın altına çekti, örtüyü indirdi, dizleriniz birbirine takıldı.) Dedem. Pergeline bakacak. Pergel şurada, elinizin altında. Nefesinizi içeri alın.
+- (Bağlı elini kaldırıp parmağını öp.) | 4 | (Karanlıkta parmakları yanağınıza yelken gibi açıldı. Örtünün üstünden bir ses: “Pergeli buldum, siz rahatınıza bakın.”) …Battık.
+- Çıkınca bana da haber verin. | 2 | Çıkmak için acele eden mi var? Dışarısı lodos. Burası kuytu. Dedem gitti galiba. Gitti mi? Bir daha bakmayalım.
+- Bacağım uyuştu, çıkayım ben. | -1 | Çıkamazsınız, bana bağlısınız. (Çekti, düğüm o an kendi kendine çözüldü.) Hain ip. İzbarçoymuş meğer.

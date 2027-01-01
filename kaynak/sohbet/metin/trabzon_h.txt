@@ -1,0 +1,59 @@
+# sofra1 | 0 | İki kepçe | sofra
+~ Tabağına aynı anda iki kepçe indi. Biri {ad} hanımın, öteki kaynanasının. İkisinde de karalahana sarması var.
+> Biri benim, biri annemizin. Hangisi hangisi söylemiyoruz. Yiyin, birini övün. Öveceksiniz ama! Bu sofrada “ikisi de güzel” diyen adam geçen bayram aç kalktı.
+- Soldaki. İçinde bir inat var. | 4 | (Yüzü hiç kıpırdamadı, yalnız kepçeyi bir sarma daha koymak için uzattı.) Soldakinden kaldıysa yiyin. Kimin olduğunu bilmem ben.
+- Sağdaki. Eli eskiye gitmiş. | 1 | Kaynanam doğruldu, gördünüz mü, bir karış uzadı! Afiyet olsun. Size soldan bir daha vermem bu akşam.
+- İkisi de güzel, ayıramadım. | -2 | Ekmeği kaldırın önünden. Şaka etmiyorum, kaldırın. Bey, sen de gülme.
+~ Beyi iki sarmayı birden ağzına attı ki kimse ona sormasın. Kaynanası seni göz ucuyla tartıyor.
+> Bakın size bir ipucu vereyim, bir dahakine zorlanmayın. Benim sarmam sıkıdır, bıraksan yürür. Annemizinki yumuşaktır, nazlanır. Şimdi hangisini övdüğünüzü bir daha düşünün.
+- Sıkı olanı. Elime gelince belliydi. | 4 | Elinize gelince ha. (Kepçeyi çorbaya batırıp unuttu, sap da battı.) Bey, bana bir maşa ver. Hayır, bir şey yok. Buhar.
+- İpucu vermek hile değil mi? | 2 | Hile tabii! Bu mutfak hilesiz bir gün yanmadı. Kaynanam da size göz kırptı demin, görmedim mi sandınız?
+- Sizinki biraz tuzluydu. | -1 | Tuz bendeki değil, suyunuzu içmemişsiniz. Dağdan indi bu su, onu da beğenmezsiniz siz.
+
+# sofra2 | 20 | Lades | sofra
+~ Tavuğun lades kemiğini bulup tabağının üstünden uzattı. Beyi “girmeyin ona, ben üç koyun kaybettim” diye seni uyardı.
+> Tutun ucundan. Çekince oyun başlar. Elimden bir şey alırken “aklımda” demezseniz lades olursunuz. Ben kimseye acımam, bebekken teyzemi lades ettim, zavallı hâlâ anlatır.
+- Çektim. Ne istersiniz kazanınca? | 3 | Kazanınca söylerim, şimdi söylesem bile bile yenilirsiniz. (Kemik çıt etti, uzun parça onda kaldı.) Başladı!
+- Girmem. Üç koyunum yok benim. | -1 | Korkak misafire tuz bile uzatılmaz. Kemiği masaya koydum, bakın orada duruyor. Bakın. Çektiniz işte.
+- Bebekken tavuk mu yiyordunuz? | 2 | Emiyordum tavuğu! Ne karışıyorsunuz, hikâye benim. Çekin şunu, soğudu.
+> Buyurun ekmek. Buyurun turşu. Peçeteniz düşmüş, buyurun. (Her birinde gözünüzün içine bakıyor.) Nar da ayıkladım size, ne zamandır misafire nar ayıklamamıştım. Buyurun.
+- Aklımda, aklımda, aklımda, aklımda. | 3 | Papağan! Dördünü de tuttu. Narı geri verin o zaman, boşuna boyandı parmaklarım.
+- (Narı al, gözlerine dalıp sus.) | 4 | LADES! …Lades dedim. Niye gülüyorsunuz? Bile bile mi aldınız? Bey, bu adam bile bile aldı, sayılır mı bu?
+- Nar sevmem ben, çekirdekli. | -2 | Ben de bir saat iğneyle zar ayıkladım. Bey, al. Senin çekirdekle bir derdin yok.
+~ Sofra kalkıyor. {ad} hanım kapıda elinde şapkanla bekliyor, vermiyor, bir gözü beyinde.
+> Bu oyun kapıda bitmez, bilmiş olun. Bizim burada lades bir hafta sürer. Gece uykunuzda bir şey uzatırım, elinizi açarsınız, yandınız. Şapkanız. Buyurun.
+- Aklımda. Uykuda da aklımda. | 4 | (Şapkayı bıraktı ama ucundan.) Uykuda aklınızda olan şapka mı, oyun mu? Cevap istemez. Yağmur var, sıkı giyin.
+- Başıma siz geçirin, almış olmam. | 3 | Akıllı! (Uzandı, vazgeçti, beyine verdi.) Bey, misafirin şapkasını giydir. Yamuk oldu. İyi, yamuk gitsin.
+- Bir hafta mı? Ben yarın unuturum. | 0 | Ben de onu diyorum ya. Unutanı yenerim. Hayırlı akşamlar, koyununuzu hazır edin.
+
+# gizli1 | 60 | Limon, kül, sabun | gizli
+~ {ad} pelerinin altından bohça çıkardı, içinden dumanı üstünde bir lokum çöreği. Yolda koynunda taşımış, yanağı kızarmış.
+> Önce yiyeceksiniz. Aç karnına benimle konuşulmaz, laf dokunur. Buna da karışmayın, ne koyduysam koydum. Üfleyerek yiyin. Üflemeden yediniz! Yandınız mı?
+- Yandım, sebebi çörek değil. | 4 | Çörektir! (Bohçanın düğümünü bağladı, çözdü, bir daha bağladı.) Fırından yeni çıkmış diye övünecektim, lafımı unutturdunuz.
+- Yarısı sizin, böldüm. | 3 | Ben yemem, ben yaparım. …Verin. Büyüğünü verin, küçüğü kendinize ayırmışsınız, gördüm.
+- Biraz çiğ kalmış ortası. | -2 | Çiğ mi? Verin onu! (Isırdı, çiğnedi, yuttu.) Çiğ. Kahretsin. Size de bir şey geçmedi bu gece, bilin.
+~ Elini tutmak istedin. İkisini de hemen arkasına sakladı.
+> Yok. Elim balık kokuyor. Limonla ovdum, külle ovdum, sabunu bitirdim. Komşu gelinlerin eli gül kokuyor, düğünde yan yana oturunca kedi beni seçiyor. Gülmeyin! Kedi gelip kucağıma oturuyor, herkes görüyor.
+- Kedinin zevkine diyecek yok. | 4 | Dalga geçiyorsunuz. (Arkasındaki el biraz öne geldi.) Üç kedi hem de. Birini adımla çağırıyorlar artık, terbiyesizler.
+- (Elini bul, kokla, bırakma.) Çörek kokuyor. | 4 | Yalancı. Çörek koynumdaydı, elimde değil. …Bir daha koklayın o zaman, iyi bakın. Bir de ötekine.
+- Gülsuyu alayım size pazardan. | 0 | Gülsuyuyla hamsi oldum bir kere. Bey sofrada “bahçede balık mı tuttunuz” dedi. Almayın.
+> Otuz okka hamsi ayıkladım bu hafta. Tek tek. Başparmağımın izi silinmiş, mühür bassam boş çıkar. Hanımlar elime bakınca aşçıbaşının karısı sanıyorlar. Aşçıbaşı da değiliz ki, para verseler bari!
+- Mühür boş çıkarsa ben tanırım yine. | 4 | Karanlıkta mı tanırsınız? Tanıyın bakayım. (Avucunu avucunuza bastırdı, sert.) Kimmişim? Yüksek söyletmem, fısıldayın.
+- Hamsiyi biri ayıklasın, siz oturun. | 1 | Oturayım, onlar kılçığı bıraksın, bey boğulsun! Siz mi hesap vereceksiniz? Ama… oturmak nasıl bir şey, orasını merak ettim.
+- Hanım dediğin mutfağa girmez zaten. | -3 | Girmeyen gitsin kendi sarayında otursun. Çöreğin kalanını veriyorum köpeğe. Siz de yolu biliyorsunuz.
+
+# gizli2 | 72 | Sessiz horon | gizli
+~ {ad} hanım pabuçlarını çıkarmış, yan yana koymuş. Kollarını iki yana açtı, omuzlarını silkti.
+> Bugün düğün vardı. Bütün erkekler tepti, ben perdenin ardından ayağımla tuttum. Tutmakla olmuyor. Size öğreteceğim. Kemençe yok, ses yok, düşersek de bağırmak yok. Elinizi verin.
+- İki sol ayağım var, baştan söyleyeyim. | 3 | Olsun, bende iki sağ var. Tamamlanırız. Üç ileri, bir silk. Silkmediniz! Omzunuz ölü mü?
+- Kemençesiz nasıl bileceğim? | 2 | Bileğimden. Sıkınca ileri, bırakınca geri. (Sıktı.) İleri dedim. O kadar ileri demedim. Kalın, neyse, orada kalın.
+- Biri görürse gülünç oluruz. | -2 | Gören bana güler, siz seyirci olursunuz. İyi. Tek başıma tepeyim. (İki adım attı, durdu.) Tek olunca zıplamak bu.
+~ Sessizce teptiniz. Yalnız nefesiniz duyuluyor, bir de etek hışırtısı. Bir yerde ayağına bastın.
+> (Bağırmamak için yüzünü omzunuza gömdü.) Ah, ah, serçe parmağım! Bağıramıyorum! İçimden size neler dedim, bir bilseniz. Annemizin en ağır lafını dedim. Onu bana diyordu eskiden.
+- Kulağıma söyleyin, sövmek serbest. | 4 | (Kulağınıza eğildi, bir şey fısıldadı. Uzun sürdü.) Son kelimesi sövmek değildi. Hangisi son, onu da siz bulun.
+- Çok mu acıdı? Oturun, bakayım. | 3 | Bakılacak bir şey yok, ayak işte! Bakın hadi. Üfleme ama. …Üfleyin dedim, yanlış duydunuz.
+- Siz de çok yakın duruyordunuz. | -1 | Horon bu, mektup değil, yakın durulur! Ayağımı da özür dileteceksiniz bana neredeyse.
+> Bizim uşaklar horonda elini bırakanı on yıl ayıplar. Deniz gibi olacak, kopmayacak. Şimdi oyun bitti, müzik zaten yoktu, elimiz niye böyle duruyor? Ben bırakmam, inadımı bilirsiniz. Siz bırakın.
+- Ben de inatçıyım. Sabaha kadar duralım. | 4 | Sabaha kadar! Ocağı kim yakacak? …Yanmasın. Soğuk yesinler bir gün. Omzunuzu da silkin arada, uyuşmasın.
+- Bırakırsam on yıl ayıplanırım. | 3 | Ayıplarım, sofrada, herkesin içinde, sebebini söylemeden. Kaynanam da katılır, sebep sormaz o.
+- (Elini nazikçe bırak.) Geç oldu. | -1 | Kazandım. (Pabuçlarını giydi, solunu sağına.) Sevinmedim ama, tuhaf. Yarın size hamsi yok.

@@ -1,0 +1,28 @@
+/* Kadına özel sohbet metinlerini denetler: node kaynak/sohbet/denet.js [ad…]   (adsız: hepsi + eksikler) */
+const fs=require('fs'),D=__dirname+'/',J=D+'../../js/';const ad=process.argv.slice(2);
+const hepsi=fs.readdirSync(D+'metin').filter(f=>/\.txt$/.test(f)).map(f=>f.slice(0,-4)),L=ad.length?ad:hepsi;let hata=0,uy=0;
+const H=(a,m)=>{hata++;console.log('✗ '+a+': '+m);},U=(a,m)=>{uy++;console.log('· '+a+': '+m);};
+const SIZL=/DERT_SIZ='([^']*)'/.exec(fs.readFileSync(J+'oyun_99_soz_flort.js','utf8'))[1],siz=a=>/_h$/.test(a)&&a!=='azak_h'||SIZL.includes(' '+a+' ');
+const kel=t=>t.toLocaleLowerCase('tr').replace(/[^a-zçğıöşüâîû ]/g,' ').split(/\s+/).filter(Boolean),G=5;
+/* oyundaki bütün metinler + öteki kadınlar: beş kelimesi üst üste aynı olan yer söylenir */
+const DZ=new Map(),koy=(t,k)=>{for(const p of t.split(/[|\n>~#`'(){}“”]|(?<=[.!?…])/)){const w=kel(p);for(let i=0;i+G<=w.length;i++){const x=w.slice(i,i+G).join(' ');if(!DZ.has(x))DZ.set(x,new Set());DZ.get(x).add(k);}}};
+for(const f of fs.readdirSync(J).filter(f=>/_soz/.test(f)&&!/soz_oz\d/.test(f)))koy(fs.readFileSync(J+f,'utf8'),f);for(const a of hepsi)koy(fs.readFileSync(D+'metin/'+a+'.txt','utf8'),a);
+const SIZ_=/(^|[^\p{L}])siz(?!\p{L}*l[ıi]k)|[ıiuü]n[ıiuü]z(?!\p{L}*[ıi]ld)/iu,SEN_=/(^|[^\p{L}])(sen|sana|seni|senin|senden|sende|seninle)(?!\p{L})|yorsun(?!\p{L})/iu;
+const temiz=(a,x)=>{if(/['"—–]/.test(x))H(a,'düz tırnak ya da uzun çizgi: '+x);if(/\{(?!ben\}|ad\}|sehir\})/.test(x)||/undefined|  /.test(x))H(a,'bozuk yer: '+x);if(/patates|domates|mısır (ekmeğ|koçan)|dakika|sigara|\btren\b/i.test(x))H(a,'döneme uymaz: '+x);};
+const hit=(a,x)=>{const y=x.replace(/“[^”]*”/g,'');if(siz(a)?SEN_.test(y):SIZ_.test(y))U(a,'hitap '+(siz(a)?'siz':'sen')+' olmalı (çoğul "sizin ev" ise sorun yok): '+x);};
+for(const a of L){const f=D+'metin/'+a+'.txt';if(!fs.existsSync(f)){H(a,'dosya yok');continue;}const S=[];let s=null,n=null,son='';
+ fs.readFileSync(f,'utf8').split('\n').forEach(r=>{r=r.trim();if(!r)return;const c=r[0],v=r.slice(1).trim();if(c==='@')return;if(c==='#'){const p=v.split('|').map(x=>x.trim());s={id:p[0],min:+p[1],ad:p[2],et:(p[3]||'').split(/\s+/).filter(Boolean),n:[]};n=null;S.push(s);if(!p[2])H(a,'başlık yok: '+r);}
+  else if(!s)H(a,'sahnesiz satır: '+r);else if(c==='~'||c==='>'){if(!n||n.o.length)s.n.push(n={h:[],o:[]});n.h.push([c,v]);}
+  else if(c==='-'){const p=v.split('|').map(x=>x.trim());if(p.length!==3||!/^-?\d$/.test(p[1])||!p[2])return H(a,'cevap biçimi: '+r);if(!n)return H(a,'sözsüz cevap: '+r);n.o.push([p[0],+p[1],p[2]]);}
+  else H(a,'tanınmayan satır: '+r);});
+ const h=/_h$/.test(a),ID=h?['sofra1','sofra2','gizli1','gizli2']:['gun','nese','dert','flort'];if(S.length!==4||!ID.every(i=>S.some(x=>x.id===i)))H(a,'sahneler '+ID.join(', ')+' olmalı; var: '+S.map(x=>x.id));
+ if(h){const E={sofra1:0,sofra2:20,gizli1:60,gizli2:72};S.forEach(x=>{if(x.min!==E[x.id])H(a,x.id+' eşiği '+E[x.id]);if(x.et[0]!==x.id.replace(/\d/,''))H(a,x.id+' etiketi '+x.id.replace(/\d/,''));});}
+ else{if(S.map(x=>x.min).sort((x,y)=>x-y).join()!=='0,12,28,45')H(a,'eşikler 0,12,28,45 olmalı');const fl=S.find(x=>x.id==='flort');if(fl&&(!fl.et.includes('f')||!fl.min))H(a,'flort etiketi f b, eşiği 0 olmaz');}
+ S.forEach(x=>{x.et.forEach(e=>{if(!['f','b','once','sonra','sofra','gizli'].includes(e))H(a,'etiket '+e);});const mn=h&&x.id[0]==='s'?2:3;if(x.n.length<mn||x.n.length>4)H(a,x.id+' '+x.n.length+' bölüm');if(!x.n.some(n=>n.o.some(o=>o[1]<=0)))H(a,x.id+': 0 ya da eksi cevap yok');
+  x.n.forEach((n,i)=>{const y=x.id+'.'+(i+1),T=n.h.reduce((q,z)=>q+z[1].length,0);if(n.o.length!==3)H(a,y+' üç cevap olmalı, '+n.o.length+' var');if(!n.h.some(z=>z[0]==='>'))H(a,y+' onun sözü yok');if(T>380)H(a,y+' uzun: '+T);
+   n.h.forEach(z=>{temiz(a,z[1]);if(z[0]==='>'){hit(a,z[1]);if(z[1].length>260)H(a,y+' söz '+z[1].length+' harf');}else if(z[1].length>150)H(a,y+' anlatım '+z[1].length+' harf');});
+   n.o.forEach(o=>{temiz(a,o[0]);temiz(a,o[2]);hit(a,o[0]);hit(a,o[2]);if(o[0].length>66)H(a,y+' cevap '+o[0].length+' harf: '+o[0]);if(o[2].length>170)H(a,y+' karşılık '+o[2].length+' harf: '+o[2]);if(o[1]<-4||o[1]>5)H(a,y+' puan '+o[1]);});});});
+ const P=S.flatMap(x=>x.n.flatMap(n=>n.o.map(o=>o[1]))),ort=P.reduce((x,y)=>x+y,0)/(P.length||1);if(P.filter(p=>p===5).length>3)H(a,'üçten çok 5 puan');if(ort>(h?2.6:3.3)||ort<.8)H(a,'ortalama puan '+ort.toFixed(2));
+ const g=new Set();S.forEach(x=>x.n.forEach(n=>[...n.h.map(z=>z[1]),...n.o.flatMap(o=>[o[0],o[2]])].forEach(t=>{for(const p of t.split(/[(){}“”]|(?<=[.!?…])/)){const w=kel(p);for(let i=0;i+G<=w.length;i++){const k=w.slice(i,i+G).join(' '),B=[...(DZ.get(k)||[])].filter(q=>q!==a);if(B.length&&!g.has(k)){g.add(k);U(a,'başka yerde de var ('+B[0]+'): '+k);}}}})));
+ if(h){const m=D+'mektup/'+a+'.txt';if(!fs.existsSync(m)){if(ad.length)H(a,'mektubu yok');}else{const R=fs.readFileSync(m,'utf8').split('\n').map(x=>x.trim()).filter(Boolean);if(!/^sonra \w+$/.test(R[0]))H(a,'mektup ilk satırı "sonra 2"');const p=R.filter(x=>x[0]==='>'),o=R.filter(x=>x[0]==='-');if(p.length<3||p.length>5||o.length!==3)H(a,'mektup '+p.length+' paragraf, '+o.length+' cevap');if(p.join('').length>950)H(a,'mektup uzun: '+p.join('').length);if(!o.some(x=>/\|f\+$/.test(x)))H(a,'mektupta f+ cevabı yok');R.slice(1).forEach(x=>{temiz(a,x);hit(a,x);});o.forEach(x=>{const q=x.slice(1).split('|').map(y=>y.trim());if(q.length<3||q[0].length>66||!/^-?\d$/.test(q[1])||+q[1]>4||+q[1]<-4)H(a,'mektup cevabı: '+x);});}}}
+if(!ad.length)console.log('dosya',hepsi.length);console.log(hata?hata+' HATA':'TEMİZ',uy?'· '+uy+' uyarı (bak, haklıysa düzelt)':'');process.exit(hata?1:0);

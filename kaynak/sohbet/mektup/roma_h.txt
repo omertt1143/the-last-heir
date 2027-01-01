@@ -1,0 +1,8 @@
+sonra 1
+> Kardinaller bir gün beklesin, size enginarı anlatacağım. Aşçım Beppe “iyi enginar bulamadım” dedi. Üç haftadır bulamıyor. Bu sabah hizmetçimin önlüğünü giydim, sepetimi aldım, çarşıya kendim indim.
+> Bulamadığı yalan. Enginarcı bir dul, güzel de bir dul. Beppe’ye en kötülerini satıyor ki ertesi gün yine gelsin. Beppe de alıyor ki yine gitsin. Üç haftadır kocam odun yiyor, iki kişi mutlu.
+> Asıl vukuat balıkçıda. Beni hizmetçi sandı, elime bir barbun tutuşturdu, “gözlerin gibi taze” dedi. Balığın gözüne baktım. Fena değildi doğrusu. Yirmi yıldır bana dük övgüsü, elçi övgüsü geldi, hiçbiri kızartılmıyordu.
+> Barbunu yedim. Yerken düşündüm: Siz o tezgâhın arkasında olsanız elime ne tutuştururdunuz? Dikkatli cevap verin, ölçü artık barbun.
+- Hiçbir şey. Elinizi tutar, balığı unuturdum.|4|Balığı unutan balıkçı batar. Siz batarsınız, ben de her sabah tezgâhınıza gelip nasıl battığınıza bakarım. Önlüğü geri vermedim.|f+
+- Aşçıyla dul ne oldu, evleniyorlar mı?|3|Beppe’yi evlendiriyorum. İlk yemekte onu dulun yanına oturttum, önlerine de enginar koydum. İkisi de tabağa bakıp kızardı. Kolay işti.|c+
+- Çarşıya tek başınıza inmeniz doğru değil.|-2|Tek inmedim, sepet vardı. Bir daha size balık göndermem, öğüt göndermişsiniz, o da taze değildi.|u+

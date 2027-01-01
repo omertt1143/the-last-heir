@@ -1,0 +1,59 @@
+# sofra1 | 0 | Yer düzeni | sofra
+~ Kapıdan girdin. {ad} seni bir bakışta ölçtü, parmağıyla bir sandalye gösterdi. Beyi çoktan yerinde, onu da oturtmuş belli.
+> Sen buraya. Ocak arkanda, kapı önünde, tuz sağında. Rüzgâr alan yer senin değil, onu vaize ayırdım. Balık sıcak gelir, sıcak yenir. Konuşmak ikinci tabaktan sonra.
+- Peki sen nerede oturuyorsun? | 3 | Tam karşında. Bütün sofrayı görürüm oradan. (Oturdu.) Seni de görürüm. Yan sonuç.
+- Emredersin. Tuz yerinde, ben yerimde. | 2 | İyi. Çabuk yerleştin. Geçen elçi sandalye beğenene kadar mersin balığı soğudu.
+- Ben pencere yanını severim. | -1 | Pencere yanı cereyan. Hasta misafir üç kap çorba demek. Otur dediğim yere.
+~ İkinci tabak geldi. Ekmek kabuğunu, turpu, tuzluğu önüne dizmiş, farkında olmadan bir kale kurmuş. Beyi gülümsüyor.
+> Turp ambar. Kabuk rıhtım. Sen tuzluğu aldın, şimdi kuzey açık. Geri koyma, bakalım ne yapacaksın. Merak ettim. Bey, sen söyleme.
+- Kaşığı koyarım, kuzeyde ben dururum. | 4 | Kaşık. İnce ama uzun. (Bir zeytin aldı, kaşığın yanına bıraktı.) Yanına bir nefer verdim. Tek nöbet uzun gelir.
+- Kaleyi yerim. (Turpu ağzına at.) | 3 | Ambarımı yedi. (Ağzının bir kenarı kıpırdadı, mendille örttü.) Bey, gördün mü, içeriden vurdu.
+- Yalnız tuz aldım ben. | -1 | Herkes öyle der. Geçen kış da biri yalnız su almaya gelmişti. Tuzu yerine koy.
+
+# sofra2 | 20 | Kılıç teftişi | sofra
+~ Sofra kalktı. {ad} elini sana uzattı, avucu yukarıda. Tokalaşmak için değil.
+> Kılıcını ver. Azak’ta bu sofraya oturan herkesinkine bakarım. Beyinkine de baktım, sözlüyken. Paslıydı. Evlendim yine, ama önce sildirdim.
+- (Kılıcı kabzasından uzat.) Buyur. | 3 | Kabzasından. Terbiyeli. (Ağırlığını tarttı, parmağını oluğundan geçirdi.) Hafif seçmişsin. Hızına güveniyorsun demek.
+- Paslı çıkarsa ne olur? | 2 | Avluda kum var, bez var. Sabaha kadar ovarsın. Ben de pencereden bakarım, kaytarma diye.
+- Kılıcımı kimseye vermem. | -2 | Doğru cevap. Ama bana verilmez denmez. (Elini çekti.) Beye sor, o da öğrendi.
+> Burada bir çentik. Yenisi. Burada bir tane daha, bunu acemi taşlamış. Kabza sarımı gevşek, iki kere dönmüş elinde. Yanlış tutuyorsun. Tut bakayım. Hayır. Bileğini değil, parmaklarını sık.
+- Göster, laftan anlamam. | 4 | (Elini senin elinin üstüne kapadı, tek tek yerleştirdi.) Bu. Bu. Bu. …Soğuk değil elin. İyi. Bırakıyorum şimdi. Bıraktım.
+- Yıllardır böyle tutuyorum. | 0 | Yıllardır yanlış tutuyorsun. Yaşıyorsun, demek talihin iyi. Talihe sarım yapılmaz ama.
+- Çentiğin hikâyesini sorsan? | 2 | Sormam. Rapor gibi anlatırsan dinlerim. Nerede, kaç kişi, kim önce bağırdı. (Sandalyesini çekti.) Başla.
+~ Kabzaya yeni bir deri şerit sardı, dişiyle gerip düğümledi. Beyi “benimkine de sar” dedi, sırasını söyledi.
+> Tamam. Üç ay dayanır. Üç ay sonra sarım gevşer, gelirsin, yenilerim. Başkasına sardırma. Bozar. Bu bir tavsiye değil.
+- İki ayda gevşetir getiririm. | 4 | Kurcalama onu. (Kılıcı verirken bir an bırakmadı.) İki aydan önce gelirsen sebebini yaz. Kısa. İnandırıcı olsun.
+- Üç ay. Kayda geçti. | 3 | Geçti. Gün saydırma bana. Çıkarken eşik kaygan, solundan bas.
+- Bizim oradaki saraç daha iyi sarar. | -3 | O zaman çöz. (Dişindeki deri parçasını tabağa bıraktı.) Çözemezsin. Benim düğümüm o.
+
+# gizli1 | 60 | Parola | gizli
+~ Karanlıkta bir gölge. Sırtı duvarda, eli kuşağında. Sen adım atınca ses geldi, alçak, kesin.
+> Dur. Parola. Vermedim sana, biliyorum. Unuttum. On yıldır ilk defa bir şey unuttum, onun da sorumlusu sensin. Bul şimdi bir tane. Kötü olursa geri dönersin.
+- “Üşüyen komutan.” | 4 | Üşümüyorum. (Elini kuşağından çekti, ikisini birden koltuk altına soktu.) Doğruya yakın. Geç.
+- “Turp.” | 3 | (Nefesi burnundan kaçtı, gülme sayılmazdı ama yakındı.) Ambar düştü yine. Geç. Yavaş geç.
+- Benim ben, bırak bu işleri. | -2 | “Benim” diyen üç kişiyi rıhtımdan döndürdüm. İki adım geri. Bir daha gel, düzgün gel.
+> Konu şu. Avluda gülüyorlar. Ben girince kesiliyor. Bıçak gibi. Dün mutfakta da öyle. Fıkra varmış, bitirmemişler. “Emret hanımım.” Neyi emredeyim? “Fıkrayı bitirin” dedim. Aşçı bitirdi. Hazır olda. Rezaletti.
+- Aşçı nasıl bitirdi? Anlat. | 4 | “Eşek de demiş ki, arz ederim.” Böyle bitirdi. (Dudağı titredi.) Arz ederim. Eşek. …Sus. Omzum kendi oynuyor, gülmüyorum.
+- Ben sana fıkra anlatırım. Rahat dur. | 3 | Rahat. (Duvardan ayrıldı, ellerini nereye koyacağını bilemedi.) Rahat nasıl durulur, bilmiyorum. Buraya koyayım. Omzuna. Geçici.
+- Gülerlerse emir dinlemezler. | 0 | Ben de öyle diyordum. On yıl. İkimiz de haklıysak bu niye canımı sıkıyor?
+~ Uzakta nöbet değişti, iki ses, sonra ayak sesleri. İkiniz de duvara yapıştınız, nefesi yanağında.
+> Kıpırdama. Bunlar gevşek adım atıyor, yarın ikisini de… Hayır. Yarın bir şey yapmam. Şimdi tek emrim var, onu da kime vereceğimi bilmiyorum. Yer dar. Çekil diyeceğim. Demedim.
+- Emri bekliyorum. Çekilmiyorum. | 4 | Bekle. (Alnını yanağına dayadı, soğuk.) Yazılı emir yok. Sözlü de yok. Kendi kararın. İyi asker böyle anda belli olur.
+- Gittiler. Hâlâ dar mı? | 4 | Dar. (Yer üç kişilikti.) Ölçtüm. Dar dedim.
+- (Bir adım çekil, yer aç.) | -1 | Çabuk çekildin. Askerî olarak kusursuz. (Pelerinini düzeltti.) Kusursuz olmasını istememiştim.
+
+# gizli2 | 72 | Teslim şartları | gizli
+~ {ad} mumun altına bir kâğıt serdi. Başlığı büyük harfle yazılmış: ŞARTLAR. Altı boş.
+> Üç gündür bir yer kuşatma altında. Neresi olduğunu sorma, içimde. Yardım gelmeyecek, erzak bitti. Usulüne göre yapacağım. Şart koşulur, imzalanır, kapı açılır. Sen karşı tarafsın. Otur.
+- Birinci şart: Kaleye zarar yok. | 4 | (Yazdı, kalemi bastırarak.) Zarar yok. İyi başladın. Çoğu yağmadan başlar. İkinci şartı ben koyarım.
+- Kale nasıl düştü, onu yazalım önce. | 3 | Düşmedi. Görüşüyor. (Kulağına bir tutam saç düştü, düzeltmedi.) Turpla başladı. Yazma onu.
+- Kâğıt kalem mi lazım bunun için? | -2 | Bana lazım. Kâğıtsız ne yaptığımı bilmem. Sen bil, aferin sana. Kalemi geri ver.
+> İki: Gündüz tanışmıyoruz. Üç: Bana “zavallı” bakışı yok. Dört: Ayaklarım her gece buz. Çizme çıkmıyor, nöbette çıkarmam, alışmışım. Topuğum yarık. Kimseye demedim. Bunu şart diye yazamıyorum, nasıl yazılır?
+- “Çizmeler kapıda bırakılacak” diye. | 4 | Kapıda. (Yazdı. Sonra çizmesinin tekini çekti, zor çıktı, küfretti.) Birini bıraktım. Öteki rehin.
+- (Çizmesini çek, ayağını ısıt.) | 4 | Ne… izin verdim mi? (Ayağını çekmedi.) Verdim. Geriye dönük. Topuğa dokunma. Dokunabilirsin. Of.
+- Merhem sür, geçer. | 0 | Merhem var. Kethüdanın atına da ondan sürüyoruz. At iyileşti. Peki, geçelim, beşinci madde.
+~ Kâğıt doldu. Altta iki imza yeri var. Mührünü çıkardı, mumu damlattı, elinde tutuyor, basmıyor.
+> Son madde boş. “Teslim olan taraf ne ister.” Oraya hiç bakmamıştım, karşıdakiler doldurur sanırdım. Meğer benim yerimmiş. Yarım mum boyu düşündüm. Omzun boş mu? Yarım mum uyuyacağım. Nöbet sende.
+- Nöbet bende. Kimse geçmez. | 4 | (Başını koydu, gözünü bir kere açıp denetledi.) Dik dur. …Dik durma. Böyle iyi. Mühür cebimde kalsın.
+- Mum bitince uyandırayım mı? | 3 | Bitince. Bir de yedek mum var, sağ cebimde. (Gözü kapalı.) Onu bilmiyor olabilirsin. Emir değil. İma.
+- Uyuyacak vakit mi şimdi? | -3 | Değil. (Kâğıdı katladı, mührü soğuttu.) Görüşmeler kesildi. Çizmemi ver.

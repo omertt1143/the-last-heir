@@ -1,0 +1,62 @@
+# gun | 0 | Ayı tarağı | 
+~ Ahırların arkasında {ad} bir ata kaşağısıyla ayı tarıyor. Matvey fıçıya oturmuş, çenesini havaya kaldırmış.
+> Yaklaş yaklaş, bedava yer, ön sıra! Beyefendi bugün pazara çıkacak, saçı yapılıyor. Kaşağının ötekini al. Sol yan senin. Sol yan gıdıklanır, söylemedim deme!
+- Gıdıklanınca ne yapıyor? | 3 | Gülüyor. Ayı nasıl güler bilir misin? Üstüne oturur. Kısa sürüyor, sonra kalkıyor, sen de kalkabilirsen kalkarsın.
+- (Kaşağıyı al, başla.) Beyefendi pek kıtıklı. | 4 | O kıtık değil, bal! Çarşamba balı! Çek, çek, korkma. Aa, sana omzunu verdi. Bana üç ayda verdi o omzu, nankör!
+- Ayıyla aynı fıçıya yanaşmam. | -1 | Doğru, fıçı bir kişilik. Şuradan izle, uzak sıra iki kopek. Yakını bedavaydı, dedim ama.
+~ Tarağın dişine bir şey takıldı. Tüylerin arasından yamyassı bir çörek, bir çivi, bir de kadın küpesi çıktı.
+> Çöreği ben kaybettim, çivi hanın, küpe… Matvey! Kimin bu? Bana bakma öyle! (Küpeyi kendi kulağına tuttu, başını salladı.) Nasıl, soylu oldum mu?
+- Oldun. Kontes, şalgamınız hazır. | 4 | Şalgamı gümüş tabağa! Tabağı da kalaycıya! Kalaycıyı da… Hah, burnum aktı. Kontesin burnu akar mı?
+- Kulağın üşümüş, küpe sonra. (Üstüne üfle.) | 5 | (Kaşağı elinden düştü, Matvey’in ayağına. Matvey sana baktı.) Ona bakma, bana… bana da bakma. Öbür kulağım da var. Söylüyorum yalnız.
+- Sahibini bulup verelim. | 2 | Verelim elbet. “Hanımım, küpeniz ayının koltuk altındaydı” diyeceksin. Sen diyeceksin, ben kenarda durup suratını seyredeceğim.
+> Bitti! Parlıyor! Bak, halka tüylüye para verir, kıtıklıya taş atar. (Seni süzdü, kaşağıyı kaldırdı.) Şimdi sıra sende. Sakalın pazara böyle çıkmaz.
+- Buyur, çenem kalktı. | 4 | Matvey’den iyi duruyorsun! (İki kere taradı, üçüncüyü çok yavaş taradı.) Bal yok sende. Yani… arıyorum ki bulayım.
+- Halk bana da para verir mi? | 3 | İki ayak üstünde yürüyebiliyor musun? Yürü bakayım. Eh, bir kopek. Dönünce bir buçuk. Yakından üç.
+- O kaşağı ayıya değdi. | 0 | Matvey de senin için aynısını düşünüyor, bak burnunu çekti. Tamam, kaldırdım, küsmeyin birbirinize.
+
+# nese | 12 | Yürüyüş hırsızı | 
+~ Pazarın ağzında {ad} bir tüccarın üç adım gerisinden yürüyor. Göbek aynı, kol aynı, burun aynı. Halk ağzını tutuyor.
+> (Tüccar döndü, o da başka yana döndü, gökyüzüne baktı.) Gördün mü? Dönünce masum olacaksın. İşin yarısı yürümek, yarısı bulut seyretmek! Kimi alayım şimdi, sen seç!
+- Şu balıkçı kadını. | 3 | Aman, usta işi istedin! (Bir omzu düştü, kalçası sepete çarptı, ortada sepet yok.) Kadın bana balık attı. Akşam yemeği tamam!
+- Papazı alabilir misin? | 1 | Alırım da geri veremem! Onu ahırda yaparım, kapı kapalı, Matvey nöbette. Sus, geliyor, bulut seyret!
+- Bir gün dayak yersin bundan. | -1 | Yedim. İyi yedim. Vuranın yürüyüşünü de aldım, bir ayağı içe basıyordu. Güldürüyor hâlâ.
+> Seninkini de yaparım. Yapıyorum bak. (Kemerine olmayan bir kılıç astı, omzunu dikti, iki adım attı, tezgâhta durup hiç bakmadığı elmaya baktı.) Kim bu? Ha? Kim bu?
+- Ben elmaya öyle bakmıyorum. | 4 | Elmaya bakmıyorsun, elmanın arkasında ben duruyordum! Üç pazardır! Elma çürüdü, kadın değiştirdi, sen hâlâ elma!
+- Yakışıklıymış adam. | 4 | Yakışıklı kısmı benden, ekledim, oyuncuyum ben. (Burnunu sildi.) Az ekledim. Azıcık. Hiç eklemedim, tamam!
+- O kadar kasıntı mıyım? | 2 | Kılıçtan! Kılıç insanı sağa çeker, sen de sola dikiliyorsun ki düşmeyesin. Bana kılıç ver, ben de küçük dağları yaratırım.
+~ Çevrede küçük bir halka oldu. Birisi “şimdi de o seni yapsın!” diye bağırdı, ortaya bir kopek attı.
+> Duydun, halk istedi, para atıldı, geri dönülmez! Yap beni. Hadi! (Kollarını kavuşturdu, dudağını ısırdı, keyfinden yerinde duramıyor.) Ama iyi yap, rezil olursam ortak rezil oluruz.
+- (Burnunu çek, takla atmaya yeltenip selam ver.) | 4 | O BENİM! (Yere oturdu gülmekten.) Burnum öyle mi? Hep mi? Selamı da çalmış! Kopek senin, hak ettin, yarısı benim.
+- (Dur, ona gülmeden bak.) Ben gülünce böyleyim. | 3 | (Halka anlamadı, o anladı.) Bu ben değilim, bu… Dağılın! Bitti! Yağmur geliyor! (Gökte bulut yoktu.)
+- Ben beceremem, sen sürdür. | 0 | Becerememek de oyun, en iyisi o zaten! Neyse. Halk! Beyin dizi ağrıyormuş! Alkışlayın dizini!
+
+# dert | 45 | Şakacının dişi | 
+~ {ad} duvarın dibinde çömelmiş, yanağına soğuk bir taş bastırıyor. Matvey de yanında aynı biçimde oturmuş.
+> Dişim ağrıyor. (Gülümsedi, hemen pişman oldu.) Üç gündür. Berbere gittim, “dişim ağrıyor” dedim, adam katıldı gülmekten. Dükkândakiler de. “Bir daha söyle” dediler. İki kopek attılar!
+- Ben gülmüyorum. Hangi taraf? | 4 | Sol. Alt. (Ağzını açtı, sonra sana baktı, kapattı.) Dur, sen bakma oraya, ağız güzel yer değil. Bak yahut. Ama çabuk bak.
+- (Gülmemeye çalış.) Bir daha söyle bakayım. | -2 | Dişim ağrıyor. Bak, sen de. Dudağının kenarı. Kapa onu, gördüm. Kopek de at bari, tam olsun.
+- Taşı ver, çevireyim, öbür yüzü soğuk. | 4 | Hah, akıl! Üç gündür aynı yüzüne basıyorum. (Taşı aldı, bir süre elini de taşla beraber tuttu.) El de soğukmuş, iyi geldi.
+> Hep böyle oluyor. “Yandım” desem alkış, “çalındı” desem alkış. Geçen kış buzda düştüm, kalkamadım, köylüler “uzun tuttu bu sefer” dedi. Uzun tuttum evet! Bacağım tutmuyordu!
+- Bana söyleyeceğin gerçek şeye bir işaret koyalım. | 5 | İşaret mi? (Düşündü, şapkasını ters çevirdi.) Şapka tersse şaka yok. (Ters şapkayla baktı.) Dişim ağrıyor. Oh! Oh, ne iyi geldi bu!
+- Sen de her şeye şaka karıştırma o zaman. | -1 | Karıştırmıyorum, kendi giriyor! Çorbaya sinek girer gibi. Ben istemedim diye sinek küser mi?
+- Berbere ben giderim, kaşımı çatarım. | 3 | Çat bakayım. Aman! Matvey bile geri çekildi! Bu kaşla diş kendiliğinden çıkar, kerpeten istemez.
+~ Diş, bir ip, bir kapı ve Matvey’in ani bir aksırığıyla çıktı. {ad} avucundakine bakıyor.
+> Şuna bak. Bu mu? Bu kadarcık mı? Bağırdım ya, dağ çıkacak sandım! (Dili boşlukta, sözleri ıslık çalıyor.) Şşimdi ne diyeceğim, sseslerim kaçıyor.
+- Islıklı söyle, yeni numaran olur. | 3 | Sszdı benden akıllı! Tekerlemeyi sıra sıra ıslıkla… (Denedi, Matvey ayağa kalkıp dönmeye başladı.) Oldu! Oldu bu!
+- Yanağın şişti. (Avucunu koy.) | 4 | (Şapkasını ters çevirdi, bir şey diyecekti, düz çevirdi.) Kalssın elin. Şşiş insin diye. (Şapkayı yine ters çevirdi.)
+- Bir tane daha çürük var, onu da çektir. | -1 | Nereden gördün? Çabuk bak demiştim! Matvey, kalk, bu adam saydı bizi!
+
+# flort | 28 | Yalancı tel | f b
+~ {ad} guslisini dizine yatırmış, akort ediyor. Bir tel ötekilerden ince, dokununca zırıldıyor.
+> Otur dizimin dibine, tekerlemesi var: Dokuz telim doğru söyler, biri yalan, yalanı sever! Bu incesi yalan duyunca zırlar. Köyde üç nişan bozdu. Sorayım mı?
+- Sor. Saklım yok. | 3 | (Tele dokundu: zırr.) Aaa! Daha başlamadık! Saklısı varmış, Matvey, yaz bunu! Yazı bilmiyor ama aklında tutar.
+- Teli çalan sensin ama. | 2 | Ben mi? Ben masumum, bak, parmaklarım havada. (Dirseğiyle vurdu: zırr.) Dirsek başka, dirsek benden sorulmaz.
+- Böyle oyunlara gelmem. | -2 | Gelmişsin ya, oturuyorsun! (Telleri avucuyla susturdu.) Tamam, düz hava çalayım. Hüzünlü olsun, yaşlılar sever.
+> Birinci soru! Bu şehre bu sefer niye uğradın? Mal için mi, at için mi, asker için mi? (Parmağı ince telin üstünde bekliyor, kendi nefesini tutmuş.)
+- Mal için. Yalnız mal için. | 4 | Zırrr! Zırrr! Kopacak tel! (Yüzü ışıdı, başını eğip saklamaya çalıştı.) Yalancı! Ah, ne güzel yalancı! Bir daha söyle!
+- Senin için. | 4 | (Tele vurdu. Kalın tele vurmuş, pürüzsüz bir ses çıktı.) Yanlış tel… Hayır, doğru tel. Ay, ben şaşırdım, hangisiydi zırlayan?
+- Atım nal istiyordu. | 0 | (Tele dokundu, temiz ses.) Doğru söylüyor. Nalmış. Matvey, sil o yazdığını. Ne yazdıysa.
+> Şimdi sen çal, ben cevap vereyim. Elini ver. Böyle, parmak kıvrık, civciv tutar gibi. (Elini tellere koydu, kendi elini kaldırmadı.) Sor. Bir tane! Kolay sor.
+- Elini niye çekmedin? | 5 | Öğretiyorum da… (Zırr. İkiniz de tele dokunmamıştınız, kolu titremişti.) Hain tel! Söküp çamaşır ipi yapacağım seni!
+- Bir öpücük kaç kopek? | 3 | Satılık değil! (Zırr.) Satılık değil dedim, o doğru! (Kulağına eğildi.) Bedava diye zırladı. Kimseye söyleme, sıra olur.
+- Ayıyı kaça satarsın? | -3 | (Elini çekti.) Matvey duydu bunu. Ben de duydum. Telde bir şey yok, bozuk olan soru.

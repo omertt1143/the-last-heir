@@ -1,0 +1,63 @@
+# nese | 0 | Atalar dememiş | 
+~ Ateşin başında iki ihtiyar çoban ağır ağır baş sallıyordu. {ad} az önce bir söz söylemişti. Yanına oturunca dizinle dizini dürttü.
+> “Kör tilkinin gölgesi uzun olur.” Beğendiler. Yarın bütün oba söyler. (Çobanlar uzaklaşınca eğildi.) Atalardan değil o. Şimdi uydurdum. Ne demek, ben de bilmiyorum.
+- Derin geldi bana, dalıp gittim. | 3 | Dalma, boğulursun, dibi yok. Geçen kış “keçi kara yaslanmaz” dedim. İki aile barıştı üstüne. Hâlâ hangisine yaradı, bilmem.
+- Bir tane de ben uydurayım. | 4 | Dene. (Dinledi, ciddi ciddi.) “Çizmesi ıslak olanın çorabı da ıslaktır.” Bu doğru ama. Doğrusu işe yaramaz, içi boş olacak.
+- Atalarla alay edilmez. | -1 | Etmiyorum. Yüklerini hafifletiyorum. Bunca sözü onlar dedi de ne zaman at güttüler?
+~ Çobanlardan biri geri döndü, şapkasını çıkarıp sordu: kızını vereceği oğlan için atalar ne buyururmuş? {ad} uzaklara baktı.
+> Hım. “Davulu dinle, ama… tokmağın sapına bak.” (İhtiyar gözünü sildi, gitti.) Eyvah. Bu sefer sahiden bir şeye benzedi. Oğlan çalışkan mı bari?
+- Tokmağın sapı ne ola ki? | 3 | Elleri herhalde. Nasırı varsa versin. Bak, sonradan dolduruyoruz içini. Atalar da böyle yapmıştır, yemin edebilirim.
+- Benim elime de bak o zaman. | 4 | (Avucunu çevirdi, başparmağıyla nasırın üstünden geçti.) Dizgin. Kılıç. Şurası da… burası yumuşak kalmış. Buraya kim baktı, onu düşünüyorum.
+- Yanlış akıl verdiysen yazık kıza. | 1 | Haklısın. Kızı severim. Yarın gider oğlana odun yardırırım. Atalar “bir de odun” demiş derim.
+> Sana özel bir tane var. Kimseye söylemedim. “Rüzgârla gelenin atı bağlanmaz.” (Ateşe bir dal attı.) Anlamını sorma. Bu akşam uydurdum, sen atından inerken.
+- Bağlarsan kalır belki. | 5 | Belki. (Dalın öteki ucunu tuttun, ikiniz de bırakmadınız, ucu yandı.) Kazık çakmayı iyi bilirim. Atalar demez bunu, ben derim.
+- Anlamı “gitme” gibi geldi bana. | 4 | İçi boş dedim ya. (Kulağı ateşe dönük olmayan yandan kızardı.) Sen doldurdun. Bozma artık, öyle dursun.
+- Atım bağlı zaten, sağlam. | 0 | Bağlı. Gördüm. Kötü bağlamışsın, iki kere yürüdü, ikisinde de ben getirdim.
+
+# gun | 12 | Önce tay emer | 
+~ Sabahın köründe on kısrak dizilmişti. {ad} tek dizinin üstüne çökmüş, öteki dizine deri kovayı oturtmuştu.
+> Kısrak ineğe benzemez. Az verir, günde altı kere verir. Önce tayı bırakırsın, o emer. Süt inince tayı çekersin, ben sağarım. Tayı sen tut. Kulağından değil. Boynundan, sarılır gibi.
+- (Taya sarıl.) Kuvvetliymiş kerata! | 3 | Sekiz günlük. Seni bir evin duvarına sürterse şaşma. Sevdi demektir. Bizde herkes sevdiğine omuz atar.
+- Sen tut, ben sağayım. | 1 | Olur. (Kısrak dönüp sana uzun uzun baktı, kovayı devirdi, önüne döndü.) Sordun, cevap verdi. Tayı tut.
+- Bir çobana yaptırsan daha kolay. | -1 | Kolay. Sonra sabah ne yapacağım? Yatakta tavana mı bakacağım? Çadırın tavanı delik zaten, gökten başka bir şey yok.
+> Yaklaş, arkamdan bak. Kolumu bacağının önünden geçiriyorum, bak, biri önden biri arkadan. Başımı da böğrüne koyuyorum. Karnının içini duyuyorum. Sen de koy, öteki yana. (İki yandan başınızı dayadınız, kısrağın altından göz göze geldiniz.)
+- Duyuyorum. Karnı gurulduyor. | 3 | O benim. Sabah yemedim. (Gözünü kaçırmadı, süt kovanın dışına gitti.) Bak, dökülen süt. Senin suçun, atın değil.
+- Böyle bir bakışı kısrak da saklar. | 4 | Saklar, tepmezse. (Alnını böğürden ayırdı, sonra geri koydu.) Sıcak burası. Bir kısrak daha var sırada. Dokuz tane daha.
+- Boynum tutuldu benim. | 0 | Tay da öyle dedi geçen gün. Sekiz günlük o. Doğrul, doğrul, kırılma.
+~ Kova yarılandı. Sütü tulumun içine boşaltıp uzun tokmağı eline verdi. Kendi elini de çekmedi, tokmakta dört el oldu.
+> Şimdi döveceğiz. Bin vuruş, ekşisin diye. Ben çocukken sayarken uyurdum, tulum “bin bir gece” gibi kokardı. Vur. Aşağı, yukarı. Acele etme, seninki koşu değil. (Omzu her vuruşta omzuna değiyor.)
+- Yedi yüzde sayıyı şaşırdım. | 4 | Ben ikiyüzde bıraktım. (Vurmaya devam etti.) Şaşırdıysan baştan. Bir. Yavaş. İki. Kımız bekler, akşama kadar bir işimiz yok.
+- Bin vuruş çok, yarısı yetmez mi? | -1 | Yeter. Yarısı süt kalır yarısı kımız. İçersin, karnın da yarı yarıya konuşur bütün gece.
+- İlk tası bana verir misin? | 3 | İlk tas göğe serpilir. İkinci tas en yaşlıya. Üçüncü… (Etrafa baktı.) En yaşlı uyuyor. İkinci tas senin.
+
+# flort | 28 | Yenin içinde | f b
+~ At pazarında iki adam, elleri birbirinin yenine sokulu, hiç konuşmadan duruyordu. {ad} sana çenesiyle onları gösterdi.
+> Pazarlık ediyorlar. Kimse duymasın diye. Bir parmak sıkarsan yüz, iki parmak iki yüz. Avuca çizik atarsan “sen deli misin” demek. Öğreteyim mi? Yenini ver. (Elini senin yeninden içeri soktu. Eli serindi.)
+- Neyi satıyoruz? | 3 | Bir tay düşün. İyi huylu, biraz geç kalmış. (Üç parmağını sıktı.) Üç yüz. Yüzüne belli etme. Belli ettin.
+- (Üç parmağını sıkıp bırakma.) | 4 | Tuttun mu bırakacaksın, yoksa satıldı sayılır. (Bırakmadın.) Satıldı. Kime ne sattık, onu bilmiyorum.
+- Konuşarak yapsak olmaz mı? | -1 | Olur. (Elini çekti, yenini düzeltti.) Üç yüz. Kaç verirsin? Gördün mü, ne tadı kaldı.
+> Sıra sende, sen teklif et. Gözüme bakma ama, göz fiyatı düşürür. Pazara bak. (Pazara baktı. Yenin içinde parmakları yürüdü, bileğine geldi, nabzını buldu, orada durdu.) Bu sayı değil. Bu… pazarlık öncesi yoklama.
+- Neyi yokluyorsun? | 4 | Koşmuş at gibi atıyor mu diye. Atıyor. Sen koşmadın. Sabahtan beri yanımdasın. Demek içeride biri koşuyor.
+- (Avucuna bir çizik at.) | 5 | Deli mi dedin bana! (Dudağını ısırdı, güldü, o da sana çizik attı.) Deli derken kaşımalı değil. Benimki gıdıkladı mı? İyi.
+- Yoklama uzun sürdü, elim terledi. | 0 | Alıcı da terler. Satıcı terlerse mal çürük. Hangisisin?
+~ Bir at cambazı durdu, ikinize baktı, “kaça bağladınız” diye sordu. {ad} elini yeninden çıkarmadan adama döndü.
+> Daha anlaşamadık. Akşama kadar sürer. Belki yarına da kalır, mal ağır. (Adam gitti. Yenin içinde beş parmağını birden seninkilere geçirdi.) Bunun sayısı yok. Pazarda kullanılmaz. Ben de şimdi gördüm.
+- Kabul ediyorum, kaçsa. | 4 | Sormadan kabul eden kazıklanır. (Parmaklarını sıktı.) Geçmiş olsun. Kazıklandın. Geri vermem de.
+- Akşama kadar böyle mi gezeceğiz? | 4 | Öyle. At bakacağız. Ekmek alırız, sen sol elinle yersin. Ben zaten solağım, fark etmez bana.
+- Bunu cambaza da mı öğrettin? | -2 | Cambaza üç parmak yeter. (Elini çekti, kamçısını beline soktu.) Dördüncüyü düşünen, kötü alıcıdır.
+
+# dert | 45 | Attan inince | 
+~ {ad} bir kütüğün üstünde duruyordu. Karşısındaki satıcı kadın onunla konuşurken hâlâ arkasında birini arıyordu.
+> Görüyor musun? “Kızım, ablan nerede, atlı olan?” dedi. Ablam benim. Atlı olan da benim. Attan indim, kısaldım. Her yerde aynı. Atın üstünde önümden çekiliyorlar, yerde başımı okşuyorlar.
+- Başını okşayana ne yaptın? | 3 | Atını kaçırdım. Bir tepe öteye. Sonra bulup getirdim, teşekkür etti, yine okşadı.
+- Kütüğün üstünde tam olmuşsun. | 4 | (Göz göze geldiniz, iki kirpik arası.) Buradan gözünün içi başka renk. Aşağıdan hep çeneni görüyordum. Çenen de iyi, o ayrı.
+- Boy dediğin nedir, takılma buna. | -1 | Uzunlar hep öyle der. Yukarıdan söylenince güzel duyuluyor.
+> Düğünlerde ata binip giremiyorum. Yürüyorum, bacaklarım eğri, yıllarca at sardı bu bacak. Yengemin biri “fıçı kaçmış” dedi. Güldüm. Çadıra girdim, düz durmayı denedim. Dizlerim birbirini hiç tanımıyor.
+- Dizlerini tanıştıralım. | 4 | (Güldü, burnundan, tutamadı.) “Bu sol, bu sağ.” “Memnun oldum.” Küsler onlar. Araya hep at girmiş.
+- Bir yürü bakayım, ben beğenirim belki. | 4 | (Yürüdü. İnadına daha da eğri. Dönüp baktı.) Bakıyorsun. Fıçıya bakar gibi değil. Bir daha yürüyeyim mi? Sormadım say, yürüyorum.
+- Uzun etek giy, görünmez. | 0 | Giydim. Basıp düştüm. Fıçı bu sefer sahiden yuvarlandı.
+~ Kütükten inmek için elini uzattı, sonra vazgeçti. Yerdeyken alnı ancak göğsüne geliyordu.
+> Kimsenin yanında attan önce inmem. Önce onlar iner. Sen geldin mi iniyorum. Fark ettin mi, bilmiyorum. (Alnını kaftanının düğmesine dayadı.) Buradan kalbin tam kulağıma denk geliyor. Uzun olsam omuz duyardım.
+- Boyun tam yerini bulmuş demek. | 5 | (Kıpırdamadı. Kolları kısaca beline dolandı, ancak yetişti.) Yetişiyor. Ölçtüm işte. Kimse kısalt demesin seni de.
+- Fark ettim. Her seferinde. | 4 | Söylemedin ama. (Düğmeni dişinin ucuyla çekiştirdi, koparacaktı, bıraktı.) Söylememen iyi olmuş. Utanır, ata binerdim.
+- Seni omzuma alayım, uzarsın. | 2 | Çocuk muyum! (İki nefes düşündü.) Kimse yokken. Tepenin arkasında. Bir tur. Dizgin kullanırım bak, kulağından.

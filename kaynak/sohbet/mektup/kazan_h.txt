@@ -1,0 +1,8 @@
+sonra 1
+> Kaz yolma günüydü. Bizde bütün kadınlar toplanır, kırk kaz yolunur, türkü söylenir. Ben söylemem. Yolarım.
+> Akşama kadar evin içinde dolaştım. Herkes bana bakıp sustu. Dedim ki bugün insanlar ne güzel, anlıyorlar. Meğer başımda üç tüy varmış. Dikine. Kocam görünce sandığa oturdu, kalkamadı gülmekten. Aynaya baktım. Yakışmış.
+> Çıkarmadım. Çarşıya öyle gittim. Kasap iki kere selam verdi.
+> En uzunu bu kâğıdın içinde. Boynun yanından. Orası yumuşak olur. Nereye süreceğinizi yazmadım.
+- Boynuma sürdüm. Gıdıklandım.|4|Biliyorum. Ben de denemiştim önce.|f+
+- Öteki iki tüyü ne yaptınız?|3|Biri kasapta. İstedi. Öteki başımda.|c+
+- Bir hanım çarşıya öyle çıkmaz.|-3|Çıktım.|u+

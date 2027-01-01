@@ -23,6 +23,7 @@ with basla('/tmp/dr98',W,H) as t:
     for k in ('han','arka','tuccar'):
         pg.evaluate("k=>{S.hikayeKart=null;S.panel=k;render();S.hikayeKart=null;render();}",k);pg.wait_for_timeout(900)
         for x in (-1,1):pg.mouse.move(W/2,H/2);pg.mouse.down();pg.mouse.move(W/2+x*W/2.6,H/2-x*60);pg.wait_for_timeout(700);pg.screenshot(path='/tmp/dr98/uc_%s_%d.png'%(k,x));pg.mouse.up()
+    sahne('sehir',"S.panel=null;render();")  # han ve ötekiler artık oyun_99_derin_resim'in tablosudur, düz resim yalnız şehir ekranında kaldı
     pg.evaluate("()=>{const c=document.querySelector('.drn98');for(let i=0;i<5;i++)render();}")
     de(pg.evaluate("()=>{const c=document.querySelector('.drn98');return !!c&&c.isConnected&&document.querySelectorAll('.drn98').length===1}"),'beş çizimden sonra tuval yerinde')
     pg.evaluate("()=>{CFG.az=1;render();__dr98.tara();}");de(pg.evaluate("()=>!__dr98.A&&!document.querySelector('.drn98')"),'animasyonlar kapalıyken düz resim')

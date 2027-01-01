@@ -1,0 +1,8 @@
+sonra 3
+> Bugün iş yok. Buz iyi, hava iyi.
+> Balık tutmaya oturdum. Köpek yanımda. Delikten baktık ikimiz. Balık da baktı. Uzun sürdü. Kimse kazanmadı.
+> Akşam komşunun düğünü vardı. Oynamam ben. Oynattılar. Ayağım buz gibi alışmış, kaymayan yerde ne yapacağını bilmedi, iki kişinin üstüne bastım. Üçüncüsü kaçtı. Güldüm. Yüzüm ağrıdı, kullanmıyorum orayı.
+> Eve dönerken yıldız vardı. Bir tanesini sana ayırdım, küçük, sağdaki. Büyüğünü herkes alır.
+- Gelince ayağıma bas. Kaçmam.|6|Çizmem çivilidir. Çıkarırım o gün.|f+
+- Yıldızı gördüm, sağdaki. Selam verdim.|5|O gece göz kırptı. Buluttur dedim köpeğe. Bulut yoktu.|f+
+- Balık tuttun mu bari?|3|Bir tane. Küçüktü. Geri attım, bakışmıştık.|c+

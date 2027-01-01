@@ -1,0 +1,63 @@
+# sofra1 | 0 | Kaçış düzeni | sofra
+~ Hanım seni kapıya en yakın iskemleye oturttu, iskemleyi iki parmak geri çekti, kapıya olan yolu gözüyle ölçtü.
+> Rahat mısınız? Güzel. Şimdi kısaca söyleyeyim, sonra çorba. Çan çalarsa kocam sura, aşçı ahıra, ben çocuklara. Ortadaki sıraya takılmayın, geçen sefer noter takıldı, üstünden üç kişi geçtik.
+- Bana da bir görev verin o hâlde. | 4 | (Sizi süzdü, omuz, kol, bacak.) Koşar mısınız? Koşarsınız. Kapıyı siz tutun. Ben en son çıkarım, bilmiş olun.
+- Noter iyi mi şimdi? | 3 | İyi. Sıranın yerini o bizden iyi biliyor artık. Her gelişinde eğilip selam veriyor sıraya.
+- Bu akşam bir şey olmaz hanımım. | -2 | Her akşamın adı “bu akşam”. (Tuzluğu kapıdan yana koydu.) Buyurun, çorba. Sağ elle için, sol boşta kalsın.
+~ Dışarıda bir şey tıkırdadı. Lord çorbasına devam etti. Hanım durdu, dinledi, omzu gevşedi.
+> Kova. Kuyunun zinciri. (Kaşığını yeniden aldı.) Her sesi bilirim bu avluda. Siz gelirken de bildim, daha at görünmeden. Sol çizmenizin nalçası düşük. Tak, şş, tak, şş.
+- Yaptırayım o nalçayı, ayıp olmuş. | -1 | Yaptırmayın. (Biraz çabuk söyledi. Ekmeğe uzandı.) Yani acelesi yok. Herkes tak tak yürüyor burada, ayırt edilmiyor.
+- Benim sesim miymiş şş? | 4 | Sizinki. (Kaşığın ucuyla masaya hafifçe vurdu, tak, sürttü, şş.) Dün gece de geçtiniz çit boyundan. İki kere. Köpek değil, ben duydum.
+- Kulağınız kurt kulağı hanımım. | 3 | Kurt koyun bekler. Ben kurdu bekliyorum. (Hafifçe gülümsedi.) Ama övgüyse alırım, cebe koyarım.
+> Çorba bitti, kimse bir yere kaçmadı. Böyle akşamlar var. Alışık değilim, elim ne yapacağını şaşırıyor. (Elini masaya koydu, sizin elinize bir ekmek boyu kala.) Tatlı var. Sahiden tatlı var.
+- Oturup yavaş yavaş yiyelim. | 4 | Yavaş. (Tatlıyı ikiye böldü, normalde bölmeden yutarmış.) Şu yaban mersini miymiş? Kaç yıldır yiyorum bunu, şimdi öğrendim.
+- Kaçmak için de tok olmak lazım. | 2 | Bunu bilen misafir severim! (Cebinize bir çörek soktu, lordun gözü önünde, görev verir gibi.)
+- Ben kalkayım, yolum uzun. | 0 | Kapı arkanızda. Dört adım. (Saydı içinden, belli.) Siz üçte çıktınız. Aklımda kalsın.
+
+# sofra2 | 20 | Tencere talimi | sofra
+~ Tatlının ortasında hanım bir tencereye kepçeyle vurdu. Bütün ev ayaklandı. Lord bir kaz kapıp kapıya koştu.
+> Talim! Talim bu, durun! (Kum saatini çevirdi.) Yüz nefeste kapıdaydık, geçen ay yüz yirmiydi. Efendim, kaz alınmayacak demiştik! Çocuk alınacak! Kaz kalsın!
+- Ben ne almışım, bakın. | 4 | (Elinizde onun şalı vardı.) Onu niye aldınız? (Şalı aldı, omzuna koydu, geri koydu, yine aldı.) Listede yoktu o.
+- Kaz da candır, lordum haklı. | 2 | Pişmiş kaz! (Lord kazı gururla geri getirdi, bir budu yolda eksilmişti.)
+- Yerimden kalkmadım, talimdir dedim. | 0 | Nasıl bildiniz? (Durdu.) Kepçeye bakmışsınız demek. Yok. Bana bakmışsınız, elime.
+> Bir de sessiz talim var, çocuklar uyurken yaparız. Herkes parmak ucunda çıkar, ben kapıda sayarım. En iyisi aşçı, seksen okka, tüy gibi iner. En kötüsü kocam. Kılıcı her basamağa selam verir.
+- Ben ses çıkarmadan gelirim. | 4 | Gelemezsiniz. Tak, şş. (Bir nefes bile düşünmedi.) Ama deneyin. Bu evde beni gafil avlayana bir gümüş kaşık var, hâlâ duruyor.
+- Siz hangi basamağı atlarsınız? | 3 | Dördüncüyü. Bunu kimse bilmez. (Lorda baktı, lord “dördüncü mü” dedi.) Artık herkes biliyor. Neyse.
+- Çocukları niye korkutuyorsunuz? | -3 | Korkmazlar, oyun sanıyorlar. (Kum saatini yan yatırdı.) Ben de öyle sansınlar diye uğraşıyorum zaten. Tatlınız soğudu.
+~ Herkes yerine oturdu. Senin iskemlen karışıklıkta kaymış, onunkinin yanına gelmiş. Kimse düzeltmedi.
+> İskemlenin yeri burası değildi. (Sesini kıstı.) Burası dar. Çan çalsa ikimiz birbirimize takılırız. Kötü düzen bu. Çok kötü. (İskemlesini çekmedi.)
+- Takılırsak ben kaldırırım. | 4 | Yüz nefes geçer o arada. (Biraz düşündü.) Yüz elli. (Bardağınızı doldurdu, dökmeden, gözü bardakta değildi.)
+- Çekeyim hemen iskemleyi. | -1 | Çekin, evet, doğrusu. (İskemle yeri gıcırdattı. O sesi de bir yere yazdı içinde.)
+- Çan çalmazsa sorun yok demek. | 3 | Çalmazsa yok. (Kulağı dışarıdaydı, omzu size değiyordu.) Hâlâ çalmıyor. Hâlâ. Bakın, ne güzel çalmıyor.
+
+# gizli1 | 60 | Çizmeyle uyuyan | gizli
+~ Söz verdiğinden epey erken gelmiş. Sırtı duvarda, önünde bir bıçak, ip, tuz, iki mum, bir de çörek dizili.
+> Burayı yokladım. İki çıkış var, biri dar. Köpek yok. (Sizi görünce durdu.) Bunları ne diye getirdim bilmem. Buluşmaya gelen kadın bıçak getirmez, değil mi? Çörek getirir. Çörek de getirdim.
+- İp neye yarayacak? | 3 | Pencereden inersek diye. (Kızardı.) Birlikte inersek diye uzun kestim. Bu da romantik sayılır, uzunluğundan.
+- Tuz tamam. Çöreğe serperiz. | 4 | (Güldü, elini ağzına kapattı, kapıya baktı, gülmeye devam etti.) Tuzu bıçakla serperiz! İpi de sofra örtüsü yaparız, olur mu?
+- Bu kadar korkuyorsanız gelmeseydiniz. | -4 | Korkmadığım yere hazırlanmam. (Bıçağı kınına koydu.) Buraya ne zamandır hazırlanıyordum, siz onu görmediniz.
+> Bir şey diyeceğim, evde kimse bilmez. Çizmeyle uyuyorum. Yaz kış. Sabah ayak parmaklarımı tanımıyorum. Geçen kış bir gece çıkardım, sabaha kadar tavana baktım. Ayak üşümesi değil, başka şey.
+- (Diz çök, çizmenin bağına uzan.) İzninizle. | 5 | (Kapıya baktı. Sonra size. Ayağını uzattı.) Yavaş. Sağdan başlayın. Sol daha inatçı, ikimize benzer.
+- Bu gece nöbet bende, çıkarın. | 4 | Nöbet mi tutarsınız? (Bağı kendi çözdü, bir tane, sonra ötekini.) Parmaklarım! Bakın, oynuyorlar! Beş tane hâlâ!
+- Keçe patik giyin, o da sıcak. | 0 | Patikle kaçılmaz. (Bağını sıktı, çift düğüm.) İyi düşündünüz. Ben hep kaçıştan yana düşünüyorum, sizinki sıcaktan yana.
+~ Dışarıda bir şey çıtırdadı. Gözleri kapıya gitti, eli bıçağa gitmedi. Senin koluna geldi.
+> Dal. Kuru dal. Sincap belki. (Kolunuzu tutuyordu, farkına vardı, bırakmadı.) Elim yanlış yere geldi. On dört bahardır hep aynı yere giderdi. Buna ne dersiniz?
+- Yanlış değil. Yeni yerini buldu. | 4 | Yeni yer. (Kolunuzu bir daha tuttu, bu sefer bakarak.) Yoklayalım. Sağlam mı? Sağlam. Sıcak da. Çıkışı yok gibi.
+- Sincaba teşekkür edeyim. | 3 | Sincap mı, dal mı bilmiyoruz. İkisine de edin. (Alnını kolunuza dayadı.) Çörek var daha, unuttuk çöreği.
+- Bıçağı yakına alın yine de. | 1 | Aldım. Bir elim onda. (Öteki eli sizdeydi.) Oldu, iki elim de dolu. Çöreği siz yedireceksiniz.
+
+# gizli2 | 72 | Gafil avlamak | gizli
+~ Gümüş bir kaşığı mumun yanına koydu. Ortaya geçti, sırtını sana döndü, gözlerini kapattı.
+> Ödül burada. Yürüyün. Arkamdan gelip bana dokunabilirseniz kaşık sizin. Şimdiye kadar kocam denedi, iki nöbetçi denedi, bir de kedi. Kedi az kalsın. Başlayın… Tak, şş. Duydum! Baştan!
+- (Çizmeleri çıkar, çorapla yürü.) | 4 | …Neredesiniz? (Başını sağa çevirdi, soldaydınız.) Ses yok. Hiç sesiniz yok. Bu hoşuma gitmedi. Gitti. Hayır… gitti.
+- (Dur, hiç kıpırdama, bekle.) | 4 | Gelmiyorsunuz. (Bekledi, bir ayağını değiştirdi.) Gelmeyeni duyamam ki ben! Bu hile! (Sonunda kendisi döndü, burnunuzun dibindeydiniz.)
+- Kaşığı doğrudan alayım. | -1 | Gümüşe geldiniz demek. Buyurun, yirmi dirhem. (Gözünü açtı.) Kedi daha dürüsttü, o ciğere gelmişti.
+> Biliyor musunuz neyi isterim? Can sıkıntısı! Komşunun kızı “ne uzun gün” diye esniyordu, az kalsın gırtlağına sarılacaktım. Uzun gün! Ben hiç esnemedim. Bir gün istiyorum, içinde hiçbir şey olmasın.
+- Ben çok sıkıcıyım, dinleyin: Arpa… | 4 | (Ciddi ciddi oturdu, elini çenesine dayadı.) Arpa. Evet. Devam. Sonra yulafa da geçin. Ay, ne güzel, hiçbir şey olmuyor!
+- Bir gün bütün gün pencerede oturalım. | 4 | Neye bakarız? Hiçbir şeye! Akşam olur, “ay akşam olmuş” deriz! (Başını yana eğdi.) Bunu ne zaman yaparız? Çarşamba?
+- Sıkılan insan dertlidir, istemeyin. | -2 | Olur. Onun derdini de isterim. Benimkiyle değişelim desem almaz ama. (Kaşığı çevirdi, tersine çevirdi.)
+~ Arpadan, buluttan, hiçten konuştunuz. Birden sustu, elini ağzına götürdü. Uzun, kocaman, gözü yaşlı bir esneme.
+> Gördünüz mü? Esnedim! Ben! (Parmağının ucuyla göz yaşını sildi.) Kulağım da kapandı bir an, hiçbir şey duymadım. Şimdi biri gelse ruhum duymaz… (Sözünün sonunu yavaşlattı, size baktı.)
+- (Omzuna dokun.) Kaşık benim. | 4 | (Sıçramadı. Kendisi de şaştı buna.) Sıçramadım. Alın, sizin. Ama her seferinde getirin, yeniden kazanın onu. Kural.
+- Ne kadar güzel esniyorsunuz. | 4 | Bana şimdiye dek “ne çabuk koşuyorsunuz” dediler. (Omzunuza yıkıldı, sahiden ağırdı.) Yulafta kalmıştık. Anlatın.
+- Uykunuz geldi, dönelim mi? | 0 | Birazdan. Dört adım kapı, sonra çit. (Saymayı bıraktı ortasında.) …Üçten sonra kaçtı aklımdan. İlk oluyor bu.

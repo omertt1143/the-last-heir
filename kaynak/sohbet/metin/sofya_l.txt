@@ -1,0 +1,63 @@
+# gun | 0 | Örtünün öteki ucu |
+~ Uzun bir sofra örtüsü iki iskemlenin arasına gerilmiş. {ad} bir ucunda nakış işliyor, öteki iskemle boş.
+> Örtüyü iki uçtan işliyoruz, ortada buluşacağız. Öteki iğneyi bırakıp turşu yemeye gitti. Otursana yerine. Parmağın var mı? Var. Yeter.
+- İğne tutmayı bilmem ama yerin sıcakmış. | 3 | O sıcaklık ötekinin, benimki bu tarafta. Kırmızı ipi al, çapraz bat, çapraz çık. Yok, o senin yenin.
+- Ben ip geçiririm, sen işlersin. | 4 | (On iğne uzattı.) Hepsini diz. Biz bunu her sabah kavga ederek yaparız, sen kavga etmeden yapıyorsun, tadı biraz kaçtı.
+- Hizmetçilerden biri otursa olmaz mı? | -1 | Olur, sıkılır, kaçar. Sen de kaçacaksan şimdi kaç, düğüm atmadan.
+> Bak ben horoz işliyorum, on dikiş kırmızı, dört dikiş siyah. Annem bakınca horoz görecek. (Senin ucuna eğildi, başını yana yatırdı.) Bu ne? Çizme mi bu?
+- Horoz o. Biraz yorgun bir horoz. | 4 | Yorgun değil, bu geçen pazar yediğimiz! (İpi dişiyle kopardı, gülmekten koparamadı.) Sökmeyeceğim, kalsın sofrada.
+- Sana bakarken işledim, ondan. | 4 | Bana bakınca çizme mi çıkıyor? Yarın yandan otururum, belki terlik olur.
+- Sökeyim, ayıp olmasın annene. | 1 | Anneme öteki yaptı deriz. Öteki de ben yaptım der. Annem ikimize de kızar, iş biter.
+~ Öğleyi geçti. Nakışlar ortaya yaklaştı, iskemleler de. Dizlerinizin arasında iki karış örtü kaldı.
+> Şimdi iki iğne aynı yerden geçecek, dikkat et. Biz burada hep birbirimizin parmağına batırırız. (Elini örtünün altına, tam senin iğnenin altına koydu.) Batır da göreyim.
+- (İğneyi bırak, altından elini tut.) | 5 | Bu dikiş değil. (Örtünün altından çekmedi, üstte iğneyi boşa batırıp çıkardı.) Annem geliyor mu? Gelmiyor. İyi, sıkı tut öyleyse.
+- Son dikişi sen at, örtü sizin. | 3 | Yarım dikiş atarım, yarısı sana. Örtü seriliyor, herkes ekmek bölüyor, ortada bir çizme. Kimse anlamayacak, biz anlayacağız.
+- Öteki gelse de bitirse artık. | -2 | Gelir. Turşu bitince gelir. (İskemlesini bir karış geri çekti.) Işık da gitti zaten.
+
+# nese | 12 | Kapıdan kapıya bir nefes |
+~ Panayır yerinde kalabalık halka olmuş. {ad} bir cevizcinin tezgâhına yaslanmış, sesi herkesten yüksek.
+> Kuzey kapısından güney kapısına, siz bir bardak boza içene kadar koşarım! İnanmayan ceviz koysun! (Sana göz kırptı, dudağını kıpırdatmadan.) Öteki şimdi güney kapısında çömelmiş bekliyor. Sus.
+- Bir torba ceviz koyuyorum. Koşamaz! | 4 | Duydunuz, koşamazmış! (Kulağına.) İyi bağırdın. Senin torbanı akşam geri veririm. Yarısını. Yolda yeriz.
+- Bozayı ben içeyim, ağır içerim. | 3 | Ağır içme, öteki ayakta duramaz uzun, uyuyakalır! Geçen sefer uyudu, ben kendi kendime yenildim.
+- Bu düpedüz hile, söylerim. | -2 | Söylersen kızmam. Ama cevizci geçen yıl bize çürük sattı, iki çuval. Bunu da söyle, sırayla.
+~ Koşmaya başladı, ilk arabanın ardına saptı, seni de kolundan çekti. İkiniz saman çuvallarının arasına sığıştınız.
+> (Nefes nefese, omzu göğsünde.) Şimdi öteki görünecek. Dinle, alkışlayacaklar. Üç, iki… Kıpırdama, etekliğim arabanın dışında mı kaldı?
+- (Eteğinin ucunu yavaşça içeri çek.) | 4 | Sağ ol. (Bekledi. Alkış koptu.) Alkışladılar. Çıkmamız lazım. Az sonra çıkarız, saman rahatmış.
+- Kalbin çok hızlı, koşmadın da halbuki. | 4 | On adım koştum ya! On adım az mı? (Elini kendi göğsüne koydu, saydı, utandı.) Azmış. Sus, sayıyorum hâlâ.
+- Saman saçıma doldu. | 0 | Benimkine de doldu. Ama ben söylemedim. Bir şey güzelken saman söylenmez ki.
+> Öteki orada eğiliyor, selam veriyor, benim yerime! Selamı da yanlış veriyor, dizini büküyor. Ben dizimi bükmem. (Sana döndü.) Ceviz kırabiliyor musun, elle?
+- İki cevizi birbirine sıkarsam kırarım. | 4 | (İkisini avucuna koydu, avucunu kendi eliyle kapattı, sıktı.) Çıt! Bak kırıldı. Hangisi kırıldı, bakmadım.
+- Kıramam, taş bulayım. | 2 | Taş getirdi de! Cevizi değil kabuğunu un ettin. Yalarız, ne yapalım, elini ver.
+- Kazancınızı ötekiyle paylaşın bence. | 1 | Paylaşırız, hep yarı yarıya. Tek kalırsa kavga çıkar. O tek cevizleri de sana veriyoruz artık, ceviz hâkimi oldun.
+
+# dert | 28 | Yeşil yemeni |
+~ {ad} kilerde un küpünün başında. Kolunu dirseğine kadar daldırmış, içinden beze sarılı bir şey çıkarıyor.
+> Kapıyı ört! (Bezi açtı, içinden yeşil bir yemeni çıktı, unu silkeledi.) Benim bu. Bizim değil, benim. Ötekinin haberi yok, küpte duruyor. Üç haftadır ekmek yeşil çıkacak diye korkuyorum.
+- Tak bakayım. | 4 | (Taktı, yamuk.) Aynaya bakamıyorum, aynada iki kişi görmeye alışmışım, bir kişi yeşilli durunca kapıya bakıyorum gelen var mı diye.
+- Niye saklıyorsun ki yemeniyi? | 2 | Biz her şeyi aynı toptan kestiririz. Mavi oldu mu iki mavi. Ben maviyi sevmiyorum. On dokuz mavim var.
+- Ötekine de al, olsun bitsin. | -2 | (Yemeniyi yarım çözdü.) İşte annem de öyle der. Olur biter. İki tane olur.
+> Ayıp mı ediyorum? Küçük bir şey bu, biliyorum, bez parçası. Ama misafir gelince “kızlar nasıl” diyorlar. Kızlar iyi. Ben o gün dişim ağrıyordu mesela. Ötekinin ağrımıyordu.
+- Dişin nasıl oldu? Senin dişin. | 5 | (Ağzını açtı gösterdi, sonra ne yaptığını fark edip iki eliyle kapattı.) Şey, geçti. Arkadakiydi. Onu gördün, artık evdeki herkesten çok şey biliyorsun.
+- Ayıp değil. Bir renk seçmişsin. | 3 | Yeşili seçtim, evet. Pazarda satıcı “hanginize” dedi, “bana” dedim, sesim bir garip çıktı, iki akçe fazla verdim.
+- Ötekine söylesen o da rahatlar belki. | 2 | Belki onun da küpü vardır! (Pirinç küpüne baktı, kapağını yokladı, vazgeçti.) Yok. Bakmam. Baktığımı anlar.
+~ Avludan bir ses {ad} diye çağırdı. Sonra aynı ses ötekinin adını da çağırdı, ne olur ne olmaz.
+> Gidiyorum. Bunu küpe mi koyayım yine? Un aksırtıyor beni. (Yemeniyi katladı, avucunda küçülttü, gözü senin kuşağına takıldı.)
+- Bana ver, geldikçe takarsın. | 4 | (Kuşağına kendi eliyle soktu, ucunu dışarıda bıraktı.) Ucu görünsün. Karşıdan gelince yeşilden tanırım seni, tersine döndü iş.
+- Tak, öyle çık avluya. | 3 | Öyle mi? (Üç adım attı, geri geldi.) Bugün eşiğe kadar. Yarın kuyuya kadar. Kuyudan öteyi sonra konuşuruz.
+- Küpte dursun, orası sağlam. | 0 | Sağlam ya. (Bezi unun içine bastırdı, dirseğine kadar beyaz.) Yeşil de unun içinde yeşil mi sanki.
+
+# flort | 45 | Kapıdan iki kere giren | f b
+~ {ad} yanından kalkıp odadan çıktı. Az sonra kapı açıldı, aynı kız, saçı öbür yana taranmış, girdi.
+> (Eteğini fazla düzgün tuttu.) Merhaba. Ben ötekiyim. Kardeşim az önce buradaymış, ne konuştunuz? Beni ondan güzel buluyor musun mesela, öylesine soruyorum.
+- Kardeşin bugün yıkanmaya gitmemiş miydi? | 3 | Gitti. Döndü. Kuru döndü. (Saçını yokladı.) Sıcak su kalmamış. Sorumu cevaplamadın, ben ötekiyim ya, darılmam.
+- O daha güzel. Gülünce burnu kırışıyor. | 5 | Kırışır mı! (Burnunu tuttu, sesi kendi sesine döndü.) Kırışmaz benim… onun burnu. Onun. Başka neresi, çabuk söyle, iletirim.
+- İkiniz de aynı derecede güzelsiniz. | -2 | (Yüzü düştü, saçını eski yanına itti.) Terazi mi tutuyorsun sen? Öteki olsa sevinirdi buna. Ben gideyim de o gelsin bari.
+> Peki şöyle yapalım. Kardeşim yokken bana ne söylerdin? Yani ona söylemediğin bir şey. Ben kimseye söylemem, ötekiyim ben, ketumumdur, turşu yerim filan.
+- Şunu söylerdim: çok kötü yalan söylüyor. | 4 | (Gülmemek için yanağını içeriden ısırdı.) Çok mu kötü? Kapıdan çıkıp saçını taramış, bir de merdivende nefeslenmiş, emek vermiş kızcağız.
+- Yarın onu bağa götüreceğim. Gizli. | 4 | Hangi bağa? Ne vakit? Yani, o ne giysin, sorarsa. Üzüm yer mi diye sorma, yer.
+- Ona söyleyeceğimi sana niye diyeyim? | 2 | Doğru söyledin. (Bir adım yaklaştı.) Doğru söyledin de ben burada çatlıyorum, onun hesabına çatlıyorum tabii.
+~ Pencerenin dışından asıl öteki geçti, ağzında turşu, size el salladı, yürüdü gitti.
+> (Dondu. Pencereye baktı, sana baktı.) Üçüncümüz de var. Söylememiş miydik? (Yüzünü iki eliyle kapattı, parmak arasından tek göz.) Ne zamandır biliyordun?
+- Kapıdan girince. Kokun aynıydı. | 4 | Kokum mu varmış? Ne kokusu? (Bileğini kokladı, sonra burnunun dibine uzattı.) Neymiş, söylemeden çekmem bunu.
+- (Parmaklarını yüzünden tek tek indir.) | 4 | Bir, iki… (Son parmağı kendisi bırakmadı.) Onu bırak, o kalsın. Hepsini açarsan bakmam gerekecek sana.
+- Üçüncünüzle de tanışayım öyleyse. | 1 | Üçüncü çok yaşlı, dişi yok, kedileri var. (Koluna bir tane vurdu.) Tanışamazsın. Üçüncüden hoşlanma!

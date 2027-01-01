@@ -1,0 +1,59 @@
+# sofra1 | 0 | Sol diz, sağ diz | sofra
+~ Sofrada bahis var. Lord takvime bakmış, yarın güneş diyor. {ad} dizine bakmış, yarın kar diyor.
+> Sol diz kar, sağ diz yağmur! Takvimi Nürnberg’de basmışlar, dizim burada oturuyor! Kaybeden bir hafta odunu taşıyacak. Siz kimden yanasınız? Düşünerek konuşun, pancar çorbasını ben dağıtıyorum!
+- Dizden yanayım. | 3 | Akıllı adam! Kepçe derine indi, bakın, dipten et geliyor! Takvimciler suyunu içer.
+- Ya ikisi birden ağrırsa? | 4 | Geçen bahar oldu! Dolu yağdı, piskopos geldi, süt kesildi! (Sesini kıstı.) Bu akşam ikisi de rahat. Güzel hava mı var, siz mi varsınız, ayıramadım.
+- Bahisten uzak durayım ben. | -1 | Uzak duran da odun taşır burada! Tamam tamam, yarım kepçe. Tarafsızın çorbası böyledir.
+~ Lord pencereye yürüdü, gökyüzünü gösterdi. Tek bulut yok. {ad} hiç istifini bozmadı, turşuya uzandı.
+> Bakıyor! Yıldız sayıyor! Bırakın saysın, geçen kış da saydı, sabah kapıyı açamadık. Kürekle çıkardım onu ben, belinden tutup! (Kocasına.) Soğuk mu orası, tatlım? Kapat, dizim nem kaptı!
+- Lordum, küreği şimdiden alın! | 3 | Duydun mu! Konuk da söylüyor! …Bakmayın somurttuğuna, küreği cilalattı dün. Haklı olduğumu biliyor, zevkini kaçırmıyorum.
+- Dizinize bir minder getireyim. | 4 | (Minderi yerleştirirken size baktı, turşu çatalda kaldı.) Yirmi yıldır bu dizi herkes dinler, kimse oturtmaz. Az sola. Oh. Bakın, kar gecikebilir.
+- Gök açık, lord kazanır bence. | -2 | Öyle mi! Odunların yerini göstereyim size! Beraber taşırsınız, yıldızlara baka baka!
+
+# sofra2 | 20 | Lahana ayağı | sofra
+~ Yarın kışlık lahana basılacak. {ad} sofradakilerin ayaklarını süzüyor, mum tutup masanın altına eğildi.
+> Fıçı dibimde, lahana doğranmış, tuz hazır, çiğneyecek ayak yok! Kocamınki soğuk, lahana küser. Kâhyanınki… kâhyanınkinden söz etmeyelim, yemekteyiz. Sizinkini görelim! Çizme kaç kere yamandı?
+- İki kere. Ayak sağlamdır ama. | 3 | Bakalım! (Mumu yaklaştırdı.) Taban geniş, parmak uzun. Papaz ayağı değil bu, iş görür. Yarın erkenden, yıkanmış!
+- Siz de girerseniz girerim fıçıya. | 4 | İki kişi mi! O fıçı bir kişilik! (Durdu, fıçıyı gözünün önüne getirdi.) Sıkışılır yani. Lahana iyi ezilir. Ben lahana için diyorum!
+- Ayağımla mı? Ben bunu yiyecek miyim? | -2 | Yirmi yıldır yiyorsunuz canım, her sofrada! Kim basıyor sanıyordunuz, melekler mi? Alın, bol koydum tabağınıza!
+> Usulü var! Eteği topla, şarkı söyle, durma. Şarkısız basılan ekşir. Kız iken üç köyün lahanasını ben bastım. Kocam o fıçının başında tanıdı beni. “Ne güzel ses” dedi. Ayağıma bakarak dedi!
+- Ayağa bakan adam haklıymış. | 4 | (Ayaklarını eteğinin altına çekti, sonra bir burnunu yine çıkardı.) Şimdi onlar çorap içinde emekli! Rahat bırakın. Yahut bırakmayın, bir şey demedim.
+- Lord hangi şarkıyı seçerdi? | 3 | Seçmedi, kapağı tuttu! Üstüme kapattı! “Kaçmasın” demiş! O gün anladım bu adamla kış geçer.
+- Uşaklar yapsın bunu artık. | 0 | Uşaklar yapsın, kaz da kendini yolsun! Hayır efendim. Her işi veririm, fıçıyı vermem.
+~ Lord esneyerek kalktı. {ad} kalan turşuyu küçük bir çömleğe doldurdu, ağzını bezle bağladı, eline tutuşturdu.
+> Yolluk! Geçen yılın. İçine kimyon kattım, üstüne bir ot daha, onu söylemem. Kapağı her akşam açın, gazı çıksın! Açmazsanız patlar. Açınca da kimi hatırlayacağınız size kalmış, ben karışmam!
+- Her akşam açarım, usul usul. | 4 | Usul usul! (Bezin düğümünü bir daha sıktı, elinizle birlikte sıktı.) Patlatmayın da. Bir tane patladı bende, tavanda hâlâ yaprak var.
+- Gizli olanı tadından bulurum. | 3 | Bulamazsınız! Kocam yirmi yıldır arıyor! Bulursanız kulağıma söyleyin, sofrada söylemeyin!
+- Yolda kokar bu, kalsın. | -3 | Kalsın! (Çömleği göğsüne bastırdı.) Koktuğu yalan değil. Ama kokusu olan şeye küsülmez, adama küsülür!
+
+# gizli1 | 60 | Çıtır | gizli
+~ {ad} soluk soluğa geldi, kolunda koca bir sepet. Sepetin içinde kavanozlar tıngırdıyor.
+> Şşş! Ben değilim, turşular! Ne yapayım, eli boş gelinir mi! Peynir var, ekmek var, bir şişe de ısıtan cinsinden. “Nereye?” dediler, “hastaya” dedim. Aç görünün biraz!
+- Hastayım zaten. Şuram yanıyor. | 4 | Nereniz, nereniz? (Elini göğsünüze koydu, yağlı bezle.) Ateş yok burada! …Var mı? Durun, elim soğuk, ondandır, bir daha bakayım.
+- (Sepeti elinden al.) Oturun, dinlenin. | 4 | Oh! Sol kolum uzadı! (Oturdu, kendi yanını temizleyip gösterdi.) Buraya. Sepeti öbür yana koyun, aramıza girmesin.
+- Ben yemek yedim gelirken. | -3 | Yemek yemiş! (Sepetin kapağını kapattı, bir daha açtı, içine baktı.) Dört kavanoz. Karda. Dizimle! Kim yedirdi onu size, onu söyleyin!
+~ Bir hıyar turşusu ısırdı. ÇITIR. Ses karanlığın öbür ucundan döndü geldi. Çiğnemeyi kesip donakaldı.
+> (Ağzı dolu.) Fuydunuv mu! Bütün Krakow duydu! Yutamıyorum, çiğnesem yakalanırız! Turşuyu iyi kurmanın cezası bu! Bir şey yapın! Çan çalsın, köpek havlasın, bir şey!
+- (Bir tane de kendin ısır.) Birlikte yakalanırız. | 4 | ÇITIR! İki oldu! (Gülmekten gözü yaşardı, ağzını omzunuza dayadı, orada çiğnedi.) Kalın kumaş, duyulmuyor! Böyle yerim ben!
+- Yavaşça emin, yumuşar. | 1 | Benim turşum yumuşamaz! (Denedi, yanakları içine göçtü.) Yok! Üç gün emsem dik durur bu! Yirmi yıllık ün!
+- Turşu getirmek sizin fikriniz. | -1 | Evet benim! Güzel fikir de! (Hınçla çiğnedi, çıtır çıtır.) Yakalanırsak “adam aç bırakmış” derim!
+> Yuttum! Bitti! (Şişeyi açtı, bir yudum aldı, size uzattı.) Gençken buluşmaya elmayla giderdim, ondan da ses çıkardı. Demek ben sessiz iş yapamıyorum! Ağzımı bir şeyle meşgul etmek lazım!
+- Bir yolunu biliyorum, çıtırdamaz. | 4 | Biliyormuş! (Yüzünü bezle sildi, saçını düzeltti, turşuyu sepete attı.) Kimyon kokuyorum ama! Baştan söyleyeyim! …Eee, neyi bekliyorsunuz?
+- Elma da getirseydiniz keşke. | 2 | Getirdim! En altta! (Çıkardı, eteğine sildi, ikiye böldü.) Büyüğü sizin. Büyüğü hep verilir, küçüğünü yiyen seyreder.
+- Biraz susup otursak yeter. | 0 | Susalım. (Sustu. Üç nefes sürdü.) Oldu mu? Uzun oldu bana! Kulağım çınladı! Hadi ekmek kesin, el işlesin.
+
+# gizli2 | 72 | İnatçı satıcı | gizli
+~ {ad} bugün pazardan sepeti dolu, yüzü asık dönmüş. Eldiveninin tekini çıkarıp avucuna vuruyor.
+> Bana “başüstüne” dediler! Keteni gördüm, adam otuz grosz dedi, ben “on!” dedim, elimi belime koydum, tam kızışacağım. “Başüstüne hanımım, on olsun” dedi! Sarıp verdi! Sanki tokat attı!
+- Ayıp etmiş! Hiç mi direnmedi? | 4 | Hiç! “Çocuklarım aç” demedi, yere şapka vurmadı! Eskiden bir top ketene ikindiye kadar kavga ederdim, akşam karısı bana reçel yollardı!
+- Ucuza almışsınız, sevinin. | -3 | Ucuza! Ucuzu evde var! (Eldiveni dizine vurdu.) Sizin de babanız ketenci miydi? Aynı onun gibi bağlıyorsunuz paketi!
+- Saygılarından, lordun hanımısınız. | 0 | Saygıyla keten mi dikeyim! Balıkçı kadın bile yüzüme “sizin için bedava” dedi! Balığın yüzü kızardı!
+> Döndüm, bir daha gittim, “az dedim, yirmi olsun” dedim. “Başüstüne” dedi yine! Yukarı da pazarlık edilmiyor! Eve girdim, aşçıyla tuz için kavga çıkardım, o da haklısınız dedi! Bu şehirde bana bir hayır diyen kalmadı!
+- Hayır. | 4 | (Ağzı açık kaldı, sonra yüzü baştan sona ışıdı.) Neye hayır? Fark etmez! Bir daha deyin! Şöyle kaş çatarak! Oh, belim doğruldu!
+- (Eldivenini kap.) Satılık. Kırk grosz! | 4 | Hırsız! O benim eldivenim! Kırk mı! İçi delik onun! (Kollarını sıvadı, gözü çakmak çakmak.) Beş! Beşi de acıdığımdan!
+- Pazara örtünüp gidin, tanımasınlar. | 3 | Gittim! Komşumun şalıyla! “Ne soğuk” dedim, hepsi bildi! Sesimi evde bırakamıyorum ki!
+~ Eldiven artık senin elinde, o da karşında, iki eli belinde. Mum aranızda tezgâh gibi duruyor.
+> Şimdi beni dinleyin satıcı efendi! O eldivenin parmağı sökük, rengi atmış, teki de bende! Sizde kalsa ne olacak? Son sözüm: altı grosz, bir kavanoz da turşu! Vermezseniz giderim! Bakın gidiyorum!
+- Akçe istemem, elinizi isterim karşılığı. | 4 | El mi! Eldiven için el! (Uzattı, yarı yolda geri çekti.) Bir parmak! …İki! Peki hepsi, ama yarına kadar! Sıkı pazarlıkçıymışsınız, sıcak da!
+- Gidin. Üç adımda dönersiniz. | 4 | Dönmem! (Bir. İki. Döndü, burnunun ucuna kadar geldi.) Ayakkabım vurdu, ondan döndüm! Yedi deyin! Yahut bir şey demeyin, böyle durun!
+- Alın eldiveninizi, sizindir zaten. | -2 | (Omuzları düştü.) Başüstüne demenin başka türlüsü bu! Tam kızışmıştım! Hiç olmazsa sekiz deseydiniz de sonra verseydiniz!

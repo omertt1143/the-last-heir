@@ -1,0 +1,8 @@
+sonra 2
+> Size bir baskın raporu yazıyorum. Gülün, zayiat yok.
+> Mahallede bir horoz var, gece yarısı ötüyor. Sabah değil, tam gece yarısı. Dokuz evi ayağa kaldırıyor. Kadınlar bana geldi, “siz sefer görmüşsünüz” dediler. Mutfakta toplandık. Masaya un döktüm, kümesi çizdim. İki kişi sağdan, fırıncının karısı soldan, imamın ablası çuvalla ortadan.
+> Çitte pusuya yattık. Fırıncının karısı hapşırdı, imamın ablası çuvalı bana geçirdi. Çuvalın içinden komutayı sürdürdüm. Horoz yakalandı. Meğer yavrucak bizim konağın fenerini güneş sanıyormuş. Fenere bir perde diktim, artık sabahı bekliyor.
+> Bir de parola lazımdı, acele ettiler. Aklıma gelen ilk kelimeyi söyledim. Dokuz kadın karanlıkta bütün gece sizin adınızı fısıldadı. Soran oldu, “eski bir kale adı” dedim.
+- O kale size kapısını açık bırakır.|3|Kapısı açık kale tedbirsizdir, bir komutan olarak kınadım. Kadın olarak bu satırı iki kere okudum, çuvalın içindeki kadar karanlıkta.|f+
+- Horoza bir ad koydunuz mu?|3|Fener koyduk. Dün öğleyin dokuz kadın ona arpa götürdü, özür niyetine. İmamın ablası çuvalı da geri aldı.|c+
+- Adımı parola yapmasaydınız iyiydi.|-1|Haklısınız, ihtiyatsızlık. Parolayı “lahana” yaptım. Kimse ciddiye almıyor, ama yazdığınız gibi, emniyetli.|u+

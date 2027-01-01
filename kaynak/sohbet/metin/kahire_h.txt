@@ -1,0 +1,59 @@
+# sofra1 | 0 | Üç ibrik | sofra
+~ Yemekten önce eller yıkanıyor. {ad} hanımın önünde üç gümüş ibrik var, üçünü de senin avucuna eğecek.
+> Ötekiler ellerini yıkar, siz benim için bir iş göreceksiniz. Üç su, üç bahçe. Neye benzediğini söyleyin, çiçek adı istemem. Çiçek adını herkes bilir. Bana bir yer söyleyin, bir saat, bir insan.
+- İlki sabah namazı, ıslak bir avlu. | 4 | (Gözlerini yumdu.) Süpürge de var mı avluda? Var, değil mi. Siz bu işte iyisiniz, efendim, tehlikeli derecede.
+- İkincisi teyzemin sandığı. | 3 | Teyzeniz naftalinci değilse iltifat sayarım. (Elinizi peşkirle kuruladı, acele etmeden.) Sandıkta ne vardı, onu da anlatın bir gün.
+- Hepsi gül işte. | -1 | Hepsi gül. Nil de hep su. (Peşkiri uzattı.) Buyurun, güveç soğumasın.
+~ Beyi üçüncü ibriği koklayıp hapşırdı. {ad} hanım ibriği onun elinden aldı, sana bir parmak daha döktü.
+> Bey için dünya ikiye ayrılır, hapşırtan ve hapşırtmayan. On yıldır ona koku süremedim, kapıdan girerken gözü sulanır, misafir de “ne duygulu adam” der. Siz hapşırmadınız. Üçüncüye ne dediniz?
+- Söylemem. Sofrada söylenmez. | 4 | (İbriğin kapağını yavaşça kapattı.) O hâlde doğru bildiniz. Bey, sen mendilini al, çorbanın üstüne eğilme.
+- Limon, bir de telaş. | 3 | Telaş! Onu ben kattım, evet, misafir erken geldi. Şişeye bir ad arıyordum. “Telaş” koydum gitti.
+- Biraz ağır geldi bana. | 0 | Ağır olan elinizde kaldı, akşama hafifler. Akşam bir daha bakın. Bana da haber yollayın.
+
+# sofra2 | 20 | Hâkim kedi | sofra
+~ Fincanlarda kahve. Sırma tüylü bir kedi minderleri dolaşıyor. Beyi bacaklarını hemen topladı.
+> Adı Misk. Bu evin kadısıdır. Kahire’de derler ki kedi yalancının kucağına oturur, orası sıcak olur çünkü, yalan ısıtır. Üç aydır beyin kucağından inmiyor. Bey “hepsi iftira” diyor, kedi mırlıyor.
+- Bana gelirse ne olacak? | 2 | Bir sorgu olacak, ben soracağım. Kahvenizi içip bitirin, ağzınız dolu olunca kaçamak verirsiniz.
+- Kedi size hiç oturmaz mı? | 4 | (Eteğini düzeltti, sarı bir tüy havalandı.) Oturur. Dün gece oturdu. Ne düşünüyordum o sırada, kedi bilir. Kahveniz nasıl olmuş?
+- Kediyi severim, köpek daha iyidir. | -1 | Misk duydu. (Kedi size sırtını döndü, kuyruğunu tabağınızdan geçirdi.) Kararını yazdı bile.
+> Geliyor. Bakın, düşünüyor, acelesi yok, hâkim acele etmez. (Kedi sıçradı, kucağına yerleşti, iki kere döndü, yattı.) Oturdu! Efendim, sorgu başlıyor. Bu sofraya kahve için mi geldiniz?
+- Kahve için geldim. | 3 | (Kedi mırıldadı, bütün oda duydu.) Kâtip olsa bunu yazardı. Bey, sen de duydun mu, taş gibi mırıldıyor.
+- Balık için, kedi gibi. | 2 | Kaçamak! Hâkimin ortağı oldunuz bir anda. Zekânıza ceza yazıyorum: bir fincan daha.
+- Dizim acıyor, alın şunu. | -2 | (Kediyi iki eliyle aldı, kulağına bir şey fısıldadı.) Dava düştü. Tırnağı biraz uzun, evet.
+~ Kahveler bitti. {ad} hanım fincanını çevirdi, dibindeki telveye baktı, sonra seninkine uzandı.
+> Fal bilmem ben, telve ne diyor diye sormayın. Yalnız fincana bakarım: kim nereden içmiş, dudağı nerede durmuş. Siz hep aynı yerden içmişsiniz, bir kere bile çevirmemişsiniz. Sadık adam işaretidir, yahut dalgın.
+- Dalgındım. Karşıya bakıyordum. | 4 | Karşıda bey var, bir de duvar. (Fincanı kendi fincanının yanına koydu.) Duvar yeni boyandı, güzel, evet.
+- Hangisi olsun isterdiniz? | 3 | İkisi birden olmaz mı? Bey sadıktır, dalgın değildir, bana kaç kaşık şeker koyduğumu söyler. Bir.
+- Fincanın o yanı çatlak değildi. | 1 | Bu daha akıllıca, daha az hoş. (Güldü, çatlağı başparmağıyla yokladı.) Çatlak bana kalmış demek.
+
+# gizli1 | 60 | Getirilmeyen çiçek | gizli
+~ {ad} hanım gelirken bileklerindeki bilezikleri çıkarıp mendile sarmış. Yine de mendil şıngırdıyor.
+> Sekiz bilezik, sekiz dedikoducu. Mendilde bile konuşuyorlar. Kulağınızı kapatın, onlar beni anlatır, ben anlatmam. Şu en incesini bir sokak evvel düşürdüm, dönüp aradım, o yüzden geciktim. Aslında dışarıda da bekledim biraz.
+- Dışarıda niye beklediniz? | 3 | Kalbimin sesi bileziklerden yüksek çıkıyordu. (Mendili dizine koydu.) Hanlarda pazarlık ederim, terlemem. Burada terledim.
+- Verin, ben susturayım onları. | 4 | (Mendili avucunuza bıraktı, elini de altında unuttu.) Sustular. Demek ağırlık istiyorlarmış. Ben de istiyormuşum.
+- Bir dahakine takmadan gelin. | 0 | Çıplak bilekle sokağa çıkarsam üç sokak konuşur. Akıl veriyorsunuz da Kahire’yi bilmiyorsunuz.
+> Size gülünç bir dert. Bana kimse çiçek getirmez. “Beğenmez” diyorlar, “en iyisini bilir o.” Komşuma karanfil gelir, aşçıma yasemin, eşeğimize bile düğünde gül taktılar. Bana iğne takımı getirdiler geçen bayram. Gümüş. Çok iyi iğneler.
+- Yarın kapınıza bir ot bırakırım, solmuş. | 4 | Solmuş ot! (Kahkahası bilezikleri uyandırdı.) Söz mü? Kötü olsun, ne olur. Yol kenarından. Kurumuş, üstü tozlu.
+- Eşeğin gülü ne renkti? | 3 | Kırmızı! Yedi onu. (Mendille gözünü sildi, gülmekten mi belli değil.) Kıskandım. Bir eşeği kıskandım, yazın bir yere.
+- Size layık çiçek nerede bulunur ki? | -3 | İşte tam bu cümle. Bu cümleyle on beş yıldır saksım boş. Söyleyin, iğne lazım mı size?
+~ Kuşağından parmak kadar bir şişe çıkardı. Üstünde ad yok, yalnız bir mum lekesi.
+> Bunu size karıştırdım, efendim. Tarifi şöyle: bir damla yol, iki damla gece, bir de sizin hiç söylemediğiniz bir şey, onu tahminen koydum. Bileğinizi uzatın. Ben sürerim, siz anlatırsınız.
+- (Bileğini uzat.) Eksik, sizinki de lazım. | 4 | (Kendi bileğini bileğinize bastırdı, içi içe.) Karıştı. Ayıramam artık, ustalık da burada biter. Nabzınız koşuyor.
+- Söylemediğim şey neymiş? | 4 | Şişede yazmıyor, efendim. (Mantarı dişiyle çıkardı.) Bir damlası bu. İki damlası uyutmaz. Ben üç sürdüm yanlışlıkla.
+- Erkek adam koku sürer mi? | -2 | Sultanlar sürer, deve tüccarları da sürer. Sürmeyenleri de rüzgâr haber verir. (Şişeyi kuşağına soktu.)
+
+# gizli2 | 72 | Üç geçiş | gizli
+~ {ad} hanım arkana geçti, ipek başörtüsünü çözüp gözlerine bağladı. Dünya karardı, yalnız kumaş hışırtısı var.
+> Kahire’de iyi bir hanım önden bakılarak değil, geçtikten sonra anlaşılır. Şimdi üç kere geçeceğim önünüzden. Ses çıkarmam, bilezikler mendilde. Geçtiğimi anlayınca elinizi kaldırın. Yanlış kaldırırsanız siz kaybedersiniz.
+- Ne kaybederim? | 3 | Başörtümü. Doğru kaldırırsanız ben kaybederim. Neyi, onu henüz düşünmedim, düşünmeden oynanan oyunu severim.
+- Kumaş sizin sıcaklığınızı tutmuş. | 4 | (Bir an hiçbir şey kıpırdamadı.) Daha geçmeye başlamamıştım. Elinizi kaldırın, hakkınız. Sıfırıncı geçiş sizin.
+- Gözüm kapalı tedirgin olurum. | -1 | Haklısınız, gece vakti. (Düğümü gevşetti, bir gözünüzü açtı.) Yarım oynayalım. Yarısı da yarım olur ama.
+~ Birinci geçişte bir şey duydun, yaseminle toz. İkincide hiçbir şey. Uzun bir an geçti.
+> Neredeyim? Söylemem. (Ses soldan geldi, sonra sağdan.) Şunu söyleyeyim oyalanın diye: şişelerime ad koyarken eskiden çiçeklere bakardım. Son şişenin adı “çizmeli.” Selma bunu tuhaf buldu, bütün gün güldü.
+- (Elini kaldır.) Şimdi. Tam önümdesiniz. | 4 | (Avucunuz bir avuca değdi, o da kalkmış bekliyormuş.) Buldunuz. İki kere daha geçecektim. Lüzum kalmadı.
+- “Çizmeli” kaç akçe? | 3 | Satılık değil! Bir zengin sordu, “bozuldu” dedim. Kulağımda bir damla duruyor. Hangi kulak, onu bulun.
+- Yoruldum, çözeyim artık. | -2 | Çözün. (Örtüyü elinizden alıp silkeledi.) Bir adım kalmıştı size. Yürüyemedim, neyse.
+> Kaybettim sayılır. Ceza olarak bir sır: Beni herkes bir odaya girince fark eder, ben odadan çıkınca fark edilmek isterdim. Boşluğum olsun isterdim, eşikte dursun, biri ona çarpsın. Kibir mi bu efendim? Kibir. Ama güzel kibir.
+- Geçen sefer çarptım o boşluğa. | 4 | Çarptınız mı? Neresi acıdı? (Eliyle göğsünüzü yokladı, düğmede durdu.) Burası. Tamam. Yavaş geçer, biliyorum, ilacını da bilmiyorum.
+- Örtünüz bende kalsa, dolar mı boşluk? | 4 | (Örtüyü ikiye katladı, koynunuza soktu.) Sabaha kadar. Sonra yıkamayın. Bir şey istemem, yalnız yıkamayın.
+- Kibir günahtır, hanımefendi. | -1 | Biliyorum, hocam. (Bileziklerini birer birer takmaya başladı, şıngır şıngır.) Buyurun, bütün mahalle duysun günahımı.

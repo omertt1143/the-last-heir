@@ -1,0 +1,63 @@
+# gun | 0 | Vezirin tıraşı | 
+~ Kırkım günüydü. {ad} dizlerinin arasına kocaman bir koçu oturtmuş, makasla göbeğinden başlıyordu. Yüzü bir kadı kadar ciddiydi.
+> Buyurun, divan toplantı hâlinde. Kucağımdaki Büyük Vezir. Arkanızdaki kara olan Hazinedar, cebinizi koklaması ondan. Vezirin arka ayağını tutar mısınız? Devlet işlerinde ağırlığı hep oraya verir.
+- (Ayağı tut.) Vezir tekme atarsa? | 3 | Atar. Bir önceki yardımcı da bunu sormuştu. Kendisi şimdi ayakta yemek yiyor, sıhhati yerinde.
+- Hazinedar kuşağımı yiyor. | 4 | Vergi. Yüzde onunu alır, bırakır. Bırakmıyorsa beğendi demektir. Zevki vardır, sizi ben de… ayağı sıkı tutun.
+- Koyuna unvan verilir mi? | -1 | İnsana verdik, denedik. Koyun hiç olmazsa ot yiyor.
+> Bir koyundan tek parça post çıkarmak lazım, bütün. Koparsa dedikodu olur bozkırda. (Makas şıkır şıkır, gözü sende.) Siz konuşun, ben dinlerken daha düzgün keserim. Bakarken kesemiyormuşum, şimdi öğrendik.
+- O zaman bana bakmayın. | 2 | Peki. (İki nefes dayandı.) Vezirin kulağında ufak bir çentik oldu. Kayıtlara “savaş yarası” diye geçecek.
+- Bakın. Vezir çıplak kalsın. | 4 | Bunu ona siz söyleyin. (Hiç gülmedi, ama makası ters tuttuğunu geç fark etti.) Ters keskin değilmiş. Bilgi.
+- Biraz çabuk olalım, kolum uyuştu. | 0 | Kolunuz için üç günlük yas ilan ederiz. Sol but bitince.
+~ Koç ayağa kalktı; pembe, incecik, mahcuptu. Bütün divan ona bakıp meledi. {ad} postu omuzlarına, sana örttü.
+> Yakıştı. Vezirliğe atandınız. Maaşı yok, yünü sıcak. (Postun iki ucunu çenenin altında birleştirdi, bırakması gerekirken bırakmadı.) Tören uzun sürer bizde. Kıpırdamayın.
+- Vezirin ilk isteği, tören bitmesin. | 4 | Vezir kendi lehine karar alıyor. İlk günden yolsuzluk. (Bir ucunu biraz daha çekti, bir adım yaklaştınız.) Uygun görüldü.
+- Kokuyor bu biraz. | 1 | Evet. İktidar öyle kokar, büyük dedemden biliriz.
+- Eski vezir üşümez mi şimdi? | 3 | (Baktı. Bir şey yumuşadı yüzünde, tam yerini göstermek zor.) Üşür. Akşam yanıma alırım onu. Sizi de düşünecek biri lazım, o ayrı madde.
+
+# nese | 12 | Kuyu fermanı | 
+~ Kuyunun direğinde koca mühürlü bir kâğıt asılıydı, önünde üç köylü saygıyla duruyordu. {ad} az ötede kova çekiyordu.
+> Okuyun, yüksek sesle, köylülerin gözü iyi seçmiyor. “Biz ki on altı koyunun ve bir kuyunun sahibi, Ahmed’in horozuna buyurduk: gün doğmadan ötmeye.” Mühür dedemden. Mürekkep böğürtlenden.
+- Horoz uydu mu fermana? | 4 | Uydu. Ahmed onu kümeste örtünün altına koymuş, “devlete karşı gelemem” diye. Dört sabahtır uyuyoruz.
+- Sahte ferman yazmak suç değil mi? | 0 | Neresi sahte? Koyun on altı, kuyu bir. Horoz da var. Bundan doğru ferman az gördüm.
+- Ötekiler de var mı böyle? | 3 | Yedi tane. En sıkısı: “Fatma Hatun’un böreğine tuzsuz demek yasaktır.” Onu Fatma Hatun yazdırdı, iki tepsiye.
+> Köylü biliyor şaka olduğunu. Ama uyuyorlar, hoşlarına gidiyor. Geçen gün iki komşu kavga etmiş, “fermanını çıkar da bitsin” diye geldiler. Yazdım. Kucaklaşmayı da ekledim, zor durumda kalsınlar diye.
+- Siz gerçek han olsaydınız iyi olurdu. | 2 | Olmazdı. İkinci gün horozlara, üçüncü gün rüzgâra karışırdım. Rüzgâr dinlemez, yüzüm kızarırdı.
+- Yazarken gülüyor musunuz hiç? | 3 | Hayır. Mürekkep bekler, ben beklerim. Sonra ağıla gidip yüzümü bir koyuna gömerim. Koyun sarsılıyor biraz.
+- Kucaklaşma maddesi bize de işler mi? | 4 | Dava açmanız lazım. (Kovayı bıraktı.) Kiminle kavgalıyız, bir düşünün. Benimle kavga etmek kolaydır, yardımcı olurum.
+~ Kuşağından ikinci bir kâğıt çıkardı, direğe asacakken vazgeçti, sana uzattı. Mürekkebi henüz yaştı.
+> “Buyurduk ki bu şahıs kuyudan su isteyince üç yudumdan evvel gitmeye.” Bekliyordu bu, yürürlüğe girmedi. Siz bilirsiniz. Ben tarafsızım, elim biraz titremiş yalnız, mühür yamuk.
+- (Bir yudum iç, kovayı bırak.) İkisi yarına. | 5 | Yarına. (Kâğıdı aldı, “üç”ü çizdi, “otuz” yazdı, yüzü taş gibi, kulakları kıpkırmızı.) Hesap hatası varmış, düzelttik.
+- (Üçünü birden iç.) Emir emirdir. | 1 | Çabuk içtiniz. Hukuka uygun. Bir dahakine “yudum” ne demek, onu da tarif edeceğim.
+- Bunu direğe asın, herkes görsün. | 3 | Asarsam bütün köy susar kuyuda, sizi sayar. Fatma Hatun mendil sallar. …Asıyorum.
+
+# flort | 28 | Minder terfisi | f b
+~ Çadırda sana kapının dibindeki minderi gösterdi. Kendi en dipte, ocağın ardındaydı, aranızda altı minder vardı.
+> Töre böyle: yabancı kapıda oturur. Hizmeti görüldükçe yukarı alınır. Dedemin yanına oturmak on iki yıl, iki savaş isterdi. Biz kısalttık, sizin vaktiniz az gibi duruyor. İlk hizmetiniz nedir?
+- Geldim. Yol dokuz gündü, saydım. | 4 | Saymak da hizmettir. Bir minder. (Eliyle işaret etti, ciddi.) Üçüncüsü fena değil, sırtı yamalı ama manzaralı.
+- Ocağa odun atarım. | 3 | Atın. Uzaktan atarsanız bir minder, yakından atarsanız iki. (Ocak tam onun dizinin dibindeydi.)
+- Burası rahat, ben kapıda otururum. | -2 | Kapıda otururuz elbette. Oradan çıkması da kolaydır. Kımızınızı uzatırım, kolum yeterse.
+> İkinci hizmet: soru. Doğru cevap iki minder. Şu an yüzümde ne var? (Yüzünde hiçbir şey yoktu. Bir duvar kadar hiçbir şey.) Acele etmeyin, akrabalarım bunu yıllarca bulamadı.
+- Sol kaşınız. Bir kıl payı kalktı. | 5 | (Elini hemen kaşına koydu.) Bu devlet sırrıydı. Üç minder. Gözünüz tehlikeli, yakınımda dursun, uzakta zararlı olur.
+- Memnuniyet. Saklıyorsunuz. | 3 | Saklasam göremezdiniz. Demek kötü saklıyorum. İki minder, bir de kaçamak sayılmak üzere bir yarım.
+- Uyku. | 0 | Uyku. (Düşündü.) Eksi bir minder. Yarı yarıya kapıdan dışarıdasınız, ayağınızı çekin, rüzgâr alıyor.
+~ Son iki minder kaldı. Kalktı, birini aldı, ocağın öbür yanına fırlattı. Sonra düşünüp ötekini de fırlattı.
+> Minder kıtlığı var hanlıkta. Tek bir oturulacak yer kaldı, şurası, dizimin dibi. (Avucuyla yere iki kere vurdu.) Bu bir davet değildir. İdari zarurettir. Üşüyorsanız post da var, o da tek.
+- (Yanına otur, dizin dizine değsin.) | 4 | Değdi. (Ateşe bakıyor, postun yarısını sana atıyor, yanlışlıkla dörtte üçünü.) Devlet üşür, siz ısının. Kaymayın öteye.
+- On iki yılı altı nefeste geçtim. | 4 | Dedem kalksa bizi ikimizi de sürerdi. (Omzunu omzuna dayadı.) Kırım’a sürerdi en fazla. Birlikte gideriz, hava değişir.
+- Akrabalarınız böyle mi oturur? | -1 | Onlar altıncı minderden bana bağırırdı. Siz de şimdi oradan bağırdınız gibi oldu.
+
+# dert | 45 | Ciddiyim, düştüm | 
+~ {ad} ağılın çitine yaslanmış, tek ayağının üstünde duruyordu. Öteki bileği kavun gibi şişmişti.
+> Hoş geldiniz. Bileğim çıktı. Bu bir şaka değil, cümlenin sonunu beklemeyin, gelmiyor. Sabahtan beri böyleyim. Çobana “düştüm, kalkamıyorum” diye seslendim. Kahkahadan o da düştü. Kalktı, gitti.
+- (Hemen eğil, bileğe bak.) | 5 | (Şaşkın baktı.) İnandınız. Hemen. Ben ikna için üç delil hazırlamıştım, biri şişliğin kendisiydi. Dokunabilirsiniz, acıyor, güzel.
+- Gerçekten mi, yoksa… | 0 | “Yoksa” kısmını sabahtan beri dördüncü kere duyuyorum. Bileğim de alındı, büyüyor.
+- Sırtıma alırım sizi. | 4 | Hanlıkta tahtırevan vardı, tüylüydü. Siz de olursunuz. (Kollarını doladı.) Yavaş yürüyün, tebaa bakıyor. Vezir özellikle.
+~ Çadırda bileğini soğuk suya soktu. Yüzü yine dümdüzdü, ama elleri eteğinin kenarını buruşturup duruyordu.
+> Çocukken ağlayınca “han soyu ağlamaz” derlerdi. Ben de yüzümü yatırdım, böyle kaldı. Şimdi “başım ağrıyor” diyorum, sofra gülüyor. Kışın ateşim çıktı, bir hafta “ne komiksin” diye yanımdan geçtiler. Çorba getiren olmadı.
+- Aramızda bir işaret olsun. | 4 | Mantıklı. Ciddiysem… kulağımı tutarım. (Durdu. Yavaşça kulağını tuttu.) Bileğim çok acıyor. Oh. İşliyormuş.
+- Çorbayı ben getiririm, sorgusuz. | 4 | Tuzu az. Erişteli. İçinde koyun olmasın, tanıdık çıkıyor. (Burnunu çekti, bozkır tozu dedi.)
+- Siz de arada gülün ki fark olsun. | -1 | Bunu ağlarken de söylemişlerdi, tersinden. Bir gün ikisini birden deneyeceğim, halk kaçar.
+> Bir şey söyleyeceğim, gülmeyeceksiniz. (Kulağını tuttu.) Siz gelmeyince sofraya bir tas fazla koyuyorum. Koyunlara “alışkanlık” dedim. Onlar da inanmadı. Bitti, bu kadardı.
+- (Kendi kulağını tut.) Ben de özledim. | 4 | Usule uygun. (Ayağı suda, eli kulağında, öteki eli seninkinde.) Kalkamıyorum zaten. Bugün için bunu bir talih sayalım.
+- O tası bu akşam doldurun. | 3 | Doldururum. Siz tutun, ben dökerim, ayağa kalkmayalım ikimiz de. Yerde yeriz, hanlık alçaldı.
+- Koyunlar haklıymış, belli oluyor. | 2 | Belli mi oluyor? Neremden? (Elini yüzünde gezdirdi, arar gibi.) Demek bir yerinden sızıyor. Tamirci tutmayacağım.

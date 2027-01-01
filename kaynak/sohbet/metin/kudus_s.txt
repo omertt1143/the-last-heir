@@ -1,0 +1,63 @@
+# nese | 0 | On dört dilde su | 
+~ Hanın kapısında uzun boylu bir Habeş hacı duruyor. {ad} ellerini önünde kavuşturdu, özene bezene bir şey söyledi.
+> (Hacı önce dondu, sonra kahkahayla gülüp eğildi, içeri girdi.) Çok sevindi! “Hoş geldiniz, su ister misiniz” dedim. Geçen yılki hacıdan öğrenmiştim. (Arkadan biri tercüme etti.) Ay. “Eşeğin çok güzel” demişim.
+- Eşeği var mıydı bari? | 4 | Yoktu! Yürüyerek gelmiş, iki ay! (Yüzünü önlüğüne gömdü, omuzları titriyordu.) O yüzden o kadar güldü adam.
+- Bilmediğin dili konuşmasan mı? | -2 | Ama yorgun geliyorlar. Kendi evinden bir ses duysunlar istiyorum. Eşekli de olsa… Yine de haklısın galiba.
+- Kaç dilde böyle karşılarsın? | 3 | On dört. Üçü doğru, biri küfürmüş, Rodoslu bir teyze öğrendi benden, bayıldı. Ötekileri kimse söylemiyor bana, gülümsüyorlar.
+~ Peş peşe üç hacı daha girdi. Üçüne üç ayrı dilde “su” dedi, bardakları uzatırken sana da birini tutuşturdu.
+> Sen de dene, kolay. Şu dedeye “nero” diyeceksin. Yavaş söyle, gözüne bakarak. Kulağı değil gözü duyuyor yorgun insanın.
+- (Dedeye bak.) Nero. | 4 | (Dede bardağı aldı, senin yanağını sıktı.) Oldu! Ondan bana hiç yanak sıkma çıkmadı, kıskandım biraz.
+- Neroo! | 1 | Bağırma, sağır değil, Rum! (Dedenin sakalına su döküldü, dede de güldü, sen de.) Olsun, serinledi.
+- Sen söyle, ben bardak taşırım. | 2 | Taşı o zaman. Bardağı iki elle veriyoruz burada. Tek elle verince “al git” demek oluyor bizim handa.
+> Bir tane daha biliyorum, onu bardakla söylemiyorum. (Sana doğru döndü, alçak sesle, yumuşacık, uzun bir söz söyledi. Yarısında sesi kaydı.) Neyse. O kadar.
+- Ne dedin? Hangi dildi o? | 3 | Gürcüce sanırım. “Eşeğin çok güzel” olsun, sen öyle bil. (Kulaklarına kadar pembeydi, bardakları topladı.)
+- Bir daha söyle, ezberleyeceğim. | 4 | Ezberleme! Sonra bir Gürcü hacıya söylersin, evlenmek zorunda kalır… (Elini ağzına kapattı.) Sular bitti, ben kuyuya!
+- Küfür müydü yoksa? | 1 | Değildi! Vallahi değildi. (Telaşlandı.) İyi bir şeydi, içinde ay vardı. Bardağını ver, yıkayayım.
+
+# gun | 12 | Yol çıkını | 
+~ Hanın mutfağında kırk ekmek, kırk parça peynir, kırk bez. {ad} kollarını dirseğine kadar unlamış, çıkın bağlıyor.
+> Sabaha kırk hacı yola çıkıyor, herkesin çıkını ayrı. Şu amcanın dişi yok, ona yumuşak ekmek. Şu teyze peyniri kocasına verir, ona iki peynir koyuyorum, birini saklıyorum içine. Sen incirleri sayar mısın? Beşer.
+- (Saymaya başla, birini ağzına at.) | 3 | Gördüm. (Gülümsedi, tabağı sana doğru itti.) Şundan ye, çatlak olanları ayırmıştım zaten sana. Yani… yiyecek olana.
+- Teyze bulur mu gizli peyniri? | 4 | İkinci konakta bulur. Dönenler anlatıyor. Biri ekmeğin içinden “bunu sen ye” diye bir ip çıkmış diyordu, kırmızı bağlıyorum çünkü.
+- Hepsine aynısını koy, çabuk biter. | -2 | Biter de… dişsiz amca kuru ekmekle ne yapsın? Taşa vurur. (Yumuşak ekmeği bezine bir daha sardı.)
+> Düğümü böyle atıyorum, bak. İki kulak, bir göbek. Acele edince çözülüyor, yolda incir döke döke gidiyorlar. (Bezin ucunu tuttu, durdu.) Bir parmak lazım, tam ortaya basacak. Benim iki elim de dolu.
+- (Parmağını düğümün ortasına bas.) | 4 | (Düğümü sıktı, parmağın içinde kaldı.) Ay! Seni de bağladım. Dur, çekme, acıtır. Yavaş yavaş açarım.
+- Kaç yıldır bağlıyorsun bunları? | 1 | Boyum masaya yetişeli. Önceleri düğümü dişimle sıkardım, hacılar “bunu fare mi bağladı” derdi.
+- Dişinle tutsan? | 2 | Tutarım da konuşamam o zaman. (Biraz düşündü.) Sen varken konuşmak istiyor canım. Parmak daha iyi.
+~ Kırk çıkın dizildi. Tezgâhın ucunda bir tane daha var. Ötekilerin üç katı, düğümünde üç kulak.
+> O mu? O… fazla malzeme kaldı. Kırk birinci. (Önüne geçip saklamaya çalıştı, çıkın iki yanından da taşıyordu.) Bir gün ansızın yola çıkarsan diye. Ansızın çıkarsın sen. Bayatlamasın, her gün yeniliyorum.
+- Her gün mü yeniliyorsun? | 4 | Dünkünü ahırdaki katır yiyor. (Bakışını kaçırdı.) Katır çok sevdi seni. Sen gelince değil, sen gitmeyince yiyor çünkü.
+- Aç, şimdi birlikte yiyelim. | 4 | Şimdi mi? Yola çıkmadan? (Üç kulağı da çözdü, bezi yere serdi.) Bu en iyisi olur. Peynirin iplisi senin.
+- Bana bu kadar yemek ne gerek? | -1 | Çok mu olmuş? (İçinden iki ekmek çıkardı, birini geri koydu.) Yol uzayabilir. Bunu da çıkarırsam üzülürüm ama.
+
+# flort | 28 | Kına sınaması | f b
+~ {ad} avludaki sedire oturmuş. Kucağında bir kâse kına, elinde incecik bir çöp.
+> Hacı kadınlar yarın yola çıkıyor, avuçlarına birer dal istiyorlar. Ben hiç düz çizemem. Bana bir avuç lazım, üstünde deneyeyim. Seninki büyük. Çok yanlış sığar.
+- (Avucunu aç, dizine koy.) | 4 | (Elini elinin altına aldı, sanki kuş tutuyormuş gibi.) Sıcakmış. Kımıldama. Ben de kımıldamayayım.
+- Baban görürse avcumu, ne derim? | 3 | Babam zor görür. Koklar ama. “Bu yolcu kına kokuyor” der. Hacı kadınlar şakalaştı deriz. İkimiz de kızarmazsak.
+- Erkek adam kına mı yakar? | -1 | Asker de yakar, koç da yakarız. (Biraz düşündü.) Sen hangisisin diye sormayayım. Sol elini ver, onu gömleğin yeni örter.
+~ Çöpün ucu avcunda dolaşıyor. Gıdıklıyor. Dilinin ucunu dişinin arasına sıkıştırmış, saçı bileğine düştü.
+> Bu zeytin dalı. Bu da yaprağı. Bu… bu da keçi oldu. (Eğilip üfledi, kurusun diye.) Güldün! Parmakların kapanınca keçi iki tane oldu, bak!
+- Bir daha üfle, daha kurumadı. | 5 | Kurumadı mı? (Üfledi. Bu sefer daha yavaş, kâseye bakmadan.) Kına uzun sürer. Yarım gün. Acele edeni utandırır.
+- (Saçını bileğinden alıp arkasına at.) | 4 | Teşekkür… (Çöp yoldan çıktı, bileğine kadar bir çizgi gitti.) Bu da nehir olsun. Ürdün Nehri. Kasten.
+- Keçi güzel, bırak keçi kalsın. | 3 | Kalsın mı? Hacı kadınlara da keçi çizeyim o zaman. Yolda kaybolurlarsa birbirlerini avuçlarından bulurlar.
+> Son bir şey yazacağım, küçücük, serçe parmağının dibine. Bakma. (Yazdı, sonra üstünü elinle kapattı, elinin üstüne de kendi elini koydu.) Kuruyana kadar açılmaz. Âdeti böyle.
+- Hangi âdet bu? | 3 | Yeni. Bugün çıktı. (Gülümsedi, elini kaldırmadı.) Bir âdet de bizden kalsın, ne olur.
+- Ne yazdığını akşam okurum gizlice. | 4 | Okursun. Tersinden yazdım ama. Aynaya tutman lazım. Aynaya bakınca da… kendini göreceksin yanında, iyi işte.
+- Kâğıt gibi silinir gider bu da. | -2 | Yıkadıkça gider, evet. On gün. (Elini yavaşça çekti.) On gün az mı, onu bilmiyordum ben de.
+
+# dert | 45 | Soğan günü | 
+~ Hanın avlusu sabah kervanından sonra bomboş. {ad} mutfakta tek başına, önünde bir çuval soğan, gözleri kıpkırmızı.
+> Soğandan. (Burnunu çekti.) Bak, doğruyorum. Kervan gidince hep soğan doğrarım ben. Âdet oldu. Müdavimler bilir, kervan günü bizde üç kap soğan çorbası çıkar, içen de bir şey sormaz.
+- (Eline bir bıçak al, yanına otur.) | 5 | (Bir soğan yuvarladı önüne.) Sen de mi? İyi. İkimiz de soğandan. (Dizi dizine dayandı, öyle kaldı.)
+- Soğan daha soyulmamış ki. | 3 | (Elindekine baktı, bütündü.) Soyulmamış. Ay, ben bir saattir bütün soğana ağlıyorum demek. (Güldü, daha beter aktı.)
+- Hancı kızı alışmıştır gidenlere. | -2 | Herkes öyle sanıyor. Babam alıştı. Ben sabah kapıdan el sallıyorum, sonra buraya… Çorba tuzlu olur bugün, haberin olsun.
+> Üç gece kalıyorlar. Adını, torununun adını, hangi dizinin ağrıdığını öğreniyorum. Sonra sabah kalkıp gidiyorlar, yatağı daha sıcak. İncirci amca bugün dönüp dönüp baktı. Ben kapının ardına saklandım, ağladığımı görüp üzülmesin.
+- Adlarını öğrenme, kolay olur. | -1 | Denedim. Birine bir hafta “amca” dedim. Giderken adını kendi söyledi. İlyas. Gördün mü, onu da öğrendim.
+- Torunun adı neydi? | 4 | Mihail. Dört yaşında, kedisine de Mihail diyor. (Yüzü aydınlandı.) Sorunca geri geldi amca, sanki şu iskemlede.
+- Giderken kapıya ben de çıkarım. | 4 | Çıkar mısın? Sen sağa sallarsın, ben sola. (Yeniyle gözünü sildi, soğan gözüne kaçtı.) Of! Bu sefer gerçekten soğan!
+~ Yüzünü tuttun, gözüne su serptin. Kirpikleri ıslak, burnu kırmızı, sana bakamıyor.
+> Kilerde bir çuval soğan daha var. Ayrı duruyor, köşede. Onu… senin gideceğin sabah için aldım. (Dudağını ısırdı.) Bir çuval yeter mi, bilemedim.
+- O çuvalı ekelim, yeşersin. Gitmem. | 5 | Bahçeye mi? (Ağlayacaktı, gülüverdi, ikisi birbirine karıştı.) Babam “bu kadar soğanı kim yiyecek” der. Biz yeriz, değil mi?
+- Yarım çuval yeter. Çabuk dönerim. | 4 | Yarım mı? (Parmağıyla hesap yaptı.) Yarısını doğrarım, öbür yarısını dönüşüne kavururum. Etli. Koku yola kadar gider, bulursun.
+- Kime niye ağlayacağını sen bilirsin. | -3 | Bilirim. (Su tasını elinden aldı.) Kendi hâlime de bir tane doğrayayım. Sen çorba içmeden gitme gene de.

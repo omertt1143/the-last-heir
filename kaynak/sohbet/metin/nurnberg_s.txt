@@ -1,0 +1,63 @@
+# gun | 0 | On bir adam, beş yatak | 
+~ Hanın tezgâhında {ad}, önünde fasulye taneleri. Beş çanağa bölüyor, beğenmiyor, topluyor, baştan bölüyor.
+> Fasulyeler misafir, çanaklar yatak. On bir adam, beş yatak. Bezelye olan horlar, siyah olan sabaha karşı kalkar dua eder, şu çatlak olan ayağını yıkamaz. Kimi kiminle yatırayım?
+- Horlayanı dua edenle. İkisi de ses. | 4 | (Koydu, baktı.) Dua eden zaten uyanık. Bunu üç yıldır düşünemedim. Tezgâhın bu yanına geç.
+- Ayağını yıkamayanı kapı dışına. | 2 | Parasını peşin verdi. Paranın kokusu yoktu, sonradan çıktı. Pencerenin dibine koyarım.
+- Birazını başka hana yolla. | -2 | Karşıki han memnun olur. Oradaki kadın da memnun olur. Öyle memnun oluyor ki yılda iki kere bize gülümsüyor.
+> Dün gece bu hesabı yanlış yaptım. İki kavgalı kayınbirader aynı yorganın altına düştü. Sabah barışmışlardı. Meğer yorgan kısaymış, çekişmekten yorulmuşlar. Yeni yorgan almadım artık.
+- O yorganı kiraya ver, kavgalı çok. | 4 | Geceliği iki fenik. Meclis üyelerine dört. (Deftere sahiden not aldı.) Seni ortak yazmadım, ağzından kaçırdın.
+- Hangi yatak en iyisi? | 3 | Üçüncü. Tahtası gıcırdamaz. Bunu isteyene söylemem. Sana söyledim, şimdi istemiş sayılırsın.
+- Hiç uyumadan mı bekledin kapıda? | 0 | Kapıda değil, merdivende. Bardak kırılırsa parasını yazmak lazım. Merakımdan değil.
+~ Çanaklar doldu. Tezgâhta tek bir fasulye kaldı, beyaz, irice. {ad} onu parmağının altında çeviriyor.
+> Bu da sensin. On ikinci. Yatak kalmadı. Horlar mısın, onu da bilmiyorum, defterde o hane boş duruyor. (Fasulyeyi önlük cebine attı.) Şimdilik burada dursun, düşünüyorum.
+- Cepte yer dar mı? | 4 | Bir anahtar, bir ip, yarım bisküvi var. Sıkışırsın. (Cebinin ağzını eliyle düzeltti.) Ama sıcaktır.
+- Horlamam. İstersen sor soruştur. | 3 | Kime sorayım? (Kaşı kalktı, kalemi durdu.) Verecek adın varsa ver, yazayım. Yok mu? İyi. Bu hane de temiz.
+- Ahırda yatarım, bana fark etmez. | 1 | Ahırda bir katır var, o fark eder. Geçen müşterinin şapkasını yedi. Şapkanı bana bırak.
+
+# nese | 12 | İkisi doğru, biri yalan | 
+~ Akşam bulaşığı dağ gibi. {ad} sana bir bez uzattı, kendi bezini de omzuna attı. Yüzü taş gibi ciddi.
+> Oyun şu: Üç laf ederim, biri yalan. Bilemezsen tabak sende. Bir: Geçen hafta bir müşteri kaz getirdi, yanına yatırdı. İki: Kazın yemeğini de ödedi. Üç: Kaz bahşiş bıraktı.
+- Üçüncüsü yalan. | 2 | Yumurtladı. Yastığın üstüne. Bahşiş sayılır, kahvaltıda yedim. İkincisi yalandı, kaz için pazarlık etti.
+- İkincisi. Kaz parası verilmez. | 4 | (Bezi durdu.) İlk elde bildin. Kimse bilmez. Tabağı ver, bu benim. Yüzüme mi baktın, kaza mı?
+- Üçü de yalan. | 0 | Kural ikisi doğru, biri yalan. Kuralı yazayım mı duvara? Yazsam okur musun? Al, tencere senin.
+> Sıra sende. Ama düzgün yalan söyle. İyi yalanın içinde lüzumsuz bir şey olur, çorabın rengi gibi. Kötü yalancı çok bakar. Hiç bakmayan da kötüdür. Arada bir bak, bardak yıkıyormuş gibi.
+- Gözün kahve. Elin ıslak. Buraya içmeye geldim. | 4 | Üçüncüsü yalan. (Bir bardağı üçüncü kere yıkıyordu.) Çabuk bildim. Çabuk bilmeseydim iyiydi, oyun uzardı.
+- Ayı güreştirdim, çorabım sarıydı. | 3 | Sarı çorap güzel. Ona inandım. Ayı lüzumsuz kaldı. Bir dahakine ayıyı at, çorapla gel.
+- Ben yalan söylemem. | -2 | İşte bu akşamın en büyüğü. (Tavayı eline tutuşturdu.) Dibi yapışmış, külle ov.
+~ Son tabak kaldı. {ad} onu suyun içinde çeviriyor, çıkarmıyor. Sesi hep aynı düzlükte.
+> Benden üç tane daha. Bir: Yarın çorba arpalı. İki: Bu tabak hâlâ kirli. Üç: Kapı her açıldığında sen misin diye bakmıyorum. (Bardak yıkıyormuş gibi baktı.)
+- Tabak tertemiz. Yarın çorba da mercimek. | 4 | İki tane yalan buldun, kural birdi. (Kulağının arkası kızardı.) Biri zaten… Kuralı bozdum. İlk defa.
+- Üçüncüsü. Ben de o kapıyı hızlı açıyorum. | 5 | (Tabak suya battı.) Biliyorum. Menteşesi gevşedi, babam kimin yaptığını soruyor. Rüzgâr dedim. Çorabı sarı bir rüzgâr.
+- Bilemedim. | 1 | Bildin de bilemedim dedin. Şimdi sen arada bir bile bakmıyorsun. Çalış buna, çok belli.
+
+# dert | 28 | Lahana | 
+~ {ad} arka avluda, saçları açık, başını bir kovanın üstüne eğmiş. Yanında yarım testi sirke.
+> Gel, gel, saklanacak hâlim yok. Pazar günü kilisede kumaşçının kızı burnunu kıvırıp iki yer öteye kaydı. “Bugün lahana mı var?” dedi yanındakine. Vardı. Saçımda vardı.
+- Kızın burnuna bir turşu tık. | 3 | Düşündüm. Hangi turşu olacağına kadar düşündüm. Salatalık. Ama bizden aldığını ispat ederler, damgalı fıçı.
+- Sirke mi döküyorsun? O da turşu. | 4 | (Doğruldu, saçından damlıyordu.) Bunu üç testi sonra mı söylüyorsun. Şimdi lahana değilim, lahana turşusuyum.
+- Kokmuyor, sana öyle gelmiş. | -1 | Bana mı öyle geldi, iki yer öteye kayan kıza mı? Beni avutma, tarak ver. Tarak daha faydalı.
+> Mutfakta doğan kokuyu duymaz. Ben de duymuyordum. Kapıda bir müşteri “oh, ev gibi kokuyor burası” dedi mi sevinirdim. Şimdi biri yanıma otursun, hangi yemekten pişman olacağımı sayıyorum. Dün soğandan pişmandım.
+- (Yanına otur, saçına eğil.) | 5 | (Kaskatı durdu.) Eee? Söyle. Ne var? Doğru söyle, ben yalanı anlarım. …Bu kadar yakından anlamıyormuşum.
+- Bende at kokusu var, ödeşelim. | 4 | Yağmurda ıslanmış at, evet. İlk geldiğin gün yazacaktım, hane yoktu. (Omzuna yaslanıp kokladı.) Ödeştik.
+- Lavanta al, yıka, geçer. | 1 | Aldım. Lavantalı lahana oldum. Babam “yeni yemek mi” diye tencereye baktı.
+~ Saçını havluya sardı, tencerenin başına döndün mü döndü. İçeride lahana kaynıyor, kapağı zıplıyor.
+> Pazar yine gideceğim. Aynı sıraya oturacağım. Kaymayacağım, o kayarsa kaysın, sıranın sonu duvar. (Kapağı kaldırdı, buhar yüzüne vurdu, sana döndü.) Bir tabak yer misin, yoksa kokusundan mı korktun?
+- Öteki yanına da ben otururum. | 4 | Sıra dar, sıkışırız. (Kepçeyi iyice doldurdu.) O zaman kız duvarda, sen burada, ben ortada. Bu pazar uzun sürsün.
+- Bir tabak. Sonra bir tane daha. | 4 | Defterime “iki tabak” yazıyorum, yanına da “kendi isteğiyle”. Kumaşçının kızına göstermek için.
+- Bugün iştahım yok. | -2 | Anladım. Kapağı kapattım. Ekmek var, ekmek kokmaz. Kokarsa da iyi kokar.
+
+# flort | 45 | Hesap pusulası | f b
+~ Kalkmaya hazırlanıyorsun. {ad} önüne katlanmış bir kâğıt sürdü, kollarını tezgâha dayadı, bekledi.
+> Hesabın. Kalem kalem yazdım, itirazın varsa şimdi. İki bira. Bir kâse arpa. Mum, yarım. Merdivene bakma, dört kere. Bana bakma, on bir kere. Merdivene bakmayı almıyorum, o kapı bizim değil.
+- On bir mi? Eksik saymışsın. | 5 | (Kâğıdı geri çekti, kaleme uzandı, kalem yere düştü.) Eksik mi? Kaç o zaman? Tezgâhın arkasındayken saydıkların da mı?
+- Bakmanın tanesi kaça? | 4 | Tarifesi yok. Bugüne kadar kimseden almadım. Senden de almayacaktım, yekûn büyüdü.
+- Ben duvardaki geyiğe bakıyordum. | -1 | Geyik arkanda kalıyor. (Dönüp gösterdi.) Yaz: geyik, sıfır. Yalana çorap koymamışsın yine.
+> Bir de şurası var. (Parmağını en alt satıra koydu, sesini alçalttı.) “Bardak alırken ele değme.” Bir tane senin, bir tane benim. Seninkini sana yazdım. Benimkini kime yazayım bilemedim, hancı kendinden para almaz.
+- İkisini de bana yaz. | 4 | Olmaz, defterin düzeni var. Borç kimdeyse onda durur. (Elini bardağının yanına koydu, çekmedi.) Bende duruyor.
+- Seninkini şimdi öde, kapansın. | 4 | Şimdi mi? Müşteri var. Bir kişi. Uyuyor. (Parmakları elinin üstüne geldi, hafif.) Bu ödeme mi, yeni borç mu, bilmiyorum.
+- Silelim ikisini, ne olacak. | -2 | Silinir. (Kalemi aldı, üstünden geçti.) Mürekkep buna yarar. Bira parası duruyor, o silinmez.
+~ Köşede uyuyan müşteri homurdandı, döndü. {ad} mumu iki parmağıyla kıstı, ışık yarıya indi.
+> Toplam şu. (Kâğıdı çevirdi, altında tek bir çizgi var, rakam yok.) Toplayamadım. Üç kere denedim. Bu hafta her gece burada otursan belki çıkar. Oturursan yazmam, sayarım.
+- Peki veresiye olur mu? | 4 | Bu handa veresiye yok. Duvarda yazıyor. (Dönüp duvardaki levhayı ters çevirdi.) Yazmıyormuş.
+- Yarın kaçta açıyorsun? | 3 | Güneşle. Ama arka kapı… arka kapının tokmağı gevşek, üflesen açılır. Bunu hesaba yazmadım.
+- Al, fazlasını da sana bırakıyorum. | 0 | Bahşiş. (Paraya baktı, tek tek saydı, birini geri itti.) Bu kadar güldüğüm için fazla. Güldüm ben, görmedin.
