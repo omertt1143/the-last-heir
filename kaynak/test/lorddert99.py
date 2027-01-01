@@ -53,7 +53,9 @@ with basla('/tmp/lorddert99_%d'%BOL[0],W,H) as t:
                         if re.search(KIR,m):kot.append((a,s[0],nd,i,m))
                         i+=1
     ol('%d cevap sığıyor ve temiz'%n,not kot,kot[:8])
-    if BOL[0]>1 or KIM:print('BÖLÜM TEMİZ' if not kot else 'BÖLÜM SORUNLU',flush=True);os._exit(0 if not kot else 1)
+    if BOL[0]>1 or KIM:
+        if os.environ.get('DIL')=='en':pg.wait_for_timeout(400);os.makedirs('/tmp/dil_topla',exist_ok=True);open('/tmp/dil_topla/lorddert99_%d.json'%BOL[0],'w').write(J("localStorage.getItem('__ek')||'{}'"))
+        print('BÖLÜM TEMİZ' if not kot else 'BÖLÜM SORUNLU',flush=True);os._exit(0 if not kot else 1)
     c=AG['sert'];hal(c,60);bas('konular');t.sh('1liste');bas('kn_hikaye');t.sh('2bolum')
     # sahneler: kurulur, sığar, sonucu beye döner
     for a,c in [(a,c) for a,c in AG.items() if J("(a)=>!!__ld99.coz()[a].zn",a)]:
