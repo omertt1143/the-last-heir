@@ -27,6 +27,7 @@ söz dinler mi, bakarsın = see if they'll listen
 Bırak = Let go
 🏴 {} peşine düştü! Şehre varırsan kurtulursun. = 🏴 {} is after you! Reach a city and you're safe.
 ⚔ {} peşine düştü! Şehre varırsan kurtulursun. = ⚔ {} is after you! Reach a city and you're safe.
+🏴 {} seni gördü, üstüne geliyor! Yola çıkıp bir şehre varırsan kurtulursun. = 🏴 {} spotted you and is coming at you! Take the road and reach a city to be safe.
 🐎 {} arkanda kaldı, izini kaybettirdin. = 🐎 {} fell behind; you shook them off.
 🏰 Vardın; {} geri döndü. = 🏰 You made it; {} turned back.
 🌫 Atlar yoruldu; {} izini kaybettirdi. = 🌫 The horses are spent; {} got away.
