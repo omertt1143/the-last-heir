@@ -14,9 +14,9 @@ with basla('/tmp/lorddert99_%d'%BOL[0],W,H) as t:
     bas=lambda m:J("(m)=>{const b=document.querySelector('#sl79 footer button[data-w=\"'+m+'\"]');if(!b||b.disabled)throw Error('yok '+m+': '+document.querySelector('#sl79 footer').textContent);b.click()}",m)
     yaz=lambda:J("()=>document.querySelector('#sl79 main').textContent")
     J('()=>{S.gun=1800}')
-    AG=J("()=>Object.fromEntries(Object.entries(__ld99.coz()).map(([k,z])=>[k,z.kim]))");KIM=os.environ.get('KIM');AG={a:c for a,c in AG.items() if not KIM or (c[0] in KIM.split(',') if c[1]==':' else 's' in KIM.split(','))}# KIM=h,t esnaf · b,s beyler
+    AG=J("()=>Object.fromEntries(Object.entries(__ld99.coz()).filter(([k,z])=>z.kim).map(([k,z])=>[k,z.kim]))");KIM=os.environ.get('KIM');AG={a:c for a,c in AG.items() if not KIM or (c[0] in KIM.split(',') if c[1]==':' else 's' in KIM.split(','))}# KIM=h,t esnaf · b,s beyler
     AG_=AG;print(AG)
-    x=J("()=>Object.values(__ld99.coz()).map(z=>z.kim).filter(c=>!__ld99.uygunBey(c)||!__ld99.adi(c)||!CITIES[__ld99.SH(c)])");ol('her hikâyenin sahibi var, hükümdar değil',not x,x)
+    x=J("()=>Object.values(__ld99.coz()).map(z=>z.kim).filter(c=>c).filter(c=>!__ld99.uygunBey(c)||!__ld99.adi(c)||!CITIES[__ld99.SH(c)])");ol('her hikâyenin sahibi var, hükümdar değil',not x,x)
     x=J("()=>{const C=__ld99.coz(),o=[];for(const k in C)if(C[k].ses&&__sl79.huy(C[k].kim)!==C[k].ses)o.push(k);return o}");ol('hikâyesi olan bey kendi ağzıyla konuşur',not x,x)
     if 'sert' in AG:c=AG['sert'];hal(c,10);ol('ilişki yetmeden görünmez',J("(c)=>__ld99.dugme(c)===null",c))
     # bütün yollar: her cevap dizisi bir sona varır

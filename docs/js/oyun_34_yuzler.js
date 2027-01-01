@@ -59,7 +59,7 @@ function havuz0(k,o){let m=/^(osm|saf|kir|mos|ven|ita|alm|fra|leh)_(.+)$/.exec(k
 function tanidik(sd){return (S.kisiler||[]).some(k=>(k.tanis||k.id===S.es)&&k.id+k.ad===sd)||kendi(sd);}
 /* kendi çocukların: kardeşler mümkün oldukça ayrı yüz alır */
 function kendi(sd){return (S.cocuklar||[]).some(c=>'c'+c.ad+c.dogum===sd);}
-function cevir(h,o){try{if(typeof h!=='string')return h;const m=/href="por\/([^"]+)\.jpg"/.exec(h);if(!m)return h;const sd=String((o&&(o.seed||o.ad))||m[1]);if(!S)return h;const L=havuz(m[1],o);if(!L||!L.length)return h;
+function cevir(h,o){try{if(typeof h!=='string')return h;const m=/href="por\/([^"]+)\.jpg"/.exec(h);if(!m)return h;const sd=String((o&&(o.seed||o.ad))||m[1]);if(!S)return h;/* Kazan’ın naibesi kadındır, lord yüzü almaz */if(sd==='huk-suyumbike'||sd==='kazanlord'&&((window.__t152&&window.__t152.rulerOf('kazan'))||{}).id==='suyumbike')return h.replace(m[0],'href="por/x_sul15.jpg"');const L=havuz(m[1],o);if(!L||!L.length)return h;
  let y=null,t=false;if(S.ekran==='oyun'){if(!S.yuz35){S.yuz35={};const B=(S.kisiler||[]).filter(k=>k.tanis||k.id===S.es).map(k=>k.id+k.ad);if(!S.por34)S.por34=B;S.yuz35e=B;}t=tanidik(sd);if(t){const g=S.yuz35[sd+'|'+m[1]];if(g)y=g;else if(S.por34.indexOf(sd)>=0)y=m[1];else if((S.yuz35e||[]).indexOf(sd)>=0){const L0=havuz0(m[1],o);y=L0&&L0.length?L0[hs(sd)%L0.length]:m[1];}}}
  /* tanıdığın kişi eski çizimle kayıtlıysa o da yenilenir */
  if(y&&!yeniMi(y)&&L.some(yeniMi))y=null;

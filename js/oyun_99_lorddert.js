@@ -1,7 +1,8 @@
 /* BEYLERİN VE KLAN SAHİPLERİNİN KENDİ DERTLERİ (window.__ld99, durum S.kn99.h[hikâye]={a: kişinin anahtarı, c: şehri, gor:[bölümler], g: son gün, b:{izler}, n: tur, ic: süren bölüm, q: süren görev, bit}; Ömer, 31 Aralık).
    Sözler oyun_99_soz_lorddert.js. Her hikâye bir kişinindir (@ satırında kim=): adı uydurma Osmanlı beyi ya da savaş beyi (b:id, oyun_13 BEY; şehri olmayan klan sahibi, Salon › Kişiler).
    · Beyde "Bir konu açayım" listesinde 💭 ile, savaş beyinde konuşmasının ilk düğmesi olarak durur. Hep oyuncu açar, zar yoktur, son cevaplara göre değişir.
-   · Hükümdara, din adamına, bilinen tarihî kişiye bağlanmaz. Bey değişirse (yıl geçince, şehir el değiştirince) hikâye kapanır, yerine gelen baştan başlatır.
+   · Tarihî hükümdarların hikâyeleri oyun_99_soz_lorddert3.js'tedir: kisi= ile kişiye bağlıdır (o ad hangi şehrin beyiyse orada; bir kişinin birden çok hikâyesi olabilir, biri bitince öteki açılır), yil=a-b ile yılına. Dayandığı olay gerçektir, uydurma sır ya da suç yazılmaz. Öteki hikâyeler hükümdara bağlanmaz.
+   · Bey değişirse (yıl geçince, şehir el değiştirince) hikâye kapanır, yerine gelen baştan başlatır.
    · Zincir (Ömer, 1 Ocak: “zincirleme olursa sevinirim”): bölümde yer=b:halil yazarsa o bölüm Halil Bey’in yanında oynanır (haberi götürür, dönersin; 60 gün gidilmezse atlanır, gec izi kalır). sonra=halil bölüm bitince oyuncuyu o beyin hikâyesine yollar: ilişki aranmaz, hikâyesi gel iziyle açılır. z_ ile başlayan iz bütün hikâyelerde okunur. odul=bag:10,nam:12,bec:hitabet:20,para:200,asker:akinci:8 sonun ödülüdür.
    · Görevler gerçektir: is=mektup|cete __sy79 ile S.gorevler'e girer, sonucu gorevBitir'den okunur; mal= stoktan alınır; dama= gerçek oyundur; zn oyun_67 zinciridir. Süresi dolan görev hikâyeyi durdurmaz, sözü değişir. */
 (function(){
@@ -11,22 +12,26 @@ var N=window.__zn67,K=window.__kn99,BEY=function(id){return window.__d155&&windo
 var cl=function(v,a,b){return Math.max(a,Math.min(b,v));},cAd=function(c){return (CITIES[c]||{}).ad||'';},E=function(a,b){try{return window.ekle(a,b);}catch(e){return a;}},KY=function(c){return String(c).slice(0,2)==='b:'?BEY(c.slice(2)):null;},ES=function(c){return /^[ht]:/.test(c);},/* h: hancı, t: tüccar (oyun_99_esnaf) */SH=function(c){var b=KY(c);return b?b.c:ES(c)?c.slice(2):c;},adi=function(c){if(ES(c))return window.__sb63.kim(c[0]==='h'?'hanci':'tuccar',c.slice(2)).ad;var b=KY(c);return b?b.ad:(CITY_EK[c]||{}).lord||'';},
 il=function(c){if(ES(c))return 100;/* esnafın ilişkisi yoktur */var b=KY(c);return b?Math.round(window.__d155.D().bey[b.id].il):Math.round((S.lordIliski||{})[c]||0);},ilE=function(c,n){if(ES(c))return 0;var b=KY(c),o=il(c);if(b)window.__d155.D().bey[b.id].il=cl(o+n,0,100);else{var I=S.lordIliski=S.lordIliski||{};I[c]=cl((I[c]||0)+n,-100,100);}return il(c)-o;};
 /* c: şehir (oranın beyi) ya da 'b:id' (savaş beyi) */
-var anah=function(c){return c+'|'+adi(c);},H=function(){var d=S.kn99=S.kn99||{};d.h=d.h||{};return d.h;};
+/* tarihî kişi: kisi=ad ya da kisi=~unvan */
+var yilS=function(){return typeof yilNow==='function'?yilNow():1550;},yilUy=function(x){return !x.yl||(yilS()>=x.yl[0]&&yilS()<x.yl[1]);},bu=function(Z,c){var C=CITY_EK[c]||{};return Z.kisi[0]==='~'?C.unvan===Z.kisi.slice(1):C.lord===Z.kisi;},bizde=function(c){try{return sahipOf(c)==='oyuncu';}catch(e){return true;}},yerK=function(Z){return Object.keys(CITIES).find(function(c){return bu(Z,c)&&!bizde(c);})||null;},
+tarihi=function(c){if(ES(c)||KY(c)||!CITIES[c]||bizde(c))return null;var C=coz(),h=H(),L=Object.keys(C).filter(function(a){return C[a].kisi&&bu(C[a],c);});return L.find(function(a){return h[a]&&!h[a].bit&&h[a].a===anah(c);})||L.find(function(a){return !(h[a]&&h[a].a===anah(c)&&h[a].bit)&&yilUy(C[a]);})||L[0]||null;};
+var kisiVar=function(c){var C=coz();return !ES(c)&&!KY(c)&&!!CITIES[c]&&Object.keys(C).some(function(a){return C[a].kisi&&bu(C[a],c);});};
+var anah=function(c){return (kisiVar(c)?'@':c)+'|'+adi(c);},H=function(){var d=S.kn99=S.kn99||{};d.h=d.h||{};return d.h;};
 var ip_=function(c){var a=cAd(SH(c));return a+(c[0]==='h'&&ES(c)?' hanı › Hancı › Otur, uzun uzun konuş':ES(c)?' › Tüccar › Sohbet ve haber':KY(c)?' sarayı › Kişiler':' sarayı › Konuş › Bir konu açayım');};
-var SZ=null;
+var SZ=null,yilOku=function(t){var m=/yil=([\d.]+)-([\d.]+)/.exec(t);return m?[+m[1],+m[2]]:null;};
 function coz(){if(SZ)return SZ;SZ={};var g=null,s=null,n=null;String(window.LDERT_SOZ).split('\n').forEach(function(r){r=r.trim();if(!r)return;var c=r[0],v=r.slice(1).trim();
-  if(c==='@'){var p=v.split('|').map(function(x){return x.trim();});var hp=p.slice(2).join(' ');g=SZ[p[0]]={ad:p[1],kim:(/kim=([\w:]+)/.exec(hp)||[])[1],ses:(/ses=(\w+)/.exec(hp)||[])[1],zn:(/zn=(\w+)/.exec(hp)||[])[1],L:[]};}
-  else if(c==='#'){var q=v.split('|').map(function(x){return x.trim();}),f=q[2]||'';s={id:q[0],il:+q[1]||0,bek:+(/bek=(\d+)/.exec(f)||[0,0])[1],zn:/(^| )zn( |$)/.test(f),son:/(^| )son( |$)/.test(f),is:/(^| )is( |$)/.test(f),yer:(/yer=([\w:]+)/.exec(f)||[])[1],sonra:(/sonra=(\w+)/.exec(f)||[])[1],od:(/odul=(\S+)/.exec(f)||[])[1],v:(/(?:^| )\?(\w+)/.exec(f)||[])[1],y:(/(?:^| )!(\w+)/.exec(f)||[])[1],n:[]};n=null;g.L.push(s);}
+  if(c==='@'){var p=v.split('|').map(function(x){return x.trim();});var hp=p.slice(2).join(' ');g=SZ[p[0]]={ad:p[1],kim:(/kim=([\w:]+)/.exec(hp)||[])[1],ses:(/ses=(\w+)/.exec(hp)||[])[1],kisi:(p.find(function(x){return x.slice(0,5)==='kisi=';})||'').slice(5)||null,yl:yilOku(hp),zn:(/zn=(\w+)/.exec(hp)||[])[1],L:[]};}
+  else if(c==='#'){var q=v.split('|').map(function(x){return x.trim();}),f=q[2]||'';s={id:q[0],il:+q[1]||0,bek:+(/bek=(\d+)/.exec(f)||[0,0])[1],zn:/(^| )zn( |$)/.test(f),son:/(^| )son( |$)/.test(f),is:/(^| )is( |$)/.test(f),yl:yilOku(f),yer:(/yer=([\w:]+)/.exec(f)||[])[1],sonra:(/sonra=(\w+)/.exec(f)||[])[1],od:(/odul=(\S+)/.exec(f)||[])[1],v:(/(?:^| )\?(\w+)/.exec(f)||[])[1],y:(/(?:^| )!(\w+)/.exec(f)||[])[1],n:[]};n=null;g.L.push(s);}
   else if(c==='=')g.yer=v;
   else if(c==='>'||c==='~'){if(!n||n.o.length){n={h:[],o:[]};s.n.push(n);}var m=/^([?!])(\w+) (.*)$/.exec(v);n.h.push({k:c==='~'?2:0,v:m&&m[1]==='?'?m[2]:null,y:m&&m[1]==='!'?m[2]:null,m:m?m[3]:v});}
   else if(c==='-'){var o=v.split(' | ').map(function(x){return x.trim();}),e=o[3]||'';var om=/^([?!])(\w+) (.*)$/.exec(o[0]);n.o.push({v:om&&om[1]==='?'?om[2]:null,y:om&&om[1]==='!'?om[2]:null,t:om?om[3]:o[0],p:+o[1]||0,k:o[2],iz:(/iz=(\w+)/.exec(e)||[])[1],is:(/is=(\w+)/.exec(e)||[])[1],mal:(/mal=(\w+):(\d+)/.exec(e)||[]).slice(1),para:+(/para=(-?\d+)/.exec(e)||[0,0])[1],dama:+(/dama=(\d)/.exec(e)||[0,0])[1]});}});return SZ;}
-var izVar=function(k,b){return k.slice(0,2)==='z_'?(H().$i||{})[k]:b[k];},tut=function(x,b){return (!x.v||izVar(x.v,b))&&(!x.y||!izVar(x.y,b));},gel=function(a){return (H().$z||{})[a];};
-function uygunBey(c){try{if(ES(c))return !!(window.__sb63&&typeof HANLAR!=='undefined'&&HANLAR[c.slice(2)]&&CITIES[c.slice(2)]);if(KY(c))return true;return !!(CITY_EK[c]||{}).lord&&sahipOf(c)==='osm'&&!window.__t152.rulerOf(c);}catch(e){return false;}}
+var izVar=function(k,b){return k.slice(0,2)==='z_'?(H().$i||{})[k]:b[k];},tut=function(x,b){return yilUy(x)&&(!x.v||izVar(x.v,b))&&(!x.y||!izVar(x.y,b));},gel=function(a){return (H().$z||{})[a];};
+function uygunBey(c){try{if(ES(c))return !!(window.__sb63&&typeof HANLAR!=='undefined'&&HANLAR[c.slice(2)]&&CITIES[c.slice(2)]);if(KY(c)||tarihi(c))return true;return !!(CITY_EK[c]||{}).lord&&sahipOf(c)==='osm'&&!window.__t152.rulerOf(c);}catch(e){return false;}}
 /* yanında oynanacak bölümü bekleyen (zincir) hikâye */
 function konuk(c){var C=coz(),h=H(),o=null;Object.keys(h).some(function(a){var y=h[a];if(a[0]==='$'||!C[a]||y.bit||y.a!==anah(y.c))return false;var s=C[a].L.find(function(s){return y.ic?s.id===y.ic:y.gor.indexOf(s.id)<0&&tut(s,y.b);});if(s&&s.yer===c&&S.gun-y.g<GEC){o={a:a,Z:C[a],h:y,kn:1};return true;}});return o;}
 var GEC=60;
 /* bu kişinin hikâyesi: süren kayıt, yoksa başlayabilecek boş kayıt */
-function bul(c){var k0=uygunBey(c)&&konuk(c);if(k0)return k0;var C=coz(),a=Object.keys(C).find(function(k){return C[k].kim===c;});if(!a||!uygunBey(c))return null;var h=H()[a];if(h&&h.a!==anah(c))h=null;return {a:a,Z:C[a],h:h};}
+function bul(c){var k0=uygunBey(c)&&konuk(c);if(k0)return k0;var C=coz(),a=tarihi(c)||Object.keys(C).find(function(k){return C[k].kim===c;});if(!a||!uygunBey(c))return null;var h=H()[a];if(h&&h.a!==anah(c))h=null;if(C[a].kisi){if(h)h.c=c;else if(!yilUy(C[a]))return null;}return {a:a,Z:C[a],h:h};}
 var znHal=function(x){var z=N&&N.D()[x.Z.zn];return z&&z.v.ld===x.h.a?z:null;};
 /* sıradaki bölüm: {s, bek: kaç gün, dar: gereken ilişki, git: sahne bekliyor} ya da null */
 function sirada(x,c){var h=x.h||{gor:[],b:{},g:-99};if(h.bit)return null;if(h.ic){var s0=x.Z.L.find(function(s){return s.id===h.ic;});if(!s0.yer||s0.yer===c)return {s:s0};}
@@ -91,7 +96,7 @@ var ODUL={
 if(N)Object.keys(window.LDERT_ZN).forEach(function(k){var Z=window.LDERT_ZN[k];var ip=Z.ip.map(function(t){return t.replace(/\{ld\}/g,'{ad}');});
   N.ekle(k,{ana:1,isim:Z.isim,oran:0,bas:'gel',sart:function(){return false;},kur:function(){return {c:S.sehir||'edirne',yd:'',ad:''};},ipucu:{gel:ip},d:{gel:Object.assign({bek:0},Z.d)}});});
 /* Görevler: handaki iş bitince beyin yanına dönülecek */
-function gorevler(){var L=[];Object.keys(H()).forEach(function(a){var h=H()[a];if(a[0]==='$'||!coz()[a]||h.bit||h.a!==anah(h.c))return;var x={a:a,Z:coz()[a],h:h},s=x.Z.L.find(function(s){return h.gor.indexOf(s.id)<0&&tut(s,h.b);});var z=znHal(x);var c=SH(h.c),ip=ip_(h.c),ic=h.ic&&x.Z.L.find(function(s){return s.id===h.ic;}),yk=(ic||s||{}).yer,mo=ic&&ic.n[h.n].o.find(function(o){return o.mal.length;});
+function gorevler(){var L=[];Object.keys(H()).forEach(function(a){var h=H()[a];if(a[0]==='$'||!coz()[a]||h.bit)return;if(coz()[a].kisi){var yk0=yerK(coz()[a]);if(yk0)h.c=yk0;}if(h.a!==anah(h.c))return;var x={a:a,Z:coz()[a],h:h},s=x.Z.L.find(function(s){return h.gor.indexOf(s.id)<0&&tut(s,h.b);});var z=znHal(x);var c=SH(h.c),ip=ip_(h.c),ic=h.ic&&x.Z.L.find(function(s){return s.id===h.ic;}),yk=(ic||s||{}).yer,mo=ic&&ic.n[h.n].o.find(function(o){return o.mal.length;});
   if(yk&&S.gun-h.g<GEC&&uygunBey(yk)){var yc=SH(yk);L.push({ik:'📜',b:x.Z.ad,m:adi(yk)+' ile konuş, '+adi(h.c)+' yolladı'+(mo?' · '+mo.mal[1]+' '+malAdi(mo.mal[0])+' götürebilirsin':''),ip:ip_(yk),c:yc,k:63});return;}
   if(mo)L.push({ik:'💭',b:x.Z.ad,m:adi(h.c)+' için '+mo.mal[1]+' '+malAdi(mo.mal[0])+' götürebilirsin',ip:ip,c:c,k:64});
   else if(s&&(s.zn&&z&&z.d==='son'||s.is&&h.q&&!(S.gorevler||[]).some(function(y){return y.id===h.q;})))L.push({ik:'💭',b:x.Z.ad,m:adi(h.c)+' senden haber bekliyor',ip:ip,c:c,k:62});
@@ -100,6 +105,6 @@ function gorevler(){var L=[];Object.keys(H()).forEach(function(a){var h=H()[a];i
 {var T=window.__ht78;if(T&&T.gorevler){var g0=T.gorevler;T.gorevler=function(){var L=g0.apply(this,arguments)||[];try{L=L.concat(gorevler());}catch(e){}return L;};}}
 var l0=K.liste;K.liste=function(c){var L=l0(c),d=null;try{d=KY(c)||ES(c)?null:dugme(c);}catch(e){if(window.console)console.error('ld99',e);}return d?[d].concat(L):L;};
 /* sınama: hikâye şimdi kimin yanında sürüyor */
-function nerede(a){var Z=coz()[a],h=H()[a],s=h&&!h.bit&&Z.L.find(function(s){return h.ic?s.id===h.ic:h.gor.indexOf(s.id)<0&&tut(s,h.b);});return s&&s.yer&&S.gun-h.g<GEC?s.yer:Z.kim;}
-window.__ld99={nerede:nerede,ses:function(c){var C=coz(),k=Object.keys(C).find(function(k){return C[k].kim===c&&C[k].ses;});return k&&uygunBey(c)?C[k].ses:null;},adi:adi,SH:SH,il:il,bul:bul,sirada:sirada,dugme:dugme,ac:ac,coz:coz,H:H,gorevler:gorevler,uygunBey:uygunBey,ODUL:ODUL};
+function nerede(a){var Z=coz()[a],h=H()[a],s=h&&!h.bit&&Z.L.find(function(s){return h.ic?s.id===h.ic:h.gor.indexOf(s.id)<0&&tut(s,h.b);});return s&&s.yer&&S.gun-h.g<GEC?s.yer:Z.kisi?yerK(Z):Z.kim;}
+window.__ld99={nerede:nerede,ses:function(c){var C=coz(),k=Object.keys(C).find(function(k){return C[k].kim===c&&C[k].ses;});return k&&!tarihi(c)&&uygunBey(c)?C[k].ses:null;},yerK:yerK,tarihi:tarihi,yilUy:yilUy,adi:adi,SH:SH,il:il,bul:bul,sirada:sirada,dugme:dugme,ac:ac,coz:coz,H:H,gorevler:gorevler,uygunBey:uygunBey,ODUL:ODUL};
 })();
