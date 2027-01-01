@@ -15,7 +15,7 @@ with basla('/tmp/salon',W,H) as t:
     yaz=lambda:J("()=>[...document.querySelectorAll('#sl79 main p')].map(p=>p.textContent).join(' | ')")
     def sig(ad):x=J(SIGMA);ol('sığıyor: '+ad,not x,x)
     # menü
-    hal();b=J("()=>[...document.querySelectorAll('.m285g button b')].map(x=>x.textContent)");ol('salonda üç düğme',len(b)==3 and b[0]=='Konuş',b)
+    hal();b=J("()=>[...document.querySelectorAll('.m285g button b')].map(x=>x.textContent)");ol('salonda Konuş, Şehir düzeni, Kişiler, ibadethane',len(b)==4 and b[0]=='Konuş',b)
     ol('geçiş izni düğmesi salondan kalktı',J("()=>!document.querySelector('#app button[data-gm234]')"));t.sh('1salon')
     pg.locator('#app .m285g [data-t="sl79"]').click();pg.wait_for_timeout(300);sig('lordla konuşma');t.sh('2konus')
     # hizmet: red ve kabul

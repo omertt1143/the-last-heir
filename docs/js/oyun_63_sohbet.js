@@ -16,7 +16,7 @@ const ruler=c=>{try{return window.__t152&&window.__t152.rulerOf(c)||null;}catch(
 /* tip: lord | hanci | tuccar */
 function kim(tip,c){const kul=SEHIR_KULTUR(c);if(tip==='lord'){const R=ruler(c),E=CITY_EK[c];return {tip,c,R,key:'l:'+(R?R.id:c),ad:E.lord,un:E.unvan,p:{tip:'lord',kul,seed:c+'lord'}};}
  if(tip==='hanci')return {tip,c,key:'h:'+c,ad:HANLAR[c][1],un:'Hancı · '+HANLAR[c][0],p:{tip:'hanci',kul,seed:c+'hanci'}};
- return {tip,c,key:'t:'+c,ad:'Yaşlı tüccar',un:(CITIES[c]||{}).ad+' iskelesi',p:{tip:'tuccar',kul,yas:66,seed:c+'tuc63'}};}
+ return {tip,c,key:'t:'+c,ad:window.__es63?window.__es63.tucAd(c):'Yaşlı tüccar',un:'Yaşlı tüccar · '+(CITIES[c]||{}).ad,p:{tip:'tuccar',kul,yas:66,seed:c+'tuc63'}};}
 const H=w=>{const d=D();return d.k[w.key]=d.k[w.key]||{n:0,son:-99};};
 const iliski=w=>w.tip==='lord'?(S.lordIliski||{})[w.c]||0:100;
 /* sıradaki sahne */
@@ -27,7 +27,7 @@ function sirada(w){const d=D(),h=d.k[w.key]||{n:0},C=coz();
   if(w.R&&(B.length>1||/Süleyman/.test(w.ad)))B=B.filter(x=>x!=='sen');g=B.length?B[hs(w.key)%B.length]:null;}}
  if(g){const s=C[g].find(x=>!(h.gor||[]).includes(x.id));if(s&&iliski(w)>=ILK[s.a])return s;if(s&&s.a)return {dar:ILK[s.a]};}
  return C.genel.find(x=>!d.gl[x.id]&&x.a<=h.n)||null;}
-function durum(tip,c){const w=kim(tip,c),h=D().k[w.key];if(h&&h.sahne)return {ac:1,m:'Yarım kalan sohbete dön'};if(h){const k=ARA-(S.gun-h.son);if(k>0)return {ac:0,m:k+' gün sonra'};}
+function durum(tip,c,uz){if(tip!=='lord'&&!uz&&window.__es63)return {ac:1,m:window.__es63.not(tip,c)};const w=kim(tip,c),h=D().k[w.key];if(h&&h.sahne)return {ac:1,m:'Yarım kalan sohbete dön'};if(h){const k=ARA-(S.gun-h.son);if(k>0)return {ac:0,m:k+' gün sonra'};}
  const s=sirada(w);if(!s)return h||tip==='lord'?{ac:0,m:'Şimdilik söylenecek söz bitti'}:null;if(s.dar)return {ac:0,m:`İlişki ${s.dar} olunca açılır`};return {ac:1,m:!h?'Karşılıklı, uzun uzun':h.n>=2?'Eski dostunla otur':'Kaldığınız yerden'};}
 /* hükümdara "lord" denmez */
 const HK={'':'',um:'ım',un:'ın',u:'ı',dan:'dan'};
@@ -63,7 +63,7 @@ function ciz(o){o=o||{};if(!AC)return;const w=AC,h=H(w),b=bolum(h),L=o.gizle?h.l
  el.innerHTML=`<header><button data-f="kapat" class="ge" aria-label="Geri">‹</button><span class="fy">${yuz(w,o.ruh)}</span><div><b>${esc(w.ad)}</b><small>${esc(w.un)}</small><small>${ts}</small></div>${w.tip==='lord'?`<strong>🤝 ${Math.round(iliski(w))}</strong>`:''}</header>${window.__fon68.html({yer68:w.tip==='lord'?'lord':w.tip==='hanci'?'han':'tuccar'})}<div class="boy68">${window.__boy68.tam(yuz(w,o.ruh))}</div><main>${window.__boy68.son(L).map(x=>x.b===2?`<p class="an">${esc(x.m)}</p>`:`<div class="b ${x.b?'sen':'o'}"><p>${esc(x.m)}</p></div>`).join('')}${o.gizle?'<div class="b o yz"><span></span><span></span><span></span></div>':''}</main><footer>${o.gizle?'<p class="nt">…</p>':b?b.o.map((x,i)=>({x,i})).sort((p,q)=>hs(w.key+p.x.t)-hs(w.key+q.x.t)).map(({x,i})=>`<button data-f="sec" data-i="${i}" class="op">${esc(yaz(x.t,w))}</button>`).join(''):w.tip==='lord'&&window.__sy79&&!window.__sl79?lordAlt(w):'<button data-f="kapat" class="go">Yanından ayrıl</button>'}</footer>`;
  el.style.setProperty('--fr',REN[w.tip]);el.style.setProperty('--ff',`url(kart/mekan/${FON(w)}.jpg)`);const m=el.querySelector('main');m.scrollTop=m.scrollHeight;}
 function akit(n,ruh){clearTimeout(bek);const w=AC,ad=()=>{if(AC!==w)return;if(n<=0){ciz({ruh});return;}ciz({gizle:n,ruh});bek=setTimeout(()=>{n--;ad();},Math.min(1500,450+String((H(w).log.slice(-n)[0]||{}).m||'').length*7));};ad();}
-function ac(tip,c,uz){/* lordla konuşmanın ekranı oyun_79_salon'dur; burası yalnız uzun sohbet (uz) */if(tip==='lord'&&window.__sl79&&!uz)return window.__sl79.ac();if(window.__gd71&&window.__gd71.kesti({lord:'l:',hanci:'h:',tuccar:'t:'}[tip]+c))return true;const w=kim(tip,c),h=H(w),yarim=!!h.sahne;if(tip==='lord'&&window.__sy79&&!window.__sl79){if(!window.__sy79.kabul(c)){render();window.__sy79.katip(c);return true;}window.__sy79.bitir();if(!h.sahne){h.log=[];const v=(S.lordIliski||{})[c]||0;not(h,0,window.__sy79.emanet()?'Koynunda bir şey taşıyorsun, elin hep orada. Söyle bakalım.':h.n?(v>=30?'Gel, otur. Bugün ne konuşuyoruz?':'Yine sen. Dinliyorum.'):'Yaklaş. Adını duydum, sesini duymadım. Ne istiyorsun?');}}
+function ac(tip,c,uz){/* lordla konuşmanın ekranı oyun_79_salon'dur; burası yalnız uzun sohbet (uz) */if(tip==='lord'&&window.__sl79&&!uz)return window.__sl79.ac();if(tip!=='lord'&&!uz&&window.__es63)return window.__es63.ac(tip,c);if(window.__gd71&&window.__gd71.kesti({lord:'l:',hanci:'h:',tuccar:'t:'}[tip]+c))return true;const w=kim(tip,c),h=H(w),yarim=!!h.sahne;if(tip==='lord'&&window.__sy79&&!window.__sl79){if(!window.__sy79.kabul(c)){render();window.__sy79.katip(c);return true;}window.__sy79.bitir();if(!h.sahne){h.log=[];const v=(S.lordIliski||{})[c]||0;not(h,0,window.__sy79.emanet()?'Koynunda bir şey taşıyorsun, elin hep orada. Söyle bakalım.':h.n?(v>=30?'Gel, otur. Bugün ne konuşuyoruz?':'Yine sen. Dinliyorum.'):'Yaklaş. Adını duydum, sesini duymadım. Ne istiyorsun?');}}
  else if(!basla(w)){render();return false;}bicim();AC=w;el.hidden=false;akit(yarim?0:h.log.length);kaydet();return true;}
 el.addEventListener('click',ev=>{ev.stopPropagation();const b=ev.target.closest('[data-f]');if(!AC)return;if(!b){if(el.querySelector('.yz')){clearTimeout(bek);ciz();}return;}
  if(b.dataset.f==='kapat')return kapat();

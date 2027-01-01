@@ -19,7 +19,7 @@ with basla('/tmp/gv',W,H) as T:
     T.kur();pg.evaluate(DUR);t=pg.evaluate("__gorev203().map(g=>g.b)");ol('kendiliğinden hedef yok',not [x for x in t if x.startswith(('Yol','Rüya','Rehber','İlk hedef','İpucu'))],t)
     pg.evaluate("()=>{S.gorevler=[{metin:'Edirne tüccarına 20 kile buğday götür',son:S.gun+9,veren:'Hancı Yusuf',sehir:'edirne'}];}");ac();T.sh('sade');ol('kabul edilen iş görünüyor','Edirne tüccarına' in pg.locator('.sd203p').inner_text());sig('sade');pg.evaluate("S.gorevler=[]")
     # şart satırları eski listeyle sınanır (rüya ve yol hedefleri artık pencerede yok)
-    pg.evaluate("window.__sade228=window.__sade228eski");T.kur();pg.evaluate(DUR)
+    pg.evaluate("()=>{window.__sade228=window.__sade228eski}");T.kur();pg.evaluate(DUR)
     pg.evaluate("()=>{const e=__sir210;window.__sir210=()=>[{ik:'🗡',b:\"Sır · Kara Tur'un Palası · 1/4\",m:'Erdebil · Demirci',ip:'Mühürdeki işareti tanıyacak bir demirci',btn:'<button class=\"chip\" data-sd203=\"sehirgit\" data-c=\"erdebil\">🗺 Haritada</button>'}].concat(e());}")
     ac();T.sh('pencere');sig('dolu');t=pg.locator('.sd203p').inner_text();print(t)
     ol('son adım yazıyor','6. adım (son)' in t.replace('ADIM (SON)','adım (son)'),t)
