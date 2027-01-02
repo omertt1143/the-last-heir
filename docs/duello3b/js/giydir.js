@@ -16,8 +16,9 @@ function tamAg(adlar,TAM){const P=adlar.map(a=>{const y=TAM.parca[a];return [a,{
 const DK={};/* aynı resim iki kez yüklenmesin */
 /* benim: oyuncunun kendisi; yalnız ön kollar, eller ve kılıç giyinir, çünkü dövüş onun gözünden görünür */
 function tamGiydir(ic,hazir,ortam,PK,benim){PK=PK||PAKET.tam;const AD=PK.ad||'tam',AY=PK.ayar||{},var_=a=>!!PK.parca[a];
- const G=ic.G,bek=new THREE.LoadingManager(hazir||undefined),yuk=(ad,renk)=>{if(!hazir&&DK[ad])return DK[ad];const t=DK[ad]=new THREE.TextureLoader(bek).load('k/'+ad);if(renk)t.encoding=THREE.sRGBEncoding;t.anisotropy=8;return t;};
+ const G=ic.G,sz=[],yuk=(ad,renk)=>{if(!hazir&&DK[ad])return DK[ad];let t;sz.push(new Promise(ol=>{t=DK[ad]=new THREE.TextureLoader().load('k/'+ad,()=>ol(t),undefined,()=>ol(null));}));if(renk)t.encoding=THREE.sRGBEncoding;t.anisotropy=8;return t;};
  const kareli=yuk(AD+'_kareli.webp',1),duzDoku=kareli,kab=yuk(AD+'_kabart.webp'),met=yuk(AD+'_metal.webp'),alfa=yuk(AD+'_alfa.webp');
+ tamGiydir.bek=()=>Promise.all(sz);
  const J={};for(const k in DURUS)J[k]=new V(...DURUS[k]);
  const kemikler=KEMIK.map(a=>{const b=new THREE.Bone();b.name=a;G.add(b);return b;}),B={};KEMIK.forEach((a,i)=>B[a]=kemikler[i]);
  const ters=KEMIK.map(a=>{const j=J[KEMIK_BAS[a]];return j?new THREE.Matrix4().makeTranslation(-j.x,-j.y,-j.z):new THREE.Matrix4();}),isk=new THREE.Skeleton(kemikler,ters),mats=[];

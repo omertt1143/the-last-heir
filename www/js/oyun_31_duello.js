@@ -31,7 +31,7 @@ function kiyafet(d){if(d.tip==='sokak'&&/^(yumruk2|pehlivan)$/.test(d.set179||''
  else{let k=d.kul;try{if(!k&&S.sehir&&typeof SEHIR_KULTUR==='function')k=SEHIR_KULTUR(S.sehir);}catch(e){}L=HAV[k]||HAV.osm;}
  return d.set179=L[hs(ad)%L.length];}
 const eliBos=d=>!!d&&(d.yumruk||d.tip==='sokak')&&kiyafet(d)==='yumruk';
-/* ---------- arka plan: [resim, parlaklık, seyirci şeridi] ---------- */
+/* ---------- arka plan: [resim, parlaklık, seyirci şeridi]. Zemini göz hizasında olmayan (loca, kuşbakışı, merdiven, rıhtım) resim konmaz: dövüşçü havada duruyordu (Ömer, 2 Ocak) ---------- */
 function fonSec(d){const t=d.tip,A=k=>`kart/arka/${k}.jpg`;
  if(t==='saf'&&S.dal){let u='kart/savas/arazi_ova.jpg';try{u=window.__sd180.bgUrl();}catch(e){}return [u,.55,false];}
  const v=hs(S.sehir),col=S.sehir==='halep';let kis=false,b=2;try{kis=mevsim()==='kis';}catch(e){}try{b=CITY_EK[S.sehir].b;}catch(e){}
@@ -40,14 +40,14 @@ function fonSec(d){const t=d.tip,A=k=>`kart/arka/${k}.jpg`;
  const K=window.__krallik,yer=k=>{const u=A(k),y=K&&K.dik?K.dik(u):u;return y!==u?y:null;};
  if(t==='arena'&&yer('arena'))return [yer('arena'),.78,sey];
  if(t==='sokak'&&!col&&!kis&&yer('sokak'))return [yer('sokak'),1,sey];
- if(t==='arena')return [A([b>=3?'arena_buyuk':'arena','arena_kalabalik','cati_meydan'][v%3]),.8,sey];
- if(t==='turnuva')return [A(['turnuva','turnuva_loca'][v%2]),.82,sey];
- if(t==='cetelider'||t==='cetekapi')return [A(['gece_baskin','gece_kale'][v%2]),.85,sey];
- if(t==='sokak')return [A(col?'col':kis?'kar':['sokak','carsi','han'][v%3]),.85,sey];
+ if(t==='arena')return [A('arena'),.8,sey];
+ if(t==='turnuva')return [A('turnuva'),.82,sey];
+ if(t==='cetelider'||t==='cetekapi')return [A(['cete_ini','mahzen'][v%2]),.85,sey];
+ if(t==='sokak')return [A(col?'col':kis?'kar':'sokak'),.85,sey];
  if(t==='ogretici'||t==='ogrreis')return [A('koy'),.8,sey];
- if(t==='kale'||t==='kusatma')return [A(['kale_duel','kale_top'][v%2]),.7,sey];
- const oz={reis:'tersane',lordmey:'avlu',baron99:'tersane',varis:'harabe',kavga:'han',meydan:'carsi'}[t];
- return [A(oz||(col?'col':kis?'kar':['koy','orman'][v%2])),.7,sey];}
+ if(t==='kale'||t==='kusatma')return [A('harabe'),.7,sey];
+ const oz={lordmey:'avlu',baron99:'mahzen',hz99:'cete_ini',varis:'harabe',kavga:'han'}[t];
+ return [A(oz||(col?'col':kis?'kar':t==='reis'||t==='yol'?['s_bozkir_yol','orman'][v%2]:['koy','orman'][v%2])),.7,sey];}
 /* saflara dalınca arkada bekleyen manga: [resim, yatay %] */
 function mangaSec(d){const D=S.dal;if(d.tip!=='saf'||!D)return [];const L=D.dizi.map((t,i)=>i).filter(i=>i>D.i),P=[[],[82],[18,82],[12,30,82],[8,26,74,92]][Math.min(4,L.length)];return L.map((i,j)=>[`kart/cephe/${D.img[i]}.webp`,P[j]!=null?P[j]:50]);}
 /* öğreticideki küçük duruş resimleri */

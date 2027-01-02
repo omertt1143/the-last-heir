@@ -475,7 +475,7 @@ function savasSonu(z){if(OKB)window.__ok62.bitti(OKB);const sv=acikSv;if(!sv||sv
  if(komutanDustu&&!sv.ogr){sv.yarali=true;sv.kayit.push('Göğüs göğüse çarpışmada yaralandın!');}
  sv.kayit.push(`${AYAR.gerD-gercekD()} düşman düştü, ${AYAR.olen||0} askerini kaybettin.`);sv.rapor=null;sv.raporAcik=false;sv.faz='sonuc';kapat();savasBitir(z?'zafer':'yenilgi');try{kaydet();}catch(e){}render();}
 function cekil(){const sv=acikSv;if(!sv||sv.bitti)return kapat();sv.cek54=1;if(OKB)window.__ok62.bitti(OKB);kayipIsle();sv.faz='sec';sv.rapor=null;kapat();if(orduSay()>0)savasEmir2('cek');if(!sv.bitti)savasBitir('cekildi');try{kaydet();}catch(e){}render();}
-const uygun=()=>{try{const sv=S&&S.ekran==='oyun'&&S.savas;return !!(sv&&!sv.bitti&&sv.dusman&&sv.dusman.sayi>0&&!S.duello&&!S.ikna&&!S.esirSecim&&!window.__eskiSavas&&!Z.gl.isContextLost()&&orduSay()>0);}catch(e){return false;}};
+const uygun=()=>{try{const sv=S&&S.ekran==='oyun'&&S.savas;return !!(sv&&!sv.bitti&&sv.dusman&&sv.dusman.sayi>0&&!S.duello&&!S.dal&&!S.ikna&&!S.esirSecim&&!window.__eskiSavas&&!Z.gl.isContextLost()&&orduSay()>0);}catch(e){return false;}};
 function tema(){let T=null;try{T=window.__krallik.simdi();}catch(e){}if(!T)return;const y=KOK.style;y.setProperty('--g',T.g);y.setProperty('--p',T.p1);y.setProperty('--m',T.m);y.setProperty('--mk',T.mk);y.setProperty('--y',T.y);y.setProperty('--s',T.s);y.setProperty('--f',T.f||'Georgia');}
 function kapat(){kapali=true;acikSv=null;KOK.remove();document.body.classList.remove('cs41');}
 /* kuşatmadan gelen savaş kendiliğinden açılır: neden açıldığını bir kez söyle */

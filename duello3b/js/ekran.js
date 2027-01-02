@@ -27,7 +27,7 @@ function olay(e,o={}){const h=o.hat;SH.olay(e,o,d||this);
  else if(e==='nefessiz'){$('nefesk').classList.add('az');setTimeout(()=>$('nefesk').classList.remove('az'),300);soz('Nefesin yetmiyor',600);}
  else if(e==='kirik'){cal('kalkan',.9);P.tit([60,30,60]);soz('Bloğun kırıldı, sersemledin!',950);}
  else if(e==='sersem'){soz(o.kirik?'Bloğu kırıldı, vur!':'Dengesi bozuldu, vur!',950);cal('kilic',.8);}
- else if(e==='bitti'){const x=d;son=x;joyBirak();$('oyun').classList.add('sade');setTimeout(()=>{if(son!==x||d!==x)return;durdu=true;$('soz').textContent='';if(o.zafer&&v.karar){kip='karar';$('karar').hidden=false;return;}son=null;kip='son';P.bitti(o.zafer,x);},o.zafer?1500:1300);}}
+ else if(e==='bitti'){const x=d;son=x;joyBirak();$('oyun').classList.add('sade');setTimeout(()=>{if(son!==x||d!==x)return;durdu=true;$('soz').textContent='';if(o.zafer&&v.karar){kip='karar';$('karar').hidden=false;return;}son=null;kip='son';P.bitti(o.zafer,x);},o.zafer&&!v.saf?1500:1300);}}
 /* karar: seçilen sahne oynanır, sonuç ondan sonra oyuna yazılır. Son darbeyi ve uzatılan eli oyuncu yapar; beklerse kendiliğinden olur */
 let KR='',krT=0;$('karar').onclick=e=>{const b=e.target.closest('button');if(!b||kip!=='karar')return;KR=b.dataset.k;$('karar').hidden=true;kip='sahne';krT=0;SH.sonSec(KR);joyBirak();
  if(KR==='oldur'){$('jk').classList.add('ac');soz('Sağ çubuğu yukarı it, sonra bırak',9000);}else if(KR==='af'){$('jb').classList.add('ac');$('jb').firstElementChild.textContent='Elini uzat';soz('Sol çubuğu yukarı it, elini uzat',9000);}else soz('Ellerini arkasına bağladın',1700);};
@@ -38,10 +38,12 @@ const sonSes=e=>{if(e==='darbe'){cal('hasar',1);cal('kilic',.5);P.tit([70,30,90]
 let SIRA=0;
 function basla(x){const n=++SIRA;v=x;durdu=true;son=null;d=null;
  return indir(x.model).then(()=>{if(n!==SIRA)return;if(!SH){SH=new Saha($('uc'));SH.sonSes=sonSes;olcu();}
-  SH.yeni({model:x.model,k:x.model,renk:0xd9c7a0,egri:true,yumruk:x.yumruk,silahsiz:x.silahsiz||x.yumruk});SH.fon(x.fon);
+  const de=x.saf&&x.saf.i>0&&SH.saf,don=SH.don;SH.saf=!!x.saf;/* çizilen son kare, yeni rakibin resimleri inene kadar durur */
+  SH.yeni({model:x.model,k:x.model,renk:0xd9c7a0,egri:true,yumruk:x.yumruk,silahsiz:x.silahsiz||x.yumruk});if(de){SH.don=don;SH.don0=undefined;SH.ara=3.3;}SH.manga(x.saf?x.saf.bek:[]);return Promise.all([SH.dolu(),SH.yerKur(x.yer)]).then(()=>{if(n!==SIRA)return;if(de){const a=$('uc');a.style.transition='none';a.style.opacity=.15;requestAnimationFrame(()=>{a.style.transition='opacity .35s';a.style.opacity=1;});}
+  if(x.saf&&x.saf.sonra)indir(x.saf.sonra).then(()=>{for(const k of['kareli','kabart','metal','alfa','ten','ten_k'])new Image().src='k/'+x.saf.sonra+'_'+k+'.webp';}).catch(()=>{});$('birak').textContent=x.saf?x.saf.geri:'Teslim ol';
   kurMotor();$('rad').textContent=x.ad;$('jkad').textContent=x.yumruk||x.silahsiz?'Yumruk':'Kılıç';
   /* darbe pulları: çoksa tek çubuk */const g=Math.ceil(x.gerek);$('pul').innerHTML=g>18?'<div class="cubuk" style="flex:1"><i style="flex:none;border:0;border-radius:0"></i></div>':'<i></i>'.repeat(g);$('pul').dataset.k='';
-  $('jb').firstElementChild.textContent='Blok';kiz=0;$('oyun').classList.remove('sade');$('karar').hidden=true;$('jk').classList.remove('ac');$('jb').classList.remove('ac');joyBirak();$('birak').hidden=x.ogr;if(!A.y){goster('yardim');}else ac();});}
+  $('jb').firstElementChild.textContent='Blok';kiz=0;$('oyun').classList.remove('sade');$('karar').hidden=true;$('jk').classList.remove('ac');$('jb').classList.remove('ac');joyBirak();$('birak').hidden=x.ogr;if(!A.y){goster('yardim');}else ac();});});}
 function kurMotor(){const x=v,eski=d;d=new Duello(x.R,{beceri:x.beceri,silah:x.silah,talim:x.ogr,hiz:A.h,oto:A.o,gerek:x.gerek,kalan:x.kalan,can:x.can,canMax:x.canMax,vurus:x.vurus,carp:x.carp,pencere:x.pencere,goz:x.goz,kalkan:x.kalkan},olay);
  /* hız ya da oto blok dövüş ortasında değişirse durum korunur */if(eski){d.kalan=eski.kalan;d.can=eski.can;d.nefes=eski.nefes;d.denge=eski.denge;d.say=eski.say;}}
 function ac(){goster('dovus');A.n++;sakla();soz('Gözünü kılıcından ayırma',1300);cal('kilic_cek');durdu=false;onceki=performance.now();}

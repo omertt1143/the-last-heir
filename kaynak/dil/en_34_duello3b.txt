@@ -82,3 +82,5 @@ Sol çubuğu yukarı it, elini uzat = Push the left stick up to offer your hand
 Ellerini arkasına bağladın = You bound his hands behind his back
 Ayağa kalk! = On your feet!
 Elini uzat = Offer hand
+Geri çekil = Fall back
+{} öne çıkıyor · {n} kaldı · can %{n} = {} steps forward · {n} left · health {n}%

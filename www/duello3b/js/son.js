@@ -34,7 +34,7 @@ Object.assign(Saha.prototype,{
   const q=n.sira[0];if(q){if(!q.bas){q.bas=n.y.map(x=>x.clone());q.yat=n.yat;}q.t+=s;const u=Math.min(1,q.t/q.sure),e=q.ad==='yerde'?u*u*(1.9-.9*u):yum(u),P=POZ[q.ad];for(let i=0;i<18;i++)n.y[i].copy(q.bas[i]).lerp(P.y[i],e).normalize();n.yat=q.yat+((P.yer||0)-q.yat)*e;if(u>=1){n.sira.shift();if(q.f)q.f();}}
   const t=n.y.map(x=>x.clone());if(n.ev<3||n.tur!=='oldur'){const f=Math.sin(this.z*3.4)*.03;t[9].z+=f;t[10].z-=f;t[13].z+=f*.5;t[16].z+=f*.5;}
   dik(t,b.E,n.yat);for(const e of b.E)b.dunya(e);b.ayak=[null,null];b.kil.copy(b.yon(v3(-.3,-.2,.9))).normalize();
-  if(n.yat>.25)b.bakis=null;
+  if(n.yat>.25)b.bakis=null;if(this.saf)n.h=1.95;
   /* son darbe */
   if(n.tur==='oldur'&&n.ev===2&&n.evT>.16){n.ev=3;n.evT=0;n.h=1.75;this.hasT=.28;this.hasG=1;this.sars=1;this.sac(b.E[13].clone().lerp(b.E[11],.5),26,1.5,'#e9cfa6');n.sira.length=0;this.sonGit('yerde',.85,()=>{this.sars=.5;this.sac(b.E[10].clone().setY(.05),30,.9,'#c9ab80');olay&&olay('yere');});olay&&olay('darbe');}
   if(n.tur==='oldur'&&n.ev===3){if(n.evT>.5&&!n.ind){n.ind=1;a.oynat('gard',4,0,.5);this.pozA='gard';}if(n.evT>2.3)n.ev=9;}
