@@ -8,7 +8,7 @@ with basla('/tmp/dugme3b',W,H) as t:
     pg,ol,w=t.pg,t.ol,t.pg.wait_for_timeout;js=pg.evaluate;js("localStorage.tlh_d3b=JSON.stringify({n:9,h:'orta'})")
     def hazir():
         for _ in range(120):
-            if js("()=>!!(S.duello&&document.querySelector('#d3b')&&document.querySelector('#d3b .d3y').hidden&&"+F+".__d3&&"+F+".__d3.d)"):return True
+            if js("()=>!!(S.duello&&document.querySelector('#d3b')&&!document.querySelector('#d3b').hidden&&document.querySelector('#d3b .d3y').hidden&&"+F+".__d3&&"+F+".__d3.d)"):return True
             w(250)
         return False
     def dok(s,ic=True):# gerçek dokunuş: düğmenin ortası, üstünde başka şey varsa yakalanır
@@ -17,15 +17,13 @@ with basla('/tmp/dugme3b',W,H) as t:
         pg.mouse.click(r[0],r[1]);w(350);return True
     K=lambda:js("()=>"+F+".__d3.kip")
     def duel(tip='reis',ad='Kara Yusuf',ek=''):
-        t.kur();js("([t,a])=>{S.dal=S.duello=S.savas=S.son=null;S.can=100;S.enerji=100;S.rp229z=null;document.querySelectorAll('#s134').forEach(e=>e.remove());duelloBaslat({tip:t,ad:a,sayi:12,hasar:10,sure:3.6,ek:0,odul:0});"+ek+"render();}",[tip,ad]);return hazir()
+        t.kur();js("([t,a])=>{S.ekran='oyun';S.dal=S.duello=S.savas=S.son=null;S.can=100;S.enerji=100;S.rp229z=null;document.querySelectorAll('#s134').forEach(e=>e.remove());duelloBaslat({tip:t,ad:a,sayi:12,hasar:10,sure:3.6,ek:0,odul:0});"+ek+"render();}",[tip,ad]);return hazir()
     ol('düello açıldı',duel());ol('anlatım açık',K()=='yardim');dok('#anladim');ol('Anladım → dövüş başlar',K()=='dovus')
     js("()=>{"+F+".__d3.d.akil=()=>{};}")
     dok('#dur');z=js("()=>"+F+".__d3.d.z");w(500);ol('Dur → dövüş durur',K()=='mola' and js("()=>"+F+".__d3.d.z")==z);t.sh('dur')
-    for k in('sakin','hizli','orta'):
-        dok(f'#hizlar [data-k="{k}"]');r=js("()=>[JSON.parse(localStorage.tlh_d3b).h,"+F+".document.querySelector('#hizlar [aria-pressed=true]').dataset.k,"+F+".__d3.d.o.hiz]");ol(f'hız {k} → seçilir ve dövüşe işler',r==[k,k,k],r)
-    dok('#oto');r=js("()=>["+F+".__d3.d.o.oto,"+F+".document.querySelector('#oto').getAttribute('aria-pressed')]");ol('Kendiliğinden blok → açılır',r==[True,'true'],r)
-    dok('#devam');ol('Devam et → sürer',K()=='dovus');js("()=>{const d="+F+".__d3.d;d.akil=()=>{};d.birak();d.p.dur='serbest';d.nefes=100;d.saldir(1);d.zincir=0;}");w(2600);r=js("()=>{const d="+F+".__d3.d;return [d.say.blok,d.can===d.canMax]}");ol('kendiliğinden blok gerçekten bloklar',r[0]>=1 and r[1],r)
-    dok('#dur');dok('#oto');ol('ikinci dokunuş kapatır',js("()=>"+F+".__d3.d.o.oto")is False);dok('#nasil');ol('Nasıl oynanır → anlatım',K()=='yardim');dok('#anladim');ol('anlatımdan dövüşe dönülür',K() in('dovus','mola'),K())
+    ol('dövüşte hız ve kendiliğinden blok düğmesi yok',js("()=>!"+F+".document.querySelector('#hizlar,#oto')"))
+    dok('#devam');ol('Devam et → sürer',K()=='dovus');js("()=>{const d="+F+".__d3.d;d.o.oto=true;d.akil=()=>{};d.birak();d.p.dur='serbest';d.nefes=100;d.saldir(1);d.zincir=0;}");w(2600);r=js("()=>{const d="+F+".__d3.d;return [d.say.blok,d.can===d.canMax]}");ol('kendiliğinden blok gerçekten bloklar',r[0]>=1 and r[1],r)
+    dok('#dur');dok('#nasil');ol('Nasıl oynanır → anlatım',K()=='yardim');dok('#anladim');ol('anlatımdan dövüşe dönülür',K() in('dovus','mola'),K())
     if K()!='mola':dok('#dur')
     dok('#birak');w(900);r=js("()=>[!S.duello||!!S.duello.bitti,S.duello&&S.duello.zafer]");ol('Teslim ol → dövüş yenilgiyle biter',r[0] and not r[1],r);t.sh('teslim')
     # çubuklar
@@ -74,6 +72,12 @@ with basla('/tmp/dugme3b',W,H) as t:
     for x,y in js("()=>{const o=[],D=__ur29.uret;for(const f of[q=>q.tur==='orman'&&!q.koy&&!q.kale&&!q.kiyi,q=>q.tur==='gecit'&&!q.koy&&!q.kale&&!q.kiyi,q=>q.kiyi&&!q.koy&&!q.kale&&q.tur!=='kar'])for(let i=0;i<6000;i++){const x=20+i*37%280,y=20+i*61%150;if(D.yer(x,y).islak<.4)continue;if(f(__su41.slim(D.yer(x,y)))){o.push([x,y]);break;}}return o}") or []:
         sade();js("([x,y])=>{S.poz218={x,y};const G=window.__glHarita;if(G&&G.oyuncu){G.oyuncu.x=x;G.oyuncu.y=y;}S.enc={tip:'haydut',ad:'Kara Yusuf',sayi:12};}",[x,y]);bas3({'a':'encSec','k':'reis'});o=hazir()
         r=js("()=>{const k=__ur29.konum(),Y=__su41.slim(__ur29.uret.yer(k.x,k.y));return [Y.tur,!!Y.kiyi,__d3b.veri(S.duello).yer.url.split('/').pop(),mevsim()]}");ol('reis düğmesi → 3B, yer: '+str(r[2]),o and(('kiyi' in r[2]) if r[1] else r[0] in r[2]) or r[3]=='kis',r);t.sh('reis_'+r[2][:-4])
+    # Ayarlar › Oynanış: yön okları ve kendiliğinden blok
+    def sec(k):js("(k)=>{UI.girisSek='ayar';UI.gy='oyna';S.ekran='baslangic';S.duello=null;render();}",k);w(300);e=pg.locator('[data-a="d3ay"][data-v="%s"]'%k);b=e.get_attribute('aria-checked');e.click();w(200);return [b,e.get_attribute('aria-checked')]
+    def ok_():return js("()=>{const W="+F+",d=W.__d3.d;d.akil=()=>{};d.r.dur='kur';d.r.hat='sol';d.r.T=3000;d.r.t=2700;W.__d3.kare(20);return [W.document.querySelector('#yon').getAttribute('class'),d.o.oto]}")
+    duel();ol('okla: ok görünür, blok elde',ok_()==['sol var',False]);r=sec('ok');t.sh('oynanis');ol('ok kapandı',r==['true','false'],r);r=sec('o');ol('blok açıldı',r==['false','true'],r)
+    duel();r=ok_();ol('oksuz: ok çıkmaz, kendiliğinden blok açık',r==['',True],r);js("()=>{UI.gy=null;}");sec('ok');sec('o');duel();r=ok_();ol('geri açılınca döner',r==['sol var',False],r)
+    js("()=>{S.ekran='baslangic';UI.girisSek='ayar';UI.gy=null;S.duello=null;render();}");w(300);t.sh('ayarlar');ol('Ayarlar sığar',js("()=>{const e=document.querySelector('.gy-ic');return e.scrollHeight<=e.clientHeight+1}"));js("()=>{UI.girisSek='ana';}")
     # ayar
     t.kur();js("()=>{CFG.d3b='1';}");ol('3B açıkken düello 3B',js("()=>__d3b.var()"));js("()=>{const b=document.createElement('button');b.dataset.a='d3bSet';b.dataset.v='0';b.id='dn3';document.body.append(b);b.click();}");ol('Ayar: kapat → eski ekran',not js("()=>__d3b.var()"));js("()=>document.querySelector('#dn3').click()");ol('Ayar: aç → 3B',js("()=>__d3b.var()"))
     # internet takılırsa çıkan düğme
