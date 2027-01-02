@@ -4,7 +4,7 @@
 const tamGiydir=(()=>{
 const KEMIK=['kalca','govde','ustkolR','altkolR','ustkolL','altkolL','ustbR','altbR','ayakR','ustbL','altbL','ayakL','bas','elR','elL','bilekR','bilekL','kalkan'];
 const KEMIK_BAS={kalca:'kalca',govde:'gov',ustkolR:'go',altkolR:'gde',ustkolL:'so',altkolL:'sde',ustbR:'gk',altbR:'gd',ayakR:'ga',ustbL:'sk',altbL:'sd',ayakL:'sa',kalkan:'sde'};
-const BAS_IN=.016,acB64=(s,T)=>{const b=atob(s),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return new T(u.buffer);};
+const BAS_IN=.016,acB64=(s,T)=>{if(typeof s!=='string')return s.slice();/* .bin paketi hazır dizi verir */const b=atob(s),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return new T(u.buffer);};
 function tamAg(adlar,TAM){const P=adlar.map(a=>{const y=TAM.parca[a];return [a,{K:y.K,p:acB64(y.p,Int16Array),n:acB64(y.n,Int8Array),uv:acB64(y.uv,Uint16Array),f:acB64(y.f,Uint16Array),si:acB64(y.si,Uint8Array),sw:acB64(y.sw,Uint8Array)}];});
  const n=P.reduce((t,[,y])=>t+y.p.length/3,0),m=P.reduce((t,[,y])=>t+y.f.length,0),p=new Float32Array(n*3),no=new Float32Array(n*3),uv=new Float32Array(n*2),si=new Uint16Array(n*4),sw=new Float32Array(n*4),f=new Uint32Array(m);let o=0,fo=0;
  for(const [ad,y] of P){const k=y.p.length/3,ix=y.K.map(a=>a==='el'?12:Math.max(0,KEMIK.indexOf(a)));
