@@ -22,12 +22,16 @@ for f in sorted((kok/'duello3b').rglob('*')):
     if f.is_file(): h.update(f.name.encode() + f.read_bytes())
 DV = h.hexdigest()[:10]; y, n = re.subn(r"const DV='[0-9a-f]+'", f"const DV='{DV}'", y); assert n == 1
 if y != s: p.write_text(y, encoding='utf-8')
+
+# ön saflar: kodu onsaf/ içinde, dövüşçü kareleri docs/onsaf ile www/onsaf içindedir
+KS += [str(f.relative_to(kok)) for f in sorted((kok/'onsaf').rglob('*')) if f.is_file()]
 TY = [str(f.relative_to(kok)) for f in sorted((kok/'tiyatro').rglob('*')) if f.is_file()]
 for k in ('docs', 'www'):
     (kok/k/'tiyatro').mkdir(exist_ok=True)
     for f in TY: shutil.copy2(kok/f, kok/k/f)
     (kok/k/'kusatma3b'/'js').mkdir(parents=True, exist_ok=True)
     (kok/k/'duello3b'/'js').mkdir(parents=True, exist_ok=True)
+    (kok/k/'onsaf').mkdir(parents=True, exist_ok=True)
     for f in KS: shutil.copy2(kok/f, kok/k/f)
     (kok/k/'duello3b'/'index.html').write_text(re.sub(r'src="(js/[a-z_.]+\.js)"', rf'src="\1?v={DV}"', (kok/'duello3b'/'index.html').read_text(encoding='utf-8')), encoding='utf-8')
     for f in L: shutil.copy2(kok/f, kok/k/f)

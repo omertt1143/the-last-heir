@@ -6,7 +6,7 @@
 'use strict';
 if(typeof document==='undefined'||!document.body||!document.createElement||window.__sim196||window.__d3b||typeof duelloBaslat!=='function'||!window.__dl30)return;
 const cl=(x,a,b)=>Math.max(a,Math.min(b,x)),OGR=d=>d.tip==='ogretici'||d.tip==='ogrreis',hs=s=>{let h=7;s=String(s||'');for(let i=0;i<s.length;i++)h=(Math.imul(h,31)+s.charCodeAt(i))>>>0;return h;};
-const KV='cf0465b05b';/* dövüşçü paketlerinin sürümü, yayin.py yazar */const DV='e7ebd85312';/* düello kodunun sürümü, o da */
+const KV='fcf1523ac5';/* dövüşçü paketlerinin sürümü, yayin.py yazar */const DV='1e3c6d6ff4';/* düello kodunun sürümü, o da */
 let ISI=0;let KUTU=null,W3=null,hazir=false,bozuk=false,glv=null,BEK=0,SIL=0,CUR=null;
 function gl(){if(glv!=null)return glv;glv=false;try{const c=document.createElement('canvas'),g=c.getContext('webgl2')||c.getContext('webgl');glv=!!g;const e=g&&g.getExtension('WEBGL_lose_context');if(e)e.loseContext();}catch(e){}return glv;}
 const var_=()=>!bozuk&&!window.__d3yok/* eski ekranın sınamaları */&&location.protocol!=='file:'&&!(typeof CFG!=='undefined'&&CFG&&CFG.d3b==='0')&&gl();
@@ -79,7 +79,7 @@ function yetenek(m){const d=CUR;if(!d||OGR(d))return;const a=bc('Kanlı kılıç
  if(a&&!d.kk54&&m.kalan>1&&m.kalan<=m.gerek/2){d.kk54=1;m.kalan=Math.max(1,m.kalan-Math.max(1,Math.round(m.kalan*.2*a)));}
  if(b&&!d.nf54&&m.can>0&&m.can<m.canMax*.3){d.nf54=1;m.can=Math.min(m.canMax,Math.round(m.can+m.canMax*.2*b));return 'Canın toparlandı';}}
 const api={var:var_,olur:()=>location.protocol!=='file:'&&gl(),veri,model,get hazir(){return hazir;},get W3(){return W3;},get kutu(){return KUTU;},
- kv:KV,simdi(){const d=mevcut();try{return d&&!d.bitti?model(d):null;}catch(e){return null;}},ilerle,bagla3(w){W3=w;hazir=true;ilerle(.25);if(CUR&&!CUR.bitti)baslat();else if(!CUR)w.isit();},hata(e){if(!KUTU)return;if(window.console)console.warn('d3b: 3 boyutlu düello açılamadı, eski ekranla sürüyor',e);vazgec();},
+ kv:KV,dv:DV,simdi(){const d=mevcut();try{return d&&!d.bitti?model(d):null;}catch(e){return null;}},ilerle,bagla3(w){W3=w;hazir=true;ilerle(.25);if(CUR&&!CUR.bitti)baslat();else if(!CUR)w.isit();},hata(e){if(!KUTU)return;if(window.console)console.warn('d3b: 3 boyutlu düello açılamadı, eski ekranla sürüyor',e);vazgec();},
  ses(){if(typeof CFG==='undefined'||!CFG)return 1;if(CFG.ses===false)return 0;const a=CFG.vMas==null?1:CFG.vMas,b=CFG.vSfx==null?1:CFG.vSfx;return a*b;},tit(n){try{if(CFG.tit!==false&&navigator.vibrate)navigator.vibrate(n);}catch(e){}},
  durum(m,sakla){const s=yetenek(m);yaz(m);if(sakla)try{kaydet();}catch(e){}return s;},
  bloklandi(m){const d=CUR,n=bc('Karşı hamle');if(!d||!n||OGR(d))return;d.bl54=(d.bl54||0)+1;if(d.bl54%(4/n)===0&&m.kalan>1){m.kalan--;yaz(m);}},
@@ -88,7 +88,7 @@ window.__d3b=api;
 /* Dövüşçüler oyun sürerken arkadan, tek tek iner ve telefonda kalır (sw.js 'tlhk'; paket değişmedikçe bir daha inmez): düello beklemeden ve internetsiz açılır. Düello sürerken, oyun arkadayken ve veri tasarrufunda durur */
 if('serviceWorker' in navigator&&window.caches&&!window.__d3yok)setTimeout(async()=>{try{
  const c=navigator.connection||{},az=c.saveData||/2g/.test(c.effectiveType||''),M=az?['ben']:['ben','hay','akr','pos','orm','aki','dag','tam','par','tuf','ven','yay','sip','osm','ing','ita','bey','alm','fra','isp'],R=['kareli','kabart','metal','alfa','ten','ten_k'],u=(m,k)=>'duello3b/k/'+m+(k?'_'+k+'.webp':'.js')+'?v='+KV,bek=ms=>new Promise(r=>setTimeout(r,ms)),K=await caches.open('tlhk');let n=0;
- const KOD=['index.html',...['three.min','hareket','dovuscu','kemik','durus','ortam','giydir','saha','son','yer','motor','ekran'].map(k=>'js/'+k+'.js')].map(k=>'duello3b/'+k+'?v='+DV);
+ const KOD=['index.html',...['three.min','hareket','dovuscu','kemik','durus','ortam','giydir','saha','son','yer','kalabalik','zincir','kosu','motor','ekran'].map(k=>'js/'+k+'.js')].map(k=>'duello3b/'+k+'?v='+DV);
  for(const m of M)for(const a of [...(m==='ben'?KOD:[]),...(m==='ben'?R.map(k=>u('tam',k)):m==='tam'?[]:R.map(k=>u(m,k))),u(m)]){
   if(await K.match(a))continue;while(!navigator.serviceWorker.controller||document.hidden||S&&(S.duello||S.savas||S.kusatma)||navigator.onLine===false)await bek(4000);
   try{const r=await fetch(a,{priority:'low'});if(r.ok)await r.blob();else if(++n>3)return;}catch(e){if(++n>3)return;}await bek(700);}
