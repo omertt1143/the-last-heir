@@ -15,6 +15,7 @@ const IK={
  ses:'<path d="M4 9.500V14.500H8L13 19V5L8 9.500ZM16 9C17.300 10.500 17.300 13.500 16 15M18.500 6.500C21.500 9.500 21.500 14.500 18.500 17.500"/>',
  sessiz:'<path d="M4 9.500V14.500H8L13 19V5L8 9.500ZM16.500 9.500L21 14.500M21 9.500L16.500 14.500"/>',
  gor:'<path d="M2.500 12C6 6.500 18 6.500 21.500 12C18 17.500 6 17.500 2.500 12Z"/><circle cx="12" cy="12" r="2.800"/>',
+ oyna:'<path d="M12 3L20 6V11C20 16 16.500 19.500 12 21C7.500 19.500 4 16 4 11V6ZM8 12H15M12.500 9L15.500 12L12.500 15"/>',
  oyun:'<path d="M5 4L15 14M19 4L9 14M4 17L7 20M20 17L17 20M5.500 13.500L10.500 18.500M18.500 13.500L13.500 18.500"/>',
  geri:'<path d="M14.500 5L7.500 12L14.500 19"/>',ileri:'<path d="M9.500 5L16.500 12L9.500 19"/>',arti:'<path d="M12 6V18M6 12H18"/>',
  sil:'<path d="M5 7H19M9.500 7V4.500H14.500V7M7 7L8 20H16L17 7M10.500 10.500V16.500M13.500 10.500V16.500"/>',
@@ -48,13 +49,16 @@ const kaydir=(k,ad)=>{const x=Math.round((CFG[k]!=null?CFG[k]:1)*100);return `<d
 
 /* ---------- ayar sayfaları ---------- */
 const sesAcik=()=>CFG.ses!==false;
+/* düellonun ve ön safların oynanışı: duello3b/js/ekran.js aynı kaydı okur */
+const D3A=()=>Object.assign({o:false,ok:true,hal:true},oku('tlh_d3b')||{});
 const AYAR={
  ses:{ad:'Ses',h:()=>anahtar('Ses','Müzik ve bütün efektler',sesAcik(),'sesSet','1','0')+`<div class="gy-kayk${sesAcik()?'':' sol'}">${kaydir('vMas','Genel ses')+kaydir('vMuz','Müzik')+kaydir('vSfx','Efektler')+kaydir('vAmb','Ortam sesi')}</div>`+anahtar('Titreşim','',CFG.tit!==false,'titSet','1','0')},
  gor:{ad:'Görüntü',h:()=>secim('Yazı boyutu','fs',CFG.fs==null?1:CFG.fs,[[0,'Küçük'],[1,'Normal'],[2,'Büyük'],[3,'En büyük']],'i')+secim('Efekt kalitesi','fxSet',CFG.fx||'y',[['y','Yüksek'],['o','Dengeli'],['d','Düşük']])+secim('Harita çizimi','hbSet',CFG.hb===true&&CFG.hbv===2?1:0,[[1,'Hızlı'],[0,'Klasik']])
    +anahtar('Animasyonlar','Kapatınca pil daha uzun gider',!CFG.az,'azSet','0','1')+(window.__k3b&&window.__k3b.olur()?anahtar('3 boyutlu kuşatma','Kuşatma yavaş oynuyorsa kapat',CFG.k3b!=='0','k3bSet','1','0'):'')+(window.__d3b&&window.__d3b.olur()?anahtar('3 boyutlu düello','Kapatınca sırayla oynanan eski düello gelir',CFG.d3b!=='0','d3bSet','1','0'):'')+anahtar('Yüksek kontrast','Yazılar daha belirgin olur',!!CFG.kon,'konSet','1','0')+anahtar('Ekran açık kalsın','Oynarken telefon kararmaz',!!CFG.uyan,'uyanSet','1','0')},
+ oyna:{ad:'Oynanış',h:()=>{const a=D3A();return '<p class="gy-not">Kılıç dövüşleri için. Dövüşün hızı karakterinin dövüş becerisinden gelir.</p>'+anahtar('Yön okları','Darbenin hangi yandan geleceğini kırmızı okla gösterir',!!a.ok,'d3ay','ok','ok')+anahtar('Blok halkası','Sol çubuğa kapanan halka. Altın olunca blok kaldırırsan rakip sersemler',!!a.hal,'d3ay','hal','hal')+anahtar('Kendiliğinden blok','Karakterin bloğu kendi kaldırır ama rakibi sersemletmez, nefesi çabuk biter',!!a.o,'d3ay','o','o');}},
  oyun:{ad:'Oyun',h:o=>`<p class="gy-not">Zorluk ${o?'bu oyun için':'yeni oyunlar için'} geçerli.</p><div class="gy-zor">${Object.keys(ZORLUK).map(k=>{const on=(o?(S.zorluk||'normal'):(CFG.zorluk||'normal'))===k;return `<button class="${on?'on':''}" aria-pressed="${on}" data-a="zorlukSet" data-k="${k}"><b>${ZORLUK[k].ad}</b><small>${ZORLUK[k].m}</small></button>`;}).join('')}</div>${window.CanliPortre?secim('Konuşma hızı','khSet',window.CanliPortre.hiz(),[['yavas','Yavaş'],['normal','Normal'],['hizli','Hızlı'],['aninda','Anında']]):''}`}};
 const ozet={ses:()=>sesAcik()?`Müzik %${Math.round((CFG.vMuz!=null?CFG.vMuz:1)*100)}, titreşim ${CFG.tit===false?'kapalı':'açık'}`:'Kapalı',
- gor:()=>`Yazı ${['küçük','normal','büyük','en büyük'][CFG.fs==null?1:CFG.fs]}, efekt ${{y:'yüksek',o:'dengeli',d:'düşük'}[CFG.fx||'y']}`,oyun:o=>'Zorluk: '+zor(o?S.zorluk:CFG.zorluk),rk:()=>window.__rk95.satici.sahip()?'Açık':'Ödülleri izlemeden al'};
+ gor:()=>`Yazı ${['küçük','normal','büyük','en büyük'][CFG.fs==null?1:CFG.fs]}, efekt ${{y:'yüksek',o:'dengeli',d:'düşük'}[CFG.fx||'y']}`,oyna:()=>{const a=D3A();return `Oklar ${a.ok?'açık':'kapalı'}, halka ${a.hal?'açık':'kapalı'}`;},oyun:o=>'Zorluk: '+zor(o?S.zorluk:CFG.zorluk),rk:()=>window.__rk95.satici.sahip()?'Açık':'Ödülleri izlemeden al'};
 /* satın alma sayfası oyun_95_reklam'dadır */
 AYAR.rk={ad:'Reklamsız sürüm',h:()=>window.__rk95.sayfa()};
 /* dil: çeviri oyun_00_dil + dil_en'dedir; değişince oyun kaydedilip yeniden açılır */
@@ -62,7 +66,8 @@ const DL=()=>window.__dil?window.__dil.k:'tr';
 const dilSec=()=>`<div class="gy-sec"><b>Dil / Language</b><div class="gy-dilim" role="group" aria-label="Dil / Language">${[['tr','Türkçe'],['en','English (beta)']].map(([v,t])=>`<button class="${DL()===v?'on':''}" aria-pressed="${DL()===v}" lang="${v}" data-dil="${v}">${t}</button>`).join('')}</div></div>`;
 window.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-dil]');if(!b)return;ev.preventDefault();ev.stopImmediatePropagation();if(!window.__dil||b.dataset.dil===DL())return;
  try{if(S&&S.ekran==='oyun')kaydet();}catch(e){}window.__dil.sec(b.dataset.dil);},true);
-const ayarAna=o=>['ses','gor','oyun'].concat(window.__rk95?['rk']:[]).map(k=>satir(k,AYAR[k].ad,ozet[k](o),`data-gy="${k}"`)).join('')+dilSec();
+window.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-a="d3ay"]');if(!b)return;ev.preventDefault();ev.stopImmediatePropagation();const a=D3A(),k=b.dataset.v;a[k]=!a[k];try{localStorage.setItem('tlh_d3b',JSON.stringify(a));}catch(e){}b.setAttribute('aria-checked',a[k]?'true':'false');try{SFX.tik();}catch(e){}},true);
+const ayarAna=o=>['ses','gor','oyna','oyun'].filter(k=>k!=='oyna'||window.__d3b&&window.__d3b.olur()).concat(window.__rk95?['rk']:[]).map(k=>satir(k,AYAR[k].ad,ozet[k](o),`data-gy="${k}"`)).join('')+dilSec();
 
 /* ---------- kayıtlar ---------- */
 function yuva(i,o){const r=oku('tg_slot_'+i),m=r&&r.m;

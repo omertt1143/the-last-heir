@@ -10,17 +10,20 @@ const SILAH={
  pala:{ad:'Pala',hiz:.88,nefes:7,kir:0,not:'Hızlı, az yorar'},
  kilic:{ad:'Kılıç',hiz:1,nefes:9,kir:0,not:'Dengeli'},
  gurz:{ad:'Gürz',hiz:1.22,nefes:13,kir:30,not:'Yavaş, blok kırar'}};
-/* d: rakibi yavaşlatan çarpanlar: savurma, saldırı arası, zincir arası, öfke, fırsat kollama */
-const TEMPO={sakin:{ad:'Sakin',k:1.3,d:[1.3,1.6,1.5,4,3]},orta:{ad:'Orta',k:1.3,d:[1.14,1.28,1.22,2.2,1.8]},hizli:{ad:'Hızlı',k:1.3,d:[1,1,1,1,1]}};
+/* DÖVÜŞÜN HIZI karakterin becerisinden gelir, seçilmez (Ömer, 2 Ocak). Rakipten ustaysan onu daha yavaş görürsün, acemiysen sana hızlı gelir;
+   kendi kolun da ustalaştıkça hızlanır. Çarpanlar rakibi yavaşlatır: savurma, saldırı arası, zincir arası, öfke, fırsat kollama */
+const TEMPO={k:1.3,usta:[1.3,1.6,1.5,4,3],denk:[1.14,1.28,1.22,2.2,1.8],acemi:[1.1,1.16,1.12,1.7,1.5]};
+/* fark: -1 (rakip çok üstün) … 0 (denk) … 1 (sen çok üstünsün) */
+function tempo(b,rb){const f=Math.max(-1,Math.min(1,(b-rb)/600)),u=f<0?TEMPO.acemi:TEMPO.usta;return TEMPO.denk.map((x,i)=>x+(u[i]-x)*Math.abs(f));}
 const HAT=['sol','tepe','sag'];
 /* oyuncu: kaç darbe, çelme payı, yön oku, nefes, germe, savurma, toparlanma */
-function beceriEtki(b){return {gerek:Math.round(9-b/250),pencere:150+b*.08,ok:b<150?2:.95-.85*b/1000,toplar:13+b*.006,germe:300-b*.09,savur:250-b*.06,topar:230-b*.08};}
+function beceriEtki(b){return {gerek:Math.round(9-b/250),pencere:150+b*.08,ok:.8-.7*b/1000,toplar:13+b*.006,germe:300-b*.09,savur:250-b*.06,topar:230-b*.08};}
 /* rakip: yönünü görüp bloğu kaldırma süresi, savurma, toparlanma, zincir */
 function rakipEtki(b){return {kaydir:470-b*.28,savur:700-b*.2,topar:430-b*.2,zincir:1+Math.floor(b/350)};}
 class Duello{
  constructor(R,o,olay){this.R=R;this.o=o;this.S=SILAH[o.silah];this.B=beceriEtki(o.beceri);this.RB=rakipEtki(R.beceri);this.olay=olay||(()=>{});
-  const k=this.k=(TEMPO[o.hiz]||TEMPO.orta).k,D=(TEMPO[o.hiz]||TEMPO.orta).d,az=1+(k-1)*.45;this.R=R={...R,ara:R.ara*k*D[1]*.8,ofke:R.ofke*k*D[3],bag:R.bag*k*D[2],firsat:R.firsat*D[4],baski:(R.atak?2600:3600)*D[2],sabirli:(R.atak?560:760)*k};
-  this.B.germe*=az*this.S.hiz;this.B.savur*=az*this.S.hiz;this.B.pencere*=az;this.RB.savur*=k*D[0];this.RB.topar*=k;this.RB.kaydir*=az;this.otoSure=(500-o.beceri*.24)*k;
+  const k=this.k=TEMPO.k,D=o.talim?TEMPO.denk:tempo(o.beceri,R.beceri),az=1+(k-1)*.45,el=o.talim?1:1-.14*o.beceri/1000;this.R=R={...R,ara:R.ara*k*D[1]*.8,ofke:R.ofke*k*D[3],bag:R.bag*k*D[2],firsat:R.firsat*D[4],baski:(R.atak?2600:3600)*D[2],sabirli:(R.atak?560:760)*k};
+  this.B.germe*=az*this.S.hiz*el;this.B.savur*=az*this.S.hiz*el;this.B.topar*=el;this.B.pencere*=az;this.RB.savur*=k*D[0];this.RB.topar*=k;this.RB.kaydir*=az;this.otoSure=(500-o.beceri*.24)*k;
   if(o.talim){this.B.pencere=300;this.B.ok=0;this.RB.kaydir*=1.15;}
   this.us=o.beceri/1000;this.hafif=1.45-.75*this.us;this.blokYuk=(9-5*this.us)*(o.kalkan?.7:1);this.sersemAn=Math.max(600,Math.min(1100,900+(o.beceri-R.beceri)*.4));
   this.gerek=this.B.gerek+R.ek;this.kalan=this.gerek;this.can=this.canMax=100;/* oyun kendi sayılarını verebilir */if(o.gerek){this.gerek=o.gerek;this.kalan=o.kalan;this.can=o.can;this.canMax=o.canMax;}this.carp=o.carp||1;if(o.pencere)this.B.pencere*=o.pencere;if(o.goz)this.RB.kaydir*=o.goz;this.nefes=100;this.denge=0;this.z=0;this.son=null;
