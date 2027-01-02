@@ -96,3 +96,7 @@ Oklar açık, halka açık = Arrows on, ring on
 Oklar açık, halka kapalı = Arrows on, ring off
 Oklar kapalı, halka açık = Arrows off, ring on
 Oklar kapalı, halka kapalı = Arrows off, ring off
+Kolun yoruldu, çekilmeyi düşün = Your arm is tired, think about pulling back
+Kolun yoruldu, ordunun başına dön de dinlen = Your arm is tired, go back to your army and rest
+Biri dibine girdi, bir daha gelirse kılıç! = One got through. One more and it's swords!
+Dibine girdiler, kılıcını çek! = They are on you, draw your sword!

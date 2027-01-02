@@ -9,4 +9,10 @@ function zincirKisi(i,n,zor){const son=n>4&&i===n-1,k=son?'reis':i%6===5?'usta':
 function zincirAyar(d,K){d.S={...d.S,kir:K.tur==='reis'?30:K.tur==='kalkan'?26:36};d.RB.kaydir*=K.tur==='er'?1.3:K.tur==='reis'?1:1.12;d.sabir=350;}
 /* oyuncunun beceriden gelen gücü: darbesi ağırlaşır, yediği hafifler */
 const zincirGuc=b=>({carp:1+Math.min(1000,b)/1400,vurus:Math.round(13-Math.min(1000,b)*.006)});
-if(typeof module!=='undefined')module.exports={zincirAyar,zincirKisi,zincirGuc,ZTUR};
+/* YORGUNLUK (Ömer, 2 Ocak: "bütün haydutları kendim öldürebiliyorum, kimseye gerek kalmıyor"): her rakip dinlenmiş kola gelmez.
+   Devrilen her adam kolu yorar; kaç kişiye dayandığını dövüş becerisi belirler (zincirTaze). Ötesinde nefes geç dolar, blok ağırlaşır, kılıç yavaşlar, yenen darbe büyür.
+   Zar yoktur, sınır yazılı değildir: iyi oynayan biraz daha götürür. Ordun varken geri çekilmek dinlendirir (ekran.js zinDevam). */
+const zincirTaze=b=>3+Math.min(1000,b)/62;
+const zincirYor=(yor,b)=>Math.max(0,Math.min(1,(yor-zincirTaze(b))/5));
+function zincirYorgun(d,yor,b){const u=d.yorgun=zincirYor(yor,b);if(!u)return 0;d.B.toplar*=1-.7*u;d.B.germe*=1+.5*u;d.B.savur*=1+.3*u;d.B.pencere*=1-.45*u;d.blokYuk*=1+2.2*u;d.o.vurus=Math.round(d.o.vurus*(1+.8*u));d.RB.savur*=1-.3*u;d.RB.kaydir*=1-.25*u;d.nefes=Math.min(d.nefes,100-45*u);return u;}
+if(typeof module!=='undefined')module.exports={zincirAyar,zincirKisi,zincirGuc,zincirTaze,zincirYor,zincirYorgun,ZTUR};

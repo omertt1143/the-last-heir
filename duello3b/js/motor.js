@@ -22,7 +22,7 @@ function beceriEtki(b){return {gerek:Math.round(9-b/250),pencere:150+b*.08,ok:.8
 function rakipEtki(b){return {kaydir:470-b*.28,savur:700-b*.2,topar:430-b*.2,zincir:1+Math.floor(b/350)};}
 class Duello{
  constructor(R,o,olay){this.R=R;this.o=o;this.S=SILAH[o.silah];this.B=beceriEtki(o.beceri);this.RB=rakipEtki(R.beceri);this.olay=olay||(()=>{});
-  const k=this.k=TEMPO.k,D=o.talim?TEMPO.denk:tempo(o.beceri,R.beceri),az=1+(k-1)*.45,el=o.talim?1:1-.14*o.beceri/1000;this.R=R={...R,ara:R.ara*k*D[1]*.8,ofke:R.ofke*k*D[3],bag:R.bag*k*D[2],firsat:R.firsat*D[4],baski:(R.atak?2600:3600)*D[2],sabirli:(R.atak?560:760)*k};
+  const k=this.k=TEMPO.k,D=o.talim?TEMPO.denk:tempo(o.beceri,R.beceri),az=1+(k-1)*.45,el=o.talim?1:1-.14*o.beceri/1000;this.R=R={...R,ara:R.ara*k*D[1]*.8,ofke:R.ofke*k*D[3],bag:R.bag*k*D[2],firsat:R.firsat*D[4],baski:(R.atak?900:1300)*D[2],sabirli:(R.atak?260:360)*k};
   this.B.germe*=az*this.S.hiz*el;this.B.savur*=az*this.S.hiz*el;this.B.topar*=el;this.B.pencere*=az;this.RB.savur*=k*D[0];this.RB.topar*=k;this.RB.kaydir*=az;this.otoSure=(500-o.beceri*.24)*k;
   if(o.talim){this.B.pencere=300;this.B.ok=0;this.RB.kaydir*=1.15;}
   this.us=o.beceri/1000;this.hafif=1.45-.75*this.us;this.blokYuk=(9-5*this.us)*(o.kalkan?.7:1);this.sersemAn=Math.max(600,Math.min(1100,900+(o.beceri-R.beceri)*.4));
@@ -81,7 +81,7 @@ class Duello{
   if(p.blok===h&&p.dur==='serbest'){const gec=this.z-p.bz;
    if(gec<=this.B.pencere&&p.temiz&&!p.oto){this.celdi(h);return;}
    this.say.blok++;this.nefes-=p.oto?20:this.blokYuk;
-   if(this.nefes>=0){/* karşılık vakti: zinciri sürmüyorsa açığı var */const bag=this.zincir>0;biter(bag?this.R.bag+160:this.RB.topar+330);this.olay('blok',{hat:h});return;}
+   if(this.nefes>=0){/* karşılık vakti: zinciri sürmüyorsa açığı var */const bag=this.zincir>0;biter(bag?this.R.bag+120:this.RB.topar+280);if(!bag)this.sabir=Math.min(this.sabir,this.R.ara*.35);this.olay('blok',{hat:h});return;}
    this.nefes=30;this.birak();Object.assign(p,{dur:'sars',t:0,T:900,ister:null});this.zincir=0;biter(160);this.sabir=0;this.olay('kirik',{hat:h});return;}
   biter(this.zincir>0?this.R.bag+120:this.RB.topar);this.yara(h,1,p.blok?'yanlis':p.dur==='ger'||p.dur==='kur'||p.dur==='topar'?'acele':'yedi');}
  celdi(h){this.say.celme++;this.nefes=Math.min(100,this.nefes+12);this.zincir=0;this.duz=0;Object.assign(this.r,{dur:'sars',t:0,T:this.sersemAn+150,blok:null,agir:1,acik:0});this.olay('celme',{hat:h});}
@@ -101,6 +101,8 @@ class Duello{
   if(gelen){this.karsilik=0;
    /* sıra beklemez: kılıcını gerip oyalanırsan boş yandan üstüne iner. Huyu belirler, zar değil */
    if(p.dur==='ger'&&!p.sal&&r.nefes>=14&&this.z-(this.baskiT||-9e9)>R.baski&&this.z-p.gerT>R.sabirli&&this.z-p.hatT>120){this.baskiT=this.z;this.zincir=1;this.aldatti=0;this.saldir(1);return;}
+   /* SIRA YOKTUR (Ömer, 2 Ocak: "sıra tabanlı gibi geliyor"): yönünü okuyamadığı savurmayı seyretmez, o da savurur. İki kılıç birlikte iner, çabuk olan keser */
+   if(!gordu&&r.nefes>=14&&this.z-(this.birT||-9e9)>R.baski&&this.z-p.hatT>90&&vakit>160){this.birT=this.z;this.zincir=1;this.aldatti=0;this.saldir(.62);return;}
    if(gordu){if(r.blok!==p.hat){r.blok=p.hat;this.olay('kaydir',{hat:p.hat});}r.bt=this.z;}
    else if(R.kac&&p.dur==='kur'&&this.z-this.kacti>R.kac&&vakit<200&&r.blok!==p.hat&&this.tepki()-(this.z-p.hatT)>vakit){this.kacti=this.z;Object.assign(r,{dur:'kac',t:0,T:420,blok:null});this.olay('kac',{kim:'o'});}
    return;}
