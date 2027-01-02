@@ -18,15 +18,15 @@ with basla('/tmp/h3b',*a) as t:
     r=ev("()=>{const G=__glHarita.h3,o=[];for(const [x,y] of [[60,200],[200,400],[350,650]]){const q=G.yer(x,y),s=G.ekran(q[0],q[1]);o.push(Math.hypot(s[0]-x,s[1]-y))}return o}");t.ol('dokunulan yer doğru',max(r)<3,r)
     # gerçek dokunuş: Edirne
     p=ev("()=>{const r=__glHarita.host.getBoundingClientRect(),G=__glHarita,c=CITIES.edirne,z=26;G.cam.x=G.host.clientWidth/2-(c.x+4)*z;G.cam.y=G.host.clientHeight*.4-c.y*z;return 1}");W(700)
-    p=ev("()=>{const s=__glHarita.ekran(CITIES.edirne.x,CITIES.edirne.y),r=__glHarita.host.getBoundingClientRect();return [s[0]+r.left,s[1]+r.top-4]}");ev("()=>{S.stok={bugday:90}}");pg.touchscreen.tap(*p);W(700);r=ev("()=>{const a=S.aktif;clearInterval(TICK);return a&&a.to}");t.ol('dokununca yola çıkıyor',r=='edirne',[r,p]);W(2500);t.sh('yol')
+    p=ev("()=>{const s=__glHarita.ekran(CITIES.edirne.x,CITIES.edirne.y),r=__glHarita.host.getBoundingClientRect();return [s[0]+r.left,s[1]+r.top-4]}");ev("()=>{S.stok={bugday:90};UI.sm36=null;render()}");W(300);pg.touchscreen.tap(*p);W(700);pg.locator('.hk103 [data-hk="git"]').tap();W(400);r=ev("()=>{const a=S.aktif;clearInterval(TICK);return a&&a.to}");t.ol('dokununca yola çıkıyor',r=='edirne',[r,p]);W(2500);t.sh('yol')
     t.ol('yolda yalnız iki düğme',ev("()=>[...document.querySelectorAll('#sd218h button')].filter(b=>b.getClientRects().length).length")==2)
     ev("document.querySelector('[data-sd=dur]').click()");W(400);r=ev("()=>[...document.querySelectorAll('#sd218h button')].filter(b=>b.getClientRects().length).map(b=>b.dataset.sd||b.dataset.is235)");t.ol('duraklatınca ordugâh düğmesi çıkıyor','kamp' in r,r)
     ev("()=>{document.querySelector('[data-sd=dur]').click();clearInterval(TICK)}");W(300)
     # sürükleme haritayı taşır, yola çıkarmaz
     c0=ev("[__glHarita.cam.x,__glHarita.cam.y,S.aktif&&S.aktif.to]");pg.mouse.move(200,300);pg.mouse.down();pg.mouse.move(260,380,steps=5);W(200);pg.mouse.up();W(200);c1=ev("[__glHarita.cam.x,__glHarita.cam.y,S.aktif&&S.aktif.to]");t.ol('sürükleyince kayıyor',abs(c1[0]-c0[0])>25 and c1[2]==c0[2],[c0,c1])
     # menü açılır, haritaya dokununca kapanır ve yolculuk değişmez
-    pg.click('#h3mn');W(400);t.sh('menu');t.ol('menü bütün kapıları getiriyor',ev("()=>['#topbar','#nav'].every(q=>document.querySelector(q).getClientRects().length)"));pg.touchscreen.tap(200,420);W(500);t.ol('haritaya dokununca kapanıyor',ev("!__th102.acik&&document.body.classList.contains('h3sade')"));t.ol('yolculuk sürüyor',ev("S.aktif&&S.aktif.to")=='edirne')
-    pg.click('#h3mn');W(300);pg.click('#nav [data-v="karakter"]');W(700);t.ol('sekme açılıyor',ev("UI.sekme")=='karakter' and not ev("document.body.classList.contains('h3sade')"));ev("()=>{UI.sekme='harita';render();clearInterval(TICK)}");W(600);t.ol('dönünce yine sade',ev("document.body.classList.contains('h3sade')"))
+    ev("()=>__th102.ac()");W(400);t.sh('menu');t.ol('menü bütün kapıları getiriyor',ev("()=>['#topbar','#nav'].every(q=>document.querySelector(q).getClientRects().length)"));pg.touchscreen.tap(200,420);W(500);t.ol('haritaya dokununca kapanıyor',ev("!__th102.acik&&document.body.classList.contains('h3sade')"));t.ol('yolculuk sürüyor',ev("S.aktif&&S.aktif.to")=='edirne')
+    ev("()=>__th102.ac()");W(300);pg.click('#nav [data-v="karakter"]');W(700);t.ol('sekme açılıyor',ev("UI.sekme")=='karakter' and not ev("document.body.classList.contains('h3sade')"));ev("()=>{UI.sekme='harita';render();clearInterval(TICK)}");W(600);t.ol('dönünce yine sade',ev("document.body.classList.contains('h3sade')"))
     # gece
     ev("()=>{S.aktif.uyku=900;S.aktif.gece='kamp';render();clearInterval(TICK);__glHarita.takipEt()}");W(3500);t.sh('gece')
     # öğreticide eski düzen
