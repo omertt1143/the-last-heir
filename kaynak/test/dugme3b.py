@@ -77,6 +77,8 @@ with basla('/tmp/dugme3b',W,H) as t:
     def ok_():return js("()=>{const W="+F+",d=W.__d3.d;d.akil=()=>{};d.r.dur='kur';d.r.hat='sol';d.r.T=3000;d.r.t=2700;W.__d3.kare(20);return [W.document.querySelector('#yon').getAttribute('class'),d.o.oto]}")
     duel();ol('okla: ok görünür, blok elde',ok_()==['sol var',False]);r=sec('ok');t.sh('oynanis');ol('ok kapandı',r==['true','false'],r);r=sec('o');ol('blok açıldı',r==['false','true'],r)
     duel();r=ok_();ol('oksuz: ok çıkmaz, kendiliğinden blok açık',r==['',True],r);js("()=>{UI.gy=null;}");sec('ok');sec('o');duel();r=ok_();ol('geri açılınca döner',r==['sol var',False],r)
+    def hal_():return js("()=>{const W="+F+",d=W.__d3.d;d.akil=()=>{};d.r.dur='kur';d.r.hat='sol';d.r.T=3000;d.r.t=2700;W.__d3.kare(20);return W.document.querySelector('#an').style.opacity}")
+    duel();ol('halka açıkken görünür',hal_()=='1');js("()=>{UI.gy=null;}");sec('hal');t.sh('oynanis');duel();ol('halka kapanınca çıkmaz',hal_()=='0');js("()=>{UI.gy=null;}");sec('hal');duel();ol('halka geri açılır',hal_()=='1')
     js("()=>{S.ekran='baslangic';UI.girisSek='ayar';UI.gy=null;S.duello=null;render();}");w(300);t.sh('ayarlar');ol('Ayarlar sığar',js("()=>{const e=document.querySelector('.gy-ic');return e.scrollHeight<=e.clientHeight+1}"));js("()=>{UI.girisSek='ana';}")
     # ayar
     t.kur();js("()=>{CFG.d3b='1';}");ol('3B açıkken düello 3B',js("()=>__d3b.var()"));js("()=>{const b=document.createElement('button');b.dataset.a='d3bSet';b.dataset.v='0';b.id='dn3';document.body.append(b);b.click();}");ol('Ayar: kapat → eski ekran',not js("()=>__d3b.var()"));js("()=>document.querySelector('#dn3').click()");ol('Ayar: aç → 3B',js("()=>__d3b.var()"))

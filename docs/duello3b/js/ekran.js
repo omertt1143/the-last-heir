@@ -1,8 +1,8 @@
 /* DÜELLO EKRANI (çerçeve içi): çizer, dokunuşu motora iletir. Kural yok; sayılar ve sonuç parent.__d3b'den (oyun_99_duello3b.js) gelir, oraya döner. */
 {
 const $=i=>document.getElementById(i),sakin=matchMedia('(prefers-reduced-motion:reduce)').matches,P=parent.__d3b;
-/* o: kendiliğinden blok, ok: yön oku (1/0); ikisi Ayarlar › Oynanış'tan gelir (oyun_35), burada yalnız okunur. n: kaçıncı dövüş, y/y2: anlatım görüldü */
-const A={o:false,ok:true,n:0},ayarOku=()=>{try{Object.assign(A,JSON.parse(localStorage.tlh_d3b||'{}'));}catch(e){}};ayarOku();
+/* o: kendiliğinden blok, ok: yön oku, hal: doğru an halkası; üçü Ayarlar › Oynanış'tan gelir (oyun_35), burada yalnız okunur. n: kaçıncı dövüş, y/y2: anlatım görüldü */
+const A={o:false,ok:true,hal:true,n:0},ayarOku=()=>{try{Object.assign(A,JSON.parse(localStorage.tlh_d3b||'{}'));}catch(e){}};ayarOku();
 const sakla=()=>{const {n,y,y2}=A;ayarOku();Object.assign(A,{n,y,y2});try{localStorage.tlh_d3b=JSON.stringify(A);}catch(e){}};
 let SH=null,d=null,v=null,durdu=true,onceki=0,kip='',W=0,H=0,sozT=0,kiz=0,gorunur=true,son=null;
 const goster=k=>{kip=k;for(const x of['dovus','yardim','mola'])$(x).hidden=!(x===k||(x==='dovus'&&(k==='mola'||k==='son')));};
@@ -65,7 +65,7 @@ function kare(ms){if(!d||kip==='mola'||kip==='yardim'||document.hidden)return;fo
 function gosterge(s){const r=d.r,p=d.p,hz=r.dur==='kur',u=hz?r.t/r.T:0;let y='';if(A.ok&&!d.son&&hz&&u>=d.B.ok)y=r.hat+' var';if($('yon').getAttribute('class')!==y)$('yon').setAttribute('class',y);
  kiz=Math.max(0,kiz-s*2);$('kizar').style.opacity=Math.max(kiz,d.can<d.canMax*.3?.45:0);
  $('can').style.transform=`scaleX(${d.can/d.canMax})`;$('nefes').style.transform=`scaleX(${d.nefes/100})`;$('denge').firstElementChild.style.transform=`scaleX(${d.r.agir?Math.max(0,1-d.r.t/d.r.T):d.denge/100})`;$('denge').style.opacity=d.r.agir||d.denge>0?1:0;
- /* doğru an halkası: darbe yaklaştıkça çubuğa doğru kapanır, değdiği an altın olur; o an kaldırılan blok sersemletir */const kal=r.T-r.t,pn=d.B.pencere,ah=$('an'),ag=hz&&!d.son&&!d.o.oto&&!(p.blok===r.hat&&d.z-p.bz>pn);ah.style.opacity=ag?1:0;if(ag){ah.className=kal<=pn?'simdi':'';ah.style.transform=`scale(${kal<=pn?1:1+Math.min(1,(kal-pn)/620)*.85})`;}
+ /* doğru an halkası: darbe yaklaştıkça çubuğa doğru kapanır, değdiği an altın olur; o an kaldırılan blok sersemletir */const kal=r.T-r.t,pn=d.B.pencere,ah=$('an'),ag=A.hal&&hz&&!d.son&&!d.o.oto&&!(p.blok===r.hat&&d.z-p.bz>pn);ah.style.opacity=ag?1:0;if(ag){ah.className=kal<=pn?'simdi':'';ah.style.transform=`scale(${kal<=pn?1:1+Math.min(1,(kal-pn)/620)*.85})`;}
  if($('pul').dataset.k!=d.kalan){$('pul').dataset.k=d.kalan;const c=$('pul').querySelector('.cubuk i');if(c)c.style.transform=`scaleX(${d.kalan/d.gerek})`;else [...$('pul').children].forEach((x,i)=>x.className=i<d.kalan?'':'yok');$('pul').setAttribute('aria-label',cev(`Rakibin dayanacağı darbe: ${d.kalan}`));}
  sozT-=s*1000;if(sozT<=0){let t='';if((v.ogr||A.n<=3)&&!d.son){const Y={sol:'sola',sag:'sağa',tepe:'yukarı'};if(hz&&!A.ok&&!v.ogr)t='';/* oku kapatana yön yazıyla da söylenmez */else if(hz)t=YON[r.hat]+' geliyor, sol çubuğu '+Y[r.hat]+' it';else if(r.dur==='topar'||r.dur==='sars')t='Açığı var, sağ çubukla vur!';else if(p.dur==='ger')t=r.blok===p.hat?'Gördü, kapattı. Başka yana it, bırak!':'Gerili. Bırakınca iner';else t='Blokla ya da boş yanına vur';}if($('soz').dataset.t!==t||sozT>-60){$('soz').dataset.t=t;$('soz').textContent=t;}}}
 /* iki çubuk: sağ el kılıç (it = ger, bırak = vur, başka yana it = aldat, ortaya çek = vazgeç), sol el blok (tuttuğun sürece), aşağı = geri sıçrama */
