@@ -10,7 +10,7 @@ const X=()=>window.__sv44,cl=(x,a,b)=>x<a?a:x>b?b:x,bec=k=>(S.beceri&&S.beceri[k
 /* savaş haritası → meydan resmi */
 const HAR={ova:'bozkir',kopru:'bozkir',tepe:'tepe',kar:'kar',col:'col',orman:'orman',gecit:'gecit'};
 const canYuzde=()=>{const k=X().kom();return k?cl(k.can/k.can0*100,1,100):1;};
-function veri(){const o=X().okb,a=X().ak;return {bec:bec('okculuk'),dov:Math.min(1000,bec('dovus')),ok:o?o.n:0,guc:o?cl(o.has/62,.75,1.9):1,dol:o?cl(o.dol/1.8,.8,2.2):1,can:canYuzde(),har:/^ic_/.test(a)?'avlu':HAR[a]||'bozkir',per:X().per};}
+function veri(){const o=X().okb,a=X().ak;return {bec:bec('okculuk'),dov:Math.min(1000,bec('dovus')),ok:o?o.n:0,guc:o?cl(o.has/62,.75,1.9):1,dol:o?cl(o.dol/1.8,.8,2.2):1,can:canYuzde(),har:/^ic_/.test(a)?'avlu':HAR[a]||'bozkir',per:X().per,tek:S.savas&&S.savas.tek100?1:0};}
 function kur(){if(KUTU)return;KUTU=document.createElement('div');KUTU.id='os100';KUTU.innerHTML='<div class="osy"><b>Saflara dalıyorsun…</b><button type="button">Ordunun başına dön</button></div>';const f=document.createElement('iframe');f.title='Ön saflar';f.setAttribute('allow','autoplay');f.src='onsaf/index.html';KUTU.insertBefore(f,KUTU.firstChild);document.body.appendChild(KUTU);KUTU.querySelector('button').onclick=()=>{clearTimeout(BEK);if(W)W.bit();api.orduya(null);suren=false;};}
 const yuk=v=>{if(KUTU)KUTU.querySelector('.osy').hidden=!v;};
 function gir(){if(!acik||!W)return;if(suren&&W.devam(canYuzde(),X().okb?X().okb.n:0)){yuk(false);return;}suren=true;

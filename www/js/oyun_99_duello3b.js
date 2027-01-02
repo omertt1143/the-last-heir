@@ -6,7 +6,7 @@
 'use strict';
 if(typeof document==='undefined'||!document.body||!document.createElement||window.__sim196||window.__d3b||typeof duelloBaslat!=='function'||!window.__dl30)return;
 const cl=(x,a,b)=>Math.max(a,Math.min(b,x)),OGR=d=>d.tip==='ogretici'||d.tip==='ogrreis',hs=s=>{let h=7;s=String(s||'');for(let i=0;i<s.length;i++)h=(Math.imul(h,31)+s.charCodeAt(i))>>>0;return h;};
-const KV='fcf1523ac5';/* dövüşçü paketlerinin sürümü, yayin.py yazar */const DV='1e3c6d6ff4';/* düello kodunun sürümü, o da */
+const KV='fcf1523ac5';/* dövüşçü paketlerinin sürümü, yayin.py yazar */const DV='8a4c087fa8';/* düello kodunun sürümü, o da */
 let ISI=0;let KUTU=null,W3=null,hazir=false,bozuk=false,glv=null,BEK=0,SIL=0,CUR=null;
 function gl(){if(glv!=null)return glv;glv=false;try{const c=document.createElement('canvas'),g=c.getContext('webgl2')||c.getContext('webgl');glv=!!g;const e=g&&g.getExtension('WEBGL_lose_context');if(e)e.loseContext();}catch(e){}return glv;}
 const var_=()=>!bozuk&&!window.__d3yok/* eski ekranın sınamaları */&&location.protocol!=='file:'&&!(typeof CFG!=='undefined'&&CFG&&CFG.d3b==='0')&&gl();
@@ -17,7 +17,7 @@ const SAF={pehlivan:[['aki','dag','tam'],'sip'],parali:[['par','tuf','ven'],'ing
 const LORD={osm:'osm',saf:'sip',arap:'osm',mem:'osm',kir:'bey',mos:'bey',leh:'alm',alm:'alm',fra:'fra',ita:'ita',ven:'ita',isp:'isp',ing:'ing'};
 function kul(d){let k=d.kul;try{if(!k)k=SEHIR_KULTUR(d.c&&CITY_EK[d.c]?d.c:S.sehir);}catch(e){}return k||'osm';}
 function model(d){const ad=String(d.ad||'').replace(/\s*\(\d+\/\d+\)$/,''),h=hs(ad);
- if(d.tip==='lordmey'||(d.tip==='meydan'&&!d.cete)||d.tip==='varis')return LORD[kul(d)]||'osm';
+ if(d.tip==='lordmey'||(d.tip==='meydan'&&!d.cete&&!d.hay)||d.tip==='varis')return LORD[kul(d)]||'osm';
  /* batı turnuvalarına yabancı şövalyeler de gelir */if(d.tip==='turnuva'&&/^(fra|ita|ven|alm|leh)$/.test(kul(d))&&h%3===0)return ['ing','isp',LORD[kul(d)]][(h>>>3)%3];
  if(/levent|korsan|denizci/i.test(ad))return ['pos','hay'][h%2];if(/suikast|gölge|hırsız|kaçak/i.test(ad))return ['akr','orm'][h%2];
  if(d.tip==='saf'&&S.dal){/* manga: iki er sırayla, bölükbaşı ayrı; en çok üç dövüşçü iner */const D=S.dal,Q=SAF[D.set]||SAF.pehlivan,g=hs((D.adlar||[]).join()+(S.gun||0))%Q[0].length;const i=D.i+(d.sonra||0);return D.dizi[i]==='komutan'?Q[1]:Q[0][(g+i%2)%Q[0].length];}

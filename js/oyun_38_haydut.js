@@ -8,7 +8,7 @@ function karma(s){var h=0;s=String(s);for(var i=0;i<s.length;i++)h=(h*31+s.charC
 var KISA={savas:['⚔️','Savaş'],reis:['🗡️','Reisi düelloya çağır'],konus:['🗣️','Konuş'],ode:['💰','Harçlık ver'],at203kac:['🐎','Kaç'],kac:['🏃','Geri çekil']};
 function alt(k,e,ad,not){var y=(ad+' '+not).replace(/<[^>]*>/g,'');
   if(k==='savas')return Math.floor(S.asker.sayi)+' askerinle meydan savaşı';
-  if(k==='reis'){var d=/(\d+) darbe/.exec(y);return (d?d[1]+' darbede bitir':'teke tek')+', çete dağılsın';}
+  if(k==='reis'&&window.__dn101&&!window.__dn101.kabul(e.sayi))return S.asker.sayi>0?'senden kalabalık, kabul etmez: savaş çıkar':e.sayi+' kişiye karşı teksin';if(k==='reis'){var d=/(\d+) darbe/.exec(y);return (d?d[1]+' darbede bitir':'teke tek')+', çete dağılsın';}
   if(k==='konus')return 'söz ustalığı · hitabet '+Math.round(S.beceri.hitabet||0);
   if(k==='ode'){var h=/([\d.]+) akçe/.exec(y);return (h?h[1]+' akçe, ':'')+'yol açılır';}
   if(k==='at203kac'){var p=/%(\d+)/.exec(y);return p?'kurtulma şansı %'+p[1]:'atına güven';}
@@ -31,7 +31,7 @@ var _e=encHTML;encHTML=function(){var h=_e.apply(this,arguments);try{var e=S.enc
   var L=[],m,re=/<button class="chip" data-a="encSec" data-k="([^"]+)"([^>]*)>([\s\S]*?)<small>([\s\S]*?)<\/small>/g;while((m=re.exec(h)))L.push({k:m[1],x:m[2],ad:m[3],not:m[4]});if(!L.length)return h;
   var sira=['savas','reis','konus','ode','at203kac','kac'];L.sort(function(a,b){return sira.indexOf(a.k)-sira.indexOf(b.k);});
   var yol='';try{yol=CITIES[S.aktif.from].ad+' – '+(S.aktif.yer&&YER[S.aktif.yer]?YER[S.aktif.yer].ad:CITIES[S.aktif.to].ad)+' yolu';}catch(x){}
-  return '<div class="win hy38"><h3>'+(e.gece?'🌙 Gece pususu':e.kamp?'🏕 Kamp önünde':'❖ Yolun kesildi')+'</h3>'+sahne(e)+guc(e)+'<div class="hy-l n'+L.length+'">'+L.map(function(b,i){var K=KISA[b.k]||['▫',b.ad];
+  return '<div class="win hy38"><h3>'+(e.gece?'🌙 Gece pususu':e.kamp?'🏕 Kamp önünde':'❖ Yolun kesildi')+'</h3>'+sahne(e)+guc(e)+'<div class="hy-l n'+L.length+'">'+L.map(function(b,i){var K=KISA[b.k]||['▫',b.ad];if(b.k==='reis'&&!(S.asker.sayi>0)&&window.__dn101&&!window.__dn101.kabul(e.sayi))K=['⚔️','Saflarına dal'];
     return '<button data-a="encSec" data-k="'+b.k+'"'+b.x+(i<2&&L.length===5?' class="ust"':'')+'><i>'+K[0]+'</i><b>'+K[1]+'</b><small>'+alt(b.k,e,b.ad,b.not)+'</small></button>';}).join('')+'</div><span class="hy-y">📍 '+kac(yol)+'</span></div>';
 }catch(x){if(window.console)console.error('hy38',x);return h;}};
 var st=document.createElement('style');
