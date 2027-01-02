@@ -60,7 +60,6 @@ function hizmetAl(k){const c=S.sehir,E=CITY_EK[c],N=HIZMET[k];if(nam()<N.nam||(S
 function hizmetBirak(){const H=S.hizmet;if(!H)return null;const E=CITY_EK[H.lord];if(H.tur==='parali'){S.lordIliski[H.lord]=clamp((S.lordIliski[H.lord]||0)-5,-100,100);}else{S.lordIliski[H.lord]=clamp((S.lordIliski[H.lord]||0)-25,-100,100);itibarEkle(5*(-5));}
  S.hizmet=null;if(S.vs227)S.vs227.emir=S.vs227.ks=null;gunlukYaz(`${ekle(E.lord,'in')} hizmetinden ayrıldın.`);return `${ekle(E.lord,'in')} hizmetinden ayrıldın.`;}
 function askerUcret(){return birimUcret('azap')*5;}
-function askerUcretEski(){const vas=S.hizmet&&S.hizmet.tur!=='parali'&&S.hizmet.lord===S.sehir;return Math.round(5*ASKER_PESIN*(S.askerCarpan||1)*(1-(S.lordIliski[S.sehir]||0)/250)*(vas?0.7:1));}
 function hediyeHTML(){const c=S.sehir,l=Object.keys(MALLAR).filter(g=>MALLAR[g].kat==='hediye'&&(S.stok[g]||0)>0);
  const yakin=S.hediyeGun[c]!=null&&S.gun-S.hediyeGun[c]<7;
  if(!l.length)return `<div class="sec"><p class="note">🎁 Hediye verecek bir şeyin yok. Pazarın Hediyelik bölümünden ham ipek, kumaş, gümüş kolye ya da mücevher alabilirsin.</p></div>`;
@@ -88,7 +87,7 @@ function arenaDovus(i,tarz){const r=ARENA[i];
 function encHTML(){const e=S.enc;let ops;
  if(e.tip==='haydut'){const need=40+e.sayi*2,dov=e.sayi*3,har=Math.min(S.para,Math.max(5,Math.min(60,Math.round(S.para*0.08))));
   ops=[['konus',`🗣 Konuşarak çöz`,`Savaş tek çözüm değil: ruh hâlini oku, doğru sözü seç. Hitabetin ${S.beceri.hitabet}${S.beceri.hitabet<80?' (80 olunca ruh hâlini görürsün)':''}.`],
-   ...(S.asker.sayi?[['savas',`⛺ Çadırı kur, savaş düzenine geç`,`Ordun ${Math.floor(S.asker.sayi)} kişi, karşında ${e.sayi} haydut. Araziyi gör, düzen seç, emir ver.`]]:[]),['reis',`🗡 Reisini teke tek dövüşe çağır`,`Süreli düello: ${vurusGerek(Math.floor(e.sayi/12))} darbe gerek. Kazanırsan çete dağılır; kaybedersen soyulursun.`],
+   ...(S.asker.sayi?[['savas',`⛺ Çadırı kur, savaş düzenine geç`,`Ordun ${Math.floor(S.asker.sayi)} kişi, karşında ${e.sayi} haydut. Araziyi gör, düzen seç, emir ver.`]]:[]),['reis',`🗡 Reisini teke tek dövüşe çağır`,window.__dn101&&!window.__dn101.kabul(e.sayi)?'Senden kalabalık, kabul etmez: savaş çıkar.':`Süreli düello: ${vurusGerek(Math.floor(e.sayi/12))} darbe gerek. Kazanırsan çete dağılır; kaybedersen soyulursun.`],
    ['ode',`💰 Harçlık ver · ${har} akçe`,'Kayıp az, yol açılır.']];
   if(e.intikam)ops=ops.filter(o=>o[0]!=='konus'&&o[0]!=='ode').concat([['kac','🏃 Şimdilik geri çekil','Hazır değilsen yoluna dön; çete bu yolda kalmaya devam eder.']]);}
  else ops=e.secenek;
@@ -207,6 +206,7 @@ const GANIMET_KISI=15;
 function savasBitir(s){const sv=S.savas;sv.bitti=true;sv.sonuc=s;
  if(s==='zafer'){const gm=hayduttanZafer();if(gm)sv.kayit.push(gm.trim());const esir=Math.floor(sv.ilk*0.2);sv.esir=esir;sv.ganimet=sv.ilk*GANIMET_KISI;S.para+=sv.ganimet;sv.itibar=Math.max(2,Math.round(zaferNam(sv.ilk)*clamp(sv.ilk/Math.max(1,sv.biz||1),0.2,1.5)/namBolen()));itibarEkle(sv.itibar);kazan('taktik',3);S.asker.moral=clamp(S.asker.moral+5,0,100);for(const t in S.ordu)S.tecrube[t]=(S.tecrube[t]||0)+Math.round(S.ordu[t]*Math.min(6,2+sv.ilk/10));sv.kayit.push('Askerlerin tecrübe kazandı; Ordu sekmesinden terfi ettirebilirsin.');if(esir)S.esirSecim={esir,kaynak:sv.dusman.ad};gunlukYaz(`${sv.dusman.ad} çetesini yendin.`);}
  else if(s==='bozgun'){const k=askerKayipSv(Math.round(S.asker.sayi*0.35));const p=Math.round(S.para*0.1);S.para-=p;itibarEkle(-4);sv.kayit.push(`Ordun bozguna uğradı: ${k} asker kaçtı, ${p} akçe yağmalandı.`);gunlukYaz(sv.kus?'Yardım ordusu karşısında bozguna uğradın.':'Haydutlar karşısında bozguna uğradın.');}
+ else if(sv.tek100&&(s==='yenilgi'||s==='cekildi')){/* tek başına savaş: ceza reise düelloda yenilmekle aynıdır, çekilince yarısı */const k=Math.min(S.para,Math.max(s==='yenilgi'?5:0,Math.round(S.para*(s==='yenilgi'?.15:.08))));S.para-=k;sv.kayit.push(s==='yenilgi'?`Kalabalık seni yere serdi. Soyup bıraktılar: ${k} akçe gitti.`:`Kalabalığın arasından sıyrıldın; kaçarken ${k} akçe düşürdün.`);gunlukYaz(`${sv.dusman.ad} karşısına tek başına çıktın, ${s==='yenilgi'?'yenildin':'çekildin'}.`);}
  else if(s==='yenilgi'){itibarEkle(-8);const k=Math.round(S.para*0.2);S.para-=k;sv.kayit.push(`Ordun dağıldı; ${k} akçe yağmalandı.`);vasKayip(1,1);S.ordu={};orduSay();gunlukYaz(sv.kus?'Yardım ordusuna yenildin; kuşatma bozuldu.':'Haydutlara yenildin.');}
 }
 function esirHTML(){const es=S.esirSecim;

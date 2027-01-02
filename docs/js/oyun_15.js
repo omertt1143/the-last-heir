@@ -799,7 +799,6 @@ window.lordBilgi=lordBilgi; function lordBilgi(c){let R=null;try{R=window.__t152
 const lordlar=()=>{const K=new Set([...Object.keys(S.kabulGun||{}),...Object.keys(S.lordIliski||{}).filter(c=>S.lordIliski[c]),]);
  return [...K].filter(c=>CITIES[c]).map(c=>{const R=lordBilgi(c);return R?{c,R,il:S.lordIliski[c]||0}:null;}).filter(Boolean).sort((a,b)=>b.il-a.il);};
 const ULT={hurmet:{ad:'✉ Hürmet mektubu',ek:0,il:2,s:'selam ve saygı'},hediye:{ad:'🎁 Armağanla',ek:150,il:6,s:'+150 akçelik armağan'},haber:{ad:'📰 Haber iste',ek:0,il:0,s:'çarşı ve savaş haberi'},hizmet:{ad:'🛡 Hizmet teklif et',ek:0,il:3,s:'kılıcını sun'},tehdit:{ad:'⚠ Gözdağı ver',ek:0,get il(){return -8+4*(window.__bcV?window.__bcV('Kara mektup'):0);},s:'korku artar, ilişki düşer'}};
-function ucretL(c){try{return window.__mk159&&typeof ucret==='function'?ucret(c):15+mesafe161(c)*6;}catch(e){return 15+mesafe161(c)*6;}}
 function mesafe161(c){if(!c||c===S.sehir)return 1;try{return Math.max(1,yolBilgi(c).g||3);}catch(e){return 4;}}
 function lordHTML(){const L=lordlar(),dis=S.aktif?'disabled':'';const sec=UI.ulakLord;
  if(sec&&CITIES[sec]){const x=L.find(x=>x.c===sec)||(lordBilgi(sec)?{c:sec,R:lordBilgi(sec),il:S.lordIliski[sec]||0}:null);if(!x)return '';const u=15+mesafe161(sec)*6;const yolda=UQ().find(m=>m.c===sec);

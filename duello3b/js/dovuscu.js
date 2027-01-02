@@ -22,7 +22,7 @@ class Dovuscu{
  dunya(p){return p.applyAxisAngle(UST,this.bak).add(this.yer);}
  yon(p){return p.applyAxisAngle(UST,this.bak);}
  adim(s){this.z+=s;this.f+=this.hiz*HAREKET.fps*s;this.gec=Math.min(1,this.gec+s/this.sure);const u=yum(this.gec);
-  if(this.ad==='gard')this.f=4;
+  if(this.ad==='gard')this.f=4;if(K[this.ad].don)while(this.f>=K[this.ad].n-1.01)this.f-=K[this.ad].n-1;
   ornek(this.ad,this.f,this.g);if(this.ad==='gard')this.g[18].copy(this.gk);for(let i=0;i<19;i++)this.y[i].copy(this.y0[i]).lerp(this.g[i],u).normalize();
   const t=yonler();for(let i=0;i<19;i++)t[i].copy(this.y[i]);
   /* nefes ve tetikte salınım */
@@ -34,7 +34,7 @@ class Dovuscu{
   const E=kur(t,this.E);let dus=this.ad==='gard'?.05:0;dus+=(this.ad==='gard'||this.ad[0]==='b'?.03+Math.sin(this.z*6.2)*.022:0)+(this.cok>0?yum(this.cok)*.42:0);
   for(let j=0;j<19;j++)if(j===0||j>8||j===1||j===5)E[j].y-=dus;
   for(const e of E)this.dunya(e);this.kil.copy(t[18]);this.yon(this.kil);
-  this.ayakla(s);if(this.blok)this.karsila();}
+  if(!this.serbest)this.ayakla(s);if(this.blok)this.karsila();}
  /* ayaklar yere kilitli; gövde uzaklaşınca sırayla adım atar */
  ayakla(s){[[1,2,3,4],[5,6,7,8]].forEach(([k,d,a,p],i)=>{const E=this.E,hed=E[a].clone(),uc=E[p].clone().sub(E[a]),kut=E[d].clone().add(this.yon(v3(0,0,.5)));let A=this.ayak[i];
    if(!A)A=this.ayak[i]={y:hed.clone(),u:uc.clone(),t:1};const o=this.ayak[1-i],yere=hed.y<.16,uz=Math.hypot(hed.x-A.y.x,hed.z-A.y.z);

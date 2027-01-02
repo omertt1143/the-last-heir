@@ -728,7 +728,6 @@ function bolum(){const c=S.sehir,o=O(),B=bards(c);if(!B.length)return '';const d
  h+='<div class="chips"><button class="chip" data-a="krl" data-t="oz133" data-k="haber" '+(S.para<10||dis?'disabled':'')+'>📰 Hancıdan haber al<small>10 akçe · dönemin gelişmeleri</small></button></div></div>';
  return h;}
 window.__eser133=ESER;window.__oz133o=O;window.__oz133b=bolum;window.__oz133v=ozVar;
-function haberBolum(){return '';}
 try{const _h=hanHTML;hanHTML=function(){let h=_h.apply(this,arguments);try{if(typeof S!=='undefined'&&S.ekran==='oyun'){let b=bolum();if(!ozVar(S.sehir)<0||true){if(b)h+=b;else h+=`<div class="sec"><div class="chips"><button class="chip" data-a="krl" data-t="oz133" data-k="haber" ${S.para<10||S.aktif?'disabled':''}>📰 Hancıdan haber al<small>10 akçe · dönemin gelişmeleri</small></button></div></div>`;}}}catch(e){if(window.console)console.error('oz133',e);}return h;};}catch(e){}
 /* eylemler */
 function etkiOku(e,h,c,id){const o=O();const t=e.tur;let lord=0,kiz=0,sv=0,ko=0;

@@ -57,7 +57,7 @@ Object.assign(Saha.prototype,{
   zt.repeat.set(R*2/zo,R*2/zo);const pus=new THREE.Color().setRGB(...ren);this.S.fog.color.copy(pus);this.S.fog.near=elle?5:60;this.S.fog.far=elle?P.r*2.1:90;
   const ze=M(new THREE.Mesh(new THREE.CircleGeometry(R,48),new THREE.MeshBasicMaterial({map:zt,color:cb,toneMapped:false,fog:!!elle})));ze.rotation.x=-Math.PI/2;ze.position.y=-.006;ze.renderOrder=-4;
   if(elle){/* geniş açık koyu lekeler: döşeme belli olmaz */const lt=doku(leke(),{__sil:1}),l=M(new THREE.Mesh(new THREE.CircleGeometry(11,40),new THREE.MeshBasicMaterial({map:lt,transparent:true,depthWrite:false,toneMapped:false,fog:false})));l.rotation.x=-Math.PI/2;l.position.y=-.003;l.renderOrder=-3.5;this.bitki(M,P.z,ren);}
-  const I=ISIK[s.tur==='yeralti'?'yeralti':P.i||(s.tur==='savas'&&/^arazi_(?!kar)/.test(ad)?'savas':'gun')];s.isik=I;this.gun.color.set(I[0]);this.gun.intensity=I[1];this.hemi.color.set(I[2]);this.hemi.groundColor.set(I[3]);this.hemi.intensity=I[4];this.ar.color.set(I[5]);
+  const I=ISIK[s.tur==='yeralti'?'yeralti':P.i||(/^(savas|zincir)$/.test(s.tur)&&/^arazi_(?!kar)/.test(ad)?'savas':'gun')];s.isik=I;this.gun.color.set(I[0]);this.gun.intensity=I[1];this.hemi.color.set(I[2]);this.hemi.groundColor.set(I[3]);this.hemi.intensity=I[4];this.ar.color.set(I[5]);
   this.gok.visible=this.zem.visible=this.tas.visible=false;this.golge.visible=true;this.S.add(G);this.set=s;
   try{await this['yer_'+s.tur]?.(s,M,P,()=>n===this.setN);}catch(e){console.warn('yer',e);}},
  /* yerden biten ot kümeleri ve taşlar: zemin düz kâğıt gibi durmaz. Dövüşülen orta boş kalır */

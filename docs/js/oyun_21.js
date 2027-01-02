@@ -155,7 +155,7 @@ bagla('savasBitir',f=>function(s){const sv=S.savas,para0=S.para||0;const r=f.app
    S.para+=ek;try{halkGonulEkle&&halkGonulEkle(S.sehir,-2);}catch(e){}}}
  if(sv&&sv.bl207o&&s==='zafer'){const D=S.npc169;if(D)D.or=D.or.filter(x=>x.id!==sv.bl207o.or);try{itibarEkle(25);}catch(e){}sv.kayit.push(`⚑ ${sv.bl207o.lord||'Düşman'} ordusu dağıldı; namın bütün ülkeye yayıldı.`);}
  /* ---------- 2) ESİR DÜŞMEK ---------- */
- if(sv&&!sv.kus&&!S.esir207&&(s==='yenilgi'||(s==='bozgun'&&R()<.35))){/* bozgun ve yenilgi kesesini zaten yağmaladı: esir düşünce ikinci kez alınmaz */const alindi=para0-(S.para||0),kayip=alindi>0?alindi:Math.round((S.para||0)*.25);if(alindi<=0)S.para-=kayip;
+ if(sv&&!sv.kus&&!sv.tek100/* ordusuz dalışta ceza reise yenilmekle aynı */&&!S.esir207&&(s==='yenilgi'||(s==='bozgun'&&R()<.35))){/* bozgun ve yenilgi kesesini zaten yağmaladı: esir düşünce ikinci kez alınmaz */const alindi=para0-(S.para||0),kayip=alindi>0?alindi:Math.round((S.para||0)*.25);if(alindi<=0)S.para-=kayip;
   S.esir207={kim:(sv.dusman&&sv.dusman.ad)||'düşman',gun:S.gun,kayip,deneme:0};try{gunlukYaz(`⛓ ${S.esir207.kim} seni esir aldı. Kesendeki ${kayip} akçeyi aldılar.`);}catch(e){}}
 }catch(e){if(window.console)console.error('bl207',e);}return r;});
 function fidye(){const ust=Math.max(150,(S.para||0)*.6);return Math.round(Math.min(ust,150+(S.itibar||0)*.25)/10)*10;}
