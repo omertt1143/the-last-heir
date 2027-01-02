@@ -6,7 +6,7 @@
 'use strict';
 if(typeof document==='undefined'||!document.body||!document.createElement||window.__sim196||window.__d3b||typeof duelloBaslat!=='function'||!window.__dl30)return;
 const cl=(x,a,b)=>Math.max(a,Math.min(b,x)),OGR=d=>d.tip==='ogretici'||d.tip==='ogrreis',hs=s=>{let h=7;s=String(s||'');for(let i=0;i<s.length;i++)h=(Math.imul(h,31)+s.charCodeAt(i))>>>0;return h;};
-const KV='cf0465b05b';/* dövüşçü paketlerinin sürümü, yayin.py yazar */const DV='e7ebd85312';/* düello kodunun sürümü, o da */
+const KV='cf0465b05b';/* dövüşçü paketlerinin sürümü, yayin.py yazar */const DV='915228e1aa';/* düello kodunun sürümü, o da */
 let ISI=0;let KUTU=null,W3=null,hazir=false,bozuk=false,glv=null,BEK=0,SIL=0,CUR=null;
 function gl(){if(glv!=null)return glv;glv=false;try{const c=document.createElement('canvas'),g=c.getContext('webgl2')||c.getContext('webgl');glv=!!g;const e=g&&g.getExtension('WEBGL_lose_context');if(e)e.loseContext();}catch(e){}return glv;}
 const var_=()=>!bozuk&&!window.__d3yok/* eski ekranın sınamaları */&&location.protocol!=='file:'&&!(typeof CFG!=='undefined'&&CFG&&CFG.d3b==='0')&&gl();
@@ -41,10 +41,19 @@ function veri(d){const ogr=OGR(d),dov=(S.beceri&&S.beceri.dovus)||0,zirhli=zirh(
   /* saflara dalma (oyun_18 S.dal): arkada sırasını bekleyenler; canı düellodan düelloya taşınır */saf:saf?{i:saf.i,bek:saf.img.slice(saf.i+1).map(k=>'../kart/cephe/'+k+'.webp'),sonra:saf.i+1<saf.dizi.length?model({tip:'saf',ad:d.ad,sonra:1}):null,geri:saf.mod==='cete'||saf.mod==='in195'?'Geri çekil':'Saflarına dön'}:null};}
 /* dövüşün yeri (duello3b/js/yer.js): savaş, turnuva ve yeraltının kendi sahnesi vardır; ötekiler eski ekranın resmini kullanır */
 const YERALTI=/^(sokak|cetekapi|cetelider|arka|baron99|hz99)$/;
+/* dövüşün haritadaki yeri hangi manzaraya denk gelir: önce köy ve kale, sonra kıyı, sonra arazi; kışın kar. Savaşta savaş alanının kendi bilgisi (oyun_41 ur41), yolda haritadaki konum okunur */
+function yore(d){let Y=null,k=false;try{k=mevsim()==='kis';}catch(e){}const sv=S.savas;if(sv&&sv.ur41){Y=sv.ur41.Y;k=!!sv.ur41.k;}
+ else try{const D=window.__ur29,P=S.dal&&S.dal.mod==='in195'&&YER[S.dal.c]||D&&D.konum();if(D&&D.uret&&P)Y=window.__su41.slim(D.uret.yer(P.x,P.y));}catch(e){}
+ const sa=n=>'../kart/savas/arazi_'+n+'.jpg',ar=n=>'../kart/arka/'+n+'.jpg';if(S.dal&&S.dal.mod==='er99')return k?sa('kar'):sa('kusatma');
+ if(!Y){const a=sv&&sv.arazi;return sa(k?'kar':/^(ova|tepe|orman|gecit)$/.test(a||'')?a:'ova');}
+ if(Y.koy)return ar(k||Y.tur==='kar'?'kar':'koy');if(k||Y.tur==='kar')return sa('kar');if(Y.kale)return sa('kusatma');if(Y.kiyi)return sa('kiyi');if(Y.tur==='col')return ar('col');if(Y.tur==='nehir')return sa('bataklik');return sa(/^(ova|tepe|orman|gecit)$/.test(Y.tur)?Y.tur:'ova');}
+/* düşmanın sancağı: krallığın renkleri, haydutta soluk bez */
+const SANCAK={osm:[0xa3231f,0xe0b85a],saf:[0x2f6a3a,0xe6d9a8],kir:[0x3a78a0,0xe0c060],arap:[0x1f1c1a,0xd8c9a0],mem:[0xc0902c,0x7a1f1a],mos:[0x8f1f24,0xd9b25a],leh:[0xd9d2c4,0xa3231f],alm:[0xd0a02c,0x1c1a18],fra:[0x2c478c,0xd9b25a],ita:[0xd9d2c4,0x9a2a22],ven:[0x8c1d22,0xe0b04a],isp:[0xd8c27a,0x9a2418],ing:[0xd9d2c4,0x9c1f24]};
+function savasYeri(d){const D=d.tip==='saf'?S.dal:null,sv=S.savas,h=D?D.set==='kabadayi':!!(sv&&/haydut|eşkıya|çete|reis|korsan/i.test(sv.dusman&&sv.dusman.ad||''))||d.tip==='reis';let k='osm';try{k=sv&&(sv.dusmanKul||sv.dmed)||SEHIR_KULTUR(D&&D.c&&CITY_EK[D.c]?D.c:sv&&sv.dusman&&sv.dusman.c||S.sehir);}catch(e){}
+ return {tur:'savas',url:yore(d),haydut:h,adam:h?['cp_c_bekci','cp_c_kolcu','cp_c_tufekli','cp_c_sagkol','cp_c_kolcu']:null,bayrak:h?[0x6e2a22,null]:SANCAK[k]||SANCAK.osm};}
 function yerSec(d){const t=d.tip,A=k=>'../kart/arka/'+k+'.jpg';let u=A('koy');try{u='../'+window.__dl30.fonSec(d)[0];}catch(e){}
  if(YERALTI.test(t||''))return {tur:'yeralti',url:A(hs(d.ad)%2?'cete_ini':'mahzen')};
- if(t==='saf'&&S.dal&&S.dal.mod==='cete')return {tur:'yeralti',url:A('cete_ini')};if(t==='saf'&&S.dal&&S.dal.mod==='in195')return {tur:'',url:A('orman')};
- if(t==='saf'||t==='meydan'){let kis=false;try{kis=mevsim()==='kis';}catch(e){}const a=/arazi_(ova|tepe|orman|gecit)/.exec(u);return {tur:'savas',url:'../kart/savas/arazi_'+(kis?'kar':a?a[1]:'ova')+'.jpg'};}
+ if(t==='saf'&&S.dal&&S.dal.mod==='cete')return {tur:'yeralti',url:A('cete_ini')};if(t==='saf'||t==='meydan'||t==='reis'&&!/gece/.test(u))return savasYeri(d);
  if(t==='turnuva'||t==='arena'||t==='trn239')return {tur:'turnuva',url:/dik_arena_(?!ven)|turnuva\./.test(u)?u:A(t==='arena'?'arena':'turnuva')};
  return {tur:'',url:u};}
 /* ---------- çerçeve ---------- */
