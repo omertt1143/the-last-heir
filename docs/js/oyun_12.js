@@ -16,10 +16,6 @@ const ad=(c,t)=>{const k=(typeof ASKER_KUL!=='undefined'&&ASKER_KUL[kul(c)])||AS
 function havuz(c){const d=D(),b=(CITY_EK[c]&&CITY_EK[c].b)||1,mx=Math.round(b*18+10);let h=d.havuz[c];if(!h){h=d.havuz[c]={n:mx,g:S.gun};}
  const dn=Math.max(0,S.gun-h.g);if(dn){h.n=Math.min(mx,h.n+dn*2);h.g=S.gun;}return {h,mx};}
 const TT=['acemi','azap','okcu','akinci'];
-function haritaBolum(){const d=D();let h='';const H=S.hedef;
- if(H&&own(H)&&H!==S.sehir&&!S.aktif){let g=3;try{g=yolBilgi(H).g;}catch(e){}h+=`<div class="hargrup"><h5>🛡 ${esc(CITIES[H].ad)} garnizonuna asker gönder</h5><div class="chips">${[10,25].map(n=>`<button class="chip" data-a="krl" data-t="dv139" data-k="yolla" data-sc="${H}" data-n="${n}" ${orduSay()>=n+5?'':'disabled'}>📦 ${n} asker · ${g} gün<small>Ordundan ayrılır, yolda ${g} gün geçer.</small></button>`).join('')}</div></div>`;}
- if(d.yol.length)h+=`<div class="hargrup"><h5>🚚 Yoldaki müfrezeler</h5>${d.yol.map(x=>`<p class="note">${top(x.comp)} asker → ${esc(CITIES[x.c].ad)} · ${Math.max(0,x.bit-S.gun)} gün</p>`).join('')}</div>`;
- return h;}
 
 function krlBolum(){const d=D();let h='<div class="hargrup"><h4>🛡 Garnizon ve devriye</h4>';const L=(typeof mulkler==='function'?mulkler():[]).filter(c=>own(c));
  if(!L.length)h+='<p class="note">Elinde şehir yok.</p>';

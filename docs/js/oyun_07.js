@@ -262,7 +262,7 @@
   if(S&&S.ekran==='oyun'){try{localStorage.setItem(ONCEKI,JSON.stringify(S));}catch(e){}}
   return kayitYukleObj(k);}
  function senkron(){}
- function yenileKayit(){try{if(S&&S.ekran==='baslangic'&&UI.girisSek==='kayit')render();else if($('#ov')&&!$('#ov').hidden&&$('#ovt').textContent==='Kayıtlar')kayitMenuAc();}catch(e){}}
+ 
  /* ---------- kayıt paneli ---------- */
  function kartHTML(o){/* o:{ad,m,tip:'oto'|'yuva',i,bulut,z,oyunda} */
   const m=o.m;

@@ -60,7 +60,6 @@ function hizmetAl(k){const c=S.sehir,E=CITY_EK[c],N=HIZMET[k];if(nam()<N.nam||(S
 function hizmetBirak(){const H=S.hizmet;if(!H)return null;const E=CITY_EK[H.lord];if(H.tur==='parali'){S.lordIliski[H.lord]=clamp((S.lordIliski[H.lord]||0)-5,-100,100);}else{S.lordIliski[H.lord]=clamp((S.lordIliski[H.lord]||0)-25,-100,100);itibarEkle(5*(-5));}
  S.hizmet=null;if(S.vs227)S.vs227.emir=S.vs227.ks=null;gunlukYaz(`${ekle(E.lord,'in')} hizmetinden ayrıldın.`);return `${ekle(E.lord,'in')} hizmetinden ayrıldın.`;}
 function askerUcret(){return birimUcret('azap')*5;}
-function askerUcretEski(){const vas=S.hizmet&&S.hizmet.tur!=='parali'&&S.hizmet.lord===S.sehir;return Math.round(5*ASKER_PESIN*(S.askerCarpan||1)*(1-(S.lordIliski[S.sehir]||0)/250)*(vas?0.7:1));}
 function hediyeHTML(){const c=S.sehir,l=Object.keys(MALLAR).filter(g=>MALLAR[g].kat==='hediye'&&(S.stok[g]||0)>0);
  const yakin=S.hediyeGun[c]!=null&&S.gun-S.hediyeGun[c]<7;
  if(!l.length)return `<div class="sec"><p class="note">🎁 Hediye verecek bir şeyin yok. Pazarın Hediyelik bölümünden ham ipek, kumaş, gümüş kolye ya da mücevher alabilirsin.</p></div>`;

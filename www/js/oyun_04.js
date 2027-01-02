@@ -191,7 +191,6 @@ const MEKAN_OZEL={istanbul:{ibadet:'Ayasofya'},edirne:{ibadet:'Üç Şerefeli Ca
  venedik:{ibadet:'San Marco Bazilikası'},roma:{ibadet:'Aziz Petrus Bazilikası'},floransa:{ibadet:'Santa Maria del Fiore'},paris:{ibadet:'Notre-Dame'},viyana:{ibadet:'Aziz Stephan Katedrali'},prag:{ibadet:'Aziz Vitus Katedrali'},krakow:{ibadet:'Wawel Katedrali'},moskova:{ibadet:'Aziz Basil Katedrali'},novgorod:{ibadet:'Ayasofya Katedrali'},isfahan:{ibadet:'Mescid-i Cuma'},tebriz:{ibadet:'Gök Mescid'}};
 function mekanlar(c){return (KUL_MEKAN[SEHIR_KULTUR(c)]||KUL_MEKAN.osm).map(([k,ad,i,sahne])=>({k:'m_'+k,tur:k,ad:(MEKAN_OZEL[c]&&MEKAN_OZEL[c][k])||ad,genel:ad,i,sahne}));}
 function mekanBina(k){return mekanlar(S.sehir).find(m=>m.k===k);}
-function mekanChipHTML(c,mesgul){return mekanlar(c).map(m=>`<button class="chip mekanchip" data-b="${m.k}" ${mesgul?'disabled':''}>${m.i} ${m.ad}${m.ad!==m.genel?`<small>${m.genel}</small>`:''}</button>`).join('');}
 const mekanHafta=k=>{S.mekanGun=S.mekanGun||{};const v=S.mekanGun[S.sehir+k];return v!=null&&S.gun-v<7;};
 const mekanIsle=k=>{S.mekanGun=S.mekanGun||{};S.mekanGun[S.sehir+k]=S.gun;};
 function mekanHTML(tur){const c=S.sehir,mesgul=!!S.aktif,dis=mesgul?'disabled':'',a=S.asker.sayi,m=mekanBina('m_'+tur),kul=SEHIR_KULTUR(c);const B=[];
@@ -314,7 +313,6 @@ const ELIT={
  roma:[['e_ita1','İsviçre muhafızı','🛡','piyade',2.4,100,2.2],['e_ita2','Papalık muhafız kaptanı','⚔','piyade',3.9,110,3.2]]};
 Object.keys(ELIT).forEach(c=>{const L=ELIT[c];L.forEach(([k,ad,ik,sinif,guc,bedel,ucret],i)=>{ASKERLER[k]={ad,ik,sinif,tier:2+i,guc,ucret,elit:c,kul:SEHIR_KULTUR(c)};if(i===0)ASKERLER[k].pesin=bedel;else ASKERLER[k].egitim=bedel;if(i<L.length-1)ASKERLER[k].ust=[L[i+1][0]];});});
 /* köyler: her şehrin üç köyü haritada gidilebilir yer */
-function koyXY(k,i){const c=CITIES[k],h=hsh('koy'+k),r0=3.6+CITY_EK[k].b*0.9,a=((h>>>(i*5))%360)/57.3+i*2.1,d=r0+2+((h>>>(i*3))%3);return {x:clamp(c.x+Math.cos(a)*d,5,315),y:clamp(c.y+Math.sin(a)*d*0.8,22,186)};}
 Object.keys(CITIES).forEach(k=>KOYLER[k].forEach(([g,ad],i)=>{const P=koyXY(k,i);YER['k_'+k+'_'+i]={id:'k_'+k+'_'+i,c:k,i,x:P.x,y:P.y,tur:'koy',ad,g,elit:i===0&&ELIT[k]?k:null};}));
 YER_IK.koy='🌾';YER_TUR_AD.koy='Köy';
 function koyHavuz(Y){S.koyHavuz=S.koyHavuz||{};const il=(S.lordIliski[Y.c]||0),mx=8+Math.floor(il/15)+(CITY_EK[Y.c].b-1);let H=S.koyHavuz[Y.id];
@@ -1461,14 +1459,6 @@ const MI={
 };
 const CATI={isl:[0,1,2],rus:[3,4,5],avr:[6,7,8]};
 const CATI_RENK=[['#ecd8b4','#b88a5c'],['#e2c098','#a87048'],['#f0e2c8','#c0a07a'],['#b8a088','#6a5440'],['#c0a890','#7a6048'],['#a8b89a','#5a6e4a'],['#d8805a','#8a3a22'],['#c8704e','#7a321e'],['#e0906a','#9a4a2e']];
-function haritaSimgeDefs(){return CATI_RENK.map(([a,b],i)=>`<linearGradient id="dz_rf${i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset=".48" stop-color="${a}"/><stop offset=".52" stop-color="${b}"/><stop offset="1" stop-color="${b}"/></linearGradient>`).join('')+
- `<radialGradient id="dz_kubbe" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#eef4f8"/><stop offset=".45" stop-color="#8aa4b8"/><stop offset="1" stop-color="#3a5064"/></radialGradient>
- <radialGradient id="dz_altin" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#fff4c0"/><stop offset=".5" stop-color="#d8a838"/><stop offset="1" stop-color="#6a4a10"/></radialGradient>
- <radialGradient id="dz_yer" cx=".48" cy=".45" r=".55"><stop offset="0" stop-color="#e2d2a6" stop-opacity=".78"/><stop offset=".6" stop-color="#cdb98c" stop-opacity=".5"/><stop offset="1" stop-color="#b8a478" stop-opacity="0"/></radialGradient>
- <radialGradient id="dz_ates"><stop offset="0" stop-color="#fff2a0"/><stop offset=".35" stop-color="#ff9a2a" stop-opacity=".9"/><stop offset="1" stop-color="#ff5a00" stop-opacity="0"/></radialGradient>
- <radialGradient id="dz_cadir" cx=".4" cy=".3" r=".8"><stop offset="0" stop-color="#fbf4e4"/><stop offset="1" stop-color="#b8a888"/></radialGradient>
- <radialGradient id="dz_pin" cx=".35" cy=".3" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></radialGradient>
- <radialGradient id="dz_rozet" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#6a2018"/><stop offset="1" stop-color="#2a0a06"/></radialGradient>`;}
 function evPoly(x,y,w,h,rot,y0,y1,dx,dy){const a=rot/57.2958,c=Math.cos(a),sn=Math.sin(a),P=[[-w/2,y0],[w/2,y0],[w/2,y1],[-w/2,y1]].map(([px,py])=>[(x+(dx||0)+px*c-py*sn).toFixed(2),(y+(dy||0)+px*sn+py*c).toFixed(2)]);return 'M'+P.map(p=>p.join(' ')).join('L')+'Z';}
 function evToplu(evler){/* evler: [x,y,w,h,rot,gi] -> az sayıda path */const gol=[],ac={},ko={};evler.forEach(([x,y,w,h,r,gi])=>{gol.push(evPoly(x,y,w,h,r,-h/2,h/2,.16,.2));(ac[gi]=ac[gi]||[]).push(evPoly(x,y,w,h,r,-h/2,0));(ko[gi]=ko[gi]||[]).push(evPoly(x,y,w,h,r,0,h/2));});
  return `<path d="${gol.join('')}" fill="#1a0e04" opacity=".38"/>`+Object.keys(ac).map(gi=>`<path d="${ac[gi].join('')}" fill="${CATI_RENK[gi][0]}"/><path d="${ko[gi].join('')}" fill="${CATI_RENK[gi][1]}"/>`).join('');}

@@ -34,7 +34,7 @@ with sync_playwright() as p:
     r=pg.evaluate("""()=>{temiz();S.para=2506;S.ordu={};askerEkle('azap',49);savasBaslat({ad:'Opryszek',sayi:43});savasBitir('yenilgi');const o={para:S.para,kayip:S.esir207&&S.esir207.kayip};temiz();render();return o;}""")
     ol('yenilgide para bir kez gider',r['kayip']==2506-r['para'] and 480<=r['kayip']<=520,r)
     # 3) düelloda yenilen çete
-    r=pg.evaluate("""()=>{const o={};for(const z of [true,false]){temiz();S.ordu={};orduSay();S.ceteler=[{id:'cete_v',c:S.sehir,x:100,y:100,sayi:11,ad:'Styopka',dog:S.gun,omur:99}];ceteSenkron();S.enc={tip:'haydut',ad:'Styopka',sayi:11,metin:'x'};S.encCete='cete_v';encSec('reis');render();duelloBitir(z);render();o[z]=!!S.ceteler.find(c=>c.id==='cete_v').olu;}temiz();render();return o;}""")
+    r=pg.evaluate("""()=>{const o={};for(const z of [true,false]){temiz();S.ordu={acemi:20};orduSay();S.ceteler=[{id:'cete_v',c:S.sehir,x:100,y:100,sayi:11,ad:'Styopka',dog:S.gun,omur:99}];ceteSenkron();S.enc={tip:'haydut',ad:'Styopka',sayi:11,metin:'x'};S.encCete='cete_v';encSec('reis');render();duelloBitir(z);render();o[z]=!!S.ceteler.find(c=>c.id==='cete_v').olu;}temiz();render();return o;}""")
     ol('düelloda yenilen çete dağılır, yenen kalır',r=={'true':True,'false':False},r)
     # 4) çanta
     pg.wait_for_timeout(1500);pg.evaluate('temiz();render()');pg.wait_for_timeout(600)

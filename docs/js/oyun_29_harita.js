@@ -21,7 +21,6 @@ function gridKur(){if(gridHazir)return;gridHazir=true;
 }
 function denizMi(x,y){var ix=Math.max(0,Math.min(639,(x*2)|0)),iy=Math.max(0,Math.min(379,(y*2)|0)),i=iy*640+ix;return (MASKE[i>>3]>>(7-(i&7)))&1;}
 
-function suUzun(ax,ay,bx,by){var L=Math.hypot(bx-ax,by-ay),n=Math.max(2,Math.ceil(L/.4)),w=0;for(var i=0;i<=n;i++){var t=i/n;if(denizMi(ax+(bx-ax)*t,ay+(by-ay)*t))w+=L/n;}return w;}
 function hucre(x,y){return Math.max(0,Math.min(GH-1,(y*2)|0))*GW+Math.max(0,Math.min(GW-1,(x*2)|0));}
 function uzunluk(p){var s=0;for(var i=1;i<p.length;i++)s+=Math.hypot(p[i][0]-p[i-1][0],p[i][1]-p[i-1][1]);return s;}
 function yakin(x,y,a,b,r){return Math.hypot(x-a[0],y-a[1])<r||Math.hypot(x-b[0],y-b[1])<r;}
@@ -77,8 +76,7 @@ function stubYol(ax,ay,bx,by){if(Math.hypot(bx-ax,by-ay)<.4||netMi(ax,ay,bx,by,f
         if(lp){k.pts=lp;k.d=uzunluk(lp);egriS.d++;}else{k.deniz=true;k.pts=[];for(var i2=0;i2<=n;i2++){var t2=i2/n;k.pts.push([A[0]+(B[0]-A[0])*t2,A[1]+(B[1]-A[1])*t2]);}egriS.f++;}}
     });
   }
-  function bowPts(x1,y1,x2,y2){var L=Math.hypot(x2-x1,y2-y1)||1,n=Math.max(6,Math.ceil(L/1.2)),px=-(y2-y1)/L,py=(x2-x1)/L,bow=Math.min(4,L*.12)*(((x1*7+y2*3)|0)%2?1:-1),pts=[];
-    for(var i=0;i<=n;i++){var t=i/n,s=Math.sin(Math.PI*t)*bow;pts.push([x1+(x2-x1)*t+px*s,y1+(y2-y1)*t+py*s]);}return pts;}
+  
   function yol(a,b,denizOk){
     var N=dugum.length,dist=new Array(N).fill(1e9),onc=new Array(N).fill(-1),ked=new Array(N).fill(null),kul=new Array(N).fill(false);dist[a]=0;
     for(var it=0;it<N;it++){var u=-1,m=1e9;for(var i=0;i<N;i++)if(!kul[i]&&dist[i]<m){m=dist[i];u=i;}if(u<0||u===b)break;kul[u]=true;

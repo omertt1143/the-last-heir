@@ -366,7 +366,6 @@ function girisSvg(){const f=n=>(+n).toFixed(1);
 const BULUT={db:null,ref:null,hazir:false,durum:'yok',sonZ:0};
 async function bulutSikistir(str){try{if(typeof CompressionStream==='undefined')return null;const cs=new Blob([str]).stream().pipeThrough(new CompressionStream('gzip'));const u=new Uint8Array(await new Response(cs).arrayBuffer());let b='';for(let i=0;i<u.length;i+=0x8000)b+=String.fromCharCode.apply(null,u.subarray(i,i+0x8000));return btoa(b);}catch(e){return null;}}
 async function bulutAc(b64){const bin=atob(b64),u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);const ds=new Blob([u]).stream().pipeThrough(new DecompressionStream('gzip'));return await new Response(ds).text();}
-function bulutBaslat(){}
 function bulutYaz(){}
 function kaydet(){if(!S)return;S._z=Date.now();let j=null;try{j=JSON.stringify(S);}catch(e){return;}
  try{localStorage.setItem(KAYIT,j);}catch(e){try{localStorage.removeItem(YEDEK);localStorage.setItem(KAYIT,j);}catch(e2){}}
@@ -398,7 +397,6 @@ let SAV_T=null;
 function savasBaslat(d){const n=Math.max(1,Math.round(d.sayi));
  S.savas={zg:d.kus?1:Z().dusman,arazi:rnd(Object.keys(ARAZI)),duzen:'serbest',yedek:false,biz:orduSay(),dusman:{ad:d.ad,sayi:n},ilk:n,tur:0,max:5,kayit:[],bitti:false,sonuc:null,dmoral:55+Math.floor(Math.random()*20),faz:'sec',niyetSay:{}};
  savasNiyet();}
-function savasNiyetDogruluk(){return Math.min(0.95,0.62+S.beceri.taktik/1000*0.6+(S.beceri.izsurme>=100||S.yoldas.some(y=>y.uzm==='izsurme')?0.1:0)+(S.savas&&S.savas.ogr?1:0));}
 function savasNiyet(){const sv=S.savas;const w={hucum:3,kanat:2,ok:1.6,siper:1.1};
  if(sv.dmoral<40)w.siper+=2;if(sv.son&&sv.son.n)w[sv.son.n]*=0.45;
  let t=Object.values(w).reduce((a,b)=>a+b,0)*Math.random(),n='hucum';for(const k in w){t-=w[k];if(t<=0){n=k;break;}}
@@ -434,20 +432,6 @@ function savasEmir2(k){const sv=S.savas;if(!sv||sv.bitti)return;if(sv.faz==='son
  savasNiyet();}
 function savasEmir(i){const e=EMIRLER[i];if(!e)return;return savasEmir2(e.k==='merkez'||e.k==='okcu'||e.k==='kanat'||e.k==='yedek'||e.k==='pusu'||e.k==='cek'?e.k:'merkez');}
 function kazanmaOrani(sv){const erz=(erzakGun()||0)>0;const biz=orduGucHam()*(0.5+S.asker.moral/200)*(1+S.beceri.taktik/1000)*(erz?1:0.85)+S.yoldas.length*4;const onlar=sv.dusman.sayi*0.7*(0.5+(sv.dmoral==null?65:sv.dmoral)/200)*1.15;return clamp(Math.round(biz/(biz+onlar||1)*100),1,99);}
-function savasTamHTML(){const sv=S.savas,A=ARAZI[sv.arazi||'ova'],kesif=S.beceri.izsurme>=100||S.yoldas.some(y=>y.uzm==='izsurme');
- const ds=kesif||sv.ogr?sv.dusman.sayi:'~'+Math.round(sv.dusman.sayi/5)*5;const p=kazanmaOrani(sv);const son=sv.faz==='sonuc'?sv.son:null;
- const bar=(v,c)=>`<span class="bar"><i style="width:${clamp(v,0,100)}%;background:${c}"></i></span>`;
- const N=DNIYET[sv.gorunen||sv.niyet];
- const ust=`<div class="svust"><div><b>🛡 Sen · ${Math.floor(S.asker.sayi)}</b>${bar(S.asker.moral,S.asker.moral<30?'var(--red)':'#5a9ad8')}<small>moral ${Math.round(S.asker.moral)}</small></div><div class="svoran"><b>%${p}</b><small>kazanma</small></div><div><b>${esc(sv.dusman.ad)} · ${ds} ⚔</b>${bar(sv.dmoral,sv.dmoral<30?'#e8c25a':'#c0502a')}<small>moral ${Math.round(sv.dmoral)} · 18'de bozulur</small></div></div>`;
- const niyet=son?`<div class="dmesaj ${son.iyi?'vur':son.kotu?'yedi':'bos'}">${esc(son.metin)}</div>`:`<div class="svniyet"><span class="svni">${N.i}</span><span>Düşman <b>${N.ad}</b>${sv.kesin?'':' <em>(keşfin kesin değil)</em>'}</span></div>`;
- const koc=sv.ogr?`<div class="kocbar">🎓 Düşmanın niyetine karşı gelen emri seç: hücuma 🛡 kalkan, oka 🐎 süvari, dolanana ⚔ merkez, siperdekine 🏹 ok. Parlayan düğme doğru karşılık.</div>`:'';
- const sahne=`<div class="svsahne ${son?'sars a-'+(son.iyi?'vur':son.kotu?'yedi':'takas'):''}" data-k="${son?son.id:''}">${savasAlaniSVG(son?sv:Object.assign({},sv,{anim:null,sonNiyet:null,sonKayip:0}),true)}${son?`<b class="dsayi vur" style="left:72%">−${son.dk}</b><b class="dsayi yedi" style="left:28%;top:40%">−${son.bk}</b>`:''}</div>`;
- const ilk=sv.tur===0?`<div class="seg svkendin"><button class="${sv.kendin?'':'on'}" data-a="kendin" data-v="0">⛺ Çadırdan yönet</button><button class="${sv.kendin?'on':''}" data-a="kendin" data-v="1">⚔ Önde savaş</button></div>`:'';
- const btn=`<div class="svbtn">${EMIR2.map(e=>`<button class="${sv.ogr&&!son&&DOGRU_KARSI[sv.niyet]===e.k?'ipucu':''}" data-a="emir2" data-k="${e.k}"><b>${e.i}</b>${e.ad}<small>${e.not}</small></button>`).join('')}</div>
- <div class="svek">${!sv.yedek?`<button class="chip" data-a="emir2" data-k="yedek">🎺 Yedeği sür<small>bir kez, +%35</small></button>`:''}${sv.arazi==='orman'&&sv.tur===0?`<button class="chip" data-a="emir2" data-k="pusu">🌲 Pusu<small>+%60</small></button>`:''}<button class="chip exit" data-a="emir2" data-k="cek">🏳 Geri çekil<small>%15 kayıp</small></button></div>`;
- return `<div class="duelfs svfs">${ust}${koc}${niyet}${sahne}${(window.bvBar&&!son)?window.bvBar(sv):''}<div class="svalt"><span>${A.ik} ${A.ad} · tur ${Math.min(sv.tur+1,sv.max)}/${sv.max}</span><span>${Object.keys(S.ordu).filter(t=>S.ordu[t]>0).map(t=>ASKERLER[t].ik+S.ordu[t]).join(' ')}</span></div>${ilk}${btn}</div>`;}
-function savasSonTamHTML(){const sv=S.savas;const bs={zafer:'⚔ Zafer!',yenilgi:'Yenilgi',cekildi:'Geri çekildin',bozgun:'Bozgun!'}[sv.sonuc];
- return `<div class="duelfs svfs"><div class="dsonuc ${sv.sonuc==='zafer'?'z':'y'}"><h2>${bs}</h2><p class="dalt">${esc(sv.dusman.ad)}</p><div class="svsahne">${(window.bvCanvas?window.bvCanvas(sv):savasAlaniSVG(sv,true))}</div><div class="log">${sv.kayit.slice(-5).map(x=>`<p>${esc(x)}</p>`).join('')}</div>${sv.sonuc==='zafer'?`<p>Ganimet <b>${sv.ganimet} akçe</b> · esir <b>${sv.esir}</b> · nam <b>+${sv.itibar}</b></p>`:''}<button class="go" data-a="savasKapat">Devam et</button></div></div>`;}
 
 function savasHTML(){return savasTamHTML();}
 function savasSonucHTML(){return savasSonTamHTML();}
@@ -471,12 +455,6 @@ function turnuvalar(d){d=d==null?Math.floor(S.gun/30):d;const L=Object.keys(CITI
  for(let i=0;i<5&&out.length<4;i++){const c=L[(h>>>(i*5))%L.length];if(out.some(x=>x.c===c))continue;const bas=d*30+((h>>>(i*3))%10),bit=bas+12+((h>>>(i*4))%6);out.push({c,bas,bit,d,silah:['kılıç','gürz','mızrak','kılıç ve kalkan'][(h>>>(i*2))%4]});}
  return out;}
 function turnuvaBurada(c){c=c||S.sehir;return turnuvalar().find(t=>t.c===c&&S.gun>=t.bas&&S.gun<=t.bit);}
-function turnuvaHTML(){turnuvaGecti();const c=S.sehir,t=turnuvaBurada(c),T=S.turnuva,mesgul=!!S.aktif,b=CITY_EK[c].b,gir=15*b;
- let h='';
- if(T&&T.c===c&&!T.bitti){const tur=['Çeyrek final','Yarı final','Final'][T.tur];h=`<div class="sec trnaktif"><h4>🏆 ${CITIES[c].ad} turnuvası · ${tur}</h4><p>Sıradaki rakibin: <b>${esc(T.rakip[T.tur])}</b>.</p><button class="go" data-a="turnuvaTur" ${mesgul?'disabled':''}>⚔ ${tur} dövüşüne çık</button><button class="chip exit" data-a="turnuvaBirak">Turnuvadan çekil</button></div>`;}
- else if(t){const kat=(S.turnuvaKatil||{})[c+'_'+t.d];h=`<div class="sec trnaktif"><h4>🏆 ${CITIES[c].ad} ${t.silah} turnuvası</h4><p>Meydan kalabalık; davullar çalıyor. Üç tur düello var: çeyrek final, yarı final ve final.</p><p class="note">Ödüller: çeyrek finali geçmek nam +15, yarı finali geçmek nam +40, şampiyonluk <b>nam +${90+40*b}</b> ve <b>${60*b} akçe</b>. Giriş ${gir} akçe.</p><button class="go" data-a="turnuvaGir" ${kat||mesgul||S.para<gir?'disabled':''}>${kat?'Bu turnuvaya zaten katıldın':'🏆 Turnuvaya yazıl · '+gir+' akçe'}</button></div>`;}
- else h=`<div class="tx"><p>Bu ay ${CITIES[c].ad} arenasında turnuva yok. Aşağıdaki takvimden en yakın turnuvayı seç; karta dokununca haritada hedeflenir.</p></div>`;
- return h+turnuvaListeHTML();}
 /* yarım bırakılan turnuva, ayı geçince kapanır */
 function turnuvaGecti(){const T=S.turnuva;if(T&&!T.bitti&&S.gun>=(T.d+1)*30)T.bitti=true;}
 function turnuvaGir(){const c=S.sehir,t=turnuvaBurada(c);if(!t)return null;const b=CITY_EK[c].b,gir=15*b;if(S.para<gir)return 'Giriş ücretine paran yetmiyor.';
@@ -486,11 +464,6 @@ function turnuvaGir(){const c=S.sehir,t=turnuvaBurada(c);if(!t)return null;const
 function turnuvaTur(){turnuvaGecti();const T=S.turnuva;if(!T||T.bitti)return;const b=CITY_EK[T.c].b;const P=[{h:11,e:0,s:3.8},{h:16,e:1,s:3.3},{h:26+b*2,e:3,s:2.7}][T.tur];
  duelloBaslat({tip:'turnuva',ad:T.rakip[T.tur],hasar:P.h,sure:P.s,ek:P.e,kul:SEHIR_KULTUR(T.c)});}
 let ITIBAR_SERBEST=false;
-function turnuvaSonuc(z){const T=S.turnuva,b=CITY_EK[T.c].b;let m;ITIBAR_SERBEST=true;
- if(!z){T.bitti=true;m=`${T.rakip[T.tur]} seni turnuvadan eledi. ${T.tur>0?'Yine de seyirci adını öğrendi.':''}`;if(T.tur>0)itibarEkle(5);kazan('dovus',10);}
- else if(T.tur<2){const n=T.tur===0?15:40;itibarEkle(n);kazan('dovus',14);T.tur++;m=`${T.rakip[T.tur-1]} yere serildi! Nam +${n}. Sıradaki tur: ${['','yarı final','final'][T.tur]}.`;}
- else{T.bitti=true;const n=90+40*b,p=60*b;itibarEkle(n);S.para+=p;kazan('dovus',24);S.kupalar=(S.kupalar||[]);S.kupalar.push({c:T.c,gun:S.gun});m=`🏆 ŞAMPİYONSUN! ${CITIES[T.c].ad} meydanı adını haykırıyor. Nam +${n}, ödül ${p} akçe.`;gunlukYaz(`${CITIES[T.c].ad} turnuvasını kazandın.`);akisEkle(`${S.ad}, ${CITIES[T.c].ad} turnuvasında şampiyon oldu.`);}
- ITIBAR_SERBEST=false;return m;}
 /* ---------- asker alımı: büyük kartlar ---------- */
 function askerKartSVG(t){const A=ASKERLER[t],tier=A.tier||0,renk=tier>=3?'#8a1f1f':tier>=1?'#2a4a8a':'#7a5a3a';
  return `<svg viewBox="-10 -17 22 27" class="askersvg"><ellipse cx="1" cy="7" rx="10" ry="2" fill="#000" opacity=".25"/>${askerFig(0,0,renk,A.sinif)}</svg>`;}
