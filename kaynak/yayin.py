@@ -12,6 +12,16 @@ DN = [str(f.relative_to(kok/'deniz')) for f in sorted((kok/'deniz').rglob('*')) 
 KS = [str(f.relative_to(kok)) for f in sorted((kok/'kusatma3b').rglob('*')) if f.is_file()]
 # 3 boyutlu düello: kodu duello3b/ içinde, dövüşçüler (ağır oldukları için peşin inmez) docs/duello3b/k ile www/duello3b/k içindedir
 KS += [str(f.relative_to(kok)) for f in sorted((kok/'duello3b').rglob('*')) if f.is_file()]
+# paketlerin sürümü köprüye yazılır: paket değişmedikçe telefondaki kullanılır (sw.js 'tlhk')
+h = hashlib.sha256()
+for f in sorted((kok/'docs'/'duello3b'/'k').iterdir()): h.update(f.name.encode() + f.read_bytes())
+p = kok/'js'/'oyun_99_duello3b.js'; s = p.read_text(encoding='utf-8'); y, n = re.subn(r"const KV='[0-9a-f]+'", f"const KV='{h.hexdigest()[:10]}'", s); assert n == 1
+# düello kodunun sürümü: çerçevenin ve içindeki betiklerin adresine eklenir, köprü ile sayfa hep aynı sürümden olur
+h = hashlib.sha256()
+for f in sorted((kok/'duello3b').rglob('*')):
+    if f.is_file(): h.update(f.name.encode() + f.read_bytes())
+DV = h.hexdigest()[:10]; y, n = re.subn(r"const DV='[0-9a-f]+'", f"const DV='{DV}'", y); assert n == 1
+if y != s: p.write_text(y, encoding='utf-8')
 TY = [str(f.relative_to(kok)) for f in sorted((kok/'tiyatro').rglob('*')) if f.is_file()]
 for k in ('docs', 'www'):
     (kok/k/'tiyatro').mkdir(exist_ok=True)
@@ -19,6 +29,7 @@ for k in ('docs', 'www'):
     (kok/k/'kusatma3b'/'js').mkdir(parents=True, exist_ok=True)
     (kok/k/'duello3b'/'js').mkdir(parents=True, exist_ok=True)
     for f in KS: shutil.copy2(kok/f, kok/k/f)
+    (kok/k/'duello3b'/'index.html').write_text(re.sub(r'src="(js/[a-z_.]+\.js)"', rf'src="\1?v={DV}"', (kok/'duello3b'/'index.html').read_text(encoding='utf-8')), encoding='utf-8')
     for f in L: shutil.copy2(kok/f, kok/k/f)
     for f in DN: shutil.copy2(kok/'deniz'/f, kok/k/'deniz'/f)
 o = hashlib.sha256(html.encode())
