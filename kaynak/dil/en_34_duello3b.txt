@@ -84,3 +84,7 @@ Ayağa kalk! = On your feet!
 Elini uzat = Offer hand
 Geri çekil = Fall back
 {} öne çıkıyor · {n} kaldı · can %{n} = {} steps forward · {n} left · health {n}%
+Doğru anda blokla = Block at the right moment
+Halka sol çubuğa kapanıp altın olunca blok kaldır: rakip sersemler, darben iki sayılır. Erken blok yalnız korur. = Raise your block when the ring closes on the left stick and turns gold: he is stunned and your blow counts twice. An early block only protects you.
+Tam anında! Sersemledi, vur! = Perfect timing! He is stunned, strike!
+Erken blok, korundun = Early block, you are safe

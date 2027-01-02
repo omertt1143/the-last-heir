@@ -18,8 +18,8 @@ function olay(e,o={}){const h=o.hat;SH.olay(e,o,d||this);
  if(e==='vurdu'){cal('hasar',.55);P.tit(25);if(o.n>1)soz('Ağır darbe!');else if(o.kesti)soz('Saldırısını kestin!');P.durum(d);}
  else if(e==='kalkan'){cal('kalkan');P.tit(15);soz(d&&d.duz>1?'Hep düz vuruyorsun, okudu':'Yönünü gördü, blokladı');}
  else if(e==='carpisma'){cal('kilic',1);P.tit([25,15,25]);soz('Kılıçlar çarpıştı!');}
- else if(e==='celme'){cal('kilic',.9);P.tit([20,20,40]);soz('Çeldin, açığı var!',800);P.bloklandi(d);}
- else if(e==='blok'){cal('kilic',.5);P.tit(20);soz('Blokladın, şimdi vur!',700);P.bloklandi(d);}
+ else if(e==='celme'){cal('kilic',.9);P.tit([20,20,40]);soz('Tam anında! Sersemledi, vur!',1100);cal('kilic_cek',.6);P.bloklandi(d);}
+ else if(e==='blok'){cal('kilic',.5);P.tit(20);soz(d&&d.p.oto?'Blokladın, şimdi vur!':'Erken blok, korundun',700);P.bloklandi(d);}
  else if(e==='yara'){kiz=1;cal('hasar',.9);P.tit([50,30,60]);soz(YON[h]+(o.tur==='acele'?' yedin, blok kaldırmadın':o.tur==='yanlis'?' geldi, başka yanı kapatmıştın':' yedin'),1000);const s=P.durum(d);if(s)soz(s,1200);}
  else if(e==='aldat')soz('Aldattı, yön değiştirdi!',600);
  else if(e==='bosa')soz(o.kim==='ben'?'Geri sıçradı, boşa gitti':'Boşa savurdu, yüklen!',700);
@@ -39,11 +39,11 @@ let SIRA=0;
 function basla(x){const n=++SIRA;v=x;durdu=true;son=null;d=null;
  return indir(x.model).then(()=>{if(n!==SIRA)return;if(!SH){SH=new Saha($('uc'));SH.sonSes=sonSes;olcu();}
   const de=x.saf&&x.saf.i>0&&SH.saf,don=SH.don;SH.saf=!!x.saf;/* çizilen son kare, yeni rakibin resimleri inene kadar durur */
-  SH.yeni({model:x.model,k:x.model,renk:0xd9c7a0,egri:true,yumruk:x.yumruk,silahsiz:x.silahsiz||x.yumruk});if(de){SH.don=don;SH.don0=undefined;SH.ara=3.3;}SH.manga(x.saf?x.saf.bek:[]);return Promise.all([SH.dolu(),SH.yerKur(x.yer)]).then(()=>{if(n!==SIRA)return;if(de){const a=$('uc');a.style.transition='none';a.style.opacity=.15;requestAnimationFrame(()=>{a.style.transition='opacity .35s';a.style.opacity=1;});}
+  SH.yeni({model:x.model,k:x.model,renk:0xd9c7a0,egri:true,yumruk:x.yumruk,silahsiz:x.silahsiz||x.yumruk});if(de){SH.don=don;SH.don0=undefined;SH.ara=3.3;}else SH.donM=SH.don;SH.manga(x.saf?x.saf.bek:[],de);return Promise.all([SH.dolu(),SH.yerKur(x.yer)]).then(()=>{if(n!==SIRA)return;if(de){const a=$('uc');a.style.transition='none';a.style.opacity=.15;requestAnimationFrame(()=>{a.style.transition='opacity .35s';a.style.opacity=1;});}
   if(x.saf&&x.saf.sonra)indir(x.saf.sonra).then(()=>{for(const k of['kareli','kabart','metal','alfa','ten','ten_k'])new Image().src='k/'+x.saf.sonra+'_'+k+'.webp';}).catch(()=>{});$('birak').textContent=x.saf?x.saf.geri:'Teslim ol';
   kurMotor();$('rad').textContent=x.ad;$('jkad').textContent=x.yumruk||x.silahsiz?'Yumruk':'Kılıç';
   /* darbe pulları: çoksa tek çubuk */const g=Math.ceil(x.gerek);$('pul').innerHTML=g>18?'<div class="cubuk" style="flex:1"><i style="flex:none;border:0;border-radius:0"></i></div>':'<i></i>'.repeat(g);$('pul').dataset.k='';
-  $('jb').firstElementChild.textContent='Blok';kiz=0;$('oyun').classList.remove('sade');$('karar').hidden=true;$('jk').classList.remove('ac');$('jb').classList.remove('ac');joyBirak();$('birak').hidden=x.ogr;if(!A.y){goster('yardim');}else ac();});});}
+  $('jb').firstElementChild.textContent='Blok';kiz=0;$('oyun').classList.remove('sade');$('karar').hidden=true;$('jk').classList.remove('ac');$('jb').classList.remove('ac');joyBirak();$('birak').hidden=x.ogr;if(!A.y2){goster('yardim');}else ac();});});}
 function kurMotor(){const x=v,eski=d;d=new Duello(x.R,{beceri:x.beceri,silah:x.silah,talim:x.ogr,hiz:A.h,oto:A.o,gerek:x.gerek,kalan:x.kalan,can:x.can,canMax:x.canMax,vurus:x.vurus,carp:x.carp,pencere:x.pencere,goz:x.goz,kalkan:x.kalkan},olay);
  /* hız ya da oto blok dövüş ortasında değişirse durum korunur */if(eski){d.kalan=eski.kalan;d.can=eski.can;d.nefes=eski.nefes;d.denge=eski.denge;d.say=eski.say;}}
 function ac(){goster('dovus');A.n++;sakla();soz('Gözünü kılıcından ayırma',1300);cal('kilic_cek');durdu=false;onceki=performance.now();}
@@ -53,7 +53,8 @@ function dongu(z){requestAnimationFrame(dongu);const ham=z-onceki;onceki=z;if(wi
 function kare(ms){if(!d||kip==='mola'||kip==='yardim'||document.hidden)return;for(let q=ms;q>0;q-=34){const p=Math.min(34,q);if(!durdu){joyTut();d.adim(p);}SH.adim(p/1000,d);}if(kip==='sahne')sahneKare(ms);SH.ciz(ms/1000,sakin,false);gosterge(ms/1000);}
 function gosterge(s){const r=d.r,p=d.p,hz=r.dur==='kur',u=hz?r.t/r.T:0;let y='';if(!d.son&&hz&&u>=d.B.ok)y=r.hat+' var';if($('yon').getAttribute('class')!==y)$('yon').setAttribute('class',y);
  kiz=Math.max(0,kiz-s*2);$('kizar').style.opacity=Math.max(kiz,d.can<d.canMax*.3?.45:0);
- $('can').style.transform=`scaleX(${d.can/d.canMax})`;$('nefes').style.transform=`scaleX(${d.nefes/100})`;$('denge').firstElementChild.style.transform=`scaleX(${d.r.agir?1:d.denge/100})`;
+ $('can').style.transform=`scaleX(${d.can/d.canMax})`;$('nefes').style.transform=`scaleX(${d.nefes/100})`;$('denge').firstElementChild.style.transform=`scaleX(${d.r.agir?Math.max(0,1-d.r.t/d.r.T):d.denge/100})`;$('denge').style.opacity=d.r.agir||d.denge>0?1:0;
+ /* doğru an halkası: darbe yaklaştıkça çubuğa doğru kapanır, değdiği an altın olur; o an kaldırılan blok sersemletir */const kal=r.T-r.t,pn=d.B.pencere,ah=$('an'),ag=hz&&!d.son&&!d.o.oto&&!(p.blok===r.hat&&d.z-p.bz>pn);ah.style.opacity=ag?1:0;if(ag){ah.className=kal<=pn?'simdi':'';ah.style.transform=`scale(${kal<=pn?1:1+Math.min(1,(kal-pn)/620)*.85})`;}
  if($('pul').dataset.k!=d.kalan){$('pul').dataset.k=d.kalan;const c=$('pul').querySelector('.cubuk i');if(c)c.style.transform=`scaleX(${d.kalan/d.gerek})`;else [...$('pul').children].forEach((x,i)=>x.className=i<d.kalan?'':'yok');$('pul').setAttribute('aria-label',cev(`Rakibin dayanacağı darbe: ${d.kalan}`));}
  sozT-=s*1000;if(sozT<=0){let t='';if((v.ogr||A.n<=3)&&!d.son){const Y={sol:'sola',sag:'sağa',tepe:'yukarı'};if(hz)t=YON[r.hat]+' geliyor, sol çubuğu '+Y[r.hat]+' it';else if(r.dur==='topar'||r.dur==='sars')t='Açığı var, sağ çubukla vur!';else if(p.dur==='ger')t=r.blok===p.hat?'Gördü, kapattı. Başka yana it, bırak!':'Gerili. Bırakınca iner';else t='Blokla ya da boş yanına vur';}if($('soz').dataset.t!==t||sozT>-60){$('soz').dataset.t=t;$('soz').textContent=t;}}}
 /* iki çubuk: sağ el kılıç (it = ger, bırak = vur, başka yana it = aldat, ortaya çek = vazgeç), sol el blok (tuttuğun sürece), aşağı = geri sıçrama */
@@ -76,7 +77,7 @@ function dur(){if(kip==='dovus'&&d&&!d.son){joyBirak();durdu=true;molaCiz();gost
 $('dur').onclick=dur;addEventListener('visibilitychange',()=>{if(document.hidden)dur();});
 $('devam').onclick=()=>{goster('dovus');durdu=false;onceki=performance.now();};
 $('hizlar').onclick=e=>{const b=e.target.closest('button');if(b){A.h=b.dataset.k;sakla();kurMotor();molaCiz();}};$('oto').onclick=()=>{A.o=!A.o;sakla();kurMotor();molaCiz();};
-$('nasil').onclick=()=>goster('yardim');$('anladim').onclick=()=>{A.y=1;sakla();ac();};
+$('nasil').onclick=()=>goster('yardim');$('anladim').onclick=()=>{A.y=A.y2=1;sakla();ac();};
 $('birak').onclick=()=>{durdu=true;const x=d;d=null;P.teslim(x);};
 addEventListener('resize',()=>{olcu();joyBirak();});
 $('uc').addEventListener('webglcontextlost',e=>{e.preventDefault();P.hata('tuval');});

@@ -47,7 +47,7 @@ class Saha{
   else if(e==='sersem'){if(o.kirik)this.sac(b.E[18].clone(),34,2.6,'#fff3cf');this.vb=null;this.pozB='';}
   else if(e==='bitti'){this.bit=o.zafer?'yendi':'yenildi';b.blok=null;if(o.zafer){this.sonBasla();if(this.saf){/* mangada karar yoktur: düşen yere yığılır */this.sn.sira.length=0;this.sonGit('diz',.4);this.sonGit('yerde',.65);}}}}
  adim(s,m){this.z+=s;const a=this.a,b=this.b;let va=this.va,vb=this.vb,h=2.1+Math.sin(this.z*2.3)*.2,hz=5.5;
-  const k=this.k=m?m.k:1.3;if(!this.bit)this.don+=s/k*(vb||va?.3:.62)*(Math.sin(this.z*.55+1)+.35*Math.sin(this.z*1.7));
+  const k=this.k=m?m.k:1.3;if(!this.bit)this.don+=s/k*(vb||va?.3:.62)*(Math.sin(this.z*.55+1)+.35*Math.sin(this.z*1.7))*(this.saf?.32:1)-(this.saf?(this.don-this.donM)*Math.min(1,s*1.3):0);/* kalabalıkla dövüşte saha az salınır: bekleyenler kadrajda kalsın */
   if(vb){const c=K[vb.ad].c;
    if(vb.p<0){if(m&&m.r.dur==='kur'){const u=Math.min(1,m.r.t/m.r.T),/* çabuk kaldırır, gerilip bekler, son anda patlatır: süre uzasa da hareket gerçek hızda görünür */kal=m.r.T-m.r.t,ger=.42*yum(m.r.t/Math.min(210,m.r.T*.35))+.07*u,pat=Math.max(0,1-kal/185),e=ger+(1-ger)*Math.pow(pat,1.25),tut=m.p.blok===YAN[vb.ad];b.hiz=0;b.f=c*(vb.f0+(1-vb.f0)*e);h=Math.min(h,2.2-(2.2-this.mes(vb.ad,!tut))*Math.max(.22*yum(m.r.t/250),yum(1-(kal-30)/210)));hz=10+pat*26;
      if(tut&&this.pozA==='blok'){this.tb+=s;this.karsi(b,a,vb.ad,this.mes(vb.ad,false),yum(this.tb/.08));}else if(a.blok)a.blok=null;}else this.vb=vb=null;}

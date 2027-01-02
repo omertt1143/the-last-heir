@@ -6,7 +6,7 @@ W,H=(int(x) for x in (sys.argv[1:3] or (414,736)))
 F="document.querySelector('#d3b iframe').contentWindow"
 VUR="()=>{const d="+F+".__d3.d;d.akil=()=>{};d.r.dur='topar';d.r.T=9999;d.r.t=0;d.r.blok=null;d.p.dur='kur';d.p.hat='sag';d.p.t=0;d.p.T=1;d.kalan=.5;}"
 with basla('/tmp/saf3b',W,H) as t:
-    pg,ol,w=t.pg,t.ol,t.pg.wait_for_timeout;pg.evaluate("localStorage.tlh_d3b=JSON.stringify({y:1,n:9,h:'orta'})")
+    pg,ol,w=t.pg,t.ol,t.pg.wait_for_timeout;pg.evaluate("localStorage.tlh_d3b=JSON.stringify({y:1,y2:1,n:9,h:'orta'})")
     def bekle(i,n=90):
         for _ in range(n):
             if pg.evaluate("i=>!!(S.duello&&S.dal&&S.dal.i===i&&document.querySelector('#d3b')&&!document.querySelector('#d3b').hidden&&document.querySelector('#d3b .d3y').hidden&&"+F+".__d3&&"+F+".__d3.d&&!"+F+".__d3.d.son)",i):return True
@@ -24,6 +24,11 @@ with basla('/tmp/saf3b',W,H) as t:
             if not ok:break
             w(1600);r=pg.evaluate("()=>{const s="+F+".__d3.sh;return [s.mng.length,s.mng.every(k=>k.m.position.y===0),!!s.set,S.duello.kalan,"+F+".__d3.d.gerek,Math.round(S.duello.can/S.duello.canMax*100),s.on.model]}");mo.append(r[6]);print('  ',r)
             ol(f'{mod} {i+1}. bekleyen {n-i-1}, hepsi yerde',r[0]==min(4,n-i-1) and r[1] and r[2],r);t.sh(f'{mod}{i+1}')
+            if i==0:# bekleyenler dünyada sabit mi, kadrajda mı, kamera ne kadar dönüyor
+                P="()=>{const s="+F+".__d3.sh;"+F+".__d3.d.can="+F+".__d3.d.canMax;return [s.don,s.mng.map(k=>{const p=k.m.position,q=p.clone();q.y=1;q.project(s.C);return [p.x,p.z,q.x]})]}";K=[]
+                for _ in range(24):w(400);K.append(pg.evaluate(P))
+                ol(mod+' bekleyenler yerinden oynamaz',all(abs(a[0]-b[0])+abs(a[1]-b[1])<1e-6 for k in K for a,b in zip(k[1],K[0][1])))
+                ol(mod+' bekleyenler kadrajda kalır',all(abs(a[2])<1.2 for k in K for a in k[1][:2]),[[round(a[2],2) for a in k[1]] for k in K]);print('   dönüş',round(min(k[0] for k in K),2),round(max(k[0] for k in K),2));t.sh(mod+'1b')
             pg.evaluate(VUR.replace('d.akil=()=>{};','d.akil=()=>{};'+('d.can=d.canMax*.7;' if i==0 else '')));kapandi=False
             for _ in range(40):
                 w(150)
