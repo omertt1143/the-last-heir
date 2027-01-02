@@ -36,9 +36,9 @@ const sonSes=e=>{if(e==='darbe'){cal('hasar',1);cal('kilic',.5);P.tit([70,30,90]
 /* ana oyun çağırır: yeni dövüş */
 let SIRA=0;const sahneAc=()=>{if(!SH){SH=new Saha($('uc'));SH.sonSes=sonSes;olcu();}};
 function basla(x){const n=++SIRA;v=x;durdu=true;son=null;d=null;
- return Promise.all([indir('ben'),indir(x.model)]).then(()=>{if(n!==SIRA)return;sahneAc();
+ return Promise.all([indir('ben').then(()=>P.ilerle(.45)),indir(x.model).then(()=>P.ilerle(.75))]).then(()=>{if(n!==SIRA)return;sahneAc();
   const de=x.saf&&x.saf.i>0&&SH.saf,don=SH.don;SH.saf=!!x.saf;/* çizilen son kare, yeni rakibin resimleri inene kadar durur */
-  SH.yeni({model:x.model,k:x.model,renk:0xd9c7a0,egri:true,yumruk:x.yumruk,silahsiz:x.silahsiz||x.yumruk});if(de){SH.don=don;SH.don0=undefined;SH.ara=3.3;}else SH.donM=SH.don;SH.manga(x.saf?x.saf.bek:[],de);return Promise.all([SH.dolu(),SH.yerKur(x.yer)]).then(()=>{if(n!==SIRA)return;/* perde kalkmadan derlenir, ilk hamlede takılmaz */SH.R.compile(SH.S,SH.C);if(de){const a=$('uc');a.style.transition='none';a.style.opacity=.15;requestAnimationFrame(()=>{a.style.transition='opacity .35s';a.style.opacity=1;});}
+  SH.yeni({model:x.model,k:x.model,renk:0xd9c7a0,egri:true,yumruk:x.yumruk,silahsiz:x.silahsiz||x.yumruk});if(de){SH.don=don;SH.don0=undefined;SH.ara=3.3;}else SH.donM=SH.don;SH.manga(x.saf?x.saf.bek:[],de);return Promise.all([SH.dolu(),SH.yerKur(x.yer)]).then(()=>{if(n!==SIRA)return;P.ilerle(1);/* perde kalkmadan derlenir, ilk hamlede takılmaz */SH.R.compile(SH.S,SH.C);if(de){const a=$('uc');a.style.transition='none';a.style.opacity=.15;requestAnimationFrame(()=>{a.style.transition='opacity .35s';a.style.opacity=1;});}
   if(x.saf&&x.saf.sonra)indir(x.saf.sonra).then(()=>resimler(x.saf.sonra)).catch(()=>{});$('birak').textContent=x.saf?x.saf.geri:'Teslim ol';
   kurMotor();$('rad').textContent=x.ad;$('jkad').textContent=x.yumruk||x.silahsiz?'Yumruk':'Kılıç';
   /* darbe pulları: çoksa tek çubuk */const g=Math.ceil(x.gerek);$('pul').innerHTML=g>18?'<div class="cubuk" style="flex:1"><i style="flex:none;border:0;border-radius:0"></i></div>':'<i></i>'.repeat(g);$('pul').dataset.k='';
