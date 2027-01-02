@@ -11,7 +11,7 @@ from PIL import Image
 KOK = pathlib.Path(__file__).resolve().parent.parent.parent
 OLCER = os.environ.get('OLCER', '/home/claude/arac/bin/ssimulacra2_rs')
 HEDEF, ALT, UST = 80, 46, 90
-ATLA = re.compile(r'^docs/(tanitim|icons|kart/derinlik)/|/derin[^/]*$|_(n|p|kabart|metal|alfa)\.webp$|deniz/gemi/(su|kara)\.webp$')
+ATLA = re.compile(r'^docs/(tanitim|icons|kart/derinlik|duello3b/k)/|/derin[^/]*$|_(n|p|kabart|metal|alfa)\.webp$|logo_agac\.png$|deniz/gemi/(su|kara)\.webp$')
 def kodla(im, q, hiz=7):
     b = io.BytesIO(); im.save(b, 'AVIF', quality=q, speed=hiz, max_threads=1); return b.getvalue()
 def ser(im, zemin):
