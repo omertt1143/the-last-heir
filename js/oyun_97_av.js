@@ -74,7 +74,8 @@ function basla(tip,id){var p=bul(tip,id);if(!p||engel(tip,p))return;if(S.av97)bi
   S.av97={tip:tip,id:id,x:q.x,y:q.y,g:0,f:0};yaz(tip,p,q.x,q.y);if(tip==='cete')p.dog=S.gun;
   try{window.__glHarita.takipEt();}catch(e){}kaydet();render();}
 function birak(ses,m){var v=S.av97;if(!v)return;S.av97=null;UI.hiz=1;sal(v.tip,v.id);if(m)bil(m);if(!ses){kaydet();render();}}
-var bos=function(){return !(S.enc||S.savas||S.duello||S.kov218||S.konusma||S.sohbet||S.olay161||S.dv67||S.kr226||S.hikayeKart||S.esir207||S.esirSecim||S.yerOlay||S.mola||S.ikna||S.son||S.olum||S.dugun||S.ruya||S.parsomen||S.kusatma||document.querySelector('#bl208,#sy220,#nr225,#vs227,#lh175ov,#np169k,#tk238k,#sr210'))&&!(window.__fl54&&__fl54.acik())&&!(window.__sf78&&__sf78.acik());};
+/* S.son burada YOKTUR: sonucun yazısı haritada görünmez ama kayıtta durur; avı sonsuza dek donduruyordu (Ömerin videosu, 2 Ocak). Ekranı kaplayan sonuç kartını acikHarita zaten bekler. */
+var bos=function(){return !(S.enc||S.savas||S.duello||S.kov218||S.konusma||S.sohbet||S.olay161||S.dv67||S.kr226||S.hikayeKart||S.esir207||S.esirSecim||S.yerOlay||S.mola||S.ikna||S.olum||S.dugun||S.ruya||S.parsomen||S.kusatma||document.querySelector('#bl208,#sy220,#nr225,#vs227,#lh175ov,#np169k,#tk238k,#sr210'))&&!(window.__fl54&&__fl54.acik())&&!(window.__sf78&&__sf78.acik());};
 /* haritanın üstünü örten herhangi bir pencere varsa bekle (kimliği bilinmese de) */
 var aT=0,aV=true;function acikHarita(){if(Date.now()-aT>350){aT=Date.now();var h=document.getElementById('glm'),e=document.elementFromPoint(innerWidth/2,innerHeight*.42);aV=!h||!e||h.contains(e);}return aV;}
 var haritada=function(){return S&&S.ekran==='oyun'&&S.mod==='dunya'&&(UI.sekme||'harita')==='harita'&&!S.panel;};
