@@ -21,6 +21,7 @@ def basla(kls,W=414,H=736):
         b=p.chromium.launch(executable_path='/usr/bin/google-chrome' if os.path.exists('/usr/bin/google-chrome') else None,args=['--use-gl=swiftshader','--enable-webgl','--ignore-gpu-blocklist','--enable-unsafe-swiftshader']);pg=t.pg=b.new_context(viewport={'width':W,'height':H},has_touch=True,service_workers='block').new_page();pg.set_default_timeout(int(os.environ.get('SURE','5000')))
         if not os.environ.get('K3'):pg.add_init_script('window.__k3yok=1')  # kuşatma sınamaları eski 2B ekrana göredir; 3 boyutlu ekranın sınaması kusatma3b.py
         if not os.environ.get('D3'):pg.add_init_script('window.__d3yok=1')  # düello sınamaları eski sıra tabanlı ekrana göredir; 3 boyutlusunun sınaması duello3b.py
+        if os.environ.get('H3YOK'):pg.add_init_script('window.__h3yok=1')  # eski düz harita (yeni 3 boyutlusunun sınaması harita3b.py)
         if os.environ.get('DIL')=='en':  # sınamayı İngilizce yürütür, çevrilmemiş yazıları /tmp/dil_topla/<sınama>.json'a biriktirir
             pg.add_init_script("localStorage.setItem('tlh_dil','en');setInterval(()=>{const D=window.__dil;if(!D)return;if(!D.eksik)D.eksik=new Map();let o={};try{o=JSON.parse(localStorage.getItem('__ek')||'{}')}catch(e){}for(const k of D.eksik.keys())o[k]=1;try{localStorage.setItem('__ek',JSON.stringify(o))}catch(e){}},250)")
             import json;_so=json.loads(open(K+'/js/dil_en.js',encoding='utf-8').read().split('=',1)[1].rstrip().rstrip(';'));_gt=pg.get_by_text

@@ -13,7 +13,7 @@ with basla('/tmp/sis93',W,H) as T:
     print('  ',ev("()=>{const G=__glHarita,o=G.oyuncu;return JSON.stringify([__ss93.R(),G.kamplar.concat(Object.values(G.birimler)).map(k=>[k.id||k.p&&k.p.id,Math.round(Math.hypot(k.spr.x-o.x,k.spr.y-o.y)*10)/10,k.spr.visible,__ss93.acik(k.spr.x,k.spr.y),k.gz,k.al,!!k.pusu]).filter(k=>k[2]!==k[3])])}"))
     r=ev("()=>{const G=__glHarita,o=G.oyuncu;return [G.kamplar.filter(k=>k.cete&&k.spr.visible).length,Object.values(G.birimler).length]}");T.ol('çevrede çeteler görünüyor',r[0]>=2,r);print('  ',r)
     r=ev("()=>{window.__c0={...__glHarita.cam};return ['edirne','ankara','sam'].filter(c=>CITIES[c])}")
-    for c in r:ev('c=>__glHarita.goster(c)',c);w(1500);k=ev("c=>{const G=__glHarita,C=CITIES[c],f=p=>[p.x*G.cam.z+G.cam.x,p.y*G.cam.z+G.cam.y],a=f(C),b=f(G.oyuncu);return [a,b].every(q=>q[0]>30&&q[0]<innerWidth-30&&q[1]>15&&q[1]<G.app.screen.height-90)}",c);T.ol('öğretici şehri ekrana sığar '+c,k)
+    for c in r:ev('c=>__glHarita.goster(c)',c);w(3500);k=ev("c=>{const G=__glHarita,C=CITIES[c],f=p=>G.ekran(p.x,p.y),a=f(C),b=f(G.oyuncu);return [a,b].every(q=>q[0]>30&&q[0]<innerWidth-30&&q[1]>15&&q[1]<G.host.clientHeight-90)}",c);T.ol('öğretici şehri ekrana sığar '+c,k)
     ev("()=>{__glHarita.ilkKonum()}")
     # görünmeyene dokunulmaz
     T.ol('gizli çeteye dokunmak onu seçmez',ev("()=>{const G=__glHarita,k=G.kamplar.find(k=>k.cete&&!k.spr.visible);G.dokun(k.x*G.cam.z+G.cam.x,k.y*G.cam.z+G.cam.y);clearInterval(TICK);const r=S.hedefYer!==k.id&&!(S.aktif&&S.aktif.yer===k.id);S.aktif=null;S.hedef=null;S.hedefYer=null;UI.nokta218=null;S.enc=null;S.poz218=null;render();return r;}"))

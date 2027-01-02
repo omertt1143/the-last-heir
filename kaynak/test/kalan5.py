@@ -21,6 +21,6 @@ with basla('/tmp/kalan5',W,H) as t:
     t.kur();pg.evaluate("()=>{S.rp229z=null;S.rp229serbest=1;S.mod='dunya';S.sehir='konya';S.panel=null;S.hedef=null;S.aktif=null;S.hikayeKart=null;__yh169.kur();UI.sekme='harita';render();}");pg.wait_for_timeout(3000);t.sh('harita_once')
     pg.evaluate("()=>{window.__g0=__glHarita;window.__x=__glHarita.app.renderer.gl.getExtension('WEBGL_lose_context');__x.loseContext();}");pg.wait_for_timeout(600);pg.evaluate("()=>__x.restoreContext()");pg.wait_for_timeout(3500);t.sh('harita_sonra')
     r=pg.evaluate("()=>[__glHarita!==__g0,__glHarita.app.ticker.started,__glHarita.resim(),document.querySelectorAll('.harkap #glm canvas').length,__glHarita.app.renderer.gl.isContextLost()]")
-    ol('harita bellek silinince baştan kurulur',r==[True,True,True,1,False],r)
+    ol('harita bellek silinince baştan kurulur',r==[True,True,True,3 if pg.evaluate('!!__glHarita.h3') else 1,False],r)
     x=pg.evaluate("()=>{const c=__glHarita.cam;__glHarita.zoomDugme(1);return c.z;}");pg.wait_for_timeout(700)
     ol('yeni harita dokunuşa cevap verir',pg.evaluate("__glHarita.cam.z")>x,x)

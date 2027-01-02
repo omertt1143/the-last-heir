@@ -1,5 +1,6 @@
 """Ömer'in 26 Aralık videosu: varınca harita menüsü, kısa dönüş yolu, dururken yürüyen çete/kervan/ordu, asker resmi."""
-import sys
+import sys,os
+os.environ.setdefault('H3YOK','1')  # süre ölçer; ekran kartsız makinede 3 boyutlu harita yavaş çizilir
 sys.path.insert(0,__file__.rsplit('/',1)[0])
 from ortak70 import basla
 with basla('/tmp/v94',*( (int(sys.argv[1]),int(sys.argv[2])) if len(sys.argv)>2 else (414,736))) as t:

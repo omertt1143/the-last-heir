@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Üretilen dünya: harita dolgusu, kaleler, sis, dokunuş, tohum ve üretilen savaş alanları. Kullanım: uretilen.py [en boy]"""
-import sys;from ortak70 import *
+import sys,os;os.environ['H3YOK']='1'  # eski düz haritanın dolgusunu sınar; yenisi harita3b.py
+from ortak70 import *
 W,H=(int(sys.argv[1]),int(sys.argv[2])) if len(sys.argv)>2 else (414,736)
 HZ=open(K+'/kaynak/test/harita_dokun.py').read().split('HZ="')[1].split('"\n')[0]
 with basla('/tmp/uretilen',W,H) as T:

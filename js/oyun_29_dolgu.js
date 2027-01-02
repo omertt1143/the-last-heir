@@ -114,5 +114,9 @@ void main(){
     [[.44,0x5a3d1c,.42],[.34,0xd9b87c,.96],[.09,0xa67c43,.5]].forEach(s=>{g.lineStyle({width:s[0],color:s[1],alpha:s[2],...cp});kenar.forEach(k=>{if(k.deniz)return;const p=k.pts;g.moveTo(p[0][0],p[0][1]);for(let i=1;i<p.length;i++)g.lineTo(p[i][0],p[i][1]);});});return true;}
   son={sifirla};
   return{zemK,incK,nesK,koyK,doku,kare:kareyap,yol,etiket,kaleKur,kaleOl,kaleHazir:()=>!!aTex,sahip(){KL.forEach(kaleBoya);},get hazir(){return !!uret;},durum:()=>({parca:PR.size,sade,is:typeof is==='string'?is:'arazi',kale:KL.length,kis})};}
-window.__ur29={kur,konum,dunya,get uret(){return dunya();},get arazi(){return arazi;}};
+/* 3 boyutlu haritada bu çizim kurulmaz; savaş alanı, düello yeri ve köy kurma arazi bilgisini yine buradan okur: resim bir kez açılır, azar azar hesaplanır, bırakılır */
+let ark=0;function arka(o){if(arazi||ark)return;ark=1;const im=new Image();im.onerror=()=>{ark=0;};im.onload=()=>{try{const c=document.createElement('canvas');c.width=1280;c.height=760;const x=c.getContext('2d',{willReadFrequently:true});x.imageSmoothingQuality='high';x.drawImage(im,0,0,1280,760);im.src='';
+    const it=URETIM.araziKur(x.getImageData(0,0,1280,760).data,{SU:o.SU,kenar:o.kenar,sehirler:o.sehirler,denizMi:o.denizMi,nehir:o.nehir,yerler:Object.values(YER).filter(Y=>Y.x!==undefined&&!/^(koy|cete|kamp|kyum)$/.test(Y.tur)).map(Y=>({x:Y.x,y:Y.y,r:1.1}))});
+    (function adim(){const t=performance.now();while(performance.now()-t<5){const q=it.next();if(q.done){if(!arazi)arazi=q.value;return;}}setTimeout(adim,12);})();}catch(e){ark=0;if(window.console)console.error('ur29 arka',e);}};im.src=window.GL_ZEMIN;}
+window.__ur29={kur,konum,dunya,arka,get uret(){return dunya();},get arazi(){return arazi;}};
 })();
